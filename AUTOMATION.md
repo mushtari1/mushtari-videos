@@ -35,7 +35,7 @@ Commit + push the mp4 and episode json (`git -c push.negotiate=true push origin 
 URL: `https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/islamic/<file>.mp4`
 
 ## 5. Post (Windsor.ai connector)
-- YouTube: post ONLY to the **Mushtari Neki** YouTube channel. Call get_connectors (youtube) and use the account that is NOT `172109` (172109 = Afroz Merchant, the user's PERSONAL channel — never post there). If no other YouTube account is connected, skip YouTube and tell the user to connect the Mushtari Neki channel. Action `upload_video`, privacy `public`, category `27`, made_for_kids false, title = yt_title + " #shorts", description in Roman Urdu with ayah refs + hashtags (#MushtariNeki #QasasulAnbiya #IslamicStories #Islam #Quran #IslamicShorts #shorts).
+- YouTube: post ONLY to the **Mushtari Neki** YouTube channel. YouTube account `178188` (mushtarineki@gmail.com). If Windsor returns a daily upload limit error, skip YouTube and mention it in the summary (free plan = 1 YouTube upload/day for all channels). Action `upload_video`, privacy `public`, category `27`, made_for_kids false, title = yt_title + " #shorts", description in Roman Urdu with ayah refs + hashtags (#MushtariNeki #QasasulAnbiya #IslamicStories #Islam #Quran #IslamicShorts #shorts).
 - Instagram: post to Mushtari Neki, account `17841442568883333` (@mushtarieneki). Action `create_video_post`, share_to_feed true, Roman Urdu caption + hashtags. If the account is listed under inactive_accounts, skip it and tell the user to reconnect it.
 - Facebook Page "CHALO NEKI KE TARAF": connector `facebook_organic`, account `1531020293434977`, action `create_reel` (video_url + description, add #ChaloAaoNekiKiTaraf).
 If one platform fails, still do the others and report the error.

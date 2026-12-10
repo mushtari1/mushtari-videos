@@ -1,0 +1,30 @@
+# Daily Mushtari Wafa Shayari (runs 6 PM PKT)
+
+Notify/reply in **Roman Urdu**. Targets: Instagram @mushtariewafa (Windsor 17841473670198525) and YouTube Mushtari Wafa channel (Windsor 178209). NEVER post to afrozmerchant (17841402361889169) or YouTube 172109 (personal accounts), nor to the Neki/Trader channels.
+
+## 0. Setup
+```
+apt-get update -q && apt-get install -y -q fonts-noto-core
+pip install --break-system-packages -q edge-tts
+```
+Attach repo `mushtari1/mushtari-videos` (push) with add_repo; clone to /home/claude/mushtari-videos.
+
+## 1. Pick / write the episode
+`auto/wafa_plan.json`: if an episode has status `rendered`, post it (video at `wafa/<id>-*.mp4`). Otherwise create the next id: pick a topic from `topics_suggested` not used in the last 10 episodes, and write `auto/wafa/<id>-<slug>.json` in the format of `auto/wafa/001-wafa.json`:
+- 6 ashaar (two misre each) in Urdu script, ORIGINAL poetry only (never copy or adapt known poets' lines), clean and family-friendly, emotional but not hopeless; last sher may use the takhallus "مشتری". Keep each misra ≤ 9 words so it fits one line.
+- `bg` per sher from: night, rain, sea, garden, desert, mountain, river, light.
+- intro + outro narration as in the example. Target 60-88 s total.
+
+## 2. Render
+`cd auto && python3 wafa_engine.py wafa/<file>.json ../wafa/<id>-<slug>.mp4` → length must be 60-88 s (add/remove a sher if needed). Check a few frames with `--stills`.
+
+## 3. Publish + post
+Commit + push (`git -c push.negotiate=true push origin HEAD:main`). URL `https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/wafa/<file>.mp4`
+- Instagram: `create_video_post`, account 17841473670198525, share_to_feed true. Caption: 2 best misre (Roman Urdu transliteration) + "Follow karein @mushtariewafa — roz shaam 6 baje nayi shayari 🤍" + hashtags (#UrduShayari #Shayari #UrduPoetry #SadShayari #MushtariWafa #Poetry #Reels).
+- YouTube: `upload_video`, account 178209, public, category 22, made_for_kids false, title "<Topic in Roman Urdu> Shayari | Mushtari Wafa #shorts". On a daily-limit error, skip YouTube and report it.
+
+## 4. Comments
+Reply briefly and warmly in Roman Urdu to genuine comments (last 48 h) on both; hide spam.
+
+## 5. Finish
+Mark episode `posted` (date, IG media id, YouTube URL) in wafa_plan.json, commit, push. Send the user a short Roman Urdu summary.

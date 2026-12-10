@@ -26,7 +26,8 @@ Create `auto/trader/<id>-<slug>.json` in the same format as `auto/trader/001-mar
 ## 4. Publish + post
 Commit + push (`git -c push.negotiate=true push origin HEAD:main`).
 URL `https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/trading/<file>.mp4`
-Windsor.ai: connector `instagram`, action `create_video_post`, account `17841437644369584`, share_to_feed true.
+Windsor.ai Instagram: connector `instagram`, action `create_video_post`, account `17841437644369584`, share_to_feed true.
+Windsor.ai YouTube (Mushtari Trader channel ONLY): connector `youtube`, action `upload_video`, account `178215`, privacy public, category 27, made_for_kids false, title "ICT Part N: <Title> (Urdu) | Mushtari Trader #shorts", description = caption text + "Website: mushtaritrader.com". If Windsor returns a daily upload limit error, skip YouTube and report it. Never post to YouTube 172109 or 178188/178209.
 Caption (Roman Urdu): "ICT Part N: <Title>" + 3-5 key points + "Kal Part N+1: ..." + "⚠️ Educational purpose only. Not financial advice." + hashtags (#ICT #SmartMoneyConcepts #SMC #ForexUrdu #TradingUrdu #PriceAction #Forex #TradingEducation #MushtariTrader + topic tag).
 
 ## 5. Comments

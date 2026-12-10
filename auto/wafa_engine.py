@@ -1,0 +1,135 @@
+"""Mushtari Wafa shayari Short engine (Urdu poetry, Asad voice, 60-88 s).
+
+Usage: python3 wafa_engine.py episode.json OUT.mp4  |  python3 wafa_engine.py --stills episode.json sheet.jpg
+
+episode.json:
+{
+ "handle": "@mushtariewafa",
+ "topic": "وفا",                      # shown on title card
+ "intro": "<Urdu narration for title card>",
+ "ashaar": [ {"m1": "<misra 1>", "m2": "<misra 2>", "bg": "night|rain|sea|garden|desert|mountain|river|light"} ...  (5-7 items) ],
+ "outro": "<Urdu narration for last card>"
+}
+ALL poetry must be ORIGINAL (never copy known poets).
+"""
+import asyncio, json, math, os, subprocess, sys, tempfile
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import engine as E
+
+W, H, FPS = E.W, E.H, E.FPS
+GAP = 0.9
+RATE = "-8%"
+ROSE = (255, 170, 190)
+
+def header(lay, ep):
+    E.ctext(lay, 105, "مشتری وفا", E.F(72), fill=E.GOLD)
+    d = ImageDraw.Draw(lay); d.line((380, 250, 700, 250), fill=E.GOLD + (180,), width=2)
+    from PIL import ImageFont
+    fe = ImageFont.truetype(E.DEJ, 34); t = ep.get("handle", "@mushtariewafa")
+    d.text(((W - d.textlength(t, font=fe)) / 2, H - 150), t, font=fe, fill=(255, 255, 255, 190))
+
+def fade_layer(lay, a):
+    if a >= 1: return lay
+    arr = np.array(lay); arr[..., 3] = (arr[..., 3] * max(0, a)).astype(np.uint8); return Image.fromarray(arr)
+
+def frame(ep, kind, sc, t, dur):
+    p = t / dur
+    if kind == "sher":
+        img = E.background(sc.get("bg", "night"), t, p)
+    else:
+        img = E.background("night", t, p)
+    z = 1 + .05 * p; cw, ch = W / z, H / z
+    img = img.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+    img.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 135)))
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    if kind == "title":
+        E.put(img, E.glow(260, (255, 190, 200), 70), W / 2, 860)
+        t1 = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        E.ctext(t1, 640, "آج کی شاعری", E.F(60), fill=(255, 235, 240))
+        E.ctext(t1, 760, ep.get("topic", "وفا"), E.F(170), fill=E.GOLD)
+        lay.alpha_composite(fade_layer(t1, t / .8))
+    elif kind == "outro":
+        t1 = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        E.ctext(t1, 680, "دل کو چھو جائے تو", E.F(70), fill=(255, 235, 240))
+        E.ctext(t1, 840, "شیئر ضرور کریں", E.F(96), fill=E.GOLD)
+        E.ctext(t1, 1070, "روز شام چھ بجے نئی شاعری", E.F(52), fill=ROSE)
+        lay.alpha_composite(fade_layer(t1, t / .6))
+    else:
+        d = ImageDraw.Draw(lay)
+        f = E.F(62)
+        for sz in (62, 56, 50):
+            f = E.F(sz); l1 = E.wrap(d, sc["m1"], f, W - 90); l2 = E.wrap(d, sc["m2"], f, W - 90)
+            if len(l1) == 1 and len(l2) == 1: break
+        n = len(l1) + len(l2); lh = 135; y0 = 900 - n * lh / 2
+        d.rounded_rectangle((40, y0 - 90, W - 40, y0 + n * lh + 80), 40, fill=(0, 0, 0, 120))
+        a1 = Image.new("RGBA", (W, H), (0, 0, 0, 0)); a2 = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        for i, l in enumerate(l1): E.ctext(a1, y0 + i * lh, l, f, fill=(255, 248, 240))
+        for i, l in enumerate(l2): E.ctext(a2, y0 + (len(l1) + i) * lh + 30, l, f, fill=E.GOLD)
+        lay.alpha_composite(fade_layer(a1, t / .5))
+        lay.alpha_composite(fade_layer(a2, (t - sc["_split"]) / .5))
+        d.line((W / 2 - 60, y0 - 50, W / 2 + 60, y0 - 50), fill=ROSE + (200,), width=3)
+    header(lay, ep); img.alpha_composite(lay)
+    return img
+
+async def tts_all(texts, wd):
+    import certifi
+    if os.path.exists("/root/.ccr/ca-bundle.crt"): certifi.where = lambda: "/root/.ccr/ca-bundle.crt"
+    import edge_tts
+    out = []
+    for i, tx in enumerate(texts):
+        f = os.path.join(wd, f"l{i}.mp3"); await edge_tts.Communicate(tx, E.VOICE, rate=RATE).save(f)
+        out.append((f, float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]))))
+    return out
+
+def items_of(ep):
+    it = [("title", {"say": ep["intro"]})]
+    for s in ep["ashaar"]:
+        s = dict(s); s["say"] = s["m1"] + "۔ ۔ " + s["m2"] + "۔"; it.append(("sher", s))
+    it.append(("outro", {"say": ep["outro"]}))
+    return it
+
+def render_scene(args):
+    ep, kind, sc, d, out = args
+    dur = d + GAP; n = int(round(dur * FPS)); sc["_split"] = d * .48
+    tmp = out[:-4] + ".tmp.mp4"
+    ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
+    for k in range(n):
+        t = k / FPS; img = frame(ep, kind, sc, t, dur)
+        fade = min(1, t / .3, (dur - t) / .3)
+        if fade < 1: img = Image.blend(Image.new("RGBA", (W, H), (0, 0, 0, 255)), img, max(0, fade))
+        ff.stdin.write(img.convert("RGB").tobytes())
+    ff.stdin.close()
+    if ff.wait() == 0: os.replace(tmp, out)
+    return out
+
+def main(epf, outf):
+    from multiprocessing import Pool
+    ep = json.load(open(epf, encoding="utf-8")); wd = tempfile.mkdtemp(); items = items_of(ep)
+    aud = asyncio.run(tts_all([s["say"] for _, s in items], wd))
+    jobs = [(ep, k, s, d, os.path.join(wd, f"s{i}.mp4")) for i, ((k, s), (f, d)) in enumerate(zip(items, aud))]
+    with Pool(min(8, os.cpu_count() or 2)) as pool: outs = pool.map(render_scene, jobs)
+    open(os.path.join(wd, "list.txt"), "w").write("".join(f"file '{o}'\n" for o in outs))
+    ins, fl = [], []
+    for i, (f, d) in enumerate(aud):
+        dd = round((d + GAP) * FPS) / FPS; ins += ["-i", f]
+        fl.append(f"[{i}:a]aresample=44100,aformat=channel_layouts=stereo,apad,atrim=0:{dd:.4f},asetpts=PTS-STARTPTS[a{i}]")
+    fc = ";".join(fl) + ";" + "".join(f"[a{i}]" for i in range(len(aud))) + f"concat=n={len(aud)}:v=0:a=1,aecho=0.8:0.6:40:0.15,loudnorm=I=-14:TP=-1.5[a]"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", fc, "-map", "[a]", "-c:a", "aac", "-b:a", "160k", os.path.join(wd, "voice.m4a")], check=True)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(wd, "list.txt"), "-c", "copy", os.path.join(wd, "v.mp4")], check=True)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", os.path.join(wd, "v.mp4"), "-i", os.path.join(wd, "voice.m4a"), "-map", "0:v", "-map", "1:a",
+                    "-c", "copy", "-shortest", "-movflags", "+faststart", outf], check=True)
+    print(f"OK {outf} {sum(d + GAP for _, d in aud):.1f}s")
+
+if __name__ == "__main__":
+    if sys.argv[1] == "--stills":
+        ep = json.load(open(sys.argv[2], encoding="utf-8")); ims = []
+        for k, s in items_of(ep):
+            s["_split"] = 1.0; ims.append(frame(ep, k, s, 3.0, 6.0).convert("RGB"))
+        sh = Image.new("RGB", (len(ims) * 216, 384))
+        for i, im in enumerate(ims): sh.paste(im.resize((216, 384)), (i * 216, 0))
+        sh.save(sys.argv[3], quality=85)
+    else:
+        main(sys.argv[1], sys.argv[2])
