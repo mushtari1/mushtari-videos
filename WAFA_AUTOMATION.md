@@ -11,16 +11,16 @@ Attach repo `mushtari1/mushtari-videos` (push) with add_repo; clone to /home/cla
 
 ## 1. Pick / write the episode
 `auto/wafa_plan.json`: if an episode has status `rendered`, post it (video at `wafa/<id>-*.mp4`). Otherwise create the next id: pick a topic from `topics_suggested` not used in the last 10 episodes, and write `auto/wafa/<id>-<slug>.json` in the format of `auto/wafa/001-wafa.json`:
-- 6 ashaar (two misre each) in Urdu script, ORIGINAL poetry only (never copy or adapt known poets' lines), clean and family-friendly, emotional but not hopeless; last sher may use the takhallus "مشتری". Keep each misra ≤ 9 words so it fits one line.
-- `bg` per sher from: night, rain, sea, garden, desert, mountain, river, light.
-- intro + outro narration as in the example. Target 60-88 s total.
+- ONE sher only (two misre), in Urdu script, ORIGINAL poetry (never copy or adapt known poets' lines), clean and family-friendly, emotional but not hopeless; may use the takhallus "مشتری" sometimes. Each misra ≤ 9 words.
+- Format: `{"handle": "@mushtariewafa", "topic": "...", "short": true, "ashaar": [{"m1": "...", "m2": "...", "bg": "<night|rain|sea|garden|desert|mountain|river|light>"}]}`.
+- Video length must be 10-15 seconds (the user wants short shayari clips).
 
 ## 2. Render
-`cd auto && python3 wafa_engine.py wafa/<file>.json ../wafa/<id>-<slug>.mp4` → length must be 60-88 s (add/remove a sher if needed). Check a few frames with `--stills`.
+`cd auto && python3 wafa_engine.py wafa/<file>.json ../wafa/<id>-<slug>.mp4` → length must be 10-15 s. Check a few frames with `--stills`.
 
 ## 3. Publish + post
 Commit + push (`git -c push.negotiate=true push origin HEAD:main`). URL `https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/wafa/<file>.mp4`
-- Instagram: `create_video_post`, account 17841473670198525, share_to_feed true. Caption: 2 best misre (Roman Urdu transliteration) + "Follow karein @mushtariewafa — roz shaam 6 baje nayi shayari 🤍" + hashtags (#UrduShayari #Shayari #UrduPoetry #SadShayari #MushtariWafa #Poetry #Reels).
+- Instagram: `create_video_post`, account 17841473670198525, share_to_feed true. Caption: the sher in Urdu + Roman Urdu transliteration + "Follow karein @mushtariewafa — roz shaam 6 baje nayi shayari 🤍" + hashtags (#UrduShayari #Shayari #UrduPoetry #SadShayari #MushtariWafa #Poetry #Reels).
 - YouTube: `upload_video`, account 178209, public, category 22, made_for_kids false, title "<Topic in Roman Urdu> Shayari | Mushtari Wafa #shorts". On a daily-limit error, skip YouTube and report it.
 
 ## 4. Comments

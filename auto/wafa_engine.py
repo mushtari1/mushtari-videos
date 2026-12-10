@@ -20,7 +20,7 @@ import engine as E
 
 W, H, FPS = E.W, E.H, E.FPS
 GAP = 0.9
-RATE = "-8%"
+RATE = "-12%"
 ROSE = (255, 170, 190)
 
 def header(lay, ep):
@@ -70,6 +70,11 @@ def frame(ep, kind, sc, t, dur):
         lay.alpha_composite(fade_layer(a1, t / .5))
         lay.alpha_composite(fade_layer(a2, (t - sc["_split"]) / .5))
         d.line((W / 2 - 60, y0 - 50, W / 2 + 60, y0 - 50), fill=ROSE + (200,), width=3)
+        if sc.get("_short") and t > sc.get("_d", 99) - .2:
+            e = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            E.ctext(e, 1290, "دل کو چھو جائے تو شیئر کریں", E.F(50), fill=ROSE)
+            E.ctext(e, 1390, "فالو کریں ۔ مشتری وفا", E.F(56), fill=E.GOLD)
+            lay.alpha_composite(fade_layer(e, (t - sc["_d"] + .2) / .5))
     header(lay, ep); img.alpha_composite(lay)
     return img
 
@@ -84,6 +89,9 @@ async def tts_all(texts, wd):
     return out
 
 def items_of(ep):
+    if ep.get("short", True):
+        s = dict(ep["ashaar"][0]); s["say"] = s["m1"] + "۔ ۔ ۔ " + s["m2"] + "۔"; s["_short"] = True
+        return [("sher", s)]
     it = [("title", {"say": ep["intro"]})]
     for s in ep["ashaar"]:
         s = dict(s); s["say"] = s["m1"] + "۔ ۔ " + s["m2"] + "۔"; it.append(("sher", s))
@@ -92,7 +100,7 @@ def items_of(ep):
 
 def render_scene(args):
     ep, kind, sc, d, out = args
-    dur = d + GAP; n = int(round(dur * FPS)); sc["_split"] = d * .48
+    dur = d + (3.0 if sc.get("_short") else GAP); n = int(round(dur * FPS)); sc["_split"] = d * .48; sc["_d"] = d
     tmp = out[:-4] + ".tmp.mp4"
     ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
@@ -113,15 +121,16 @@ def main(epf, outf):
     with Pool(min(8, os.cpu_count() or 2)) as pool: outs = pool.map(render_scene, jobs)
     open(os.path.join(wd, "list.txt"), "w").write("".join(f"file '{o}'\n" for o in outs))
     ins, fl = [], []
+    tail = 3.0 if len(items) == 1 else GAP
     for i, (f, d) in enumerate(aud):
-        dd = round((d + GAP) * FPS) / FPS; ins += ["-i", f]
+        dd = round((d + tail) * FPS) / FPS; ins += ["-i", f]
         fl.append(f"[{i}:a]aresample=44100,aformat=channel_layouts=stereo,apad,atrim=0:{dd:.4f},asetpts=PTS-STARTPTS[a{i}]")
     fc = ";".join(fl) + ";" + "".join(f"[a{i}]" for i in range(len(aud))) + f"concat=n={len(aud)}:v=0:a=1,aecho=0.8:0.6:40:0.15,loudnorm=I=-14:TP=-1.5[a]"
     subprocess.run(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", fc, "-map", "[a]", "-c:a", "aac", "-b:a", "160k", os.path.join(wd, "voice.m4a")], check=True)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(wd, "list.txt"), "-c", "copy", os.path.join(wd, "v.mp4")], check=True)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", os.path.join(wd, "v.mp4"), "-i", os.path.join(wd, "voice.m4a"), "-map", "0:v", "-map", "1:a",
                     "-c", "copy", "-shortest", "-movflags", "+faststart", outf], check=True)
-    print(f"OK {outf} {sum(d + GAP for _, d in aud):.1f}s")
+    print(f"OK {outf} {sum(d + tail for _, d in aud):.1f}s")
 
 if __name__ == "__main__":
     if sys.argv[1] == "--stills":
