@@ -13,6 +13,8 @@ Voice: edge-tts `ur-PK-AsadNeural` (needs domain speech.platform.bing.com; engin
 ## 1. Pick the episode
 Open `auto/plan.json`. Take the FIRST episode whose status is `rendered` (video already at `islamic/<id>-*.mp4`) or else `todo`.
 
+**When no `todo`/`rendered` episode is left:** append the next prophet's series to plan.json yourself (4-6 parts each, with exact Quran refs), in this order: Nuh, Hud, Salih, Ibrahim, Lut, Ismail, Ishaq, Yusuf, Shuaib, Ayyub, Yunus, Dawud, Sulaiman, Zakariya, Yahya, Ilyas, Al-Yasa, Idris, Dhul-Kifl, Harun (alaihimussalam). Then continue normally. Only use stories with clear Quran references.
+
 ## 2. Write the script (only if status = todo)
 Create `auto/episodes/<id>-<slug>.json` in the same format as `auto/episodes/001-adam-2.json`:
 - 11 scenes + outro, Urdu (Urdu script), narration total ~60-75 seconds (each line ~1 sentence, max ~22 words). Video must be AT LEAST 60 s.
