@@ -28,3 +28,9 @@ Reply briefly and warmly in Roman Urdu to genuine comments (last 48 h) on both; 
 
 ## 5. Finish
 Mark episode `posted` (date, IG media id, YouTube URL) in wafa_plan.json, commit, push. Send the user a short Roman Urdu summary.
+
+## Story + daily report (added)
+- **Instagram Story:** after the Reel is posted, also post a Story on the SAME Instagram account with action `create_story`.
+  - If the video is ≤ 60 s: `video_url` = the same mp4 URL.
+  - If longer: make a 1080x1920 JPEG of a strong frame (`ffmpeg -ss 3 -i <mp4> -frames:v 1 -q:v 3 <same-folder>/<id>-story.jpg`), commit + push it, and use it as `image_url`.
+- **Views report:** before writing the final summary, read yesterday's and today's numbers with Windsor `get_data` (instagram fields: account_name, media_caption, timestamp, media_views, media_reach, media_like_count, media_comments_count, media_shares, media_saved; date_preset last_2dT; only this brand's account) and YouTube (fields: video_title, views, likes, comments; account of this brand; date_preset last_7d — YouTube data lags 1-2 days). Include a 2-4 line Roman Urdu performance summary (best reel, views/likes, one tip) in the SendUserMessage.
