@@ -13,6 +13,8 @@ pip install --break-system-packages -q edge-tts
 Repo: attach `mushtari1/mushtari-videos` (push) with add_repo, clone to /home/claude/mushtari-videos.
 Voice: edge-tts `ur-PK-AsadNeural` (needs domain speech.platform.bing.com; engine.py already patches the proxy CA).
 
+**Before posting, read `GROWTH.md` and apply ALL its rules (caption formula, hashtags, first comment, YouTube SEO, hook).**
+
 ## 1. Pick the episode
 Open `auto/plan.json`. Take the FIRST episode whose status is `rendered` (video already at `islamic/<id>-*.mp4`) or else `todo`.
 

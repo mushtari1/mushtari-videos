@@ -9,6 +9,8 @@ pip install --break-system-packages -q edge-tts
 ```
 Attach repo `mushtari1/mushtari-videos` (push) with add_repo; clone to /home/claude/mushtari-videos.
 
+**Before posting, read `GROWTH.md` and apply ALL its rules (caption formula, hashtags, first comment, YouTube SEO, hook).**
+
 ## 1. Pick / write the episode
 `auto/wafa_plan.json`: if an episode has status `rendered`, post it (video at `wafa/<id>-*.mp4`). Otherwise create the next id: pick a topic from `topics_suggested` not used in the last 10 episodes, and write `auto/wafa/<id>-<slug>.json` in the format of `auto/wafa/001-wafa.json`:
 - ONE sher only (two misre), in Urdu script, ORIGINAL poetry (never copy or adapt known poets' lines), clean and family-friendly, emotional but not hopeless; may use the takhallus "مشتری" sometimes. Each misra ≤ 9 words.

@@ -9,6 +9,8 @@ pip install --break-system-packages -q edge-tts
 ```
 Attach repo `mushtari1/mushtari-videos` (push) with add_repo; clone to /home/claude/mushtari-videos.
 
+**Before posting, read `GROWTH.md` and apply ALL its rules (caption formula, hashtags, first comment, YouTube SEO, hook).**
+
 ## 1. Pick the part
 `auto/trader_plan.json` → first part with status `scripted` (script already at `auto/trader/<id>-*.json`) or `todo`.
 
