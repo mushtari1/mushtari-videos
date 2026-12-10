@@ -1,0 +1,17 @@
+{
+ "title": "MARKET UPDATE", "subtitle": "Fed • CPI • Gold", "part": "10 DECEMBER 2026",
+ "handle": "@mushtaritrader",
+ "scenes": [
+  {"say": "مشتری ٹریڈر کی مارکیٹ اپڈیٹ۔ امریکہ میں Interest Rate بڑھا، مہنگائی کا ڈیٹا آیا، اور گولڈ میں بڑی حرکت ہوئی۔", "sub": ""},
+  {"say": "کل رات امریکی Federal Reserve نے Interest Rate پچیس Basis Points بڑھا کر چار سے سوا چار فیصد کر دیا۔", "sub": "Kal raat US Fed ne interest rate 0.25% barha kar 4.00% – 4.25% kar diya.", "chart": "text", "label": "FED RATE HIKE: 4.00% – 4.25%"},
+  {"say": "اور ساتھ یہ اشارہ بھی دیا کہ دو ہزار ستائیس میں مزید دو اضافے ہو سکتے ہیں۔", "sub": "Fed ne ishara diya ke 2027 mein 2 aur rate hikes ho sakti hain.", "chart": "text", "label": "2 MORE HIKES IN 2027?"},
+  {"say": "آج امریکہ کا CPI ڈیٹا آیا۔ نومبر میں قیمتیں ماہانہ اعشاریہ ایک فیصد کم ہوئیں، سالانہ مہنگائی تین اعشاریہ سات فیصد رہی، اور Core CPI دو اعشاریہ نو فیصد، توقع کے مطابق۔", "sub": "US CPI (Nov): monthly -0.1%, yearly 3.7%. Core CPI 2.9% — expectation ke mutabiq.", "chart": "list", "label": "US CPI (NOVEMBER)", "items": ["Monthly: -0.1%", "Yearly: 3.7%", "Core CPI: 2.9% (as expected)"]},
+  {"say": "گولڈ تین ہفتوں کی بلندی، تقریباً اڑتیس سو پچاس ڈالر سے گر کر سینتیس سو ستر ڈالر کے آس پاس آ گیا، یعنی تقریباً اسی ڈالر کی کمی۔", "sub": "Gold 3-week high ~$3,850 se gir kar ~$3,770 par aa gaya — taqreeban $80 ki kami.", "chart": "downtrend", "label": "GOLD: -$80 (3850 TO 3770)"},
+  {"say": "وجہ یہ ہے کہ Interest Rate بڑھنے سے ڈالر مضبوط ہوتا ہے، اور گولڈ پر کوئی سود نہیں ملتا، اس لیے گولڈ پر دباؤ آتا ہے۔", "sub": "Wajah: rate barhe to dollar mazboot hota hai, aur gold par sood nahi milta — is liye gold par pressure.", "chart": "text", "label": "RATE UP = GOLD PRESSURE"},
+  {"say": "CPI یعنی Consumer Price Index۔ یہ عام آدمی کی روزمرہ چیزوں کی قیمتیں ناپتا ہے، جیسے کھانا، کرایہ اور پیٹرول۔", "sub": "CPI = Consumer Price Index: aam aadmi ki rozmarra cheezon (khana, kiraya, petrol) ki qeematein.", "chart": "text", "label": "CPI KYA HAI?"},
+  {"say": "PPI یعنی Producer Price Index۔ یہ فیکٹریوں اور کمپنیوں کی سطح پر قیمتیں ناپتا ہے، اور اکثر آنے والی مہنگائی کا پہلا اشارہ ہوتا ہے۔", "sub": "PPI = Producer Price Index: factory/company level par qeematein — aane wali mehngai ka pehla ishara.", "chart": "text", "label": "PPI KYA HAI?"},
+  {"say": "نومبر کا PPI ڈیٹا پندرہ دسمبر کو آئے گا، اس دن بھی گولڈ اور ڈالر میں حرکت متوقع ہے۔", "sub": "November ka PPI data 15 December ko aayega — us din bhi gold aur dollar mein movement mumkin hai.", "chart": "text", "label": "NEXT: PPI • 15 DECEMBER"},
+  {"say": "یاد رکھیں، بڑی خبروں پر مارکیٹ بہت تیزی سے اوپر نیچے ہوتی ہے، اس لیے Risk Management کے بغیر ٹریڈ نہ کریں۔", "sub": "Yaad rakhein: high-impact news par market bahut tez chalti hai — risk management ke baghair trade na karein.", "chart": "text", "label": "NEWS = HIGH RISK"}
+ ],
+ "outro": {"say": "روز کی مارکیٹ اپڈیٹ اور ICT کورس کے لیے مشتری ٹریڈر کو فالو کریں۔", "sub": "", "big1": "FOLLOW KAREIN", "big2": "MUSHTARI TRADER", "line": "@mushtaritrader • mushtaritrader.com"}
+}
