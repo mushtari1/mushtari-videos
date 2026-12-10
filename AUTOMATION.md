@@ -1,4 +1,4 @@
-# Daily Islamic Short — Mushtari Neki (runs 6 PM PKT)
+# Daily Islamic Short — Mushtari Neki (runs daily 4:40 PM PKT)
 
 Targets: YouTube Mushtari Neki channel, Instagram @mushtarieneki, Facebook Page CHALO NEKI KE TARAF.
 NEVER post to afrozmerchant (Instagram 17841402361889169) or YouTube 172109 — those are the user's personal accounts.
@@ -16,7 +16,10 @@ Voice: edge-tts `ur-PK-AsadNeural` (needs domain speech.platform.bing.com; engin
 ## 1. Pick the episode
 Open `auto/plan.json`. Take the FIRST episode whose status is `rendered` (video already at `islamic/<id>-*.mp4`) or else `todo`.
 
-**When no `todo`/`rendered` episode is left:** append the next prophet's series to plan.json yourself (4-6 parts each, with exact Quran refs), in this order: Nuh, Hud, Salih, Ibrahim, Lut, Ismail, Ishaq, Yusuf, Shuaib, Ayyub, Yunus, Dawud, Sulaiman, Zakariya, Yahya, Ilyas, Al-Yasa, Idris, Dhul-Kifl, Harun (alaihimussalam). Then continue normally. Only use stories with clear Quran references.
+The plan lists all prophets in **chronological order** (Adam → Idris → Nuh → Hud → Salih → Ibrahim → Lut → Ismail → Ishaq → Yusuf/Yaqub → Ayyub → Shuaib → Musa/Harun → Dawud → Sulaiman → Ilyas → Al-Yasa/Dhul-Kifl → Yunus → Zakariya → Yahya → Isa). Keep this order; do not reorder or skip.
+When the last part of one prophet's series is made, its outro teases the NEXT prophet in the list (e.g. "کل سے حضرت ادریس علیہ السلام کا قصہ"). Single-part series have `part` = "مکمل قصہ".
+
+**When no `todo`/`rendered` episode is left:** do NOT invent a new series. Post nothing that day and notify the user (Roman Urdu) that the Qasas ul Anbiya series is complete and ask which series to start next.
 
 ## 2. Write the script (only if status = todo)
 Create `auto/episodes/<id>-<slug>.json` in the same format as `auto/episodes/001-adam-2.json`:

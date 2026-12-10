@@ -1,5 +1,5 @@
 {
- "note": "Episode queue for the daily Islamic series on Afroz Merchant (YouTube + Instagram afrozmerchant). Each item = one ~60-75s Short. Write narration ONLY from the listed Quran references (plus well-known, uncontroversial tafsir). Never draw prophets, angels, Maryam (AS) or prophets' family.",
+ "note": "Mushtari Neki daily Qasas ul Anbiya, in chronological order of the prophets. Each item = one ~60-75s Short. Write narration ONLY from the listed Quran references. Never draw prophets, angels, Maryam (AS) or prophets' family. Part labels use 'پارٹ N'.",
  "episodes": [
   {
    "id": "000",
@@ -52,6 +52,358 @@
   },
   {
    "id": "005",
+   "title": "حضرت ادریس",
+   "part": "مکمل قصہ",
+   "topic": "Idris (AS): truthful prophet, raised to a high station; among the patient",
+   "refs": "Maryam 19:56-57; Al-Anbiya 21:85-86",
+   "status": "todo"
+  },
+  {
+   "id": "006",
+   "title": "حضرت نوح",
+   "part": "پارٹ 1",
+   "topic": "Nuh calls his people day and night, in public and private; promise of forgiveness, rain and wealth; 950 years",
+   "refs": "Nuh 71:1-12; Al-Ankabut 29:14",
+   "status": "todo"
+  },
+  {
+   "id": "007",
+   "title": "حضرت نوح",
+   "part": "پارٹ 2",
+   "topic": "Chiefs reject him: 'only a man like us', followers are the lowly; Nuh's patient reply",
+   "refs": "Hud 11:25-31; Al-Mu'minun 23:23-25",
+   "status": "todo"
+  },
+  {
+   "id": "008",
+   "title": "حضرت نوح",
+   "part": "پارٹ 3",
+   "topic": "Only those who believed will believe; build the Ark under Our eyes; people mock as they pass",
+   "refs": "Hud 11:36-39",
+   "status": "todo"
+  },
+  {
+   "id": "009",
+   "title": "حضرت نوح",
+   "part": "پارٹ 4",
+   "topic": "The flood: oven gushes, pairs boarded, 'Bismillahi majreha'; his son refuses and drowns (narration only, no figures)",
+   "refs": "Hud 11:40-43",
+   "status": "todo"
+  },
+  {
+   "id": "010",
+   "title": "حضرت نوح",
+   "part": "پارٹ 5",
+   "topic": "Earth swallows the water, Ark rests on Judi; Nuh's du'a for his son and Allah's answer; lesson",
+   "refs": "Hud 11:44-48",
+   "status": "todo"
+  },
+  {
+   "id": "011",
+   "title": "حضرت ہود",
+   "part": "پارٹ 1",
+   "topic": "Aad: Iram of lofty pillars, strong people, buildings and blessings",
+   "refs": "Al-Fajr 89:6-8; Ash-Shu'ara 26:123-134",
+   "status": "todo"
+  },
+  {
+   "id": "012",
+   "title": "حضرت ہود",
+   "part": "پارٹ 2",
+   "topic": "Hud calls Aad to tawheed and istighfar; promise of rain and strength",
+   "refs": "Hud 11:50-52",
+   "status": "todo"
+  },
+  {
+   "id": "013",
+   "title": "حضرت ہود",
+   "part": "پارٹ 3",
+   "topic": "Aad reject: 'you brought no clear proof'; Hud puts trust in Allah",
+   "refs": "Hud 11:53-57",
+   "status": "todo"
+  },
+  {
+   "id": "014",
+   "title": "حضرت ہود",
+   "part": "پارٹ 4",
+   "topic": "They see a cloud and think it rain; a furious wind for seven nights and eight days; Hud and believers saved",
+   "refs": "Al-Ahqaf 46:24-25; Al-Haqqah 69:6-8; Hud 11:58",
+   "status": "todo"
+  },
+  {
+   "id": "015",
+   "title": "حضرت صالح",
+   "part": "پارٹ 1",
+   "topic": "Thamud carve homes in mountains, gardens and springs; Salih calls them to Allah",
+   "refs": "Al-A'raf 7:73-74; Ash-Shu'ara 26:141-150",
+   "status": "todo"
+  },
+  {
+   "id": "016",
+   "title": "حضرت صالح",
+   "part": "پارٹ 2",
+   "topic": "They call him bewitched and demand a sign",
+   "refs": "Ash-Shu'ara 26:153-154; Hud 11:61-63",
+   "status": "todo"
+  },
+  {
+   "id": "017",
+   "title": "حضرت صالح",
+   "part": "پارٹ 3",
+   "topic": "The she-camel of Allah: a share of water for her and for them; do not harm her",
+   "refs": "Ash-Shu'ara 26:155-156; Al-Qamar 54:27-28; Ash-Shams 91:13",
+   "status": "todo"
+  },
+  {
+   "id": "018",
+   "title": "حضرت صالح",
+   "part": "پارٹ 4",
+   "topic": "They hamstring the camel; three days; the blast; Salih and believers saved",
+   "refs": "Hud 11:64-68; Ash-Shams 91:14-15",
+   "status": "todo"
+  },
+  {
+   "id": "019",
+   "title": "حضرت ابراہیم",
+   "part": "پارٹ 1",
+   "topic": "Star, moon and sun: 'I do not love those that set'; turning to the Creator",
+   "refs": "Al-An'am 6:74-79",
+   "status": "todo"
+  },
+  {
+   "id": "020",
+   "title": "حضرت ابراہیم",
+   "part": "پارٹ 2",
+   "topic": "Gentle dawah to his father; father threatens; 'salamun alaika'",
+   "refs": "Maryam 19:41-48",
+   "status": "todo"
+  },
+  {
+   "id": "021",
+   "title": "حضرت ابراہیم",
+   "part": "پارٹ 3",
+   "topic": "Breaking the idols, leaving the big one; 'ask them if they can speak'",
+   "refs": "Al-Anbiya 21:51-67",
+   "status": "todo"
+  },
+  {
+   "id": "022",
+   "title": "حضرت ابراہیم",
+   "part": "پارٹ 4",
+   "topic": "Thrown into the fire: 'O fire, be coolness and safety'",
+   "refs": "Al-Anbiya 21:68-70; As-Saffat 37:97-98",
+   "status": "todo"
+  },
+  {
+   "id": "023",
+   "title": "حضرت ابراہیم",
+   "part": "پارٹ 5",
+   "topic": "Debate with the king: 'Allah brings the sun from the east'",
+   "refs": "Al-Baqarah 2:258",
+   "status": "todo"
+  },
+  {
+   "id": "024",
+   "title": "حضرت ابراہیم",
+   "part": "پارٹ 6",
+   "topic": "'Show me how You give life': four birds",
+   "refs": "Al-Baqarah 2:260",
+   "status": "todo"
+  },
+  {
+   "id": "025",
+   "title": "حضرت لوط",
+   "part": "پارٹ 1",
+   "topic": "Lut warns his people against their shameless deeds (keep wording modest, family-friendly)",
+   "refs": "Al-A'raf 7:80-82; Ash-Shu'ara 26:160-168",
+   "status": "todo"
+  },
+  {
+   "id": "026",
+   "title": "حضرت لوط",
+   "part": "پارٹ 2",
+   "topic": "Guests (angels — never depict) come; Lut is distressed for them; people rush to his house",
+   "refs": "Hud 11:77-80",
+   "status": "todo"
+  },
+  {
+   "id": "027",
+   "title": "حضرت لوط",
+   "part": "پارٹ 3",
+   "topic": "'We are messengers of your Lord': leave by night, none look back, except his wife (narration only)",
+   "refs": "Hud 11:81; Al-Hijr 15:65-66",
+   "status": "todo"
+  },
+  {
+   "id": "028",
+   "title": "حضرت لوط",
+   "part": "پارٹ 4",
+   "topic": "The town turned upside down, rain of stones of baked clay; lesson",
+   "refs": "Hud 11:82-83; Al-Hijr 15:73-77",
+   "status": "todo"
+  },
+  {
+   "id": "029",
+   "title": "حضرت اسماعیل",
+   "part": "پارٹ 1",
+   "topic": "Ibrahim settles his family by the Sacred House in a barren valley; his du'a (no figures)",
+   "refs": "Ibrahim 14:35-37",
+   "status": "todo"
+  },
+  {
+   "id": "030",
+   "title": "حضرت اسماعیل",
+   "part": "پارٹ 2",
+   "topic": "The dream; 'O my father, do as you are commanded'; both submit",
+   "refs": "As-Saffat 37:99-103",
+   "status": "todo"
+  },
+  {
+   "id": "031",
+   "title": "حضرت اسماعیل",
+   "part": "پارٹ 3",
+   "topic": "'You have fulfilled the vision'; a great sacrifice as ransom; peace upon Ibrahim",
+   "refs": "As-Saffat 37:104-111",
+   "status": "todo"
+  },
+  {
+   "id": "032",
+   "title": "حضرت اسماعیل",
+   "part": "پارٹ 4",
+   "topic": "Raising the foundations of the Kaaba; 'Rabbana taqabbal minna'; Ismail true to promise",
+   "refs": "Al-Baqarah 2:127-129; Maryam 19:54-55",
+   "status": "todo"
+  },
+  {
+   "id": "033",
+   "title": "حضرت اسحاق",
+   "part": "پارٹ 1",
+   "topic": "Guests (angels — never depict) bring glad tidings of Ishaq and after him Yaqub",
+   "refs": "Hud 11:69-73; Adh-Dhariyat 51:24-30",
+   "status": "todo"
+  },
+  {
+   "id": "034",
+   "title": "حضرت اسحاق",
+   "part": "پارٹ 2",
+   "topic": "Ishaq and Yaqub: righteous leaders guiding by Allah's command",
+   "refs": "Al-Anbiya 21:72-73; As-Saffat 37:112-113",
+   "status": "todo"
+  },
+  {
+   "id": "035",
+   "title": "حضرت یوسف",
+   "part": "پارٹ 1",
+   "topic": "Yusuf's dream of eleven stars, sun and moon; Yaqub's advice",
+   "refs": "Yusuf 12:4-6",
+   "status": "todo"
+  },
+  {
+   "id": "036",
+   "title": "حضرت یوسف",
+   "part": "پارٹ 2",
+   "topic": "Brothers' plot, the well, the false shirt, Yaqub's 'sabrun jameel'",
+   "refs": "Yusuf 12:8-18",
+   "status": "todo"
+  },
+  {
+   "id": "037",
+   "title": "حضرت یوسف",
+   "part": "پارٹ 3",
+   "topic": "Caravan, sold in Egypt, raised in Aziz's house; tested and chooses Allah's refuge (modest wording)",
+   "refs": "Yusuf 12:19-29",
+   "status": "todo"
+  },
+  {
+   "id": "038",
+   "title": "حضرت یوسف",
+   "part": "پارٹ 4",
+   "topic": "Prison: two prisoners' dreams; Yusuf's dawah of tawheed",
+   "refs": "Yusuf 12:35-42",
+   "status": "todo"
+  },
+  {
+   "id": "039",
+   "title": "حضرت یوسف",
+   "part": "پارٹ 5",
+   "topic": "King's dream of seven cows; innocence proven; over the storehouses",
+   "refs": "Yusuf 12:43-57",
+   "status": "todo"
+  },
+  {
+   "id": "040",
+   "title": "حضرت یوسف",
+   "part": "پارٹ 6",
+   "topic": "Brothers come for grain; Binyamin; the king's cup",
+   "refs": "Yusuf 12:58-79",
+   "status": "todo"
+  },
+  {
+   "id": "041",
+   "title": "حضرت یوسف",
+   "part": "پارٹ 7",
+   "topic": "Yaqub's grief and hope: 'do not despair of Allah's mercy'",
+   "refs": "Yusuf 12:83-87",
+   "status": "todo"
+  },
+  {
+   "id": "042",
+   "title": "حضرت یوسف",
+   "part": "پارٹ 8",
+   "topic": "'I am Yusuf'; no blame today; the shirt restores sight; family reunited",
+   "refs": "Yusuf 12:88-100",
+   "status": "todo"
+  },
+  {
+   "id": "043",
+   "title": "حضرت ایوب",
+   "part": "پارٹ 1",
+   "topic": "Ayyub's illness and patience; his du'a 'mass-saniyad-durr'",
+   "refs": "Al-Anbiya 21:83; Sad 38:41",
+   "status": "todo"
+  },
+  {
+   "id": "044",
+   "title": "حضرت ایوب",
+   "part": "پارٹ 2",
+   "topic": "Allah answers: spring of water, family restored; 'what an excellent servant'",
+   "refs": "Al-Anbiya 21:84; Sad 38:42-44",
+   "status": "todo"
+  },
+  {
+   "id": "045",
+   "title": "حضرت شعیب",
+   "part": "پارٹ 1",
+   "topic": "Madyan: give full measure and weight, do not cause corruption",
+   "refs": "Al-A'raf 7:85-86; Hud 11:84-86",
+   "status": "todo"
+  },
+  {
+   "id": "046",
+   "title": "حضرت شعیب",
+   "part": "پارٹ 2",
+   "topic": "People mock: 'does your prayer command you…'; Shuaib's reply",
+   "refs": "Hud 11:87-90",
+   "status": "todo"
+  },
+  {
+   "id": "047",
+   "title": "حضرت شعیب",
+   "part": "پارٹ 3",
+   "topic": "Threat to stone or expel him and believers",
+   "refs": "Al-A'raf 7:88-89; Hud 11:91-93",
+   "status": "todo"
+  },
+  {
+   "id": "048",
+   "title": "حضرت شعیب",
+   "part": "پارٹ 4",
+   "topic": "The punishment; Shuaib and believers saved",
+   "refs": "Al-A'raf 7:91-93; Hud 11:94-95",
+   "status": "todo"
+  },
+  {
+   "id": "049",
    "title": "حضرت موسیٰ",
    "part": "پارٹ 1",
    "topic": "Firaun's oppression; birth of Musa; mother inspired to put him in the river",
@@ -59,7 +411,7 @@
    "status": "todo"
   },
   {
-   "id": "006",
+   "id": "050",
    "title": "حضرت موسیٰ",
    "part": "پارٹ 2",
    "topic": "Found by Firaun's household; returned to his mother to nurse",
@@ -67,7 +419,7 @@
    "status": "todo"
   },
   {
-   "id": "007",
+   "id": "051",
    "title": "حضرت موسیٰ",
    "part": "پارٹ 3",
    "topic": "Accidental killing, flight to Madyan, helping two women water flock",
@@ -75,7 +427,7 @@
    "status": "todo"
   },
   {
-   "id": "008",
+   "id": "052",
    "title": "حضرت موسیٰ",
    "part": "پارٹ 4",
    "topic": "The fire at Tur, Allah speaks, staff and shining hand",
@@ -83,7 +435,7 @@
    "status": "todo"
   },
   {
-   "id": "009",
+   "id": "053",
    "title": "حضرت موسیٰ",
    "part": "پارٹ 5",
    "topic": "Musa and Harun go to Firaun; the magicians' contest and their faith",
@@ -91,7 +443,7 @@
    "status": "todo"
   },
   {
-   "id": "010",
+   "id": "054",
    "title": "حضرت موسیٰ",
    "part": "پارٹ 6",
    "topic": "Exodus; the sea parts; Firaun drowns",
@@ -99,39 +451,167 @@
    "status": "todo"
   },
   {
-   "id": "011",
-   "title": "حضرت یعقوب",
+   "id": "055",
+   "title": "حضرت موسیٰ",
+   "part": "پارٹ 7",
+   "topic": "Manna and salwa; twelve springs from the rock",
+   "refs": "Al-Baqarah 2:57,60; Al-A'raf 7:160",
+   "status": "todo"
+  },
+  {
+   "id": "056",
+   "title": "حضرت موسیٰ",
+   "part": "پارٹ 8",
+   "topic": "The golden calf; Musa returns angry; Harun's plea; Samiri",
+   "refs": "Taha 20:83-97",
+   "status": "todo"
+  },
+  {
+   "id": "057",
+   "title": "حضرت موسیٰ",
+   "part": "پارٹ 9",
+   "topic": "The cow of Bani Israil: questions upon questions",
+   "refs": "Al-Baqarah 2:67-73",
+   "status": "todo"
+  },
+  {
+   "id": "058",
+   "title": "حضرت موسیٰ",
+   "part": "پارٹ 10",
+   "topic": "Musa and the knowledgeable servant: boat, boy, wall (narration only, no figures)",
+   "refs": "Al-Kahf 18:60-82",
+   "status": "todo"
+  },
+  {
+   "id": "059",
+   "title": "حضرت داؤد",
    "part": "پارٹ 1",
-   "topic": "Yaqub and his sons; Yusuf's dream; Yaqub's advice",
-   "refs": "Yusuf 12:4-6",
+   "topic": "Talut's army; Dawud defeats Jalut; kingship and wisdom",
+   "refs": "Al-Baqarah 2:249-251",
    "status": "todo"
   },
   {
-   "id": "012",
-   "title": "حضرت یعقوب",
+   "id": "060",
+   "title": "حضرت داؤد",
    "part": "پارٹ 2",
-   "topic": "Brothers' plot, the well, the false shirt, Yaqub's 'sabrun jameel'",
-   "refs": "Yusuf 12:8-18",
+   "topic": "Mountains and birds glorify with him; iron made soft for armour",
+   "refs": "Saba 34:10-11; Al-Anbiya 21:79-80",
    "status": "todo"
   },
   {
-   "id": "013",
-   "title": "حضرت یعقوب",
+   "id": "061",
+   "title": "حضرت داؤد",
    "part": "پارٹ 3",
-   "topic": "Yaqub's grief and hope: 'do not despair of Allah's mercy'",
-   "refs": "Yusuf 12:83-87",
+   "topic": "Two disputants climb the wall; judge with truth; Dawud's istighfar",
+   "refs": "Sad 38:21-26",
    "status": "todo"
   },
   {
-   "id": "014",
-   "title": "حضرت یعقوب",
+   "id": "062",
+   "title": "حضرت سلیمان",
+   "part": "پارٹ 1",
+   "topic": "Sulaiman inherits Dawud; taught the speech of birds",
+   "refs": "An-Naml 27:15-16",
+   "status": "todo"
+  },
+  {
+   "id": "063",
+   "title": "حضرت سلیمان",
+   "part": "پارٹ 2",
+   "topic": "Valley of the ants; Sulaiman smiles and thanks Allah",
+   "refs": "An-Naml 27:17-19",
+   "status": "todo"
+  },
+  {
+   "id": "064",
+   "title": "حضرت سلیمان",
+   "part": "پارٹ 3",
+   "topic": "Hud-hud's news of Saba and the sun-worshipping queen",
+   "refs": "An-Naml 27:20-28",
+   "status": "todo"
+  },
+  {
+   "id": "065",
+   "title": "حضرت سلیمان",
    "part": "پارٹ 4",
-   "topic": "The shirt restores his sight; family reunited in Egypt",
-   "refs": "Yusuf 12:93-100",
+   "topic": "The letter 'Bismillah'; the throne brought; the queen submits to Allah (do not draw the queen)",
+   "refs": "An-Naml 27:29-44",
    "status": "todo"
   },
   {
-   "id": "015",
+   "id": "066",
+   "title": "حضرت سلیمان",
+   "part": "پارٹ 5",
+   "topic": "Wind, jinn and copper fountain; death leaning on his staff",
+   "refs": "Saba 34:12-14",
+   "status": "todo"
+  },
+  {
+   "id": "067",
+   "title": "حضرت الیاس",
+   "part": "مکمل قصہ",
+   "topic": "Ilyas calls his people away from Ba'l to Allah, the best of creators",
+   "refs": "As-Saffat 37:123-132; Al-An'am 6:85",
+   "status": "todo"
+  },
+  {
+   "id": "068",
+   "title": "حضرت الیسع اور ذوالکفل",
+   "part": "مکمل قصہ",
+   "topic": "Al-Yasa and Dhul-Kifl: among the patient and the best, chosen by Allah",
+   "refs": "Al-An'am 6:86; Al-Anbiya 21:85-86; Sad 38:48",
+   "status": "todo"
+  },
+  {
+   "id": "069",
+   "title": "حضرت یونس",
+   "part": "پارٹ 1",
+   "topic": "Yunus leaves his people in anger; the laden ship; lots cast",
+   "refs": "As-Saffat 37:139-141; Al-Anbiya 21:87",
+   "status": "todo"
+  },
+  {
+   "id": "070",
+   "title": "حضرت یونس",
+   "part": "پارٹ 2",
+   "topic": "In the belly of the fish: 'La ilaha illa anta subhanaka…'",
+   "refs": "Al-Anbiya 21:87-88; Al-Qalam 68:48-50",
+   "status": "todo"
+  },
+  {
+   "id": "071",
+   "title": "حضرت یونس",
+   "part": "پارٹ 3",
+   "topic": "Cast on the shore, a gourd plant; his people believe",
+   "refs": "As-Saffat 37:142-148; Yunus 10:98",
+   "status": "todo"
+  },
+  {
+   "id": "072",
+   "title": "حضرت زکریا",
+   "part": "پارٹ 1",
+   "topic": "Zakariya cares for Maryam (AS) (never draw her), finds provision; his quiet du'a for a child",
+   "refs": "Aal-Imran 3:37-38; Maryam 19:2-6",
+   "status": "todo"
+  },
+  {
+   "id": "073",
+   "title": "حضرت زکریا",
+   "part": "پارٹ 2",
+   "topic": "Glad tidings of Yahya; sign: not speaking for three days",
+   "refs": "Aal-Imran 3:39-41; Maryam 19:7-11",
+   "status": "todo"
+  },
+  {
+   "id": "074",
+   "title": "حضرت یحییٰ",
+   "part": "مکمل قصہ",
+   "topic": "Yahya: given wisdom as a child, kind to parents, peace on him",
+   "refs": "Maryam 19:12-15; Aal-Imran 3:39",
+   "status": "todo"
+  },
+  {
+   "id": "075",
    "title": "حضرت عیسیٰ",
    "part": "پارٹ 1",
    "topic": "Glad tidings to Maryam (AS) (do NOT draw her)",
@@ -139,7 +619,7 @@
    "status": "todo"
   },
   {
-   "id": "016",
+   "id": "076",
    "title": "حضرت عیسیٰ",
    "part": "پارٹ 2",
    "topic": "Birth under the palm tree; baby Isa speaks",
@@ -147,7 +627,7 @@
    "status": "todo"
   },
   {
-   "id": "017",
+   "id": "077",
    "title": "حضرت عیسیٰ",
    "part": "پارٹ 3",
    "topic": "Miracles by Allah's permission; the disciples",
@@ -155,7 +635,7 @@
    "status": "todo"
   },
   {
-   "id": "018",
+   "id": "078",
    "title": "حضرت عیسیٰ",
    "part": "پارٹ 4",
    "topic": "Not killed nor crucified, raised up by Allah",
