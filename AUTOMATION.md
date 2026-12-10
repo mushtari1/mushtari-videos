@@ -21,7 +21,7 @@ Create `auto/episodes/<id>-<slug>.json` in the same format as `auto/episodes/001
 - scenes[0] is the title card narration. Each other scene: `text`, `bg` (night, heavens, light, clay, fire, desert, sea, river, garden, palace, crowd, rain, mountain), optional short `big`.
 - Content strictly from the episode's Quran refs; paraphrase meaning faithfully; say "علیہ السلام" after prophets' names; no invented dialogue, no weak/israiliyat stories, no sectarian points. End with a short moral + teaser for the next part.
 - NEVER depict prophets, angels, Maryam (AS) or prophets' family. Ordinary/unnamed people only via `crowd` (faceless silhouettes).
-- Set `source` to "ماخذ: قرآن مجید، سورۃ <name>" (no digits — they render badly), `yt_title` in Roman Urdu with "Part N".
+- Set `source` to "ماخذ: قرآن مجید، سورۃ <name>" (no digits — they render badly), `yt_title` in Roman Urdu with "Part N". Set `"handle": "@mushtarieneki"`.
 Re-read the script once against the refs before rendering.
 
 ## 3. Render
@@ -33,12 +33,12 @@ URL: `https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/islamic/<
 
 ## 5. Post (Windsor.ai connector)
 - YouTube: action `upload_video`, account `172109`, privacy `public`, category `27`, made_for_kids false, title = yt_title + " #shorts", description in Roman Urdu with ayah refs + hashtags (#QasasulAnbiya #IslamicStories #Islam #Quran #IslamicShorts #shorts).
-- Instagram: call get_connectors (instagram). If an account named `mushtarineki` (Mushtari Neki) is listed, post there; otherwise post to `afrozmerchant` (17841402361889169). Action `create_video_post`, share_to_feed true, Roman Urdu caption + hashtags. If the account is listed under inactive_accounts, skip it and tell the user to reconnect it.
+- Instagram: post to Mushtari Neki, account `17841442568883333` (@mushtarieneki). Action `create_video_post`, share_to_feed true, Roman Urdu caption + hashtags. If the account is listed under inactive_accounts, skip it and tell the user to reconnect it.
 - Facebook Page "CHALO NEKI KE TARAF": connector `facebook_organic`, account `1531020293434977`, action `create_reel` (video_url + description, add #ChaloAaoNekiKiTaraf).
 If one platform fails, still do the others and report the error.
 
 ## 6. Comments
-Read new comments (last 48 h) on afrozmerchant Instagram and the YouTube channel. Reply briefly and politely in Roman Urdu to genuine comments/questions (JazakAllah, answer simple questions from the Quran story). Skip spam/abuse (hide spam on Instagram with hide_comment). Never argue about religion; never give fatwas — suggest asking a qualified aalim.
+Read new comments (last 48 h) on Mushtari Neki Instagram, the Facebook Page and the YouTube channel. Reply briefly and politely in Roman Urdu to genuine comments/questions (JazakAllah, answer simple questions from the Quran story). Skip spam/abuse (hide spam on Instagram with hide_comment). Never argue about religion; never give fatwas — suggest asking a qualified aalim.
 
 ## 7. Finish
 Update the episode status to `posted` in plan.json (add date + YouTube URL + IG media id), commit, push.
