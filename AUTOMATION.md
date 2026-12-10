@@ -1,4 +1,4 @@
-# Daily Islamic Short — Mushtari Neki (runs daily 4:40 PM PKT)
+# Daily Islamic Short — Mushtari Neki (runs TWICE daily: 9:40 AM and 4:40 PM PKT — each run posts ONE next episode)
 
 Targets: YouTube Mushtari Neki channel, Instagram @mushtarieneki, Facebook Page CHALO NEKI KE TARAF.
 NEVER post to afrozmerchant (Instagram 17841402361889169) or YouTube 172109 — those are the user's personal accounts.
