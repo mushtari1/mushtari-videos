@@ -1,4 +1,7 @@
-# Daily Islamic Short — Afroz Merchant (runs 6 PM PKT)
+# Daily Islamic Short — Mushtari Neki (runs 6 PM PKT)
+
+Targets: YouTube Mushtari Neki channel, Instagram @mushtarieneki, Facebook Page CHALO NEKI KE TARAF.
+NEVER post to afrozmerchant (Instagram 17841402361889169) or YouTube 172109 — those are the user's personal accounts.
 
 Read this whole file, then do the steps. Reply/notify in **Roman Urdu**.
 
@@ -32,13 +35,13 @@ Commit + push the mp4 and episode json (`git -c push.negotiate=true push origin 
 URL: `https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/islamic/<file>.mp4`
 
 ## 5. Post (Windsor.ai connector)
-- YouTube: action `upload_video`, account `172109`, privacy `public`, category `27`, made_for_kids false, title = yt_title + " #shorts", description in Roman Urdu with ayah refs + hashtags (#QasasulAnbiya #IslamicStories #Islam #Quran #IslamicShorts #shorts).
+- YouTube: post ONLY to the **Mushtari Neki** YouTube channel. Call get_connectors (youtube) and use the account that is NOT `172109` (172109 = Afroz Merchant, the user's PERSONAL channel — never post there). If no other YouTube account is connected, skip YouTube and tell the user to connect the Mushtari Neki channel. Action `upload_video`, privacy `public`, category `27`, made_for_kids false, title = yt_title + " #shorts", description in Roman Urdu with ayah refs + hashtags (#MushtariNeki #QasasulAnbiya #IslamicStories #Islam #Quran #IslamicShorts #shorts).
 - Instagram: post to Mushtari Neki, account `17841442568883333` (@mushtarieneki). Action `create_video_post`, share_to_feed true, Roman Urdu caption + hashtags. If the account is listed under inactive_accounts, skip it and tell the user to reconnect it.
 - Facebook Page "CHALO NEKI KE TARAF": connector `facebook_organic`, account `1531020293434977`, action `create_reel` (video_url + description, add #ChaloAaoNekiKiTaraf).
 If one platform fails, still do the others and report the error.
 
 ## 6. Comments
-Read new comments (last 48 h) on Mushtari Neki Instagram, the Facebook Page and the YouTube channel. Reply briefly and politely in Roman Urdu to genuine comments/questions (JazakAllah, answer simple questions from the Quran story). Skip spam/abuse (hide spam on Instagram with hide_comment). Never argue about religion; never give fatwas — suggest asking a qualified aalim.
+Read new comments (last 48 h) on Mushtari Neki Instagram, the Facebook Page and the Mushtari Neki YouTube channel. Reply briefly and politely in Roman Urdu to genuine comments/questions (JazakAllah, answer simple questions from the Quran story). Skip spam/abuse (hide spam on Instagram with hide_comment). Never argue about religion; never give fatwas — suggest asking a qualified aalim.
 
 ## 7. Finish
 Update the episode status to `posted` in plan.json (add date + YouTube URL + IG media id), commit, push.
