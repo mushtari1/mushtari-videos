@@ -1,0 +1,42 @@
+# Daily Islamic Short — Afroz Merchant (runs 6 PM PKT)
+
+Read this whole file, then do the steps. Reply/notify in **Roman Urdu**.
+
+## 0. Setup (fresh session every time)
+```
+apt-get update -q && apt-get install -y -q fonts-noto-core
+pip install --break-system-packages -q edge-tts
+```
+Repo: attach `mushtari1/mushtari-videos` (push) with add_repo, clone to /home/claude/mushtari-videos.
+Voice: edge-tts `ur-PK-AsadNeural` (needs domain speech.platform.bing.com; engine.py already patches the proxy CA).
+
+## 1. Pick the episode
+Open `auto/plan.json`. Take the FIRST episode whose status is `rendered` (video already at `islamic/<id>-*.mp4`) or else `todo`.
+
+## 2. Write the script (only if status = todo)
+Create `auto/episodes/<id>-<slug>.json` in the same format as `auto/episodes/001-adam-2.json`:
+- 11 scenes + outro, Urdu (Urdu script), narration total ~60-75 seconds (each line ~1 sentence, max ~22 words). Video must be AT LEAST 60 s.
+- scenes[0] is the title card narration. Each other scene: `text`, `bg` (night, heavens, light, clay, fire, desert, sea, river, garden, palace, crowd, rain, mountain), optional short `big`.
+- Content strictly from the episode's Quran refs; paraphrase meaning faithfully; say "علیہ السلام" after prophets' names; no invented dialogue, no weak/israiliyat stories, no sectarian points. End with a short moral + teaser for the next part.
+- NEVER depict prophets, angels, Maryam (AS) or prophets' family. Ordinary/unnamed people only via `crowd` (faceless silhouettes).
+- Set `source` to "ماخذ: قرآن مجید، سورۃ <name>" (no digits — they render badly), `yt_title` in Roman Urdu with "Part N".
+Re-read the script once against the refs before rendering.
+
+## 3. Render
+`cd auto && python3 engine.py episodes/<file>.json ../islamic/<id>-<slug>.mp4` (≈3 min). Check printed length ≥ 60 s; view 2-3 frames.
+
+## 4. Publish (public link)
+Commit + push the mp4 and episode json (`git -c push.negotiate=true push origin HEAD:main`).
+URL: `https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/islamic/<file>.mp4`
+
+## 5. Post (Windsor.ai connector)
+- YouTube: action `upload_video`, account `172109`, privacy `public`, category `27`, made_for_kids false, title = yt_title + " #shorts", description in Roman Urdu with ayah refs + hashtags (#QasasulAnbiya #IslamicStories #Islam #Quran #IslamicShorts #shorts).
+- Instagram: action `create_video_post`, account `17841402361889169` (afrozmerchant), share_to_feed true, Roman Urdu caption + hashtags.
+If one platform fails, still do the other and report the error.
+
+## 6. Comments
+Read new comments (last 48 h) on afrozmerchant Instagram and the YouTube channel. Reply briefly and politely in Roman Urdu to genuine comments/questions (JazakAllah, answer simple questions from the Quran story). Skip spam/abuse (hide spam on Instagram with hide_comment). Never argue about religion; never give fatwas — suggest asking a qualified aalim.
+
+## 7. Finish
+Update the episode status to `posted` in plan.json (add date + YouTube URL + IG media id), commit, push.
+Send the user a short Roman Urdu summary: kaunsa part post hua, YouTube link, IG ho gaya ya nahi, kitne comments ka jawab diya.

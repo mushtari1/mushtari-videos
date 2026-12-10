@@ -1,0 +1,160 @@
+{
+ "note": "Episode queue for the daily Islamic series on Afroz Merchant (YouTube + Instagram afrozmerchant). Each item = one ~60-75s Short. Write narration ONLY from the listed Quran references (plus well-known, uncontroversial tafsir). Never draw prophets, angels, Maryam (AS) or prophets' family.",
+ "episodes": [
+  {
+   "id": "000",
+   "title": "حضرت آدم",
+   "part": "حصہ اوّل",
+   "topic": "Khalifa announced, angels' question, creation from clay, names taught, sajda",
+   "refs": "Al-Baqarah 2:30-34",
+   "status": "posted",
+   "youtube": "https://www.youtube.com/watch?v=qEpnI2Ga7PQ",
+   "ig_media": "18130883348473571",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "001",
+   "title": "حضرت آدم",
+   "part": "حصہ دوم",
+   "topic": "Iblees refuses out of pride, expelled, asks respite, vows to mislead",
+   "refs": "Al-A'raf 7:11-18",
+   "status": "rendered"
+  },
+  {
+   "id": "002",
+   "title": "حضرت آدم",
+   "part": "حصہ سوم",
+   "topic": "Adam and his wife live in Jannah; forbidden tree; Shaitan's whispering",
+   "refs": "Al-Baqarah 2:35-36; Al-A'raf 7:19-22; Taha 20:117-121",
+   "status": "todo"
+  },
+  {
+   "id": "003",
+   "title": "حضرت آدم",
+   "part": "حصہ چہارم",
+   "topic": "Repentance with the words taught by Allah; sent to earth; guidance will come",
+   "refs": "Al-Baqarah 2:37-39; Al-A'raf 7:23-25",
+   "status": "todo"
+  },
+  {
+   "id": "004",
+   "title": "حضرت آدم",
+   "part": "حصہ پنجم",
+   "topic": "Two sons of Adam, the offering, first murder, the crow (use only faceless crowd/landscape)",
+   "refs": "Al-Ma'idah 5:27-31",
+   "status": "todo"
+  },
+  {
+   "id": "005",
+   "title": "حضرت موسیٰ",
+   "part": "حصہ اوّل",
+   "topic": "Firaun's oppression; birth of Musa; mother inspired to put him in the river",
+   "refs": "Al-Qasas 28:3-7",
+   "status": "todo"
+  },
+  {
+   "id": "006",
+   "title": "حضرت موسیٰ",
+   "part": "حصہ دوم",
+   "topic": "Found by Firaun's household; returned to his mother to nurse",
+   "refs": "Al-Qasas 28:8-13",
+   "status": "todo"
+  },
+  {
+   "id": "007",
+   "title": "حضرت موسیٰ",
+   "part": "حصہ سوم",
+   "topic": "Accidental killing, flight to Madyan, helping two women water flock",
+   "refs": "Al-Qasas 28:15-28",
+   "status": "todo"
+  },
+  {
+   "id": "008",
+   "title": "حضرت موسیٰ",
+   "part": "حصہ چہارم",
+   "topic": "The fire at Tur, Allah speaks, staff and shining hand",
+   "refs": "Taha 20:9-24; Al-Qasas 28:29-32",
+   "status": "todo"
+  },
+  {
+   "id": "009",
+   "title": "حضرت موسیٰ",
+   "part": "حصہ پنجم",
+   "topic": "Musa and Harun go to Firaun; the magicians' contest and their faith",
+   "refs": "Al-A'raf 7:103-126; Taha 20:56-73",
+   "status": "todo"
+  },
+  {
+   "id": "010",
+   "title": "حضرت موسیٰ",
+   "part": "حصہ ششم",
+   "topic": "Exodus; the sea parts; Firaun drowns",
+   "refs": "Ash-Shu'ara 26:52-67; Yunus 10:90-92",
+   "status": "todo"
+  },
+  {
+   "id": "011",
+   "title": "حضرت یعقوب",
+   "part": "حصہ اوّل",
+   "topic": "Yaqub and his sons; Yusuf's dream; Yaqub's advice",
+   "refs": "Yusuf 12:4-6",
+   "status": "todo"
+  },
+  {
+   "id": "012",
+   "title": "حضرت یعقوب",
+   "part": "حصہ دوم",
+   "topic": "Brothers' plot, the well, the false shirt, Yaqub's 'sabrun jameel'",
+   "refs": "Yusuf 12:8-18",
+   "status": "todo"
+  },
+  {
+   "id": "013",
+   "title": "حضرت یعقوب",
+   "part": "حصہ سوم",
+   "topic": "Yaqub's grief and hope: 'do not despair of Allah's mercy'",
+   "refs": "Yusuf 12:83-87",
+   "status": "todo"
+  },
+  {
+   "id": "014",
+   "title": "حضرت یعقوب",
+   "part": "حصہ چہارم",
+   "topic": "The shirt restores his sight; family reunited in Egypt",
+   "refs": "Yusuf 12:93-100",
+   "status": "todo"
+  },
+  {
+   "id": "015",
+   "title": "حضرت عیسیٰ",
+   "part": "حصہ اوّل",
+   "topic": "Glad tidings to Maryam (AS) (do NOT draw her)",
+   "refs": "Aal-Imran 3:42-47; Maryam 19:16-21",
+   "status": "todo"
+  },
+  {
+   "id": "016",
+   "title": "حضرت عیسیٰ",
+   "part": "حصہ دوم",
+   "topic": "Birth under the palm tree; baby Isa speaks",
+   "refs": "Maryam 19:22-34",
+   "status": "todo"
+  },
+  {
+   "id": "017",
+   "title": "حضرت عیسیٰ",
+   "part": "حصہ سوم",
+   "topic": "Miracles by Allah's permission; the disciples",
+   "refs": "Aal-Imran 3:49-52; Al-Ma'idah 5:110-111",
+   "status": "todo"
+  },
+  {
+   "id": "018",
+   "title": "حضرت عیسیٰ",
+   "part": "حصہ چہارم",
+   "topic": "Not killed nor crucified, raised up by Allah",
+   "refs": "An-Nisa 4:157-158",
+   "status": "todo"
+  }
+ ]
+}
