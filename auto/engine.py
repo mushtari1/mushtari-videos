@@ -248,7 +248,7 @@ def frame(ep, kind, sc, t, dur, mouth):
         put(img, glow(200, (255, 200, 120), 80), W / 2, 900)
         lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         ctext(lay, 380, sc.get("big1", ""), F(92), fill=(255, 235, 200)); ctext(lay, 540, sc.get("big2", ""), F(100), fill=(255, 150, 70))
-        if p > .3: ctext(lay, 1000, sc.get("line", "اگلا حصہ جلد آ رہا ہے"), F(54), fill=GOLD); ctext(lay, 1090, "فالو ضرور کریں", F(48))
+        if p > .3: ctext(lay, 1000, sc.get("line", "اگلا پارٹ جلد آ رہا ہے"), F(54), fill=GOLD); ctext(lay, 1090, "فالو ضرور کریں", F(48))
         img.alpha_composite(lay); img.alpha_composite(chrome_layer(ep, False))
         im = baba(mouth, is_blink(t), .85); img.alpha_composite(im, ((W - im.width) // 2, H - im.height + 5)); return img
     img = background(sc.get("bg", "night"), t, p)

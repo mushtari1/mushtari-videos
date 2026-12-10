@@ -21,6 +21,7 @@ Open `auto/plan.json`. Take the FIRST episode whose status is `rendered` (video 
 ## 2. Write the script (only if status = todo)
 Create `auto/episodes/<id>-<slug>.json` in the same format as `auto/episodes/001-adam-2.json`:
 - 11 scenes + outro, Urdu (Urdu script), narration total ~60-75 seconds (each line ~1 sentence, max ~22 words). Video must be AT LEAST 60 s and AT MOST 88 s (Facebook Reels limit 90 s).
+- **Part naming (user's standing rule):** always say "پارٹ 1، پارٹ 2، پارٹ 3…" (spoken "Part 1/2/3") in the `part` field, scenes[0] narration, outro text and outro `line` (e.g. "پارٹ 4 جلد آ رہا ہے"). NEVER use حصہ اوّل / حصہ دوم / حصہ سوم etc. (The digit-free rule below is only for `source`.)
 - scenes[0] is the title card narration. Each other scene: `text`, `bg` (night, heavens, light, clay, fire, desert, sea, river, garden, palace, crowd, rain, mountain), optional short `big`.
 - Content strictly from the episode's Quran refs; paraphrase meaning faithfully; say "علیہ السلام" after prophets' names; no invented dialogue, no weak/israiliyat stories, no sectarian points. End with a short moral + teaser for the next part.
 - NEVER depict prophets, angels, Maryam (AS) or prophets' family. Ordinary/unnamed people only via `crowd` (faceless silhouettes).
@@ -45,4 +46,4 @@ Read new comments (last 48 h) on Mushtari Neki Instagram, the Facebook Page and 
 
 ## 7. Finish
 Update the episode status to `posted` in plan.json (add date + YouTube URL + IG media id), commit, push.
-Send the user a short Roman Urdu summary: kaunsa part post hua, YouTube link, IG ho gaya ya nahi, kitne comments ka jawab diya.
+Send the user a short Roman Urdu summary (always Roman Urdu, never Hindi/Devanagari): kaunsa part post hua, YouTube link, IG ho gaya ya nahi, kitne comments ka jawab diya.
