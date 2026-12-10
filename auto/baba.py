@@ -82,3 +82,44 @@ def baba(mouth, blink, s):
 def is_blink(t):
     ph = t % 3.7
     return ph < 0.12
+
+
+# ---------------- Silhouette narrator (default) ----------------
+NARRATOR = "silhouette"   # "silhouette" or "cartoon"
+
+def draw_silhouette(nod=0.0, s=1.0):
+    """Dignified backlit silhouette of an elderly storyteller (side profile, turban, beard). No face details."""
+    S = 3
+    w, h = int(600 * s * S), int(700 * s * S)
+    k = s * S
+    m = Image.new("L", (w, h), 0); d = ImageDraw.Draw(m)
+    def P(pts): return [(x * k, y * k) for x, y in pts]
+    def E(x0, y0, x1, y1): d.ellipse((x0 * k, y0 * k, x1 * k, y1 * k), fill=255)
+    d.polygon(P([(40, 700), (70, 575), (150, 495), (250, 462), (365, 466), (455, 505), (525, 585), (560, 700)]), fill=255)   # shoulders/robe
+    d.rectangle((262 * k, 380 * k, 340 * k, 480 * k), fill=255)                                                              # neck
+    E(225, 182, 378, 382)                                                                                                     # head
+    d.polygon(P([(368, 250), (414, 300), (372, 320)]), fill=255)                                                              # nose
+    d.polygon(P([(296, 318), (392, 310), (412, 380), (396, 472), (348, 545), (290, 525), (252, 420)]), fill=255)              # long beard
+    E(192, 140, 400, 252); E(214, 108, 382, 206); E(236, 92, 360, 160)                                                       # wrapped turban
+    d.polygon(P([(224, 236), (204, 330), (232, 410), (256, 330)]), fill=255)                                                  # cloth hanging behind
+    m = m.resize((int(600 * s), int(700 * s)), Image.LANCZOS)
+    if nod: m = m.rotate(nod, resample=Image.BICUBIC, center=(m.width * .55, m.height * .6))
+    W2, H2 = m.size
+    out = Image.new("RGBA", (W2, H2), (0, 0, 0, 0))
+    glow = Image.new("RGBA", (W2, H2), (255, 205, 120, 0)); glow.putalpha(m.filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(14 * s)))
+    out.alpha_composite(glow)
+    rim = Image.new("RGBA", (W2, H2), (255, 225, 160, 0)); rim.putalpha(m.filter(ImageFilter.MaxFilter(5)))
+    out.alpha_composite(rim)
+    body = Image.new("RGBA", (W2, H2), (14, 12, 22, 255)); body.putalpha(m)
+    out.alpha_composite(body)
+    return out
+
+_cartoon_baba = baba
+_scache = {}
+def baba(mouth, blink, s):
+    if NARRATOR != "silhouette":
+        return _cartoon_baba(mouth, blink, s)
+    key = (round(mouth * 4) / 4, s)
+    if key not in _scache:
+        _scache[key] = draw_silhouette(nod=-1.2 * key[0], s=s)
+    return _scache[key]
