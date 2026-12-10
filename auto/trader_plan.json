@@ -1,0 +1,26 @@
+{
+ "note": "Mushtari Trader daily ICT course. Instagram account 17841437644369584 (@mushtaritrader). One part per day, 60-90 s. Education only.",
+ "parts": [
+  {"id": "000", "title": "ICT COMPLETE COURSE", "part": "INTRODUCTION + SYLLABUS", "status": "posted", "date": "2026-12-10", "ig_media": "18082252193443580"},
+  {"id": "001", "title": "MARKET STRUCTURE", "part": "ICT PART 1", "points": "HH/HL, LL/LH, BOS, CHoCH, body close, HTF first", "status": "scripted"},
+  {"id": "002", "title": "LIQUIDITY", "part": "ICT PART 2", "points": "Buy-side (above highs/equal highs) and sell-side (below lows/equal lows) liquidity, stop losses as fuel, why smart money targets them", "charts": "liquidity, sellside", "status": "todo"},
+  {"id": "003", "title": "LIQUIDITY SWEEP", "part": "ICT PART 3", "points": "Stop hunt, wick beyond level then close back inside, sweep vs real breakout, sweep + CHoCH as reversal clue", "charts": "liquidity, sellside, entry", "status": "todo"},
+  {"id": "004", "title": "ORDER BLOCK", "part": "ICT PART 4", "points": "Last opposite candle before displacement that breaks structure; bullish/bearish OB; valid OB conditions; entry on return", "charts": "order_block, bearish_ob", "status": "todo"},
+  {"id": "005", "title": "BREAKER & MITIGATION", "part": "ICT PART 5", "points": "Failed OB becomes breaker after sweep+break; mitigation block without sweep; how they act as S/R", "charts": "mitigation", "status": "todo"},
+  {"id": "006", "title": "FAIR VALUE GAP", "part": "ICT PART 6", "points": "3-candle imbalance, gap between candle1 high and candle3 low, price tends to rebalance, consequent encroachment (50%)", "charts": "fvg", "status": "todo"},
+  {"id": "007", "title": "DISPLACEMENT", "part": "ICT PART 7", "points": "Strong energetic move with large bodies leaving FVGs, sign of smart money intent, confirms OB/BOS validity", "charts": "displacement", "status": "todo"},
+  {"id": "008", "title": "PREMIUM & DISCOUNT", "part": "ICT PART 8", "points": "Dealing range, 50% equilibrium, buy in discount, sell in premium", "charts": "premium_discount", "status": "todo"},
+  {"id": "009", "title": "OPTIMAL TRADE ENTRY", "part": "ICT PART 9", "points": "OTE = 62%-79% retracement (70.5% sweet spot) of a swing, combine with OB/FVG", "charts": "premium_discount, entry", "status": "todo"},
+  {"id": "010", "title": "KILLZONES", "part": "ICT PART 10", "points": "Asia range, London open, New York open killzones; times in New York time and Pakistan time (London ~ 12pm-3pm PKT, NY ~ 5pm-8pm PKT in winter; mention DST changes)", "charts": "killzone", "status": "todo"},
+  {"id": "011", "title": "POWER OF 3", "part": "ICT PART 11", "points": "AMD: Accumulation, Manipulation, Distribution within a daily candle", "charts": "sellside, displacement", "status": "todo"},
+  {"id": "012", "title": "JUDAS SWING", "part": "ICT PART 12", "points": "False move at session open in opposite direction of true daily move, grabs liquidity", "charts": "sellside, liquidity", "status": "todo"},
+  {"id": "013", "title": "DAILY BIAS", "part": "ICT PART 13", "points": "Determine bullish/bearish bias from HTF structure, draw on liquidity, previous day high/low", "charts": "uptrend, liquidity", "status": "todo"},
+  {"id": "014", "title": "TOP-DOWN ANALYSIS", "part": "ICT PART 14", "points": "Monthly/Weekly/Daily -> 4H/1H -> 15m/5m entry; align timeframes", "charts": "uptrend, bos, entry", "status": "todo"},
+  {"id": "015", "title": "SILVER BULLET", "part": "ICT PART 15", "points": "Time-based setup: FVG entry in specific 1-hour windows (3-4am, 10-11am, 2-3pm New York time) after liquidity sweep", "charts": "killzone, fvg", "status": "todo"},
+  {"id": "016", "title": "ICT ENTRY MODEL", "part": "ICT PART 16", "points": "Sweep -> displacement + CHoCH/MSS -> FVG/OB entry -> SL beyond swing -> TP at opposite liquidity", "charts": "entry", "status": "todo"},
+  {"id": "017", "title": "RISK MANAGEMENT", "part": "ICT PART 17", "points": "Risk 0.5-1% per trade, position sizing, minimum 1:2 RR, daily loss limit", "charts": "entry, text", "status": "todo"},
+  {"id": "018", "title": "PSYCHOLOGY & JOURNAL", "part": "ICT PART 18", "points": "Patience, no revenge trading, fewer quality trades, keep a journal with screenshots", "charts": "text", "status": "todo"},
+  {"id": "019", "title": "BACKTESTING", "part": "ICT PART 19", "points": "Replay mode, test one model 100 times, record stats, demo before real money", "charts": "text, entry", "status": "todo"},
+  {"id": "020", "title": "FULL TRADE WALKTHROUGH", "part": "ICT PART 20", "points": "Complete example combining bias, killzone, sweep, MSS, FVG entry, SL/TP; course recap", "charts": "entry, killzone", "status": "todo"}
+ ]
+}
