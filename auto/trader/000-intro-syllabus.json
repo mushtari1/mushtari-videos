@@ -1,0 +1,23 @@
+{
+ "title": "ICT COMPLETE COURSE", "subtitle": "ICT Smart Money Concepts", "part": "INTRODUCTION + SYLLABUS",
+ "handle": "@mushtaritrader",
+ "ig_caption_title": "ICT Complete Course (Urdu) | Introduction + Full Syllabus",
+ "scenes": [
+  {"say": "مشتری ٹریڈر میں خوش آمدید۔ آج سے ہم شروع کر رہے ہیں مکمل ICT کورس، بالکل آسان اردو میں۔", "sub": ""},
+  {"say": "ICT کا مطلب ہے Inner Circle Trader۔ یہ طریقہ Michael Huddleston نے سکھایا، جسے آج دنیا Smart Money Concepts کے نام سے جانتی ہے۔", "sub": "ICT = Inner Circle Trader. Ye tareeqa Michael Huddleston ne sikhaya, jise duniya Smart Money Concepts (SMC) kehti hai.", "chart": "text", "label": "ICT = INNER CIRCLE TRADER"},
+  {"say": "اس کا بنیادی خیال یہ ہے کہ بڑے بینک اور ادارے یعنی Smart Money مارکیٹ کو چلاتے ہیں، اور ہم ان کے نشانات چارٹ پر پڑھنا سیکھتے ہیں۔", "sub": "Buniyadi khayal: bare banks aur institutions (Smart Money) market chalate hain. Hum chart par unke nishan parhna seekhte hain.", "chart": "displacement", "label": "SMART MONEY KE NISHAN"},
+  {"say": "یہ کورس روز ایک نئے حصے کے ساتھ آئے گا۔ پہلے حصے میں بنیاد، پھر آہستہ آہستہ مکمل Entry Model تک۔ یہ رہا پورا Syllabus۔", "sub": "Course roz ek naye part ke saath aayega: buniyad se le kar complete Entry Model tak. Ye raha poora syllabus:", "chart": "text", "label": "ROZ EK NAYA PART"},
+  {"say": "پہلا مرحلہ: Market Structure، Liquidity، Liquidity Sweep، Order Block، اور Breaker اور Mitigation Block۔", "sub": "Stage 1 (Foundation): Market Structure, Liquidity, Liquidity Sweep, Order Block, Breaker & Mitigation Block.", "chart": "list", "label": "STAGE 1: FOUNDATION",
+   "items": ["1 Market Structure (BOS / CHoCH)", "2 Liquidity (BSL / SSL)", "3 Liquidity Sweep & Stop Hunt", "4 Order Block", "5 Breaker & Mitigation Block"]},
+  {"say": "دوسرا مرحلہ: Fair Value Gap، Displacement، Premium اور Discount، Optimal Trade Entry، اور Killzones۔", "sub": "Stage 2 (Core): Fair Value Gap, Displacement, Premium & Discount, OTE, Killzones.", "chart": "list", "label": "STAGE 2: CORE CONCEPTS",
+   "items": ["6 Fair Value Gap (FVG)", "7 Displacement", "8 Premium & Discount", "9 Optimal Trade Entry (OTE)", "10 Killzones (Asia, London, NY)"]},
+  {"say": "تیسرا مرحلہ: Power of Three، Judas Swing، Daily Bias، Top Down Analysis، اور Silver Bullet۔", "sub": "Stage 3 (Advanced): Power of 3 (AMD), Judas Swing, Daily Bias, Top-Down Analysis, Silver Bullet.", "chart": "list", "label": "STAGE 3: ADVANCED",
+   "items": ["11 Power of 3 (AMD)", "12 Judas Swing", "13 Daily Bias", "14 Top-Down Analysis", "15 Silver Bullet"]},
+  {"say": "اور آخری مرحلہ: مکمل Entry Model، Risk Management، Trading Psychology، Backtesting، اور ایک مکمل Trade کی مثال۔", "sub": "Stage 4 (Pro): Entry Model, Risk Management, Psychology & Journal, Backtesting, Full Trade Walkthrough.", "chart": "list", "label": "STAGE 4: PRO TRADER",
+   "items": ["16 ICT Entry Model", "17 Risk Management", "18 Psychology & Journal", "19 Backtesting", "20 Full Trade Walkthrough"]},
+  {"say": "ہر حصہ ایک منٹ کا ہوگا، چارٹ کی مثال کے ساتھ، اور آخر میں ایک چھوٹا سا ہوم ورک۔", "sub": "Har part ~1 minute: chart ki misaal + aakhir mein chhota sa homework.", "chart": "entry", "label": "CHART + HOMEWORK"},
+  {"say": "یاد رکھیں، یہ کورس صرف تعلیم کے لیے ہے۔ کوئی بھی ٹریڈ اپنی ذمہ داری پر اور اچھی Risk Management کے ساتھ کریں۔", "sub": "Yaad rakhein: ye sirf taleem ke liye hai, financial advice nahi. Har trade apni zimmedari aur risk management ke saath.", "chart": "text", "label": "EDUCATION ONLY"},
+  {"say": "پورا کورس آپ ہماری ویب سائٹ mushtaritrader.com پر بھی پڑھ سکتے ہیں۔", "sub": "Poora course hamari website mushtaritrader.com par bhi parh sakte hain.", "chart": "text", "label": "MUSHTARITRADER.COM"}
+ ],
+ "outro": {"say": "کل سے شروع کرتے ہیں حصہ اول: Market Structure۔ پیج کو فالو کریں تاکہ کوئی حصہ نہ چھوٹے۔", "sub": "", "big1": "PART 1 KAL", "big2": "MARKET STRUCTURE", "line": "Follow karein @mushtaritrader"}
+}

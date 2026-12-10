@@ -1,0 +1,79 @@
+{
+ "title": "MARKET STRUCTURE",
+ "subtitle": "ICT Smart Money Concepts",
+ "part": "ICT PART 1",
+ "handle": "@mushtaritrader",
+ "ig_caption_title": "ICT Lesson 1: Market Structure (HH, HL, BOS, CHoCH)",
+ "scenes": [
+  {
+   "say": "مشتری ٹریڈر میں خوش آمدید۔ آج کا سبق ہے Market Structure۔",
+   "sub": ""
+  },
+  {
+   "say": "ICT اور Smart Money Concepts کی بنیاد ہے Market Structure۔ سب سے پہلے یہ سمجھیں کہ مارکیٹ کس طرف جا رہی ہے۔",
+   "sub": "ICT aur Smart Money Concepts ki buniyad hai Market Structure. Pehle samjhein market kis taraf ja rahi hai.",
+   "chart": "uptrend"
+  },
+  {
+   "say": "جب قیمت Higher High اور Higher Low بناتی ہے، تو اسے Uptrend کہتے ہیں۔",
+   "sub": "Jab price Higher High (HH) aur Higher Low (HL) banaye, to ye UPTREND hai.",
+   "chart": "uptrend",
+   "label": "UPTREND"
+  },
+  {
+   "say": "اور جب قیمت Lower Low اور Lower High بناتی ہے، تو یہ Downtrend ہے۔",
+   "sub": "Jab price Lower Low (LL) aur Lower High (LH) banaye, to ye DOWNTREND hai.",
+   "chart": "downtrend",
+   "label": "DOWNTREND"
+  },
+  {
+   "say": "Uptrend میں جب قیمت پچھلے High کو توڑ کر اوپر بند ہو، تو اسے Break of Structure یعنی BOS کہتے ہیں۔ مطلب ٹرینڈ جاری ہے۔",
+   "sub": "Uptrend mein price pichla High tor kar upar close kare = Break of Structure (BOS). Trend jaari hai.",
+   "chart": "bos",
+   "label": "BOS"
+  },
+  {
+   "say": "لیکن اگر قیمت آخری Higher Low کو توڑ دے، تو یہ Change of Character یعنی CHoCH ہے۔ یہ ٹرینڈ بدلنے کی پہلی نشانی ہے۔",
+   "sub": "Agar price aakhri Higher Low tor de = Change of Character (CHoCH). Trend badalne ki pehli nishani.",
+   "chart": "choch",
+   "label": "CHoCH"
+  },
+  {
+   "say": "یاد رکھیں: BOS مطلب ٹرینڈ جاری، اور CHoCH مطلب ٹرینڈ بدلنے کا اشارہ۔",
+   "sub": "Yaad rakhein: BOS = trend jaari. CHoCH = trend badalne ka ishara.",
+   "chart": "text",
+   "label": "BOS = CONTINUE  •  CHoCH = CHANGE"
+  },
+  {
+   "say": "ہمیشہ پہلے بڑے Timeframe پر Structure دیکھیں، جیسے Daily یا Four Hour۔ پھر چھوٹے Timeframe پر Entry ڈھونڈیں۔",
+   "sub": "Pehle bara timeframe dekhein (Daily / 4H), phir chhote timeframe par entry dhoondein.",
+   "chart": "uptrend",
+   "label": "HIGHER TIMEFRAME FIRST"
+  },
+  {
+   "say": "ایک اہم بات: Break تب مانیں جب Candle کی Body لائن کے پار بند ہو، صرف Wick سے نہیں۔",
+   "sub": "Zaroori: Break tab maanein jab candle ki BODY line ke paar close ho, sirf wick se nahi.",
+   "chart": "text",
+   "label": "BODY CLOSE = VALID BREAK"
+  },
+  {
+   "say": "کیونکہ صرف Wick والا Break اکثر Liquidity Sweep ہوتا ہے، اور اس کے بعد قیمت واپس پلٹ جاتی ہے۔",
+   "sub": "Sirf wick wala break aksar Liquidity Sweep hota hai, phir price wapas palat jati hai.",
+   "chart": "liquidity",
+   "label": "FAKE BREAK"
+  },
+  {
+   "say": "آج کا ہوم ورک: کسی بھی چارٹ پر خود پانچ Higher High اور Higher Low مارک کریں۔",
+   "sub": "Homework: kisi bhi chart par khud 5 Higher High aur Higher Low mark karein.",
+   "chart": "text",
+   "label": "HOMEWORK"
+  }
+ ],
+ "outro": {
+  "say": "اگلے سبق میں سیکھیں گے Liquidity کیا ہے، اور Smart Money اسے کیسے پکڑتا ہے۔ فالو ضرور کریں۔",
+  "sub": "",
+  "big1": "NEXT: PART 2",
+  "big2": "LIQUIDITY",
+  "line": "Follow karein @mushtaritrader"
+ }
+}
