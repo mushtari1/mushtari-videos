@@ -1,9 +1,14 @@
-"""Generate Jumma Mubarak posts (1080x1350 JPEG) for each brand page."""
+"""Generate Jumma Mubarak posts (1080x1350 JPEG) for each page.
+Usage: python3 auto/tools/jumma_post.py <fonts_dir> <out_dir> ["<urdu dua line>"]
+Fonts (from github.com/google/fonts, ofl/): NotoNastaliqUrdu%5Bwght%5D.ttf, Cinzel%5Bwght%5D.ttf
+"""
 import math, os, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 FONTS = sys.argv[1]
 OUT = sys.argv[2]
+# optional: argv[3] = Urdu dua line (change it every week)
+DUA = sys.argv[3] if len(sys.argv) > 3 else "اللہ آپ کی ہر دعا قبول فرمائے"
 W, H = 1080, 1350
 GOLD = (226, 189, 108)
 GOLD_L = (247, 222, 160)
@@ -112,7 +117,7 @@ def make(brand, path):
     d.line((W / 2 + 30, 800, W / 2 + 220, 800), fill=GOLD, width=2)
     d.regular_polygon((W / 2, 800, 9), 4, rotation=45, fill=GOLD)
     dua = font("NotoNastaliqUrdu%5Bwght%5D.ttf", 46, 500)
-    centered(d, 830, "اللہ آپ کی ہر دعا قبول فرمائے", dua, (235, 228, 210), "rtl")
+    centered(d, 830, DUA, dua, (235, 228, 210), "rtl")
     br = font("Cinzel%5Bwght%5D.ttf", 34, 600)
     centered(d, H - 92, brand.upper(), br, GOLD)
     img.convert("RGB").save(path, "JPEG", quality=92)
@@ -120,6 +125,7 @@ def make(brand, path):
 os.makedirs(OUT, exist_ok=True)
 for slug, brand in [("gems", "Mushtari Gems"), ("trader", "Mushtari Trader"),
                     ("neki", "Mushtari Neki"), ("wafa", "Mushtari Wafa"),
-                    ("chalo_neki", "Chalo Neki Ki Taraf"), ("trading_academy", "Mushtari Trading Academy")]:
+                    ("chalo_neki", "Chalo Neki Ki Taraf"), ("trading_academy", "Mushtari Trading Academy"),
+                    ("afrozmerchant", "Afroz Merchant")]:
     make(brand, os.path.join(OUT, f"jumma_{slug}.jpg"))
     print("made", slug)
