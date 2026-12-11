@@ -1,66 +1,108 @@
-Gemini test report — 2026-12-11T05:48:05Z (run 3: network-secret mode, no key header sent by us)
+Gemini test report — 2026-12-11T05:56:37Z
 
-== Step 1: Diagnostics ==
-GEMINI_API_KEY set: no (length 0) — expected, key is a proxy network secret
-curl https://generativelanguage.googleapis.com/ -> HTTP 404 (normal)
-Env var names matching CLAUDE|ENV|SESSION: same list as run 2 (values hidden)
+GEMINI_API_KEY set: no (length 0)
+curl https://generativelanguage.googleapis.com/ -> HTTP 404 (TLS OK via /root/.ccr/ca-bundle.crt; 404 at root is normal = host reachable)
 
-== Step 2: GET /v1beta/models (no key header, proxy should inject) ==
-HTTP 403 — response comes from Google (server: scaffolding on HTTPServer2), not from the proxy
-{
-  "error": {
-    "code": 403,
-    "message": "Permission denied on the service.",
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
-        "reason": "ACCESS_DENIED",
-        "domain": "googleapis.com",
-        "metadata": {
-          "service": "generativelanguage.googleapis.com"
-        }
-      },
-      {
-        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
-        "locale": "en-US",
-        "message": "Permission denied on the service."
-      }
-    ]
-  }
-}
+Env var names matching CLAUDE|ENV|SESSION:
+CLAUDE_CODE_REQUIRED_PLUGINS_HOLD=<hidden>
+CLAUDE_CODE_ADDITIONAL_DIRECTORIES_CLAUDE_MD=<hidden>
+CCR_AUTO_MODE_SOFT_DENY=<hidden>
+CLAUDE_CODE_ACCOUNT_UUID=<hidden>
+CLAUDE_CODE_SKIP_PLUGIN_MCP_SERVERS=<hidden>
+CLAUDE_CODE_CHILD_SESSION=<hidden>
+CLAUDE_CODE_SYNC_PLUGINS_MCP_TIMEOUT_MS=<hidden>
+ENV_MANAGER_ENABLE_DIAG_LOGS=<hidden>
+AI_AGENT=<hidden>
+CLAUDE_CODE_USER_EMAIL=<hidden>
+CLAUDE_CODE_DISABLE_BACKGROUND_TASKS=<hidden>
+CLAUDE_CODE_SESSION_ID=<hidden>
+CLAUDE_CODE_DEBUG=<hidden>
+CLAUDE_CODE_HIDE_SETTINGS_HINT=<hidden>
+CLAUDE_CODE_CCR_EVENT_FLUSH_POLICY=<hidden>
+CLAUDE_CODE_REMOTE_SDK_URL=<hidden>
+CLAUDE_PID=<hidden>
+ENVRUNNER_SKIP_ACK=<hidden>
+CLAUDE_AUTO_BACKGROUND_TASKS=<hidden>
+CLAUDE_CODE_BG_TASKS_REPORT_RUNNING=<hidden>
+CLAUDE_AFTER_LAST_COMPACT=<hidden>
+CLAUDE_EFFORT=<hidden>
+CLAUDE_CODE_PEWTER_OWL_TOOL=<hidden>
+CLAUDE_CODE_GZIP_REQUEST_BODIES=<hidden>
+CLAUDE_CODE_ARTIFACT_ASSETS=<hidden>
+CLAUDE_CODE_PROVIDER_MANAGED_BY_HOST=<hidden>
+CLAUDE_CODE_SYNC_PLUGIN_INSTALL_TIMEOUT_MS=<hidden>
+PWD=<hidden>
+CLAUDE_CODE_SKIP_PLUGIN_MCP_SERVERS_EXCEPT=<hidden>
+CLAUDE_CODE_SKIP_MCP_DEBUG_LOG_FILES=<hidden>
+CLAUDE_CODE_MESSAGING_SOCKET=<hidden>
+CLAUDE_CODE_CONTAINER_ID=<hidden>
+CLAUDE_AUTOCOMPACT_PCT_OVERRIDE=<hidden>
+CLAUDECODE=<hidden>
+SESSION_INGRESS_URL=<hidden>
+CCR_AUTO_MODE_ALLOW=<hidden>
+CLAUDE_CODE_REMOTE_ENVIRONMENT_TYPE=<hidden>
+CLAUDE_CODE_SESSION_OWNER=<hidden>
+CLAUDE_CODE_JIT_POLICY_AFTER_STARTUP=<hidden>
+CLAUDE_CODE_CHILD_NOTES_DIR=<hidden>
+CLAUDE_CODE_WORKER_EPOCH=<hidden>
+CLAUDE_CODE_CCR_EARLY_HYDRATE_PREFETCH=<hidden>
+CLAUDE_CODE_SESSION_ATTENDED=<hidden>
+CLAUDE_CODE_CHROME_LATE_MCP_SERVER=<hidden>
+CLAUDE_CODE_CHROME_SIDE_PANEL=<hidden>
+CLAUDE_CODE_REMOTE_SESSION_ID=<hidden>
+CLAUDE_CODE_PROXY_RESOLVES_HOSTS=<hidden>
+CLAUDE_CODE_POST_TURN_MEMORY=<hidden>
+CLAUDE_CODE_CONFIG_WATCH_EVENTS=<hidden>
+CLAUDE_CODE_ENABLE_PROMPT_SUGGESTION=<hidden>
+CCR_SESSION_PROFILE=<hidden>
+CLAUDE_CODE_RETIRE_UNANSWERED_PARKED_PERMISSION=<hidden>
+CLAUDE_CODE_DIAGNOSTICS_FILE=<hidden>
+CLAUDE_ENABLE_STREAM_WATCHDOG=<hidden>
+CLAUDE_CODE_REMOTE_HERMETIC_MODE=<hidden>
+CLAUDE_CODE_ENVIRONMENT_RUNNER_VERSION=<hidden>
+CLAUDE_PROJECT_TOOL=<hidden>
+CLAUDE_CODE_MCP_NO_REDIAL_AFTER_POLICY_REFUSAL=<hidden>
+CLAUDE_CODE_WEBSEARCH_USE_CCR_PROXY=<hidden>
+CLAUDE_CODE_WEBFETCH_USE_CCR_PROXY=<hidden>
+CLAUDE_CODE_DISABLE_BUILTIN_ANTMCP=<hidden>
+CLAUDE_ADDITIONAL_DIRECTORIES=<hidden>
+CLAUDE_INTERNAL_FC_OVERRIDES=<hidden>
+CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH=<hidden>
+CLAUDE_CODE_USE_CCR_V2=<hidden>
+CLAUDE_CODE_STARTER_READS_FOLDER_SETTINGS=<hidden>
+CLAUDE_CODE_POST_TURN_MEMORY_CONFIG=<hidden>
+DOCUMENTS_MCP_SCRATCH_ROOT=<hidden>
+CCR_AUTO_MODE_ENVIRONMENT=<hidden>
+CCR_AUTO_MODE_USER_ENV_KEYS_FACT=<hidden>
+CLAUDE_CODE_CCR_OWN_CONNECTION_POOL=<hidden>
+CLAUDE_CODE_TRANSCRIPT_LOCAL_GC=<hidden>
+CLAUDE_CODE_SYNC_PLUGINS_INSTALL_TIMEOUT_MS=<hidden>
+CCR_SKILL_OVERRIDES=<hidden>
+CLAUDE_CODE_TEE_SDK_STDOUT=<hidden>
+CLAUDE_CODE_ENTRYPOINT=<hidden>
+CLAUDE_CODE_ENABLE_REFRESH_MCP_TOOLS=<hidden>
+CLAUDE_CODE_MCP_ALWAYS_LOAD_JOIN_BEFORE_INPUT=<hidden>
+CCR_PRELOAD_CLAUDE=<hidden>
+CLAUDE_CODE_VERSION=<hidden>
+CLAUDE_CODE_EXECPATH=<hidden>
+CLAUDE_CODE_ELEGANT_MEADOW=<hidden>
+PATH=<hidden>
+CLAUDE_CODE_REMOTE_SEND_KEEPALIVES=<hidden>
+CLAUDE_CODE_INCLUDE_PARTIAL_MESSAGES=<hidden>
+CLAUDE_CODE_REMOTE=<hidden>
+CLAUDE_CODE_POST_FOR_SESSION_INGRESS_V2=<hidden>
+CLAUDE_CODE_ORGANIZATION_UUID=<hidden>
+CLAUDE_CODE_SYNC_PLUGINS=<hidden>
+CLAUDE_SESSION_INGRESS_TOKEN_FILE=<hidden>
+CLAUDE_CODE_SYNC_SKILLS=<hidden>
+CLAUDE_CODE_HOLD_UNANSWERED_PARKED_PERMISSION=<hidden>
+RBENV_ROOT=<hidden>
+FSSPEC_GCS=<hidden>
+CLAUDE_CODE_ENABLE_TODO_TOOLS=<hidden>
+OLDPWD=<hidden>
+CLAUDE_CODE_DEBUG_LOG_LEVEL=<hidden>
+CLAUDE_CODE_MESSAGING_TOKEN=<hidden>
 
-== Fallback: POST /v1beta/models/gemini-2.5-flash-image:generateContent (responseModalities IMAGE) ==
-HTTP 403
-{
-  "error": {
-    "code": 403,
-    "message": "Permission denied on the service.",
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
-        "reason": "ACCESS_DENIED",
-        "domain": "googleapis.com",
-        "metadata": {
-          "service": "generativelanguage.googleapis.com"
-        }
-      },
-      {
-        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
-        "locale": "en-US",
-        "message": "Permission denied on the service."
-      }
-    ]
-  }
-}
-
-== Steps 3-4 ==
-Model used: none (both calls denied). Images narrator_real.png / test_desert.png NOT created.
-
-Interpretation: Google says PERMISSION_DENIED / ACCESS_DENIED for service generativelanguage.googleapis.com.
-Likely causes: (a) the injected key's Google Cloud project does not have the 'Generative Language API' enabled,
-(b) the key has API restrictions that exclude Generative Language API, or (c) the proxy is not actually injecting the header
-(unauthenticated calls usually get a different 'unregistered callers' error, so (a)/(b) is more likely).
-Fix: in Google AI Studio create a fresh key (aistudio.google.com/apikey) or in Cloud Console enable Generative Language API
-and remove API restrictions on the key; update the network secret; re-run.
+Model used: none
+Error: GEMINI_API_KEY environment variable is not set in this cloud session, so model listing (step 2) and image generation (steps 3-4) were skipped.
+narrator_real.png / test_desert.png: NOT generated.
