@@ -1,108 +1,108 @@
-Gemini diagnostic test — 2026-12-11T07:16:01Z
+Gemini diagnostic test run 3 — 2026-12-11T07:16:45Z
 
-1. GEMINI_API_KEY set: no (length 0)
-2. curl https://generativelanguage.googleapis.com/ -> HTTP 404 (network/TLS through proxy OK; 404 at root is normal)
-3. Env var names matching CLAUDE|ENV|SESSION (values hidden):
-AI_AGENT=<hidden>
-CCR_AUTO_MODE_ALLOW=<hidden>
-CCR_AUTO_MODE_ENVIRONMENT=<hidden>
-CCR_AUTO_MODE_SOFT_DENY=<hidden>
-CCR_AUTO_MODE_USER_ENV_KEYS_FACT=<hidden>
-CCR_PRELOAD_CLAUDE=<hidden>
-CCR_SESSION_PROFILE=<hidden>
-CCR_SKILL_OVERRIDES=<hidden>
-CLAUDECODE=<hidden>
-CLAUDE_ADDITIONAL_DIRECTORIES=<hidden>
-CLAUDE_AFTER_LAST_COMPACT=<hidden>
-CLAUDE_AUTOCOMPACT_PCT_OVERRIDE=<hidden>
-CLAUDE_AUTO_BACKGROUND_TASKS=<hidden>
-CLAUDE_CODE_ACCOUNT_UUID=<hidden>
-CLAUDE_CODE_ADDITIONAL_DIRECTORIES_CLAUDE_MD=<hidden>
-CLAUDE_CODE_ARTIFACT_ASSETS=<hidden>
-CLAUDE_CODE_BG_TASKS_REPORT_RUNNING=<hidden>
-CLAUDE_CODE_CCR_EARLY_HYDRATE_PREFETCH=<hidden>
-CLAUDE_CODE_CCR_EVENT_FLUSH_POLICY=<hidden>
-CLAUDE_CODE_CCR_OWN_CONNECTION_POOL=<hidden>
-CLAUDE_CODE_CHILD_NOTES_DIR=<hidden>
-CLAUDE_CODE_CHILD_SESSION=<hidden>
-CLAUDE_CODE_CHROME_LATE_MCP_SERVER=<hidden>
-CLAUDE_CODE_CHROME_SIDE_PANEL=<hidden>
-CLAUDE_CODE_CONFIG_WATCH_EVENTS=<hidden>
-CLAUDE_CODE_CONTAINER_ID=<hidden>
-CLAUDE_CODE_DEBUG=<hidden>
-CLAUDE_CODE_DEBUG_LOG_LEVEL=<hidden>
-CLAUDE_CODE_DIAGNOSTICS_FILE=<hidden>
-CLAUDE_CODE_DISABLE_BACKGROUND_TASKS=<hidden>
-CLAUDE_CODE_DISABLE_BUILTIN_ANTMCP=<hidden>
-CLAUDE_CODE_ELEGANT_MEADOW=<hidden>
-CLAUDE_CODE_ENABLE_PROMPT_SUGGESTION=<hidden>
-CLAUDE_CODE_ENABLE_REFRESH_MCP_TOOLS=<hidden>
-CLAUDE_CODE_ENABLE_TODO_TOOLS=<hidden>
-CLAUDE_CODE_ENTRYPOINT=<hidden>
-CLAUDE_CODE_ENVIRONMENT_RUNNER_VERSION=<hidden>
-CLAUDE_CODE_EXECPATH=<hidden>
-CLAUDE_CODE_GZIP_REQUEST_BODIES=<hidden>
-CLAUDE_CODE_HIDE_SETTINGS_HINT=<hidden>
-CLAUDE_CODE_HOLD_UNANSWERED_PARKED_PERMISSION=<hidden>
-CLAUDE_CODE_INCLUDE_PARTIAL_MESSAGES=<hidden>
-CLAUDE_CODE_JIT_POLICY_AFTER_STARTUP=<hidden>
-CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH=<hidden>
-CLAUDE_CODE_MCP_ALWAYS_LOAD_JOIN_BEFORE_INPUT=<hidden>
-CLAUDE_CODE_MCP_NO_REDIAL_AFTER_POLICY_REFUSAL=<hidden>
-CLAUDE_CODE_MESSAGING_SOCKET=<hidden>
-CLAUDE_CODE_MESSAGING_TOKEN=<hidden>
-CLAUDE_CODE_ORGANIZATION_UUID=<hidden>
-CLAUDE_CODE_PEWTER_OWL_TOOL=<hidden>
-CLAUDE_CODE_POST_FOR_SESSION_INGRESS_V2=<hidden>
-CLAUDE_CODE_POST_TURN_MEMORY=<hidden>
-CLAUDE_CODE_POST_TURN_MEMORY_CONFIG=<hidden>
-CLAUDE_CODE_PROVIDER_MANAGED_BY_HOST=<hidden>
-CLAUDE_CODE_PROXY_RESOLVES_HOSTS=<hidden>
-CLAUDE_CODE_REMOTE=<hidden>
-CLAUDE_CODE_REMOTE_ENVIRONMENT_TYPE=<hidden>
-CLAUDE_CODE_REMOTE_HERMETIC_MODE=<hidden>
-CLAUDE_CODE_REMOTE_SDK_URL=<hidden>
-CLAUDE_CODE_REMOTE_SEND_KEEPALIVES=<hidden>
-CLAUDE_CODE_REMOTE_SESSION_ID=<hidden>
-CLAUDE_CODE_REQUIRED_PLUGINS_HOLD=<hidden>
-CLAUDE_CODE_RETIRE_UNANSWERED_PARKED_PERMISSION=<hidden>
-CLAUDE_CODE_SESSION_ATTENDED=<hidden>
-CLAUDE_CODE_SESSION_ID=<hidden>
-CLAUDE_CODE_SESSION_OWNER=<hidden>
-CLAUDE_CODE_SKIP_MCP_DEBUG_LOG_FILES=<hidden>
-CLAUDE_CODE_SKIP_PLUGIN_MCP_SERVERS=<hidden>
-CLAUDE_CODE_SKIP_PLUGIN_MCP_SERVERS_EXCEPT=<hidden>
-CLAUDE_CODE_STARTER_READS_FOLDER_SETTINGS=<hidden>
-CLAUDE_CODE_SYNC_PLUGINS=<hidden>
-CLAUDE_CODE_SYNC_PLUGINS_INSTALL_TIMEOUT_MS=<hidden>
-CLAUDE_CODE_SYNC_PLUGINS_MCP_TIMEOUT_MS=<hidden>
-CLAUDE_CODE_SYNC_PLUGIN_INSTALL_TIMEOUT_MS=<hidden>
-CLAUDE_CODE_SYNC_SKILLS=<hidden>
-CLAUDE_CODE_TEE_SDK_STDOUT=<hidden>
-CLAUDE_CODE_TRANSCRIPT_LOCAL_GC=<hidden>
-CLAUDE_CODE_USER_EMAIL=<hidden>
-CLAUDE_CODE_USE_CCR_V2=<hidden>
-CLAUDE_CODE_VERSION=<hidden>
-CLAUDE_CODE_WEBFETCH_USE_CCR_PROXY=<hidden>
-CLAUDE_CODE_WEBSEARCH_USE_CCR_PROXY=<hidden>
-CLAUDE_CODE_WORKER_EPOCH=<hidden>
-CLAUDE_EFFORT=<hidden>
-CLAUDE_ENABLE_STREAM_WATCHDOG=<hidden>
-CLAUDE_INTERNAL_FC_OVERRIDES=<hidden>
-CLAUDE_PID=<hidden>
-CLAUDE_PROJECT_TOOL=<hidden>
-CLAUDE_SESSION_INGRESS_TOKEN_FILE=<hidden>
-DOCUMENTS_MCP_SCRATCH_ROOT=<hidden>
-ENVRUNNER_SKIP_ACK=<hidden>
-ENV_MANAGER_ENABLE_DIAG_LOGS=<hidden>
-FSSPEC_GCS=<hidden>
-OLDPWD=<hidden>
-PATH=<hidden>
-PWD=<hidden>
-RBENV_ROOT=<hidden>
-SESSION_INGRESS_URL=<hidden>
-_=<hidden>
+1. GEMINI_API_KEY set in this session: no (length 0). Note: this session was started before the env var was added; env changes only reach NEW sessions.
+2. curl https://generativelanguage.googleapis.com/ -> HTTP 404
+3. Env var names (CLAUDE|ENV|SESSION) — same as run 2 (see git history).
 
-Model used: none — skipped steps 2-4 because GEMINI_API_KEY is not present in this scheduled-task environment.
-Error: "GEMINI_API_KEY not set" (no API call attempted). Images narrator_real.png and test_desert.png NOT generated.
-Fix: add GEMINI_API_KEY as an environment variable in the cloud environment settings used by this scheduled task, then re-run.
+Calls made with NO x-goog-api-key header (relying on proxy network secret):
+--- GET v1beta/models -> HTTP 403
+{
+  "error": {
+    "code": 403,
+    "message": "Permission denied on the service.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "ACCESS_DENIED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Permission denied on the service."
+      }
+    ]
+  }
+}
+--- POST models/gemini-2.5-flash-image:generateContent (responseModalities IMAGE) -> HTTP 403
+{
+  "error": {
+    "code": 403,
+    "message": "Permission denied on the service.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "ACCESS_DENIED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Permission denied on the service."
+      }
+    ]
+  }
+}
+--- POST models/gemini-2.0-flash:generateContent -> HTTP 403
+{
+  "error": {
+    "code": 403,
+    "message": "Permission denied on the service.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "ACCESS_DENIED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Permission denied on the service."
+      }
+    ]
+  }
+}
+--- POST models/imagen-4.0-generate-001:predict -> HTTP 403
+{
+  "error": {
+    "code": 403,
+    "message": "Permission denied on the service.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "ACCESS_DENIED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Permission denied on the service."
+      }
+    ]
+  }
+}
+
+Env-key attempt: not possible (GEMINI_API_KEY empty in this session).
+Model used: none. Images NOT generated.
+
+Interpretation: error is 403 PERMISSION_DENIED / reason ACCESS_DENIED 'Permission denied on the service' on every endpoint, including ListModels.
+That is NOT the 'API key not valid' (400) error, so a key is reaching Google but its project/key is denied access.
+Likely causes: (a) proxy secret still holds an old/restricted key, (b) key has API restrictions or application restrictions (IP/referrer) that block server calls,
+(c) Generative Language API disabled or org policy blocking it in project gen-lang-client-0906366279.
+Next step: start a NEW session/run so GEMINI_API_KEY env var is present; check key restrictions in Google Cloud Console > APIs & Services > Credentials.
