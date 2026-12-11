@@ -1,6 +1,6 @@
 # Daily Mushtari Wafa Shayari (runs 6 PM PKT)
 
-Notify/reply in **Roman Urdu**. Targets: Instagram @mushtariewafa (Windsor 17841473670198525) and YouTube Mushtari Wafa channel (Windsor 178209). NEVER post to afrozmerchant (17841402361889169) or YouTube 172109 (personal accounts), nor to the Neki/Trader channels.
+Notify/reply in **Roman Urdu**. Targets: Instagram @mushtariewafa (Windsor 17841473670198525), YouTube Mushtari Wafa channel (Windsor 178209) and Facebook Page Wafa-e-Mushtari (Windsor facebook_organic 107850922254910). Same video on all three. NEVER post to afrozmerchant (17841402361889169) or YouTube 172109 (personal accounts), nor to the Neki/Trader channels.
 
 ## 0. Setup
 ```
@@ -23,10 +23,11 @@ Attach repo `mushtari1/mushtari-videos` (push) with add_repo; clone to /home/cla
 ## 3. Publish + post
 Commit + push (`git -c push.negotiate=true push origin HEAD:main`). URL `https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/wafa/<file>.mp4`
 - Instagram: `create_video_post`, account 17841473670198525, share_to_feed true. Caption: the sher in Urdu + Roman Urdu transliteration + "Follow karein @mushtariewafa — roz shaam 6 baje nayi shayari 🤍" + hashtags (#UrduShayari #Shayari #UrduPoetry #SadShayari #MushtariWafa #Poetry #Reels).
+- Facebook Page Wafa-e-Mushtari: facebook_organic `create_reel`, account 107850922254910, video_url + the same caption as Instagram (with "Page follow karein" instead of the @ handle), plus #WafaEMushtari. If the video is ≤ 60 s also run `create_video_story` with the same mp4.
 - YouTube: `upload_video`, account 178209, public, category 22, made_for_kids false, title "<Topic in Roman Urdu> Shayari | Mushtari Wafa #shorts". On a daily-limit error, skip YouTube and report it.
 
 ## 4. Comments
-Reply briefly and warmly in Roman Urdu to genuine comments (last 48 h) on both; hide spam.
+Reply briefly and warmly in Roman Urdu to genuine comments (last 48 h) on Instagram, YouTube and the Facebook Page; hide spam.
 
 ## 5. Finish
 Mark episode `posted` (date, IG media id, YouTube URL) in wafa_plan.json, commit, push. Send the user a short Roman Urdu summary.
