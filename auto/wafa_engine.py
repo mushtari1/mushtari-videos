@@ -90,8 +90,11 @@ async def tts_all(texts, wd):
 
 def items_of(ep):
     if ep.get("short", True):
-        s = dict(ep["ashaar"][0]); s["say"] = s["m1"] + "۔ ۔ ۔ " + s["m2"] + "۔"; s["_short"] = True
-        return [("sher", s)]
+        sh = ep["ashaar"][:2]; out = []  # 1 or 2 ashaar (user's rule: never more)
+        for a in sh:
+            s = dict(a); s["say"] = s["m1"] + "۔ ۔ ۔ " + s["m2"] + "۔"; s["_short"] = True
+            s["_tail"] = 3.0 if len(sh) == 1 else 1.5; out.append(("sher", s))
+        return out
     it = [("title", {"say": ep["intro"]})]
     for s in ep["ashaar"]:
         s = dict(s); s["say"] = s["m1"] + "۔ ۔ " + s["m2"] + "۔"; it.append(("sher", s))
@@ -100,7 +103,7 @@ def items_of(ep):
 
 def render_scene(args):
     ep, kind, sc, d, out = args
-    dur = d + (3.0 if sc.get("_short") else GAP); n = int(round(dur * FPS)); sc["_split"] = d * .48; sc["_d"] = d
+    dur = d + (sc.get("_tail", 3.0) if sc.get("_short") else GAP); n = int(round(dur * FPS)); sc["_split"] = d * .48; sc["_d"] = d
     tmp = out[:-4] + ".tmp.mp4"
     ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
@@ -121,16 +124,16 @@ def main(epf, outf):
     with Pool(min(8, os.cpu_count() or 2)) as pool: outs = pool.map(render_scene, jobs)
     open(os.path.join(wd, "list.txt"), "w").write("".join(f"file '{o}'\n" for o in outs))
     ins, fl = [], []
-    tail = 3.0 if len(items) == 1 else GAP
+    tails = [s.get("_tail", 3.0) if s.get("_short") else GAP for _, s in items]
     for i, (f, d) in enumerate(aud):
-        dd = round((d + tail) * FPS) / FPS; ins += ["-i", f]
+        tail = tails[i]; dd = round((d + tail) * FPS) / FPS; ins += ["-i", f]
         fl.append(f"[{i}:a]aresample=44100,aformat=channel_layouts=stereo,apad,atrim=0:{dd:.4f},asetpts=PTS-STARTPTS[a{i}]")
     fc = ";".join(fl) + ";" + "".join(f"[a{i}]" for i in range(len(aud))) + f"concat=n={len(aud)}:v=0:a=1,aecho=0.8:0.6:40:0.15,loudnorm=I=-14:TP=-1.5[a]"
     subprocess.run(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", fc, "-map", "[a]", "-c:a", "aac", "-b:a", "160k", os.path.join(wd, "voice.m4a")], check=True)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(wd, "list.txt"), "-c", "copy", os.path.join(wd, "v.mp4")], check=True)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", os.path.join(wd, "v.mp4"), "-i", os.path.join(wd, "voice.m4a"), "-map", "0:v", "-map", "1:a",
                     "-c", "copy", "-shortest", "-movflags", "+faststart", outf], check=True)
-    print(f"OK {outf} {sum(d + tail for _, d in aud):.1f}s")
+    print(f"OK {outf} {sum(d + t for (_, d), t in zip(aud, tails)):.1f}s")
 
 if __name__ == "__main__":
     if sys.argv[1] == "--stills":

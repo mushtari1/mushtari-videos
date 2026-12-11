@@ -16,14 +16,14 @@ Attach repo `mushtari1/mushtari-videos` (push) with add_repo; clone to /home/cla
 
 ## 2. Write script (if todo)
 Create `auto/trader/<id>-<slug>.json` in the same format as `auto/trader/001-market-structure.json`:
-- title card + 10-11 scenes + outro; total 65-88 s (must be MORE than 60 s, and ≤ 88 s for Facebook Reels).
+- title card + 10-11 scenes + outro; total 80-88 s (user's rule 2026-12-11; ≤ 88 s for Facebook Reels).
 - `say` = Urdu script narration with trading terms in English/Latin; `sub` = Roman Urdu subtitle (≤ 25 words).
 - `chart` presets: uptrend, downtrend, bos, choch, order_block, bearish_ob, fvg, liquidity, sellside, premium_discount, killzone, entry, mitigation, displacement, text, list (with `items`). Use the part's suggested charts; `label` = short ALL-CAPS headline.
 - Accurate standard ICT definitions; no profit promises, no signals; include one homework line; outro teases next part (big1 "NEXT: PART N", big2 = next title).
 - handle `@mushtaritrader`, subtitle "ICT Smart Money Concepts".
 
 ## 3. Render
-`cd auto && python3 trader_engine.py trader/<file>.json ../trading/<id>-<slug>.mp4` → check length ≥ 60 s; look at a few frames (`--stills`).
+`cd auto && python3 trader_engine.py trader/<file>.json ../trading/<id>-<slug>.mp4` → check length is 80-88 s; look at a few frames (`--stills`).
 
 ## 4. Publish + post
 Commit + push (`git -c push.negotiate=true push origin HEAD:main`).

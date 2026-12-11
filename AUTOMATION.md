@@ -25,7 +25,7 @@ When the last part of one prophet's series is made, its outro teases the NEXT pr
 
 ## 2. Write the script (only if status = todo)
 Create `auto/episodes/<id>-<slug>.json` in the same format as `auto/episodes/001-adam-2.json`:
-- 11 scenes + outro, Urdu (Urdu script), narration total ~60-75 seconds (each line ~1 sentence, max ~22 words). Video must be AT LEAST 60 s and AT MOST 88 s (Facebook Reels limit 90 s).
+- 11 scenes + outro, Urdu (Urdu script), narration total ~80-85 seconds (each line ~1 sentence, max ~22 words; add a 12th scene if needed). User's rule (2026-12-11): video must be 80-88 s (Facebook Reels limit 90 s).
 - **Part naming (user's standing rule):** always say "پارٹ 1، پارٹ 2، پارٹ 3…" (spoken "Part 1/2/3") in the `part` field, scenes[0] narration, outro text and outro `line` (e.g. "پارٹ 4 جلد آ رہا ہے"). NEVER use حصہ اوّل / حصہ دوم / حصہ سوم etc. (The digit-free rule below is only for `source`.)
 - scenes[0] is the title card narration. Each other scene: `text`, `bg` (night, heavens, light, clay, fire, desert, sea, river, garden, palace, crowd, rain, mountain), optional short `big`.
 - Content strictly from the episode's Quran refs; paraphrase meaning faithfully; say "علیہ السلام" after prophets' names; no invented dialogue, no weak/israiliyat stories, no sectarian points. End with a short moral + teaser for the next part.
@@ -34,7 +34,7 @@ Create `auto/episodes/<id>-<slug>.json` in the same format as `auto/episodes/001
 Re-read the script once against the refs before rendering.
 
 ## 3. Render
-`cd auto && python3 engine.py episodes/<file>.json ../islamic/<id>-<slug>.mp4` (≈3 min). Check printed length ≥ 60 s; view 2-3 frames.
+`cd auto && python3 engine.py episodes/<file>.json ../islamic/<id>-<slug>.mp4` (≈3 min). Check printed length is 80-88 s (if shorter, add a line/scene; if longer, trim) ; view 2-3 frames.
 
 ## 4. Publish (public link)
 Commit + push the mp4 and episode json (`git -c push.negotiate=true push origin HEAD:main`).
