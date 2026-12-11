@@ -1,5 +1,9 @@
-Gemini test diagnostics - 2026-12-11T04:45:24Z
-GEMINI_API_KEY set: no (length 0)
+Gemini image test - diagnostic report
+Run date: 2026-12-11 (scheduled one-time task, cloud session)
+
+STEP 1 - Diagnostics
+GEMINI_API_KEY set: NO (length 0)
+curl https://generativelanguage.googleapis.com/ -> HTTP 404 (TLS OK; host reachable through proxy, 404 is normal for the bare root path)
 
 Env var names matching CLAUDE|ENV|SESSION (values hidden):
 AI_AGENT=<hidden>
@@ -102,9 +106,10 @@ RBENV_ROOT=<hidden>
 SESSION_INGRESS_URL=<hidden>
 _=<hidden>
 
-curl https://generativelanguage.googleapis.com/ HTTP code: 404 (TLS/proxy OK; 404 on root is normal)
-
+STEP 2-4 - Model / image generation
+SKIPPED: GEMINI_API_KEY environment variable is not set in this session, so no API call was made.
 Model used: none
-Error: GEMINI_API_KEY environment variable is not set in this cloud session, so steps 2-4 (list models, generate images) were skipped.
-Images narrator_real.png and test_desert.png were NOT created.
-Fix: add GEMINI_API_KEY as an environment variable/secret in the Claude cloud environment used by this scheduled task.
+Images NOT created: auto/assets/narrator_real.png, auto/assets/test_desert.png
+Exact error: "GEMINI_API_KEY is not set (empty) in the scheduled cloud session environment"
+
+Fix: add GEMINI_API_KEY as an environment variable/secret in the cloud environment used by this scheduled task, then re-run.
