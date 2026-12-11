@@ -106,3 +106,9 @@ That is NOT the 'API key not valid' (400) error, so a key is reaching Google but
 Likely causes: (a) proxy secret still holds an old/restricted key, (b) key has API restrictions or application restrictions (IP/referrer) that block server calls,
 (c) Generative Language API disabled or org policy blocking it in project gen-lang-client-0906366279.
 Next step: start a NEW session/run so GEMINI_API_KEY env var is present; check key restrictions in Google Cloud Console > APIs & Services > Credentials.
+
+=== Test 2026-12-11 16:16 PKT (scheduled pre-Neki check) ===
+Env-key call: skipped (GEMINI_API_KEY not set in this session).
+No-key call (proxy): GET /v1beta/models -> HTTP 403 PERMISSION_DENIED, reason ACCESS_DENIED, "Permission denied on the service."
+Branch: 3b (failed). Nothing changed. Today's Neki video stays with silhouette (saaye wala) narrator.
+2026-12-12 12:10 PKT task will re-test and switch to cartoon Baba narrator if it still fails.
