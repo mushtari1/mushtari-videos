@@ -1,10 +1,10 @@
-Gemini test report — 2026-12-11T05:29:08Z
+Gemini test report — 2026-12-11T05:47:25Z (run 2)
 
 == Step 1: Diagnostics ==
 GEMINI_API_KEY set: no (length 0)
-curl https://generativelanguage.googleapis.com/ (default) -> HTTP 404
-curl with --cacert ~/.ccr/ca-bundle.crt -> HTTP 404
-(404 on the root path is normal — host is reachable, TLS OK through proxy)
+Any env var name containing GEMINI/GOOGLE: 
+curl https://generativelanguage.googleapis.com/ -> HTTP 404
+(404 on root is normal: host reachable, TLS OK through proxy)
 
 Env var names matching CLAUDE|ENV|SESSION (values hidden):
 AI_AGENT=<hidden>
@@ -107,10 +107,10 @@ RBENV_ROOT=<hidden>
 SESSION_INGRESS_URL=<hidden>
 _=<hidden>
 
-== Steps 2-4: Model + image generation ==
-SKIPPED: GEMINI_API_KEY is not set in this scheduled-task cloud environment.
+== Steps 2-4 ==
+SKIPPED: GEMINI_API_KEY is not set in this cloud environment, so no model list call and no image generation.
 Model used: none
-Images narrator_real.png / test_desert.png: NOT generated
-Error: env var GEMINI_API_KEY empty/undefined — no API call attempted.
+Images narrator_real.png / test_desert.png: NOT created
+Exact error: (none from API — request never sent because key missing)
 
-Fix: add GEMINI_API_KEY to the cloud environment's environment variables (environment settings used by this scheduled task), then re-run.
+Fix: add GEMINI_API_KEY as an environment variable in the Claude cloud environment settings used by this scheduled task, then re-run.
