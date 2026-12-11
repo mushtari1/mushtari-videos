@@ -22,6 +22,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS = 1080, 1920, 30
 GAP = 0.25
 VOICE, RATE = "ur-PK-AsadNeural", "+12%"
+EL_VOICE = "ahmad"  # ElevenLabs Ahmad: confident, clear English terms (user chose real voice 2026-12-11)
 def _font(cands, size):
     for c in cands:
         if os.path.exists(c): return ImageFont.truetype(c, size)
@@ -350,12 +351,11 @@ def frame(ep, kind, sc, t, dur):
     return img
 
 async def tts_all(texts, wd):
-    import certifi
-    if os.path.exists("/root/.ccr/ca-bundle.crt"): certifi.where = lambda: "/root/.ccr/ca-bundle.crt"
-    import edge_tts
+    """Real ElevenLabs voice (user's request 2026-12-11); cinema_engine.voice falls back to edge-tts on failure."""
+    import cinema_engine as C
     out = []
     for i, t in enumerate(texts):
-        f = os.path.join(wd, f"l{i}.mp3"); await edge_tts.Communicate(t, VOICE, rate=RATE, proxy=os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")).save(f)
+        f = os.path.join(wd, f"l{i}.mp3"); C.voice(t, f, EL_VOICE, speed=1.15, stability=0.5, style=0.25)
         out.append((f, float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]))))
     return out
 

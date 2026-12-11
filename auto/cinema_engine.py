@@ -48,7 +48,9 @@ GEM = "https://generativelanguage.googleapis.com/v1beta/models"
 VOICES = {  # ElevenLabs shared Urdu narrators
     "kamran": "GnmcdQ5D9NktfEwK2h3j",   # Kamran M - dramatic & suspenseful (default)
     "amjid": "vH5LP38dcYJ3CIbC2rKX",    # Amjid - documentary narrator
-    "farooq": "EOVWRw7W6a4APRVJCVFC",   # Farooq Naeem - calm, old
+    "farooq": "EOVWRw7W6a4APRVJCVFC",   # Farooq Naeem - calm, deep (Mushtari Wafa shayari)
+    "ahmad": "3T5Zbv3ekfwIvj6wyRNC",    # Ahmad - warm & professional (Mushtari Trader)
+    "saira": "hA0RyxVmITMttngSpcOF",    # Saira - poetic female storyteller
 }
 LOOK = ("Photorealistic cinematic film still, vertical 9:16, warm golden-hour film lighting, rich saturated "
         "colours, epic historical drama look, deep atmosphere, highly detailed, shot on a cinema camera.")
@@ -155,11 +157,12 @@ def character_refs(ep):
         refs[name] = f
     return refs
 
-def voice(text, out, vname):
+def voice(text, out, vname, speed=1.0, stability=0.45, style=0.35):
+    """ElevenLabs Urdu voice (real human-like); edge-tts only if ElevenLabs fails."""
     if os.path.exists(out): return
     vid = VOICES.get(vname, vname)
     s, b = xi("POST", f"/v1/text-to-speech/{vid}?output_format=mp3_44100_128", {"text": text, "model_id": "eleven_multilingual_v2",
-              "voice_settings": {"stability": 0.45, "similarity_boost": 0.8, "style": 0.35, "speed": 1.0}})
+              "voice_settings": {"stability": stability, "similarity_boost": 0.8, "style": style, "speed": speed}})
     if s == 200: open(out, "wb").write(b); return
     log("  voice failed", s, b[:200], "-> edge-tts fallback")
     import asyncio, certifi

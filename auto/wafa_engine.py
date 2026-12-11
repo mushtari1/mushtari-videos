@@ -46,6 +46,7 @@ def wafa_music(ep, epf):
 W, H, FPS = E.W, E.H, E.FPS
 GAP = 0.9
 RATE = "-12%"
+EL_VOICE = "farooq"  # ElevenLabs Farooq Naeem: deep, emotional (user chose real voice 2026-12-11)
 ROSE = (255, 170, 190)
 
 def header(lay, ep):
@@ -104,12 +105,11 @@ def frame(ep, kind, sc, t, dur):
     return img
 
 async def tts_all(texts, wd):
-    import certifi
-    if os.path.exists("/root/.ccr/ca-bundle.crt"): certifi.where = lambda: "/root/.ccr/ca-bundle.crt"
-    import edge_tts
+    """Real ElevenLabs voice (user's request 2026-12-11); cinema_engine.voice falls back to edge-tts on failure."""
+    import cinema_engine as C
     out = []
-    for i, tx in enumerate(texts):
-        f = os.path.join(wd, f"l{i}.mp3"); await edge_tts.Communicate(tx, E.VOICE, rate=RATE, proxy=os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")).save(f)
+    for i, t in enumerate(texts):
+        f = os.path.join(wd, f"l{i}.mp3"); C.voice(t, f, EL_VOICE, speed=0.95, stability=0.5, style=0.3)
         out.append((f, float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]))))
     return out
 
