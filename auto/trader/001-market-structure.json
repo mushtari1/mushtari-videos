@@ -39,6 +39,12 @@
    "label": "CHoCH"
   },
   {
+   "say": "Downtrend میں اس کا الٹ ہوتا ہے: قیمت پچھلا Low توڑ کر نیچے بند ہو تو BOS، اور آخری Lower High ٹوٹ جائے تو CHoCH۔",
+   "sub": "Downtrend mein ulta: pichla Low tor kar neeche close = BOS. Aakhri Lower High toot jaye = CHoCH.",
+   "chart": "downtrend",
+   "label": "DOWNTREND: BOS & CHoCH"
+  },
+  {
    "say": "یاد رکھیں: BOS مطلب ٹرینڈ جاری، اور CHoCH مطلب ٹرینڈ بدلنے کا اشارہ۔",
    "sub": "Yaad rakhein: BOS = trend jaari. CHoCH = trend badalne ka ishara.",
    "chart": "text",
