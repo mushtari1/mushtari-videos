@@ -19,3 +19,83 @@ Exact error: "GEMINI_API_KEY environment variable is not set (empty)."
 Likely fix: add GEMINI_API_KEY in the cloud environment's settings
 (environment variables of the environment this scheduled task runs in),
 then re-run. Network to generativelanguage.googleapis.com is already allowed.
+
+==================================================
+RUN 2 — 2026-12-11 (after user enabled Google 2-step verification)
+Key mode: network secret injected by proxy (header x-goog-api-key). GEMINI_API_KEY env length: 0 (expected). No key header sent by us.
+Root curl: HTTP 404
+
+[A] GET /v1beta/models?pageSize=1000 -> HTTP 403
+{
+  "error": {
+    "code": 403,
+    "message": "Permission denied on the service.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "ACCESS_DENIED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Permission denied on the service."
+      }
+    ]
+  }
+}
+
+[B] POST /v1beta/models/gemini-2.5-flash-image:generateContent (responseModalities IMAGE, 9:16) at 06:04:08 UTC -> HTTP 403
+{
+  "error": {
+    "code": 403,
+    "message": "Permission denied on the service.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "ACCESS_DENIED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Permission denied on the service."
+      }
+    ]
+  }
+}
+
+[C] Retry GET /v1beta/models after 2 min wait, at 06:06:08 UTC -> HTTP 403
+{
+  "error": {
+    "code": 403,
+    "message": "Permission denied on the service.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "ACCESS_DENIED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Permission denied on the service."
+      }
+    ]
+  }
+}
+
+Model used: NONE (all calls 403). Images NOT generated.
+Interpretation: the request reaches Google and a key is attached (otherwise error would be 400/401 API_KEY_INVALID or 'missing API key'). 403 ACCESS_DENIED on the service = the key's Google Cloud project/account is not allowed to use Generative Language API (account still restricted, API not enabled in that project, or key restricted to other APIs/IPs). Fix ideas: create a fresh key at aistudio.google.com/apikey after 2SV, check the project isn't suspended, ensure 'Generative Language API' is enabled and key has no API/IP restrictions, then update the network secret.
