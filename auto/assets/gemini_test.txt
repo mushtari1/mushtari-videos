@@ -1,8 +1,7 @@
-Gemini diagnostic test - 2026-12-11T03:45:46Z
+Gemini test diagnostics - 2026-12-11T04:45:24Z
+GEMINI_API_KEY set: no (length 0)
 
-1. GEMINI_API_KEY set: no (length 0)
-
-2. env | grep -i -E 'CLAUDE|ENV|SESSION' (names only):
+Env var names matching CLAUDE|ENV|SESSION (values hidden):
 AI_AGENT=<hidden>
 CCR_AUTO_MODE_ALLOW=<hidden>
 CCR_AUTO_MODE_ENVIRONMENT=<hidden>
@@ -56,7 +55,6 @@ CLAUDE_CODE_PEWTER_OWL_TOOL=<hidden>
 CLAUDE_CODE_POST_FOR_SESSION_INGRESS_V2=<hidden>
 CLAUDE_CODE_POST_TURN_MEMORY=<hidden>
 CLAUDE_CODE_POST_TURN_MEMORY_CONFIG=<hidden>
-CLAUDE_CODE_POST_TURN_MEMORY_SYNC=<hidden>
 CLAUDE_CODE_PROVIDER_MANAGED_BY_HOST=<hidden>
 CLAUDE_CODE_PROXY_RESOLVES_HOSTS=<hidden>
 CLAUDE_CODE_REMOTE=<hidden>
@@ -104,10 +102,9 @@ RBENV_ROOT=<hidden>
 SESSION_INGRESS_URL=<hidden>
 _=<hidden>
 
-3. curl https://generativelanguage.googleapis.com/ -> HTTP 404 (TLS/proxy OK; 404 on root is normal)
+curl https://generativelanguage.googleapis.com/ HTTP code: 404 (TLS/proxy OK; 404 on root is normal)
 
 Model used: none
-Error: GEMINI_API_KEY environment variable is not set in this scheduled-task cloud environment, so ListModels / image generation (steps 2-4) were skipped.
-No images created: auto/assets/narrator_real.png and auto/assets/test_desert.png are missing.
-
-Fix: add GEMINI_API_KEY as an environment variable / secret in the cloud environment settings used by this scheduled task, then rerun.
+Error: GEMINI_API_KEY environment variable is not set in this cloud session, so steps 2-4 (list models, generate images) were skipped.
+Images narrator_real.png and test_desert.png were NOT created.
+Fix: add GEMINI_API_KEY as an environment variable/secret in the Claude cloud environment used by this scheduled task.
