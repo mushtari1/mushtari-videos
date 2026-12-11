@@ -226,7 +226,7 @@ async def tts_all(texts, wd):
     import edge_tts
     out = []
     for i, t in enumerate(texts):
-        f = os.path.join(wd, f"l{i}.mp3"); await edge_tts.Communicate(t, VOICE, rate=RATE).save(f)
+        f = os.path.join(wd, f"l{i}.mp3"); await edge_tts.Communicate(t, VOICE, rate=RATE, proxy=os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")).save(f)
         d = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f])); out.append((f, d))
     return out
 

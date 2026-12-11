@@ -14,10 +14,11 @@ Attach repo `mushtari1/mushtari-videos` (push) with add_repo; clone to /home/cla
 ## 1. Pick / write the episode
 `auto/wafa_plan.json`: if an episode has status `rendered`, post it (video at `wafa/<id>-*.mp4`). Otherwise create the next id: pick a topic from `topics_suggested` not used in the last 10 episodes, and write `auto/wafa/<id>-<slug>.json` in the format of `auto/wafa/001-wafa.json`:
 - ONE sher (two misre), or at most TWO ashaar (user's rule 2026-12-11: 1-2 sher, ~15 s, never more), in Urdu script, ORIGINAL poetry (never copy or adapt known poets' lines), clean and family-friendly, emotional but not hopeless; may use the takhallus "مشتری" sometimes. Each misra ≤ 9 words.
-- Format: `{"handle": "@mushtariewafa", "topic": "...", "short": true, "ashaar": [{"m1": "...", "m2": "...", "bg": "<night|rain|sea|garden|desert|mountain|river|light>"}]}`.
+- Format: `{"handle": "@mushtariewafa", "topic": "...", "short": true, "music": "<wafa_piano|wafa_sitar|wafa_strings>", "ashaar": [{"m1": "...", "m2": "...", "bg": "<night|rain|sea|garden|desert|mountain|river|light>"}]}`.
 - Video length ~15 seconds (10-20 s max). With 2 ashaar keep misre short so it stays ≤ 20 s; if longer, drop to 1 sher.
 
 ## 2. Render
+Soft background music plays under the sher (user's request 2026-12-11). Pick `music` to fit the mood (piano = sad/tender, sitar = romantic/ghazal, strings = nostalgic); if left out, the engine rotates. Tracks are reused from auto/assets/music (no new credits).
 `cd auto && python3 wafa_engine.py wafa/<file>.json ../wafa/<id>-<slug>.mp4` → length must be 10-20 s (target ~15 s). Check a few frames with `--stills`.
 
 ## 3. Publish + post

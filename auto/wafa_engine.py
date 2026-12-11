@@ -6,6 +6,7 @@ episode.json:
 {
  "handle": "@mushtariewafa",
  "topic": "وفا",                      # shown on title card
+ "music": "wafa_piano",               # optional: wafa_piano | wafa_sitar | wafa_strings (default rotates)
  "intro": "<Urdu narration for title card>",
  "ashaar": [ {"m1": "<misra 1>", "m2": "<misra 2>", "bg": "night|rain|sea|garden|desert|mountain|river|light"} ...  (5-7 items) ],
  "outro": "<Urdu narration for last card>"
@@ -17,6 +18,30 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import engine as E
+
+# Soft background music under the sher (user's request 2026-12-11). Made once with ElevenLabs,
+# then reused from auto/assets/music/. Episode may set "music": one of these keys; default rotates.
+WAFA_MUSIC = {
+    "wafa_piano": "Very soft melancholic solo piano, slow and tender, gentle reverb, for reciting sad Urdu poetry, "
+                  "no drums, instrumental, quiet and intimate.",
+    "wafa_sitar": "Soft emotional sitar and gentle tanpura drone, slow romantic South Asian mood for Urdu ghazal "
+                  "recitation, no tabla, instrumental, calm.",
+    "wafa_strings": "Gentle warm string pad with a soft flute melody, nostalgic and romantic, slow, no drums, "
+                    "instrumental, background for poetry.",
+}
+
+def wafa_music(ep, epf):
+    import cinema_engine as C
+    keys = list(WAFA_MUSIC)
+    name = ep.get("music") or keys[sum(map(ord, os.path.basename(epf))) % len(keys)]
+    d = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "music"); os.makedirs(d, exist_ok=True)
+    f = os.path.join(d, f"{name}.mp3")
+    if not os.path.exists(f):
+        st, b = C.xi("POST", "/v1/music?output_format=mp3_44100_128", {"prompt": WAFA_MUSIC.get(name, name),
+                     "music_length_ms": 45000, "force_instrumental": True})
+        if st != 200: print("music failed", st, b[:200]); return None
+        open(f, "wb").write(b); print("music generated", name)
+    return f
 
 W, H, FPS = E.W, E.H, E.FPS
 GAP = 0.9
@@ -84,7 +109,7 @@ async def tts_all(texts, wd):
     import edge_tts
     out = []
     for i, tx in enumerate(texts):
-        f = os.path.join(wd, f"l{i}.mp3"); await edge_tts.Communicate(tx, E.VOICE, rate=RATE).save(f)
+        f = os.path.join(wd, f"l{i}.mp3"); await edge_tts.Communicate(tx, E.VOICE, rate=RATE, proxy=os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")).save(f)
         out.append((f, float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]))))
     return out
 
@@ -128,7 +153,16 @@ def main(epf, outf):
     for i, (f, d) in enumerate(aud):
         tail = tails[i]; dd = round((d + tail) * FPS) / FPS; ins += ["-i", f]
         fl.append(f"[{i}:a]aresample=44100,aformat=channel_layouts=stereo,apad,atrim=0:{dd:.4f},asetpts=PTS-STARTPTS[a{i}]")
-    fc = ";".join(fl) + ";" + "".join(f"[a{i}]" for i in range(len(aud))) + f"concat=n={len(aud)}:v=0:a=1,aecho=0.8:0.6:40:0.15,loudnorm=I=-14:TP=-1.5[a]"
+    total = sum(round((d + t) * FPS) / FPS for (_, d), t in zip(aud, tails))
+    mf = wafa_music(ep, epf)
+    if mf:  # voice + soft looping music, ducked under the voice, fades in/out
+        ins += ["-stream_loop", "-1", "-i", mf]; m = len(aud)
+        fc = (";".join(fl) + ";" + "".join(f"[a{i}]" for i in range(len(aud))) + f"concat=n={len(aud)}:v=0:a=1,aecho=0.8:0.6:40:0.15,asplit=2[vo][key];"
+              f"[{m}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:{total:.3f},volume=0.30,afade=t=in:d=1.2,"
+              f"afade=t=out:st={max(0, total - 2):.3f}:d=2[mu];[mu][key]sidechaincompress=threshold=0.05:ratio=4:attack=30:release=500[duck];"
+              f"[vo][duck]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5[a]")
+    else:
+        fc = ";".join(fl) + ";" + "".join(f"[a{i}]" for i in range(len(aud))) + f"concat=n={len(aud)}:v=0:a=1,aecho=0.8:0.6:40:0.15,loudnorm=I=-14:TP=-1.5[a]"
     subprocess.run(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", fc, "-map", "[a]", "-c:a", "aac", "-b:a", "160k", os.path.join(wd, "voice.m4a")], check=True)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(wd, "list.txt"), "-c", "copy", os.path.join(wd, "v.mp4")], check=True)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", os.path.join(wd, "v.mp4"), "-i", os.path.join(wd, "voice.m4a"), "-map", "0:v", "-map", "1:a",

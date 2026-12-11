@@ -165,7 +165,7 @@ def voice(text, out, vname):
     import asyncio, certifi
     if os.path.exists("/root/.ccr/ca-bundle.crt"): certifi.where = lambda: "/root/.ccr/ca-bundle.crt"
     import edge_tts
-    asyncio.run(edge_tts.Communicate(text, "ur-PK-AsadNeural", rate="+8%").save(out))
+    asyncio.run(edge_tts.Communicate(text, "ur-PK-AsadNeural", rate="+8%", proxy=os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")).save(out))
 
 def music(name, total):
     d = os.path.join(AUTO, "assets", "music"); os.makedirs(d, exist_ok=True)

@@ -104,6 +104,77 @@ def wrap(d, text, font, maxw):
     if cur: out.append(cur)
     return out
 
+
+# ---------- fuller look (user's request 2026-12-11: video felt empty) ----------
+TRADER_BG = [
+    "Dark modern trading room at night, several large monitors glowing with green and red candlestick charts, "
+    "neon reflections on a glossy desk, city lights bokeh through the window, cinematic, moody.",
+    "Close-up of a glowing curved monitor showing a candlestick chart with green and red candles, dark room, "
+    "soft blue and gold rim light, shallow depth of field, bokeh, cinematic.",
+    "Abstract dark financial background: blurred glowing stock market screens, floating light particles, "
+    "deep navy and gold tones, cinematic bokeh.",
+]
+TICKER = "EURUSD ▲    XAUUSD ▼    BTCUSD ▲    NAS100 ▲    GBPUSD ▼    US30 ▲    USDJPY ▼    ETHUSD ▲    "
+
+def trader_bgs():
+    """One-time library of realistic backgrounds (Gemini key, no ElevenLabs credits)."""
+    if "bgs" in _P: return _P["bgs"]
+    d = os.path.join(HERE, "assets", "trader_bg"); os.makedirs(d, exist_ok=True); out = []
+    for i, pr in enumerate(TRADER_BG):
+        f = os.path.join(d, f"bg{i}.png")
+        if not os.path.exists(f):
+            try:
+                import cinema_engine as C
+                C.gemini_image(pr + " No text, no letters, no numbers, no logos, no people.", f)
+            except Exception as e: print("bg image failed", e)
+        if os.path.exists(f):
+            im = Image.open(f).convert("RGB"); sc = max(W / im.width, H / im.height) * 1.12
+            im = im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS).filter(ImageFilter.GaussianBlur(5)).convert("RGBA")
+            im.alpha_composite(Image.new("RGBA", im.size, (5, 8, 16, 150))); out.append(im)
+    _P["bgs"] = out; return out
+
+_RP = random.Random(5); MOTES = [(_RP.random(), _RP.random(), _RP.uniform(1.5, 3.5), _RP.uniform(0, 6.28)) for _ in range(70)]
+
+def animated_bg(t, dur, seed):
+    bgs = trader_bgs()
+    if not bgs: return grad()
+    im = bgs[seed % len(bgs)]; p = t / max(.1, dur)
+    z = 1 + .05 * p; cw, ch = im.width / 1.12 / z, im.height / 1.12 / z
+    cx = im.width / 2 + (im.width - cw) / 2 * .6 * math.sin(.35 * t + seed); cy = im.height / 2
+    img = im.resize((W, H), Image.BILINEAR, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
+    d = ImageDraw.Draw(img, "RGBA")
+    for x in range(0, W, 120): d.line((x, 0, x, H), fill=(255, 255, 255, 7))
+    for y in range(0, H, 120): d.line((0, y, W, y), fill=(255, 255, 255, 7))
+    for x, y, r, ph in MOTES:
+        yy = (y * H - 25 * t) % H; a = int(90 * (.5 + .5 * math.sin(2 * t + ph)))
+        d.ellipse((x * W - r, yy - r, x * W + r, yy + r), fill=GOLD + (a,))
+    return img
+
+def ticker(lay, t):
+    d = ImageDraw.Draw(lay, "RGBA"); y0 = H - 245; f = FB(30)
+    d.rectangle((0, y0, W, y0 + 54), fill=(0, 0, 0, 150)); d.line((0, y0, W, y0), fill=GOLD + (120,), width=2)
+    tw = d.textlength(TICKER, font=f); x = -((t * 140) % tw)
+    while x < W:
+        cx = x
+        for part in TICKER.split("    "):
+            if not part: continue
+            col = GREEN if "▲" in part else RED
+            d.text((cx, y0 + 10), part, font=f, fill=col + (230,)); cx += d.textlength(part + "    ", font=f)
+        x += tw
+
+def progress(lay, idx, n, p):
+    d = ImageDraw.Draw(lay, "RGBA"); frac = (idx + p) / max(1, n)
+    d.rounded_rectangle((60, 280, W - 60, 290), 5, fill=(255, 255, 255, 40))
+    d.rounded_rectangle((60, 280, 60 + (W - 120) * frac, 290), 5, fill=GOLD + (230,))
+
+def live_line(d, data, upto, t):
+    c = data[max(0, upto - 1)][3]; y = Y(c); x = X(max(0, upto - 1))
+    dashed(d, CX0, y, CX1, (255, 255, 255), 2, 10)
+    a = int(255 * (.5 + .5 * math.sin(t * 6)))
+    d.ellipse((x - 11, y - 11, x + 11, y + 11), fill=GOLD + (a,))
+    d.rounded_rectangle((CX1 - 120, y - 22, CX1 + 10, y + 22), 10, fill=(220, 30, 45, 230))
+    d.text((CX1 - 104, y - 17), "LIVE", font=FB(28), fill=WHITE)
+
 # ---------- price paths ----------
 def path(keys, n=40, seed=1, vol=0.012):
     """keys: list of (index, price) keyframes in 0..1 price space. returns OHLC list."""
@@ -224,7 +295,7 @@ def chrome(lay, ep):
     ctext(d, H - 115, "Educational purpose only • Not financial advice", FR(26), fill=(170, 180, 200), shadow=False)
 
 def frame(ep, kind, sc, t, dur):
-    p = t / dur; img = BASE.copy(); lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay, "RGBA")
+    p = t / dur; img = animated_bg(t, dur, sc.get('_seed', 3)) if kind == 'scene' else BASE.copy(); lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay, "RGBA")
     if kind == "title":
         card = poster_card()
         if card is not None:
@@ -259,13 +330,22 @@ def frame(ep, kind, sc, t, dur):
         elif sc.get("chart", "text") != "text":
             data = sc["_data"]; reveal = min(1, p / .55)
             d.rounded_rectangle((CX0 - 30, CY0 - 40, CX1 + 30, CY1 + 40), 24, fill=(5, 8, 15, 150), outline=GOLD + (120,), width=2)
-            draw_candles(d, data, max(1, int(len(data) * reveal)))
+            upto = max(1, int(len(data) * reveal))
+            draw_candles(d, data, upto)
+            if reveal < 1 or p < .5: live_line(d, data, upto, t)
             annotate(d, sc["chart"], data, (p - .5) / .4)
             if sc.get("label"): tag(d, W / 2, 330, sc["label"], GOLD, 44)
         else:
-            f = FA(110)
+            ghost = sc.get("_ghost")
+            if ghost:  # faint moving chart behind big-text scenes so they never look empty
+                g = Image.new("RGBA", (W, H), (0, 0, 0, 0)); draw_candles(ImageDraw.Draw(g, "RGBA"), ghost, max(1, int(len(ghost) * min(1, p / .8))))
+                arr = np.array(g); arr[..., 3] = (arr[..., 3] * .35).astype(np.uint8); lay.alpha_composite(Image.fromarray(arr))
+            pulse = 1 + .03 * math.sin(t * 3)
+            f = FA(int(110 * pulse))
             for i, l in enumerate(wrap(d, sc.get("label", ""), f, W - 120)): gold_text(lay, 620 + i * 140, l, f)
         subtitle(lay, sc["sub"])
+        progress(lay, sc.get("_idx", 1), sc.get("_n", 10), p)
+    ticker(lay, t + 7 * sc.get("_idx", 0))
     chrome(lay, ep); img.alpha_composite(lay)
     return img
 
@@ -275,7 +355,7 @@ async def tts_all(texts, wd):
     import edge_tts
     out = []
     for i, t in enumerate(texts):
-        f = os.path.join(wd, f"l{i}.mp3"); await edge_tts.Communicate(t, VOICE, rate=RATE).save(f)
+        f = os.path.join(wd, f"l{i}.mp3"); await edge_tts.Communicate(t, VOICE, rate=RATE, proxy=os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")).save(f)
         out.append((f, float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]))))
     return out
 
@@ -285,6 +365,8 @@ def render_scene(args):
     BASE = grad()
     preset = "uptrend" if kind == "title" else sc.get("chart", "text")
     if preset in PRESETS: sc["_data"] = path(PRESETS[preset]["keys"], seed=seed)
+    else: sc["_ghost"] = path(PRESETS["uptrend"]["keys"] if seed % 2 else PRESETS["downtrend"]["keys"], seed=seed)
+    sc["_seed"] = seed
     dur = d + GAP; n = int(round(dur * FPS)); tmp = out[:-4] + ".tmp.mp4"
     ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
@@ -303,11 +385,30 @@ def still(ep, kind, sc, t, dur, seed=3):
     if preset in PRESETS: sc["_data"] = path(PRESETS[preset]["keys"], seed=seed)
     return frame(ep, kind, sc, t, dur).convert("RGB")
 
+def trader_audio():
+    """Background beat + whoosh, made once with ElevenLabs and reused from auto/assets/."""
+    import cinema_engine as C
+    md = os.path.join(HERE, "assets", "music"); sd = os.path.join(HERE, "assets", "sfx"); os.makedirs(md, exist_ok=True); os.makedirs(sd, exist_ok=True)
+    mf, wf = os.path.join(md, "trader_beat.mp3"), os.path.join(sd, "trader_whoosh.mp3")
+    if not os.path.exists(mf):
+        st, b = C.xi("POST", "/v1/music?output_format=mp3_44100_128", {"prompt": "Modern minimal motivational finance background beat: "
+                     "soft deep bass, light electronic plucks, gentle hi-hats, focused and confident, steady 100 bpm, loopable, instrumental, "
+                     "no vocals, sits quietly under a voice-over.", "music_length_ms": 60000, "force_instrumental": True})
+        if st == 200: open(mf, "wb").write(b)
+        else: print("beat failed", st, b[:200])
+    if not os.path.exists(wf):
+        st, b = C.xi("POST", "/v1/sound-generation", {"text": "short soft cinematic swoosh transition, clean, subtle", "duration_seconds": 1.0, "prompt_influence": 0.6})
+        if st == 200: open(wf, "wb").write(b)
+        else: print("whoosh failed", st, b[:200])
+    return (mf if os.path.exists(mf) else None), (wf if os.path.exists(wf) else None)
+
 def main(epf, outf):
     from multiprocessing import Pool
     ep = json.load(open(epf, encoding="utf-8")); wd = tempfile.mkdtemp()
     items = [("title", ep["scenes"][0])] + [("scene", s) for s in ep["scenes"][1:]] + [("outro", ep["outro"])]
     aud = asyncio.run(tts_all([s["say"] for _, s in items], wd))
+    for i, (k, s) in enumerate(items): s["_idx"], s["_n"] = i, len(items) - 1
+    trader_bgs()
     jobs = [(ep, k, s, d, os.path.join(wd, f"s{i}.mp4"), i + 3) for i, ((k, s), (f, d)) in enumerate(zip(items, aud))]
     with Pool(min(8, os.cpu_count() or 2)) as pool: outs = pool.map(render_scene, jobs)
     open(os.path.join(wd, "list.txt"), "w").write("".join(f"file '{o}'\n" for o in outs))
@@ -315,7 +416,24 @@ def main(epf, outf):
     for i, (f, d) in enumerate(aud):
         dd = round((d + GAP) * FPS) / FPS; ins += ["-i", f]
         fl.append(f"[{i}:a]aresample=44100,aformat=channel_layouts=stereo,apad,atrim=0:{dd:.4f},asetpts=PTS-STARTPTS[a{i}]")
-    fc = ";".join(fl) + ";" + "".join(f"[a{i}]" for i in range(len(aud))) + f"concat=n={len(aud)}:v=0:a=1,loudnorm=I=-14:TP=-1.5[a]"
+    starts, t0 = [], 0.0
+    for _, d in aud: starts.append(t0); t0 += round((d + GAP) * FPS) / FPS
+    total = t0; m = len(aud)
+    fc = ";".join(fl) + ";" + "".join(f"[a{i}]" for i in range(len(aud))) + f"concat=n={len(aud)}:v=0:a=1,asplit=2[vo][key]"
+    mix = ["[vo]"]
+    mf, wf = trader_audio()
+    if mf:  # soft beat under the voice, ducked
+        ins += ["-stream_loop", "-1", "-i", mf]
+        fc += (f";[{m}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:{total:.3f},volume=0.28,afade=t=in:d=1,"
+               f"afade=t=out:st={max(0, total - 2):.3f}:d=2[mu];[mu][key]sidechaincompress=threshold=0.05:ratio=5:attack=20:release=400[duck]")
+        mix.append("[duck]"); m += 1
+    else: fc += ";[key]anullsink"
+    if wf:  # whoosh on every scene change
+        ins += ["-i", wf]; k = len(starts) - 1
+        fc += f";[{m}:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.35,asplit={k}" + "".join(f"[w{j}]" for j in range(k))
+        for j in range(k):
+            ms = max(0, int(starts[j + 1] * 1000) - 250); fc += f";[w{j}]adelay={ms}|{ms}[wd{j}]"; mix.append(f"[wd{j}]")
+    fc += ";" + "".join(mix) + f"amix=inputs={len(mix)}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5[a]"
     subprocess.run(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", fc, "-map", "[a]", "-c:a", "aac", "-b:a", "160k", os.path.join(wd, "voice.m4a")], check=True)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(wd, "list.txt"), "-c", "copy", os.path.join(wd, "v.mp4")], check=True)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", os.path.join(wd, "v.mp4"), "-i", os.path.join(wd, "voice.m4a"), "-map", "0:v", "-map", "1:a",
