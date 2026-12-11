@@ -1,5 +1,5 @@
 {
- "note": "Mushtari Neki daily Qasas ul Anbiya, in chronological order of the prophets. Each item = one ~60-75s Short. Write narration ONLY from the listed Quran references. Never draw prophets, angels, Maryam (AS) or prophets' family. Part labels use 'پارٹ N'.",
+ "note": "Mushtari Neki daily Qasas ul Anbiya, in chronological order of the prophets. Each item = one ~60-75s Short. Write narration ONLY from the listed Quran references. Never draw prophets, angels, Maryam (AS) or prophets' family. Part labels use 'پارٹ N'. Since 2026-12-12 render with auto/cinema_engine.py (see AUTOMATION.md); prophets/angels/prophets' family are never drawn, not even from behind or with a hidden face.",
  "episodes": [
   {
    "id": "000",
@@ -45,7 +45,8 @@
    "part": "پارٹ 4",
    "topic": "Repentance with the words taught by Allah; sent to earth; guidance will come",
    "refs": "Al-Baqarah 2:37-39; Al-A'raf 7:23-25",
-   "status": "todo"
+   "status": "rendered",
+   "file": "islamic/003-adam-4.mp4"
   },
   {
    "id": "004",

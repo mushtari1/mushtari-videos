@@ -1,0 +1,412 @@
+"""Cinematic story-Short engine for Mushtari Neki (style since 2026-12-12).
+
+Look: photoreal, warm golden film light, a moving shot in every scene, dramatic Urdu
+narrator, background score + sound effects, NO subtitle boxes (like the reference the
+user sent: story videos where characters move).
+
+Usage:  python3 cinema_engine.py episodes/<id>-<slug>.json ../islamic/<id>-<slug>.mp4
+
+Credit saving (user's rule): images come from the Gemini key (no ElevenLabs credits);
+only scenes with "veo" get a real AI video clip (ElevenLabs Veo 3.1 Fast, 720p, no audio,
+max 3 per episode); every other scene gets free motion (camera move + particles).
+Music and sound effects are made once and reused from auto/assets/music and auto/assets/sfx.
+Character reference images are kept in auto/assets/chars so a person looks the same in
+every scene and every episode.
+
+HARD RULE: never depict prophets, angels, Maryam (AS) or prophets' family, not even from
+behind or with a hidden/glowing face. Show their presence only through objects, light,
+nature, or other people's reactions. Every image prompt gets GUARD appended.
+
+Episode JSON (see AUTOMATION.md for the full spec):
+{
+ "id": "053", "series": "قصص الانبیاء", "title": "حضرت موسیٰ", "subtitle": "علیہ السلام",
+ "part": "پارٹ 5", "source": "ماخذ: قرآن مجید، سورۃ الاعراف", "handle": "@mushtarieneki",
+ "voice": "kamran", "music": "suspense",
+ "characters": {"firaun": "a proud ancient Egyptian king, ..."},
+ "scenes": [
+   {"text": "<Urdu line>", "img": "<English image prompt>", "chars": ["firaun"],
+    "move": "in", "fx": "dust", "sfx": "crowd murmuring in a stone hall",
+    "veo": "<English motion prompt, only on 2-3 key scenes>"}
+ ],
+ "outro": {"text": "...", "big1": "...", "big2": "...", "line": "پارٹ 6 جلد آ رہا ہے"}
+}
+"""
+import base64, hashlib, json, math, os, random, re, subprocess, sys, time, urllib.request, urllib.error
+from multiprocessing import Pool
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+AUTO = os.path.dirname(os.path.abspath(__file__))
+W, H, FPS, GAP = 1080, 1920, 30, 0.35
+MAX_VEO = 3
+GOLD = (232, 190, 92)
+FONT_DIR = "/usr/share/fonts/truetype/noto"
+NAS, NASR = f"{FONT_DIR}/NotoNastaliqUrdu-Bold.ttf", f"{FONT_DIR}/NotoNastaliqUrdu-Regular.ttf"
+DEJ = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+XI = "https://api.elevenlabs.io"
+GEM = "https://generativelanguage.googleapis.com/v1beta/models"
+VOICES = {  # ElevenLabs shared Urdu narrators
+    "kamran": "GnmcdQ5D9NktfEwK2h3j",   # Kamran M - dramatic & suspenseful (default)
+    "amjid": "vH5LP38dcYJ3CIbC2rKX",    # Amjid - documentary narrator
+    "farooq": "EOVWRw7W6a4APRVJCVFC",   # Farooq Naeem - calm, old
+}
+LOOK = ("Photorealistic cinematic film still, vertical 9:16, warm golden-hour film lighting, rich saturated "
+        "colours, epic historical drama look, deep atmosphere, highly detailed, shot on a cinema camera.")
+GUARD = ("No text, no letters, no calligraphy, no watermark, no logos. Do not show any prophet, angel, winged "
+         "being, glowing-faced holy figure or halo.")
+MUSIC = {  # one-time library prompts (instrumental, no percussion-heavy beats)
+    "suspense": "Cinematic dark suspense underscore for a historical story: low string drones, soft deep choir hum, "
+                "slow tension build, mysterious, no drums, no melody lead, instrumental.",
+    "calm": "Gentle spiritual cinematic underscore: warm soft strings and airy choir pad, peaceful, hopeful, "
+            "slow, no drums, instrumental.",
+    "epic": "Epic emotional cinematic underscore for an ancient story: rising strings, deep choir, big swelling "
+            "climax then calm ending, minimal percussion, instrumental.",
+    "sad": "Sorrowful reflective cinematic underscore: slow solo cello and soft strings, quiet choir hum, "
+           "emotional, no drums, instrumental.",
+}
+CREDITS_LOG = []
+
+
+# ---------------------------------------------------------------- helpers
+def log(*a): print(*a, flush=True)
+
+def http(method, url, body=None, headers=None, timeout=600):
+    h = {"Content-Type": "application/json"}; h.update(headers or {})
+    req = urllib.request.Request(url, method=method, data=json.dumps(body).encode() if body is not None else None, headers=h)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r: return r.status, r.read(), dict(r.headers)
+    except urllib.error.HTTPError as e: return e.code, e.read(), dict(e.headers)
+
+def xi(method, path, body=None):
+    # the proxy injects the real ElevenLabs key; this placeholder is overwritten
+    s, b, hd = http(method, XI + path, body, {"xi-api-key": "proxy-injected"})
+    hl = {k.lower(): v for k, v in hd.items()}; cost = hl.get("character-cost")
+    if method == "POST": CREDITS_LOG.append((path.split("?")[0], s, cost))
+    return s, b
+
+def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:40] + "-" + hashlib.md5(s.encode()).hexdigest()[:6]
+
+def dur(f):
+    return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]))
+
+def ensure_fonts():
+    os.makedirs(FONT_DIR, exist_ok=True)
+    for w, f in (("Bold", NAS), ("Regular", NASR)):
+        if not os.path.exists(f):
+            urllib.request.urlretrieve("https://raw.githubusercontent.com/notofonts/notofonts.github.io/main/fonts/"
+                                       f"NotoNastaliqUrdu/hinted/ttf/NotoNastaliqUrdu-{w}.ttf", f)
+
+def F(size, bold=True): return ImageFont.truetype(NAS if bold else NASR, size, layout_engine=ImageFont.Layout.RAQM)
+
+def ctext(img, y, text, font, fill=(255, 255, 255), stroke=4):
+    d = ImageDraw.Draw(img); tw = d.textlength(text, font=font, direction="rtl", language="ur")
+    d.text(((W - tw) / 2, y), text, font=font, fill=fill, direction="rtl", language="ur",
+           stroke_width=stroke, stroke_fill=(0, 0, 0))
+
+
+# ---------------------------------------------------------------- generation
+def gemini_image(prompt, out, refs=(), size="2K"):
+    parts = [{"inlineData": {"mimeType": "image/png", "data": base64.b64encode(open(r, "rb").read()).decode()}} for r in refs]
+    parts.append({"text": prompt})
+    for model in ("gemini-3-pro-image", "gemini-3.1-flash-image"):
+        body = {"contents": [{"parts": parts}], "generationConfig": {"responseModalities": ["IMAGE"],
+                "imageConfig": {"aspectRatio": "9:16", "imageSize": size}}}
+        s, b, _ = http("POST", f"{GEM}/{model}:generateContent", body)
+        if s == 200:
+            for p in json.loads(b)["candidates"][0]["content"].get("parts", []):
+                if "inlineData" in p:
+                    Image.open(__import__("io").BytesIO(base64.b64decode(p["inlineData"]["data"]))).convert("RGB").save(out); return True
+        log("  gemini", model, s, b[:200])
+    return False
+
+def xi_image(prompt, out, refs=()):
+    """Fallback: ElevenLabs image (costs credits)."""
+    imgs = [{"type": "inline_base64", "content_base64": base64.b64encode(open(r, "rb").read()).decode(), "mime_type": "image/png"} for r in refs]
+    body = {"model_id": "gemini-3.1-flash-image", "prompt": prompt, "aspect_ratio": "9:16", "resolution": "2K"}
+    if imgs: body["images"] = imgs
+    s, b = xi("POST", "/v1/flows/image", body)
+    if s != 200: log("  xi image", s, b[:200]); return False
+    j = wait_flow("image", json.loads(b)["id"])
+    if j.get("status") != "completed": return False
+    urllib.request.urlretrieve(j["content_url"], out); Image.open(out).convert("RGB").save(out); return True
+
+def wait_flow(kind, gid, limit=900):
+    t0 = time.time()
+    while time.time() - t0 < limit:
+        s, b = xi("GET", f"/v1/flows/{kind}/{gid}"); j = json.loads(b)
+        if j.get("status") in ("completed", "failed"): return j
+        time.sleep(8)
+    return {"status": "timeout"}
+
+def make_image(prompt, out, refs=()):
+    if os.path.exists(out): return
+    if not (gemini_image(prompt, out, refs) or xi_image(prompt, out, refs)):
+        raise SystemExit(f"image failed: {out}")
+    log("  image", os.path.basename(out))
+
+def character_refs(ep):
+    """One reference portrait per named character, reused across episodes."""
+    refs = {}
+    d = os.path.join(AUTO, "assets", "chars"); os.makedirs(d, exist_ok=True)
+    for name, desc in ep.get("characters", {}).items():
+        f = os.path.join(d, f"{slug(name)}.png")
+        make_image(f"Character reference sheet: full-body and clear face portrait of {desc}. Plain neutral "
+                   f"background, even soft light. {LOOK} {GUARD}", f)
+        refs[name] = f
+    return refs
+
+def voice(text, out, vname):
+    if os.path.exists(out): return
+    vid = VOICES.get(vname, vname)
+    s, b = xi("POST", f"/v1/text-to-speech/{vid}?output_format=mp3_44100_128", {"text": text, "model_id": "eleven_multilingual_v2",
+              "voice_settings": {"stability": 0.45, "similarity_boost": 0.8, "style": 0.35, "speed": 1.0}})
+    if s == 200: open(out, "wb").write(b); return
+    log("  voice failed", s, b[:200], "-> edge-tts fallback")
+    import asyncio, certifi
+    if os.path.exists("/root/.ccr/ca-bundle.crt"): certifi.where = lambda: "/root/.ccr/ca-bundle.crt"
+    import edge_tts
+    asyncio.run(edge_tts.Communicate(text, "ur-PK-AsadNeural", rate="+8%").save(out))
+
+def music(name, total):
+    d = os.path.join(AUTO, "assets", "music"); os.makedirs(d, exist_ok=True)
+    f = os.path.join(d, f"{name}.mp3")
+    if not os.path.exists(f):
+        s, b = xi("POST", "/v1/music?output_format=mp3_44100_128", {"prompt": MUSIC.get(name, name), "music_length_ms": 100000,
+                  "force_instrumental": True})
+        if s != 200: log("  music failed", s, b[:200]); return None
+        open(f, "wb").write(b); log("  music generated", name)
+    return f
+
+def sfx(prompt, seconds):
+    d = os.path.join(AUTO, "assets", "sfx"); os.makedirs(d, exist_ok=True)
+    f = os.path.join(d, f"{slug(prompt)}.mp3")
+    if not os.path.exists(f):
+        s, b = xi("POST", "/v1/sound-generation", {"text": prompt, "duration_seconds": min(30, max(4, round(seconds))),
+                  "prompt_influence": 0.5})
+        if s != 200: log("  sfx failed", s, b[:200]); return None
+        open(f, "wb").write(b); log("  sfx generated", prompt[:40])
+    return f
+
+def veo(img, prompt, out, seconds):
+    if os.path.exists(out): return True
+    secs = 4 if seconds <= 4.6 else 6 if seconds <= 6.6 else 8
+    jpg = out[:-4] + "_start.jpg"; Image.open(img).convert("RGB").save(jpg, quality=92)
+    s, b = xi("POST", "/v1/flows/video", {"model_id": "veo-3.1-fast-generate-001",
+              "prompt": prompt + " Photorealistic, cinematic, natural subtle movement, smooth.",
+              "negative_prompt": "text, watermark, prophet, angel, wings, halo, glowing face, distorted faces, extra limbs",
+              "duration_secs": secs, "aspect_ratio": "9:16", "resolution": "720p", "generate_audio": False,
+              "start_frame": {"type": "inline_base64", "content_base64": base64.b64encode(open(jpg, "rb").read()).decode(), "mime_type": "image/jpeg"}})
+    if s != 200: log("  veo failed", s, b[:200]); return False
+    return json.loads(b)["id"]
+
+
+# ---------------------------------------------------------------- visuals
+rng = random.Random(11)
+PARTS = [(rng.random(), rng.random(), rng.uniform(1.5, 4.5), rng.uniform(0, 6.28), rng.uniform(.4, 1.4)) for _ in range(140)]
+VIGNETTE = None
+
+def vignette():
+    global VIGNETTE
+    if VIGNETTE is None:
+        yy, xx = np.mgrid[0:H, 0:W]; r = np.sqrt(((xx - W / 2) / (W * .62)) ** 2 + ((yy - H / 2) / (H * .62)) ** 2)
+        a = np.clip((r - .55) * 1.3, 0, 1) ** 1.6 * 200
+        v = np.zeros((H, W, 4), np.uint8); v[..., 3] = a.astype(np.uint8); VIGNETTE = Image.fromarray(v, "RGBA")
+    return VIGNETTE
+
+def fx_layer(kind, t):
+    if kind in (None, "none"): return None
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    for x, y, r, ph, sp in PARTS:
+        if kind == "dust":
+            xx = (x * W + 25 * math.sin(t * .5 + ph)) % W; yy = (y * H - 18 * sp * t) % H
+            a = int(110 * (.5 + .5 * math.sin(t * 1.5 + ph))); d.ellipse((xx - r, yy - r, xx + r, yy + r), fill=(255, 225, 170, a))
+        elif kind == "embers":
+            xx = (x * W + 40 * math.sin(t + ph)) % W; yy = (y * H - 120 * sp * t) % H
+            a = int(200 * (.4 + .6 * math.sin(t * 3 + ph) ** 2)); d.ellipse((xx - r, yy - r, xx + r, yy + r), fill=(255, 140 + int(60 * sp) % 100, 40, a))
+        elif kind == "sand":
+            xx = (x * W + 260 * sp * t) % W; yy = (y * H + 10 * math.sin(t * 2 + ph)) % H
+            d.line((xx, yy, xx + 18 * sp, yy + 2), fill=(240, 205, 150, 90), width=2)
+        elif kind == "rain":
+            xx = (x * W - 60 * t) % W; yy = (y * H + 1400 * sp * t) % H
+            d.line((xx, yy, xx - 6, yy + 40), fill=(210, 220, 235, 120), width=2)
+        elif kind == "stars" and y < .5:
+            a = int(220 * (.3 + .7 * (.5 + .5 * math.sin(t * 2.5 + ph * 3)))); rr = r * .6
+            d.ellipse((x * W - rr, y * H - rr, x * W + rr, y * H + rr), fill=(255, 250, 230, a))
+    if kind == "light":
+        a = int(70 + 40 * math.sin(t * 1.7) + 20 * math.sin(t * 5.3))
+        g = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(g).ellipse((W * .1, H * .05, W * .9, H * .55), fill=(255, 210, 140, a))
+        lay.alpha_composite(g.filter(ImageFilter.GaussianBlur(160)))
+    return lay
+
+def ease(p): return p * p * (3 - 2 * p)
+
+def still_frames(img_path, n, move):
+    im = Image.open(img_path).convert("RGB"); iw, ih = im.size
+    s = max(W / iw, H / ih) * 1.18; base = im.resize((int(iw * s), int(ih * s)), Image.LANCZOS); bw, bh = base.size
+    k0 = min(bw / W, bh / H) / 1.18  # window scale at zoom 1
+    for k in range(n):
+        p = ease(k / max(1, n - 1)); z = {"in": 1 + .14 * p, "out": 1.14 - .14 * p}.get(move, 1.06)
+        cw, ch = W * k0 / z, H * k0 / z
+        cx, cy = bw / 2, bh / 2; mx, my = (bw - cw) / 2 * .9, (bh - ch) / 2 * .9
+        if move == "left": cx += mx * (1 - 2 * p)
+        elif move == "right": cx -= mx * (1 - 2 * p)
+        elif move == "up": cy += my * (1 - 2 * p)
+        elif move == "down": cy -= my * (1 - 2 * p)
+        yield base.resize((W, H), Image.BILINEAR, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
+
+def video_frames(clip, n, scene_dur):
+    cd = dur(clip); speed = min(1.25, max(1.0, scene_dur / max(.1, cd)))  # stretch at most 25%, then hold
+    p = subprocess.Popen(["ffmpeg", "-v", "quiet", "-i", clip, "-vf",
+                          f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setpts={speed:.4f}*PTS,fps={FPS}",
+                          "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+    last, held = Image.new("RGB", (W, H)), 0
+    for k in range(n):
+        raw = p.stdout.read(W * H * 3) if not held else b""
+        if len(raw) == W * H * 3: last = Image.frombuffer("RGB", (W, H), raw).copy(); yield last; continue
+        held += 1; z = 1 + .0025 * held  # held last frame keeps a slow push-in so it never looks frozen
+        cw, ch = W / z, H / z; yield last.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+    p.kill(); p.stdout.close(); p.wait()
+
+def sticker(kind, t):
+    """Small animated FOLLOW / LIKE pill (pop in, hold, fade)."""
+    if t < 0 or t > 2.6: return None
+    sc = min(1, t / .25) * (1 + .12 * math.sin(min(1, t / .25) * math.pi)); a = 1 if t < 2.2 else max(0, (2.6 - t) / .4)
+    w0, h0 = 300, 96; w1, h1 = int(w0 * sc), int(h0 * sc)
+    if w1 < 4: return None
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); g = Image.new("RGBA", (w0, h0), (0, 0, 0, 0)); d = ImageDraw.Draw(g)
+    d.rounded_rectangle((0, 0, w0 - 1, h0 - 1), 48, fill=(220, 30, 45, 235), outline=(255, 255, 255, 230), width=4)
+    f = ImageFont.truetype(DEJ, 44); txt = "FOLLOW" if kind == "follow" else "LIKE"
+    d.text(((w0 - d.textlength(txt, font=f)) / 2, 20), txt, font=f, fill=(255, 255, 255))
+    g = g.resize((w1, h1), Image.BILINEAR)
+    if a < 1: arr = np.array(g); arr[..., 3] = (arr[..., 3] * a).astype(np.uint8); g = Image.fromarray(arr)
+    lay.alpha_composite(g, ((W - w1) // 2, int(H * .62) - h1 // 2)); return lay
+
+def static_overlay(ep, kind, sc):
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    fe = ImageFont.truetype(DEJ, 30); t = ep.get("handle", "@mushtarieneki")
+    d.text(((W - d.textlength(t, font=fe)) / 2, H - 120), t, font=fe, fill=(255, 255, 255, 150))
+    if kind == "outro":
+        dark = Image.new("RGBA", (W, H), (0, 0, 0, 120)); lay = Image.alpha_composite(dark, lay)
+        ctext(lay, 560, sc.get("big1", ""), F(96), fill=(255, 235, 200)); ctext(lay, 740, sc.get("big2", ""), F(104), fill=(255, 160, 70))
+        ctext(lay, 1060, sc.get("line", ""), F(56), fill=GOLD); ctext(lay, 1160, "فالو ضرور کریں", F(50))
+    return lay
+
+def title_overlay(ep, t):
+    """Small title in the top area during the hook scene, fades out by 4 s."""
+    a = min(1, t / .5) * (1 if t < 3.5 else max(0, (4.2 - t) / .7))
+    if a <= 0: return None
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ctext(lay, 150, f"{ep['title']} {ep.get('subtitle', '')}".strip(), F(74), fill=GOLD)
+    ctext(lay, 290, f"{ep.get('series', 'قصص الانبیاء')} · {ep.get('part', '')}", F(46), fill=(255, 245, 225))
+    arr = np.array(lay); arr[..., 3] = (arr[..., 3] * a).astype(np.uint8); return Image.fromarray(arr)
+
+def render_scene(job):
+    ep, i, kind, sc, src, is_clip, d, out = job
+    n = int(round(d * FPS)); frames = video_frames(src, n, d) if is_clip else still_frames(src, n, sc.get("move", "in"))
+    stat = static_overlay(ep, kind, sc); vig = vignette()
+    ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                           "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+    st = sc.get("sticker")
+    for k, fr in enumerate(frames):
+        t = k / FPS; img = fr.convert("RGBA")
+        fx = fx_layer(sc.get("fx", "dust"), t)
+        if fx: img.alpha_composite(fx)
+        img.alpha_composite(vig)
+        if i == 0:
+            to = title_overlay(ep, t)
+            if to: img.alpha_composite(to)
+        if st:
+            s = sticker(st, t - .6)
+            if s: img.alpha_composite(s)
+        img.alpha_composite(stat)
+        fade = min(1, t / .25, (d - t) / .25) if i else min(1, (d - t) / .25)
+        if fade < 1: img = Image.blend(Image.new("RGBA", (W, H), (0, 0, 0, 255)), img, max(0, fade))
+        ff.stdin.write(img.convert("RGB").tobytes())
+    ff.stdin.close(); ff.wait(); return out
+
+
+# ---------------------------------------------------------------- main
+def main(epf, outf):
+    ensure_fonts()
+    ep = json.load(open(epf, encoding="utf-8"))
+    eid = ep.get("id") or os.path.basename(epf).split("-")[0]
+    wd = os.path.join(AUTO, "cache", eid); os.makedirs(wd, exist_ok=True)
+    items = [("scene", s) for s in ep["scenes"]] + [("outro", ep["outro"])]
+    veo_scenes = [k for k, s in enumerate(ep["scenes"]) if s.get("veo")][:MAX_VEO]
+    if len([s for s in ep["scenes"] if s.get("veo")]) > MAX_VEO: log(f"NOTE: only the first {MAX_VEO} 'veo' scenes are animated (credit rule)")
+
+    # 1. voice (drives timing)
+    for k, (_, s) in enumerate(items): voice(s["text"], os.path.join(wd, f"v{k}.mp3"), ep.get("voice", "kamran"))
+    durs = [dur(os.path.join(wd, f"v{k}.mp3")) + GAP for k in range(len(items))]
+    total = sum(durs); log(f"narration {total:.1f}s")
+
+    # 2. images (Gemini key, character refs for consistency)
+    refs = character_refs(ep)
+    for k, s in enumerate(ep["scenes"]):
+        r = [refs[c] for c in s.get("chars", []) if c in refs]
+        keep = " Keep each person's face, clothes and look exactly as in the reference image(s)." if r else ""
+        make_image(f"{s['img']}{keep} {LOOK} {GUARD}", os.path.join(wd, f"i{k}.png"), r)
+    outro_src = ep["outro"].get("img_from_scene", len(ep["scenes"]) - 1)
+
+    # 3. Veo clips for the key scenes (in parallel on ElevenLabs)
+    pend = {}
+    for k in veo_scenes:
+        c = os.path.join(wd, f"c{k}.mp4")
+        if os.path.exists(c): continue
+        g = veo(os.path.join(wd, f"i{k}.png"), ep["scenes"][k]["veo"], c, durs[k])
+        if g and g is not True: pend[k] = g
+    for k, g in pend.items():
+        j = wait_flow("video", g)
+        if j.get("status") == "completed": urllib.request.urlretrieve(j["content_url"], os.path.join(wd, f"c{k}.mp4")); log("  veo", k, "ok")
+        else: log("  veo", k, "FAILED -> free motion", j.get("status"))
+
+    # 4. render scenes
+    jobs = []
+    for k, (kind, s) in enumerate(items):
+        ci = k if kind == "scene" else outro_src
+        clip = os.path.join(wd, f"c{ci}.mp4"); is_clip = kind == "scene" and os.path.exists(clip)
+        if kind == "outro": s = dict(s, fx=s.get("fx", "dust"), move="out")
+        jobs.append((ep, k, kind, s, clip if is_clip else os.path.join(wd, f"i{ci}.png"), is_clip, durs[k], os.path.join(wd, f"p{k}.mp4")))
+    with Pool(min(4, os.cpu_count() or 2)) as pool: parts = pool.map(render_scene, jobs)
+    lst = os.path.join(wd, "list.txt"); open(lst, "w").write("".join(f"file '{p}'\n" for p in parts))
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", os.path.join(wd, "v.mp4")], check=True)
+
+    # 5. audio: voice + ducked music + scene sound effects
+    ins, fl, starts, t0 = [], [], [], 0.0
+    for k, d in enumerate(durs):
+        ins += ["-i", os.path.join(wd, f"v{k}.mp3")]
+        fl.append(f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,apad,atrim=0:{d:.4f},asetpts=PTS-STARTPTS[a{k}]")
+        starts.append(t0); t0 += d
+    n = len(durs)
+    fl.append("".join(f"[a{k}]" for k in range(n)) + f"concat=n={n}:v=0:a=1,asplit=2[voice][key]")
+    mix = ["[voice]"]
+    mf = music(ep.get("music", "suspense"), total)
+    idx = n
+    if mf:
+        ins += ["-stream_loop", "-1", "-i", mf]
+        fl.append(f"[{idx}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:{total:.3f},volume=0.33,"
+                  f"afade=t=in:d=1.5,afade=t=out:st={total - 2.5:.3f}:d=2.5[mus];"
+                  f"[mus][key]sidechaincompress=threshold=0.04:ratio=6:attack=20:release=400[duck]")
+        mix.append("[duck]"); idx += 1
+    else: fl.append("[key]anullsink")
+    for k, (kind, s) in enumerate(items):
+        if not s.get("sfx"): continue
+        f = sfx(s["sfx"], durs[k] + 1)
+        if not f: continue
+        ins += ["-i", f]; d = durs[k]
+        fl.append(f"[{idx}:a]aresample=44100,aformat=channel_layouts=stereo,apad,atrim=0:{d:.3f},volume=0.45,"
+                  f"afade=t=in:d=0.4,afade=t=out:st={max(0, d - 0.6):.3f}:d=0.6,adelay={int(starts[k] * 1000)}|{int(starts[k] * 1000)}[s{k}]")
+        mix.append(f"[s{k}]"); idx += 1
+    fl.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5[a]")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", ";".join(fl), "-map", "[a]",
+                    "-c:a", "aac", "-b:a", "160k", os.path.join(wd, "a.m4a")], check=True)
+    os.makedirs(os.path.dirname(os.path.abspath(outf)), exist_ok=True)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", os.path.join(wd, "v.mp4"), "-i", os.path.join(wd, "a.m4a"),
+                    "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "slow", "-crf", "23", "-maxrate", "6M", "-bufsize", "12M", "-c:a", "copy", "-shortest", "-movflags", "+faststart", outf], check=True)
+    L = dur(outf)
+    log(f"OK {outf} {L:.1f}s  veo_scenes={veo_scenes}  {'LENGTH OK' if 80 <= L <= 88 else 'LENGTH OUTSIDE 80-88 s: add/trim a line'}")
+    if CREDITS_LOG:
+        log("ElevenLabs calls:", ", ".join(f"{p}:{s}" + (f"({c})" if c else "") for p, s, c in CREDITS_LOG if s))
+
+if __name__ == "__main__":
+    main(sys.argv[1], sys.argv[2])

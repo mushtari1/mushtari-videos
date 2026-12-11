@@ -1,0 +1,97 @@
+{
+ "id": "003",
+ "series": "قصص الانبیاء",
+ "title": "حضرت آدم",
+ "subtitle": "علیہ السلام",
+ "part": "پارٹ 4",
+ "source": "ماخذ: قرآن مجید، سورۃ البقرہ، الاعراف",
+ "handle": "@mushtarieneki",
+ "yt_title": "Hazrat Adam (AS) Ka Qissa | Part 4 | Tauba Aur Zameen Par Utarna",
+ "refs": "Al-Baqarah 2:37-39; Al-A'raf 7:23-25",
+ "voice": "kamran",
+ "music": "calm",
+ "characters": {},
+ "scenes": [
+  {
+   "text": "ایک لغزش… اور پھر وہ دعا، جو اللہ نے خود سکھائی! حضرت آدم علیہ السلام کا قصہ، پارٹ 4۔",
+   "img": "A heavenly garden at early dawn: lush ancient trees heavy with fruit, a calm clear stream, soft golden mist, beams of light through the canopy, serene and silent. No people.",
+   "move": "in", "fx": "light",
+   "sfx": "soft wind through leaves and distant birds in a peaceful garden at dawn"
+  },
+  {
+   "text": "شیطان کے دھوکے سے، حضرت آدم علیہ السلام اور ان کی بیوی سے لغزش ہو چکی تھی۔",
+   "img": "Extreme close-up of a single green leaf detaching from a branch in a heavenly garden and beginning to fall, soft warm backlight, dreamy bokeh. No people.",
+   "veo": "The single leaf slowly falls and twirls downward through the soft light; background bokeh drifts; slow motion.",
+   "fx": "dust",
+   "sfx": "a single leaf falling with a gentle rustle, soft breeze"
+  },
+  {
+   "text": "دونوں نے اپنی غلطی مانی، اور اپنے رب کو پکارا:",
+   "img": "Close-up of large dew drops slowly sliding down broad green leaves in a dim heavenly garden at dusk, quiet humble mood, deep green and gold tones, shallow depth of field. No people.",
+   "move": "down", "fx": "dust",
+   "sfx": "water droplets dripping from leaves, quiet evening garden"
+  },
+  {
+   "text": "اے ہمارے رب! ہم نے اپنی جانوں پر ظلم کیا۔ اگر تو ہمیں نہ بخشے اور ہم پر رحم نہ کرے، تو ہم ضرور خسارہ پانے والوں میں ہوں گے۔",
+   "img": "A vast night sky filled with countless stars and the Milky Way above a quiet dark landscape of gentle hills, deep blue and violet tones, peaceful and humble mood. No people.",
+   "move": "up", "fx": "stars",
+   "sfx": "quiet night ambience with soft wind and faint crickets"
+  },
+  {
+   "text": "پھر آدم نے اپنے رب سے چند کلمات سیکھ لیے، تو اللہ نے ان کی توبہ قبول فرما لی۔ بے شک وہی توبہ قبول کرنے والا، نہایت رحم والا ہے۔",
+   "img": "Soft morning light breaking through parting clouds high in the sky, radiant golden sunbeams pouring downward, hopeful and merciful mood. No people.",
+   "move": "in", "fx": "light", "sticker": "follow",
+   "sfx": "warm gentle breeze and birds waking at sunrise"
+  },
+  {
+   "text": "سوچیے! معافی مانگنے کے الفاظ بھی اللہ نے خود سکھائے، اور پھر معافی بھی خود عطا فرمائی۔",
+   "img": "First golden light of sunrise touching a perfectly calm lake surrounded by misty hills, gentle reflections, tranquil and hopeful. No people.",
+   "move": "right", "fx": "light",
+   "sfx": "calm lake water lapping softly, morning birds"
+  },
+  {
+   "text": "اللہ نے فرمایا: اب تم سب یہاں سے اتر جاؤ، تم ایک دوسرے کے دشمن ہو گے۔",
+   "img": "Dramatic dark clouds parting high above a vast untouched primeval earth, powerful beams of light descending toward the distant ground, awe-inspiring scale. No people.",
+   "move": "down", "fx": "dust",
+   "sfx": "deep rushing wind high in the clouds, distant rumble"
+  },
+  {
+   "text": "اور زمین میں تمہارے لیے ایک مدت تک ٹھکانا اور سامانِ زندگی ہے۔",
+   "img": "Aerial view of a pristine, untouched primeval earth at first light: wide empty valleys, rugged mountains, a winding river, no roads, no buildings, morning haze. No people.",
+   "move": "in", "fx": "none",
+   "sfx": "wind over a vast empty valley with a distant river"
+  },
+  {
+   "text": "فرمایا: اسی زمین میں تم جیو گے، اسی میں مرو گے، اور اسی سے تمہیں نکالا جائے گا۔",
+   "img": "Endless desert dunes meeting rocky mountains under a pale early-morning sky, wind-rippled sand, solemn and vast. No people.",
+   "move": "left", "fx": "sand",
+   "sfx": "desert wind blowing sand across dunes"
+  },
+  {
+   "text": "پھر جب میری طرف سے ہدایت آئے، تو جو اس پر چلے گا، اس پر نہ کوئی خوف ہوگا، نہ وہ غمگین ہوگا۔",
+   "img": "Close-up of dry cracked earth receiving the first drops of rain, one small fresh green sprout emerging from the soil, soft dawn light. No people.",
+   "veo": "Raindrops fall and splash on the cracked soil; the small green sprout slowly rises and unfurls its two leaves; slow motion.",
+   "fx": "rain", "sticker": "like",
+   "sfx": "first raindrops falling on dry earth, gentle rain"
+  },
+  {
+   "text": "اور جنہوں نے انکار کیا اور ہماری آیتوں کو جھٹلایا، وہی آگ والے ہیں، ہمیشہ اسی میں رہیں گے۔",
+   "img": "Dark heavy storm clouds rolling over barren black volcanic mountains at dusk, a distant dull red glow on the horizon, ominous and grave. No people.",
+   "move": "in", "fx": "embers",
+   "sfx": "distant thunder rumbling and ominous low wind"
+  },
+  {
+   "text": "سبق یہ ہے: غلطی ہو جائے تو اکڑو نہیں، جھک جاؤ۔ سچے دل سے کہو: رَبَّنَا ظَلَمْنَا أَنْفُسَنَا۔ وہ التواب ہے، الرحیم ہے۔",
+   "img": "An ordinary modern man seen only from behind, sitting alone on a rock on a hilltop at sunrise, both hands raised in dua, face not visible, soft golden light over misty hills.",
+   "move": "in", "fx": "light",
+   "sfx": "soft morning breeze on a hilltop, distant birds"
+  }
+ ],
+ "outro": {
+  "text": "پھر آدم علیہ السلام کے دو بیٹوں کا کیا قصہ ہوا؟ دیکھیے پارٹ 5 میں۔",
+  "big1": "آدم کے دو بیٹے",
+  "big2": "پہلا قتل",
+  "line": "پارٹ 5 جلد آ رہا ہے",
+  "img_from_scene": 3
+ }
+}

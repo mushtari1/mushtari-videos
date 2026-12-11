@@ -7,11 +7,13 @@ Read this whole file, then do the steps. Reply/notify in **Roman Urdu**.
 
 ## 0. Setup (fresh session every time)
 ```
-apt-get update -q && apt-get install -y -q fonts-noto-core
-pip install --break-system-packages -q edge-tts
+apt-get update -q && apt-get install -y -q fonts-noto-core || true
+pip install --break-system-packages -q edge-tts   # only a fallback voice
 ```
 Repo: attach `mushtari1/mushtari-videos` (push) with add_repo, clone to /home/claude/mushtari-videos.
-Voice: edge-tts `ur-PK-AsadNeural` (needs domain speech.platform.bing.com; engine.py already patches the proxy CA).
+Engine (since 2026-12-12): **`auto/cinema_engine.py`** (cinematic style the user chose from a reference video). It downloads the Nastaliq font itself if missing.
+Keys: images use the Gemini key (proxy injects it for generativelanguage.googleapis.com, no ElevenLabs credits). Voice, music, sound effects and Veo clips use ElevenLabs (proxy injects the key for api.elevenlabs.io). Never print keys.
+The old `auto/engine.py` (cartoon Baba, subtitle boxes) is no longer used for Neki.
 
 **Before posting, read `GROWTH.md` and apply ALL its rules (caption formula, hashtags, first comment, YouTube SEO, hook).**
 
@@ -24,17 +26,23 @@ When the last part of one prophet's series is made, its outro teases the NEXT pr
 **When no `todo`/`rendered` episode is left:** do NOT invent a new series. Post nothing that day and notify the user (Roman Urdu) that the Qasas ul Anbiya series is complete and ask which series to start next.
 
 ## 2. Write the script (only if status = todo)
-Create `auto/episodes/<id>-<slug>.json` in the same format as `auto/episodes/001-adam-2.json`:
-- 11 scenes + outro, Urdu (Urdu script), narration total ~80-85 seconds (each line ~1 sentence, max ~22 words; add a 12th scene if needed). User's rule (2026-12-11): video must be 80-88 s (Facebook Reels limit 90 s).
-- **Part naming (user's standing rule):** always say "پارٹ 1، پارٹ 2، پارٹ 3…" (spoken "Part 1/2/3") in the `part` field, scenes[0] narration, outro text and outro `line` (e.g. "پارٹ 4 جلد آ رہا ہے"). NEVER use حصہ اوّل / حصہ دوم / حصہ سوم etc. (The digit-free rule below is only for `source`.)
-- scenes[0] is the title card narration. Each other scene: `text`, `bg` (night, heavens, light, clay, fire, desert, sea, river, garden, palace, crowd, rain, mountain), optional short `big`.
-- Content strictly from the episode's Quran refs; paraphrase meaning faithfully; say "علیہ السلام" after prophets' names; no invented dialogue, no weak/israiliyat stories, no sectarian points. End with a short moral + teaser for the next part.
-- NEVER depict prophets, angels, Maryam (AS) or prophets' family. Ordinary/unnamed people only via `crowd` (faceless silhouettes).
-- Set `source` to "ماخذ: قرآن مجید، سورۃ <name>" (no digits — they render badly), `yt_title` in Roman Urdu with "Part N". Set `"handle": "@mushtarieneki"`.
+Create `auto/episodes/<id>-<slug>.json` in the format of `auto/episodes/003-adam-4.json` (read it first):
+- Top fields: `id`, `series`, `title`, `subtitle`, `part`, `source`, `handle` "@mushtarieneki", `yt_title`, `refs`, `voice` ("kamran" = dramatic, default; "amjid" = documentary; "farooq" = calm), `music` ("suspense", "calm", "epic", "sad" — pick the story's mood; tracks are reused from auto/assets/music), `characters`.
+- 12-13 scenes + outro, Urdu (Urdu script). Narration total ~80-85 s (each line ~1 sentence, max ~22 words). User's rule: video must be 80-88 s (Facebook Reels limit 90 s).
+- **scenes[0] is the HOOK** (like the user's reference video): open with the most striking moment of today's story in one short line, then "حضرت … علیہ السلام کا قصہ، پارٹ N۔". The engine shows the title small at the top for the first 4 s; there is no separate title card.
+- Each scene: `text` (Urdu narration), `img` (English image prompt: what is in the shot, mood, light), `move` (in, out, left, right, up, down), `fx` (dust, embers, sand, rain, stars, light, none), `sfx` (short English sound-effect prompt, e.g. "crowd murmuring in a stone palace hall"; reused from auto/assets/sfx when the same prompt was used before), optional `chars` (list of character keys), optional `sticker` ("follow" on scene 4, "like" on a later scene).
+- **`veo` (real moving video) on only 2-3 key scenes** (hook and climax; prefer scenes where a character or object visibly moves): English motion prompt, e.g. "The king slowly rises from his throne, his robe sways, torches flicker". The engine animates at most 3 (credit rule: ~2,500-5,000 ElevenLabs credits per clip). All other scenes get free motion.
+- `characters`: ordinary story people who appear in several scenes (kings, magicians, crowds, workers, ships' crews …), key → one English description (age, face, beard, clothes, colours). The engine makes one reference portrait per key in `auto/assets/chars/` and keeps them identical in every scene and later episodes (reuse the same key for the same person, e.g. "firaun").
+- Outro: `text`, `big1`, `big2`, `line` ("پارٹ N+1 جلد آ رہا ہے"), `img_from_scene` (index of a calm scene to reuse as background).
+- **Part naming (user's standing rule):** always "پارٹ 1، پارٹ 2…" in `part`, the hook line, outro text and `line`. NEVER حصہ اوّل / دوم.
+- Content strictly from the episode's Quran refs; paraphrase faithfully; "علیہ السلام" after prophets' names; no invented dialogue, no israiliyat, no sectarian points. End with a short moral + teaser.
+- **NEVER depict prophets, angels, Maryam (AS) or prophets' family — not even from behind, in silhouette, or with a hidden/glowing face.** Show their presence only through objects (a staff, the Ark, footprints in sand), light, nature, or other people's reactions. Prophets' family (e.g. Adam's sons, Nuh's son, Yusuf's brothers, Ibrahim's family) is never drawn either: use objects, landscapes, crowds seen from far. Other people (Firaun, Namrud, magicians, the people of Aad/Thamud, crowds, an ordinary man from behind making dua) may be shown.
+- Set `source` to "ماخذ: قرآن مجید، سورۃ <name>" (no digits), `yt_title` in Roman Urdu with "Part N".
 Re-read the script once against the refs before rendering.
 
 ## 3. Render
-`cd auto && python3 engine.py episodes/<file>.json ../islamic/<id>-<slug>.mp4` (≈3 min). Check printed length is 80-88 s (if shorter, add a line/scene; if longer, trim) ; view 2-3 frames.
+`cd auto && python3 cinema_engine.py episodes/<file>.json ../islamic/<id>-<slug>.mp4` (≈4-8 min; Veo clips take a few minutes). It prints the length: if outside 80-88 s, add or trim a line and run again (finished images/clips/voice are cached in auto/cache/<id>/, so a re-run costs almost nothing). View 4-5 frames (`ffmpeg -ss <t> -i <mp4> -frames:v 1 x.jpg` + Read): check no prophet/angel/holy figure appears, no text in the pictures, faces look natural. If a picture breaks a rule, delete `auto/cache/<id>/i<k>.png` (and `c<k>.mp4`), fix that scene's prompt and run again.
+Commit any new files in auto/assets/ (music, sfx, chars) so later runs reuse them.
 
 ## 4. Publish (public link)
 Commit + push the mp4 and episode json (`git -c push.negotiate=true push origin HEAD:main`).
