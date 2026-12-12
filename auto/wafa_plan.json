@@ -39,6 +39,19 @@
    "fb_post_id": "107850922254910_1136679606042063",
    "file": "wafa/002-intezar.mp4",
    "duration_s": 17.2
+  },
+  {
+   "id": "003",
+   "topic": "یاد",
+   "status": "posted",
+   "date": "2026-12-12",
+   "ig_media_id": "18426125866153769",
+   "ig_story_id": "18081953528719197",
+   "youtube_url": "https://www.youtube.com/watch?v=qIjwDyerWVM",
+   "fb_post_id": "107850922254910_1137789499264407",
+   "file": "wafa/003-yaad.mp4",
+   "duration_s": 13.8,
+   "voice": "edge-tts fallback (ElevenLabs 401 invalid key)"
   }
  ]
 }
