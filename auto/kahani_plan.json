@@ -1,186 +1,186 @@
 {
-  "note": "Since 2026-12-12 (user's request) every daily kahani comes from SAHIH BUKHARI only: a story the Prophet (SAW) told about people before us, or a seerat incident told with scenery only. Each entry names the hadith and its saved text (auto/hadith/bukhari/<n>.json, Urdu + English from github.com/fawazahmed0/hadith-api). The script must follow that text: no new events, no invented words for the Prophet (SAW). When fewer than 5 todo remain, add new Bukhari stories: download eng-bukhari/<n>.json and urd-bukhari/<n>.json from https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/, read them, check the story is there, save the file, then add the entry. Good chapters: Ahadith al-Anbiya (stories of Bani Israel, 3436-3488, skip ones centred on prophets), Ijara, Kafala, Buyu, Riqaq, Tauhid.",
-  "stories": [
-    {
-      "id": "K001",
-      "slug": "chori-ki-roti",
-      "idea": "A tandoor baker leaves a roti in a wall niche every Fajr; a hungry orphan steals it daily; when caught, the baker says he kept it for him: hunger is not theft. 25 years later the boy opens bakeries with a niche on every wall.",
-      "moral": "Kisi ki izzat bacha kar madad karna sabse bari neki hai",
-      "status": "posted",
-      "posted": "2026-12-12",
-      "ig_media": "17996628615073192",
-      "youtube": "https://www.youtube.com/watch?v=ZDI0wG2m3So",
-      "fb": "reel posted (create_reel 1531020293434977)"
-    },
-    {
-      "id": "K002",
-      "slug": "pyasa-kutta",
-      "source": "Sahih Bukhari 2363",
-      "hadith_file": "auto/hadith/bukhari/2363.json",
-      "idea": "A man walking on a road gets very thirsty, goes down a well and drinks. Coming out he sees a dog panting and licking mud from thirst. He goes down again, fills his leather sock (khuff) with water, holds it in his mouth, climbs up and gives the dog water. Allah thanked him and forgave him. The people asked: is there reward for animals too? Reply: in every living being there is reward.",
-      "moral": "Har jaandar par reham mein ajr hai",
-      "notes": "",
-      "status": "todo"
-    },
-    {
-      "id": "K003",
-      "slug": "ghaar-ke-teen-musafir",
-      "source": "Sahih Bukhari 2272",
-      "hadith_file": "auto/hadith/bukhari/2272.json",
-      "idea": "Three travellers of an earlier people shelter in a cave; a rock seals the mouth. Each prays by a sincere deed: (1) serving milk to old parents first, waiting all night with the bowl while his children cried; (2) leaving a sin out of fear of Allah at the last moment (handle very modestly: only 'woh gunah ke qareeb tha, Allah ke khauf se ruk gaya', no romance shown); (3) growing an unpaid labourer's wage into a herd and giving all of it back. The rock moves a little after each prayer and they walk out.",
-      "moral": "Ikhlas wala amal mushkil mein kaam aata hai",
-      "notes": "Parents never shown as prophets; the cousin in deed 2 is never shown, only the man walking away in fear of Allah.",
-      "status": "todo"
-    },
-    {
-      "id": "K004",
-      "slug": "lakdi-mein-hazar-dinar",
-      "source": "Sahih Bukhari 2291",
-      "hadith_file": "auto/hadith/bukhari/2291.json",
-      "idea": "A man borrows 1000 dinars: 'Allah is enough as witness and guarantor'. On the due day no boat comes; he puts 1000 dinars and a letter inside a hollowed piece of wood and throws it into the sea, trusting Allah. The lender finds the log while looking for a boat, takes it home as firewood and finds the money. Later the borrower comes with another 1000; the lender says Allah has already delivered it.",
-      "moral": "Allah par bharosa aur amanat ki hifazat",
-      "notes": "Ancient sea-port setting.",
-      "status": "todo"
-    },
-    {
-      "id": "K005",
-      "slug": "zameen-mein-sone-ka-matka",
-      "source": "Sahih Bukhari 3472",
-      "hadith_file": "auto/hadith/bukhari/3472.json",
-      "idea": "A man buys land and finds a jar of gold. He says to the seller: take your gold, I bought only the land. The seller: I sold the land and all in it. They go to a judge, who asks if they have children: a son and a daughter. He says marry them, spend on them from it and give charity.",
-      "moral": "Imandari mein barkat hai",
-      "notes": "",
-      "status": "todo"
-    },
-    {
-      "id": "K006",
-      "slug": "sau-qatl-aur-tauba",
-      "source": "Sahih Bukhari 3470",
-      "hadith_file": "auto/hadith/bukhari/3470.json",
-      "idea": "A man who had killed 99 asks a monk whether he can repent; the monk says no and he kills him too (no violence shown, only regret). Another scholar tells him yes, go to a certain town. He dies on the way; the angels of mercy and punishment dispute; the land is measured and he is closer to the good town by a hand-span, so he is forgiven.",
-      "moral": "Tauba ka darwaza kabhi band nahi hota",
-      "notes": "NEVER show the angels: narrate that part over pictures of the road, the dust and the distant town only. No blood or weapons.",
-      "status": "todo"
-    },
-    {
-      "id": "K007",
-      "slug": "qarz-maaf-karne-wala-tajir",
-      "source": "Sahih Bukhari 2078",
-      "hadith_file": "auto/hadith/bukhari/2078.json",
-      "idea": "A merchant lends to people and tells his servants: when a debtor is in hardship, forgive him so Allah may forgive us. Allah forgave him. (Also Bukhari 3480.)",
-      "moral": "Tangdast ko maaf karo, Allah tumhe maaf karega",
-      "notes": "",
-      "status": "todo"
-    },
-    {
-      "id": "K008",
-      "slug": "kuen-ke-paas-pyasa-kutta",
-      "source": "Sahih Bukhari 3467",
-      "hadith_file": "auto/hadith/bukhari/3467.json",
-      "idea": "A dog is circling a well, about to die of thirst. A sinful woman of Bani Israel sees it, takes off her shoe, draws water with it and gives it to drink. Allah forgave her because of that.",
-      "moral": "Chhoti si neki bhi Allah ke haan bari ho sakti hai",
-      "notes": "Say 'ek gunahgar aurat' only; modest clothes, family-friendly.",
-      "status": "todo"
-    },
-    {
-      "id": "K009",
-      "slug": "billi-aur-aurat",
-      "source": "Sahih Bukhari 3482",
-      "hadith_file": "auto/hadith/bukhari/3482.json",
-      "idea": "Warning story: a woman locked up a cat until it died; she neither fed it nor let it eat insects of the earth; she was punished for it.",
-      "moral": "Janwaron par zulm bhi Allah ki pakad mein hai",
-      "notes": "Show the cat, the locked room, and regret; no hellfire imagery, say it in narration only.",
-      "status": "todo"
-    },
-    {
-      "id": "K010",
-      "slug": "raaste-ka-kaanta",
-      "source": "Sahih Bukhari 652",
-      "hadith_file": "auto/hadith/bukhari/652.json",
-      "idea": "A man walking on a road sees a thorny branch lying across it and removes it so it harms no one. Allah appreciated it and forgave him.",
-      "moral": "Raaste se takleef hatana bhi neki hai",
-      "notes": "",
-      "status": "todo"
-    },
-    {
-      "id": "K011",
-      "slug": "teen-sadqe",
-      "source": "Sahih Bukhari 1421",
-      "hadith_file": "auto/hadith/bukhari/1421.json",
-      "idea": "A man gives charity secretly at night: first it lands with a thief, then with a sinful woman, then with a rich man; people mock him each morning and each time he says Alhamdulillah and gives again. He is told: maybe the thief stops stealing, the woman stops sinning and the rich man learns to give.",
-      "moral": "Niyyat saaf ho to sadqa kabhi zaya nahi hota",
-      "notes": "Say 'ek buri raah par chalne wali aurat'; keep it modest.",
-      "status": "todo"
-    },
-    {
-      "id": "K012",
-      "slug": "koorhi-ganja-aur-andha",
-      "source": "Sahih Bukhari 3464",
-      "hadith_file": "auto/hadith/bukhari/3464.json",
-      "idea": "Allah tests three men of Bani Israel: a leper, a bald man and a blind man. Each is healed and given a she-camel, a cow and a goat. Years later a poor traveller asks each for help by the One who gave them; the first two deny and lose everything; the blind man says take whatever you want; he is told Allah is pleased with you.",
-      "moral": "Shukr naimat ko barhata hai, nashukri cheen leti hai",
-      "notes": "The visitor is an ANGEL in the hadith: NEVER show him (no figure, no silhouette, no light-being). Show only the three men, their faces, animals and homes; his words are narrated over those pictures.",
-      "status": "todo"
-    },
-    {
-      "id": "K013",
-      "slug": "registan-mein-khoya-oont",
-      "source": "Sahih Bukhari 6308/6309",
-      "hadith_file": "auto/hadith/bukhari/6308.json",
-      "idea": "A man in a deadly desert sleeps; wakes to find his camel with all his food and water gone; searches in heat and thirst, gives up and lies down to die; wakes again and the camel is standing beside him. Allah is happier with a servant's repentance than this man with his camel.",
-      "moral": "Allah bande ki tauba se sabse zyada khush hota hai",
-      "notes": "",
-      "status": "todo"
-    },
-    {
-      "id": "K014",
-      "slug": "baap-ki-wasiyat",
-      "source": "Sahih Bukhari 3478",
-      "hadith_file": "auto/hadith/bukhari/3478.json",
-      "idea": "A rich man of an earlier people, who had done no good deeds, tells his sons on his deathbed to burn his body and scatter the ashes on a windy day, out of fear of Allah. Allah gathers him and asks why; he says: out of fear of You. Allah forgives him. (Also 3481.)",
-      "moral": "Allah ka khauf bhi magfirat ka sabab ban jata hai",
-      "notes": "Non-graphic: no fire on a body; show only the deathbed, sons, wind and dust. Allah is never shown or voiced as a figure: narrate His words only.",
-      "status": "todo"
-    },
-    {
-      "id": "K015",
-      "slug": "baar-baar-tauba",
-      "source": "Sahih Bukhari 7507",
-      "hadith_file": "auto/hadith/bukhari/7507.json",
-      "idea": "A man sins and says: O my Lord, I sinned, forgive me. Allah says: My servant knows he has a Lord who forgives; I have forgiven him. He sins again and again repents, again and again forgiven.",
-      "moral": "Gunah ho jaye to tauba se mayoos na ho",
-      "notes": "Show an ordinary man praying alone; no holy figures.",
-      "status": "todo"
-    },
-    {
-      "id": "K016",
-      "slug": "ghuroor-ka-anjaam",
-      "source": "Sahih Bukhari 3485",
-      "hadith_file": "auto/hadith/bukhari/3485.json",
-      "idea": "While a man walks dragging his robe in pride, the earth swallows him and he keeps sinking till the Day of Resurrection. (Also 5790.)",
-      "moral": "Ghuroor insaan ko le doobta hai",
-      "notes": "Show pride and the ground cracking; non-graphic.",
-      "status": "todo"
-    },
-    {
-      "id": "K017",
-      "slug": "bolne-wali-gaay",
-      "source": "Sahih Bukhari 3471",
-      "hadith_file": "auto/hadith/bukhari/3471.json",
-      "idea": "A man rides and beats a cow made for ploughing; the cow speaks: we were not created for this but for ploughing. A shepherd saves a sheep from a wolf; the wolf speaks. People said SubhanAllah; the Prophet (SAW) said he believes it.",
-      "moral": "Har cheez ko usi kaam mein lao jis ke liye bani hai; janwaron par zulm na karo",
-      "notes": "Abu Bakr and Umar (RA) are only mentioned in narration, NEVER shown.",
-      "status": "todo"
-    },
-    {
-      "id": "K018",
-      "slug": "rone-wala-khajoor-ka-tana",
-      "source": "Sahih Bukhari 3583/3584",
-      "hadith_file": "auto/hadith/bukhari/3583.json",
-      "idea": "SEERAT: The Prophet (SAW) used to stand by a date-palm trunk for the Friday khutba. When a minbar was made, the trunk cried like a child, until he came and put his hand on it and it calmed.",
-      "moral": "Mohabbat-e-Rasool (SAW): ek lakdi bhi judaai par ro di",
-      "notes": "SCENERY ONLY: no people at all, no hands, no silhouettes. Pictures: an old mosque of palm trunks and a palm-leaf roof, the trunk, a simple wooden minbar of three steps, dust in sunlight, date palms, Madinah sky. Narration close to the hadith text.",
-      "status": "todo"
-    }
-  ]
+ "note": "Since 2026-12-12 (user's request) every daily kahani comes from SAHIH BUKHARI only: a story the Prophet (SAW) told about people before us, or a seerat incident told with scenery only. Each entry names the hadith and its saved text (auto/hadith/bukhari/<n>.json, Urdu + English from github.com/fawazahmed0/hadith-api). The script must follow that text: no new events, no invented words for the Prophet (SAW). When fewer than 5 todo remain, add new Bukhari stories: download eng-bukhari/<n>.json and urd-bukhari/<n>.json from https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/, read them, check the story is there, save the file, then add the entry. Good chapters: Ahadith al-Anbiya (stories of Bani Israel, 3436-3488, skip ones centred on prophets), Ijara, Kafala, Buyu, Riqaq, Tauhid.",
+ "stories": [
+  {
+   "id": "K001",
+   "slug": "chori-ki-roti",
+   "idea": "A tandoor baker leaves a roti in a wall niche every Fajr; a hungry orphan steals it daily; when caught, the baker says he kept it for him: hunger is not theft. 25 years later the boy opens bakeries with a niche on every wall.",
+   "moral": "Kisi ki izzat bacha kar madad karna sabse bari neki hai",
+   "status": "posted",
+   "posted": "2026-12-12",
+   "ig_media": "17996628615073192",
+   "youtube": "https://www.youtube.com/watch?v=ZDI0wG2m3So",
+   "fb": "reel posted (create_reel 1531020293434977)"
+  },
+  {
+   "id": "K002",
+   "slug": "pyasa-kutta",
+   "source": "Sahih Bukhari 2363",
+   "hadith_file": "auto/hadith/bukhari/2363.json",
+   "idea": "A man walking on a road gets very thirsty, goes down a well and drinks. Coming out he sees a dog panting and licking mud from thirst. He goes down again, fills his leather sock (khuff) with water, holds it in his mouth, climbs up and gives the dog water. Allah thanked him and forgave him. The people asked: is there reward for animals too? Reply: in every living being there is reward.",
+   "moral": "Har jaandar par reham mein ajr hai",
+   "notes": "Script ready (checked against the hadith): auto/kahani/K002-pyasa-kutta.json. Use it as is; just render and post.",
+   "status": "todo"
+  },
+  {
+   "id": "K003",
+   "slug": "ghaar-ke-teen-musafir",
+   "source": "Sahih Bukhari 2272",
+   "hadith_file": "auto/hadith/bukhari/2272.json",
+   "idea": "Three travellers of an earlier people shelter in a cave; a rock seals the mouth. Each prays by a sincere deed: (1) serving milk to old parents first, waiting all night with the bowl while his children cried; (2) leaving a sin out of fear of Allah at the last moment (handle very modestly: only 'woh gunah ke qareeb tha, Allah ke khauf se ruk gaya', no romance shown); (3) growing an unpaid labourer's wage into a herd and giving all of it back. The rock moves a little after each prayer and they walk out.",
+   "moral": "Ikhlas wala amal mushkil mein kaam aata hai",
+   "notes": "Parents never shown as prophets; the cousin in deed 2 is never shown, only the man walking away in fear of Allah.",
+   "status": "todo"
+  },
+  {
+   "id": "K004",
+   "slug": "lakdi-mein-hazar-dinar",
+   "source": "Sahih Bukhari 2291",
+   "hadith_file": "auto/hadith/bukhari/2291.json",
+   "idea": "A man borrows 1000 dinars: 'Allah is enough as witness and guarantor'. On the due day no boat comes; he puts 1000 dinars and a letter inside a hollowed piece of wood and throws it into the sea, trusting Allah. The lender finds the log while looking for a boat, takes it home as firewood and finds the money. Later the borrower comes with another 1000; the lender says Allah has already delivered it.",
+   "moral": "Allah par bharosa aur amanat ki hifazat",
+   "notes": "Ancient sea-port setting.",
+   "status": "todo"
+  },
+  {
+   "id": "K005",
+   "slug": "zameen-mein-sone-ka-matka",
+   "source": "Sahih Bukhari 3472",
+   "hadith_file": "auto/hadith/bukhari/3472.json",
+   "idea": "A man buys land and finds a jar of gold. He says to the seller: take your gold, I bought only the land. The seller: I sold the land and all in it. They go to a judge, who asks if they have children: a son and a daughter. He says marry them, spend on them from it and give charity.",
+   "moral": "Imandari mein barkat hai",
+   "notes": "",
+   "status": "todo"
+  },
+  {
+   "id": "K006",
+   "slug": "sau-qatl-aur-tauba",
+   "source": "Sahih Bukhari 3470",
+   "hadith_file": "auto/hadith/bukhari/3470.json",
+   "idea": "A man who had killed 99 asks a monk whether he can repent; the monk says no and he kills him too (no violence shown, only regret). Another scholar tells him yes, go to a certain town. He dies on the way; the angels of mercy and punishment dispute; the land is measured and he is closer to the good town by a hand-span, so he is forgiven.",
+   "moral": "Tauba ka darwaza kabhi band nahi hota",
+   "notes": "NEVER show the angels: narrate that part over pictures of the road, the dust and the distant town only. No blood or weapons.",
+   "status": "todo"
+  },
+  {
+   "id": "K007",
+   "slug": "qarz-maaf-karne-wala-tajir",
+   "source": "Sahih Bukhari 2078",
+   "hadith_file": "auto/hadith/bukhari/2078.json",
+   "idea": "A merchant lends to people and tells his servants: when a debtor is in hardship, forgive him so Allah may forgive us. Allah forgave him. (Also Bukhari 3480.)",
+   "moral": "Tangdast ko maaf karo, Allah tumhe maaf karega",
+   "notes": "",
+   "status": "todo"
+  },
+  {
+   "id": "K008",
+   "slug": "kuen-ke-paas-pyasa-kutta",
+   "source": "Sahih Bukhari 3467",
+   "hadith_file": "auto/hadith/bukhari/3467.json",
+   "idea": "A dog is circling a well, about to die of thirst. A sinful woman of Bani Israel sees it, takes off her shoe, draws water with it and gives it to drink. Allah forgave her because of that.",
+   "moral": "Chhoti si neki bhi Allah ke haan bari ho sakti hai",
+   "notes": "Say 'ek gunahgar aurat' only; modest clothes, family-friendly.",
+   "status": "todo"
+  },
+  {
+   "id": "K009",
+   "slug": "billi-aur-aurat",
+   "source": "Sahih Bukhari 3482",
+   "hadith_file": "auto/hadith/bukhari/3482.json",
+   "idea": "Warning story: a woman locked up a cat until it died; she neither fed it nor let it eat insects of the earth; she was punished for it.",
+   "moral": "Janwaron par zulm bhi Allah ki pakad mein hai",
+   "notes": "Show the cat, the locked room, and regret; no hellfire imagery, say it in narration only.",
+   "status": "todo"
+  },
+  {
+   "id": "K010",
+   "slug": "raaste-ka-kaanta",
+   "source": "Sahih Bukhari 652",
+   "hadith_file": "auto/hadith/bukhari/652.json",
+   "idea": "A man walking on a road sees a thorny branch lying across it and removes it so it harms no one. Allah appreciated it and forgave him.",
+   "moral": "Raaste se takleef hatana bhi neki hai",
+   "notes": "",
+   "status": "todo"
+  },
+  {
+   "id": "K011",
+   "slug": "teen-sadqe",
+   "source": "Sahih Bukhari 1421",
+   "hadith_file": "auto/hadith/bukhari/1421.json",
+   "idea": "A man gives charity secretly at night: first it lands with a thief, then with a sinful woman, then with a rich man; people mock him each morning and each time he says Alhamdulillah and gives again. He is told: maybe the thief stops stealing, the woman stops sinning and the rich man learns to give.",
+   "moral": "Niyyat saaf ho to sadqa kabhi zaya nahi hota",
+   "notes": "Say 'ek buri raah par chalne wali aurat'; keep it modest.",
+   "status": "todo"
+  },
+  {
+   "id": "K012",
+   "slug": "koorhi-ganja-aur-andha",
+   "source": "Sahih Bukhari 3464",
+   "hadith_file": "auto/hadith/bukhari/3464.json",
+   "idea": "Allah tests three men of Bani Israel: a leper, a bald man and a blind man. Each is healed and given a she-camel, a cow and a goat. Years later a poor traveller asks each for help by the One who gave them; the first two deny and lose everything; the blind man says take whatever you want; he is told Allah is pleased with you.",
+   "moral": "Shukr naimat ko barhata hai, nashukri cheen leti hai",
+   "notes": "The visitor is an ANGEL in the hadith: NEVER show him (no figure, no silhouette, no light-being). Show only the three men, their faces, animals and homes; his words are narrated over those pictures.",
+   "status": "todo"
+  },
+  {
+   "id": "K013",
+   "slug": "registan-mein-khoya-oont",
+   "source": "Sahih Bukhari 6308/6309",
+   "hadith_file": "auto/hadith/bukhari/6308.json",
+   "idea": "A man in a deadly desert sleeps; wakes to find his camel with all his food and water gone; searches in heat and thirst, gives up and lies down to die; wakes again and the camel is standing beside him. Allah is happier with a servant's repentance than this man with his camel.",
+   "moral": "Allah bande ki tauba se sabse zyada khush hota hai",
+   "notes": "",
+   "status": "todo"
+  },
+  {
+   "id": "K014",
+   "slug": "baap-ki-wasiyat",
+   "source": "Sahih Bukhari 3478",
+   "hadith_file": "auto/hadith/bukhari/3478.json",
+   "idea": "A rich man of an earlier people, who had done no good deeds, tells his sons on his deathbed to burn his body and scatter the ashes on a windy day, out of fear of Allah. Allah gathers him and asks why; he says: out of fear of You. Allah forgives him. (Also 3481.)",
+   "moral": "Allah ka khauf bhi magfirat ka sabab ban jata hai",
+   "notes": "Non-graphic: no fire on a body; show only the deathbed, sons, wind and dust. Allah is never shown or voiced as a figure: narrate His words only.",
+   "status": "todo"
+  },
+  {
+   "id": "K015",
+   "slug": "baar-baar-tauba",
+   "source": "Sahih Bukhari 7507",
+   "hadith_file": "auto/hadith/bukhari/7507.json",
+   "idea": "A man sins and says: O my Lord, I sinned, forgive me. Allah says: My servant knows he has a Lord who forgives; I have forgiven him. He sins again and again repents, again and again forgiven.",
+   "moral": "Gunah ho jaye to tauba se mayoos na ho",
+   "notes": "Show an ordinary man praying alone; no holy figures.",
+   "status": "todo"
+  },
+  {
+   "id": "K016",
+   "slug": "ghuroor-ka-anjaam",
+   "source": "Sahih Bukhari 3485",
+   "hadith_file": "auto/hadith/bukhari/3485.json",
+   "idea": "While a man walks dragging his robe in pride, the earth swallows him and he keeps sinking till the Day of Resurrection. (Also 5790.)",
+   "moral": "Ghuroor insaan ko le doobta hai",
+   "notes": "Show pride and the ground cracking; non-graphic.",
+   "status": "todo"
+  },
+  {
+   "id": "K017",
+   "slug": "bolne-wali-gaay",
+   "source": "Sahih Bukhari 3471",
+   "hadith_file": "auto/hadith/bukhari/3471.json",
+   "idea": "A man rides and beats a cow made for ploughing; the cow speaks: we were not created for this but for ploughing. A shepherd saves a sheep from a wolf; the wolf speaks. People said SubhanAllah; the Prophet (SAW) said he believes it.",
+   "moral": "Har cheez ko usi kaam mein lao jis ke liye bani hai; janwaron par zulm na karo",
+   "notes": "Abu Bakr and Umar (RA) are only mentioned in narration, NEVER shown.",
+   "status": "todo"
+  },
+  {
+   "id": "K018",
+   "slug": "rone-wala-khajoor-ka-tana",
+   "source": "Sahih Bukhari 3583/3584",
+   "hadith_file": "auto/hadith/bukhari/3583.json",
+   "idea": "SEERAT: The Prophet (SAW) used to stand by a date-palm trunk for the Friday khutba. When a minbar was made, the trunk cried like a child, until he came and put his hand on it and it calmed.",
+   "moral": "Mohabbat-e-Rasool (SAW): ek lakdi bhi judaai par ro di",
+   "notes": "SCENERY ONLY: no people at all, no hands, no silhouettes. Pictures: an old mosque of palm trunks and a palm-leaf roof, the trunk, a simple wooden minbar of three steps, dust in sunlight, date palms, Madinah sky. Narration close to the hadith text.",
+   "status": "todo"
+  }
+ ]
 }

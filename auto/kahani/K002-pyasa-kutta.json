@@ -1,0 +1,180 @@
+{
+  "id": "K002",
+  "slug": "pyasa-kutta",
+  "handle": "@mushtarieneki",
+  "voice": "khair",
+  "music": "calm",
+  "ref": "Sahih Bukhari 2363",
+  "setting": "ancient Middle-Eastern setting of long ago, people in simple old-time robes, turbans and head-scarves, mud-brick villages, desert, wells, camels, oil lamps",
+  "title": [
+    "Ek PYASE KUTTE ko paani",
+    "aur poori MAGHFIRAT"
+  ],
+  "yt_title": "Pyase Kutte Ko Paani Pilaya Aur Allah Ne Maaf Kar Diya | Sahih Bukhari 2363 | Sabaq Amoz Kahani",
+  "moral": "Har jaandar par reham mein ajr hai",
+  "characters": {
+    "musafir": "A lean traveller of long ago, about 40, sun-tanned face, short dark beard, kind tired eyes, dusty off-white turban, faded brown woollen robe tied with a rope belt, simple leather socks (khuff) on his feet"
+  },
+  "scenes": [
+    {
+      "text": "ایک پیاسا کتا… اور ایک چمڑے کا موزہ۔ اس چھوٹی سی نیکی پر اللہ نے ایک آدمی کو بخش دیا۔",
+      "roman": "Ek PYASA kutta… aur ek chamde ka moza. Is chhoti si neki par Allah ne ek aadmi ko BAKHSH diya.",
+      "hl": [
+        "pyasa",
+        "bakhsh"
+      ],
+      "img": "A thin exhausted stray dog lying beside an old stone well in a hot desert at midday, tongue out, a single worn leather sock lying on the well's edge, harsh sunlight, emotional mood."
+    },
+    {
+      "text": "رسول اللہ صلی اللہ علیہ وسلم نے ایک قصہ سنایا…",
+      "roman": "Rasool Allah (SAW) ne ek qissa sunaya…",
+      "hl": [
+        "qissa"
+      ],
+      "img": "Wide view of an empty ancient desert road winding between dunes and rocky hills at noon, heat haze shimmering, no people."
+    },
+    {
+      "text": "ایک آدمی راستے پر چلا جا رہا تھا۔ دھوپ تیز تھی، اور اسے سخت پیاس لگی۔",
+      "roman": "Ek aadmi raaste par chala ja raha tha. Dhoop tez thi, aur use SAKHT PYAAS lagi.",
+      "hl": [
+        "sakht",
+        "pyaas"
+      ],
+      "img": "The traveller walking alone on a dusty desert road under a blazing sun, wiping sweat from his forehead, lips dry, heat haze around him.",
+      "chars": [
+        "musafir"
+      ],
+      "sfx": "hot desert wind and slow footsteps on sand"
+    },
+    {
+      "text": "دور اسے ایک کنواں نظر آیا۔",
+      "roman": "Door use ek KUNWAN nazar aaya.",
+      "hl": [
+        "kunwan"
+      ],
+      "img": "The traveller stopping and looking with hope at an old round stone well in the distance beside a lone acacia tree, bright desert light.",
+      "chars": [
+        "musafir"
+      ]
+    },
+    {
+      "text": "وہ کنویں میں اترا، اور جی بھر کر پانی پیا۔",
+      "roman": "Woh kunwen mein utra, aur jee bhar kar PAANI piya.",
+      "hl": [
+        "paani"
+      ],
+      "img": "Inside a deep old stone well, the traveller standing on the rocky ledge near the dark water, scooping cool water to his mouth with both hands, light falling from the round opening above.",
+      "chars": [
+        "musafir"
+      ],
+      "sfx": "water splashing echoing inside a deep stone well"
+    },
+    {
+      "text": "باہر نکلا تو دیکھا… ایک کتا ہانپ رہا ہے، اور پیاس کے مارے کیچڑ چاٹ رہا ہے۔",
+      "roman": "Bahar nikla to dekha… ek kutta haanp raha hai, aur pyaas ke maare KEECHAD chaat raha hai.",
+      "hl": [
+        "keechad"
+      ],
+      "img": "A thin weak stray dog panting heavily and licking wet mud on the ground beside the stone well, ribs showing, sad eyes, hot sunlight.",
+      "sfx": "a dog panting heavily"
+    },
+    {
+      "text": "آدمی رک گیا۔ اس کا دل بھر آیا۔",
+      "roman": "Aadmi ruk gaya. Uska DIL bhar aaya.",
+      "hl": [
+        "dil"
+      ],
+      "img": "Emotional close-up of the traveller looking down at the suffering dog with deep pity, eyes softening, sunlight on his dusty face.",
+      "chars": [
+        "musafir"
+      ]
+    },
+    {
+      "text": "اس نے دل میں کہا: اسے بھی ویسی ہی پیاس لگی ہے، جیسی ابھی مجھے لگی ہوئی تھی۔",
+      "roman": "Usne dil mein kaha: Ise bhi WAISI HI pyaas lagi hai, jaisi abhi mujhe lagi hui thi.",
+      "hl": [
+        "waisi",
+        "hi"
+      ],
+      "img": "The traveller kneeling down near the panting dog beside the well, looking at it with compassion, the dog looking back with weak tired eyes.",
+      "chars": [
+        "musafir"
+      ]
+    },
+    {
+      "text": "وہ پھر کنویں میں اترا، اور اپنا چمڑے کا موزہ پانی سے بھر لیا۔",
+      "roman": "Woh phir kunwen mein utra, aur apna chamde ka MOZA paani se bhar liya.",
+      "hl": [
+        "moza"
+      ],
+      "img": "Inside the deep stone well, the traveller dipping his brown leather sock into the dark water and filling it, water dripping, light from above.",
+      "chars": [
+        "musafir"
+      ],
+      "sfx": "leather filling with water and drops echoing in a well"
+    },
+    {
+      "text": "موزہ منہ میں دبایا، اور دونوں ہاتھوں سے کنویں کی دیوار پکڑ کر اوپر چڑھا۔",
+      "roman": "Moza MUNH mein dabaya, aur dono haathon se kunwen ki deewar pakad kar upar chadha.",
+      "hl": [
+        "munh"
+      ],
+      "img": "The traveller climbing up the inside wall of the stone well with both hands gripping the rough stones, holding the water-filled leather sock in his teeth, straining with effort, light from the opening above.",
+      "chars": [
+        "musafir"
+      ]
+    },
+    {
+      "text": "اور اس پیاسے کتے کو پانی پلایا۔",
+      "roman": "Aur us pyase kutte ko PAANI pilaya.",
+      "hl": [
+        "paani"
+      ],
+      "img": "The traveller kneeling beside the stone well, gently pouring water from his leather sock into the mouth of the thirsty dog, the dog drinking eagerly, warm golden light.",
+      "chars": [
+        "musafir"
+      ],
+      "sfx": "a dog lapping water"
+    },
+    {
+      "text": "ایک چھوٹا سا کام تھا… مگر اللہ نے دیکھا۔",
+      "roman": "Ek chhota sa kaam tha… magar ALLAH ne dekha.",
+      "hl": [
+        "allah"
+      ],
+      "img": "Wide view of the lonely stone well and acacia tree in the vast empty desert at golden sunset, the dog resting peacefully in the shade, nobody else around, calm warm sky."
+    },
+    {
+      "text": "اللہ نے اس کے اس کام کو قبول کیا، اور اس کی مغفرت فرما دی۔",
+      "roman": "Allah ne uske is kaam ko qubool kiya, aur uski MAGHFIRAT farma di.",
+      "hl": [
+        "maghfirat"
+      ],
+      "img": "The traveller walking away along the desert road at sunset with a light peaceful step, the happy dog sitting by the well watching him go, golden glowing sky.",
+      "chars": [
+        "musafir"
+      ]
+    },
+    {
+      "text": "لوگوں نے پوچھا: یا رسول اللہ! کیا جانوروں پر بھی اجر ملے گا؟ فرمایا: ہر جاندار میں ثواب ہے۔",
+      "roman": "Logon ne poocha: Ya Rasool Allah! Kya janwaron par bhi ajr milega? Farmaya: HAR JAANDAR mein sawab hai.",
+      "hl": [
+        "har",
+        "jaandar"
+      ],
+      "img": "A peaceful ancient desert oasis at dusk with no people: a camel resting, a few sheep, birds drinking at a small pool under date palms, soft warm light."
+    },
+    {
+      "text": "ایک گھونٹ پانی بھی، اگر رحم سے دیا جائے، تو مغفرت کا سبب بن سکتا ہے۔ صحیح بخاری، دو ہزار تین سو تریسٹھ۔",
+      "roman": "Ek ghoont paani bhi, agar REHAM se diya jaye, to maghfirat ka sabab ban sakta hai. (Sahih Bukhari 2363)",
+      "hl": [
+        "reham"
+      ],
+      "img": "Close-up of a clay bowl of clean water placed in the shade beside an old wall, a small bird and a cat drinking from it together, soft morning light, peaceful."
+    }
+  ],
+  "outro": {
+    "text": "ایسی اور کہانیوں کے لیے، مشتری نیکی کو فالو کریں۔",
+    "roman": "Aisi aur kahaniyon ke liye, Mushtari Neki ko follow karein."
+  }
+}
