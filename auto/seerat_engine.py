@@ -52,6 +52,10 @@ def wrap(d, text, font, maxw):
     if cur: lines.append(cur)
     return lines
 
+def fit(d, text, size, maxw, minsize=34):
+    while size > minsize and d.textlength(text, font=P(size)) > maxw: size -= 2
+    return P(size)
+
 def pill(d, x, y, text, font, fg, right=False):
     tw = d.textlength(text, font=font)
     if right: x = x - tw - 36
@@ -64,13 +68,14 @@ def subtitles(lay, sc, t, speak):
     lens = np.cumsum([len(c) + 2 for c in cs]); lens = lens / lens[-1] * max(speak, .1)
     k = min(int(np.searchsorted(lens, t, side="right")), len(cs) - 1)
     pop = min(1, (t - (lens[k - 1] if k else 0)) / .12)
-    centered_words(d, 1490 + int(8 * (1 - pop)), cs[k], P(56), {h.lower() for h in sc.get("hl", [])})
+    centered_words(d, 1490 + int(8 * (1 - pop)), cs[k], fit(d, cs[k], 56, 980), {h.lower() for h in sc.get("hl", [])})
     fe = P(32)
     for i, l in enumerate(wrap(d, sc.get("en", ""), fe, 940)[:3]):
         d.text(((W - d.textlength(l, font=fe)) / 2, 1590 + i * 44), l, font=fe, fill=(215, 215, 222))
 
 def hook(lay, lines, a):
-    d = ImageDraw.Draw(lay, "RGBA"); f = P(70); lh = 92
+    d = ImageDraw.Draw(lay, "RGBA"); lh = 92
+    f = min((fit(d, l, 70, 900) for l in lines), key=lambda x: x.size)
     y0 = 520
     d.rounded_rectangle((50, y0 - 30, W - 50, y0 + lh * len(lines) + 10), 28, fill=(0, 0, 0, int(150 * a)))
     for i, l in enumerate(lines): centered_words(d, y0 + i * lh, l, f, set())
@@ -109,8 +114,8 @@ def render_scene(job):
             img = frame_base(src, .5 + .2 * p, k).filter(ImageFilter.GaussianBlur(30))
             img.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 175)))
             lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); dd = ImageDraw.Draw(lay)
-            C.ctext(lay, 700, "سیرت النبی ﷺ", C.F(96), fill=C.GOLD)
-            C.ctext(lay, 860, "مشتری نیکی", C.F(80), fill=WHITE)
+            C.ctext(lay, 560, "سیرت النبی ﷺ", C.F(90), fill=C.GOLD)
+            C.ctext(lay, 840, "مشتری نیکی", C.F(76), fill=WHITE)
             for j, (tx, f) in enumerate([(ep.get("handle", "@mushtarieneki"), P(44)), (sc.get("roman", ""), P(38)), (sc.get("en", ""), P(30))]):
                 for m, l in enumerate(wrap(dd, tx, f, 940)[:2]):
                     dd.text(((W - dd.textlength(l, font=f)) / 2, 1060 + j * 90 + m * 46), l, font=f, fill=WHITE if j < 2 else (210, 210, 218))
