@@ -1,25 +1,149 @@
 {
- "note": "Mushtari Neki daily Fajr moral story (Sabaq-amoz kahani), posted ~6 AM PKT since 2026-12-12, separate from the Qasas ul Anbiya series. ORIGINAL stories only (never copy another page's story or script). Ordinary people; never depict prophets, angels, the Prophet's family or companions; no invented hadith or Quran quotes. Pick the first idea with status todo; when fewer than 5 todo ideas are left, append 15 new original ideas in the same format (varied themes: dua, sabr, maa-baap, rizq-e-halal, sachai, maafi, shukr, hamsaya, yateem, izzat, waada, namaz, sadqa, ghuroor, tawakkul).",
- "stories": [
-  {"id": "K001", "slug": "chori-ki-roti", "idea": "A tandoor baker leaves a roti in a wall niche every Fajr; a hungry orphan steals it daily; when caught, the baker says he kept it for him: hunger is not theft. 25 years later the boy opens bakeries with a niche on every wall.", "moral": "Kisi ki izzat bacha kar madad karna sabse bari neki hai", "status": "rendered"},
-  {"id": "K002", "slug": "maa-ka-chashma", "idea": "A son keeps postponing new glasses for his mother because 'next month'; she quietly saves coins to buy him a phone for his job interview. He finds her coin tin with a note.", "moral": "Maa apni zaroorat hamesha aakhri rakhti hai", "status": "todo"},
-  {"id": "K003", "slug": "rickshaw-wale-ki-imandari", "idea": "A poor rickshaw driver finds a bag with lakhs at night, returns it at Fajr; the owner turns out to be the man who refused him a job years ago; the owner changes.", "moral": "Imandari ka badla der se sahi, milta zaroor hai", "status": "todo"},
-  {"id": "K004", "slug": "hamsaye-ki-deewar", "idea": "Two neighbours fight for years over a shared wall; one night a fire breaks out and the 'enemy' neighbour carries the other's child out first.", "moral": "Hamsaye ka haq deewar se bara hai", "status": "todo"},
-  {"id": "K005", "slug": "aakhri-sadqa", "idea": "A widow gives her last coins to a beggar boy at the mosque gate; the same day an unknown money order arrives; years later she learns the boy grew up and sent it.", "moral": "Sadqa kabhi maal kam nahi karta", "status": "todo"},
-  {"id": "K006", "slug": "ghuroor-ki-gaari", "idea": "A rich young man mocks a slow old cyclist on a village road; his expensive car breaks down at night in the rain and the same old man shelters him in his hut.", "moral": "Ghuroor ka sar hamesha neecha hota hai", "status": "todo"},
-  {"id": "K007", "slug": "abba-ki-ghari", "idea": "A father's old broken watch that he never let anyone repair; after his death the son learns it stopped at the exact minute the son was born.", "moral": "Baap ki mohabbat khamosh hoti hai", "status": "todo"},
-  {"id": "K008", "slug": "fajr-ka-alarm", "idea": "A lazy student keeps missing Fajr; his little sister secretly sets her own alarm daily to wake him, until one day she is ill and he wakes on his own to pray for her.", "moral": "Jo dusron ke liye jaagta hai, Allah uske liye raasta kholta hai", "status": "todo"},
-  {"id": "K009", "slug": "tooti-chappal", "idea": "A schoolboy is teased for his broken slipper; the teacher quietly swaps her new pair with his; decades later he becomes a principal who keeps a box of shoes for poor students.", "moral": "Chhoti si neki ek zindagi badal deti hai", "status": "todo"},
-  {"id": "K010", "slug": "waada", "idea": "A shopkeeper promises an old customer to keep his favourite biscuit packet every Friday; the old man stops coming; the shopkeeper keeps the packet for months and finally visits him in hospital.", "moral": "Waada nibhana momin ki pehchaan hai", "status": "todo"},
-  {"id": "K011", "slug": "maafi-ka-khat", "idea": "Two brothers stop speaking over land for 20 years; one writes a letter of apology but never sends it; his son finds and delivers it at the other's bedside.", "moral": "Maafi maangne wala chhota nahi hota", "status": "todo"},
-  {"id": "K012", "slug": "shukr-ki-thaali", "idea": "A complaining office worker eats lunch next to a labourer who thanks Allah over dry roti and onion; the worker's view of his own life changes.", "moral": "Shukr karne wale ka rizq barhta hai", "status": "todo"},
-  {"id": "K013", "slug": "yateem-ka-eid-joda", "idea": "An orphan pretends he does not like new clothes for Eid so his widowed mother won't worry; a tailor overhears and stitches him a suit from leftover cloth.", "moral": "Yateem ke sar par haath rakhna jannat ka raasta hai", "status": "todo"},
-  {"id": "K014", "slug": "sach-ki-qeemat", "idea": "A boy breaks a shop window with his cricket ball and runs; at Fajr he returns with his piggy bank to confess; the owner makes him his apprentice.", "moral": "Sach bolne mein dar lagta hai, magar sukoon bhi usi mein hai", "status": "todo"},
-  {"id": "K015", "slug": "tawakkul-ki-kashti", "idea": "A poor fisherman's boat is damaged before the season; he prays at Fajr and goes to the shore anyway; villagers he once helped arrive with wood and tools.", "moral": "Jo Allah par bharosa kare, Allah uske liye kaafi hai", "status": "todo"},
-  {"id": "K016", "slug": "dadi-ki-dua", "idea": "A young man ignores his grandmother's calls; in a job interview he freezes, then remembers her habit of reciting a dua for him every Fajr and calms down; he rushes home with sweets.", "moral": "Buzurgon ki dua sab se bara sahara hai", "status": "todo"},
-  {"id": "K017", "slug": "doctor-ki-fees", "idea": "A village doctor never takes fees from the poor; when his clinic is about to close, a long line of former patients arrives with small gifts that add up to the rent.", "moral": "Neki laut kar aati hai", "status": "todo"},
-  {"id": "K018", "slug": "halal-ki-chai", "idea": "A tea seller refuses easy money for letting a smuggler use his stall; his business stays small but his children grow up honest and successful.", "moral": "Rizq-e-halal mein barkat hoti hai", "status": "todo"},
-  {"id": "K019", "slug": "khamosh-ustad", "idea": "A strict school watchman is feared by boys; they learn he has been quietly paying the fees of three poor students for years.", "moral": "Asli neki chhupa kar ki jati hai", "status": "todo"},
-  {"id": "K020", "slug": "beti-ka-bastaa", "idea": "A labourer father carries his daughter's school bag every day across a river; when she becomes a teacher she builds a bridge fund for the village.", "moral": "Beti rehmat hai, bojh nahi", "status": "todo"}
- ]
+  "note": "Mushtari Neki daily Fajr moral story (Sabaq-amoz kahani), posted ~6 AM PKT since 2026-12-12, separate from the Qasas ul Anbiya series. ORIGINAL stories only (never copy another page's story or script). Ordinary people; never depict prophets, angels, the Prophet's family or companions; no invented hadith or Quran quotes. Pick the first idea with status todo; when fewer than 5 todo ideas are left, append 15 new original ideas in the same format (varied themes: dua, sabr, maa-baap, rizq-e-halal, sachai, maafi, shukr, hamsaya, yateem, izzat, waada, namaz, sadqa, ghuroor, tawakkul).",
+  "stories": [
+    {
+      "id": "K001",
+      "slug": "chori-ki-roti",
+      "idea": "A tandoor baker leaves a roti in a wall niche every Fajr; a hungry orphan steals it daily; when caught, the baker says he kept it for him: hunger is not theft. 25 years later the boy opens bakeries with a niche on every wall.",
+      "moral": "Kisi ki izzat bacha kar madad karna sabse bari neki hai",
+      "status": "posted",
+      "posted": "2026-12-12",
+      "ig_media": "17996628615073192",
+      "youtube": "https://www.youtube.com/watch?v=ZDI0wG2m3So",
+      "fb": "reel posted (create_reel 1531020293434977)"
+    },
+    {
+      "id": "K002",
+      "slug": "maa-ka-chashma",
+      "idea": "A son keeps postponing new glasses for his mother because 'next month'; she quietly saves coins to buy him a phone for his job interview. He finds her coin tin with a note.",
+      "moral": "Maa apni zaroorat hamesha aakhri rakhti hai",
+      "status": "todo"
+    },
+    {
+      "id": "K003",
+      "slug": "rickshaw-wale-ki-imandari",
+      "idea": "A poor rickshaw driver finds a bag with lakhs at night, returns it at Fajr; the owner turns out to be the man who refused him a job years ago; the owner changes.",
+      "moral": "Imandari ka badla der se sahi, milta zaroor hai",
+      "status": "todo"
+    },
+    {
+      "id": "K004",
+      "slug": "hamsaye-ki-deewar",
+      "idea": "Two neighbours fight for years over a shared wall; one night a fire breaks out and the 'enemy' neighbour carries the other's child out first.",
+      "moral": "Hamsaye ka haq deewar se bara hai",
+      "status": "todo"
+    },
+    {
+      "id": "K005",
+      "slug": "aakhri-sadqa",
+      "idea": "A widow gives her last coins to a beggar boy at the mosque gate; the same day an unknown money order arrives; years later she learns the boy grew up and sent it.",
+      "moral": "Sadqa kabhi maal kam nahi karta",
+      "status": "todo"
+    },
+    {
+      "id": "K006",
+      "slug": "ghuroor-ki-gaari",
+      "idea": "A rich young man mocks a slow old cyclist on a village road; his expensive car breaks down at night in the rain and the same old man shelters him in his hut.",
+      "moral": "Ghuroor ka sar hamesha neecha hota hai",
+      "status": "todo"
+    },
+    {
+      "id": "K007",
+      "slug": "abba-ki-ghari",
+      "idea": "A father's old broken watch that he never let anyone repair; after his death the son learns it stopped at the exact minute the son was born.",
+      "moral": "Baap ki mohabbat khamosh hoti hai",
+      "status": "todo"
+    },
+    {
+      "id": "K008",
+      "slug": "fajr-ka-alarm",
+      "idea": "A lazy student keeps missing Fajr; his little sister secretly sets her own alarm daily to wake him, until one day she is ill and he wakes on his own to pray for her.",
+      "moral": "Jo dusron ke liye jaagta hai, Allah uske liye raasta kholta hai",
+      "status": "todo"
+    },
+    {
+      "id": "K009",
+      "slug": "tooti-chappal",
+      "idea": "A schoolboy is teased for his broken slipper; the teacher quietly swaps her new pair with his; decades later he becomes a principal who keeps a box of shoes for poor students.",
+      "moral": "Chhoti si neki ek zindagi badal deti hai",
+      "status": "todo"
+    },
+    {
+      "id": "K010",
+      "slug": "waada",
+      "idea": "A shopkeeper promises an old customer to keep his favourite biscuit packet every Friday; the old man stops coming; the shopkeeper keeps the packet for months and finally visits him in hospital.",
+      "moral": "Waada nibhana momin ki pehchaan hai",
+      "status": "todo"
+    },
+    {
+      "id": "K011",
+      "slug": "maafi-ka-khat",
+      "idea": "Two brothers stop speaking over land for 20 years; one writes a letter of apology but never sends it; his son finds and delivers it at the other's bedside.",
+      "moral": "Maafi maangne wala chhota nahi hota",
+      "status": "todo"
+    },
+    {
+      "id": "K012",
+      "slug": "shukr-ki-thaali",
+      "idea": "A complaining office worker eats lunch next to a labourer who thanks Allah over dry roti and onion; the worker's view of his own life changes.",
+      "moral": "Shukr karne wale ka rizq barhta hai",
+      "status": "todo"
+    },
+    {
+      "id": "K013",
+      "slug": "yateem-ka-eid-joda",
+      "idea": "An orphan pretends he does not like new clothes for Eid so his widowed mother won't worry; a tailor overhears and stitches him a suit from leftover cloth.",
+      "moral": "Yateem ke sar par haath rakhna jannat ka raasta hai",
+      "status": "todo"
+    },
+    {
+      "id": "K014",
+      "slug": "sach-ki-qeemat",
+      "idea": "A boy breaks a shop window with his cricket ball and runs; at Fajr he returns with his piggy bank to confess; the owner makes him his apprentice.",
+      "moral": "Sach bolne mein dar lagta hai, magar sukoon bhi usi mein hai",
+      "status": "todo"
+    },
+    {
+      "id": "K015",
+      "slug": "tawakkul-ki-kashti",
+      "idea": "A poor fisherman's boat is damaged before the season; he prays at Fajr and goes to the shore anyway; villagers he once helped arrive with wood and tools.",
+      "moral": "Jo Allah par bharosa kare, Allah uske liye kaafi hai",
+      "status": "todo"
+    },
+    {
+      "id": "K016",
+      "slug": "dadi-ki-dua",
+      "idea": "A young man ignores his grandmother's calls; in a job interview he freezes, then remembers her habit of reciting a dua for him every Fajr and calms down; he rushes home with sweets.",
+      "moral": "Buzurgon ki dua sab se bara sahara hai",
+      "status": "todo"
+    },
+    {
+      "id": "K017",
+      "slug": "doctor-ki-fees",
+      "idea": "A village doctor never takes fees from the poor; when his clinic is about to close, a long line of former patients arrives with small gifts that add up to the rent.",
+      "moral": "Neki laut kar aati hai",
+      "status": "todo"
+    },
+    {
+      "id": "K018",
+      "slug": "halal-ki-chai",
+      "idea": "A tea seller refuses easy money for letting a smuggler use his stall; his business stays small but his children grow up honest and successful.",
+      "moral": "Rizq-e-halal mein barkat hoti hai",
+      "status": "todo"
+    },
+    {
+      "id": "K019",
+      "slug": "khamosh-ustad",
+      "idea": "A strict school watchman is feared by boys; they learn he has been quietly paying the fees of three poor students for years.",
+      "moral": "Asli neki chhupa kar ki jati hai",
+      "status": "todo"
+    },
+    {
+      "id": "K020",
+      "slug": "beti-ka-bastaa",
+      "idea": "A labourer father carries his daughter's school bag every day across a river; when she becomes a teacher she builds a bridge fund for the village.",
+      "moral": "Beti rehmat hai, bojh nahi",
+      "status": "todo"
+    }
+  ]
 }
