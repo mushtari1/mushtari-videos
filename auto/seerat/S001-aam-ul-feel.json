@@ -1,0 +1,196 @@
+{
+  "id": "S001",
+  "part": "1",
+  "slug": "aam-ul-feel",
+  "handle": "@mushtarieneki",
+  "voice": "amjid",
+  "music": "suspense",
+  "hook": [
+    "Jab HAATHI ne",
+    "KAABA ki taraf qadam na barhaya"
+  ],
+  "place": "MAKKAH · c. 570 CE",
+  "yt_title": "Aam-ul-Feel: Abraha Ka Lashkar Aur Haathi | Seerat-un-Nabi ﷺ Part 1",
+  "sources": [
+    "Quran, Surah Al-Feel 105:1-5",
+    "Sahih Bukhari 2434 (Urdu: Allah ne haathiyon ke lashkar ko Makkah se rok diya)",
+    "Seerat Ibn Hisham (Ibn Ishaq): Abraha, al-Qullays, Abdul Muttalib ke oont, haathi ka baith jana",
+    "Sahih Muslim 1162: Peer ke din wiladat"
+  ],
+  "scenes": [
+    {
+      "text": "ایک عظیم لشکر… آگے آگے ایک ہاتھی… اور نشانہ تھا، کعبہ۔",
+      "roman": "Ek azeem lashkar… aage aage ek haathi… aur nishana tha, Kaaba.",
+      "en": "A mighty army… an elephant at its head… and its target was the Kaaba.",
+      "hl": [
+        "haathi",
+        "kaaba"
+      ],
+      "img": "A vast army of tiny dark silhouettes marching across a desert at dawn, a huge elephant silhouette leading them, distant mountains, a deep orange and violet gradient sky.",
+      "place": "ARABIA · c. 570 CE",
+      "sfx": "distant elephant trumpet, low wind, marching army far away"
+    },
+    {
+      "text": "یہ واقعہ ہے عام الفیل کا… جس پر قرآن نے سورۃ الفیل نازل کی۔",
+      "roman": "Yeh waqia hai Aam-ul-Feel ka… jis par Quran ne Surah Al-Feel nazil ki.",
+      "en": "This is the Year of the Elephant… about which the Quran revealed Surah Al-Fil.",
+      "hl": [
+        "aam-ul-feel",
+        "surah"
+      ],
+      "img": "The silhouette of the Kaaba in the quiet valley of Makkah surrounded by dark rocky mountains, a calm dusky rose and orange sky, a few stars appearing, no people."
+    },
+    {
+      "text": "اُس وقت یمن پر حبشہ کا حاکم تھا: ابرہہ۔",
+      "roman": "Us waqt Yaman par Habsha ka haakim tha: Abraha.",
+      "en": "Yemen was then ruled by an Abyssinian governor: Abraha.",
+      "hl": [
+        "abraha"
+      ],
+      "img": "An ancient Yemeni city of tall mud-brick tower houses in dark silhouette against a hazy golden sky, mountains behind.",
+      "place": "SANA'A, YEMEN"
+    },
+    {
+      "text": "اُس نے صنعاء میں عالیشان گرجا بنوایا، تاکہ عرب کعبہ چھوڑ کر وہاں آئیں۔",
+      "roman": "Usne San'a mein aalishan girja banwaya, taake Arab Kaaba chhod kar wahan aayein.",
+      "en": "He built a grand church in Sana'a so the Arabs would leave the Kaaba and come there.",
+      "hl": [
+        "girja"
+      ],
+      "img": "A grand ornate ancient church building with domes and tall arches in dark silhouette, lit by a glowing amber sky, tiny silhouettes of workers far below.",
+      "place": "SANA'A, YEMEN"
+    },
+    {
+      "text": "مگر عرب کعبہ سے جُڑے رہے… اور ابرہہ کا غصہ بھڑک اُٹھا۔",
+      "roman": "Magar Arab Kaaba se jude rahe… aur Abraha ka ghussa bhadak utha.",
+      "en": "But the Arabs stayed devoted to the Kaaba… and Abraha's anger flared.",
+      "hl": [
+        "ghussa"
+      ],
+      "img": "A dark royal palace silhouette under a stormy deep red sky with lightning in the distance, ominous mood, no people visible.",
+      "place": "SANA'A, YEMEN"
+    },
+    {
+      "text": "وہ ایک بڑا لشکر لے کر مکہ کی طرف چل پڑا۔",
+      "roman": "Woh ek bara lashkar le kar Makkah ki taraf chal pada.",
+      "en": "He set out for Makkah with a great army.",
+      "hl": [
+        "lashkar",
+        "makkah"
+      ],
+      "img": "A long column of a marching army as tiny silhouettes winding through desert mountains, a large elephant silhouette at the front, dust clouds, warm orange haze.",
+      "place": "ROAD TO MAKKAH",
+      "sfx": "heavy elephant footsteps and a marching army in the desert"
+    },
+    {
+      "text": "مکہ کے قریب، اُس کے سپاہیوں نے لوگوں کے اونٹ چھین لیے۔",
+      "roman": "Makkah ke qareeb, uske sipahiyon ne logon ke oont chheen liye.",
+      "en": "Near Makkah, his soldiers seized the people's camels.",
+      "hl": [
+        "oont"
+      ],
+      "img": "A herd of camels in dark silhouette being driven away across a valley by tiny soldier silhouettes on horseback, dusty sunset sky.",
+      "place": "OUTSIDE MAKKAH"
+    },
+    {
+      "text": "سیرت کی روایت ہے کہ عبدالمطلب نے کہا: میں اونٹوں کا مالک ہوں… اور اس گھر کا رب، خود اس کی حفاظت کرے گا۔",
+      "roman": "Seerat ki riwayat hai ke Abdul Muttalib ne kaha: main oonton ka maalik hoon… aur is Ghar ka Rab, khud iski hifazat karega.",
+      "en": "Seerah records Abdul Muttalib saying: I own the camels… and the Lord of this House will protect it.",
+      "hl": [
+        "rab",
+        "hifazat"
+      ],
+      "img": "The Kaaba in silhouette at the centre of the empty Makkah valley under a vast calm starry night sky, a soft light on the horizon, no people at all.",
+      "place": "MAKKAH"
+    },
+    {
+      "text": "مکہ والے پہاڑوں پر چلے گئے، اور کعبہ اللہ کے سپرد کر دیا۔",
+      "roman": "Makkah wale pahaaron par chale gaye, aur Kaaba Allah ke supurd kar diya.",
+      "en": "The people of Makkah went up the mountains and left the Kaaba to Allah.",
+      "hl": [
+        "allah"
+      ],
+      "img": "Tiny anonymous crowd silhouettes climbing a dark mountain path at dusk, the Makkah valley below with the small Kaaba silhouette, violet sky.",
+      "place": "MAKKAH"
+    },
+    {
+      "text": "صبح لشکر بڑھا… مگر ہاتھی مکہ کی طرف رُخ کرتے ہی بیٹھ گیا۔",
+      "roman": "Subah lashkar barha… magar haathi Makkah ki taraf rukh karte hi baith gaya.",
+      "en": "At dawn the army moved… but the elephant knelt as soon as it faced Makkah.",
+      "hl": [
+        "haathi",
+        "baithna"
+      ],
+      "img": "A huge elephant silhouette kneeling down on the desert ground at dawn, tiny soldier silhouettes around it pulling and pushing, pale gold sky.",
+      "place": "OUTSIDE MAKKAH",
+      "sfx": "an elephant groaning, soldiers shouting far away"
+    },
+    {
+      "text": "وہ دوسری سمتوں میں چلتا… مگر مکہ کی طرف ایک قدم نہ بڑھاتا۔",
+      "roman": "Woh doosri simton mein chalta… magar Makkah ki taraf ek qadam na barhata.",
+      "en": "It would walk other ways… but not one step towards Makkah.",
+      "hl": [
+        "qadam"
+      ],
+      "img": "The elephant silhouette standing firm and refusing to move while tiny soldier silhouettes strain with ropes, dust in the air, dramatic orange sky.",
+      "place": "OUTSIDE MAKKAH"
+    },
+    {
+      "text": "پھر آسمان پرندوں کے جھنڈوں سے بھر گیا… اُن کے پاس کنکر کی پتھریاں تھیں۔",
+      "roman": "Phir aasman parindon ke jhundon se bhar gaya… unke paas kankar ki pathriyan thin.",
+      "en": "Then the sky filled with flocks of birds… carrying stones of baked clay.",
+      "hl": [
+        "parindon"
+      ],
+      "img": "Countless small bird silhouettes filling a vast dramatic sky in great flocks over the desert, the army tiny below, glowing amber and grey clouds.",
+      "place": "OUTSIDE MAKKAH",
+      "sfx": "a huge flock of birds wings flapping overhead"
+    },
+    {
+      "text": "پتھریاں برسیں… اور لشکر، کھائے ہوئے بھوسے کی طرح ہو گیا۔",
+      "roman": "Pathriyan barsin… aur lashkar, khaaye hue bhoose ki tarah ho gaya.",
+      "en": "The stones rained down… and the army became like eaten straw.",
+      "hl": [
+        "bhoose"
+      ],
+      "img": "Small dark specks falling like rain from bird flocks onto a scattered fleeing army of tiny silhouettes, dust and haze, dark dramatic sky, no blood, no gore.",
+      "place": "SURAH AL-FEEL 105:3-5"
+    },
+    {
+      "text": "صحیح بخاری میں ہے: اللہ نے ہاتھیوں کے لشکر کو مکہ سے روک دیا۔",
+      "roman": "Sahih Bukhari mein hai: Allah ne haathiyon ke lashkar ko Makkah se rok diya.",
+      "en": "Sahih al-Bukhari: Allah held back the army of the elephants from Makkah.",
+      "hl": [
+        "bukhari"
+      ],
+      "img": "The Kaaba silhouette standing calm and untouched in the Makkah valley at sunrise, soft golden light, birds flying away into the distance, no people.",
+      "place": "SAHIH BUKHARI 2434"
+    },
+    {
+      "text": "پیغام صاف ہے: غرور اور سازش کا انجام، رُسوائی ہے۔",
+      "roman": "Paigham saaf hai: ghuroor aur saazish ka anjaam, ruswai hai.",
+      "en": "The message is clear: arrogance and plotting end in disgrace.",
+      "hl": [
+        "ghuroor",
+        "ruswai"
+      ],
+      "img": "A broken abandoned spear and a fallen banner in dark silhouette half buried in desert sand, a calm pastel dawn sky behind, no people.",
+      "place": "MAKKAH · c. 570 CE"
+    },
+    {
+      "text": "اور مشہور قول کے مطابق، اِسی سال مکہ میں وہ مبارک ولادت ہوئی… جس نے دنیا بدل دی۔",
+      "roman": "Aur mashhoor qaul ke mutabiq, isi saal Makkah mein woh mubarak wiladat hui… jis ne duniya badal di.",
+      "en": "And by the well-known view, in this very year a blessed birth took place in Makkah… that changed the world.",
+      "hl": [
+        "wiladat"
+      ],
+      "img": "The quiet Makkah valley at the first light of dawn, a single bright star above the mountains, soft peaceful light spreading over the houses, no people.",
+      "place": "MAKKAH · c. 570 CE"
+    }
+  ],
+  "outro": {
+    "text": "آگے کیا ہوا؟ کل فجر میں، پارٹ ٹو۔ مشتری نیکی کو فالو کریں۔",
+    "roman": "Aage kya hua? Kal Fajr mein, Part 2.",
+    "en": "What happened next? Part 2 tomorrow at Fajr. Follow Mushtari Neki."
+  }
+}

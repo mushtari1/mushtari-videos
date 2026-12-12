@@ -46,9 +46,9 @@ DEJ = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 XI = "https://api.elevenlabs.io"
 GEM = "https://generativelanguage.googleapis.com/v1beta/models"
 VOICES = {  # ElevenLabs shared Urdu narrators
-    "khair": "xAaocai1XIj9cSNrfd96",    # Khair Muhammad - mature, emotional storyteller (DEFAULT on all pages, user's choice 2026-12-12)
+    "khair": "xAaocai1XIj9cSNrfd96",    # Khair Muhammad - mature, emotional storyteller (was default 2026-12-12)
     "kamran": "GnmcdQ5D9NktfEwK2h3j",   # Kamran M - dramatic & suspenseful
-    "amjid": "vH5LP38dcYJ3CIbC2rKX",    # Amjid - documentary narrator
+    "amjid": "vH5LP38dcYJ3CIbC2rKX",    # Amjid - Urdu documentary narrator: DEFAULT on ALL pages since 2026-12-12 (user's reference video, 10/10 match)
     "farooq": "EOVWRw7W6a4APRVJCVFC",   # Farooq Naeem - calm, deep (Mushtari Wafa shayari)
     "ahmad": "3T5Zbv3ekfwIvj6wyRNC",    # Ahmad - warm & professional (Mushtari Trader)
     "saira": "hA0RyxVmITMttngSpcOF",    # Saira - poetic female storyteller
@@ -358,7 +358,7 @@ def main(epf, outf):
     if len([s for s in ep["scenes"] if s.get("veo")]) > MAX_VEO: log(f"NOTE: only the first {MAX_VEO} 'veo' scenes are animated (credit rule)")
 
     # 1. voice (drives timing)
-    for k, (_, s) in enumerate(items): voice(s["text"], os.path.join(wd, f"v{k}.mp3"), ep.get("voice", "khair"), speed=1.15)
+    for k, (_, s) in enumerate(items): voice(s["text"], os.path.join(wd, f"v{k}.mp3"), ep.get("voice", "amjid"), speed=1.15)
     vfiles = fit_voices([os.path.join(wd, f"v{k}.mp3") for k in range(len(items))], 86.5, GAP)
     durs = [dur(f) + GAP for f in vfiles]
     total = sum(durs); log(f"narration {total:.1f}s")

@@ -1,0 +1,325 @@
+{
+  "note": "Seerat-un-Nabi (SAW) series for the Fajr slot (user's choice 2026-12-12, from a reference reel; replaces the Fajr Bukhari kahani, which is paused). One part per day in this order. Sources: Quran, Sahih Bukhari/Muslim (check the text: auto/hadith/bukhari or the hadith-api files) and mainstream seerat books (Seerat Ibn Hisham, Ar-Raheeq al-Makhtum). Say 'seerat ki riwayat hai' for history that is only in seerat books; mention ikhtilaf on dates. No weak or invented stories. NEVER depict Rasool Allah (SAW), any prophet, angel, the Prophet's family or the Sahaba in any form. When fewer than 5 todo remain, append the next events of the seerah in order (Badr, Uhud, Khandaq, Hudaybiyah, Fath Makkah, Hajjatul Wida, Wafat).",
+  "episodes": [
+    {
+      "id": "S001",
+      "part": "1",
+      "slug": "aam-ul-feel",
+      "title": "Aam-ul-Feel: Abraha ka lashkar aur haathi",
+      "place": "MAKKAH · c. 570 CE",
+      "sources": [
+        "Quran 105:1-5",
+        "Sahih Bukhari 2434",
+        "Seerat Ibn Hisham"
+      ],
+      "notes": "Rendered 2026-12-12; post at Fajr 2026-12-13.",
+      "status": "rendered"
+    },
+    {
+      "id": "S002",
+      "part": "2",
+      "slug": "wiladat",
+      "title": "Wiladat-e-Mustafa (SAW): Peer ka din, walid Abdullah ki wafat pehle hi",
+      "place": "MAKKAH · c. 570 CE",
+      "sources": [
+        "Sahih Muslim 1162 (Peer ke din wiladat)",
+        "Seerat Ibn Hisham / Ar-Raheeq al-Makhtum (Abdullah ki wafat, naam Muhammad)"
+      ],
+      "notes": "Date: mention ikhtilaf (9 or 12 Rabi ul Awwal). No miracles from weak reports (no palace-of-Kisra stories). Scenery only: Makkah at dawn, a house with a lamp.",
+      "status": "todo"
+    },
+    {
+      "id": "S003",
+      "part": "3",
+      "slug": "bani-saad",
+      "title": "Bani Saad ke sehra mein: Halima Sadia ke ghar barkat",
+      "place": "BANI SAAD DESERT",
+      "sources": [
+        "Seerat Ibn Hisham (Halima's account)",
+        "Sahih Muslim 162 (Shaqq-e-Sadr in childhood)"
+      ],
+      "notes": "Shaqq-e-Sadr: narrate only from Muslim 162; NEVER show angels or the child. Pictures: tents, goats, a thin she-camel growing strong.",
+      "status": "todo"
+    },
+    {
+      "id": "S004",
+      "part": "4",
+      "slug": "amina-ki-wafat",
+      "title": "Abwa ka safar: walida ki wafat, phir dada aur chacha ki kafalat",
+      "place": "ABWA · c. 576 CE",
+      "sources": [
+        "Seerat Ibn Hisham",
+        "Ar-Raheeq al-Makhtum"
+      ],
+      "notes": "Family never shown: only a lone grave on a road, camels, a desert dusk.",
+      "status": "todo"
+    },
+    {
+      "id": "S005",
+      "part": "5",
+      "slug": "bakriyan",
+      "title": "Makkah ki pahariyon par bakriyan charana",
+      "place": "MAKKAH",
+      "sources": [
+        "Sahih Bukhari 2262"
+      ],
+      "notes": "Lesson from the hadith itself: every prophet shepherded sheep.",
+      "status": "todo"
+    },
+    {
+      "id": "S006",
+      "part": "6",
+      "slug": "hilf-ul-fudul",
+      "title": "Hilf-ul-Fudul: mazloom ke haq mein ek muahida",
+      "place": "MAKKAH · c. 590 CE",
+      "sources": [
+        "Seerat Ibn Hisham",
+        "Musnad Ahmad 1655 (the Prophet's praise of the pact)"
+      ],
+      "notes": "Check the Ahmad narration grading before quoting it; if unsure, say only what seerat books record.",
+      "status": "todo"
+    },
+    {
+      "id": "S007",
+      "part": "7",
+      "slug": "al-ameen",
+      "title": "Al-Ameen: tijarat aur imandari",
+      "place": "MAKKAH · SHAAM ROAD",
+      "sources": [
+        "Seerat Ibn Hisham",
+        "Ar-Raheeq al-Makhtum"
+      ],
+      "notes": "Trade journey for Khadija (RA): she is never shown; caravans and goods only.",
+      "status": "todo"
+    },
+    {
+      "id": "S008",
+      "part": "8",
+      "slug": "nikah-khadija",
+      "title": "Hazrat Khadija (RA) se nikah",
+      "place": "MAKKAH · c. 595 CE",
+      "sources": [
+        "Seerat Ibn Hisham",
+        "Sahih Bukhari 3818 (her virtues)"
+      ],
+      "notes": "Ummul Momineen never shown in any form; scenery only.",
+      "status": "todo"
+    },
+    {
+      "id": "S009",
+      "part": "9",
+      "slug": "hajr-e-aswad",
+      "title": "Kaaba ki tameer aur Hajr-e-Aswad ka faisla",
+      "place": "MAKKAH · c. 605 CE",
+      "sources": [
+        "Seerat Ibn Hisham",
+        "Sahih Bukhari 1582-1584 (rebuilding of the Kaaba)"
+      ],
+      "notes": "Show the Kaaba under construction and tribal chiefs as tiny anonymous silhouettes; the Prophet (SAW) never shown.",
+      "status": "todo"
+    },
+    {
+      "id": "S010",
+      "part": "10",
+      "slug": "ghar-e-hira",
+      "title": "Ghar-e-Hira: tanhai aur ibadat",
+      "place": "JABAL AN-NOOR · c. 610 CE",
+      "sources": [
+        "Sahih Bukhari 3"
+      ],
+      "notes": "Cave mouth from outside only, night sky; never a figure inside.",
+      "status": "todo"
+    },
+    {
+      "id": "S011",
+      "part": "11",
+      "slug": "pehli-wahi",
+      "title": "Pehli wahi: Iqra",
+      "place": "GHAR-E-HIRA · 610 CE",
+      "sources": [
+        "Sahih Bukhari 3",
+        "Quran 96:1-5"
+      ],
+      "notes": "Angel Jibreel (AS) NEVER shown (no light-being); narrate the hadith closely.",
+      "status": "todo"
+    },
+    {
+      "id": "S012",
+      "part": "12",
+      "slug": "waraqa",
+      "title": "Hazrat Khadija (RA) ki tasalli aur Waraqa bin Nawfal",
+      "place": "MAKKAH · 610 CE",
+      "sources": [
+        "Sahih Bukhari 3"
+      ],
+      "notes": "Her words of comfort are in Bukhari 3; quote meaning faithfully.",
+      "status": "todo"
+    },
+    {
+      "id": "S013",
+      "part": "13",
+      "slug": "khufiya-dawat",
+      "title": "Teen saal ki khufiya dawat aur pehle Musalman",
+      "place": "MAKKAH · 610-613 CE",
+      "sources": [
+        "Seerat Ibn Hisham",
+        "Ar-Raheeq al-Makhtum"
+      ],
+      "notes": "Sahaba never shown.",
+      "status": "todo"
+    },
+    {
+      "id": "S014",
+      "part": "14",
+      "slug": "koh-e-safa",
+      "title": "Koh-e-Safa ki pukaar",
+      "place": "MAKKAH · c. 613 CE",
+      "sources": [
+        "Sahih Bukhari 4770",
+        "Quran 26:214, Surah Al-Masad"
+      ],
+      "notes": "Crowd as tiny silhouettes at the foot of Safa; the hill top empty, light only.",
+      "status": "todo"
+    },
+    {
+      "id": "S015",
+      "part": "15",
+      "slug": "zulm-o-sitam",
+      "title": "Quraysh ka zulm aur sabr",
+      "place": "MAKKAH",
+      "sources": [
+        "Seerat Ibn Hisham",
+        "Sahih Bukhari 3852 (Khabbab's complaint)"
+      ],
+      "notes": "No violence shown; hot sand, chains, rocks as symbols only.",
+      "status": "todo"
+    },
+    {
+      "id": "S016",
+      "part": "16",
+      "slug": "habsha",
+      "title": "Habsha ki hijrat aur Najashi ka darbar",
+      "place": "AKSUM, ABYSSINIA · c. 615 CE",
+      "sources": [
+        "Seerat Ibn Hisham (Jafar's speech, Musnad Ahmad 1740)",
+        "Sahih Bukhari 3877 (Najashi)"
+      ],
+      "notes": "Najashi's court as architecture and tiny anonymous silhouettes.",
+      "status": "todo"
+    },
+    {
+      "id": "S017",
+      "part": "17",
+      "slug": "hamza-umar",
+      "title": "Hazrat Hamza (RA) aur Hazrat Umar (RA) ka Islam",
+      "place": "MAKKAH · c. 616 CE",
+      "sources": [
+        "Seerat Ibn Hisham",
+        "Sahih Bukhari 3863-3865"
+      ],
+      "notes": "Companions never shown.",
+      "status": "todo"
+    },
+    {
+      "id": "S018",
+      "part": "18",
+      "slug": "shib-e-abi-talib",
+      "title": "Shib-e-Abi Talib: teen saal ka boycott",
+      "place": "MAKKAH · 616-619 CE",
+      "sources": [
+        "Seerat Ibn Hisham",
+        "Sahih Bukhari 1590 (the pact of boycott)"
+      ],
+      "notes": "",
+      "status": "todo"
+    },
+    {
+      "id": "S019",
+      "part": "19",
+      "slug": "aam-ul-huzn",
+      "title": "Aam-ul-Huzn: gham ka saal",
+      "place": "MAKKAH · 619 CE",
+      "sources": [
+        "Seerat Ibn Hisham",
+        "Sahih Bukhari 3884 (Abu Talib)"
+      ],
+      "notes": "",
+      "status": "todo"
+    },
+    {
+      "id": "S020",
+      "part": "20",
+      "slug": "taif",
+      "title": "Taif ka safar",
+      "place": "TAIF · 619 CE",
+      "sources": [
+        "Sahih Bukhari 3231"
+      ],
+      "notes": "The angel of the mountains is NEVER shown; narrate his words only over mountain scenery.",
+      "status": "todo"
+    },
+    {
+      "id": "S021",
+      "part": "21",
+      "slug": "isra-miraj",
+      "title": "Isra o Miraj",
+      "place": "MAKKAH → BAYT AL-MAQDIS",
+      "sources": [
+        "Quran 17:1, 53:13-18",
+        "Sahih Bukhari 3887"
+      ],
+      "notes": "Scenery only (night sky, Masjid al-Aqsa silhouette). No Buraq, no angels, no prophets shown.",
+      "status": "todo"
+    },
+    {
+      "id": "S022",
+      "part": "22",
+      "slug": "aqaba",
+      "title": "Bait-e-Aqaba: Madinah walon ka ahad",
+      "place": "MINA, AQABA · 621-622 CE",
+      "sources": [
+        "Seerat Ibn Hisham",
+        "Sahih Bukhari 3892"
+      ],
+      "notes": "",
+      "status": "todo"
+    },
+    {
+      "id": "S023",
+      "part": "23",
+      "slug": "hijrat",
+      "title": "Hijrat ki raat aur Ghar-e-Saur",
+      "place": "MAKKAH → THAWR · 622 CE",
+      "sources": [
+        "Quran 9:40",
+        "Sahih Bukhari 3653, 3905"
+      ],
+      "notes": "Cave from outside, spider-web and pigeons are weak reports: do NOT include them.",
+      "status": "todo"
+    },
+    {
+      "id": "S024",
+      "part": "24",
+      "slug": "quba-madinah",
+      "title": "Quba aur Madinah mein aamad",
+      "place": "YATHRIB · 622 CE",
+      "sources": [
+        "Sahih Bukhari 3906, 3911"
+      ],
+      "notes": "Welcoming crowds as tiny silhouettes, palm groves.",
+      "status": "todo"
+    },
+    {
+      "id": "S025",
+      "part": "25",
+      "slug": "masjid-e-nabawi",
+      "title": "Masjid-e-Nabawi ki tameer aur mawakhat",
+      "place": "MADINAH · 622 CE",
+      "sources": [
+        "Sahih Bukhari 428, 3937"
+      ],
+      "notes": "",
+      "status": "todo"
+    }
+  ]
+}

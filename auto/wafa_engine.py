@@ -46,7 +46,7 @@ def wafa_music(ep, epf):
 W, H, FPS = E.W, E.H, E.FPS
 GAP = 0.9
 RATE = "-12%"
-EL_VOICE = "khair"  # user: same voice on all pages (2026-12-12); was farooq  # ElevenLabs Farooq Naeem: deep, emotional (user chose real voice 2026-12-11)
+EL_VOICE = "amjid"  # user: same voice on ALL pages (Amjid since 2026-12-12 evening; before: khair, farooq)  # ElevenLabs Farooq Naeem: deep, emotional (user chose real voice 2026-12-11)
 ROSE = (255, 170, 190)
 
 def header(lay, ep):

@@ -22,7 +22,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS = 1080, 1920, 30
 GAP = 0.25
 VOICE, RATE = "ur-PK-AsadNeural", "+12%"
-EL_VOICE = "khair"  # user: same voice on all pages (2026-12-12); was ahmad  # ElevenLabs Ahmad: confident, clear English terms (user chose real voice 2026-12-11)
+EL_VOICE = "amjid"  # user: same voice on ALL pages (Amjid since 2026-12-12 evening; before: khair, ahmad)  # ElevenLabs Ahmad: confident, clear English terms (user chose real voice 2026-12-11)
 def _font(cands, size):
     for c in cands:
         if os.path.exists(c): return ImageFont.truetype(c, size)

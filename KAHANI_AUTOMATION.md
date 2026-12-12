@@ -1,4 +1,6 @@
-# Daily Fajr Kahani — Mushtari Neki (runs ~5:30 AM PKT, posted around Fajr / 6 AM)
+# Daily Fajr Kahani — Mushtari Neki
+
+> **PAUSED since 2026-12-12 (user's choice):** the Fajr slot now runs the Seerat-un-Nabi series (`SEERAT_AUTOMATION.md`). Use this file only if the user asks for a Bukhari kahani again. K001 and K002 are posted; the next one is K003.
 
 A second daily video on Mushtari Neki, separate from the 4:40 PM Qasas ul Anbiya episode: ONE short emotional story in warm 3D-cartoon stills, the user's chosen style (2026-12-12, from a reference reel). **Since 2026-12-12 (user's request) every story comes from SAHIH BUKHARI**: a qissa that Rasool Allah (SAW) told about people before us, or a seerat incident told with scenery only. Reply/notify in **Roman Urdu**.
 
@@ -29,7 +31,7 @@ Copy the format of `auto/kahani/K001-chori-ki-roti.json` exactly (read it first)
   - Scene 1 (or 2) says where it comes from, e.g. "رسول اللہ صلی اللہ علیہ وسلم نے ایک قصہ سنایا…" / roman "Rasool Allah (SAW) ne ek qissa sunaya…". The last scene before the outro may say "(Sahih Bukhari <number>)".
   - (outro is fixed: "ایسی اور کہانیوں کے لیے، مشتری نیکی کو فالو کریں۔").
 - Total ~180-210 Urdu words. The engine fits the voice to ≤ 88 s automatically, but do not write much more.
-- `voice` "khair" (Khair Muhammad — the user's voice for ALL pages), `music` "sad" or "calm".
+- `voice` "amjid" (Amjid, documentary narrator — the user's voice for ALL pages since 2026-12-12 evening), `music` "sad" or "calm".
 - **Rules (strict):**
   - Follow the saved hadith text: same people, same events, same order, same ending. You may add description (place, weather, feelings, faces) to make it a story, but NO new events, NO new speeches, and NEVER put invented words in the mouth of Rasool Allah (SAW). Words the hadith quotes (e.g. "Allah hi gawah kaafi hai") keep their meaning exactly. The sabaq comes from the hadith itself.
   - NEVER depict Rasool Allah (SAW), any prophet, any angel, the Prophet's family or the Sahaba: no figure, no back view, no silhouette, no glowing face, no hand. Where the hadith has an angel or Allah speaks, show only the ordinary people/animals/places and narrate those words. Seerat stories (entries marked SCENERY ONLY): pictures with no people at all.

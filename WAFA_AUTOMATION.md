@@ -18,7 +18,7 @@ Attach repo `mushtari1/mushtari-videos` (push) with add_repo; clone to /home/cla
 - Video length ~15 seconds (10-20 s max). With 2 ashaar keep misre short so it stays ≤ 20 s; if longer, drop to 1 sher.
 
 ## 2. Render
-Voice: the ElevenLabs Urdu voice "Khair Muhammad" (wafa_engine.py EL_VOICE = "khair"), the user's chosen voice for ALL pages (2026-12-12). edge-tts is only a fallback. The engine auto-fits speech (C.fit_voices) so the video stays ≤ 20 s, but still keep every misra ≤ 8 words with 2 ashaar, otherwise use 1 sher.
+Voice: the ElevenLabs Urdu voice "Amjid" (documentary narrator; wafa_engine.py EL_VOICE = "amjid"), the user's chosen voice for ALL pages (since 2026-12-12 evening). edge-tts is only a fallback. The engine auto-fits speech (C.fit_voices) so the video stays ≤ 20 s, but still keep every misra ≤ 8 words with 2 ashaar, otherwise use 1 sher.
 Soft background music plays under the sher (user's request 2026-12-11). Pick `music` to fit the mood (piano = sad/tender, sitar = romantic/ghazal, strings = nostalgic); if left out, the engine rotates. Tracks are reused from auto/assets/music (no new credits).
 `cd auto && python3 wafa_engine.py wafa/<file>.json ../wafa/<id>-<slug>.mp4` → length must be 10-20 s (target ~15 s). Check a few frames with `--stills`.
 
