@@ -109,7 +109,7 @@ async def tts_all(texts, wd):
     import cinema_engine as C
     out = []
     for i, t in enumerate(texts):
-        f = os.path.join(wd, f"l{i}.mp3"); C.voice(t, f, EL_VOICE, speed=0.95, stability=0.5, style=0.3)
+        f = os.path.join(wd, f"l{i}.mp3"); await asyncio.to_thread(C.voice, t, f, EL_VOICE, speed=0.95, stability=0.5, style=0.3)  # thread: edge-tts fallback needs its own loop
         out.append((f, float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]))))
     return out
 
