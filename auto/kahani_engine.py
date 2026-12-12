@@ -19,8 +19,13 @@ Episode JSON (see KAHANI_AUTOMATION.md):
  ],
  "outro": {"text": "<Urdu>", "roman": "<Roman Urdu>"}
 }
-RULES: original stories only; ordinary people; never depict prophets, angels, the Prophet's
-family or companions; no invented hadith or Quran quotes.
+Optional keys: "ref": "Sahih Bukhari 2363" (shown on the card), "setting": "<who/where/era>"
+(replaces the default Pakistani setting, e.g. for stories of earlier peoples).
+Characters: a new description makes a reference sheet that is SAVED to the character library
+(auto/assets/chars/kahani/, index.json) so it can be reused in later videos; write
+"lib:<name>" instead of a description to reuse a saved character.
+RULES (since 2026-12-12): stories from SAHIH BUKHARI only, following the saved hadith text;
+never depict the Prophet (SAW), prophets, angels, the Prophet's family or companions.
 """
 import json, math, os, re, subprocess, sys
 from multiprocessing import Pool
@@ -34,8 +39,25 @@ AUTO = C.AUTO
 W, H, FPS, GAP = 1080, 1920, 30, 0.35
 CARD_X, CARD_Y, CARD_W, CARD_H = 40, 330, 1000, 1250
 YELLOW, WHITE = (255, 205, 60), (255, 255, 255)
+SETTING = "South Asian (Pakistani) setting and clothes"
 STYLE = ("Stylized 3D animated feature-film still, Pixar-like CGI look, expressive characters with big warm eyes, "
-         "South Asian (Pakistani) setting and clothes, warm cinematic golden lighting, rich detail, soft depth of field.")
+         f"{SETTING}, warm cinematic golden lighting, rich detail, soft depth of field.")
+LIB = os.path.join(AUTO, "assets", "chars", "kahani")
+
+def library():
+    f = os.path.join(LIB, "index.json")
+    return json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {}
+
+def save_to_library(name, desc, img, eid, setting):
+    """Keep every character sheet so it can be reused in other videos ("lib:<name>")."""
+    os.makedirs(LIB, exist_ok=True); lib = library()
+    for k, v in lib.items():
+        if v["desc"] == desc: return k
+    key = name if name not in lib else f"{name}_{eid.lower()}"
+    Image.open(img).convert("RGB").save(os.path.join(LIB, f"{key}.jpg"), quality=92)
+    lib[key] = {"desc": desc, "img": f"{key}.jpg", "first_story": eid, "setting": setting}
+    json.dump(lib, open(os.path.join(LIB, "index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return key
 GUARD = ("No text, no letters, no captions, no watermark, no logos. Do not show any prophet, angel, winged being, "
          "glowing-faced holy figure or halo.")
 POP = ["/usr/share/fonts/truetype/poppins/Poppins-ExtraBold.ttf", "/usr/share/fonts/truetype/poppins/Poppins-Bold.ttf",
@@ -133,6 +155,10 @@ def render_scene(job):
     static = Image.new("RGBA", (W, H), (0, 0, 0, 0)); title_bar(static, ep["title"])
     sd = ImageDraw.Draw(static, "RGBA"); fh = P(24); hd = ep.get("handle", "@mushtarieneki").upper()
     sd.text((CARD_X + CARD_W - 30 - sd.textlength(hd, font=fh), CARD_Y + 24), hd, font=fh, fill=(255, 255, 255, 170))
+    if ep.get("ref"):
+        fr = P(30); rt = ep["ref"].upper(); tw = sd.textlength(rt, font=fr)
+        sd.rounded_rectangle((CARD_X + 24, CARD_Y + CARD_H - 74, CARD_X + 24 + tw + 36, CARD_Y + CARD_H - 24), 16, fill=(8, 8, 10, 200))
+        sd.text((CARD_X + 42, CARD_Y + CARD_H - 68), rt, font=fr, fill=YELLOW)
     hl = {h.lower() for h in sc.get("hl", [])}
     for i in range(n):
         t = i / FPS; p = t / d; img = bg.copy()
@@ -159,11 +185,17 @@ def main(epf, outf):
     speaks = [C.dur(f) for f in vfiles]
     durs = [x + GAP for x in speaks]; durs[-1] += 0.8
     total = sum(durs); print(f"narration {total:.1f}s", flush=True)
-    refs = {}
+    global STYLE
+    setting = ep.get("setting", SETTING); STYLE = STYLE.replace(SETTING, setting)
+    refs, lib = {}, library()
     for name, desc in ep.get("characters", {}).items():
+        if desc.startswith("lib:"):
+            key = desc[4:].strip()
+            if key not in lib: sys.exit(f"character {key} not in library {LIB}")
+            refs[name] = os.path.join(LIB, lib[key]["img"]); print(f"  character {name} <- library {key}", flush=True); continue
         f = os.path.join(wd, f"char_{C.slug(name)}.png")
         C.make_image(f"Character reference sheet: full body and clear face of {desc}. Plain neutral background, even light. {STYLE} {GUARD}", f, aspect="4:5")
-        refs[name] = f
+        refs[name] = f; print(f"  character {name} saved to library as {save_to_library(name, desc, f, eid, setting)}", flush=True)
     for k, s in enumerate(ep["scenes"]):
         r = [refs[c] for c in s.get("chars", []) if c in refs]
         keep = " Keep every character's face, age, beard, clothes and colours exactly as in the reference image(s)." if r else ""

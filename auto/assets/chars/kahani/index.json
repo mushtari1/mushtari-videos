@@ -1,0 +1,20 @@
+{
+ "baba": {
+  "desc": "Rasheed Baba, a kind elderly Pakistani tandoor baker around 65, short neat white beard, white knitted prayer cap, grey kurta with a brown sleeveless waistcoat, flour on his hands, gentle wrinkled smile",
+  "img": "baba.jpg",
+  "first_story": "K001",
+  "setting": "South Asian (Pakistani) setting and clothes"
+ },
+ "bilal_kid": {
+  "desc": "Bilal, a thin 10-year-old Pakistani boy, messy black hair, big sad brown eyes, faded torn blue kurta, barefoot",
+  "img": "bilal_kid.jpg",
+  "first_story": "K001",
+  "setting": "South Asian (Pakistani) setting and clothes"
+ },
+ "bilal_man": {
+  "desc": "Bilal grown up, a 35-year-old Pakistani man with the same big brown eyes, neat short black beard, clean cream shalwar kameez, warm humble expression",
+  "img": "bilal_man.jpg",
+  "first_story": "K001",
+  "setting": "South Asian (Pakistani) setting and clothes"
+ }
+}
