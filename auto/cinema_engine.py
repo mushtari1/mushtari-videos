@@ -46,7 +46,8 @@ DEJ = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 XI = "https://api.elevenlabs.io"
 GEM = "https://generativelanguage.googleapis.com/v1beta/models"
 VOICES = {  # ElevenLabs shared Urdu narrators
-    "kamran": "GnmcdQ5D9NktfEwK2h3j",   # Kamran M - dramatic & suspenseful (default)
+    "khair": "xAaocai1XIj9cSNrfd96",    # Khair Muhammad - mature, emotional storyteller (DEFAULT on all pages, user's choice 2026-12-12)
+    "kamran": "GnmcdQ5D9NktfEwK2h3j",   # Kamran M - dramatic & suspenseful
     "amjid": "vH5LP38dcYJ3CIbC2rKX",    # Amjid - documentary narrator
     "farooq": "EOVWRw7W6a4APRVJCVFC",   # Farooq Naeem - calm, deep (Mushtari Wafa shayari)
     "ahmad": "3T5Zbv3ekfwIvj6wyRNC",    # Ahmad - warm & professional (Mushtari Trader)
@@ -107,12 +108,12 @@ def ctext(img, y, text, font, fill=(255, 255, 255), stroke=4):
 
 
 # ---------------------------------------------------------------- generation
-def gemini_image(prompt, out, refs=(), size="2K"):
+def gemini_image(prompt, out, refs=(), size="2K", aspect="9:16"):
     parts = [{"inlineData": {"mimeType": "image/png", "data": base64.b64encode(open(r, "rb").read()).decode()}} for r in refs]
     parts.append({"text": prompt})
     for model in ("gemini-3-pro-image", "gemini-3.1-flash-image"):
         body = {"contents": [{"parts": parts}], "generationConfig": {"responseModalities": ["IMAGE"],
-                "imageConfig": {"aspectRatio": "9:16", "imageSize": size}}}
+                "imageConfig": {"aspectRatio": aspect, "imageSize": size}}}
         s, b, _ = http("POST", f"{GEM}/{model}:generateContent", body)
         if s == 200:
             for p in json.loads(b)["candidates"][0]["content"].get("parts", []):
@@ -121,10 +122,10 @@ def gemini_image(prompt, out, refs=(), size="2K"):
         log("  gemini", model, s, b[:200])
     return False
 
-def xi_image(prompt, out, refs=()):
+def xi_image(prompt, out, refs=(), aspect="9:16"):
     """Fallback: ElevenLabs image (costs credits)."""
     imgs = [{"type": "inline_base64", "content_base64": base64.b64encode(open(r, "rb").read()).decode(), "mime_type": "image/png"} for r in refs]
-    body = {"model_id": "gemini-3.1-flash-image", "prompt": prompt, "aspect_ratio": "9:16", "resolution": "2K"}
+    body = {"model_id": "gemini-3.1-flash-image", "prompt": prompt, "aspect_ratio": aspect, "resolution": "2K"}
     if imgs: body["images"] = imgs
     s, b = xi("POST", "/v1/flows/image", body)
     if s != 200: log("  xi image", s, b[:200]); return False
@@ -140,9 +141,9 @@ def wait_flow(kind, gid, limit=900):
         time.sleep(8)
     return {"status": "timeout"}
 
-def make_image(prompt, out, refs=()):
+def make_image(prompt, out, refs=(), aspect="9:16"):
     if os.path.exists(out): return
-    if not (gemini_image(prompt, out, refs) or xi_image(prompt, out, refs)):
+    if not (gemini_image(prompt, out, refs, aspect=aspect) or xi_image(prompt, out, refs, aspect=aspect)):
         raise SystemExit(f"image failed: {out}")
     log("  image", os.path.basename(out))
 
@@ -156,6 +157,23 @@ def character_refs(ep):
                    f"background, even soft light. {LOOK} {GUARD}", f)
         refs[name] = f
     return refs
+
+def fit_voices(files, max_total, gap=0.0, extra=0.0):
+    """Khair's narration speed varies a lot between calls. If the voice lines would make the video
+    longer than max_total, shorten long pauses and speed them up evenly (pitch kept, max 1.25x).
+    Returns the list of files to use (originals are kept, fitted copies end in .fit.mp3)."""
+    speech = sum(dur(f) for f in files); budget = max_total - gap * len(files) - extra
+    if speech <= budget: return list(files)
+    fac = min(1.25, speech / max(1.0, budget - 0.6))
+    out = []
+    for f in files:
+        g = f[:-4] + ".fit.mp3"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", f, "-af",
+                        f"silenceremove=stop_periods=-1:stop_duration=0.45:stop_threshold=-40dB:stop_silence=0.3,atempo={fac:.4f}",
+                        "-c:a", "libmp3lame", "-b:a", "160k", g], check=True)
+        out.append(g)
+    log(f"voice fitted: {speech:.1f}s -> {sum(dur(g) for g in out):.1f}s (x{fac:.2f}) to stay under {max_total}s")
+    return out
 
 def voice(text, out, vname, speed=1.0, stability=0.45, style=0.35):
     """ElevenLabs Urdu voice (real human-like); edge-tts only if ElevenLabs fails."""
@@ -339,8 +357,9 @@ def main(epf, outf):
     if len([s for s in ep["scenes"] if s.get("veo")]) > MAX_VEO: log(f"NOTE: only the first {MAX_VEO} 'veo' scenes are animated (credit rule)")
 
     # 1. voice (drives timing)
-    for k, (_, s) in enumerate(items): voice(s["text"], os.path.join(wd, f"v{k}.mp3"), ep.get("voice", "kamran"))
-    durs = [dur(os.path.join(wd, f"v{k}.mp3")) + GAP for k in range(len(items))]
+    for k, (_, s) in enumerate(items): voice(s["text"], os.path.join(wd, f"v{k}.mp3"), ep.get("voice", "khair"), speed=1.15)
+    vfiles = fit_voices([os.path.join(wd, f"v{k}.mp3") for k in range(len(items))], 86.5, GAP)
+    durs = [dur(f) + GAP for f in vfiles]
     total = sum(durs); log(f"narration {total:.1f}s")
 
     # 2. images (Gemini key, character refs for consistency)
@@ -377,7 +396,7 @@ def main(epf, outf):
     # 5. audio: voice + ducked music + scene sound effects
     ins, fl, starts, t0 = [], [], [], 0.0
     for k, d in enumerate(durs):
-        ins += ["-i", os.path.join(wd, f"v{k}.mp3")]
+        ins += ["-i", vfiles[k]]
         fl.append(f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,apad,atrim=0:{d:.4f},asetpts=PTS-STARTPTS[a{k}]")
         starts.append(t0); t0 += d
     n = len(durs)

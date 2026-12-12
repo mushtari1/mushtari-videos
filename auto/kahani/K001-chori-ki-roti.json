@@ -1,0 +1,207 @@
+{
+  "id": "K001",
+  "slug": "chori-ki-roti",
+  "handle": "@mushtarieneki",
+  "voice": "khair",
+  "music": "sad",
+  "title": [
+    "Ek CHORI ki hui ROTI ne",
+    "zindagi badal di"
+  ],
+  "yt_title": "Ek Chori Ki Hui Roti Ne Zindagi Badal Di | Sabaq Amoz Kahani | Mushtari Neki",
+  "moral": "Kisi ki izzat bacha kar madad karna sabse bari neki hai",
+  "characters": {
+    "baba": "Rasheed Baba, a kind elderly Pakistani tandoor baker around 65, short neat white beard, white knitted prayer cap, grey kurta with a brown sleeveless waistcoat, flour on his hands, gentle wrinkled smile",
+    "bilal_kid": "Bilal, a thin 10-year-old Pakistani boy, messy black hair, big sad brown eyes, faded torn blue kurta, barefoot",
+    "bilal_man": "Bilal grown up, a 35-year-old Pakistani man with the same big brown eyes, neat short black beard, clean cream shalwar kameez, warm humble expression"
+  },
+  "scenes": [
+    {
+      "text": "ہر فجر، اذان سے پہلے، رشید بابا تندور جلاتے… اور ایک روٹی دیوار کے طاق میں رکھ دیتے۔",
+      "roman": "Har Fajr, azaan se pehle, Rasheed Baba tandoor jalate… aur ek roti deewar ke taaq mein rakh dete.",
+      "hl": [
+        "fajr",
+        "roti",
+        "taaq"
+      ],
+      "img": "Pre-dawn in a narrow old Pakistani street, a tiny tandoor shop glowing with fire, Rasheed Baba placing a roti wrapped in a cloth into a small niche in the brick wall, oil lantern, deep blue sky, mosque minaret silhouette far away.",
+      "chars": [
+        "baba"
+      ],
+      "sfx": "crackling tandoor fire and distant early morning birds"
+    },
+    {
+      "text": "اور ہر صبح، وہ روٹی غائب ہوتی۔",
+      "roman": "Aur har subah, woh roti GHAYAB hoti.",
+      "hl": [
+        "ghayab"
+      ],
+      "img": "Close-up of an empty small niche in an old brick wall at sunrise, only a folded cloth left inside, soft golden light, mysterious mood."
+    },
+    {
+      "text": "روٹی اٹھانے والا تھا دس سال کا بلال۔ باپ نہیں تھا، ماں بیمار تھی۔",
+      "roman": "Roti uthane wala tha das saal ka Bilal. Baap nahi tha, maa bemaar thi.",
+      "hl": [
+        "bilal",
+        "bemaar"
+      ],
+      "img": "The thin boy Bilal hiding behind a street corner at dawn, clutching a wrapped roti to his chest, looking around nervously, lantern light, blue shadows.",
+      "chars": [
+        "bilal_kid"
+      ]
+    },
+    {
+      "text": "وہ چھپ کر آتا، روٹی اٹھاتا، اور شرمندگی سے بھاگ جاتا۔",
+      "roman": "Woh chhup kar aata, roti uthata, aur sharmindagi se bhaag jata.",
+      "hl": [
+        "sharmindagi"
+      ],
+      "img": "Bilal running barefoot down a dark narrow alley at dawn holding the roti, looking back over his shoulder with shame, lanterns glowing on the walls.",
+      "chars": [
+        "bilal_kid"
+      ],
+      "sfx": "small barefoot footsteps running on a stone street"
+    },
+    {
+      "text": "ایک صبح، محلے کے ایک آدمی نے اسے پکڑ لیا۔ چور! بابا، یہی ہے آپ کا چور!",
+      "roman": "Ek subah, mohalle ke ek aadmi ne use pakad liya. CHOR! Baba, yahi hai aapka chor!",
+      "hl": [
+        "chor"
+      ],
+      "img": "An angry middle-aged neighbour with a thick moustache gripping Bilal's arm in front of the tandoor shop, Bilal terrified, early morning light, a few curious onlookers in the background.",
+      "chars": [
+        "bilal_kid"
+      ],
+      "sfx": "tense murmur of a small street crowd in the morning"
+    },
+    {
+      "text": "بلال کی آنکھیں جھک گئیں۔ ہاتھ کانپ رہے تھے۔",
+      "roman": "Bilal ki aankhen jhuk gayin. Haath kaanp rahe the.",
+      "hl": [
+        "kaanp"
+      ],
+      "img": "Emotional close-up of Bilal with eyes lowered and a tear on his cheek, his small hands trembling around the wrapped roti.",
+      "chars": [
+        "bilal_kid"
+      ]
+    },
+    {
+      "text": "رشید بابا آہستہ سے آئے اور بولے: چھوڑ دو اسے۔ یہ روٹی میں نے اسی کے لیے رکھی تھی۔",
+      "roman": "Rasheed Baba aahista se aaye aur bole: Chhod do ise. Yeh roti maine ISI ke liye rakhi thi.",
+      "hl": [
+        "isi"
+      ],
+      "img": "Rasheed Baba gently placing his floury hand on Bilal's shoulder, the moustached neighbour letting go in surprise, warm tandoor glow behind them.",
+      "chars": [
+        "baba",
+        "bilal_kid"
+      ]
+    },
+    {
+      "text": "آدمی حیران ہوا: آپ کو پتہ تھا؟ بابا مسکرائے: بیٹا، بھوک چوری نہیں ہوتی۔",
+      "roman": "Aadmi hairan hua: Aapko pata tha? Baba muskuraye: Beta, BHOOK chori nahi hoti.",
+      "hl": [
+        "bhook"
+      ],
+      "img": "Close-up of Rasheed Baba smiling kindly with wise wet eyes, flour on his face, soft golden morning light.",
+      "chars": [
+        "baba"
+      ]
+    },
+    {
+      "text": "میں چاہتا تھا، اسے کبھی کسی کے آگے ہاتھ نہ پھیلانا پڑے۔",
+      "roman": "Main chahta tha, ise kabhi kisi ke aage haath na phailana pade.",
+      "hl": [
+        "haath"
+      ],
+      "img": "Rasheed Baba handing two warm rotis wrapped in cloth to Bilal, the boy looking up at him in tears of relief, tandoor fire glowing.",
+      "chars": [
+        "baba",
+        "bilal_kid"
+      ]
+    },
+    {
+      "text": "اس دن کے بعد، بلال روز فجر میں بابا کے ساتھ تندور پر کام کرنے لگا۔",
+      "roman": "Us din ke baad, Bilal roz Fajr mein Baba ke saath tandoor par kaam karne laga.",
+      "hl": [
+        "kaam"
+      ],
+      "img": "Bilal and Rasheed Baba working side by side at the tandoor at dawn, the boy happily patting dough, the old man laughing, steam and fire light.",
+      "chars": [
+        "baba",
+        "bilal_kid"
+      ],
+      "sfx": "dough being patted, tandoor fire crackling, morning birds"
+    },
+    {
+      "text": "سال گزرتے گئے…",
+      "roman": "Saal guzarte gaye…",
+      "hl": [
+        "saal"
+      ],
+      "img": "The same old narrow street with the small mud-brick tandoor many years later, empty, nobody there, faded paint, autumn leaves on the ground, the small wall niche still there, soft nostalgic light. No signboard, no letters or writing anywhere."
+    },
+    {
+      "text": "پچیس سال بعد، شہر کا ایک بڑا بیکری والا اسی گلی میں آیا۔",
+      "roman": "Pachees saal baad, shehar ka ek bara bakery wala usi gali mein aaya.",
+      "hl": [
+        "pachees"
+      ],
+      "img": "Grown-up Bilal walking into the old narrow alley at dawn, carrying a cloth bundle, looking at the old tandoor shop with emotion.",
+      "chars": [
+        "bilal_man"
+      ]
+    },
+    {
+      "text": "تندور ٹھنڈا تھا۔ رشید بابا اب بہت بوڑھے ہو چکے تھے۔",
+      "roman": "Tandoor thanda tha. Rasheed Baba ab bohat boorhe ho chuke the.",
+      "hl": [
+        "thanda"
+      ],
+      "img": "Rasheed Baba, now very old and frail, sitting on a wooden charpai beside a cold dark tandoor, early morning blue light, quiet and lonely.",
+      "chars": [
+        "baba"
+      ]
+    },
+    {
+      "text": "بلال نے ان کے ہاتھ چومے… اور دیوار کے طاق میں ایک روٹی رکھ دی۔",
+      "roman": "Bilal ne unke haath choome… aur deewar ke taaq mein ek ROTI rakh di.",
+      "hl": [
+        "roti",
+        "taaq"
+      ],
+      "img": "Grown-up Bilal placing a roti wrapped in cloth into the same small wall niche while very old Rasheed Baba watches from the charpai with tears of joy, golden sunrise.",
+      "chars": [
+        "bilal_man",
+        "baba"
+      ]
+    },
+    {
+      "text": "آج اس کی ہر بیکری کی دیوار پر ایک طاق ہے… جہاں سے کوئی بھی، بغیر پوچھے، روٹی لے سکتا ہے۔",
+      "roman": "Aaj uski har bakery ki deewar par ek taaq hai… jahan se koi bhi, baghair pooche, roti le sakta hai.",
+      "hl": [
+        "baghair",
+        "pooche"
+      ],
+      "img": "A clean modern bakery front at sunrise with a wooden niche shelf on its outside wall holding several rotis wrapped in cloth, warm welcoming light, empty street."
+    },
+    {
+      "text": "مدد کرنا نیکی ہے… مگر کسی کی عزت بچا کر مدد کرنا، سب سے بڑی نیکی ہے۔",
+      "roman": "Madad karna neki hai… magar kisi ki IZZAT bacha kar madad karna, sabse bari neki hai.",
+      "hl": [
+        "izzat",
+        "neki"
+      ],
+      "img": "Grown-up Bilal and very old Rasheed Baba sitting together on the charpai at sunrise, sharing roti and tea, peaceful and happy, soft golden light.",
+      "chars": [
+        "bilal_man",
+        "baba"
+      ],
+      "sfx": "peaceful morning birds and a gentle breeze"
+    }
+  ],
+  "outro": {
+    "text": "ایسی اور کہانیوں کے لیے، مشتری نیکی کو فالو کریں۔",
+    "roman": "Aisi aur kahaniyon ke liye, Mushtari Neki ko follow karein."
+  }
+}

@@ -46,7 +46,7 @@ def wafa_music(ep, epf):
 W, H, FPS = E.W, E.H, E.FPS
 GAP = 0.9
 RATE = "-12%"
-EL_VOICE = "farooq"  # ElevenLabs Farooq Naeem: deep, emotional (user chose real voice 2026-12-11)
+EL_VOICE = "khair"  # user: same voice on all pages (2026-12-12); was farooq  # ElevenLabs Farooq Naeem: deep, emotional (user chose real voice 2026-12-11)
 ROSE = (255, 170, 190)
 
 def header(lay, ep):
@@ -145,6 +145,10 @@ def main(epf, outf):
     from multiprocessing import Pool
     ep = json.load(open(epf, encoding="utf-8")); wd = tempfile.mkdtemp(); items = items_of(ep)
     aud = asyncio.run(tts_all([s["say"] for _, s in items], wd))
+    import cinema_engine as C  # keep the clip <= 20 s whatever the voice's pace (user's rule)
+    _tails = [s.get("_tail", 3.0) if s.get("_short") else GAP for _, s in items]
+    _fit = C.fit_voices([f for f, _ in aud], 19.6, extra=sum(_tails))
+    aud = [(g, C.dur(g)) for g in _fit]
     jobs = [(ep, k, s, d, os.path.join(wd, f"s{i}.mp4")) for i, ((k, s), (f, d)) in enumerate(zip(items, aud))]
     with Pool(min(8, os.cpu_count() or 2)) as pool: outs = pool.map(render_scene, jobs)
     open(os.path.join(wd, "list.txt"), "w").write("".join(f"file '{o}'\n" for o in outs))

@@ -50,5 +50,5 @@ After part 020 is posted: tell the user the course is complete and ask what to d
 ## Look + sound (added 2026-12-11)
 The engine now adds (no setup needed): a slowly moving realistic trading-room background (auto/assets/trader_bg, made once with the Gemini key), a scrolling ticker strip, a lesson progress bar, a blinking LIVE price line while candles draw, a faint chart behind big-text scenes, a soft background beat (auto/assets/music/trader_beat.mp3) ducked under the voice, and a whoosh on scene changes. Reuse these files; do not regenerate them.
 
-## Voice (changed 2026-12-11, user's request)
-Narration now uses the real ElevenLabs Urdu voice "Ahmad" (trader_engine.py EL_VOICE, speed 1.15; edge-tts Asad is only a fallback). It speaks a little slower than the old voice: write about 10% less narration than older episodes (e.g. drop one scene or shorten lines) so the video stays 80-88 s. Check the printed length; trim a line if it is over 88 s.
+## Voice (changed 2026-12-12, user's request)
+Narration uses the ElevenLabs Urdu voice "Khair Muhammad" (trader_engine.py EL_VOICE = "khair", speed 1.15), the user's chosen voice for ALL pages; edge-tts Asad is only a fallback. The engine trims pauses and speeds up slightly (C.fit_voices) to fit 86.5 s, but it is a slow voice: write about 10% less narration than older episodes so it does not have to speed up much. Check the printed length; trim a line if it is over 88 s.

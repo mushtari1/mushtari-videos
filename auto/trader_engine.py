@@ -22,7 +22,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS = 1080, 1920, 30
 GAP = 0.25
 VOICE, RATE = "ur-PK-AsadNeural", "+12%"
-EL_VOICE = "ahmad"  # ElevenLabs Ahmad: confident, clear English terms (user chose real voice 2026-12-11)
+EL_VOICE = "khair"  # user: same voice on all pages (2026-12-12); was ahmad  # ElevenLabs Ahmad: confident, clear English terms (user chose real voice 2026-12-11)
 def _font(cands, size):
     for c in cands:
         if os.path.exists(c): return ImageFont.truetype(c, size)
@@ -407,6 +407,8 @@ def main(epf, outf):
     ep = json.load(open(epf, encoding="utf-8")); wd = tempfile.mkdtemp()
     items = [("title", ep["scenes"][0])] + [("scene", s) for s in ep["scenes"][1:]] + [("outro", ep["outro"])]
     aud = asyncio.run(tts_all([s["say"] for _, s in items], wd))
+    import cinema_engine as C  # keep the video <= 88 s whatever the voice's pace (user's rule)
+    aud = [(g, C.dur(g)) for g in C.fit_voices([f for f, _ in aud], 86.5, GAP)]
     for i, (k, s) in enumerate(items): s["_idx"], s["_n"] = i, len(items) - 1
     trader_bgs()
     jobs = [(ep, k, s, d, os.path.join(wd, f"s{i}.mp4"), i + 3) for i, ((k, s), (f, d)) in enumerate(zip(items, aud))]
