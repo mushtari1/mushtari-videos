@@ -101,7 +101,8 @@ def title_bar(lay, lines):
 def chunks(roman, n=4):
     ws = roman.split(); out = []
     for i in range(0, len(ws), n): out.append(" ".join(ws[i:i + n]))
-    if len(out) > 1 and len(out[-1].split()) == 1: out[-2] += " " + out.pop()
+    if len(out) > 1 and len(out[-1].split()) == 1:
+        last = out.pop(); out[-1] += " " + last
     return out
 
 def caption(lay, roman, hl, t, speak):
