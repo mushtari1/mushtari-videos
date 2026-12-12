@@ -81,8 +81,8 @@ def http(method, url, body=None, headers=None, timeout=600):
     except urllib.error.HTTPError as e: return e.code, e.read(), dict(e.headers)
 
 def xi(method, path, body=None):
-    # the proxy injects the real ElevenLabs key; this placeholder is overwritten
-    s, b, hd = http(method, XI + path, body, {"xi-api-key": "proxy-injected"})
+    # key from env ELEVENLABS_API_KEY (scheduled tasks: Default environment); otherwise the proxy injects it
+    s, b, hd = http(method, XI + path, body, {"xi-api-key": os.environ.get("ELEVENLABS_API_KEY") or "proxy-injected"})
     hl = {k.lower(): v for k, v in hd.items()}; cost = hl.get("character-cost")
     if method == "POST": CREDITS_LOG.append((path.split("?")[0], s, cost))
     return s, b
@@ -114,7 +114,8 @@ def gemini_image(prompt, out, refs=(), size="2K", aspect="9:16"):
     for model in ("gemini-3-pro-image", "gemini-3.1-flash-image"):
         body = {"contents": [{"parts": parts}], "generationConfig": {"responseModalities": ["IMAGE"],
                 "imageConfig": {"aspectRatio": aspect, "imageSize": size}}}
-        s, b, _ = http("POST", f"{GEM}/{model}:generateContent", body)
+        gk = os.environ.get("GEMINI_API_KEY")  # scheduled tasks: Default environment; otherwise proxy secret
+        s, b, _ = http("POST", f"{GEM}/{model}:generateContent", body, {"x-goog-api-key": gk} if gk else None)
         if s == 200:
             for p in json.loads(b)["candidates"][0]["content"].get("parts", []):
                 if "inlineData" in p:
