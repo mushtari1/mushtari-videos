@@ -85,7 +85,7 @@ def is_blink(t):
 
 
 # ---------------- Silhouette narrator (default) ----------------
-NARRATOR = "silhouette"   # "silhouette" or "cartoon"
+NARRATOR = "cartoon"   # "silhouette" or "cartoon"
 
 def draw_silhouette(nod=0.0, s=1.0):
     """Dignified backlit silhouette of an elderly storyteller (side profile, turban, beard). No face details."""

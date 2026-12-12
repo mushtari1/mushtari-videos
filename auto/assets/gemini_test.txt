@@ -1,114 +1,12 @@
-Gemini diagnostic test run 3 — 2026-12-11T07:16:45Z
+Gemini API test - 2026-12-12 (24h follow-up check)
 
-1. GEMINI_API_KEY set in this session: no (length 0). Note: this session was started before the env var was added; env changes only reach NEW sessions.
-2. curl https://generativelanguage.googleapis.com/ -> HTTP 404
-3. Env var names (CLAUDE|ENV|SESSION) — same as run 2 (see git history).
+1) GET v1beta/models with x-goog-api-key: SKIPPED - GEMINI_API_KEY env var not set in this environment.
+2) GET v1beta/models with NO key header: HTTP 403
+   {"error":{"code":403,"message":"Permission denied on the service.","status":"PERMISSION_DENIED",
+    "details":[{"reason":"ACCESS_DENIED","domain":"googleapis.com","metadata":{"service":"generativelanguage.googleapis.com"}}]}}
 
-Calls made with NO x-goog-api-key header (relying on proxy network secret):
---- GET v1beta/models -> HTTP 403
-{
-  "error": {
-    "code": 403,
-    "message": "Permission denied on the service.",
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
-        "reason": "ACCESS_DENIED",
-        "domain": "googleapis.com",
-        "metadata": {
-          "service": "generativelanguage.googleapis.com"
-        }
-      },
-      {
-        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
-        "locale": "en-US",
-        "message": "Permission denied on the service."
-      }
-    ]
-  }
-}
---- POST models/gemini-2.5-flash-image:generateContent (responseModalities IMAGE) -> HTTP 403
-{
-  "error": {
-    "code": 403,
-    "message": "Permission denied on the service.",
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
-        "reason": "ACCESS_DENIED",
-        "domain": "googleapis.com",
-        "metadata": {
-          "service": "generativelanguage.googleapis.com"
-        }
-      },
-      {
-        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
-        "locale": "en-US",
-        "message": "Permission denied on the service."
-      }
-    ]
-  }
-}
---- POST models/gemini-2.0-flash:generateContent -> HTTP 403
-{
-  "error": {
-    "code": 403,
-    "message": "Permission denied on the service.",
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
-        "reason": "ACCESS_DENIED",
-        "domain": "googleapis.com",
-        "metadata": {
-          "service": "generativelanguage.googleapis.com"
-        }
-      },
-      {
-        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
-        "locale": "en-US",
-        "message": "Permission denied on the service."
-      }
-    ]
-  }
-}
---- POST models/imagen-4.0-generate-001:predict -> HTTP 403
-{
-  "error": {
-    "code": 403,
-    "message": "Permission denied on the service.",
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
-        "reason": "ACCESS_DENIED",
-        "domain": "googleapis.com",
-        "metadata": {
-          "service": "generativelanguage.googleapis.com"
-        }
-      },
-      {
-        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
-        "locale": "en-US",
-        "message": "Permission denied on the service."
-      }
-    ]
-  }
-}
-
-Env-key attempt: not possible (GEMINI_API_KEY empty in this session).
-Model used: none. Images NOT generated.
-
-Interpretation: error is 403 PERMISSION_DENIED / reason ACCESS_DENIED 'Permission denied on the service' on every endpoint, including ListModels.
-That is NOT the 'API key not valid' (400) error, so a key is reaching Google but its project/key is denied access.
-Likely causes: (a) proxy secret still holds an old/restricted key, (b) key has API restrictions or application restrictions (IP/referrer) that block server calls,
-(c) Generative Language API disabled or org policy blocking it in project gen-lang-client-0906366279.
-Next step: start a NEW session/run so GEMINI_API_KEY env var is present; check key restrictions in Google Cloud Console > APIs & Services > Credentials.
-
-=== Test 2026-12-11 16:16 PKT (scheduled pre-Neki check) ===
-Env-key call: skipped (GEMINI_API_KEY not set in this session).
-No-key call (proxy): GET /v1beta/models -> HTTP 403 PERMISSION_DENIED, reason ACCESS_DENIED, "Permission denied on the service."
-Branch: 3b (failed). Nothing changed. Today's Neki video stays with silhouette (saaye wala) narrator.
-2026-12-12 12:10 PKT task will re-test and switch to cartoon Baba narrator if it still fails.
+Model used: none (no ListModels call returned 200).
+Branch taken: 3b - Gemini still failing after 24h.
+Action: auto/baba.py NARRATOR changed "silhouette" -> "cartoon" (cartoon Baba storyteller:
+white cap, white beard, green waistcoat). Verified by rendering baba(0.5, False, 1.0).
+Neki videos from the 2026-12-12 4:40 PM PKT run onward use the cartoon Baba narrator.
