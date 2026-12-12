@@ -1,0 +1,92 @@
+{
+ "title": "LIQUIDITY",
+ "subtitle": "ICT Smart Money Concepts",
+ "part": "ICT PART 2",
+ "handle": "@mushtaritrader",
+ "ig_caption_title": "ICT Lesson 2: Liquidity (Buy-side & Sell-side)",
+ "scenes": [
+  {
+   "say": "آپ کا Stop Loss بار بار کیوں Hit ہوتا ہے؟ آج کا سبق ہے Liquidity۔",
+   "sub": ""
+  },
+  {
+   "say": "ICT میں Liquidity کا مطلب ہے وہ جگہیں جہاں بہت سارے Orders جمع ہوتے ہیں، خاص طور پر Stop Loss اور Pending Orders۔",
+   "sub": "Liquidity = wo jagah jahan bohat saare orders jama hon: Stop Loss aur Pending Orders.",
+   "chart": "liquidity",
+   "label": "LIQUIDITY KYA HAI?"
+  },
+  {
+   "say": "بڑے ادارے یعنی Smart Money کو بڑی Positions کھولنے کے لیے سامنے والے Orders چاہیے، اور یہ Orders Liquidity میں ملتے ہیں۔",
+   "sub": "Smart Money ko bari positions kholne ke liye saamne wale orders chahiye. Ye orders Liquidity mein milte hain.",
+   "chart": "displacement",
+   "label": "SMART MONEY KA FUEL"
+  },
+  {
+   "say": "پچھلے Highs کے اوپر Sellers کے Stop Loss اور Breakout Buyers کے Orders ہوتے ہیں۔ اسے Buy Side Liquidity کہتے ہیں۔",
+   "sub": "Purane Highs ke upar sellers ke Stop Loss aur breakout buy orders = BUY-SIDE LIQUIDITY (BSL).",
+   "chart": "liquidity",
+   "label": "BUY-SIDE LIQUIDITY"
+  },
+  {
+   "say": "اور پچھلے Lows کے نیچے Buyers کے Stop Loss ہوتے ہیں۔ اسے Sell Side Liquidity کہتے ہیں۔",
+   "sub": "Purane Lows ke neeche buyers ke Stop Loss = SELL-SIDE LIQUIDITY (SSL).",
+   "chart": "sellside",
+   "label": "SELL-SIDE LIQUIDITY"
+  },
+  {
+   "say": "جب قیمت کسی High کے اوپر جاتی ہے تو وہاں کے Stop Loss خود Buy Orders بن جاتے ہیں، اور Smart Money انہی کے سامنے اپنی Sell Positions بھرتا ہے۔",
+   "sub": "High ke upar Stop Loss trigger ho kar Buy Orders bante hain. Smart Money unke saamne apni Sell positions bharta hai.",
+   "chart": "liquidity",
+   "label": "STOPS = ORDERS"
+  },
+  {
+   "say": "سب سے مضبوط Liquidity ہوتی ہے Equal Highs اور Equal Lows پر، کیونکہ وہاں سب ایک ہی جگہ Stop لگاتے ہیں۔",
+   "sub": "Sab se strong: Equal Highs aur Equal Lows. Wahan sab ek hi jagah Stop lagate hain.",
+   "chart": "list",
+   "label": "LIQUIDITY POOLS",
+   "items": [
+    "Equal Highs / Equal Lows",
+    "Previous Day High / Low",
+    "Swing Highs / Swing Lows",
+    "Trendline touches"
+   ]
+  },
+  {
+   "say": "قیمت اکثر ان Levels کی طرف جاتی ہے، اسے Draw on Liquidity کہتے ہیں۔",
+   "sub": "Price aksar in levels ki taraf jati hai. Isay DRAW ON LIQUIDITY kehte hain.",
+   "chart": "liquidity",
+   "label": "DRAW ON LIQUIDITY"
+  },
+  {
+   "say": "اسی لیے اپنا Stop Loss بالکل واضح High یا Low کے ساتھ نہ لگائیں۔",
+   "sub": "Isi liye apna Stop Loss bilkul wazeh High ya Low ke saath na lagayein.",
+   "chart": "sellside",
+   "label": "STOP LOSS PLACEMENT"
+  },
+  {
+   "say": "لیکن Liquidity کوئی Signal نہیں ہے۔ یہ صرف بتاتی ہے کہ قیمت کہاں جا سکتی ہے۔ Confirmation کے لیے Market Structure ضرور دیکھیں۔",
+   "sub": "Liquidity koi signal nahi. Ye sirf batati hai price kahan ja sakti hai. Confirmation ke liye Market Structure dekhein.",
+   "chart": "text",
+   "label": "LIQUIDITY IS NOT A SIGNAL"
+  },
+  {
+   "say": "یاد رکھیں: Highs کے اوپر Buy Side، اور Lows کے نیچے Sell Side Liquidity۔",
+   "sub": "Yaad rakhein: Highs ke upar = BSL. Lows ke neeche = SSL.",
+   "chart": "text",
+   "label": "HIGHS = BSL  •  LOWS = SSL"
+  },
+  {
+   "say": "آج کا ہوم ورک: کسی بھی چارٹ پر Equal Highs اور Equal Lows ڈھونڈ کر مارک کریں۔",
+   "sub": "Homework: kisi bhi chart par Equal Highs aur Equal Lows dhoond kar mark karein.",
+   "chart": "text",
+   "label": "HOMEWORK"
+  }
+ ],
+ "outro": {
+  "say": "اگلے سبق میں سیکھیں گے Liquidity Sweep، یعنی Stop Hunt کیسے پہچانیں۔ فالو ضرور کریں۔",
+  "sub": "",
+  "big1": "NEXT: PART 3",
+  "big2": "LIQUIDITY SWEEP",
+  "line": "Follow karein @mushtaritrader"
+ }
+}

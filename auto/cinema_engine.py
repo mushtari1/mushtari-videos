@@ -187,7 +187,9 @@ def voice(text, out, vname, speed=1.0, stability=0.45, style=0.35):
     import asyncio, certifi
     if os.path.exists("/root/.ccr/ca-bundle.crt"): certifi.where = lambda: "/root/.ccr/ca-bundle.crt"
     import edge_tts
-    asyncio.run(edge_tts.Communicate(text, "ur-PK-AsadNeural", rate="+8%", proxy=os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")).save(out))
+    job = lambda: asyncio.run(edge_tts.Communicate(text, "ur-PK-AsadNeural", rate="+8%", proxy=os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")).save(out))
+    import threading; th = threading.Thread(target=job); th.start(); th.join()  # works even inside a running event loop
+    if not os.path.exists(out): raise RuntimeError("edge-tts fallback failed")
 
 def music(name, total):
     d = os.path.join(AUTO, "assets", "music"); os.makedirs(d, exist_ok=True)
