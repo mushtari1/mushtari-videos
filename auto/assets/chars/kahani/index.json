@@ -16,5 +16,17 @@
   "img": "bilal_man.jpg",
   "first_story": "K001",
   "setting": "South Asian (Pakistani) setting and clothes"
+ },
+ "musafir": {
+  "desc": "a lone traveller of long ago, about 35 years old, lean, sun-tanned kind face, short black beard, simple off-white long robe, brown cloth sash at the waist, light brown head-wrap, brown leather sock-boots (khuff) on his feet",
+  "img": "musafir.jpg",
+  "first_story": "K002",
+  "setting": "ancient Middle-Eastern setting of long ago, people in simple old-time robes and head-wraps, desert, stone wells, palm trees, no modern things"
+ },
+ "kutta": {
+  "desc": "a thin sandy-coloured desert dog with big sad brown eyes, ribs showing, dusty fur, tongue hanging out from thirst",
+  "img": "kutta.jpg",
+  "first_story": "K002",
+  "setting": "ancient Middle-Eastern setting of long ago, people in simple old-time robes and head-wraps, desert, stone wells, palm trees, no modern things"
  }
 }
