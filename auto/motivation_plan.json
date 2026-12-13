@@ -1,16 +1,53 @@
 {
   "note": "Afroz Merchant daily motivation (9 AM PKT). Episodes in auto/motivation/<id>-<slug>.json, videos in motivation/<id>-<slug>.mp4. status: rendered -> posted.",
-  "photos": ["p1-throne", "p2-wedding-blazer", "p3-versace-polo", "p4-mountains-chai", "p5-boss-tshirt", "p6-adidas-versace", "p7-cafe-closeup"],
+  "photos": [
+    "p1-throne",
+    "p2-wedding-blazer",
+    "p4-mountains-chai",
+    "p5-boss-tshirt",
+    "p6-adidas-versace",
+    "p7-cafe-closeup"
+  ],
   "episodes": [
-    {"id": "M001", "slug": "roz-thoda-thoda", "topic": "consistency", "photo": "p3-versace-polo", "status": "rendered"}
+    {
+      "id": "M001",
+      "slug": "roz-thoda-thoda",
+      "topic": "consistency",
+      "photo": "p3-versace-polo",
+      "status": "cancelled (user removed photo p3, do not post; remake as M002 with another photo)"
+    }
   ],
   "topics_suggested": [
-    "subah jaldi uthna", "logon ki baaton ki parwah na karna", "naakami se seekhna", "waqt ki qadar",
-    "sabr aur mehnat", "apne aap par yaqeen", "comfort zone se bahar aana", "bahane band karo",
-    "maa baap ki khidmat aur barkat", "achhi sohbat", "paisa kamana aur bachana", "sehat hi daulat",
-    "ghussa control karna", "shukr ada karna", "chhote qadam bade khwab", "phone kam, kaam zyada",
-    "khamoshi se mehnat karo", "har din naya mauqa", "himmat mat haaro", "dusron ki madad",
-    "ilm aur seekhna kabhi band na ho", "dua aur koshish dono", "imaandari ka phal", "apna muqabla sirf apne aap se",
-    "nafrat karne walon ko kaam se jawab", "kal par mat taalo", "ek waqt mein ek kaam", "focus aur discipline"
+    "subah jaldi uthna",
+    "logon ki baaton ki parwah na karna",
+    "naakami se seekhna",
+    "waqt ki qadar",
+    "sabr aur mehnat",
+    "apne aap par yaqeen",
+    "comfort zone se bahar aana",
+    "bahane band karo",
+    "maa baap ki khidmat aur barkat",
+    "achhi sohbat",
+    "paisa kamana aur bachana",
+    "sehat hi daulat",
+    "ghussa control karna",
+    "shukr ada karna",
+    "chhote qadam bade khwab",
+    "phone kam, kaam zyada",
+    "khamoshi se mehnat karo",
+    "har din naya mauqa",
+    "himmat mat haaro",
+    "dusron ki madad",
+    "ilm aur seekhna kabhi band na ho",
+    "dua aur koshish dono",
+    "imaandari ka phal",
+    "apna muqabla sirf apne aap se",
+    "nafrat karne walon ko kaam se jawab",
+    "kal par mat taalo",
+    "ek waqt mein ek kaam",
+    "focus aur discipline"
+  ],
+  "removed_photos": [
+    "p3-versace-polo (user asked to remove it 2026-12-13, never use)"
   ]
 }
