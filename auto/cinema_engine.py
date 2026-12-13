@@ -54,9 +54,11 @@ VOICES = {  # ElevenLabs shared Urdu narrators
     "saira": "hA0RyxVmITMttngSpcOF",    # Saira - poetic female storyteller
 }
 LOOK = ("Photorealistic cinematic film still, vertical 9:16, warm golden-hour film lighting, rich saturated "
-        "colours, epic historical drama look, deep atmosphere, highly detailed, shot on a cinema camera.")
+        "colours, epic historical drama look, deep atmosphere, highly detailed, shot on a cinema camera. "
+        "One single full-frame upright image: level camera, sky at the top, ground at the bottom, never rotated "
+        "or sideways, no collage, no split screen, no panels, no borders.")
 GUARD = ("No text, no letters, no calligraphy, no watermark, no logos. Do not show any prophet, angel, winged "
-         "being, glowing-faced holy figure or halo.")
+         "being, glowing-faced holy figure or halo, nor the Prophet's family or companions.")
 MUSIC = {  # one-time library prompts (instrumental, no percussion-heavy beats)
     "suspense": "Cinematic dark suspense underscore for a historical story: low string drones, soft deep choir hum, "
                 "slow tension build, mysterious, no drums, no melody lead, instrumental.",
@@ -145,10 +147,29 @@ def wait_flow(kind, gid, limit=900):
         time.sleep(8)
     return {"status": "timeout"}
 
-def make_image(prompt, out, refs=(), aspect="9:16"):
+def image_ok(path):
+    """Gemini check: the image is upright and one single picture (no sideways frame, no collage)."""
+    im = Image.open(path).convert("RGB"); im.thumbnail((512, 512)); buf = __import__("io").BytesIO(); im.save(buf, "JPEG")
+    body = {"contents": [{"parts": [{"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(buf.getvalue()).decode()}},
+            {"text": "Answer with JSON only: {\"upright\": true/false, \"single\": true/false}. upright = the scene is "
+                     "shown the right way up (sky/ceiling at top, ground at bottom, people standing vertically), not rotated "
+                     "90 or 180 degrees. single = one single continuous picture, not a collage, split screen or stacked panels."}]}],
+            "generationConfig": {"responseMimeType": "application/json"}}
+    gk = os.environ.get("GEMINI_API_KEY")
+    s, b, _ = http("POST", f"{GEM}/gemini-3.5-flash:generateContent", body, {"x-goog-api-key": gk} if gk else None)
+    if s != 200: return True  # checker unavailable: do not block the render
+    try:
+        j = json.loads(json.loads(b)["candidates"][0]["content"]["parts"][0]["text"])
+        return bool(j.get("upright", True)) and bool(j.get("single", True))
+    except Exception: return True
+
+def make_image(prompt, out, refs=(), aspect="9:16", check=False):
     if os.path.exists(out): return
-    if not (gemini_image(prompt, out, refs, aspect=aspect) or xi_image(prompt, out, refs, aspect=aspect)):
-        raise SystemExit(f"image failed: {out}")
+    for attempt in range(3):
+        if not (gemini_image(prompt, out, refs, aspect=aspect) or xi_image(prompt, out, refs, aspect=aspect)):
+            raise SystemExit(f"image failed: {out}")
+        if not check or image_ok(out): break
+        log("  image rejected (sideways or collage), retry", os.path.basename(out))
     log("  image", os.path.basename(out))
 
 def character_refs(ep):
@@ -327,6 +348,34 @@ def title_overlay(ep, t):
     ctext(lay, 290, f"{ep.get('series', 'قصص الانبیاء')} · {ep.get('part', '')}", F(46), fill=(255, 245, 225))
     arr = np.array(lay); arr[..., 3] = (arr[..., 3] * a).astype(np.uint8); return Image.fromarray(arr)
 
+def sub_chunks(text, n=5):
+    w = text.split(); out = [" ".join(w[i:i + n]) for i in range(0, len(w), n)]
+    if len(out) > 1 and len(out[-1].split()) <= 2 and len(out[-2]) + len(out[-1]) <= 34: last = out.pop(); out[-1] += " " + last
+    return out
+
+def subtitle_layer(sc, t, d):
+    """Roman Urdu subtitle (optional, ep "subs": true): ~5-word chunks timed by word count over the line."""
+    txt = sc.get("roman", "")
+    if not txt: return None
+    ch = sub_chunks(txt); words = [len(c.split()) for c in ch]; talk = max(.5, d - GAP); acc = 0
+    for c, wn in zip(ch, words):
+        acc += wn / sum(words) * talk
+        if t <= acc: break
+    hl = {h.lower() for h in sc.get("hl", [])}
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); dd = ImageDraw.Draw(lay)
+    size = 62
+    while size > 36:
+        f = ImageFont.truetype(DEJ, size)
+        if dd.textlength(c, font=f) <= 980: break
+        size -= 2
+    x = (W - dd.textlength(c, font=f)) / 2; y = int(H * .70)
+    for wd_ in c.split(" "):
+        key = re.sub(r"[^a-z0-9]", "", wd_.lower())
+        col = (255, 214, 64) if key and key in hl else (255, 255, 255)
+        dd.text((x, y), wd_, font=f, fill=col, stroke_width=5, stroke_fill=(0, 0, 0))
+        x += dd.textlength(wd_ + " ", font=f)
+    return lay
+
 def render_scene(job):
     ep, i, kind, sc, src, is_clip, d, out = job
     n = int(round(d * FPS)); frames = video_frames(src, n, d) if is_clip else still_frames(src, n, sc.get("move", "in"))
@@ -345,6 +394,9 @@ def render_scene(job):
         if st:
             s = sticker(st, t - .6)
             if s: img.alpha_composite(s)
+        if ep.get("subs"):
+            sl = subtitle_layer(sc, t, d)
+            if sl: img.alpha_composite(sl)
         img.alpha_composite(stat)
         fade = min(1, t / .25, (d - t) / .25) if i else min(1, (d - t) / .25)
         if fade < 1: img = Image.blend(Image.new("RGBA", (W, H), (0, 0, 0, 255)), img, max(0, fade))
@@ -363,7 +415,8 @@ def main(epf, outf):
     if len([s for s in ep["scenes"] if s.get("veo")]) > MAX_VEO: log(f"NOTE: only the first {MAX_VEO} 'veo' scenes are animated (credit rule)")
 
     # 1. voice (drives timing)
-    for k, (_, s) in enumerate(items): voice(s["text"], os.path.join(wd, f"v{k}.mp3"), ep.get("voice", "amjid"), speed=ep.get("voice_speed", 1.15))
+    for k, (_, s) in enumerate(items):  # a scene may have its own "voice" (dialogue of an ordinary character, never a prophet)
+        voice(s["text"], os.path.join(wd, f"v{k}.mp3"), s.get("voice", ep.get("voice", "amjid")), speed=ep.get("voice_speed", 1.15))
     vfiles = fit_voices([os.path.join(wd, f"v{k}.mp3") for k in range(len(items))], 86.5, GAP)
     durs = [dur(f) + GAP for f in vfiles]
     total = sum(durs); log(f"narration {total:.1f}s")
@@ -373,7 +426,7 @@ def main(epf, outf):
     for k, s in enumerate(ep["scenes"]):
         r = [refs[c] for c in s.get("chars", []) if c in refs]
         keep = " Keep each person's face, clothes and look exactly as in the reference image(s)." if r else ""
-        make_image(f"{s['img']}{keep} {LOOK} {GUARD}", os.path.join(wd, f"i{k}.png"), r)
+        make_image(f"{s['img']}{keep} {LOOK} {GUARD}", os.path.join(wd, f"i{k}.png"), r, check=True)
     outro_src = ep["outro"].get("img_from_scene", len(ep["scenes"]) - 1)
 
     # 3. Veo clips for the key scenes (in parallel on ElevenLabs)
@@ -412,7 +465,7 @@ def main(epf, outf):
     idx = n
     if mf:
         ins += ["-stream_loop", "-1", "-i", mf]
-        fl.append(f"[{idx}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:{total:.3f},volume=0.33,"
+        fl.append(f"[{idx}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:{total:.3f},volume={ep.get('music_volume', 0.33)},"
                   f"afade=t=in:d=1.5,afade=t=out:st={total - 2.5:.3f}:d=2.5[mus];"
                   f"[mus][key]sidechaincompress=threshold=0.04:ratio=6:attack=20:release=400[duck]")
         mix.append("[duck]"); idx += 1
@@ -422,7 +475,7 @@ def main(epf, outf):
         f = sfx(s["sfx"], durs[k] + 1)
         if not f: continue
         ins += ["-i", f]; d = durs[k]
-        fl.append(f"[{idx}:a]aresample=44100,aformat=channel_layouts=stereo,apad,atrim=0:{d:.3f},volume=0.45,"
+        fl.append(f"[{idx}:a]aresample=44100,aformat=channel_layouts=stereo,apad,atrim=0:{d:.3f},volume={ep.get('sfx_volume', 0.45)},"
                   f"afade=t=in:d=0.4,afade=t=out:st={max(0, d - 0.6):.3f}:d=0.6,adelay={int(starts[k] * 1000)}|{int(starts[k] * 1000)}[s{k}]")
         mix.append(f"[s{k}]"); idx += 1
     fl.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5[a]")

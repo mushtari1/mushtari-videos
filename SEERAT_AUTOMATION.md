@@ -19,6 +19,14 @@ Attach `mushtari1/mushtari-videos` (push) with add_repo, clone to /home/claude/m
 ## 1. Pick the part
 `auto/seerat_plan.json`: if a part has status `rendered`, just post it (video at `seerat/<id>-<slug>.mp4`). Otherwise take the FIRST `todo` part. If fewer than 5 `todo` remain, append the next events of the seerah in order (see the plan's note) and commit.
 
+> **STYLE SINCE 2026-12-13 (user: "saare channel pe isi andaaz mein"):** from the next part (S002) on, render with
+> **`auto/cinema_engine.py`** (photoreal cinematic, full screen, 2-3 Veo clips, Roman Urdu subtitles, music + sound effects),
+> NOT seerat_engine.py. Write the episode json in the format of `auto/episodes/specials/ibrahim-aag.json` and AUTOMATION.md
+> "STYLE UPDATE 2026-12-13": `"subs": true`, every scene + outro has `text` (Urdu), `roman`, `hl`, `img`, `move`/`veo`, `fx`, `sfx`;
+> outro has `big1`, `big2`, `line`, `img_from_scene`. Top fields: `"id": "S002"`, `"series": "سیرت النبی ﷺ"`, `"title"` = the event in Urdu, `"subtitle": ""`, `"part": "پارٹ N"`, `"source"`, `"handle": "@mushtarieneki"`, `"voice": "amjid"`, `"music": "suspense"` or `"epic"`. Save the json at auto/seerat/<id>-<slug>.json and the video at seerat/<id>-<slug>.mp4. Dialogue voices only for ordinary non-Muslim characters (e.g. Abraha, Quraysh chiefs) and only words reported by the sources; NEVER voice or show Rasool Allah ﷺ, his family or the Sahaba (the narrator reports their words). Every image prompt must say "no figure of the Prophet, his family or companions".
+> Render: `cd auto && python3 cinema_engine.py <json> <mp4>`; fix length with `"voice_speed"` (1.0-1.15). The engine prints
+> "LENGTH OUTSIDE 80-88" as a hint only: for this series 70-88 s is fine.
+
 ## 2. Check the sources, then write → `auto/seerat/<id>-<slug>.json`
 - For every hadith the part cites: download `https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/urd-bukhari/<n>.json` and `eng-bukhari/<n>.json` (Muslim: `urd-muslim` / `eng-muslim`), READ it, and check it really says what you will narrate. Save Bukhari texts in `auto/hadith/bukhari/<n>.json` (same format as the files there). If a number does not match, find the right one or drop that claim. Never cite a hadith you did not read.
 - Copy the format of `auto/seerat/S001-aam-ul-feel.json` exactly (read it first): `id`, `part`, `slug`, `voice` "amjid", `music` ("suspense" or "epic"; "calm"/"sad" for gentle parts), `hook` (1-2 short Roman Urdu lines, 1-2 CAPS words turn yellow), `place` (UPPERCASE label), `yt_title`, `sources`, 15-16 `scenes` (each: `text` Urdu narration, `roman` same line in Roman Urdu, `en` English subtitle, `hl` 1-2 lowercase key words, `img` English picture prompt, optional `place` and `sfx`), `outro` (teaser for the next part: "Aage kya hua? Kal Fajr mein, Part N+1.").

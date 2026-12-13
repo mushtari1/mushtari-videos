@@ -40,6 +40,16 @@ Create `auto/episodes/<id>-<slug>.json` in the format of `auto/episodes/003-adam
 - Set `source` to "ماخذ: قرآن مجید، سورۃ <name>" (no digits), `yt_title` in Roman Urdu with "Part N".
 Re-read the script once against the refs before rendering.
 
+## STYLE UPDATE 2026-12-13 (user's reference video "Ibrahim aur aag"): ROMAN URDU SUBTITLES + DIALOGUE
+The user wants EVERY Neki story video in this style from now on. On top of section 2:
+- Top field `"subs": true` and every scene + the outro get `"roman"` (the same line in Roman Urdu, simple spelling) and `"hl"` (1-3 key words of the roman line, lower case, shown in yellow). The engine shows ~5-word Roman Urdu subtitle chunks in the lower third, timed to the voice.
+- Dialogue: lines spoken by ORDINARY characters (kings, chiefs, idol-worshippers, Firaun, magicians, crowd leaders) are written as their own scene in first person with `"voice": "VJLzaEMetiY2qW89X7GM"` (Naqi: deep, angry chief) or `"voice": "kamran"` (dramatic), so they sound like a different person, like the reference. The narrator ("amjid") speaks everything else.
+- A PROPHET's (or his family's) words are NEVER given to another voice actor: the narrator reports them ("آپ نے فرمایا: …"), exactly from the Quran.
+- Hook first (scene 0), then the drama with 2-4 short dialogue lines, the miracle/climax with a `veo` clip, a one-line sabaq, outro with a follow call. Use `"voice_speed"` (e.g. 1.05 or 1.0) to land in 80-88 s.
+- Look stays photoreal cinematic; crowds, kings and places may be shown; prophets never (not even a glowing face like in the reference): show the scene through the crowd, fire, objects, light.
+- Example: `auto/episodes/specials/ibrahim-aag.json` (STYLE SAMPLE only, video islamic/specials-ibrahim-aag.mp4: do NOT post it; the Ibrahim story is posted later in series order with its own script).
+- Scene images are auto-checked by Gemini (upright, single picture, no collage) and regenerated up to 3 times.
+
 ## 3. Render
 `cd auto && python3 cinema_engine.py episodes/<file>.json ../islamic/<id>-<slug>.mp4` (≈4-8 min; Veo clips take a few minutes). It prints the length: if outside 80-88 s, add or trim a line and run again (finished images/clips/voice are cached in auto/cache/<id>/, so a re-run costs almost nothing). View 4-5 frames (`ffmpeg -ss <t> -i <mp4> -frames:v 1 x.jpg` + Read): check no prophet/angel/holy figure appears, no text in the pictures, faces look natural. If a picture breaks a rule, delete `auto/cache/<id>/i<k>.png` (and `c<k>.mp4`), fix that scene's prompt and run again.
 Commit any new files in auto/assets/ (music, sfx, chars) so later runs reuse them.

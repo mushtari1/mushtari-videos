@@ -23,6 +23,14 @@ Attach `mushtari1/mushtari-videos` (push), clone to /home/claude/mushtari-videos
 - ~190-210 Urdu words; the engine keeps it ≤ 88 s (must be 70-88 s).
 - **Pictures — hard rules:** NEVER use real photos of the person, never download photos of public figures. In `img` prompts and `characters` NEVER write the person's name or ask for their likeness; characters are generic invented people ("an invented character, not resembling any real person"). No company logos or brand mascots (no KFC/McDonald's logos, no Colonel Sanders look, no Facebook/Instagram/Tesla logos): show generic restaurants, phones, cars, rockets. The name appears only as the `ref` label and in narration.
 
+> **STYLE SINCE 2026-12-13 (user: "saare channel pe isi andaaz mein"):** from the next episode on, render with
+> **`auto/cinema_engine.py`** (photoreal cinematic, full screen, 2-3 Veo clips, Roman Urdu subtitles, music + sound effects),
+> NOT kahani_engine.py (3D cartoon). Write the episode json in the format of `auto/episodes/specials/ibrahim-aag.json` and AUTOMATION.md
+> "STYLE UPDATE 2026-12-13": `"subs": true`, every scene + outro has `text` (Urdu), `roman`, `hl`, `img`, `move`/`veo`, `fx`, `sfx`;
+> outro has `big1`, `big2`, `line`, `img_from_scene`. Top fields: `"id"`, `"series": "کامیابی کی کہانیاں"`, `"title"` = the person's name in Urdu, `"subtitle": ""`, `"part": "Kamyabi ki Kahani"`, `"handle": "@afrozmerchant"`, `"voice": "X0Kc6dUd5Kws5uwEyOnL"` (Laksh), `"music": "rise"`, `"music_volume": 0.2`, `"sfx_volume": 0.3`, `"characters"` with keys like `"<id>_man"` (invented people only, "not resembling any real person"); outro `big1` "کل کی کہانی", `big2` = next person in Urdu, `line` "Roz ek kamyabi ki kahani". NO dialogue for the real person (no invented quotes): narrator only. English words in English letters inside the Urdu `text`.
+> Render: `cd auto && python3 cinema_engine.py <json> <mp4>`; fix length with `"voice_speed"` (1.0-1.15). The engine prints
+> "LENGTH OUTSIDE 80-88" as a hint only: for this series 70-88 s is fine.
+
 ## 3. Render
 `cd auto && nohup python3 kahani_engine.py legends/<file>.json ../legends/<id>-<slug>.mp4 > /tmp/legends.log 2>&1 &` and poll the log; if it stops, run the same command again (cached pictures/voice in auto/cache/kahani/<id>/ are reused). Extract 3 frames and look at them: no real-person likeness, no logos, no garbled text, subtitles readable. Length 70-88 s.
 
