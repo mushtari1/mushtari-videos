@@ -45,11 +45,17 @@
    "part": "ICT PART 3",
    "points": "Stop hunt, wick beyond level then close back inside, sweep vs real breakout, sweep + CHoCH as reversal clue",
    "charts": "liquidity, sellside, entry",
-   "status": "rendered",
+   "status": "posted",
    "script": "auto/trader/003-liquidity-sweep.json",
    "file": "trading/003-liquidity-sweep.mp4",
    "length_s": 86.0,
-   "voice": "amjid (ElevenLabs), rendered in the Default environment"
+   "voice": "amjid (ElevenLabs), rendered in the Default environment",
+   "date": "2026-12-13",
+   "ig_media": "18101436311404892",
+   "ig_story": "18612410815070818",
+   "fb_post": "1442612532274194_122101173399578932",
+   "fb_story": "3772525556246069",
+   "youtube": "https://www.youtube.com/watch?v=InCh0hcqVu8"
   },
   {
    "id": "004",
