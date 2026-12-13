@@ -12,7 +12,7 @@ Attach repo `mushtari1/mushtari-videos` (push) with add_repo; clone to /home/cla
 **Before posting, read `GROWTH.md` and apply ALL its rules (caption formula, hashtags, first comment, YouTube SEO, hook).**
 
 ## 1. Pick the part
-`auto/trader_plan.json` → first part with status `scripted` (script already at `auto/trader/<id>-*.json`) or `todo`.
+`auto/trader_plan.json` → if a part has status `rendered`, just post it (video at `trading/<id>-<slug>.mp4`, skip steps 2-3). Otherwise the first part with status `scripted` (script already at `auto/trader/<id>-*.json`) or `todo`.
 
 ## 2. Write script (if todo)
 Create `auto/trader/<id>-<slug>.json` in the same format as `auto/trader/001-market-structure.json`:
