@@ -19,7 +19,7 @@ Episode JSON (see KAHANI_AUTOMATION.md):
  ],
  "outro": {"text": "<Urdu>", "roman": "<Roman Urdu>"}
 }
-Optional keys: "ref": "Sahih Bukhari 2363" (shown on the card), "setting": "<who/where/era>"
+Optional keys: "ref": "Sahih Bukhari 2363" (shown on the card), "brand"/"follow" (end-card text, default Mushtari Neki), "setting": "<who/where/era>"
 (replaces the default Pakistani setting, e.g. for stories of earlier peoples).
 Characters: a new description makes a reference sheet that is SAVED to the character library
 (auto/assets/chars/kahani/, index.json) so it can be reused in later videos; write
@@ -137,9 +137,9 @@ def render_scene(job):
         for i in range(n):
             t = i / FPS; img = bg.copy(); lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); dd = ImageDraw.Draw(lay)
             a = min(1, t / .6)
-            C.ctext(lay, 760, "مشتری نیکی", C.F(110), fill=C.GOLD)
+            C.ctext(lay, 760, ep.get("brand", "مشتری نیکی"), C.F(110), fill=C.GOLD)
             f = P(44); hd = ep.get("handle", "@mushtarieneki"); dd.text(((W - dd.textlength(hd, font=f)) / 2, 1000), hd, font=f, fill=WHITE)
-            f2 = P(38); tx = "Aise aur sabaq ke liye follow karein"
+            f2 = P(38); tx = ep.get("follow", "Aise aur sabaq ke liye follow karein")
             dd.text(((W - dd.textlength(tx, font=f2)) / 2, 1080), tx, font=f2, fill=(230, 230, 235))
             if a < 1: arr = np.array(lay); arr[..., 3] = (arr[..., 3] * a).astype(np.uint8); lay = Image.fromarray(arr)
             img.alpha_composite(lay)
