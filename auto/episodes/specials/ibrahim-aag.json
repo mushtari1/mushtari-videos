@@ -36,10 +36,11 @@
     "buton",
     "moortiyan"
    ],
-   "img": "Inside a grand ancient Mesopotamian temple hall lit by oil lamps: rows of tall stone idols standing upright on pedestals along the walls, worshippers kneeling on the floor before them seen from behind, incense smoke, golden light. Normal upright orientation, one single full-frame image.",
+   "img": "Inside a vast torch-lit ancient Mesopotamian temple full of tall stone idols and kneeling worshippers, a lone man standing in the bright doorway at the back, seen only as a pure black featureless shadow shape against the blazing daylight behind him, facing the idols. Wide shot, the shadow figure small in the frame.",
    "move": "in",
    "fx": "dust",
-   "sfx": "low murmuring crowd chanting in a stone temple hall"
+   "sfx": "low murmuring crowd chanting in a stone temple hall",
+   "shadow": true
   },
   {
    "text": "ہم نے اپنے باپ دادا کو انہی کی عبادت کرتے پایا ہے!",
@@ -125,9 +126,10 @@
     "nafa",
     "nuqsaan"
    ],
-   "img": "Broken idol pieces lying in dust in a ray of clean morning light coming from a high window, a calm sky visible outside, symbolic. No people.",
+   "img": "A temple hall with broken idols scattered on the floor, an angry crowd in robes on the left looking at a lone man who stands in front of a tall bright arched window, the man seen only as a pure black featureless shadow shape against the glowing light. Wide shot, the shadow figure small in the frame.",
    "move": "in",
-   "fx": "light"
+   "fx": "light",
+   "shadow": true
   },
   {
    "text": "اسے جلا دو! اور اپنے خداؤں کی مدد کرو!",

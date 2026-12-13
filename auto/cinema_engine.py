@@ -59,6 +59,12 @@ LOOK = ("Photorealistic cinematic film still, vertical 9:16, warm golden-hour fi
         "or sideways, no collage, no split screen, no panels, no borders.")
 GUARD = ("No text, no letters, no calligraphy, no watermark, no logos. Do not show any prophet, angel, winged "
          "being, glowing-faced holy figure or halo, nor the Prophet's family or companions.")
+# User's decision 2026-12-13: a scene with "shadow": true may show a PROPHET (never Prophet Muhammad, his family or
+# companions, never an angel or Maryam) ONLY as a pure black, featureless shadow. No face, no glow, no Veo motion.
+GUARD_SHADOW = ("No text, no letters, no calligraphy, no watermark, no logos. No angel, winged being, halo or glow. "
+                "The one central man is shown ONLY as a completely black, flat, featureless shadow silhouette (like a "
+                "shadow cut out of black paper or a dark shape against bright light): no face, no eyes, no facial "
+                "features, no skin, no beard detail, no clothing detail, no light falling on him, no halo, no glow.")
 MUSIC = {  # one-time library prompts (instrumental, no percussion-heavy beats)
     "suspense": "Cinematic dark suspense underscore for a historical story: low string drones, soft deep choir hum, "
                 "slow tension build, mysterious, no drums, no melody lead, instrumental.",
@@ -151,7 +157,7 @@ def wait_flow(kind, gid, limit=900):
         time.sleep(8)
     return {"status": "timeout"}
 
-def image_ok(path):
+def image_ok(path, shadow=False):
     """Gemini check: the image is upright and one single picture (no sideways frame, no collage)."""
     im = Image.open(path).convert("RGB"); im.thumbnail((512, 512)); buf = __import__("io").BytesIO(); im.save(buf, "JPEG")
     a = np.asarray(im.convert("L"), dtype=float); band = max(4, a.shape[0] // 12)
@@ -160,23 +166,27 @@ def image_ok(path):
     body = {"contents": [{"parts": [{"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(buf.getvalue()).decode()}},
             {"text": "Answer with JSON only: {\"upright\": true/false, \"single\": true/false}. upright = the scene is "
                      "shown the right way up (sky/ceiling at top, ground at bottom, people standing vertically), not rotated "
-                     "90 or 180 degrees. single = one single continuous picture, not a collage, split screen or stacked panels."}]}],
+                     "90 or 180 degrees. single = one single continuous picture, not a collage, split screen or stacked panels."
+                     + (" Also add \"faceless\": true/false. faceless = every dark silhouette figure is a pure black shape "
+                        "with NO visible face, eyes, facial features, skin or glow." if shadow else "")}]}],
             "generationConfig": {"responseMimeType": "application/json"}}
     gk = os.environ.get("GEMINI_API_KEY")
     s, b, _ = http("POST", f"{GEM}/gemini-3.5-flash:generateContent", body, {"x-goog-api-key": gk} if gk else None)
     if s != 200: return True  # checker unavailable: do not block the render
     try:
         j = json.loads(json.loads(b)["candidates"][0]["content"]["parts"][0]["text"])
-        return bool(j.get("upright", True)) and bool(j.get("single", True))
+        return bool(j.get("upright", True)) and bool(j.get("single", True)) and (not shadow or bool(j.get("faceless", False)))
     except Exception: return True
 
-def make_image(prompt, out, refs=(), aspect="9:16", check=False):
+def make_image(prompt, out, refs=(), aspect="9:16", check=False, shadow=False):
     if os.path.exists(out): return
     for attempt in range(3):
         if not (gemini_image(prompt, out, refs, aspect=aspect) or xi_image(prompt, out, refs, aspect=aspect)):
             raise SystemExit(f"image failed: {out}")
-        if not check or image_ok(out): break
-        log("  image rejected (sideways or collage), retry", os.path.basename(out))
+        if not check or image_ok(out, shadow): break
+        log("  image rejected (sideways, collage, bars or a visible face on a shadow), retry", os.path.basename(out))
+    else:
+        if shadow: os.remove(out); raise SystemExit(f"shadow image kept showing a face: {out} - change the prompt")
     log("  image", os.path.basename(out))
 
 def character_refs(ep):
@@ -418,7 +428,7 @@ def main(epf, outf):
     eid = ep.get("id") or os.path.basename(epf).split("-")[0]
     wd = os.path.join(AUTO, "cache", eid); os.makedirs(wd, exist_ok=True)
     items = [("scene", s) for s in ep["scenes"]] + [("outro", ep["outro"])]
-    veo_scenes = [k for k, s in enumerate(ep["scenes"]) if s.get("veo")][:MAX_VEO]
+    veo_scenes = [k for k, s in enumerate(ep["scenes"]) if s.get("veo") and not s.get("shadow")][:MAX_VEO]  # never animate a shadow scene
     if len([s for s in ep["scenes"] if s.get("veo")]) > MAX_VEO: log(f"NOTE: only the first {MAX_VEO} 'veo' scenes are animated (credit rule)")
 
     # 1. voice (drives timing)
@@ -433,7 +443,8 @@ def main(epf, outf):
     for k, s in enumerate(ep["scenes"]):
         r = [refs[c] for c in s.get("chars", []) if c in refs]
         keep = " Keep each person's face, clothes and look exactly as in the reference image(s)." if r else ""
-        make_image(f"{s['img']}{keep} {LOOK} {GUARD}", os.path.join(wd, f"i{k}.png"), r, check=True)
+        sh = bool(s.get("shadow"))
+        make_image(f"{s['img']}{keep} {LOOK} {GUARD_SHADOW if sh else GUARD}", os.path.join(wd, f"i{k}.png"), r, check=True, shadow=sh)
     outro_src = ep["outro"].get("img_from_scene", len(ep["scenes"]) - 1)
 
     # 3. Veo clips for the key scenes (in parallel on ElevenLabs)
