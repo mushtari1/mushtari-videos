@@ -60,7 +60,9 @@
    "part": "پارٹ 5",
    "topic": "Two sons of Adam, the offering, first murder, the crow (use only faceless crowd/landscape)",
    "refs": "Al-Ma'idah 5:27-31",
-   "status": "todo"
+   "status": "todo",
+   "script": "auto/episodes/004-adam-5.json",
+   "note": "Script ready (2026-12-13); render blocked: ElevenLabs 401 + Gemini 403 in scheduled run. Next run: reuse this script, just render + post."
   },
   {
    "id": "005",
