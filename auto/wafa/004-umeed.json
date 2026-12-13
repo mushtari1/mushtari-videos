@@ -1,0 +1,19 @@
+{
+ "handle": "@mushtariewafa",
+ "topic": "امید",
+ "caption_title": "Aaj ki shayari: Umeed",
+ "short": true,
+ "music": "wafa_strings",
+ "ashaar": [
+  {
+   "m1": "رات کتنی بھی ہو تاریک، گزر جاتی ہے",
+   "m2": "دل میں اک شمعِ امید جلائے رکھنا",
+   "bg": "night"
+  },
+  {
+   "m1": "ٹوٹ کر بھی جو سنبھل جائے وہی دل ہے",
+   "m2": "مشتری ہاتھ دعا کے لیے اٹھائے رکھنا",
+   "bg": "light"
+  }
+ ]
+}

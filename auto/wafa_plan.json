@@ -52,6 +52,15 @@
    "file": "wafa/003-yaad.mp4",
    "duration_s": 13.8,
    "voice": "edge-tts fallback (ElevenLabs 401 invalid key)"
+  },
+  {
+   "id": "004",
+   "topic": "امید",
+   "status": "rendered",
+   "file": "wafa/004-umeed.mp4",
+   "script": "auto/wafa/004-umeed.json",
+   "duration": 14.0,
+   "note": "rendered 2026-12-13 in the Default environment (Amjid voice); posting task: just post it"
   }
  ]
 }
