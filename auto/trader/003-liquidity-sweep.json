@@ -1,0 +1,103 @@
+{
+ "title": "LIQUIDITY SWEEP",
+ "subtitle": "ICT Smart Money Concepts",
+ "part": "ICT PART 3",
+ "handle": "@mushtaritrader",
+ "ig_caption_title": "ICT Lesson 3: Liquidity Sweep (Stop Hunt)",
+ "scenes": [
+  {
+   "say": "قیمت آپ کا Stop Loss لے کر فوراً واپس کیوں مڑ جاتی ہے؟ آج کا سبق ہے Liquidity Sweep۔",
+   "sub": ""
+  },
+  {
+   "say": "پچھلے سبق میں سیکھا کہ Highs کے اوپر اور Lows کے نیچے Stop Loss جمع ہوتے ہیں۔ یہی Liquidity ہے۔",
+   "sub": "Yaad karein: Highs ke upar aur Lows ke neeche Stop Loss jama hote hain. Yahi Liquidity hai.",
+   "chart": "liquidity",
+   "label": "RECAP: LIQUIDITY"
+  },
+  {
+   "say": "جب قیمت تھوڑی دیر کے لیے اس Level سے آگے جاتی ہے، وہاں کے Stops Trigger کرتی ہے، اور پھر واپس آ جاتی ہے، اسے Liquidity Sweep کہتے ہیں۔",
+   "sub": "Price level se thora aage jati hai, Stops trigger karti hai, phir wapas aa jati hai = LIQUIDITY SWEEP.",
+   "chart": "sellside",
+   "label": "SWEEP KYA HAI?"
+  },
+  {
+   "say": "عام زبان میں اسے Stop Hunt بھی کہتے ہیں۔",
+   "sub": "Aam zubaan mein isay STOP HUNT bhi kehte hain.",
+   "chart": "liquidity",
+   "label": "STOP HUNT"
+  },
+  {
+   "say": "پہچان یہ ہے: Candle کی Wick Level کے پار جاتی ہے، مگر Candle واپس Level کے اندر Close ہوتی ہے۔",
+   "sub": "Pehchaan: Wick level ke paar jati hai, magar candle wapas level ke andar CLOSE hoti hai.",
+   "chart": "sellside",
+   "label": "WICK BEYOND, CLOSE INSIDE"
+  },
+  {
+   "say": "مثال: قیمت پچھلے Low کے نیچے گئی، Stops لیے، اور Candle واپس اوپر Close ہوئی۔ یہ Sell Side Liquidity کا Sweep ہے۔",
+   "sub": "Misaal: price purane Low ke neeche gayi, Stops liye, aur candle wapas upar close hui = SSL Sweep.",
+   "chart": "sellside",
+   "label": "EXAMPLE: SSL SWEEP"
+  },
+  {
+   "say": "اگر Candles Level کے باہر مضبوطی سے Close ہوں اور آگے بڑھتی رہیں، تو وہ Sweep نہیں، اصلی Breakout ہو سکتا ہے۔",
+   "sub": "Agar candles level ke bahar mazbooti se close hon aur aage barhti rahein, to wo sweep nahi, asli BREAKOUT ho sakta hai.",
+   "chart": "bos",
+   "label": "SWEEP vs BREAKOUT"
+  },
+  {
+   "say": "Lows کے نیچے Sweep کو Sell Side Liquidity Sweep کہتے ہیں، اور Highs کے اوپر Sweep کو Buy Side Liquidity Sweep۔",
+   "sub": "Lows ke neeche = SSL Sweep. Highs ke upar = BSL Sweep.",
+   "chart": "list",
+   "label": "2 TYPES",
+   "items": [
+    "SSL Sweep: Lows ke neeche",
+    "BSL Sweep: Highs ke upar"
+   ]
+  },
+  {
+   "say": "Sweep اکثر انہی جگہوں پر ہوتا ہے جہاں Liquidity زیادہ ہو: Equal Highs، Equal Lows، اور پچھلے دن کا High یا Low۔",
+   "sub": "Sweep aksar wahan hota hai jahan Liquidity zyada ho: Equal Highs/Lows, Previous Day High/Low.",
+   "chart": "list",
+   "label": "SWEEP KAHAN HOTA HAI?",
+   "items": [
+    "Equal Highs / Equal Lows",
+    "Previous Day High / Low",
+    "Session High / Low",
+    "Swing Highs / Swing Lows"
+   ]
+  },
+  {
+   "say": "Sweep کے بعد اگر Market Structure بدل جائے، یعنی Change of Character آئے، تو یہ Reversal کا اشارہ ہو سکتا ہے۔",
+   "sub": "Sweep ke baad agar CHoCH (Change of Character) aaye, to ye reversal ka ishara ho sakta hai.",
+   "chart": "choch",
+   "label": "SWEEP + CHoCH"
+  },
+  {
+   "say": "صرف Sweep دیکھ کر Trade نہ لیں۔ پہلے Structure کی Confirmation کا انتظار کریں۔",
+   "sub": "Sirf sweep dekh kar trade na lein. Pehle structure ki confirmation ka intezar karein.",
+   "chart": "entry",
+   "label": "WAIT FOR CONFIRMATION"
+  },
+  {
+   "say": "یاد رکھیں: Wick باہر، Close اندر، یہ Sweep ہے۔ Close باہر اور آگے بڑھے، یہ Breakout ہو سکتا ہے۔",
+   "sub": "Yaad rakhein: Wick bahar, Close andar = Sweep. Close bahar aur aage barhe = Breakout ho sakta hai.",
+   "chart": "text",
+   "label": "WICK OUT, CLOSE IN = SWEEP"
+  },
+  {
+   "say": "آج کا ہوم ورک: کسی بھی چارٹ پر تین Liquidity Sweeps ڈھونڈیں، اور دیکھیں کہ ان کے بعد Structure بدلا یا نہیں۔",
+   "sub": "Homework: kisi bhi chart par 3 Liquidity Sweeps dhoondein, aur dekhein ke unke baad structure badla ya nahi.",
+   "chart": "text",
+   "label": "HOMEWORK"
+  }
+ ],
+ "outro": {
+  "say": "اگلے سبق میں سیکھیں گے Order Block، یعنی Smart Money کے Orders کہاں چھپے ہوتے ہیں۔ فالو ضرور کریں۔",
+  "sub": "",
+  "big1": "NEXT: PART 4",
+  "big2": "ORDER BLOCK",
+  "line": "Follow karein @mushtaritrader"
+ },
+ "voice_speed": 1.0
+}

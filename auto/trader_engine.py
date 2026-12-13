@@ -350,12 +350,12 @@ def frame(ep, kind, sc, t, dur):
     chrome(lay, ep); img.alpha_composite(lay)
     return img
 
-async def tts_all(texts, wd):
+async def tts_all(texts, wd, speed=1.15):
     """Real ElevenLabs voice (user's request 2026-12-11); cinema_engine.voice falls back to edge-tts on failure."""
     import cinema_engine as C
     out = []
     for i, t in enumerate(texts):
-        f = os.path.join(wd, f"l{i}.mp3"); C.voice(t, f, EL_VOICE, speed=1.15, stability=0.5, style=0.25)
+        f = os.path.join(wd, f"l{i}.mp3"); C.voice(t, f, EL_VOICE, speed=speed, stability=0.5, style=0.25)
         out.append((f, float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]))))
     return out
 
@@ -406,7 +406,7 @@ def main(epf, outf):
     from multiprocessing import Pool
     ep = json.load(open(epf, encoding="utf-8")); wd = tempfile.mkdtemp()
     items = [("title", ep["scenes"][0])] + [("scene", s) for s in ep["scenes"][1:]] + [("outro", ep["outro"])]
-    aud = asyncio.run(tts_all([s["say"] for _, s in items], wd))
+    aud = asyncio.run(tts_all([s["say"] for _, s in items], wd, ep.get("voice_speed", 1.15)))
     import cinema_engine as C  # keep the video <= 88 s whatever the voice's pace (user's rule)
     aud = [(g, C.dur(g)) for g in C.fit_voices([f for f, _ in aud], 86.5, GAP)]
     for i, (k, s) in enumerate(items): s["_idx"], s["_n"] = i, len(items) - 1
