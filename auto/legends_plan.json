@@ -1,16 +1,65 @@
 {
   "note": "Kamyabi ki Kahaniyan: daily 9 AM PKT on Afroz Merchant personal accounts (IG afrozmerchant 17841402361889169, YouTube 172109). Replaces the own-photo motivation series since 2026-12-13 (user's choice). Episodes in auto/legends/<id>-<slug>.json, videos in legends/<id>-<slug>.mp4. status: todo -> rendered -> posted. Order: user's list first, then other famous people who failed before they succeeded.",
   "episodes": [
-    {"id": "L001", "slug": "elon-musk", "person": "Elon Musk", "status": "rendered", "duration": 86.9, "note": "re-rendered 2026-12-13 with Laksh voice + rise music"},
-    {"id": "L002", "slug": "jeff-bezos", "person": "Jeff Bezos", "status": "todo"},
-    {"id": "L003", "slug": "brian-lara", "person": "Brian Lara", "status": "todo"},
-    {"id": "L004", "slug": "colonel-sanders", "person": "Colonel Harland Sanders (KFC founder)", "status": "todo"},
-    {"id": "L005", "slug": "mark-zuckerberg", "person": "Mark Zuckerberg (Facebook, Instagram)", "status": "todo"},
-    {"id": "L006", "slug": "ray-kroc", "person": "Ray Kroc (McDonald's)", "status": "todo"},
-    {"id": "L007", "slug": "stephen-hawking", "person": "Stephen Hawking", "status": "todo"}
+    {
+      "id": "L001",
+      "slug": "elon-musk",
+      "person": "Elon Musk",
+      "status": "rendered",
+      "duration": 77.1,
+      "note": "re-rendered 2026-12-13 evening in the cinematic style (cinema_engine, Roman subs, Veo), Laksh voice + rise music"
+    },
+    {
+      "id": "L002",
+      "slug": "jeff-bezos",
+      "person": "Jeff Bezos",
+      "status": "todo"
+    },
+    {
+      "id": "L003",
+      "slug": "brian-lara",
+      "person": "Brian Lara",
+      "status": "todo"
+    },
+    {
+      "id": "L004",
+      "slug": "colonel-sanders",
+      "person": "Colonel Harland Sanders (KFC founder)",
+      "status": "todo"
+    },
+    {
+      "id": "L005",
+      "slug": "mark-zuckerberg",
+      "person": "Mark Zuckerberg (Facebook, Instagram)",
+      "status": "todo"
+    },
+    {
+      "id": "L006",
+      "slug": "ray-kroc",
+      "person": "Ray Kroc (McDonald's)",
+      "status": "todo"
+    },
+    {
+      "id": "L007",
+      "slug": "stephen-hawking",
+      "person": "Stephen Hawking",
+      "status": "todo"
+    }
   ],
   "more_people": [
-    "Thomas Edison", "Walt Disney", "Steve Jobs", "Jack Ma", "Abdul Sattar Edhi", "Abdul Kalam", "J.K. Rowling",
-    "Henry Ford", "Michael Jordan", "Albert Einstein", "Soichiro Honda", "Cristiano Ronaldo", "Arfa Karim", "Imran Khan (cricket career only)"
+    "Thomas Edison",
+    "Walt Disney",
+    "Steve Jobs",
+    "Jack Ma",
+    "Abdul Sattar Edhi",
+    "Abdul Kalam",
+    "J.K. Rowling",
+    "Henry Ford",
+    "Michael Jordan",
+    "Albert Einstein",
+    "Soichiro Honda",
+    "Cristiano Ronaldo",
+    "Arfa Karim",
+    "Imran Khan (cricket career only)"
   ]
 }
