@@ -64,6 +64,9 @@ MUSIC = {  # one-time library prompts (instrumental, no percussion-heavy beats)
             "slow, no drums, instrumental.",
     "epic": "Epic emotional cinematic underscore for an ancient story: rising strings, deep choir, big swelling "
             "climax then calm ending, minimal percussion, instrumental.",
+    "rise": "Original epic motivational trailer music for a success story: dark heroic mood, slow heavy cinematic "
+            "taiko drum hits, deep brass stabs, low male choir chant, rising strings that build to a powerful triumphant "
+            "climax, gritty and intense, instrumental, no vocals lyrics.",
     "sad": "Sorrowful reflective cinematic underscore: slow solo cello and soft strings, quiet choir hum, "
            "emotional, no drums, instrumental.",
 }

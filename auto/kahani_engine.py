@@ -19,7 +19,7 @@ Episode JSON (see KAHANI_AUTOMATION.md):
  ],
  "outro": {"text": "<Urdu>", "roman": "<Roman Urdu>"}
 }
-Optional keys: "ref": "Sahih Bukhari 2363" (shown on the card), "brand"/"follow" (end-card text, default Mushtari Neki), "setting": "<who/where/era>"
+Optional keys: "music_volume" (default 0.38; ~0.2 for loud epic tracks), "sfx_volume" (default 0.4), "ref": "Sahih Bukhari 2363" (shown on the card), "brand"/"follow" (end-card text, default Mushtari Neki), "setting": "<who/where/era>"
 (replaces the default Pakistani setting, e.g. for stories of earlier peoples).
 Characters: a new description makes a reference sheet that is SAVED to the character library
 (auto/assets/chars/kahani/, index.json) so it can be reused in later videos; write
@@ -218,7 +218,7 @@ def main(epf, outf):
     mf = C.music(ep.get("music", "sad"), total)
     if mf:
         ins += ["-stream_loop", "-1", "-i", mf]
-        fl.append(f"[{idx}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:{total:.3f},volume=0.38,afade=t=in:d=1.5,"
+        fl.append(f"[{idx}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:{total:.3f},volume={ep.get('music_volume', 0.38)},afade=t=in:d=1.5,"
                   f"afade=t=out:st={total - 2.5:.3f}:d=2.5[mus];[mus][key]sidechaincompress=threshold=0.05:ratio=4:attack=25:release=450[duck]")
         mix.append("[duck]"); idx += 1
     else: fl.append("[key]anullsink")
@@ -227,7 +227,7 @@ def main(epf, outf):
         f = C.sfx(s["sfx"], durs[k] + 1)
         if not f: continue
         ins += ["-i", f]; d = durs[k]
-        fl.append(f"[{idx}:a]aresample=44100,aformat=channel_layouts=stereo,apad,atrim=0:{d:.3f},volume=0.4,afade=t=in:d=0.3,"
+        fl.append(f"[{idx}:a]aresample=44100,aformat=channel_layouts=stereo,apad,atrim=0:{d:.3f},volume={ep.get('sfx_volume', 0.4)},afade=t=in:d=0.3,"
                   f"afade=t=out:st={max(0, d - 0.5):.3f}:d=0.5,adelay={int(starts[k] * 1000)}|{int(starts[k] * 1000)}[s{k}]")
         mix.append(f"[s{k}]"); idx += 1
     fl.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5[a]")

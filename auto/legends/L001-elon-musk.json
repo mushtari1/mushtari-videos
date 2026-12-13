@@ -6,7 +6,7 @@
  "brand": "افروز مرچنٹ",
  "follow": "Roz ek kamyabi ki kahani - follow karein",
  "voice": "X0Kc6dUd5Kws5uwEyOnL",
- "music": "calm",
+ "music": "rise",
  "ref": "ELON MUSK",
  "title": [
   "3 ROCKET fail hue,",
@@ -190,5 +190,7 @@
  "outro": {
   "text": "comment میں بتائیں، آپ کے دل کو کون سی بات لگی؟ کل کہانی Jeff Bezos کی۔ اللہ حافظ۔",
   "roman": "Comment mein batayein, aap ke dil ko kaun si baat lagi? Kal kahani Jeff Bezos ki. Allah Hafiz."
- }
+ },
+ "music_volume": 0.2,
+ "sfx_volume": 0.28
 }
