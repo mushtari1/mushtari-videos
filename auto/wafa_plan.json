@@ -56,11 +56,16 @@
   {
    "id": "004",
    "topic": "امید",
-   "status": "rendered",
+   "status": "posted",
    "file": "wafa/004-umeed.mp4",
    "script": "auto/wafa/004-umeed.json",
    "duration": 14.0,
-   "note": "rendered 2026-12-13 in the Default environment (Amjid voice); posting task: just post it"
+   "date": "2026-12-13",
+   "ig_media_id": "18003774903047913",
+   "ig_story_id": "18158361817542703",
+   "youtube_url": "https://www.youtube.com/watch?v=PLGdXOwYWaw",
+   "fb_post_id": "107850922254910_1138895369153820",
+   "fb_story_id": "2358837988247121"
   }
  ]
 }
