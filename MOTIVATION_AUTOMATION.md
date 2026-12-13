@@ -1,5 +1,7 @@
 # Afroz Merchant daily motivation video (runs ~8:37 AM PKT, post by 9 AM)
 
+> **2026-12-13: the user rejected and asked to DELETE his cloned "Afroz voice" (V3WJqeFFr2Js3NkpgyKp); never use it again.**
+>
 > **PAUSED since 2026-12-13 (user's choice):** the 9 AM slot now runs the "Kamyabi ki Kahaniyan" series (`LEGENDS_AUTOMATION.md`). Use this file only if the user asks for the own-photo motivation again.
 
 User's request (2026-12-13): one motivation video EVERY DAY on his personal accounts, in HIS OWN cloned voice ("Afroz voice"), with one of his own photos lip-synced (photo talks), Roman Urdu subtitles, NO LIVE badge. Notify/reply to the user in **Roman Urdu**.
