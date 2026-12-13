@@ -1,0 +1,36 @@
+# Afroz Merchant daily motivation video (runs ~8:37 AM PKT, post by 9 AM)
+
+User's request (2026-12-13): one motivation video EVERY DAY on his personal accounts, in HIS OWN cloned voice ("Afroz voice"), with one of his own photos lip-synced (photo talks), Roman Urdu subtitles, NO LIVE badge. Notify/reply to the user in **Roman Urdu**.
+
+Targets (only these two): Instagram **afrozmerchant** (Windsor instagram 17841402361889169) and YouTube **Afroz Merchant** (Windsor youtube 172109). Never post this to the Neki/Wafa/Trader/Gems accounts. (Jumma/Islamic-day posts on these accounts are a separate task and keep running.)
+
+## 0. Setup
+```
+pip install --break-system-packages -q opencv-python-headless numpy
+```
+Attach repo `mushtari1/mushtari-videos` (push) with add_repo; clone to /home/claude/mushtari-videos. ElevenLabs key: env ELEVENLABS_API_KEY or proxy-injected (never print keys). The video download host storage.googleapis.com must be reachable; if it is refused, stop and tell the user.
+
+**Before posting, read `GROWTH.md` and apply its caption formula, first comment and YouTube SEO rules.**
+
+## 1. Pick / write the episode
+`auto/motivation_plan.json`: if an episode has status `rendered`, just post it (video `motivation/<id>-<slug>.mp4`). Otherwise write the next id (M002, M003 …) as `auto/motivation/<id>-<slug>.json` in the format of `auto/motivation/M001-roz-thoda-thoda.json`:
+- Topic from `topics_suggested`, not used in the last 20 episodes (or a fresh one in the same spirit).
+- Photo: from `photos`, not one of the last 3 episodes' photos (rotate). Photos are in auto/assets/afroz_photos/.
+- First line ALWAYS: `ہائے مرچنٹ فیملی! کیسے ہیں آپ سب لوگ؟` / "Hi Merchant Family! Kaise hain aap sab log?". Last line: a comment question + "Allah Hafiz". Use "Merchant Family" once more near the end.
+- 8-10 lines, total 55-75 seconds of speech. Each `ur` line in Urdu script (for the voice), `ro` = the same line in Roman Urdu (subtitles). Original wording every day, warm, energetic, practical; simple Urdu.
+- Rules: no false facts or invented quotes (if you name a famous person, only well-known true facts); no religious rulings or Quran/hadith quotes (that is the Neki page's job; a simple "Allah par bharosa" is fine); no money/trading promises, no medical advice; family-friendly; never mock anyone.
+
+## 2. Render
+`cd auto && python3 motivation_engine.py motivation/<file>.json ../motivation/<id>-<slug>.mp4 --stills`
+It takes ~5-15 min (lip-sync runs in ≤15 s chunks in parallel; glitchy chunks are re-made automatically). Run it in the background with nohup and poll the log so the shell timeout does not kill it; if it was interrupted, just run the same command again (finished clean chunks in /tmp/motiv_<id>/ are reused). Look at the 3 stills with Read: the face must be his, no logos/strange overlays, subtitles readable. Length must be 50-80 s.
+
+## 3. Publish + post
+Do not commit the *_still*.jpg files. Commit the episode json, mp4 and plan; push (`git -c push.negotiate=true push origin HEAD:main`). URL: `https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/motivation/<file>.mp4`
+Check Windsor `get_action_history` first so nothing is posted twice.
+- Instagram: `create_video_post`, account 17841402361889169, share_to_feed true. Caption per GROWTH.md: hook line, 2-3 lines of the message, comment question, "Follow @afrozmerchant — roz subah 9 baje nayi motivation 🔥", then the brand pages line: "Islamic videos: @mushtarieneki · Shayari: @mushtariewafa · Trading: @ushtaritrader", hashtags (big: #motivation #motivationalquotes #success #mindset #reels · medium: #urdumotivation #motivationurdu #hindimotivation #successmindset #selfimprovement #dailymotivation #inspiration · niche: #afrozmerchant #merchantfamily #motivationpakistan + topic tag). Then the first comment (create_comment) with 5 more niche tags.
+- YouTube: `upload_video`, account 172109, public, category 22, made_for_kids false. Title ≤ 70 chars: "<Topic in Roman Urdu> | Motivation in Urdu #shorts". Description: 2 lines summary + "Subscribe karein — roz subah nayi motivation" + channel links Mushtari Neki https://www.youtube.com/channel/UCXHZ6Q3zA88bMjgmHXUodGg , Mushtari-e-Wafa https://www.youtube.com/channel/UCH2iJkWOwQypq7I3YA3aG0Q , Mushtari Trader https://www.youtube.com/channel/UC699E9PQHUGIV2jtInEI13g + 3-5 hashtags; tags 10-15 keywords. On a daily-limit error, skip YouTube and report it.
+- If one platform fails, still post the other.
+Set the episode's status to `posted` (with the date) in motivation_plan.json, commit + push.
+
+## 4. Report
+Reply to genuine comments on the previous days' motivation posts (short, warm, Roman Urdu). Then SendUserMessage in Roman Urdu: topic, photo used, result per platform, any error.
