@@ -28,5 +28,23 @@
   "img": "kutta.jpg",
   "first_story": "K002",
   "setting": "ancient Middle-Eastern setting of long ago, people in simple old-time robes and head-wraps, desert, stone wells, palm trees, no modern things"
+ },
+ "boy": {
+  "desc": "a generic fictional 9-year-old boy, short light-brown hair, big curious eyes, striped t-shirt, shorts (an invented character, not resembling any real person)",
+  "img": "boy.jpg",
+  "first_story": "L001",
+  "setting": "international settings (South Africa in the 1970s-80s, North America in the 1990s-2000s, a remote tropical island rocket launch site)"
+ },
+ "teen": {
+  "desc": "a generic fictional lanky 17-year-old boy, short light-brown hair, grey hoodie, jeans, worn backpack (an invented character, not resembling any real person)",
+  "img": "teen.jpg",
+  "first_story": "L001",
+  "setting": "international settings (South Africa in the 1970s-80s, North America in the 1990s-2000s, a remote tropical island rocket launch site)"
+ },
+ "man": {
+  "desc": "a generic fictional man in his early 30s, short dark-blond hair, plain black t-shirt, determined tired eyes (an invented character, not resembling any real person)",
+  "img": "man.jpg",
+  "first_story": "L001",
+  "setting": "international settings (South Africa in the 1970s-80s, North America in the 1990s-2000s, a remote tropical island rocket launch site)"
  }
 }
