@@ -8,10 +8,7 @@
  "voice": "X0Kc6dUd5Kws5uwEyOnL",
  "music": "rise",
  "ref": "ELON MUSK",
- "title": [
-  "3 ROCKET fail hue,",
-  "4th ne TAREEKH bana di"
- ],
+ "title": "ایلون مسک",
  "yt_title": "Elon Musk Ki Kahani | 3 Rocket Fail, Phir Bhi Nahi Ruke | Success Story Urdu #shorts",
  "setting": "international settings (South Africa in the 1970s-80s, North America in the 1990s-2000s, a remote tropical island rocket launch site)",
  "sources": [
@@ -20,9 +17,9 @@
   "https://insideevs.com/news/340244/elon-musk-came-to-north-america-at-17-with-2k-the-rest-is-history/"
  ],
  "characters": {
-  "boy": "a generic fictional 9-year-old boy, short light-brown hair, big curious eyes, striped t-shirt, shorts (an invented character, not resembling any real person)",
-  "teen": "a generic fictional lanky 17-year-old boy, short light-brown hair, grey hoodie, jeans, worn backpack (an invented character, not resembling any real person)",
-  "man": "a generic fictional man in his early 30s, short dark-blond hair, plain black t-shirt, determined tired eyes (an invented character, not resembling any real person)"
+  "l001_boy": "a generic fictional 9-year-old boy, short light-brown hair, big curious eyes, striped t-shirt, shorts (an invented character, not resembling any real person)",
+  "l001_teen": "a generic fictional lanky 17-year-old boy, short light-brown hair, grey hoodie, jeans, worn backpack (an invented character, not resembling any real person)",
+  "l001_man": "a generic fictional man in his early 30s, short dark-blond hair, plain black t-shirt, determined tired eyes (an invented character, not resembling any real person)"
  },
  "scenes": [
   {
@@ -32,8 +29,11 @@
     "teen",
     "fail"
    ],
-   "img": "A small white rocket breaking apart in a burst of fire and smoke above a remote tropical island launch pad at dusk, palm trees and ocean below, dramatic wide shot.",
-   "sfx": "distant rocket explosion rumble"
+   "img": "A small white rocket breaking apart in a burst of fire and smoke above a remote tropical island launch pad at dusk, palm trees and ocean below, dramatic wide shot. No people in the frame. No logos, no brand names, no text on the rocket or anywhere.",
+   "sfx": "distant rocket explosion rumble",
+   "move": "in",
+   "fx": "embers",
+   "veo": "The small rocket breaks apart in a burst of fire and smoke high above the island, debris and smoke trails fall toward the ocean; slow dramatic push-in. No people."
   },
   {
    "text": "نام ہے Elon Musk۔ انیس سو اکہتر میں South Africa میں پیدا ہوئے۔",
@@ -42,10 +42,13 @@
     "1971",
     "africa"
    ],
-   "img": "A quiet 1970s South African suburban street with a modest house, jacaranda trees in purple bloom, warm afternoon sun, a young boy at the gate looking up at the sky.",
+   "img": "A quiet 1970s South African suburban street with a modest house, jacaranda trees in purple bloom, warm afternoon sun, a young boy at the gate looking up at the sky. No logos, no brand names, no text on the rocket or anywhere.",
    "chars": [
-    "boy"
-   ]
+    "l001_boy"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "quiet suburban afternoon, birds and distant children"
   },
   {
    "text": "بچپن سے کتابوں کے شوقین تھے، گھنٹوں پڑھتے رہتے۔",
@@ -53,10 +56,13 @@
    "hl": [
     "kitabon"
    ],
-   "img": "The boy sitting on the floor surrounded by tall piles of books, reading a big book with stars and planets drawn on its pages, lamp light at night, wonder on his face.",
+   "img": "The boy sitting on the floor surrounded by tall piles of books, reading a big book with stars and planets drawn on its pages, lamp light at night, wonder on his face. No logos, no brand names, no text on the rocket or anywhere.",
    "chars": [
-    "boy"
-   ]
+    "l001_boy"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "pages turning, soft night crickets"
   },
   {
    "text": "سترہ سال کی عمر میں، ان کے اپنے الفاظ میں، دو ہزار dollar، ایک bag اور کتابوں کا suitcase لے کر North America آئے۔",
@@ -65,10 +71,13 @@
     "17",
     "2000"
    ],
-   "img": "The teenager standing alone in a big cold airport arrivals hall in winter, backpack on his shoulder, an old suitcase full of books beside him, snow visible through tall windows, hopeful but nervous.",
+   "img": "The teenager standing alone in a big cold airport arrivals hall in winter, backpack on his shoulder, an old suitcase full of books beside him, snow visible through tall windows, hopeful but nervous. No logos, no brand names, no text on the rocket or anywhere.",
    "chars": [
-    "teen"
-   ]
+    "l001_teen"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "busy airport hall ambience, distant announcements"
   },
   {
    "text": "انیس سو پچانوے میں اپنی پہلی company بنائی، Zip2۔ چار سال بعد وہ بک گئی۔",
@@ -77,10 +86,13 @@
     "pehli",
     "company"
    ],
-   "img": "A tiny cramped 1990s office at night, the young man asleep on a couch next to old beige computers and tangled cables, pizza boxes, city lights outside the window.",
+   "img": "A tiny cramped 1990s office at night, the young man asleep on a couch next to old beige computers and tangled cables, pizza boxes, city lights outside the window. No logos, no brand names, no text on the rocket or anywhere.",
    "chars": [
-    "man"
-   ]
+    "l001_man"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "night office hum, old computer fans"
   },
   {
    "text": "پھر ایک online payment company پر کام کیا، جو آگے چل کر PayPal بنی۔ دو ہزار دو میں eBay نے اسے ڈیڑھ ارب dollar میں خریدا۔",
@@ -89,10 +101,13 @@
     "paypal",
     "2002"
    ],
-   "img": "The young man in a bright modern office with a small team around a glowing computer screen, everyone smiling and shaking hands, glass walls, morning light.",
+   "img": "The young man in a bright modern office with a small team around a glowing computer screen, everyone smiling and shaking hands, glass walls, morning light. No logos, no brand names, no text on the rocket or anywhere.",
    "chars": [
-    "man"
-   ]
+    "l001_man"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "happy office chatter and applause"
   },
   {
    "text": "اب وہ آرام سے رہ سکتے تھے۔ مگر انہوں نے سب سے مشکل خواب چنا: اپنی company سے خلا میں rocket بھیجنا۔",
@@ -101,10 +116,13 @@
     "mushkil",
     "khwab"
    ],
-   "img": "The man standing on a rooftop at night looking up at a sky full of stars and a bright planet, a small rocket model in his hand, wind in his hair, epic mood.",
+   "img": "The man standing on a rooftop at night looking up at a sky full of stars and a bright planet, a small rocket model in his hand, wind in his hair, epic mood. No logos, no brand names, no text on the rocket or anywhere.",
    "chars": [
-    "man"
-   ]
+    "l001_man"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "rooftop wind at night"
   },
   {
    "text": "دو ہزار دو میں SpaceX بنائی۔ دو ہزار چھ میں پہلا rocket اڑا… اور ایک منٹ کے اندر fail ہو گیا۔",
@@ -113,8 +131,11 @@
     "2006",
     "fail"
    ],
-   "img": "A small rocket tumbling and falling toward the ocean trailing fire shortly after liftoff from an island launch pad, smoke cloud, bright daylight.",
-   "sfx": "rocket engine failure and crash into sea"
+   "img": "A small rocket tumbling and falling toward the ocean trailing fire shortly after liftoff from an island launch pad, smoke cloud, bright daylight. No people in the frame. No logos, no brand names, no text on the rocket or anywhere.",
+   "sfx": "rocket engine failure and crash into sea",
+   "move": "in",
+   "fx": "embers",
+   "veo": "The rocket tumbles and falls toward the ocean trailing fire and smoke, a big splash and smoke cloud; handheld documentary feel. No people."
   },
   {
    "text": "دو ہزار سات: دوسرا rocket، مدار تک نہیں پہنچا۔",
@@ -122,10 +143,13 @@
    "hl": [
     "doosra"
    ],
-   "img": "A tense dark mission control room, engineers holding their heads in disappointment in front of glowing monitors, the man standing in the middle with arms crossed.",
+   "img": "A tense dark mission control room, engineers holding their heads in disappointment in front of glowing monitors, the man standing in the middle with arms crossed. No logos, no brand names, no text on the rocket or anywhere.",
    "chars": [
-    "man"
-   ]
+    "l001_man"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "tense control room beeps and low murmurs"
   },
   {
    "text": "August دو ہزار آٹھ: تیسرا rocket بھی fail۔",
@@ -134,10 +158,13 @@
     "teesra",
     "fail"
    ],
-   "img": "Night sky over the ocean with a broken streak of rocket fire fading out, the man alone on a beach watching, his silhouette small against the sky.",
+   "img": "Night sky over the ocean with a broken streak of rocket fire fading out, the man alone on a beach watching, his silhouette small against the sky. No logos, no brand names, no text on the rocket or anywhere.",
    "chars": [
-    "man"
-   ]
+    "l001_man"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "waves on a beach at night, fading rocket rumble"
   },
   {
    "text": "بعد میں انہوں نے خود بتایا کہ Falcon 1 کے لیے یہ آخری پیسے تھے۔ چوتھا بھی fail ہوتا، تو سب ختم۔",
@@ -146,10 +173,13 @@
     "aakhri",
     "khatam"
    ],
-   "img": "Close-up of the man in a dim hangar beside a white rocket, tired red eyes, sweat on his forehead, quiet determination, one work light above him.",
+   "img": "Close-up of the man in a dim hangar beside a white rocket, tired red eyes, sweat on his forehead, quiet determination, one work light above him. No logos, no brand names, no text on the rocket or anywhere.",
    "chars": [
-    "man"
-   ]
+    "l001_man"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "quiet hangar hum, distant metal clank"
   },
   {
    "text": "اٹھائیس September، دو ہزار آٹھ۔ چوتھا rocket اڑا… اور مدار تک پہنچ گیا!",
@@ -158,8 +188,11 @@
     "chautha",
     "orbit"
    ],
-   "img": "A white rocket roaring upward from a tropical island launch pad into a golden sunset sky, bright flame and long smoke trail, ocean below, triumphant.",
-   "sfx": "powerful rocket launch roar"
+   "img": "A white rocket roaring upward from a tropical island launch pad into a golden sunset sky, bright flame and long smoke trail, ocean below, triumphant. No people in the frame. No logos, no brand names, no text on the rocket or anywhere.",
+   "sfx": "powerful rocket launch roar",
+   "move": "in",
+   "fx": "embers",
+   "veo": "The white rocket lifts off and climbs into the golden sunset sky with a bright flame and a long smoke trail, camera tilts up following it; triumphant. No people."
   },
   {
    "text": "team خوشی سے اچھل پڑی۔ یہ کسی private company کا بنایا ہوا پہلا liquid-fuel rocket تھا جو مدار تک پہنچا۔",
@@ -168,11 +201,13 @@
     "pehla",
     "private"
    ],
-   "img": "A crowded mission control room exploding with joy, engineers jumping, hugging and cheering in front of screens, the man in the middle with both fists raised, tears of joy.",
+   "img": "A crowded mission control room exploding with joy, engineers jumping, hugging and cheering in front of screens, the man in the middle with both fists raised, tears of joy. No logos, no brand names, no text on the rocket or anywhere.",
    "chars": [
-    "man"
+    "l001_man"
    ],
-   "sfx": "crowd cheering and applause"
+   "sfx": "crowd cheering and applause",
+   "move": "out",
+   "fx": "dust"
   },
   {
    "text": "Merchant Family، سبق یہ ہے: ناکامی آخری stop نہیں ہوتی۔ آخری stop وہ ہے جہاں آپ رک جائیں۔",
@@ -181,16 +216,29 @@
     "naakami",
     "ruk"
    ],
-   "img": "The man standing on a hill at sunrise looking at a rocket launch pad far below, golden light, calm confident expression, hopeful wide shot.",
+   "img": "The man standing on a hill at sunrise looking at a rocket launch pad far below, golden light, calm confident expression, hopeful wide shot. No logos, no brand names, no text on the rocket or anywhere.",
    "chars": [
-    "man"
-   ]
+    "l001_man"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "soft morning breeze on a hill",
+   "sticker": "like"
   }
  ],
  "outro": {
   "text": "comment میں بتائیں، آپ کے دل کو کون سی بات لگی؟ کل کہانی Jeff Bezos کی۔ اللہ حافظ۔",
-  "roman": "Comment mein batayein, aap ke dil ko kaun si baat lagi? Kal kahani Jeff Bezos ki. Allah Hafiz."
+  "roman": "Comment mein batayein, aap ke dil ko kaun si baat lagi? Kal kahani Jeff Bezos ki. Allah Hafiz.",
+  "big1": "کل کی کہانی",
+  "big2": "جیف بیزوس",
+  "line": "روز ایک کامیابی کی کہانی",
+  "img_from_scene": 13
  },
  "music_volume": 0.2,
- "sfx_volume": 0.28
+ "sfx_volume": 0.3,
+ "series": "کامیابی کی کہانیاں",
+ "subtitle": "",
+ "part": "پہلی کہانی",
+ "subs": true,
+ "engine": "cinema_engine"
 }

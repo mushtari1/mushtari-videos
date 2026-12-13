@@ -81,9 +81,13 @@ def log(*a): print(*a, flush=True)
 def http(method, url, body=None, headers=None, timeout=600):
     h = {"Content-Type": "application/json"}; h.update(headers or {})
     req = urllib.request.Request(url, method=method, data=json.dumps(body).encode() if body is not None else None, headers=h)
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as r: return r.status, r.read(), dict(r.headers)
-    except urllib.error.HTTPError as e: return e.code, e.read(), dict(e.headers)
+    for attempt in range(4):  # retry dropped connections (reset / timeout), not HTTP errors
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r: return r.status, r.read(), dict(r.headers)
+        except urllib.error.HTTPError as e: return e.code, e.read(), dict(e.headers)
+        except (ConnectionError, TimeoutError, urllib.error.URLError, __import__("http.client").client.HTTPException) as e:
+            if attempt == 3: raise
+            log("  network error, retry", type(e).__name__); time.sleep(10 * (attempt + 1))
 
 def xi(method, path, body=None):
     # key from env ELEVENLABS_API_KEY (scheduled tasks: Default environment); otherwise the proxy injects it
@@ -150,6 +154,9 @@ def wait_flow(kind, gid, limit=900):
 def image_ok(path):
     """Gemini check: the image is upright and one single picture (no sideways frame, no collage)."""
     im = Image.open(path).convert("RGB"); im.thumbnail((512, 512)); buf = __import__("io").BytesIO(); im.save(buf, "JPEG")
+    a = np.asarray(im.convert("L"), dtype=float); band = max(4, a.shape[0] // 12)
+    flat = [x.std() < 2.5 for x in (a[:band], a[-band:], a[:, :band], a[:, -band:])]
+    if (flat[0] and flat[1]) or (flat[2] and flat[3]): return False  # baked-in bars (letterbox / pillarbox)
     body = {"contents": [{"parts": [{"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(buf.getvalue()).decode()}},
             {"text": "Answer with JSON only: {\"upright\": true/false, \"single\": true/false}. upright = the scene is "
                      "shown the right way up (sky/ceiling at top, ground at bottom, people standing vertically), not rotated "

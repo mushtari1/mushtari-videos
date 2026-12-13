@@ -32,7 +32,7 @@ Attach `mushtari1/mushtari-videos` (push), clone to /home/claude/mushtari-videos
 > "LENGTH OUTSIDE 80-88" as a hint only: for this series 70-88 s is fine.
 
 ## 3. Render
-`cd auto && nohup python3 kahani_engine.py legends/<file>.json ../legends/<id>-<slug>.mp4 > /tmp/legends.log 2>&1 &` and poll the log; if it stops, run the same command again (cached pictures/voice in auto/cache/kahani/<id>/ are reused). Extract 3 frames and look at them: no real-person likeness, no logos, no garbled text, subtitles readable. Length 70-88 s.
+`cd auto && nohup python3 cinema_engine.py legends/<file>.json ../legends/<id>-<slug>.mp4 > /tmp/legends.log 2>&1 &` and poll the log; if it stops, run the same command again (cached pictures/voice/Veo clips in auto/cache/<id>/ are reused). Since 2026-12-13 every episode, L001 included, uses cinema_engine.py (kahani_engine.py, the old 3D cartoon look, is retired). Extract frames and look at them: no real-person likeness, no logos, no garbled text, Roman subtitles readable. Length 70-88 s.
 
 ## 4. Publish + post
 Commit the episode json, mp4, plan (and any new auto/assets/chars/kahani/ sheets); push (`git -c push.negotiate=true push origin HEAD:main`). Video URL: `https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/legends/<file>.mp4`.
