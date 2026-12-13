@@ -1,7 +1,7 @@
 {
   "note": "Kamyabi ki Kahaniyan: daily 9 AM PKT on Afroz Merchant personal accounts (IG afrozmerchant 17841402361889169, YouTube 172109). Replaces the own-photo motivation series since 2026-12-13 (user's choice). Episodes in auto/legends/<id>-<slug>.json, videos in legends/<id>-<slug>.mp4. status: todo -> rendered -> posted. Order: user's list first, then other famous people who failed before they succeeded.",
   "episodes": [
-    {"id": "L001", "slug": "elon-musk", "person": "Elon Musk", "status": "todo"},
+    {"id": "L001", "slug": "elon-musk", "person": "Elon Musk", "status": "rendered", "duration": 87.3},
     {"id": "L002", "slug": "jeff-bezos", "person": "Jeff Bezos", "status": "todo"},
     {"id": "L003", "slug": "brian-lara", "person": "Brian Lara", "status": "todo"},
     {"id": "L004", "slug": "colonel-sanders", "person": "Colonel Harland Sanders (KFC founder)", "status": "todo"},
