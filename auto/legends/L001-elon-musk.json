@@ -1,55 +1,194 @@
 {
-  "id": "L001",
-  "slug": "elon-musk",
-  "person": "Elon Musk",
-  "handle": "@afrozmerchant",
-  "brand": "افروز مرچنٹ",
-  "follow": "Roz ek kamyabi ki kahani - follow karein",
-  "voice": "V3WJqeFFr2Js3NkpgyKp",
-  "music": "calm",
-  "ref": "ELON MUSK",
-  "title": ["3 ROCKET fail hue,", "4th ne TAREEKH bana di"],
-  "yt_title": "Elon Musk Ki Kahani | 3 Rocket Fail, Phir Bhi Nahi Ruke | Success Story Urdu #shorts",
-  "setting": "international settings (South Africa in the 1970s-80s, North America in the 1990s-2000s, a remote tropical island rocket launch site)",
-  "sources": [
-    "https://en.wikipedia.org/wiki/Falcon_1",
-    "https://www.wral.com/elon-musk-fast-facts/20032621/",
-    "https://insideevs.com/news/340244/elon-musk-came-to-north-america-at-17-with-2k-the-rest-is-history/"
-  ],
-  "characters": {
-    "boy": "a generic fictional 9-year-old boy, short light-brown hair, big curious eyes, striped t-shirt, shorts (an invented character, not resembling any real person)",
-    "teen": "a generic fictional lanky 17-year-old boy, short light-brown hair, grey hoodie, jeans, worn backpack (an invented character, not resembling any real person)",
-    "man": "a generic fictional man in his early 30s, short dark-blond hair, plain black t-shirt, determined tired eyes (an invented character, not resembling any real person)"
+ "id": "L001",
+ "slug": "elon-musk",
+ "person": "Elon Musk",
+ "handle": "@afrozmerchant",
+ "brand": "افروز مرچنٹ",
+ "follow": "Roz ek kamyabi ki kahani - follow karein",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "calm",
+ "ref": "ELON MUSK",
+ "title": [
+  "3 ROCKET fail hue,",
+  "4th ne TAREEKH bana di"
+ ],
+ "yt_title": "Elon Musk Ki Kahani | 3 Rocket Fail, Phir Bhi Nahi Ruke | Success Story Urdu #shorts",
+ "setting": "international settings (South Africa in the 1970s-80s, North America in the 1990s-2000s, a remote tropical island rocket launch site)",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Falcon_1",
+  "https://www.wral.com/elon-musk-fast-facts/20032621/",
+  "https://insideevs.com/news/340244/elon-musk-came-to-north-america-at-17-with-2k-the-rest-is-history/"
+ ],
+ "characters": {
+  "boy": "a generic fictional 9-year-old boy, short light-brown hair, big curious eyes, striped t-shirt, shorts (an invented character, not resembling any real person)",
+  "teen": "a generic fictional lanky 17-year-old boy, short light-brown hair, grey hoodie, jeans, worn backpack (an invented character, not resembling any real person)",
+  "man": "a generic fictional man in his early 30s, short dark-blond hair, plain black t-shirt, determined tired eyes (an invented character, not resembling any real person)"
+ },
+ "scenes": [
+  {
+   "text": "ہائے Merchant Family! آج کہانی اس شخص کی، جس کے تین rocket لگاتار fail ہوئے۔",
+   "roman": "Hi Merchant Family! Aaj kahani us shakhs ki, jis ke teen rocket lagataar fail hue.",
+   "hl": [
+    "teen",
+    "fail"
+   ],
+   "img": "A small white rocket breaking apart in a burst of fire and smoke above a remote tropical island launch pad at dusk, palm trees and ocean below, dramatic wide shot.",
+   "sfx": "distant rocket explosion rumble"
   },
-  "scenes": [
-    {"text": "ہائے مرچنٹ فیملی! آج کہانی اس شخص کی، جس کے تین راکٹ لگاتار فیل ہوئے۔", "roman": "Hi Merchant Family! Aaj kahani us shakhs ki, jis ke teen rocket lagataar fail hue.", "hl": ["teen", "fail"],
-     "img": "A small white rocket breaking apart in a burst of fire and smoke above a remote tropical island launch pad at dusk, palm trees and ocean below, dramatic wide shot.", "sfx": "distant rocket explosion rumble"},
-    {"text": "نام ہے ایلون مسک۔ انیس سو اکہتر میں ساؤتھ افریقہ میں پیدا ہوئے۔", "roman": "Naam hai Elon Musk. 1971 mein South Africa mein paida hue.", "hl": ["1971", "africa"],
-     "img": "A quiet 1970s South African suburban street with a modest house, jacaranda trees in purple bloom, warm afternoon sun, a young boy at the gate looking up at the sky.", "chars": ["boy"]},
-    {"text": "بچپن سے کتابوں کے شوقین تھے، گھنٹوں پڑھتے رہتے۔", "roman": "Bachpan se kitabon ke shauqeen the, ghanton parhte rehte.", "hl": ["kitabon"],
-     "img": "The boy sitting on the floor surrounded by tall piles of books, reading a big book with stars and planets drawn on its pages, lamp light at night, wonder on his face.", "chars": ["boy"]},
-    {"text": "سترہ سال کی عمر میں، ان کے اپنے الفاظ میں، دو ہزار ڈالر، ایک بیگ اور کتابوں کا سوٹ کیس لے کر نارتھ امریکہ آئے۔", "roman": "17 saal ki umar mein, unke apne alfaaz mein, 2000 dollar, ek bag aur kitabon ka suitcase le kar North America aaye.", "hl": ["17", "2000"],
-     "img": "The teenager standing alone in a big cold airport arrivals hall in winter, backpack on his shoulder, an old suitcase full of books beside him, snow visible through tall windows, hopeful but nervous.", "chars": ["teen"]},
-    {"text": "انیس سو پچانوے میں اپنی پہلی کمپنی بنائی، زپ ٹو۔ چار سال بعد وہ بک گئی۔", "roman": "1995 mein apni pehli company banayi, Zip2. Chaar saal baad wo bik gayi.", "hl": ["pehli", "company"],
-     "img": "A tiny cramped 1990s office at night, the young man asleep on a couch next to old beige computers and tangled cables, pizza boxes, city lights outside the window.", "chars": ["man"]},
-    {"text": "پھر ایک آن لائن پیمنٹ کمپنی پر کام کیا، جو آگے چل کر پے پال بنی۔ دو ہزار دو میں ای بے نے اسے ڈیڑھ ارب ڈالر میں خریدا۔", "roman": "Phir ek online payment company par kaam kiya, jo aage chal kar PayPal bani. 2002 mein eBay ne use dedh arab dollar mein khareeda.", "hl": ["paypal", "2002"],
-     "img": "The young man in a bright modern office with a small team around a glowing computer screen, everyone smiling and shaking hands, glass walls, morning light.", "chars": ["man"]},
-    {"text": "اب وہ آرام سے رہ سکتے تھے۔ مگر انہوں نے سب سے مشکل خواب چنا: اپنی کمپنی سے خلا میں راکٹ بھیجنا۔", "roman": "Ab wo aaraam se reh sakte the. Magar unhon ne sab se mushkil khwab chuna: apni company se khala mein rocket bhejna.", "hl": ["mushkil", "khwab"],
-     "img": "The man standing on a rooftop at night looking up at a sky full of stars and a bright planet, a small rocket model in his hand, wind in his hair, epic mood.", "chars": ["man"]},
-    {"text": "دو ہزار دو میں اسپیس ایکس بنائی۔ دو ہزار چھ میں پہلا راکٹ اڑا… اور ایک منٹ کے اندر فیل ہو گیا۔", "roman": "2002 mein SpaceX banayi. 2006 mein pehla rocket uda… aur ek minute ke andar fail ho gaya.", "hl": ["2006", "fail"],
-     "img": "A small rocket tumbling and falling toward the ocean trailing fire shortly after liftoff from an island launch pad, smoke cloud, bright daylight.", "sfx": "rocket engine failure and crash into sea"},
-    {"text": "دو ہزار سات: دوسرا راکٹ، مدار تک نہیں پہنچا۔", "roman": "2007: doosra rocket, orbit tak nahi pahuncha.", "hl": ["doosra"],
-     "img": "A tense dark mission control room, engineers holding their heads in disappointment in front of glowing monitors, the man standing in the middle with arms crossed.", "chars": ["man"]},
-    {"text": "اگست دو ہزار آٹھ: تیسرا راکٹ بھی فیل۔", "roman": "August 2008: teesra rocket bhi fail.", "hl": ["teesra", "fail"],
-     "img": "Night sky over the ocean with a broken streak of rocket fire fading out, the man alone on a beach watching, his silhouette small against the sky.", "chars": ["man"]},
-    {"text": "بعد میں انہوں نے خود بتایا کہ فالکن ون کے لیے یہ آخری پیسے تھے۔ چوتھا بھی فیل ہوتا، تو سب ختم۔", "roman": "Baad mein unhon ne khud bataya ke Falcon 1 ke liye ye aakhri paise the. Chautha bhi fail hota, to sab khatam.", "hl": ["aakhri", "khatam"],
-     "img": "Close-up of the man in a dim hangar beside a white rocket, tired red eyes, sweat on his forehead, quiet determination, one work light above him.", "chars": ["man"]},
-    {"text": "اٹھائیس ستمبر، دو ہزار آٹھ۔ چوتھا راکٹ اڑا… اور مدار تک پہنچ گیا!", "roman": "28 September 2008. Chautha rocket uda… aur orbit tak pahunch gaya!", "hl": ["chautha", "orbit"],
-     "img": "A white rocket roaring upward from a tropical island launch pad into a golden sunset sky, bright flame and long smoke trail, ocean below, triumphant.", "sfx": "powerful rocket launch roar"},
-    {"text": "ٹیم خوشی سے اچھل پڑی۔ یہ کسی پرائیویٹ کمپنی کا بنایا ہوا پہلا لکوئڈ فیول راکٹ تھا جو مدار تک پہنچا۔", "roman": "Team khushi se uchhal padi. Ye kisi private company ka banaya hua pehla liquid-fuel rocket tha jo orbit tak pahuncha.", "hl": ["pehla", "private"],
-     "img": "A crowded mission control room exploding with joy, engineers jumping, hugging and cheering in front of screens, the man in the middle with both fists raised, tears of joy.", "chars": ["man"], "sfx": "crowd cheering and applause"},
-    {"text": "مرچنٹ فیملی، سبق یہ ہے: ناکامی آخری اسٹاپ نہیں ہوتی۔ آخری اسٹاپ وہ ہے جہاں آپ رک جائیں۔", "roman": "Merchant Family, sabaq ye hai: naakami aakhri stop nahi hoti. Aakhri stop wo hai jahan aap ruk jayen.", "hl": ["naakami", "ruk"],
-     "img": "The man standing on a hill at sunrise looking at a rocket launch pad far below, golden light, calm confident expression, hopeful wide shot.", "chars": ["man"]}
-  ],
-  "outro": {"text": "کمنٹ میں بتائیں، آپ کے دل کو کون سی بات لگی؟ کل کہانی جیف بیزوس کی۔ اللہ حافظ۔", "roman": "Comment mein batayein, aap ke dil ko kaun si baat lagi? Kal kahani Jeff Bezos ki. Allah Hafiz."}
+  {
+   "text": "نام ہے Elon Musk۔ انیس سو اکہتر میں South Africa میں پیدا ہوئے۔",
+   "roman": "Naam hai Elon Musk. 1971 mein South Africa mein paida hue.",
+   "hl": [
+    "1971",
+    "africa"
+   ],
+   "img": "A quiet 1970s South African suburban street with a modest house, jacaranda trees in purple bloom, warm afternoon sun, a young boy at the gate looking up at the sky.",
+   "chars": [
+    "boy"
+   ]
+  },
+  {
+   "text": "بچپن سے کتابوں کے شوقین تھے، گھنٹوں پڑھتے رہتے۔",
+   "roman": "Bachpan se kitabon ke shauqeen the, ghanton parhte rehte.",
+   "hl": [
+    "kitabon"
+   ],
+   "img": "The boy sitting on the floor surrounded by tall piles of books, reading a big book with stars and planets drawn on its pages, lamp light at night, wonder on his face.",
+   "chars": [
+    "boy"
+   ]
+  },
+  {
+   "text": "سترہ سال کی عمر میں، ان کے اپنے الفاظ میں، دو ہزار dollar، ایک bag اور کتابوں کا suitcase لے کر North America آئے۔",
+   "roman": "17 saal ki umar mein, unke apne alfaaz mein, 2000 dollar, ek bag aur kitabon ka suitcase le kar North America aaye.",
+   "hl": [
+    "17",
+    "2000"
+   ],
+   "img": "The teenager standing alone in a big cold airport arrivals hall in winter, backpack on his shoulder, an old suitcase full of books beside him, snow visible through tall windows, hopeful but nervous.",
+   "chars": [
+    "teen"
+   ]
+  },
+  {
+   "text": "انیس سو پچانوے میں اپنی پہلی company بنائی، Zip2۔ چار سال بعد وہ بک گئی۔",
+   "roman": "1995 mein apni pehli company banayi, Zip2. Chaar saal baad wo bik gayi.",
+   "hl": [
+    "pehli",
+    "company"
+   ],
+   "img": "A tiny cramped 1990s office at night, the young man asleep on a couch next to old beige computers and tangled cables, pizza boxes, city lights outside the window.",
+   "chars": [
+    "man"
+   ]
+  },
+  {
+   "text": "پھر ایک online payment company پر کام کیا، جو آگے چل کر PayPal بنی۔ دو ہزار دو میں eBay نے اسے ڈیڑھ ارب dollar میں خریدا۔",
+   "roman": "Phir ek online payment company par kaam kiya, jo aage chal kar PayPal bani. 2002 mein eBay ne use dedh arab dollar mein khareeda.",
+   "hl": [
+    "paypal",
+    "2002"
+   ],
+   "img": "The young man in a bright modern office with a small team around a glowing computer screen, everyone smiling and shaking hands, glass walls, morning light.",
+   "chars": [
+    "man"
+   ]
+  },
+  {
+   "text": "اب وہ آرام سے رہ سکتے تھے۔ مگر انہوں نے سب سے مشکل خواب چنا: اپنی company سے خلا میں rocket بھیجنا۔",
+   "roman": "Ab wo aaraam se reh sakte the. Magar unhon ne sab se mushkil khwab chuna: apni company se khala mein rocket bhejna.",
+   "hl": [
+    "mushkil",
+    "khwab"
+   ],
+   "img": "The man standing on a rooftop at night looking up at a sky full of stars and a bright planet, a small rocket model in his hand, wind in his hair, epic mood.",
+   "chars": [
+    "man"
+   ]
+  },
+  {
+   "text": "دو ہزار دو میں SpaceX بنائی۔ دو ہزار چھ میں پہلا rocket اڑا… اور ایک منٹ کے اندر fail ہو گیا۔",
+   "roman": "2002 mein SpaceX banayi. 2006 mein pehla rocket uda… aur ek minute ke andar fail ho gaya.",
+   "hl": [
+    "2006",
+    "fail"
+   ],
+   "img": "A small rocket tumbling and falling toward the ocean trailing fire shortly after liftoff from an island launch pad, smoke cloud, bright daylight.",
+   "sfx": "rocket engine failure and crash into sea"
+  },
+  {
+   "text": "دو ہزار سات: دوسرا rocket، مدار تک نہیں پہنچا۔",
+   "roman": "2007: doosra rocket, orbit tak nahi pahuncha.",
+   "hl": [
+    "doosra"
+   ],
+   "img": "A tense dark mission control room, engineers holding their heads in disappointment in front of glowing monitors, the man standing in the middle with arms crossed.",
+   "chars": [
+    "man"
+   ]
+  },
+  {
+   "text": "August دو ہزار آٹھ: تیسرا rocket بھی fail۔",
+   "roman": "August 2008: teesra rocket bhi fail.",
+   "hl": [
+    "teesra",
+    "fail"
+   ],
+   "img": "Night sky over the ocean with a broken streak of rocket fire fading out, the man alone on a beach watching, his silhouette small against the sky.",
+   "chars": [
+    "man"
+   ]
+  },
+  {
+   "text": "بعد میں انہوں نے خود بتایا کہ Falcon 1 کے لیے یہ آخری پیسے تھے۔ چوتھا بھی fail ہوتا، تو سب ختم۔",
+   "roman": "Baad mein unhon ne khud bataya ke Falcon 1 ke liye ye aakhri paise the. Chautha bhi fail hota, to sab khatam.",
+   "hl": [
+    "aakhri",
+    "khatam"
+   ],
+   "img": "Close-up of the man in a dim hangar beside a white rocket, tired red eyes, sweat on his forehead, quiet determination, one work light above him.",
+   "chars": [
+    "man"
+   ]
+  },
+  {
+   "text": "اٹھائیس September، دو ہزار آٹھ۔ چوتھا rocket اڑا… اور مدار تک پہنچ گیا!",
+   "roman": "28 September 2008. Chautha rocket uda… aur orbit tak pahunch gaya!",
+   "hl": [
+    "chautha",
+    "orbit"
+   ],
+   "img": "A white rocket roaring upward from a tropical island launch pad into a golden sunset sky, bright flame and long smoke trail, ocean below, triumphant.",
+   "sfx": "powerful rocket launch roar"
+  },
+  {
+   "text": "team خوشی سے اچھل پڑی۔ یہ کسی private company کا بنایا ہوا پہلا liquid-fuel rocket تھا جو مدار تک پہنچا۔",
+   "roman": "Team khushi se uchhal padi. Ye kisi private company ka banaya hua pehla liquid-fuel rocket tha jo orbit tak pahuncha.",
+   "hl": [
+    "pehla",
+    "private"
+   ],
+   "img": "A crowded mission control room exploding with joy, engineers jumping, hugging and cheering in front of screens, the man in the middle with both fists raised, tears of joy.",
+   "chars": [
+    "man"
+   ],
+   "sfx": "crowd cheering and applause"
+  },
+  {
+   "text": "Merchant Family، سبق یہ ہے: ناکامی آخری stop نہیں ہوتی۔ آخری stop وہ ہے جہاں آپ رک جائیں۔",
+   "roman": "Merchant Family, sabaq ye hai: naakami aakhri stop nahi hoti. Aakhri stop wo hai jahan aap ruk jayen.",
+   "hl": [
+    "naakami",
+    "ruk"
+   ],
+   "img": "The man standing on a hill at sunrise looking at a rocket launch pad far below, golden light, calm confident expression, hopeful wide shot.",
+   "chars": [
+    "man"
+   ]
+  }
+ ],
+ "outro": {
+  "text": "comment میں بتائیں، آپ کے دل کو کون سی بات لگی؟ کل کہانی Jeff Bezos کی۔ اللہ حافظ۔",
+  "roman": "Comment mein batayein, aap ke dil ko kaun si baat lagi? Kal kahani Jeff Bezos ki. Allah Hafiz."
+ }
 }
