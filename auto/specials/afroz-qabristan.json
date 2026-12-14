@@ -1,0 +1,161 @@
+{
+ "id": "AM-qabristan",
+ "series": "افروز مرچنٹ",
+ "title": "دنیا کی سب سے زیادہ دولت",
+ "subtitle": "",
+ "part": "",
+ "handle": "@afrozmerchant",
+ "voice": "V3WJqeFFr2Js3NkpgyKp",
+ "voice_speed": 1.0,
+ "music": "rise",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "look": "Photorealistic cinematic film still, vertical 9:16, dramatic moody stage and film lighting, rich contrast, highly detailed, shot on a cinema camera. One single full-frame upright image: level camera, never rotated or sideways, no collage, no split screen, no borders.",
+ "characters": {
+  "afroz_me": "the man in the reference photo (black studded bandana, black square sunglasses, full black beard, black shirt, silver chain)"
+ },
+ "scenes": [
+  {
+   "text": "کسی نے پوچھا: اس دنیا میں سب سے زیادہ دولت کہاں ہے؟",
+   "roman": "Kisi ne poocha: is duniya mein sab se zyada daulat kahan hai?",
+   "hl": [
+    "daulat"
+   ],
+   "chars": [
+    "afroz_me"
+   ],
+   "img": "The man from the reference photo (same face, black studded bandana, black square sunglasses, full black beard, black shirt, silver chain) speaking passionately on a dark stage, a thin headset microphone at his cheek, one hand raised mid-gesture, a warm spotlight on him, dark blurred audience lights behind, medium close-up.",
+   "veo": "Spotlight glows warmly, gentle slow camera push-in, subtle natural movement.",
+   "fx": "none",
+   "sfx": "large quiet auditorium ambience"
+  },
+  {
+   "text": "کیا Arab countries میں، جہاں تیل کے کنویں ہیں؟",
+   "roman": "Kya Arab countries mein, jahan tel ke kuen hain?",
+   "hl": [
+    "arab",
+    "tel"
+   ],
+   "img": "Vertical portrait composition: tall oil refinery towers and flare stacks rising straight up into a sunset sky over a flat desert, oil pump jacks in the foreground, the horizon perfectly horizontal in the lower third, golden dusty light. No people.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "desert wind and distant oil pump machinery"
+  },
+  {
+   "text": "یا South Africa میں، جہاں سونے اور ہیروں کی mines ہیں؟",
+   "roman": "Ya South Africa mein, jahan sone aur heeron ki mines hain?",
+   "hl": [
+    "mines"
+   ],
+   "img": "A gigantic open-pit diamond and gold mine seen from above, terraced rock walls spiraling down, a few tiny trucks, dramatic light. No people visible.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "deep mining machinery rumble echoing"
+  },
+  {
+   "text": "نہیں! دنیا کی سب سے زیادہ دولت ہے قبرستان میں۔",
+   "roman": "Nahi! Duniya ki sab se zyada daulat hai qabristan mein.",
+   "hl": [
+    "qabristan"
+   ],
+   "chars": [
+    "afroz_me"
+   ],
+   "img": "Wide shot of the man from the reference photo (same face, bandana, square sunglasses, beard, black shirt) standing alone on a huge dark stage under a strong spotlight, headset microphone, one finger raised firmly, a giant glowing blank screen behind him, silhouettes of a large audience in front.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "a single deep cinematic boom then silence"
+  },
+  {
+   "text": "زمین سے صرف تین feet نیچے۔",
+   "roman": "Zameen se sirf 3 feet neeche.",
+   "hl": [
+    "3",
+    "feet"
+   ],
+   "img": "An old quiet cemetery at dusk with rows of simple stone graves, low mist over the ground, bare trees, a cold blue and orange sky. No people.",
+   "veo": "The camera glides slowly and low over the rows of graves, mist drifts along the ground, leaves move in a light wind. No people.",
+   "fx": "dust",
+   "sfx": "eerie quiet wind in a cemetery, distant crow"
+  },
+  {
+   "text": "جہاں لاکھوں لوگوں کے خواب اور ideas، ان کے ساتھ ہی دفن ہو گئے۔",
+   "roman": "Jahan laakhon logon ke khwab aur ideas, unke saath hi dafan ho gaye.",
+   "hl": [
+    "ideas",
+    "dafan"
+   ],
+   "img": "Dozens of glowing old-fashioned light bulbs lying on dark soil between graves at night, some bright, some dim, mist around them, symbolic of dying ideas. No people.",
+   "veo": "The glowing light bulbs flicker and slowly go dark one after another, mist drifts across the dark soil. No people.",
+   "fx": "embers",
+   "sfx": "soft electric buzz and bulbs fading out"
+  },
+  {
+   "text": "وہ business جو کبھی شروع نہیں ہوا۔ وہ کتاب جو کبھی لکھی نہیں گئی۔",
+   "roman": "Woh business jo kabhi shuru nahi hua. Woh kitaab jo kabhi likhi nahi gayi.",
+   "hl": [
+    "business",
+    "kitaab"
+   ],
+   "img": "A dusty empty wooden desk in a dark abandoned room, a closed blank notebook and a pen covered in dust, a dim desk lamp, cobwebs, beam of light from a window. No people.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "clock ticking in an empty room"
+  },
+  {
+   "text": "کیوں؟ کیونکہ دل میں ایک ڈر تھا: لوگ کیا کہیں گے؟",
+   "roman": "Kyun? Kyunke dil mein ek dar tha: log kya kahenge?",
+   "hl": [
+    "log",
+    "kahenge"
+   ],
+   "img": "Many dark blurred faceless silhouettes of people standing in fog, staring, judging, cold blue light, ominous mood.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "low murmuring whispers of a crowd"
+  },
+  {
+   "text": "تو میرے دوست، اپنا idea اپنے ساتھ قبر میں مت لے جانا۔",
+   "roman": "To mere dost, apna idea apne saath qabar mein mat le jana.",
+   "hl": [
+    "idea",
+    "qabar"
+   ],
+   "chars": [
+    "afroz_me"
+   ],
+   "img": "Close-up of the man from the reference photo (same face, bandana, square sunglasses, beard, black shirt, silver chain) on a dark stage with a headset microphone, pointing straight at the camera, intense serious expression, spotlight from above.",
+   "move": "in",
+   "fx": "none",
+   "sfx": "deep heartbeat drum"
+  },
+  {
+   "text": "آج سے شروع کرو، چاہے چھوٹا قدم ہی سہی!",
+   "roman": "Aaj se shuru karo, chahe chhota qadam hi sahi!",
+   "hl": [
+    "aaj",
+    "shuru"
+   ],
+   "chars": [
+    "afroz_me"
+   ],
+   "img": "The man from the reference photo (same face, bandana, square sunglasses, beard, black shirt) standing confidently on a rooftop at sunrise, looking at a big city skyline, golden light, wind, hopeful epic mood, full body from slightly behind and to the side.",
+   "move": "out",
+   "fx": "light",
+   "sticker": "like",
+   "sfx": "morning city wind and distant traffic"
+  }
+ ],
+ "outro": {
+  "text": "ایسی باتوں کے لیے Follow کریں Afroz Merchant۔",
+  "roman": "Aisi baaton ke liye follow karein Afroz Merchant.",
+  "hl": [
+   "follow"
+  ],
+  "big1": "افروز مرچنٹ",
+  "big2": "فالو کریں",
+  "line": "روز ایک نئی بات",
+  "img_from_scene": 9
+ }
+}

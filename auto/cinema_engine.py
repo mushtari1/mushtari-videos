@@ -449,7 +449,7 @@ def main(epf, outf):
         r = [refs[c] for c in s.get("chars", []) if c in refs]
         keep = " Keep each person's face, clothes and look exactly as in the reference image(s)." if r else ""
         sh = bool(s.get("shadow"))
-        make_image(f"{s['img']}{keep} {LOOK} {GUARD_SHADOW if sh else GUARD}", os.path.join(wd, f"i{k}.png"), r, check=True, shadow=sh)
+        make_image(f"{s['img']}{keep} {ep.get('look', LOOK)} {GUARD_SHADOW if sh else GUARD}", os.path.join(wd, f"i{k}.png"), r, check=True, shadow=sh)
     outro_src = ep["outro"].get("img_from_scene", len(ep["scenes"]) - 1)
 
     # 3. Veo clips for the key scenes (in parallel on ElevenLabs)
