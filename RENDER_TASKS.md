@@ -21,3 +21,10 @@ the status as it was (the posting task then makes the video itself with the fall
 key with `/v1/models` or a real TTS call instead.)
 
 The POSTING task sees `rendered` and just posts (its guide says so).
+
+## 2026-12-14: render tasks v2
+The first render tasks ran in fresh sessions without GitHub access, so they could not push (Seerat S002 was then made by the
+posting task with fallback art and voice). They are now DISABLED and replaced by "RENDER v2" tasks that fire into the main
+Claude session that has the repo (push access) and working keys: trig_01NZgudqVy6uwGAkabHrrRvK (Neki 3:31 PM),
+trig_01U5JMCXU3qEiiffUX7Niabi (Wafa 4:47 PM), trig_01TAhWcMawVkHb9tmUr9pDvf (Trader 6:41 PM),
+trig_01B9o7JZdMrVWeM8KNCrJ9oF (Seerat 11:07 PM), trig_01MviQK7Tjj1HWohubFLYdE3 (Kamyabi 7:21 AM). Same schedule; posting tasks unchanged.
