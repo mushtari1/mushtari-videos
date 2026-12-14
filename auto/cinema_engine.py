@@ -66,6 +66,9 @@ GUARD_SHADOW = ("No text, no letters, no calligraphy, no watermark, no logos. No
                 "shadow cut out of black paper or a dark shape against bright light): no face, no eyes, no facial "
                 "features, no skin, no beard detail, no clothing detail, no light falling on him, no halo, no glow.")
 MUSIC = {  # one-time library prompts (instrumental, no percussion-heavy beats)
+    "nasheed": "Soft Islamic nasheed-style background: a single warm male voice humming a slow, peaceful, spiritual "
+               "wordless melody (only 'hmm' and 'aah', no words, no lyrics), gentle soft reverb, very calm, NO musical "
+               "instruments at all, no drums, no percussion, no synths, a cappella voice only.",
     "suspense": "Cinematic dark suspense underscore for a historical story: low string drones, soft deep choir hum, "
                 "slow tension build, mysterious, no drums, no melody lead, instrumental.",
     "calm": "Gentle spiritual cinematic underscore: warm soft strings and airy choir pad, peaceful, hopeful, "
@@ -232,12 +235,14 @@ def voice(text, out, vname, speed=1.0, stability=0.45, style=0.35):
     import threading; th = threading.Thread(target=job); th.start(); th.join()  # works even inside a running event loop
     if not os.path.exists(out): raise RuntimeError("edge-tts fallback failed")
 
+VOCAL = {"nasheed"}  # voice-only tracks (no instruments)
+
 def music(name, total):
     d = os.path.join(AUTO, "assets", "music"); os.makedirs(d, exist_ok=True)
     f = os.path.join(d, f"{name}.mp3")
     if not os.path.exists(f):
         s, b = xi("POST", "/v1/music?output_format=mp3_44100_128", {"prompt": MUSIC.get(name, name), "music_length_ms": 100000,
-                  "force_instrumental": True})
+                  "force_instrumental": name not in VOCAL})
         if s != 200: log("  music failed", s, b[:200]); return None
         open(f, "wb").write(b); log("  music generated", name)
     return f
