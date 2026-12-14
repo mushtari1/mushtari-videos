@@ -66,6 +66,14 @@
    "youtube_url": "https://www.youtube.com/watch?v=PLGdXOwYWaw",
    "fb_post_id": "107850922254910_1138895369153820",
    "fb_story_id": "2358837988247121"
+  },
+  {
+   "id": "005",
+   "topic": "محبت",
+   "status": "rendered",
+   "file": "wafa/005-mohabbat.mp4",
+   "script": "auto/wafa/005-mohabbat.json",
+   "duration": 13.9
   }
  ]
 }
