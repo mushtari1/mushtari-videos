@@ -1,0 +1,99 @@
+{
+ "title": "ORDER BLOCK",
+ "subtitle": "ICT Smart Money Concepts",
+ "part": "ICT PART 4",
+ "handle": "@mushtaritrader",
+ "ig_caption_title": "ICT Lesson 4: Order Block",
+ "scenes": [
+  {
+   "say": "Smart Money اپنے بڑے Orders کہاں چھوڑتی ہے؟ آج کا سبق ہے Order Block۔",
+   "sub": ""
+  },
+  {
+   "say": "پچھلے سبق میں سیکھا کہ Sweep کے بعد Structure بدلے تو Reversal کا اشارہ ہو سکتا ہے۔ اب دیکھتے ہیں وہ Move کہاں سے شروع ہوا۔",
+   "sub": "Recap: Sweep ke baad structure badle to reversal ka ishara. Ab dekhte hain move kahan se shuru hua.",
+   "chart": "choch",
+   "label": "RECAP: SWEEP + CHoCH"
+  },
+  {
+   "say": "Order Block وہ آخری Opposite Candle ہے، جس کے فوراً بعد ایک تیز Move یعنی Displacement آئے، جو Structure توڑ دے۔",
+   "sub": "Order Block = woh AAKHRI opposite candle jis ke foran baad tez move (Displacement) aaye jo structure tor de.",
+   "chart": "order_block",
+   "label": "ORDER BLOCK KYA HAI?"
+  },
+  {
+   "say": "Bullish Order Block: اوپر جانے والے تیز Move سے پہلے کی آخری Down Candle۔",
+   "sub": "BULLISH OB: tez upar wale move se pehle ki aakhri DOWN (bearish) candle.",
+   "chart": "order_block",
+   "label": "BULLISH OB"
+  },
+  {
+   "say": "Bearish Order Block: نیچے جانے والے تیز Move سے پہلے کی آخری Up Candle۔",
+   "sub": "BEARISH OB: tez neeche wale move se pehle ki aakhri UP (bullish) candle.",
+   "chart": "bearish_ob",
+   "label": "BEARISH OB"
+  },
+  {
+   "say": "ہر Candle Order Block نہیں ہوتی۔ مضبوط Order Block کی چند نشانیاں ہیں۔",
+   "sub": "Har candle Order Block nahi hoti. Mazboot OB ki nishaniyan:",
+   "chart": "list",
+   "label": "VALID OB CHECKLIST",
+   "items": [
+    "Tez Displacement",
+    "Structure Break (BOS)",
+    "Peeche Fair Value Gap",
+    "Pehle Liquidity Sweep"
+   ]
+  },
+  {
+   "say": "سب سے ضروری: Order Block کے بعد کا Move Structure توڑے۔ بغیر Break کے، یہ صرف ایک عام Candle ہے۔",
+   "sub": "Sab se zaroori: OB ke baad wala move structure tore. Bina BREAK ke ye sirf aam candle hai.",
+   "chart": "bos",
+   "label": "BOS ZAROORI"
+  },
+  {
+   "say": "تیز Move اکثر پیچھے ایک خالی جگہ چھوڑتا ہے، جسے Fair Value Gap کہتے ہیں۔ یہ Displacement کی پہچان ہے۔",
+   "sub": "Tez move aksar peeche khaali jagah chhorta hai = Fair Value Gap. Ye Displacement ki pehchaan hai.",
+   "chart": "displacement",
+   "label": "DISPLACEMENT + FVG"
+  },
+  {
+   "say": "Order Block تب تک تازہ ہے جب تک قیمت واپس اس تک نہ آئے۔ جب قیمت واپس آ کر اسے چھو لے، اسے Mitigation کہتے ہیں۔",
+   "sub": "Jab tak price wapas na aaye, OB fresh hai. Price wapas aa kar chhoo le = MITIGATION.",
+   "chart": "mitigation",
+   "label": "FRESH vs MITIGATED"
+  },
+  {
+   "say": "بہت سے Traders قیمت کے Order Block پر واپس آنے کا انتظار کرتے ہیں۔ ICT اس کے آدھے حصے کو Mean Threshold کہتے ہیں۔",
+   "sub": "Traders price ke OB par wapas aane ka intezar karte hain. OB ka 50% hissa = MEAN THRESHOLD.",
+   "chart": "entry",
+   "label": "RETURN TO OB"
+  },
+  {
+   "say": "اگر قیمت Order Block کے پار مضبوطی سے Close ہو جائے، تو وہ Order Block ناکام سمجھا جاتا ہے۔",
+   "sub": "Agar price OB ke paar mazbooti se close ho jaye, to woh OB FAIL samjha jata hai.",
+   "chart": "text",
+   "label": "CLOSE BEYOND OB = FAIL"
+  },
+  {
+   "say": "یاد رکھیں: آخری Opposite Candle، پھر Displacement، پھر Structure Break۔ یہ تینوں ہوں تو Order Block۔",
+   "sub": "Yaad rakhein: Aakhri opposite candle + Displacement + Structure Break = ORDER BLOCK.",
+   "chart": "text",
+   "label": "CANDLE + DISPLACEMENT + BOS"
+  },
+  {
+   "say": "آج کا ہوم ورک: کسی بھی چارٹ پر دو Bullish اور دو Bearish Order Blocks Mark کریں، اور دیکھیں قیمت واپس آئی یا نہیں۔",
+   "sub": "Homework: chart par 2 Bullish aur 2 Bearish OB mark karein, aur dekhein price wapas aayi ya nahi.",
+   "chart": "text",
+   "label": "HOMEWORK"
+  }
+ ],
+ "outro": {
+  "say": "اگلے سبق میں سیکھیں گے Breaker اور Mitigation Block، یعنی جب Order Block ٹوٹ جائے تو کیا ہوتا ہے۔ فالو ضرور کریں۔",
+  "sub": "",
+  "big1": "NEXT: PART 5",
+  "big2": "BREAKER & MITIGATION",
+  "line": "Follow karein @mushtaritrader"
+ },
+ "voice_speed": 1.0
+}

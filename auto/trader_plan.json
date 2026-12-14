@@ -63,7 +63,10 @@
    "part": "ICT PART 4",
    "points": "Last opposite candle before displacement that breaks structure; bullish/bearish OB; valid OB conditions; entry on return",
    "charts": "order_block, bearish_ob",
-   "status": "todo"
+   "status": "rendered",
+   "script": "auto/trader/004-order-block.json",
+   "file": "trading/004-order-block.mp4",
+   "length_s": 85.9
   },
   {
    "id": "005",
