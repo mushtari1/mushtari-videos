@@ -8,7 +8,7 @@
  "voice": "V3WJqeFFr2Js3NkpgyKp",
  "voice_speed": 1.0,
  "music": "mass",
- "music_volume": 0.3,
+ "music_volume": 0.5,
  "sfx_volume": 0.25,
  "subs": true,
  "look": "Photorealistic cinematic film still, vertical 9:16, dramatic moody stage and film lighting, rich contrast, highly detailed, shot on a cinema camera. One single full-frame upright image: level camera, never rotated or sideways, no collage, no split screen, no borders.",
@@ -157,5 +157,6 @@
   "big2": "فالو کریں",
   "line": "روز ایک نئی بات",
   "img_from_scene": 9
- }
+ },
+ "duck_ratio": 3
 }

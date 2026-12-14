@@ -494,7 +494,7 @@ def main(epf, outf):
         ins += ["-stream_loop", "-1", "-i", mf]
         fl.append(f"[{idx}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:{total:.3f},volume={ep.get('music_volume', 0.15)},"
                   f"afade=t=in:d=1.5,afade=t=out:st={total - 2.5:.3f}:d=2.5[mus];"
-                  f"[mus][key]sidechaincompress=threshold=0.015:ratio=12:attack=15:release=600[duck]")
+                  f"[mus][key]sidechaincompress=threshold=0.015:ratio={ep.get('duck_ratio', 12)}:attack=15:release=600[duck]")
         mix.append("[duck]"); idx += 1
     else: fl.append("[key]anullsink")
     for k, (kind, s) in enumerate(items):
