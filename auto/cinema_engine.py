@@ -483,9 +483,9 @@ def main(epf, outf):
     idx = n
     if mf:
         ins += ["-stream_loop", "-1", "-i", mf]
-        fl.append(f"[{idx}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:{total:.3f},volume={ep.get('music_volume', 0.33)},"
+        fl.append(f"[{idx}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:{total:.3f},volume={ep.get('music_volume', 0.15)},"
                   f"afade=t=in:d=1.5,afade=t=out:st={total - 2.5:.3f}:d=2.5[mus];"
-                  f"[mus][key]sidechaincompress=threshold=0.04:ratio=6:attack=20:release=400[duck]")
+                  f"[mus][key]sidechaincompress=threshold=0.015:ratio=12:attack=15:release=600[duck]")
         mix.append("[duck]"); idx += 1
     else: fl.append("[key]anullsink")
     for k, (kind, s) in enumerate(items):
@@ -493,7 +493,7 @@ def main(epf, outf):
         f = sfx(s["sfx"], durs[k] + 1)
         if not f: continue
         ins += ["-i", f]; d = durs[k]
-        fl.append(f"[{idx}:a]aresample=44100,aformat=channel_layouts=stereo,apad,atrim=0:{d:.3f},volume={ep.get('sfx_volume', 0.45)},"
+        fl.append(f"[{idx}:a]aresample=44100,aformat=channel_layouts=stereo,apad,atrim=0:{d:.3f},volume={ep.get('sfx_volume', 0.3)},"
                   f"afade=t=in:d=0.4,afade=t=out:st={max(0, d - 0.6):.3f}:d=0.6,adelay={int(starts[k] * 1000)}|{int(starts[k] * 1000)}[s{k}]")
         mix.append(f"[s{k}]"); idx += 1
     fl.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5[a]")
