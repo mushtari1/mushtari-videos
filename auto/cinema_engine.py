@@ -78,6 +78,10 @@ MUSIC = {  # one-time library prompts (instrumental, no percussion-heavy beats)
     "rise": "Original epic motivational trailer music for a success story: dark heroic mood, slow heavy cinematic "
             "taiko drum hits, deep brass stabs, low male choir chant, rising strings that build to a powerful triumphant "
             "climax, gritty and intense, instrumental, no vocals lyrics.",
+    "mass": "Original dark mass-hero swagger theme: very slow heavy stomping war drums and huge low taiko hits, "
+            "distorted deep bass, aggressive low brass blasts, ominous deep male choir chant (wordless), metallic "
+            "anvil clangs, menacing gangster attitude that builds to an explosive powerful climax, gritty, intense, "
+            "instrumental, no lyrics.",
     "sad": "Sorrowful reflective cinematic underscore: slow solo cello and soft strings, quiet choir hum, "
            "emotional, no drums, instrumental.",
 }
