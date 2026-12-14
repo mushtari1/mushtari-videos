@@ -40,6 +40,7 @@ Attach `mushtari1/mushtari-videos` (push) with add_repo, clone to /home/claude/m
 - Respectful wording: ﷺ after the Prophet's name, (RA) for Sahaba, (AS) for prophets/angels. No violence or blood in pictures; no sectarian topics.
 
 ## 3. Render
+**Fallback when Gemini images are refused (401/403):** set each scene's `img` to a key of `SCENES` in `auto/tools/silhouette_art.py` (procedural flat silhouettes: Makkah, Kaaba, houses, palms, camels without riders, tents, grave, moon/stars; scenery only) and run `python3 tools/silhouette_art.py seerat/<file>.json cache/seerat/<id>` BEFORE seerat_engine.py (it then skips the image step). Add new scene keys there when a part needs other scenery. Example: auto/seerat/S002-wiladat.json.
 `cd auto && python3 seerat_engine.py seerat/<file>.json ../seerat/<id>-<slug>.mp4` (≈10-15 min). Must print `LENGTH OK` (70-88 s); otherwise trim/add a line and re-run (pictures and voice are cached in auto/cache/seerat/<id>/).
 Look at ALL pictures (make a contact sheet of auto/cache/seerat/<id>/i*.png and Read it): no holy figure or companion in any form, no text inside pictures, same art style throughout. If a picture breaks a rule, delete `auto/cache/seerat/<id>/i<k>.png` and `p<k>.mp4`, sharpen that `img` prompt (e.g. "absolutely no people"), re-run. Then view 3 frames of the final mp4 to check labels and subtitles.
 

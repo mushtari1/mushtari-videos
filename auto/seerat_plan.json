@@ -26,11 +26,17 @@
       "title": "Wiladat-e-Mustafa (SAW): Peer ka din, walid Abdullah ki wafat pehle hi",
       "place": "MAKKAH · c. 570 CE",
       "sources": [
-        "Sahih Muslim 1162 (Peer ke din wiladat)",
-        "Seerat Ibn Hisham / Ar-Raheeq al-Makhtum (Abdullah ki wafat, naam Muhammad)"
+        "Sahih Muslim 1162 (= hadith-api 2747/2750: Peer ke din wiladat)",
+        "Sahih Bukhari 3532 (naam Muhammad, Ahmad, Al-Aaqib)",
+        "Quran 93:6",
+        "Seerat Ibn Hisham / Ar-Raheeq al-Makhtum (Abdullah ki wafat, naam Muhammad; 12 ya 9 Rabi-ul-Awwal)"
       ],
-      "notes": "Date: mention ikhtilaf (9 or 12 Rabi ul Awwal). No miracles from weak reports (no palace-of-Kisra stories). Scenery only: Makkah at dawn, a house with a lamp.",
-      "status": "todo"
+      "notes": "Date: mention ikhtilaf (9 or 12 Rabi ul Awwal). No miracles from weak reports (no palace-of-Kisra stories). Scenery only: Makkah at dawn, a house with a lamp. Rendered+posted 2026-12-14 by the Fajr posting task: 84.3 s; Gemini/ElevenLabs keys refused (403/401) and the 11:07 PM render task had not rendered it, so pictures came from auto/tools/silhouette_art.py (procedural flat silhouettes, scenery only) and the voice from edge-tts (Asad) instead of Amjid. IG reel+comment+story, FB reel+story, YT short.",
+      "status": "posted",
+      "posted_date": "2026-12-14",
+      "youtube_url": "https://www.youtube.com/watch?v=FDffrGh7930",
+      "fb_post_id": "1531020293434977_122102085561578572",
+      "ig_media_id": "18119548784616086"
     },
     {
       "id": "S003",
