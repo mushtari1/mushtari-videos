@@ -1,0 +1,182 @@
+{
+  "id": "S002",
+  "part": "2",
+  "slug": "wiladat",
+  "handle": "@mushtarieneki",
+  "voice": "amjid",
+  "music": "calm",
+  "hook": [
+    "Ek YATEEM bachcha",
+    "jo RAHMAT ban gaya"
+  ],
+  "place": "MAKKAH · c. 570-571 CE",
+  "yt_title": "Wiladat-e-Mustafa ﷺ: Peer Ka Din Aur Yateemi | Seerat-un-Nabi ﷺ Part 2",
+  "sources": [
+    "Sahih Muslim 1162 (Peer ke din wiladat aur pehli wahi)",
+    "Sahih Bukhari 3532 (naam: Muhammad, Ahmad ... Al-Aaqib)",
+    "Quran, Surah Ad-Duha 93:6",
+    "Seerat Ibn Hisham (Ibn Ishaq) aur Ar-Raheeq al-Makhtum: walid Abdullah ki Yasrib mein wafat, dada Abdul Muttalib ka naam rakhna; tareekh mein ikhtilaf (12 ya 9 Rabi-ul-Awwal)"
+  ],
+  "art": "procedural",
+  "scenes": [
+    {
+      "text": "پیر کی ایک صبح، مکہ میں وہ مبارک بچہ پیدا ہوا… جو رحمۃ للعالمین بنا۔",
+      "roman": "Peer ki ek subah, Makkah mein woh mubarak bachcha paida hua… jo Rahmatul-lil-Aalameen bana.",
+      "en": "One Monday morning, in Makkah, a blessed child was born… who became a mercy to all the worlds.",
+      "hl": [
+        "peer",
+        "rahmatul-lil-aalameen"
+      ],
+      "img": "makkah_predawn",
+      "sfx": "warm gentle breeze and birds waking at sunrise"
+    },
+    {
+      "text": "سیرت کی روایت ہے کہ آپ ﷺ کے والد عبداللہ، ایک تجارتی قافلے کے ساتھ شام گئے۔",
+      "roman": "Seerat ki riwayat hai ke Aap (SAW) ke walid Abdullah, ek tijarti qafile ke saath Shaam gaye.",
+      "en": "Seerah reports that his (SAW) father Abdullah went with a trade caravan to Syria.",
+      "hl": [
+        "abdullah",
+        "shaam"
+      ],
+      "img": "caravan_desert",
+      "place": "ROAD TO SHAAM",
+      "sfx": "desert wind blowing sand across dunes"
+    },
+    {
+      "text": "واپسی پر بیمار ہوئے، اور یثرب میں بنو نجار کے ہاں ٹھہر گئے۔",
+      "roman": "Wapsi par beemar hue, aur Yasrib mein Banu Najjar ke haan theher gaye.",
+      "en": "On the way back he fell ill and stayed with Banu Najjar in Yathrib.",
+      "hl": [
+        "yasrib"
+      ],
+      "img": "yathrib_palms",
+      "place": "YATHRIB (MADINAH)"
+    },
+    {
+      "text": "وہیں تقریباً پچیس برس کی عمر میں اُن کی وفات ہو گئی… بیٹے کو دیکھنے سے پہلے ہی۔",
+      "roman": "Wahin taqreeban pachchees baras ki umar mein unki wafat ho gayi… bete ko dekhne se pehle hi.",
+      "en": "There he passed away at about twenty-five… before ever seeing his son.",
+      "hl": [
+        "wafat"
+      ],
+      "img": "lone_grave",
+      "place": "YATHRIB (MADINAH)",
+      "sfx": "sudden eerie silence, low mournful wind and a distant crow"
+    },
+    {
+      "text": "بعض کے نزدیک یہ وفات، ولادت کے بعد ہوئی۔",
+      "roman": "Baaz ke nazdeek yeh wafat, wiladat ke baad hui.",
+      "en": "Some scholars say he died after the birth.",
+      "hl": [
+        "baaz"
+      ],
+      "img": "night_dunes_moon",
+      "place": "YATHRIB (MADINAH)"
+    },
+    {
+      "text": "مکہ میں والدہ، آمنہ بنتِ وہب، انتظار میں تھیں۔",
+      "roman": "Makkah mein walida, Aamina bint Wahb, intezar mein thin.",
+      "en": "In Makkah, his mother Aminah bint Wahb waited.",
+      "hl": [
+        "aamina"
+      ],
+      "img": "house_lamp_night",
+      "sfx": "quiet night ambience with soft wind and faint crickets"
+    },
+    {
+      "text": "پھر عام الفیل ہی کے سال، پیر کے دن… آپ ﷺ کی ولادت ہوئی۔",
+      "roman": "Phir Aam-ul-Feel hi ke saal, Peer ke din… Aap (SAW) ki wiladat hui.",
+      "en": "Then, in the Year of the Elephant, on a Monday… he (SAW) was born.",
+      "hl": [
+        "peer",
+        "wiladat"
+      ],
+      "img": "sunrise_mountains",
+      "sfx": "peaceful morning birds and a gentle breeze"
+    },
+    {
+      "text": "صحیح مسلم میں ہے: آپ ﷺ سے پیر کے روزے کا پوچھا گیا، تو فرمایا: اسی دن میں پیدا ہوا، اور اسی دن مجھ پر وحی اتری۔",
+      "roman": "Sahih Muslim mein hai: Aap (SAW) se Peer ke roze ka poocha gaya, to farmaya: isi din main paida hua, aur isi din mujh par wahi utri.",
+      "en": "Sahih Muslim: asked about fasting on Monday, he (SAW) said: on it I was born, and on it revelation came to me.",
+      "hl": [
+        "sahih muslim",
+        "wahi"
+      ],
+      "img": "kaaba_morning"
+    },
+    {
+      "text": "تاریخ میں اختلاف ہے: ربیع الاول کی بارہ، یا نو۔",
+      "roman": "Tareekh mein ikhtilaf hai: Rabi-ul-Awwal ki 12, ya 9.",
+      "en": "The date is debated: the 12th or the 9th of Rabi al-Awwal.",
+      "hl": [
+        "ikhtilaf"
+      ],
+      "img": "crescent_stars"
+    },
+    {
+      "text": "سیرت کی روایت ہے: دادا عبدالمطلب خوشخبری سن کر آئے، بچے کو کعبہ لے گئے، اور اللہ کا شکر ادا کیا۔",
+      "roman": "Seerat ki riwayat hai: dada Abdul Muttalib khushkhabri sun kar aaye, bachche ko Kaaba le gaye, aur Allah ka shukr ada kiya.",
+      "en": "Seerah reports: grandfather Abdul Muttalib came at the news, took the child to the Kaaba and thanked Allah.",
+      "hl": [
+        "kaaba",
+        "shukr"
+      ],
+      "img": "kaaba_valley_close"
+    },
+    {
+      "text": "اور نام رکھا: محمد ﷺ… یعنی جس کی بار بار تعریف کی جائے۔",
+      "roman": "Aur naam rakha: Muhammad (SAW)… yani jiski baar baar tareef ki jaye.",
+      "en": "And he named him Muhammad (SAW): the one praised again and again.",
+      "hl": [
+        "muhammad"
+      ],
+      "img": "golden_sky_valley"
+    },
+    {
+      "text": "صحیح بخاری میں آپ ﷺ کا فرمان ہے: میں محمد ہوں، احمد ہوں… اور عاقب ہوں، یعنی سب سے آخری۔",
+      "roman": "Sahih Bukhari mein Aap (SAW) ka farmaan hai: main Muhammad hoon, Ahmad hoon… aur Aaqib hoon, yani sab se aakhri.",
+      "en": "In Sahih Bukhari he (SAW) said: I am Muhammad, I am Ahmad… and Al-Aqib, the last one.",
+      "hl": [
+        "ahmad",
+        "aaqib"
+      ],
+      "img": "starry_sky_mountains"
+    },
+    {
+      "text": "قرآن کہتا ہے: کیا اُس نے آپ کو یتیم پا کر ٹھکانہ نہیں دیا؟ یتیمی کمزوری نہیں، اللہ خود سہارا بنتا ہے۔",
+      "roman": "Quran kehta hai: kya Usne aap ko yateem pa kar thikana nahin diya? Yateemi kamzori nahin, Allah khud sahara banta hai.",
+      "en": "The Quran says: Did He not find you an orphan and give you shelter? Being an orphan is no weakness; Allah is the support.",
+      "hl": [
+        "yateem",
+        "sahara"
+      ],
+      "img": "lone_palm_sunrise",
+      "place": "QURAN 93:6"
+    },
+    {
+      "text": "اُس زمانے میں مکہ کے لوگ، بچوں کو پرورش کے لیے صحرا بھیجتے تھے۔",
+      "roman": "Us zamane mein Makkah ke log, bachchon ko parwarish ke liye sehra bhejte the.",
+      "en": "In those days Makkah's families sent their babies to the desert to be raised.",
+      "hl": [
+        "sehra"
+      ],
+      "img": "desert_tents_dusk",
+      "place": "ARABIAN DESERT",
+      "sfx": "hot desert wind blowing over sand, soft footsteps on sand"
+    },
+    {
+      "text": "اور ایک دن، بنو سعد کا ایک قافلہ مکہ پہنچا…",
+      "roman": "Aur ek din, Banu Saad ka ek qafila Makkah pahuncha…",
+      "en": "And one day, a caravan of Banu Saad reached Makkah…",
+      "hl": [
+        "banu saad"
+      ],
+      "img": "caravan_to_makkah"
+    }
+  ],
+  "outro": {
+    "text": "آگے کیا ہوا؟ کل فجر میں، پارٹ تھری۔",
+    "roman": "Aage kya hua? Kal Fajr mein, Part 3.",
+    "en": "What happened next? Part 3 tomorrow at Fajr. Follow Mushtari Neki."
+  }
+}
