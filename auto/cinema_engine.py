@@ -377,7 +377,7 @@ def sub_chunks(text, n=5):
 
 def subtitle_layer(sc, t, d):
     """Roman Urdu subtitle (optional, ep "subs": true): ~5-word chunks timed by word count over the line."""
-    txt = sc.get("roman", "")
+    txt = sc.get("roman", "").replace("ﷺ", "(SAW)")  # the Latin subtitle font has no ﷺ glyph
     if not txt: return None
     ch = sub_chunks(txt); words = [len(c.split()) for c in ch]; talk = max(.5, d - GAP); acc = 0
     for c, wn in zip(ch, words):

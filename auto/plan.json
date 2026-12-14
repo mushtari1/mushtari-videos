@@ -77,7 +77,11 @@
       "part": "مکمل قصہ",
       "topic": "Idris (AS): truthful prophet, raised to a high station; among the patient",
       "refs": "Maryam 19:56-57; Al-Anbiya 21:85-86",
-      "status": "todo"
+      "status": "rendered",
+      "file": "islamic/005-idris.mp4",
+      "script": "auto/episodes/005-idris.json",
+      "duration": 81.5,
+      "note": "new style: Roman subs, 2 shadow scenes; no dialogue (the Quran reports no words of other people in this story)"
     },
     {
       "id": "006",
