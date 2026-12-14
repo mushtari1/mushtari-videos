@@ -45,11 +45,16 @@
       "title": "Bani Saad ke sehra mein: Halima Sadia ke ghar barkat",
       "place": "BANI SAAD DESERT",
       "sources": [
-        "Seerat Ibn Hisham (Halima's account)",
-        "Sahih Muslim 162 (Shaqq-e-Sadr in childhood)"
+        "Seerat Ibn Hisham (Halima Sadia ki riwayat)",
+        "Ar-Raheeq al-Makhtum",
+        "Sahih Muslim 162 (hadith-api 413, read; saved auto/hadith/muslim/162.json)"
       ],
       "notes": "Shaqq-e-Sadr: narrate only from Muslim 162; NEVER show angels or the child. Pictures: tents, goats, a thin she-camel growing strong.",
-      "status": "todo"
+      "status": "rendered",
+      "script": "auto/seerat/S003-bani-saad.json",
+      "file": "seerat/S003-bani-saad.mp4",
+      "duration": 86.8,
+      "yt_title": "Seerat-un-Nabi (SAW) Part 3 | Bani Saad Ka Sehra Aur Halima Sadia Ke Ghar Barkat"
     },
     {
       "id": "S004",
