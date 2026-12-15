@@ -1,0 +1,93 @@
+{
+ "title": "BREAKER & MITIGATION",
+ "subtitle": "ICT Smart Money Concepts",
+ "part": "ICT PART 5",
+ "handle": "@mushtaritrader",
+ "ig_caption_title": "ICT Lesson 5: Breaker & Mitigation Block",
+ "scenes": [
+  {
+   "say": "جب Order Block ٹوٹ جائے تو کیا ہوتا ہے؟ آج کا سبق ہے Breaker اور Mitigation Block۔",
+   "sub": ""
+  },
+  {
+   "say": "پچھلے سبق میں سیکھا کہ اگر قیمت Order Block کے پار مضبوطی سے Close ہو جائے تو وہ ناکام سمجھا جاتا ہے۔",
+   "sub": "Recap: price OB ke paar mazbooti se close ho jaye to woh OB FAIL samjha jata hai.",
+   "chart": "order_block",
+   "label": "RECAP: FAILED OB"
+  },
+  {
+   "say": "ناکام Order Block ختم نہیں ہوتا۔ اکثر وہی Zone الٹا کام کرنے لگتا ہے۔ پرانا Resistance، Support بن جاتا ہے۔",
+   "sub": "Failed OB khatam nahi hota. Aksar wahi zone ULTA kaam karta hai: purana resistance, support ban jata hai.",
+   "chart": "text",
+   "label": "FAILED OB = FLIP ZONE"
+  },
+  {
+   "say": "Breaker Block: پہلے قیمت پچھلے High یا Low کی Liquidity لیتی ہے، پھر تیزی سے پلٹ کر Order Block کو توڑتی ہے اور Structure Break کرتی ہے۔",
+   "sub": "BREAKER: pehle Liquidity SWEEP, phir tez reversal jo OB tore aur structure break kare.",
+   "chart": "liquidity",
+   "label": "BREAKER = SWEEP + BREAK"
+  },
+  {
+   "say": "Bullish Breaker: قیمت نیا Lower Low بنا کر Sell-side Liquidity لیتی ہے، پھر پچھلے High کو توڑ دیتی ہے۔",
+   "sub": "BULLISH BREAKER: naya Lower Low (sell-side sweep), phir pichla HIGH toot jaye.",
+   "chart": "sellside",
+   "label": "BULLISH BREAKER"
+  },
+  {
+   "say": "اس Lower Low سے پہلے کی آخری Up Candle ہی Breaker ہے۔ قیمت واپس اس تک آئے تو یہ Support کا کام کر سکتی ہے۔",
+   "sub": "Lower Low se pehle ki aakhri UP candle = Breaker. Price wapas aaye to ye SUPPORT ban sakti hai.",
+   "chart": "bos",
+   "label": "BREAKER = NEW SUPPORT"
+  },
+  {
+   "say": "Bearish Breaker اس کا الٹ ہے: نیا Higher High، Buy-side Liquidity، پھر پچھلا Low ٹوٹے۔ آخری Down Candle، Resistance بنتی ہے۔",
+   "sub": "BEARISH BREAKER: naya Higher High, buy-side sweep, phir pichla LOW toote. Aakhri DOWN candle = RESISTANCE.",
+   "chart": "choch",
+   "label": "BEARISH BREAKER"
+  },
+  {
+   "say": "Mitigation Block تقریباً ویسا ہی ہے، مگر اس میں Liquidity Sweep نہیں ہوتا۔ قیمت نیا High یا Low بنانے میں ناکام رہتی ہے۔",
+   "sub": "MITIGATION BLOCK: wohi cheez, magar SWEEP nahi hota. Price naya high/low banane mein FAIL ho jati hai.",
+   "chart": "mitigation",
+   "label": "MITIGATION = NO SWEEP"
+  },
+  {
+   "say": "مثال: Downtrend میں قیمت نیا Low نہ بنا سکے، Higher Low بنائے، اور پچھلا High توڑ دے۔ یہی Failure Swing ہے۔",
+   "sub": "Misaal: downtrend mein naya low na bane, HIGHER LOW bane, aur pichla high toot jaye = Failure Swing.",
+   "chart": "uptrend",
+   "label": "FAILURE SWING"
+  },
+  {
+   "say": "فرق یاد رکھیں۔",
+   "sub": "Farq yaad rakhein:",
+   "chart": "list",
+   "label": "BREAKER vs MITIGATION",
+   "items": [
+    "Breaker: Sweep + Break",
+    "Mitigation: No Sweep + Break",
+    "Dono: Zone flip (S/R)",
+    "Entry: wapsi par confirmation"
+   ]
+  },
+  {
+   "say": "قیمت جب Breaker یا Mitigation Block پر واپس آئے تو جلدی نہ کریں۔ چھوٹے Timeframe پر Confirmation کا انتظار کریں، اور Stop Loss ضرور لگائیں۔",
+   "sub": "Price wapas zone par aaye to jaldi na karein. Chhote timeframe par CONFIRMATION ka intezar, aur Stop Loss zaroor.",
+   "chart": "entry",
+   "label": "WAIT FOR CONFIRMATION"
+  },
+  {
+   "say": "آج کا ہوم ورک: چارٹ پر ایک Breaker اور ایک Mitigation Block تلاش کریں، اور دیکھیں قیمت نے واپس آ کر کیا کیا۔",
+   "sub": "Homework: chart par 1 Breaker aur 1 Mitigation Block dhoondein, aur dekhein price ne wapas aa kar kya kiya.",
+   "chart": "text",
+   "label": "HOMEWORK"
+  }
+ ],
+ "outro": {
+  "say": "اگلے سبق میں سیکھیں گے Fair Value Gap، یعنی تیز Move کے پیچھے رہ جانے والی خالی جگہ۔ فالو ضرور کریں۔",
+  "sub": "",
+  "big1": "NEXT: PART 6",
+  "big2": "FAIR VALUE GAP",
+  "line": "Follow karein @mushtaritrader"
+ },
+ "voice_speed": 1.0
+}

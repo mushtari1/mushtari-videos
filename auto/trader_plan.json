@@ -81,7 +81,10 @@
    "part": "ICT PART 5",
    "points": "Failed OB becomes breaker after sweep+break; mitigation block without sweep; how they act as S/R",
    "charts": "mitigation",
-   "status": "todo"
+   "status": "rendered",
+   "script": "auto/trader/005-breaker-mitigation.json",
+   "file": "trading/005-breaker-mitigation.mp4",
+   "length_s": 86.0
   },
   {
    "id": "006",
