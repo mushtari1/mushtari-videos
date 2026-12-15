@@ -68,10 +68,14 @@
       "place": "ABWA · c. 576 CE",
       "sources": [
         "Seerat Ibn Hisham",
-        "Ar-Raheeq al-Makhtum"
+        "Ar-Raheeq al-Makhtum",
+        "Quran 93:6"
       ],
-      "notes": "Family never shown: only a lone grave on a road, camels, a desert dusk.",
-      "status": "todo"
+      "notes": "Family never shown: only a lone grave on a road, camels, a desert dusk. Rendered 2026-12-15 (86.1s, scenery only, all 15 pictures checked); story seerat/S004-story.jpg.",
+      "status": "rendered",
+      "script": "auto/seerat/S004-amina-ki-wafat.json",
+      "file": "seerat/S004-amina-ki-wafat.mp4",
+      "length_s": 86.1
     },
     {
       "id": "S005",
