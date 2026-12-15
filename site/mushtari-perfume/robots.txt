@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mushtariperfume.com/sitemap.xml

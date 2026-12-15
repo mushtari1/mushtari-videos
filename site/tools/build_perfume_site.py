@@ -51,7 +51,9 @@ page = f'''<!DOCTYPE html>
 <meta name="description" content="Mushtari Perfume: luxury Eau de Parfum collection for traders. TP HIT, MOOD SWING, STOP LOSS HUNT, GOLD, SILVER, BITCOIN, ETHEREUM, CPI aur PPI.">
 <meta property="og:title" content="Mushtari Perfume | Har Trader Ka, Har Mood">
 <meta property="og:description" content="TP lage to TP HIT, loss ho to MOOD SWING. Traders ke liye luxury perfume collection.">
-<meta property="og:image" content="img/og.jpg">
+<meta property="og:image" content="https://mushtariperfume.com/img/og.jpg">
+<meta property="og:url" content="https://mushtariperfume.com/">
+<link rel="canonical" href="https://mushtariperfume.com/">
 <meta name="theme-color" content="#0b0906">
 <link rel="icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
