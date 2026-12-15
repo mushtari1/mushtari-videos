@@ -95,7 +95,11 @@
       "part": "پارٹ 1",
       "topic": "Nuh calls his people day and night, in public and private; promise of forgiveness, rain and wealth; 950 years",
       "refs": "Nuh 71:1-12; Al-Ankabut 29:14",
-      "status": "todo"
+      "status": "rendered",
+      "file": "islamic/006-nuh-1.mp4",
+      "script": "auto/episodes/006-nuh-1.json",
+      "duration": 82.4,
+      "note": "new style: Roman subs, 2 shadow scenes; no dialogue (the Quran reports no words of the people in 71:1-12)"
     },
     {
       "id": "007",
