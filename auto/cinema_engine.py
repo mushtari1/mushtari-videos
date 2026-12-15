@@ -355,13 +355,19 @@ def sticker(kind, t):
     if a < 1: arr = np.array(g); arr[..., 3] = (arr[..., 3] * a).astype(np.uint8); g = Image.fromarray(arr)
     lay.alpha_composite(g, ((W - w1) // 2, int(H * .62) - h1 // 2)); return lay
 
+def fitF(text, size, maxw=1000):
+    """Largest font size <= size at which text fits in maxw px (long outro names were cut at the edges)."""
+    d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    while size > 48 and d.textlength(text, font=F(size)) > maxw: size -= 4
+    return F(size)
+
 def static_overlay(ep, kind, sc):
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
     fe = ImageFont.truetype(DEJ, 30); t = ep.get("handle", "@mushtarieneki")
     d.text(((W - d.textlength(t, font=fe)) / 2, H - 120), t, font=fe, fill=(255, 255, 255, 150))
     if kind == "outro":
         dark = Image.new("RGBA", (W, H), (0, 0, 0, 120)); lay = Image.alpha_composite(dark, lay)
-        ctext(lay, 560, sc.get("big1", ""), F(96), fill=(255, 235, 200)); ctext(lay, 740, sc.get("big2", ""), F(104), fill=(255, 160, 70))
+        ctext(lay, 560, sc.get("big1", ""), F(96), fill=(255, 235, 200)); ctext(lay, 740, sc.get("big2", ""), fitF(sc.get("big2", ""), 104), fill=(255, 160, 70))
         ctext(lay, 1060, sc.get("line", ""), F(56), fill=GOLD); ctext(lay, 1160, "فالو ضرور کریں", F(50))
     return lay
 
