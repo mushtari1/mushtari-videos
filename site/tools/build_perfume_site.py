@@ -1,7 +1,7 @@
 """Builds site/mushtari-perfume/index.html. Edit PERFUMES / CONTACT below, then: python3 site/tools/build_perfume_site.py"""
 import html, os
 CONTACT = {
-    "whatsapp": "",          # e.g. "923001234567" (country code, no +). Empty = buttons open Instagram DM.
+    "whatsapp": "923251556666",        # e.g. "923001234567" (country code, no +). Empty = buttons open Instagram DM.
     "instagram": "",         # perfume page handle without @, e.g. "mushtariperfume"
     "price_text": "Price: DM karein",
 }
@@ -40,7 +40,7 @@ cards = "\n".join(f'''      <article class="card" style="--c:{c}">
       </article>''' for f, n, m, s, c in PERFUMES)
 guide = "\n".join(f'        <li><span>{e(a)}</span><b>{e(b)}</b></li>' for a, b in GUIDE)
 ig = f'<a href="https://instagram.com/{CONTACT["instagram"]}" target="_blank" rel="noopener">Instagram @{e(CONTACT["instagram"])}</a>' if CONTACT["instagram"] else ""
-wa = f'<a href="https://wa.me/{CONTACT["whatsapp"]}" target="_blank" rel="noopener">WhatsApp</a>' if CONTACT["whatsapp"] else ""
+wa = f'<a href="https://wa.me/{CONTACT["whatsapp"]}" target="_blank" rel="noopener">WhatsApp 0325 1556666</a>' if CONTACT["whatsapp"] else ""
 
 page = f'''<!DOCTYPE html>
 <html lang="ur-Latn">
