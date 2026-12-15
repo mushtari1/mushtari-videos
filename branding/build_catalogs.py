@@ -127,8 +127,8 @@ def lights():
 """
     pages = []
     cover = f'''<section class="page cover">
-  <img class="bgimg" src="{R}/site/mushtari-fancy-light/img/p21.webp">
-  <div class="shade" style="background:linear-gradient(rgba(11,10,13,.55),rgba(11,10,13,.35) 40%,rgba(11,10,13,.95) 78%)"></div>
+  <img class="bgimg" src="{A}/lights-cover.jpg">
+  <div class="shade" style="background:linear-gradient(rgba(11,10,13,.35),rgba(11,10,13,.1) 40%,rgba(11,10,13,.95) 78%)"></div>
   <div class="in" style="top:22mm"><img src="{A}/lights-logo.png" style="width:62mm;border-radius:50%;box-shadow:0 0 30mm rgba(232,190,92,.4)"></div>
   <div class="in" style="bottom:30mm">
     <p class="serif" style="font-size:12pt;letter-spacing:.4em;color:#fff">PRODUCT CATALOG</p>
@@ -268,11 +268,18 @@ def gems():
 
 
 JS = r"""
+// Cover pages are flattened to one plain sRGB JPEG so every phone PDF viewer shows the same colours.
 const {chromium}=require('playwright');
-(async()=>{const b=await chromium.launch();const p=await b.newPage();
+(async()=>{const b=await chromium.launch();
+const c=await b.newContext({viewport:{width:794,height:1123},deviceScaleFactor:2.5});const p=await c.newPage();
 for(const n of process.argv.slice(2)){await p.goto('file://'+n+'.html',{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);
- await p.waitForTimeout(800);await p.pdf({path:n+'.pdf',width:'210mm',height:'297mm',printBackground:true});
- await p.setViewportSize({width:794,height:1123});await p.screenshot({path:n+'-cover.png'});}
+ await p.waitForTimeout(800);
+ const cov=await p.$('.page.cover');const jpg=await cov.screenshot({type:'jpeg',quality:90});
+ require('fs').writeFileSync(n+'-cover.jpg',jpg);
+ await p.evaluate(d=>{const s=document.querySelector('.page.cover');s.removeAttribute('style');
+   s.innerHTML='<img src="data:image/jpeg;base64,'+d+'" style="width:210mm;height:297mm;display:block">';},jpg.toString('base64'));
+ await p.waitForTimeout(300);
+ await p.pdf({path:n+'.pdf',width:'210mm',height:'297mm',printBackground:true});}
 await b.close();})();
 """
 if __name__ == "__main__":
