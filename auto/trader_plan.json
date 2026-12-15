@@ -81,10 +81,16 @@
    "part": "ICT PART 5",
    "points": "Failed OB becomes breaker after sweep+break; mitigation block without sweep; how they act as S/R",
    "charts": "mitigation",
-   "status": "rendered",
+   "status": "posted",
    "script": "auto/trader/005-breaker-mitigation.json",
    "file": "trading/005-breaker-mitigation.mp4",
-   "length_s": 86.0
+   "length_s": 86.0,
+   "date": "2026-12-15",
+   "fb_post": "1442612532274194_122103344289578932",
+   "fb_video": "2224907128234540",
+   "youtube": "https://www.youtube.com/watch?v=-e-517Fkjro",
+   "ig_media": null,
+   "ig_note": "Instagram NOT posted 2026-12-15: @mushtaritrader (17841437644369584) not connected in Windsor; post IG when reconnected"
   },
   {
    "id": "006",
