@@ -1,0 +1,178 @@
+{
+ "id": "L002",
+ "slug": "jeff-bezos",
+ "person": "Jeff Bezos",
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "rise",
+ "music_volume": 0.2,
+ "sfx_volume": 0.3,
+ "series": "کامیابی کی کہانیاں",
+ "title": "جیف بیزوس",
+ "subtitle": "",
+ "part": "دوسری کہانی",
+ "subs": true,
+ "engine": "cinema_engine",
+ "yt_title": "Jeff Bezos Ki Kahani | Garage Se Amazon Tak | Success Story Urdu #shorts",
+ "sources": [
+  "https://www.biography.com/business-leaders/jeff-bezos",
+  "https://www.foxbusiness.com/markets/how-amazon-was-founded",
+  "https://keyt.com/news/national-world/cnn-national/2024/01/04/jeff-bezos-fast-facts-3/",
+  "https://commoncog.com/c/cases/how-amazon-survived-dotcom-bust/",
+  "https://www.shortform.com/blog/amazon-2001/",
+  "https://www.eweek.com/news/amazon-reports-a-surprise-profit/"
+ ],
+ "characters": {
+  "l002_boy": "a generic fictional 5-year-old boy, short dark-brown hair, big ears, bright curious eyes, simple 1960s t-shirt (an invented character, not resembling any real person)",
+  "l002_man": "a generic fictional man about 30 years old, short dark-brown hair, clean-shaven, white button-down shirt with rolled sleeves, khaki trousers, energetic eyes (an invented character, not resembling any real person)"
+ },
+ "scenes": [
+  {
+   "text": "ہائے Merchant Family! آج کہانی اس شخص کی، جس نے ایک garage سے دنیا کی سب سے بڑی online دکان بنا دی۔",
+   "roman": "Hi Merchant Family! Aaj kahani us shakhs ki, jis ne ek garage se duniya ki sab se badi online dukaan bana di.",
+   "hl": ["garage", "online"],
+   "img": "A small suburban American house garage at night in the mid-1990s, the door half open, warm light inside showing a wooden desk, an old beige computer and stacks of cardboard boxes, rain on the driveway, cinematic wide shot. No people in the frame. No logos, no brand names, no text anywhere.",
+   "sfx": "night rain on a driveway, old computer hum",
+   "move": "in",
+   "fx": "dust",
+   "veo": "Slow push-in toward the glowing garage at night, rain falls on the driveway, the warm light inside flickers gently over the boxes and the old computer. No people."
+  },
+  {
+   "text": "نام ہے Jeff Bezos۔ انیس سو چونسٹھ میں America کے شہر Albuquerque میں پیدا ہوئے۔ ماں ابھی خود teenager تھیں۔",
+   "roman": "Naam hai Jeff Bezos. 1964 mein America ke shehar Albuquerque mein paida hue. Maa abhi khud teenager thin.",
+   "hl": ["1964", "teenager"],
+   "img": "A modest 1960s house in a dry New Mexico desert town at golden hour, mountains in the distance, a young woman's hands holding a newborn baby wrapped in a blanket near a window, only the hands and baby visible. No logos, no brand names, no text anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "soft desert wind, baby cooing"
+  },
+  {
+   "text": "چار سال کے تھے تو ماں نے شادی کی Miguel Bezos سے، جو Cuba سے آئے ایک immigrant تھے۔ انہوں نے Jeff کو اپنا بیٹا بنا لیا۔",
+   "roman": "Chaar saal ke the to maa ne shaadi ki Miguel Bezos se, jo Cuba se aaye ek immigrant the. Unhon ne Jeff ko apna beta bana liya.",
+   "hl": ["cuba", "beta"],
+   "img": "A warm 1960s family living room, a little boy laughing on the shoulders of a man seen from behind, sunlight through the window, toys on the floor. No logos, no brand names, no text anywhere.",
+   "chars": ["l002_boy"],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "child laughing, warm home ambience"
+  },
+  {
+   "text": "پڑھائی میں تیز تھے۔ Princeton سے پڑھ کر New York کی ایک بڑی finance company میں اونچی نوکری ملی۔",
+   "roman": "Padhai mein tez the. Princeton se padh kar New York ki ek badi finance company mein oonchi naukri mili.",
+   "hl": ["princeton", "naukri"],
+   "img": "The young man in a sleek 1990s New York office high above Manhattan, standing by a tall glass window with the skyline behind him, computer screens on the desks, morning light. No logos, no brand names, no text anywhere.",
+   "chars": ["l002_man"],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "busy office ambience, distant city traffic"
+  },
+  {
+   "text": "انیس سو چورانوے میں انہوں نے پڑھا کہ internet کا استعمال ہر سال تئیس سو فیصد بڑھ رہا ہے۔",
+   "roman": "1994 mein unhon ne padha ke internet ka istemaal har saal 2300 percent badh raha hai.",
+   "hl": ["1994", "2300"],
+   "img": "Close-up of the young man at his office desk at night, his face lit by a bulky old computer monitor, eyes wide with sudden excitement, papers spread around. No logos, no brand names, no text anywhere.",
+   "chars": ["l002_man"],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "old computer modem sound, quiet night office"
+  },
+  {
+   "text": "دل میں ایک خیال آیا: internet پر کتابیں بیچی جائیں۔ مگر اس کے لیے اچھی خاصی نوکری چھوڑنی پڑتی۔",
+   "roman": "Dil mein ek khayal aaya: internet par kitabein bechi jayen. Magar is ke liye achhi khaasi naukri chhodni padti.",
+   "hl": ["kitabein", "naukri"],
+   "img": "The young man standing in a library aisle between tall shelves full of books, holding one book, deep in thought, a soft beam of light falling on him. No logos, no brand names, no text anywhere.",
+   "chars": ["l002_man"],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "quiet library, a page turning"
+  },
+  {
+   "text": "انہوں نے نوکری چھوڑ دی۔ New York سے Seattle کی طرف نکل پڑے اور راستے میں business plan لکھتے رہے۔",
+   "roman": "Unhon ne naukri chhod di. New York se Seattle ki taraf nikal pade aur raaste mein business plan likhte rahe.",
+   "hl": ["chhod", "seattle"],
+   "img": "A mid-1990s car driving on an empty highway across wide American plains at sunset, long road stretching to the horizon, mountains far away, cinematic wide aerial view. No logos, no brand names, no text anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "car driving on an open highway, wind",
+   "veo": "Aerial tracking shot following the car along the empty highway across the plains at sunset, long shadows, dust drifting behind it. No people visible."
+  },
+  {
+   "text": "Seattle کے پاس Bellevue میں ایک کرائے کے گھر کے garage میں company شروع کی۔ پہلے نام رکھا Cadabra، پھر بدل کر Amazon۔",
+   "roman": "Seattle ke paas Bellevue mein ek kiraye ke ghar ke garage mein company shuru ki. Pehle naam rakha Cadabra, phir badal kar Amazon.",
+   "hl": ["garage", "amazon"],
+   "img": "Inside a cramped garage, the young man working at a simple desk made from an old wooden door on two supports, an old computer, cardboard boxes and packing tape everywhere, a single hanging bulb. No logos, no brand names, no text anywhere.",
+   "chars": ["l002_man"],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "packing tape ripping, keyboard typing"
+  },
+  {
+   "text": "ماں باپ نے اپنی بچت سے پیسے لگائے۔ Jeff نے انہیں صاف بتایا کہ ستر فیصد امکان ہے یہ سارے پیسے ڈوب جائیں۔",
+   "roman": "Maa baap ne apni bachat se paise lagaye. Jeff ne unhein saaf bataya ke 70 percent imkaan hai ye saare paise doob jayen.",
+   "hl": ["bachat", "70"],
+   "img": "An older couple seen from behind sitting at a kitchen table, an envelope of savings and papers in front of them, the young man sitting across from them speaking seriously, warm evening lamp light. No logos, no brand names, no text anywhere.",
+   "chars": ["l002_man"],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "quiet kitchen, clock ticking"
+  },
+  {
+   "text": "سولہ July، انیس سو پچانوے کو website کھلی۔ ایک مہینے کے اندر America کی ساری ریاستوں سے کتابوں کے order آنے لگے۔",
+   "roman": "16 July 1995 ko website khuli. Ek mahine ke andar America ki saari riyasaton se kitabon ke order aane lage.",
+   "hl": ["1995", "order"],
+   "img": "The garage at night, the young man kneeling on the floor packing books into cardboard boxes, a small bell on the desk, piles of boxes ready to ship, joy on his tired face. No logos, no brand names, no text anywhere.",
+   "chars": ["l002_man"],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "small bell ringing, boxes being taped"
+  },
+  {
+   "text": "پھر آیا dot-com crash۔ ایک مشہور magazine نے لکھا Amazon.bomb۔ share ایک سو چھ dollar سے گر کر چھ dollar پر آ گیا۔",
+   "roman": "Phir aaya dot-com crash. Ek mashhoor magazine ne likha Amazon.bomb. Share 106 dollar se gir kar 6 dollar par aa gaya.",
+   "hl": ["crash", "6"],
+   "img": "A dark stormy city financial district at dusk, newspapers blowing across a wet empty street, red light from a distant screen reflecting in puddles, gloomy atmosphere. No people in the frame. No logos, no brand names, no text anywhere.",
+   "sfx": "thunder and wind, newspapers rustling",
+   "move": "in",
+   "fx": "embers",
+   "veo": "Storm wind blows newspapers across the wet empty street at dusk, lightning flashes over the city towers, slow ominous push-in. No people."
+  },
+  {
+   "text": "لوگ ہنسے، مگر Jeff رکے نہیں۔ دو ہزار ایک کی آخری سہ ماہی میں Amazon نے پہلی بار منافع کمایا۔",
+   "roman": "Log hanse, magar Jeff ruke nahi. 2001 ki aakhri sehmaahi mein Amazon ne pehli baar munafa kamaya.",
+   "hl": ["ruke", "munafa"],
+   "img": "The man in a busy early-2000s office at night with his small team around a desk, everyone cheering and clapping, one person raising a paper in triumph, warm light. No logos, no brand names, no text anywhere.",
+   "chars": ["l002_man"],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "team cheering and clapping"
+  },
+  {
+   "text": "آج وہ چھوٹی سی online کتابوں کی دکان دنیا کی سب سے بڑی companies میں سے ایک ہے۔",
+   "roman": "Aaj wo chhoti si online kitabon ki dukaan duniya ki sab se badi companies mein se ek hai.",
+   "hl": ["duniya", "badi"],
+   "img": "A gigantic modern warehouse with endless rows of shelves and conveyor belts carrying plain brown cardboard boxes, robots moving between aisles, bright clean light, epic wide shot. No people in the frame. No logos, no brand names, no text anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "huge warehouse conveyor belts humming"
+  },
+  {
+   "text": "Merchant Family، سبق یہ ہے: بڑا خواب ڈر کے ساتھ بھی شروع ہو سکتا ہے۔ بس پہلا قدم اٹھانا ضروری ہے۔",
+   "roman": "Merchant Family, sabaq ye hai: bada khwab darr ke saath bhi shuru ho sakta hai. Bas pehla qadam uthana zaroori hai.",
+   "hl": ["khwab", "qadam"],
+   "img": "The man standing at the open garage door at sunrise looking out at the street, golden light flooding in, a single cardboard box in his hands, calm hopeful expression, wide shot. No logos, no brand names, no text anywhere.",
+   "chars": ["l002_man"],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "soft morning birds",
+   "sticker": "like"
+  }
+ ],
+ "outro": {
+  "text": "comment میں بتائیں، آپ کا وہ خواب کون سا ہے جو آپ ڈر کی وجہ سے شروع نہیں کر پائے؟ کل کہانی Brian Lara کی۔ اللہ حافظ۔",
+  "roman": "Comment mein batayein, aap ka wo khwab kaun sa hai jo aap darr ki wajah se shuru nahi kar paaye? Kal kahani Brian Lara ki. Allah Hafiz.",
+  "big1": "کل کی کہانی",
+  "big2": "برائن لارا",
+  "line": "روز ایک کامیابی کی کہانی",
+  "img_from_scene": 13
+ }
+}
