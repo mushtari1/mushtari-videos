@@ -49,12 +49,16 @@
         "Ar-Raheeq al-Makhtum",
         "Sahih Muslim 162 (hadith-api 413, read; saved auto/hadith/muslim/162.json)"
       ],
-      "notes": "Shaqq-e-Sadr: narrate only from Muslim 162; NEVER show angels or the child. Pictures: tents, goats, a thin she-camel growing strong.",
-      "status": "rendered",
+      "notes": "Shaqq-e-Sadr: narrate only from Muslim 162; NEVER show angels or the child. Pictures: tents, goats, a thin she-camel growing strong. Posted Fajr 2026-12-15 (IG reel+comment+story, FB reel+story, YT short).",
+      "status": "posted",
       "script": "auto/seerat/S003-bani-saad.json",
       "file": "seerat/S003-bani-saad.mp4",
       "duration": 86.8,
-      "yt_title": "Seerat-un-Nabi (SAW) Part 3 | Bani Saad Ka Sehra Aur Halima Sadia Ke Ghar Barkat"
+      "yt_title": "Seerat-un-Nabi (SAW) Part 3 | Bani Saad Ka Sehra Aur Halima Sadia Ke Ghar Barkat",
+      "posted_date": "2026-12-15",
+      "youtube_url": "https://www.youtube.com/watch?v=A8YKA_WfuWc",
+      "fb_post_id": "1531020293434977_122103128133578572",
+      "ig_media_id": "18454866241135081"
     },
     {
       "id": "S004",
