@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ur-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mushtari Fancy Lights | Roshni jo dil jeet le</title>
+<meta name="description" content="Mushtari Fancy Lights: crystal chandeliers, LED ring lights, ceiling aur wall lights. Asli showroom videos dekhein aur WhatsApp par order karein.">
+<meta property="og:title" content="Mushtari Fancy Lights | Roshni jo dil jeet le">
+<meta property="og:description" content="Crystal chandeliers, LED ring lights, ceiling aur wall lights. WhatsApp par order karein.">
+<meta property="og:image" content="https://mushtarifancylight.com/img/og.jpg">
+<meta property="og:url" content="https://mushtarifancylight.com/">
+<link rel="canonical" href="https://mushtarifancylight.com/">
+<meta name="theme-color" content="#08070a">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#e8be5c;--gold2:#b8862f;--bg:#08070a;--panel:#131118;--text:#f1ead9;--muted:#a69d8a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Poppins,system-ui,sans-serif;line-height:1.6}
+a{color:inherit} button{font:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:rgba(8,7,10,.82);backdrop-filter:blur(10px);border-bottom:1px solid rgba(232,190,92,.15)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Cinzel,serif;font-weight:700;letter-spacing:.1em;color:var(--gold)}
+.brand img{width:38px;height:38px;border-radius:50%}
+nav a{text-decoration:none;color:var(--muted);margin-left:22px;font-size:.92rem} nav a:hover{color:var(--gold)}
+.hero{position:relative;min-height:90vh;display:grid;place-items:center;text-align:center;overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(8,7,10,.25),rgba(8,7,10,.92) 75%),linear-gradient(transparent 60%,var(--bg))}
+.hero .wrap{position:relative;z-index:1}
+.hero img.logo{width:min(200px,46vw);border-radius:50%;box-shadow:0 0 90px rgba(232,190,92,.35)}
+.hero h1{font-family:Cinzel,serif;font-size:clamp(2rem,6.4vw,4rem);letter-spacing:.07em;margin-top:22px;line-height:1.15;
+  background:linear-gradient(90deg,#f8e2a4,var(--gold),var(--gold2),#f8e2a4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .tag{font-family:Cinzel,serif;color:#fff;font-size:clamp(1.05rem,2.6vw,1.45rem);letter-spacing:.12em;margin-top:6px}
+.hero p.lead{color:#d6ccb6;font-size:1.05rem;margin:12px auto 30px;max-width:560px}
+.btn{display:inline-block;padding:12px 28px;border-radius:40px;background:linear-gradient(135deg,#f3d27e,var(--gold2));border:0;cursor:pointer;
+  color:#1a1206;font-weight:600;text-decoration:none;letter-spacing:.03em;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 26px rgba(232,190,92,.35)}
+.btn.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold);margin-left:10px}
+.btn.sm{padding:9px 18px;font-size:.88rem;width:100%;text-align:center}
+.strip{border-top:1px solid rgba(232,190,92,.15);border-bottom:1px solid rgba(232,190,92,.15);background:#0d0b10}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+.strip div div{padding:22px 8px} .strip b{display:block;font-family:Cinzel,serif;color:var(--gold);font-size:1.05rem} .strip span{color:var(--muted);font-size:.85rem}
+section{padding:76px 0}
+h2{font-family:Cinzel,serif;font-size:clamp(1.6rem,4vw,2.4rem);text-align:center;color:var(--gold);letter-spacing:.06em}
+.sub{text-align:center;color:var(--muted);margin:8px 0 26px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:34px}
+.chip{background:transparent;color:var(--muted);border:1px solid rgba(232,190,92,.3);border-radius:30px;padding:8px 18px;cursor:pointer;font-size:.9rem}
+.chip.on,.chip:hover{background:var(--gold);color:#1a1206;border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.card{background:var(--panel);border:1px solid rgba(255,255,255,.06);border-radius:18px;overflow:hidden;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);border-color:rgba(232,190,92,.55)}
+.card.hide{display:none}
+.card .ph{position:relative;aspect-ratio:3/4;overflow:hidden;background:#000;cursor:zoom-in}
+.card .ph video,.card .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.live{position:absolute;left:10px;top:10px;background:rgba(0,0,0,.6);color:var(--gold);font-size:.72rem;padding:3px 9px;border-radius:20px;letter-spacing:.04em}
+.card .body{padding:16px 18px 18px}
+.cat{color:var(--gold);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em}
+.card h3{font-family:Cinzel,serif;font-size:1.08rem;margin:4px 0 14px;line-height:1.35;min-height:2.7em}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{background:var(--panel);border-radius:18px;padding:28px;text-align:center;border:1px solid rgba(232,190,92,.12)}
+.step i{font-style:normal;display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--gold);color:#1a1206;font-weight:700;font-family:Cinzel,serif;font-size:1.2rem}
+.step h3{font-family:Cinzel,serif;margin:12px 0 6px;color:var(--gold)} .step p{color:var(--muted);font-size:.93rem}
+.fam{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.fam a{display:block;text-decoration:none;background:var(--panel);border-radius:18px;padding:26px;border:1px solid rgba(255,255,255,.07);transition:border-color .2s,transform .2s}
+.fam a:hover{transform:translateY(-4px);border-color:var(--gold)}
+.fam b{font-family:Cinzel,serif;color:var(--gold);font-size:1.1rem;display:block} .fam span{color:var(--muted);font-size:.9rem} .fam em{display:block;margin-top:10px;font-style:normal;font-size:.85rem;color:#fff}
+.cta{text-align:center;background:radial-gradient(ellipse at 50% 0,rgba(232,190,92,.16),transparent 70%)}
+.cta p{color:var(--muted);margin:10px 0 26px}
+footer{padding:46px 0;text-align:center;color:#7a7263;font-size:.9rem;border-top:1px solid rgba(232,190,92,.12)}
+footer .links a{margin:0 10px;color:var(--gold)}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+.lb{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;padding:20px}
+.lb.open{display:flex}
+.lb .box{max-width:440px;width:100%;text-align:center}
+.lb video,.lb img{max-width:100%;max-height:72vh;border-radius:16px;display:block;margin:0 auto}
+.lb h3{font-family:Cinzel,serif;color:var(--gold);margin:14px 0 4px} .lb p{color:var(--muted);font-size:.85rem;margin-bottom:14px}
+.lb .x{position:absolute;top:14px;right:18px;background:none;border:0;color:#fff;font-size:2rem;cursor:pointer}
+@media (max-width:760px){nav{display:none}.strip .wrap{grid-template-columns:repeat(2,1fr)}.steps,.fam{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(2,1fr);gap:12px}.card .body{padding:12px}.card h3{font-size:.9rem;min-height:3.9em}.btn.sm{font-size:.78rem;padding:8px 6px}
+  .btn.ghost{margin:12px 0 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#"><img src="img/icon.png" alt="">MUSHTARI LIGHTS</a>
+  <nav><a href="#collection">Collection</a><a href="#order">Order kaise</a><a href="#family">Mushtari Family</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<section class="hero">
+  <video src="img/v21.mp4" poster="img/p21.webp" autoplay muted loop playsinline></video>
+  <div class="wrap">
+    <img class="logo" src="img/logo.webp" alt="Mushtari Fancy Lights logo">
+    <h1>MUSHTARI FANCY LIGHTS</h1>
+    <p class="tag">Roshni jo dil jeet le</p>
+    <p class="lead">Crystal chandeliers, LED ring lights, ceiling aur wall lights. Har light ki asli video dekhein, phir WhatsApp par order karein.</p>
+    <a class="btn" href="#collection">Collection dekhein</a><a class="btn ghost" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20se%20light%20leni%20hai." target="_blank" rel="noopener">WhatsApp karein</a>
+  </div>
+</section>
+
+<div class="strip"><div class="wrap">
+  <div><b>Chandeliers</b><span>Crystal aur gold</span></div>
+  <div><b>Ring & Modern</b><span>LED rings, pendants</span></div>
+  <div><b>Ceiling Lights</b><span>Modern designs</span></div>
+  <div><b>Wall Lights</b><span>Crystal aur gold</span></div>
+</div></div>
+
+<section id="collection"><div class="wrap">
+  <h2>Hamari Collection</h2>
+  <p class="sub">Ye sab hamare showroom ki asli videos hain. Light par click karke bari video dekhein.</p>
+  <div class="chips"><button class="chip on" data-f="all">Sab</button><button class="chip" data-f="chandelier">Chandeliers</button><button class="chip" data-f="ring">Ring &amp; Modern</button><button class="chip" data-f="ceiling">Ceiling Lights</button><button class="chip" data-f="wall">Wall Lights</button></div>
+  <div class="grid">
+      <article class="card" data-cat="chandelier" data-name="Crystal Blossom Cascade Chandelier" data-code="MFL-01" data-vid="img/v19.mp4" data-img="img/p19.webp">
+        <div class="ph"><video data-src="img/v19.mp4" poster="img/p19.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Chandeliers · MFL-01</p>
+          <h3>Crystal Blossom Cascade Chandelier</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Crystal%20Blossom%20Cascade%20Chandelier%20%28Code%20MFL-01%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="chandelier" data-name="Crystal Ball Cascade Chandelier" data-code="MFL-02" data-vid="img/v00.mp4" data-img="img/p00.webp">
+        <div class="ph"><video data-src="img/v00.mp4" poster="img/p00.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Chandeliers · MFL-02</p>
+          <h3>Crystal Ball Cascade Chandelier</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Crystal%20Ball%20Cascade%20Chandelier%20%28Code%20MFL-02%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="ring" data-name="Crystal Ring Cascade Chandelier" data-code="MFL-03" data-vid="img/v21.mp4" data-img="img/p21.webp">
+        <div class="ph"><video data-src="img/v21.mp4" poster="img/p21.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Ring &amp; Modern · MFL-03</p>
+          <h3>Crystal Ring Cascade Chandelier</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Crystal%20Ring%20Cascade%20Chandelier%20%28Code%20MFL-03%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="chandelier" data-name="Crystal Candle Branch Chandelier" data-code="MFL-04" data-vid="img/v14.mp4" data-img="img/p14.webp">
+        <div class="ph"><video data-src="img/v14.mp4" poster="img/p14.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Chandeliers · MFL-04</p>
+          <h3>Crystal Candle Branch Chandelier</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Crystal%20Candle%20Branch%20Chandelier%20%28Code%20MFL-04%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="chandelier" data-name="Crystal Flower Sputnik Chandelier" data-code="MFL-05" data-vid="" data-img="img/p26.webp">
+        <div class="ph"><img src="img/p26.webp" alt="Crystal Flower Sputnik Chandelier" loading="lazy"></div>
+        <div class="body">
+          <p class="cat">Chandeliers · MFL-05</p>
+          <h3>Crystal Flower Sputnik Chandelier</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Crystal%20Flower%20Sputnik%20Chandelier%20%28Code%20MFL-05%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="ring" data-name="Crystal Halo Ring Chandelier" data-code="MFL-06" data-vid="img/v17.mp4" data-img="img/p17.webp">
+        <div class="ph"><video data-src="img/v17.mp4" poster="img/p17.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Ring &amp; Modern · MFL-06</p>
+          <h3>Crystal Halo Ring Chandelier</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Crystal%20Halo%20Ring%20Chandelier%20%28Code%20MFL-06%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="chandelier" data-name="Gold Ring Crystal Leaf Chandelier" data-code="MFL-07" data-vid="img/v08.mp4" data-img="img/p08.webp">
+        <div class="ph"><video data-src="img/v08.mp4" poster="img/p08.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Chandeliers · MFL-07</p>
+          <h3>Gold Ring Crystal Leaf Chandelier</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Gold%20Ring%20Crystal%20Leaf%20Chandelier%20%28Code%20MFL-07%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="ring" data-name="Triple Halo LED Ring Light" data-code="MFL-08" data-vid="img/v20.mp4" data-img="img/p20.webp">
+        <div class="ph"><video data-src="img/v20.mp4" poster="img/p20.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Ring &amp; Modern · MFL-08</p>
+          <h3>Triple Halo LED Ring Light</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Triple%20Halo%20LED%20Ring%20Light%20%28Code%20MFL-08%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="chandelier" data-name="Bubble Tube Gold Chandelier" data-code="MFL-09" data-vid="img/v18.mp4" data-img="img/p18.webp">
+        <div class="ph"><video data-src="img/v18.mp4" poster="img/p18.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Chandeliers · MFL-09</p>
+          <h3>Bubble Tube Gold Chandelier</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Bubble%20Tube%20Gold%20Chandelier%20%28Code%20MFL-09%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="chandelier" data-name="Gold Crystal Blossom Sputnik" data-code="MFL-10" data-vid="" data-img="img/p27.webp">
+        <div class="ph"><img src="img/p27.webp" alt="Gold Crystal Blossom Sputnik" loading="lazy"></div>
+        <div class="body">
+          <p class="cat">Chandeliers · MFL-10</p>
+          <h3>Gold Crystal Blossom Sputnik</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Gold%20Crystal%20Blossom%20Sputnik%20%28Code%20MFL-10%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="ring" data-name="Feather Ring Chandelier" data-code="MFL-11" data-vid="img/v15.mp4" data-img="img/p15.webp">
+        <div class="ph"><video data-src="img/v15.mp4" poster="img/p15.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Ring &amp; Modern · MFL-11</p>
+          <h3>Feather Ring Chandelier</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Feather%20Ring%20Chandelier%20%28Code%20MFL-11%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="chandelier" data-name="Crystal Cup Arm Chandelier" data-code="MFL-12" data-vid="" data-img="img/p22.webp">
+        <div class="ph"><img src="img/p22.webp" alt="Crystal Cup Arm Chandelier" loading="lazy"></div>
+        <div class="body">
+          <p class="cat">Chandeliers · MFL-12</p>
+          <h3>Crystal Cup Arm Chandelier</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Crystal%20Cup%20Arm%20Chandelier%20%28Code%20MFL-12%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="ring" data-name="Crystal Ring Flower Pendant" data-code="MFL-13" data-vid="img/v24.mp4" data-img="img/p24.webp">
+        <div class="ph"><video data-src="img/v24.mp4" poster="img/p24.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Ring &amp; Modern · MFL-13</p>
+          <h3>Crystal Ring Flower Pendant</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Crystal%20Ring%20Flower%20Pendant%20%28Code%20MFL-13%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="chandelier" data-name="Golden Branch Crystal Pendant" data-code="MFL-14" data-vid="img/v04.mp4" data-img="img/p04.webp">
+        <div class="ph"><video data-src="img/v04.mp4" poster="img/p04.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Chandeliers · MFL-14</p>
+          <h3>Golden Branch Crystal Pendant</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Golden%20Branch%20Crystal%20Pendant%20%28Code%20MFL-14%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="chandelier" data-name="Grand Crystal Candle Chandelier" data-code="MFL-15" data-vid="img/v25.mp4" data-img="img/p25.webp">
+        <div class="ph"><video data-src="img/v25.mp4" poster="img/p25.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Chandeliers · MFL-15</p>
+          <h3>Grand Crystal Candle Chandelier</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Grand%20Crystal%20Candle%20Chandelier%20%28Code%20MFL-15%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="ring" data-name="Gold &amp; Black Tube Pendant Lights" data-code="MFL-16" data-vid="img/v23.mp4" data-img="img/p23.webp">
+        <div class="ph"><video data-src="img/v23.mp4" poster="img/p23.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Ring &amp; Modern · MFL-16</p>
+          <h3>Gold &amp; Black Tube Pendant Lights</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Gold%20%26%20Black%20Tube%20Pendant%20Lights%20%28Code%20MFL-16%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="ring" data-name="Acrylic Ring Pendant" data-code="MFL-17" data-vid="img/v01.mp4" data-img="img/p01.webp">
+        <div class="ph"><video data-src="img/v01.mp4" poster="img/p01.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Ring &amp; Modern · MFL-17</p>
+          <h3>Acrylic Ring Pendant</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Acrylic%20Ring%20Pendant%20%28Code%20MFL-17%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="ring" data-name="Spiral Ring Pendant" data-code="MFL-18" data-vid="img/v10.mp4" data-img="img/p10.webp">
+        <div class="ph"><video data-src="img/v10.mp4" poster="img/p10.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Ring &amp; Modern · MFL-18</p>
+          <h3>Spiral Ring Pendant</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Spiral%20Ring%20Pendant%20%28Code%20MFL-18%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="ceiling" data-name="Square Swirl Ceiling Light" data-code="MFL-19" data-vid="img/v02.mp4" data-img="img/p02.webp">
+        <div class="ph"><video data-src="img/v02.mp4" poster="img/p02.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Ceiling Lights · MFL-19</p>
+          <h3>Square Swirl Ceiling Light</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Square%20Swirl%20Ceiling%20Light%20%28Code%20MFL-19%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="ceiling" data-name="Petal Ribbon Ceiling Light" data-code="MFL-20" data-vid="img/v05.mp4" data-img="img/p05.webp">
+        <div class="ph"><video data-src="img/v05.mp4" poster="img/p05.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Ceiling Lights · MFL-20</p>
+          <h3>Petal Ribbon Ceiling Light</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Petal%20Ribbon%20Ceiling%20Light%20%28Code%20MFL-20%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="wall" data-name="Royal Gold Crystal Wall Light" data-code="MFL-21" data-vid="img/v13.mp4" data-img="img/p13.webp">
+        <div class="ph"><video data-src="img/v13.mp4" poster="img/p13.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Wall Lights · MFL-21</p>
+          <h3>Royal Gold Crystal Wall Light</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Royal%20Gold%20Crystal%20Wall%20Light%20%28Code%20MFL-21%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="wall" data-name="Crystal Tulip Double Wall Light" data-code="MFL-22" data-vid="img/v07.mp4" data-img="img/p07.webp">
+        <div class="ph"><video data-src="img/v07.mp4" poster="img/p07.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Wall Lights · MFL-22</p>
+          <h3>Crystal Tulip Double Wall Light</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Crystal%20Tulip%20Double%20Wall%20Light%20%28Code%20MFL-22%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="wall" data-name="Triple Globe Gold Wall Light" data-code="MFL-23" data-vid="img/v09.mp4" data-img="img/p09.webp">
+        <div class="ph"><video data-src="img/v09.mp4" poster="img/p09.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Wall Lights · MFL-23</p>
+          <h3>Triple Globe Gold Wall Light</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Triple%20Globe%20Gold%20Wall%20Light%20%28Code%20MFL-23%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="wall" data-name="Crystal Cylinder Gold Wall Light" data-code="MFL-24" data-vid="img/v11.mp4" data-img="img/p11.webp">
+        <div class="ph"><video data-src="img/v11.mp4" poster="img/p11.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Wall Lights · MFL-24</p>
+          <h3>Crystal Cylinder Gold Wall Light</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Crystal%20Cylinder%20Gold%20Wall%20Light%20%28Code%20MFL-24%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="wall" data-name="Crystal Leaf Wall Light" data-code="MFL-25" data-vid="img/v12.mp4" data-img="img/p12.webp">
+        <div class="ph"><video data-src="img/v12.mp4" poster="img/p12.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Wall Lights · MFL-25</p>
+          <h3>Crystal Leaf Wall Light</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Crystal%20Leaf%20Wall%20Light%20%28Code%20MFL-25%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+      <article class="card" data-cat="wall" data-name="Twin Glass Box Wall Light" data-code="MFL-26" data-vid="img/v06.mp4" data-img="img/p06.webp">
+        <div class="ph"><video data-src="img/v06.mp4" poster="img/p06.webp" muted loop playsinline preload="none"></video><span class="live">▶ Asli video</span></div>
+        <div class="body">
+          <p class="cat">Wall Lights · MFL-26</p>
+          <h3>Twin Glass Box Wall Light</h3>
+          <a class="btn sm" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20ki%20ye%20light%20chahiye%3A%20Twin%20Glass%20Box%20Wall%20Light%20%28Code%20MFL-26%29.%20Price%20bata%20dein." target="_blank" rel="noopener">WhatsApp par order</a>
+        </div>
+      </article>
+  </div>
+</div></section>
+
+<section id="order"><div class="wrap">
+  <h2>Order Kaise Karein</h2>
+  <p class="sub">Price aur delivery ki maloomat WhatsApp par</p>
+  <div class="steps">
+    <div class="step"><i>1</i><h3>Pasand karein</h3><p>Collection mein apni pasand ki light chunein.</p></div>
+    <div class="step"><i>2</i><h3>WhatsApp karein</h3><p>"WhatsApp par order" dabayein. Light ka naam aur code khud chala jayega.</p></div>
+    <div class="step"><i>3</i><h3>Price lein</h3><p>Hum aap ko price, size aur delivery ki tafseel batayenge.</p></div>
+  </div>
+</div></section>
+
+<section id="family"><div class="wrap">
+  <h2>Mushtari Family</h2>
+  <p class="sub">Hamare doosre brands bhi dekhein</p>
+  <div class="fam">
+    <a href="https://mushtaritrader.com" target="_blank" rel="noopener"><b>Mushtari Trader</b><span>Trading seekhein, aasan Urdu mein. ICT / Smart Money course.</span><em>mushtaritrader.com →</em></a>
+    <a href="https://mushtariperfume.com" target="_blank" rel="noopener"><b>Mushtari Perfume</b><span>Har trader ka, har mood. Luxury Eau de Parfum collection.</span><em>mushtariperfume.com →</em></a>
+    <a href="https://mushtarigemjewller.com" target="_blank" rel="noopener"><b>Mushtari Gem & Jewellers</b><span>Asli pathar, bharose ke saath.</span><em>mushtarigemjewller.com →</em></a>
+  </div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+  <h2>Ghar ko roshan karein</h2>
+  <p>Kisi bhi light ki price, size ya design ke liye abhi rabta karein.</p>
+  <a class="btn" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20se%20light%20leni%20hai." target="_blank" rel="noopener">WhatsApp 0325 1556666</a>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+  <p style="font-family:Cinzel,serif;color:var(--gold);font-size:1.2rem;letter-spacing:.1em">MUSHTARI FANCY LIGHTS</p>
+  <p>Roshni jo dil jeet le</p>
+  <p class="links" style="margin:14px 0"><a href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20se%20light%20leni%20hai." target="_blank" rel="noopener">WhatsApp 0325 1556666</a><a href="https://mushtaritrader.com">Mushtari Trader</a></p>
+  <p>© <span id="y"></span> Mushtari Fancy Lights. All rights reserved.</p>
+</div></footer>
+
+<a class="wa-float" href="https://wa.me/923251556666?text=Assalam%20o%20Alaikum%21%20Mujhe%20Mushtari%20Fancy%20Lights%20se%20light%20leni%20hai." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<div class="lb" id="lb"><button class="x" aria-label="Band karein">×</button><div class="box"><div id="lbm"></div><h3 id="lbt"></h3><p id="lbc"></p><a class="btn" id="lbo" target="_blank" rel="noopener">WhatsApp par order</a></div></div>
+
+<script>
+document.getElementById("y").textContent=new Date().getFullYear();
+const vids=[...document.querySelectorAll(".card video")];
+const io=new IntersectionObserver(es=>es.forEach(x=>{const v=x.target;
+  if(x.isIntersecting){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()}),{rootMargin:"150px"});
+vids.forEach(v=>io.observe(v));
+document.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{
+  document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x===c));
+  document.querySelectorAll(".card").forEach(k=>k.classList.toggle("hide",c.dataset.f!=="all"&&k.dataset.cat!==c.dataset.f));});
+const lb=document.getElementById("lb"),lbm=document.getElementById("lbm");
+document.querySelectorAll(".card .ph").forEach(p=>p.onclick=()=>{const k=p.closest(".card");
+  lbm.innerHTML=k.dataset.vid?`<video src="${k.dataset.vid}" autoplay muted loop playsinline></video>`:`<img src="${k.dataset.img}" alt="">`;
+  document.getElementById("lbt").textContent=k.dataset.name;document.getElementById("lbc").textContent="Code "+k.dataset.code;
+  document.getElementById("lbo").href=k.querySelector(".btn").href;lb.classList.add("open");});
+lb.onclick=ev=>{if(ev.target===lb||ev.target.classList.contains("x")){lb.classList.remove("open");lbm.innerHTML=""}};
+</script>
+</body>
+</html>
