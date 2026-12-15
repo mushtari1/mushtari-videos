@@ -19,6 +19,11 @@ BRANDS = {
     person="Muhammad Afroz", role="Owner &amp; Gemologist",
     phone="0325-1556666", web="mushtarigemjewller.com", ig="@mushtarigems", fb="@MushtriGemstone", email="musttrigemstone@gmail.com",
     qr="qr-gems.png", theme="green"),
+ "lights": dict(
+    name="MUSHTARI FANCY LIGHTS", tag="Roshni jo dil jeet le", sub="Chandeliers · LED · Wall &amp; Decor Lights",
+    person="Muhammad Afroz", role="Owner",
+    phone="0325-1556666", web=None, ig="@mushtarifancylights", fb=None, email=None,
+    qr="qr-wa.png", theme="black"),
 }
 
 def b64(path, size=None):
@@ -28,6 +33,8 @@ def b64(path, size=None):
     return "data:image/jpeg;base64," + base64.b64encode(open(tmp, "rb").read()).decode()
 LOGO = b64(os.path.join(HERE, "assets", "perfume-logo.jpg"), 700)
 GROUP = b64(os.path.join(HERE, "assets", "perfume-group.jpg"), 2000)
+LIGHTPH = b64(os.path.join(HERE, "assets", "lights-chandelier.png"), 1400)
+LLOGO = b64(os.path.join(HERE, "assets", "lights-logo.png"), 600)
 GEMPH = b64(os.path.join(HERE, "assets", "gems-photo.png"), 2000)
 def qr(name): return "data:image/png;base64," + base64.b64encode(open(os.path.join(HERE, "assets", name), "rb").read()).decode()
 
@@ -69,7 +76,7 @@ svg{width:1em;height:1em;flex-shrink:0;color:var(--accent)}
 """ + GEM_CSS
 
 def contacts(b, yt=True):
-    rows = [("phone", f'{b["phone"]} &nbsp;<span class="small">(Call / WhatsApp)</span>'), ("web", b["web"]), ("ig", b["ig"])]
+    rows = [("phone", f'{b["phone"]} &nbsp;<span class="small">(Call / WhatsApp)</span>')] + ([("web", b["web"])] if b["web"] else []) + [("ig", b["ig"])]
     if b["fb"]: rows.append(("fb", b["fb"]))
     if yt: rows.append(("yt", " · ".join(YOUTUBE)))
     if b["email"]: rows.append(("mail", b["email"]))
@@ -96,8 +103,10 @@ h1{{font-family:Cinzel,serif;font-weight:800;font-size:15px;letter-spacing:1.4px
 <div class="bot"><div><div class="p">{b['person']}</div><div class="role">{b['role']}</div></div><div class="sub">{b['sub']}</div></div></div></body></html>"""
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8">{FONTS}<style>:root{{{theme_css(b['theme'])}}}{BASE_CSS}
 @page{{size:3.5in 2in;margin:0}}
-.c{{width:3.5in;height:2in;position:relative;overflow:hidden;background:#06240f url({GEMPH}) 70% center/cover;display:flex;align-items:center;padding:0 .22in}}
-.c::after{{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,36,15,.97) 0%,rgba(6,36,15,.88) 38%,rgba(6,36,15,.15) 62%,rgba(6,36,15,0) 100%)}}
+.c{{width:3.5in;height:2in;position:relative;overflow:hidden;background:{"#06240f" if k=="gems" else "#0b0906"} url({GEMPH if k=="gems" else LIGHTPH}) {"70% center/cover" if k=="gems" else "right 30%/62% auto no-repeat"};display:flex;align-items:center;padding:0 .22in}}
+.c::after{{content:"";position:absolute;inset:0;background:{"linear-gradient(90deg,rgba(6,36,15,.97) 0%,rgba(6,36,15,.88) 38%,rgba(6,36,15,.15) 62%,rgba(6,36,15,0) 100%)" if k=="gems" else "linear-gradient(90deg,#0b0906 0%,#0b0906 40%,rgba(11,9,6,.85) 46%,rgba(11,9,6,.15) 64%,rgba(11,9,6,0) 100%)"}}}
+.tag{{font-size:8px;color:var(--muted);margin-top:2px;letter-spacing:.4px}}
+.em{{width:.5in;height:.5in;border-radius:50%;margin-bottom:5px;box-shadow:0 0 0 1px var(--line)}}
 .c::before{{content:"";position:absolute;inset:.07in;border:1px solid var(--line);border-radius:6px;opacity:.85;z-index:3}}
 .r{{position:relative;z-index:2;width:1.95in}}
 h1{{font-family:Cinzel,serif;font-weight:800;font-size:13.5px;letter-spacing:1.2px;line-height:1.15}}
@@ -106,7 +115,7 @@ h1{{font-family:Cinzel,serif;font-weight:800;font-size:13.5px;letter-spacing:1.2
 .hr{{height:1px;background:var(--line);opacity:.7;margin:6px 0;width:1.6in}}
 .p{{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:12.5px}}
 .role{{font-size:6.6px;color:var(--accent);letter-spacing:1px;text-transform:uppercase}}
-</style></head><body><div class="c"><div class="r">
+</style></head><body><div class="c"><div class="r">{f'<img class="em" src="{LLOGO}">' if k=="lights" else ""}
 <h1 class="goldtxt">{b['name']}</h1><div class="{tag_cls}">{b['tag']}</div><div class="sub">{b['sub']}</div>
 <div class="hr"></div><div class="p">{b['person']}</div><div class="role">{b['role']}</div></div></div></body></html>"""
 
@@ -125,20 +134,20 @@ h2{{font-family:Cinzel,serif;font-weight:800;font-size:10px;letter-spacing:1px;m
 .q img{{width:.82in;height:.82in;background:#fff;padding:3px;border-radius:4px;box-shadow:0 0 0 1px var(--line)}}
 .q div{{font-size:6px;color:var(--muted);margin-top:3px;letter-spacing:.5px}}
 </style></head><body><div class="c"><div class="l"><h2 class="goldtxt">{b['name']}</h2>{rows}</div>
-<div class="q"><img src="{qr(b['qr'])}"><div>SCAN · VISIT WEBSITE</div></div></div></body></html>"""
+<div class="q"><img src="{qr(b['qr'])}"><div>{"SCAN · VISIT WEBSITE" if b["web"] else "SCAN · WHATSAPP ORDER"}</div></div></div></body></html>"""
 
 # ---------------- letterhead (A4) ----------------
 def letterhead(k, b):
-    emblem = (f'<img class="logo" src="{LOGO}">' if k == "perfume" else '')
-    wm = f'<img class="wm" src="{GROUP if k == "perfume" else GEMPH}">'
-    hdbg = ("var(--bg)" if k == "perfume" else
+    emblem = {"perfume": f'<img class="logo" src="{LOGO}">', "lights": f'<img class="logo" src="{LLOGO}">'}.get(k, '')
+    wm = '<img class="wm" src="' + {"perfume": GROUP, "gems": GEMPH, "lights": LIGHTPH}[k] + '">'
+    hdbg = ("var(--bg)" if k != "gems" else
             f"linear-gradient(90deg,rgba(6,36,15,1) 0%,rgba(6,36,15,.97) 52%,rgba(6,36,15,.25) 66%,rgba(6,36,15,0) 80%),url({GEMPH}) right 42%/auto 150% no-repeat,#06240f")
     foot = "".join(f'<span>{ic(i)}{t}</span>' for i, t in contacts(b))
     tag_cls = "urdu" if k == "gems" else "tag"
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8">{FONTS}<style>:root{{{theme_css(b['theme'])}}}{BASE_CSS}
 @page{{size:A4;margin:0}}
 .pg{{width:210mm;height:297mm;position:relative;background:#fffdf8;color:#2b2416;overflow:hidden}}
-.hd{{background:{hdbg};color:var(--ink);height:{"40mm" if k=="perfume" else "46mm"};display:flex;align-items:center;padding:0 16mm;gap:7mm;border-bottom:2.2mm solid transparent;
+.hd{{background:{hdbg};color:var(--ink);height:{"46mm" if k=="gems" else "40mm"};display:flex;align-items:center;padding:0 16mm;gap:7mm;border-bottom:2.2mm solid transparent;
      border-image:linear-gradient(90deg,#a8781c,#f6dc8a,#a8781c) 1}}
 .logo{{width:26mm;height:26mm;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1.2mm var(--line)}}
 .gemrow{{display:flex}}
@@ -151,7 +160,7 @@ h1{{font-family:Cinzel,serif;font-weight:800;font-size:{'27px' if k=='perfume' e
 .hr2 b{{font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--ink)}}
 .meta{{display:flex;justify-content:space-between;padding:12mm 18mm 0;font-size:10.5px;color:#6b5a35}}
 .meta span{{border-bottom:.3mm solid #cbb27a;min-width:50mm;display:inline-block}}
-.wm{{position:absolute;left:0;top:52%;transform:translateY(-50%);width:210mm;height:auto;opacity:{".17" if k=="perfume" else ".14"};-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 20%,#000 80%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,#000 20%,#000 80%,transparent 100%)}}
+.wm{{position:absolute;left:0;top:52%;transform:translateY(-50%);width:210mm;height:auto;opacity:{ {"perfume": ".17", "gems": ".14", "lights": ".10"}[k] };-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 20%,#000 80%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,#000 20%,#000 80%,transparent 100%)}}
 .wmg{{display:flex;align-items:center;justify-content:center;width:auto;height:auto;border-radius:0;opacity:.07}}
 .ft{{position:absolute;left:0;right:0;bottom:0;background:var(--bg);color:var(--ink);padding:5mm 14mm 5mm;border-top:1.4mm solid transparent;
      border-image:linear-gradient(90deg,#a8781c,#f6dc8a,#a8781c) 1}}
@@ -160,8 +169,8 @@ h1{{font-family:Cinzel,serif;font-weight:800;font-size:{'27px' if k=='perfume' e
 .ft svg{{font-size:11px}}
 .ft .cap{{text-align:center;font-family:Cinzel,serif;font-size:8px;letter-spacing:3px;color:var(--accent);margin-bottom:2.4mm}}
 </style></head><body><div class="pg">
-<div class="hd">{emblem}<div><h1 class="goldtxt">{b['name']}</h1><div class="{tag_cls}">{b['tag']}</div><div class="sub">{b['sub']}</div>{'' if k=='perfume' else '<div class="own"><b>'+b['person']+'</b> &nbsp;·&nbsp; '+b['role']+'</div>'}</div>
-{'<div class="hr2"><b>'+b['person']+'</b><br>'+b['role']+'</div>' if k=='perfume' else ''}</div>
+<div class="hd">{emblem}<div><h1 class="goldtxt">{b['name']}</h1><div class="{tag_cls}">{b['tag']}</div><div class="sub">{b['sub']}</div>{'' if k!='gems' else '<div class="own"><b>'+b['person']+'</b> &nbsp;·&nbsp; '+b['role']+'</div>'}</div>
+{'<div class="hr2"><b>'+b['person']+'</b><br>'+b['role']+'</div>' if k!='gems' else ''}</div>
 <div class="meta"><div>Ref: <span></span></div><div>Date: <span></span></div></div>
 {wm}
 <div class="ft"><div class="cap">{b['name']}</div><div class="row">{foot}</div></div>
