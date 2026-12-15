@@ -1,0 +1,19 @@
+name: IndexNow submit
+# Tells Bing / Yandex (IndexNow) about the Mushtari websites. Run manually after a site update.
+on:
+  workflow_dispatch:
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check key files and submit
+        env:
+          KEY: db58c58c989c519d014344effdbbfdca
+        run: |
+          for HOST in mushtarifancylight.com mushtariperfume.com mushtaritrader.com; do
+            echo "== $HOST"
+            curl -s -o /dev/null -w "key file: %{http_code}\n" "https://$HOST/$KEY.txt"
+            curl -s -w "\nindexnow: %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" \
+              -H "Content-Type: application/json; charset=utf-8" \
+              -d "{\"host\":\"$HOST\",\"key\":\"$KEY\",\"keyLocation\":\"https://$HOST/$KEY.txt\",\"urlList\":[\"https://$HOST/\"]}"
+          done
