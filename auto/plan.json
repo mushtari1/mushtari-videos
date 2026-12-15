@@ -95,14 +95,18 @@
       "part": "پارٹ 1",
       "topic": "Nuh calls his people day and night, in public and private; promise of forgiveness, rain and wealth; 950 years",
       "refs": "Nuh 71:1-12; Al-Ankabut 29:14",
-      "status": "rendered",
+      "status": "posted",
       "file": "islamic/006-nuh-1.mp4",
       "script": "auto/episodes/006-nuh-1.json",
       "duration": 82.4,
-      "note": "new style: Roman subs, 2 shadow scenes; no dialogue (the Quran reports no words of the people in 71:1-12)",
+      "note": "new style: Roman subs, 2 shadow scenes; no dialogue (the Quran reports no words of the people in 71:1-12) IG+FB posted 2026-12-15 evening after the user reconnected Meta in Windsor.",
       "youtube": "https://www.youtube.com/watch?v=7sEHrBycz_8",
       "date": "2026-12-15",
-      "pending": "YouTube posted 2026-12-15. Instagram + Facebook FAILED (Meta session invalidated, user must reconnect in Windsor). Next run: post 006 to IG (reel+first comment+story) and FB (reel+photo story) only, do NOT re-upload to YouTube; then set status posted and continue normally."
+      "ig_media": "18014132879783669",
+      "ig_story": "18114200951250849",
+      "ig_first_comment": "18015717981004525",
+      "fb_post": "1531020293434977_122103952809578572",
+      "fb_story": "1218644980834051"
     },
     {
       "id": "007",
