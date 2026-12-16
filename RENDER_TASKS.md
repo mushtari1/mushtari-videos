@@ -1,5 +1,7 @@
 # Render-only tasks (since 2026-12-13)
 
+**Reuse first + daily budget (2026-12-16): read `REUSE_AND_BUDGET.md` before writing or rendering. Search saved pictures/sounds (`python3 auto/library.py img <words>`), use `reuse_img` for general shots, keep ElevenLabs to ~20,000 credits a day (voice first), and commit `auto/credits_ledger.json` and `auto/assets/` with the render.**
+
 Why: the daily POSTING tasks (with the Windsor connector) run in an environment where the ElevenLabs and
 Gemini keys do not work (401/403), and new scheduled tasks cannot be given the Windsor connector. So every
 brand has two scheduled tasks:

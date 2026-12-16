@@ -1,0 +1,168 @@
+#!/usr/bin/env python3
+"""Reuse library: images and sound effects that were already paid for.
+
+The render cache (auto/cache/) is not in git, so every new session would make the same
+pictures and sounds again. Scene images are copied here (auto/assets/img/, in git) and
+looked up before any new image is generated. Sound effects in auto/assets/sfx are matched
+by meaning (word overlap) instead of only by the exact prompt.
+
+Rules kept by the engine (cinema_engine.py):
+- an image is reused automatically only for the same scene description, same group,
+  same shadow flag and same characters;
+- "reuse_img" in a scene picks a library image by name (see `python3 library.py img <words>`);
+- a Seerat episode only takes Seerat images (no people there, ever);
+- a shadow image is only used on a shadow scene, and a shadow scene only takes a shadow image.
+
+CLI:
+  python3 library.py img  <words>    search images (name, group, description)
+  python3 library.py sfx  <words>    search sound effects
+  python3 library.py backfill        copy every cached scene image into the library
+  python3 library.py budget          ElevenLabs credits spent today (Pakistan date)
+"""
+import json, os, re, sys, hashlib
+from PIL import Image
+
+AUTO = os.path.dirname(os.path.abspath(__file__))
+IMG = os.path.join(AUTO, "assets", "img")
+SFX = os.path.join(AUTO, "assets", "sfx")
+IMG_INDEX = os.path.join(IMG, "index.json")
+SFX_INDEX = os.path.join(SFX, "index.json")
+STOP = set("a an the of in on at with and or to from into by for its it is over under soft softly gentle "
+           "distant light single then very slow slowly".split())
+
+def _load(p):
+    try: return json.load(open(p, encoding="utf-8"))
+    except Exception: return {}
+
+def _save(p, d):
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
+
+def norm(t): return re.sub(r"\s+", " ", (t or "").strip().lower())
+
+def words(t):
+    out = set()
+    for w in re.findall(r"[a-z]+", (t or "").lower()):
+        if len(w) < 3 or w in STOP: continue
+        out.add(w[:-1] if w.endswith("s") and len(w) > 4 else w)
+    return out
+
+def group_of(epf, ep):
+    """qasas, seerat, legends, kahani or neki: images are only shared inside one group."""
+    p = os.path.abspath(epf).replace("\\", "/")
+    for g in ("seerat", "legends", "kahani"):
+        if f"/{g}/" in p: return g
+    if "قصص" in ep.get("series", "") or re.search(r"/episodes/\d", p): return "qasas"
+    return "neki"
+
+# ------------------------------------------------------------------ images
+def _key(desc, grp, shadow, chars): return f"{grp}|{int(bool(shadow))}|{','.join(sorted(chars or []))}|{norm(desc)}"
+
+def find_image(scene, grp):
+    """Library file for this scene, or None. Explicit reuse_img first, then an exact match."""
+    idx = _load(IMG_INDEX); sh = bool(scene.get("shadow"))
+    name = scene.get("reuse_img")
+    if name:
+        name = os.path.splitext(os.path.basename(name))[0] + ".jpg"
+        e = idx.get(name)
+        if not e or not os.path.exists(os.path.join(IMG, name)): raise SystemExit(f"reuse_img not in library: {name}")
+        if grp == "seerat" and e["group"] != "seerat": raise SystemExit(f"Seerat may only reuse Seerat images: {name}")
+        if bool(e["shadow"]) != sh: raise SystemExit(f"shadow mismatch for reuse_img {name}")
+        return os.path.join(IMG, name)
+    want = _key(scene.get("img"), grp, sh, scene.get("chars"))
+    for name, e in sorted(idx.items()):
+        if _key(e["desc"], e["group"], e["shadow"], e.get("chars")) == want and os.path.exists(os.path.join(IMG, name)):
+            return os.path.join(IMG, name)
+    return None
+
+def restore(src, out):
+    Image.open(src).convert("RGB").save(out)
+
+def add_image(path, desc, grp, shadow, chars, src):
+    """Keep a copy of a freshly made (already checked) scene image."""
+    idx = _load(IMG_INDEX)
+    key = _key(desc, grp, shadow, chars)
+    if any(_key(e["desc"], e["group"], e["shadow"], e.get("chars")) == key for e in idx.values()): return None
+    base = re.sub(r"[^a-z0-9]+", "-", " ".join(norm(desc).split()[:6])).strip("-")[:40]
+    name = f"{grp}-{base}-{hashlib.md5(key.encode()).hexdigest()[:6]}.jpg"
+    os.makedirs(IMG, exist_ok=True)
+    im = Image.open(path).convert("RGB")
+    if im.width > 1152: im = im.resize((1152, round(im.height * 1152 / im.width)), Image.LANCZOS)
+    im.save(os.path.join(IMG, name), "JPEG", quality=88)
+    idx[name] = {"desc": desc, "group": grp, "shadow": bool(shadow), "chars": list(chars or []), "from": src}
+    _save(IMG_INDEX, idx); return name
+
+# ------------------------------------------------------------------ sound effects
+def remember_sfx(prompt, path):
+    idx = _load(SFX_INDEX); idx[os.path.basename(path)] = prompt; _save(SFX_INDEX, idx)
+
+def best_sfx(prompt):
+    """(score 0..1, file) of the closest existing sound effect."""
+    idx = _load(SFX_INDEX); want = words(prompt); best = (0.0, None)
+    if not want: return best
+    for f in sorted(os.listdir(SFX)) if os.path.isdir(SFX) else []:
+        if not f.endswith(".mp3"): continue
+        have = words(idx.get(f) or re.sub(r"-[0-9a-f]{6}\.mp3$", "", f).replace("-", " "))
+        if not have: continue
+        sc = len(want & have) / len(want | have)
+        if sc > best[0]: best = (sc, os.path.join(SFX, f))
+    return best
+
+# ------------------------------------------------------------------ daily ElevenLabs budget
+# User's rule (2026-12-16): about 20,000 ElevenLabs credits a day for ALL videos together.
+# Voice is essential and always made; Veo clips, new sound effects and new music are extras that
+# are only made while the day's budget allows (otherwise free motion / nearest saved sound).
+LEDGER = os.path.join(AUTO, "credits_ledger.json")
+DAILY_BUDGET = int(os.environ.get("EL_DAILY_BUDGET", "20000"))
+VOICE_RESERVE = 6000  # kept free for the day's narrations (Neki, Wafa, Trader, Seerat, Legends)
+EST = {"/v1/flows/image": 612, "/v1/sound-generation": 120, "/v1/music": 3000}
+
+def today():
+    import datetime
+    return (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=5)).strftime("%Y-%m-%d")  # Pakistan date
+
+def spent_today(): return int(_load(LEDGER).get(today(), {}).get("spent", 0))
+
+def record(path, cost):
+    d = _load(LEDGER); t = today(); e = d.setdefault(t, {"spent": 0, "calls": {}})
+    e["spent"] = int(e["spent"]) + int(cost); e["calls"][path] = int(e["calls"].get(path, 0)) + int(cost)
+    for old in sorted(d)[:-40]: d.pop(old)
+    _save(LEDGER, d)
+
+def can_spend(cost, essential=False):
+    room = DAILY_BUDGET - (0 if essential else VOICE_RESERVE) - spent_today()
+    return cost <= room
+
+# ------------------------------------------------------------------ CLI
+def _backfill():
+    import glob
+    n = 0
+    for epf in sorted(sum((glob.glob(os.path.join(AUTO, d, "*.json")) for d in ("episodes", "episodes/specials", "seerat", "legends")), [])):
+        try: ep = json.load(open(epf, encoding="utf-8"))
+        except Exception: continue
+        if not isinstance(ep, dict) or not ep.get("scenes") or not isinstance(ep["scenes"][0], dict) or "img" not in ep["scenes"][0]: continue
+        eid = ep.get("id") or os.path.basename(epf).split("-")[0]
+        grp = group_of(epf, ep)
+        for k, s in enumerate(ep["scenes"]):
+            p = os.path.join(AUTO, "cache", eid, f"i{k}.png")
+            if os.path.exists(p) and add_image(p, s["img"], grp, s.get("shadow"), s.get("chars"), f"{eid}/i{k}"): n += 1
+        for s in ep["scenes"] + [ep.get("outro") or {}]:
+            if s.get("sfx"):
+                f = os.path.join(SFX, re.sub(r"[^a-z0-9]+", "-", s["sfx"].lower()).strip("-")[:40] + "-" + hashlib.md5(s["sfx"].encode()).hexdigest()[:6] + ".mp3")
+                if os.path.exists(f): remember_sfx(s["sfx"], f)
+    print("images added:", n, "| library:", len(_load(IMG_INDEX)), "| sfx indexed:", len(_load(SFX_INDEX)))
+
+if __name__ == "__main__":
+    cmd, q = (sys.argv[1] if len(sys.argv) > 1 else ""), " ".join(sys.argv[2:])
+    if cmd == "backfill": _backfill()
+    elif cmd == "budget": print(f"{today()}: spent {spent_today()} of {DAILY_BUDGET} ElevenLabs credits (extras stop at {DAILY_BUDGET - VOICE_RESERVE})")
+    elif cmd == "img":
+        w = words(q)
+        for name, e in sorted(_load(IMG_INDEX).items(), key=lambda x: -len(w & words(x[1]["desc"] + " " + x[1]["group"]))):
+            if w and not (w & words(e["desc"] + " " + e["group"])): break
+            print(f"{name}  [{e['group']}{' shadow' if e['shadow'] else ''}{' chars=' + ','.join(e['chars']) if e.get('chars') else ''}]  {e['desc'][:110]}")
+    elif cmd == "sfx":
+        idx = _load(SFX_INDEX); w = words(q)
+        for f in sorted(os.listdir(SFX)):
+            if f.endswith(".mp3") and (not w or w & words(idx.get(f) or f.replace("-", " "))): print(f, "|", idx.get(f, ""))
+    else: print(__doc__)

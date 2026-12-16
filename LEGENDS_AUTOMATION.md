@@ -1,5 +1,7 @@
 # Kamyabi ki Kahaniyan — Afroz Merchant daily (runs ~8:37 AM PKT, post by 9 AM)
 
+**Reuse first + daily budget (2026-12-16): read `REUSE_AND_BUDGET.md` before writing or rendering. Search saved pictures/sounds (`python3 auto/library.py img <words>`), use `reuse_img` for general shots, keep ElevenLabs to ~20,000 credits a day (voice first), and commit `auto/credits_ledger.json` and `auto/assets/` with the render.**
+
 User's request (2026-12-13): every day ONE animated video telling how a famous person became successful (often after failures), on his PERSONAL accounts, in a soft narrator voice. This REPLACES the own-photo motivation series in the 9 AM slot (`MOTIVATION_AUTOMATION.md` is paused). User's choices: 3D cartoon style (like the Kahani series), the soft voice "Laksh" X0Kc6dUd5Kws5uwEyOnL (user's pick 2026-12-13; he REJECTED his own cloned "Afroz voice" V3WJqeFFr2Js3NkpgyKp: never use it; an episode with status `hold` must not be posted), one per day. Notify/reply in **Roman Urdu**.
 
 Targets (only these two): Instagram **afrozmerchant** (Windsor instagram 17841402361889169) and YouTube **Afroz Merchant** (Windsor youtube 172109). Never post to the Neki/Wafa/Trader/Gems accounts. (Jumma/Islamic-day posts on these accounts are a separate task.)

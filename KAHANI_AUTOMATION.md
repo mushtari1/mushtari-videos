@@ -1,5 +1,7 @@
 # Daily Fajr Kahani — Mushtari Neki
 
+**Reuse first + daily budget (2026-12-16): read `REUSE_AND_BUDGET.md` before writing or rendering. Search saved pictures/sounds (`python3 auto/library.py img <words>`), use `reuse_img` for general shots, keep ElevenLabs to ~20,000 credits a day (voice first), and commit `auto/credits_ledger.json` and `auto/assets/` with the render.**
+
 > **PAUSED since 2026-12-12 (user's choice):** the Fajr slot now runs the Seerat-un-Nabi series (`SEERAT_AUTOMATION.md`). Use this file only if the user asks for a Bukhari kahani again. K001 and K002 are posted; the next one is K003.
 
 A second daily video on Mushtari Neki, separate from the 4:40 PM Qasas ul Anbiya episode: ONE short emotional story in warm 3D-cartoon stills, the user's chosen style (2026-12-12, from a reference reel). **Since 2026-12-12 (user's request) every story comes from SAHIH BUKHARI**: a qissa that Rasool Allah (SAW) told about people before us, or a seerat incident told with scenery only. Reply/notify in **Roman Urdu**.

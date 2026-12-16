@@ -35,10 +35,12 @@ import base64, hashlib, json, math, os, random, re, subprocess, sys, time, urlli
 from multiprocessing import Pool
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+import library  # reuse of images and sound effects already paid for
 
 AUTO = os.path.dirname(os.path.abspath(__file__))
 W, H, FPS, GAP = 1080, 1920, 30, 0.35
 MAX_VEO = 3
+SFX_REUSE = 0.5  # word overlap at which an existing sound effect is reused instead of making a new one
 GOLD = (232, 190, 92)
 FONT_DIR = "/usr/share/fonts/truetype/noto"
 NAS, NASR = f"{FONT_DIR}/NotoNastaliqUrdu-Bold.ttf", f"{FONT_DIR}/NotoNastaliqUrdu-Regular.ttf"
@@ -106,7 +108,13 @@ def xi(method, path, body=None):
     # key from env ELEVENLABS_API_KEY (scheduled tasks: Default environment); otherwise the proxy injects it
     s, b, hd = http(method, XI + path, body, {"xi-api-key": os.environ.get("ELEVENLABS_API_KEY") or "proxy-injected"})
     hl = {k.lower(): v for k, v in hd.items()}; cost = hl.get("character-cost")
-    if method == "POST": CREDITS_LOG.append((path.split("?")[0], s, cost))
+    if method == "POST":
+        p = path.split("?")[0]; CREDITS_LOG.append((p, s, cost))
+        if s == 200:  # daily ledger (auto/credits_ledger.json): exact cost when ElevenLabs reports it, else an estimate
+            est = len((body or {}).get("text", "")) if "text-to-speech" in p else \
+                  606 * int((body or {}).get("duration_secs", 8)) if p == "/v1/flows/video" else library.EST.get(p, 300)
+            try: library.record(p, int(float(cost)) if cost else est)
+            except Exception as e: log("  ledger", e)
     return s, b
 
 def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:40] + "-" + hashlib.md5(s.encode()).hexdigest()[:6]
@@ -247,6 +255,9 @@ def music(name, total):
     d = os.path.join(AUTO, "assets", "music"); os.makedirs(d, exist_ok=True)
     f = os.path.join(d, f"{name}.mp3")
     if not os.path.exists(f):
+        if not library.can_spend(library.EST["/v1/music"]):
+            have = sorted(x for x in os.listdir(d) if x.endswith(".mp3") and x[:-4] not in VOCAL)
+            if have: log("  music: daily budget reached, reusing", have[0]); return os.path.join(d, have[0])
         s, b = xi("POST", "/v1/music?output_format=mp3_44100_128", {"prompt": MUSIC.get(name, name), "music_length_ms": 100000,
                   "force_instrumental": name not in VOCAL})
         if s != 200: log("  music failed", s, b[:200]); return None
@@ -257,15 +268,25 @@ def sfx(prompt, seconds):
     d = os.path.join(AUTO, "assets", "sfx"); os.makedirs(d, exist_ok=True)
     f = os.path.join(d, f"{slug(prompt)}.mp3")
     if not os.path.exists(f):
+        sc, near = library.best_sfx(prompt)  # a sound with nearly the same meaning is reused, not made again
+        if near and sc >= SFX_REUSE: log(f"  sfx reused ({sc:.2f})", os.path.basename(near)); return near
+        if not library.can_spend(library.EST["/v1/sound-generation"]):
+            log("  sfx: daily ElevenLabs budget reached", f"-> nearest ({sc:.2f})" if near and sc >= 0.2 else "-> none")
+            return near if near and sc >= 0.2 else None
         s, b = xi("POST", "/v1/sound-generation", {"text": prompt, "duration_seconds": min(30, max(4, round(seconds))),
                   "prompt_influence": 0.5})
-        if s != 200: log("  sfx failed", s, b[:200]); return None
-        open(f, "wb").write(b); log("  sfx generated", prompt[:40])
+        if s != 200:
+            log("  sfx failed", s, b[:200])
+            if near and sc >= 0.2: log(f"  sfx nearest used ({sc:.2f})", os.path.basename(near)); return near
+            return None
+        open(f, "wb").write(b); library.remember_sfx(prompt, f); log("  sfx generated", prompt[:40])
     return f
 
 def veo(img, prompt, out, seconds):
     if os.path.exists(out): return True
     secs = 4 if seconds <= 4.6 else 6 if seconds <= 6.6 else 8
+    if not library.can_spend(606 * secs):
+        log(f"  veo skipped: daily ElevenLabs budget ({library.spent_today()} of {library.DAILY_BUDGET} spent) -> free motion"); return False
     jpg = out[:-4] + "_start.jpg"; Image.open(img).convert("RGB").save(jpg, quality=92)
     s, b = xi("POST", "/v1/flows/video", {"model_id": "veo-3.1-fast-generate-001",
               "prompt": prompt + " Photorealistic, cinematic, natural subtle movement, smooth.",
@@ -456,12 +477,16 @@ def main(epf, outf):
     total = sum(durs); log(f"narration {total:.1f}s")
 
     # 2. images (Gemini key, character refs for consistency)
-    refs = character_refs(ep)
+    refs = character_refs(ep); grp = library.group_of(epf, ep)
     for k, s in enumerate(ep["scenes"]):
         r = [refs[c] for c in s.get("chars", []) if c in refs]
         keep = " Keep each person's face, clothes and look exactly as in the reference image(s)." if r else ""
-        sh = bool(s.get("shadow"))
-        make_image(f"{s['img']}{keep} {ep.get('look', LOOK)} {GUARD_SHADOW if sh else GUARD}", os.path.join(wd, f"i{k}.png"), r, check=True, shadow=sh)
+        sh = bool(s.get("shadow")); out = os.path.join(wd, f"i{k}.png"); fresh = not os.path.exists(out)
+        if fresh:  # reuse a picture already paid for (same scene, or "reuse_img") before making a new one
+            src = library.find_image(s, grp)
+            if src: library.restore(src, out); fresh = False; log("  image reused", os.path.basename(src))
+        make_image(f"{s['img']}{keep} {ep.get('look', LOOK)} {GUARD_SHADOW if sh else GUARD}", out, r, check=True, shadow=sh)
+        if fresh: library.add_image(out, s["img"], grp, sh, s.get("chars"), f"{eid}/i{k}")
     outro_src = ep["outro"].get("img_from_scene", len(ep["scenes"]) - 1)
 
     # 3. Veo clips for the key scenes (in parallel on ElevenLabs)

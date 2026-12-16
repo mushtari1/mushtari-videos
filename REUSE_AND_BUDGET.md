@@ -1,0 +1,34 @@
+# Reuse first + daily ElevenLabs budget (user's rule, 2026-12-16)
+
+The user's words: use what is already saved, make new things only when they are really needed.
+Veo, sound effects, music and the image fallback all stay ON; they are just not made again when a
+saved one fits, and extras stop once the day's ElevenLabs budget is used.
+
+## Daily ElevenLabs budget: 20,000 credits for ALL videos together
+- `auto/credits_ledger.json` counts every paid ElevenLabs call by Pakistan date (exact cost when ElevenLabs
+  reports it, else an estimate). Check with `python3 auto/library.py budget`.
+- **Voice is essential** and is always made (it is what the user wants most).
+- Extras (Veo clips ~600 credits per second, new sound effects, new music) are made only while the day's
+  spending stays under 20,000 − 6,000 (6,000 kept for the day's narrations). Past that: Veo → free motion,
+  sound → nearest saved sound (or none), music → a saved track. Nothing fails because of the budget.
+- Commit `auto/credits_ledger.json` with every render, or the next task will not know what was spent.
+- Set `EL_DAILY_BUDGET` only if the user changes the number.
+
+## Images: `auto/assets/img/` (in git; the render cache is not)
+- Every new scene image is copied here with its description (`auto/assets/img/index.json`). Before any image
+  is made, the engine reuses the saved one if the scene description, group, shadow flag and characters match.
+- While writing a script, look for usable pictures first: `python3 auto/library.py img desert night`.
+  For general shots (sky, desert, sea, a town street, a lamp, a book, rain, mountains, a mosque from outside)
+  put `"reuse_img": "<file name>"` in the scene instead of a new `img` (keep `img` too as the description).
+  Make new pictures for the story's own moments.
+- Groups: qasas, seerat, legends, neki. Seerat takes only Seerat pictures (no people, ever); the engine refuses
+  anything else. A shadow picture only goes on a shadow scene of the same prophet's story.
+- Never reuse a picture whose people/characters belong to another story.
+
+## Sound effects: `auto/assets/sfx/`
+- Before making a new sound the engine looks for one with nearly the same words (≥ 50 % overlap) and uses it.
+  Search: `python3 auto/library.py sfx rain`. Prefer writing an `sfx` text that matches a saved one.
+
+## Music and characters
+- Music tracks (`auto/assets/music`) and character portraits (`auto/assets/chars`) are always reused.
+  Reuse a character name from an earlier episode when it is the same kind of person.

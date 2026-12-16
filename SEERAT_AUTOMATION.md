@@ -1,5 +1,7 @@
 # Daily Fajr Seerat-un-Nabi (SAW) series — Mushtari Neki (runs 5:31 AM PKT, posted around Fajr)
 
+**Reuse first + daily budget (2026-12-16): read `REUSE_AND_BUDGET.md` before writing or rendering. Search saved pictures/sounds (`python3 auto/library.py img <words>`), use `reuse_img` for general shots, keep ElevenLabs to ~20,000 credits a day (voice first), and commit `auto/credits_ledger.json` and `auto/assets/` with the render.**
+
 Since 2026-12-13 the Fajr slot on Mushtari Neki is a **Seerat-un-Nabi (SAW) series**, one part per day in order of the seerah (user's choice 2026-12-12, from a reference reel). It REPLACES the Fajr Bukhari kahani (paused; `KAHANI_AUTOMATION.md` / `auto/kahani_plan.json` stay for later). The 4:40 PM Qasas ul Anbiya episode keeps running as is. Reply/notify in **Roman Urdu**.
 
 Targets: YouTube Mushtari Neki `178188`, Instagram @mushtarieneki `17841442568883333`, Facebook Page "CHALO NEKI KE TARAF" `1531020293434977` (facebook_organic).

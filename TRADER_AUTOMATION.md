@@ -1,5 +1,7 @@
 # Daily Mushtari Trader ICT Part (runs 8 PM PKT)
 
+**Reuse first + daily budget (2026-12-16): read `REUSE_AND_BUDGET.md` before writing or rendering. Search saved pictures/sounds (`python3 auto/library.py img <words>`), use `reuse_img` for general shots, keep ElevenLabs to ~20,000 credits a day (voice first), and commit `auto/credits_ledger.json` and `auto/assets/` with the render.**
+
 Notify/reply in **Roman Urdu**.
 
 ## 0. Setup
