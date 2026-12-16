@@ -1,0 +1,126 @@
+{
+ "id": "G001",
+ "slug": "aqeeq",
+ "stone": "Aqeeq (Agate / Carnelian)",
+ "handle": "@mushtarigems",
+ "voice": "amjid",
+ "voice_speed": 1.05,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "length": [60, 88],
+ "series": "آج کا پتھر",
+ "title": "عقیق",
+ "subtitle": "",
+ "part": "پتھر نمبر ۱",
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "yt_title": "Aqeeq Ka Sach | Kahan Se Nikalta Hai, Sahih Hadith Kya Kehti Hai? | Aaj Ka Pathar #shorts",
+ "sources": [
+  "Sahih Muslim 2094 (Anas b. Malik): silver ring, Abyssinian (habashi) stone, worn on the right hand, stone towards the palm",
+  "Sahih Bukhari 5870 (Anas): the ring was silver and its stone was silver too",
+  "Sahih Bukhari 5863, 5864: the Prophet (SAW) forbade gold rings (for men)",
+  "Al-Nawawi, Sharh Sahih Muslim, bab khatam al-wariq fassuhu habashi: 'a stone from Abyssinia, i.e. jaz' (onyx) or aqiq, whose mines are in Abyssinia and Yemen'; others: black in colour",
+  "Ibn al-Jawzi, al-Mawdu'at; al-Albani, al-Silsila al-Da'ifa 226-227: 'takhattamu bil-aqiq' narrations not authentic (dorar.net)",
+  "Agate in Yemen near Sanaa and west of Dhamar (almadaniyamag.com, thenationalnews.com); India (Gujarat, Rajasthan), Brazil, Uruguay (naturalgemstones.com); carnelian = red chalcedony (Wikipedia: Chalcedony, Sard)"
+ ],
+ "scenes": [
+  {
+   "text": "عقیق… وہ پتھر جس کے بارے میں سب سے زیادہ باتیں مشہور ہیں۔ مگر سچ کیا ہے؟",
+   "roman": "Aqeeq… woh pathar jis ke baare mein sab se zyada baatein mashhoor hain. Magar sach kya hai?",
+   "hl": ["aqeeq", "sach"],
+   "img": "Extreme macro close-up of a polished deep red-orange carnelian agate cabochon glowing as warm light passes through it, natural curved bands visible inside, resting on dark velvet, tiny sparkles, dramatic dark background. No hands, no people, no text anywhere.",
+   "veo": "Slow cinematic orbit around the glowing red stone, light shifting through its natural bands.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft magical shimmer"
+  },
+  {
+   "text": "عقیق کو انگریزی میں agate کہتے ہیں، اور اس کی سرخ قسم carnelian کہلاتی ہے۔ یہ quartz کے خاندان کا پتھر ہے۔",
+   "roman": "Aqeeq ko English mein agate kehte hain, aur is ki surkh qism carnelian kehlati hai. Yeh quartz ke khandaan ka pathar hai.",
+   "hl": ["agate", "carnelian"],
+   "img": "Several rough and polished agate stones in red, orange, honey and banded grey arranged on a dark slate surface, one sliced agate showing beautiful concentric bands, soft side light. No people, no text anywhere.",
+   "move": "out",
+   "sfx": "small stones clinking softly"
+  },
+  {
+   "text": "یہ زمین کے اندر چٹانوں کی خالی جگہوں میں تہ بہ تہ بنتا ہے، اسی لیے اس میں قدرتی لہریں ہوتی ہیں۔",
+   "roman": "Yeh zameen ke andar chattanon ki khali jagahon mein teh-ba-teh banta hai, isi liye is mein qudrati lehrein hoti hain.",
+   "hl": ["teh-ba-teh", "qudrati lehrein"],
+   "img": "A large dark volcanic rock split open, revealing a hollow inside lined with layered banded agate in red, white and orange rings, dramatic cave-like lighting. No people, no text anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "deep rumble of earth, rocks shifting"
+  },
+  {
+   "text": "یمن کا عقیق صدیوں سے مشہور ہے، صنعا اور ذمار کے پہاڑوں سے۔ آج یہ انڈیا، برازیل اور یوراگوئے سے بھی آتا ہے۔",
+   "roman": "Yemen ka aqeeq sadiyon se mashhoor hai, Sana'a aur Dhamar ke pahadon se. Aaj yeh India, Brazil aur Uruguay se bhi aata hai.",
+   "hl": ["yemen", "sadiyon"],
+   "img": "Wide view of rugged brown Yemeni highland mountains at golden hour, terraced slopes and an old stone village with tall traditional mud-brick tower houses in the distance, dusty warm haze. No people, no text, no signs anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "wind over dry mountains"
+  },
+  {
+   "text": "صحیح مسلم میں حضرت انس رضی اللہ عنہ سے روایت ہے: رسول اللہ ﷺ کی انگوٹھی چاندی کی تھی، اور اس کا نگینہ حبشی تھا۔",
+   "roman": "Sahih Muslim mein Hazrat Anas (RA) se riwayat hai: Rasool Allah ﷺ ki angoothi chandi ki thi, aur us ka nagina Habshi tha.",
+   "hl": ["sahih muslim", "chandi"],
+   "img": "An old closed leather-bound book with plain worn covers lying on a simple wooden reading stand beside a softly burning clay oil lamp, warm quiet light, calm dark room. No people, no hands, no text, no letters, no calligraphy anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "quiet room, soft lamp flame"
+  },
+  {
+   "text": "امام نووی لکھتے ہیں: علماء کے نزدیک اس سے مراد حبشہ کا پتھر ہے، یعنی جزع یا عقیق، کیونکہ ان کی کانیں حبشہ اور یمن میں تھیں۔ بعض نے کہا اس کا رنگ سیاہ تھا۔",
+   "roman": "Imam Nawawi likhte hain: ulama ke nazdeek is se muraad Habsha ka pathar hai, yaani jaz' ya aqeeq, kyun ke in ki kaanein Habsha aur Yemen mein theen. Baaz ne kaha is ka rang siyah tha.",
+   "hl": ["imam nawawi", "aqeeq"],
+   "img": "A dark onyx stone and a red agate stone side by side on rough natural cloth, lit by warm candle light, an ancient dry landscape softly blurred through an arched window behind. No people, no text anywhere.",
+   "move": "in",
+   "sfx": "soft wind through a window"
+  },
+  {
+   "text": "صحیح بخاری میں یہ بھی ہے کہ ایک انگوٹھی کا نگینہ چاندی ہی کا تھا۔ اور مردوں کو سونے کی انگوٹھی سے منع فرمایا گیا۔",
+   "roman": "Sahih Bukhari mein yeh bhi hai ke ek angoothi ka nagina chandi hi ka tha. Aur mardon ko sone ki angoothi se mana farmaya gaya.",
+   "hl": ["chandi", "sone ki"],
+   "img": "A plain polished silver ring and a gold ring lying on dark wood, the silver ring in sharp focus and softly lit, the gold ring out of focus in shadow. No hands, no people, no text anywhere.",
+   "move": "in",
+   "sfx": "a metal ring set down on wood"
+  },
+  {
+   "text": "مگر عقیق پہنو، غربت دور ہو گی، جیسی روایتیں محدثین کے نزدیک صحیح نہیں۔ ابن جوزی نے انہیں موضوعات میں ذکر کیا ہے۔",
+   "roman": "Magar 'aqeeq pehno, ghurbat door hogi' jaisi riwayatein muhaddiseen ke nazdeek sahih nahi. Ibn al-Jawzi ne inhein Mauzoo'at mein zikr kiya hai.",
+   "hl": ["sahih nahi", "mauzoo'at"],
+   "img": "A single red agate stone on a dark table under a narrow beam of cool light, the rest of the room in deep shadow, serious calm mood. No people, no text anywhere.",
+   "move": "in",
+   "sfx": "a single deep soft boom"
+  },
+  {
+   "text": "اصلی عقیق کی پہچان: اس میں قدرتی لہریں اور ہلکی بے ترتیبی ہوتی ہے، شیشے کی طرح بلبلے نہیں ہوتے۔",
+   "roman": "Asli aqeeq ki pehchaan: is mein qudrati lehrein aur halki be-tarteebi hoti hai, sheeshe ki tarah bulbule nahi hote.",
+   "hl": ["asli", "bulbule"],
+   "img": "A jeweller's loupe magnifying glass held above a polished carnelian stone on a white cloth, the natural uneven bands clearly visible through the lens, bright clean light. No faces, no people, no text anywhere.",
+   "move": "in",
+   "sfx": "soft click of a jeweller's loupe"
+  },
+  {
+   "text": "اور یہ رہا آج کا ڈیزائن: چاندی کی سادہ مردانہ انگوٹھی، سرخ یمنی عقیق کے ساتھ۔",
+   "roman": "Aur yeh raha aaj ka design: chandi ki saada mardana angoothi, surkh Yemeni aqeeq ke saath.",
+   "hl": ["aaj ka design", "chandi"],
+   "img": "Luxury product photo of an elegant handcrafted men's sterling silver ring with a large oval deep-red carnelian agate stone in a clean bezel setting, fine traditional engraved pattern on the silver band, standing upright on dark velvet, soft studio light, sparkle on the silver. No hands, no people, no text, no logos anywhere.",
+   "veo": "Slow 180 degree turn around the silver ring, light glinting on the silver and glowing through the red stone.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft magical shimmer"
+  }
+ ],
+ "outro": {
+  "text": "ایسی انگوٹھی یا اصلی پتھر کے لیے واٹس ایپ کریں۔ follow کریں، روز ایک نیا پتھر۔",
+  "roman": "Aisi angoothi ya asli pathar ke liye WhatsApp karein. Follow karein, roz ek naya pathar.",
+  "hl": ["whatsapp", "follow"],
+  "big1": "آج کا پتھر",
+  "big2": "عقیق",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 9
+ }
+}

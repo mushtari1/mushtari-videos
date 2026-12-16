@@ -8,7 +8,8 @@ episode.json:
  "topic": "وفا",                      # shown on title card
  "music": "wafa_piano",               # optional: wafa_piano | wafa_sitar | wafa_strings (default rotates)
  "intro": "<Urdu narration for title card>",
- "ashaar": [ {"m1": "<misra 1>", "m2": "<misra 2>", "bg": "night|rain|sea|garden|desert|mountain|river|light"} ...  (5-7 items) ],
+ "ashaar": [ {"m1": "<misra 1>", "m2": "<misra 2>", "img": "<English mood-picture prompt matching the sher>",
+              "fx": "rain|dust|light|stars|embers|none", "bg": "night|..."  (fallback drawing)} ... ],
  "outro": "<Urdu narration for last card>"
 }
 ALL poetry must be ORIGINAL (never copy known poets).
@@ -46,8 +47,46 @@ def wafa_music(ep, epf):
 W, H, FPS = E.W, E.H, E.FPS
 GAP = 0.9
 RATE = "-12%"
-EL_VOICE = "amjid"  # user: same voice on ALL pages (Amjid since 2026-12-12 evening; before: khair, farooq)  # ElevenLabs Farooq Naeem: deep, emotional (user chose real voice 2026-12-11)
+EL_VOICE = "X0Kc6dUd5Kws5uwEyOnL"  # Laksh, the Afroz Merchant personal-page voice: user moved Wafa to it on 2026-12-17 (before: amjid, khair, farooq)
 ROSE = (255, 170, 190)
+
+# Picture backgrounds (user's request 2026-12-17: "jaisi shayari ho waisi picture"). A sher may carry
+# "img": an English prompt for a photoreal mood picture that matches the poetry, and "fx": rain | dust |
+# light | stars | embers | none. Pictures are made once with Gemini (no ElevenLabs credits) and kept in
+# auto/assets/wafa_bg/ for reuse. Without "img" the old drawn background ("bg") is used.
+WAFA_LOOK = ("Photorealistic cinematic film still, vertical 9:16, moody emotional atmosphere, soft film grain, "
+             "shallow depth of field, beautiful light, highly detailed. One single full-frame upright image, never a "
+             "collage. No text, no letters, no calligraphy, no watermark, no logos. No clear human faces: people only "
+             "from behind, in silhouette or far away.")
+BG_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "wafa_bg")
+_BG = {}
+
+def bg_file(sc):
+    import hashlib
+    return os.path.join(BG_DIR, hashlib.md5(sc["img"].encode()).hexdigest()[:12] + ".jpg")
+
+def make_bgs(ep):
+    import cinema_engine as C
+    os.makedirs(BG_DIR, exist_ok=True)
+    for a in ep["ashaar"]:
+        if not a.get("img"): continue
+        f = bg_file(a)
+        if os.path.exists(f): continue
+        tmp = f[:-4] + ".png"; C.make_image(f"{a['img']} {WAFA_LOOK}", tmp, check=True)
+        Image.open(tmp).convert("RGB").save(f, quality=90); os.remove(tmp); print("  wafa bg", os.path.basename(f))
+
+def photo_bg(sc, t, p):
+    f = bg_file(sc)
+    if f not in _BG:
+        im = Image.open(f).convert("RGB"); iw, ih = im.size; s = max(W / iw, H / ih) * 1.12
+        _BG[f] = im.resize((int(iw * s), int(ih * s)), Image.LANCZOS)
+    b = _BG[f]; bw, bh = b.size; z = 1 + .10 * p  # slow push-in with a gentle drift
+    cw, ch = bw / 1.12 / z, bh / 1.12 / z; cx = bw / 2 + (bw - cw) * .25 * (p - .5); cy = bh / 2
+    img = b.resize((W, H), Image.BILINEAR, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)).convert("RGBA")
+    import cinema_engine as C
+    fx = C.fx_layer(sc.get("fx", "dust"), t)
+    if fx is not None: img.alpha_composite(fx)
+    return img
 
 def header(lay, ep):
     E.ctext(lay, 105, "مشتری وفا", E.F(72), fill=E.GOLD)
@@ -62,13 +101,14 @@ def fade_layer(lay, a):
 
 def frame(ep, kind, sc, t, dur):
     p = t / dur
-    if kind == "sher":
-        img = E.background(sc.get("bg", "night"), t, p)
+    if kind == "sher" and sc.get("img"):
+        img = photo_bg(sc, t, p)
+        img.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 70)))
     else:
-        img = E.background("night", t, p)
-    z = 1 + .05 * p; cw, ch = W / z, H / z
-    img = img.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
-    img.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 135)))
+        img = E.background(sc.get("bg", "night") if kind == "sher" else "night", t, p)
+        z = 1 + .05 * p; cw, ch = W / z, H / z
+        img = img.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+        img.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 135)))
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     if kind == "title":
         E.put(img, E.glow(260, (255, 190, 200), 70), W / 2, 860)
@@ -144,6 +184,7 @@ def render_scene(args):
 def main(epf, outf):
     from multiprocessing import Pool
     ep = json.load(open(epf, encoding="utf-8")); wd = tempfile.mkdtemp(); items = items_of(ep)
+    make_bgs(ep)
     aud = asyncio.run(tts_all([s["say"] for _, s in items], wd))
     import cinema_engine as C  # keep the clip <= 20 s whatever the voice's pace (user's rule)
     _tails = [s.get("_tail", 3.0) if s.get("_short") else GAP for _, s in items]
@@ -175,7 +216,7 @@ def main(epf, outf):
 
 if __name__ == "__main__":
     if sys.argv[1] == "--stills":
-        ep = json.load(open(sys.argv[2], encoding="utf-8")); ims = []
+        ep = json.load(open(sys.argv[2], encoding="utf-8")); ims = []; make_bgs(ep)
         for k, s in items_of(ep):
             s["_split"] = 1.0; ims.append(frame(ep, k, s, 3.0, 6.0).convert("RGB"))
         sh = Image.new("RGB", (len(ims) * 216, 384))

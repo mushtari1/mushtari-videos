@@ -48,9 +48,9 @@ def words(t):
     return out
 
 def group_of(epf, ep):
-    """qasas, seerat, legends, kahani, viral or neki: images are only shared inside one group."""
+    """qasas, seerat, legends, kahani, viral, gems or neki: images are only shared inside one group."""
     p = os.path.abspath(epf).replace("\\", "/")
-    for g in ("seerat", "legends", "kahani", "viral"):
+    for g in ("seerat", "legends", "kahani", "viral", "gems"):
         if f"/{g}/" in p: return g
     if "قصص" in ep.get("series", "") or re.search(r"/episodes/\d", p): return "qasas"
     return "neki"
