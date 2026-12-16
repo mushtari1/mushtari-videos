@@ -391,10 +391,53 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-close-up-of-the-man-from-the-281062.jpg": {
+  "chars": [
+   "afroz"
+  ],
+  "desc": "Close-up of the man from the reference photo lowering his black sunglasses slightly with one finger and looking straight into the camera, cool showroom lights blurred behind him, confident expression. No logos, no text anywhere.",
+  "from": "afroz-boss-entry/i1",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-full-body-shot-of-the-man-from-504891.jpg": {
+  "chars": [
+   "afroz"
+  ],
+  "desc": "Full-body shot of the man from the reference photo (same face, beard, black studded bandana, black sunglasses, silver chain) in an all-black shirt and black trousers, walking confidently through the open glass doors into a huge modern luxury car showroom at night, white LED light lines on the black ceiling, glossy white floor, rows of shiny supercars on both sides. No logos, no brand badges, no text anywhere.",
+  "from": "afroz-boss-entry/i0",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-hands-only-close-up-a-person-s-hands-b4562b.jpg": {
   "chars": [],
   "desc": "Hands only, close-up: a person's hands giving a warm plate of rice and bread to another person's open hands, soft warm light, kindness and charity, faces not shown.",
   "from": "urs-gharib-nawaz-1448/i9",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-low-angle-hero-shot-of-the-man-802c1c.jpg": {
+  "chars": [
+   "afroz"
+  ],
+  "desc": "Low-angle hero shot of the man from the reference photo leaning against the front of a glossy black luxury SUV in the showroom, arms crossed, sunglasses on, the white ceiling light lines forming dramatic lines above him, powerful boss pose. No logos, no brand badges, no number plates, no text anywhere.",
+  "from": "afroz-boss-entry/i6",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-low-wide-shot-of-a-row-ce2742.jpg": {
+  "chars": [],
+  "desc": "Low wide shot of a row of gleaming black and red supercars in a luxury showroom at night, white LED light lines reflecting on their glossy curves, polished marble floor. No people. No logos, no brand badges, no number plates, no text anywhere.",
+  "from": "afroz-boss-entry/i2",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-medium-shot-of-the-man-from-273a72.jpg": {
+  "chars": [
+   "afroz"
+  ],
+  "desc": "Medium shot of the man from the reference photo standing beside a glossy black luxury SUV in the showroom, holding a black car key up in one hand near his face, a confident half smile. No logos, no brand badges, no number plates, no text anywhere.",
+  "from": "afroz-boss-entry/i5",
   "group": "neki",
   "shadow": false
  },
@@ -405,10 +448,28 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-the-man-from-the-reference-photo-d1ffbe.jpg": {
+  "chars": [
+   "afroz"
+  ],
+  "desc": "The man from the reference photo shaking hands firmly with a smiling showroom manager in a navy suit (an invented character, not resembling any real person) beside a black luxury SUV, warm smiles, showroom lights behind. No logos, no brand badges, no text anywhere.",
+  "from": "afroz-boss-entry/i4",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-the-white-marble-shrine-dome-with-2b13a9.jpg": {
   "chars": [],
   "desc": "The white marble shrine dome with its golden top seen at dawn above the old city rooftops of Ajmer, the Aravalli hills behind in soft mist, pigeons flying, calm and timeless. People only as tiny distant dots.",
   "from": "urs-gharib-nawaz-1448/i7",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-two-staff-men-in-plain-black-93bec9.jpg": {
+  "chars": [
+   "afroz"
+  ],
+  "desc": "Two staff men in plain black suits pushing a low wheeled trolley stacked high with bundles of cash notes across the glossy showroom floor, the man from the reference photo standing in front with arms crossed watching, supercars behind. No logos, no readable currency text, no text anywhere.",
+  "from": "afroz-boss-entry/i3",
   "group": "neki",
   "shadow": false
  },

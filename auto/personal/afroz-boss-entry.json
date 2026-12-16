@@ -1,0 +1,66 @@
+{
+ "id": "afroz-boss-entry",
+ "handle": "@afrozmerchant",
+ "music": "mass",
+ "music_volume": 0.9,
+ "sfx_volume": 0.35,
+ "length": [26, 34],
+ "title": "",
+ "subs": false,
+ "engine": "cinema_engine",
+ "note": "User's request 2026-12-17: his own luxury 'boss entry' edit in the style of a showroom reel he sent (original scenes, his own photo as the face reference; no alcohol, no logos, no other real people). Music only, no voice.",
+ "look": "Photorealistic cinematic film still, vertical 9:16, luxury night mood, cool white LED ceiling light lines, glossy marble floor reflections, high contrast, rich blacks, sharp detail, shot on a cinema camera.",
+ "characters": {
+  "afroz": "file:assets/chars/afroz-me-cf79a5.png"
+ },
+ "scenes": [
+  {
+   "text": "", "dur": 6.4,
+   "img": "Full-body shot of the man from the reference photo (same face, beard, black studded bandana, black sunglasses, silver chain) in an all-black shirt and black trousers, walking confidently through the open glass doors into a huge modern luxury car showroom at night, white LED light lines on the black ceiling, glossy white floor, rows of shiny supercars on both sides. No logos, no brand badges, no text anywhere.",
+   "chars": ["afroz"],
+   "veo": "The man walks slowly and confidently toward the camera through the showroom, his shirt moves slightly, the ceiling light lines reflect on the glossy floor and the car bodies.",
+   "sfx": "heavy glass door opening, footsteps on a marble floor"
+  },
+  {
+   "text": "", "dur": 3.2,
+   "img": "Close-up of the man from the reference photo lowering his black sunglasses slightly with one finger and looking straight into the camera, cool showroom lights blurred behind him, confident expression. No logos, no text anywhere.",
+   "chars": ["afroz"], "move": "in", "fx": "light"
+  },
+  {
+   "text": "", "dur": 3.0,
+   "img": "Low wide shot of a row of gleaming black and red supercars in a luxury showroom at night, white LED light lines reflecting on their glossy curves, polished marble floor. No people. No logos, no brand badges, no number plates, no text anywhere.",
+   "move": "out", "fx": "light",
+   "sfx": "a deep powerful sports car engine revving once"
+  },
+  {
+   "text": "", "dur": 3.4,
+   "img": "Two staff men in plain black suits pushing a low wheeled trolley stacked high with bundles of cash notes across the glossy showroom floor, the man from the reference photo standing in front with arms crossed watching, supercars behind. No logos, no readable currency text, no text anywhere.",
+   "chars": ["afroz"], "move": "in",
+   "sfx": "trolley wheels rolling on a marble floor"
+  },
+  {
+   "text": "", "dur": 3.4,
+   "img": "The man from the reference photo shaking hands firmly with a smiling showroom manager in a navy suit (an invented character, not resembling any real person) beside a black luxury SUV, warm smiles, showroom lights behind. No logos, no brand badges, no text anywhere.",
+   "chars": ["afroz"], "move": "in"
+  },
+  {
+   "text": "", "dur": 4.4,
+   "img": "Medium shot of the man from the reference photo standing beside a glossy black luxury SUV in the showroom, holding a black car key up in one hand near his face, a confident half smile. No logos, no brand badges, no number plates, no text anywhere.",
+   "chars": ["afroz"],
+   "veo": "The man tosses the car key slightly up and catches it, then turns his head toward the camera with a confident half smile, lights glint on the car.",
+   "sfx": "car key chirp, doors unlocking"
+  },
+  {
+   "text": "", "dur": 4.2,
+   "img": "Low-angle hero shot of the man from the reference photo leaning against the front of a glossy black luxury SUV in the showroom, arms crossed, sunglasses on, the white ceiling light lines forming dramatic lines above him, powerful boss pose. No logos, no brand badges, no number plates, no text anywhere.",
+   "chars": ["afroz"], "move": "out", "fx": "dust"
+  }
+ ],
+ "outro": {
+  "text": "", "dur": 3.6,
+  "big1": "افروز مرچنٹ",
+  "big2": "مرچنٹ فیملی",
+  "line": "خواب بڑے رکھو",
+  "img_from_scene": 6
+ }
+}

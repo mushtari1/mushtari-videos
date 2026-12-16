@@ -211,6 +211,8 @@ def character_refs(ep):
     refs = {}
     d = os.path.join(AUTO, "assets", "chars"); os.makedirs(d, exist_ok=True)
     for name, desc in ep.get("characters", {}).items():
+        if desc.startswith("file:"):  # a real photo the user gave of HIMSELF (his own likeness only, never anyone else)
+            refs[name] = os.path.join(AUTO, desc[5:]); continue
         f = os.path.join(d, f"{slug(name)}.png")
         make_image(f"Character reference sheet: full-body and clear face portrait of {desc}. Plain neutral "
                    f"background, even soft light. {LOOK} {GUARD}", f)
@@ -397,7 +399,7 @@ def static_overlay(ep, kind, sc):
 def title_overlay(ep, t):
     """Small title in the top area during the hook scene, fades out by 4 s."""
     a = min(1, t / .5) * (1 if t < 3.5 else max(0, (4.2 - t) / .7))
-    if a <= 0: return None
+    if a <= 0 or not ep.get("title"): return None
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     ctext(lay, 150, f"{ep['title']} {ep.get('subtitle', '')}".strip(), F(74), fill=GOLD)
     ctext(lay, 290, f"{ep.get('series', 'قصص الانبیاء')} · {ep.get('part', '')}", F(46), fill=(255, 245, 225))
@@ -471,6 +473,12 @@ def main(epf, outf):
 
     # 1. voice (drives timing)
     for k, (_, s) in enumerate(items):  # a scene may have its own "voice" (dialogue of an ordinary character, never a prophet)
+        if not s.get("text"):  # music-only scene (lifestyle edits): silence for "dur" seconds
+            vf = os.path.join(wd, f"v{k}.mp3")
+            if not os.path.exists(vf):
+                subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-t", str(s.get("dur", 3.0) - GAP),
+                                "-c:a", "libmp3lame", "-b:a", "128k", vf], check=True)
+            continue
         voice(s["text"], os.path.join(wd, f"v{k}.mp3"), s.get("voice", ep.get("voice", "amjid")), speed=ep.get("voice_speed", 1.15))
     lo, hi = ep.get("length", [80, 88])  # viral reels use a shorter range, e.g. [35, 50]
     vfiles = fit_voices([os.path.join(wd, f"v{k}.mp3") for k in range(len(items))], hi - 1.5, GAP)
