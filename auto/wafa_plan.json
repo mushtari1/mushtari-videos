@@ -96,6 +96,15 @@
    "fb_post_id": "107850922254910_1141398368903520",
    "fb_story_id": "1707356427658119",
    "fb_note": "FB posted 2026-12-15 evening after the user reconnected Meta in Windsor"
+  },
+  {
+   "id": "007",
+   "topic": "صبر",
+   "status": "rendered",
+   "file": "wafa/007-sabr.mp4",
+   "script": "auto/wafa/007-sabr.json",
+   "duration": 13.8,
+   "date": "2026-12-16"
   }
  ]
 }
