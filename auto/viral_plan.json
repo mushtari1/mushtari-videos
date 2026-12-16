@@ -6,20 +6,47 @@
       "slug": "ek-plate-chane",
       "format": "kahani-twist",
       "title": "Ek plate chane ka qarz",
-      "status": "rendered",
+      "status": "posted",
       "file": "viral/V001-ek-plate-chane.mp4",
       "script": "auto/viral/V001-ek-plate-chane.json",
       "story_image": "viral/V001-story.jpg",
-      "duration": 50.0
+      "duration": 50.0,
+      "posted": "2026-12-17",
+      "ig_media_id": "18152395573496486",
+      "ig_first_comment": "18086098340356477",
+      "ig_story": "17908021374608518",
+      "yt_video_id": "92f2WgM9GeA",
+      "note": "posted by hand at 00:37 PKT on the user's request; daily schedule starts 2026-12-17 21:13"
     }
   ],
   "ideas": [
-    {"format": "sabaq", "idea": "Dukaandaar ne ghalti se zyada paise wapas kiye; imaandari ne us ki dukaan kaise chala di (fiction, merchant lesson)"},
-    {"format": "facts", "idea": "Duniya ki 5 cheezein jo Pakistan mein banti hain aur log nahi jaante (only facts with sources)"},
-    {"format": "kahani-twist", "idea": "Beta roz maa ke liye khaana late laata tha; raaz khula to sab ro pade (fiction)"},
-    {"format": "pakistan", "idea": "Karachi ki Burns Road: khane ki gali ki kahani (sourced history)"},
-    {"format": "sabaq", "idea": "Do bhai, ek dukaan: ek ne udhaar diya, ek ne izzat; 10 saal baad (fiction, business lesson)"},
-    {"format": "kahani-twist", "idea": "Rickshaw wale ne bhoola hua bag wapas kiya; bag mein kya tha (fiction)"},
-    {"format": "facts", "idea": "Paisa bachane ke 5 asaan tareeqe jo ameer log apnate hain (general, no investment promises)"}
+    {
+      "format": "sabaq",
+      "idea": "Dukaandaar ne ghalti se zyada paise wapas kiye; imaandari ne us ki dukaan kaise chala di (fiction, merchant lesson)"
+    },
+    {
+      "format": "facts",
+      "idea": "Duniya ki 5 cheezein jo Pakistan mein banti hain aur log nahi jaante (only facts with sources)"
+    },
+    {
+      "format": "kahani-twist",
+      "idea": "Beta roz maa ke liye khaana late laata tha; raaz khula to sab ro pade (fiction)"
+    },
+    {
+      "format": "pakistan",
+      "idea": "Karachi ki Burns Road: khane ki gali ki kahani (sourced history)"
+    },
+    {
+      "format": "sabaq",
+      "idea": "Do bhai, ek dukaan: ek ne udhaar diya, ek ne izzat; 10 saal baad (fiction, business lesson)"
+    },
+    {
+      "format": "kahani-twist",
+      "idea": "Rickshaw wale ne bhoola hua bag wapas kiya; bag mein kya tha (fiction)"
+    },
+    {
+      "format": "facts",
+      "idea": "Paisa bachane ke 5 asaan tareeqe jo ameer log apnate hain (general, no investment promises)"
+    }
   ]
 }
