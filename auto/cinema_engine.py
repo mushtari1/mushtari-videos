@@ -130,10 +130,12 @@ def ctext(img, y, text, font, fill=(255, 255, 255), stroke=4):
 
 
 # ---------------------------------------------------------------- generation
+IMAGE_MODELS = ("gemini-3.1-flash-image", "gemini-3-pro-image")  # cheap model first (user's prepaid budget, 2026-12-17)
+
 def gemini_image(prompt, out, refs=(), size="2K", aspect="9:16"):
     parts = [{"inlineData": {"mimeType": "image/png", "data": base64.b64encode(open(r, "rb").read()).decode()}} for r in refs]
     parts.append({"text": prompt})
-    for model in ("gemini-3-pro-image", "gemini-3.1-flash-image"):
+    for model in IMAGE_MODELS:
         body = {"contents": [{"parts": parts}], "generationConfig": {"responseModalities": ["IMAGE"],
                 "imageConfig": {"aspectRatio": aspect, "imageSize": size}}}
         gk = os.environ.get("GEMINI_API_KEY")  # scheduled tasks: Default environment; otherwise proxy secret
