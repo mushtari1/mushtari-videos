@@ -30,3 +30,7 @@ posting task with fallback art and voice). They are now DISABLED and replaced by
 Claude session that has the repo (push access) and working keys: trig_01NZgudqVy6uwGAkabHrrRvK (Neki 3:31 PM),
 trig_01U5JMCXU3qEiiffUX7Niabi (Wafa 4:47 PM), trig_01TAhWcMawVkHb9tmUr9pDvf (Trader 6:41 PM),
 trig_01B9o7JZdMrVWeM8KNCrJ9oF (Seerat 11:07 PM), trig_01MviQK7Tjj1HWohubFLYdE3 (Kamyabi 7:21 AM). Same schedule; posting tasks unchanged.
+
+## 2026-12-17: Afroz Merchant daily viral reel
+New brand slot (user's request): render 8:07 PM PKT (fires into the main session), post 9:13 PM PKT (fresh session
+with Windsor). Guide: `VIRAL_AUTOMATION.md`, plan: `auto/viral_plan.json`.

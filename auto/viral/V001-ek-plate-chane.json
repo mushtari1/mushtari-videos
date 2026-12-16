@@ -1,0 +1,122 @@
+{
+ "id": "V001",
+ "slug": "ek-plate-chane",
+ "format": "kahani-twist",
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.08,
+ "music": "sad",
+ "music_volume": 0.18,
+ "sfx_volume": 0.3,
+ "length": [35, 52],
+ "series": "ایک کہانی",
+ "title": "ایک پلیٹ چنے کا قرض",
+ "subtitle": "",
+ "part": "آخر تک دیکھیں",
+ "subs": true,
+ "engine": "cinema_engine",
+ "fiction": true,
+ "yt_title": "Ek Plate Chane Ka Qarz | 15 Saal Baad Aisa Utra | Dil Chhoo Lene Wali Kahani #shorts",
+ "characters": {
+  "v001_baba": "a fictional Pakistani street vendor about 65 years old, thin face, kind tired eyes, short white beard, white knitted prayer cap, faded grey shalwar kameez with a brown woollen waistcoat (an invented character, not resembling any real person)",
+  "v001_boy": "a fictional thin Pakistani schoolboy about 10 years old, short black hair, big hungry eyes, a worn light-blue school shirt with a torn pocket and dark trousers, a cheap old school bag (an invented character, not resembling any real person)",
+  "v001_manager": "a fictional Pakistani man about 25 years old, neat short black hair, clean-shaven, warm eyes, plain dark-grey suit with a white shirt and no tie, no badges or logos (an invented character, not resembling any real person)"
+ },
+ "scenes": [
+  {
+   "text": "ایک پلیٹ چنے کا قرض… پندرہ سال بعد ایسے اترا کہ بینک میں بیٹھا ہر شخص خاموش ہو گیا۔",
+   "roman": "Ek plate chane ka qarz… pandrah saal baad aise utra ke bank mein baitha har shakhs khamosh ho gaya.",
+   "hl": ["qarz", "pandrah saal"],
+   "img": "The old street vendor standing alone at his small wooden chickpea cart on a busy Karachi roadside at dusk, steam rising from a big steel pot of chana, warm bulb light on the cart, blurred traffic lights and old buildings behind him, cinematic. No logos, no brand names, no readable text anywhere.",
+   "chars": ["v001_baba"],
+   "veo": "Steam slowly rises from the big steel pot on the cart, the old vendor gently stirs it with a ladle, traffic lights blur and flicker behind him.",
+   "fx": "dust",
+   "sfx": "busy city street at dusk, distant traffic and horns"
+  },
+  {
+   "text": "کراچی کی ایک سڑک پر بابا چنے بیچتے تھے۔ ایک دن اسکول سے لوٹتا ایک بچہ ٹھیلے کے پاس رک گیا، جیب خالی تھی۔",
+   "roman": "Karachi ki ek sarak par Baba chane bechte the. Ek din school se lautta ek bacha thele ke paas ruk gaya, jeb khali thi.",
+   "hl": ["karachi", "jeb khali"],
+   "img": "The thin schoolboy standing a few steps from the chickpea cart on the roadside, looking at the steaming pot with hungry eyes, one hand inside his empty trouser pocket, the old vendor behind the cart noticing him, warm evening light. No logos, no readable text anywhere.",
+   "chars": ["v001_boy", "v001_baba"],
+   "move": "in",
+   "sfx": "city street ambience, a pot lid clinking"
+  },
+  {
+   "text": "بابا نے پلیٹ بھر کر آگے کر دی اور کہا: بیٹا کھا لو، پیسے پھر کبھی۔",
+   "roman": "Baba ne plate bhar kar aage kar di aur kaha: beta kha lo, paise phir kabhi.",
+   "hl": ["phir kabhi"],
+   "img": "Close-up of the old vendor's weathered hands holding out a small steel plate full of steaming chickpeas toward the boy, the boy's small hands reaching for it, soft warm bulb light, shallow depth of field. No logos, no text anywhere.",
+   "chars": ["v001_baba", "v001_boy"],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft clink of a steel plate"
+  },
+  {
+   "text": "وہ بچہ بڑا ہو گیا، شہر بدل گیا… اور وہ پیسے کبھی نہیں دے سکا۔",
+   "roman": "Woh bacha bara ho gaya, shehar badal gaya… aur woh paise kabhi nahi de saka.",
+   "hl": ["kabhi nahi"],
+   "img": "An empty roadside spot in Karachi at night under one street lamp, a few dry leaves and old newspaper pages blowing across the pavement, a sense of passing years, moody blue and amber light. No people. No logos, no readable text anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "night wind on an empty street"
+  },
+  {
+   "text": "پندرہ سال بعد بابا کا ٹھیلا ہٹا دیا گیا۔ ایک چھوٹی دکان کے لیے وہ بینک بینک قرض مانگتے پھرے، ہر جگہ سے انکار ملا۔",
+   "roman": "Pandrah saal baad Baba ka thela hata diya gaya. Ek choti dukaan ke liye woh bank bank qarz maangte phire, har jagah se inkaar mila.",
+   "hl": ["inkaar"],
+   "img": "The old vendor, now older and more tired, sitting alone on a bench in a plain bank waiting hall holding a worn plastic folder of papers on his knees, other people blurred in the background, cold fluorescent light. No logos, no brand names, no readable text anywhere.",
+   "chars": ["v001_baba"],
+   "move": "in",
+   "sfx": "quiet office hall, a token bell, murmurs"
+  },
+  {
+   "text": "آخری بینک میں manager نے فائل کھولی… پھر بابا کا چہرہ دیکھا، اور کچھ دیر دیکھتا ہی رہ گیا۔",
+   "roman": "Aakhri bank mein manager ne file kholi… phir Baba ka chehra dekha, aur kuch der dekhta hi reh gaya.",
+   "hl": ["manager", "dekhta hi"],
+   "img": "The young bank manager at a neat wooden desk with an open plain file in front of him, looking up across the desk with a frozen, emotional expression, soft window light, a plain office behind him. No logos, no brand names, no readable text anywhere.",
+   "chars": ["v001_manager"],
+   "move": "in",
+   "fx": "light",
+   "sfx": "a single deep cinematic boom then silence"
+  },
+  {
+   "text": "اس نے قرض منظور کیا، پہلی قسط اپنی جیب سے جمع کرائی، اور بابا کا ہاتھ پکڑ کر کہا:",
+   "roman": "Us ne qarz manzoor kiya, pehli qist apni jeb se jama karai, aur Baba ka haath pakar kar kaha:",
+   "hl": ["manzoor", "apni jeb"],
+   "img": "The young manager standing and holding the old vendor's hands across the desk with both hands, the old man looking up at him confused and moved, warm light falling between them. No logos, no readable text anywhere.",
+   "chars": ["v001_manager", "v001_baba"],
+   "veo": "The young man gently holds the old man's hands across the desk, the old man's lips tremble slightly, soft light shifts between them.",
+   "sfx": "soft emotional silence, a clock ticking"
+  },
+  {
+   "text": "بابا، پندرہ سال پہلے آپ نے ایک بھوکے بچے کو چنے کھلائے تھے۔ وہ بچہ میں ہوں۔ آج وہ قرض اتار رہا ہوں۔",
+   "roman": "Baba, pandrah saal pehle aap ne ek bhooke bache ko chane khilaye the. Woh bacha main hoon. Aaj woh qarz utaar raha hoon.",
+   "hl": ["woh bacha", "main hoon"],
+   "voice": "kamran",
+   "img": "Close-up of the young manager's face with tears in his eyes and a small grateful smile, soft warm light, blurred office behind. No logos, no text anywhere.",
+   "chars": ["v001_manager"],
+   "move": "in",
+   "fx": "light"
+  },
+  {
+   "text": "نیکی کبھی ضائع نہیں جاتی۔ وہ گھوم کر ضرور واپس آتی ہے۔",
+   "roman": "Neki kabhi zaya nahi jaati. Woh ghoom kar zaroor wapas aati hai.",
+   "hl": ["neki", "wapas"],
+   "img": "The old vendor standing proudly in front of a small newly opened roadside food shop in Karachi at golden hour, his old wooden cart parked beside it, a few customers blurred, warm hopeful light. No logos, no brand names, no readable signboard text anywhere.",
+   "chars": ["v001_baba"],
+   "move": "out",
+   "fx": "light",
+   "sfx": "warm city morning, birds and soft traffic"
+  }
+ ],
+ "outro": {
+  "text": "comment میں لکھیں: کیا کبھی کسی اجنبی نے آپ کے ساتھ ایسی نیکی کی؟ follow کریں، روز ایک نئی کہانی۔",
+  "roman": "Comment mein likhein: kya kabhi kisi ajnabi ne aap ke saath aisi neki ki? Follow karein, roz ek nayi kahani.",
+  "hl": ["comment", "follow"],
+  "big1": "آپ کی کہانی؟",
+  "big2": "کمنٹ میں لکھیں",
+  "line": "روز ایک نئی کہانی",
+  "img_from_scene": 8
+ }
+}

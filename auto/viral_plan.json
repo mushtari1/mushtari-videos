@@ -1,0 +1,25 @@
+{
+  "note": "Afroz Merchant daily VIRAL REEL (user's request 2026-12-17, from his reference reel): ONE short 35-50 s reel every day on Instagram afrozmerchant (17841402361889169) and YouTube Afroz Merchant (172109), separate from the 8:37 AM Kamyabi ki Kahani. Guide: VIRAL_AUTOMATION.md. Scripts auto/viral/<id>-<slug>.json, videos viral/<id>-<slug>.mp4. status: todo -> rendered -> posted. Rotate formats: kahani-twist, sabaq (merchant/life lesson), facts (sourced), pakistan (sourced heritage/places).",
+  "episodes": [
+    {
+      "id": "V001",
+      "slug": "ek-plate-chane",
+      "format": "kahani-twist",
+      "title": "Ek plate chane ka qarz",
+      "status": "rendered",
+      "file": "viral/V001-ek-plate-chane.mp4",
+      "script": "auto/viral/V001-ek-plate-chane.json",
+      "story_image": "viral/V001-story.jpg",
+      "duration": 50.0
+    }
+  ],
+  "ideas": [
+    {"format": "sabaq", "idea": "Dukaandaar ne ghalti se zyada paise wapas kiye; imaandari ne us ki dukaan kaise chala di (fiction, merchant lesson)"},
+    {"format": "facts", "idea": "Duniya ki 5 cheezein jo Pakistan mein banti hain aur log nahi jaante (only facts with sources)"},
+    {"format": "kahani-twist", "idea": "Beta roz maa ke liye khaana late laata tha; raaz khula to sab ro pade (fiction)"},
+    {"format": "pakistan", "idea": "Karachi ki Burns Road: khane ki gali ki kahani (sourced history)"},
+    {"format": "sabaq", "idea": "Do bhai, ek dukaan: ek ne udhaar diya, ek ne izzat; 10 saal baad (fiction, business lesson)"},
+    {"format": "kahani-twist", "idea": "Rickshaw wale ne bhoola hua bag wapas kiya; bag mein kya tha (fiction)"},
+    {"format": "facts", "idea": "Paisa bachane ke 5 asaan tareeqe jo ameer log apnate hain (general, no investment promises)"}
+  ]
+}

@@ -1194,5 +1194,87 @@
   "from": "S004/i4",
   "group": "seerat",
   "shadow": false
+ },
+ "viral-an-empty-roadside-spot-in-karachi-01225b.jpg": {
+  "chars": [],
+  "desc": "An empty roadside spot in Karachi at night under one street lamp, a few dry leaves and old newspaper pages blowing across the pavement, a sense of passing years, moody blue and amber light. No people. No logos, no readable text anywhere.",
+  "from": "V001/i3",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-close-up-of-the-old-vendor-s-weathered-2845a9.jpg": {
+  "chars": [
+   "v001_baba",
+   "v001_boy"
+  ],
+  "desc": "Close-up of the old vendor's weathered hands holding out a small steel plate full of steaming chickpeas toward the boy, the boy's small hands reaching for it, soft warm bulb light, shallow depth of field. No logos, no text anywhere.",
+  "from": "V001/i2",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-close-up-of-the-young-manager-s-face-02c00b.jpg": {
+  "chars": [
+   "v001_manager"
+  ],
+  "desc": "Close-up of the young manager's face with tears in his eyes and a small grateful smile, soft warm light, blurred office behind. No logos, no text anywhere.",
+  "from": "V001/i7",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-the-old-street-vendor-standing-alone-06bb56.jpg": {
+  "chars": [
+   "v001_baba"
+  ],
+  "desc": "The old street vendor standing alone at his small wooden chickpea cart on a busy Karachi roadside at dusk, steam rising from a big steel pot of chana, warm bulb light on the cart, blurred traffic lights and old buildings behind him, cinematic. No logos, no brand names, no readable text anywhere.",
+  "from": "V001/i0",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-the-old-vendor-now-older-and-2e5a96.jpg": {
+  "chars": [
+   "v001_baba"
+  ],
+  "desc": "The old vendor, now older and more tired, sitting alone on a bench in a plain bank waiting hall holding a worn plastic folder of papers on his knees, other people blurred in the background, cold fluorescent light. No logos, no brand names, no readable text anywhere.",
+  "from": "V001/i4",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-the-old-vendor-standing-proudly-in-55ae23.jpg": {
+  "chars": [
+   "v001_baba"
+  ],
+  "desc": "The old vendor standing proudly in front of a small newly opened roadside food shop in Karachi at golden hour, his old wooden cart parked beside it, a few customers blurred, warm hopeful light. No logos, no brand names, no readable signboard text anywhere.",
+  "from": "V001/i8",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-the-thin-schoolboy-standing-a-few-986ba2.jpg": {
+  "chars": [
+   "v001_boy",
+   "v001_baba"
+  ],
+  "desc": "The thin schoolboy standing a few steps from the chickpea cart on the roadside, looking at the steaming pot with hungry eyes, one hand inside his empty trouser pocket, the old vendor behind the cart noticing him, warm evening light. No logos, no readable text anywhere.",
+  "from": "V001/i1",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-the-young-bank-manager-at-a-491f4b.jpg": {
+  "chars": [
+   "v001_manager"
+  ],
+  "desc": "The young bank manager at a neat wooden desk with an open plain file in front of him, looking up across the desk with a frozen, emotional expression, soft window light, a plain office behind him. No logos, no brand names, no readable text anywhere.",
+  "from": "V001/i5",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-the-young-manager-standing-and-holding-68bcfa.jpg": {
+  "chars": [
+   "v001_manager",
+   "v001_baba"
+  ],
+  "desc": "The young manager standing and holding the old vendor's hands across the desk with both hands, the old man looking up at him confused and moved, warm light falling between them. No logos, no readable text anywhere.",
+  "from": "V001/i6",
+  "group": "viral",
+  "shadow": false
  }
 }

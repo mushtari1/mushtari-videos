@@ -472,7 +472,8 @@ def main(epf, outf):
     # 1. voice (drives timing)
     for k, (_, s) in enumerate(items):  # a scene may have its own "voice" (dialogue of an ordinary character, never a prophet)
         voice(s["text"], os.path.join(wd, f"v{k}.mp3"), s.get("voice", ep.get("voice", "amjid")), speed=ep.get("voice_speed", 1.15))
-    vfiles = fit_voices([os.path.join(wd, f"v{k}.mp3") for k in range(len(items))], 86.5, GAP)
+    lo, hi = ep.get("length", [80, 88])  # viral reels use a shorter range, e.g. [35, 50]
+    vfiles = fit_voices([os.path.join(wd, f"v{k}.mp3") for k in range(len(items))], hi - 1.5, GAP)
     durs = [dur(f) + GAP for f in vfiles]
     total = sum(durs); log(f"narration {total:.1f}s")
 
@@ -545,7 +546,7 @@ def main(epf, outf):
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", os.path.join(wd, "v.mp4"), "-i", os.path.join(wd, "a.m4a"),
                     "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "slow", "-crf", "23", "-maxrate", "6M", "-bufsize", "12M", "-c:a", "copy", "-shortest", "-movflags", "+faststart", outf], check=True)
     L = dur(outf)
-    log(f"OK {outf} {L:.1f}s  veo_scenes={veo_scenes}  {'LENGTH OK' if 80 <= L <= 88 else 'LENGTH OUTSIDE 80-88 s: add/trim a line'}")
+    log(f"OK {outf} {L:.1f}s  veo_scenes={veo_scenes}  {'LENGTH OK' if lo <= L <= hi else f'LENGTH OUTSIDE {lo}-{hi} s: add/trim a line'}")
     if CREDITS_LOG:
         log("ElevenLabs calls:", ", ".join(f"{p}:{s}" + (f"({c})" if c else "") for p, s, c in CREDITS_LOG if s))
 

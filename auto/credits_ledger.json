@@ -4,5 +4,14 @@
    "/v1/flows/video": 7272
   },
   "spent": 7272
+ },
+ "2026-12-17": {
+  "calls": {
+   "/v1/flows/video": 6060,
+   "/v1/sound-generation": 389,
+   "/v1/text-to-speech/GnmcdQ5D9NktfEwK2h3j": 48,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 363
+  },
+  "spent": 6860
  }
 }
