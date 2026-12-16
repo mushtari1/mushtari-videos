@@ -71,11 +71,15 @@
         "Ar-Raheeq al-Makhtum",
         "Quran 93:6"
       ],
-      "notes": "Family never shown: only a lone grave on a road, camels, a desert dusk. Rendered 2026-12-15 (86.1s, scenery only, all 15 pictures checked); story seerat/S004-story.jpg.",
-      "status": "rendered",
+      "notes": "Family never shown: only a lone grave on a road, camels, a desert dusk. Rendered 2026-12-15 (86.1s, scenery only, all 15 pictures checked); story seerat/S004-story.jpg. Posted Fajr 2026-12-16 (IG reel+comment+story, FB reel+story, YT short).",
+      "status": "posted",
       "script": "auto/seerat/S004-amina-ki-wafat.json",
       "file": "seerat/S004-amina-ki-wafat.mp4",
-      "length_s": 86.1
+      "length_s": 86.1,
+      "posted_date": "2026-12-16",
+      "youtube_url": "https://www.youtube.com/watch?v=1yffjpQMOss",
+      "fb_post_id": "1531020293434977_122104134117578572",
+      "ig_media_id": "18024065492734871"
     },
     {
       "id": "S005",
