@@ -1,0 +1,92 @@
+{
+ "title": "FAIR VALUE GAP",
+ "subtitle": "ICT Smart Money Concepts",
+ "part": "ICT PART 6",
+ "handle": "@mushtaritrader",
+ "ig_caption_title": "ICT Lesson 6: Fair Value Gap (FVG)",
+ "scenes": [
+  {
+   "say": "تیز Move کے پیچھے چارٹ پر ایک خالی جگہ رہ جاتی ہے۔ آج کا سبق ہے Fair Value Gap۔",
+   "sub": ""
+  },
+  {
+   "say": "پچھلے سبق میں سیکھا کہ ناکام Order Block الٹا کام کرنے لگتا ہے۔ آج دیکھتے ہیں تیز Move کی سب سے بڑی نشانی۔",
+   "sub": "Recap: failed OB ulta kaam karta hai (Breaker / Mitigation). Aaj tez move ki sab se badi nishani.",
+   "chart": "mitigation",
+   "label": "RECAP: BREAKER"
+  },
+  {
+   "say": "Fair Value Gap تین Candles کا ایک Pattern ہے۔ بیچ والی Candle بہت بڑی ہوتی ہے۔",
+   "sub": "FVG = 3 candles ka pattern. Beech wali candle bahut BADI hoti hai.",
+   "chart": "fvg",
+   "label": "3-CANDLE PATTERN"
+  },
+  {
+   "say": "Bullish FVG میں، پہلی Candle کے High اور تیسری Candle کے Low کے درمیان خالی جگہ رہ جاتی ہے۔",
+   "sub": "BULLISH FVG: Candle 1 ka HIGH aur Candle 3 ka LOW, beech mein khaali jagah.",
+   "chart": "fvg",
+   "label": "BULLISH FVG"
+  },
+  {
+   "say": "Bearish FVG اس کا الٹ ہے: پہلی Candle کے Low اور تیسری Candle کے High کے درمیان Gap۔",
+   "sub": "BEARISH FVG: Candle 1 ka LOW aur Candle 3 ka HIGH ke beech gap.",
+   "chart": "displacement",
+   "label": "BEARISH FVG"
+  },
+  {
+   "say": "یہ Gap بتاتا ہے کہ قیمت ایک طرف اتنی تیزی سے گئی کہ دوسری طرف کے Orders پورے نہیں ہوئے۔",
+   "sub": "Gap ka matlab: price itni tez gayi ke doosri taraf ke orders poore nahi hue = IMBALANCE.",
+   "chart": "text",
+   "label": "IMBALANCE"
+  },
+  {
+   "say": "ICT اسے BISI اور SIBI بھی کہتے ہیں۔ یعنی Buy-side یا Sell-side کا Imbalance۔",
+   "sub": "Bullish FVG = BISI, Bearish FVG = SIBI (buy-side / sell-side imbalance).",
+   "chart": "list",
+   "label": "BISI vs SIBI",
+   "items": [
+    "BISI = Bullish FVG",
+    "SIBI = Bearish FVG",
+    "Dono = Imbalance"
+   ]
+  },
+  {
+   "say": "قیمت اکثر واپس آ کر اس Gap کو بھرنے کی کوشش کرتی ہے، جسے Rebalance کہتے ہیں۔ مگر ہر بار ایسا ہونا ضروری نہیں۔",
+   "sub": "Price aksar wapas aa kar gap bharti hai = REBALANCE. Magar har baar zaroori nahi.",
+   "chart": "entry",
+   "label": "REBALANCE"
+  },
+  {
+   "say": "Gap کا آدھا حصہ، یعنی پچاس فیصد Level، Consequent Encroachment کہلاتا ہے۔ یہ ایک اہم Level ہے۔",
+   "sub": "Gap ka 50% level = CONSEQUENT ENCROACHMENT (CE). Ye ek ahem level hai.",
+   "chart": "fvg",
+   "label": "50% = CE"
+  },
+  {
+   "say": "سب سے مضبوط FVG وہ ہے جو Displacement اور Structure Break کے ساتھ بنے، خاص طور پر Order Block کے قریب۔",
+   "sub": "Sab se mazboot FVG: Displacement + Structure Break ke saath, khaas kar OB ke qareeb.",
+   "chart": "bos",
+   "label": "FVG + BOS"
+  },
+  {
+   "say": "یاد رکھیں: FVG اکیلا Signal نہیں۔ ہمیشہ Trend، Confirmation اور Stop Loss کے ساتھ دیکھیں۔",
+   "sub": "Yaad rakhein: FVG akela signal nahi. Trend + Confirmation + Stop Loss zaroori.",
+   "chart": "text",
+   "label": "NOT A SIGNAL ALONE"
+  },
+  {
+   "say": "آج کا ہوم ورک: چارٹ پر تین Bullish اور تین Bearish FVG Mark کریں، اور دیکھیں قیمت نے انہیں بھرا یا نہیں۔",
+   "sub": "Homework: chart par 3 Bullish aur 3 Bearish FVG mark karein, aur dekhein price ne gap bhara ya nahi.",
+   "chart": "text",
+   "label": "HOMEWORK"
+  }
+ ],
+ "outro": {
+  "say": "اگلے سبق میں سیکھیں گے Displacement، یعنی Smart Money کا تیز اور طاقتور Move۔ فالو ضرور کریں۔",
+  "sub": "",
+  "big1": "NEXT: PART 7",
+  "big2": "DISPLACEMENT",
+  "line": "Follow karein @mushtaritrader"
+ },
+ "voice_speed": 1.0
+}

@@ -100,7 +100,9 @@
    "part": "ICT PART 6",
    "points": "3-candle imbalance, gap between candle1 high and candle3 low, price tends to rebalance, consequent encroachment (50%)",
    "charts": "fvg",
-   "status": "todo"
+   "status": "scripted",
+   "script": "auto/trader/006-fair-value-gap.json",
+   "note": "Not rendered 2026-12-16: ElevenLabs credits exhausted (would fall back to edge-tts). Render after recharge."
   },
   {
    "id": "007",
