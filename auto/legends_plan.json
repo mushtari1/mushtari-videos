@@ -1,75 +1,78 @@
 {
-  "note": "Kamyabi ki Kahaniyan: daily 9 AM PKT on Afroz Merchant personal accounts (IG afrozmerchant 17841402361889169, YouTube 172109). Replaces the own-photo motivation series since 2026-12-13 (user's choice). Episodes in auto/legends/<id>-<slug>.json, videos in legends/<id>-<slug>.mp4. status: todo -> rendered -> posted. Order: user's list first, then other famous people who failed before they succeeded.",
-  "episodes": [
-    {
-      "id": "L001",
-      "slug": "elon-musk",
-      "person": "Elon Musk",
-      "status": "posted",
-      "duration": 77.1,
-      "note": "re-rendered 2026-12-13 evening in the cinematic style (cinema_engine, Roman subs, Veo), Laksh voice + rise music",
-      "posted": "2026-12-14",
-      "ig_media_id": "18133768990858827",
-      "yt_video_id": "E4GymhGBrm0"
-    },
-    {
-      "id": "L002",
-      "slug": "jeff-bezos",
-      "person": "Jeff Bezos",
-      "status": "posted",
-      "duration": 85.9,
-      "posted": "2026-12-15",
-      "ig_media_id": "18092752526298315",
-      "yt_video_id": "_qru67q6CCc"
-    },
-    {
-      "id": "L003",
-      "slug": "brian-lara",
-      "person": "Brian Lara",
-      "status": "rendered",
-      "duration": 86.0,
-      "script": "auto/legends/L003-brian-lara.json",
-      "file": "legends/L003-brian-lara.mp4"
-    },
-    {
-      "id": "L004",
-      "slug": "colonel-sanders",
-      "person": "Colonel Harland Sanders (KFC founder)",
-      "status": "todo"
-    },
-    {
-      "id": "L005",
-      "slug": "mark-zuckerberg",
-      "person": "Mark Zuckerberg (Facebook, Instagram)",
-      "status": "todo"
-    },
-    {
-      "id": "L006",
-      "slug": "ray-kroc",
-      "person": "Ray Kroc (McDonald's)",
-      "status": "todo"
-    },
-    {
-      "id": "L007",
-      "slug": "stephen-hawking",
-      "person": "Stephen Hawking",
-      "status": "todo"
-    }
-  ],
-  "more_people": [
-    "Thomas Edison",
-    "Walt Disney",
-    "Steve Jobs",
-    "Jack Ma",
-    "Abdul Sattar Edhi",
-    "Abdul Kalam",
-    "J.K. Rowling",
-    "Henry Ford",
-    "Michael Jordan",
-    "Albert Einstein",
-    "Soichiro Honda",
-    "Cristiano Ronaldo",
-    "Arfa Karim",
-    "Imran Khan (cricket career only)"
-  ]
+ "note": "Kamyabi ki Kahaniyan: daily 9 AM PKT on Afroz Merchant personal accounts (IG afrozmerchant 17841402361889169, YouTube 172109). Replaces the own-photo motivation series since 2026-12-13 (user's choice). Episodes in auto/legends/<id>-<slug>.json, videos in legends/<id>-<slug>.mp4. status: todo -> rendered -> posted. Order: user's list first, then other famous people who failed before they succeeded.",
+ "episodes": [
+  {
+   "id": "L001",
+   "slug": "elon-musk",
+   "person": "Elon Musk",
+   "status": "posted",
+   "duration": 77.1,
+   "note": "re-rendered 2026-12-13 evening in the cinematic style (cinema_engine, Roman subs, Veo), Laksh voice + rise music",
+   "posted": "2026-12-14",
+   "ig_media_id": "18133768990858827",
+   "yt_video_id": "E4GymhGBrm0"
+  },
+  {
+   "id": "L002",
+   "slug": "jeff-bezos",
+   "person": "Jeff Bezos",
+   "status": "posted",
+   "duration": 85.9,
+   "posted": "2026-12-15",
+   "ig_media_id": "18092752526298315",
+   "yt_video_id": "_qru67q6CCc"
+  },
+  {
+   "id": "L003",
+   "slug": "brian-lara",
+   "person": "Brian Lara",
+   "status": "posted",
+   "duration": 86.0,
+   "script": "auto/legends/L003-brian-lara.json",
+   "file": "legends/L003-brian-lara.mp4",
+   "posted": "2026-12-16",
+   "ig_media_id": "17929181547453937",
+   "yt_video_id": "lzrT36_ZuMQ"
+  },
+  {
+   "id": "L004",
+   "slug": "colonel-sanders",
+   "person": "Colonel Harland Sanders (KFC founder)",
+   "status": "todo"
+  },
+  {
+   "id": "L005",
+   "slug": "mark-zuckerberg",
+   "person": "Mark Zuckerberg (Facebook, Instagram)",
+   "status": "todo"
+  },
+  {
+   "id": "L006",
+   "slug": "ray-kroc",
+   "person": "Ray Kroc (McDonald's)",
+   "status": "todo"
+  },
+  {
+   "id": "L007",
+   "slug": "stephen-hawking",
+   "person": "Stephen Hawking",
+   "status": "todo"
+  }
+ ],
+ "more_people": [
+  "Thomas Edison",
+  "Walt Disney",
+  "Steve Jobs",
+  "Jack Ma",
+  "Abdul Sattar Edhi",
+  "Abdul Kalam",
+  "J.K. Rowling",
+  "Henry Ford",
+  "Michael Jordan",
+  "Albert Einstein",
+  "Soichiro Honda",
+  "Cristiano Ronaldo",
+  "Arfa Karim",
+  "Imran Khan (cricket career only)"
+ ]
 }
