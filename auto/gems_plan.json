@@ -1,0 +1,89 @@
+{
+  "note": "Mushtari Gems daily 'Aaj ka Pathar' reel, Instagram @mushtarigems (17841415252777362) only. See GEMS_AUTOMATION.md. status: todo -> rendered -> posted.",
+  "episodes": [
+    {
+      "id": "G001",
+      "slug": "aqeeq",
+      "stone": "Aqeeq (Agate / Carnelian)",
+      "status": "rendered",
+      "file": "gems/G001-aqeeq.mp4",
+      "script": "auto/gems/G001-aqeeq.json",
+      "story_image": "gems/G001-story.jpg",
+      "duration": 84.7
+    },
+    {
+      "id": "G002",
+      "slug": "yaqoot",
+      "stone": "Yaqoot (Ruby)",
+      "note": "Quran 55:58 mentions yaqoot",
+      "status": "todo"
+    },
+    {
+      "id": "G003",
+      "slug": "moti",
+      "stone": "Moti / Lu'lu' (Pearl)",
+      "note": "Quran 55:22, 52:24, 56:23, 76:19",
+      "status": "todo"
+    },
+    {
+      "id": "G004",
+      "slug": "marjan",
+      "stone": "Marjan / Moonga (Coral)",
+      "note": "Quran 55:22, 55:58",
+      "status": "todo"
+    },
+    {
+      "id": "G005",
+      "slug": "feroza",
+      "stone": "Feroza (Turquoise)",
+      "status": "todo"
+    },
+    {
+      "id": "G006",
+      "slug": "zamurrad",
+      "stone": "Zamurrad (Emerald), incl. Swat emerald",
+      "status": "todo"
+    },
+    {
+      "id": "G007",
+      "slug": "neelam",
+      "stone": "Neelam (Blue Sapphire)",
+      "status": "todo"
+    },
+    {
+      "id": "G008",
+      "slug": "pukhraj",
+      "stone": "Pukhraj (Yellow Sapphire / Topaz)",
+      "status": "todo"
+    },
+    {
+      "id": "G009",
+      "slug": "heera",
+      "stone": "Heera (Diamond)",
+      "status": "todo"
+    },
+    {
+      "id": "G010",
+      "slug": "durr-e-najaf",
+      "stone": "Durr-e-Najaf (Clear Quartz)",
+      "status": "todo"
+    }
+  ],
+  "ideas": [
+    "Lahsunia (Cat's Eye)",
+    "Jaz' (Onyx)",
+    "Yashm (Jade)",
+    "Lajward (Lapis Lazuli)",
+    "Kahruba (Amber)",
+    "Amethyst",
+    "Garnet",
+    "Peridot",
+    "Opal",
+    "Aquamarine",
+    "Citrine",
+    "Spinel",
+    "Tourmaline",
+    "Shah Maqsood",
+    "Hadeed-e-Cheeni (Hematite)"
+  ]
+}

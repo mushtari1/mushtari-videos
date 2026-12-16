@@ -238,8 +238,12 @@ def fit_voices(files, max_total, gap=0.0, extra=0.0):
 
 def voice(text, out, vname, speed=1.0, stability=0.45, style=0.35):
     """ElevenLabs Urdu voice (real human-like); edge-tts only if ElevenLabs fails."""
-    if os.path.exists(out): return
     vid = VOICES.get(vname, vname)
+    key = f"{vid}|{speed}|{text}"; kf = out + ".key"  # a cached line is reused only for the same voice, speed and text
+    if os.path.exists(out) and (not os.path.exists(kf) or open(kf, encoding="utf-8").read() == key): return
+    for old in (out, out[:-4] + ".fit.mp3"):
+        if os.path.exists(old): os.remove(old)
+    open(kf, "w", encoding="utf-8").write(key)
     s, b = xi("POST", f"/v1/text-to-speech/{vid}?output_format=mp3_44100_128", {"text": text, "model_id": "eleven_multilingual_v2",
               "voice_settings": {"stability": stability, "similarity_boost": 0.8, "style": style, "speed": speed}})
     if s == 200: open(out, "wb").write(b); return

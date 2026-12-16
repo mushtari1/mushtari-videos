@@ -1,0 +1,53 @@
+# Mushtari Gems — daily "Aaj ka Pathar" reel (Instagram @mushtarigems)
+
+**Reuse first + daily budget: read `REUSE_AND_BUDGET.md` before rendering.** Reply/notify in **Roman Urdu**.
+
+User's request (2026-12-17): every day ONE reel about ONE gemstone: where it comes from, its Islamic mention (only
+what is authentic), and at the end a ring design. NO prices. Post to Instagram **@mushtarigems** (Windsor instagram
+**17841415252777362**) ONLY. (YouTube/TikTok for Gems are not connected: the Windsor Basic plan is full. Never post this
+to Neki, Wafa, Trader, Cartoons or the personal accounts.)
+
+## Hard rules (truth first)
+- **Islamic part only from the Quran, Sahih Bukhari / Sahih Muslim and well-known commentaries (Nawawi, Ibn Hajar).**
+  Download and READ every hadith you cite (`https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/eng-bukhari.min.json`,
+  `eng-muslim`, `ara-muslim`; search the text, note the number). Quran mentions: e.g. yaqoot and marjan (Ar-Rahman 55:58),
+  lu'lu' and marjan (55:22), lu'lu' (52:24, 56:23, 76:19). Quote ayat only by reference + short Urdu meaning.
+- **If a stone has no authentic Islamic mention, SAY SO plainly** ("is pathar ke baare mein koi sahih riwayat nahi milti")
+  and talk only about its history and beauty. Popular sayings about a stone's powers (luck, rizq, healing, ghurbat door)
+  are named only to say they are not authentic, with the source of that grading (Ibn al-Jawzi al-Mawdu'at, Albani
+  al-Silsila al-Da'ifa, dorar.net) — never present them as true. No promises that a stone changes fate, health or money.
+- "Who wore it in Islam": only the Prophet's (SAW) ring facts from Sahih hadith (silver ring, Habashi stone: Muslim 2094;
+  stone of silver: Bukhari 5870; gold rings forbidden for men: Bukhari 5863/5864). Never invent stories about Sahaba or
+  imams wearing stones. NEVER depict the Prophet (SAW), Sahaba, angels or the Prophet's family; no "his ring" picture —
+  show closed books, lamps, landscapes, the stone itself.
+- Geology/origin facts from 2+ reliable web sources, listed in `"sources"`.
+- No prices. Ring design at the end is an ORIGINAL design (no brand look-alikes).
+
+## 1. Pick
+`auto/gems_plan.json`: if an episode is `rendered`, post it. Else take the FIRST `todo`. Keep 5+ `todo`; add stones from
+the list in the plan's `ideas` when running low.
+
+## 2. Write → `auto/gems/<id>-<slug>.json`
+Copy the format of `auto/gems/G001-aqeeq.json` exactly (look, handle @mushtarigems, voice **Laksh `X0Kc6dUd5Kws5uwEyOnL`**
+(the Afroz Merchant voice, user's choice 2026-12-17), music "calm" 0.18, `series` "آج کا پتھر", `part` "پتھر نمبر <n>"
+in Urdu digits, `subs` true with roman + hl). 10 scenes + outro, 60-85 s:
+hook (the surprising truth) → names (Urdu/English/Arabic) → how it forms → where mined → Islamic mention (or "no sahih
+riwayat") → a popular saying and its real status (if any) → how to tell real from fake → **ring design** (last scene,
+`veo` slow turn: silver for men, a fitting design) → outro "ایسی انگوٹھی یا اصلی پتھر کے لیے واٹس ایپ کریں۔ follow کریں، روز ایک نیا پتھر۔"
+with `big1` "آج کا پتھر", `big2` = stone name, `line` "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶". Pictures: stones, mines, landscapes,
+jeweller's tools; no faces, no text, no logos. `reuse_img` where a saved picture fits (`python3 auto/library.py img agate`).
+
+## 3. Render
+`cd auto && nohup python3 cinema_engine.py gems/<id>-<slug>.json ../gems/<id>-<slug>.mp4 > <log> &` and wait until the log
+shows `OK` (do not end the turn while it runs). `LENGTH OK` must show. If "voice failed", stop. Look at 8-10 frames.
+Story JPEG: `ffmpeg -ss 2 -i gems/<id>-<slug>.mp4 -frames:v 1 -q:v 3 gems/<id>-story.jpg`. Commit + push.
+
+## 4. Post (Windsor)
+Check `get_action_history` (instagram, account 17841415252777362) so nothing is posted twice.
+URL `https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/gems/<id>-<slug>.mp4`.
+`instagram_create_video_post` (REELS, share_to_feed true). Caption (Roman Urdu + a little Urdu): hook line, 3-4 short
+facts, the Islamic point with its reference (e.g. "Sahih Muslim 2094"), "Asli pathar / anguthi ke liye WhatsApp
+0325-1556666", "Apna pathar janiye: mushtarigemjewller.com", "Follow @mushtarigems — roz ek naya pathar", 6-8 hashtags
+(#gemstones #<stone> #aqeeq-style tag #mushtarigems #pakistan #jewellery #rings #islamicknowledge). Then a first comment
+(a question: "Aap kaun sa pathar pehnte hain?"). Story with the story JPEG (`create_story`).
+Set the episode `posted` (date, ig_media_id), commit, push. Notify the user (Roman Urdu, 2-3 lines).
