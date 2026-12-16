@@ -1,0 +1,17 @@
+{
+  "note": "Mushtari Cartoons (YouTube 214801, @MUSHTARICARTOONS): 1-minute Islamic cartoon for kids, original scripts only (never copy other channels). Invented characters Ali (7-year-old boy) and Dada Abbu. Never depict prophets, Sahaba, angels; no invented hadith. Engine: kahani_engine.py, files auto/cartoons/<id>-<slug>.json -> cartoons/<id>-<slug>.mp4. YouTube made_for_kids TRUE. status: todo -> rendered -> posted.",
+  "episodes": [
+    {"id": "C001", "slug": "wuzu", "topic": "Wuzu ka tareeqa", "status": "rendered"},
+    {"id": "C002", "slug": "namaz-1", "topic": "Namaz part 1: niyyat, takbeer, qiyam, Sana, Surah Fatiha", "status": "todo"},
+    {"id": "C003", "slug": "namaz-2", "topic": "Namaz part 2: ruku, qauma, sajda, jalsa", "status": "todo"},
+    {"id": "C004", "slug": "namaz-3", "topic": "Namaz part 3: qaada, tashahhud, durood, salaam", "status": "todo"},
+    {"id": "C005", "slug": "paanch-namazein", "topic": "Paanch namazon ke naam aur waqt", "status": "todo"},
+    {"id": "C006", "slug": "kalma", "topic": "Pehla kalma aur us ka matlab", "status": "todo"},
+    {"id": "C007", "slug": "bismillah", "topic": "Har kaam Bismillah se shuru karna", "status": "todo"},
+    {"id": "C008", "slug": "khane-ki-dua", "topic": "Khane se pehle aur baad ki dua, seedhe haath se khana", "status": "todo"},
+    {"id": "C009", "slug": "sone-ki-dua", "topic": "Sone aur jaagne ki dua", "status": "todo"},
+    {"id": "C010", "slug": "salaam", "topic": "Salaam karna aur jawab dena", "status": "todo"},
+    {"id": "C011", "slug": "sach-bolna", "topic": "Hamesha sach bolna", "status": "todo"},
+    {"id": "C012", "slug": "maa-baap", "topic": "Maa baap ki izzat aur khidmat", "status": "todo"}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "C001", "slug": "wuzu",
+ "handle": "@MUSHTARICARTOONS", "brand": "مشتری کارٹونز", "follow": "Subscribe karein",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL", "music": "calm", "music_volume": 0.3,
+ "ref": "Islami Seekh • Part 1 • Wuzu",
+ "title": ["WUZU ka sahi TAREEQA", "Ali ke saath seekhein"],
+ "yt_title": "Wuzu Ka Sahi Tareeqa | Bachon Ke Liye Islamic Cartoon | Part 1",
+ "setting": "a clean, bright modern Pakistani family home, cute colourful 3D cartoon style for children, soft warm light",
+ "characters": {
+  "ali": "a cheerful 7-year-old Pakistani boy, invented cartoon character, round face, big brown eyes, short neat black hair, small white prayer cap, light-blue kurta shalwar, rolled-up sleeves",
+  "dada": "a kind smiling grandfather, invented cartoon character, about 70, neat short white beard, round glasses, white prayer cap, cream kurta and brown waistcoat"
+ },
+ "scenes": [
+  {"text": "السلام علیکم بچو! آج ہم علی کے ساتھ وضو کرنا سیکھیں گے۔", "roman": "Assalam-o-Alaikum bachon! Aaj hum Ali ke saath wuzu karna seekhenge.", "hl": ["wuzu"], "img": "Ali waving happily at the viewer next to a clean white wash basin with a shiny tap at home, Dada smiling beside him.", "chars": ["ali", "dada"]},
+  {"text": "دادا ابو بولے: نماز سے پہلے وضو ضروری ہے، بیٹا۔", "roman": "Dada Abbu bole: Namaz se pehle wuzu zaroori hai, beta.", "hl": ["namaz", "zaroori"], "img": "Dada gently explaining to Ali, one finger raised kindly, both standing by the wash area, warm morning light.", "chars": ["dada", "ali"]},
+  {"text": "سب سے پہلے دل میں وضو کی نیت کرو، اور بسم اللہ پڑھو۔", "roman": "Sab se pehle dil mein wuzu ki niyyat karo, aur Bismillah parho.", "hl": ["niyyat", "bismillah"], "img": "Ali with eyes softly closed and a peaceful smile, hand on his chest, standing at the wash basin.", "chars": ["ali"]},
+  {"text": "ایک: دونوں ہاتھ کلائی تک تین بار دھوؤ۔", "roman": "Ek: dono haath kalaai tak teen baar dho'o.", "hl": ["haath", "teen"], "img": "Close-up of Ali's small hands washing under clear running water from the tap up to the wrists, sparkling droplets.", "chars": ["ali"], "sfx": "water running from a tap, gentle splashing"},
+  {"text": "دو: تین بار کُلی کرو۔", "roman": "Do: teen baar kulli karo.", "hl": ["kulli"], "img": "Ali rinsing his mouth with water from his cupped right hand at the basin, cheeks puffed, cute expression.", "chars": ["ali"]},
+  {"text": "تین: تین بار ناک میں پانی ڈالو اور صاف کرو۔", "roman": "Teen: teen baar naak mein paani daalo aur saaf karo.", "hl": ["naak"], "img": "Ali gently bringing a little water to his nose with his right hand at the basin, Dada watching approvingly behind him.", "chars": ["ali", "dada"]},
+  {"text": "چار: پورا چہرہ تین بار دھوؤ، ماتھے سے ٹھوڑی تک، ایک کان سے دوسرے کان تک۔", "roman": "Chaar: poora chehra teen baar dho'o, maathe se thodi tak, ek kaan se doosre kaan tak.", "hl": ["chehra"], "img": "Ali washing his whole face with both hands full of water, water drops sparkling, eyes closed happily.", "chars": ["ali"], "sfx": "soft water splash"},
+  {"text": "پانچ: پہلے دایاں بازو کہنی تک تین بار، پھر بایاں بازو۔", "roman": "Paanch: pehle daayan baazu kohni tak teen baar, phir baayan baazu.", "hl": ["daayan", "kohni"], "img": "Ali washing his right arm up to the elbow under the tap, sleeves rolled up, focused cute face.", "chars": ["ali"]},
+  {"text": "چھ: گیلے ہاتھوں سے سر کا مسح کرو، اور کانوں کا بھی۔", "roman": "Chhe: geele haathon se sar ka masah karo, aur kaanon ka bhi.", "hl": ["masah"], "img": "Ali gently wiping over his head with wet hands from front to back, his prayer cap placed on the counter beside him.", "chars": ["ali"]},
+  {"text": "سات: پہلے دایاں پاؤں ٹخنوں تک تین بار دھوؤ، پھر بایاں۔", "roman": "Saat: pehle daayan paaon takhnon tak teen baar dho'o, phir baayan.", "hl": ["paaon", "takhnon"], "img": "Ali sitting on a small low stool washing his right foot up to the ankle with a small water jug (lota), tiled floor, cheerful.", "chars": ["ali"], "sfx": "water pouring from a small jug"},
+  {"text": "یاد رکھو: پانی ضائع نہیں کرنا، اور ہر کام دائیں طرف سے شروع کرنا۔", "roman": "Yaad rakho: paani zaaya nahi karna, aur har kaam daayen taraf se shuru karna.", "hl": ["paani", "daayen"], "img": "Ali turning off the tap firmly with a proud smile, a tiny saved water drop sparkling, Dada giving a thumbs up.", "chars": ["ali", "dada"]},
+  {"text": "شاباش علی! تمہارا وضو مکمل ہو گیا۔ اب تم نماز کے لیے تیار ہو۔", "roman": "Shabaash Ali! Tumhara wuzu mukammal ho gaya. Ab tum namaz ke liye tayyar ho.", "hl": ["shabaash", "mukammal"], "img": "Dada happily patting Ali's shoulder, Ali smiling proudly with his face fresh and clean, cap back on, a rolled prayer mat nearby.", "chars": ["dada", "ali"]},
+  {"text": "اگلی ویڈیو میں ہم علی کے ساتھ نماز پڑھنا سیکھیں گے، ان شاء اللہ!", "roman": "Agli video mein hum Ali ke saath namaz parhna seekhenge, InshaAllah!", "hl": ["namaz", "inshaallah"], "img": "Ali and Dada walking happily together towards a prayer mat laid in a bright clean room, soft golden light.", "chars": ["ali", "dada"]}
+ ],
+ "outro": {"text": "ایسی اور پیاری ویڈیوز کے لیے، مشتری کارٹونز کو سبسکرائب کریں۔", "roman": "Aisi aur pyaari videos ke liye, Mushtari Cartoons ko subscribe karein."}
+}

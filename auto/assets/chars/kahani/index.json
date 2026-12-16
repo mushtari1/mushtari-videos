@@ -46,5 +46,17 @@
   "img": "man.jpg",
   "first_story": "L001",
   "setting": "international settings (South Africa in the 1970s-80s, North America in the 1990s-2000s, a remote tropical island rocket launch site)"
+ },
+ "ali": {
+  "desc": "a cheerful 7-year-old Pakistani boy, invented cartoon character, round face, big brown eyes, short neat black hair, small white prayer cap, light-blue kurta shalwar, rolled-up sleeves",
+  "img": "ali.jpg",
+  "first_story": "C001",
+  "setting": "a clean, bright modern Pakistani family home, cute colourful 3D cartoon style for children, soft warm light"
+ },
+ "dada": {
+  "desc": "a kind smiling grandfather, invented cartoon character, about 70, neat short white beard, round glasses, white prayer cap, cream kurta and brown waistcoat",
+  "img": "dada.jpg",
+  "first_story": "C001",
+  "setting": "a clean, bright modern Pakistani family home, cute colourful 3D cartoon style for children, soft warm light"
  }
 }
