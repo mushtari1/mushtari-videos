@@ -34,3 +34,4 @@ trig_01B9o7JZdMrVWeM8KNCrJ9oF (Seerat 11:07 PM), trig_01MviQK7Tjj1HWohubFLYdE3 (
 ## 2026-12-17: Afroz Merchant daily viral reel
 New brand slot (user's request): render 8:07 PM PKT (fires into the main session), post 9:13 PM PKT (fresh session
 with Windsor). Guide: `VIRAL_AUTOMATION.md`, plan: `auto/viral_plan.json`.
+Tasks: trig_01DKd7yW6yuMA392NxXq3P9f (render), trig_014X42wsPE4tmc6wKxcojXcg (post; the user must add the Windsor connector to it in the app).
