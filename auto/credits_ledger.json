@@ -7,11 +7,13 @@
  },
  "2026-12-17": {
   "calls": {
-   "/v1/flows/video": 12120,
-   "/v1/sound-generation": 631,
+   "/v1/flows/video": 21816,
+   "/v1/sound-generation": 727,
+   "/v1/text-to-speech/30BSyZ9kSGxecNne9QsQ": 132,
    "/v1/text-to-speech/GnmcdQ5D9NktfEwK2h3j": 48,
+   "/v1/text-to-speech/INa5hehWF8ebPxi8m0bj": 57,
    "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 363
   },
-  "spent": 13162
+  "spent": 23143
  }
 }

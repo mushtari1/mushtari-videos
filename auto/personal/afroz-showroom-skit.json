@@ -1,0 +1,149 @@
+{
+ "id": "afroz-showroom-skit",
+ "handle": "@afrozmerchant",
+ "voice": "30BSyZ9kSGxecNne9QsQ",
+ "voice_speed": 1.0,
+ "music": "mass",
+ "music_volume": 0.22,
+ "sfx_volume": 0.3,
+ "length": [
+  30,
+  60
+ ],
+ "title": "",
+ "subs": true,
+ "engine": "cinema_engine",
+ "note": "User's request 2026-12-17: his own version of a showroom 'cash buyer' skit he sent; ORIGINAL dialogue and scenes (the reference recording and lines are not used), his own photo as face reference, invented salesman, no logos, no alcohol. Voices (user asked for the same kind of voice as the reference): English with a Gulf Arab accent, ElevenLabs library voices Adil (boss) and Majed (salesman).",
+ "look": "Photorealistic cinematic film still, vertical 9:16, luxury car showroom at night, cool white LED ceiling light lines, glossy marble floor reflections, high contrast, rich blacks, sharp detail, shot on a cinema camera.",
+ "characters": {
+  "afroz": "file:assets/chars/afroz-me-cf79a5.png",
+  "salesman": "a fictional Gulf car salesman about 35 years old, neat short black hair, trimmed dark beard, friendly eager face, fitted navy-blue suit with white shirt and dark tie, no badges or logos (an invented character, not resembling any real person)"
+ },
+ "scenes": [
+  {
+   "text": "",
+   "dur": 3.4,
+   "img": "Night outside the glass entrance of a huge modern luxury car showroom, two staff men in white shirts carrying a wooden pallet stacked with bundles of cash notes toward the open glass doors, bright showroom light spilling onto the dark pavement. No logos, no readable currency text, no text anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "night city ambience, footsteps on pavement"
+  },
+  {
+   "text": "Where is the salesman? Bring me one tea, habibi.",
+   "roman": "Where is the salesman? Bring me one tea, habibi.",
+   "hl": [
+    "tea",
+    "habibi"
+   ],
+   "img": "Full-body shot of the man from the reference photo (same face, beard, black studded bandana, black sunglasses, silver chain) in a sharp all-black suit with a black shirt, walking confidently into the luxury car showroom between rows of shiny supercars, white LED light lines on the black ceiling. No logos, no brand badges, no text anywhere.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "The man walks confidently toward the camera through the showroom, looking around, his jacket moves slightly, the ceiling light lines reflect on the glossy floor and the car bodies.",
+   "sfx": "footsteps on a marble floor in a big hall"
+  },
+  {
+   "text": "Yes sir! Welcome, welcome!",
+   "roman": "Yes sir! Welcome, welcome!",
+   "hl": [
+    "welcome"
+   ],
+   "img": "The salesman in a navy suit hurrying toward the camera across the glossy showroom floor with an eager smile, one hand raised in greeting, supercars and white light lines behind him. No logos, no text anywhere.",
+   "chars": [
+    "salesman"
+   ],
+   "move": "in",
+   "voice": "INa5hehWF8ebPxi8m0bj"
+  },
+  {
+   "text": "Which one is the most expensive car here?",
+   "roman": "Which one is the most expensive car here?",
+   "hl": [
+    "most expensive"
+   ],
+   "img": "Medium shot of the man from the reference photo in his black suit and sunglasses, hands in his pockets, looking around the showroom with a bored confident face, the salesman standing respectfully beside him, cars gleaming behind. No logos, no text anywhere.",
+   "chars": [
+    "afroz",
+    "salesman"
+   ],
+   "move": "in"
+  },
+  {
+   "text": "This one, sir. Very expensive. Only for VIP.",
+   "roman": "This one, sir. Very expensive. Only for VIP.",
+   "hl": [
+    "VIP"
+   ],
+   "img": "Low wide shot of a gleaming red supercar on the glossy showroom floor, dramatic white light lines reflecting on its curves, the salesman standing beside it presenting it with an open hand. No logos, no brand badges, no number plates, no text anywhere.",
+   "chars": [
+    "salesman"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "a deep powerful sports car engine revving once",
+   "voice": "INa5hehWF8ebPxi8m0bj"
+  },
+  {
+   "text": "Okay. This one, that one, and the red one also. Pack it.",
+   "roman": "Okay. This one, that one, and the red one also. Pack it.",
+   "hl": [
+    "pack it"
+   ],
+   "img": "The man from the reference photo in his black suit and sunglasses pointing casually at several luxury cars one after another across the showroom, the salesman behind him with his mouth open in shock. No logos, no brand badges, no text anywhere.",
+   "chars": [
+    "afroz",
+    "salesman"
+   ],
+   "veo": "The man casually points at one car, then another, then a third, while the salesman behind him slowly opens his mouth in shock.",
+   "sfx": "a whoosh, then a cash register ka-ching"
+  },
+  {
+   "text": "Don't worry. Cash is coming.",
+   "roman": "Don't worry. Cash is coming.",
+   "hl": [
+    "cash"
+   ],
+   "img": "Two staff men in plain black suits pushing a low wheeled trolley stacked high with bundles of cash notes across the glossy showroom floor toward the camera, the man from the reference photo walking beside it in his black suit. No logos, no readable currency text, no text anywhere.",
+   "chars": [
+    "afroz"
+   ],
+   "move": "in",
+   "sfx": "trolley wheels rolling on a marble floor"
+  },
+  {
+   "text": "Sir... you want a test drive?",
+   "roman": "Sir... you want a test drive?",
+   "hl": [
+    "test drive"
+   ],
+   "img": "Close-up of the salesman's surprised face with wide eyes and raised eyebrows, holding up a black car key toward the camera, showroom lights blurred behind him. No logos, no text anywhere.",
+   "chars": [
+    "salesman"
+   ],
+   "move": "in",
+   "voice": "INa5hehWF8ebPxi8m0bj"
+  },
+  {
+   "text": "Test drive? Habibi, I came to test the showroom. How much for the whole showroom?",
+   "roman": "Test drive? Habibi, I came to test the showroom. How much for the whole showroom?",
+   "hl": [
+    "whole showroom"
+   ],
+   "img": "The man from the reference photo in his black suit and sunglasses standing in the middle of the huge showroom with both arms spread wide as if claiming the whole place, a cool smile, the salesman behind him frozen in shock, rows of luxury cars and white light lines all around. No logos, no brand badges, no text anywhere.",
+   "chars": [
+    "afroz",
+    "salesman"
+   ],
+   "veo": "The man slowly spreads both arms wide and looks around the whole showroom with a cool smile, while the salesman behind him freezes in shock.",
+   "sfx": "a single deep cinematic boom then silence"
+  }
+ ],
+ "outro": {
+  "text": "",
+  "dur": 3.4,
+  "big1": "افروز مرچنٹ",
+  "big2": "مرچنٹ فیملی",
+  "line": "خواب بڑے رکھو",
+  "img_from_scene": 8
+ }
+}

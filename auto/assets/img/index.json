@@ -400,12 +400,30 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-close-up-of-the-salesman-s-surprised-fac-463d2e.jpg": {
+  "chars": [
+   "salesman"
+  ],
+  "desc": "Close-up of the salesman's surprised face with wide eyes and raised eyebrows, holding up a black car key toward the camera, showroom lights blurred behind him. No logos, no text anywhere.",
+  "from": "afroz-showroom-skit/i7",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-full-body-shot-of-the-man-from-504891.jpg": {
   "chars": [
    "afroz"
   ],
   "desc": "Full-body shot of the man from the reference photo (same face, beard, black studded bandana, black sunglasses, silver chain) in an all-black shirt and black trousers, walking confidently through the open glass doors into a huge modern luxury car showroom at night, white LED light lines on the black ceiling, glossy white floor, rows of shiny supercars on both sides. No logos, no brand badges, no text anywhere.",
   "from": "afroz-boss-entry/i0",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-full-body-shot-of-the-man-from-a0b703.jpg": {
+  "chars": [
+   "afroz"
+  ],
+  "desc": "Full-body shot of the man from the reference photo (same face, beard, black studded bandana, black sunglasses, silver chain) in a sharp all-black suit with a black shirt, walking confidently into the luxury car showroom between rows of shiny supercars, white LED light lines on the black ceiling. No logos, no brand badges, no text anywhere.",
+  "from": "afroz-showroom-skit/i1",
   "group": "neki",
   "shadow": false
  },
@@ -425,6 +443,15 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-low-wide-shot-of-a-gleaming-3deeab.jpg": {
+  "chars": [
+   "salesman"
+  ],
+  "desc": "Low wide shot of a gleaming red supercar on the glossy showroom floor, dramatic white light lines reflecting on its curves, the salesman standing beside it presenting it with an open hand. No logos, no brand badges, no number plates, no text anywhere.",
+  "from": "afroz-showroom-skit/i4",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-low-wide-shot-of-a-row-ce2742.jpg": {
   "chars": [],
   "desc": "Low wide shot of a row of gleaming black and red supercars in a luxury showroom at night, white LED light lines reflecting on their glossy curves, polished marble floor. No people. No logos, no brand badges, no number plates, no text anywhere.",
@@ -441,10 +468,47 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-medium-shot-of-the-man-from-526055.jpg": {
+  "chars": [
+   "afroz",
+   "salesman"
+  ],
+  "desc": "Medium shot of the man from the reference photo in his black suit and sunglasses, hands in his pockets, looking around the showroom with a bored confident face, the salesman standing respectfully beside him, cars gleaming behind. No logos, no text anywhere.",
+  "from": "afroz-showroom-skit/i3",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-night-outside-the-glass-entrance-of-2d959d.jpg": {
+  "chars": [],
+  "desc": "Night outside the glass entrance of a huge modern luxury car showroom, two staff men in white shirts carrying a wooden pallet stacked with bundles of cash notes toward the open glass doors, bright showroom light spilling onto the dark pavement. No logos, no readable currency text, no text anywhere.",
+  "from": "afroz-showroom-skit/i0",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-old-handwritten-manuscripts-and-closed-l-634db1.jpg": {
   "chars": [],
   "desc": "Old handwritten manuscripts and closed leather-bound books stacked on a low wooden desk beside a brass oil lamp in an ancient madrasa room with arched windows, warm light and floating dust, no readable writing. No people.",
   "from": "urs-gharib-nawaz-1448/i3",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-the-man-from-the-reference-photo-1b3070.jpg": {
+  "chars": [
+   "afroz",
+   "salesman"
+  ],
+  "desc": "The man from the reference photo in his black suit and sunglasses pointing casually at several luxury cars one after another across the showroom, the salesman behind him with his mouth open in shock. No logos, no brand badges, no text anywhere.",
+  "from": "afroz-showroom-skit/i5",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-the-man-from-the-reference-photo-cef462.jpg": {
+  "chars": [
+   "afroz",
+   "salesman"
+  ],
+  "desc": "The man from the reference photo in his black suit and sunglasses standing in the middle of the huge showroom with both arms spread wide as if claiming the whole place, a cool smile, the salesman behind him frozen in shock, rows of luxury cars and white light lines all around. No logos, no brand badges, no text anywhere.",
+  "from": "afroz-showroom-skit/i8",
   "group": "neki",
   "shadow": false
  },
@@ -457,10 +521,28 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-the-salesman-in-a-navy-suit-6b9169.jpg": {
+  "chars": [
+   "salesman"
+  ],
+  "desc": "The salesman in a navy suit hurrying toward the camera across the glossy showroom floor with an eager smile, one hand raised in greeting, supercars and white light lines behind him. No logos, no text anywhere.",
+  "from": "afroz-showroom-skit/i2",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-the-white-marble-shrine-dome-with-2b13a9.jpg": {
   "chars": [],
   "desc": "The white marble shrine dome with its golden top seen at dawn above the old city rooftops of Ajmer, the Aravalli hills behind in soft mist, pigeons flying, calm and timeless. People only as tiny distant dots.",
   "from": "urs-gharib-nawaz-1448/i7",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-two-staff-men-in-plain-black-1213a2.jpg": {
+  "chars": [
+   "afroz"
+  ],
+  "desc": "Two staff men in plain black suits pushing a low wheeled trolley stacked high with bundles of cash notes across the glossy showroom floor toward the camera, the man from the reference photo walking beside it in his black suit. No logos, no readable currency text, no text anywhere.",
+  "from": "afroz-showroom-skit/i6",
   "group": "neki",
   "shadow": false
  },
