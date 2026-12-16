@@ -26,7 +26,10 @@
       "id": "L003",
       "slug": "brian-lara",
       "person": "Brian Lara",
-      "status": "todo"
+      "status": "rendered",
+      "duration": 86.0,
+      "script": "auto/legends/L003-brian-lara.json",
+      "file": "legends/L003-brian-lara.mp4"
     },
     {
       "id": "L004",

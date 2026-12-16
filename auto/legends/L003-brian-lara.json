@@ -1,0 +1,143 @@
+{
+ "id": "L003",
+ "slug": "brian-lara",
+ "person": "Brian Lara",
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "rise",
+ "music_volume": 0.2,
+ "sfx_volume": 0.3,
+ "series": "کامیابی کی کہانیاں",
+ "title": "برائن لارا",
+ "subtitle": "",
+ "part": "تیسری کہانی",
+ "subs": true,
+ "engine": "cinema_engine",
+ "yt_title": "Brian Lara Ki Kahani | Nariyal Ki Shaakh Se 400 Not Out Tak | Success Story Urdu #shorts",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Brian_Lara",
+  "https://www.espncricinfo.com/story/brian-lara-154742",
+  "https://www.business-standard.com/amp/article/news-ani/brian-lara-opens-up-about-his-humble-beginning-119031200533_1.html",
+  "https://www.shropshirestar.com/sport/uk-sports/2020/04/18/on-this-day-brian-lara-hits-375-against-england/",
+  "https://www.guinnessworldrecords.com/world-records/most-runs-scored-by-a-player-in-a-first-class-match-male",
+  "https://www.cricket.com.au/news/3264623",
+  "https://www.dawn.com/news/243414"
+ ],
+ "characters": {
+  "l003_boy": "a generic fictional 7-year-old Caribbean boy, short black curly hair, bright determined eyes, faded yellow t-shirt and blue shorts, barefoot (an invented character, not resembling any real person)",
+  "l003_man": "a generic fictional Caribbean cricketer about 25 years old, slim build, short hair, plain white cricket clothes with no badges, plain maroon cap with no logo (an invented character, not resembling any real person)"
+ },
+ "scenes": [
+  {
+   "text": "ہائے Merchant Family! آج کہانی اس شخص کی، جس نے cricket کا سب سے بڑا record ایک بار نہیں، دو بار توڑا۔",
+   "roman": "Hi Merchant Family! Aaj kahani us shakhs ki, jis ne cricket ka sab se bada record ek baar nahi, do baar tora.",
+   "hl": ["record", "do baar"],
+   "img": "A Caribbean cricket ground at golden sunset, empty green outfield, palm trees and hills behind the stands, a single cricket bat leaning against the wickets in the middle, cinematic wide shot. No people. No logos, no brand names, no text anywhere.",
+   "veo": "Slow push-in across the empty green outfield toward the bat leaning on the wickets, palm trees sway, the golden sunset light shifts gently. No people.",
+   "fx": "dust", "sfx": "warm evening breeze in an empty stadium"
+  },
+  {
+   "text": "نام ہے Brian Lara۔ انیس سو انہتر میں Trinidad کے ایک چھوٹے قصبے Santa Cruz میں پیدا ہوئے، گیارہ بہن بھائیوں میں سے ایک۔",
+   "roman": "Naam hai Brian Lara. 1969 mein Trinidad ke ek chhote qasbe Santa Cruz mein paida hue, gyarah behen bhaiyon mein se ek.",
+   "hl": ["trinidad", "gyarah"],
+   "img": "A green hilly Caribbean village valley in Trinidad in the early 1970s, small colourful wooden houses on a slope, banana and coconut trees, morning mist, wide view. No people. No logos, no text anywhere.",
+   "move": "out", "fx": "light", "sfx": "tropical morning birds, distant rooster"
+  },
+  {
+   "text": "بچپن میں نہ اچھا bat تھا نہ ball۔ ناریل کی شاخ سے bat بنتا، اور کنچوں سے ball۔",
+   "roman": "Bachpan mein na achha bat tha na ball. Nariyal ki shaakh se bat banta, aur kanchon se ball.",
+   "hl": ["nariyal", "kanchon"],
+   "img": "The boy playing in a dusty village yard, swinging a rough bat carved from a coconut palm branch at a small glass marble, an old tin can as the wicket, palm trees and wooden houses behind, warm afternoon light. No logos, no text anywhere.",
+   "chars": ["l003_boy"],
+   "move": "in", "fx": "dust", "sfx": "children playing in a yard, a wooden tap sound"
+  },
+  {
+   "text": "چھ سال کی عمر میں والد Bunty اور بہن Agnes انہیں Harvard Coaching Clinic لے گئے، جہاں ہر Sunday مشق ہوتی۔",
+   "roman": "Chhe saal ki umr mein walid Bunty aur behen Agnes unhein Harvard Coaching Clinic le gaye, jahan har Sunday mashq hoti.",
+   "hl": ["sunday", "mashq"],
+   "img": "A small local cricket ground on a sunny Sunday morning in Trinidad, the boy in oversized white clothes holding a proper bat for the first time, other small children practising in the background, a wooden pavilion. No logos, no text anywhere.",
+   "chars": ["l003_boy"],
+   "move": "in", "fx": "light", "sticker": "follow", "sfx": "bat hitting ball, children cheering softly"
+  },
+  {
+   "text": "محنت رنگ لانے لگی۔ مگر بیٹے کو West Indies کے لیے کھیلتا دیکھنے سے پہلے ہی، انیس سو اٹھاسی میں والد دنیا سے چلے گئے۔",
+   "roman": "Mehnat rang laane lagi. Magar bete ko West Indies ke liye khelta dekhne se pehle hi, 1988 mein walid duniya se chale gaye.",
+   "hl": ["walid", "1988"],
+   "img": "The young man sitting alone on an empty wooden bench beside a cricket ground at dusk, head bowed, a plain cap held in his hands, long shadows, sad quiet mood. No logos, no text anywhere.",
+   "chars": ["l003_man"],
+   "move": "in", "fx": "dust", "sfx": "quiet dusk wind, distant crickets"
+  },
+  {
+   "text": "یہ غم ان کی طاقت بن گیا۔ انیس سو نوے میں West Indies کے لیے Test debut ہوا۔",
+   "roman": "Ye gham unki taaqat ban gaya. 1990 mein West Indies ke liye Test debut hua.",
+   "hl": ["taaqat", "debut"],
+   "img": "The young man practising alone in cricket nets under floodlights at night, sweat on his face, a basket of old balls beside him, intense focus. No logos, no text anywhere.",
+   "chars": ["l003_man"],
+   "move": "in", "fx": "embers", "sfx": "bat cracking a ball in the nets at night"
+  },
+  {
+   "text": "پھر آیا April انیس سو چورانوے۔ Antigua میں England کے خلاف، وہ batting کرتے گئے، کرتے گئے۔",
+   "roman": "Phir aaya April 1994. Antigua mein England ke khilaaf, woh batting karte gaye, karte gaye.",
+   "hl": ["1994", "antigua"],
+   "img": "The cricketer seen from behind in the middle of a sunny Caribbean cricket ground, bat raised high after a big shot, the crowd in the small stands blurred, bright blue sky. No logos, no text anywhere.",
+   "chars": ["l003_man"],
+   "veo": "The cricketer, seen from behind, follows through a powerful drive, the bat swings high, the crowd in the stands rises and cheers, camera slowly circles. No logos.",
+   "fx": "light", "sfx": "crowd roaring after a big shot, bat hitting ball"
+  },
+  {
+   "text": "تین سو پچھتر رنز! Sir Garfield Sobers کا چھتیس سال پرانا world record ٹوٹ گیا۔",
+   "roman": "Teen sau pachhattar runs! Sir Garfield Sobers ka chhattis saal purana world record toot gaya.",
+   "hl": ["375", "record"],
+   "img": "A joyful Caribbean crowd in small cricket stands throwing caps in the air and waving plain colourful flags without symbols, confetti in the sunlight, celebration. No logos, no text anywhere.",
+   "move": "out", "fx": "light", "sfx": "huge crowd cheering, steel drums in the distance"
+  },
+  {
+   "text": "صرف سات ہفتے بعد England میں، Warwickshire کے لیے Durham کے خلاف: پانچ سو ایک not out! First-class cricket کا سب سے بڑا score۔",
+   "roman": "Sirf saat hafte baad England mein, Warwickshire ke liye Durham ke khilaaf: paanch sau ek not out! First-class cricket ka sab se bada score.",
+   "hl": ["501", "not out"],
+   "img": "An English county cricket ground on a grey cloudy June day, red brick pavilion, green grass, a lone batsman far away in the middle with his bat raised, small crowd. No logos, no text anywhere.",
+   "chars": ["l003_man"],
+   "move": "in", "fx": "dust", "sfx": "polite English crowd applause, light wind"
+  },
+  {
+   "text": "دس سال بعد Australia کے Matthew Hayden نے تین سو اسی بنا کر Test record چھین لیا۔",
+   "roman": "Das saal baad Australia ke Matthew Hayden ne teen sau assi bana kar Test record chheen liya.",
+   "hl": ["380", "chheen"],
+   "img": "An empty cricket stadium at night, floodlights switching off one by one, a single bat lying on the grass, dramatic shadows, a feeling of loss. No people. No logos, no text anywhere.",
+   "move": "in", "fx": "embers", "sfx": "floodlights clicking off, empty stadium echo"
+  },
+  {
+   "text": "مگر صرف چھ مہینے میں، اسی Antigua کے میدان پر England کے خلاف: چار سو not out! Test میں پہلی بار کسی نے چار سو بنائے۔",
+   "roman": "Magar sirf chhe mahine mein, usi Antigua ke maidan par England ke khilaaf: chaar sau not out! Test mein pehli baar kisi ne chaar sau banaye.",
+   "hl": ["400", "pehli baar"],
+   "img": "The cricketer standing in the middle of a sunny Caribbean cricket ground with both arms and bat raised to the sky in triumph, seen from a low angle from behind, crowd on its feet. No logos, no text anywhere.",
+   "chars": ["l003_man"],
+   "veo": "The cricketer, seen from behind, raises his bat and arms to the sky, the crowd jumps and cheers, the camera rises slowly over the ground. No logos.",
+   "fx": "light", "sfx": "stadium erupting in cheers"
+  },
+  {
+   "text": "دو ہزار سات میں retire ہوئے، تو گیارہ ہزار نو سو تریپن Test runs کے ساتھ دنیا میں سب سے زیادہ Test runs انہی کے تھے۔",
+   "roman": "2007 mein retire hue, to gyarah hazaar nau sau tirepan Test runs ke saath duniya mein sab se zyada Test runs unhi ke the.",
+   "hl": ["11953", "retire"],
+   "img": "A cricket bat and a plain maroon cap resting on a wooden bench in an empty dressing room, warm sunset light through the window, quiet farewell mood. No people. No logos, no text anywhere.",
+   "move": "in", "fx": "dust", "sfx": "quiet room, distant crowd applause fading"
+  },
+  {
+   "text": "Merchant Family، سبق یہ ہے: سامان نہیں، شوق اور محنت چاہیے۔ ناریل کی شاخ سے شروع ہوا سفر world record تک پہنچا۔",
+   "roman": "Merchant Family, sabaq ye hai: samaan nahi, shauq aur mehnat chahiye. Nariyal ki shaakh se shuru hua safar world record tak pahuncha.",
+   "hl": ["shauq", "mehnat"],
+   "img": "The boy standing on a hill at sunrise holding his rough coconut-branch bat, looking at a distant cricket ground below, golden hopeful light. No logos, no text anywhere.",
+   "chars": ["l003_boy"],
+   "move": "in", "fx": "light", "sticker": "like", "sfx": "soft morning birds"
+  }
+ ],
+ "outro": {
+  "text": "comment میں بتائیں، آپ کا شوق کیا ہے جس کے لیے آپ سب کچھ دے سکتے ہیں؟ کل کہانی Colonel Sanders کی۔ اللہ حافظ۔",
+  "roman": "Comment mein batayein, aap ka shauq kya hai jis ke liye aap sab kuch de sakte hain? Kal kahani Colonel Sanders ki. Allah Hafiz.",
+  "hl": ["shauq"],
+  "big1": "کل کی کہانی",
+  "big2": "کرنل سینڈرز",
+  "line": "روز ایک کامیابی کی کہانی",
+  "img_from_scene": 1
+ }
+}
