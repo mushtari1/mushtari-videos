@@ -8,12 +8,17 @@
  "2026-12-17": {
   "calls": {
    "/v1/flows/video": 21816,
+   "/v1/music": 3000,
    "/v1/sound-generation": 727,
    "/v1/text-to-speech/30BSyZ9kSGxecNne9QsQ": 132,
+   "/v1/text-to-speech/3T5Zbv3ekfwIvj6wyRNC": 98,
    "/v1/text-to-speech/GnmcdQ5D9NktfEwK2h3j": 48,
    "/v1/text-to-speech/INa5hehWF8ebPxi8m0bj": 57,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 363
+   "/v1/text-to-speech/Sxk6njaoa7XLsAFT7WcN": 98,
+   "/v1/text-to-speech/WgrpvVuahbAodURRkpQF": 98,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 363,
+   "/v1/text-to-speech/vn4e1QbAEOawHqqSIJvz": 98
   },
-  "spent": 23143
+  "spent": 26535
  }
 }
