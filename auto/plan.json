@@ -114,7 +114,11 @@
       "part": "پارٹ 2",
       "topic": "Chiefs reject him: 'only a man like us', followers are the lowly; Nuh's patient reply",
       "refs": "Hud 11:25-31; Al-Mu'minun 23:23-25",
-      "status": "todo"
+      "status": "rendered",
+      "file": "islamic/007-nuh-2.mp4",
+      "script": "auto/episodes/007-nuh-2.json",
+      "duration": 81.9,
+      "story_image": "islamic/007-story.jpg"
     },
     {
       "id": "008",
