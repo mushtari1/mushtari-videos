@@ -5,11 +5,15 @@
       "id": "G001",
       "slug": "aqeeq",
       "stone": "Aqeeq (Agate / Carnelian)",
-      "status": "rendered",
+      "status": "posted",
       "file": "gems/G001-aqeeq.mp4",
       "script": "auto/gems/G001-aqeeq.json",
       "story_image": "gems/G001-story.jpg",
-      "duration": 84.7
+      "duration": 84.7,
+      "date": "2026-12-17",
+      "ig_media_id": "18093178289322401",
+      "ig_first_comment_id": "17968765665249447",
+      "ig_story_id": "17917714824593331"
     },
     {
       "id": "G002",
