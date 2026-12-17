@@ -8,13 +8,17 @@
       "photo": "branding/assets/perfume/tphit.jpg",
       "site_hook": "TP hit hua? Ye lagao",
       "site_line": "Jeet ka jashn. Jis din target lage, us din ki khushboo.",
-      "status": "rendered",
+      "status": "posted",
       "file": "perfume/P001-tp-hit.mp4",
       "script": "auto/perfume/P001-tp-hit.json",
       "story_image": "perfume/P001-story.jpg",
       "duration": 21.6,
       "rendered": "2026-12-17",
-      "post_note": "Instagram @mushtariperfume not connected to Windsor yet: post when it is (see PERFUME_AUTOMATION.md 4)."
+      "post_note": "Instagram @mushtariperfume not connected to Windsor yet: post when it is (see PERFUME_AUTOMATION.md 4).",
+      "posted_date": "2026-12-17",
+      "ig_media_id": "18114664637191865",
+      "ig_first_comment_id": "18137067142664826",
+      "ig_story_id": "17919815631664724"
     },
     {
       "id": "P002",
