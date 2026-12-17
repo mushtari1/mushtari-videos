@@ -244,6 +244,79 @@
       "file": "lights/L020-crystal-flower.mp4",
       "story_image": "lights/L020-story.jpg",
       "duration": 12.4
+    },
+    {
+      "id": "L021",
+      "slug": "crystal-flower-frame",
+      "name": "Crystal Flower Frame Pendant",
+      "hook": "Kitchen island ke upar ye kaisi lagegi?",
+      "clip": "lights/raw/1000468692.mp4",
+      "landscape": false,
+      "status": "rendered",
+      "start": 6.0,
+      "file": "lights/L021-crystal-flower-frame.mp4",
+      "story_image": "lights/L021-story.jpg",
+      "duration": 15.4
+    },
+    {
+      "id": "L022",
+      "slug": "grand-gold-candle",
+      "name": "Grand Gold Candle Chandelier",
+      "hook": "Shaadi hall jaisa shahi jhoomar",
+      "clip": "lights/raw/1000468693.mp4",
+      "landscape": false,
+      "status": "rendered",
+      "file": "lights/L022-grand-gold-candle.mp4",
+      "story_image": "lights/L022-story.jpg",
+      "duration": 10.9
+    },
+    {
+      "id": "L023",
+      "slug": "crystal-rod-pendant",
+      "name": "Crystal Rod Pendant Lights",
+      "hook": "Lambi chhat? Ye dekhein",
+      "clip": "lights/raw/1000468694.mp4",
+      "landscape": false,
+      "status": "rendered",
+      "file": "lights/L023-crystal-rod-pendant.mp4",
+      "story_image": "lights/L023-story.jpg",
+      "duration": 13.6
+    },
+    {
+      "id": "L024",
+      "slug": "royal-crystal-drum",
+      "name": "Royal Crystal Drum Chandelier",
+      "hook": "Ye jhoomar dekh kar ruk jaoge",
+      "clip": "lights/raw/1000468695.mp4",
+      "landscape": false,
+      "status": "rendered",
+      "file": "lights/L024-royal-crystal-drum.mp4",
+      "story_image": "lights/L024-story.jpg",
+      "duration": 15.3
+    },
+    {
+      "id": "L025",
+      "slug": "giant-crystal-candle",
+      "name": "Giant Crystal Candle Chandelier",
+      "hook": "Itna bada jhoomar dekha hai kabhi?",
+      "clip": "lights/raw/1000468696.mp4",
+      "landscape": false,
+      "status": "rendered",
+      "file": "lights/L025-giant-crystal-candle.mp4",
+      "story_image": "lights/L025-story.jpg",
+      "duration": 10.4
+    },
+    {
+      "id": "L026",
+      "slug": "crystal-cup-ring",
+      "name": "Crystal Cup Ring Chandelier",
+      "hook": "Drawing room ka naya andaaz",
+      "clip": "lights/raw/1000468697.mp4",
+      "landscape": false,
+      "status": "rendered",
+      "file": "lights/L026-crystal-cup-ring.mp4",
+      "story_image": "lights/L026-story.jpg",
+      "duration": 15.3
     }
   ],
   "ig_account": "17841420956014876"

@@ -25,3 +25,14 @@ Copy the format of `auto/cartoons/C001-wuzu.json` exactly (handle, brand, follow
 Commit + push (`git -c push.negotiate=true push origin HEAD:main`). URL `https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/cartoons/<file>.mp4`.
 Check Windsor `get_action_history` (account 214801) so nothing is posted twice. `youtube_upload_video`: account 214801, public, **made_for_kids true**, category_id "27", title = `yt_title` + " #shorts" (≤100 chars), Roman Urdu description (what the child learns, numbered steps, "agli video: …", "ghar ke bade ya masjid ke ustaad se bhi seekhein", subscribe line, https://mushtaritrader.com, 6-8 hashtags), 10-14 tags. If YouTube gives a daily-limit error, keep status `rendered` and report.
 Set the episode `posted` (date, yt_video_id), commit, push. Tell the user in Roman Urdu: topic, YouTube link, any error.
+
+## LONG-FORM COMPILATION (user asked 2026-12-17, for watch hours)
+After every 5th posted episode (C005, C010, C015 …), make ONE 16:9 compilation of the last 5 episodes (plus earlier
+parts of the same series if it reads better, e.g. "Wuzu aur Namaz Seekhein" = C001-C005):
+`python3 auto/tools/cartoon_compile.py <slug> "<Title>" C001 C002 C003 C004 C005` → `cartoons/compilations/<slug>.mp4`
++ `-thumb.jpg`, and it prints chapter lines. Check 3 frames, commit + push, then upload to YouTube 214801 ONLY
+(public, made_for_kids TRUE, NOT a Short: no #shorts), title keyword-first e.g. "Bachon Ke Liye Wuzu Aur Namaz Ka
+Tareeqa | Islamic Cartoon Urdu | Mushtari Cartoons", description = 2 lines + the printed chapters (0:00 first) +
+the playlist line. Same day as the episode is fine (compilation is a different format). Record it in
+auto/cartoons_plan.json under "compilations" (slug, ids, file, yt_video_id, date). Only real finished episodes, never
+re-upload a single episode as a compilation.

@@ -10,7 +10,7 @@ User's request (2026-12-17): "jitni bhi 20 videos bheji hain, roz ek video lagao
   - Find it in Windsor `get_connectors` (instagram), by a name containing "fancy" or "light".
   - If it is not connected, do not post anywhere else. Tell the user it is not connected yet.
   - NEVER post to Neki, Wafa, Trader, Gems, Perfume or the personal accounts.
-- **Footage:** use only the user's own 20 real shop clips in `lights/raw/`. No AI pictures, no voice, and no prices.
+- **Footage:** use only the user's own real shop clips (26 so far) in `lights/raw/`. No AI pictures, no voice, and no prices.
 - **Price line:** always "Price: DM / WhatsApp karein".
 - **Facts:** WhatsApp 0325-1556666, mushtarifancylight.com. The light names in `auto/lights_plan.json` are plain descriptions of what the clip shows; never invent brands, materials, warranty or wattage.
 
@@ -31,4 +31,4 @@ User's request (2026-12-17): "jitni bhi 20 videos bheji hain, roz ek video lagao
 6. **First comment:** a question only, with no hashtags. For example: "Ye light aap kis kamre mein lagayenge? 👇"
 7. **Story:** post `story_image`.
 8. **Record:** set the episode to `posted` with `posted_date` and `ig_media_id`, then commit and push. Notify the user in 2 lines.
-9. **After L020:** tell the user that all 20 videos have been posted and ask for new videos. Do not repeat a clip without asking.
+9. **After the last episode (L026 now):** tell the user that all videos have been posted and ask for new videos. Do not repeat a clip without asking.
