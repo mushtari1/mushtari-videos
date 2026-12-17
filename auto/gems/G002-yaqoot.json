@@ -1,0 +1,164 @@
+{
+ "id": "G002",
+ "slug": "yaqoot",
+ "stone": "Yaqoot (Ruby)",
+ "handle": "@mushtarigems",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "length": [
+  60,
+  88
+ ],
+ "series": "آج کا پتھر",
+ "title": "یاقوت",
+ "subtitle": "",
+ "part": "پتھر نمبر ۲",
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "yt_title": "Yaqoot (Ruby) Ka Sach | Quran Mein Zikr, Kahan Se Nikalta Hai? | Aaj Ka Pathar #shorts",
+ "sources": [
+  "Quran 55:58 (Ar-Rahman): كَأَنَّهُنَّ الْيَاقُوتُ وَالْمَرْجَانُ - 'goya woh yaqoot aur marjan hain' (Fateh Muhammad Jalandhari Urdu; Mustafa Khattab: 'as elegant as rubies and coral'); context 55:56 = the companions (hoor) of Jannah (fawazahmed0/quran-api)",
+  "Tafsir Ibn Kathir on 55:58: Mujahid, al-Hasan, Ibn Zayd: 'as pure as rubies (safa' al-yaqut) and white as marjan' (spa5k/tafsir_api)",
+  "Sahih al-Bukhari (7589 ahadith) and Sahih Muslim (7563 ahadith), full Arabic + English texts from fawazahmed0/hadith-api searched for ياقوت / يواقيت / ruby / rubies / hyacinth / yaqut: no hadith at all mentioning yaqoot, so no sahih riwayat about wearing it",
+  "Ruby = red corundum (aluminium oxide) coloured by chromium; Mozambique (Montepuez) now the largest supplier; Mogok and Mong Hsu, Myanmar classic sources (GIA: 'Ruby and Sapphire Production and Distribution', 'A decade of ruby from Mozambique' G&G Summer 2019, 'Royal ruby')",
+  "Thailand Chanthaburi-Trat basalt ruby field (GIA G&G Winter 1982, Keller); Sri Lanka (GIA); Jegdalek, Afghanistan marble-hosted ruby (GIA G&G Summer 2000, Bowersox); Snezhnoe, Tajikistan (GIA G&G Summer 2015); Hunza Valley, Pakistan ruby in marble (GIA G&G Fall 1982)",
+  "Lead-glass filled ruby: flattened/rounded gas bubbles and blue-orange flash effect in fractures under the microscope (GIA G&G Spring 2006, McClure et al.; GIA Lab Notes Spring 2021)"
+ ],
+ "scenes": [
+  {
+   "text": "یاقوت… وہ سرخ پتھر جس کا نام قرآن مجید میں آیا ہے۔ مگر اس کا سچ کیا ہے؟",
+   "roman": "Yaqoot… woh surkh pathar jis ka naam Quran Majeed mein aaya hai. Magar is ka sach kya hai?",
+   "hl": [
+    "yaqoot",
+    "quran majeed"
+   ],
+   "img": "Extreme macro close-up of a single polished deep blood-red oval ruby glowing with inner red fire as warm light passes through it, tiny sparkles on its facets, resting on black velvet, dramatic dark background. No hands, no people, no text anywhere.",
+   "veo": "Slow cinematic orbit around the glowing red ruby, light flickering through its facets.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft magical shimmer"
+  },
+  {
+   "text": "اسے انگریزی میں ruby اور اردو میں مانک کہتے ہیں۔ حیرت یہ ہے کہ یاقوت اور نیلم ایک ہی پتھر کے دو رنگ ہیں۔",
+   "roman": "Ise English mein ruby aur Urdu mein maanak kehte hain. Hairat yeh hai ke yaqoot aur neelam ek hi pathar ke do rang hain.",
+   "hl": [
+    "ruby",
+    "neelam"
+   ],
+   "img": "A polished red ruby and a polished blue sapphire of similar oval cut lying side by side on a dark slate surface, soft side light, rich reflections. No people, no text anywhere.",
+   "move": "out",
+   "sfx": "small stones clinking softly"
+  },
+  {
+   "text": "یہ corundum نام کا معدن ہے، اور تھوڑا سا chromium اسے سرخ رنگ دیتا ہے۔ سختی میں یہ ہیرے سے کچھ ہی کم ہے۔",
+   "roman": "Yeh corundum naam ka maadan hai, aur thora sa chromium ise surkh rang deta hai. Sakhti mein yeh heere se kuch hi kam hai.",
+   "hl": [
+    "corundum",
+    "chromium"
+   ],
+   "img": "A rough natural hexagonal red ruby crystal embedded in white marble rock, dramatic cave-like lighting, fine dust in the air. No people, no text anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "deep rumble of earth, rocks shifting"
+  },
+  {
+   "text": "سب سے مشہور یاقوت میانمار کی موگوک وادی کا ہے، اور آج سب سے زیادہ یاقوت موزمبیق سے نکلتا ہے۔",
+   "roman": "Sab se mashhoor yaqoot Myanmar ki Mogok wadi ka hai, aur aaj sab se zyada yaqoot Mozambique se nikalta hai.",
+   "hl": [
+    "mogok",
+    "mozambique"
+   ],
+   "img": "Wide view of a lush green tropical mountain valley at misty sunrise, forested hills, small open gem-mining pits and gravel terraces along a river, soft golden haze. No people, no text, no signs anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "wind over dry mountains"
+  },
+  {
+   "text": "تھائی لینڈ، سری لنکا، افغانستان اور تاجکستان میں بھی اس کی کانیں ہیں، اور ہمارے پاکستان کی ہنزہ وادی میں بھی۔",
+   "roman": "Thailand, Sri Lanka, Afghanistan aur Tajikistan mein bhi is ki kaanein hain, aur hamare Pakistan ki Hunza wadi mein bhi.",
+   "hl": [
+    "hunza",
+    "pakistan"
+   ],
+   "img": "Majestic snow-capped Karakoram mountain peaks above a green terraced valley in autumn, golden poplar trees, clear blue sky, a rocky white marble slope in the foreground. No people, no text, no signs anywhere.",
+   "move": "out",
+   "sfx": "wind over dry mountains"
+  },
+  {
+   "text": "قرآن مجید، سورۃ الرحمٰن، آیت اٹھاون میں جنت کی حوروں کے بارے میں فرمایا: گویا وہ یاقوت اور مرجان ہیں۔",
+   "roman": "Quran Majeed, Surah Ar-Rahman, ayat 58 mein Jannat ki hooron ke baare mein farmaya: goya woh yaqoot aur marjan hain.",
+   "hl": [
+    "ar-rahman",
+    "yaqoot aur marjan"
+   ],
+   "img": "An old closed leather-bound book with plain worn covers lying on a simple wooden reading stand beside a softly burning clay oil lamp, warm quiet light, calm dark room. No people, no hands, no text, no letters, no calligraphy anywhere.",
+   "reuse_img": "gems-an-old-closed-leather-bound-book-with-6d9c17.jpg",
+   "move": "in",
+   "fx": "light",
+   "sfx": "quiet room, soft lamp flame"
+  },
+  {
+   "text": "تفسیر ابن کثیر میں مجاہد اور حسن بصری کا قول ہے: یاقوت جیسی صفائی، اور مرجان جیسی سفیدی۔",
+   "roman": "Tafseer Ibn Kaseer mein Mujahid aur Hasan Basri ka qaul hai: yaqoot jaisi safai, aur marjan jaisi safedi.",
+   "hl": [
+    "ibn kaseer",
+    "safai"
+   ],
+   "img": "A clear deep red ruby and a few white coral and pearl-like beads resting on soft cream silk beside a warm glowing oil lamp, gentle golden light, serene mood. No people, no text anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind through a window"
+  },
+  {
+   "text": "مگر صحیح بخاری اور صحیح مسلم میں یاقوت پہننے کی کوئی حدیث نہیں۔ اور یاقوت سے قسمت، صحت یا رزق بدلنے کی کوئی صحیح دلیل نہیں۔",
+   "roman": "Magar Sahih Bukhari aur Sahih Muslim mein yaqoot pehenne ki koi hadees nahi. Aur yaqoot se qismat, sehat ya rizq badalne ki koi sahih daleel nahi.",
+   "hl": [
+    "koi hadees nahi",
+    "sahih daleel"
+   ],
+   "img": "A single red ruby on a dark table under a narrow beam of cool light, the rest of the room in deep shadow, serious calm mood. No people, no text anywhere.",
+   "move": "in",
+   "sfx": "a single deep soft boom"
+  },
+  {
+   "text": "پہچان: بازار میں شیشہ بھرا یاقوت بھی ملتا ہے۔ لینز میں اس کے اندر چپٹے بلبلے اور نیلی چمک دکھتی ہے۔",
+   "roman": "Pehchaan: bazaar mein sheesha bhara yaqoot bhi milta hai. Lens mein is ke andar chapte bulbule aur neeli chamak dikhti hai.",
+   "hl": [
+    "sheesha bhara",
+    "bulbule"
+   ],
+   "img": "A plain unmarked black jeweller's loupe magnifying glass held above a red ruby on a white cloth, the inside of the stone visible through the lens, bright clean light, plain tweezers lying nearby. The loupe has no writing, numbers or markings on it. No faces, no people, no text, no letters anywhere.",
+   "move": "in",
+   "sfx": "soft click of a jeweller's loupe"
+  },
+  {
+   "text": "اور یہ رہا آج کا ڈیزائن: چاندی کی نفیس مردانہ انگوٹھی، بیضوی سرخ یاقوت کے ساتھ۔",
+   "roman": "Aur yeh raha aaj ka design: chandi ki nafees mardana angoothi, baizvi surkh yaqoot ke saath.",
+   "hl": [
+    "aaj ka design",
+    "chandi"
+   ],
+   "img": "Luxury product photo of an elegant handcrafted men's sterling silver ring with a deep red oval ruby in a clean bezel setting, slim twisted rope pattern along the shoulders of the polished silver band, standing upright on dark velvet, soft studio light, sparkle on the silver. No hands, no people, no text, no logos anywhere.",
+   "veo": "Slow 180 degree turn around the silver ring, light glinting on the silver and glowing through the red ruby.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft magical shimmer"
+  }
+ ],
+ "outro": {
+  "text": "ایسی انگوٹھی یا اصلی پتھر کے لیے واٹس ایپ کریں۔ follow کریں، روز ایک نیا پتھر۔",
+  "roman": "Aisi angoothi ya asli pathar ke liye WhatsApp karein. Follow karein, roz ek naya pathar.",
+  "hl": [
+   "whatsapp",
+   "follow"
+  ],
+  "big1": "آج کا پتھر",
+  "big2": "یاقوت",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 9
+ }
+}

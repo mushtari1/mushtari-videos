@@ -20,7 +20,19 @@
       "slug": "yaqoot",
       "stone": "Yaqoot (Ruby)",
       "note": "Quran 55:58 mentions yaqoot",
-      "status": "todo"
+      "status": "rendered",
+      "file": "gems/G002-yaqoot.mp4",
+      "script": "auto/gems/G002-yaqoot.json",
+      "story_image": "gems/G002-story.jpg",
+      "duration": 82.0,
+      "sources": [
+        "Quran 55:58 (Ar-Rahman): كَأَنَّهُنَّ الْيَاقُوتُ وَالْمَرْجَانُ - 'goya woh yaqoot aur marjan hain' (Fateh Muhammad Jalandhari Urdu; Mustafa Khattab: 'as elegant as rubies and coral'); context 55:56 = the companions (hoor) of Jannah (fawazahmed0/quran-api)",
+        "Tafsir Ibn Kathir on 55:58: Mujahid, al-Hasan, Ibn Zayd: 'as pure as rubies (safa' al-yaqut) and white as marjan' (spa5k/tafsir_api)",
+        "Sahih al-Bukhari (7589 ahadith) and Sahih Muslim (7563 ahadith), full Arabic + English texts from fawazahmed0/hadith-api searched for ياقوت / يواقيت / ruby / rubies / hyacinth / yaqut: no hadith at all mentioning yaqoot, so no sahih riwayat about wearing it",
+        "Ruby = red corundum (aluminium oxide) coloured by chromium; Mozambique (Montepuez) now the largest supplier; Mogok and Mong Hsu, Myanmar classic sources (GIA: 'Ruby and Sapphire Production and Distribution', 'A decade of ruby from Mozambique' G&G Summer 2019, 'Royal ruby')",
+        "Thailand Chanthaburi-Trat basalt ruby field (GIA G&G Winter 1982, Keller); Sri Lanka (GIA); Jegdalek, Afghanistan marble-hosted ruby (GIA G&G Summer 2000, Bowersox); Snezhnoe, Tajikistan (GIA G&G Summer 2015); Hunza Valley, Pakistan ruby in marble (GIA G&G Fall 1982)",
+        "Lead-glass filled ruby: flattened/rounded gas bubbles and blue-orange flash effect in fractures under the microscope (GIA G&G Spring 2006, McClure et al.; GIA Lab Notes Spring 2021)"
+      ]
     },
     {
       "id": "G003",
