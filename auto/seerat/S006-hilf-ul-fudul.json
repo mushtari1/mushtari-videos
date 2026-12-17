@@ -1,0 +1,213 @@
+{
+ "id": "S006",
+ "series": "سیرت النبی ﷺ",
+ "title": "حلف الفضول کا معاہدہ",
+ "subtitle": "",
+ "part": "پارٹ 6",
+ "source": "ماخذ: سیرت ابن ہشام، الرحیق المختوم، صحیح بخاری 2444",
+ "handle": "@mushtarieneki",
+ "yt_title": "Seerat-un-Nabi (SAW) Part 6 | Hilf-ul-Fudul: Mazloom Ke Haq Mein Muahida",
+ "sources": [
+  "Seerat Ibn Hisham (Ibn Ishaq: the pact and the Prophet's praise of it)",
+  "Ar-Raheeq al-Makhtum (the Zabidi merchant and Al-As bin Wa'il)",
+  "Sahih Bukhari 2444"
+ ],
+ "voice": "amjid",
+ "voice_speed": 1.05,
+ "music": "suspense",
+ "subs": true,
+ "characters": {},
+ "scenes": [
+  {
+   "text": "مکہ میں ایک پردیسی کا مال چھین لیا گیا… پھر ایک انوکھا عہد ہوا۔ سیرت النبی ﷺ، پارٹ 6۔",
+   "roman": "Makkah mein ek pardesi ka maal chheen liya gaya… phir ek anokha ahd hua. Seerat-un-Nabi (SAW), Part 6.",
+   "hl": [
+    "pardesi",
+    "ahd"
+   ],
+   "img": "The rocky slopes of Mount Abu Qubays above ancient Makkah at dramatic dusk, deep red and orange sky, dark mountain silhouette, small flat-roofed houses in the valley below, tense mood, wide cinematic view. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "embers",
+   "sfx": "a lone crow cawing in an empty valley with low wind"
+  },
+  {
+   "text": "سیرت کی روایت ہے: یمن کے علاقے زبید سے ایک تاجر سامان لے کر مکہ آیا۔",
+   "roman": "Seerat ki riwayat hai: Yemen ke ilaqe Zabeed se ek tajir saamaan le kar Makkah aaya.",
+   "hl": [
+    "zabeed",
+    "tajir"
+   ],
+   "img": "A small caravan of three camels with luggage and no riders walking on a desert road toward a distant green oasis of date palms, morning light, ancient Arabia. No people visible, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "camel bells and soft footsteps on a desert road",
+   "reuse_img": "seerat-a-small-caravan-of-three-camels-dbe2ac.jpg"
+  },
+  {
+   "text": "مکہ کے سردار عاص بن وائل نے سامان خرید لیا، مگر قیمت نہ دی۔",
+   "roman": "Makkah ke sardar Aas bin Wail ne saamaan khareed liya, magar qeemat na di.",
+   "hl": [
+    "qeemat"
+   ],
+   "img": "Bales of fine Yemeni cloth, sacks of spices and incense stacked inside the dim stone storeroom of a rich ancient Makkan house, a heavy wooden door half closed, a thin ray of dusty light, tense and unjust mood. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "heavy wooden door closing in a stone hall"
+  },
+  {
+   "text": "تاجر نے مدد مانگی، مگر عاص کے حلیفوں نے انکار کر دیا۔",
+   "roman": "Tajir ne madad maangi, magar Aas ke haleefon ne inkaar kar diya.",
+   "hl": [
+    "inkaar"
+   ],
+   "img": "A dark quiet night in an old Makkan street, a clay oil lamp on a stone ledge with its flame just gone out and a thin line of smoke rising, closed wooden doors, lonely mood. No people, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "embers",
+   "sfx": "tense quiet evening wind in a narrow street",
+   "reuse_img": "seerat-a-dark-quiet-night-in-an-84039e.jpg"
+  },
+  {
+   "text": "وہ ابو قبیس پہاڑ پر چڑھا، اور شعروں میں قریش کو پکارا:",
+   "roman": "Woh Abu Qubais pahar par charha, aur sheron mein Quraish ko pukaara:",
+   "hl": [
+    "abu qubais"
+   ],
+   "img": "A steep empty rocky mountain path climbing up a bare desert mountainside at sunset, loose stones and dust blowing in the wind, only rocks and sky and distant bare mountains in view, no city, no buildings, no towers, no mosque, dramatic golden-red light, ancient Arabia 6th century. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "strong wind on a rocky mountain top"
+  },
+  {
+   "text": "اے آلِ فہر! مکہ کے بیچ ایک مظلوم کا مال لٹ گیا، اور وہ اپنے گھر سے دور ہے!",
+   "roman": "Ae Aal-e-Fihr! Makkah ke beech ek mazloom ka maal lut gaya, aur woh apne ghar se door hai!",
+   "hl": [
+    "mazloom"
+   ],
+   "img": "View from a bare mountain top down onto a small ancient 6th-century desert village of low flat-roofed mud-brick houses in a narrow rocky valley at dusk, red sky, wind and dust, empty streets, no mosque, no minarets, no towers, no modern buildings, no cube building, emotional mood. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "a man shouting over a valley, echo, wind",
+   "voice": "kamran"
+  },
+  {
+   "text": "بنو ہاشم، بنو مطلب، اسد، زہرہ اور تیم کے لوگ عبداللہ بن جدعان کے گھر جمع ہوئے۔",
+   "roman": "Banu Hashim, Banu Muttalib, Asad, Zuhrah aur Taym ke log Abdullah bin Jud'an ke ghar jama hue.",
+   "hl": [
+    "jud'an"
+   ],
+   "img": "The courtyard of a large old stone house in ancient Makkah at night, many small clay oil lamps glowing, rich carpets and empty cushions arranged in a wide circle, cups of water on a low wooden tray, solemn mood. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "embers",
+   "sfx": "crackling wood fire and a large pot simmering, soft crowd murmur"
+  },
+  {
+   "text": "رسول اللہ ﷺ بھی اس مجلس میں شریک تھے۔ عمر میں اختلاف ہے، اکثر کے نزدیک تقریباً بیس سال۔",
+   "roman": "Rasool Allah (SAW) bhi is majlis mein shareek thay. Umar mein ikhtilaf hai, aksar ke nazdeek taqreeban bees saal.",
+   "hl": [
+    "ikhtilaf"
+   ],
+   "img": "A calm night sky over the desert mountains of Makkah, a thin crescent moon and countless stars, the Milky Way glowing softly, peaceful and hopeful. No people, no figure of anyone.",
+   "move": "in",
+   "fx": "stars",
+   "sfx": "calm night breeze",
+   "reuse_img": "seerat-a-calm-night-sky-over-the-34518e.jpg"
+  },
+  {
+   "text": "عہد ہوا: مکہ میں جس پر بھی ظلم ہو، مکی ہو یا پردیسی، اس کا ساتھ دیں گے، جب تک حق واپس نہ ملے۔",
+   "roman": "Ahd hua: Makkah mein jis par bhi zulm ho, Makki ho ya pardesi, us ka saath denge, jab tak haq wapas na mile.",
+   "hl": [
+    "haq",
+    "saath"
+   ],
+   "img": "Close-up of a single brass oil lamp burning brightly on a stone table at night in an ancient Arabian room, beside a clay water jug and an old leather pouch, warm golden glow, hopeful and solemn mood. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "fire calming down into a gentle crackle with a soft wind",
+   "sticker": "follow"
+  },
+  {
+   "text": "یہ حلف الفضول کہلایا۔ پھر وہ عاص کے پاس گئے، اور تاجر کا سامان واپس دلوایا۔",
+   "roman": "Ye Hilf-ul-Fudul kehlaya. Phir woh Aas ke paas gaye, aur tajir ka saamaan wapas dilwaya.",
+   "hl": [
+    "hilf-ul-fudul"
+   ],
+   "img": "Bales of Yemeni cloth and sacks of spices loaded on a kneeling camel outside the open wooden door of an old Makkan stone house at bright sunrise, justice restored, hopeful golden light. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "camel footsteps on a desert road, soft wind"
+  },
+  {
+   "text": "سیرت ابن ہشام میں ہے، آپ ﷺ نے فرمایا: ابن جدعان کے گھر والے معاہدے کے بدلے مجھے سرخ اونٹ بھی پسند نہیں۔",
+   "roman": "Seerat Ibn Hisham mein hai, Aap (SAW) ne farmaya: Ibn Jud'an ke ghar wale muahide ke badle mujhe surkh oont bhi pasand nahi.",
+   "hl": [
+    "surkh oont"
+   ],
+   "img": "A herd of beautiful reddish-brown camels grazing in a wide desert valley at golden sunset, long shadows on the sand, rich and peaceful mood. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "camel bells fading into the desert wind"
+  },
+  {
+   "text": "اگر اسلام میں بھی اس کی طرف بلایا جاؤں، تو ضرور جواب دوں۔",
+   "roman": "Agar Islam mein bhi us ki taraf bulaya jaun, to zaroor jawab doon.",
+   "hl": [
+    "islam mein bhi"
+   ],
+   "img": "Ancient Makkah at sunrise seen from a mountainside, golden light spreading over the valley and the small houses, hopeful mood, wide view. No people, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "morning wind over a valley, birds",
+   "reuse_img": "seerat-ancient-makkah-at-sunrise-seen-from-9562b1.jpg"
+  },
+  {
+   "text": "صحیح بخاری میں ہے: اپنے بھائی کی مدد کرو، ظالم ہو یا مظلوم۔ ظالم کی مدد یہ کہ اسے ظلم سے روکو۔",
+   "roman": "Sahih Bukhari mein hai: apne bhai ki madad karo, zalim ho ya mazloom. Zalim ki madad ye ke use zulm se roko.",
+   "hl": [
+    "zalim",
+    "mazloom"
+   ],
+   "img": "Sunrise over a desert valley where small green plants grow around an old stone well, hopeful golden light, a few birds in the sky. No people, no figure of the Prophet, his family or companions.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "soft breeze through leaves",
+   "reuse_img": "seerat-sunrise-over-a-desert-valley-where-72007f.jpg"
+  },
+  {
+   "text": "سبق یہ ہے: مظلوم کا ساتھ دو، چاہے وہ اجنبی ہی کیوں نہ ہو۔",
+   "roman": "Sabaq ye hai: mazloom ka saath do, chahe woh ajnabi hi kyun na ho.",
+   "hl": [
+    "sabaq",
+    "ajnabi"
+   ],
+   "img": "Clear water gently rippling in an ancient stone well in the desert, reflecting a bright clear sky, sunlight sparkling on the water, pure and serene. No people, no figure of anyone.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "morning breeze",
+   "reuse_img": "seerat-clear-water-gently-rippling-in-an-49a47b.jpg",
+   "sticker": "like"
+  },
+  {
+   "text": "پھر مکہ والے آپ ﷺ کو ایک نئے نام سے پکارنے لگے… الامین۔",
+   "roman": "Phir Makkah wale Aap (SAW) ko ek naye naam se pukarne lage… Al-Ameen.",
+   "hl": [
+    "al-ameen"
+   ],
+   "img": "A long empty desert road winding toward the dark mountains of Makkah far away, one camel with luggage and no rider. No people, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "camel footsteps on a desert road, soft wind",
+   "reuse_img": "seerat-a-long-empty-desert-road-winding-c08cad.jpg"
+  }
+ ],
+ "outro": {
+  "text": "آگے کیا ہوا؟ کل فجر میں، پارٹ 7۔ مشتری نیکی کو فالو کریں۔",
+  "roman": "Aage kya hua? Kal Fajr mein, Part 7. Mushtari Neki ko follow karein.",
+  "hl": [
+   "fajr"
+  ],
+  "big1": "سیرت النبی ﷺ",
+  "big2": "مشتری نیکی",
+  "line": "کل فجر میں پارٹ 7",
+  "img_from_scene": 0
+ }
+}

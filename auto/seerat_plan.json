@@ -111,11 +111,17 @@
    "title": "Hilf-ul-Fudul: mazloom ke haq mein ek muahida",
    "place": "MAKKAH · c. 590 CE",
    "sources": [
-    "Seerat Ibn Hisham",
-    "Musnad Ahmad 1655 (the Prophet's praise of the pact)"
+    "Seerat Ibn Hisham (Ibn Ishaq: the pact in Abdullah bin Jud'an's house, the Prophet's praise of it, reported as seerat)",
+    "Ar-Raheeq al-Makhtum (the Zabidi merchant and Al-As bin Wa'il)",
+    "Sahih Bukhari 2444"
    ],
-   "notes": "Check the Ahmad narration grading before quoting it; if unsure, say only what seerat books record.",
-   "status": "todo"
+   "notes": "Rendered 2026-12-17 (evening render task, not posted). Amjid voice (ElevenLabs 200) + one Kamran line for the unnamed Zabidi merchant's call (meaning of his reported verse). Ahmad/Bayhaqi narration not cited (hadith-api has no Musnad Ahmad, so not read): the Prophet's praise is given as 'Seerat Ibn Hisham mein hai'. Age ikhtilaf mentioned (aksar: ~20). No Veo (budget). All pictures checked: no people; i4/i5 redone (first versions showed the modern Haram and tiny figures), via ElevenLabs image fallback because Gemini image credits are depleted (402).",
+   "status": "rendered",
+   "script": "auto/seerat/S006-hilf-ul-fudul.json",
+   "file": "seerat/S006-hilf-ul-fudul.mp4",
+   "length_s": 85.9,
+   "yt_title": "Seerat-un-Nabi (SAW) Part 6 | Hilf-ul-Fudul: Mazloom Ke Haq Mein Muahida",
+   "story_jpg": "seerat/S006-story.jpg"
   },
   {
    "id": "S007",
