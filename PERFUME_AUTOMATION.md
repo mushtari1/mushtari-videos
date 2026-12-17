@@ -1,0 +1,64 @@
+**ONE POST PER DAY (2026-12-17):** before making or posting anything, check the plan file: if an episode was already marked `posted` with today's Pakistan date (Asia/Karachi), stop quietly.
+
+# Mushtari Perfume — daily "Har trader ka, har mood" reel (Instagram @mushtariperfume)
+
+**Reuse first + daily budget: read `REUSE_AND_BUDGET.md` before rendering.** Caption/hook rules: top section of
+`GROWTH.md`. Reply/notify in **Roman Urdu**.
+
+User's request (2026-12-17): every day ONE short reel about ONE Mushtari perfume ("roz ek ek perfume lagao").
+Target: Instagram **@mushtariperfume** ONLY = Windsor instagram account **17841457082493521** (connected 2026-12-17). Never post it to Neki, Wafa, Trader, Gems or the personal accounts.
+
+## Hard rules (truth + product)
+- Facts ONLY from the brand site `site/mushtari-perfume/index.html`: 9 perfumes, Eau de Parfum, 100 ml, theme
+  "Har trader ka, har mood", each perfume's mood line ("TP hit hua? Ye lagao", "Jeet ka jashn ..."), WhatsApp
+  0325 1556666, mushtariperfume.com, @mushtariperfume. **Price is always "DM karein".** Never invent fragrance notes,
+  ingredients, longevity, sillage, prices, discounts or claims ("best in Pakistan", "lasts 24 h").
+- **The bottle is ALWAYS the real photo** `branding/assets/perfume/<name>.jpg`, only scaled/placed (never AI-redrawn,
+  recoloured, retouched or animated with Veo). The label must stay exact. AI pictures must contain NO perfume bottle.
+- AI mood scenes: invented people only (never a real person's / celebrity's likeness), no logos, no brand names, no
+  readable text (screens show only abstract candlestick shapes). Prefer hands, backs, silhouettes or wide shots.
+- Trading is shown as a mood only: no profit promises, no signals.
+
+## 1. Pick
+`auto/perfume_plan.json`: if an episode is `rendered` and Instagram @mushtariperfume is connected, post it. Else take
+the FIRST `todo`. Order: TP HIT, MOOD SWING, GOLD, BITCOIN, STOP LOSS HUNT, SILVER, CPI, ETHEREUM, PPI. After P009
+start round 2 (P010+) for the same 9 with NEW trader moments, hooks and pictures (originality rule, GROWTH.md 9).
+
+## 2. Write → `auto/perfume/<id>-<slug>.json`
+Copy `auto/perfume/P001-tp-hit.json` exactly (`photo`, `perfume`, `look` = luxury dark-gold, handle
+@mushtariperfume, voice **Laksh `X0Kc6dUd5Kws5uwEyOnL`** speed 1.0, music `perfume_lux` or `perfume_pro` (alternate)
+0.2, `length` [20, 30], `subs` true with roman + hl, `title` = the hook in Urdu, `series` "مشتری پرفیوم").
+**20-30 s, 6 scenes + outro**, each line ≤ 8 words (short Urdu/Roman narration):
+1. **Hook (first 1-2 s)** = the trader moment as a question ("TP hit hua?", "Loss hua?", "Stop hunt hua?",
+   "CPI ka din?") — AI scene with motion, `sfx` boom/whoosh.
+2. AI mood scene (the moment: green chart + gold watch / calm after a loss / gold bars on a desk …).
+3. **REAL bottle** `"real": "wide"` — name line ("Aise din ki khushboo: Mushtari <NAME>"), `sfx` perfume spray
+   (`two quick perfume spray mist sprays close up` → reuses `auto/assets/sfx/two-quick-perfume-spray-*.mp3`), fx light.
+4. AI lifestyle scene (well-dressed trader walking out at night, desk at dawn …), the site's mood line.
+5. **REAL bottle** `"real": "close"` (label big, slow zoom, fx dust sparkle, `sfx` magical sparkle shimmer chime) —
+   "Eau de Parfum, 100 ml. Har trader ka, har mood."
+6. **End card** `"real": "card"` (no `roman`): bottle + MUSHTARI <NAME>, Eau de Parfum · 100 ml, "Price: DM karein",
+   WhatsApp 0325 1556666, @mushtariperfume, mushtariperfume.com — voice "Qeemat ke liye DM karein, ya WhatsApp karein."
+- Outro: "Follow karein, roz ek nayi khushboo." `big1` "مشتری پرفیوم", `big2` = name in Urdu, `line`
+  "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶", `img_from_scene` **99** (dark-gold background made by the frames tool).
+
+## 3. Render
+```
+python3 auto/tools/perfume_frames.py auto/perfume/<id>-<slug>.json     # REQUIRED first: real-photo frames i{k}.png + i99.png
+cd auto && nohup python3 cinema_engine.py perfume/<id>-<slug>.json ../perfume/<id>-<slug>.mp4 > <log> 2>&1 &
+```
+(Without the frames tool the engine would GENERATE a fake bottle — never skip it.) Wait for `OK` + `LENGTH OK`. If
+"voice fitted ... x1.1+" shows (sped-up voice), shorten the lines and render again. If "voice failed", stop.
+Check 6-8 frames: real bottle intact (label exact), no garbled text in AI scenes, no real people's faces.
+Story JPEG: `python3 -c "from PIL import Image; Image.open('auto/cache/<id>/i5.png').convert('RGB').save('perfume/<id>-story.jpg', quality=90)"`
+(the end card). Set the episode `rendered` (file, script, story_image, duration). Commit + push.
+
+## 4. Post (Instagram account 17841457082493521 only)
+Check `get_action_history` first (never post twice). URL
+`https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/perfume/<id>-<slug>.mp4`, `instagram_create_video_post`
+(REELS, share_to_feed true), 8-11 PM PKT. Caption per GROWTH.md top: line 1 = the same hook, 2-3 short lines (site's
+mood line, "Eau de Parfum · 100 ml", "Price: DM karein · WhatsApp 0325 1556666"), a comment question, "Save + share
+karein, Follow @mushtariperfume — roz ek nayi khushboo", **3-5 hashtags** (1 big + 2-3 specific + #MushtariPerfume,
+rotate: #perfume #fragrance #perfumepakistan #traderlife #forextrader #goldtrader #crypto …), ≤ 500 chars. First
+comment = a question only, no hashtags. Story with the story JPEG. Set `posted` (date, ig_media_id), commit, push,
+notify the user (Roman Urdu, 2-3 lines).

@@ -1,0 +1,34 @@
+# Mushtari Fancy Lights: one real shop reel per day (Instagram, Mushtari Fancy Lights account ONLY)
+**ONE POST PER DAY (2026-12-17):** before making or posting anything, check the plan file: if an episode was already marked `posted` with today's Pakistan date (Asia/Karachi), stop quietly. Do not post a second one today.
+
+Caption and hook rules are in the top section of `GROWTH.md`. Reply and notify in **Roman Urdu**.
+
+User's request (2026-12-17): "jitni bhi 20 videos bheji hain, roz ek video lagao", Instagram only.
+
+## Hard rules
+- **The account:** post ONLY to the Mushtari Fancy Lights Instagram account.
+  - Find it in Windsor `get_connectors` (instagram), by a name containing "fancy" or "light".
+  - If it is not connected, do not post anywhere else. Tell the user it is not connected yet.
+  - NEVER post to Neki, Wafa, Trader, Gems, Perfume or the personal accounts.
+- **Footage:** use only the user's own 20 real shop clips in `lights/raw/`. No AI pictures, no voice, and no prices.
+- **Price line:** always "Price: DM / WhatsApp karein".
+- **Facts:** WhatsApp 0325-1556666, mushtarifancylight.com. The light names in `auto/lights_plan.json` are plain descriptions of what the clip shows; never invent brands, materials, warranty or wattage.
+
+## Daily
+1. **Render (already done for L001-L020).** `auto/lights_plan.json` has all 20 reels with status `rendered`. If one is missing, render it:
+   ```
+   python3 auto/tools/lights_daily.py <id>
+   ```
+2. **Pick** the first `rendered` episode.
+3. **Before posting**, check `get_action_history` (never post twice).
+4. **Post** the URL `https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/<file>` as REELS (share_to_feed true) between 8 and 11 PM PKT.
+5. **Caption**, kept under 500 characters:
+   - Line 1: the hook.
+   - Lines 2-3: "Mushtari Fancy Lights: <name>", "Price: DM / WhatsApp 0325-1556666", "Saari lights: mushtarifancylight.com".
+   - A comment question.
+   - "Save + share karein. Follow karein, roz nayi light."
+   - 3-5 hashtags: #MushtariFancyLights plus a rotation from #chandelier #homedecor #interiordesign #wallLights #ceilinglights #jhoomar #lightsdesign #pakistan.
+6. **First comment:** a question only, with no hashtags. For example: "Ye light aap kis kamre mein lagayenge? 👇"
+7. **Story:** post `story_image`.
+8. **Record:** set the episode to `posted` with `posted_date` and `ig_media_id`, then commit and push. Notify the user in 2 lines.
+9. **After L020:** tell the user that all 20 videos have been posted and ask for new videos. Do not repeat a clip without asking.
