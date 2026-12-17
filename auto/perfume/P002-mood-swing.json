@@ -1,109 +1,114 @@
 {
- "id": "P002",
- "slug": "mood-swing",
- "perfume": "MOOD SWING",
- "photo": "branding/assets/perfume/moodswing.jpg",
- "handle": "@mushtariperfume",
- "voice": "X0Kc6dUd5Kws5uwEyOnL",
- "voice_speed": 1.0,
- "music": "perfume_pro",
- "music_volume": 0.2,
- "sfx_volume": 0.35,
- "length": [
-  20,
-  30
- ],
- "series": "مشتری پرفیوم",
- "title": "لاس ہوا؟",
- "subtitle": "",
- "part": "روز ایک خوشبو",
- "subs": true,
- "engine": "cinema_engine",
- "look": "Photorealistic luxury cinematic film still, vertical 9:16, dark moody interior with rich black and warm gold tones, soft golden rim light, shallow depth of field, elegant premium perfume-commercial look, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage, no split screen, no borders.",
- "note": "Scenes with 'real' use the REAL product photo: run auto/tools/perfume_frames.py on this file BEFORE cinema_engine.py (otherwise the engine would generate a fake bottle).",
- "scenes": [
-  {
-   "text": "لاس ہوا؟ کوئی بات نہیں۔",
-   "roman": "Loss hua? Koi baat nahi.",
-   "hl": [
-    "loss",
-    "nahi"
-   ],
-   "img": "A calm young man in a dark charcoal shirt sitting at a sleek black desk at night, seen from the side, slowly lowering the lid of an open matte black laptop with a completely plain unmarked lid, the laptop screen still clearly visible and glowing with soft red falling candlestick shapes on a dark background, red light on the desk, his face calm and composed, warm gold desk lamp, dark luxurious room. An invented person, not a celebrity. No wristwatch, no jewellery, no logos. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
-   "move": "in",
-   "fx": "light",
-   "sfx": "a single deep cinematic boom then silence"
-  },
-  {
-   "text": "لیپ ٹاپ بند کرو، اور گہری سانس لو۔",
-   "roman": "Laptop band karo, aur gehri saans lo.",
-   "hl": [
-    "band",
-    "saans"
-   ],
-   "img": "A young man in a dark shirt standing by a tall floor-to-ceiling window at dusk, seen from behind, shoulders relaxed, taking a slow deep breath, looking out at a calm city skyline under a soft orange and deep blue dusk sky, dark elegant room with warm gold light. An invented person, face not visible. No wristwatch, no jewellery, no logos. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
-   "move": "right",
-   "fx": "dust",
-   "sfx": "quiet room, soft lamp, gentle breeze"
-  },
-  {
-   "text": "ایسے دن کی خوشبو: مشتری موڈ سوئنگ۔",
-   "roman": "Aise din ki khushboo: Mushtari MOOD SWING.",
-   "hl": [
-    "mushtari",
-    "mood",
-    "swing"
-   ],
-   "img": "REAL PRODUCT PHOTO, pre-placed by auto/tools/perfume_frames.py, never generated.",
-   "real": "wide",
-   "move": "in",
-   "fx": "light",
-   "sfx": "two quick perfume spray mist sprays close up"
-  },
-  {
-   "text": "ٹینشن نہیں۔ ایک اسپرے، اور موڈ واپس سیٹ۔",
-   "roman": "Tension nahi. Ek spray, aur mood wapas set.",
-   "hl": [
-    "tension",
-    "spray",
-    "mood"
-   ],
-   "img": "A relaxed well-dressed young man in a crisp dark shirt seen from behind on a quiet rooftop terrace at night, one hand in his pocket, calm and confident, looking at glowing golden city lights below, soft warm light, elegant peaceful mood. An invented person, face not visible. No wristwatch, no jewellery, no logos. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
-   "move": "in",
-   "fx": "dust",
-   "sfx": "rooftop wind at night"
-  },
-  {
-   "text": "Eau de Parfum، سو ملی لیٹر۔ ہر ٹریڈر کا، ہر موڈ۔",
-   "roman": "Eau de Parfum, 100 ml. Har trader ka, har mood.",
-   "hl": [
-    "trader",
-    "mood"
-   ],
-   "img": "REAL PRODUCT PHOTO, pre-placed by auto/tools/perfume_frames.py, never generated.",
-   "real": "close",
-   "move": "in",
-   "fx": "dust",
-   "sfx": "magical sparkle shimmer chime"
-  },
-  {
-   "text": "قیمت کے لیے DM کریں، یا WhatsApp کریں۔",
-   "img": "REAL PRODUCT PHOTO END CARD, pre-placed by auto/tools/perfume_frames.py, never generated.",
-   "real": "card",
-   "move": "out",
-   "fx": "dust",
-   "sfx": "two quick perfume spray mist sprays close up"
-  }
- ],
- "outro": {
-  "text": "فالو کریں، روز ایک نئی خوشبو۔",
-  "roman": "Follow karein, roz ek nayi khushboo.",
-  "hl": [
-   "follow"
+  "id": "P002",
+  "slug": "mood-swing",
+  "perfume": "MOOD SWING",
+  "photo": "branding/assets/perfume/moodswing.jpg",
+  "handle": "@mushtariperfume",
+  "voice": "X0Kc6dUd5Kws5uwEyOnL",
+  "voice_speed": 1.0,
+  "music": "perfume_pro",
+  "music_volume": 0.2,
+  "sfx_volume": 0.35,
+  "length": [
+    20,
+    30
   ],
-  "big1": "مشتری پرفیوم",
-  "big2": "موڈ سوئنگ",
-  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
-  "img_from_scene": 99
- }
+  "series": "مشتری پرفیوم",
+  "title": "لاس ہوا؟",
+  "subtitle": "",
+  "part": "روز ایک خوشبو",
+  "subs": true,
+  "engine": "cinema_engine",
+  "look": "Photorealistic luxury cinematic film still, vertical 9:16, dark moody interior with rich black and warm gold tones, soft golden rim light, shallow depth of field, elegant premium perfume-commercial look, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage, no split screen, no borders.",
+  "note": "Scenes with 'real' use the REAL product photo: run auto/tools/perfume_frames.py on this file BEFORE cinema_engine.py (otherwise the engine would generate a fake bottle).",
+  "scenes": [
+    {
+      "text": "لاس ہوا؟ کوئی بات نہیں۔",
+      "roman": "Loss hua? Koi baat nahi.",
+      "hl": [
+        "loss",
+        "nahi"
+      ],
+      "img": "A calm young man in a dark charcoal shirt sitting at a sleek black desk at night, seen from the side, slowly lowering the lid of an open matte black laptop with a completely plain unmarked lid, the laptop screen still clearly visible and glowing with soft red falling candlestick shapes on a dark background, red light on the desk, his face calm and composed, warm gold desk lamp, dark luxurious room. An invented person, not a celebrity. No wristwatch, no jewellery, no logos. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+      "move": "in",
+      "fx": "light",
+      "sfx": "a single deep cinematic boom then silence",
+      "say": "Loss ہوا؟ کوئی بات نہیں۔"
+    },
+    {
+      "text": "لیپ ٹاپ بند کرو، اور گہری سانس لو۔",
+      "roman": "Laptop band karo, aur gehri saans lo.",
+      "hl": [
+        "band",
+        "saans"
+      ],
+      "img": "A young man in a dark shirt standing by a tall floor-to-ceiling window at dusk, seen from behind, shoulders relaxed, taking a slow deep breath, looking out at a calm city skyline under a soft orange and deep blue dusk sky, dark elegant room with warm gold light. An invented person, face not visible. No wristwatch, no jewellery, no logos. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+      "move": "right",
+      "fx": "dust",
+      "sfx": "quiet room, soft lamp, gentle breeze",
+      "say": "Laptop بند کرو، اور گہری سانس لو۔"
+    },
+    {
+      "text": "ایسے دن کی خوشبو: مشتری موڈ سوئنگ۔",
+      "roman": "Aise din ki khushboo: Mushtari MOOD SWING.",
+      "hl": [
+        "mushtari",
+        "mood",
+        "swing"
+      ],
+      "img": "REAL PRODUCT PHOTO, pre-placed by auto/tools/perfume_frames.py, never generated.",
+      "real": "wide",
+      "move": "in",
+      "fx": "light",
+      "sfx": "two quick perfume spray mist sprays close up",
+      "say": "ایسے دن کی خوشبو: مشتری Mood Swing۔"
+    },
+    {
+      "text": "ٹینشن نہیں۔ ایک اسپرے، اور موڈ واپس سیٹ۔",
+      "roman": "Tension nahi. Ek spray, aur mood wapas set.",
+      "hl": [
+        "tension",
+        "spray",
+        "mood"
+      ],
+      "img": "A relaxed well-dressed young man in a crisp dark shirt seen from behind on a quiet rooftop terrace at night, one hand in his pocket, calm and confident, looking at glowing golden city lights below, soft warm light, elegant peaceful mood. An invented person, face not visible. No wristwatch, no jewellery, no logos. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+      "move": "in",
+      "fx": "dust",
+      "sfx": "rooftop wind at night",
+      "say": "Tension نہیں۔ ایک spray، اور mood واپس set۔"
+    },
+    {
+      "text": "Eau de Parfum، سو ملی لیٹر۔ ہر ٹریڈر کا، ہر موڈ۔",
+      "roman": "Eau de Parfum, 100 ml. Har trader ka, har mood.",
+      "hl": [
+        "trader",
+        "mood"
+      ],
+      "img": "REAL PRODUCT PHOTO, pre-placed by auto/tools/perfume_frames.py, never generated.",
+      "real": "close",
+      "move": "in",
+      "fx": "dust",
+      "sfx": "magical sparkle shimmer chime",
+      "say": "O de Parfum، سو milliliter۔ ہر trader کا، ہر mood۔"
+    },
+    {
+      "text": "قیمت کے لیے DM کریں، یا WhatsApp کریں۔",
+      "img": "REAL PRODUCT PHOTO END CARD, pre-placed by auto/tools/perfume_frames.py, never generated.",
+      "real": "card",
+      "move": "out",
+      "fx": "dust",
+      "sfx": "two quick perfume spray mist sprays close up"
+    }
+  ],
+  "outro": {
+    "text": "فالو کریں، روز ایک نئی خوشبو۔",
+    "roman": "Follow karein, roz ek nayi khushboo.",
+    "hl": [
+      "follow"
+    ],
+    "big1": "مشتری پرفیوم",
+    "big2": "موڈ سوئنگ",
+    "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+    "img_from_scene": 99
+  }
 }

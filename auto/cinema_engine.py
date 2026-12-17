@@ -243,10 +243,15 @@ SAY = {"واٹس ایپ": "WhatsApp", "وٹس ایپ": "WhatsApp", "واٹس ا�
        "فیس بک": "Facebook", "ڈی ایم": "DM", "فالو": "follow", "سبسکرائب": "subscribe", "ویب سائٹ": "website",
        "پرفیوم": "perfume", "ٹریڈر": "trader", "ٹریڈنگ": "trading", "چارٹ": "chart", "لائک": "like", "شیئر": "share"}
 
+SAY.update({"لیپ ٹاپ": "laptop", "ٹینشن": "tension", "اسپرے": "spray", "سپرے": "spray", "موڈ": "mood", "لاس": "loss",
+            "ٹیک پرافٹ": "take profit", "اسٹاپ لاس": "stop loss", "مارکیٹ": "market", "گولڈ": "gold", "بٹ کوائن": "Bitcoin",
+            "موبائل": "mobile", "آفس": "office", "ٹارگٹ": "target", "پرافٹ": "profit"})
+
 def spoken(s):
+    """Text the voice reads. Whole-word replacement only (e.g. لاس must not change کلاس)."""
     t = s.get("say") or s["text"]
-    for a, b in SAY.items():
-        t = t.replace(a, b)
+    for a, b in sorted(SAY.items(), key=lambda kv: -len(kv[0])):
+        t = re.sub(rf"(?<![\u0600-\u06FF]){re.escape(a)}(?![\u0600-\u06FF])", b, t)
     return t
 
 def voice(text, out, vname, speed=1.0, stability=0.45, style=0.35):
