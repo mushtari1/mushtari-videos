@@ -115,7 +115,7 @@
   {
    "id": "008",
    "topic": "جدائی",
-   "status": "rendered",
+   "status": "posted",
    "file": "wafa/008-judai.mp4",
    "script": "auto/wafa/008-judai.json",
    "duration": 12.9,
@@ -124,7 +124,12 @@
    "bg_images": [
     "auto/assets/wafa_bg/b62074ff5411.jpg",
     "auto/assets/wafa_bg/61a97ed9826a.jpg"
-   ]
+   ],
+   "ig_media": "18441125185148202",
+   "ig_first_comment": "18126426520974408",
+   "youtube": "https://www.youtube.com/watch?v=7TTnkT7od_o",
+   "fb_post": "107850922254910_1143288955381128",
+   "fb_story": "1705820204477148"
   }
  ]
 }
