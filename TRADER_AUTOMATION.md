@@ -54,3 +54,9 @@ The engine now adds (no setup needed): a slowly moving realistic trading-room ba
 
 ## Voice (changed 2026-12-12, user's request)
 Narration uses the ElevenLabs Urdu voice "Amjid" (documentary narrator; trader_engine.py EL_VOICE = "amjid", speed 1.15), the user's chosen voice for ALL pages since 2026-12-12 evening; edge-tts Asad is only a fallback. The engine trims pauses and speeds up slightly (C.fit_voices) to fit 86.5 s, but it is a slow voice: write about 10% less narration than older episodes so it does not have to speed up much. Check the printed length; trim a line if it is over 88 s.
+
+## HOOK + YOUTUBE SHORT CUT (user's request 2026-12-17, from Part 8 on)
+YouTube Trader Shorts were getting 1-7 views. Two changes, both in auto/trader_engine.py:
+1. **Hook first.** Every script sets top-level `"hook"`: a short ALL-CAPS curiosity line (≤ 6 words, Roman Urdu, e.g. "90% TRADERS YE GHALTI KARTE HAIN", "YAHAN SE PRICE KYUN PALTI?") and `"hook_chart"`: the chart preset that matches the lesson (e.g. `premium_discount`, `killzone`). The title card then shows a moving live chart + the hook from the very first frame, and the lesson name ("ICT PART N: TITLE") appears small after ~2 s. `scenes[0].say` must SPEAK the hook question first (one short line, ≤ 2 s), then name the part.
+2. **YouTube cut (50-60 s).** Set `"yt_keep"`: the list of scene indices kept for YouTube (0 = hook/title; the outro is always added). Pick the hook, the definition, the 3-4 most visual chart scenes and the homework line so the cut is 50-60 s; the engine prints both lengths. The engine writes the full video (`trading/<id>-<slug>.mp4`, 80-88 s) AND `trading/<id>-<slug>-yt.mp4`. Commit both.
+**Posting:** YouTube 178215 gets the `-yt.mp4` file; Instagram and Facebook keep the full video. Record `yt_file` and `yt_length_s` in trader_plan.json.

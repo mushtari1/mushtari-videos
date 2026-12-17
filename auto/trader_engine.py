@@ -297,7 +297,14 @@ def chrome(lay, ep):
 
 def frame(ep, kind, sc, t, dur):
     p = t / dur; img = animated_bg(t, dur, sc.get('_seed', 3)) if kind == 'scene' else BASE.copy(); lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay, "RGBA")
-    if kind == "title":
+    if kind == "title" and ep.get("hook"):  # since 2026-12-17: hook first (moving chart + big question from frame 0), lesson name after
+        data = sc["_data"]; upto = max(1, int(len(data) * min(1, .15 + p / .6)))
+        d.rounded_rectangle((CX0 - 30, CY0 - 40, CX1 + 30, CY1 + 40), 24, fill=(5, 8, 15, 150), outline=GOLD + (120,), width=2)
+        draw_candles(d, data, upto); live_line(d, data, upto, t)
+        pulse = 1 + .025 * math.sin(t * 4); fh = FA(int(86 * pulse))
+        for i, l in enumerate(wrap(d, ep["hook"], fh, W - 100)[:3]): gold_text(lay, 1300 + i * 104, l, fh)
+        if p > .45: tag(d, W / 2, 330, (ep.get("part", "") + ": " + ep["title"]).strip(": "), GOLD, 40)
+    elif kind == "title":
         card = poster_card()
         if card is not None:
             z = 1 + .04 * p; c2 = card.resize((int(card.width * z), int(card.height * z)), Image.BILINEAR)
@@ -365,7 +372,8 @@ def render_scene(args):
     global BASE
     ep, kind, sc, d, out, seed = args
     BASE = grad()
-    preset = "uptrend" if kind == "title" else sc.get("chart", "text")
+    preset = (ep.get("hook_chart", "displacement") if ep.get("hook") else "uptrend") if kind == "title" else sc.get("chart", "text")
+    if preset not in PRESETS and kind == "title": preset = "uptrend"
     if preset in PRESETS: sc["_data"] = path(PRESETS[preset]["keys"], seed=seed)
     else: sc["_ghost"] = path(PRESETS["uptrend"]["keys"] if seed % 2 else PRESETS["downtrend"]["keys"], seed=seed)
     sc["_seed"] = seed
@@ -374,7 +382,7 @@ def render_scene(args):
                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
     for k in range(n):
         t = k / FPS; img = frame(ep, kind, sc, t, dur)
-        fade = min(1, t / .2, (dur - t) / .2)
+        fade = min(1, (dur - t) / .2) if kind == "title" else min(1, t / .2, (dur - t) / .2)
         if fade < 1: img = Image.blend(Image.new("RGBA", (W, H), (0, 0, 0, 255)), img, max(0, fade))
         ff.stdin.write(img.convert("RGB").tobytes())
     ff.stdin.close()
@@ -383,7 +391,8 @@ def render_scene(args):
 
 def still(ep, kind, sc, t, dur, seed=3):
     global BASE
-    BASE = grad(); preset = "uptrend" if kind == "title" else sc.get("chart", "text")
+    BASE = grad(); preset = (ep.get("hook_chart", "displacement") if ep.get("hook") else "uptrend") if kind == "title" else sc.get("chart", "text")
+    if preset not in PRESETS and kind == "title": preset = "uptrend"
     if preset in PRESETS: sc["_data"] = path(PRESETS[preset]["keys"], seed=seed)
     return frame(ep, kind, sc, t, dur).convert("RGB")
 
@@ -415,7 +424,16 @@ def main(epf, outf):
     trader_bgs()
     jobs = [(ep, k, s, d, os.path.join(wd, f"s{i}.mp4"), i + 3) for i, ((k, s), (f, d)) in enumerate(zip(items, aud))]
     with Pool(min(8, os.cpu_count() or 2)) as pool: outs = pool.map(render_scene, jobs)
-    open(os.path.join(wd, "list.txt"), "w").write("".join(f"file '{o}'\n" for o in outs))
+    mux(wd, outs, aud, outf)
+    print(f"OK {outf} {sum(d + GAP for _, d in aud):.1f}s")
+    keep = ep.get("yt_keep")  # YouTube short cut (user's request 2026-12-17): only these scene indices (0 = hook/title) + the outro
+    if keep:
+        sel = [i for i in range(len(items)) if i in keep or items[i][0] == "outro"]
+        yf = outf[:-4] + "-yt.mp4"; mux(wd, [outs[i] for i in sel], [aud[i] for i in sel], yf, "yt")
+        print(f"OK {yf} {sum(aud[i][1] + GAP for i in sel):.1f}s (YouTube cut)")
+
+def mux(wd, outs, aud, outf, tag="full"):
+    open(os.path.join(wd, f"list-{tag}.txt"), "w").write("".join(f"file '{o}'\n" for o in outs))
     ins, fl = [], []
     for i, (f, d) in enumerate(aud):
         dd = round((d + GAP) * FPS) / FPS; ins += ["-i", f]
@@ -438,11 +456,10 @@ def main(epf, outf):
         for j in range(k):
             ms = max(0, int(starts[j + 1] * 1000) - 250); fc += f";[w{j}]adelay={ms}|{ms}[wd{j}]"; mix.append(f"[wd{j}]")
     fc += ";" + "".join(mix) + f"amix=inputs={len(mix)}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5[a]"
-    subprocess.run(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", fc, "-map", "[a]", "-c:a", "aac", "-b:a", "160k", os.path.join(wd, "voice.m4a")], check=True)
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(wd, "list.txt"), "-c", "copy", os.path.join(wd, "v.mp4")], check=True)
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", os.path.join(wd, "v.mp4"), "-i", os.path.join(wd, "voice.m4a"), "-map", "0:v", "-map", "1:a",
+    subprocess.run(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", fc, "-map", "[a]", "-c:a", "aac", "-b:a", "160k", os.path.join(wd, f"voice-{tag}.m4a")], check=True)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(wd, f"list-{tag}.txt"), "-c", "copy", os.path.join(wd, f"v-{tag}.mp4")], check=True)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", os.path.join(wd, f"v-{tag}.mp4"), "-i", os.path.join(wd, f"voice-{tag}.m4a"), "-map", "0:v", "-map", "1:a",
                     "-c", "copy", "-shortest", "-movflags", "+faststart", outf], check=True)
-    print(f"OK {outf} {sum(d + GAP for _, d in aud):.1f}s")
 
 if __name__ == "__main__":
     if sys.argv[1] == "--stills":
