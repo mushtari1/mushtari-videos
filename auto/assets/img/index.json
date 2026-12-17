@@ -76,6 +76,13 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-a-cinematic-early-1900s-american-scene-a-da95f0.jpg": {
+  "chars": [],
+  "desc": "A cinematic early-1900s American scene: an old steam locomotive in a rail yard with coal smoke rising, a farm field beyond the tracks, warm dusty light, sense of many hard jobs. No people close up, no logos, no readable text anywhere.",
+  "from": "L004/i3",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-a-cricket-bat-and-a-plain-d84610.jpg": {
   "chars": [],
   "desc": "A cricket bat and a plain maroon cap resting on a wooden bench in an empty dressing room, warm sunset light through the window, quiet farewell mood. No people. No logos, no text anywhere.",
@@ -106,6 +113,13 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-a-glowing-night-map-of-north-39eab4.jpg": {
+  "chars": [],
+  "desc": "A glowing night map of North America on an old wooden desk covered with hundreds of small golden pins and light points spreading across many cities, a pair of reading glasses and a fountain pen beside it, warm lamp light. No logos, no readable text or labels anywhere.",
+  "from": "L004/i11",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-a-green-hilly-caribbean-village-valley-c7c5ad.jpg": {
   "chars": [],
   "desc": "A green hilly Caribbean village valley in Trinidad in the early 1970s, small colourful wooden houses on a slope, banana and coconut trees, morning mist, wide view. No people. No logos, no text anywhere.",
@@ -124,6 +138,13 @@
   "chars": [],
   "desc": "A mid-1990s car driving on an empty highway across wide American plains at sunset, long road stretching to the horizon, mountains far away, cinematic wide aerial view. No logos, no brand names, no text anywhere.",
   "from": "L002/i6",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-modest-1950s-american-roadside-diner-34c1fe.jpg": {
+  "chars": [],
+  "desc": "A modest 1950s American roadside diner at dusk with warm windows glowing, a few parked cars, mountains far behind, hopeful mood. No people close up. No logos, no brand names, no readable signboard text anywhere.",
+  "from": "L004/i6",
   "group": "legends",
   "shadow": false
  },
@@ -149,6 +170,13 @@
   ],
   "desc": "A small local cricket ground on a sunny Sunday morning in Trinidad, the boy in oversized white clothes holding a proper bat for the first time, other small children practising in the background, a wooden pavilion. No logos, no text anywhere.",
   "from": "L003/i3",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-small-poor-wooden-farmhouse-in-ea2ca4.jpg": {
+  "chars": [],
+  "desc": "A small poor wooden farmhouse in rural Indiana in the 1890s on a grey autumn day, bare trees, a muddy path, smoke from the chimney, lonely mood. No people. No logos, no text anywhere.",
+  "from": "L004/i1",
   "group": "legends",
   "shadow": false
  },
@@ -232,6 +260,13 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-close-up-of-eleven-small-bowls-of-2f902d.jpg": {
+  "chars": [],
+  "desc": "Close-up of eleven small bowls of different ground herbs and spices arranged on an old wooden kitchen table, golden fried chicken on a plain plate beside them, warm lamp light. No logos, no packaging, no readable text anywhere.",
+  "from": "L004/i5",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-close-up-of-the-man-in-a-bad5cf.jpg": {
   "chars": [
    "l001_man"
@@ -256,6 +291,15 @@
   ],
   "desc": "Inside a cramped garage, the young man working at a simple desk made from an old wooden door on two supports, an old computer, cardboard boxes and packing tape everywhere, a single hanging bulb. No logos, no brand names, no text anywhere.",
   "from": "L002/i7",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-night-scene-the-old-car-parked-ef9bf6.jpg": {
+  "chars": [
+   "l004_old"
+  ],
+  "desc": "Night scene: the old car parked under a single street lamp on a quiet small-town street, the elderly man sleeping upright in the driver's seat with his hat over his eyes, cold blue night light. No logos, no readable text anywhere.",
+  "from": "L004/i10",
   "group": "legends",
   "shadow": false
  },
@@ -295,6 +339,15 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-the-boy-standing-on-a-wooden-f74d08.jpg": {
+  "chars": [
+   "l004_boy"
+  ],
+  "desc": "The boy standing on a wooden stool at an old iron stove in a simple farmhouse kitchen, carefully stirring a pot, soft window light, plain wooden walls. No logos, no text anywhere.",
+  "from": "L004/i2",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-the-cricketer-seen-from-behind-in-34fb6a.jpg": {
   "chars": [
    "l003_man"
@@ -313,6 +366,33 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-the-elderly-man-in-his-plain-7b3e45.jpg": {
+  "chars": [
+   "l004_old"
+  ],
+  "desc": "The elderly man in his plain suit and hat loading a small pressure cooker and boxes of spice jars into the boot of an old 1950s car outside a modest house in the morning, determined expression. No logos, no brand names, no readable text anywhere.",
+  "from": "L004/i9",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-the-elderly-man-seen-from-behind-44d673.jpg": {
+  "chars": [
+   "l004_old"
+  ],
+  "desc": "The elderly man seen from behind standing at the start of a long open road at sunrise, holding his worn suitcase, hat on, golden light flooding the hills ahead, hopeful epic mood. No logos, no text anywhere.",
+  "from": "L004/i12",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-the-elderly-man-sitting-alone-on-61c213.jpg": {
+  "chars": [
+   "l004_old"
+  ],
+  "desc": "The elderly man sitting alone on a plain wooden porch in the evening, holding a small paper envelope in his hands and looking far into the distance, tired but thoughtful face, soft golden light. No logos, no readable text anywhere.",
+  "from": "L004/i8",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-the-garage-at-night-the-young-059734.jpg": {
   "chars": [
    "l002_man"
@@ -328,6 +408,15 @@
   ],
   "desc": "The man in a busy early-2000s office at night with his small team around a desk, everyone cheering and clapping, one person raising a paper in triumph, warm light. No logos, no brand names, no text anywhere.",
   "from": "L002/i11",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-the-man-in-a-plain-apron-1635e0.jpg": {
+  "chars": [
+   "l004_man"
+  ],
+  "desc": "The man in a plain apron serving plates of food at a small wooden table inside a 1930s roadside petrol station with a tiny dining corner, travellers' hats on hooks, warm evening lamp light. No logos, no brand names, no readable text anywhere.",
+  "from": "L004/i4",
   "group": "legends",
   "shadow": false
  },
@@ -355,6 +444,13 @@
   ],
   "desc": "The man standing on a rooftop at night looking up at a sky full of stars and a bright planet, a small rocket model in his hand, wind in his hair, epic mood. No logos, no brand names, no text on the rocket or anywhere.",
   "from": "L001/i6",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-the-same-small-roadside-restaurant-now-baa20f.jpg": {
+  "chars": [],
+  "desc": "The same small roadside restaurant now empty and closed on a grey rainy day, chairs upside down on tables seen through the dusty window, an empty parking lot, and in the distance a new highway full of cars passing far away. No people. No logos, no readable text anywhere.",
+  "from": "L004/i7",
   "group": "legends",
   "shadow": false
  },

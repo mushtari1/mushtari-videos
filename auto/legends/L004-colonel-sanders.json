@@ -1,0 +1,219 @@
+{
+ "id": "L004",
+ "slug": "colonel-sanders",
+ "person": "Colonel Harland Sanders (KFC founder)",
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "rise",
+ "music_volume": 0.2,
+ "sfx_volume": 0.3,
+ "series": "کامیابی کی کہانیاں",
+ "title": "کرنل سینڈرز",
+ "subtitle": "",
+ "part": "چوتھی کہانی",
+ "subs": true,
+ "engine": "cinema_engine",
+ "length": [
+  70,
+  88
+ ],
+ "yt_title": "Colonel Sanders Ki Kahani | 65 Saal, $105 Ka Cheque Aur Phir Kamyabi | Success Story Urdu #shorts",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Colonel_Sanders",
+  "https://www.biography.com/business-figure/colonel-harland-sanders",
+  "https://www.history.com/articles/8-facts-real-colonel-sanders-kfc",
+  "https://www.smithsonianmag.com/smithsonian-institution/how-colonel-sanders-made-kentucky-fried-chicken-american-success-story-180955806/",
+  "https://paulcollege.unh.edu/rosenberg/pioneers/harland-colonel-sanders",
+  "https://snopes.com/colonel-sanders/",
+  "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/sanders-harland-david-colonel"
+ ],
+ "characters": {
+  "l004_boy": "a generic fictional thin American farm boy about 6 years old in the 1890s, messy light-brown hair, patched brown trousers with suspenders, an old cream shirt (an invented character, not resembling any real person)",
+  "l004_man": "a generic fictional American man about 45 years old in the 1930s, clean-shaven, short dark hair, plain grey work shirt with rolled sleeves and a plain apron, no badges or logos (an invented character, not resembling any real person)",
+  "l004_old": "a generic fictional American man about 65 years old in the 1950s, clean-shaven, thinning grey hair, plain dark-blue suit and a plain grey hat, a worn leather suitcase, no badges or logos (an invented character, not resembling any real person)"
+ },
+ "scenes": [
+  {
+   "text": "ہائے Merchant Family! پینسٹھ سال کی عمر، جیب میں صرف ایک سو پانچ dollar کا cheque… اور یہیں سے ایک بڑی کہانی شروع ہوئی۔",
+   "roman": "Hi Merchant Family! Painsath saal ki umr, jeb mein sirf ek sau paanch dollar ka cheque… aur yahin se ek badi kahani shuru hui.",
+   "hl": [
+    "painsath saal",
+    "ek sau paanch"
+   ],
+   "img": "An old 1950s car parked alone on an empty American country highway at dawn, a worn leather suitcase and a small pressure cooker on the back seat visible through the window, long road into the sunrise, cinematic wide shot. No people. No logos, no brand names, no readable text anywhere.",
+   "veo": "Slow push-in toward the old car on the empty highway at dawn, the sunrise light grows warmer, dust drifts across the road. No people.",
+   "fx": "dust",
+   "sfx": "quiet country road at dawn, distant birds"
+  },
+  {
+   "text": "نام ہے Harland Sanders۔ اٹھارہ سو نوّے میں امریکہ میں پیدا ہوئے۔ پانچ سال کے تھے کہ والد کا انتقال ہو گیا۔",
+   "roman": "Naam hai Harland Sanders. 1890 mein America mein paida hue. Paanch saal ke the ke walid ka inteqal ho gaya.",
+   "hl": [
+    "1890",
+    "paanch saal"
+   ],
+   "img": "A small poor wooden farmhouse in rural Indiana in the 1890s on a grey autumn day, bare trees, a muddy path, smoke from the chimney, lonely mood. No people. No logos, no text anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "cold wind over empty fields"
+  },
+  {
+   "text": "ساتویں جماعت میں سکول چھوڑا، تاکہ گھر کا خرچ چل سکے۔",
+   "roman": "Saatvein jamaat mein school chhora, taake ghar ka kharch chal sake.",
+   "hl": [
+    "saatvein jamaat",
+    "kharch"
+   ],
+   "img": "The boy standing on a wooden stool at an old iron stove in a simple farmhouse kitchen, carefully stirring a pot, soft window light, plain wooden walls. No logos, no text anywhere.",
+   "chars": [
+    "l004_boy"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "a pot simmering on an old stove"
+  },
+  {
+   "text": "پھر کسان، conductor، railway fireman، insurance salesman… کہیں کامیابی نہیں ملی۔",
+   "roman": "Phir kisaan, conductor, railway fireman, insurance salesman… kahin kamyabi nahi mili.",
+   "hl": [
+    "kamyabi nahi"
+   ],
+   "img": "A cinematic early-1900s American scene: an old steam locomotive in a rail yard with coal smoke rising, a farm field beyond the tracks, warm dusty light, sense of many hard jobs. No people close up, no logos, no readable text anywhere.",
+   "move": "left",
+   "fx": "dust",
+   "sticker": "follow",
+   "sfx": "steam train hissing, distant whistle"
+  },
+  {
+   "text": "چالیس سال کی عمر میں Kentucky میں petrol station چلایا، اور مسافروں کو گھر جیسا کھانا کھلانے لگے۔",
+   "roman": "Chalees saal ki umr mein Kentucky mein petrol station chalaya, aur musafiron ko ghar jaisa khana khilane lage.",
+   "hl": [
+    "chalees saal",
+    "ghar jaisa khana"
+   ],
+   "img": "The man in a plain apron serving plates of food at a small wooden table inside a 1930s roadside petrol station with a tiny dining corner, travellers' hats on hooks, warm evening lamp light. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "l004_man"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "plates and cutlery, small restaurant murmur"
+  },
+  {
+   "text": "کھانا اتنا مشہور ہوا کہ governor نے انہیں Colonel کا اعزازی خطاب دے دیا۔",
+   "roman": "Khana itna mashhoor hua ke governor ne unhein Colonel ka aizazi khitab de diya.",
+   "hl": [
+    "colonel"
+   ],
+   "img": "Close-up of eleven small bowls of different ground herbs and spices arranged on an old wooden kitchen table, golden fried chicken on a plain plate beside them, warm lamp light. No logos, no packaging, no readable text anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "spices being poured, sizzling oil"
+  },
+  {
+   "text": "انیس سو باون میں پہلی بار کسی اور restaurant نے ان کی recipe اپنائی… مگر اصل امتحان ابھی باقی تھا۔",
+   "roman": "1952 mein pehli baar kisi aur restaurant ne un ki recipe apnaai… magar asal imtihaan abhi baqi tha.",
+   "hl": [
+    "1952",
+    "imtihaan"
+   ],
+   "img": "A modest 1950s American roadside diner at dusk with warm windows glowing, a few parked cars, mountains far behind, hopeful mood. No people close up. No logos, no brand names, no readable signboard text anywhere.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "evening diner ambience, a door bell"
+  },
+  {
+   "text": "پھر نئی highway نے ان کے شہر کو bypass کر دیا۔ گاہک غائب، اور restaurant بیچنا پڑا۔",
+   "roman": "Phir nayi highway ne un ke shehar ko bypass kar diya. Gahak ghayab, aur restaurant bechna pada.",
+   "hl": [
+    "bypass",
+    "bechna pada"
+   ],
+   "img": "The same small roadside restaurant now empty and closed on a grey rainy day, chairs upside down on tables seen through the dusty window, an empty parking lot, and in the distance a new highway full of cars passing far away. No people. No logos, no readable text anywhere.",
+   "veo": "Rain falls on the empty parking lot of the closed restaurant while cars stream past on the distant new highway, slow sad push-in. No people.",
+   "fx": "rain",
+   "sfx": "rain and distant highway traffic"
+  },
+  {
+   "text": "عمر پینسٹھ سال، ہاتھ میں ایک سو پانچ dollar کا cheque۔ لوگ کہتے، اب آرام کرو۔",
+   "roman": "Umr painsath saal, haath mein ek sau paanch dollar ka cheque. Log kehte, ab aaraam karo.",
+   "hl": [
+    "painsath",
+    "aaraam karo"
+   ],
+   "img": "The elderly man sitting alone on a plain wooden porch in the evening, holding a small paper envelope in his hands and looking far into the distance, tired but thoughtful face, soft golden light. No logos, no readable text anywhere.",
+   "chars": [
+    "l004_old"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "evening crickets, a rocking chair creak"
+  },
+  {
+   "text": "مگر وہ گاڑی میں مسالے رکھ کر، شہر شہر اپنی recipe بیچنے نکل پڑے۔",
+   "roman": "Magar woh gaadi mein masale rakh kar, shehar shehar apni recipe bechne nikal pade.",
+   "hl": [
+    "shehar shehar"
+   ],
+   "img": "The elderly man in his plain suit and hat loading a small pressure cooker and boxes of spice jars into the boot of an old 1950s car outside a modest house in the morning, determined expression. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "l004_old"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "car boot closing, engine starting"
+  },
+  {
+   "text": "کئی دروازے بند ہوئے، کئی راتیں گاڑی میں گزریں، مگر وہ رکے نہیں۔",
+   "roman": "Kai darwaze band hue, kai raatein gaadi mein guzrein, magar woh ruke nahi.",
+   "hl": [
+    "ruke nahi"
+   ],
+   "img": "Night scene: the old car parked under a single street lamp on a quiet small-town street, the elderly man sleeping upright in the driver's seat with his hat over his eyes, cold blue night light. No logos, no readable text anywhere.",
+   "chars": [
+    "l004_old"
+   ],
+   "move": "in",
+   "fx": "stars",
+   "sfx": "quiet night street, distant dog bark"
+  },
+  {
+   "text": "انیس سو چونسٹھ تک چھ سو سے زیادہ restaurant ان کی recipe پر تھے، اور company دو million dollar میں بکی۔",
+   "roman": "1964 tak chhe sau se zyada restaurant un ki recipe par the, aur company do million dollar mein biki.",
+   "hl": [
+    "chhe sau",
+    "do million"
+   ],
+   "img": "A glowing night map of North America on an old wooden desk covered with hundreds of small golden pins and light points spreading across many cities, a pair of reading glasses and a fountain pen beside it, warm lamp light. No logos, no readable text or labels anywhere.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "uplifting swell, soft chime"
+  },
+  {
+   "text": "سبق یہ ہے: جب سب کہیں کہ دیر ہو گئی، وہی دن آپ کا پہلا دن بھی ہو سکتا ہے۔",
+   "roman": "Sabaq yeh hai: jab sab kahein ke der ho gayi, wohi din aap ka pehla din bhi ho sakta hai.",
+   "hl": [
+    "der ho gayi",
+    "pehla din"
+   ],
+   "img": "The elderly man seen from behind standing at the start of a long open road at sunrise, holding his worn suitcase, hat on, golden light flooding the hills ahead, hopeful epic mood. No logos, no text anywhere.",
+   "chars": [
+    "l004_old"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "wind and a rising hopeful tone"
+  }
+ ],
+ "outro": {
+  "text": "comment میں بتائیں، آپ کون سا کام شروع کرنا چاہتے ہیں؟ کل کہانی Mark Zuckerberg کی۔ اللہ حافظ۔",
+  "roman": "Comment mein batayein, aap kaun sa kaam shuru karna chahte hain? Kal kahani Mark Zuckerberg ki. Allah Hafiz.",
+  "hl": [
+   "comment"
+  ],
+  "big1": "کل کی کہانی",
+  "big2": "مارک زکربرگ",
+  "line": "روز ایک کامیابی کی کہانی",
+  "img_from_scene": 12
+ }
+}

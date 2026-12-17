@@ -38,7 +38,10 @@
    "id": "L004",
    "slug": "colonel-sanders",
    "person": "Colonel Harland Sanders (KFC founder)",
-   "status": "todo"
+   "status": "rendered",
+   "duration": 73.2,
+   "script": "auto/legends/L004-colonel-sanders.json",
+   "file": "legends/L004-colonel-sanders.mp4"
   },
   {
    "id": "L005",
