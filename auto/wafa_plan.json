@@ -111,6 +111,20 @@
    "youtube_url": "https://www.youtube.com/watch?v=KP9uqI3TUWk",
    "fb_post_id": "107850922254910_1142082385501785",
    "fb_story_id": "1200691605727848"
+  },
+  {
+   "id": "008",
+   "topic": "جدائی",
+   "status": "rendered",
+   "file": "wafa/008-judai.mp4",
+   "script": "auto/wafa/008-judai.json",
+   "duration": 12.9,
+   "date": "2026-12-17",
+   "voice": "ElevenLabs Laksh",
+   "bg_images": [
+    "auto/assets/wafa_bg/b62074ff5411.jpg",
+    "auto/assets/wafa_bg/61a97ed9826a.jpg"
+   ]
   }
  ]
 }
