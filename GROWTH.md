@@ -1,5 +1,19 @@
 # Growth rules (apply to EVERY post of every brand)
 
+## ⚠️ UPDATE 2026-12-17 (user: "views chahiye, sab channel monetize hone chahiye") — these OVERRIDE the older rules below where they differ
+Data (last 14 days, Instagram): Neki median 130 views (best 1027 "chori ki roti"), personal afrozmerchant median 167, Wafa OUR posts 5-48 vs the user's own night posts 126-155, Trader median 9, Gems Aqeeq 222. YouTube: Neki/Wafa reach hundreds; Trader 1-7.
+1. **Hashtags: 3-5 only** in the caption (Instagram is reported to cap/penalise more than 5), NONE in the first comment. Mix: 1 big niche tag + 2-3 specific + 1 branded (#MushtariNeki / #MushtariWafa / #MushtariTrader / #MushtariGems / #MushtariPerfume). Rotate daily.
+2. **Caption ≤ 500 characters:** line 1 = hook (≤ 10 words, a question or a surprising fact, the same idea as the video's first 2 seconds), 2-3 short lines, 1 comment question, "Save + share" CTA. Long sources/notes go to the YouTube description, not Instagram.
+3. **First comment:** a conversation starter only (a question), no hashtags.
+4. **Video hook (first 1-2 s):** motion + big readable text from frame 0, never a black fade-in or a static logo card; say the hook first, the series name after.
+5. **Length:** Instagram/Facebook up to 88 s is fine; YouTube Shorts aim 45-60 s (cut with `yt_keep` where the engine supports it).
+6. **Trial Reels test (1 week, from 2026-12-18):** for Trader and Wafa Instagram, post with `trial_params: {"graduation_strategy": "SS_PERFORMANCE"}` (shown to NON-followers first, auto-shared to followers if it performs). Log the result in auto/growth_log.json; the growth agent decides after 7 days whether to keep it.
+7. **Posting window:** Pakistan prime time 8 PM-11 PM PKT for evening posts (the schedules were moved on 2026-12-17).
+8. **YouTube titles:** keyword first (what people search: "Hazrat Nooh ka waqia", "ICT trading Urdu", "Urdu shayari"), ≤ 60 chars + #shorts; description first line repeats the keyword; 10-15 tags.
+9. **Originality (monetization!):** YouTube does not monetize "inauthentic" (repetitive, mass-produced, interchangeable) channels. Every video must have its own script, new pictures and a clear human editorial idea; vary hooks, music and scene types; never re-upload the same video; never copy other creators. Never buy views, followers or use engagement groups (gets channels banned/demonetized).
+10. **Long-form for watch hours:** once a series has 4+ parts, the growth agent may compile them into one 5-10 min vertical "Mukammal Qissa / Full Course" video for YouTube (long-form watch hours count toward YPP; Shorts views do not count as watch hours).
+
+
 ## 1. Caption formula (Instagram + Facebook)
 1. **Line 1 = hook** (curiosity, ≤ 10 words) — e.g. "Iblees ne sajda kyun nahi kiya? 😢", "90% traders ye ghalti karte hain 👇", "Ye sher sirf wahi samjhega jo wafa jaanta hai 🤍".
 2. 2-4 short lines of value (story gist / key ICT points / the sher with Roman transliteration).
