@@ -1,4 +1,5 @@
 # Mushtari Gems — daily "Aaj ka Pathar" reel (Instagram @mushtarigems)
+**HOOK THAT WORKS (growth data 2026-12-17):** G002 Yaqoot got 1755 IG views (6x Aqeeq) with the hook "<stone> — woh pathar jis ka naam Quran Majeed mein aaya" / "mashhoor baatein vs sach". Line 1 of the caption and the first 2 s of the video should use this pattern (only when the Quran/Sahih mention is real; otherwise "<stone> ke baare mein 3 baatein jo log ghalat samajhte hain").
 
 **ONE POST PER DAY (2026-12-17):** before making or posting anything, check the plan file: if an episode was already marked `posted` with today's Pakistan date (Asia/Karachi), stop quietly — do not render or post a second one today (schedules moved to prime time on 2026-12-17).
 
