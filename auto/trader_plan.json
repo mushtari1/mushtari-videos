@@ -120,7 +120,12 @@
    "part": "ICT PART 7",
    "points": "Strong energetic move with large bodies leaving FVGs, sign of smart money intent, confirms OB/BOS validity",
    "charts": "displacement",
-   "status": "todo"
+   "status": "rendered",
+   "script": "auto/trader/007-displacement.json",
+   "file": "trading/007-displacement.mp4",
+   "length_s": 85.4,
+   "story_image": "trading/007-story.jpg",
+   "voice": "ElevenLabs Amjid (speed 1.0, no fit speed-up)"
   },
   {
    "id": "008",

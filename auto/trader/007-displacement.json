@@ -1,0 +1,92 @@
+{
+ "title": "DISPLACEMENT",
+ "subtitle": "ICT Smart Money Concepts",
+ "part": "ICT PART 7",
+ "handle": "@mushtaritrader",
+ "ig_caption_title": "ICT Lesson 7: Displacement",
+ "scenes": [
+  {
+   "say": "ایک زوردار Move جو پورا چارٹ بدل دے۔ کیا آپ اسے پہچانتے ہیں؟ آج کا سبق ہے Displacement۔",
+   "sub": ""
+  },
+  {
+   "say": "پچھلے سبق میں Fair Value Gap سیکھا۔ آج دیکھیں گے کہ یہ Gap کس طرح کے Move سے بنتا ہے۔",
+   "sub": "Recap: pichle sabaq mein FVG seekha. Aaj: ye gap kis move se banta hai?",
+   "chart": "fvg",
+   "label": "RECAP: FVG"
+  },
+  {
+   "say": "Displacement ایک تیز، طاقتور اور فیصلہ کن Move ہے، جس میں بڑی Body والی Candles لگاتار ایک ہی طرف چلتی ہیں۔",
+   "sub": "DISPLACEMENT = tez, taqatwar, faisla-kun move. Badi BODY wali candles lagataar ek hi taraf.",
+   "chart": "displacement",
+   "label": "DISPLACEMENT"
+  },
+  {
+   "say": "ان Candles کی Wicks چھوٹی اور Body بڑی ہوتی ہے، اور یہ اپنے پیچھے Fair Value Gap چھوڑ جاتی ہیں۔",
+   "sub": "Pehchan: badi bodies, chhoti wicks, aur peeche FVG reh jata hai.",
+   "chart": "list",
+   "label": "HOW TO SPOT IT",
+   "items": [
+    "Badi bodies",
+    "Chhoti wicks",
+    "Peeche FVG"
+   ]
+  },
+  {
+   "say": "یہ Smart Money کے ارادے کی نشانی ہے۔ مطلب بڑے Players ایک طرف بھاری Orders لگا رہے ہیں، اور سمت واضح ہو رہی ہے۔",
+   "sub": "Ye Smart Money ke IRAADE ki nishani hai: bade players ek taraf bhaari orders, direction wazeh.",
+   "chart": "displacement",
+   "label": "SMART MONEY INTENT"
+  },
+  {
+   "say": "اکثر Displacement کسی Liquidity Sweep کے فوراً بعد آتا ہے۔ پہلے Stops لیے جاتے ہیں، پھر اصل Move شروع ہوتا ہے۔",
+   "sub": "Aksar Displacement Liquidity Sweep ke foran baad aata hai. Pehle stops liye jaate hain, phir asal move.",
+   "chart": "liquidity",
+   "label": "SWEEP + DISPLACEMENT"
+  },
+  {
+   "say": "جب Displacement پچھلا High یا Low Body سے توڑے، تو وہ BOS یا Market Structure Shift مضبوط مانا جاتا ہے۔",
+   "sub": "Displacement BODY se pichla High/Low tore = mazboot, valid BOS / Market Structure Shift.",
+   "chart": "bos",
+   "label": "VALID BOS"
+  },
+  {
+   "say": "اور جس Order Block سے Displacement شروع ہو، وہی OB زیادہ معتبر ہے۔ بغیر Displacement کے OB کمزور سمجھا جاتا ہے۔",
+   "sub": "Jis OB se Displacement shuru ho, wahi zyada mo'tabar. Baghair Displacement ke OB kamzor.",
+   "chart": "order_block",
+   "label": "VALID ORDER BLOCK"
+  },
+  {
+   "say": "Bearish Displacement میں یہی ہوتا ہے، مگر بڑی سرخ Candles کے ساتھ نیچے کی طرف۔",
+   "sub": "BEARISH Displacement: wahi cheez, magar badi laal candles ke saath neeche.",
+   "chart": "bearish_ob",
+   "label": "BEARISH DISPLACEMENT"
+  },
+  {
+   "say": "آہستہ، ٹوٹی پھوٹی Candles اور لمبی Wicks والا Move، Displacement نہیں ہوتا۔ ایسے Move پر بھروسہ کم رکھیں۔",
+   "sub": "Aahista, choppy candles aur lambi wicks wala move = Displacement NAHI. Is par bharosa kam.",
+   "chart": "text",
+   "label": "CHOPPY MOVE = NO DISPLACEMENT"
+  },
+  {
+   "say": "یاد رکھیں: Displacement اکیلا Signal نہیں۔ Trend، Confirmation اور Stop Loss ہمیشہ ساتھ رکھیں۔",
+   "sub": "Yaad rakhein: Displacement akela signal nahi. Trend + Confirmation + Stop Loss zaroori.",
+   "chart": "text",
+   "label": "NOT A SIGNAL ALONE"
+  },
+  {
+   "say": "آج کا ہوم ورک: چارٹ پر پانچ Displacement ڈھونڈیں، اور ہر ایک کے پیچھے بنا FVG مارک کریں۔",
+   "sub": "Homework: chart par 5 Displacement dhoondein, aur har ek ke peeche bana FVG mark karein.",
+   "chart": "text",
+   "label": "HOMEWORK"
+  }
+ ],
+ "outro": {
+  "say": "اگلے سبق میں سیکھیں گے Premium اور Discount، یعنی مارکیٹ کا مہنگا اور سستا حصہ۔ فالو ضرور کریں۔",
+  "sub": "",
+  "big1": "NEXT: PART 8",
+  "big2": "PREMIUM & DISCOUNT",
+  "line": "Follow karein @mushtaritrader"
+ },
+ "voice_speed": 1.0
+}

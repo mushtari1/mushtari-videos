@@ -304,7 +304,9 @@ def frame(ep, kind, sc, t, dur):
             img.alpha_composite(c2, (int((W - c2.width) / 2), int(330 - (c2.height - card.height) / 2)))
         s = min(1, t / .6)
         ctext(d, 1000, ep.get("part", ""), FB(54), fill=GOLD)
-        f = FA(130 if len(ep["title"]) <= 12 else 104)
+        sz = 130 if len(ep["title"]) <= 12 else 104
+        while sz > 70 and max(d.textlength(w, font=FA(sz)) for w in ep["title"].split()) > W - 100: sz -= 4  # a long single word must not run off the edges
+        f = FA(sz)
         for i, l in enumerate(wrap(d, ep["title"], f, W - 100)): gold_text(lay, 1080 + i * 150, l, f)
         if s < 1:
             arr = np.array(lay); arr[..., 3] = (arr[..., 3] * s).astype(np.uint8); lay = Image.fromarray(arr)
