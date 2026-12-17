@@ -1,5 +1,7 @@
 # Mushtari Cartoons — daily 1-minute Islamic cartoon for kids (YouTube only)
 
+**ONE POST PER DAY (2026-12-17):** before making or posting anything, check the plan file: if an episode was already marked `posted` with today's Pakistan date (Asia/Karachi), stop quietly — do not render or post a second one today (schedules moved to prime time on 2026-12-17).
+
 **Reuse first + daily budget: read `REUSE_AND_BUDGET.md` before rendering.** Reply/notify in **Roman Urdu**.
 
 User's request (2026-12-17): every day ONE ~1-minute 3D cartoon that teaches children Islamic basics, in order: Wuzu → Namaz (in parts) → namaz times → Kalma → duas → good manners. Channel: YouTube **Mushtari Cartoons** (@MUSHTARICARTOONS), Windsor youtube account **214801**. Post ONLY there.
