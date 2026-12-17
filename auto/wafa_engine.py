@@ -47,7 +47,7 @@ def wafa_music(ep, epf):
 W, H, FPS = E.W, E.H, E.FPS
 GAP = 0.9
 RATE = "-12%"
-EL_VOICE = "X0Kc6dUd5Kws5uwEyOnL"  # Laksh, the Afroz Merchant personal-page voice: user moved Wafa to it on 2026-12-17 (before: amjid, khair, farooq)
+EL_VOICE = "X0Kc6dUd5Kws5uwEyOnL"  # VOICE LOCK 2026-12-17: Laksh (Perfume P002 voice) on ALL channels; cinema_engine.voice enforces it
 ROSE = (255, 170, 190)
 
 # Picture backgrounds (user's request 2026-12-17: "jaisi shayari ho waisi picture"). A sher may carry

@@ -1,5 +1,7 @@
 # Reuse first + daily ElevenLabs budget (user's rule, 2026-12-16)
 
+**🔒 VOICE LOCK (user 2026-12-17, final, chosen after hearing samples — "baar baar nahi bolunga"): EVERY video on EVERY channel uses ONLY the Perfume P002 voice = **Laksh** (ElevenLabs `X0Kc6dUd5Kws5uwEyOnL`), with the P002 pronunciation (English words in English letters: Loss, Profit, WhatsApp, Laptop …). No Amjid, Kamran, Saira, character or dialogue voices anywhere (dialogue lines are narrated by Laksh too). `cinema_engine.voice()` enforces this for all engines (LOCKED_VOICE). Older lines in this guide that name another voice are VOID.**
+
 The user's words: use what is already saved, make new things only when they are really needed.
 Veo, sound effects, music and the image fallback all stay ON; they are just not made again when a
 saved one fits, and extras stop once the day's ElevenLabs budget is used.

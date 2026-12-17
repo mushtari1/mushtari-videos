@@ -254,9 +254,15 @@ def spoken(s):
         t = re.sub(rf"(?<![\u0600-\u06FF]){re.escape(a)}(?![\u0600-\u06FF])", b, t)
     return t
 
+LOCKED_VOICE = "X0Kc6dUd5Kws5uwEyOnL"  # Laksh: the ONLY voice on all channels (user 2026-12-17)
+
 def voice(text, out, vname, speed=1.0, stability=0.45, style=0.35):
     """ElevenLabs Urdu voice (real human-like); edge-tts only if ElevenLabs fails."""
-    vid = VOICES.get(vname, vname)
+    # VOICE LOCK (user 2026-12-17, final, after hearing samples): "B, Perfume P002 wali awaaz aur yahi talaffuz, saare channels
+    # ki sab videos mein, baar baar nahi bolunga" = Laksh X0Kc6dUd5Kws5uwEyOnL. Every engine (cinema, kahani, trader, wafa,
+    # seerat) goes through here, so any other voice in a script (Amjid, Kamran, Saira, character voices ...) is replaced.
+    # Change ONLY if the user himself asks.
+    vid = LOCKED_VOICE
     key = f"{vid}|{speed}|{text}"; kf = out + ".key"  # a cached line is reused only for the same voice, speed and text
     if os.path.exists(out) and (not os.path.exists(kf) or open(kf, encoding="utf-8").read() == key): return
     for old in (out, out[:-4] + ".fit.mp3"):

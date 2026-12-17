@@ -1,5 +1,7 @@
 # Growth rules (apply to EVERY post of every brand)
 
+**🔒 VOICE LOCK (user 2026-12-17, final, chosen after hearing samples — "baar baar nahi bolunga"): EVERY video on EVERY channel uses ONLY the Perfume P002 voice = **Laksh** (ElevenLabs `X0Kc6dUd5Kws5uwEyOnL`), with the P002 pronunciation (English words in English letters: Loss, Profit, WhatsApp, Laptop …). No Amjid, Kamran, Saira, character or dialogue voices anywhere (dialogue lines are narrated by Laksh too). `cinema_engine.voice()` enforces this for all engines (LOCKED_VOICE). Older lines in this guide that name another voice are VOID.**
+
 ## ⚠️ UPDATE 2026-12-17 (user: "views chahiye, sab channel monetize hone chahiye") — these OVERRIDE the older rules below where they differ
 Data (last 14 days, Instagram): Neki median 130 views (best 1027 "chori ki roti"), personal afrozmerchant median 167, Wafa OUR posts 5-48 vs the user's own night posts 126-155, Trader median 9, Gems Aqeeq 222. YouTube: Neki/Wafa reach hundreds; Trader 1-7.
 1. **Hashtags: 3-5 only** in the caption (Instagram is reported to cap/penalise more than 5), NONE in the first comment. Mix: 1 big niche tag + 2-3 specific + 1 branded (#MushtariNeki / #MushtariWafa / #MushtariTrader / #MushtariGems / #MushtariPerfume). Rotate daily.

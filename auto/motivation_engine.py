@@ -16,7 +16,7 @@ import base64, json, os, subprocess, sys, time, urllib.request, urllib.error
 import cv2, numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-VOICE_ID = "V3WJqeFFr2Js3NkpgyKp"          # "Afroz voice" (user's own clone, 2026-12-13)
+VOICE_ID = "X0Kc6dUd5Kws5uwEyOnL"  # VOICE LOCK 2026-12-17: Laksh on ALL channels
 PHOTOS = os.path.join(HERE, "assets", "afroz_photos")
 XI = "https://api.elevenlabs.io"
 MAX_CHUNK = 15.0

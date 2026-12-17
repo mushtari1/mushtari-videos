@@ -22,7 +22,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS = 1080, 1920, 30
 GAP = 0.25
 VOICE, RATE = "ur-PK-AsadNeural", "+12%"
-EL_VOICE = "amjid"  # user: same voice on ALL pages (Amjid since 2026-12-12 evening; before: khair, ahmad)  # ElevenLabs Ahmad: confident, clear English terms (user chose real voice 2026-12-11)
+EL_VOICE = "X0Kc6dUd5Kws5uwEyOnL"  # VOICE LOCK 2026-12-17: Laksh on ALL channels (cinema_engine.voice enforces it)
 def _font(cands, size):
     for c in cands:
         if os.path.exists(c): return ImageFont.truetype(c, size)
