@@ -1,0 +1,222 @@
+{
+ "id": "S005",
+ "series": "سیرت النبی ﷺ",
+ "title": "مکہ کی پہاڑیوں پر بکریاں",
+ "subtitle": "",
+ "part": "پارٹ 5",
+ "source": "ماخذ: صحیح بخاری 2262، 3406، 5453؛ سیرت ابن ہشام، الرحیق المختوم",
+ "handle": "@mushtarieneki",
+ "yt_title": "Seerat-un-Nabi (SAW) Part 5 | Har Nabi Ne Bakriyan Charayin",
+ "sources": [
+  "Sahih Bukhari 2262",
+  "Sahih Bukhari 3406 / 5453",
+  "Seerat Ibn Hisham",
+  "Ar-Raheeq al-Makhtum"
+ ],
+ "voice": "amjid",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "subs": true,
+ "characters": {},
+ "scenes": [
+  {
+   "text": "ایک کام ایسا ہے جو اللہ کے ہر نبی نے کیا… اور رسول اللہ ﷺ نے بھی۔ سیرت النبی ﷺ، پارٹ 5۔",
+   "roman": "Ek kaam aisa hai jo Allah ke har nabi ne kiya… aur Rasool Allah (SAW) ne bhi. Seerat-un-Nabi (SAW), Part 5.",
+   "hl": [
+    "har nabi"
+   ],
+   "img": "A healthy flock of goats walking home at sunset toward black Bedouin tents across a dry desert valley, golden dusty light. No people, no figure of the Prophet, his family or companions.",
+   "fx": "light",
+   "sfx": "goats bleating softly on a mountainside, morning wind",
+   "reuse_img": "seerat-a-healthy-flock-of-goats-walking-753868.jpg",
+   "move": "in"
+  },
+  {
+   "text": "دادا کی وفات کے بعد آپ ﷺ چچا ابو طالب کی کفالت میں مکہ میں پروان چڑھے۔",
+   "roman": "Dada ki wafat ke baad Aap (SAW) chacha Abu Talib ki kafalat mein Makkah mein parwan charhe.",
+   "hl": [
+    "abu talib"
+   ],
+   "reuse_img": "seerat-ancient-makkah-at-sunrise-seen-from-9562b1.jpg",
+   "img": "Ancient Makkah at sunrise seen from a mountainside, golden light spreading over the valley and the small houses, hopeful mood, wide view. No people, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "morning wind over a valley, birds"
+  },
+  {
+   "text": "سیرت کی روایت ہے کہ ابو طالب کا کنبہ بڑا تھا اور مال کم۔",
+   "roman": "Seerat ki riwayat hai ke Abu Talib ka kunba bara tha aur maal kam.",
+   "hl": [
+    "kunba",
+    "kam"
+   ],
+   "img": "The wooden door of a simple old Makkan stone house at dawn, a warm lamp glowing in a small window, a clay water jar and a folded blanket beside the door, welcoming mood. No people, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "embers",
+   "sfx": "small fire crackling quietly indoors",
+   "reuse_img": "seerat-the-wooden-door-of-a-simple-0ff71b.jpg"
+  },
+  {
+   "text": "تو آپ ﷺ نے محنت کا راستہ چنا: مکہ والوں کی بکریاں چرانا۔",
+   "roman": "To Aap (SAW) ne mehnat ka raasta chuna: Makkah walon ki bakriyan charana.",
+   "hl": [
+    "mehnat",
+    "bakriyan"
+   ],
+   "img": "A small black goat-hair Bedouin tent in a dry rocky desert valley at golden sunrise, a few goats and one she-camel beside it, warm hopeful light, ancient Arabia. Absolutely no people, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "goat hooves on rocky path, soft bleating",
+   "reuse_img": "seerat-a-small-black-goat-hair-bedouin-tent-12ae3c.jpg"
+  },
+  {
+   "text": "صحیح بخاری میں حضرت ابو ہریرہ رضی اللہ عنہ سے روایت ہے، آپ ﷺ نے فرمایا:",
+   "roman": "Sahih Bukhari mein Hazrat Abu Hurairah (RA) se riwayat hai, Aap (SAW) ne farmaya:",
+   "hl": [
+    "bukhari"
+   ],
+   "img": "Ancient Makkah valley at dawn about 575 CE, simple flat-roofed stone and mud houses between dark rocky mountains, light morning mist, wide view. No people, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "embers",
+   "sfx": "quiet night, page turning softly",
+   "reuse_img": "seerat-ancient-makkah-valley-at-dawn-about-309722.jpg"
+  },
+  {
+   "text": "اللہ نے کوئی نبی ایسا نہیں بھیجا جس نے بکریاں نہ چرائی ہوں۔",
+   "roman": "Allah ne koi nabi aisa nahi bheja jis ne bakriyan na charayi hon.",
+   "hl": [
+    "koi nabi"
+   ],
+   "img": "A long desert road winding between rocky hills toward distant Makkah mountains, a single camel with luggage and no rider walking on it, late afternoon. No people, no figure of the Prophet, his family or companions.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "distant sheep and goats in a wide valley, wind",
+   "reuse_img": "seerat-a-long-desert-road-winding-between-220a05.jpg"
+  },
+  {
+   "text": "صحابہ نے پوچھا: کیا آپ نے بھی؟ فرمایا: ہاں، میں چند قیراط پر مکہ والوں کی بکریاں چراتا تھا۔",
+   "roman": "Sahaba ne poocha: kya Aap ne bhi? Farmaya: haan, main chand Qirat par Makkah walon ki bakriyan charata tha.",
+   "hl": [
+    "qirat"
+   ],
+   "img": "Ancient Makkah valley at dawn about 570 CE, simple flat-roofed stone and mud houses between dark rocky mountains, light morning mist, wide view. No people, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "light",
+   "sticker": "follow",
+   "sfx": "midday stillness, a goat bell, soft wind",
+   "reuse_img": "seerat-ancient-makkah-valley-at-dawn-about-c3264d.jpg"
+  },
+  {
+   "text": "قیراط میں علماء کا اختلاف ہے: اکثر کے نزدیک سکے کا چھوٹا حصہ، بعض کے نزدیک مکہ کے قریب ایک جگہ۔",
+   "roman": "Qirat mein ulama ka ikhtilaf hai: aksar ke nazdeek sikke ka chhota hissa, baaz ke nazdeek Makkah ke qareeb ek jagah.",
+   "hl": [
+    "ikhtilaf"
+   ],
+   "img": "A quiet open desert valley near Bedouin tents in soft afternoon light, small footprints of children in the sand, absolutely no people and no figures of any kind, calm and mysterious mood.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "coins clinking softly on stone",
+   "reuse_img": "seerat-a-quiet-open-desert-valley-near-48549e.jpg"
+  },
+  {
+   "text": "برسوں بعد مر الظہران میں صحابہ پیلو کے پھل توڑ رہے تھے۔",
+   "roman": "Barson baad Marr-az-Zahran mein Sahaba peelu ke phal tor rahe thay.",
+   "hl": [
+    "peelu"
+   ],
+   "img": "A small caravan of three camels with luggage and no riders walking on a desert road toward a distant green oasis of date palms, morning light, ancient Arabia. No people visible, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "leaves rustling in a desert breeze",
+   "reuse_img": "seerat-a-small-caravan-of-three-camels-dbe2ac.jpg"
+  },
+  {
+   "text": "آپ ﷺ نے فرمایا: جو خوب کالے ہوں وہ توڑو، وہ زیادہ لذیذ ہوتے ہیں۔",
+   "roman": "Aap (SAW) ne farmaya: jo khoob kaale hon woh toro, woh zyada lazeez hote hain.",
+   "hl": [
+    "kaale",
+    "lazeez"
+   ],
+   "img": "Sunrise over a desert where small green plants and desert flowers are growing among the sand around a single tent, hopeful golden light. No people, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft breeze through leaves",
+   "reuse_img": "seerat-sunrise-over-a-desert-where-small-14f785.jpg"
+  },
+  {
+   "text": "حضرت جابر رضی اللہ عنہ نے پوچھا: کیا آپ نے بکریاں چرائی ہیں؟ فرمایا: ہاں، اور ہر نبی نے چرائی ہیں۔",
+   "roman": "Hazrat Jabir (RA) ne poocha: kya Aap ne bakriyan charayi hain? Farmaya: haan, aur har nabi ne charayi hain.",
+   "hl": [
+    "jabir"
+   ],
+   "reuse_img": "seerat-sunrise-over-a-desert-valley-where-72007f.jpg",
+   "img": "Sunrise over a desert valley where small green plants grow around an old stone well, hopeful golden light, a few birds in the sky. No people, no figure of the Prophet, his family or companions.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "goats walking home at sunset, soft bleating"
+  },
+  {
+   "text": "علماء فرماتے ہیں: بکریوں کی نگہبانی صبر، نرمی اور ذمہ داری سکھاتی ہے۔",
+   "roman": "Ulama farmate hain: bakriyon ki nigehbani sabr, narmi aur zimmedari sikhati hai.",
+   "hl": [
+    "sabr",
+    "narmi"
+   ],
+   "img": "A single small black goat-hair tent in a wide empty desert valley at dusk, one oil lamp glowing at its closed entrance, a tied camel resting nearby, worried quiet mood. No people, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "a lone baby goat bleating, soft wind",
+   "reuse_img": "seerat-a-single-small-black-goat-hair-tent-3abf18.jpg"
+  },
+  {
+   "text": "یہی صفات آگے چل کر ایک پوری امت کی رہنمائی میں نظر آئیں۔",
+   "roman": "Yahi sifaat aage chal kar ek poori ummat ki rehnumai mein nazar aayin.",
+   "hl": [
+    "ummat"
+   ],
+   "reuse_img": "seerat-a-calm-night-sky-over-the-34518e.jpg",
+   "img": "A calm night sky over the desert mountains of Makkah, a thin crescent moon and countless stars, the Milky Way glowing softly, peaceful and hopeful. No people, no figure of anyone.",
+   "fx": "stars",
+   "sfx": "silent desert night, soft wind",
+   "move": "in"
+  },
+  {
+   "text": "سبق یہ ہے: حلال محنت میں کوئی شرم نہیں۔",
+   "roman": "Sabaq ye hai: halal mehnat mein koi sharm nahi.",
+   "hl": [
+    "halal",
+    "mehnat"
+   ],
+   "img": "Clear water gently rippling in an ancient stone well in the desert, reflecting a bright clear sky, sunlight sparkling on the water, pure and serene. No people, no figure of anyone.",
+   "move": "in",
+   "fx": "light",
+   "sticker": "like",
+   "sfx": "morning breeze, goats in a pen",
+   "reuse_img": "seerat-clear-water-gently-rippling-in-an-49a47b.jpg"
+  },
+  {
+   "text": "پھر جوانی میں مکہ میں ایک مظلوم پر زیادتی ہوئی… اور ایک انوکھا معاہدہ ہوا۔",
+   "roman": "Phir jawani mein Makkah mein ek mazloom par ziyadti hui… aur ek anokha muahida hua.",
+   "hl": [
+    "mazloom",
+    "muahida"
+   ],
+   "reuse_img": "seerat-an-empty-narrow-street-of-old-5ec674.jpg",
+   "img": "An empty narrow street of old Makkah at dusk, mud-brick walls, one small oil lamp glowing beside a wooden door, quiet and lonely mood. No people, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "embers",
+   "sfx": "tense quiet evening wind in a narrow street"
+  }
+ ],
+ "outro": {
+  "text": "آگے کیا ہوا؟ کل فجر میں، پارٹ 6۔ مشتری نیکی کو فالو کریں۔",
+  "roman": "Aage kya hua? Kal Fajr mein, Part 6. Mushtari Neki ko follow karein.",
+  "hl": [
+   "fajr"
+  ],
+  "big1": "سیرت النبی ﷺ",
+  "big2": "مشتری نیکی",
+  "line": "کل فجر میں پارٹ 6",
+  "img_from_scene": 0
+ }
+}
