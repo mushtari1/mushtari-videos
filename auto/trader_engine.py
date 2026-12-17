@@ -364,7 +364,7 @@ async def tts_all(texts, wd, speed=1.15):
     import cinema_engine as C
     out = []
     for i, t in enumerate(texts):
-        f = os.path.join(wd, f"l{i}.mp3"); C.voice(t, f, EL_VOICE, speed=speed, stability=0.5, style=0.25)
+        f = os.path.join(wd, f"l{i}.mp3"); C.voice(C.spoken({"text": t}), f, EL_VOICE, speed=speed, stability=0.5, style=0.25)
         out.append((f, float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]))))
     return out
 

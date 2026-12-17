@@ -1,4 +1,5 @@
 # Daily Mushtari Trader ICT Part (runs 8 PM PKT)
+**PRONUNCIATION (user 2026-12-17):** write every English trading word in English letters in `say` (Loss, Profit, Stop Loss, Chart, Market, Target, WhatsApp …), never in Urdu script; the engine also switches common ones automatically (`spoken()` in cinema_engine.py). "Loss" must sound like loss, not "laas".
 
 **ONE POST PER DAY (2026-12-17):** before making or posting anything, check the plan file: if an episode was already marked `posted` with today's Pakistan date (Asia/Karachi), stop quietly — do not render or post a second one today (schedules moved to prime time on 2026-12-17).
 
