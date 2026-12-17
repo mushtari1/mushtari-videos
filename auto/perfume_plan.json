@@ -27,7 +27,12 @@
       "photo": "branding/assets/perfume/moodswing.jpg",
       "site_hook": "Loss hua? Ye lagao",
       "site_line": "Tension nahi. Ek spray, aur mood wapas set.",
-      "status": "todo"
+      "status": "rendered",
+      "file": "perfume/P002-mood-swing.mp4",
+      "script": "auto/perfume/P002-mood-swing.json",
+      "story_image": "perfume/P002-story.jpg",
+      "duration": 20.5,
+      "rendered": "2026-12-17"
     },
     {
       "id": "P003",

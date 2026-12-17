@@ -862,6 +862,13 @@
   "group": "neki",
   "shadow": false
  },
+ "perfume-a-calm-young-man-in-a-e7ba83.jpg": {
+  "chars": [],
+  "desc": "A calm young man in a dark charcoal shirt sitting at a sleek black desk at night, seen from the side, slowly lowering the lid of an open matte black laptop with a completely plain unmarked lid, the laptop screen still clearly visible and glowing with soft red falling candlestick shapes on a dark background, red light on the desk, his face calm and composed, warm gold desk lamp, dark luxurious room. An invented person, not a celebrity. No wristwatch, no jewellery, no logos. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+  "from": "P002/i0",
+  "group": "perfume",
+  "shadow": false
+ },
  "perfume-a-confident-well-dressed-young-man-in-4623da.jpg": {
   "chars": [],
   "desc": "A confident well-dressed young man in a black suit seen from behind walking out of a modern glass office lobby at night toward glowing golden city lights, elegant and successful mood, warm reflections on a polished floor. An invented person, face not visible. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
@@ -869,10 +876,24 @@
   "group": "perfume",
   "shadow": false
  },
+ "perfume-a-relaxed-well-dressed-young-man-in-8019df.jpg": {
+  "chars": [],
+  "desc": "A relaxed well-dressed young man in a crisp dark shirt seen from behind on a quiet rooftop terrace at night, one hand in his pocket, calm and confident, looking at glowing golden city lights below, soft warm light, elegant peaceful mood. An invented person, face not visible. No wristwatch, no jewellery, no logos. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+  "from": "P002/i3",
+  "group": "perfume",
+  "shadow": false
+ },
  "perfume-a-stylish-young-man-in-a-d3ffc9.jpg": {
   "chars": [],
   "desc": "A stylish young man in a dark tailored blazer sitting at a sleek black trading desk at night, both fists raised in joyful celebration, big happy smile, two monitors behind him glowing bright green, warm gold desk lamp, dark luxurious room. An invented person, not a celebrity. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
   "from": "P001/i0",
+  "group": "perfume",
+  "shadow": false
+ },
+ "perfume-a-young-man-in-a-dark-64542e.jpg": {
+  "chars": [],
+  "desc": "A young man in a dark shirt standing by a tall floor-to-ceiling window at dusk, seen from behind, shoulders relaxed, taking a slow deep breath, looking out at a calm city skyline under a soft orange and deep blue dusk sky, dark elegant room with warm gold light. An invented person, face not visible. No wristwatch, no jewellery, no logos. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+  "from": "P002/i1",
   "group": "perfume",
   "shadow": false
  },
