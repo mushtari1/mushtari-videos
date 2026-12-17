@@ -20,7 +20,7 @@
       "slug": "yaqoot",
       "stone": "Yaqoot (Ruby)",
       "note": "Quran 55:58 mentions yaqoot",
-      "status": "rendered",
+      "status": "posted",
       "file": "gems/G002-yaqoot.mp4",
       "script": "auto/gems/G002-yaqoot.json",
       "story_image": "gems/G002-story.jpg",
@@ -32,7 +32,11 @@
         "Ruby = red corundum (aluminium oxide) coloured by chromium; Mozambique (Montepuez) now the largest supplier; Mogok and Mong Hsu, Myanmar classic sources (GIA: 'Ruby and Sapphire Production and Distribution', 'A decade of ruby from Mozambique' G&G Summer 2019, 'Royal ruby')",
         "Thailand Chanthaburi-Trat basalt ruby field (GIA G&G Winter 1982, Keller); Sri Lanka (GIA); Jegdalek, Afghanistan marble-hosted ruby (GIA G&G Summer 2000, Bowersox); Snezhnoe, Tajikistan (GIA G&G Summer 2015); Hunza Valley, Pakistan ruby in marble (GIA G&G Fall 1982)",
         "Lead-glass filled ruby: flattened/rounded gas bubbles and blue-orange flash effect in fractures under the microscope (GIA G&G Spring 2006, McClure et al.; GIA Lab Notes Spring 2021)"
-      ]
+      ],
+      "date": "2026-12-17",
+      "ig_media_id": "18115425539241714",
+      "ig_story_id": "18111520802459813",
+      "ig_first_comment_id": "18110273792200893"
     },
     {
       "id": "G003",
