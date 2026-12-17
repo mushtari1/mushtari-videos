@@ -1,5 +1,5 @@
 {
-  "note": "Mushtari Fancy Lights daily reel: ONE of the user's own 20 real shop clips per day (lights/raw), Instagram Mushtari Fancy Lights account ONLY (not yet connected to Windsor). Render: python3 auto/tools/lights_daily.py <id>|all. No AI pictures, no voice, no prices (Price: DM/WhatsApp). See LIGHTS_AUTOMATION.md. status todo -> rendered -> posted.",
+  "note": "Mushtari Fancy Lights daily reel: ONE of the user's own 20 real shop clips per day (lights/raw), Instagram Mushtari Fancy Lights account ONLY = Windsor instagram 17841420956014876. Render: python3 auto/tools/lights_daily.py <id>|all. No AI pictures, no voice, no prices (Price: DM/WhatsApp). See LIGHTS_AUTOMATION.md. status todo -> rendered -> posted.",
   "episodes": [
     {
       "id": "L001",
@@ -241,5 +241,6 @@
       "story_image": "lights/L020-story.jpg",
       "duration": 12.4
     }
-  ]
+  ],
+  "ig_account": "17841420956014876"
 }

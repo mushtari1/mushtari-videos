@@ -6,7 +6,7 @@ Caption and hook rules are in the top section of `GROWTH.md`. Reply and notify i
 User's request (2026-12-17): "jitni bhi 20 videos bheji hain, roz ek video lagao", Instagram only.
 
 ## Hard rules
-- **The account:** post ONLY to the Mushtari Fancy Lights Instagram account.
+- **The account:** post ONLY to the Mushtari Fancy Lights Instagram account, @mushtarifancylights = Windsor instagram account **17841420956014876** (connected 2026-12-17).
   - Find it in Windsor `get_connectors` (instagram), by a name containing "fancy" or "light".
   - If it is not connected, do not post anywhere else. Tell the user it is not connected yet.
   - NEVER post to Neki, Wafa, Trader, Gems, Perfume or the personal accounts.
