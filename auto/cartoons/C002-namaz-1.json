@@ -1,0 +1,197 @@
+{
+ "id": "C002",
+ "slug": "namaz-1",
+ "handle": "@MUSHTARICARTOONS",
+ "brand": "مشتری کارٹونز",
+ "follow": "Subscribe karein",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "calm",
+ "music_volume": 0.3,
+ "ref": "Islami Seekh • Part 2 • Namaz 1",
+ "title": [
+  "NAMAZ ka TAREEQA • Part 1",
+  "Ali ke saath seekhein"
+ ],
+ "yt_title": "Namaz Ka Tareeqa Part 1 | Niyyat, Takbeer, Sana, Fatiha | Bachon Ke Liye Islamic Cartoon",
+ "setting": "a clean, bright modern Pakistani family home, cute colourful 3D cartoon style for children, soft warm light",
+ "characters": {
+  "ali": "lib:ali",
+  "dada": "lib:dada"
+ },
+ "scenes": [
+  {
+   "text": "السلام علیکم بچو! آج ہم علی کے ساتھ نماز کا پہلا حصہ سیکھیں گے۔",
+   "roman": "Assalam-o-Alaikum bachon! Aaj hum Ali ke saath namaz ka pehla hissa seekhenge.",
+   "hl": [
+    "namaz",
+    "pehla"
+   ],
+   "img": "Ali waving happily at the viewer in a bright clean living room with plain walls, a neatly rolled green prayer mat under his arm, Dada smiling beside him. Plain softly painted walls with no frames, posters, wall hangings or calligraphy.",
+   "chars": [
+    "ali",
+    "dada"
+   ]
+  },
+  {
+   "text": "دادا ابو بولے: وضو کے بعد، جائے نماز پر قبلہ کی طرف منہ کرو۔",
+   "roman": "Dada Abbu bole: Wuzu ke baad, jaa-e-namaz par qibla ki taraf munh karo.",
+   "hl": [
+    "wuzu",
+    "qibla"
+   ],
+   "img": "Ali happily unrolling a clean green prayer mat on the carpet while Dada kindly points the direction with an open hand, bright room with a window.",
+   "chars": [
+    "ali",
+    "dada"
+   ]
+  },
+  {
+   "text": "ایک: سیدھے کھڑے ہو کر، دل میں نماز کی نیت کرو۔",
+   "roman": "Ek: seedhe khade ho kar, dil mein namaz ki niyyat karo.",
+   "hl": [
+    "niyyat"
+   ],
+   "img": "Ali standing straight and calm, barefoot, on a green prayer mat, eyes softly lowered, a peaceful gentle smile, hands relaxed at his sides, his sandals left neatly on the floor off the mat.",
+   "chars": [
+    "ali"
+   ]
+  },
+  {
+   "text": "دو: تکبیر کہو! دونوں ہاتھ اٹھا کر: اللہ اکبر!",
+   "roman": "Do: takbeer kaho! Dono haath utha kar: Allahu Akbar!",
+   "hl": [
+    "takbeer",
+    "allahu",
+    "akbar"
+   ],
+   "img": "Ali standing barefoot on the green prayer mat raising both open hands up beside his ears, palms facing forward, five fingers on each hand, calm focused face.",
+   "chars": [
+    "ali"
+   ]
+  },
+  {
+   "text": "یعنی، اللہ سب سے بڑا ہے۔",
+   "roman": "Yaani, Allah sab se bara hai.",
+   "hl": [
+    "allah",
+    "bara"
+   ],
+   "img": "Dada sitting on a sofa smiling warmly and explaining, one hand on his heart, Ali listening with big curious eyes, sunlight through the window.",
+   "chars": [
+    "dada",
+    "ali"
+   ]
+  },
+  {
+   "text": "تین: ہاتھ باندھ کر ادب سے کھڑے رہو، نظر سجدے کی جگہ پر۔",
+   "roman": "Teen: haath baandh kar adab se khade raho, nazar sajde ki jagah par.",
+   "hl": [
+    "adab",
+    "nazar"
+   ],
+   "img": "Ali standing barefoot and respectfully on the green prayer mat with his right hand placed over his left hand in front of him, eyes looking down at the mat, calm face. Plain softly painted walls with no frames, posters, wall hangings or calligraphy.",
+   "chars": [
+    "ali"
+   ]
+  },
+  {
+   "text": "چار: اب ثنا پڑھو: سُبْحَانَکَ اللّٰہُمَّ وَبِحَمْدِکَ، وَتَبَارَکَ اسْمُکَ، وَتَعَالٰی جَدُّکَ، وَلَا اِلٰہَ غَیْرُکَ۔",
+   "roman": "Chaar: ab Sana parho: Subhanakallahumma wa bihamdika, wa tabarakasmuka, wa ta'ala jadduka, wa la ilaha ghairuk.",
+   "hl": [
+    "sana"
+   ],
+   "img": "Ali standing barefoot on the green prayer mat with hands folded, lips softly moving in quiet recitation, peaceful glowing morning light. Plain softly painted walls with no frames, posters, wall hangings or calligraphy.",
+   "chars": [
+    "ali"
+   ]
+  },
+  {
+   "text": "مطلب: اے اللہ! تو پاک ہے، تیری ہی تعریف ہے، تیرا نام برکت والا، تیری شان بلند، اور تیرے سوا کوئی معبود نہیں۔",
+   "roman": "Matlab: Aye Allah! Tu paak hai, teri hi tareef hai, tera naam barkat wala, teri shaan buland, aur tere siwa koi mabood nahi.",
+   "hl": [
+    "paak",
+    "tareef",
+    "mabood"
+   ],
+   "img": "A peaceful view through a big window of a soft pink and gold sunrise sky over green trees, birds flying, no people.",
+   "chars": []
+  },
+  {
+   "text": "پانچ: پھر اعوذ باللہ، اور بسم اللہ پڑھو۔",
+   "roman": "Paanch: phir A'oozu billah, aur Bismillah parho.",
+   "hl": [
+    "bismillah"
+   ],
+   "img": "Ali standing barefoot on the green prayer mat with hands folded, eyes down, a cosy home corner behind him with a wooden rehal holding a closed green Quran on a shelf. Plain softly painted walls with no frames, posters, wall hangings or calligraphy.",
+   "chars": [
+    "ali"
+   ]
+  },
+  {
+   "text": "چھ: پھر سورۃ فاتحہ پوری، آرام آرام سے پڑھو۔",
+   "roman": "Chhe: phir Surah Fatiha poori, aaraam aaraam se parho.",
+   "hl": [
+    "fatiha"
+   ],
+   "img": "Dada standing barefoot on his own prayer mat a little behind Ali, Ali also barefoot on his green mat, both with hands folded, calm and focused, a bright tidy room in soft golden light.",
+   "chars": [
+    "dada",
+    "ali"
+   ]
+  },
+  {
+   "text": "سورت ختم ہو، تو کہو: آمین۔",
+   "roman": "Surat khatam ho, to kaho: Ameen.",
+   "hl": [
+    "ameen"
+   ],
+   "img": "Close-up of Ali on the prayer mat with hands folded, a small content smile, eyes looking down, warm soft light.",
+   "chars": [
+    "ali"
+   ]
+  },
+  {
+   "text": "یاد رکھو: نماز میں ادھر ادھر نہیں دیکھنا، سکون سے پڑھنا ہے۔",
+   "roman": "Yaad rakho: namaz mein idhar udhar nahi dekhna, sukoon se parhna hai.",
+   "hl": [
+    "sukoon"
+   ],
+   "img": "Dada kindly explaining to Ali with a gentle raised finger, both sitting barefoot on the prayer mat, Ali nodding with a bright smile.",
+   "chars": [
+    "dada",
+    "ali"
+   ]
+  },
+  {
+   "text": "شاباش علی! نماز کا پہلا حصہ مکمل ہو گیا۔",
+   "roman": "Shabaash Ali! Namaz ka pehla hissa mukammal ho gaya.",
+   "hl": [
+    "shabaash",
+    "mukammal"
+   ],
+   "img": "Dada happily patting Ali's shoulder, Ali smiling proudly and giving a little thumbs up, both barefoot on the prayer mat in a bright room.",
+   "chars": [
+    "dada",
+    "ali"
+   ]
+  },
+  {
+   "text": "اگلی ویڈیو میں ہم علی کے ساتھ رکوع اور سجدہ سیکھیں گے، ان شاء اللہ!",
+   "roman": "Agli video mein hum Ali ke saath ruku aur sajda seekhenge, InshaAllah!",
+   "hl": [
+    "ruku",
+    "sajda",
+    "inshaallah"
+   ],
+   "img": "Ali and Dada smiling and waving goodbye to the viewer, standing beside the green prayer mat, soft golden light.",
+   "chars": [
+    "ali",
+    "dada"
+   ]
+  }
+ ],
+ "outro": {
+  "text": "ایسی اور پیاری ویڈیوز کے لیے، مشتری کارٹونز کو سبسکرائب کریں۔",
+  "roman": "Aisi aur pyaari videos ke liye, Mushtari Cartoons ko subscribe karein."
+ }
+}

@@ -13,7 +13,12 @@
       "id": "C002",
       "slug": "namaz-1",
       "topic": "Namaz part 1: niyyat, takbeer, qiyam, Sana, Surah Fatiha",
-      "status": "todo"
+      "status": "rendered",
+      "date": "2026-12-17",
+      "file": "cartoons/C002-namaz-1.mp4",
+      "script": "auto/cartoons/C002-namaz-1.json",
+      "duration": 66.0,
+      "note": "Fatiha ayah removed from narration (TTS pronunciation of ح/ع not exact); Sana checked OK"
     },
     {
       "id": "C003",
