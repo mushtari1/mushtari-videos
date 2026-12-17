@@ -236,6 +236,19 @@ def fit_voices(files, max_total, gap=0.0, extra=0.0):
     log(f"voice fitted: {speech:.1f}s -> {sum(dur(g) for g in out):.1f}s (x{fac:.2f}) to stay under {max_total}s")
     return out
 
+# Pronunciation (user 2026-12-17: "jo padhne mein aata hai wo alag hai, bolne mein pronunciation sahi rakho").
+# The voice reads s["say"] when given, else s["text"] with English loanwords written in English letters, because
+# Urdu-script spellings of English words (واٹس ایپ ...) are read wrongly by the TTS. The screen text is not changed.
+SAY = {"واٹس ایپ": "WhatsApp", "وٹس ایپ": "WhatsApp", "واٹس اپ": "WhatsApp", "انسٹاگرام": "Instagram", "یوٹیوب": "YouTube",
+       "فیس بک": "Facebook", "ڈی ایم": "DM", "فالو": "follow", "سبسکرائب": "subscribe", "ویب سائٹ": "website",
+       "پرفیوم": "perfume", "ٹریڈر": "trader", "ٹریڈنگ": "trading", "چارٹ": "chart", "لائک": "like", "شیئر": "share"}
+
+def spoken(s):
+    t = s.get("say") or s["text"]
+    for a, b in SAY.items():
+        t = t.replace(a, b)
+    return t
+
 def voice(text, out, vname, speed=1.0, stability=0.45, style=0.35):
     """ElevenLabs Urdu voice (real human-like); edge-tts only if ElevenLabs fails."""
     vid = VOICES.get(vname, vname)
@@ -483,7 +496,7 @@ def main(epf, outf):
                 subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-t", str(s.get("dur", 3.0) - GAP),
                                 "-c:a", "libmp3lame", "-b:a", "128k", vf], check=True)
             continue
-        voice(s["text"], os.path.join(wd, f"v{k}.mp3"), s.get("voice", ep.get("voice", "amjid")), speed=ep.get("voice_speed", 1.15))
+        voice(spoken(s), os.path.join(wd, f"v{k}.mp3"), s.get("voice", ep.get("voice", "amjid")), speed=ep.get("voice_speed", 1.15))
     lo, hi = ep.get("length", [80, 88])  # viral reels use a shorter range, e.g. [35, 50]
     vfiles = fit_voices([os.path.join(wd, f"v{k}.mp3") for k in range(len(items))], hi - 1.5, GAP)
     durs = [dur(f) + GAP for f in vfiles]

@@ -1,4 +1,6 @@
 # Mushtari Gems — daily "Aaj ka Pathar" reel (Instagram @mushtarigems)
+
+**PRONUNCIATION (user 2026-12-17):** the screen may show Urdu script, but the VOICE must sound right. The engine (`spoken()` in auto/cinema_engine.py) reads `say` when a scene has it, else `text` with English loanwords switched to English letters (WhatsApp, DM, Instagram, follow ...). Write English words in English letters in `text` ("WhatsApp کریں", never "واٹس ایپ کریں"); for an Urdu word the TTS may misread (rare words, names, izafat), add `"say"` with the clearer spelling (aerab/zer-zabar or a simpler synonym). Spoken CTA = "WhatsApp کریں" ("WhatsApp karein"), not just "WhatsApp". Listen-check the CTA line after every render.
 **HOOK THAT WORKS (growth data 2026-12-17):** G002 Yaqoot got 1755 IG views (6x Aqeeq) with the hook "<stone> — woh pathar jis ka naam Quran Majeed mein aaya" / "mashhoor baatein vs sach". Line 1 of the caption and the first 2 s of the video should use this pattern (only when the Quran/Sahih mention is real; otherwise "<stone> ke baare mein 3 baatein jo log ghalat samajhte hain").
 
 **ONE POST PER DAY (2026-12-17):** before making or posting anything, check the plan file: if an episode was already marked `posted` with today's Pakistan date (Asia/Karachi), stop quietly — do not render or post a second one today (schedules moved to prime time on 2026-12-17).

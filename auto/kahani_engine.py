@@ -181,7 +181,7 @@ def main(epf, outf):
     wd = os.path.join(AUTO, "cache", "kahani", eid); os.makedirs(wd, exist_ok=True)
     items = [("scene", s) for s in ep["scenes"]] + [("outro", ep["outro"])]
     vname = ep.get("voice", "amjid")
-    for k, (_, s) in enumerate(items): C.voice(s["text"], os.path.join(wd, f"v{k}.mp3"), vname, speed=1.05, stability=0.45, style=0.4)
+    for k, (_, s) in enumerate(items): C.voice(C.spoken(s), os.path.join(wd, f"v{k}.mp3"), vname, speed=1.05, stability=0.45, style=0.4)
     vfiles = C.fit_voices([os.path.join(wd, f"v{k}.mp3") for k in range(len(items))], 87.5, GAP, extra=0.8)
     speaks = [C.dur(f) for f in vfiles]
     durs = [x + GAP for x in speaks]; durs[-1] += 0.8

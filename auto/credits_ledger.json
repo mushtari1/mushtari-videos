@@ -23,5 +23,11 @@
    "/v1/text-to-speech/vn4e1QbAEOawHqqSIJvz": 98
   },
   "spent": 34647
+ },
+ "2026-12-18": {
+  "calls": {
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 57
+  },
+  "spent": 57
  }
 }

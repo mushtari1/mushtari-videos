@@ -1,5 +1,7 @@
 # Daily Fajr Seerat-un-Nabi (SAW) series — Mushtari Neki (runs 5:31 AM PKT, posted around Fajr)
 
+**PRONUNCIATION (user 2026-12-17):** the screen may show Urdu script, but the VOICE must sound right. The engine (`spoken()` in auto/cinema_engine.py) reads `say` when a scene has it, else `text` with English loanwords switched to English letters (WhatsApp, DM, Instagram, follow ...). Write English words in English letters in `text` ("WhatsApp کریں", never "واٹس ایپ کریں"); for an Urdu word the TTS may misread (rare words, names, izafat), add `"say"` with the clearer spelling (aerab/zer-zabar or a simpler synonym). Spoken CTA = "WhatsApp کریں" ("WhatsApp karein"), not just "WhatsApp". Listen-check the CTA line after every render.
+
 **Reuse first + daily budget (2026-12-16): read `REUSE_AND_BUDGET.md` before writing or rendering. Search saved pictures/sounds (`python3 auto/library.py img <words>`), use `reuse_img` for general shots, keep ElevenLabs to ~20,000 credits a day (voice first), and commit `auto/credits_ledger.json` and `auto/assets/` with the render.**
 
 Since 2026-12-13 the Fajr slot on Mushtari Neki is a **Seerat-un-Nabi (SAW) series**, one part per day in order of the seerah (user's choice 2026-12-12, from a reference reel). It REPLACES the Fajr Bukhari kahani (paused; `KAHANI_AUTOMATION.md` / `auto/kahani_plan.json` stay for later). The 4:40 PM Qasas ul Anbiya episode keeps running as is. Reply/notify in **Roman Urdu**.
