@@ -1,8 +1,22 @@
 {
+ "gems-a-clear-deep-red-ruby-and-13c66a.jpg": {
+  "chars": [],
+  "desc": "A clear deep red ruby and a few white coral and pearl-like beads resting on soft cream silk beside a warm glowing oil lamp, gentle golden light, serene mood. No people, no text anywhere.",
+  "from": "G002/i6",
+  "group": "gems",
+  "shadow": false
+ },
  "gems-a-dark-onyx-stone-and-a-439c5c.jpg": {
   "chars": [],
   "desc": "A dark onyx stone and a red agate stone side by side on rough natural cloth, lit by warm candle light, an ancient dry landscape softly blurred through an arched window behind. No people, no text anywhere.",
   "from": "G001/i5",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-a-jeweller-s-loupe-magnifying-glass-held-41aef0.jpg": {
+  "chars": [],
+  "desc": "A jeweller's loupe magnifying glass held above a red ruby on a white cloth, the inside of the stone visible through the lens, bright clean light, tweezers lying nearby. No faces, no people, no text anywhere.",
+  "from": "G002/i8",
   "group": "gems",
   "shadow": false
  },
@@ -27,10 +41,31 @@
   "group": "gems",
   "shadow": false
  },
+ "gems-a-polished-red-ruby-and-a-7263b6.jpg": {
+  "chars": [],
+  "desc": "A polished red ruby and a polished blue sapphire of similar oval cut lying side by side on a dark slate surface, soft side light, rich reflections. No people, no text anywhere.",
+  "from": "G002/i1",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-a-rough-natural-hexagonal-red-ruby-7a50af.jpg": {
+  "chars": [],
+  "desc": "A rough natural hexagonal red ruby crystal embedded in white marble rock, dramatic cave-like lighting, fine dust in the air. No people, no text anywhere.",
+  "from": "G002/i2",
+  "group": "gems",
+  "shadow": false
+ },
  "gems-a-single-red-agate-stone-on-b4de01.jpg": {
   "chars": [],
   "desc": "A single red agate stone on a dark table under a narrow beam of cool light, the rest of the room in deep shadow, serious calm mood. No people, no text anywhere.",
   "from": "G001/i7",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-a-single-red-ruby-on-a-97e374.jpg": {
+  "chars": [],
+  "desc": "A single red ruby on a dark table under a narrow beam of cool light, the rest of the room in deep shadow, serious calm mood. No people, no text anywhere.",
+  "from": "G002/i7",
   "group": "gems",
   "shadow": false
  },
@@ -48,6 +83,20 @@
   "group": "gems",
   "shadow": false
  },
+ "gems-extreme-macro-close-up-of-a-single-afef15.jpg": {
+  "chars": [],
+  "desc": "Extreme macro close-up of a single polished deep blood-red oval ruby glowing with inner red fire as warm light passes through it, tiny sparkles on its facets, resting on black velvet, dramatic dark background. No hands, no people, no text anywhere.",
+  "from": "G002/i0",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-luxury-product-photo-of-an-elegant-4fd0a8.jpg": {
+  "chars": [],
+  "desc": "Luxury product photo of an elegant handcrafted men's sterling silver ring with a deep red oval ruby in a clean bezel setting, slim twisted rope pattern along the shoulders of the polished silver band, standing upright on dark velvet, soft studio light, sparkle on the silver. No hands, no people, no text, no logos anywhere.",
+  "from": "G002/i9",
+  "group": "gems",
+  "shadow": false
+ },
  "gems-luxury-product-photo-of-an-elegant-915f29.jpg": {
   "chars": [],
   "desc": "Luxury product photo of an elegant handcrafted men's sterling silver ring with a large oval deep-red carnelian agate stone in a clean bezel setting, fine traditional engraved pattern on the silver band, standing upright on dark velvet, soft studio light, sparkle on the silver. No hands, no people, no text, no logos anywhere.",
@@ -55,10 +104,24 @@
   "group": "gems",
   "shadow": false
  },
+ "gems-majestic-snow-capped-karakoram-mountain--c0af72.jpg": {
+  "chars": [],
+  "desc": "Majestic snow-capped Karakoram mountain peaks above a green terraced valley in autumn, golden poplar trees, clear blue sky, a rocky white marble slope in the foreground. No people, no text, no signs anywhere.",
+  "from": "G002/i4",
+  "group": "gems",
+  "shadow": false
+ },
  "gems-several-rough-and-polished-agate-stones-2e6c31.jpg": {
   "chars": [],
   "desc": "Several rough and polished agate stones in red, orange, honey and banded grey arranged on a dark slate surface, one sliced agate showing beautiful concentric bands, soft side light. No people, no text anywhere.",
   "from": "G001/i1",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-wide-view-of-a-lush-green-67d54e.jpg": {
+  "chars": [],
+  "desc": "Wide view of a lush green tropical mountain valley at misty sunrise, forested hills, small open gem-mining pits and gravel terraces along a river, soft golden haze. No people, no text, no signs anywhere.",
+  "from": "G002/i3",
   "group": "gems",
   "shadow": false
  },
@@ -557,6 +620,13 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-close-up-low-shot-of-the-long-b310f5.jpg": {
+  "chars": [],
+  "desc": "Close-up low shot of the long glossy black bonnet of an ultra-luxury sedan at night, the tall upright chrome grille in front, with large elegant gold capital letters 'MUSHTARI TRADER' painted across the bonnet, exactly this text and spelling, sharp and readable, city lights reflecting in the paint. No car brand badges, no hood ornament, no number plate, no other text anywhere.",
+  "from": "afroz-rolls-ad/i1",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-close-up-of-the-man-from-the-281062.jpg": {
   "chars": [
    "afroz"
@@ -597,6 +667,15 @@
   "chars": [],
   "desc": "Hands only, close-up: a person's hands giving a warm plate of rice and bread to another person's open hands, soft warm light, kindness and charity, faces not shown.",
   "from": "urs-gharib-nawaz-1448/i9",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-inside-the-rear-cabin-of-an-ee059a.jpg": {
+  "chars": [
+   "afroz"
+  ],
+  "desc": "Inside the rear cabin of an ultra-luxury sedan at night: the man from the reference photo (same face, beard, black studded bandana, black sunglasses, silver chain, black shirt) relaxing in a cream leather rear seat, legs crossed, a starry-sky fibre-optic roof lining glowing above him, soft ambient lights, a tablet showing a stock chart on the armrest. No logos, no text anywhere.",
+  "from": "afroz-rolls-ad/i4",
   "group": "neki",
   "shadow": false
  },
@@ -658,6 +737,38 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-rear-view-of-a-huge-glossy-3c8be6.jpg": {
+  "chars": [],
+  "desc": "Rear view of a huge glossy black-and-silver ultra-luxury sedan driving away on a wet night boulevard, slim red tail lights glowing, with large elegant gold capital letters 'MUSHTARI GEMSTONE' written cleanly across the rear boot lid, exactly this text and spelling, sharp and readable, city lights reflecting on the road. No car brand badges, no number plate, no other text anywhere.",
+  "from": "afroz-rolls-ad/i6",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-side-view-of-a-huge-glossy-34563f.jpg": {
+  "chars": [],
+  "desc": "Side view of a huge glossy black-and-silver two-tone ultra-luxury sedan with four rear-hinged doors, parked on a wet night boulevard, the text '@afrozmerchant' written in elegant gold lettering on each door panel, exactly this text and spelling, sharp and readable. No car brand badges, no hood ornament, no number plate, no other text anywhere.",
+  "from": "afroz-rolls-ad/i2",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-the-glossy-black-and-silver-ultra-luxury-3e162c.jpg": {
+  "chars": [
+   "afroz"
+  ],
+  "desc": "The glossy black-and-silver ultra-luxury sedan stopped at the foot of the Burj Khalifa tower in Dubai at night, the giant tower glowing above and filling the top of the frame, fountains lit nearby. The driver door is open and the man from the reference photo (same face, beard, black studded bandana, black sunglasses, silver chain, black shirt and black trousers) is stepping out of the car onto the pavement, one foot on the ground, confident boss look. No car brand badges, no hood ornament, no number plate, no other text anywhere.",
+  "from": "afroz-rolls-ad/i7",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-the-man-from-the-reference-photo-1159b2.jpg": {
+  "chars": [
+   "afroz"
+  ],
+  "desc": "The man from the reference photo (same face, beard, black studded bandana, black sunglasses, silver chain, black shirt) sitting in the driver seat of an ultra-luxury sedan, seen through the open driver window, one hand on the thin steering wheel, cream leather and wood interior, confident look at the camera, night city lights outside. No car brand badges or logos on the steering wheel, no text anywhere.",
+  "from": "afroz-rolls-ad/i3",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-the-man-from-the-reference-photo-1b3070.jpg": {
   "chars": [
    "afroz",
@@ -703,6 +814,13 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-top-down-aerial-drone-shot-looking-strai-61a49a.jpg": {
+  "chars": [],
+  "desc": "Top-down aerial drone shot looking straight down at a glossy black ultra-luxury sedan driving on a wide lit city avenue at night, the black roof showing large elegant gold capital letters 'MUSHTARI FANCY LIGHTS' across it, exactly this text and spelling, sharp and readable, golden street lights and lane lines around it. No car brand badges, no hood ornament, no number plate, no other text anywhere.",
+  "from": "afroz-rolls-ad/i5",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-two-staff-men-in-plain-black-1213a2.jpg": {
   "chars": [
    "afroz"
@@ -718,6 +836,22 @@
   ],
   "desc": "Two staff men in plain black suits pushing a low wheeled trolley stacked high with bundles of cash notes across the glossy showroom floor, the man from the reference photo standing in front with arms crossed watching, supercars behind. No logos, no readable currency text, no text anywhere.",
   "from": "afroz-boss-entry/i3",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-wide-low-angle-front-view-of-a-f3d770.jpg": {
+  "chars": [],
+  "desc": "Wide low-angle front view of a huge glossy black-and-silver two-tone ultra-luxury sedan (long bonnet, tall upright chrome grille, slim LED headlights, like the most expensive British limousine) driving slowly toward the camera on a wet palm-lined boulevard at night, headlights glowing, city skyline lights behind. Large elegant gold capital letters 'MUSHTARI TRADER' written cleanly across the top of the black bonnet, exactly this text and spelling. No car brand badges, no hood ornament, no number plate, no other text anywhere.",
+  "from": "afroz-rolls-ad/i0",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-wide-low-angle-hero-shot-of-the-b42daf.jpg": {
+  "chars": [
+   "afroz"
+  ],
+  "desc": "Wide low-angle hero shot of the man from the reference photo (same face, beard, black studded bandana, black sunglasses, silver chain, black shirt and black trousers) standing confidently beside the glossy black-and-silver ultra-luxury sedan right under the Burj Khalifa tower in Dubai at night, the tower rising high and glowing above them, arms crossed, boss pose. No car brand badges, no hood ornament, no number plate, no other text anywhere.",
+  "from": "afroz-rolls-ad/i8",
   "group": "neki",
   "shadow": false
  },

@@ -4,55 +4,106 @@
  "music": "mass",
  "music_volume": 0.9,
  "sfx_volume": 0.35,
- "length": [26, 34],
+ "length": [
+  34,
+  42
+ ],
  "title": "",
  "subs": false,
  "engine": "cinema_engine",
- "note": "User's request 2026-12-17: advertising video with a Rolls-Royce-style luxury car, himself inside, all his page names; MUSHTARI TRADER on the bonnet, MUSHTARI GEMSTONE on the back. His own photo as face reference. Generic ultra-luxury sedan, no real car badges or hood ornament. Music only. Page-name overlays added after render by auto/personal/rolls_overlay.py.",
+ "note": "User's request 2026-12-17: advertising video with a Rolls-Royce-style luxury car, himself inside, all his page names; MUSHTARI TRADER on the bonnet, MUSHTARI GEMSTONE on the back. His own photo as face reference. Generic ultra-luxury sedan, no real car badges or hood ornament. Music only. Page-name overlays added after render by auto/personal/rolls_overlay.py. 2026-12-17 evening: scenes reworked to the user's full brief (doors @afrozmerchant, roof MUSHTARI FANCY LIGHTS seen from above, arrives under Burj Khalifa in Dubai).",
  "look": "Photorealistic cinematic film still, vertical 9:16, luxury night mood in a modern city, warm golden street lights and cool blue night sky, glossy wet road reflections, high contrast, rich blacks, sharp detail, shot on a cinema camera, premium car commercial.",
  "characters": {
   "afroz": "file:assets/chars/afroz-me-cf79a5.png"
  },
  "scenes": [
   {
-   "text": "", "dur": 4.0,
+   "text": "",
+   "dur": 4.0,
    "img": "Wide low-angle front view of a huge glossy black-and-silver two-tone ultra-luxury sedan (long bonnet, tall upright chrome grille, slim LED headlights, like the most expensive British limousine) driving slowly toward the camera on a wet palm-lined boulevard at night, headlights glowing, city skyline lights behind. Large elegant gold capital letters 'MUSHTARI TRADER' written cleanly across the top of the black bonnet, exactly this text and spelling. No car brand badges, no hood ornament, no number plate, no other text anywhere.",
-   "move": "in", "fx": "light",
+   "move": "in",
+   "fx": "light",
    "sfx": "a smooth powerful V12 luxury car engine purring as it approaches"
   },
   {
-   "text": "", "dur": 3.6,
+   "text": "",
+   "dur": 3.6,
    "img": "Close-up low shot of the long glossy black bonnet of an ultra-luxury sedan at night, the tall upright chrome grille in front, with large elegant gold capital letters 'MUSHTARI TRADER' painted across the bonnet, exactly this text and spelling, sharp and readable, city lights reflecting in the paint. No car brand badges, no hood ornament, no number plate, no other text anywhere.",
-   "move": "out", "fx": "light"
+   "move": "out",
+   "fx": "light"
   },
   {
-   "text": "", "dur": 3.8,
+   "text": "",
+   "dur": 3.6,
+   "img": "Side view of a huge glossy black-and-silver two-tone ultra-luxury sedan with four rear-hinged doors, parked on a wet night boulevard, the text '@afrozmerchant' written in elegant gold lettering on each door panel, exactly this text and spelling, sharp and readable. No car brand badges, no hood ornament, no number plate, no other text anywhere.",
+   "move": "in",
+   "fx": "light"
+  },
+  {
+   "text": "",
+   "dur": 3.8,
    "img": "The man from the reference photo (same face, beard, black studded bandana, black sunglasses, silver chain, black shirt) sitting in the driver seat of an ultra-luxury sedan, seen through the open driver window, one hand on the thin steering wheel, cream leather and wood interior, confident look at the camera, night city lights outside. No car brand badges or logos on the steering wheel, no text anywhere.",
-   "chars": ["afroz"], "move": "in", "fx": "dust"
+   "chars": [
+    "afroz"
+   ],
+   "move": "in",
+   "fx": "dust"
   },
   {
-   "text": "", "dur": 3.8,
+   "text": "",
+   "dur": 3.8,
    "img": "Inside the rear cabin of an ultra-luxury sedan at night: the man from the reference photo (same face, beard, black studded bandana, black sunglasses, silver chain, black shirt) relaxing in a cream leather rear seat, legs crossed, a starry-sky fibre-optic roof lining glowing above him, soft ambient lights, a tablet showing a stock chart on the armrest. No logos, no text anywhere.",
-   "chars": ["afroz"], "move": "in", "fx": "light",
+   "chars": [
+    "afroz"
+   ],
+   "move": "in",
+   "fx": "light",
    "sfx": "soft quiet luxury car interior hum"
   },
   {
-   "text": "", "dur": 3.8,
+   "text": "",
+   "dur": 3.8,
+   "img": "Top-down aerial drone shot looking straight down at a glossy black ultra-luxury sedan driving on a wide lit city avenue at night, the black roof showing large elegant gold capital letters 'MUSHTARI FANCY LIGHTS' across it, exactly this text and spelling, sharp and readable, golden street lights and lane lines around it. No car brand badges, no hood ornament, no number plate, no other text anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "wind and a distant city at night from high above"
+  },
+  {
+   "text": "",
+   "dur": 3.8,
    "img": "Rear view of a huge glossy black-and-silver ultra-luxury sedan driving away on a wet night boulevard, slim red tail lights glowing, with large elegant gold capital letters 'MUSHTARI GEMSTONE' written cleanly across the rear boot lid, exactly this text and spelling, sharp and readable, city lights reflecting on the road. No car brand badges, no number plate, no other text anywhere.",
-   "move": "out", "fx": "light",
+   "move": "out",
+   "fx": "light",
    "sfx": "luxury car driving away on a wet road"
   },
   {
-   "text": "", "dur": 4.2,
-   "img": "Low-angle hero shot of the man from the reference photo (same face, beard, black studded bandana, black sunglasses, silver chain, black shirt and black trousers) standing beside a glossy black-and-silver ultra-luxury sedan with its rear-hinged door open, under a grand lit hotel entrance at night, red carpet, confident boss pose, arms crossed. No car brand badges, no hood ornament, no number plate, no text anywhere.",
-   "chars": ["afroz"], "move": "out", "fx": "dust"
+   "text": "",
+   "dur": 4.2,
+   "img": "The glossy black-and-silver ultra-luxury sedan stopped at the foot of the Burj Khalifa tower in Dubai at night, the giant tower glowing above and filling the top of the frame, fountains lit nearby. The driver door is open and the man from the reference photo (same face, beard, black studded bandana, black sunglasses, silver chain, black shirt and black trousers) is stepping out of the car onto the pavement, one foot on the ground, confident boss look. No car brand badges, no hood ornament, no number plate, no other text anywhere.",
+   "chars": [
+    "afroz"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "car door opening and closing with a solid thud"
+  },
+  {
+   "text": "",
+   "dur": 4.2,
+   "img": "Wide low-angle hero shot of the man from the reference photo (same face, beard, black studded bandana, black sunglasses, silver chain, black shirt and black trousers) standing confidently beside the glossy black-and-silver ultra-luxury sedan right under the Burj Khalifa tower in Dubai at night, the tower rising high and glowing above them, arms crossed, boss pose. No car brand badges, no hood ornament, no number plate, no other text anywhere.",
+   "chars": [
+    "afroz"
+   ],
+   "move": "out",
+   "fx": "light"
   }
  ],
  "outro": {
-  "text": "", "dur": 6.5,
+  "text": "",
+  "dur": 6.5,
   "big1": "",
   "big2": "",
   "line": "",
-  "img_from_scene": 5
+  "img_from_scene": 8
  }
 }

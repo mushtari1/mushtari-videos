@@ -22,6 +22,7 @@ def chip(lines, y):
 def names_card():
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     ft, fn, fh = ImageFont.truetype(B, 60), ImageFont.truetype(B, 50), ImageFont.truetype(R, 34)
+    d.rounded_rectangle((90, 260, W - 90, 1300), 36, fill=(0, 0, 0, 190), outline=GOLD + (255,), width=3)  # covers the engine's outro text
     t = "OUR PAGES"; d.text(((W - d.textlength(t, font=ft)) / 2, 300), t, font=ft, fill=WHITE, stroke_width=3, stroke_fill=(0, 0, 0))
     d.line((340, 395, 740, 395), fill=GOLD, width=4)
     y = 440
@@ -39,7 +40,7 @@ def main(raw, out, durs):
         (chip(["AFROZ MERCHANT"], 1380), st[2], st[3]),
         (chip(["MUSHTARI NEKI", "MUSHTARI-E-WAFA"], 1340), st[3], st[4]),
         (chip(["MUSHTARI PERFUME", "MUSHTARI FANCY LIGHTS"], 1340), st[5], st[6]),
-        (names_card(), st[6] + 0.3, st[7]),
+        (names_card(), st[-2] + 0.3, st[-1]),
     ]
     ins, fl, last = [], [], "0:v"
     for k, (im, a, b) in enumerate(plan):
