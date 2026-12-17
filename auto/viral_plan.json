@@ -17,13 +17,23 @@
       "ig_story": "17908021374608518",
       "yt_video_id": "92f2WgM9GeA",
       "note": "posted by hand at 00:37 PKT on the user's request; daily schedule starts 2026-12-17 21:13"
+    },
+    {
+      "id": "V002",
+      "slug": "chaar-hazaar",
+      "format": "sabaq",
+      "title": "Chaar hazaar ki imaandari",
+      "status": "rendered",
+      "file": "viral/V002-chaar-hazaar.mp4",
+      "script": "auto/viral/V002-chaar-hazaar.json",
+      "story_image": "viral/V002-story.jpg",
+      "duration": 48.2,
+      "rendered": "2026-12-17",
+      "yt_title": "4000 Rupay Wapas Kiye, Phir Ye Hua | Imaandari Ki Kahani #shorts",
+      "why": "Last 30 days: the top story reel was Neki's 'chori ki roti ne zindagi badal di' (1027 views: small act -> big result hook, emotional twist); afrozmerchant's 'sabaq' style reels got the most shares (8-13). So: result-first hook, one small honest act, twist at ~70%, one lesson line, a yes/no comment question. Set in a Karachi winter (PMD: colder Karachi nights from mid-December). Fiction; no Veo (daily budget used, free motion)."
     }
   ],
   "ideas": [
-    {
-      "format": "sabaq",
-      "idea": "Dukaandaar ne ghalti se zyada paise wapas kiye; imaandari ne us ki dukaan kaise chala di (fiction, merchant lesson)"
-    },
     {
       "format": "facts",
       "idea": "Duniya ki 5 cheezein jo Pakistan mein banti hain aur log nahi jaante (only facts with sources)"
@@ -47,6 +57,10 @@
     {
       "format": "facts",
       "idea": "Paisa bachane ke 5 asaan tareeqe jo ameer log apnate hain (general, no investment promises)"
+    },
+    {
+      "format": "sabaq",
+      "idea": "Darzi ne shaadi ka jora waqt par dene ke liye apni neend qurban ki; baad mein kya mila (fiction, work-ethic lesson)"
     }
   ]
 }

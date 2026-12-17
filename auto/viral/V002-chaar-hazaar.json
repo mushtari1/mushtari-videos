@@ -1,0 +1,174 @@
+{
+ "id": "V002",
+ "slug": "chaar-hazaar",
+ "format": "sabaq",
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.08,
+ "music": "rise",
+ "music_volume": 0.18,
+ "sfx_volume": 0.3,
+ "length": [
+  35,
+  52
+ ],
+ "series": "ایک کہانی",
+ "title": "چار ہزار کی ایمانداری",
+ "subtitle": "",
+ "part": "آخر تک دیکھیں",
+ "subs": true,
+ "engine": "cinema_engine",
+ "fiction": true,
+ "yt_title": "4000 Rupay Wapas Kiye, Phir Ye Hua | Imaandari Ki Kahani #shorts",
+ "characters": {
+  "v002_saleem": "a fictional Pakistani shopkeeper about 35 years old, slim, short neat black hair, trimmed short black beard, honest tired eyes, plain brown shalwar kameez with a dark-grey woollen sleeveless sweater over it (an invented character, not resembling any real person)",
+  "v002_principal": "a fictional Pakistani woman about 55 years old, graceful and dignified, a few grey strands at the temples, gentle eyes behind thin gold-rimmed glasses, a plain cream shalwar kameez with a maroon woollen shawl and a matching dupatta over her head (an invented character, not resembling any real person)"
+ },
+ "scenes": [
+  {
+   "text": "صرف چار ہزار روپے واپس کرنے پر… ایک چھوٹی سی دکان کو سال کا سب سے بڑا آرڈر مل گیا۔",
+   "roman": "Sirf chaar hazaar rupay wapas karne par… ek choti si dukaan ko saal ka sab se bara order mil gaya.",
+   "hl": [
+    "chaar hazaar",
+    "sab se bara"
+   ],
+   "img": "The shopkeeper standing inside his tiny shawl shop in an old Karachi market on a winter night, shelves stacked with colourful folded woollen shawls behind him, a single warm bulb hanging above, the market lane dark outside, cinematic. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "v002_saleem"
+   ],
+   "veo": "The bulb above the shopkeeper sways gently, warm light moves over the stacked shawls, he slowly looks up toward the dark market lane.",
+   "fx": "dust",
+   "sfx": "busy city street at dusk, distant traffic and horns"
+  },
+  {
+   "text": "کراچی کی سردی۔ سلیم کی شالوں کی چھوٹی سی دکان، گاہک کم، اور کرایہ باقی۔",
+   "roman": "Karachi ki sardi. Saleem ki shawlon ki choti si dukaan, gahak kam, aur kiraya baqi.",
+   "hl": [
+    "sardi",
+    "kiraya baqi"
+   ],
+   "img": "The shopkeeper sitting alone on a low wooden stool in his small empty shawl shop, chin resting on his hand, looking out worriedly at the quiet market lane, cold blue night outside and warm bulb light inside. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "v002_saleem"
+   ],
+   "move": "in",
+   "sfx": "night city ambience, footsteps on pavement"
+  },
+  {
+   "text": "ایک خاتون آئیں، ایک شال لی، اور جلدی میں ہزار کی جگہ پانچ ہزار کا نوٹ دے کر چلی گئیں۔",
+   "roman": "Ek khatoon aayin, ek shawl li, aur jaldi mein hazaar ki jagah paanch hazaar ka note de kar chali gayin.",
+   "hl": [
+    "paanch hazaar",
+    "jaldi"
+   ],
+   "img": "The dignified woman at the counter of the small shawl shop, holding a newly folded maroon shawl under her arm and handing a folded banknote to the shopkeeper while already turning to leave in a hurry, warm bulb light. The banknote is folded and plain, no readable numbers or text. No logos, no readable text anywhere.",
+   "chars": [
+    "v002_principal",
+    "v002_saleem"
+   ],
+   "move": "in",
+   "sfx": "rustling heavy cloth"
+  },
+  {
+   "text": "دل نے کہا: رکھ لو، کسی کو کیا پتا۔",
+   "roman": "Dil ne kaha: rakh lo, kisi ko kya pata.",
+   "hl": [
+    "rakh lo",
+    "kya pata"
+   ],
+   "img": "Close-up of the shopkeeper's face lit by the warm bulb, looking down at a folded banknote in his hands, torn between temptation and conscience, deep shadows around him. The banknote shows no readable numbers or text. No logos, no text anywhere.",
+   "chars": [
+    "v002_saleem"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft emotional silence, a clock ticking"
+  },
+  {
+   "text": "لیکن اس نے دکان کا شٹر گرایا، اور ٹھنڈی ہوا میں گلیوں میں انہیں ڈھونڈنے نکل پڑا۔",
+   "roman": "Lekin us ne dukaan ka shutter giraya, aur thandi hawa mein galiyon mein unhein dhoondne nikal para.",
+   "hl": [
+    "lekin",
+    "dhoondne"
+   ],
+   "img": "An empty roadside spot in Karachi at night under one street lamp, cold wind blowing dry leaves across the pavement. No people. No logos, no readable text anywhere.",
+   "reuse_img": "viral-an-empty-roadside-spot-in-karachi-01225b.jpg",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "evening wind in an empty street, a distant dog"
+  },
+  {
+   "text": "ایک بس اسٹاپ پر وہ مل گئیں۔ سلیم نے پیسے لوٹا دیے۔",
+   "roman": "Ek bus stop par woh mil gayin. Saleem ne paise lauta diye.",
+   "hl": [
+    "bus stop",
+    "lauta diye"
+   ],
+   "img": "At a simple roadside bus shelter on a cold Karachi night, the breathless shopkeeper holding out folded banknotes to the woman in the maroon shawl, she looks at him in surprise with a quiet smile, street lamp light. No logos, no advertisements, no readable text anywhere.",
+   "chars": [
+    "v002_saleem",
+    "v002_principal"
+   ],
+   "move": "in",
+   "sfx": "night city ambience, footsteps on pavement"
+  },
+  {
+   "text": "تین دن بعد وہی خاتون لوٹیں… وہ لڑکیوں کے ایک بڑے اسکول کی پرنسپل تھیں۔",
+   "roman": "Teen din baad wahi khatoon lautin… woh larkiyon ke ek bare school ki principal thin.",
+   "hl": [
+    "wahi khatoon",
+    "principal"
+   ],
+   "img": "Daytime in the old Karachi market lane: a plain white car without any badge stopped in front of the small shawl shop, the dignified woman stepping out with a confident smile, the shopkeeper in the doorway frozen in surprise. No logos, no brand names, no number plate text, no readable signboards anywhere.",
+   "chars": [
+    "v002_principal",
+    "v002_saleem"
+   ],
+   "veo": "The woman steps out of the car and walks toward the shop, the shopkeeper slowly straightens up in the doorway, the market lane moves softly behind them.",
+   "sfx": "a single deep cinematic boom then silence"
+  },
+  {
+   "text": "مجھے تین سو بچیوں کے لیے شالیں چاہییں، اور ایک بھروسے والا دکاندار۔",
+   "roman": "Mujhe teen sau bachiyon ke liye shawlein chahiyen, aur ek bharose wala dukaandaar.",
+   "hl": [
+    "teen sau",
+    "bharose"
+   ],
+   "voice": "saira",
+   "img": "Inside the small shawl shop, the dignified woman speaking warmly to the shopkeeper across the counter, gesturing to the stacked shawls, the shopkeeper listening with moved, shining eyes, warm daylight. No logos, no readable text anywhere.",
+   "chars": [
+    "v002_principal",
+    "v002_saleem"
+   ],
+   "move": "in",
+   "fx": "light"
+  },
+  {
+   "text": "ایمانداری کا پھل دیر سے ملتا ہے… لیکن ملتا ضرور ہے۔",
+   "roman": "Imaandari ka phal der se milta hai… lekin milta zaroor hai.",
+   "hl": [
+    "imaandari",
+    "zaroor"
+   ],
+   "img": "The shopkeeper at golden hour tying big bundles of neatly folded maroon shawls with string in front of his small shop, a happy proud smile, the old Karachi market lane glowing warmly behind him. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "v002_saleem"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "warm city morning, birds and soft traffic"
+  }
+ ],
+ "outro": {
+  "text": "comment کریں: آپ ہوتے تو نوٹ واپس کرتے؟ follow کریں، روز نئی کہانی۔",
+  "roman": "Comment karein: aap hote to note wapas karte? Follow karein, roz nayi kahani.",
+  "hl": [
+   "comment",
+   "follow"
+  ],
+  "big1": "آپ کیا کرتے؟",
+  "big2": "کمنٹ میں لکھیں",
+  "line": "روز ایک نئی کہانی",
+  "img_from_scene": 8
+ }
+}

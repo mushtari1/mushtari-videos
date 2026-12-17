@@ -41,6 +41,13 @@
   "group": "gems",
   "shadow": false
  },
+ "gems-a-plain-unmarked-black-jeweller-s-loupe-efe5d6.jpg": {
+  "chars": [],
+  "desc": "A plain unmarked black jeweller's loupe magnifying glass held above a red ruby on a white cloth, the inside of the stone visible through the lens, bright clean light, plain tweezers lying nearby. The loupe has no writing, numbers or markings on it. No faces, no people, no text, no letters anywhere.",
+  "from": "G002/i8",
+  "group": "gems",
+  "shadow": false
+ },
  "gems-a-polished-red-ruby-and-a-7263b6.jpg": {
   "chars": [],
   "desc": "A polished red ruby and a polished blue sapphire of similar oval cut lying side by side on a dark slate surface, soft side light, rich reflections. No people, no text anywhere.",
@@ -1645,6 +1652,16 @@
   "group": "viral",
   "shadow": false
  },
+ "viral-at-a-simple-roadside-bus-shelter-53654e.jpg": {
+  "chars": [
+   "v002_saleem",
+   "v002_principal"
+  ],
+  "desc": "At a simple roadside bus shelter on a cold Karachi night, the breathless shopkeeper holding out folded banknotes to the woman in the maroon shawl, she looks at him in surprise with a quiet smile, street lamp light. No logos, no advertisements, no readable text anywhere.",
+  "from": "V002/i5",
+  "group": "viral",
+  "shadow": false
+ },
  "viral-close-up-of-the-old-vendor-s-weathered-2845a9.jpg": {
   "chars": [
    "v001_baba",
@@ -1655,12 +1672,51 @@
   "group": "viral",
   "shadow": false
  },
+ "viral-close-up-of-the-shopkeeper-s-face-lit-f3dd79.jpg": {
+  "chars": [
+   "v002_saleem"
+  ],
+  "desc": "Close-up of the shopkeeper's face lit by the warm bulb, looking down at a folded banknote in his hands, torn between temptation and conscience, deep shadows around him. The banknote shows no readable numbers or text. No logos, no text anywhere.",
+  "from": "V002/i3",
+  "group": "viral",
+  "shadow": false
+ },
  "viral-close-up-of-the-young-manager-s-face-02c00b.jpg": {
   "chars": [
    "v001_manager"
   ],
   "desc": "Close-up of the young manager's face with tears in his eyes and a small grateful smile, soft warm light, blurred office behind. No logos, no text anywhere.",
   "from": "V001/i7",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-daytime-in-the-old-karachi-market-10c875.jpg": {
+  "chars": [
+   "v002_principal",
+   "v002_saleem"
+  ],
+  "desc": "Daytime in the old Karachi market lane: a plain white car without any badge stopped in front of the small shawl shop, the dignified woman stepping out with a confident smile, the shopkeeper in the doorway frozen in surprise. No logos, no brand names, no number plate text, no readable signboards anywhere.",
+  "from": "V002/i6",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-inside-the-small-shawl-shop-the-11b285.jpg": {
+  "chars": [
+   "v002_principal",
+   "v002_saleem"
+  ],
+  "desc": "Inside the small shawl shop, the dignified woman speaking warmly to the shopkeeper across the counter, gesturing to the stacked shawls, the shopkeeper listening with moved, shining eyes, warm daylight. No logos, no readable text anywhere.",
+  "from": "V002/i7",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-the-dignified-woman-at-the-counter-449494.jpg": {
+  "chars": [
+   "v002_principal",
+   "v002_saleem"
+  ],
+  "desc": "The dignified woman at the counter of the small shawl shop, holding a newly folded maroon shawl under her arm and handing a folded banknote to the shopkeeper while already turning to leave in a hurry, warm bulb light. The banknote is folded and plain, no readable numbers or text. No logos, no readable text anywhere.",
+  "from": "V002/i2",
   "group": "viral",
   "shadow": false
  },
@@ -1688,6 +1744,33 @@
   ],
   "desc": "The old vendor standing proudly in front of a small newly opened roadside food shop in Karachi at golden hour, his old wooden cart parked beside it, a few customers blurred, warm hopeful light. No logos, no brand names, no readable signboard text anywhere.",
   "from": "V001/i8",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-the-shopkeeper-at-golden-hour-tying-fe3c89.jpg": {
+  "chars": [
+   "v002_saleem"
+  ],
+  "desc": "The shopkeeper at golden hour tying big bundles of neatly folded maroon shawls with string in front of his small shop, a happy proud smile, the old Karachi market lane glowing warmly behind him. No logos, no brand names, no readable text anywhere.",
+  "from": "V002/i8",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-the-shopkeeper-sitting-alone-on-a-02bf77.jpg": {
+  "chars": [
+   "v002_saleem"
+  ],
+  "desc": "The shopkeeper sitting alone on a low wooden stool in his small empty shawl shop, chin resting on his hand, looking out worriedly at the quiet market lane, cold blue night outside and warm bulb light inside. No logos, no brand names, no readable text anywhere.",
+  "from": "V002/i1",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-the-shopkeeper-standing-inside-his-tiny-0b2c10.jpg": {
+  "chars": [
+   "v002_saleem"
+  ],
+  "desc": "The shopkeeper standing inside his tiny shawl shop in an old Karachi market on a winter night, shelves stacked with colourful folded woollen shawls behind him, a single warm bulb hanging above, the market lane dark outside, cinematic. No logos, no brand names, no readable text anywhere.",
+  "from": "V002/i0",
   "group": "viral",
   "shadow": false
  },
