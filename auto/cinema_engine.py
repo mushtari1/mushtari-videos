@@ -206,6 +206,30 @@ def make_image(prompt, out, refs=(), aspect="9:16", check=False, shadow=False):
         if shadow: os.remove(out); raise SystemExit(f"shadow image kept showing a face: {out} - change the prompt")
     log("  image", os.path.basename(out))
 
+def pick_similar(desc, cands):
+    """Gemini looks at the saved candidates and says if one already shows this scene (cheap text+vision call,
+    no image is generated). Returns the chosen file or None. Any error -> None (a new picture is made)."""
+    if not cands: return None
+    parts = [{"text": "NEW SCENE we need a picture for:\n" + desc + "\n\nSaved pictures follow (numbered). Can one of them be "
+              "used INSTEAD of making a new one? Say yes only if it clearly shows the same main subject and setting: the same "
+              "kind of objects (e.g. the same gemstone type and colour, the same product, the same animal), the same place type, "
+              "time of day and mood, and nothing in it contradicts the new scene (wrong era, wrong items, extra people, text). "
+              "Each picture comes with the description it was made from: the MAIN SUBJECT words must be the same thing "
+              "(ruby is NOT agate, storm clouds are NOT mountains, a mosque is NOT a palace, gold bars are NOT coins). "
+              "A picture that only shares the mood or colours is NOT usable. If unsure, answer null. "
+              "JSON only: {\"pick\": <number or null>, \"why\": \"<5 words>\"}"}]
+    for i, (f, d) in enumerate(cands, 1):
+        im = Image.open(f).convert("RGB"); im.thumbnail((384, 384)); buf = __import__("io").BytesIO(); im.save(buf, "JPEG", quality=80)
+        parts += [{"text": f"Picture {i} (made from: {d})"}, {"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(buf.getvalue()).decode()}}]
+    gk = os.environ.get("GEMINI_API_KEY")
+    try:
+        s, b, _ = http("POST", f"{GEM}/gemini-3.5-flash:generateContent", {"contents": [{"parts": parts}],
+                       "generationConfig": {"responseMimeType": "application/json"}}, {"x-goog-api-key": gk} if gk else None)
+        if s != 200: return None
+        n = json.loads(json.loads(b)["candidates"][0]["content"]["parts"][0]["text"]).get("pick")
+        return cands[int(n) - 1][0] if n and 1 <= int(n) <= len(cands) else None
+    except Exception: return None
+
 def character_refs(ep):
     """One reference portrait per named character, reused across episodes."""
     refs = {}
@@ -515,13 +539,17 @@ def main(epf, outf):
 
     # 2. images (Gemini key, character refs for consistency)
     refs = character_refs(ep); grp = library.group_of(epf, ep)
+    used = set()
     for k, s in enumerate(ep["scenes"]):
         r = [refs[c] for c in s.get("chars", []) if c in refs]
         keep = " Keep each person's face, clothes and look exactly as in the reference image(s)." if r else ""
         sh = bool(s.get("shadow")); out = os.path.join(wd, f"i{k}.png"); fresh = not os.path.exists(out)
         if fresh:  # reuse a picture already paid for (same scene, or "reuse_img") before making a new one
             src = library.find_image(s, grp)
-            if src: library.restore(src, out); fresh = False; log("  image reused", os.path.basename(src))
+            if not src:  # user 2026-12-18: reuse any saved picture that fits, on every page ("reuse": false forces a new one)
+                src = pick_similar(s["img"], library.similar_candidates(s, grp, used))
+                if src: log("  similar picture reused (checked by Gemini)", os.path.basename(src))
+            if src: library.restore(src, out); fresh = False; used.add(os.path.basename(src)); log("  image reused", os.path.basename(src))
         make_image(f"{s['img']}{keep} {ep.get('look', LOOK)} {GUARD_SHADOW if sh else GUARD}", out, r, check=True, shadow=sh)
         if fresh: library.add_image(out, s["img"], grp, sh, s.get("chars"), f"{eid}/i{k}")
     outro_src = ep["outro"].get("img_from_scene", len(ep["scenes"]) - 1)

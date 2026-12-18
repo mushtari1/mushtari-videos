@@ -75,6 +75,25 @@ def find_image(scene, grp):
             return os.path.join(IMG, name)
     return None
 
+BOILER = re.compile(r"(no (logos?|brand names?|readable text|text|people|person|wristwatch|jewellery|perfume bottles?|stamps)[^.]*\.)"
+                    r"|(an invented person[^.]*\.)|(any screens show[^.]*\.)", re.I)
+
+def similar_candidates(scene, grp, used=(), k=4, floor=0.2):
+    """Library pictures that MAY show the same thing (user 2026-12-18: reuse whatever can be reused, on every page).
+    Word overlap only ranks them; cinema_engine asks Gemini to look before one is used. Never for scenes with
+    characters or shadows, never a picture with characters, Seerat only from Seerat, never twice in one video."""
+    if scene.get("chars") or scene.get("shadow") or scene.get("real") or scene.get("reuse") is False: return []
+    w = words(BOILER.sub(" ", scene.get("img", "")))
+    if len(w) < 4: return []
+    out = []
+    for name, e in _load(IMG_INDEX).items():
+        if name in used or e.get("chars") or e.get("shadow"): continue
+        if grp == "seerat" and e["group"] != "seerat": continue
+        if not os.path.exists(os.path.join(IMG, name)): continue
+        w2 = words(BOILER.sub(" ", e["desc"])); sc = len(w & w2) / max(1, len(w | w2))
+        if sc >= floor: out.append((sc, name, e["desc"]))
+    return [(os.path.join(IMG, n), d) for sc, n, d in sorted(out, reverse=True)[:k]]
+
 def restore(src, out):
     Image.open(src).convert("RGB").save(out)
 

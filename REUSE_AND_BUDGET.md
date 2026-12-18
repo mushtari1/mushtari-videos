@@ -17,6 +17,13 @@ saved one fits, and extras stop once the day's ElevenLabs budget is used.
 - Set `EL_DAILY_BUDGET` only if the user changes the number.
 
 ## Images: `auto/assets/img/` (in git; the render cache is not)
+- **🔒 AUTO-REUSE ON EVERY PAGE (user 2026-12-18: "jo use ho sake, dobara use karo, kam credit lo"):** when no
+  exact match or `reuse_img` exists, `cinema_engine` ranks the saved pictures by word overlap
+  (`library.similar_candidates`) and Gemini looks at the best 4 with their descriptions (`pick_similar`, a cheap
+  text+vision call, no image made). A saved picture is used only if it shows the SAME main subject and setting
+  (ruby ≠ agate, clouds ≠ mountains); if unsure, a new one is made. Never for scenes with characters or shadows, never
+  a picture with characters, Seerat only from Seerat, never the same picture twice in one video. Put
+  `"reuse": false` on a scene that must get a new picture. Cartoons are drawn in code and cost no image credits.
 - Every new scene image is copied here with its description (`auto/assets/img/index.json`). Before any image
   is made, the engine reuses the saved one if the scene description, group, shadow flag and characters match.
 - While writing a script, look for usable pictures first: `python3 auto/library.py img desert night`.
