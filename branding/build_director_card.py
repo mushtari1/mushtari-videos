@@ -120,4 +120,6 @@ if __name__ == "__main__":
     subprocess.run(["node", js, jf], check=True, cwd="/tmp")
     for p in jobs:
         im = Image.open(p.replace(".html", ".png")).convert("RGB"); im.save(p.replace(".html", ".jpg"), quality=95, dpi=(600, 600)); os.remove(p)
+    from pypdf import PdfWriter  # one PDF, page 1 front + page 2 back (user 2026-12-18)
+    w = PdfWriter(); [w.append(p.replace(".html", ".pdf")) for p in jobs]; w.write(f"{OUT}/Mushtari-Director-Card.pdf")
     os.remove(jf); os.remove(js); print(sorted(os.listdir(OUT)))
