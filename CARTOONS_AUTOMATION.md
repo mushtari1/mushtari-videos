@@ -1,5 +1,8 @@
 # Mushtari Cartoons — daily 1-minute Islamic cartoon for kids (YouTube only)
 
+**🔒 DUROOD TALAFFUZ (user 2026-12-18: "Nabi Kareem sallallahu alaihi wasallam ka talaffuz har video mein sahi rakhna, check karke daalna"):** `auto/cartoon2d.py` now does this by itself: every line naming the Prophet (نبی کریم / رسول اللہ / نبی پاک / حضور) gets the full durood "صَلَّی اللّٰہُ عَلَیْہِ وَسَلَّم", and its voice is STT-checked (ElevenLabs scribe_v1). If "sallallahu alaihi wasallam" is not heard clearly it re-voices up to 4 times; if it still fails the build STOPS with "DUROOD PRONUNCIATION NOT CLEAR". Never post a cartoon whose build log lacks "durood STT ... OK" for such a line, and never bypass this check. Listen-check result goes in the episode note.
+
+
 **🎨 STYLE SINCE 2026-12-18 = 2D CUT-OUT CARTOON (user decision, final: "ab se yahi post karoge, isi andaz ki video").** Engine `auto/cartoon2d.py`: Ali and Dada Abbu, rooms and props are drawn in SVG by code, NO AI images, so an episode costs only the Laksh voice (~400-1000 credits). Older lines in this guide about kahani_engine / 3D images / Veo are VOID for new episodes.
 - Script: `auto/cartoons2d/<id>-<slug>.json`, format of `auto/cartoons2d/C003-khane-ka-adab.json` (title in CAPS, sub "Ali ke saath seekhein • Mushtari Cartoons", ref = the verified source, voice_speed 1.0, 5-9 lines, each line {act, text, cap}). 25-60 s.
 - MORE MOVEMENT is better for kids (user): every line must have visible motion (walk-in, waving, hand to mouth, pop-up cards, camera push-in, bouncing props, sparkles). Never a still frame for more than ~1 s.

@@ -4,7 +4,7 @@ Cost per episode = voice only (Laksh). Characters (Ali, Dada Abbu) are original,
 Usage: python3 auto/cartoon2d.py auto/cartoons2d/<ep>.json out.mp4
 Episode json: {"title","sub","ref","lines":[{"text","cap","act"}...]}; act names a scene action handled in ACT below.
 """
-import io, json, math, os, subprocess, sys, wave
+import io, json, math, os, re, subprocess, sys, wave
 import numpy as np, cairosvg
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -320,6 +320,49 @@ def side_scene(L, tt, st0):
                 g += f'<circle cx="{e(x)}" cy="{e(y)}" r="{e(r)}" fill="#ffd23f" opacity="0.55" stroke="#ff8c00" stroke-width="6"/>'
     return g
 
+
+# ---------------------------------------------------------------- durood guard (user 2026-12-18)
+# "Nabi Kareem sallallahu alaihi wasallam ka talaffuz har video mein sahi rakhna, check karke daalna."
+# Every line that names the Prophet gets the full durood with aerab, and its voice is checked with ElevenLabs
+# speech-to-text. A line whose durood is not heard clearly is voiced again; if it still fails, the build STOPS,
+# so a wrong pronunciation can never be posted.
+DUROOD = "صَلَّی اللّٰہُ عَلَیْہِ وَسَلَّم"
+PROPHET = ("نبی کریم", "رسول اللہ", "نبی پاک", "حضور")
+
+def needs_durood(text): return any(n in text for n in PROPHET)
+
+def add_durood(text):
+    if not needs_durood(text) or "صَلَّی" in text: return text
+    for n in PROPHET:
+        if n in text: return text.replace(n, f"{n}، {DUROOD}،", 1)
+    return text
+
+def stt(mp3):
+    import requests
+    with open(mp3, "rb") as f:
+        r = requests.post(C.XI + "/v1/speech-to-text", headers={"xi-api-key": os.environ.get("ELEVENLABS_API_KEY") or "proxy-injected"},
+                          data={"model_id": "scribe_v1"}, files={"file": f}, timeout=180,
+                          verify=os.environ.get("REQUESTS_CA_BUNDLE") or "/root/.ccr/ca-bundle.crt")
+    r.raise_for_status(); return r.json().get("text", "")
+
+def durood_heard(tr):
+    t = re.sub(r"[\s\-'’.,،]", "", tr.lower())
+    latin = re.search(r"sall?[ae]ll?[ae]h?(u|o)?", t) and re.search(r"w[ae]?sall?[ae]m", t)
+    deva = ("सल्लल्लाहु" in t or "सल्लल्ला" in t) and "सल्लम" in t
+    urdu = re.search(r"صل+[یى]?ا?لل?[هہ]", t) and "وسلم" in t
+    return bool(latin or deva or urdu)
+
+def check_durood(text, mp3, speed):
+    for attempt, stab in enumerate((None, 0.6, 0.75, 0.9)):
+        if attempt:
+            for f in (mp3, mp3 + ".key"):
+                if os.path.exists(f): os.remove(f)
+            C.voice(text, mp3, "Laksh", speed=speed, stability=stab)
+        tr = stt(mp3); ok = durood_heard(tr)
+        print(f"  durood STT try {attempt + 1}: {'OK' if ok else 'NOT CLEAR'} | {tr}", flush=True)
+        if ok: return
+    raise SystemExit("DUROOD PRONUNCIATION NOT CLEAR after 4 tries: do NOT post; rewrite the line (e.g. shorter sentence around the durood) and build again")
+
 # ---------------------------------------------------------------- main
 def build(ep_path, out):
     ep = json.load(open(ep_path, encoding="utf-8"))
@@ -328,7 +371,10 @@ def build(ep_path, out):
     lines, starts, t = [], [], 0.6
     for i, L in enumerate(ep["lines"]):
         mp3 = os.path.join(work, f"v{i}.mp3")
-        C.voice(C.spoken({"text": L["text"], "say": L.get("say")}), mp3, "Laksh", speed=ep.get("voice_speed", 1.0))
+        L = dict(L, text=add_durood(L["text"]))
+        spoken = C.spoken({"text": L["text"], "say": L.get("say")})
+        C.voice(spoken, mp3, "Laksh", speed=ep.get("voice_speed", 1.0))
+        if needs_durood(L["text"]): check_durood(spoken, mp3, ep.get("voice_speed", 1.0))
         env, d = envelope(mp3)
         lines.append(dict(L, mp3=mp3, env=env, d=d)); starts.append(t); t += d + 0.5
     total = t + 1.6
