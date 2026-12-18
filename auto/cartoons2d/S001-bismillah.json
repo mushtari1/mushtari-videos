@@ -1,0 +1,13 @@
+{
+ "title": "KHANE KA ADAB",
+ "sub": "Ali ke saath seekhein • Mushtari Cartoons",
+ "ref": "Sahih Bukhari 5376",
+ "voice_speed": 1.0,
+ "lines": [
+  {"act": "walk_in", "text": "السلام علیکم بچو! آج علی کھانا کھانے آیا ہے۔", "cap": "Assalam o Alaikum bachon!"},
+  {"act": "dada_asks", "text": "دادا ابو نے پوچھا: علی بیٹا، کھانا شروع کرنے سے پہلے کیا کہتے ہیں؟", "cap": "Khane se pehle kya kehte hain?"},
+  {"act": "ali_bismillah", "text": "علی نے خوش ہو کر کہا: Bismillah!", "cap": "Ali: BISMILLAH!"},
+  {"act": "hadith", "text": "شاباش! ہمارے نبی کریم، صَلَّی اللّٰہُ عَلَیْہِ وَسَلَّم، نے ایک بچے کو سکھایا: بسم اللہ پڑھو، سیدھے ہاتھ سے کھاؤ، اور اپنے سامنے سے کھاؤ۔", "cap": "Nabi Kareem (S.A.W) ki seekh"},
+  {"act": "wave_bye", "text": "بچو، آپ بھی آج سے یہی کرنا! ایسے اور cartoons کے لیے Mushtari Cartoons کو subscribe کریں۔", "cap": "Aap bhi aaj se yehi karna!"}
+ ]
+}

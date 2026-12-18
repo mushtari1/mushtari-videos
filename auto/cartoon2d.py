@@ -1,0 +1,291 @@
+"""Mushtari Cartoons 2D cut-out engine (no AI images: characters and rooms are drawn in SVG by code).
+
+Cost per episode = voice only (Laksh). Characters (Ali, Dada Abbu) are original, invented designs.
+Usage: python3 auto/cartoon2d.py auto/cartoons2d/<ep>.json out.mp4
+Episode json: {"title","sub","ref","lines":[{"text","cap","act"}...]}; act names a scene action handled in ACT below.
+"""
+import io, json, math, os, subprocess, sys, wave
+import numpy as np, cairosvg
+
+sys.path.insert(0, os.path.dirname(__file__))
+import cinema_engine as C
+
+W, H, FPS = 1080, 1920, 30
+OUT = "#2b1d14"  # outline colour
+SKIN, SKIN_D = "#f3c9a1", "#e2ad84"
+
+def e(x): return f"{x:.1f}"
+
+# ---------------------------------------------------------------- characters
+def arm(px, py, ang, length, width, sleeve, hand_r):
+    """Arm hanging from shoulder (px,py); ang in degrees, 0 = straight down, + = towards screen-right."""
+    return (f'<g transform="translate({e(px)},{e(py)}) rotate({e(-ang)})">'
+            f'<rect x="{e(-width/2)}" y="0" width="{e(width)}" height="{e(length)}" rx="{e(width/2)}" fill="{sleeve}" stroke="{OUT}" stroke-width="5"/>'
+            f'<circle cx="0" cy="{e(length+hand_r*0.55)}" r="{e(hand_r)}" fill="{SKIN}" stroke="{OUT}" stroke-width="5"/></g>')
+
+def arm2(px, py, a1, a2, l1, l2, width, sleeve, hand_r):
+    """Bent arm: upper arm angle a1, forearm absolute angle a2 (degrees, 0 = down, + = towards screen-right)."""
+    ex, ey = px + l1 * math.sin(math.radians(a1)), py + l1 * math.cos(math.radians(a1))
+    return (f'<g transform="translate({e(px)},{e(py)}) rotate({e(-a1)})"><rect x="{e(-width/2)}" y="0" width="{e(width)}" height="{e(l1+width/2)}" rx="{e(width/2)}" fill="{sleeve}" stroke="{OUT}" stroke-width="5"/></g>'
+            f'<g transform="translate({e(ex)},{e(ey)}) rotate({e(-a2)})"><rect x="{e(-width/2)}" y="{e(-width/2)}" width="{e(width)}" height="{e(l2+width/2)}" rx="{e(width/2)}" fill="{sleeve}" stroke="{OUT}" stroke-width="5"/>'
+            f'<circle cx="0" cy="{e(l2+hand_r*0.4)}" r="{e(hand_r)}" fill="{SKIN}" stroke="{OUT}" stroke-width="5"/></g>')
+
+def eyes(cx, cy, dx, rx, ry, blink, look, small=False):
+    s = ""
+    for sx in (-1, 1):
+        x = cx + sx * dx; r_y = max(2.5, ry * (1 - blink))
+        s += f'<ellipse cx="{e(x)}" cy="{e(cy)}" rx="{e(rx)}" ry="{e(r_y)}" fill="#fff" stroke="{OUT}" stroke-width="4"/>'
+        if blink < 0.6:
+            pr = rx * (0.55 if not small else 0.6)
+            s += (f'<circle cx="{e(x + look*rx*0.35)}" cy="{e(cy+2)}" r="{e(pr)}" fill="#3a2414"/>'
+                  f'<circle cx="{e(x + look*rx*0.35 - pr*0.35)}" cy="{e(cy-pr*0.35)}" r="{e(pr*0.32)}" fill="#fff"/>')
+    return s
+
+def mouth(cx, cy, w, open_, smile=1.0):
+    if open_ < 0.12:
+        return f'<path d="M{e(cx-w/2)},{e(cy)} Q{e(cx)},{e(cy+w*0.45*smile)} {e(cx+w/2)},{e(cy)}" fill="none" stroke="{OUT}" stroke-width="6" stroke-linecap="round"/>'
+    h = w * (0.25 + 0.55 * min(1, open_))
+    return (f'<path d="M{e(cx-w/2)},{e(cy)} Q{e(cx)},{e(cy-h*0.15)} {e(cx+w/2)},{e(cy)} Q{e(cx)},{e(cy+h*1.6)} {e(cx-w/2)},{e(cy)} Z" fill="#8c2a2a" stroke="{OUT}" stroke-width="5"/>'
+            f'<ellipse cx="{e(cx)}" cy="{e(cy+h*0.85)}" rx="{e(w*0.22)}" ry="{e(h*0.28)}" fill="#e86f6f"/>')
+
+def cap(cx, top, w, h):
+    return (f'<path d="M{e(cx-w/2)},{e(top+h)} Q{e(cx-w/2)},{e(top)} {e(cx)},{e(top)} Q{e(cx+w/2)},{e(top)} {e(cx+w/2)},{e(top+h)} Z" fill="#ffffff" stroke="{OUT}" stroke-width="5"/>'
+            f'<path d="M{e(cx-w/2+8)},{e(top+h-14)} L{e(cx+w/2-8)},{e(top+h-14)}" stroke="#d9b45b" stroke-width="6" stroke-dasharray="14 8"/>')
+
+def ali(x, y, st):
+    """Ali, a cheerful 7-year-old boy (invented). (x,y) = hip point when sitting, feet when standing."""
+    sit, walk = st.get("sit", 1), st.get("walk", 0)
+    la, ra = st.get("la", 8), st.get("ra", -8)   # la = Ali's LEFT arm (screen-right), ra = Ali's RIGHT arm (screen-left)
+    bob = st.get("bob", 0); y = y + bob
+    g = f'<g transform="translate({e(x)},{e(y)})">'
+    kurta, shalwar = "#a9d3f2", "#cfe6f7"
+    hip = 0 if sit else -190
+    if sit:  # folded legs
+        g += f'<ellipse cx="0" cy="20" rx="150" ry="52" fill="{shalwar}" stroke="{OUT}" stroke-width="5"/>'
+        g += f'<ellipse cx="-118" cy="38" rx="34" ry="20" fill="#5b3a29" stroke="{OUT}" stroke-width="4"/><ellipse cx="118" cy="38" rx="34" ry="20" fill="#5b3a29" stroke="{OUT}" stroke-width="4"/>'
+    else:
+        for sx, ph in ((-1, 0), (1, math.pi)):
+            a = 22 * math.sin(walk + ph)
+            g += (f'<g transform="translate({sx*32},{hip}) rotate({e(a)})"><rect x="-26" y="0" width="52" height="185" rx="22" fill="{shalwar}" stroke="{OUT}" stroke-width="5"/>'
+                  f'<ellipse cx="8" cy="188" rx="36" ry="17" fill="#5b3a29" stroke="{OUT}" stroke-width="4"/></g>')
+    top = hip - 260
+    g += arm(-88, top + 18, ra, 175, 46, kurta, 25) if "eat" not in st else ""
+    g += arm(88, top + 18, la, 175, 46, kurta, 25)
+    g += (f'<path d="M-92,{top+10} Q0,{top-14} 92,{top+10} L108,{hip+40} Q0,{hip+60} -108,{hip+40} Z" fill="{kurta}" stroke="{OUT}" stroke-width="5"/>'
+          f'<path d="M0,{top} L0,{top+90}" stroke="#7fb3dc" stroke-width="5"/><circle cx="0" cy="{top+30}" r="5" fill="#fff"/><circle cx="0" cy="{top+60}" r="5" fill="#fff"/>')
+    hc = top - 112
+    g += f'<ellipse cx="-104" cy="{hc+8}" rx="20" ry="28" fill="{SKIN}" stroke="{OUT}" stroke-width="5"/><ellipse cx="104" cy="{hc+8}" rx="20" ry="28" fill="{SKIN}" stroke="{OUT}" stroke-width="5"/>'
+    g += f'<ellipse cx="0" cy="{hc}" rx="104" ry="112" fill="{SKIN}" stroke="{OUT}" stroke-width="5"/>'
+    g += f'<path d="M-100,{hc-30} Q-90,{hc-100} 0,{hc-104} Q90,{hc-100} 100,{hc-30} Q60,{hc-62} 20,{hc-50} Q-30,{hc-70} -100,{hc-30} Z" fill="#1c1410"/>'
+    g += cap(0, hc - 150, 196, 78)
+    g += f'<path d="M-62,{hc-40} Q-38,{hc-54} -16,{hc-42}" stroke="{OUT}" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M16,{hc-42} Q38,{hc-54} 62,{hc-40}" stroke="{OUT}" stroke-width="7" fill="none" stroke-linecap="round"/>'
+    g += eyes(0, hc - 6, 38, 22, 27, st.get("blink", 0), st.get("look", 0))
+    g += f'<path d="M-6,{hc+22} Q0,{hc+32} 6,{hc+22}" stroke="{SKIN_D}" stroke-width="5" fill="none"/>'
+    g += f'<circle cx="-62" cy="{hc+34}" r="17" fill="#f59a9a" opacity="0.55"/><circle cx="62" cy="{hc+34}" r="17" fill="#f59a9a" opacity="0.55"/>'
+    g += mouth(0, hc + 52, 46, st.get("mouth", 0))
+    if "eat" in st:  # Ali's RIGHT hand (screen-left) goes from the plate to his mouth
+        u = st["eat"]
+        g += arm2(-88, top + 18, 20 + 42 * u, 30 + 148 * u, 95, 105 + 10 * (1 - u), 44, kurta, 24)
+    return g + "</g>"
+
+def dada(x, y, st):
+    """Dada Abbu, a kind grandfather (invented). Sitting, (x,y) = hip point."""
+    la, ra = st.get("la", 10), st.get("ra", -10)
+    g = f'<g transform="translate({e(x)},{e(y)})">'
+    kurta, vest = "#f4ead2", "#8a5a36"
+    g += f'<ellipse cx="0" cy="24" rx="190" ry="60" fill="#efe4cb" stroke="{OUT}" stroke-width="5"/>'
+    g += f'<ellipse cx="-150" cy="46" rx="40" ry="22" fill="#5b3a29" stroke="{OUT}" stroke-width="4"/><ellipse cx="150" cy="46" rx="40" ry="22" fill="#5b3a29" stroke="{OUT}" stroke-width="4"/>'
+    top = -380
+    g += arm(-122, top + 22, ra, 245, 56, kurta, 30)
+    g += arm(122, top + 22, la, 245, 56, kurta, 30)
+    g += f'<path d="M-124,{top+12} Q0,{top-18} 124,{top+12} L142,50 Q0,74 -142,50 Z" fill="{kurta}" stroke="{OUT}" stroke-width="5"/>'
+    g += (f'<path d="M-118,{top+16} L-40,{top+6} L-36,10 L-136,18 Z" fill="{vest}" stroke="{OUT}" stroke-width="5"/>'
+          f'<path d="M118,{top+16} L40,{top+6} L36,10 L136,18 Z" fill="{vest}" stroke="{OUT}" stroke-width="5"/>')
+    for k in range(4): g += f'<circle cx="-44" cy="{top+60+k*70}" r="6" fill="#e8c36b" stroke="{OUT}" stroke-width="2"/>'
+    hc = top - 118
+    g += f'<ellipse cx="-98" cy="{hc+6}" rx="18" ry="27" fill="{SKIN}" stroke="{OUT}" stroke-width="5"/><ellipse cx="98" cy="{hc+6}" rx="18" ry="27" fill="{SKIN}" stroke="{OUT}" stroke-width="5"/>'
+    g += f'<ellipse cx="0" cy="{hc}" rx="98" ry="114" fill="{SKIN}" stroke="{OUT}" stroke-width="5"/>'
+    g += f'<path d="M-98,{hc-20} Q-100,{hc-80} -60,{hc-92} L-60,{hc-40} Z" fill="#d9d9d9"/><path d="M98,{hc-20} Q100,{hc-80} 60,{hc-92} L60,{hc-40} Z" fill="#d9d9d9"/>'
+    g += cap(0, hc - 148, 188, 70)
+    g += f'<path d="M-64,{hc-44} Q-40,{hc-60} -14,{hc-46}" stroke="#f2f2f2" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M14,{hc-46} Q40,{hc-60} 64,{hc-44}" stroke="#f2f2f2" stroke-width="10" fill="none" stroke-linecap="round"/>'
+    g += eyes(0, hc - 14, 38, 15, 17, st.get("blink", 0), st.get("look", 0), True)
+    g += f'<circle cx="-38" cy="{hc-14}" r="30" fill="none" stroke="#3b3b3b" stroke-width="6"/><circle cx="38" cy="{hc-14}" r="30" fill="none" stroke="#3b3b3b" stroke-width="6"/><path d="M-8,{hc-16} L8,{hc-16}" stroke="#3b3b3b" stroke-width="6"/>'
+    g += f'<path d="M-6,{hc+12} Q4,{hc+34} 10,{hc+20}" stroke="{SKIN_D}" stroke-width="6" fill="none"/>'
+    m = st.get("mouth", 0)
+    g += (f'<path d="M-92,{hc+10} Q-96,{hc+120} -40,{hc+168} Q0,{hc+196} 40,{hc+168} Q96,{hc+120} 92,{hc+10} Q70,{hc+62} 30,{hc+58} '
+          f'Q0,{hc+50} -30,{hc+58} Q-70,{hc+62} -92,{hc+10} Z" fill="#f7f7f7" stroke="{OUT}" stroke-width="5"/>')
+    g += mouth(0, hc + 70, 40, m, 0.8)
+    g += f'<path d="M-52,{hc+50} Q-24,{hc+34} 0,{hc+46} Q24,{hc+34} 52,{hc+50}" stroke="#ffffff" stroke-width="16" fill="none" stroke-linecap="round"/>'
+    g += f'<path d="M-52,{hc+50} Q-24,{hc+34} 0,{hc+46} Q24,{hc+34} 52,{hc+50}" stroke="{OUT}" stroke-width="3" fill="none"/>'
+    return g + "</g>"
+
+# ---------------------------------------------------------------- room and props
+def room():
+    s = '<rect width="1080" height="1250" fill="#f7deb0"/>'
+    for i in range(0, 1080, 90): s += f'<rect x="{i}" y="0" width="45" height="1250" fill="#f3d6a3"/>'
+    s += '<rect x="0" y="1210" width="1080" height="40" fill="#b77a4b"/><rect y="1250" width="1080" height="670" fill="#c99363"/>'
+    for i in range(1290, 1920, 70): s += f'<path d="M0,{i} L1080,{i}" stroke="#b9845a" stroke-width="4"/>'
+    # window
+    s += ('<rect x="90" y="360" width="340" height="400" rx="16" fill="#ffffff" stroke="#2b1d14" stroke-width="6"/>'
+          '<rect x="112" y="382" width="296" height="356" fill="#8fd3ff"/><circle cx="330" cy="460" r="44" fill="#ffd95a"/>'
+          '<path d="M150,560 q30,-40 70,-10 q30,-30 60,10 q30,0 30,24 h-180 q-10,-20 20,-24z" fill="#fff"/>'
+          '<path d="M260,382 V738 M112,560 H408" stroke="#ffffff" stroke-width="12"/>'
+          '<path d="M80,350 Q260,420 440,350 L440,330 L80,330 Z" fill="#e66b5b" stroke="#2b1d14" stroke-width="5"/>')
+    # wall frame (mosque silhouette) and plant
+    s += ('<rect x="640" y="380" width="300" height="230" rx="10" fill="#2f6f5e" stroke="#c99a3b" stroke-width="12"/>'
+          '<path d="M700,580 V520 Q760,450 820,520 V580 Z M850,580 V470 H866 V580 Z M676,580 V490 H690 V580 Z" fill="#f2d58a"/>'
+          '<circle cx="760" cy="455" r="10" fill="#f2d58a"/>'
+          '<rect x="950" y="1080" width="90" height="130" rx="10" fill="#e07b39" stroke="#2b1d14" stroke-width="5"/>'
+          '<path d="M995,1080 q-60,-90 -30,-170 q30,60 30,170 q20,-120 60,-150 q0,90 -60,150" fill="#3f9b52" stroke="#2b1d14" stroke-width="4"/>')
+    return s
+
+def dastarkhwan():
+    s = ('<path d="M150,1500 L930,1500 L1030,1760 L50,1760 Z" fill="#d8443b" stroke="#2b1d14" stroke-width="6"/>'
+         '<path d="M175,1520 L905,1520 L992,1740 L88,1740 Z" fill="none" stroke="#ffe3a3" stroke-width="8" stroke-dasharray="26 14"/>')
+    return s
+
+def food(ali_x, dada_x):
+    s = ""
+    for x, big in ((ali_x, 0), (dada_x, 1)):
+        y = 1630
+        s += f'<ellipse cx="{x}" cy="{y}" rx="{120+big*20}" ry="40" fill="#ffffff" stroke="#2b1d14" stroke-width="5"/>'
+        s += f'<ellipse cx="{x-30}" cy="{y-8}" rx="62" ry="22" fill="#e9c27c" stroke="#a86f2c" stroke-width="4"/>'
+        for dx in (-50, -26, -8): s += f'<circle cx="{x+dx}" cy="{y-10}" r="5" fill="#a86f2c"/>'
+        s += f'<ellipse cx="{x+60}" cy="{y-6}" rx="42" ry="18" fill="#e3762b" stroke="#2b1d14" stroke-width="4"/>'
+    s += ('<rect x="520" y="1560" width="46" height="70" rx="6" fill="#cdeefc" stroke="#2b1d14" stroke-width="4" opacity="0.95"/>'
+          '<rect x="524" y="1590" width="38" height="36" fill="#7fc8f0"/>')
+    return s
+
+# ---------------------------------------------------------------- text helpers
+def esc(t): return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+def text(x, y, t, size, fill="#fff", weight=800, anchor="middle", stroke="#2b1d14", sw=8):
+    return (f'<text x="{e(x)}" y="{e(y)}" font-family="Poppins" font-weight="{weight}" font-size="{size}" text-anchor="{anchor}" '
+            f'fill="{fill}" stroke="{stroke}" stroke-width="{sw}" paint-order="stroke" stroke-linejoin="round">{esc(t)}</text>')
+
+def pop(t0, t, d=0.35):
+    """0 -> 1 with a small overshoot, starting at t0."""
+    if t < t0: return 0.0
+    u = min(1.0, (t - t0) / d)
+    return 1 + 0.18 * math.sin(u * math.pi) if u < 1 else 1.0
+
+def header(ep):
+    return ('<rect x="40" y="60" width="1000" height="150" rx="28" fill="#1d2b4a" opacity="0.92"/>'
+            + text(540, 132, ep["title"], 60, "#ffd23f", 800, sw=0) + text(540, 188, ep["sub"], 36, "#ffffff", 700, sw=0))
+
+def caption(t):
+    if not t: return ""
+    return ('<rect x="40" y="1770" width="1000" height="118" rx="30" fill="#000" opacity="0.6"/>' + text(540, 1848, t, 48, "#ffffff", 800, sw=0))
+
+# ---------------------------------------------------------------- audio
+def envelope(mp3):
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", mp3, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout
+    a = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+    hop = 16000 // FPS; n = len(a) // hop
+    r = np.array([np.sqrt(np.mean(a[i*hop:(i+1)*hop] ** 2)) for i in range(n)])
+    r = r / (r.max() + 1e-6)
+    return np.clip((r - 0.08) / 0.5, 0, 1), len(a) / 16000
+
+# ---------------------------------------------------------------- main
+def build(ep_path, out):
+    ep = json.load(open(ep_path, encoding="utf-8"))
+    work = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cache", "c2d-" + os.path.splitext(os.path.basename(ep_path))[0])
+    os.makedirs(work, exist_ok=True)
+    lines, starts, t = [], [], 0.6
+    for i, L in enumerate(ep["lines"]):
+        mp3 = os.path.join(work, f"v{i}.mp3")
+        C.voice(C.spoken({"text": L["text"]}), mp3, "Laksh", speed=ep.get("voice_speed", 1.0))
+        env, d = envelope(mp3)
+        lines.append(dict(L, mp3=mp3, env=env, d=d)); starts.append(t); t += d + 0.5
+    total = t + 1.6
+    N = int(total * FPS)
+    AX, DX, SEATY = 330, 760, 1520
+    bg = room(); dk = dastarkhwan(); fd = food(AX, DX)
+    ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "image2pipe", "-framerate", str(FPS), "-i", "-",
+                           "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", os.path.join(work, "video.mp4")],
+                          stdin=subprocess.PIPE)
+    for f in range(N):
+        tt = f / FPS
+        k = max([i for i, s in enumerate(starts) if s <= tt] or [0]); L = lines[k]; lt = tt - starts[k]
+        fi = int(lt * FPS); amp = float(L["env"][fi]) if 0 <= fi < len(L["env"]) else 0.0
+        blink = lambda off: 1.0 if ((tt + off) % 3.4) < 0.12 else 0.0
+        A = dict(sit=1, blink=blink(0), look=0.6, la=8, ra=-8, bob=1.5 * math.sin(tt * 2.2))
+        D = dict(blink=blink(1.3), look=-0.6, la=10, ra=-10)
+        ax, ay = AX, SEATY
+        act, over, cam = L.get("act"), "", (1.0, 540, 1300)
+        if act == "walk_in":
+            u = min(1, lt / max(0.1, L["d"] * 0.75))
+            if u < 1:
+                A.update(sit=0, walk=lt * 9, bob=-abs(math.sin(lt * 9)) * 10, look=0.3, la=14 * math.sin(lt * 9), ra=-14 * math.sin(lt * 9))
+                ax, ay = -200 + (AX + 200) * u, 1495
+            D["look"] = -1; D["la"] = 10 + 25 * max(0, math.sin(lt * 5)) * (lt > 0.5)
+            D["mouth"] = 0
+        elif act == "dada_asks":
+            D["mouth"] = amp; D["la"] = 25 + 18 * math.sin(lt * 4); A["look"] = 0.9; cam = (1.06, DX, 1250)
+        elif act == "ali_bismillah":
+            A["mouth"] = amp if lt > L["d"] * 0.35 else 0; A["ra"] = -150 if lt > L["d"] * 0.35 else -8; A["look"] = 0
+            D["look"] = -0.9; cam = (1.07, AX, 1300)
+            p = pop(starts[k] + L["d"] * 0.38, tt)
+            if p:
+                over += (f'<g transform="translate({AX+40},700) scale({e(p)})"><rect x="-260" y="-80" width="520" height="150" rx="75" fill="#ffffff" stroke="#2b1d14" stroke-width="8"/>'
+                         f'<path d="M-40,66 L-70,130 L20,66 Z" fill="#fff" stroke="#2b1d14" stroke-width="8"/><path d="M-36,62 L16,62" stroke="#fff" stroke-width="12"/>'
+                         + text(0, 22, "BISMILLAH!", 76, "#2a9d4b", 800, sw=0) + "</g>")
+                for j in range(6):
+                    a = j * 1.05 + tt * 2; r = 300 + 20 * math.sin(tt * 6 + j)
+                    over += f'<text x="{e(AX+40+r*math.cos(a))}" y="{e(700+r*0.45*math.sin(a))}" font-size="54" text-anchor="middle" fill="#ffd23f" font-family="DejaVu Sans">✦</text>'
+        elif act == "hadith":
+            D["mouth"] = amp; D["la"] = 20 + 14 * math.sin(lt * 3); A["look"] = 0.9
+            eat = lt > L["d"] * 0.62
+            if eat:  # Ali eats with his RIGHT hand (screen-left arm)
+                ph = (math.sin((lt - L["d"] * 0.62) * 3.5) + 1) / 2
+                A["eat"] = ph; A["mouth"] = 0.45 * ph
+            over += '<rect x="330" y="248" width="420" height="62" rx="31" fill="#2a9d4b" stroke="#2b1d14" stroke-width="5"/>' + text(540, 292, ep["ref"], 38, "#ffffff", 800, sw=0)
+            cards = [("1", "Bismillah parho", 0.40), ("2", "Seedhe haath se khao", 0.62), ("3", "Apne saamne se khao", 0.80)]
+            for n, (num, txt_, at) in enumerate(cards):
+                p = pop(starts[k] + L["d"] * at, tt)
+                if p:
+                    y = 380 + n * 150
+                    over += (f'<g transform="translate(540,{y}) scale({e(p)})"><rect x="-440" y="-58" width="880" height="122" rx="40" fill="#ffffff" stroke="#2b1d14" stroke-width="7"/>'
+                             f'<circle cx="-370" cy="3" r="44" fill="#2a9d4b" stroke="#2b1d14" stroke-width="6"/>' + text(-370, 24, num, 58, "#fff", 800, sw=0)
+                             + text(40, 24, txt_, 56, "#1d2b4a", 800, sw=0) + "</g>")
+        elif act == "wave_bye":
+            A["mouth"] = amp; A["la"] = 140 + 20 * math.sin(lt * 8); D["ra"] = -130 - 20 * math.sin(lt * 7); A["look"] = 0; D["look"] = 0
+            p = pop(starts[k] + L["d"] * 0.45, tt)
+            if p:
+                over += (f'<g transform="translate(540,560) scale({e(p)})"><rect x="-330" y="-90" width="660" height="170" rx="40" fill="#e62117" stroke="#2b1d14" stroke-width="8"/>'
+                         + text(0, 30, "SUBSCRIBE", 96, "#ffffff", 800, sw=0) + "</g>"
+                         + text(540, 730, "@MUSHTARICARTOONS", 54, "#ffffff", 800, sw=8))
+        if tt >= starts[-1] + lines[-1]["d"] + 0.3:  # end hold
+            A.update(mouth=0); D.update(mouth=0)
+        z, cx, cy = cam
+        scene = (f'<g transform="translate({e(cx)},{e(cy)}) scale({e(z)}) translate({e(-cx)},{e(-cy)})">' + bg + dk
+                 + dada(DX, SEATY, D) + ali(ax, ay, A) + fd + "</g>")
+        svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">' + scene + over
+               + header(ep) + caption(L.get("cap", "")) + "</svg>")
+        ff.stdin.write(cairosvg.svg2png(bytestring=svg.encode("utf-8"), output_width=W, output_height=H))
+    ff.stdin.close(); ff.wait()
+    # audio: voices + soft music + pops
+    music = os.path.join(C.AUTO, "assets", "music", "calm.mp3")
+    sfx = os.path.join(C.AUTO, "assets", "sfx")
+    chime = os.path.join(sfx, "magical-sparkle-shimmer-chime-bright-gli-c9977a.mp3")
+    ins, mix, lab = ["-i", os.path.join(work, "video.mp4"), "-stream_loop", "-1", "-i", music], [], ["[m]"]
+    mix.append(f"[1:a]atrim=0:{total},afade=t=in:d=1,afade=t=out:st={total-2}:d=2,volume=0.13[m]")
+    k = 2
+    for i, L in enumerate(lines):
+        ins += ["-i", L["mp3"]]; dl = int(starts[i] * 1000)
+        mix.append(f"[{k}:a]adelay={dl}|{dl},volume=1.1[v{i}]"); lab.append(f"[v{i}]"); k += 1
+    pops = []
+    for i, L in enumerate(lines):
+        if L.get("act") == "ali_bismillah": pops.append(starts[i] + L["d"] * 0.38)
+        if L.get("act") == "hadith": pops += [starts[i] + L["d"] * a for a in (0.40, 0.62, 0.80)]
+        if L.get("act") == "wave_bye": pops.append(starts[i] + L["d"] * 0.45)
+    for j, s in enumerate(pops):
+        ins += ["-i", chime]; dl = int(s * 1000)
+        mix.append(f"[{k}:a]atrim=0:1.5,adelay={dl}|{dl},volume=0.3[p{j}]"); lab.append(f"[p{j}]"); k += 1
+    mix.append(f"{''.join(lab)}amix=inputs={len(lab)}:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=11,aresample=44100[a]")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", ";".join(mix), "-map", "0:v", "-map", "[a]",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", str(total), "-movflags", "+faststart", out], check=True)
+    print("OK", out, round(total, 1))
+
+if __name__ == "__main__":
+    build(sys.argv[1], sys.argv[2])
