@@ -6,7 +6,7 @@ from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__)); A = f"{HERE}/assets"; OUT = f"{HERE}/out/director"
 os.makedirs(OUT, exist_ok=True)
-CARD = dict(person="Muhammad Afroz", title="Director of Company", company="MUSHTARI", suffix="(PVT.) LTD.",
+CARD = dict(person="Muhammad Afroz", title="Director of Company", person2="Muhammad Ashraf", title2="Director of Company", company="MUSHTARI", suffix="(PVT.) LTD.",
             phone="0325-1556666", email=None, address=None)
 BRANDS = [("gems", "Mushtari Gemstone &amp; Jewellers", "mushtarigemjewller.com"), ("perfume", "Mushtari Perfume", "mushtariperfume.com"),
           ("lights", "Mushtari Fancy Light", "mushtarifancylight.com")]  # user 2026-12-18: only these 3 on the back
@@ -51,11 +51,11 @@ def front():
  box-shadow:0 0 0 1.6px #0b0906,0 0 0 3px rgba(11,9,6,.35),inset 0 0 0 3.5px #0b0906,inset 0 0 0 4.6px #d4a43f}}
 .pan .mono span{{font-size:34px}}
 .pan .dm{{position:absolute;left:50%;width:5px;height:5px;background:#0b0906;transform:translateX(-50%) rotate(45deg)}}
-.l{{position:absolute;left:.26in;top:.25in;right:1.3in}}
+.l{{position:absolute;left:.26in;top:.2in;right:1.3in}}
 h1{{font-family:Cinzel,serif;font-weight:800;font-size:22px;letter-spacing:3.4px;line-height:1}}
 .sf{{font-family:Cinzel,serif;font-weight:700;font-size:7.6px;letter-spacing:4px;color:#e8be5c;margin-top:5px}}
-.hr{{width:.9in;height:1px;background:linear-gradient(90deg,#c9a04a,rgba(201,160,74,0));margin:.2in 0 .12in}}
-.nr{{display:flex;align-items:center;gap:.1in}}
+.hr{{width:.9in;height:1px;background:linear-gradient(90deg,#c9a04a,rgba(201,160,74,0));margin:.11in 0 .09in}}
+.nr{{display:flex;align-items:center;gap:.1in;height:.2in}}
 .jup{{position:relative;width:.42in;height:.42in;flex:0 0 auto;display:flex;align-items:center;justify-content:center}}
 .jup .sp{{width:.28in;height:.28in;border-radius:50%;position:relative;overflow:hidden;
  background:repeating-linear-gradient(-14deg,#5e3c0c 0,#c08a2a 2.2px,#f3d27e 3.8px,#a87418 5.6px,#e2b04c 7.4px,#6f4a10 8.6px);
@@ -63,14 +63,16 @@ h1{{font-family:Cinzel,serif;font-weight:800;font-size:22px;letter-spacing:3.4px
 .jup .sp::after{{content:"";position:absolute;width:6px;height:3.6px;border-radius:50%;background:#7a4a10;left:52%;top:60%;opacity:.9;box-shadow:0 0 0 .6px rgba(243,210,126,.45)}}
 .jup .ob{{position:absolute;width:.42in;height:.15in;border-radius:50%;border:.8px solid #e8be5c;transform:rotate(-18deg);opacity:.85}}
 .jup .ob::after{{content:"";position:absolute;right:-2px;top:50%;width:3.4px;height:3.4px;margin-top:-1.7px;border-radius:50%;background:#fff1bf;box-shadow:0 0 4px #f0c867}}
-.jup .ob.bk{{z-index:0;clip-path:inset(0 0 50% 0)}} .jup .sp{{z-index:1}} .jup .ob.fr{{z-index:2;clip-path:inset(50% 0 0 0)}} .jup .ob.bk::after{{display:none}}.p{{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:18.5px;line-height:1;color:#f6eed8}}
+.jup .ob.bk{{z-index:0;clip-path:inset(0 0 50% 0)}} .jup .sp{{z-index:1}} .jup .ob.fr{{z-index:2;clip-path:inset(50% 0 0 0)}} .jup .ob.bk::after{{display:none}}.p{{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:16.5px;line-height:1;color:#f6eed8}}
+.p2{{margin-top:.08in}}
 .r{{display:flex;align-items:center;gap:6px;margin-top:1px;font-size:7px;letter-spacing:2.6px;white-space:nowrap;text-transform:uppercase;color:#e8be5c;font-weight:500}}
 .r::before{{content:"";width:.16in;height:1px;background:#c9a04a}}
 .sec{{position:absolute;left:.26in;bottom:.2in;font-size:5.4px;letter-spacing:1.6px;color:#a89670;text-transform:uppercase}}
 </style></head><body><div class="c">{CORNERS}
 <div class="pan">{sunburst("#5a3f10", .45)}<div class="dm" style="top:.22in"></div><div class="mono"><span class="gold">M</span></div><div class="dm" style="bottom:.22in"></div></div>
 <div class="l"><h1 class="gold">{c["company"]}</h1><div class="sf">{c["suffix"]}</div><div class="hr"></div>
-<div class="nr"><div class="p">{c["person"]}</div><div class="jup" title="Mushtari (Jupiter)"><div class="ob bk"></div><div class="sp"></div><div class="ob fr"></div></div></div><div class="r">{c["title"]}</div></div>
+<div class="nr"><div class="p">{c["person"]}</div><div class="jup" title="Mushtari (Jupiter)"><div class="ob bk"></div><div class="sp"></div><div class="ob fr"></div></div></div><div class="r">{c["title"]}</div>
+<div class="p p2">{c["person2"]}</div><div class="r">{c["title2"]}</div></div>
 <div class="sec">Gemstones · Jewellery · Perfume · Lights</div></div></body></html>'''
 
 def back():
