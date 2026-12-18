@@ -70,10 +70,15 @@
    "slug": "stephen-hawking",
    "person": "Stephen Hawking",
    "status": "todo"
+  },
+  {
+   "id": "L008",
+   "slug": "thomas-edison",
+   "person": "Thomas Edison",
+   "status": "todo"
   }
  ],
  "more_people": [
-  "Thomas Edison",
   "Walt Disney",
   "Steve Jobs",
   "Jack Ma",
