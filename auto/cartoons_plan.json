@@ -25,13 +25,18 @@
    "id": "C003",
    "slug": "khane-ka-adab",
    "topic": "Khane ka adab: Bismillah, seedhe haath se, apne saamne se (Sahih Bukhari 5376)",
-   "status": "rendered",
+   "status": "posted",
    "style": "2d",
    "file": "cartoons/C003-khane-ka-adab.mp4",
    "script": "auto/cartoons2d/C003-khane-ka-adab.json",
    "story": "cartoons/C003-story.jpg",
    "duration": 31.3,
-   "note": "First 2D cut-out episode (auto/cartoon2d.py), user approved the style 2026-12-18. Replaces the old C007 bismillah topic."
+   "note": "First 2D cut-out episode (auto/cartoon2d.py), user approved the style 2026-12-18. Replaces the old C007 bismillah topic.",
+   "date": "2026-12-18",
+   "yt_video_id": "SCExVjdAPlk",
+   "fb_post_id": "1544190658774018_122093238339599013",
+   "ig_media_id": null,
+   "ig_note": "Instagram pending: the Mushtari Cartoons IG was not connected yet (2026-12-18 14:10). Post C003 there first when it is connected."
   },
   {
    "id": "C004",
