@@ -1,5 +1,7 @@
 # Mushtari Gems — daily "Aaj ka Pathar" reel (Instagram @mushtarigems)
 
+**JUMMA (2026-12-18):** the Friday cinematic hadith video (JUMMA_AUTOMATION.md) is posted to this account too, but it does NOT count toward the one-post-per-day guard: the daily post still goes out on Friday.
+
 ADS (2026-12-18): entries with id AD### in gems_plan.json are ads (not stone episodes). Skip them when choosing the next episode, but they DO count for the one-post-per-day guard. AD001 website ad posted 12:10 PM 2026-12-18, so G003 Moti moves to 2026-12-19.
 
 SPOKEN WEBSITE (user 2026-12-18): bolte waqt domain hamesha English letters mein likho: "Mushtari Gem Jeweller dot com" (Urdu "جیم" TTS mein 'jeem' banta hai = GALAT). "زائچہ" ko "زائچہ بنوانا" jaisi line mein rakho (akela "پورا زائچہ چاہیے" 'jaiza' suna gaya). Render ke baad ElevenLabs speech-to-text (scribe_v1) se line check karo.
