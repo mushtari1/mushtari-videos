@@ -31,6 +31,7 @@ Check Windsor `get_action_history` (account 214801) so nothing is posted twice. 
 Set the episode `posted` (date, yt_video_id), commit, push. Tell the user in Roman Urdu: topic, YouTube link, any error.
 
 ## LONG-FORM COMPILATION (user asked 2026-12-17, for watch hours)
+**User decision 2026-12-18:** do NOT upload the 2-episode test (cartoons/compilations/wuzu-aur-namaz-1.mp4). First compilation = C001-C005, made and uploaded by the daily cartoon task right after C005 is posted.
 After every 5th posted episode (C005, C010, C015 …), make ONE 16:9 compilation of the last 5 episodes (plus earlier
 parts of the same series if it reads better, e.g. "Wuzu aur Namaz Seekhein" = C001-C005):
 `python3 auto/tools/cartoon_compile.py <slug> "<Title>" C001 C002 C003 C004 C005` → `cartoons/compilations/<slug>.mp4`
