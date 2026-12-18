@@ -134,7 +134,7 @@
   {
    "id": "009",
    "topic": "دوستی",
-   "status": "rendered",
+   "status": "posted",
    "file": "wafa/009-dosti.mp4",
    "script": "auto/wafa/009-dosti.json",
    "duration": 14.1,
@@ -143,7 +143,15 @@
     "auto/assets/wafa_bg/316d52916a7f.jpg",
     "auto/assets/wafa_bg/e7e9818cb487.jpg"
    ],
-   "rendered": "2026-12-18 by the 4:47 PM render task"
+   "rendered": "2026-12-18 by the 4:47 PM render task",
+   "date": "2026-12-18",
+   "ig_media": "18063073604660704",
+   "ig_story": "17889901320510404",
+   "ig_first_comment": "18114244061349776",
+   "youtube": "https://www.youtube.com/watch?v=fVplsByssRg",
+   "fb_post": "107850922254910_1144470691929621",
+   "fb_story": "1429874595890829",
+   "note": "IG Trial Reel refused (account below trial-reel follower requirement) -> posted as normal Reel"
   }
  ]
 }

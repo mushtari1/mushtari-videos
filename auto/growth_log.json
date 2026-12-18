@@ -64,6 +64,11 @@
    "date": "2026-12-18",
    "account": "mushtaritrader",
    "result": "refused by Instagram: account has too few followers for Trial Reels; posted as normal Reel"
+  },
+  {
+   "date": "2026-12-18",
+   "brand": "wafa",
+   "result": "Instagram refused trial_params: account does not meet the trial reel follower requirement; posted as a normal Reel"
   }
  ]
 }
