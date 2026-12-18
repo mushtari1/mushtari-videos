@@ -24,10 +24,14 @@
       "hook": "Drawing room ka look badal dega",
       "clip": "lights/raw/1000465969.mp4",
       "landscape": false,
-      "status": "rendered",
+      "status": "posted",
       "file": "lights/L002-crystal-ring.mp4",
       "story_image": "lights/L002-story.jpg",
-      "duration": 10.4
+      "duration": 10.4,
+      "posted_date": "2026-12-18",
+      "ig_media_id": "17963568387292656",
+      "ig_first_comment_id": "18112195013360662",
+      "ig_story_id": "18123080525089515"
     },
     {
       "id": "L003",
