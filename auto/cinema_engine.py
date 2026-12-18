@@ -245,7 +245,7 @@ SAY = {"واٹس ایپ": "WhatsApp", "وٹس ایپ": "WhatsApp", "واٹس ا�
 
 SAY.update({"لیپ ٹاپ": "laptop", "ٹینشن": "tension", "اسپرے": "spray", "سپرے": "spray", "موڈ": "mood", "لاس": "loss",
             "ٹیک پرافٹ": "take profit", "اسٹاپ لاس": "stop loss", "مارکیٹ": "market", "گولڈ": "gold", "بٹ کوائن": "Bitcoin",
-            "موبائل": "mobile", "آفس": "office", "ٹارگٹ": "target", "پرافٹ": "profit"})
+            "موبائل": "mobile", "جیم جیولر": "Gem Jeweller", "ڈاٹ کام": "dot com", "آفس": "office", "ٹارگٹ": "target", "پرافٹ": "profit"})
 
 def spoken(s):
     """Text the voice reads. Whole-word replacement only (e.g. لاس must not change کلاس)."""
