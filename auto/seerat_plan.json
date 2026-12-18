@@ -115,13 +115,17 @@
     "Ar-Raheeq al-Makhtum (the Zabidi merchant and Al-As bin Wa'il)",
     "Sahih Bukhari 2444"
    ],
-   "notes": "Rendered 2026-12-17 (evening render task, not posted). Amjid voice (ElevenLabs 200) + one Kamran line for the unnamed Zabidi merchant's call (meaning of his reported verse). Ahmad/Bayhaqi narration not cited (hadith-api has no Musnad Ahmad, so not read): the Prophet's praise is given as 'Seerat Ibn Hisham mein hai'. Age ikhtilaf mentioned (aksar: ~20). No Veo (budget). All pictures checked: no people; i4/i5 redone (first versions showed the modern Haram and tiny figures), via ElevenLabs image fallback because Gemini image credits are depleted (402).",
-   "status": "rendered",
+   "notes": "Rendered 2026-12-17 (evening render task, not posted). Amjid voice (ElevenLabs 200) + one Kamran line for the unnamed Zabidi merchant's call (meaning of his reported verse). Ahmad/Bayhaqi narration not cited (hadith-api has no Musnad Ahmad, so not read): the Prophet's praise is given as 'Seerat Ibn Hisham mein hai'. Age ikhtilaf mentioned (aksar: ~20). No Veo (budget). All pictures checked: no people; i4/i5 redone (first versions showed the modern Haram and tiny figures), via ElevenLabs image fallback because Gemini image credits are depleted (402). Re-voiced with Laksh (voice lock) 2026-12-17. Posted Fajr 2026-12-18 (IG reel+comment+story, FB reel+story, YT short).",
+   "status": "posted",
    "script": "auto/seerat/S006-hilf-ul-fudul.json",
    "file": "seerat/S006-hilf-ul-fudul.mp4",
    "length_s": 85.9,
    "yt_title": "Seerat-un-Nabi (SAW) Part 6 | Hilf-ul-Fudul: Mazloom Ke Haq Mein Muahida",
-   "story_jpg": "seerat/S006-story.jpg"
+   "story_jpg": "seerat/S006-story.jpg",
+   "posted_date": "2026-12-18",
+   "youtube_url": "https://www.youtube.com/watch?v=msyqbHpVzRM",
+   "fb_post_id": "1531020293434977_122106332025578572",
+   "ig_media_id": "18077800772785188"
   },
   {
    "id": "S007",
