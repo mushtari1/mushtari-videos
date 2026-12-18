@@ -130,6 +130,20 @@
    "youtube": "https://www.youtube.com/watch?v=7TTnkT7od_o",
    "fb_post": "107850922254910_1143288955381128",
    "fb_story": "1705820204477148"
+  },
+  {
+   "id": "009",
+   "topic": "دوستی",
+   "status": "rendered",
+   "file": "wafa/009-dosti.mp4",
+   "script": "auto/wafa/009-dosti.json",
+   "duration": 14.1,
+   "voice": "ElevenLabs Laksh",
+   "bg_images": [
+    "auto/assets/wafa_bg/316d52916a7f.jpg",
+    "auto/assets/wafa_bg/e7e9818cb487.jpg"
+   ],
+   "rendered": "2026-12-18 by the 4:47 PM render task"
   }
  ]
 }

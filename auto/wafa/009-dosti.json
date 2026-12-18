@@ -1,0 +1,23 @@
+{
+ "handle": "@mushtariewafa",
+ "topic": "دوستی",
+ "caption_title": "Aaj ki shayari: Dosti",
+ "short": true,
+ "music": "wafa_strings",
+ "ashaar": [
+  {
+   "m1": "دوست وہ جو اندھیروں میں دیا بن جائے",
+   "m2": "دھوپ جب سخت ہو، تو سایہ بن جائے",
+   "img": "Two friends seen only from behind walking side by side on a dark village path at night, one holding up a small glowing lantern that lights the way for both, warm amber lantern light against deep blue night, gentle and loyal mood",
+   "fx": "light",
+   "bg": "night"
+  },
+  {
+   "m1": "وقت بدلا تو کئی چہرے بدلتے دیکھے",
+   "m2": "مشتری! یار وہی، جو نہ بدل جائے",
+   "img": "Two old friends seen only from behind sitting together on a weathered wooden bench under a big old tree at sunset, one hand resting on the other's shoulder, autumn leaves falling, golden light over a quiet field, warm nostalgic mood",
+   "fx": "dust",
+   "bg": "night"
+  }
+ ]
+}
