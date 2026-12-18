@@ -66,7 +66,7 @@
    "script": "auto/episodes/specials/jumma-2026-12-18-cinema.json",
    "story_image": "specials/jumma-2026-12-18-cinema-story.jpg",
    "duration": 68.8,
-   "status": "v1 on 7 IG; v2 for FB/YT",
+   "status": "posted: 7 IG (v1), 3 FB + 5 YT (v2). IG comments/stories pending user decision on replacing v1.",
    "file_v1": "specials/jumma-2026-12-18-cinema.mp4 (voice speed 1.15, posted to 7 IG)",
    "ig_v1": {
     "neki_wafa_trader_perfume": "posted 07:42-07:46 UTC",
@@ -74,7 +74,19 @@
     "lights": "17927668836224762",
     "afrozmerchant": "17995349679086320"
    },
-   "note": "User 2026-12-18: 'Nabi Kareem sallallahu alaihi wasallam' talaffuz saaf ho. v2 = voice_speed 1.0 + aerab, STT-checked."
+   "note": "User 2026-12-18: 'Nabi Kareem sallallahu alaihi wasallam' talaffuz saaf ho. v2 = voice_speed 1.0 + aerab, STT-checked.",
+   "fb_v2": {
+    "chalo_neki": "1531020293434977_122106570531578572",
+    "trading_academy": "1442612532274194_122106430863578932",
+    "wafa": "107850922254910_1143969998646357"
+   },
+   "yt_v2": {
+    "neki_178188": "bGUy6pqkupc",
+    "afroz_172109": "IoQTNvGog4I",
+    "wafa_178209": "hZY8nO2HKug",
+    "trader_178215": "cFElKN9yafU",
+    "cartoons_214801": "UUhJ3g9hWI0"
+   }
   }
  ]
 }
