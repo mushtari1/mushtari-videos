@@ -46,6 +46,59 @@
     "Afroz Merchant YouTube is 33 subscribers from 1000"
    ],
    "comments": "No genuine unanswered brand comments; @homedecor_nation_ 'can we repost, DM us' on Fancy Lights L001 looks like a repost-promo account: not replied (user decides)"
+  },
+  {
+   "date": "2026-12-18",
+   "window": "IG last 7 days incl. today; YT last 28 days (Analytics lags 2-3 days)",
+   "instagram_views_7d": {
+    "mushtarieneki": 3028,
+    "afrozmerchant": 3221,
+    "mushtarigems": 2485,
+    "mushtariewafa": 545,
+    "mushtaricartoon": 500,
+    "mushtariperfume": 122,
+    "mushtarifancylights": 73,
+    "mushtaritrader": 55
+   },
+   "youtube_views_28d": {
+    "neki_178188": 3629,
+    "afroz_172109": "~3700",
+    "wafa_178209": 1411,
+    "trader_178215": 34,
+    "cartoons_214801": 0
+   },
+   "youtube_subscribers": {
+    "afroz_172109": 968,
+    "neki_178188": 27,
+    "wafa_178209": 7,
+    "cartoons_214801": 3,
+    "trader_178215": 2
+   },
+   "youtube_views_90d": {
+    "afroz_172109": 5604,
+    "neki_178188": 3629,
+    "wafa_178209": 1410,
+    "trader_178215": 90,
+    "cartoons_214801": 0
+   },
+   "best": {
+    "mushtarigems": "G002 Yaqoot 1980 (16 saves, 11 shares), still growing",
+    "mushtarieneki": "Seerat S005 'Har nabi ne ye kaam kiya… aur Rasool Allah ﷺ ne bhi' 264 vs S004 78 / S006 104",
+    "mushtaricartoon": "C003 'Khana khane se pehle kya kehte hain?' 325 in 9 h; C004 175 in its first hour",
+    "mushtariewafa": "016 Sabr 115, 008 Judai 108 (11 likes)",
+    "afrozmerchant": "Dubai skydive 299; Viral V003 Pakistan 3 cheezein 147 in 2.5 h",
+    "mushtaritrader": "all posts 1-10 views (reach = followers only)",
+    "mushtariperfume": "P001 mood post 33",
+    "mushtarifancylights": "L001 double height hall 25"
+   },
+   "insights": [
+    "Cartoons IG is the fastest riser (500 views on 2 posts in one day): two a day is justified; a question parents ask kids works as line 1",
+    "Seerat: a 'surprising fact' hook (S005 264) beats 'phir kya hua?' (S006 104) and sad hooks (S004 78)",
+    "Trial Reels refused by Instagram for Trader and Wafa (follower requirement): experiment ended, posts go as normal Reels",
+    "Afroz Merchant YouTube: 968 subscribers, 32 from 1000",
+    "Jumma 2026-12-18 shows two posts on most IG accounts (04:56 and 07:4x UTC); a caption-less Cartoons IG post 18654633640011861 (09:03 UTC, 0 views) needs the user's look"
+   ],
+   "comments": "No genuine unanswered brand comments in 48 h on IG; YouTube brand channels: none"
   }
  ],
  "experiments": [
@@ -56,7 +109,9 @@
     "mushtaritrader": 53,
     "mushtariewafa": 556
    },
-   "decision_due": "2026-12-25"
+   "decision_due": "2026-12-25",
+   "status": "ended 2026-12-18",
+   "decision": "Ended: Instagram refuses trial_params for both accounts (below the trial-reel follower requirement). Post normal Reels; retry when an account passes ~1000 followers."
   }
  ],
  "trial_reels": [
