@@ -140,7 +140,11 @@
    "part": "ICT PART 8",
    "points": "Dealing range, 50% equilibrium, buy in discount, sell in premium",
    "charts": "premium_discount",
-   "status": "todo"
+   "status": "rendered",
+   "file": "trading/008-premium-discount.mp4",
+   "script": "auto/trader/008-premium-discount.json",
+   "length_s": 82.6,
+   "rendered": "2026-12-18 by the 6:41 PM render task"
   },
   {
    "id": "009",

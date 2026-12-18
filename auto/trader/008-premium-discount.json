@@ -1,0 +1,92 @@
+{
+ "title": "PREMIUM & DISCOUNT",
+ "subtitle": "ICT Smart Money Concepts",
+ "part": "ICT PART 8",
+ "handle": "@mushtaritrader",
+ "ig_caption_title": "ICT Lesson 8: Premium & Discount",
+ "scenes": [
+  {
+   "say": "کیا آپ مہنگے داموں Buy کر کے پھنس جاتے ہیں؟ آج کا سبق ہے Premium اور Discount۔",
+   "sub": ""
+  },
+  {
+   "say": "پچھلے سبق میں Displacement سیکھا۔ آج دیکھیں گے کہ اس Move کے بعد Entry کہاں ڈھونڈنی ہے۔",
+   "sub": "Recap: pichle sabaq mein Displacement seekha. Aaj: is move ke baad entry kahan dhoondni hai?",
+   "chart": "displacement",
+   "label": "RECAP: DISPLACEMENT"
+  },
+  {
+   "say": "سب سے پہلے Dealing Range بنائیں: ایک واضح Swing Low سے Swing High تک کا حصہ۔",
+   "sub": "Pehle DEALING RANGE banayein: ek wazeh Swing Low se Swing High tak ka hissa.",
+   "chart": "premium_discount",
+   "label": "DEALING RANGE"
+  },
+  {
+   "say": "اس Range کا بالکل درمیان، یعنی پچاس فیصد Level، Equilibrium کہلاتا ہے۔",
+   "sub": "Range ka bilkul darmiyan, yani 50% level = EQUILIBRIUM.",
+   "chart": "premium_discount",
+   "label": "50% = EQUILIBRIUM"
+  },
+  {
+   "say": "پچاس فیصد سے اوپر کا حصہ Premium ہے، یعنی مہنگا۔ اور نیچے کا حصہ Discount ہے، یعنی سستا۔",
+   "sub": "50% se UPAR = PREMIUM (mehnga). 50% se NEECHE = DISCOUNT (sasta).",
+   "chart": "list",
+   "label": "PREMIUM vs DISCOUNT",
+   "items": [
+    "Upar: Premium (mehnga)",
+    "50%: Equilibrium",
+    "Neeche: Discount (sasta)"
+   ]
+  },
+  {
+   "say": "اصول سیدھا ہے: Bullish Market میں Discount سے Buy ڈھونڈیں، اور Bearish Market میں Premium سے Sell۔",
+   "sub": "Usool: BULLISH mein Discount se BUY dhoondein. BEARISH mein Premium se SELL.",
+   "chart": "premium_discount",
+   "label": "BUY LOW, SELL HIGH"
+  },
+  {
+   "say": "Bullish Range میں Fibonacci کو Swing Low سے Swing High تک کھینچیں۔ Bearish میں Swing High سے Swing Low تک۔",
+   "sub": "Bullish: Fibonacci Swing Low se Swing High tak. Bearish: Swing High se Swing Low tak.",
+   "chart": "uptrend",
+   "label": "HOW TO DRAW"
+  },
+  {
+   "say": "بہترین Entry تب ہے جب Discount کے اندر کوئی Order Block یا Fair Value Gap بھی موجود ہو۔",
+   "sub": "Behtareen entry: jab DISCOUNT ke andar Order Block ya FVG bhi mojood ho.",
+   "chart": "order_block",
+   "label": "DISCOUNT + OB / FVG"
+  },
+  {
+   "say": "Bearish میں یہی الٹا ہے: Premium کے اندر Bearish Order Block یا FVG تلاش کریں۔",
+   "sub": "Bearish mein ulta: PREMIUM ke andar Bearish OB ya FVG talaash karein.",
+   "chart": "bearish_ob",
+   "label": "PREMIUM + BEARISH OB"
+  },
+  {
+   "say": "سب سے عام غلطی: Bullish Move کے پیچھے بھاگ کر Premium میں Buy کرنا۔ صبر کریں اور قیمت کو Discount میں آنے دیں۔",
+   "sub": "Aam ghalti: move ke peeche bhaag kar PREMIUM mein BUY. Sabr karein, price ko DISCOUNT mein aane dein.",
+   "chart": "text",
+   "label": "DON'T CHASE PRICE"
+  },
+  {
+   "say": "یاد رکھیں: Premium اور Discount اکیلا Signal نہیں۔ Trend، Confirmation اور Stop Loss ہمیشہ ساتھ رکھیں۔",
+   "sub": "Yaad rakhein: ye akela signal nahi. Trend + Confirmation + Stop Loss zaroori.",
+   "chart": "text",
+   "label": "NOT A SIGNAL ALONE"
+  },
+  {
+   "say": "آج کا ہوم ورک: تین چارٹس پر Dealing Range بنائیں، پچاس فیصد Line لگائیں، اور Premium اور Discount مارک کریں۔",
+   "sub": "Homework: 3 charts par Dealing Range banayein, 50% line lagayein, Premium aur Discount mark karein.",
+   "chart": "text",
+   "label": "HOMEWORK"
+  }
+ ],
+ "outro": {
+  "say": "اگلے سبق میں سیکھیں گے Optimal Trade Entry، یعنی Discount کے اندر سب سے بہترین Entry Zone۔ فالو ضرور کریں۔",
+  "sub": "",
+  "big1": "NEXT: PART 9",
+  "big2": "OPTIMAL TRADE ENTRY",
+  "line": "Follow karein @mushtaritrader"
+ },
+ "voice_speed": 1.0
+}
