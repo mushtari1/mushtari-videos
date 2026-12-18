@@ -108,7 +108,7 @@ def endcard():
         ctext(d, 1240, "YouTube: @MUSHTARICARTOONS", 50, WHITE)
         q = qr("https://www.youtube.com/@MUSHTARICARTOONS", 330)
         d.rounded_rectangle((W // 2 - 185, 1340, W // 2 + 185, 1710), 26, fill=WHITE); bg.paste(q, (W // 2 - 165, 1360))
-        ctext(d, 1750, "Roz ek naya cartoon, bell zaroor dabayein", 40, WHITE)
+        ctext(d, 1750, "Roz ek naya cartoon, subscribe zaroor karein", 40, WHITE)
         return ("img", bg)
     d.rounded_rectangle((W // 2 - 200, qy, W // 2 + 200, qy + 400), 24, fill=WHITE); bg.paste(qr(url, 360), (W // 2 - 180, qy + 20))
     ctext(d, qy + 430, site, 64)

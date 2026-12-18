@@ -1,5 +1,8 @@
 # Mushtari Cartoons — daily 1-minute Islamic cartoon for kids (YouTube only)
 
+**MADE FOR KIDS (2026-12-18):** YouTube Studio shows 'Notices: Comments disabled, Notifications disabled' on every video of this channel. That is normal for made-for-kids content (COPPA), not a strike. So NEVER say 'bell dabayein', 'notification on karein' or 'comment karein' in a cartoon, ad, title or description; use 'subscribe karein' and 'share karein' only.
+
+
 **ADS (2026-12-18):** channel ad `cartoons/ads/cartoons-ad.mp4` (builder `auto/tools/brand_ad.py cartoons`) uploaded on user approval 2026-12-18, YouTube LjOp0p1vNpQ (made_for_kids). Not an episode: the daily C-episode still goes out.
 
 **🔒 VOICE LOCK (user 2026-12-17, final, chosen after hearing samples — "baar baar nahi bolunga"): EVERY video on EVERY channel uses ONLY the Perfume P002 voice = **Laksh** (ElevenLabs `X0Kc6dUd5Kws5uwEyOnL`), with the P002 pronunciation (English words in English letters: Loss, Profit, WhatsApp, Laptop …). No Amjid, Kamran, Saira, character or dialogue voices anywhere (dialogue lines are narrated by Laksh too). `cinema_engine.voice()` enforces this for all engines (LOCKED_VOICE). Older lines in this guide that name another voice are VOID.**
