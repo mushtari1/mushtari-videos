@@ -1,4 +1,4 @@
-# Mushtari Cartoons: Facebook page
+# Mushtari Cartoons: Facebook and Instagram pages
 
 **Page name:** Mushtari Cartoons
 **Username:** @mushtaricartoons (if taken: @mushtari.cartoons)
@@ -6,9 +6,20 @@
 **Profile picture (DP):** branding/cartoons/fb-dp-1080.jpg
 **Cover photo:** branding/cartoons/fb-cover-1640x624.jpg
 
-## Bio (Intro, max 101 characters)
+## Facebook bio (Intro, max 101 characters)
 
-Bachon ke liye Islami cartoons 🌙 Wuzu, Namaz, Duaein aur achhe adab, aasaan Urdu mein. Roz naya!
+Bachon ke liye Islami cartoons 🌙 Ali aur Dada Abbu ke saath Wuzu, Namaz aur achhe adab seekhein!
+
+## Instagram (bio max 150 characters)
+
+Name field (searchable): Mushtari Cartoons | Kids Islam
+Category: Education
+Bio:
+🌙 Bachon ke liye Islami cartoons
+🕌 Wuzu • Namaz • Kalma • Duaein
+💛 Ali aur Dada Abbu ke saath roz naya sabaq
+👇 YouTube par poori series
+Link: youtube.com/@MUSHTARICARTOONS
 
 ## About / Details
 
