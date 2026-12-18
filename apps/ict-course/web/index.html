@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mushtari ICT Academy</title>
+<meta name="claude:search" content="An ICT smart-money trading course app in Roman Urdu: candlestick patterns, market structure, liquidity and liquidity sweeps, order blocks, fair value gaps, premium and discount, OTE, killzones, power of three, Judas swing, silver bullet, entry model and risk management, each with a drawn candlestick chart and a mini quiz. Includes a live forex session clock in Pakistan time (Sydney, Tokyo, London, New York, killzones, silver bullet windows) and a lot size calculator. Like a trading academy or forex learning app.">
+<meta name="theme-color" content="#0b1220">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ICT Academy">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--pan:#121b2e;--pan2:#18233a;--line:#263453;--ink:#e8edf5;--mute:#9fb0c8;--up:#22c55e;--dn:#ef4444;--gold:#e2b04c;--blue:#4f8cff;--purp:#a78bfa}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.app{max-width:900px;margin:0 auto;min-height:100%;padding:calc(env(safe-area-inset-top) + 10px) max(16px,env(safe-area-inset-right)) calc(84px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+header{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px}
+.logo b{font:800 20px/1.05 "Inter Tight",Inter,sans-serif}.logo small{display:block;color:var(--mute);font-size:13px}
+.logo i{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,#f3d27a,#a8701c);display:grid;place-items:center;font:800 20px "Inter Tight";color:#1b1203;font-style:normal}
+.prog{flex:1 1 180px;max-width:280px}
+.bar{height:8px;border-radius:9px;background:var(--pan2);overflow:hidden}.bar span{display:block;height:100%;background:var(--gold);border-radius:9px}
+.prog small{color:var(--mute);font-size:13px}
+h1{font:800 clamp(30px,6vw,44px)/1.05 "Inter Tight",Inter,sans-serif;margin:18px 0 6px}
+h2{font:800 24px/1.15 "Inter Tight",Inter,sans-serif;margin:22px 0 8px}
+h3{font:700 18px/1.25 Inter,sans-serif;margin:16px 0 6px}
+p{margin:6px 0}
+.mute{color:var(--mute)}
+.warn{font-size:13px;color:#ffcf7a;background:#2a1f08;border:1px solid #5a4210;border-radius:10px;padding:8px 12px;margin:12px 0}
+section[hidden]{display:none!important}
+.stage{margin-top:18px}
+.stage>h2{display:flex;align-items:baseline;gap:10px}.stage>h2 small{font:600 14px Inter;color:var(--mute)}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.les{display:flex;gap:12px;align-items:center;text-align:start;background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:12px;color:var(--ink);font:inherit;cursor:pointer;min-height:64px;width:100%}
+.les:hover{border-color:#3a4d78}
+.les .n{flex:none;width:36px;height:36px;border-radius:10px;background:var(--pan2);display:grid;place-items:center;font:800 15px "Inter Tight";color:var(--gold)}
+.les.done .n{background:var(--up);color:#06210f}
+.les b{display:block;font-size:16px;line-height:1.2}.les span{color:var(--mute);font-size:13px;line-height:1.3;display:block}
+button,.btn{font:700 16px Inter,sans-serif;border:0;border-radius:12px;min-height:46px;padding:10px 18px;cursor:pointer;background:var(--gold);color:#1b1203}
+button.sec{background:var(--pan2);color:var(--ink);border:1px solid var(--line)}
+button:focus-visible,.les:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.chart{background:#0e1628;border:1px solid var(--line);border-radius:14px;padding:8px;margin:12px 0}
+.chart svg{display:block;width:100%;height:auto}
+.pts{margin:6px 0;padding-left:20px}.pts li{margin:5px 0}
+.steps{counter-reset:s;list-style:none;padding:0;margin:8px 0}
+.steps li{counter-increment:s;position:relative;padding:8px 10px 8px 44px;background:var(--pan);border:1px solid var(--line);border-radius:12px;margin:6px 0}
+.steps li::before{content:counter(s);position:absolute;left:10px;top:8px;width:24px;height:24px;border-radius:50%;background:var(--blue);display:grid;place-items:center;font:700 13px Inter;color:#fff}
+.err{background:#2a1013;border:1px solid #5b1f26;border-radius:12px;padding:10px 14px;margin:10px 0}
+.err b{color:#ff8b8b}
+.qz{background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0}
+.qz p{font-weight:700;margin:0 0 8px}
+.opts{display:grid;gap:8px}
+.opt{background:var(--pan2);color:var(--ink);border:1px solid var(--line);text-align:start;font-weight:600}
+.opt.ok{background:#0f3a22;border-color:var(--up)}.opt.no{background:#3a1216;border-color:var(--dn)}
+.ex{font-size:14px;color:var(--mute);margin-top:8px}
+.nav{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.pats{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.pat{background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:10px}
+.pat b{display:block}.pat span{font-size:14px;color:var(--mute);display:block;line-height:1.35}
+.tag{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+.tag.bu{background:#0f3a22;color:#7ff0a8}.tag.be{background:#3a1216;color:#ff9b9b}.tag.ne{background:#26314a;color:#c6d3ea}
+.tabs{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);background:#0d1527f2;border-top:1px solid var(--line);padding:6px max(8px,env(safe-area-inset-left)) calc(6px + env(safe-area-inset-bottom));z-index:5}
+.tabs button{background:none;color:var(--mute);font-size:13px;min-height:54px;padding:4px;display:flex;flex-direction:column;align-items:center;gap:2px;border-radius:10px}
+.tabs button svg{width:22px;height:22px}
+.tabs button[aria-current=page]{color:var(--gold);background:#1a2540}
+.clock{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.clock b{font:800 clamp(40px,10vw,60px)/1 "Inter Tight",Inter,sans-serif;font-variant-numeric:tabular-nums}
+.now{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.chip{border-radius:999px;padding:4px 12px;font-weight:700;font-size:14px;border:1px solid var(--line);background:var(--pan)}
+.tl{position:relative;background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:10px 10px 30px;margin:12px 0}
+.trow{display:grid;grid-template-columns:110px minmax(0,1fr);align-items:center;gap:8px;margin:5px 0}
+.trow>span{font-size:13px;font-weight:600;line-height:1.15}
+.track{position:relative;height:24px;background:#0e1628;border-radius:6px}
+.seg{position:absolute;top:2px;bottom:2px;border-radius:5px;opacity:.9}
+.ticks{position:relative;margin-left:118px;height:16px;font-size:12px;color:var(--mute)}
+.ticks i{position:absolute;transform:translateX(-50%);font-style:normal}
+.nowline{position:absolute;top:4px;bottom:22px;width:2px;background:#fff;box-shadow:0 0 0 1px #000}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl td,.tbl th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
+.tbl th{color:var(--mute);font-weight:600;font-size:13px}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+label{font-size:14px;color:var(--mute);display:block}
+input,select{font:inherit;font-size:16px;width:100%;min-height:46px;background:#0e1628;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin-top:4px}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:12px}
+.out div{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.out b{display:block;font:800 26px "Inter Tight";color:var(--gold)}
+.qbig{font:800 22px/1.25 "Inter Tight",Inter,sans-serif}
+.score{font:800 64px/1 "Inter Tight";color:var(--gold)}
+footer{margin-top:28px;color:var(--mute);font-size:13px}
+footer a{color:var(--gold)}
+.check li{list-style:none;margin:6px 0}.check{padding:0}
+.check label{display:flex;gap:10px;align-items:center;color:var(--ink);font-size:15px;background:var(--pan);border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-height:46px}
+.check input{width:22px;min-height:22px;margin:0;accent-color:var(--up)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+  <div class="logo"><i>M</i><div><b>Mushtari ICT Academy</b><small>Mushtari Trader · ICT course Urdu mein</small></div></div>
+  <div class="prog"><div class="bar"><span id="pbar" style="width:0"></span></div><small id="ptxt">0 sabaq mukammal</small></div>
+</header>
+
+<section id="v-course">
+  <h1>ICT Smart Money course</h1>
+  <p class="mute">Candle ki buniyad se le kar Silver Bullet aur poore trade tak. Har sabaq mein chart, aasaan Urdu mein samjhaya hua, aur chhota sa quiz.</p>
+  <div class="warn">Sirf taleem ke liye. Ye financial advice ya signal nahi. Trading mein paisa doob sakta hai; pehle demo par practice karein.</div>
+  <div id="stages"></div>
+</section>
+
+<section id="v-lesson" hidden></section>
+
+<section id="v-sessions" hidden>
+  <h1>Sessions aur Killzones</h1>
+  <p class="mute">Sab waqt Pakistan time (PKT) mein, aaj ki tareekh ke hisaab se. Sardi-garmi mein London aur New York ki ghariyan badalti hain, ye page khud hisaab lagata hai.</p>
+  <div class="clock"><b id="pkt">--:--</b><span class="mute" id="pktd"></span></div>
+  <div class="now" id="nowchips"></div>
+  <div class="tl" id="timeline"></div>
+  <h2>Aaj ke waqt (PKT)</h2>
+  <div class="scroll"><table class="tbl" id="stbl"></table></div>
+  <p class="mute" style="font-size:14px">Forex market Sunday shaam New York ke 5 PM par khulti hai aur Friday New York ke 5 PM par band hoti hai. ICT killzones New York time par hain; Tokyo session hi Asian session ka bara hissa hai.</p>
+</section>
+
+<section id="v-quiz" hidden></section>
+
+<section id="v-tools" hidden>
+  <h1>Lot size calculator</h1>
+  <p class="mute">Pehle risk tay karein, phir lot. Har trade par account ka 0.5% se 1% risk.</p>
+  <div class="calc">
+    <div><label for="c-bal">Account balance ($)</label><input id="c-bal" type="number" inputmode="decimal" value="1000" min="0"></div>
+    <div><label for="c-risk">Risk per trade (%)</label><input id="c-risk" type="number" inputmode="decimal" value="1" min="0" step="0.1"></div>
+    <div><label for="c-sym">Symbol</label><select id="c-sym"><option value="gold">XAUUSD (Gold)</option><option value="fx">EURUSD / GBPUSD (USD quote)</option></select></div>
+    <div><label for="c-sl" id="c-sl-l">Stop loss distance ($ price)</label><input id="c-sl" type="number" inputmode="decimal" value="5" min="0" step="0.1"></div>
+    <div><label for="c-rr">Risk : Reward (1 : ?)</label><input id="c-rr" type="number" inputmode="decimal" value="2" min="0" step="0.5"></div>
+  </div>
+  <div class="out" id="c-out"></div>
+  <p class="mute" style="font-size:14px">Gold: 1 standard lot = 100 ounce, is liye $1 ki move = $100 fi lot. EURUSD jaise pairs: 1 standard lot par 1 pip = $10. Broker ki contract size alag ho sakti hai, ek baar zaroor check karein.</p>
+  <h2>Trade se pehle checklist</h2>
+  <ul class="check" id="checklist"></ul>
+  <button class="sec" id="ck-reset">Checklist saaf karein</button>
+</section>
+
+<footer>
+  <p>Mushtari Trader · <a href="https://mushtaritrader.com">mushtaritrader.com</a></p>
+  <p>Ye app sirf seekhne ke liye hai. Koi signal, munafa ki zamanat ya financial advice nahi.</p>
+</footer>
+</div>
+
+<nav class="tabs" aria-label="Main">
+  <button data-v="course"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h7v14H4zM13 5h7v14h-7z"/></svg>Course</button>
+  <button data-v="sessions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Sessions</button>
+  <button data-v="quiz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 9a3 3 0 1 1 4 2.8c-.7.3-1 .8-1 1.5V14M12 17.5v.5"/><circle cx="12" cy="12" r="9"/></svg>Quiz</button>
+  <button data-v="tools"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M16 12h0M8 16h2M12 16h2"/></svg>Calculator</button>
+</nav>
+
+<script>
+{
+/* ================= chart renderer =================
+   c: candles [open, high, low, close]; z: annotations
+   ['zone',x1,x2,y1,y2,colour,label] ['line',x1,x2,y,colour,label,dash] ['text',x,y,label,colour,anchor]
+   ['band',x1,x2,colour,label] ['arrow',x1,y1,x2,y2,colour] */
+const COL={up:'#22c55e',dn:'#ef4444',gold:'#e2b04c',blue:'#4f8cff',purp:'#a78bfa',mute:'#9fb0c8',white:'#e8edf5'};
+function esc(s){return String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
+function chart(spec){
+  const c=spec.c,n=c.length,W=640,H=spec.h||300,pl=8,pr=spec.pr??120,pt=16,pb=16;
+  let lo=Math.min(...c.map(k=>k[2])),hi=Math.max(...c.map(k=>k[1]));
+  for(const a of spec.z||[]){if(a[0]==='zone'){lo=Math.min(lo,a[3],a[4]);hi=Math.max(hi,a[3],a[4])}if(a[0]==='line'){lo=Math.min(lo,a[3]);hi=Math.max(hi,a[3])}}
+  lo-=3;hi+=3;
+  const cw=(W-pl-pr)/n,X=i=>pl+cw*(i+.5),Y=v=>pt+(hi-v)/(hi-lo)*(H-pt-pb);
+  const C=k=>COL[k]||k;let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(spec.alt||'Candlestick chart')}">`;
+  const XR=x=>x==='end'?W-pr+4:X(x);
+  for(const a of spec.z||[])if(a[0]==='band'){const x1=X(a[1])-cw/2,x2=X(a[2])+cw/2;s+=`<rect x="${x1}" y="0" width="${x2-x1}" height="${H}" fill="${C(a[3])}" opacity=".13"/><text x="${(x1+x2)/2}" y="13" fill="${C(a[3])}" font-size="12" font-weight="700" text-anchor="middle">${esc(a[4])}</text>`}
+  for(const a of spec.z||[])if(a[0]==='zone'){const x1=X(a[1])-cw/2,x2=XR(a[2]),y1=Y(Math.max(a[3],a[4])),y2=Y(Math.min(a[3],a[4]));
+    s+=`<rect x="${x1}" y="${y1}" width="${x2-x1}" height="${y2-y1}" fill="${C(a[5])}" opacity=".22" stroke="${C(a[5])}" stroke-opacity=".7"/>`;
+    if(a[6])s+=`<text x="${x2+4}" y="${(y1+y2)/2+4}" fill="${C(a[5])}" font-size="13" font-weight="700">${esc(a[6])}</text>`}
+  c.forEach((k,i)=>{const [o,h,l,cl]=k,up=cl>=o,col=up?COL.up:COL.dn,x=X(i),bw=Math.max(3,cw*.62),y1=Y(Math.max(o,cl)),y2=Y(Math.min(o,cl));
+    s+=`<line x1="${x}" x2="${x}" y1="${Y(h)}" y2="${Y(l)}" stroke="${col}" stroke-width="1.6"/><rect x="${x-bw/2}" y="${y1}" width="${bw}" height="${Math.max(1.5,y2-y1)}" fill="${col}" rx="1"/>`});
+  for(const a of spec.z||[]){
+    if(a[0]==='line'){const x1=X(a[1])-cw/2,x2=XR(a[2]),y=Y(a[3]);s+=`<line x1="${x1}" x2="${x2}" y1="${y}" y2="${y}" stroke="${C(a[4])}" stroke-width="1.8" ${a[6]===false?'':'stroke-dasharray="6 4"'}/>`;
+      if(a[5])s+=`<text x="${x2+4}" y="${y+4}" fill="${C(a[4])}" font-size="13" font-weight="700">${esc(a[5])}</text>`}
+    if(a[0]==='text')s+=`<text x="${X(a[1])}" y="${Y(a[2])}" fill="${C(a[4]||'white')}" font-size="13" font-weight="700" text-anchor="${a[5]||'middle'}" paint-order="stroke" stroke="#0e1628" stroke-width="4">${esc(a[3])}</text>`;
+    if(a[0]==='arrow'){const x1=X(a[1]),y1=Y(a[2]),x2=X(a[3]),y2=Y(a[4]),an=Math.atan2(y2-y1,x2-x1),hl=9;
+      s+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${C(a[5])}" stroke-width="2.2"/><path d="M${x2},${y2} L${x2-hl*Math.cos(an-.45)},${y2-hl*Math.sin(an-.45)} L${x2-hl*Math.cos(an+.45)},${y2-hl*Math.sin(an+.45)}Z" fill="${C(a[5])}"/>`}
+  }
+  return s+'</svg>';
+}
+/* candles that follow a path of turning points [[i,price],...]; wicks reach the exact turning prices */
+function path(pts){
+  const out=[],last=pts[pts.length-1][0];let prev=pts[0][1];
+  const at=i=>{for(let k=0;k<pts.length-1;k++){const [a,va]=pts[k],[b,vb]=pts[k+1];if(i>=a&&i<=b)return va+(vb-va)*(i-a)/(b-a)}return pts[pts.length-1][1]};
+  for(let i=0;i<=last;i++){
+    const t=pts.find(p=>p[0]===i),o=prev;let c=at(i)+(((i*7)%5)-2)*.35;
+    let h=Math.max(o,c)+1+((i*3)%3)*.5,l=Math.min(o,c)-1-((i*5)%3)*.5;
+    if(t&&i>0&&i<last){const k=pts.indexOf(t),pk=t[1]>pts[k-1][1];if(pk){h=t[1];c=t[1]-2.2;l=Math.min(l,o-1)}else{l=t[1];c=t[1]+2.2;h=Math.max(h,o+1)}}
+    out.push([o,Math.max(h,o,c),Math.min(l,o,c),c]);prev=c}
+  return out;
+}
+
+/* ================= course content ================= */
+const CH={
+ anatomy:{h:300,pr:150,alt:'Bullish and bearish candle parts',c:[[30,30,30,30],[40,82,28,70],[30,30,30,30],[30,30,30,30],[72,78,22,34],[30,30,30,30]].map((k,i)=>i===1||i===4?k:[50,50,50,50]),
+   z:[['text',1.5,82,'High (sab se ooncha)','white','start'],['text',1.5,70,'Close','up','start'],['text',1.5,55,'Body','white','start'],['text',1.5,40,'Open','up','start'],['text',1.5,28,'Low','white','start'],
+      ['text',4.5,78,'High','white','start'],['text',4.5,72,'Open','dn','start'],['text',4.5,34,'Close','dn','start'],['text',4.5,22,'Low (wick)','white','start'],['text',1,90,'Bullish','up'],['text',4,90,'Bearish','dn']]},
+ structure:{alt:'Uptrend with higher highs and higher lows, break of structure, then change of character',c:path([[0,20],[3,40],[5,31],[8,55],[10,45],[13,72],[15,62],[17,68],[20,48]]),
+   z:[['text',3,42.5,'HH','up'],['text',8,57.5,'HH','up'],['text',13,74.5,'HH','up'],['text',5,27,'HL','up'],['text',10,41,'HL','up'],['text',15,58,'HL','gold'],['text',17,70.5,'LH','dn'],
+      ['line',3,7,40,'blue','BOS'],['line',8,12,55,'blue','BOS'],['line',15,'end',62,'dn','CHoCH (trend badla?)']]},
+ liquidity:{alt:'Equal highs with buy-side liquidity above and equal lows with sell-side liquidity below',c:path([[0,48],[3,70],[5,31],[8,70],[10,31],[13,70],[16,50]]),
+   z:[['line',2,'end',71.5,'up','BSL: stops yahan'],['line',4,'end',29.5,'dn','SSL: stops yahan'],['text',8,75,'Equal highs','up'],['text',7.5,25,'Equal lows','dn']]},
+ sweep:{alt:'Equal lows swept by a wick, close back inside, then reversal',c:[...path([[0,52],[3,30],[5,45],[7,30],[9,47],[10,40]]),[40,41,24,33],...path([[0,33],[1,38],[2,44],[3,50],[4,56],[5,62]]).slice(1)],
+   z:[['line',2,10,30,'dn','SSL'],['text',11,20,'Sweep: wick neeche, close andar','gold'],['line',9,'end',47,'blue','CHoCH'],['arrow',13,40,15,58,'up']]},
+ ob:{alt:'Bullish order block: last bearish candle before displacement, price returns to it',c:[[70,71,66,67],[67,68,60,61],[61,62,55,56],[56,61,55,60],[60,63,59,62],[62,62,55,56],[56,57,49,50],[50,51,44,45],[45,47,40,41],[41,45,37,38],[38,49,37,48],[48,57,47,56],[56,66,55,65],[65,66,59,60],[60,61,52,53],[53,54,45,47],[47,55,46,54],[54,63,53,62],[62,70,61,69],[69,76,68,75]],
+   z:[['zone',9,'end',37,45,'blue','Bullish OB'],['line',4,12,63,'gold','BOS'],['text',9,33,'Aakhri bearish candle','blue'],['text',15,41.5,'Entry','up'],['text',11,70,'Displacement','gold']]},
+ breaker:{alt:'Bullish breaker: failed bearish block becomes support after sweep and break',c:[[50,56,49,55],[55,61,54,60],[60,62,58,61],[61,61,52,53],[53,54,47,48],[48,52,47,51],[51,53,46,47],[47,48,40,42],[42,50,41,49],[49,58,48,57],[57,66,56,65],[65,66,59,61],[61,68,60,67],[67,73,66,72]],
+   z:[['zone',2,'end',58,62,'purp','Bullish breaker'],['line',4,8,46,'dn','SSL sweep'],['text',7,36.5,'Lower low (sweep)','dn'],['text',11,55,'Retest = support','purp']]},
+ fvg:{alt:'Three-candle fair value gap and its 50 percent level',c:[[30,33,28,32],[32,35,31,34],[34,36,33,35],[35,37,34,36],[36,52,35,51],[51,56,45,55],[55,58,53,57],[57,58,49,50],[50,51,41,48],[48,56,47,55],[55,62,54,61],[61,66,60,65]],
+   z:[['zone',3,'end',37,45,'blue','FVG'],['line',3,'end',41,'gold','CE 50%'],['text',3,39.5,'Candle 1 high','mute'],['text',5,47.5,'Candle 3 low','mute'],['text',4,55,'Candle 2','gold']]},
+ disp:{alt:'Small candles, then three large bullish candles leaving gaps',c:[[50,52,48,51],[51,52,49,49],[49,51,48,50],[50,52,49,51],[51,52,48,49],[49,50,46,47],[47,60,46,59],[59,72,58,71],[71,82,70,81],[81,83,77,78],[78,80,75,79]],
+   z:[['zone',5,'end',50,58,'blue','FVG'],['zone',6,'end',60,70,'blue','FVG'],['text',2,57,'Sust, chhoti candles','mute'],['text',7,86,'Displacement','gold']]},
+ pd:{alt:'Dealing range split at 50 percent into premium and discount',c:path([[0,22],[6,80],[10,55],[13,36],[17,62]]),
+   z:[['zone',0,'end',50,80,'dn','Premium: sell'],['zone',0,'end',20,50,'up','Discount: buy'],['line',0,'end',50,'gold','50% Equilibrium',false]]},
+ ote:{alt:'Swing from low to high with 62 to 79 percent retracement zone',c:path([[0,25],[1,20],[8,80],[12,38],[17,84]]),
+   z:[['zone',8,'end',32.6,42.8,'gold','OTE 62%-79%'],['line',8,'end',37.7,'gold','70.5%'],['line',1,'end',20,'mute','Swing low'],['line',8,'end',80,'mute','Swing high']]},
+ po3:{alt:'Accumulation range, manipulation drop, distribution rally',c:path([[0,50],[2,53],[4,47],[6,52],[9,38],[14,65],[19,82]]),
+   z:[['band',0,6,'blue','Accumulation'],['band',7,9,'dn','Manipulation'],['band',10,19,'up','Distribution']]},
+ judas:{alt:'Asian range, false move up at the open, then the real move down',c:path([[0,60],[3,63],[5,57],[7,62],[9,72],[14,50],[19,30]]),
+   z:[['zone',0,7,57,63,'blue','Asian range'],['text',9,75,'Judas swing (jhoota move)','gold'],['line',3,10,63.5,'up','BSL'],['arrow',10,70,15,48,'dn']]},
+ bias:{alt:'Price drawn toward previous day high',c:path([[0,50],[3,44],[8,62],[11,56],[16,76]]),
+   z:[['line',0,'end',75,'up','PDH: target'],['line',0,'end',32,'dn','PDL'],['text',3,40,'Discount mein entry','blue']]},
+ sb:{alt:'One hour silver bullet window with a sweep and a fair value gap entry',c:[[60,61,57,58],[58,59,55,56],[56,58,54,57],[57,58,52,53],[53,57,52,56],[56,58,55,57],[57,58,53,54],[54,55,52,53],[53,54,49,52],[52,56,51,55],[55,64,54,63],[63,66,60,65],[65,66,58,60],[60,67,59,66],[66,71,65,70],[70,73,69,72]],
+   z:[['band',8,15,'gold','Silver Bullet: 1 ghanta'],['line',2,9,52,'dn','SSL'],['zone',9,'end',56,60,'blue','FVG entry'],['text',8,46,'Sweep','dn']]},
+ entry:{alt:'Entry model: sweep, market structure shift, fair value gap entry, stop and target',c:[[68,69,62,63],[63,64,55,56],[56,57,48,49],[49,50,45,47],[47,53,46,52],[52,55,51,54],[54,55,49,50],[50,51,46,47],[47,48,41,46],[46,52,45,51],[51,60,50,59],[59,63,57,62],[62,63,54,55],[55,62,54,61],[61,66,60,65],[65,70,64,69],[69,72,68,71]],
+   z:[['line',3,8,45,'dn','SSL'],['text',8,37,'1 Sweep','gold'],['line',5,11,55,'blue','2 MSS'],['zone',9,'end',52,57,'blue','3 FVG entry'],['line',8,'end',40,'dn','SL',false],['line',0,'end',69,'up','TP: BSL',false]]}
+};
+const PATS=[
+ ['Doji','ne','Open aur close taqreeban barabar. Market faisla nahi kar pa rahi. Akela signal nahi, level par dekhein.',[[50,52,46,47],[47,53,41,47.3]]],
+ ['Hammer','bu','Neeche ka trend, phir lambi lower wick aur chhota body upar. Sellers ko reject kiya gaya.',[[60,61,54,55],[55,56,49,50],[49.5,51,38,50.5]]],
+ ['Shooting Star','be','Upar ke trend mein lambi upper wick, chhota body neeche. Buyers reject hue.',[[40,46,39,45],[45,51,44,50],[50.5,63,49.5,50]]],
+ ['Bullish Engulfing','bu','Hari candle ka body pichhli laal candle ke poore body ko dhak leta hai.',[[60,61,54,55],[55,56,50,51],[51,52,48,49],[48,58,47,57]]],
+ ['Bearish Engulfing','be','Laal candle ka body pichhli hari candle ke body ko dhak leta hai.',[[40,46,39,45],[45,50,44,49],[49,52,48,51],[52,53,41,42]]],
+ ['Inside Bar','ne','Doosri candle poori pehli (mother bar) ke andar. Breakout ka intezar.',[[40,60,38,58],[56,57,47,50]]],
+ ['Morning Star','bu','Laal candle, chhoti "star", phir mazboot hari. Neeche se palatne ka ishara.',[[66,67,55,56],[54,55,50,52.5],[53,66,52,65]]],
+ ['Evening Star','be','Hari candle, chhoti star, phir mazboot laal. Upar se palatne ka ishara.',[[44,55,43,54],[56,60,55,57.5],[57,58,44,45]]],
+ ['Marubozu','ne','Bina wick ki poori body. Ek taraf ki taqat (hari = buyers, laal = sellers).',[[45,47,43,46],[46,64,46,64]]],
+ ['Tweezer Bottom','bu','Do candles ka low barabar. Neeche wala level do baar bacha.',[[60,61,50,51],[51,52,42,44],[44,53,42,52]]]
+];
+const L=[
+ {k:'candle',s:0,t:'Candle ki banawat',u:'Open, High, Low, Close aur wick',ch:'anatomy',
+  p:['Har candle ek waqt ka hisaab hai (1 minute, 1 ghanta, 1 din). Is mein 4 qeematein hoti hain: Open, High, Low, Close (OHLC).','Hari (bullish) candle: close open se upar. Laal (bearish): close open se neeche.','Body = open se close tak. Wick (shadow) = jahan price gayi magar wahan band nahi hui.','Lambi wick ka matlab: us taraf price ko reject kiya gaya. ICT mein wick aur body close dono ka bara kirdaar hai.'],
+  how:['Pehle timeframe dekhein: har candle kitne waqt ki hai.','Body ka size dekhein: bara body = taqat, chhota = kamzori ya faisla nahi.','Wick dekhein: kis level par rejection hua.'],err:'Sirf candle ke rang se trade lena. Rang se zyada ahem hai ke candle kis level par bani.',
+  q:[['Bullish candle mein close kahan hota hai?','Open se upar','Open se neeche','Low ke barabar','Hari candle ka close open se upar hota hai.'],['Lambi upper wick kya batati hai?','Upar price reject hui','Buyers bohat taqatwar hain','Market band thi','Price upar gayi magar wahan tik na saki.']]},
+ {k:'patterns',s:0,t:'Candlestick patterns',u:'Doji, Hammer, Engulfing, Star aur mazeed',ch:'pats',
+  p:['Pattern akela signal nahi. Ye tab kaam ka hai jab sahi jagah bane: liquidity sweep ke baad, OB ya FVG par, ya killzone mein.','Bullish pattern neeche ke level par, bearish pattern upar ke level par zyada maani rakhta hai.','Confirmation ke liye agli candle ka close aur market structure dekhein.'],
+  how:['Pehle level tay karein (liquidity, OB, FVG).','Level par pattern ka intezar karein.','Lower timeframe par structure shift se tasdeeq karein.'],err:'Har hammer ya engulfing par trade lena, chahe wo range ke beech mein bana ho.',
+  q:[['Hammer kis trend ke baad zyada maani rakhta hai?','Neeche ke trend ke baad','Upar ke trend ke baad','Kabhi nahi','Hammer neeche se palatne ka ishara hai.'],['Bullish engulfing mein kya hota hai?','Hari candle ka body pichhli laal body ko dhak leta hai','Do candles ka low barabar','Candle ki koi wick nahi','Engulfing = poora body dhak lena.'],['Pattern sab se zyada kahan kaam karta hai?','Ahem level ya sweep ke baad','Range ke beech mein','Har jagah barabar','Jagah pattern se zyada ahem hai.']]},
+ {k:'structure',n:1,s:1,t:'Market Structure',u:'HH, HL, BOS aur CHoCH',ch:'structure',
+  p:['Uptrend: Higher High (HH) aur Higher Low (HL). Downtrend: Lower Low (LL) aur Lower High (LH).','BOS (Break of Structure): trend ki taraf pichhla swing toota. Trend jaari hai.','CHoCH (Change of Character): trend ke ulat pehli tootan. Trend badalne ka pehla ishara.','Tootan ko candle ke BODY close se maanein, sirf wick se nahi.'],
+  how:['Hamesha bare timeframe (Daily/4H) se shuru karein.','Swing highs aur lows mark karein.','Body close se BOS ya CHoCH confirm karein.'],err:'Sirf wick ke bahar jaane ko BOS samajhna. Wick aksar liquidity sweep hoti hai.',
+  q:[['Uptrend ki pehchaan kya hai?','HH aur HL','LL aur LH','Sirf hari candles','Upar ka trend higher highs aur higher lows banata hai.'],['CHoCH kya batata hai?','Trend badalne ka pehla ishara','Trend jaari hai','Market band hai','CHoCH trend ke ulat pehli tootan hai.']]},
+ {k:'liquidity',n:2,s:1,t:'Liquidity',u:'BSL, SSL aur equal highs/lows',ch:'liquidity',
+  p:['Liquidity = jahan bohat se stop loss aur pending orders jama hon.','Highs ke upar Buy-Side Liquidity (BSL), lows ke neeche Sell-Side Liquidity (SSL).','Equal highs aur equal lows sab se mazboot liquidity pools hain, kyunki wahan sab ke stops hote hain.','Bari taqat (smart money) ko apne bare orders bharne ke liye yahi liquidity chahiye.'],
+  how:['Chart par wazeh swing highs aur lows mark karein.','Equal highs/lows ko khaas nishan dein.','Sochein: price ka agla nishana kaun si liquidity hai (draw on liquidity)?'],err:'Apna stop loss bilkul equal lows ke neeche rakhna, jahan sab ka stop hota hai.',
+  q:[['Buy-side liquidity kahan hoti hai?','Highs ke upar','Lows ke neeche','Sirf range ke beech mein','Highs ke upar sellers ke stops aur buy stops hote hain.'],['Sab se mazboot liquidity pool kaun sa hai?','Equal highs ya equal lows','Ek akeli candle','Moving average','Equal highs/lows par sab se zyada stops jama hote hain.']]},
+ {k:'sweep',n:3,s:1,t:'Liquidity Sweep',u:'Stop hunt, wick bahar aur close andar',ch:'sweep',
+  p:['Sweep: price level ke bahar wick maarti hai, stops le leti hai, phir candle wapas andar close hoti hai.','Asli breakout mein body level ke bahar close hoti hai aur price wahan tikti hai.','Sweep ke baad CHoCH/MSS aaye to ulat jaane ka mazboot ishara hai.'],
+  how:['Equal lows/highs ya pichhle din ka high/low mark karein.','Wick ke bahar jaane aur andar close hone ka intezar karein.','Lower timeframe par CHoCH ke baad hi entry sochein.'],err:'Level toot-te hi breakout samajh kar foran trade le lena.',
+  q:[['Sweep ki pehchaan kya hai?','Wick bahar, close wapas andar','Body bahar close aur wahan tikna','Koi wick nahi','Sweep mein sirf wick bahar jati hai.'],['Sweep ke baad kya dekhna chahiye?','CHoCH ya MSS','Kuch nahi, foran entry','Sirf RSI','Structure shift tasdeeq deta hai.']]},
+ {k:'ob',n:4,s:1,t:'Order Block',u:'Displacement se pehle ki aakhri ulti candle',ch:'ob',
+  p:['Bullish OB: tez upar jaane (displacement) se pehle ki aakhri bearish (laal) candle.','Bearish OB: tez neeche jaane se pehle ki aakhri bullish (hari) candle.','Achha OB: us ke baad displacement ho, BOS ho, aur peeche FVG bane.','Price aksar wapas OB par aati hai; wahan entry dhoondi jati hai. OB ka 50% (mean threshold) bhi ahem hai.'],
+  how:['Displacement aur BOS dhoondein.','Us se pehle ki aakhri ulti candle ko OB mark karein.','Price ke wapas aane par lower timeframe confirmation lein.'],err:'Har laal candle ko OB samajhna. Displacement aur BOS ke baghair OB kamzor hai.',
+  q:[['Bullish OB kaun si candle hai?','Tez upar jaane se pehle ki aakhri laal candle','Sab se bari hari candle','Koi bhi doji','Displacement se pehle ki aakhri bearish candle.'],['Achhe OB ke baad kya hona chahiye?','Displacement aur BOS','Kuch nahi','Sirf ek doji','Taqatwar move OB ko mo\'tabar banata hai.']]},
+ {k:'breaker',n:5,s:1,t:'Breaker aur Mitigation',u:'Fail hua OB support/resistance ban jata hai',ch:'breaker',
+  p:['Breaker: ek OB jo fail ho gaya. Price liquidity sweep karti hai, phir us block ko tod deti hai; ab wahi block ulta kaam karta hai.','Bullish breaker: lower low (sweep) ke baad price upar ka swing tod de; neeche jaane se pehle wali hari candles ab support.','Mitigation block: same idea, magar sweep (naya low/high) ke baghair.'],
+  how:['Sweep aur us ke baad structure break dekhein.','Toota hua block mark karein.','Retest par entry ka socha ja sakta hai.'],err:'Breaker aur aam OB ko mila dena. Breaker mein sweep zaroori hai.',
+  q:[['Breaker aur mitigation mein farq kya hai?','Breaker mein sweep hota hai, mitigation mein nahi','Koi farq nahi','Mitigation sirf gold mein hota hai','Sweep breaker ki pehchaan hai.'],['Bullish breaker retest par kya karta hai?','Support ka kaam','Resistance ka kaam','Kuch nahi','Toota hua block ab neeche se sahara deta hai.']]},
+ {k:'fvg',n:6,s:2,t:'Fair Value Gap (FVG)',u:'3 candles ka imbalance aur CE 50%',ch:'fvg',
+  p:['FVG 3 candles se banta hai. Bullish FVG: candle 1 ke high aur candle 3 ke low ke beech khaali jagah.','Ye jagah ek taraf tez move (imbalance) ki nishani hai. Price aksar wapas aa kar ise bharti (rebalance) hai.','FVG ka 50% level Consequent Encroachment (CE) kehlata hai; aksar wahan reaction aata hai.'],
+  how:['Bari candle (candle 2) dhoondein.','Candle 1 high aur candle 3 low ke beech ka gap mark karein.','Wapsi par FVG ya CE par entry dekhein, trend ki taraf.'],err:'Trend ke ulat har FVG par entry lena.',
+  q:[['Bullish FVG kahan hota hai?','Candle 1 high aur candle 3 low ke beech','Candle 2 ki wick par','Do din ke beech','3 candles ka gap.'],['CE kya hai?','FVG ka 50% level','Ek indicator','Stop loss ka naam','Consequent Encroachment = FVG ka beech.']]},
+ {k:'disp',n:7,s:2,t:'Displacement',u:'Bare body, chhoti wick, tez move',ch:'disp',
+  p:['Displacement: taqatwar aur tez move, bari bodies aur chhoti wicks ke saath.','Peeche aksar FVG chhod jata hai. Ye smart money ke iraade ki nishani hai.','Displacement wala BOS aur OB zyada mo\'tabar hote hain.'],
+  how:['Sust range ke baad bari candles dekhein.','Peeche bane FVG mark karein.','Isi move ke OB/FVG par wapsi ka intezar karein.'],err:'Lambi wicks wali choppy move ko displacement samajhna.',
+  q:[['Displacement ki pehchaan?','Bari bodies, chhoti wicks','Sirf dojis','Lambi wicks, chhote body','Taqatwar move ke body bare hote hain.'],['Displacement peeche kya chhodta hai?','FVG','Kuch nahi','Moving average','Tez move gap chhod jata hai.']]},
+ {k:'pd',n:8,s:2,t:'Premium aur Discount',u:'Dealing range, 50% equilibrium',ch:'pd',
+  p:['Dealing range: ek swing low se swing high tak.','50% level = Equilibrium. Upar Premium (mehnga), neeche Discount (sasta).','Buy discount mein dhoondein, sell premium mein.'],
+  how:['Wazeh swing low aur high chunein.','Fibonacci 0 se 1, 0.5 par line.','Bullish bias mein discount + OB/FVG ka milap dhoondein.'],err:'Premium mein buy karna sirf is liye ke candle hari hai.',
+  q:[['Bullish bias mein buy kahan dhoondein?','Discount (50% se neeche)','Premium (50% se upar)','Kahin bhi','Sasta khareedein.'],['Equilibrium kya hai?','Range ka 50%','Range ka high','Range ka low','Beech ka level.']]},
+ {k:'ote',n:9,s:2,t:'Optimal Trade Entry (OTE)',u:'62%-79% retracement, 70.5% sweet spot',ch:'ote',
+  p:['OTE: kisi swing ki 62% se 79% wapsi (retracement) ka zone.','70.5% ko sweet spot kaha jata hai.','Sab se achha jab OTE zone ke andar OB ya FVG bhi ho.'],
+  how:['Displacement wala swing chunein.','Fibonacci low se high (buy ke liye) lagayein.','62-79% zone mein OB/FVG ke saath entry dekhein.'],err:'Har chhote swing par Fibonacci laga dena.',
+  q:[['OTE zone kya hai?','62% se 79% retracement','10% se 20%','100% se upar','Gehri magar sehatmand wapsi.'],['OTE ka sweet spot?','70.5%','50%','90%','ICT 70.5% ko ahem kehte hain.']]},
+ {k:'kz',n:10,s:2,t:'Killzones aur Sessions',u:'Asia, London, New York: Pakistan time mein',ch:'kz',
+  p:['Killzones din ke wo ghante hain jab bari movement aksar aati hai. ICT ye New York time mein batate hain.','Asian killzone 8 PM-12 AM NY (Asian range banti hai), London 2-5 AM NY, New York AM 7-10 AM NY, London close 10 AM-12 PM NY.','Sardi mein Pakistan time = NY + 10 ghante, garmi (US daylight saving) mein NY + 9. Jaise London killzone sardi mein taqreeban 12 PM-3 PM PKT, NY killzone 5 PM-8 PM PKT.','Neeche ka chart aaj ke hisaab se khud waqt badalta hai. Poora live clock "Sessions" tab mein hai.'],
+  how:['Apne trade sirf killzone mein dhoondein.','Asian range ke high/low mark karein: London aksar inhein sweep karta hai.','Weekend aur bari news ke waqt se bachein.'],err:'Saara din chart ke saamne baith kar har waqt trade lena.',
+  q:[['London killzone NY time mein kab hai?','2 AM se 5 AM','8 PM se 12 AM','1 PM se 4 PM','London open ke ghante.'],['Sardi mein Pakistan time NY se kitna aage hota hai?','10 ghante','5 ghante','12 ghante','PKT UTC+5, NY sardi mein UTC-5.']]},
+ {k:'po3',n:11,s:3,t:'Power of 3 (AMD)',u:'Accumulation, Manipulation, Distribution',ch:'po3',
+  p:['Har din (ya candle) ke 3 hisse: Accumulation (range), Manipulation (jhoota move), Distribution (asli move).','Bullish din: pehle range, phir neeche ka jhoota move (open se neeche), phir upar asli move. Isi liye daily candle ki lambi lower wick banti hai.','Aksar Asia = accumulation, London = manipulation, New York = distribution (hamesha nahi).'],
+  how:['Din ka open (midnight NY) mark karein.','Bullish bias mein open se neeche ke move ka intezar.','Sweep + MSS ke baad distribution ki taraf trade.'],err:'Manipulation wale move ko asli move samajh kar usi taraf trade le lena.',
+  q:[['AMD mein M kya hai?','Manipulation','Momentum','Market','Jhoota move jo liquidity leta hai.'],['Bullish din mein manipulation kis taraf hota hai?','Neeche (open se neeche)','Upar','Hota hi nahi','Pehle neeche stops liye jate hain.']]},
+ {k:'judas',n:12,s:3,t:'Judas Swing',u:'Session open par jhoota move',ch:'judas',
+  p:['Judas swing: session ke shuru mein asli raste ke ulat tez move, jo liquidity le kar palat jata hai.','Bearish din mein pehle Asian high ke upar sweep, phir neeche asli move.','Ye Power of 3 ka Manipulation hissa hai.'],
+  how:['Asian range mark karein.','London/NY open par range ke ek taraf sweep ka intezar.','Sweep ke baad ulti taraf MSS ho to trade sochein.'],err:'Open ke pehle tez move ke peeche bhaagna.',
+  q:[['Judas swing kya hai?','Session open par jhoota move','Trend ka asli move','Ek indicator','Liquidity lene wala dhoka.'],['Bearish din mein Judas swing kis taraf?','Upar','Neeche','Seedha','Pehle upar ke stops, phir neeche.']]},
+ {k:'bias',n:13,s:3,t:'Daily Bias',u:'Aaj price kis taraf ja sakti hai?',ch:'bias',
+  p:['Bias = aaj ka mumkina rukh, bare timeframe ke structure aur draw on liquidity se.','Pichhle din ka high (PDH) aur low (PDL) ahem nishane hain.','Bullish bias mein discount se buy aur nishana upar ki liquidity (jaise PDH).'],
+  how:['Daily/4H structure dekhein: trend kis taraf?','Agla wazeh liquidity nishana chunein.','Isi taraf ke setups lein, ulat nahi.'],err:'Bias ke ulat lower timeframe ke har signal par trade lena.',
+  q:[['PDH kya hai?','Previous Day High','Price Daily Hedge','Peak Daily Hour','Pichhle din ka sab se ooncha level.'],['Bias kaise banta hai?','HTF structure aur draw on liquidity se','Sirf ek candle se','Doston se pooch kar','Bara timeframe raasta batata hai.']]},
+ {k:'topdown',n:14,s:3,t:'Top-Down Analysis',u:'Monthly se 5 minute tak',ch:'topdown',
+  p:['Pehle bara timeframe, phir chhota. Bara timeframe naqsha hai, chhota timeframe darwaza.','Monthly/Weekly: bari liquidity aur rukh. Daily: bias. 4H/1H: zones (OB, FVG). 15m/5m: entry.','Saare timeframes ek taraf hon to setup mazboot.'],
+  how:['Weekly aur Daily par bias aur nishana.','1H/4H par POI (OB/FVG) mark karein.','Killzone mein 5m/15m par sweep + MSS ka intezar.'],err:'Sirf 1 minute chart dekh kar trade lena.',
+  q:[['Entry kis timeframe par?','Chhote (15m/5m)','Monthly','Yearly','Bare se raasta, chhote se entry.'],['Top-down ka pehla qadam?','Bara timeframe','1 minute','News','Pehle naqsha, phir darwaza.']]},
+ {k:'sb',n:15,s:3,t:'Silver Bullet',u:'1 ghante ki window mein FVG entry',ch:'sb',
+  p:['Silver Bullet ICT ka time par mabni setup hai. 3 windows (NY time): 3-4 AM, 10-11 AM, 2-3 PM.','Pakistan time: sardi mein 1-2 PM, 8-9 PM, 12-1 AM; garmi mein ek ghanta pehle.','Window mein: liquidity sweep, phir draw on liquidity ki taraf displacement, aur us ka FVG. Entry FVG par, nishana agla liquidity level.'],
+  how:['Bias tay karein (kis taraf ki liquidity nishana hai).','Window shuru hone par sweep ka intezar.','Bias ki taraf FVG banne par wapsi par entry, SL swing ke bahar.'],err:'Window ke bahar ya bias ke ulat FVG par entry.',
+  q:[['NY AM Silver Bullet kab hai?','10 se 11 AM NY time','8 se 9 AM','Midnight','Har subah 10-11 New York.'],['Silver Bullet mein entry kahan?','FVG par','Kahin bhi','Sirf market open par','Window ke andar bane FVG par.']]},
+ {k:'model',n:16,s:4,t:'ICT Entry Model',u:'Sweep → MSS → FVG → SL/TP',ch:'entry',
+  p:['1) Liquidity sweep. 2) Displacement ke saath MSS/CHoCH. 3) Bane hue FVG ya OB par wapsi par entry.','Stop loss sweep wale swing ke bahar. Target: samne wali liquidity (jaise purana high).','Kam az kam 1:2 risk-reward na ho to trade chhod dein.'],
+  how:['Bias aur killzone check karein.','Sweep + MSS ka intezar.','FVG par limit order, SL swing ke bahar, TP liquidity par.'],err:'MSS se pehle hi andaze se entry.',
+  q:[['Model ka pehla qadam?','Liquidity sweep','Entry','Take profit','Pehle stops liye jate hain.'],['SL kahan?','Sweep wale swing ke bahar','Entry ke bilkul paas','SL nahi lagana','Swing ke bahar mehfooz jagah.']]},
+ {k:'risk',n:17,s:4,t:'Risk Management',u:'0.5-1% risk, lot size, 1:2 RR',ch:'risk',
+  p:['Har trade par account ka 0.5% se 1% risk. Is se 10 haar ke baad bhi account bachta hai.','Lot size risk se nikalein, andaze se nahi. Neeche calculator hai.','Kam az kam 1:2 RR. Din ki loss limit (jaise 2%) poori ho to us din trading band.'],
+  how:['Risk % tay karein.','SL ka faasla napein.','Calculator se lot size nikalein.'],err:'Loss ke baad lot double karna (revenge trading).',
+  q:[['Har trade par kitna risk?','0.5% se 1%','10%','50%','Chhota risk lambi umar.'],['Lot size kaise tay karein?','Risk aur SL faasle se','Andaze se','Doston se pooch kar','Formula se.']]},
+ {k:'psy',n:18,s:4,t:'Psychology aur Journal',u:'Sabr, kam magar achhe trade',ch:'psy',
+  p:['Sab se bari dushman jaldbazi hai. Setup na ho to trade na karein.','Loss ke baad badla (revenge) trade na karein.','Har trade journal mein likhein: screenshot, wajah, nateeja, sabaq.'],
+  how:['Trade se pehle checklist (Calculator tab mein).','Din mein 1-2 achhe setups kaafi.','Har hafte journal dobara parhein.'],err:'Har din zabardasti trade lena.',
+  q:[['Loss ke baad kya karein?','Ruk kar journal likhein','Foran bara trade','Account band kar dein','Jazbaati faisle se bachein.'],['Journal mein kya likhein?','Screenshot, wajah, nateeja, sabaq','Sirf munafa','Kuch nahi','Poora record.']]},
+ {k:'bt',n:19,s:4,t:'Backtesting',u:'Replay, 100 trade, demo',ch:'bt',
+  p:['Ek model chunein aur purane chart par replay mode mein 100 dafa test karein.','Har result likhein: jeet, haar, RR, session.','Pehle demo account, phir chhota real account.'],
+  how:['Ek pair aur ek model chunein.','Replay mein 100 trades ka record.','Win rate aur average RR dekh kar faisla.'],err:'5-10 trades dekh kar model ko pakka samajh lena.',
+  q:[['Model kitni dafa test karein?','Kam az kam 100','2 dafa','Zaroorat nahi','Zyada data, behtar faisla.'],['Real paisa kab?','Demo aur backtest ke baad','Pehle din se','Kabhi nahi','Pehle mashq.']]},
+ {k:'full',n:20,s:4,t:'Mukammal trade (walkthrough)',u:'Bias + killzone + sweep + MSS + FVG',ch:'full',
+  p:['Daily bias bullish, nishana PDH.','NY killzone mein price ne SSL sweep ki, phir displacement ke saath MSS.','FVG par entry, SL sweep ke neeche, TP PDH/BSL par. RR 1:3. Yehi poora course ek trade mein hai.'],
+  how:['Bias → killzone → sweep → MSS → FVG → SL/TP.','Trade ke baad journal.','Mashq, mashq, mashq.'],err:'Kisi ek qadam ko chhod kar shortcut lena.',
+  q:[['Sahi tarteeb kaun si hai?','Bias → sweep → MSS → FVG entry','Entry → bias → sweep','FVG → news → entry','Pehle raasta, phir setup, phir entry.']]}
+];
+const STAGES=['Buniyad: Candlesticks','Stage 1: Foundation','Stage 2: Core','Stage 3: Advanced','Stage 4: Execution'];
+
+/* ================= sessions (DST-aware via Intl) ================= */
+const PK='Asia/Karachi';
+function parts(d,tz){const o={};for(const p of new Intl.DateTimeFormat('en-US',{timeZone:tz,hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',weekday:'short'}).formatToParts(d))o[p.type]=p.value;return o}
+function offMin(tz,d){const p=parts(d,tz);return (Date.UTC(+p.year,+p.month-1,+p.day,+p.hour%24,+p.minute)-Math.floor(d.getTime()/60000)*60000)/60000}
+/* PKT minute-of-day for clock time h:m in zone tz (today) */
+function pktMin(tz,h,m=0){const now=new Date(),p=parts(now,tz);let utc=Date.UTC(+p.year,+p.month-1,+p.day,h,m);utc-=offMin(tz,new Date(utc))*60000;const q=parts(new Date(utc),PK);return (+q.hour%24)*60+ +q.minute}
+const SESS=[
+ {n:'Sydney',tz:'Australia/Sydney',a:7,b:16,c:'#38bdf8',g:'s'},
+ {n:'Tokyo (Asian)',tz:'Asia/Tokyo',a:9,b:18,c:'#a78bfa',g:'s'},
+ {n:'London',tz:'Europe/London',a:8,b:17,c:'#4f8cff',g:'s'},
+ {n:'New York',tz:'America/New_York',a:8,b:17,c:'#22c55e',g:'s'},
+ {n:'Asian KZ (ICT)',tz:'America/New_York',a:20,b:24,c:'#c084fc',g:'k'},
+ {n:'London KZ',tz:'America/New_York',a:2,b:5,c:'#60a5fa',g:'k'},
+ {n:'NY AM KZ',tz:'America/New_York',a:7,b:10,c:'#4ade80',g:'k'},
+ {n:'London Close KZ',tz:'America/New_York',a:10,b:12,c:'#fbbf24',g:'k'},
+ {n:'Silver Bullet 1',tz:'America/New_York',a:3,b:4,c:'#e2b04c',g:'b'},
+ {n:'Silver Bullet 2',tz:'America/New_York',a:10,b:11,c:'#e2b04c',g:'b'},
+ {n:'Silver Bullet 3',tz:'America/New_York',a:14,b:15,c:'#e2b04c',g:'b'}
+];
+function win(s){const a=pktMin(s.tz,s.a%24),len=(s.b-s.a)*60;return{a,b:(a+len)%1440,len}}
+function inWin(w,m){return w.a+w.len<=1440?m>=w.a&&m<w.a+w.len:m>=w.a||m<w.b}
+function fmt(m){m=((m%1440)+1440)%1440;let h=Math.floor(m/60),mm=m%60,ap=h<12?'AM':'PM';h=h%12||12;return `${h}:${String(mm).padStart(2,'0')} ${ap}`}
+function nowPk(){const p=parts(new Date(),PK);return{m:(+p.hour%24)*60+ +p.minute,p}}
+function closed(){const p=parts(new Date(),'America/New_York'),h=+p.hour%24,d=p.weekday;return d==='Sat'||(d==='Fri'&&h>=17)||(d==='Sun'&&h<17)}
+function timeline(el,small){
+  const W=SESS.map(s=>({s,w:win(s)})),{m}=nowPk();
+  let h=W.map(({s,w})=>{const segs=w.a+w.len<=1440?[[w.a,w.len]]:[[w.a,1440-w.a],[0,w.b]];
+    return `<div class="trow"><span>${esc(s.n)}</span><div class="track">${segs.map(([a,l])=>`<i class="seg" style="left:${a/14.4}%;width:${l/14.4}%;background:${s.c}"></i>`).join('')}</div></div>`}).join('');
+  h+=`<div class="ticks">${[0,3,6,9,12,15,18,21,24].map(x=>`<i style="left:${x/24*100}%">${x===0||x===24?'12a':x===12?'12p':x<12?x+'a':(x-12)+'p'}</i>`).join('')}</div>`;
+  el.innerHTML=h+`<div class="nowline" style="left:calc(118px + 10px + (100% - 138px) * ${m/1440})" title="Abhi"></div>`;
+}
+function sessionsView(){
+  const {m,p}=nowPk();$('pkt').textContent=fmt(m);$('pktd').textContent=`${p.weekday} · Pakistan time`;
+  const W=SESS.map(s=>({s,w:win(s)}));
+  const live=closed()?['<span class="chip" style="border-color:#ef4444">Forex market band (weekend)</span>']:W.filter(x=>inWin(x.w,m)).map(x=>`<span class="chip" style="border-color:${x.s.c};color:${x.s.c}">● ${esc(x.s.n)} chal raha hai</span>`);
+  const nx=W.map(x=>({...x,d:((x.w.a-m)+1440)%1440})).filter(x=>x.d>0).sort((a,b)=>a.d-b.d)[0];
+  if(nx)live.push(`<span class="chip">Agla: ${esc(nx.s.n)}, ${Math.floor(nx.d/60)} ghante ${nx.d%60} minute mein</span>`);
+  $('nowchips').innerHTML=live.join('')||'<span class="chip">Abhi koi session/killzone nahi</span>';
+  timeline($('timeline'));
+  $('stbl').innerHTML='<tr><th>Session / Killzone</th><th>Pakistan time</th><th>Asal waqt</th></tr>'+W.map(({s,w})=>`<tr><td><b style="color:${s.c}">●</b> ${esc(s.n)}</td><td>${fmt(w.a)} – ${fmt(w.a+w.len)}</td><td class="mute">${s.a}:00–${s.b%24}:00 ${s.tz==='America/New_York'?'New York':s.tz.split('/')[1]}</td></tr>`).join('');
+}
+
+/* ================= state & views ================= */
+const $=id=>document.getElementById(id);
+const store={get(k,d){try{const v=localStorage.getItem('ict-'+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('ict-'+k,JSON.stringify(v))}catch(e){}}};
+let done=store.get('done',{}),quiz=null;
+function progress(){const n=L.filter(l=>done[l.k]).length;$('pbar').style.width=(n/L.length*100)+'%';$('ptxt').textContent=`${n}/${L.length} sabaq mukammal`}
+function courseView(){
+  $('stages').innerHTML=STAGES.map((t,si)=>{const ls=L.filter(l=>l.s===si);return `<div class="stage"><h2>${esc(t)} <small>${ls.filter(l=>done[l.k]).length}/${ls.length}</small></h2><div class="list">${ls.map(l=>`<button class="les ${done[l.k]?'done':''}" data-k="${l.k}"><span class="n">${done[l.k]?'✓':(l.n??'•')}</span><span><b>${esc(l.t)}</b><span>${esc(l.u)}</span></span></button>`).join('')}</div></div>`}).join('');
+}
+function special(l){
+  if(l.ch==='pats')return `<div class="pats">${PATS.map(([n,t,d,c])=>`<div class="pat"><div class="chart" style="margin:0 0 8px;padding:4px">${chart({c,h:140,pr:8,alt:n})}</div><b>${esc(n)} <span class="tag ${t}">${t==='bu'?'Bullish':t==='be'?'Bearish':'Neutral'}</span></b><span>${esc(d)}</span></div>`).join('')}</div>`;
+  if(l.ch==='kz')return `<div class="tl" id="kzline"></div>`;
+  if(l.ch==='topdown')return `<ol class="steps">${['Monthly / Weekly: bari liquidity aur rukh','Daily: aaj ka bias aur nishana (PDH/PDL)','4H / 1H: POI mark karein (OB, FVG)','15m / 5m: killzone mein sweep + MSS par entry'].map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`;
+  if(l.ch==='risk')return `<p><button class="sec" data-go="tools">Lot size calculator kholein</button></p>`;
+  if(l.ch==='psy'||l.ch==='bt')return '';
+  if(l.ch==='full'){const s={...CH.entry,alt:'Full trade: bias, killzone, sweep, shift, gap entry',z:[['band',6,12,'gold','NY killzone'],...CH.entry.z.map(a=>a[5]==='TP: BSL'?['line',0,'end',69,'up','TP: PDH (1:3)',false]:a)]};return `<div class="chart">${chart(s)}</div>`}
+  return `<div class="chart">${chart(CH[l.ch])}</div>`;
+}
+function lessonView(k){
+  const i=L.findIndex(l=>l.k===k),l=L[i];if(!l)return route('course');
+  const prev=L[i-1],next=L[i+1];
+  $('v-lesson').innerHTML=`<p><button class="sec" data-go="course">← Course</button></p>
+   <div class="mute">${esc(STAGES[l.s])}${l.n?` · Part ${l.n}`:''}</div><h1>${esc(l.t)}</h1><p class="mute">${esc(l.u)}</p>
+   ${special(l)}
+   <h2>Samjhein</h2><ul class="pts">${l.p.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+   <h2>Kaise istemal karein</h2><ol class="steps">${l.how.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>
+   <div class="err"><b>Ghalti se bachein:</b> ${esc(l.err)}</div>
+   <h2>Chhota quiz</h2>${l.q.map((q,qi)=>{const o=shuffle([q[1],q[2],q[3]]);return `<div class="qz" data-qi="${qi}"><p>${esc(q[0])}</p><div class="opts">${o.map(x=>`<button class="opt" data-a="${esc(x)}">${esc(x)}</button>`).join('')}</div><div class="ex" hidden>${esc(q[4])}</div></div>`}).join('')}
+   <div class="nav">${done[l.k]?'<button class="sec" id="undone">Mukammal hata dein</button>':'<button id="mark">✓ Sabaq mukammal</button>'}${prev?`<button class="sec" data-les="${prev.k}">← ${esc(prev.t)}</button>`:''}${next?`<button class="sec" data-les="${next.k}">${esc(next.t)} →</button>`:''}</div>
+   <div class="warn">Sirf taleem ke liye. Financial advice nahi.</div>`;
+  $('v-lesson').querySelectorAll('.qz').forEach(box=>{const q=l.q[+box.dataset.qi];box.addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b||box.dataset.done)return;box.dataset.done=1;
+    box.querySelectorAll('.opt').forEach(o=>{if(o.dataset.a===q[1])o.classList.add('ok');else if(o===b)o.classList.add('no');o.disabled=true});box.querySelector('.ex').hidden=false})});
+  const mk=$('mark');if(mk)mk.onclick=()=>{done[l.k]=1;store.set('done',done);progress();if(next)location.hash='l-'+next.k;else lessonView(k)};
+  const ud=$('undone');if(ud)ud.onclick=()=>{delete done[l.k];store.set('done',done);progress();lessonView(k)};
+  if(l.ch==='kz')timeline($('kzline'));
+}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+
+/* quiz tab */
+function quizStart(){const all=L.flatMap(l=>l.q.map(q=>({q,l:l.t})));quiz={list:shuffle(all).slice(0,10),i:0,ok:0,ans:null};quizView()}
+function quizView(){
+  const v=$('v-quiz');
+  if(!quiz){const b=store.get('qbest',null);v.innerHTML=`<h1>Course quiz</h1><p class="mute">Poore course se 10 sawal. Har sawal ke baad wajah bhi.</p>${b!==null?`<p>Aap ka best: <b>${b}/10</b></p>`:''}<button id="qs">Quiz shuru karein</button>`;$('qs').onclick=quizStart;return}
+  if(quiz.i>=quiz.list.length){const n=quiz.ok;if(n>store.get('qbest',-1))store.set('qbest',n);
+    v.innerHTML=`<h1>Natija</h1><div class="score">${n}/10</div><p>${n>=9?'Zabardast! Aap course ke ustaad ban rahe hain.':n>=6?'Achha hai. Kamzor sabaq dobara parhein.':'Koi baat nahi. Sabaq dobara parh kar phir koshish karein.'}</p><div class="nav"><button id="qa">Dobara</button><button class="sec" data-go="course">Course par jayein</button></div>`;$('qa').onclick=quizStart;return}
+  const it=quiz.list[quiz.i],o=it.o||(it.o=shuffle([it.q[1],it.q[2],it.q[3]]));
+  v.innerHTML=`<p class="mute">Sawal ${quiz.i+1}/10 · ${esc(it.l)}</p><p class="qbig">${esc(it.q[0])}</p><div class="opts">${o.map(x=>`<button class="opt" data-a="${esc(x)}">${esc(x)}</button>`).join('')}</div><div id="qf"></div>`;
+  const show=a=>{v.querySelectorAll('.opt').forEach(b=>{if(b.dataset.a===it.q[1])b.classList.add('ok');else if(b.dataset.a===a)b.classList.add('no');b.disabled=true});
+    $('qf').innerHTML=`<p class="ex">${esc(it.q[4])}</p><button id="qn">${quiz.i===9?'Natija':'Agla sawal'} →</button>`;$('qn').onclick=()=>{quiz.i++;quiz.ans=null;quizView()}};
+  v.querySelector('.opts').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b||b.disabled)return;quiz.ans=b.dataset.a;if(b.dataset.a===it.q[1])quiz.ok++;show(b.dataset.a)});
+  if(quiz.ans!==null)show(quiz.ans);
+}
+
+/* tools */
+const CK=['Daily bias saaf hai','Killzone ka waqt hai','Liquidity sweep ho chuki','MSS/CHoCH displacement ke saath','Entry OB/FVG par, discount/premium sahi','SL swing ke bahar, RR kam az kam 1:2','Risk 1% ya kam, lot calculator se','Aaj ki loss limit poori nahi hui','Koi bari news abhi nahi'];
+let ck=store.get('ck',{});
+function tools(){
+  const v=k=>+$(k).value||0,bal=v('c-bal'),r=v('c-risk'),sl=v('c-sl'),rr=v('c-rr'),gold=$('c-sym').value==='gold';
+  $('c-sl-l').textContent=gold?'Stop loss distance ($ price, jaise 5.0)':'Stop loss (pips)';
+  const risk=bal*r/100,per=gold?sl*100:sl*10,lots=per>0?risk/per:0;
+  $('c-out').innerHTML=`<div><small class="mute">Risk ($)</small><b>$${risk.toFixed(2)}</b></div><div><small class="mute">Lot size</small><b>${lots.toFixed(2)}</b></div><div><small class="mute">Target munafa (1:${rr})</small><b>$${(risk*rr).toFixed(2)}</b></div><div><small class="mute">TP faasla</small><b>${gold?'$'+(sl*rr).toFixed(1):(sl*rr).toFixed(1)+' pips'}</b></div>`;
+  store.set('calc',{bal,r,sl,rr,sym:$('c-sym').value});
+}
+function checklist(){$('checklist').innerHTML=CK.map((t,i)=>`<li><label><input type="checkbox" id="ck${i}" ${ck[i]?'checked':''}>${esc(t)}</label></li>`).join('')}
+$('checklist').addEventListener('change',e=>{ck[e.target.id.slice(2)]=e.target.checked;store.set('ck',ck)});
+$('ck-reset').onclick=()=>{ck={};store.set('ck',ck);checklist()};
+['c-bal','c-risk','c-sym','c-sl','c-rr'].forEach(id=>$(id).addEventListener('input',tools));
+
+/* routing on the hash (Android back button works) */
+let clockT=null;
+function route(v){if(v)location.hash=v;else render()}
+function render(){
+  const h=location.hash.slice(1)||'course',view=h.startsWith('l-')?'lesson':(['course','sessions','quiz','tools'].includes(h)?h:'course');
+  for(const s of['course','lesson','sessions','quiz','tools'])$('v-'+s).hidden=s!==view;
+  document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===(view==='lesson'?'course':view)?'page':'false'));
+  clearInterval(clockT);
+  if(view==='course')courseView();if(view==='lesson')lessonView(h.slice(2));
+  if(view==='sessions'){sessionsView();clockT=setInterval(sessionsView,30000)}
+  if(view==='quiz')quizView();if(view==='tools'){tools();checklist()}
+  scrollTo(0,0);
+}
+addEventListener('hashchange',render);
+document.addEventListener('click',e=>{const t=e.target.closest('[data-les],[data-go],.tabs button,.les');if(!t)return;
+  if(t.dataset.les||t.classList.contains('les'))location.hash='l-'+(t.dataset.les||t.dataset.k);else location.hash=t.dataset.go||t.dataset.v});
+
+if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+window.claude?.hot?.snapshot?.(()=>({quiz}));
+function start(d){
+  const c=store.get('calc',null);if(c){$('c-bal').value=c.bal;$('c-risk').value=c.r;$('c-sl').value=c.sl;$('c-rr').value=c.rr;$('c-sym').value=c.sym}
+  if(d&&d.quiz)quiz=d.quiz;progress();render();
+}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+ "name": "Mushtari ICT Academy",
+ "short_name": "ICT Academy",
+ "description": "ICT smart money trading course Urdu mein: candlesticks, liquidity sweep, order block, FVG, killzones, Silver Bullet aur session clock.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0b1220",
+ "theme_color": "#0b1220",
+ "icons": [
+  {"src": "icon-192.png","sizes": "192x192","type": "image/png"},
+  {"src": "icon-512.png","sizes": "512x512","type": "image/png"},
+  {"src": "icon-maskable-512.png","sizes": "512x512","type": "image/png","purpose": "maskable"}
+ ]
+}
