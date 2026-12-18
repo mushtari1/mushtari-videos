@@ -1130,6 +1130,16 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-a-group-of-proud-ancient-mesopotamian-e75f02.jpg": {
+  "chars": [
+   "nuh_sardar",
+   "nuh_sardar2"
+  ],
+  "desc": "A group of proud ancient Mesopotamian chiefs in rich wool robes walking along a dusty path at afternoon, the giant wooden ship frame rising behind them, servants following.",
+  "from": "008/i8",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-a-heavenly-garden-at-early-dawn-e8df23.jpg": {
   "chars": [],
   "desc": "A heavenly garden at early dawn: lush ancient trees heavy with fruit, a calm clear stream, soft golden mist, beams of light through the canopy, serene and silent. No people.",
@@ -1181,6 +1191,13 @@
   "group": "qasas",
   "shadow": true
  },
+ "qasas-a-lone-man-standing-beside-the-467b25.jpg": {
+  "chars": [],
+  "desc": "A lone man standing beside the huge wooden ship under construction, seen only as a pure black featureless shadow shape against the bright setting sun, the tall curved wooden ribs above him. Wide shot, the shadow figure small in the frame.",
+  "from": "008/i10",
+  "group": "qasas",
+  "shadow": true
+ },
  "qasas-a-lone-man-standing-on-a-016355.jpg": {
   "chars": [],
   "desc": "A lone man standing on a low rocky hill above an ancient river town, seen only as a pure black featureless shadow shape against the huge bright rising sun, mud-brick houses and stone idols below. Wide shot, the shadow figure small in the frame.",
@@ -1206,6 +1223,13 @@
   "chars": [],
   "desc": "A lone man standing on a low rocky hill above a gathered crowd, seen only as a pure black featureless shadow shape against the huge bright rising sun, the crowd below small and dark. Wide shot, the shadow figure small in the frame.",
   "from": "006/i2",
+  "group": "qasas",
+  "shadow": true
+ },
+ "qasas-a-lone-man-standing-on-a-f92c5c.jpg": {
+  "chars": [],
+  "desc": "A lone man standing on a rocky ridge, seen only as a pure black featureless shadow shape against a huge bright golden sky, the dark town far below. Wide shot, the shadow figure small in the frame.",
+  "from": "008/i4",
   "group": "qasas",
   "shadow": true
  },
@@ -1251,6 +1275,13 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-a-small-group-of-humble-believers-9fdece.jpg": {
+  "chars": [],
+  "desc": "A small group of humble believers in simple worn wool clothes seen from behind, standing together on a hillside at sunrise looking at the valley, faces not visible, peaceful.",
+  "from": "008/i3",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-a-small-group-of-poor-believers-16d13a.jpg": {
   "chars": [],
   "desc": "A small group of poor believers in simple worn clothes seen from behind, sitting together on the ground in a quiet dusty courtyard at sunset, humble and peaceful, faces not visible.",
@@ -1283,6 +1314,13 @@
   "chars": [],
   "desc": "A vast ancient river valley at dusk with a large town of mud-brick houses, smoke rising from hearths, huge dark storm clouds slowly gathering on the far horizon, dramatic orange and deep blue sky, epic and ominous. People only as tiny distant dots.",
   "from": "006/i0",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-a-vast-dark-stormy-sky-over-701dea.jpg": {
+  "chars": [],
+  "desc": "A vast dark stormy sky over a wide empty river plain, heavy clouds lit from inside by lightning, ominous and endless.",
+  "from": "008/i12",
   "group": "qasas",
   "shadow": false
  },
@@ -1325,6 +1363,13 @@
   "chars": [],
   "desc": "An ancient bronze and wood hourglass on a rough stone table, golden sand slowly falling, warm oil lamp light, dark background, quiet and serious mood.",
   "from": "006/i4",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-an-ancient-mud-brick-town-on-a-6b6883.jpg": {
+  "chars": [],
+  "desc": "An ancient mud-brick town on a wide river plain seen from a hill at dusk, stone idols standing in the town square, smoke rising from houses, people only as tiny distant figures.",
+  "from": "008/i1",
   "group": "qasas",
   "shadow": false
  },
@@ -1391,6 +1436,13 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-black-storm-clouds-rolling-over-the-564c76.jpg": {
+  "chars": [],
+  "desc": "Black storm clouds rolling over the ancient town at night, lightning flashing over the stone idols in the empty town square, heavy dark atmosphere, no people.",
+  "from": "008/i11",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-close-portrait-of-the-proud-tribal-caf7ee.jpg": {
   "chars": [
    "nuh_sardar"
@@ -1438,6 +1490,13 @@
   ],
   "desc": "Close-up of the temple chief standing proudly in front of the stone idols, arms crossed, lamp light on his face, smoke behind him.",
   "from": "ibrahim-aag/i2",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-close-view-of-thick-wooden-planks-589c89.jpg": {
+  "chars": [],
+  "desc": "Close view of thick wooden planks being joined on the curved side of a huge ancient wooden ship, large hand-forged iron nails, a wooden mallet resting on a plank, sawdust in warm sunlight, no faces.",
+  "from": "008/i7",
   "group": "qasas",
   "shadow": false
  },
@@ -1490,6 +1549,13 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-great-stacks-of-fresh-cut-timber-61db7c.jpg": {
+  "chars": [],
+  "desc": "Great stacks of fresh cut timber logs and long wooden planks lying on open ground at sunrise, ancient hand tools, wooden mallets and ropes beside them, warm golden light, no people.",
+  "from": "008/i5",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-heavy-blessed-rain-falling-over-a-c1a8a2.jpg": {
   "chars": [],
   "desc": "Heavy blessed rain falling over a lush green valley full of date palm gardens and fruit trees, sparkling rivers winding through, sunlight breaking through the clouds, abundant and peaceful. No people.",
@@ -1532,6 +1598,20 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-majestic-rays-of-golden-light-breaking-a723fe.jpg": {
+  "chars": [],
+  "desc": "Majestic rays of golden light breaking through dark clouds over a wide quiet valley at dawn, no people, deep spiritual atmosphere.",
+  "from": "008/i2",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-ominous-dark-storm-clouds-gathering-over-f74122.jpg": {
+  "chars": [],
+  "desc": "Ominous dark storm clouds gathering over the ancient idol town on the river plain, cold grey light, the river running high, palm trees bending in the wind. People only as tiny distant dots.",
+  "from": "008/i6",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-soft-morning-light-breaking-through-part-7fa886.jpg": {
   "chars": [],
   "desc": "Soft morning light breaking through parting clouds high in the sky, radiant golden sunbeams pouring downward, hopeful and merciful mood. No people.",
@@ -1543,6 +1623,15 @@
   "chars": [],
   "desc": "The ancient crowd at dawn standing frozen in shock on the walls, staring at a ring of cold grey ashes with thin smoke, mouths open in disbelief.",
   "from": "ibrahim-aag/i12",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-the-huge-half-built-wooden-hull-of-4ed665.jpg": {
+  "chars": [
+   "nuh_sardar"
+  ],
+  "desc": "The huge half-built wooden hull of an ancient ship standing on open ground in an ancient river valley at golden hour, its tall curved wooden ribs against the sky, a few proud chiefs in rich wool robes walking past in the foreground laughing and pointing at it, dust in the air.",
+  "from": "008/i0",
   "group": "qasas",
   "shadow": false
  },
@@ -1579,6 +1668,16 @@
   ],
   "desc": "The temple chief standing among the broken idols, furious, shouting, fists clenched, angry worshippers behind him holding torches.",
   "from": "ibrahim-aag/i4",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-the-younger-nobleman-laughing-loudly-and-327e66.jpg": {
+  "chars": [
+   "nuh_sardar2",
+   "nuh_sardar"
+  ],
+  "desc": "The younger nobleman laughing loudly and pointing up at the huge wooden ship, the old chief beside him smirking, dramatic afternoon light, dust in the air.",
+  "from": "008/i9",
   "group": "qasas",
   "shadow": false
  },
