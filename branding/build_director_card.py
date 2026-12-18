@@ -6,7 +6,7 @@ from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__)); A = f"{HERE}/assets"; OUT = f"{HERE}/out/director"
 os.makedirs(OUT, exist_ok=True)
-CARD = dict(person="Muhammad Afroz", title="Director", company="MUSHTARI", suffix="(PVT.) LTD.",
+CARD = dict(person="Muhammad Afroz", title="Director of Company", company="MUSHTARI", suffix="(PVT.) LTD.",
             phone="0325-1556666", email=None, address=None)
 BRANDS = [("gems", "Mushtari Gemstone &amp; Jewellers", "mushtarigemjewller.com"), ("perfume", "Mushtari Perfume", "mushtariperfume.com"),
           ("lights", "Mushtari Fancy Light", "mushtarifancylight.com")]  # user 2026-12-18: only these 3 on the back
@@ -58,19 +58,19 @@ h1{{font-family:Cinzel,serif;font-weight:800;font-size:22px;letter-spacing:3.4px
 .nr{{display:flex;align-items:center;gap:.1in}}
 .jup{{position:relative;width:.42in;height:.42in;flex:0 0 auto;display:flex;align-items:center;justify-content:center}}
 .jup .sp{{width:.28in;height:.28in;border-radius:50%;position:relative;overflow:hidden;
- background:repeating-linear-gradient(-14deg,#7a3a10 0,#d98a2b 2.2px,#fbe7b8 3.8px,#c26a1f 5.6px,#f0b04a 7.4px,#8f4a14 8.6px);
- box-shadow:inset -5px -4px 8px rgba(0,0,0,.85),inset 2px 2px 4px rgba(255,240,200,.35),0 0 10px rgba(245,170,60,.55)}}
-.jup .sp::after{{content:"";position:absolute;width:6px;height:3.6px;border-radius:50%;background:#a3321a;left:52%;top:60%;opacity:.9;box-shadow:0 0 0 .6px rgba(255,220,180,.4)}}
+ background:repeating-linear-gradient(-14deg,#5e3c0c 0,#c08a2a 2.2px,#f3d27e 3.8px,#a87418 5.6px,#e2b04c 7.4px,#6f4a10 8.6px);
+ box-shadow:inset -5px -4px 8px rgba(0,0,0,.85),inset 2px 2px 4px rgba(255,240,200,.35),0 0 10px rgba(240,200,103,.55)}}
+.jup .sp::after{{content:"";position:absolute;width:6px;height:3.6px;border-radius:50%;background:#7a4a10;left:52%;top:60%;opacity:.9;box-shadow:0 0 0 .6px rgba(243,210,126,.45)}}
 .jup .ob{{position:absolute;width:.42in;height:.15in;border-radius:50%;border:.8px solid #e8be5c;transform:rotate(-18deg);opacity:.85}}
 .jup .ob::after{{content:"";position:absolute;right:-2px;top:50%;width:3.4px;height:3.4px;margin-top:-1.7px;border-radius:50%;background:#fff1bf;box-shadow:0 0 4px #f0c867}}
 .jup .ob.bk{{z-index:0;clip-path:inset(0 0 50% 0)}} .jup .sp{{z-index:1}} .jup .ob.fr{{z-index:2;clip-path:inset(50% 0 0 0)}} .jup .ob.bk::after{{display:none}}.p{{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:18.5px;line-height:1;color:#f6eed8}}
-.r{{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:7px;letter-spacing:3px;text-transform:uppercase;color:#e8be5c;font-weight:500}}
+.r{{display:flex;align-items:center;gap:6px;margin-top:1px;font-size:7px;letter-spacing:2.6px;white-space:nowrap;text-transform:uppercase;color:#e8be5c;font-weight:500}}
 .r::before{{content:"";width:.16in;height:1px;background:#c9a04a}}
 .sec{{position:absolute;left:.26in;bottom:.2in;font-size:5.4px;letter-spacing:1.6px;color:#a89670;text-transform:uppercase}}
 </style></head><body><div class="c">{CORNERS}
 <div class="pan">{sunburst("#5a3f10", .45)}<div class="dm" style="top:.22in"></div><div class="mono"><span class="gold">M</span></div><div class="dm" style="bottom:.22in"></div></div>
 <div class="l"><h1 class="gold">{c["company"]}</h1><div class="sf">{c["suffix"]}</div><div class="hr"></div>
-<div class="nr"><div><div class="p">{c["person"]}</div><div class="r">{c["title"]}</div></div><div class="jup" title="Mushtari (Jupiter)"><div class="ob bk"></div><div class="sp"></div><div class="ob fr"></div></div></div></div>
+<div class="nr"><div class="p">{c["person"]}</div><div class="jup" title="Mushtari (Jupiter)"><div class="ob bk"></div><div class="sp"></div><div class="ob fr"></div></div></div><div class="r">{c["title"]}</div></div>
 <div class="sec">Gemstones · Jewellery · Perfume · Lights</div></div></body></html>'''
 
 def back():
@@ -120,6 +120,8 @@ if __name__ == "__main__":
     subprocess.run(["node", js, jf], check=True, cwd="/tmp")
     for p in jobs:
         im = Image.open(p.replace(".html", ".png")).convert("RGB"); im.save(p.replace(".html", ".jpg"), quality=95, dpi=(600, 600)); os.remove(p)
-    from pypdf import PdfWriter  # one PDF, page 1 front + page 2 back (user 2026-12-18)
-    w = PdfWriter(); [w.append(p.replace(".html", ".pdf")) for p in jobs]; w.write(f"{OUT}/Mushtari-Director-Card.pdf")
+    # PDFs are made from the 600 dpi PNGs: identical colours in every viewer and printer (user 2026-12-18: "pink nahi")
+    pages = [Image.open(p.replace(".html", ".png")).convert("RGB") for p in jobs]
+    for p, im in zip(jobs, pages): im.save(p.replace(".html", ".pdf"), resolution=600)
+    pages[0].save(f"{OUT}/Mushtari-Director-Card.pdf", save_all=True, append_images=pages[1:], resolution=600)
     os.remove(jf); os.remove(js); print(sorted(os.listdir(OUT)))
