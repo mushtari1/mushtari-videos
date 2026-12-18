@@ -1,0 +1,65 @@
+# 🔒 MASTER SCHEDULE — LOCKED (user 2026-12-18)
+
+User's words (2026-12-18): "ये शेड्यूल टास्क में सेव कर लो, बार बार नहीं बदलना चाहिए। अब पूरा कंप्लीट हो गया।"
+
+**RULE FOR EVERY AGENT / SCHEDULED TASK:** this is the final schedule. Do NOT change any time, any account, the number of posts, or a scheduled task's name/prompt/cron on your own (also not the growth agent). Change it ONLY when the user himself asks in his own words, and then update this file in the same commit. Older times in other guides (e.g. the table in RENDER_TASKS.md) are history; THIS file is the truth.
+
+All times are Pakistan time (Asia/Karachi).
+
+## 1. Connected accounts (Windsor.ai) — total 18
+
+| Brand | Instagram | YouTube | Facebook Page |
+|---|---|---|---|
+| Mushtari Neki | @mushtarieneki 17841442568883333 | 178188 | CHALO NEKI KE TARAF 1531020293434977 |
+| Mushtari Wafa | @mushtariewafa 17841473670198525 | 178209 | Wafa-e-Mushtari 107850922254910 |
+| Mushtari Trader | @ushtaritrader 17841437644369584 | 178215 | Mushtari Trading Academy 1442612532274194 |
+| Mushtari Cartoons | @mushtaricartoon 17841467610315623 | 214801 (made for kids) | Mushtaricartoon 1544190658774018 |
+| Mushtari Gems | @mushtarigems 17841415252777362 | 222732 (connected, NOT used — only if the user asks) | — |
+| Mushtari Perfume | @mushtariperfume 17841457082493521 | — | — |
+| Mushtari Fancy Lights | @mushtarifancylights 17841420956014876 | — | — |
+| Afroz Merchant (personal) | @afrozmerchant 17841402361889169 | 172109 | personal profile: no auto posting |
+
+**Totals: Instagram 8 · YouTube 6 (5 in use) · Facebook 4 = 18 accounts.**
+
+## 2. Daily timeline (every day)
+
+| Time | What | Where it goes | Scheduled task |
+|---|---|---|---|
+| 5:31 AM | Neki: Seerat-un-Nabi (S.A.W) part | Neki IG + YT + FB | trig_015qZjzJD9KH9SvnaSaMNeYn |
+| 7:21 AM | render Kamyabi ki Kahani (no posting) | — | trig_01MviQK7Tjj1HWohubFLYdE3 |
+| 8:37 AM | Kamyabi ki Kahani (success story) | afrozmerchant IG + YT 172109 | trig_01TV9sA8ekL19bUrK1X7Raaz |
+| 9:47 AM | Jumma / Islamic-day check (see §3) | Friday: ALL channels | trig_01HdjZqvjCSEzk3Y685NoFh1 |
+| 2:17 PM | Mushtari Cartoons 2D cartoon (Ali + Dada Abbu) | Cartoons YT + FB + IG | trig_013ry3vxKYF45S5uAhrEHFuH |
+| 3:31 PM | render Neki Qasas (no posting) | — | trig_01NZgudqVy6uwGAkabHrrRvK |
+| 4:47 PM | render Wafa (no posting) | — | trig_01U5JMCXU3qEiiffUX7Niabi |
+| 6:41 PM | render Trader (no posting) | — | trig_01TAhWcMawVkHb9tmUr9pDvf |
+| 8:07 PM | render Viral Reel (no posting) | — | trig_01DKd7yW6yuMA392NxXq3P9f |
+| 8:40 PM | Neki: Qasas ul Anbiya part | Neki IG + YT + FB | trig_01RtN4xfCjaXALMy5pCPwmY7 |
+| 9:13 PM | Viral Reel | afrozmerchant IG + YT 172109 | trig_014X42wsPE4tmc6wKxcojXcg |
+| 9:27 PM | Perfume reel + Fancy Lights reel (1 each) | Perfume IG, Fancy Lights IG | trig_01HaA9mfDYDC964RbwcdBY3W |
+| 9:45 PM | Trader: ICT course part | Trader IG + YT + FB | trig_018y3pd6UgF1gP19xhNT1PdQ |
+| 9:53 PM | Gems: "Aaj ka Pathar" | Gems IG only | trig_01TiKjdkeK2w8S8Pn9c6UnUX |
+| 10:42 PM | Wafa: shayari (1-2 ashaar, ~15 s) | Wafa IG + YT + FB | trig_01Grhi4Pg6JaBfc6SS5GMReM |
+| 11:07 PM | render next day's Seerat (no posting) | — | trig_01B9o7JZdMrVWeM8KNCrJ9oF |
+| 11:37 PM | Growth agent: stats + comment replies (read-only, no posting) | — | trig_01CTddjR65XH9J8uk1LxUvZW |
+
+## 3. Weekly / special
+- **Every Friday (9:47 AM):** one cinematic Jumma hadith video (Sahih Bukhari) on ALL channels = 7 IG (Neki, Wafa, Trader, Gems, Perfume, Lights, afrozmerchant) + 3 FB (Neki, Trader, Wafa) + 5 YT (Neki, Afroz Merchant, Wafa, Trader, Cartoons) = 15 posts. The normal daily posts still go out on Friday.
+- **Major Islamic days** (Shab-e-Barat, Ramadan, Eid, Ashura, 12 Rabi ul Awwal …): one video on the personal accounts only (afrozmerchant IG + YT 172109).
+
+## 4. Daily totals (normal day)
+
+| Platform | Posts per day | Which |
+|---|---|---|
+| Instagram | 10 | Neki 2, afrozmerchant 2, Cartoons 1, Perfume 1, Fancy Lights 1, Trader 1, Gems 1, Wafa 1 |
+| YouTube | 7 | Neki 2, Afroz Merchant 2, Cartoons 1, Trader 1, Wafa 1 |
+| Facebook | 5 | Neki 2, Cartoons 1, Trader 1, Wafa 1 |
+| **Total** | **22 posts/day** | from 10 different videos |
+
+Friday: 22 + 15 (Jumma) = 37 posts.
+
+## 5. Fixed rules (unchanged)
+- One post per brand per slot; check Windsor get_action_history before every post; never post twice.
+- Personal accounts get only: Kamyabi ki Kahani, Viral Reel, Jumma/Islamic-day video, or what the user himself asks.
+- Islamic videos never go to Trader/Wafa, except the Friday Jumma video (user's request).
+- Voice: Laksh only (VOICE LOCK). Cartoons: 2D cut-out style only (CARTOONS_AUTOMATION.md).
