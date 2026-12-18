@@ -1,20 +1,72 @@
 {
  "note": "Friday cinematic hadith video for all channels (JUMMA_AUTOMATION.md). Numbers checked against fawazahmed0 eng-bukhari on 2026-12-18; still read the full text before use.",
  "hadith_pool": [
-  {"ref": "Bukhari 883", "theme": "Jumma ki tayyari: ghusl, khushbu, khamoshi se khutba"},
-  {"ref": "Bukhari 935", "theme": "Jumma ki woh ghari jis mein dua qubool hoti hai"},
-  {"ref": "Bukhari 881", "theme": "Jumma ko jaldi masjid jana"},
-  {"ref": "Bukhari 13", "theme": "Bhai ke liye wahi pasand karna jo apne liye"},
-  {"ref": "Bukhari 6114", "theme": "Taqatwar woh jo ghusse par qabu rakhe"},
-  {"ref": "Bukhari 6018", "theme": "Parosi, mehmaan, aur achhi baat ya khamoshi"},
-  {"ref": "Bukhari 10", "theme": "Musalman woh jis ki zuban aur haath se log mehfooz"},
-  {"ref": "Bukhari 6464", "theme": "Allah ko pasand amal: thora magar hamesha"},
-  {"ref": "Bukhari 2442", "theme": "Musalman musalman ka bhai, us ki zaroorat poori karna"},
-  {"ref": "Bukhari 6011", "theme": "Momin ek jism ki tarah"},
-  {"ref": "Bukhari 5027", "theme": "Behtareen woh jo Quran seekhe aur sikhaye"},
-  {"ref": "Bukhari 2989", "theme": "Har jor ka sadqa: insaaf, madad, achhi baat"},
-  {"ref": "Bukhari 1", "theme": "Amal ka daromadar niyyat par"}
+  {
+   "ref": "Bukhari 883",
+   "theme": "Jumma ki tayyari: ghusl, khushbu, khamoshi se khutba"
+  },
+  {
+   "ref": "Bukhari 935",
+   "theme": "Jumma ki woh ghari jis mein dua qubool hoti hai"
+  },
+  {
+   "ref": "Bukhari 881",
+   "theme": "Jumma ko jaldi masjid jana"
+  },
+  {
+   "ref": "Bukhari 13",
+   "theme": "Bhai ke liye wahi pasand karna jo apne liye"
+  },
+  {
+   "ref": "Bukhari 6114",
+   "theme": "Taqatwar woh jo ghusse par qabu rakhe"
+  },
+  {
+   "ref": "Bukhari 6018",
+   "theme": "Parosi, mehmaan, aur achhi baat ya khamoshi"
+  },
+  {
+   "ref": "Bukhari 10",
+   "theme": "Musalman woh jis ki zuban aur haath se log mehfooz"
+  },
+  {
+   "ref": "Bukhari 6464",
+   "theme": "Allah ko pasand amal: thora magar hamesha"
+  },
+  {
+   "ref": "Bukhari 2442",
+   "theme": "Musalman musalman ka bhai, us ki zaroorat poori karna"
+  },
+  {
+   "ref": "Bukhari 6011",
+   "theme": "Momin ek jism ki tarah"
+  },
+  {
+   "ref": "Bukhari 5027",
+   "theme": "Behtareen woh jo Quran seekhe aur sikhaye"
+  },
+  {
+   "ref": "Bukhari 2989",
+   "theme": "Har jor ka sadqa: insaaf, madad, achhi baat"
+  },
+  {
+   "ref": "Bukhari 1",
+   "theme": "Amal ka daromadar niyyat par"
+  }
  ],
- "used": [],
- "posts": []
+ "used": [
+  "Bukhari 883"
+ ],
+ "posts": [
+  {
+   "date": "2026-12-18",
+   "hadith": "Bukhari 883",
+   "theme": "Jumma ki tayyari",
+   "file": "specials/jumma-2026-12-18-cinema.mp4",
+   "script": "auto/episodes/specials/jumma-2026-12-18-cinema.json",
+   "story_image": "specials/jumma-2026-12-18-cinema-story.jpg",
+   "duration": 58.1,
+   "status": "rendered (not posted yet: ask the user)"
+  }
+ ]
 }

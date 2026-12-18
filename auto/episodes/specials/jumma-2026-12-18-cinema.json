@@ -1,0 +1,146 @@
+{
+ "id": "J20261218",
+ "series": "جمعہ مبارک",
+ "title": "جمعہ کی تیاری",
+ "subtitle": "ایک خوبصورت حدیث",
+ "part": "جمعہ کی حدیث",
+ "source": "ماخذ: صحیح بخاری 883",
+ "handle": "@mushtarieneki",
+ "yt_title": "Jumma Mubarak | Jumma Ki Tayyari | Sahih Bukhari 883 #shorts",
+ "sources": [
+  "Sahih al-Bukhari 883 (Kitab al-Jumu'ah), narrated by Salman al-Farsi; Urdu meaning from the Daud Raz translation (fawazahmed0 hadith-api urd-bukhari), saved in auto/hadith/bukhari/883.json"
+ ],
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "calm",
+ "subs": true,
+ "characters": {},
+ "scenes": [
+  {
+   "text": "جمعہ مبارک! آج سنیے ایک خوبصورت حدیث، جو ہر جمعے کو خاص بنا دیتی ہے۔",
+   "roman": "Jumma Mubarak! Aaj suniye ek khoobsurat hadith, jo har Jumme ko khaas bana deti hai.",
+   "hl": [
+    "jumma",
+    "hadith"
+   ],
+   "img": "A beautiful white mosque with two tall slender minarets and a green dome on a Friday morning, golden sunrise light, a clear sky with a few birds, peaceful wide cinematic view from a quiet street. Absolutely no people, no figure of the Prophet, his family or companions, no text or writing anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "birds chirping softly in the early morning"
+  },
+  {
+   "text": "صحیح بخاری میں حضرت سلمان فارسی رضی اللہ عنہ سے روایت ہے، کہ نبی کریم ﷺ نے فرمایا:",
+   "say": "صحیح بخاری میں حضرت سلمان فارسی رضی اللہ عنہ سے روایت ہے، کہ نبی کریم صلی اللہ علیہ وسلم نے فرمایا:",
+   "roman": "Sahih Bukhari mein Hazrat Salman Farsi (RA) se riwayat hai, ke Nabi Kareem (SAW) ne farmaya:",
+   "hl": [
+    "sahih bukhari",
+    "salman farsi"
+   ],
+   "reuse_img": "neki-a-closed-quran-with-a-plain-657428.jpg",
+   "move": "in",
+   "fx": "dust",
+   "img": "A closed Quran with a plain dark green cover resting on a carved wooden rehal stand on a prayer mat, soft morning light through a jaali marble lattice window casting patterned shadows, serene. No people."
+  },
+  {
+   "text": "جو شخص جمعے کے دن غسل کرے، اور جتنی ہو سکے اچھی طرح پاکی حاصل کرے،",
+   "roman": "Jo shakhs Jumme ke din ghusl kare, aur jitni ho sake achhi tarah paaki hasil kare,",
+   "hl": [
+    "ghusl",
+    "paaki"
+   ],
+   "reuse_img": "qasas-a-perfectly-calm-small-pool-of-15a390.jpg",
+   "move": "out",
+   "fx": "none",
+   "sfx": "gentle water flowing",
+   "img": "A perfectly calm small pool of clear water among rocks reflecting a soft evening sky, peaceful and pure mood, gentle light. No people."
+  },
+  {
+   "text": "پھر تیل لگائے، یا اپنے گھر میں جو خوشبو ہو وہ لگائے،",
+   "roman": "Phir tel lagaye, ya apne ghar mein jo khushboo ho woh lagaye,",
+   "hl": [
+    "tel",
+    "khushboo"
+   ],
+   "img": "A small plain glass attar perfume bottle without any label and a small dish of hair oil on a carved wooden tray beside a neatly folded clean white kurta and a white prayer cap, soft morning window light, warm and pure mood. No people, no brand, no logo, no text or writing anywhere.",
+   "move": "in",
+   "fx": "dust"
+  },
+  {
+   "text": "پھر نماز کے لیے نکلے، اور مسجد میں دو آدمیوں کے درمیان گھس کر نہ بیٹھے،",
+   "roman": "Phir namaz ke liye nikle, aur masjid mein do aadmiyon ke darmiyan ghus kar na baithe,",
+   "hl": [
+    "namaz",
+    "do aadmiyon"
+   ],
+   "img": "Several ordinary men in clean white kurtas and prayer caps seen only from behind, walking calmly along a sunny street toward the open gate of a white mosque at midday, long soft shadows, peaceful Friday mood. Faces not visible, no figure of the Prophet, his family or companions, no text or writing anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "calm footsteps on a quiet street with distant birds"
+  },
+  {
+   "text": "پھر جتنی نماز اس کے لیے لکھی گئی ہے، وہ پڑھے،",
+   "roman": "Phir jitni namaz us ke liye likhi gayi hai, woh parhe,",
+   "hl": [
+    "namaz"
+   ],
+   "img": "The inside of a large quiet mosque prayer hall with long straight rows of red and green prayer carpets, tall arches and soft beams of sunlight falling through high windows, dust glowing in the light, calm and reverent. No people, no figure of the Prophet, his family or companions, no text or writing anywhere.",
+   "move": "out",
+   "fx": "dust"
+  },
+  {
+   "text": "اور جب امام خطبہ دے، تو خاموشی سے سنتا رہے،",
+   "roman": "Aur jab Imam khutba de, to khamoshi se sunta rahe,",
+   "hl": [
+    "khutba",
+    "khamoshi"
+   ],
+   "img": "Rows of ordinary worshippers in white seen only from behind, sitting quietly and still on the carpets of a large mosque hall facing a simple wooden minbar in the distance, soft light, attentive silent mood. Faces not visible, nobody standing on the minbar, no figure of the Prophet, his family or companions, no text or writing anywhere.",
+   "move": "in",
+   "fx": "none"
+  },
+  {
+   "text": "تو اس جمعے سے لے کر دوسرے جمعے تک، اس کے گناہ معاف کر دیے جاتے ہیں۔",
+   "roman": "To is Jumme se le kar doosre Jumme tak, us ke gunaah maaf kar diye jaate hain.",
+   "hl": [
+    "gunaah maaf"
+   ],
+   "reuse_img": "qasas-first-golden-light-of-sunrise-touching-f8449c.jpg",
+   "move": "out",
+   "fx": "none",
+   "sfx": "soft uplifting swell with a gentle chime",
+   "img": "First golden light of sunrise touching a perfectly calm lake surrounded by misty hills, gentle reflections, tranquil and hopeful. No people."
+  },
+  {
+   "text": "صحیح بخاری، حدیث نمبر آٹھ سو تراسی۔ آج کا عمل: غسل، صاف کپڑے، خوشبو، اور خطبے میں خاموشی۔",
+   "roman": "Sahih Bukhari, hadith number 883. Aaj ka amal: ghusl, saaf kapre, khushboo, aur khutbe mein khamoshi.",
+   "hl": [
+    "883",
+    "aaj ka amal"
+   ],
+   "img": "A clean white kurta on a wooden hanger by a sunny window, a white prayer cap, a plain unlabelled attar bottle and a rolled green prayer mat neatly arranged on a wooden bench, bright Friday morning light. No people, no brand, no logo, no text or writing anywhere.",
+   "move": "in",
+   "fx": "dust"
+  },
+  {
+   "text": "یا اللہ! ہمارے جمعے قبول فرما، اور ہمارے گناہ معاف فرما۔ آمین۔",
+   "roman": "Ya Allah! Humare Jumme qubool farma, aur humare gunaah maaf farma. Ameen.",
+   "hl": [
+    "ameen"
+   ],
+   "reuse_img": "qasas-an-ordinary-modern-man-seen-only-d111d2.jpg",
+   "move": "in",
+   "fx": "none",
+   "img": "An ordinary modern man seen only from behind, sitting on a prayer mat on a rooftop at dawn with both hands raised in dua, face not visible, soft rain clouds and golden sunrise over the city."
+  }
+ ],
+ "outro": {
+  "text": "اس حدیث کو اپنے گھر والوں اور دوستوں کے ساتھ share کریں، اور مشتری فیملی کی websites ضرور دیکھیں۔ جمعہ مبارک!",
+  "roman": "Is hadith ko apne ghar walon aur doston ke saath share karein, aur Mushtari Family ki websites zaroor dekhein. Jumma Mubarak!",
+  "hl": [
+   "share"
+  ],
+  "big1": "جمعہ مبارک",
+  "big2": "مشتری فیملی",
+  "line": "حدیث آگے پہنچائیں",
+  "img_from_scene": 0
+ }
+}
