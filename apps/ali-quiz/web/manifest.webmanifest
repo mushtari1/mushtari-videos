@@ -1,0 +1,30 @@
+{
+ "name": "Ali ka Islami Quiz · Mushtari Cartoons",
+ "short_name": "Ali ka Quiz",
+ "description": "Bachon ke liye Islami quiz: Wuzu, Namaz aur Adaab, Ali ke saath.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#bfe8ff",
+ "theme_color": "#1e9e5a",
+ "lang": "ur",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
