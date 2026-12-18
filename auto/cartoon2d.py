@@ -119,6 +119,111 @@ def dada(x, y, st):
     g += f'<path d="M-52,{hc+50} Q-24,{hc+34} 0,{hc+46} Q24,{hc+34} 52,{hc+50}" stroke="{OUT}" stroke-width="3" fill="none"/>'
     return g + "</g>"
 
+
+# ---------------------------------------------------------------- Ali side view (namaz poses), same colours/cap/face as ali()
+def _dir(a): return math.sin(math.radians(a)), math.cos(math.radians(a))  # 0 = down, 90 = screen-right, 180 = up
+
+def _ik(sx, sy, tx, ty, l1, l2, bend=1):
+    """Two-bone IK: elbow/knee point between (sx,sy) and target (tx,ty)."""
+    dx, dy = tx - sx, ty - sy; d = max(1e-3, min(l1 + l2 - 1, math.hypot(dx, dy)))
+    a = math.atan2(dy, dx); c = (l1 * l1 + d * d - l2 * l2) / (2 * l1 * d); c = max(-1, min(1, c))
+    b = a - bend * math.acos(c)
+    ex, ey = sx + l1 * math.cos(b), sy + l1 * math.sin(b)
+    r = math.hypot(tx - sx, ty - sy)
+    if r > l1 + l2 - 1:  # out of reach: stretch towards target
+        tx, ty = sx + (l1 + l2) * math.cos(a), sy + (l1 + l2) * math.sin(a)
+    return ex, ey, tx, ty
+
+def _limb(x1, y1, x2, y2, w, fill):
+    return f'<path d="M{e(x1)},{e(y1)} L{e(x2)},{e(y2)}" stroke="{OUT}" stroke-width="{e(w+10)}" stroke-linecap="round"/><path d="M{e(x1)},{e(y1)} L{e(x2)},{e(y2)}" stroke="{fill}" stroke-width="{e(w)}" stroke-linecap="round"/>'
+
+# Pose = hip-relative angles; legs: thigh angle, shin angle; torso angle; head tilt; hand target (relative to hip) and foot style
+POSES = {
+    "stand": dict(th=0, sh=0, to=180, hd=0, ho=0, hand=(14, 40), toes=0),
+    "ruku":  dict(th=-4, sh=4, to=92, hd=-4, ho=-2, hand="knee", toes=0),
+    "sajda": dict(th=0, sh=-90, to=78, hd=17, ho=25, hand=(196, 100), toes=1),
+    "jalsa": dict(th=80, sh=-90, to=178, hd=-4, ho=0, hand=(84, 2), toes=1),
+}
+TH, SH, TO, UA, FA = 100, 100, 215, 118, 112
+
+def _lerp_pose(a, b, u):
+    u = u * u * (3 - 2 * u); P, Q = POSES[a], POSES[b]; r = {}
+    for k in ("th", "sh", "to", "hd", "ho", "toes"): r[k] = P[k] + (Q[k] - P[k]) * u
+    r["hand"] = (P["hand"], Q["hand"], u)
+    return r
+
+def ali_side(fx, floor, pose, st):
+    """Ali seen from the side, facing screen-right (towards the qibla). fx = x of the toes/knee anchor, floor = ground y."""
+    if isinstance(pose, str): pose = _lerp_pose(pose, pose, 1)
+    kurta, shalwar = "#a9d3f2", "#cfe6f7"
+    # joints relative to hip (0,0)
+    kx, ky = [v * TH for v in _dir(pose["th"])]
+    ax_, ay_ = kx + SH * _dir(pose["sh"])[0], ky + SH * _dir(pose["sh"])[1]
+    nx, ny = [v * TO for v in _dir(pose["to"])]
+    hdir = pose["to"] + pose["hd"]; hod = pose["to"] + pose["ho"]
+    hx, hy = nx + 92 * _dir(hod)[0], ny + 92 * _dir(hod)[1]
+    shx, shy = nx * 0.86, ny * 0.86
+    def tgt(h):
+        return (kx + 6, ky + 16) if h == "knee" else h
+    h0, h1, u = pose["hand"]; t0, t1 = tgt(h0), tgt(h1)
+    if h0 == "knee" or h1 == "knee": pass
+    hxt, hyt = t0[0] + (t1[0] - t0[0]) * (u * u * (3 - 2 * u)), t0[1] + (t1[1] - t0[1]) * (u * u * (3 - 2 * u))
+    if st.get("hand") is not None: hxt, hyt = st["hand"]
+    # put the lowest point on the floor
+    low = max(ay_ + 24, ky + 26)
+    ox, oy = fx - ax_ if pose["sh"] < -45 else fx - kx, floor - low
+    oy += st.get("bob", 0)
+    P = lambda x, y: (ox + x, oy + y)
+    g = ""
+    # far leg (slightly darker, behind) and near leg
+    def leg(dx, col):
+        hpx, hpy = P(dx, 0); kpx, kpy = P(kx + dx, ky); apx, apy = P(ax_ + dx, ay_); g = ""
+        g += _limb(hpx, hpy, kpx, kpy, 50, col) + _limb(kpx, kpy, apx, apy, 46, col)
+        if pose["toes"] > 0.5:  # foot upright, toes bent on the ground (sajda / jalsa)
+            g += f'<ellipse cx="{e(apx-6)}" cy="{e(apy-14)}" rx="16" ry="30" fill="{SKIN}" stroke="{OUT}" stroke-width="4"/>'
+        else:
+            g += f'<ellipse cx="{e(apx+22)}" cy="{e(apy+8)}" rx="40" ry="16" fill="{SKIN}" stroke="{OUT}" stroke-width="4"/>'
+        return g
+    sitting = pose["th"] > 45
+    g += leg(-10, "#b9d9ef") + ("" if sitting else leg(0, shalwar))
+    # far arm
+    sx_, sy_ = P(shx, shy); txp, typ = P(hxt, hyt)
+    ex, ey, tx2, ty2 = _ik(sx_ - 8, sy_, txp - 14, typ, UA, FA, (-1 if pose["to"] > 135 or (pose["to"] > 85 and pose["sh"] > -45) else 1))
+    g += _limb(sx_ - 8, sy_, ex, ey, 40, "#94c4e8") + _limb(ex, ey, tx2, ty2, 38, "#94c4e8") + f'<circle cx="{e(tx2)}" cy="{e(ty2)}" r="22" fill="{SKIN_D}" stroke="{OUT}" stroke-width="4"/>'
+    # torso (kurta) as a rotated rounded shape from hip to neck, hem below hip
+    hpx, hpy = P(0, 0); rot = 180 - pose["to"]; hem = 20 if sitting else 70
+    g += (f'<g transform="translate({e(hpx)},{e(hpy)}) rotate({e(rot)})"><path d="M-62,{hem} L-58,{-TO+30} Q0,{-TO-14} 58,{-TO+30} L72,{hem} Q6,{hem+16} -62,{hem} Z" fill="{kurta}" stroke="{OUT}" stroke-width="5"/>'
+          f'<path d="M30,{-TO+10} L34,{-TO+90}" stroke="#7fb3dc" stroke-width="5"/><circle cx="33" cy="{-TO+40}" r="5" fill="#fff"/></g>')
+    if sitting: g += leg(0, shalwar)
+    # head
+    hcx, hcy = P(hx, hy); hr = 180 - hdir
+    blink = st.get("blink", 0)
+    g += f'<g transform="translate({e(hcx)},{e(hcy)}) rotate({e(hr)})">'
+    g += f'<ellipse cx="0" cy="0" rx="98" ry="108" fill="{SKIN}" stroke="{OUT}" stroke-width="5"/>'
+    g += f'<path d="M-98,10 Q-104,-96 0,-104 Q70,-100 88,-40 Q40,-66 10,-50 Q-20,-40 -40,-20 Q-70,0 -98,10 Z" fill="#1c1410"/>'
+    g += f'<ellipse cx="-18" cy="10" rx="20" ry="28" fill="{SKIN}" stroke="{OUT}" stroke-width="5"/>'
+    g += cap(-4, -148, 190, 76)
+    g += f'<path d="M40,-46 Q58,-56 78,-44" stroke="{OUT}" stroke-width="7" fill="none" stroke-linecap="round"/>'
+    ry = max(2.5, 26 * (1 - blink))
+    g += f'<ellipse cx="58" cy="-8" rx="17" ry="{e(ry)}" fill="#fff" stroke="{OUT}" stroke-width="4"/>'
+    if blink < 0.6: g += f'<circle cx="66" cy="-6" r="10" fill="#3a2414"/><circle cx="63" cy="-10" r="3.5" fill="#fff"/>'
+    g += f'<path d="M96,6 Q114,22 98,30" fill="{SKIN}" stroke="{OUT}" stroke-width="5"/>'
+    g += f'<circle cx="46" cy="36" r="16" fill="#f59a9a" opacity="0.55"/>'
+    m = st.get("mouth", 0)
+    if m < 0.12: g += f'<path d="M62,56 Q78,64 90,52" fill="none" stroke="{OUT}" stroke-width="6" stroke-linecap="round"/>'
+    else: g += f'<ellipse cx="78" cy="58" rx="13" ry="{e(6+12*min(1,m))}" fill="#8c2a2a" stroke="{OUT}" stroke-width="4"/>'
+    g += '</g>'
+    # near arm (on top)
+    ex, ey, tx2, ty2 = _ik(sx_, sy_, txp, typ, UA, FA, (-1 if pose["to"] > 135 or (pose["to"] > 85 and pose["sh"] > -45) else 1))
+    g += _limb(sx_, sy_, ex, ey, 42, kurta) + _limb(ex, ey, tx2, ty2, 40, kurta) + f'<circle cx="{e(tx2)}" cy="{e(ty2)}" r="24" fill="{SKIN}" stroke="{OUT}" stroke-width="5"/>'
+    pts = dict(head=P(hx + 92 * _dir(hdir)[0] * 0.9, hy + 92 * _dir(hdir)[1] * 0.9), hand=(tx2, ty2), knee=P(kx, ky), toe=P(ax_, ay_), hip=P(0, 0))
+    return g, pts
+
+def prayer_mat(x0=170, x1=1000, y0=1560, y1=1730):
+    return (f'<path d="M{x0+40},{y0} L{x1-40},{y0} L{x1},{y1} L{x0},{y1} Z" fill="#2f7d5b" stroke="{OUT}" stroke-width="6"/>'
+            f'<path d="M{x0+62},{y0+16} L{x1-62},{y0+16} L{x1-26},{y1-16} L{x0+26},{y1-16} Z" fill="none" stroke="#f2d58a" stroke-width="7" stroke-dasharray="22 12"/>'
+            f'<path d="M{x1-150},{y1-24} L{x1-150},{y0+60} Q{x1-110},{y0+24} {x1-70},{y0+60} L{x1-56},{y1-24}" fill="#24664a" stroke="#f2d58a" stroke-width="6"/>')
+
 # ---------------------------------------------------------------- room and props
 def room():
     s = '<rect width="1080" height="1250" fill="#f7deb0"/>'
@@ -186,6 +291,35 @@ def envelope(mp3):
     r = r / (r.max() + 1e-6)
     return np.clip((r - 0.08) / 0.5, 0, 1), len(a) / 16000
 
+
+def pose_at(L, lt):
+    """Pose of a 'namaz' line at time lt: L["poses"] = [[fraction, pose], ...], each change takes 0.7 s."""
+    ps = L["poses"]; cur = ps[0][1]; prev = cur; u = 1.0
+    for at, name in ps[1:]:
+        t0 = at * L["d"]
+        if lt >= t0: prev, cur, u = cur, name, min(1.0, (lt - t0) / 0.7)
+    return _lerp_pose(prev, cur, u), (u < 1 and prev != cur)
+
+def card(y, p, txt_, num=None, sub=None, col="#2a9d4b"):
+    h = 122 if not sub else 170
+    g = (f'<g transform="translate(540,{y}) scale({e(p)})"><rect x="-440" y="-58" width="880" height="{h}" rx="40" fill="#ffffff" stroke="#2b1d14" stroke-width="7"/>')
+    if num: g += f'<circle cx="-370" cy="3" r="44" fill="{col}" stroke="#2b1d14" stroke-width="6"/>' + text(-370, 24, num, 58, "#fff", 800, sw=0)
+    g += text(40 if num else 0, 24, txt_, 52, "#1d2b4a", 800, sw=0)
+    if sub: g += text(40 if num else 0, 84, sub, 40, col, 800, sw=0)
+    return g + "</g>"
+
+
+def side_scene(L, tt, st0):
+    pz, st = L["_side"]
+    g, pts = ali_side(L.get("ax", 470), 1690, pz, st)
+    if L.get("dots"):  # sajda on seven parts: forehead+nose, 2 hands, 2 knees, 2 feet (Sahih Bukhari 812)
+        for j, (key, at) in enumerate((("head", 0.45), ("hand", 0.58), ("knee", 0.70), ("toe", 0.82))):
+            p = pop(st0 + L["d"] * at, tt)
+            if p:
+                x, y = pts[key]; r = (34 + 6 * math.sin(tt * 6 + j)) * p
+                g += f'<circle cx="{e(x)}" cy="{e(y)}" r="{e(r)}" fill="#ffd23f" opacity="0.55" stroke="#ff8c00" stroke-width="6"/>'
+    return g
+
 # ---------------------------------------------------------------- main
 def build(ep_path, out):
     ep = json.load(open(ep_path, encoding="utf-8"))
@@ -194,13 +328,14 @@ def build(ep_path, out):
     lines, starts, t = [], [], 0.6
     for i, L in enumerate(ep["lines"]):
         mp3 = os.path.join(work, f"v{i}.mp3")
-        C.voice(C.spoken({"text": L["text"]}), mp3, "Laksh", speed=ep.get("voice_speed", 1.0))
+        C.voice(C.spoken({"text": L["text"], "say": L.get("say")}), mp3, "Laksh", speed=ep.get("voice_speed", 1.0))
         env, d = envelope(mp3)
         lines.append(dict(L, mp3=mp3, env=env, d=d)); starts.append(t); t += d + 0.5
     total = t + 1.6
     N = int(total * FPS)
     AX, DX, SEATY = 330, 760, 1520
-    bg = room(); dk = dastarkhwan(); fd = food(AX, DX)
+    prayer = ep.get("scene") == "prayer"
+    bg = room(); dk = prayer_mat() if prayer else dastarkhwan(); fd = "" if prayer else food(AX, DX)
     ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "image2pipe", "-framerate", str(FPS), "-i", "-",
                            "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", os.path.join(work, "video.mp4")],
                           stdin=subprocess.PIPE)
@@ -255,11 +390,33 @@ def build(ep_path, out):
                 over += (f'<g transform="translate(540,560) scale({e(p)})"><rect x="-330" y="-90" width="660" height="170" rx="40" fill="#e62117" stroke="#2b1d14" stroke-width="8"/>'
                          + text(0, 30, "SUBSCRIBE", 96, "#ffffff", 800, sw=0) + "</g>"
                          + text(540, 730, "@MUSHTARICARTOONS", 54, "#ffffff", 800, sw=8))
+        elif act == "namaz":  # Ali (side view) on the prayer mat; step label, recitation cards, body dots
+            pz, moving = pose_at(L, lt)
+            side_st = dict(blink=blink(0), bob=0 if moving else 1.2 * math.sin(tt * 2.4))
+            if L.get("cards") and any(lt >= c[0] * L["d"] for c in L["cards"]) and not moving:
+                side_st["mouth"] = 0.3 * abs(math.sin(lt * 7))
+            zoom = 1.28 + 0.08 * min(1, lt / max(1, L["d"]))
+            cam = (zoom, 560, 1640)
+            p = pop(starts[k] + 0.05, tt)
+            if p and L.get("label"):
+                over += (f'<g transform="translate(540,330) scale({e(p)}) rotate({e(3*math.sin(tt*3))})"><rect x="-300" y="-70" width="600" height="130" rx="65" fill="#ffd23f" stroke="#2b1d14" stroke-width="8"/>'
+                         + text(0, 26, L["label"], 74, "#1d2b4a", 800, sw=0) + "</g>")
+            for n, c in enumerate(L.get("cards", [])):
+                p = pop(starts[k] + L["d"] * c[0], tt)
+                if p: over += card(520 + n * 200, p, c[1], None, c[2] if len(c) > 2 else None)
+            L["_side"] = (pz, side_st)
+        elif act == "dada_cards":
+            D["mouth"] = amp; D["la"] = 20 + 14 * math.sin(lt * 3); A["look"] = 0.9; A["bob"] = 6 * abs(math.sin(lt * 2.5))
+            cam = (1.0 + 0.04 * min(1, lt / max(1, L["d"])), 540, 1400)
+            over += '<rect x="290" y="248" width="500" height="62" rx="31" fill="#2a9d4b" stroke="#2b1d14" stroke-width="5"/>' + text(540, 292, L.get("ref", ep["ref"]), 38, "#ffffff", 800, sw=0)
+            for n, c in enumerate(L.get("cards", [])):
+                p = pop(starts[k] + L["d"] * c[0], tt)
+                if p: over += card(390 + n * 150, p, c[1], str(n + 1))
         if tt >= starts[-1] + lines[-1]["d"] + 0.3:  # end hold
             A.update(mouth=0); D.update(mouth=0)
         z, cx, cy = cam
         scene = (f'<g transform="translate({e(cx)},{e(cy)}) scale({e(z)}) translate({e(-cx)},{e(-cy)})">' + bg + dk
-                 + dada(DX, SEATY, D) + ali(ax, ay, A) + fd + "</g>")
+                 + (side_scene(L, tt, starts[k]) if act == "namaz" else dada(DX, SEATY, D) + ali(ax, ay, A)) + fd + "</g>")
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">' + scene + over
                + header(ep) + caption(L.get("cap", "")) + "</svg>")
         ff.stdin.write(cairosvg.svg2png(bytestring=svg.encode("utf-8"), output_width=W, output_height=H))
@@ -279,6 +436,9 @@ def build(ep_path, out):
         if L.get("act") == "ali_bismillah": pops.append(starts[i] + L["d"] * 0.38)
         if L.get("act") == "hadith": pops += [starts[i] + L["d"] * a for a in (0.40, 0.62, 0.80)]
         if L.get("act") == "wave_bye": pops.append(starts[i] + L["d"] * 0.45)
+        if L.get("act") in ("namaz", "dada_cards"):
+            if L.get("label"): pops.append(starts[i] + 0.05)
+            pops += [starts[i] + L["d"] * c[0] for c in L.get("cards", [])]
     for j, s in enumerate(pops):
         ins += ["-i", chime]; dl = int(s * 1000)
         mix.append(f"[{k}:a]atrim=0:1.5,adelay={dl}|{dl},volume=0.3[p{j}]"); lab.append(f"[p{j}]"); k += 1

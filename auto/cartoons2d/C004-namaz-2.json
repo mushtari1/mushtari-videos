@@ -1,0 +1,143 @@
+{
+ "title": "NAMAZ PART 2",
+ "sub": "Ali ke saath seekhein • Mushtari Cartoons",
+ "ref": "Sahih Bukhari 757, 812",
+ "scene": "prayer",
+ "voice_speed": 1.0,
+ "lines": [
+  {
+   "act": "walk_in",
+   "text": "السلام علیکم بچو! آج علی نماز کا دوسرا حصہ سیکھے گا: رکوع، قومہ، سجدہ اور جلسہ۔",
+   "cap": "Ruku • Qauma • Sajda • Jalsa"
+  },
+  {
+   "act": "namaz",
+   "label": "1. RUKU",
+   "poses": [
+    [
+     0,
+     "stand"
+    ],
+    [
+     0.28,
+     "ruku"
+    ]
+   ],
+   "cards": [
+    [
+     0.62,
+     "Subhana Rabbiyal Azeem",
+     "(3 baar)"
+    ]
+   ],
+   "text": "ایک: رکوع۔ Allahu Akbar کہہ کر جھک جاؤ، دونوں ہاتھ گھٹنوں پر، اور کمر سیدھی۔",
+   "cap": "Haath ghutnon par, kamar seedhi",
+   "say": "ایک: رُکُوع۔ Allahu Akbar کہہ کر جھک جاؤ، دونوں ہاتھ گھٹنوں پر، اور کمر سیدھی۔",
+   "ax": 400
+  },
+  {
+   "act": "namaz",
+   "label": "2. QAUMA",
+   "poses": [
+    [
+     0,
+     "ruku"
+    ],
+    [
+     0.2,
+     "stand"
+    ]
+   ],
+   "cards": [
+    [
+     0.45,
+     "Sami Allahu liman hamidah"
+    ],
+    [
+     0.7,
+     "Rabbana lakal hamd"
+    ]
+   ],
+   "text": "دو: قومہ۔ رکوع سے اٹھ کر بالکل سیدھے کھڑے ہو جاؤ، اور ذرا سکون سے ٹھہرو۔",
+   "cap": "Seedhe khade ho jao",
+   "say": "دو: قَوْمَہ۔ رُکُوع سے اُٹھ کر بالکل سیدھے کھڑے ہو جاؤ، اور ذرا سکون سے ٹھہرو۔",
+   "ax": 400
+  },
+  {
+   "act": "namaz",
+   "label": "3. SAJDA",
+   "poses": [
+    [
+     0,
+     "stand"
+    ],
+    [
+     0.2,
+     "sajda"
+    ]
+   ],
+   "dots": true,
+   "cards": [
+    [
+     0.3,
+     "Subhana Rabbiyal A'la",
+     "(3 baar)"
+    ]
+   ],
+   "text": "تین: سجدہ۔ Allahu Akbar کہہ کر سجدہ کرو۔ ماتھا اور ناک، دونوں ہاتھ، دونوں گھٹنے، اور پاؤں کی انگلیاں زمین پر۔",
+   "cap": "Maatha, naak, haath, ghutne, ungliyan",
+   "ax": 300
+  },
+  {
+   "act": "namaz",
+   "label": "4. JALSA",
+   "poses": [
+    [
+     0,
+     "sajda"
+    ],
+    [
+     0.14,
+     "jalsa"
+    ],
+    [
+     0.68,
+     "sajda"
+    ]
+   ],
+   "cards": [
+    [
+     0.72,
+     "Phir doosra Sajda"
+    ]
+   ],
+   "text": "چار: جلسہ۔ Allahu Akbar کہہ کر آرام سے بیٹھ جاؤ، پھر Allahu Akbar کہہ کر دوسرا سجدہ کرو۔",
+   "cap": "Aaram se baitho, phir doosra sajda",
+   "ax": 300
+  },
+  {
+   "act": "dada_cards",
+   "cards": [
+    [
+     0.42,
+     "Ruku sukoon se"
+    ],
+    [
+     0.58,
+     "Sajda sukoon se"
+    ],
+    [
+     0.78,
+     "Jaldi nahin!"
+    ]
+   ],
+   "text": "شاباش علی! ہمارے نبی کریم، صَلَّی اللّٰہُ عَلَیْہِ وَسَلَّم، نے سکھایا: رکوع، سجدہ اور بیٹھنا، سب سکون سے کرو، جلدی نہیں۔",
+   "cap": "Nabi Kareem (S.A.W) ki seekh"
+  },
+  {
+   "act": "wave_bye",
+   "text": "اگلی بار: قعدہ، تشہد اور سلام۔ ایسے اور cartoons کے لیے Mushtari Cartoons کو subscribe کریں۔",
+   "cap": "Agli baar: Qaada, Tashahhud, Salaam"
+  }
+ ]
+}

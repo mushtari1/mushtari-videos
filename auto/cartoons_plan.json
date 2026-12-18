@@ -43,7 +43,13 @@
    "id": "C004",
    "slug": "namaz-2",
    "topic": "Namaz part 2: ruku, qauma, sajda, jalsa",
-   "status": "todo"
+   "status": "rendered",
+   "style": "2d",
+   "file": "cartoons/C004-namaz-2.mp4",
+   "script": "auto/cartoons2d/C004-namaz-2.json",
+   "story": "cartoons/C004-story.jpg",
+   "duration": 58.8,
+   "note": "Rendered 2026-12-18 (C003 already posted that day, so posting waits for the next daily run). New side-view namaz poses in cartoon2d.py (stand/ruku/sajda/jalsa). Refs Sahih Bukhari 757 (itminan), 812 (seven bones). Tasbeeh shown on screen only, not voiced."
   },
   {
    "id": "C005",
