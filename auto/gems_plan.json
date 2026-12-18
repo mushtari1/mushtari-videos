@@ -1,109 +1,123 @@
 {
-  "note": "Mushtari Gems daily 'Aaj ka Pathar' reel, Instagram @mushtarigems (17841415252777362) only. See GEMS_AUTOMATION.md. status: todo -> rendered -> posted.",
-  "episodes": [
-    {
-      "id": "G001",
-      "slug": "aqeeq",
-      "stone": "Aqeeq (Agate / Carnelian)",
-      "status": "posted",
-      "file": "gems/G001-aqeeq.mp4",
-      "script": "auto/gems/G001-aqeeq.json",
-      "story_image": "gems/G001-story.jpg",
-      "duration": 84.7,
-      "date": "2026-12-17",
-      "ig_media_id": "18093178289322401",
-      "ig_first_comment_id": "17968765665249447",
-      "ig_story_id": "17917714824593331"
-    },
-    {
-      "id": "G002",
-      "slug": "yaqoot",
-      "stone": "Yaqoot (Ruby)",
-      "note": "Quran 55:58 mentions yaqoot",
-      "status": "posted",
-      "file": "gems/G002-yaqoot.mp4",
-      "script": "auto/gems/G002-yaqoot.json",
-      "story_image": "gems/G002-story.jpg",
-      "duration": 82.0,
-      "sources": [
-        "Quran 55:58 (Ar-Rahman): كَأَنَّهُنَّ الْيَاقُوتُ وَالْمَرْجَانُ - 'goya woh yaqoot aur marjan hain' (Fateh Muhammad Jalandhari Urdu; Mustafa Khattab: 'as elegant as rubies and coral'); context 55:56 = the companions (hoor) of Jannah (fawazahmed0/quran-api)",
-        "Tafsir Ibn Kathir on 55:58: Mujahid, al-Hasan, Ibn Zayd: 'as pure as rubies (safa' al-yaqut) and white as marjan' (spa5k/tafsir_api)",
-        "Sahih al-Bukhari (7589 ahadith) and Sahih Muslim (7563 ahadith), full Arabic + English texts from fawazahmed0/hadith-api searched for ياقوت / يواقيت / ruby / rubies / hyacinth / yaqut: no hadith at all mentioning yaqoot, so no sahih riwayat about wearing it",
-        "Ruby = red corundum (aluminium oxide) coloured by chromium; Mozambique (Montepuez) now the largest supplier; Mogok and Mong Hsu, Myanmar classic sources (GIA: 'Ruby and Sapphire Production and Distribution', 'A decade of ruby from Mozambique' G&G Summer 2019, 'Royal ruby')",
-        "Thailand Chanthaburi-Trat basalt ruby field (GIA G&G Winter 1982, Keller); Sri Lanka (GIA); Jegdalek, Afghanistan marble-hosted ruby (GIA G&G Summer 2000, Bowersox); Snezhnoe, Tajikistan (GIA G&G Summer 2015); Hunza Valley, Pakistan ruby in marble (GIA G&G Fall 1982)",
-        "Lead-glass filled ruby: flattened/rounded gas bubbles and blue-orange flash effect in fractures under the microscope (GIA G&G Spring 2006, McClure et al.; GIA Lab Notes Spring 2021)"
-      ],
-      "date": "2026-12-17",
-      "ig_media_id": "18115425539241714",
-      "ig_story_id": "18111520802459813",
-      "ig_first_comment_id": "18110273792200893"
-    },
-    {
-      "id": "G003",
-      "slug": "moti",
-      "stone": "Moti / Lu'lu' (Pearl)",
-      "note": "Quran 55:22, 52:24, 56:23, 76:19",
-      "status": "todo"
-    },
-    {
-      "id": "G004",
-      "slug": "marjan",
-      "stone": "Marjan / Moonga (Coral)",
-      "note": "Quran 55:22, 55:58",
-      "status": "todo"
-    },
-    {
-      "id": "G005",
-      "slug": "feroza",
-      "stone": "Feroza (Turquoise)",
-      "status": "todo"
-    },
-    {
-      "id": "G006",
-      "slug": "zamurrad",
-      "stone": "Zamurrad (Emerald), incl. Swat emerald",
-      "status": "todo"
-    },
-    {
-      "id": "G007",
-      "slug": "neelam",
-      "stone": "Neelam (Blue Sapphire)",
-      "status": "todo"
-    },
-    {
-      "id": "G008",
-      "slug": "pukhraj",
-      "stone": "Pukhraj (Yellow Sapphire / Topaz)",
-      "status": "todo"
-    },
-    {
-      "id": "G009",
-      "slug": "heera",
-      "stone": "Heera (Diamond)",
-      "status": "todo"
-    },
-    {
-      "id": "G010",
-      "slug": "durr-e-najaf",
-      "stone": "Durr-e-Najaf (Clear Quartz)",
-      "status": "todo"
-    }
-  ],
-  "ideas": [
-    "Lahsunia (Cat's Eye)",
-    "Jaz' (Onyx)",
-    "Yashm (Jade)",
-    "Lajward (Lapis Lazuli)",
-    "Kahruba (Amber)",
-    "Amethyst",
-    "Garnet",
-    "Peridot",
-    "Opal",
-    "Aquamarine",
-    "Citrine",
-    "Spinel",
-    "Tourmaline",
-    "Shah Maqsood",
-    "Hadeed-e-Cheeni (Hematite)"
-  ]
+ "note": "Mushtari Gems daily 'Aaj ka Pathar' reel, Instagram @mushtarigems (17841415252777362) only. See GEMS_AUTOMATION.md. status: todo -> rendered -> posted.",
+ "episodes": [
+  {
+   "id": "G001",
+   "slug": "aqeeq",
+   "stone": "Aqeeq (Agate / Carnelian)",
+   "status": "posted",
+   "file": "gems/G001-aqeeq.mp4",
+   "script": "auto/gems/G001-aqeeq.json",
+   "story_image": "gems/G001-story.jpg",
+   "duration": 84.7,
+   "date": "2026-12-17",
+   "ig_media_id": "18093178289322401",
+   "ig_first_comment_id": "17968765665249447",
+   "ig_story_id": "17917714824593331"
+  },
+  {
+   "id": "G002",
+   "slug": "yaqoot",
+   "stone": "Yaqoot (Ruby)",
+   "note": "Quran 55:58 mentions yaqoot",
+   "status": "posted",
+   "file": "gems/G002-yaqoot.mp4",
+   "script": "auto/gems/G002-yaqoot.json",
+   "story_image": "gems/G002-story.jpg",
+   "duration": 82.0,
+   "sources": [
+    "Quran 55:58 (Ar-Rahman): كَأَنَّهُنَّ الْيَاقُوتُ وَالْمَرْجَانُ - 'goya woh yaqoot aur marjan hain' (Fateh Muhammad Jalandhari Urdu; Mustafa Khattab: 'as elegant as rubies and coral'); context 55:56 = the companions (hoor) of Jannah (fawazahmed0/quran-api)",
+    "Tafsir Ibn Kathir on 55:58: Mujahid, al-Hasan, Ibn Zayd: 'as pure as rubies (safa' al-yaqut) and white as marjan' (spa5k/tafsir_api)",
+    "Sahih al-Bukhari (7589 ahadith) and Sahih Muslim (7563 ahadith), full Arabic + English texts from fawazahmed0/hadith-api searched for ياقوت / يواقيت / ruby / rubies / hyacinth / yaqut: no hadith at all mentioning yaqoot, so no sahih riwayat about wearing it",
+    "Ruby = red corundum (aluminium oxide) coloured by chromium; Mozambique (Montepuez) now the largest supplier; Mogok and Mong Hsu, Myanmar classic sources (GIA: 'Ruby and Sapphire Production and Distribution', 'A decade of ruby from Mozambique' G&G Summer 2019, 'Royal ruby')",
+    "Thailand Chanthaburi-Trat basalt ruby field (GIA G&G Winter 1982, Keller); Sri Lanka (GIA); Jegdalek, Afghanistan marble-hosted ruby (GIA G&G Summer 2000, Bowersox); Snezhnoe, Tajikistan (GIA G&G Summer 2015); Hunza Valley, Pakistan ruby in marble (GIA G&G Fall 1982)",
+    "Lead-glass filled ruby: flattened/rounded gas bubbles and blue-orange flash effect in fractures under the microscope (GIA G&G Spring 2006, McClure et al.; GIA Lab Notes Spring 2021)"
+   ],
+   "date": "2026-12-17",
+   "ig_media_id": "18115425539241714",
+   "ig_story_id": "18111520802459813",
+   "ig_first_comment_id": "18110273792200893"
+  },
+  {
+   "id": "AD001",
+   "slug": "website-pathar-zaicha-ad",
+   "stone": "Website ad (Aapka Pathar + Zaicha)",
+   "note": "ad, not an episode; counts as the Gems post of 2026-12-18 (one post per day)",
+   "status": "posted",
+   "file": "gems/ads/website-pathar-zaicha-ad.mp4",
+   "story_image": "gems/ads/website-ad-story.jpg",
+   "duration": 33.9,
+   "date": "2026-12-18",
+   "ig_media_id": "18106258250546436",
+   "ig_story_id": "18087106628356430",
+   "ig_first_comment_id": "18139784698728489"
+  },
+  {
+   "id": "G003",
+   "slug": "moti",
+   "stone": "Moti / Lu'lu' (Pearl)",
+   "note": "Quran 55:22, 52:24, 56:23, 76:19",
+   "status": "todo"
+  },
+  {
+   "id": "G004",
+   "slug": "marjan",
+   "stone": "Marjan / Moonga (Coral)",
+   "note": "Quran 55:22, 55:58",
+   "status": "todo"
+  },
+  {
+   "id": "G005",
+   "slug": "feroza",
+   "stone": "Feroza (Turquoise)",
+   "status": "todo"
+  },
+  {
+   "id": "G006",
+   "slug": "zamurrad",
+   "stone": "Zamurrad (Emerald), incl. Swat emerald",
+   "status": "todo"
+  },
+  {
+   "id": "G007",
+   "slug": "neelam",
+   "stone": "Neelam (Blue Sapphire)",
+   "status": "todo"
+  },
+  {
+   "id": "G008",
+   "slug": "pukhraj",
+   "stone": "Pukhraj (Yellow Sapphire / Topaz)",
+   "status": "todo"
+  },
+  {
+   "id": "G009",
+   "slug": "heera",
+   "stone": "Heera (Diamond)",
+   "status": "todo"
+  },
+  {
+   "id": "G010",
+   "slug": "durr-e-najaf",
+   "stone": "Durr-e-Najaf (Clear Quartz)",
+   "status": "todo"
+  }
+ ],
+ "ideas": [
+  "Lahsunia (Cat's Eye)",
+  "Jaz' (Onyx)",
+  "Yashm (Jade)",
+  "Lajward (Lapis Lazuli)",
+  "Kahruba (Amber)",
+  "Amethyst",
+  "Garnet",
+  "Peridot",
+  "Opal",
+  "Aquamarine",
+  "Citrine",
+  "Spinel",
+  "Tourmaline",
+  "Shah Maqsood",
+  "Hadeed-e-Cheeni (Hematite)"
+ ]
 }

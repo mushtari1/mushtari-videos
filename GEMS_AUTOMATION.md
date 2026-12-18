@@ -1,5 +1,7 @@
 # Mushtari Gems — daily "Aaj ka Pathar" reel (Instagram @mushtarigems)
 
+ADS (2026-12-18): entries with id AD### in gems_plan.json are ads (not stone episodes). Skip them when choosing the next episode, but they DO count for the one-post-per-day guard. AD001 website ad posted 12:10 PM 2026-12-18, so G003 Moti moves to 2026-12-19.
+
 SPOKEN WEBSITE (user 2026-12-18): bolte waqt domain hamesha English letters mein likho: "Mushtari Gem Jeweller dot com" (Urdu "جیم" TTS mein 'jeem' banta hai = GALAT). "زائچہ" ko "زائچہ بنوانا" jaisi line mein rakho (akela "پورا زائچہ چاہیے" 'jaiza' suna gaya). Render ke baad ElevenLabs speech-to-text (scribe_v1) se line check karo.
 
 **🔒 VOICE LOCK (user 2026-12-17, final, chosen after hearing samples — "baar baar nahi bolunga"): EVERY video on EVERY channel uses ONLY the Perfume P002 voice = **Laksh** (ElevenLabs `X0Kc6dUd5Kws5uwEyOnL`), with the P002 pronunciation (English words in English letters: Loss, Profit, WhatsApp, Laptop …). No Amjid, Kamran, Saira, character or dialogue voices anywhere (dialogue lines are narrated by Laksh too). `cinema_engine.voice()` enforces this for all engines (LOCKED_VOICE). Older lines in this guide that name another voice are VOID.**
