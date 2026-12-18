@@ -55,14 +55,22 @@ def front():
 h1{{font-family:Cinzel,serif;font-weight:800;font-size:22px;letter-spacing:3.4px;line-height:1}}
 .sf{{font-family:Cinzel,serif;font-weight:700;font-size:7.6px;letter-spacing:4px;color:#e8be5c;margin-top:5px}}
 .hr{{width:.9in;height:1px;background:linear-gradient(90deg,#c9a04a,rgba(201,160,74,0));margin:.2in 0 .12in}}
-.p{{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:18.5px;line-height:1;color:#f6eed8}}
+.nr{{display:flex;align-items:center;gap:.1in}}
+.jup{{position:relative;width:.42in;height:.42in;flex:0 0 auto;display:flex;align-items:center;justify-content:center}}
+.jup .sp{{width:.28in;height:.28in;border-radius:50%;position:relative;overflow:hidden;
+ background:repeating-linear-gradient(-14deg,#7a3a10 0,#d98a2b 2.2px,#fbe7b8 3.8px,#c26a1f 5.6px,#f0b04a 7.4px,#8f4a14 8.6px);
+ box-shadow:inset -5px -4px 8px rgba(0,0,0,.85),inset 2px 2px 4px rgba(255,240,200,.35),0 0 10px rgba(245,170,60,.55)}}
+.jup .sp::after{{content:"";position:absolute;width:6px;height:3.6px;border-radius:50%;background:#a3321a;left:52%;top:60%;opacity:.9;box-shadow:0 0 0 .6px rgba(255,220,180,.4)}}
+.jup .ob{{position:absolute;width:.42in;height:.15in;border-radius:50%;border:.8px solid #e8be5c;transform:rotate(-18deg);opacity:.85}}
+.jup .ob::after{{content:"";position:absolute;right:-2px;top:50%;width:3.4px;height:3.4px;margin-top:-1.7px;border-radius:50%;background:#fff1bf;box-shadow:0 0 4px #f0c867}}
+.jup .ob.bk{{z-index:0;clip-path:inset(0 0 50% 0)}} .jup .sp{{z-index:1}} .jup .ob.fr{{z-index:2;clip-path:inset(50% 0 0 0)}} .jup .ob.bk::after{{display:none}}.p{{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:18.5px;line-height:1;color:#f6eed8}}
 .r{{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:7px;letter-spacing:3px;text-transform:uppercase;color:#e8be5c;font-weight:500}}
 .r::before{{content:"";width:.16in;height:1px;background:#c9a04a}}
 .sec{{position:absolute;left:.26in;bottom:.2in;font-size:5.4px;letter-spacing:1.6px;color:#a89670;text-transform:uppercase}}
 </style></head><body><div class="c">{CORNERS}
 <div class="pan">{sunburst("#5a3f10", .45)}<div class="dm" style="top:.22in"></div><div class="mono"><span class="gold">M</span></div><div class="dm" style="bottom:.22in"></div></div>
 <div class="l"><h1 class="gold">{c["company"]}</h1><div class="sf">{c["suffix"]}</div><div class="hr"></div>
-<div class="p">{c["person"]}</div><div class="r">{c["title"]}</div></div>
+<div class="nr"><div><div class="p">{c["person"]}</div><div class="r">{c["title"]}</div></div><div class="jup" title="Mushtari (Jupiter)"><div class="ob bk"></div><div class="sp"></div><div class="ob fr"></div></div></div></div>
 <div class="sec">Gemstones · Jewellery · Perfume · Lights</div></div></body></html>'''
 
 def back():
