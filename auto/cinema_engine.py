@@ -271,11 +271,20 @@ SAY.update({"لیپ ٹاپ": "laptop", "ٹینشن": "tension", "اسپرے": "s
             "ٹیک پرافٹ": "take profit", "اسٹاپ لاس": "stop loss", "مارکیٹ": "market", "گولڈ": "gold", "بٹ کوائن": "Bitcoin",
             "موبائل": "mobile", "جیم جیولر": "Gem Jeweller", "ڈاٹ کام": "dot com", "آفس": "office", "ٹارگٹ": "target", "پرافٹ": "profit"})
 
+# Namaz words (user 2026-12-18, after hearing samples B and C: "Sample C sahi hai"): Latin letters split into parts,
+# because the voice said "Qaada" as "Qauda" and "Tashahhud" as "Tashahad" from Urdu script. Used on every channel.
+SAY.update({"رکوع": "Ru-koo", "رُکوع": "Ru-koo", "رُکُوع": "Ru-koo", "قومہ": "Qau-mah", "قَوْمَہ": "Qau-mah",
+            "سجدہ": "Saj-dah", "سجدے": "Saj-day", "جلسہ": "Jal-sah", "قعدہ": "Qa-dah", "قاعدہ": "Qa-dah",
+            "تشہد": "Ta-shah-hud", "تشہّد": "Ta-shah-hud"})
+
+# Urdu letters and diacritics only: punctuation (۔ ، ؟) after a word must still count as a word end.
+_UL = r"[\u0621-\u063A\u0641-\u065F\u0670-\u06D3\u06D5\u06EE-\u06FF]"
+
 def spoken(s):
     """Text the voice reads. Whole-word replacement only (e.g. لاس must not change کلاس)."""
     t = s.get("say") or s["text"]
     for a, b in sorted(SAY.items(), key=lambda kv: -len(kv[0])):
-        t = re.sub(rf"(?<![\u0600-\u06FF]){re.escape(a)}(?![\u0600-\u06FF])", b, t)
+        t = re.sub(rf"(?<!{_UL}){re.escape(a)}(?!{_UL})", b, t)
     return t
 
 LOCKED_VOICE = "X0Kc6dUd5Kws5uwEyOnL"  # Laksh: the ONLY voice on all channels (user 2026-12-17)

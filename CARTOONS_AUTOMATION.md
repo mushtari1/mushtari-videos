@@ -60,3 +60,7 @@ Tareeqa | Islamic Cartoon Urdu | Mushtari Cartoons", description = 2 lines + the
 the playlist line. Same day as the episode is fine (compilation is a different format). Record it in
 auto/cartoons_plan.json under "compilations" (slug, ids, file, yt_video_id, date). Only real finished episodes, never
 re-upload a single episode as a compilation.
+
+- 🔒 NAMAZ TALAFFUZ (user 2026-12-18, "Sample C sahi hai"): Ruku, Qauma, Sajda, Jalsa, Qaada, Tashahhud are spoken from
+  English letters split into parts (Ru-koo, Qau-mah, Saj-dah, Jal-sah, Qa-dah, Ta-shah-hud). This is automatic in
+  cinema_engine.SAY; write the normal Urdu words on screen (رکوع، سجدہ ...). Do not add a "say" with Urdu aerab for them.
