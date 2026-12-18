@@ -1,0 +1,22 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.mushtaritrader.app'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.mushtaritrader.app'
+        minSdk 21
+        targetSdk 36
+        versionCode 1          // raise by 1 for every Play Store update
+        versionName '1.0'
+    }
+    signingConfigs {
+        upload {
+            // The upload key is NOT in git. Build with: UPLOAD_KEYSTORE=/path/upload.jks KSP=<password> gradle bundleRelease
+            storeFile System.getenv('UPLOAD_KEYSTORE') ? file(System.getenv('UPLOAD_KEYSTORE')) : null
+            storePassword System.getenv('KSP'); keyAlias 'upload'; keyPassword System.getenv('KSP')
+        }
+    }
+    buildTypes { release { minifyEnabled false; signingConfig signingConfigs.upload } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+}
+dependencies { implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.5.0' }
