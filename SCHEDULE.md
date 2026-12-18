@@ -29,9 +29,10 @@ All times are Pakistan time (Asia/Karachi).
 | 7:21 AM | render Kamyabi ki Kahani (no posting) | — | trig_01MviQK7Tjj1HWohubFLYdE3 |
 | 8:37 AM | Kamyabi ki Kahani (success story) | afrozmerchant IG + YT 172109 | trig_01TV9sA8ekL19bUrK1X7Raaz |
 | 9:47 AM | Jumma / Islamic-day check (see §3) | Friday: ALL channels | trig_01HdjZqvjCSEzk3Y685NoFh1 |
-| 2:17 PM | Mushtari Cartoons 2D cartoon (Ali + Dada Abbu) | Cartoons YT + FB + IG | trig_013ry3vxKYF45S5uAhrEHFuH |
+| 10:13 AM | Mushtari Cartoons 2D cartoon, MORNING (Ali + Dada Abbu) | Cartoons YT + FB + IG | trig_013ry3vxKYF45S5uAhrEHFuH |
 | 3:31 PM | render Neki Qasas (no posting) | — | trig_01NZgudqVy6uwGAkabHrrRvK |
 | 4:47 PM | render Wafa (no posting) | — | trig_01U5JMCXU3qEiiffUX7Niabi |
+| 6:13 PM | Mushtari Cartoons 2D cartoon, EVENING (+ renders next morning's) | Cartoons YT + FB + IG | trig_013L4kbHxtMprZgWeQTNRqQR |
 | 6:41 PM | render Trader (no posting) | — | trig_01TAhWcMawVkHb9tmUr9pDvf |
 | 8:07 PM | render Viral Reel (no posting) | — | trig_01DKd7yW6yuMA392NxXq3P9f |
 | 8:40 PM | Neki: Qasas ul Anbiya part | Neki IG + YT + FB | trig_01RtN4xfCjaXALMy5pCPwmY7 |
@@ -51,12 +52,14 @@ All times are Pakistan time (Asia/Karachi).
 
 | Platform | Posts per day | Which |
 |---|---|---|
-| Instagram | 10 | Neki 2, afrozmerchant 2, Cartoons 1, Perfume 1, Fancy Lights 1, Trader 1, Gems 1, Wafa 1 |
-| YouTube | 7 | Neki 2, Afroz Merchant 2, Cartoons 1, Trader 1, Wafa 1 |
-| Facebook | 5 | Neki 2, Cartoons 1, Trader 1, Wafa 1 |
-| **Total** | **22 posts/day** | from 10 different videos |
+| Instagram | 11 | Neki 2, afrozmerchant 2, Cartoons 2, Perfume 1, Fancy Lights 1, Trader 1, Gems 1, Wafa 1 |
+| YouTube | 8 | Neki 2, Afroz Merchant 2, Cartoons 2, Trader 1, Wafa 1 |
+| Facebook | 6 | Neki 2, Cartoons 2, Trader 1, Wafa 1 |
+| **Total** | **25 posts/day** | from 11 different videos |
 
-Friday: 22 + 15 (Jumma) = 37 posts.
+Friday: 25 + 15 (Jumma) = 40 posts.
+
+**Change 2026-12-18 (user asked):** Mushtari Cartoons now TWO a day, morning 10:13 AM + evening 6:13 PM (was one at 2:17 PM), because views are good on FB, IG and YT.
 
 ## 5. Fixed rules (unchanged)
 - One post per brand per slot; check Windsor get_action_history before every post; never post twice.
