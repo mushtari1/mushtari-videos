@@ -1,0 +1,228 @@
+{
+ "id": "S007",
+ "series": "سیرت النبی ﷺ",
+ "title": "الامین: تجارت اور امانت",
+ "subtitle": "",
+ "part": "پارٹ 7",
+ "source": "ماخذ: سیرت ابن ہشام، الرحیق المختوم، صحیح بخاری 7، 2079",
+ "handle": "@mushtarieneki",
+ "yt_title": "Seerat-un-Nabi (SAW) Part 7 | Al-Ameen: Tijarat Aur Amanat",
+ "sources": [
+  "Quran 106:2 (winter and summer journeys of Quraysh)",
+  "Seerat Ibn Hisham (Ibn Ishaq: Khadija's trade offer, Maysarah, the profit, the title Al-Amin, the trusts at the Hijrah)",
+  "Ar-Raheeq al-Makhtum (age about 25)",
+  "Sahih Bukhari 7 (Abu Sufyan before Heraclius: never accused of lying)",
+  "Sahih Bukhari 2079 (truthful traders are blessed)"
+ ],
+ "voice": "amjid",
+ "voice_speed": 1.05,
+ "music": "epic",
+ "subs": true,
+ "characters": {},
+ "scenes": [
+  {
+   "text": "مکہ کا ایک نوجوان… جسے دشمن بھی سچا مانتے تھے۔ سیرت النبی ﷺ، پارٹ 7۔",
+   "roman": "Makkah ka ek naujawan… jise dushman bhi sacha maante thay. Seerat-un-Nabi (SAW), Part 7.",
+   "hl": [
+    "sacha"
+   ],
+   "img": "Ancient Makkah valley at dawn about 575 CE, simple flat-roofed stone and mud houses between dark rocky mountains. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "morning wind over a valley, birds",
+   "reuse_img": "seerat-ancient-makkah-valley-at-dawn-about-309722.jpg"
+  },
+  {
+   "text": "مکہ تجارت کا شہر تھا۔ قرآن میں قریش کے سردی اور گرمی کے تجارتی سفروں کا ذکر ہے۔",
+   "roman": "Makkah tijarat ka shehar tha. Quran mein Quraish ke sardi aur garmi ke tijarati safron ka zikr hai.",
+   "hl": [
+    "tijarat",
+    "quran"
+   ],
+   "img": "Three camels with luggage and no riders leaving a date-palm oasis along a sandy track into the open desert. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "camel bells and soft footsteps on a desert road",
+   "reuse_img": "seerat-three-camels-with-luggage-and-no-b44857.jpg"
+  },
+  {
+   "text": "سیرت کی روایت ہے: مکہ میں ایک عزت دار اور مالدار تاجر خاتون تھیں، حضرت خدیجہ رضی اللہ عنہا۔",
+   "roman": "Seerat ki riwayat hai: Makkah mein ek izzat-daar aur maaldaar tajir khatoon theen, Hazrat Khadija (RA).",
+   "hl": [
+    "khadija"
+   ],
+   "img": "Bales of fine Yemeni cloth, sacks of spices and incense stacked inside the dim stone storeroom of a rich ancient Makkan house. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "quiet stone room with soft wind",
+   "reuse_img": "seerat-bales-of-fine-yemeni-cloth-sacks-36bc9b.jpg"
+  },
+  {
+   "text": "وہ لوگوں کو اپنا مال دے کر تجارت کرواتیں، اور نفع میں حصہ دیتیں۔",
+   "roman": "Woh logon ko apna maal de kar tijarat karwateen, aur nafa mein hissa deteen.",
+   "hl": [
+    "nafa"
+   ],
+   "img": "An ancient bronze balance scale, perfectly level, on a stone table in warm lamplight beside a small pile of old silver coins and a leather purse, ancient Arabia 6th century. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "coins clinking softly on a stone table"
+  },
+  {
+   "text": "انہوں نے آپ ﷺ کی سچائی، امانت داری اور اچھے اخلاق کے بارے میں سنا۔",
+   "roman": "Unhon ne Aap (SAW) ki sachai, amanat-daari aur achhe akhlaq ke baare mein suna.",
+   "hl": [
+    "sachai",
+    "amanat"
+   ],
+   "img": "A calm night sky over the desert mountains of Makkah, a thin crescent moon and countless stars. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "stars",
+   "sfx": "calm night breeze",
+   "reuse_img": "seerat-a-calm-night-sky-over-the-34518e.jpg"
+  },
+  {
+   "text": "پیغام بھیجا: میرا مال لے کر شام جائیں، میں دوسروں سے زیادہ حصہ دوں گی۔ ساتھ میرا غلام میسرہ ہوگا۔",
+   "roman": "Paigham bheja: mera maal le kar Shaam jaayen, main doosron se zyada hissa doongi. Saath mera ghulam Maisarah hoga.",
+   "hl": [
+    "shaam",
+    "maisarah"
+   ],
+   "img": "Bales of Yemeni cloth and sacks of spices loaded on a kneeling camel outside the open wooden door of an old Makkan stone house at sunrise. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "camel grunting softly and ropes being tied",
+   "reuse_img": "seerat-bales-of-yemeni-cloth-and-sacks-6be96c.jpg"
+  },
+  {
+   "text": "اس وقت آپ ﷺ کی عمر تقریباً پچیس سال تھی۔ آپ ﷺ نے یہ بات قبول کی۔",
+   "roman": "Us waqt Aap (SAW) ki umar taqreeban pachees saal thi. Aap (SAW) ne ye baat qubool ki.",
+   "hl": [
+    "pachees saal"
+   ],
+   "img": "The wooden door of an old Makkan house slightly open at dawn, warm soft light coming out from inside. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "a wooden door creaking open, morning birds",
+   "reuse_img": "seerat-the-wooden-door-of-an-old-355a02.jpg"
+  },
+  {
+   "text": "قافلہ شام کی طرف چلا… صحرا، پہاڑ، اور کئی ہفتوں کا سفر۔",
+   "roman": "Qaafla Shaam ki taraf chala… sehra, pahar, aur kai hafton ka safar.",
+   "hl": [
+    "qaafla"
+   ],
+   "img": "A long caravan of camels loaded with goods and no riders crossing vast golden desert dunes toward far blue mountains in the north, long shadows at late afternoon, epic wide view, ancient Arabia. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "a long camel caravan with bells crossing the desert, wind"
+  },
+  {
+   "text": "شام کے بازار میں آپ ﷺ نے سامان بیچا، اور جو خریدنا تھا، خریدا۔",
+   "roman": "Shaam ke bazaar mein Aap (SAW) ne saamaan becha, aur jo khareedna tha, khareeda.",
+   "hl": [
+    "bazaar"
+   ],
+   "img": "An empty ancient Roman-era stone marketplace in Bosra, Syria in the 6th century, black basalt colonnades and arches, market stalls with silk, olive oil jars, copper pots and spices, early morning light, no people. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "an ancient market at early morning, distant murmur, birds"
+  },
+  {
+   "text": "واپسی پر حضرت خدیجہ رضی اللہ عنہا نے وہ مال بیچا، تو نفع تقریباً دوگنا ہوا۔",
+   "roman": "Wapsi par Hazrat Khadija (RA) ne woh maal becha, to nafa taqreeban dugna hua.",
+   "hl": [
+    "dugna"
+   ],
+   "img": "Two leather purses spilling old silver and gold coins on a carpet in a warm lamplit stone room, beside bales of Syrian silk, ancient 6th century Arabia, rich golden mood. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "gold coins pouring and clinking"
+  },
+  {
+   "text": "میسرہ نے سفر میں آپ ﷺ کا جو اخلاق دیکھا تھا، وہ سب بتایا۔",
+   "roman": "Maisarah ne safar mein Aap (SAW) ka jo akhlaq dekha tha, woh sab bataya.",
+   "hl": [
+    "akhlaq"
+   ],
+   "img": "Close-up of a single brass oil lamp burning brightly on a stone table at night in an ancient Arabian room. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "fire calming down into a gentle crackle",
+   "reuse_img": "seerat-close-up-of-a-single-brass-oil-f09e0a.jpg",
+   "sticker": "follow"
+  },
+  {
+   "text": "قریش آپ ﷺ کو الامین کہتے تھے، یعنی امانت دار۔",
+   "roman": "Quraish Aap (SAW) ko Al-Ameen kehte thay, yaani amanat-daar.",
+   "hl": [
+    "al-ameen"
+   ],
+   "img": "Ancient Makkah at sunrise seen from a mountainside, golden light spreading over the valley and the small houses. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "morning wind over a valley, birds",
+   "reuse_img": "seerat-ancient-makkah-at-sunrise-seen-from-9562b1.jpg"
+  },
+  {
+   "text": "سیرت میں ہے: ہجرت کی رات بھی، مکہ والوں کی امانتیں آپ ﷺ کے پاس رکھی تھیں۔",
+   "roman": "Seerat mein hai: hijrat ki raat bhi, Makkah walon ki amanatein Aap (SAW) ke paas rakhi theen.",
+   "hl": [
+    "amanatein"
+   ],
+   "img": "Several small wooden chests and cloth bundles tied with cord, neatly kept on a shelf in a dim old Makkan stone room at night, a single oil lamp glowing, safe and trusted mood. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "embers",
+   "sfx": "quiet night, a lamp flickering"
+  },
+  {
+   "text": "صحیح بخاری میں ہے: ابو سفیان نے، جب ابھی مسلمان نہ تھے، روم کے بادشاہ ہرقل کے دربار میں مانا کہ آپ ﷺ نے کبھی جھوٹ نہیں بولا۔",
+   "roman": "Sahih Bukhari mein hai: Abu Sufyan ne, jab abhi Musalman na thay, Rome ke badshah Heraclius ke darbar mein maana ke Aap (SAW) ne kabhi jhoot nahi bola.",
+   "hl": [
+    "jhoot nahi"
+   ],
+   "img": "An empty grand royal palace hall of the 7th century with plain cream marble walls and simple stone columns, a plain golden throne on marble steps, a long red carpet, hanging bronze oil lamps, beams of light from high windows, solemn mood. Plain walls only: no mosaics, no paintings, no icons, no statues, no crosses, no religious symbols. Absolutely no people and no figures of any kind, no faces, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "a large quiet stone hall with echo",
+   "reuse": false
+  },
+  {
+   "text": "اور آپ ﷺ نے فرمایا: بیچنے اور خریدنے والے سچ بولیں اور عیب صاف بتائیں تو سودے میں برکت ہوتی ہے، جھوٹ بولیں یا چھپائیں تو برکت ختم۔",
+   "roman": "Aur Aap (SAW) ne farmaya: bechne aur khareedne wale sach bolein aur aib saaf batayein to saude mein barkat hoti hai, jhoot bolein ya chhupayein to barkat khatam.",
+   "hl": [
+    "barkat"
+   ],
+   "img": "Sunrise over a desert valley where small green plants grow around an old stone well. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft breeze through leaves",
+   "reuse_img": "seerat-sunrise-over-a-desert-valley-where-72007f.jpg"
+  },
+  {
+   "text": "سبق یہ ہے: تجارت میں سچ اور امانت ہی اصل نفع ہے۔",
+   "roman": "Sabaq ye hai: tijarat mein sach aur amanat hi asal nafa hai.",
+   "hl": [
+    "sabaq",
+    "asal nafa"
+   ],
+   "img": "Clear water gently rippling in an ancient stone well in the desert, reflecting a bright clear sky. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "morning breeze",
+   "reuse_img": "seerat-clear-water-gently-rippling-in-an-49a47b.jpg",
+   "sticker": "like"
+  }
+ ],
+ "outro": {
+  "text": "آگے کیا ہوا؟ کل فجر میں، پارٹ 8۔ مشتری نیکی کو فالو کریں۔",
+  "roman": "Aage kya hua? Kal Fajr mein, Part 8. Mushtari Neki ko follow karein.",
+  "hl": [
+   "fajr"
+  ],
+  "big1": "سیرت النبی ﷺ",
+  "big2": "مشتری نیکی",
+  "line": "کل فجر میں پارٹ 8",
+  "img_from_scene": 0
+ }
+}
