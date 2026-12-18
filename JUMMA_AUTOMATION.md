@@ -2,6 +2,8 @@
 
 User's request 2026-12-18: "har Jumma Mubarak mein koi achhi si hadith, cinematic video (jaise pichli cinematic banayi thi), sab channels pe, aur logon ke saath share." This REPLACES the old Friday image posts and the old engine.py personal video. One video, posted to every account below. (Islamic-day videos on other days: see the scheduled task; unchanged.)
 
+🗣️ DUROOD (user 2026-12-18): always say "نبی کریم، صَلَّی اللّٰہُ عَلَیْہِ وَسَلَّم" in full and clearly (in `say`, with aerab), never just ﷺ; set "voice_speed": 1.0 (engine default 1.15 is too fast for hadith); STT-check that line (ElevenLabs scribe_v1) before posting.
+
 🔒 Voice: Laksh only (X0Kc6dUd5Kws5uwEyOnL, locked in cinema_engine). English words in English letters (WhatsApp, share, follow). Arabic text is NEVER read by the voice: only the reference + Urdu meaning.
 
 ## 1. Pick the hadith
