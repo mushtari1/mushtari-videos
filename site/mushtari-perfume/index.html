@@ -3,6 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mushtari Perfume">
+<meta name="mobile-web-app-capable" content="yes">
 <title>Mushtari Perfume | Har Trader Ka, Har Mood</title>
 <meta name="description" content="Mushtari Perfume: luxury Eau de Parfum collection for traders. TP HIT, MOOD SWING, STOP LOSS HUNT, GOLD, SILVER, BITCOIN, ETHEREUM, CPI aur PPI.">
 <meta property="og:title" content="Mushtari Perfume | Har Trader Ka, Har Mood">
@@ -62,6 +67,40 @@ footer{padding:50px 0;text-align:center;color:#7d725e;font-size:.9rem}
 footer .links a{margin:0 10px;color:var(--gold)}
 @media (max-width:760px){nav{display:none}.promo{grid-template-columns:1fr}.promo h2{text-align:center}.promo .txt{text-align:center}
   .btn.ghost{margin:12px 0 0}}
+
+/* Rotating Mushtari (Jupiter) on both sides of the logo (user 2026-12-18, like the Trader site) */
+.jup-row{display:flex;align-items:center;justify-content:center;gap:22px}
+.jup-row img.logo{width:min(300px,46vw)}
+.jup-wing{display:flex;flex-direction:column;align-items:center;flex:0 0 auto}
+.jup-stage{position:relative;width:136px;height:136px;display:flex;align-items:center;justify-content:center}
+.jup-sphere{width:80px;height:80px;border-radius:50%;position:relative;z-index:2;
+  background:repeating-linear-gradient(-18deg,#78350f 0px,#d97706 8px,#fef3c7 14px,#b45309 21px,#f59e0b 28px);
+  box-shadow:inset -10px -8px 18px rgba(0,0,0,.88),0 0 30px rgba(245,158,11,.75);
+  animation:jupFloat 4s ease-in-out infinite alternate,jupBands 8s linear infinite}
+.jup-sphere::after{content:'';position:absolute;width:18px;height:11px;border-radius:50%;background:#9a2d12;left:46%;top:58%;opacity:.85}
+.jup-orbit{position:absolute;width:128px;height:128px;border-radius:50%;border:2px dashed rgba(251,191,36,.75);animation:jupCW 10s linear infinite;z-index:1}
+.jup-orbit::after{content:'';position:absolute;top:-5px;left:50%;width:11px;height:11px;border-radius:50%;background:#fde047;box-shadow:0 0 14px #f59e0b}
+.jup-wing.right .jup-orbit{border-color:#e8be5ccc;animation:jupCCW 9s linear infinite}
+.jup-wing.right .jup-orbit::after{top:auto;bottom:-5px;background:#e8be5c;box-shadow:0 0 14px #e8be5c}
+.jup-wing.right .jup-sphere{animation:jupFloat 4.5s ease-in-out infinite alternate-reverse,jupBands 8s linear infinite reverse}
+.jup-halo{position:absolute;width:136px;height:40px;border-radius:50%;border:3px solid rgba(245,158,11,.85);transform:rotate(-22deg);z-index:3;pointer-events:none;box-shadow:0 0 16px rgba(245,158,11,.55)}
+.jup-wing.right .jup-halo{transform:rotate(22deg)}
+.jsym{font-style:normal;font-family:"Segoe UI Symbol","Noto Sans Symbols","DejaVu Sans",sans-serif}
+.jup-label{font-family:Cinzel,serif;font-weight:700;font-size:.8rem;color:var(--gold);letter-spacing:1.5px;margin-top:4px}
+@keyframes jupFloat{0%{transform:translateY(-3px) rotate(0deg)}100%{transform:translateY(4px) rotate(8deg)}}
+@keyframes jupBands{0%{background-position:0 0}100%{background-position:64px 0}}
+@keyframes jupCW{100%{transform:rotate(360deg)}}
+@keyframes jupCCW{100%{transform:rotate(-360deg)}}
+.hero{overflow-x:clip}
+@media(max-width:760px){.jup-row{gap:0}.jup-stage{transform:scale(.55);margin:-30px}.jup-row img.logo{width:52vw}.jup-label{font-size:.58rem;letter-spacing:.5px;margin-top:0}}
+/* App install button + popup */
+.btn.app{background:linear-gradient(90deg,#063321,#0b1a14);color:#bbf7d0;border:2px solid rgba(24,160,74,.9);cursor:pointer;margin-left:10px;animation:appGlow 1.8s ease-in-out infinite;font:inherit;font-weight:600}
+@keyframes appGlow{0%,100%{box-shadow:0 0 10px rgba(24,160,74,.45)}50%{box-shadow:0 0 28px rgba(24,160,74,.95)}}
+@media(max-width:760px){.btn.app{margin:12px 0 0}}
+#app-install-help{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:1000;align-items:center;justify-content:center;padding:16px}
+#app-install-help .box{background:var(--bg);border:2px solid var(--gold);border-radius:16px;padding:18px;max-width:340px;width:100%;text-align:center;box-shadow:0 0 30px rgba(232,190,92,.35)}
+#app-install-help img{width:72px;height:72px;border-radius:16px;margin:0 auto 8px;display:block}
+#app-install-steps{font-size:.9rem;line-height:1.7;text-align:left}
 </style>
 </head>
 <body>
@@ -71,10 +110,10 @@ footer .links a{margin:0 10px;color:var(--gold)}
 </div></header>
 
 <section class="hero"><div class="wrap">
-  <img class="logo" src="img/logo.webp" alt="Mushtari Perfume logo">
+  <div class="jup-row"><div class="jup-wing left" aria-hidden="true"><div class="jup-stage"><div class="jup-orbit"></div><div class="jup-sphere"></div><div class="jup-halo"></div></div><span class="jup-label"><i class="jsym">♃</i> MUSHTARI</span></div><img class="logo" src="img/logo.webp" alt="Mushtari Perfume logo"><div class="jup-wing right" aria-hidden="true"><div class="jup-stage"><div class="jup-orbit"></div><div class="jup-sphere"></div><div class="jup-halo"></div></div><span class="jup-label">JUPITER <i class="jsym">♃</i></span></div></div>
   <h1>MUSHTARI PERFUME</h1>
   <p>Har trader ka, har mood. TP lage to jashn ki khushboo, loss ho to mood swing.</p>
-  <a class="btn" href="#collection">Collection dekhein</a><a class="btn ghost" href="#guide">Aaj ka mood?</a>
+  <a class="btn" href="#collection">Collection dekhein</a><a class="btn ghost" href="#guide">Aaj ka mood?</a><button type="button" class="btn app app-install-btn" onclick="installMushtariApp()">📲 App Install Karein</button>
 </div></section>
 
 <section id="collection"><div class="wrap">
@@ -214,5 +253,34 @@ footer .links a{margin:0 10px;color:var(--gold)}
   <p>© <span id="y"></span> Mushtari Perfume. All rights reserved.</p>
 </div></footer>
 <script>document.getElementById("y").textContent=new Date().getFullYear()</script>
+<div id="app-install-help" onclick="if(event.target===this)this.style.display='none'">
+  <div class="box">
+    <img src="/icon-192.png" alt="">
+    <div style="font-family:Cinzel,serif;font-weight:700;color:var(--gold);font-size:1.05rem;margin-bottom:8px">📲 Mushtari Perfume App</div>
+    <div id="app-install-steps"></div>
+    <button type="button" class="btn" style="margin-top:12px;border:0;cursor:pointer" onclick="document.getElementById('app-install-help').style.display='none'">Theek Hai</button>
+  </div>
+</div>
+<script>
+(function(){
+  var deferred=null;
+  var standalone=window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone===true;
+  function hide(){document.querySelectorAll('.app-install-btn').forEach(function(b){b.style.display='none';});}
+  function ev(n,p){try{if(window.gtag)gtag('event',n,p||{});}catch(e){}}
+  if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}
+  if(standalone){hide();ev('app_open',{source:'installed_app'});}
+  window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferred=e;});
+  window.addEventListener('appinstalled',function(){hide();deferred=null;ev('app_installed');});
+  window.installMushtariApp=function(){
+    ev('app_install_click');
+    if(deferred){deferred.prompt();deferred.userChoice.finally(function(){deferred=null;});return;}
+    var ios=/iPhone|iPad|iPod/i.test(navigator.userAgent),steps;
+    if(ios) steps='<b>iPhone / iPad (Safari):</b><br>1️⃣ Neeche <b>Share ⬆️</b> button dabayein<br>2️⃣ <b>"Add to Home Screen"</b> chunein<br>3️⃣ Upar <b>"Add"</b> dabayein ✅';
+    else steps='<b>Android (Chrome):</b><br>1️⃣ Upar kone mein <b>⋮</b> (3 dots) dabayein<br>2️⃣ <b>"Install app"</b> ya <b>"Add to Home screen"</b> chunein<br>3️⃣ <b>"Install"</b> dabayein ✅<br><br><span style="color:#94a3b8;font-size:.8rem">Instagram/Facebook ke andar khuli ho to pehle ⋮ se "Open in Chrome" karein.</span>';
+    document.getElementById('app-install-steps').innerHTML=steps;
+    document.getElementById('app-install-help').style.display='flex';
+  };
+})();
+</script>
 </body>
 </html>
