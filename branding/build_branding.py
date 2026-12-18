@@ -12,18 +12,18 @@ BRANDS = {
  "perfume": dict(
     name="MUSHTARI PERFUME", tag="Har trader ka, har mood", sub="Luxury Eau de Parfum",
     person="Muhammad Afroz", role="Founder",
-    phone="0325-1556666", web="mushtariperfume.com", ig="@mushtariperfume", fb=None, email=None,
+    phone="0325-1556666", web="mushtariperfume.com", ig="@mushtariperfume", fb=None, email="mushtariperfume@gmail.com",
     qr="qr-perfume.png", theme="black"),
  "gems": dict(
     name="MUSHTARI GEM &amp; JEWELLERS", tag="اصلی پتھر، بھروسے کے ساتھ", sub="Natural Gemstones · Diamonds · Fine Jewelry",
     person="Muhammad Afroz", role="Owner &amp; Gemologist",
-    phone="0325-1556666", web="mushtarigemjewller.com", ig="@mushtarigems", fb="@MushtriGemstone", email="musttrigemstone@gmail.com",
+    phone="0325-1556666", web="mushtarigemjewller.com", ig="@mushtarigems", fb="@MushtriGemstone", email="mushtrigemstone@gmail.com",
     qr="qr-gems.png", theme="green"),
  "lights": dict(
     name="MUSHTARI FANCY LIGHTS", tag="Roshni jo dil jeet le", sub="Chandeliers · LED · Wall &amp; Decor Lights",
     person="Muhammad Afroz", role="Owner",
-    phone="0325-1556666", web=None, ig="@mushtarifancylights", fb=None, email=None,
-    qr="qr-wa.png", theme="black"),
+    phone="0325-1556666", web="mushtarifancylight.com", ig="@mushtarifancylights", fb=None, email="mushtarifancylight@gmail.com",
+    qr="qr-lights-web.png", theme="black"),
 }
 
 def b64(path, size=None):

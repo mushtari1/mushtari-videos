@@ -152,7 +152,7 @@ def lights():
   <h2 class="serif" style="font-size:26pt;color:#e8be5c;margin-top:6mm">Order Kaise Karein</h2>
   <p style="color:#c9bfa8;font-size:12pt;margin:3mm 0 8mm">Pasand ki light ka <b style="color:#fff">code</b> (maslan MFL-05) WhatsApp par bhejein.<br>Price, size aur delivery ki tafseel hum batayenge.</p>
   <div style="display:inline-block;text-align:left;background:#16141b;border:.4mm solid rgba(232,190,92,.4);border-radius:5mm;padding:6mm 9mm">
-    {contact_rows("mushtarifancylight.com", None)}</div>
+    {contact_rows("mushtarifancylight.com", "@mushtarifancylights", [("mail", "mushtarifancylight@gmail.com")])}</div>
   <div style="margin-top:10mm"><img src="{q}" style="width:40mm;border:2mm solid #fff;border-radius:2mm"><p style="font-size:10pt;color:#e8be5c;margin-top:2mm;letter-spacing:.1em">SCAN · ASLI VIDEOS DEKHEIN</p></div>
   {foot("Mushtari Fancy Lights", total, total)}</section>''')
     return doc(css, pages)
@@ -200,7 +200,7 @@ def perfume():
   <h2 class="serif" style="font-size:26pt;color:#e8be5c;margin-top:6mm">Order Karein</h2>
   <p style="color:#c9bfa8;font-size:12pt;margin:3mm 0 8mm">Perfume ka naam WhatsApp par bhejein. Price aur delivery ki tafseel hum batayenge.</p>
   <div style="display:inline-block;text-align:left;background:#15110b;border:.4mm solid rgba(232,190,92,.4);border-radius:5mm;padding:6mm 9mm">
-    {contact_rows("mushtariperfume.com", "@mushtariperfume")}</div>
+    {contact_rows("mushtariperfume.com", "@mushtariperfume", [("mail", "mushtariperfume@gmail.com")])}</div>
   <div style="margin-top:10mm"><img src="{A}/qr-perfume.png" style="width:40mm;border:2mm solid #fff;border-radius:2mm"><p style="font-size:10pt;color:#e8be5c;margin-top:2mm;letter-spacing:.1em">SCAN · WEBSITE</p></div>
   {foot("Mushtari Perfume", total, total)}</section>''')
     return doc(css, pages)
@@ -260,7 +260,7 @@ def gems():
   <h2 class="serif" style="font-size:26pt;color:var(--acc);margin-top:28mm">Mashwara &amp; Order</h2>
   <p style="color:var(--mut);font-size:12pt;margin:3mm 0 8mm">Pathar ka naam WhatsApp par bhejein. Photo, video, wazan aur certificate hum bhejenge.</p>
   <div style="display:inline-block;text-align:left;background:#fff;border:.4mm solid var(--line);border-radius:5mm;padding:6mm 9mm">
-    {contact_rows("mushtarigemjewller.com", "@mushtarigems", [("ig", "Facebook: @MushtriGemstone"), ("mail", "musttrigemstone@gmail.com")])}</div>
+    {contact_rows("mushtarigemjewller.com", "@mushtarigems", [("ig", "Facebook: @MushtriGemstone"), ("mail", "mushtrigemstone@gmail.com")])}</div>
   <div style="margin-top:10mm"><img src="{A}/qr-gems.png" style="width:40mm;border:2mm solid #fff;border-radius:2mm;box-shadow:0 0 0 .3mm #ccc"><p style="font-size:10pt;color:var(--acc);margin-top:2mm;letter-spacing:.1em">SCAN · WEBSITE</p></div>
   <p class="serif" style="margin-top:12mm;color:var(--gold);font-size:12pt">Muhammad Afroz · Owner &amp; Gemologist</p>
   {foot("Mushtari Gem &amp; Jewellers", total, total)}</section>''')
