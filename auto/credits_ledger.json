@@ -26,9 +26,11 @@
  },
  "2026-12-18": {
   "calls": {
-   "/v1/sound-generation": 450,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 707
+   "/v1/flows/image": 9792,
+   "/v1/flows/video": 2424,
+   "/v1/sound-generation": 997,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 1313
   },
-  "spent": 1157
+  "spent": 14526
  }
 }

@@ -50,7 +50,11 @@
    "id": "L005",
    "slug": "mark-zuckerberg",
    "person": "Mark Zuckerberg (Facebook, Instagram)",
-   "status": "todo"
+   "status": "rendered",
+   "duration": 72.8,
+   "script": "auto/legends/L005-mark-zuckerberg.json",
+   "file": "legends/L005-mark-zuckerberg.mp4",
+   "rendered": "2026-12-18"
   },
   {
    "id": "L006",

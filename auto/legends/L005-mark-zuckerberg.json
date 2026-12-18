@@ -1,0 +1,261 @@
+{
+ "id": "L005",
+ "slug": "mark-zuckerberg",
+ "person": "Mark Zuckerberg (Facebook, Instagram)",
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "rise",
+ "music_volume": 0.2,
+ "sfx_volume": 0.3,
+ "series": "کامیابی کی کہانیاں",
+ "title": "مارک زکربرگ",
+ "subtitle": "",
+ "part": "پانچویں کہانی",
+ "subs": true,
+ "engine": "cinema_engine",
+ "length": [
+  70,
+  88
+ ],
+ "yt_title": "Mark Zuckerberg Ki Kahani | $1 Billion Ko Inkaar | Success #shorts",
+ "sources": [
+  "https://www.thecrimson.com/article/2003/11/4/hot-or-not-website-briefly-judges/",
+  "https://www.thecrimson.com/article/2014/2/4/facebook-ten-years-feature-1/",
+  "https://money.cnn.com/2016/08/16/technology/mark-zuckerberg-low-point/index.html",
+  "https://www.cnbc.com/2017/06/05/what-mark-zuckerberg-learned-from-his-hardest-time-leading-facebook.html",
+  "https://techcrunch.com/2006/12/12/yahoos-project-fraternity-docs-leaked/",
+  "https://www.npr.org/sections/thetwo-way/2012/10/04/162283078/facebook-hits-major-milestone-1-billion-active-users",
+  "https://news.harvard.edu/gazette/story/2017/05/make-a-difference-zuckerberg-tells-harvard-graduates/",
+  "https://www.cbsnews.com/news/mark-zuckerberg-returns-to-harvard-to-deliver-commencement-speech/",
+  "https://www.ebsco.com/research-starters/biography/mark-zuckerberg",
+  "https://www.digitaltrends.com/social-media/mark-zuckerberg-feature/"
+ ],
+ "characters": {
+  "l005_boy": "a generic fictional American boy about 11 years old in the mid-1990s, straight jet-black hair in a neat short cut, round wire-frame glasses, a plain olive-green sweater, khaki trousers (an invented character, not resembling any real person)",
+  "l005_student": "a generic fictional young American man about 20 years old in the early 2000s, straight jet-black hair neatly parted to the side, thin rectangular black-frame glasses, a plain dark-navy crew-neck sweater over a white collar, dark jeans, no logos (an invented character, not resembling any real person)"
+ },
+ "scenes": [
+  {
+   "text": "ہائے Merchant Family! ایک billion dollar کی offer آئی، اور بائیس سال کے ایک لڑکے نے صاف انکار کر دیا۔",
+   "roman": "Hi Merchant Family! Ek billion dollar ki offer aayi, aur baais saal ke ek ladke ne saaf inkaar kar diya.",
+   "hl": [
+    "billion dollar",
+    "inkaar"
+   ],
+   "img": "A young man seen from behind sitting alone at a plain desk in a small dim 2000s startup office at night, a single closed plain white envelope with no writing lying on the desk in front of him, city lights glowing through a big window, dramatic cinematic mood. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "l005_student"
+   ],
+   "move": "in",
+   "fx": "light",
+   "veo": "Slow dramatic push-in from behind the young man toward the plain white envelope on the desk, he slowly slides it away across the desk, city lights flicker outside the window. His face is not shown.",
+   "sfx": "quiet office at night, a clock ticking"
+  },
+  {
+   "text": "یہ کہانی ہے Mark Zuckerberg کی۔ انیس سو چوراسی میں New York میں پیدا ہوئے۔",
+   "roman": "Yeh kahani hai Mark Zuckerberg ki. 1984 mein New York mein paida hue.",
+   "hl": [
+    "1984",
+    "new york"
+   ],
+   "img": "A quiet 1980s suburban New York street in autumn, a modest two-storey family house with a small side door, orange leaves falling, soft morning light, cinematic wide shot. No people. No logos, no brand names, no readable text anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "quiet suburban morning, birds"
+  },
+  {
+   "text": "والد dentist تھے، اور بچپن میں انہوں نے ہی بیٹے کو programming سکھائی۔",
+   "roman": "Walid dentist the, aur bachpan mein unhon ne hi bete ko programming sikhayi.",
+   "hl": [
+    "dentist",
+    "programming"
+   ],
+   "img": "The boy sitting at an old beige 1990s home computer in a cosy family study at night, a kind adult man seen only from behind pointing at the glowing screen, the screen showing only abstract colourful blocks, warm lamp light, wonder on the boy's face. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "l005_boy"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "old computer keyboard clicks"
+  },
+  {
+   "text": "لڑکپن میں ایک chat program بنایا، تاکہ والد کے clinic میں نئے مریض کی خبر بغیر آواز دیے پہنچ جائے۔",
+   "roman": "Ladakpan mein ek chat program banaya, taake walid ke clinic mein naye mareez ki khabar baghair awaaz diye pohanch jaaye.",
+   "hl": [
+    "chat program",
+    "clinic"
+   ],
+   "img": "A small 1990s dental clinic reception desk with an old beige computer whose screen shows a simple glowing window made of abstract coloured bars, the boy standing proudly beside it, a dentist chair visible through a doorway behind, plain bare cream walls with no posters, signs or pictures on them, warm light. No logos, no brand names, no readable text, letters or words anywhere.",
+   "chars": [
+    "l005_boy"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "soft clinic ambience, a computer beep"
+  },
+  {
+   "text": "پھر Harvard پہنچے۔ وہاں ایک website بنائی، مگر اس پر ایسا ہنگامہ ہوا کہ چند دن میں بند کرنی پڑی۔",
+   "roman": "Phir Harvard pohanche. Wahan ek website banayi, magar us par aisa hungama hua ke chand din mein band karni padi.",
+   "hl": [
+    "website",
+    "band karni padi"
+   ],
+   "img": "The young man in a cramped old brick-walled college dorm room at night, sitting at a laptop with his head in his hands, the laptop screen glowing plain red with no writing, papers scattered on the bed, cold blue moonlight through the window. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "l005_student"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "tense low drone, laptop fan"
+  },
+  {
+   "text": "Harvard کے board کے سامنے پیش ہونا پڑا۔ ایسے وقت میں اکثر لوگ ہمت ہار دیتے ہیں۔",
+   "roman": "Harvard ke board ke saamne pesh hona pada. Aise waqt mein aksar log himmat haar dete hain.",
+   "hl": [
+    "board",
+    "himmat"
+   ],
+   "img": "A long old wood-panelled corridor in a historic brick university building, the young man sitting alone on a wooden bench outside a tall closed wooden door, waiting nervously, cold grey daylight. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "l005_student"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "echoing footsteps in a hallway, a door closing"
+  },
+  {
+   "text": "مگر چار February دو ہزار چار کو، اپنے dorm room سے The Facebook شروع کیا۔",
+   "roman": "Magar 4 February 2004 ko, apne dorm room se The Facebook shuru kiya.",
+   "hl": [
+    "4 february 2004",
+    "dorm room"
+   ],
+   "img": "The young man in his cosy brick-walled college dorm room late at night, typing fast on a laptop with a big smile, two friends seen from behind leaning in to look at the screen, the screen glowing soft blue with abstract shapes only, books and a desk lamp around, warm light. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "l005_student"
+   ],
+   "move": "in",
+   "fx": "light",
+   "veo": "Slow push-in on the young man typing on the laptop, the two friends lean in and cheer quietly, the screen glow brightens on his smiling face. The faces stay the same, no text appears.",
+   "sfx": "laptop typing, friends cheering softly"
+  },
+  {
+   "text": "March تک یہ Yale، Columbia اور Stanford تک پہنچ چکا تھا۔",
+   "roman": "March tak yeh Yale, Columbia aur Stanford tak pohanch chuka tha.",
+   "hl": [
+    "yale",
+    "stanford"
+   ],
+   "reuse_img": "legends-a-glowing-night-map-of-north-39eab4.jpg",
+   "img": "A glowing night map of North America on an old wooden desk covered with hundreds of small golden pins and light points spreading across many cities. No logos, no brand names, no readable text anywhere.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "uplifting swell, soft chime"
+  },
+  {
+   "text": "June دو ہزار چار میں وہ California کے Palo Alto چلے گئے، اور Harvard کی پڑھائی ادھوری چھوڑ دی۔",
+   "roman": "June 2004 mein woh California ke Palo Alto chale gaye, aur Harvard ki parhai adhoori chhod di.",
+   "hl": [
+    "palo alto",
+    "adhoori"
+   ],
+   "reuse_img": "legends-a-mid-1990s-car-driving-on-an-0543d7.jpg",
+   "img": "A car driving on an empty highway across wide American plains at sunset, long road stretching to the horizon. No logos, no brand names, no readable text anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "car on highway, wind"
+  },
+  {
+   "text": "دو ہزار چھ میں Yahoo نے company خریدنے کے لیے ایک billion dollar کی offer دی۔",
+   "roman": "2006 mein Yahoo ne company khareedne ke liye ek billion dollar ki offer di.",
+   "hl": [
+    "2006",
+    "billion dollar"
+   ],
+   "img": "A sleek dark boardroom table at night with a single plain white folder lying in the middle, two empty leather chairs facing each other, city lights through tall windows, tense cinematic mood. No people. No logos, no brand names, no readable text anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "quiet boardroom, a clock ticking"
+  },
+  {
+   "text": "انہوں نے انکار کر دیا۔ ان کے اپنے الفاظ میں، اس کے بعد company کے بہت سے لوگ چھوڑ گئے۔",
+   "roman": "Unhon ne inkaar kar diya. Un ke apne alfaaz mein, us ke baad company ke bohat se log chhod gaye.",
+   "hl": [
+    "inkaar",
+    "chhod gaye"
+   ],
+   "img": "A small 2000s startup office in the evening, several people seen from behind walking out through a glass door carrying cardboard boxes, the young man standing alone in the middle of the room watching them leave, sad orange evening light. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "l005_student"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "door closing, footsteps fading"
+  },
+  {
+   "text": "انہوں نے خود کہا کہ وہ اکیلے پڑ گئے تھے، مگر اپنے خواب پر ڈٹے رہے۔",
+   "roman": "Unhon ne khud kaha ke woh akele pad gaye the, magar apne khwab par date rahe.",
+   "hl": [
+    "akele",
+    "date rahe"
+   ],
+   "img": "The young man alone at his desk late at night in an empty startup office, a single desk lamp, a whiteboard behind him covered with abstract boxes and arrows only, determined face, rain on the window. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "l005_student"
+   ],
+   "move": "in",
+   "fx": "rain",
+   "sfx": "night office hum, soft rain on window"
+  },
+  {
+   "text": "October دو ہزار بارہ میں Facebook پر ایک billion لوگ ہو گئے۔",
+   "roman": "October 2012 mein Facebook par ek billion log ho gaye.",
+   "hl": [
+    "2012",
+    "ek billion"
+   ],
+   "img": "Planet Earth seen from space at night, countless tiny golden lights on every continent connected by thin glowing lines, epic and hopeful, the sun rising at the edge. No logos, no brand names, no readable text anywhere.",
+   "move": "out",
+   "fx": "stars",
+   "sfx": "uplifting swell, soft chime"
+  },
+  {
+   "text": "اور دو ہزار سترہ میں اسی Harvard نے انہیں honorary degree دی۔",
+   "roman": "Aur 2017 mein usi Harvard ne unhein honorary degree di.",
+   "hl": [
+    "2017",
+    "honorary degree"
+   ],
+   "img": "A grand outdoor university graduation ceremony under tall green trees on a sunny day, rows of graduates in plain black gowns and caps seen from behind, a stage far ahead, confetti in the air, old brick buildings around. No logos, no brand names, no readable text anywhere.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "crowd applause outdoors"
+  },
+  {
+   "text": "سبق یہ ہے Merchant Family: لوگ ساتھ چھوڑ دیں، تب بھی اپنے خواب پر یقین رکھو۔",
+   "roman": "Sabaq yeh hai Merchant Family: log saath chhod dein, tab bhi apne khwab par yaqeen rakho.",
+   "hl": [
+    "saath chhod dein",
+    "yaqeen"
+   ],
+   "img": "The young man seen from behind standing on a hill at sunrise looking out over a wide city waking up below, golden light flooding the sky, hopeful epic mood. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "l005_student"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "wind and a rising hopeful tone"
+  }
+ ],
+ "outro": {
+  "text": "comment میں بتائیں، آپ کس خواب پر ڈٹے ہوئے ہیں؟ کل کہانی Ray Kroc کی۔ اللہ حافظ۔",
+  "roman": "Comment mein batayein, aap kis khwab par date hue hain? Kal kahani Ray Kroc ki. Allah Hafiz.",
+  "hl": [
+   "comment"
+  ],
+  "big1": "کل کی کہانی",
+  "big2": "رے کروک",
+  "line": "روز ایک کامیابی کی کہانی",
+  "img_from_scene": 14
+ }
+}

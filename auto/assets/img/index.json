@@ -190,6 +190,13 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-a-grand-outdoor-university-graduation-ce-3a4616.jpg": {
+  "chars": [],
+  "desc": "A grand outdoor university graduation ceremony under tall green trees on a sunny day, rows of graduates in plain black gowns and caps seen from behind, a stage far ahead, confetti in the air, old brick buildings around. No logos, no brand names, no readable text anywhere.",
+  "from": "L005/i13",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-a-green-hilly-caribbean-village-valley-c7c5ad.jpg": {
   "chars": [],
   "desc": "A green hilly Caribbean village valley in Trinidad in the early 1970s, small colourful wooden houses on a slope, banana and coconut trees, morning mist, wide view. No people. No logos, no text anywhere.",
@@ -201,6 +208,15 @@
   "chars": [],
   "desc": "A joyful Caribbean crowd in small cricket stands throwing caps in the air and waving plain colourful flags without symbols, confetti in the sunlight, celebration. No logos, no text anywhere.",
   "from": "L003/i7",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-long-old-wood-panelled-corridor-in-6e4755.jpg": {
+  "chars": [
+   "l005_student"
+  ],
+  "desc": "A long old wood-panelled corridor in a historic brick university building, the young man sitting alone on a wooden bench outside a tall closed wooden door, waiting nervously, cold grey daylight. No logos, no brand names, no readable text anywhere.",
+  "from": "L005/i5",
   "group": "legends",
   "shadow": false
  },
@@ -231,6 +247,38 @@
   ],
   "desc": "A quiet 1970s South African suburban street with a modest house, jacaranda trees in purple bloom, warm afternoon sun, a young boy at the gate looking up at the sky. No logos, no brand names, no text on the rocket or anywhere.",
   "from": "L001/i1",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-quiet-1980s-suburban-new-york-b810f3.jpg": {
+  "chars": [],
+  "desc": "A quiet 1980s suburban New York street in autumn, a modest two-storey family house with a small side door, orange leaves falling, soft morning light, cinematic wide shot. No people. No logos, no brand names, no readable text anywhere.",
+  "from": "L005/i1",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-sleek-dark-boardroom-table-at-7c1a49.jpg": {
+  "chars": [],
+  "desc": "A sleek dark boardroom table at night with a single plain white folder lying in the middle, two empty leather chairs facing each other, city lights through tall windows, tense cinematic mood. No people. No logos, no brand names, no readable text anywhere.",
+  "from": "L005/i9",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-small-1990s-dental-clinic-reception-e6847b.jpg": {
+  "chars": [
+   "l005_boy"
+  ],
+  "desc": "A small 1990s dental clinic reception desk with an old beige computer whose screen shows a simple glowing window made of abstract coloured bars, the boy standing proudly beside it, a dentist chair visible through a doorway behind, plain bare cream walls with no posters, signs or pictures on them, warm light. No logos, no brand names, no readable text, letters or words anywhere.",
+  "from": "L005/i3",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-small-2000s-startup-office-in-cb3b26.jpg": {
+  "chars": [
+   "l005_student"
+  ],
+  "desc": "A small 2000s startup office in the evening, several people seen from behind walking out through a glass door carrying cardboard boxes, the young man standing alone in the middle of the room watching them leave, sad orange evening light. No logos, no brand names, no readable text anywhere.",
+  "from": "L005/i10",
   "group": "legends",
   "shadow": false
  },
@@ -302,6 +350,15 @@
   "chars": [],
   "desc": "A white rocket roaring upward from a tropical island launch pad into a golden sunset sky, bright flame and long smoke trail, ocean below, triumphant. No people in the frame. No logos, no brand names, no text on the rocket or anywhere.",
   "from": "L001/i11",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-young-man-seen-from-behind-4957c6.jpg": {
+  "chars": [
+   "l005_student"
+  ],
+  "desc": "A young man seen from behind sitting alone at a plain desk in a small dim 2000s startup office at night, a single closed plain white envelope with no writing lying on the desk in front of him, city lights glowing through a big window, dramatic cinematic mood. No logos, no brand names, no readable text anywhere.",
+  "from": "L005/i0",
   "group": "legends",
   "shadow": false
  },
@@ -382,12 +439,28 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-planet-earth-seen-from-space-at-842899.jpg": {
+  "chars": [],
+  "desc": "Planet Earth seen from space at night, countless tiny golden lights on every continent connected by thin glowing lines, epic and hopeful, the sun rising at the edge. No logos, no brand names, no readable text anywhere.",
+  "from": "L005/i12",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-the-boy-playing-in-a-dusty-4a2ca8.jpg": {
   "chars": [
    "l003_boy"
   ],
   "desc": "The boy playing in a dusty village yard, swinging a rough bat carved from a coconut palm branch at a small glass marble, an old tin can as the wicket, palm trees and wooden houses behind, warm afternoon light. No logos, no text anywhere.",
   "from": "L003/i2",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-the-boy-sitting-at-an-old-997979.jpg": {
+  "chars": [
+   "l005_boy"
+  ],
+  "desc": "The boy sitting at an old beige 1990s home computer in a cosy family study at night, a kind adult man seen only from behind pointing at the glowing screen, the screen showing only abstract colourful blocks, warm lamp light, wonder on the boy's face. No logos, no brand names, no readable text anywhere.",
+  "from": "L005/i2",
   "group": "legends",
   "shadow": false
  },
@@ -533,12 +606,30 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-the-young-man-alone-at-his-6d6d56.jpg": {
+  "chars": [
+   "l005_student"
+  ],
+  "desc": "The young man alone at his desk late at night in an empty startup office, a single desk lamp, a whiteboard behind him covered with abstract boxes and arrows only, determined face, rain on the window. No logos, no brand names, no readable text anywhere.",
+  "from": "L005/i11",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-the-young-man-in-a-bright-11bad0.jpg": {
   "chars": [
    "l001_man"
   ],
   "desc": "The young man in a bright modern office with a small team around a glowing computer screen, everyone smiling and shaking hands, glass walls, morning light. No logos, no brand names, no text on the rocket or anywhere.",
   "from": "L001/i5",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-the-young-man-in-a-cramped-c591f0.jpg": {
+  "chars": [
+   "l005_student"
+  ],
+  "desc": "The young man in a cramped old brick-walled college dorm room at night, sitting at a laptop with his head in his hands, the laptop screen glowing plain red with no writing, papers scattered on the bed, cold blue moonlight through the window. No logos, no brand names, no readable text anywhere.",
+  "from": "L005/i4",
   "group": "legends",
   "shadow": false
  },
@@ -551,12 +642,30 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-the-young-man-in-his-cosy-899b4f.jpg": {
+  "chars": [
+   "l005_student"
+  ],
+  "desc": "The young man in his cosy brick-walled college dorm room late at night, typing fast on a laptop with a big smile, two friends seen from behind leaning in to look at the screen, the screen glowing soft blue with abstract shapes only, books and a desk lamp around, warm light. No logos, no brand names, no readable text anywhere.",
+  "from": "L005/i6",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-the-young-man-practising-alone-in-a66389.jpg": {
   "chars": [
    "l003_man"
   ],
   "desc": "The young man practising alone in cricket nets under floodlights at night, sweat on his face, a basket of old balls beside him, intense focus. No logos, no text anywhere.",
   "from": "L003/i5",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-the-young-man-seen-from-behind-c940d9.jpg": {
+  "chars": [
+   "l005_student"
+  ],
+  "desc": "The young man seen from behind standing on a hill at sunrise looking out over a wide city waking up below, golden light flooding the sky, hopeful epic mood. No logos, no brand names, no readable text anywhere.",
+  "from": "L005/i14",
   "group": "legends",
   "shadow": false
  },
