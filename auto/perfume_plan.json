@@ -45,7 +45,12 @@
       "photo": "branding/assets/perfume/gold.jpg",
       "site_hook": "Gold trader? Ye lagao",
       "site_line": "Gold traders ke liye, sone jaisi shaan.",
-      "status": "todo"
+      "status": "rendered",
+      "file": "perfume/P003-gold.mp4",
+      "script": "auto/perfume/P003-gold.json",
+      "story_image": "perfume/P003-story.jpg",
+      "duration": 20.1,
+      "rendered": "2026-12-18"
     },
     {
       "id": "P004",
