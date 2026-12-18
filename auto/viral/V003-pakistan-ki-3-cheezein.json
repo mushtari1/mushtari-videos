@@ -1,0 +1,120 @@
+{
+ "id": "V003",
+ "slug": "pakistan-ki-3-cheezein",
+ "format": "facts",
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.08,
+ "music": "epic",
+ "music_volume": 0.16,
+ "sfx_volume": 0.3,
+ "length": [35, 52],
+ "series": "کیا آپ جانتے ہیں؟",
+ "title": "پاکستان کی تین چیزیں",
+ "subtitle": "",
+ "part": "آخر تک دیکھیں",
+ "subs": true,
+ "engine": "cinema_engine",
+ "fiction": false,
+ "yt_title": "Pakistan Ki 3 Cheezein Jo Poori Duniya Use Karti Hai | Kya Aap Jante Hain? #shorts",
+ "sources": [
+  "Dawn, 'Moving Forward: the story of Pakistan's entry to Qatar 2022' https://www.dawn.com/news/1715790",
+  "Reuters via Gulf News, 'Made-in-Sialkot Adidas ball puts Pakistan in the World Cup' (Dec 2022)",
+  "LUMS LCE, 'Stitching the World's Game: Inside Sialkot's Football Industry' (60-70% of hand-stitched footballs)",
+  "Al Jazeera interactive 2014, Sialkot once made over 70% of the world's footballs",
+  "Atlas Obscura, Khewra Salt Mines (second largest salt mine in the world)",
+  "Arab News, 'Inside Pakistan's Khewra, the second largest salt mine in the world' https://www.arabnews.com/node/1438136",
+  "Dawn, Khewra pink salt sold as 'Himalayan pink salt' https://www.dawn.com/news/1507289",
+  "Dawn, Pakistan's surgical instruments sector (Sialkot) https://www.dawn.com/news/1279191",
+  "Arab News 2026, Sialkot's globally known surgical instruments industry; TDAP surgical brochure (exports to US, Germany, UK)"
+ ],
+ "characters": {},
+ "scenes": [
+  {
+   "text": "پوری دنیا یہ تین چیزیں استعمال کرتی ہے… اور بہت کم لوگ جانتے ہیں کہ یہ پاکستان میں بنتی ہیں۔",
+   "roman": "Poori duniya ye teen cheezein istemal karti hai… aur bohat kam log jaante hain ke ye Pakistan mein banti hain.",
+   "hl": ["teen cheezein", "Pakistan"],
+   "img": "A dramatic cinematic flat-lay on a dark wooden table under one warm spotlight: a classic white and black hand-stitched football, a rough chunk of glowing pink rock salt, and a set of shiny steel surgical scissors and forceps, dust in the light beam. No logos, no brand names, no readable text anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "cinematic whoosh"
+  },
+  {
+   "text": "نمبر ایک: football۔ سیالکوٹ کے کاریگر ہاتھ سے football سیتے ہیں، اور دنیا کے ہاتھ سے سلے footballs کا بڑا حصہ یہیں بنتا ہے۔",
+   "roman": "Number ek: football. Sialkot ke kaarigar haath se football seete hain, aur duniya ke haath se silay footballs ka bara hissa yahin banta hai.",
+   "hl": ["number ek", "Sialkot"],
+   "img": "Close-up of a skilled Pakistani craftsman's hands stitching the panels of a white leather football with two needles and waxed thread in a small workshop in Sialkot, warm window light, leather panels around. Only hands visible, no face. No logos, no brand names, no readable text anywhere.",
+   "move": "in",
+   "sfx": "needle pulling thread through leather"
+  },
+  {
+   "text": "اندازوں کے مطابق ساٹھ سے ستر فیصد تک۔",
+   "roman": "Andaazon ke mutabiq saath se sattar feesad tak.",
+   "hl": ["saath se sattar"],
+   "img": "A large bright factory hall in Sialkot with long rows of finished white footballs stacked on shelves and in big mesh bags, workers in the far background out of focus, soft daylight from high windows. No logos, no brand names, no readable text anywhere.",
+   "move": "out",
+   "sfx": "busy workshop ambience"
+  },
+  {
+   "text": "اور دو ہزار بائیس کے فیفا ورلڈ کپ کا official ball بھی سیالکوٹ کی ایک فیکٹری میں بنا تھا۔",
+   "roman": "Aur 2022 ke FIFA World Cup ka official ball bhi Sialkot ki ek factory mein bana tha.",
+   "hl": ["World Cup", "Sialkot"],
+   "img": "A single plain white modern football resting on the bright green grass of a huge floodlit stadium at night, the stands glowing far behind and out of focus. The ball is plain with no logos or printing. No logos, no brand names, no readable text anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "stadium crowd cheering in the distance"
+  },
+  {
+   "text": "نمبر دو: pink salt۔ جہلم کے قریب کھیوڑہ کی کان، دنیا کی دوسری سب سے بڑی نمک کی کان مانی جاتی ہے۔",
+   "roman": "Number do: pink salt. Jhelum ke qareeb Khewra ki kaan, duniya ki doosri sab se bari namak ki kaan maani jaati hai.",
+   "hl": ["number do", "Khewra"],
+   "img": "Inside a vast underground salt mine tunnel with glowing pink and orange rock-salt walls lit by warm lamps, a long passage disappearing into the distance, magical atmosphere. No people. No logos, no readable text anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "deep cave ambience, distant dripping water"
+  },
+  {
+   "text": "دنیا کی دکانوں پر جو Himalayan pink salt بکتا ہے، وہ زیادہ تر پاکستان کے اسی پہاڑی سلسلے سے آتا ہے۔",
+   "roman": "Duniya ki dukaanon par jo Himalayan pink salt bikta hai, woh zyada tar Pakistan ke isi pahari silsile se aata hai.",
+   "hl": ["Himalayan pink salt", "Pakistan"],
+   "img": "Close-up of coarse pink rock salt crystals pouring from a wooden scoop into a glass jar on a kitchen counter, soft morning light making the crystals sparkle. The jar has no label. No logos, no brand names, no readable text anywhere.",
+   "move": "in",
+   "sfx": "salt crystals pouring"
+  },
+  {
+   "text": "نمبر تین: surgical آلات۔ سیالکوٹ کی قینچیاں اور اوزار امریکہ، جرمنی اور برطانیہ تک جاتے ہیں۔",
+   "roman": "Number teen: surgical aalaat. Sialkot ki qainchiyan aur auzaar America, Germany aur Britain tak jaate hain.",
+   "hl": ["number teen", "Germany"],
+   "img": "Rows of gleaming polished stainless-steel surgical instruments, scissors, forceps and clamps, neatly laid out on a blue cloth tray in a clean workshop, bright cool light reflecting on the steel. No logos, no brand names, no readable text anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "metal instruments clinking softly"
+  },
+  {
+   "text": "شاید کسی بڑے ہسپتال میں جو قینچی آپریشن میں چل رہی ہو، وہ کسی سیالکوٹی کاریگر کے ہاتھ کی بنی ہو۔",
+   "roman": "Shayad kisi bare hospital mein jo qainchi operation mein chal rahi ho, woh kisi Sialkoti kaarigar ke haath ki bani ho.",
+   "hl": ["hospital", "kaarigar"],
+   "img": "A modern hospital operating room with bright overhead surgical lights and a tray of steel instruments in the foreground in sharp focus, medical staff in green scrubs and masks blurred in the background, no faces visible. No logos, no readable text anywhere.",
+   "move": "out",
+   "sfx": "hospital monitor beeping softly"
+  },
+  {
+   "text": "چھوٹے شہر، بڑا ہنر۔ پاکستان کا نام دنیا میں کاریگروں کے ہاتھ روشن کرتے ہیں۔",
+   "roman": "Chhote shehar, bara hunar. Pakistan ka naam duniya mein kaarigaron ke haath roshan karte hain.",
+   "hl": ["bara hunar", "Pakistan"],
+   "img": "A proud wide view of the Pakistan flag waving on a rooftop over an old Punjabi city at golden hour, warm sunlight, birds flying, small workshops and houses below. No logos, no readable text anywhere.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "wind and a flag flapping, birds"
+  }
+ ],
+ "outro": {
+  "text": "comment کریں: ان میں سے کون سی بات آپ کو پتا نہیں تھی؟ follow کریں، روز کچھ نیا۔",
+  "roman": "Comment karein: in mein se kaun si baat aap ko pata nahi thi? Follow karein, roz kuch naya.",
+  "hl": ["comment", "follow"],
+  "big1": "کون سی بات نئی تھی؟",
+  "big2": "کمنٹ میں لکھیں",
+  "line": "روز کچھ نیا",
+  "img_from_scene": 8
+ }
+}

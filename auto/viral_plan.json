@@ -36,13 +36,23 @@
       "ig_first_comment": "18144190678526896",
       "ig_story": "17960514621318384",
       "yt_video_id": "oRvHhHstK9E"
+    },
+    {
+      "id": "V003",
+      "slug": "pakistan-ki-3-cheezein",
+      "format": "facts",
+      "title": "Pakistan ki 3 cheezein jo duniya use karti hai",
+      "status": "rendered",
+      "file": "viral/V003-pakistan-ki-3-cheezein.mp4",
+      "script": "auto/viral/V003-pakistan-ki-3-cheezein.json",
+      "story_image": "viral/V003-story.jpg",
+      "duration": 50.1,
+      "rendered": "2026-12-18",
+      "yt_title": "Pakistan Ki 3 Cheezein Jo Poori Duniya Use Karti Hai | Kya Aap Jante Hain? #shorts",
+      "why": "Last 30 days: afrozmerchant reels with a strong 'kya aap jaante hain' style hook and saveable info got the most saves/shares; the facts format had never been used. Sourced facts (2+ sources each, listed in the script): Sialkot hand-stitched footballs (60-70%) and the 2022 World Cup ball, Khewra the second-largest salt mine and pink 'Himalayan' salt, Sialkot surgical instruments exported to the US/Germany/UK. Not fiction. No Veo (EL daily budget used, free motion); images via ElevenLabs fallback (Gemini 402)."
     }
   ],
   "ideas": [
-    {
-      "format": "facts",
-      "idea": "Duniya ki 5 cheezein jo Pakistan mein banti hain aur log nahi jaante (only facts with sources)"
-    },
     {
       "format": "kahani-twist",
       "idea": "Beta roz maa ke liye khaana late laata tha; raaz khula to sab ro pade (fiction)"
@@ -66,6 +76,10 @@
     {
       "format": "sabaq",
       "idea": "Darzi ne shaadi ka jora waqt par dene ke liye apni neend qurban ki; baad mein kya mila (fiction, work-ethic lesson)"
+    },
+    {
+      "format": "facts",
+      "idea": "Pakistan ke 3 record jo duniya mein mashhoor hain: K2, Karakoram Highway, Tarbela Dam (sourced)"
     }
   ]
 }

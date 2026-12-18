@@ -1993,6 +1993,41 @@
   "group": "seerat",
   "shadow": false
  },
+ "viral-a-dramatic-cinematic-flat-lay-on-a-df01f1.jpg": {
+  "chars": [],
+  "desc": "A dramatic cinematic flat-lay on a dark wooden table under one warm spotlight: a classic white and black hand-stitched football, a rough chunk of glowing pink rock salt, and a set of shiny steel surgical scissors and forceps, dust in the light beam. No logos, no brand names, no readable text anywhere.",
+  "from": "V003/i0",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-a-large-bright-factory-hall-in-a18e13.jpg": {
+  "chars": [],
+  "desc": "A large bright factory hall in Sialkot with long rows of finished white footballs stacked on shelves and in big mesh bags, workers in the far background out of focus, soft daylight from high windows. No logos, no brand names, no readable text anywhere.",
+  "from": "V003/i2",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-a-modern-hospital-operating-room-with-8ed598.jpg": {
+  "chars": [],
+  "desc": "A modern hospital operating room with bright overhead surgical lights and a tray of steel instruments in the foreground in sharp focus, medical staff in green scrubs and masks blurred in the background, no faces visible. No logos, no readable text anywhere.",
+  "from": "V003/i7",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-a-proud-wide-view-of-the-7f73ee.jpg": {
+  "chars": [],
+  "desc": "A proud wide view of the Pakistan flag waving on a rooftop over an old Punjabi city at golden hour, warm sunlight, birds flying, small workshops and houses below. No logos, no readable text anywhere.",
+  "from": "V003/i8",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-a-single-plain-white-modern-football-6db9bf.jpg": {
+  "chars": [],
+  "desc": "A single plain white modern football resting on the bright green grass of a huge floodlit stadium at night, the stands glowing far behind and out of focus. The ball is plain with no logos or printing. No logos, no brand names, no readable text anywhere.",
+  "from": "V003/i3",
+  "group": "viral",
+  "shadow": false
+ },
  "viral-an-empty-roadside-spot-in-karachi-01225b.jpg": {
   "chars": [],
   "desc": "An empty roadside spot in Karachi at night under one street lamp, a few dry leaves and old newspaper pages blowing across the pavement, a sense of passing years, moody blue and amber light. No people. No logos, no readable text anywhere.",
@@ -2007,6 +2042,20 @@
   ],
   "desc": "At a simple roadside bus shelter on a cold Karachi night, the breathless shopkeeper holding out folded banknotes to the woman in the maroon shawl, she looks at him in surprise with a quiet smile, street lamp light. No logos, no advertisements, no readable text anywhere.",
   "from": "V002/i5",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-close-up-of-a-skilled-pakistani-craftsma-a2b71b.jpg": {
+  "chars": [],
+  "desc": "Close-up of a skilled Pakistani craftsman's hands stitching the panels of a white leather football with two needles and waxed thread in a small workshop in Sialkot, warm window light, leather panels around. Only hands visible, no face. No logos, no brand names, no readable text anywhere.",
+  "from": "V003/i1",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-close-up-of-coarse-pink-rock-salt-e2f695.jpg": {
+  "chars": [],
+  "desc": "Close-up of coarse pink rock salt crystals pouring from a wooden scoop into a glass jar on a kitchen counter, soft morning light making the crystals sparkle. The jar has no label. No logos, no brand names, no readable text anywhere.",
+  "from": "V003/i5",
   "group": "viral",
   "shadow": false
  },
@@ -2048,6 +2097,13 @@
   "group": "viral",
   "shadow": false
  },
+ "viral-inside-a-vast-underground-salt-mine-7380ec.jpg": {
+  "chars": [],
+  "desc": "Inside a vast underground salt mine tunnel with glowing pink and orange rock-salt walls lit by warm lamps, a long passage disappearing into the distance, magical atmosphere. No people. No logos, no readable text anywhere.",
+  "from": "V003/i4",
+  "group": "viral",
+  "shadow": false
+ },
  "viral-inside-the-small-shawl-shop-the-11b285.jpg": {
   "chars": [
    "v002_principal",
@@ -2055,6 +2111,13 @@
   ],
   "desc": "Inside the small shawl shop, the dignified woman speaking warmly to the shopkeeper across the counter, gesturing to the stacked shawls, the shopkeeper listening with moved, shining eyes, warm daylight. No logos, no readable text anywhere.",
   "from": "V002/i7",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-rows-of-gleaming-polished-stainless-stee-df0139.jpg": {
+  "chars": [],
+  "desc": "Rows of gleaming polished stainless-steel surgical instruments, scissors, forceps and clamps, neatly laid out on a blue cloth tray in a clean workshop, bright cool light reflecting on the steel. No logos, no brand names, no readable text anywhere.",
+  "from": "V003/i6",
   "group": "viral",
   "shadow": false
  },
