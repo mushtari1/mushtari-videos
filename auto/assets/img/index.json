@@ -2123,6 +2123,13 @@
   "group": "seerat",
   "shadow": false
  },
+ "seerat-a-calm-starry-night-sky-over-12d56e.jpg": {
+  "chars": [],
+  "desc": "A calm starry night sky over the dark mountains and quiet flat-roofed houses of ancient Makkah, a crescent moon, faint lamp lights below. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+  "from": "S008/i7",
+  "group": "seerat",
+  "shadow": false
+ },
  "seerat-a-dark-quiet-night-in-an-84039e.jpg": {
   "chars": [],
   "desc": "A dark quiet night in an old Makkan street, a clay oil lamp on a stone ledge with its flame just gone out and a thin line of smoke rising, sad mood. No people, no figure of the Prophet, his family or companions.",
@@ -2148,6 +2155,13 @@
   "chars": [],
   "desc": "A lonely desert road between dark rocky hills at dusk, a single small mound of stones beside the road, long shadows, orange and purple sky, ancient Arabia. Absolutely no people, no figure of the Prophet, his family or companions.",
   "from": "S004/i0",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-a-long-camel-caravan-loaded-with-87ac42.jpg": {
+  "chars": [],
+  "desc": "A long camel caravan loaded with bundles and no riders arriving at dusk through a rocky desert pass toward the lamps of ancient Makkah, dust in the air. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+  "from": "S008/i1",
   "group": "seerat",
   "shadow": false
  },
@@ -2193,6 +2207,13 @@
   "group": "seerat",
   "shadow": false
  },
+ "seerat-a-rolled-parchment-message-tied-with-d3ec54.jpg": {
+  "chars": [],
+  "desc": "A rolled parchment message tied with a cord lying on a carved wooden chest beside a small clay oil lamp, warm evening light through a lattice window. Absolutely no people, no hands, no figure of the Prophet, his family or companions.",
+  "from": "S008/i4",
+  "group": "seerat",
+  "shadow": false
+ },
  "seerat-a-she-camel-resting-by-a-small-858550.jpg": {
   "chars": [],
   "desc": "A she-camel resting by a small Bedouin tent under a bright moon and stars, a simple wooden bowl full of fresh milk on the sand in front of it, peaceful blessed night. No people, no figure of the Prophet, his family or companions.",
@@ -2204,6 +2225,13 @@
   "chars": [],
   "desc": "A simple low grave of piled desert stones on a quiet hillside in the Abwa valley, pale evening light, empty desert around, very sad and peaceful mood. No people, no figure of the Prophet, his family or companions.",
   "from": "S004/i6",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-a-single-oil-lamp-burning-steadily-8613c9.jpg": {
+  "chars": [],
+  "desc": "A single oil lamp burning steadily on a stone windowsill at sunrise, ancient Makkah houses and mountains softly lit beyond. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+  "from": "S008/i13",
   "group": "seerat",
   "shadow": false
  },
@@ -2277,10 +2305,24 @@
   "group": "seerat",
   "shadow": false
  },
+ "seerat-an-old-open-book-with-plain-c3e5b1.jpg": {
+  "chars": [],
+  "desc": "An old open book with plain blank aged pages and a closed leather-bound book on a wooden lectern beside an oil lamp, warm light, no writing visible. Absolutely no people, no hands, no figure of the Prophet, his family or companions.",
+  "from": "S008/i9",
+  "group": "seerat",
+  "shadow": false
+ },
  "seerat-an-old-thin-tired-she-camel-and-2147d8.jpg": {
   "chars": [],
   "desc": "An old thin tired she-camel and a weak small grey donkey standing alone in a dusty desert at dusk, ribs showing, sad mood. No people, no figure of the Prophet, his family or companions.",
   "from": "S003/i3",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-ancient-makkah-about-595-ce-at-e660a2.jpg": {
+  "chars": [],
+  "desc": "Ancient Makkah about 595 CE at golden sunset, a large dignified merchant house of stone and mud with wooden doors and warm oil lamps glowing in small windows, dark rocky mountains behind. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+  "from": "S008/i0",
   "group": "seerat",
   "shadow": false
  },
@@ -2326,10 +2368,24 @@
   "group": "seerat",
   "shadow": false
  },
+ "seerat-close-up-of-a-dark-smooth-black-715b8e.jpg": {
+  "chars": [],
+  "desc": "Close-up of a dark smooth black stone resting on a cloth beside an unfinished corner of an ancient stone wall at dusk, dramatic light. Absolutely no people, no hands, no figure of the Prophet, his family or companions.",
+  "from": "S008/i15",
+  "group": "seerat",
+  "shadow": false
+ },
  "seerat-close-up-of-a-single-brass-oil-f09e0a.jpg": {
   "chars": [],
   "desc": "Close-up of a single brass oil lamp burning brightly on a stone table at night in an ancient Arabian room, beside a clay water jug and an old leather pouch, warm golden glow, hopeful and solemn mood. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
   "from": "S006/i8",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-close-up-of-an-old-brass-balance-95edf5.jpg": {
+  "chars": [],
+  "desc": "Close-up of an old brass balance scale with perfectly level pans on a dark wooden table, a few coins and dates beside it, soft lamp light. Absolutely no people, no hands, no figure of the Prophet, his family or companions.",
+  "from": "S008/i3",
   "group": "seerat",
   "shadow": false
  },
@@ -2340,10 +2396,31 @@
   "group": "seerat",
   "shadow": false
  },
+ "seerat-inside-an-empty-ancient-arabian-storehou-9fa0a5.jpg": {
+  "chars": [],
+  "desc": "Inside an empty ancient Arabian storehouse lit by oil lamps: rolls of fine cloth, clay jars, sacks of spices and a brass balance scale on a wooden table. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+  "from": "S008/i2",
+  "group": "seerat",
+  "shadow": false
+ },
  "seerat-many-small-running-footprints-across-the-6e7750.jpg": {
   "chars": [],
   "desc": "Many small running footprints across the sand toward black Bedouin tents, a trail of dust still hanging in the air, late afternoon light. No people, no figure of the Prophet, his family or companions.",
   "from": "S003/i12",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-peaceful-courtyard-of-an-old-arabian-6c5415.jpg": {
+  "chars": [],
+  "desc": "Peaceful courtyard of an old Arabian stone house at night, warm oil lamps in wall niches, a small date palm, woven mats and cushions, all empty and calm. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+  "from": "S008/i8",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-several-food-parcels-wrapped-in-clean-d1e281.jpg": {
+  "chars": [],
+  "desc": "Several food parcels wrapped in clean cloth and tied with cord, arranged on a large round wooden tray in an empty lamp-lit Arabian room. No meat or blood visible. Absolutely no people, no hands, no figure of the Prophet, his family or companions.",
+  "from": "S008/i10",
   "group": "seerat",
   "shadow": false
  },
@@ -2365,6 +2442,13 @@
   "chars": [],
   "desc": "Sunrise over a desert where small green plants and desert flowers are growing among the sand around a single tent, hopeful golden light. No people, no figure of the Prophet, his family or companions.",
   "from": "S003/i14",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-the-ancient-kaaba-as-a-simple-06d1b6.jpg": {
+  "chars": [],
+  "desc": "The ancient Kaaba as a simple roofless stone structure in an open sandy valley at dusk, stacked stones and wooden beams beside it, mountains behind. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+  "from": "S008/i14",
   "group": "seerat",
   "shadow": false
  },
@@ -2410,6 +2494,13 @@
   "group": "seerat",
   "shadow": false
  },
+ "seerat-twenty-young-camels-resting-together-in-e79848.jpg": {
+  "chars": [],
+  "desc": "Twenty young camels resting together in a walled sandy enclosure outside ancient Makkah at golden hour, palm trees, warm light. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+  "from": "S008/i6",
+  "group": "seerat",
+  "shadow": false
+ },
  "seerat-two-leather-purses-spilling-old-silver-1cac70.jpg": {
   "chars": [],
   "desc": "Two leather purses spilling old silver and gold coins on a carpet in a warm lamplit stone room, beside bales of Syrian silk, ancient 6th century Arabia, rich golden mood. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
@@ -2421,6 +2512,13 @@
   "chars": [],
   "desc": "View from a bare mountain top down onto a small ancient 6th-century desert village of low flat-roofed mud-brick houses in a narrow rocky valley at dusk, red sky, wind and dust, empty streets, no mosque, no minarets, no towers, no modern buildings, no cube building, emotional mood. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
   "from": "S006/i5",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-wide-view-of-a-quiet-desert-6bc14b.jpg": {
+  "chars": [],
+  "desc": "Wide view of a quiet desert at dawn, soft golden light rising over gentle dunes and distant mountains, a single date palm. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+  "from": "S008/i11",
   "group": "seerat",
   "shadow": false
  },
