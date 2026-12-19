@@ -160,10 +160,17 @@
    "place": "MAKKAH · c. 595 CE",
    "sources": [
     "Seerat Ibn Hisham",
-    "Sahih Bukhari 3818 (her virtues)"
+    "Ar-Raheeq al-Makhtum",
+    "Sahih Bukhari 3815, 3818, 3820",
+    "Sahih Muslim 2436"
    ],
-   "notes": "Ummul Momineen never shown in any form; scenery only.",
-   "status": "todo"
+   "notes": "Ummul Momineen never shown in any form; scenery only. Rendered 2026-12-19 (11:07 PM render task, not posted). Laksh voice, calm music, no Veo (budget). Bukhari 3815/3818/3820 and Muslim 2436 (hadith-api eng-muslim #6281) downloaded and read. Hamza going along, mahr of 20 camels and the proposal are introduced as seerat riwayat; her age 40 with ikhtilaf. All 16 pictures checked: no people.",
+   "status": "rendered",
+   "script": "auto/seerat/S008-nikah-khadija.json",
+   "file": "seerat/S008-nikah-khadija.mp4",
+   "length_s": 86.0,
+   "yt_title": "Seerat-un-Nabi (SAW) Part 8 | Hazrat Khadija (RA) Se Nikah",
+   "story_jpg": "seerat/S008-story.jpg"
   },
   {
    "id": "S009",
