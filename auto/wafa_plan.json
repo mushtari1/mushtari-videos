@@ -152,6 +152,15 @@
    "fb_post": "107850922254910_1144470691929621",
    "fb_story": "1429874595890829",
    "note": "IG Trial Reel refused (account below trial-reel follower requirement) -> posted as normal Reel"
+  },
+  {
+   "id": "010",
+   "topic": "زندگی",
+   "status": "rendered",
+   "file": "wafa/010-zindagi.mp4",
+   "script": "auto/wafa/010-zindagi.json",
+   "duration": 13.2,
+   "note": "rendered 2026-12-19 by the 4:51 PM render task, 2 original ashaar, Laksh voice"
   }
  ]
 }

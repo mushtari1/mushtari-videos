@@ -1,0 +1,23 @@
+{
+ "handle": "@mushtariewafa",
+ "topic": "زندگی",
+ "caption_title": "Aaj ki shayari: Zindagi",
+ "short": true,
+ "music": "wafa_strings",
+ "ashaar": [
+  {
+   "m1": "زندگی ہر موڑ پہ امتحاں رکھتی ہے",
+   "m2": "اور ہم مسکرا کے ورق پلٹ دیتے ہیں",
+   "img": "An old open diary on a wooden table beside a window at golden hour, one page lifting in a soft breeze as if turning, a winding country road visible outside the window, warm calm hopeful mood, no people",
+   "fx": "dust",
+   "bg": "night"
+  },
+  {
+   "m1": "جو گزر گیا وہ سبق تھا، غم نہ تھا",
+   "m2": "مشتری! کل کی دھوپ ابھی باقی ہے",
+   "img": "A person seen only from behind standing on a green hilltop at sunrise, warm golden sunlight spreading over a misty valley below, a long road winding ahead, hopeful peaceful mood",
+   "fx": "light",
+   "bg": "night"
+  }
+ ]
+}
