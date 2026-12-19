@@ -30,6 +30,7 @@ All times are Pakistan time (Asia/Karachi).
 | 8:37 AM | Kamyabi ki Kahani (success story) | afrozmerchant IG + YT 172109 | trig_01TV9sA8ekL19bUrK1X7Raaz |
 | 9:47 AM | Jumma / Islamic-day check (see §3) | Friday: ALL channels | trig_01HdjZqvjCSEzk3Y685NoFh1 |
 | 10:13 AM | Mushtari Cartoons 2D cartoon, MORNING (Ali + Dada Abbu) | Cartoons YT + FB + IG | trig_013ry3vxKYF45S5uAhrEHFuH |
+| 1:23 PM | Comment replies on the morning posts (brand accounts only, no posting) | — | trig_01EQwYY3brgqCNJn1rrJPBpw |
 | 2:43 PM | Gems: collection reel (user's own stone videos, GEMS_COLLECTION.md) | Gems IG + YT 222732 | trig_01TGLdZPTKY9Wke5uwHewnNh |
 | 3:31 PM | render Neki Qasas (no posting) | — | trig_01NZgudqVy6uwGAkabHrrRvK |
 | 4:47 PM | render Wafa (no posting) | — | trig_01U5JMCXU3qEiiffUX7Niabi |
@@ -72,3 +73,5 @@ Friday: 29 + 15 (Jumma) = 44 posts.
 - Voice: Laksh only (VOICE LOCK). Cartoons: 2D cut-out style only (CARTOONS_AUTOMATION.md).
 
 **Change 2026-12-19 (user asked):** daily Mushtari Trader Market Update at 6:52 PM PKT (ready by 7 PM, before the New York session): BTC + Gold + 24h crypto liquidations + headlines as news-style picture cards with music, Trader Instagram only. Instructions: MARKET_UPDATE.md.
+
+**Change 2026-12-19 (user approved the growth plan, goal 10,000 views a day):** new 1:23 PM comment-reply task (replies only, brand accounts only). Trader ICT parts now go to Instagram and Facebook as the short 50-60 s cut (same file as YouTube). Post counts are unchanged.

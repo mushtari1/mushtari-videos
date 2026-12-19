@@ -41,3 +41,11 @@ YouTube spikes: 10 Dec (Neki 1,725, Afroz 1,812), 12 Dec (Wafa 556). Most other 
 5. Reply to every comment within the first hours.
 6. One real clip a day from the user, edited with a hook and captions.
 7. Weekly analysis: drop what fails, repeat what works.
+
+## Status 2026-12-19 (user said "Ok" to the plan)
+- Done: Trader ICT goes to Instagram and Facebook as the 50-60 s cut (TRADER_AUTOMATION.md).
+- Done: hook rules for the winners in GROWTH.md (GOAL 2026-12-19 section).
+- Done: second comment run at 1:23 PM (trig_01EQwYY3brgqCNJn1rrJPBpw), on top of the 11:37 PM growth agent.
+- Not possible yet: Trial Reels. Instagram refused them for the brand accounts on 2026-12-18 (followers on 19 Dec: Gems 291, Neki 18, Wafa 7, Trader 6, Cartoons 4). Only afrozmerchant (3,119) might qualify.
+- Already running: Neki, Wafa, Trader and Cartoons videos already go to their Facebook pages. Gems, Perfume and Lights have no Facebook page.
+- Needs the user: one real phone clip a day; a decision on using the afrozmerchant audience (3,119 followers) to promote the brand pages.
