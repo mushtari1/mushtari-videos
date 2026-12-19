@@ -1,4 +1,11 @@
 {
+ "gems-a-calm-turquoise-tropical-lagoon-at-4adea4.jpg": {
+  "chars": [],
+  "desc": "A calm turquoise tropical lagoon at sunrise with long rows of floating buoys and lines of a pearl farm stretching across the water, green hills in the distance, soft golden haze. No boats with names, no signs. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G003/i3",
+  "group": "gems",
+  "shadow": false
+ },
  "gems-a-clear-deep-red-ruby-and-13c66a.jpg": {
   "chars": [],
   "desc": "A clear deep red ruby and a few white coral and pearl-like beads resting on soft cream silk beside a warm glowing oil lamp, gentle golden light, serene mood. No people, no text anywhere.",
@@ -10,6 +17,13 @@
   "chars": [],
   "desc": "A dark onyx stone and a red agate stone side by side on rough natural cloth, lit by warm candle light, an ancient dry landscape softly blurred through an arched window behind. No people, no text anywhere.",
   "from": "G001/i5",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-a-few-loose-round-white-and-968fc0.jpg": {
+  "chars": [],
+  "desc": "A few loose round white and cream pearls of different sizes scattered on dark blue silk, soft side light, gentle reflections. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G003/i1",
   "group": "gems",
   "shadow": false
  },
@@ -41,6 +55,13 @@
   "group": "gems",
   "shadow": false
  },
+ "gems-a-plain-unmarked-black-jeweller-s-loupe-d0b285.jpg": {
+  "chars": [],
+  "desc": "A plain unmarked black jeweller's loupe magnifying glass held above a few white pearls on a white cloth, the pearl surface visible through the lens, bright clean light, plain tweezers lying nearby. The loupe has no writing, numbers or markings on it. No hands, no faces, no people, no text, no letters anywhere.",
+  "from": "G003/i8",
+  "group": "gems",
+  "shadow": false
+ },
  "gems-a-plain-unmarked-black-jeweller-s-loupe-efe5d6.jpg": {
   "chars": [],
   "desc": "A plain unmarked black jeweller's loupe magnifying glass held above a red ruby on a white cloth, the inside of the stone visible through the lens, bright clean light, plain tweezers lying nearby. The loupe has no writing, numbers or markings on it. No faces, no people, no text, no letters anywhere.",
@@ -62,6 +83,13 @@
   "group": "gems",
   "shadow": false
  },
+ "gems-a-single-enormous-glowing-white-pearl-14d95e.jpg": {
+  "chars": [],
+  "desc": "A single enormous glowing white pearl floating in a soft golden sky above calm clouds at dawn, gentle rays of light around it, peaceful and majestic, abstract and serene. No buildings, no figures. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G003/i6",
+  "group": "gems",
+  "shadow": false
+ },
  "gems-a-single-red-agate-stone-on-b4de01.jpg": {
   "chars": [],
   "desc": "A single red agate stone on a dark table under a narrow beam of cool light, the rest of the room in deep shadow, serious calm mood. No people, no text anywhere.",
@@ -73,6 +101,20 @@
   "chars": [],
   "desc": "A single red ruby on a dark table under a narrow beam of cool light, the rest of the room in deep shadow, serious calm mood. No people, no text anywhere.",
   "from": "G002/i7",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-a-single-white-pearl-on-a-5217be.jpg": {
+  "chars": [],
+  "desc": "A single white pearl on a dark table under a narrow beam of cool light, the rest of the room in deep shadow, serious calm mood. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G003/i7",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-a-traditional-wooden-dhow-sailing-boat-748ddc.jpg": {
+  "chars": [],
+  "desc": "A traditional wooden dhow sailing boat with a plain sail on a calm turquoise gulf sea at golden hour, a low sandy island coastline with palm trees in the distance. No flags, no names, no signs. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G003/i4",
   "group": "gems",
   "shadow": false
  },
@@ -94,6 +136,20 @@
   "chars": [],
   "desc": "Extreme macro close-up of a single polished deep blood-red oval ruby glowing with inner red fire as warm light passes through it, tiny sparkles on its facets, resting on black velvet, dramatic dark background. No hands, no people, no text anywhere.",
   "from": "G002/i0",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-extreme-macro-close-up-of-a-single-c4e626.jpg": {
+  "chars": [],
+  "desc": "Extreme macro close-up of a single perfectly round lustrous white pearl resting inside an open oyster shell with iridescent mother-of-pearl lining, soft glowing light, dark background. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G003/i0",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-luxury-product-photo-of-an-elegant-3c4db8.jpg": {
+  "chars": [],
+  "desc": "Luxury product photo of an elegant handcrafted men's sterling silver ring with a single round lustrous white pearl held in a clean silver cup setting, a fine engraved leaf pattern on the shoulders of the polished silver band, standing upright on dark velvet, soft studio light, sparkle on the silver. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G003/i9",
   "group": "gems",
   "shadow": false
  },
@@ -122,6 +178,13 @@
   "chars": [],
   "desc": "Several rough and polished agate stones in red, orange, honey and banded grey arranged on a dark slate surface, one sliced agate showing beautiful concentric bands, soft side light. No people, no text anywhere.",
   "from": "G001/i1",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-underwater-view-of-a-living-oyster-a68289.jpg": {
+  "chars": [],
+  "desc": "Underwater view of a living oyster slightly open on a rocky sea bed, sunbeams filtering down through clear turquoise water, tiny particles floating, calm and natural. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G003/i2",
   "group": "gems",
   "shadow": false
  },

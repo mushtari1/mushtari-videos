@@ -1,0 +1,164 @@
+{
+ "id": "G003",
+ "slug": "moti",
+ "stone": "Moti / Lu'lu' (Pearl)",
+ "handle": "@mushtarigems",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "length": [
+  60,
+  88
+ ],
+ "series": "آج کا پتھر",
+ "title": "موتی",
+ "subtitle": "",
+ "part": "پتھر نمبر ۳",
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "yt_title": "Moti (Pearl) Ka Sach | Quran Mein Zikr, Kaise Banta Hai? | Aaj Ka Pathar #shorts",
+ "sources": [
+  "Quran 55:22 'دونوں دریاؤں سے موتی اور مونگے نکلتے ہیں' (Fateh Muhammad Jalandhari; Khattab: 'Out of both waters come forth pearls and coral'); 22:23 'سونے کے کنگن پہنائے جائیں گے اور موتی' (Khattab: 'adorned with bracelets of gold and pearls'); also 52:24, 56:23 (fawazahmed0/quran-api, read 2026-12-19)",
+  "Sahih al-Bukhari 4879 (also 4880, 3243; Muslim 2838): 'In Paradise there is a pavilion made of a single hollow pearl sixty miles wide' (fawazahmed0/hadith-api eng-bukhari, read 2026-12-19). No hadith in Bukhari/Muslim about wearing pearls for luck, anger or rizq.",
+  "Formation: a mollusk secretes nacre (layered calcium carbonate) around an irritant; natural = irritant by accident, cultured = placed by people; culturing takes 10-24 months; Akoya, South Sea, Tahitian (saltwater), freshwater mostly from China (GIA: gia.edu/pearl, 'Differences between pearl types', 'Guide: how GIA analyzes pearls')",
+  "Bahrain was the centre of the natural pearl industry until cultured pearls in the 1930s; 'Pearling, Testimony of an Island Economy' UNESCO World Heritage 2012 (whc.unesco.org; UN Bahrain 'Bahrain's Pearling Legacy'; Google Arts & Culture)",
+  "Tooth test: real pearls feel gritty, many imitations smooth, but not reliable alone; magnification/lab is definitive (International Gem Society 'How to tell if a pearl is real'; Jewelers Mutual; Blue Nile)"
+ ],
+ "scenes": [
+  {
+   "text": "موتی… جس کا ذکر قرآن مجید میں کئی بار آیا۔ مگر یہ پتھر نہیں، ایک زندہ جاندار بناتا ہے۔",
+   "roman": "Moti… jis ka zikr Quran Majeed mein kai baar aaya. Magar yeh pathar nahi, ek zinda jaandaar banata hai.",
+   "hl": [
+    "quran majeed",
+    "zinda jaandaar"
+   ],
+   "img": "Extreme macro close-up of a single perfectly round lustrous white pearl resting inside an open oyster shell with iridescent mother-of-pearl lining, soft glowing light, dark background. No hands, no people, no faces, no text, no logos anywhere.",
+   "veo": "Slow cinematic push-in on the glowing pearl inside the open oyster shell, light shimmering on the iridescent shell.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft magical shimmer"
+  },
+  {
+   "text": "اسے عربی میں لؤلؤ، انگریزی میں pearl اور اردو میں موتی کہتے ہیں۔",
+   "roman": "Ise Arabi mein lu'lu', English mein pearl aur Urdu mein moti kehte hain.",
+   "say": "اسے عربی میں لُؤلُؤ، انگریزی میں pearl اور اردو میں موتی کہتے ہیں۔",
+   "hl": [
+    "lu'lu'",
+    "pearl"
+   ],
+   "img": "A few loose round white and cream pearls of different sizes scattered on dark blue silk, soft side light, gentle reflections. No hands, no people, no faces, no text, no logos anywhere.",
+   "move": "out",
+   "sfx": "small stones clinking softly"
+  },
+  {
+   "text": "جب سیپی کے اندر کوئی ننھا ذرہ چلا جائے، تو وہ اس پر چمکدار تہیں چڑھاتی ہے۔ یہی موتی بنتا ہے۔",
+   "roman": "Jab seepi ke andar koi nanha zarra chala jaye, to woh us par chamakdar tahein charhati hai. Yahi moti banta hai.",
+   "hl": [
+    "seepi",
+    "tahein"
+   ],
+   "img": "Underwater view of a living oyster slightly open on a rocky sea bed, sunbeams filtering down through clear turquoise water, tiny particles floating, calm and natural. No hands, no people, no faces, no text, no logos anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "underwater ambience, soft bubbles"
+  },
+  {
+   "text": "آج بازار کے زیادہ تر موتی فارم میں بنتے ہیں۔ ذرہ انسان رکھتا ہے، اور موتی بننے میں دس سے چوبیس مہینے لگتے ہیں۔",
+   "roman": "Aaj bazaar ke zyada tar moti farm mein bante hain. Zarra insaan rakhta hai, aur moti banne mein das se chaubees maheene lagte hain.",
+   "say": "آج بازار کے زیادہ تر موتی farm میں بنتے ہیں۔ ذرہ انسان رکھتا ہے، اور موتی بننے میں دس سے چوبیس مہینے لگتے ہیں۔",
+   "hl": [
+    "farm",
+    "chaubees maheene"
+   ],
+   "img": "A calm turquoise tropical lagoon at sunrise with long rows of floating buoys and lines of a pearl farm stretching across the water, green hills in the distance, soft golden haze. No boats with names, no signs. No hands, no people, no faces, no text, no logos anywhere.",
+   "move": "out",
+   "sfx": "gentle waves lapping"
+  },
+  {
+   "text": "صدیوں تک قدرتی موتی کا سب سے بڑا مرکز خلیج کا جزیرہ بحرین رہا۔ آج میٹھے پانی کے زیادہ تر موتی چین میں بنتے ہیں۔",
+   "roman": "Sadiyon tak qudrati moti ka sab se bara markaz Khaleej ka jazeera Bahrain raha. Aaj meethe paani ke zyada tar moti China mein bante hain.",
+   "hl": [
+    "bahrain",
+    "china"
+   ],
+   "img": "A traditional wooden dhow sailing boat with a plain sail on a calm turquoise gulf sea at golden hour, a low sandy island coastline with palm trees in the distance. No flags, no names, no signs. No hands, no people, no faces, no text, no logos anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "wind over the sea, wooden boat creaking"
+  },
+  {
+   "text": "قرآن مجید، سورۃ الرحمٰن، آیت بائیس: دونوں دریاؤں سے موتی اور مونگے نکلتے ہیں۔ اور سورۃ الحج میں، جنت والوں کو موتی پہنائے جائیں گے۔",
+   "roman": "Quran Majeed, Surah Ar-Rahman, ayat 22: donon daryaon se moti aur moonge nikalte hain. Aur Surah Al-Hajj mein, Jannat walon ko moti pehnaye jayenge.",
+   "hl": [
+    "ar-rahman",
+    "al-hajj"
+   ],
+   "img": "An old closed leather-bound book with plain worn covers lying on a simple wooden reading stand beside a softly burning clay oil lamp, warm quiet light, calm dark room. No people, no hands, no text, no letters, no calligraphy anywhere.",
+   "reuse_img": "gems-an-old-closed-leather-bound-book-with-6d9c17.jpg",
+   "move": "in",
+   "fx": "light",
+   "sfx": "quiet room, soft lamp flame"
+  },
+  {
+   "text": "صحیح بخاری، حدیث چار ہزار آٹھ سو اناسی: جنت میں ایک خیمہ ہے، ایک ہی کھوکھلے موتی کا، ساٹھ میل چوڑا۔",
+   "roman": "Sahih Bukhari, hadees 4879: Jannat mein ek khaima hai, ek hi khokhle moti ka, saath meel chaura.",
+   "hl": [
+    "sahih bukhari",
+    "saath meel"
+   ],
+   "img": "A single enormous glowing white pearl floating in a soft golden sky above calm clouds at dawn, gentle rays of light around it, peaceful and majestic, abstract and serene. No buildings, no figures. No hands, no people, no faces, no text, no logos anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft ethereal wind"
+  },
+  {
+   "text": "مگر موتی سے غصہ ٹھنڈا ہونے، قسمت یا رزق بدلنے کی کوئی صحیح دلیل نہیں۔",
+   "roman": "Magar moti se gussa thanda hone, qismat ya rizq badalne ki koi sahih daleel nahi.",
+   "hl": [
+    "koi sahih daleel nahi"
+   ],
+   "img": "A single white pearl on a dark table under a narrow beam of cool light, the rest of the room in deep shadow, serious calm mood. No hands, no people, no faces, no text, no logos anywhere.",
+   "move": "in",
+   "sfx": "a single deep soft boom"
+  },
+  {
+   "text": "پہچان: اصلی موتی دانت پر ہلکا سا رگڑیں تو کھردرا لگتا ہے، نقلی اکثر چکنا۔ مگر پکی پہچان lab ہی کرتی ہے۔",
+   "roman": "Pehchaan: asli moti daant par halka sa ragrein to khurdura lagta hai, naqli aksar chikna. Magar pakki pehchaan lab hi karti hai.",
+   "hl": [
+    "khurdura",
+    "lab"
+   ],
+   "img": "A plain unmarked black jeweller's loupe magnifying glass held above a few white pearls on a white cloth, the pearl surface visible through the lens, bright clean light, plain tweezers lying nearby. The loupe has no writing, numbers or markings on it. No hands, no faces, no people, no text, no letters anywhere.",
+   "move": "in",
+   "sfx": "soft click of a jeweller's loupe"
+  },
+  {
+   "text": "اور یہ رہا آج کا ڈیزائن: چاندی کی نفیس مردانہ انگوٹھی، ایک سفید موتی کے ساتھ۔",
+   "roman": "Aur yeh raha aaj ka design: chandi ki nafees mardana angoothi, ek safed moti ke saath.",
+   "hl": [
+    "aaj ka design",
+    "chandi"
+   ],
+   "img": "Luxury product photo of an elegant handcrafted men's sterling silver ring with a single round lustrous white pearl held in a clean silver cup setting, a fine engraved leaf pattern on the shoulders of the polished silver band, standing upright on dark velvet, soft studio light, sparkle on the silver. No hands, no people, no faces, no text, no logos anywhere.",
+   "veo": "Slow 180 degree turn around the silver ring, light glinting on the silver and glowing softly on the white pearl.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft magical shimmer"
+  }
+ ],
+ "outro": {
+  "text": "ایسی انگوٹھی یا اصلی پتھر کے لیے WhatsApp کریں۔ follow کریں، روز ایک نیا پتھر۔",
+  "roman": "Aisi angoothi ya asli pathar ke liye WhatsApp karein. Follow karein, roz ek naya pathar.",
+  "hl": [
+   "whatsapp",
+   "follow"
+  ],
+  "big1": "آج کا پتھر",
+  "big2": "موتی",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 9
+ }
+}
