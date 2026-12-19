@@ -2,6 +2,15 @@
 
 # Growth rules (apply to EVERY post of every brand)
 
+## 🎯 GOAL 2026-12-19: 10,000 views a day (user approved GROWTH_PLAN.md) — overrides older lines below where they differ
+Starting point: about 580 views a day (Instagram, 30-day average). Followers on 19 Dec: afrozmerchant 3,119, Gems 291, Neki 18, Wafa 7, Trader 6, Cartoons 4, Perfume 4, Lights 0. Almost all brand views therefore come from non-followers: every reel must win in the first 1-2 seconds.
+1. **Double the winners.** Gems: line 1 and the video's first card are a "Quran mein zikr / sach kya hai / log ghalat samajhte hain" hook (G002 Yaqoot 1,986 views). Cartoons: line 1 is a question parents ask kids; keep the Namaz / dua / adab series (Namaz Part 2 814). Neki Qasas and Seerat: line 1 is a surprising true fact or a strong emotional moment from the part (chori ki roti 1,027; S005 264). Afroz: the user's own real clips beat AI clips.
+2. **Short beats long on Instagram/Facebook** for brands with weak retention: Trader posts the 50-60 s cut everywhere (TRADER_AUTOMATION.md). Every other engine: no slow intro, the hook card in frame 0.
+3. **Trial Reels:** still impossible for the brand accounts (Instagram refused them on 2026-12-18; they need many more followers). Do not send `trial_params` to brand accounts.
+4. **Comments twice a day:** the 1:23 PM comment task (morning posts) plus the 11:37 PM growth agent (evening posts). Brand accounts only, never the personal accounts.
+5. **The growth agent tracks the goal:** in its nightly report it gives the total views of the day and the 7-day average against 10,000, and the one change that helped most.
+
+
 **🔒 VOICE LOCK (user 2026-12-17, final, chosen after hearing samples — "baar baar nahi bolunga"): EVERY video on EVERY channel uses ONLY the Perfume P002 voice = **Laksh** (ElevenLabs `X0Kc6dUd5Kws5uwEyOnL`), with the P002 pronunciation (English words in English letters: Loss, Profit, WhatsApp, Laptop …). No Amjid, Kamran, Saira, character or dialogue voices anywhere (dialogue lines are narrated by Laksh too). `cinema_engine.voice()` enforces this for all engines (LOCKED_VOICE). Older lines in this guide that name another voice are VOID.**
 
 ## ⚠️ UPDATE 2026-12-17 (user: "views chahiye, sab channel monetize hone chahiye") — these OVERRIDE the older rules below where they differ
