@@ -1,0 +1,180 @@
+{
+ "id": "N001",
+ "slug": "gpt-astra",
+ "format": "facts",
+ "handle": "@ushtaritrader",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.05,
+ "music": "epic",
+ "music_volume": 0.15,
+ "sfx_volume": 0.3,
+ "length": [
+  50,
+  75
+ ],
+ "series": "اے آئی کی خبر",
+ "title": "جی پی ٹی ایسٹرا",
+ "subtitle": "",
+ "part": "سچ کیا ہے؟",
+ "subs": true,
+ "engine": "cinema_engine",
+ "fiction": false,
+ "yt_title": "GPT 6.3 Astra Kya Kar Sakta Hai? Sach vs Afwah | AI News Urdu #shorts",
+ "sources": [
+  "CNBC 2026-12-11, OpenAI announces GPT-6.3 Astra (paid plans, 3x usage, sound and video, Critical cybersecurity rating)",
+  "MacRumors / 9to5Mac 2026-12-11 launch coverage",
+  "openai.com/index/introducing-gpt-6-3-astra (via search summaries; page not reachable from this session)",
+  "VentureBeat via search summary: decides itself which seconds of a long video to look at closely",
+  "Artificial Analysis AA-Omniscience: 64% hallucination rate counted on questions it did not answer correctly"
+ ],
+ "fact_notes": "Free-plan exclusion is reported by several sites, not an explicit OpenAI statement, so the line says 'reports ke mutabiq'. Benchmarks are left out because sources disagree. The 64% figure is described only as guessing on questions it did not know, not as 64% wrong overall.",
+ "characters": {},
+ "scenes": [
+  {
+   "text": "OpenAI کا نیا model، Astra۔ سب کہہ رہے ہیں یہ سب کچھ detect کر لیتا ہے! سچ کیا ہے؟ آئیے facts دیکھتے ہیں۔",
+   "roman": "OpenAI ka naya model, Astra. Sab keh rahe hain ye sab kuch detect kar leta hai! Sach kya hai? Aaiye facts dekhte hain.",
+   "hl": [
+    "detect",
+    "sach"
+   ],
+   "img": "A glowing futuristic artificial intelligence core of blue and gold light floating in a dark high-tech server room, thin light beams scanning the air, cinematic, no logos, no brand names, no readable text anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "deep digital whoosh, soft electronic hum"
+  },
+  {
+   "text": "گیارہ December کو OpenAI نے GPT 6.3 Astra launch کیا، جو اس کا سب سے نیا flagship model ہے۔",
+   "say": "گیارہ December کو OpenAI نے GPT six point three Astra launch کیا، جو اس کا سب سے نیا flagship model ہے۔",
+   "roman": "Gyarah December ko OpenAI ne GPT 6.3 Astra launch kiya, jo uska sab se naya flagship model hai.",
+   "hl": [
+    "6.3 astra",
+    "flagship"
+   ],
+   "img": "Rows of tall dark server racks with blinking blue lights in a huge modern data center, a bright beam of light running down the aisle, cinematic wide shot, no logos, no readable text.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "data center fans humming"
+  },
+  {
+   "text": "پہلی بڑی بات: یہ پہلی بار آواز اور video کو سیدھا سمجھ سکتا ہے، صرف لکھے ہوئے الفاظ نہیں۔",
+   "roman": "Pehli badi baat: ye pehli baar aawaz aur video ko seedha samajh sakta hai, sirf likhe hue alfaaz nahi.",
+   "hl": [
+    "aawaz",
+    "video"
+   ],
+   "img": "Glowing holographic sound waves and floating translucent video frames swirling together in the air above a dark desk, blue and gold light, futuristic, no logos, no readable text.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft audio waveform sweep"
+  },
+  {
+   "text": "لمبی video میں یہ خود فیصلہ کرتا ہے کہ کون سے seconds غور سے دیکھنے ہیں۔",
+   "roman": "Lambi video mein ye khud faisla karta hai ke kaun se seconds ghaur se dekhne hain.",
+   "hl": [
+    "seconds",
+    "ghaur"
+   ],
+   "img": "A long glowing film strip of video frames stretched across a dark space, one frame enlarged under a bright holographic magnifying lens, futuristic blue light, no people, no logos, no readable text.",
+   "move": "right",
+   "fx": "light",
+   "sfx": "film reel ticking, digital zoom"
+  },
+  {
+   "text": "دوسری بات: Persistent mode۔ ایک ہی کام پر یہ گھنٹوں، بلکہ ایک دن تک لگا رہ سکتا ہے۔",
+   "roman": "Doosri baat: Persistent mode. Ek hi kaam par ye ghanton, balke ek din tak laga reh sakta hai.",
+   "hl": [
+    "persistent mode",
+    "ek din"
+   ],
+   "img": "A modern desk by a large window where the sky changes from night to sunrise, several monitors glowing with abstract blurred code patterns, an empty chair, a cup of tea gone cold, no people, no readable text.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "clock ticking, keyboard tapping softly"
+  },
+  {
+   "text": "تیسری بات: OpenAI کے مطابق coding، design، marketing اور finance کے کاموں میں یہ پہلے سے بہتر ہے۔",
+   "roman": "Teesri baat: OpenAI ke mutabiq coding, design, marketing aur finance ke kaamon mein ye pehle se behtar hai.",
+   "hl": [
+    "coding",
+    "finance"
+   ],
+   "img": "A sleek dark workspace with floating holographic panels showing abstract shapes: a colourful design layout, a rising chart line, and blurred lines of code, gold and blue light, no logos, no readable text.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft interface clicks"
+  },
+  {
+   "text": "اب سچ بھی سن لیں: ہر viral دعویٰ صحیح نہیں۔ جو بات OpenAI نے خود نہیں کہی، اس پر یقین نہ کریں۔",
+   "roman": "Ab sach bhi sun lein: har viral daawa sahi nahi. Jo baat OpenAI ne khud nahi kahi, us par yaqeen na karein.",
+   "hl": [
+    "viral daawa",
+    "yaqeen"
+   ],
+   "img": "A smartphone lying on a dark table with many blurred glowing notification bubbles floating up from its screen, one big red warning symbol among them, moody light, no readable text, no logos.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "many phone notification pings, then a low tone"
+  },
+  {
+   "text": "Reports کے مطابق یہ ابھی free plan پر نہیں، صرف Plus، Pro اور Business جیسے paid plans پر ہے۔",
+   "roman": "Reports ke mutabiq ye abhi free plan par nahi, sirf Plus, Pro aur Business jaise paid plans par hai.",
+   "hl": [
+    "free",
+    "paid plans"
+   ],
+   "img": "A glowing golden lock floating in front of a dark futuristic interface, soft light rays, premium feel, no logos, no readable text.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "metallic lock click"
+  },
+  {
+   "text": "اور یہ غلطی بھی کرتا ہے۔ ایک test میں جو سوال اسے نہیں آتے تھے، ان میں اکثر اس نے اندازے سے غلط جواب دیا۔",
+   "roman": "Aur ye ghalti bhi karta hai. Ek test mein jo sawal ise nahi aate the, un mein aksar is ne andaze se ghalat jawab diya.",
+   "hl": [
+    "ghalti",
+    "andaze"
+   ],
+   "img": "A glowing holographic question mark slowly cracking into pieces above a dark desk, cold blue light with a red glow at the cracks, no people, no readable text.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "glass cracking softly"
+  },
+  {
+   "text": "OpenAI نے خود اسے cybersecurity میں Critical درجہ دیا ہے، یعنی طاقت بہت ہے، اس لیے احتیاط بھی ضروری ہے۔",
+   "roman": "OpenAI ne khud ise cybersecurity mein Critical darja diya hai, yaani taaqat bohat hai, is liye ehtiyaat bhi zaroori hai.",
+   "hl": [
+    "critical",
+    "ehtiyaat"
+   ],
+   "img": "A glowing digital shield of blue light in a dark cyber space, red warning light pulsing at its edges, streams of abstract data around it, no logos, no readable text.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "alarm pulse, low digital hum"
+  },
+  {
+   "text": "تو یہ جادو نہیں، ایک بہت تیز اوزار ہے۔ اس سے کام لیں، مگر ہر اہم بات خود check کریں۔",
+   "roman": "To ye jadu nahi, ek bohat tez auzaar hai. Is se kaam lein, magar har aham baat khud check karein.",
+   "hl": [
+    "jadu nahi",
+    "check"
+   ],
+   "img": "A person seen only from behind sitting at a desk by a window at sunrise, working calmly on a laptop with soft golden light, a notebook and pen beside it, no readable text, no logos.",
+   "move": "in",
+   "fx": "light",
+   "sticker": "like",
+   "sfx": "morning birds, soft typing"
+  }
+ ],
+ "outro": {
+  "text": "آپ AI کس کام کے لیے use کرتے ہیں؟ comment کریں، اور follow کریں۔",
+  "roman": "Aap AI kis kaam ke liye use karte hain? Comment karein, aur follow karein.",
+  "hl": [
+   "comment",
+   "follow"
+  ],
+  "big1": "آپ کی رائے؟",
+  "big2": "کمنٹ میں لکھیں",
+  "line": "اے آئی کی سچی خبریں",
+  "img_from_scene": 1
+ }
+}
