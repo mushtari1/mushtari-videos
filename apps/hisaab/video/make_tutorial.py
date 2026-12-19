@@ -18,11 +18,12 @@ SERIF = "/usr/share/fonts/truetype/noto/NotoSerif-Regular.ttf"
 F = lambda p, s: ImageFont.truetype(p if os.path.exists(p) else ce.DEJ, s)
 
 # (roman caption, Urdu text for the voice). English words are written the way they are spoken.
+# "Accounts" stays in English letters: in Urdu letters the voice sometimes said "Accountants" (user 2026-12-19).
 SEG = {
- 1: ("Apna rozana ka hisaab ab phone par. Ye hai Mushtari Accounts, bilkul free.",
-     "اپنا روزانہ کا حساب اب فون پر۔ یہ ہے مشتری اکاؤنٹس، بالکل فری۔"),
+ 1: ("Ye hai Mushtari Accounts. Apna daily hisaab kitab aap is mein manage karein, bilkul free.",
+     "یہ ہے مشتری Accounts۔ اپنا ڈیلی حساب کتاب، آپ اس میں مینیج کریں، بالکل فری۔"),
  2: ("Mushtari Trader ki website kholein, Mushtari Accounts par tap karein, aur App install dabayein.",
-     "مشتری ٹریڈر کی ویب سائٹ کھولیں، مشتری اکاؤنٹس پر ٹیپ کریں، اور ایپ انسٹال دبائیں۔"),
+     "مشتری ٹریڈر کی ویب سائٹ کھولیں، مشتری Accounts پر ٹیپ کریں، اور ایپ انسٹال دبائیں۔"),
  3: ("MIS report mein dekhein paisa kahan gaya: zaroori, theek hai, ya fazool.",
      "ایم آئی ایس رپورٹ میں دیکھیں پیسہ کہاں گیا: ضروری، ٹھیک ہے، یا فضول۔"),
  4: ("Munafa MIS: aamdani, kharcha aur munafa, pichle chhe mahine ke saath.",
@@ -42,7 +43,7 @@ SEG = {
  11: ("Tarteeb mein budget likhein, aur har hafte backup WhatsApp par bhej dein.",
       "ترتیب میں بجٹ لکھیں، اور ہر ہفتے بیک اپ واٹس ایپ پر بھیج دیں۔"),
  12: ("Mushtari Accounts. Mushtari Trader ki website se abhi install karein.",
-      "مشتری اکاؤنٹس۔ مشتری ٹریڈر کی ویب سائٹ سے ابھی انسٹال کریں۔"),
+      "مشتری Accounts۔ مشتری ٹریڈر کی ویب سائٹ سے ابھی انسٹال کریں۔"),
 }
 PAD = 0.55  # silence after each line
 
