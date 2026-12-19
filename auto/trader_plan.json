@@ -164,7 +164,13 @@
    "part": "ICT PART 9",
    "points": "OTE = 62%-79% retracement (70.5% sweet spot) of a swing, combine with OB/FVG",
    "charts": "premium_discount, entry",
-   "status": "todo"
+   "status": "rendered",
+   "file": "trading/009-optimal-trade-entry.mp4",
+   "script": "auto/trader/009-optimal-trade-entry.json",
+   "length_s": 85.9,
+   "yt_file": "trading/009-optimal-trade-entry-yt.mp4",
+   "yt_length_s": 58.0,
+   "rendered": "2026-12-19 by the 6:41 PM render task"
   },
   {
    "id": "010",

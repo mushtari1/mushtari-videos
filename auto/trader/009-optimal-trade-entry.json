@@ -1,0 +1,124 @@
+{
+ "title": "OPTIMAL TRADE ENTRY",
+ "subtitle": "ICT Smart Money Concepts",
+ "part": "ICT PART 9",
+ "handle": "@mushtaritrader",
+ "ig_caption_title": "ICT Lesson 9: Optimal Trade Entry (OTE)",
+ "hook": "DISCOUNT MEIN BHI SAB SE BEHTAR ENTRY KAHAN?",
+ "hook_chart": "premium_discount",
+ "yt_keep": [
+  0,
+  2,
+  3,
+  4,
+  5,
+  7,
+  8,
+  9,
+  13
+ ],
+ "scenes": [
+  {
+   "say": "Discount میں بھی سب سے بہتر Entry کہاں ہے؟ آج کا سبق ہے Optimal Trade Entry۔",
+   "sub": ""
+  },
+  {
+   "say": "پچھلے سبق میں سیکھا کہ Bullish Market میں Buy، Discount سے ڈھونڈیں۔ آج اسی Discount کا سب سے خاص حصہ۔",
+   "sub": "Recap: Bullish mein BUY Discount se. Aaj: Discount ka sab se khaas hissa.",
+   "chart": "premium_discount",
+   "label": "RECAP: DISCOUNT"
+  },
+  {
+   "say": "Optimal Trade Entry، یعنی OTE، کسی Swing کی باسٹھ سے اناسی فیصد Retracement والا Zone ہے۔",
+   "sub": "OTE = kisi Swing ki 62% se 79% RETRACEMENT wala zone.",
+   "chart": "list",
+   "label": "OTE = 62% - 79%",
+   "items": [
+    "OTE shuru: 62%",
+    "Sweet spot: 70.5%",
+    "OTE khatam: 79%"
+   ]
+  },
+  {
+   "say": "اس Zone کے بیچ میں ستر اعشاریہ پانچ فیصد Level کو Sweet Spot کہا جاتا ہے۔",
+   "sub": "Zone ke beech 70.5% level = SWEET SPOT.",
+   "chart": "premium_discount",
+   "label": "70.5% SWEET SPOT"
+  },
+  {
+   "say": "یہ Zone کیوں؟ کیونکہ یہاں قیمت گہرے Discount میں ہوتی ہے، اور Stop Loss چھوٹا رکھا جا سکتا ہے۔",
+   "sub": "Kyun? Yahan price gehre DISCOUNT mein hoti hai, aur Stop Loss chhota rehta hai.",
+   "chart": "premium_discount",
+   "label": "WHY OTE?"
+  },
+  {
+   "say": "پہلے Setup چاہیے: Liquidity کا Sweep، پھر Displacement کے ساتھ Structure کا ٹوٹنا۔",
+   "sub": "Pehle setup: Liquidity SWEEP, phir Displacement ke saath structure break.",
+   "chart": "entry",
+   "label": "FIRST: THE SETUP"
+  },
+  {
+   "say": "Bullish میں Fibonacci کو اس Move کے Swing Low سے Swing High تک کھینچیں۔",
+   "sub": "Bullish: Fibonacci us move ke Swing Low se Swing High tak.",
+   "chart": "uptrend",
+   "label": "DRAW THE FIB"
+  },
+  {
+   "say": "جب قیمت واپس باسٹھ اور اناسی فیصد کے بیچ آئے، تو یہی OTE Zone ہے۔",
+   "sub": "Price wapas 62% aur 79% ke beech aaye = OTE ZONE.",
+   "chart": "premium_discount",
+   "label": "PRICE IN OTE"
+  },
+  {
+   "say": "مثال: Swing Low سو پر، اور Swing High دو سو پر۔ تو OTE تقریباً ایک سو اکیس سے ایک سو اڑتیس کے بیچ ہوگا۔",
+   "sub": "Misaal: Swing Low 100, Swing High 200. OTE = takreeban 121 se 138 ke beech.",
+   "chart": "list",
+   "label": "EXAMPLE: 100 TO 200",
+   "items": [
+    "Swing High: 200",
+    "Level 62% = 138",
+    "Level 70.5% = 129.5",
+    "Level 79% = 121",
+    "Swing Low: 100"
+   ]
+  },
+  {
+   "say": "سب سے مضبوط Entry تب ہے جب OTE کے اندر Order Block یا Fair Value Gap بھی ہو۔",
+   "sub": "Sab se mazboot: jab OTE ke andar Order Block ya FVG bhi ho.",
+   "chart": "order_block",
+   "label": "OTE + OB / FVG"
+  },
+  {
+   "say": "Stop Loss، Swing Low کے نیچے رکھیں۔ Target، پچھلا High یا اس کے اوپر کی Liquidity۔",
+   "sub": "Stop Loss: Swing Low ke neeche. Target: pichla High ya upar ki Liquidity.",
+   "chart": "entry",
+   "label": "STOP LOSS + TARGET"
+  },
+  {
+   "say": "Bearish میں یہی الٹا ہے: Swing High سے Swing Low تک، اور Premium والے OTE سے Sell۔",
+   "sub": "Bearish mein ulta: Swing High se Swing Low tak, PREMIUM wale OTE se SELL.",
+   "chart": "bearish_ob",
+   "label": "BEARISH OTE"
+  },
+  {
+   "say": "یاد رکھیں: OTE اکیلا Signal نہیں۔ Trend، Setup اور Stop Loss ہمیشہ ساتھ رکھیں۔",
+   "sub": "Yaad rakhein: OTE akela signal nahi. Trend + Setup + Stop Loss zaroori.",
+   "chart": "text",
+   "label": "NOT A SIGNAL ALONE"
+  },
+  {
+   "say": "آج کا ہوم ورک: تین چارٹس پر Displacement والا Swing ڈھونڈیں، Fibonacci لگائیں، اور OTE Zone مارک کریں۔",
+   "sub": "Homework: 3 charts par Displacement wala Swing, Fibonacci lagayein, OTE zone mark karein.",
+   "chart": "text",
+   "label": "HOMEWORK"
+  }
+ ],
+ "outro": {
+  "say": "اگلے سبق میں سیکھیں گے Killzones، یعنی دن کے وہ اوقات جب Market سب سے زیادہ چلتی ہے۔ فالو ضرور کریں۔",
+  "sub": "",
+  "big1": "NEXT: PART 10",
+  "big2": "KILLZONES",
+  "line": "Follow karein @mushtaritrader"
+ },
+ "voice_speed": 1.0
+}
