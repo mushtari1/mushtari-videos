@@ -83,13 +83,21 @@
    "id": "C006",
    "slug": "paanch-namazein",
    "topic": "Paanch namazon ke naam aur waqt",
-   "status": "rendered",
+   "status": "posted",
    "style": "2d",
    "file": "cartoons/C006-paanch-namazein.mp4",
    "script": "auto/cartoons2d/C006-paanch-namazein.json",
    "story": "cartoons/C006-story.jpg",
    "duration": 49.7,
-   "note": "Rendered 2026-12-19 evening. New 'waqt' act in cartoon2d.py (outdoor sky per prayer time, sun/moon moves, small masjid, Ali points up). Refs Quran 4:103, Sahih Bukhari 527 (text read). Times kept general (no clock times, no Asr fiqh detail). STT: Zuhr from aerab 'ظُہر' (heard Zohar), Isha from 'عِشاء' (Latin 'Isha' was heard as 'Eesa', fixed). Durood STT OK."
+   "note": "Rendered 2026-12-19 evening. New 'waqt' act in cartoon2d.py (outdoor sky per prayer time, sun/moon moves, small masjid, Ali points up). Refs Quran 4:103, Sahih Bukhari 527 (text read). Times kept general (no clock times, no Asr fiqh detail). STT: Zuhr from aerab 'ظُہر' (heard Zohar), Isha from 'عِشاء' (Latin 'Isha' was heard as 'Eesa', fixed). Durood STT OK.",
+   "date": "2026-12-19",
+   "slot": "evening",
+   "yt_video_id": "Boa9ROyZG5U",
+   "fb_video_id": "1204347668706769",
+   "fb_post_id": "1544190658774018_122094075471599013",
+   "ig_media_id": "17978274957195051",
+   "ig_first_comment_id": "17948432946392021",
+   "ig_story_id": "18101995325395039"
   },
   {
    "id": "C007",
