@@ -38,7 +38,7 @@ All times are Pakistan time (Asia/Karachi).
 | 6:41 PM | render Trader (no posting) | — | trig_01TAhWcMawVkHb9tmUr9pDvf |
 | 6:52 PM | Trader: daily Market Update (BTC, Gold, liquidations, news; picture cards + music, before NY session) | Trader IG only | trig_016omXTuejdtnFtY7qTK8DE7 |
 | 8:07 PM | render Viral Reel (no posting) | — | trig_01DKd7yW6yuMA392NxXq3P9f |
-| 8:21 PM | Promo STORY: best brand reel of the last 48 h with "follow @brand" (PROMO_STORY.md) | afrozmerchant IG story only | (see change note) |
+| 8:21 PM | Promo STORY: best brand reel of the last 48 h with "follow @brand" (PROMO_STORY.md) | afrozmerchant IG story only | trig_01AyMRp5xViMe6bWeWubSYvg |
 | 8:40 PM | Neki: Qasas ul Anbiya part | Neki IG + YT + FB | trig_01RtN4xfCjaXALMy5pCPwmY7 |
 | 9:13 PM | Viral Reel | afrozmerchant IG + YT 172109 | trig_014X42wsPE4tmc6wKxcojXcg |
 | 9:27 PM | Perfume reel + Fancy Lights reel (1 each) | Perfume IG, Fancy Lights IG | trig_01HaA9mfDYDC964RbwcdBY3W |

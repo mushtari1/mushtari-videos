@@ -1,4 +1,13 @@
 {
   "rule": "One promo story a day on Instagram afrozmerchant (user approved 2026-12-19: 'Haan story lagao'). See PROMO_STORY.md.",
-  "days": []
+  "days": [
+    {
+      "date": "2026-12-19",
+      "brand": "gems",
+      "reel": "gems/G002-yaqoot.mp4",
+      "story_file": "stories/promo/2026-12-19-gems-G002-yaqoot.mp4",
+      "story_id": "17983063887401336",
+      "note": "first promo story, posted by hand right after the user's approval"
+    }
+  ]
 }
