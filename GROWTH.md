@@ -27,6 +27,7 @@ Data (last 14 days, Instagram): Neki median 130 views (best 1027 "chori ki roti"
 10. **Long-form for watch hours:** once a series has 4+ parts, the growth agent may compile them into one 5-10 min vertical "Mukammal Qissa / Full Course" video for YouTube (long-form watch hours count toward YPP; Shorts views do not count as watch hours).
 
 11. **Hook evidence 2026-12-18 (growth agent):** (a) Seerat: a surprising-fact hook (S005 "Har nabi ne ye kaam kiya… aur Rasool Allah ﷺ ne bhi" 264 views) beat a "phir kya hua?" hook (S006 104) and a sad hook (S004 78): write Seerat caption line 1 as a surprising true fact from the part. (b) Cartoons IG: a question parents ask kids ("Khana khane se pehle kya kehte hain?" 325 in 9 h) works: keep caption line 1 as that kind of question.
+12. **Evidence 2026-12-19 (growth agent):** (a) Gems: the 'Quran Majeed mein zikr' hook won again (G003 Moti 1,347 views in 1.5 h, G002 Yaqoot 1,989): keep it as line 1 AND the first card for every Quran-mentioned stone. (b) Trader: a current news/tech topic (GPT Astra AI explainer) got 145 views vs 2-48 for ICT course parts: Trader caption line 1 should tie the lesson to something happening now (today's gold/BTC move, a big news event), not 'ICT Part N'; course part numbers go to line 2.
 
 ## 1. Caption formula (Instagram + Facebook)
 1. **Line 1 = hook** (curiosity, ≤ 10 words) — e.g. "Iblees ne sajda kyun nahi kiya? 😢", "90% traders ye ghalti karte hain 👇", "Ye sher sirf wahi samjhega jo wafa jaanta hai 🤍".
