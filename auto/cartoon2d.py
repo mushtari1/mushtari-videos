@@ -323,6 +323,56 @@ def side_scene(L, tt, st0):
     return g
 
 
+
+# ---------------------------------------------------------------- outdoor sky for prayer times (C006, 2026-12-19)
+SKY = {  # top colour, horizon colour, sun/moon start -> end position (x, y), kind
+    "fajr":    ("#1b2a5a", "#f6a96b", (860, 1330), (860, 1270), "dawn"),
+    "zuhr":    ("#3d8fe0", "#bfe6ff", (700, 790), (780, 770), "sun"),
+    "asr":     ("#5aa7e2", "#ffe0a0", (840, 900), (880, 990), "sun"),
+    "maghrib": ("#3b2a6b", "#ff7a45", (820, 1150), (830, 1290), "set"),
+    "isha":    ("#0b1330", "#26346a", (800, 800), (830, 780), "moon"),
+}
+
+def sky_scene(L, lt):
+    """Outdoor view: sky colour, sun or moon moving for the prayer time, hills, a small masjid (no text, no people)."""
+    top, hor, (sx0, sy0), (sx1, sy1), kind = SKY[L.get("time", "zuhr")]
+    u = min(1.0, lt / max(1.0, L["d"])); sx, sy = sx0 + (sx1 - sx0) * u, sy0 + (sy1 - sy0) * u
+    night = kind in ("moon", "dawn")
+    g = (f'<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{top}"/><stop offset="0.72" stop-color="{hor}"/></linearGradient>'
+         f'<radialGradient id="glow"><stop offset="0" stop-color="#fff6c8" stop-opacity="0.9"/><stop offset="1" stop-color="#fff6c8" stop-opacity="0"/></radialGradient></defs>'
+         f'<rect x="-200" y="-200" width="1480" height="2300" fill="url(#sky)"/>')
+    if night:
+        for j in range(26):
+            x = (j * 397) % 1080; y = 120 + (j * 211) % 900
+            tw = 0.35 + 0.65 * abs(math.sin(lt * 2.5 + j)) * (0.4 if kind == "dawn" else 1)
+            g += f'<circle cx="{x}" cy="{y}" r="{3 + j % 3}" fill="#ffffff" opacity="{e(tw)}"/>'
+    if kind == "moon":
+        g += (f'<circle cx="{e(sx)}" cy="{e(sy)}" r="150" fill="url(#glow)"/><circle cx="{e(sx)}" cy="{e(sy)}" r="70" fill="#fff4c2"/>'
+              f'<circle cx="{e(sx+32)}" cy="{e(sy-14)}" r="62" fill="{top}"/>')
+    else:
+        rays = "".join(f'<line x1="{e(sx + 105*math.cos(a))}" y1="{e(sy + 105*math.sin(a))}" x2="{e(sx + 140*math.cos(a))}" y2="{e(sy + 140*math.sin(a))}" stroke="#ffd23f" stroke-width="10" stroke-linecap="round"/>'
+                       for a in [k * math.pi / 6 + lt * 0.8 for k in range(12)]) if kind == "sun" else ""
+        col = "#ffb347" if kind in ("set", "dawn") else "#ffd23f"
+        g += f'<circle cx="{e(sx)}" cy="{e(sy)}" r="230" fill="url(#glow)"/>' + rays + f'<circle cx="{e(sx)}" cy="{e(sy)}" r="85" fill="{col}" stroke="#ff8c00" stroke-width="6"/>'
+    # clouds drift
+    for j, (cx, cy, sc) in enumerate(((180, 560, 1.0), (760, 330, 0.8), (520, 880, 0.7))):
+        x = (cx + lt * 22 * (1 + j * 0.3)) % 1300 - 110; op = 0.25 if night else 0.9
+        g += (f'<g transform="translate({e(x)},{cy}) scale({sc})" opacity="{op}"><ellipse cx="0" cy="0" rx="110" ry="46" fill="#fff"/>'
+              f'<ellipse cx="-70" cy="12" rx="70" ry="36" fill="#fff"/><ellipse cx="72" cy="10" rx="80" ry="38" fill="#fff"/></g>')
+    # hills (in front of the setting / rising sun)
+    hill1, hill2 = ("#1f3b2c", "#173024") if night else ("#5fb56a", "#3f9a52")
+    g += (f'<path d="M-200,1330 Q200,1190 560,1300 Q860,1390 1280,1240 L1280,2100 L-200,2100 Z" fill="{hill1}"/>')
+    # small masjid silhouette (dome + minaret, no writing)
+    mc = "#2c2140" if night else "#f1e4c8"; win = "#ffd23f" if night else "#7a5a3a"
+    g += (f'<g transform="translate(700,1100)"><rect x="0" y="120" width="260" height="170" fill="{mc}" stroke="{OUT}" stroke-width="6"/>'
+          f'<path d="M30,122 Q130,-10 230,122 Z" fill="{mc}" stroke="{OUT}" stroke-width="6"/><circle cx="130" cy="32" r="9" fill="#ffd23f"/>'
+          f'<rect x="275" y="20" width="46" height="270" fill="{mc}" stroke="{OUT}" stroke-width="6"/><path d="M270,22 L298,-30 L326,22 Z" fill="{mc}" stroke="{OUT}" stroke-width="6"/>'
+          f'<path d="M110,290 L110,220 Q130,195 150,220 L150,290 Z" fill="{win}"/>'
+          + "".join(f'<rect x="{x}" y="170" width="28" height="40" rx="12" fill="{win}"/>' for x in (40, 192)) + '</g>')
+    g += (f'<path d="M-200,1420 Q300,1330 640,1420 Q960,1500 1280,1400 L1280,2100 L-200,2100 Z" fill="{hill2}"/>'
+          f'<path d="M250,2100 Q330,1700 460,1450 L520,1450 Q470,1700 600,2100 Z" fill="#e8d3a8" opacity="0.85"/>')
+    return g
+
 # ---------------------------------------------------------------- durood guard (user 2026-12-18)
 # "Nabi Kareem sallallahu alaihi wasallam ka talaffuz har video mein sahi rakhna, check karke daalna."
 # Every line that names the Prophet gets the full durood with aerab, and its voice is checked with ElevenLabs
@@ -478,6 +528,17 @@ def build(ep_path, out):
                              + f'<path d="M{side*130},-34 L{side*190},0 L{side*130},34 Z" fill="#ffd23f" stroke="#2b1d14" stroke-width="5"/></g>')
                     if (n == 0 and lt < l0) or (n == 1 and lt >= l0):
                         over += card(760, p, "Assalamu alaikum", None, "wa rahmatullah")
+        elif act == "waqt":  # outdoor sky for one prayer time; Ali stands and points up at the sun / moon
+            ax, ay = 330, 1600
+            A.update(sit=0, la=150 + 12 * math.sin(lt * 4), ra=-10, look=0.4, bob=-6 * abs(math.sin(lt * 3)))
+            cam = (1.0 + 0.05 * min(1, lt / max(1, L["d"])), 540, 1100)
+            p = pop(starts[k] + 0.05, tt)
+            if p and L.get("label"):
+                over += (f'<g transform="translate(540,330) scale({e(p)}) rotate({e(3*math.sin(tt*3))})"><rect x="-300" y="-70" width="600" height="130" rx="65" fill="#ffd23f" stroke="#2b1d14" stroke-width="8"/>'
+                         + text(0, 26, L["label"], 74, "#1d2b4a", 800, sw=0) + "</g>")
+            for n, c in enumerate(L.get("cards", [])):
+                p = pop(starts[k] + L["d"] * c[0], tt)
+                if p: over += card(560 + n * 0, p, c[1], None, c[2] if len(c) > 2 else None)
         elif act == "dada_cards":
             D["mouth"] = amp; D["la"] = 20 + 14 * math.sin(lt * 3); A["look"] = 0.9; A["bob"] = 6 * abs(math.sin(lt * 2.5))
             cam = (1.0 + 0.04 * min(1, lt / max(1, L["d"])), 540, 1400)
@@ -488,8 +549,11 @@ def build(ep_path, out):
         if tt >= starts[-1] + lines[-1]["d"] + 0.3:  # end hold
             A.update(mouth=0); D.update(mouth=0)
         z, cx, cy = cam
-        scene = (f'<g transform="translate({e(cx)},{e(cy)}) scale({e(z)}) translate({e(-cx)},{e(-cy)})">' + bg + dk
-                 + (side_scene(L, tt, starts[k]) if act == "namaz" else ali(ax, ay, A) if act == "salaam" else dada(DX, SEATY, D) + ali(ax, ay, A)) + fd + "</g>")
+        if act == "waqt":
+            scene = (f'<g transform="translate({e(cx)},{e(cy)}) scale({e(z)}) translate({e(-cx)},{e(-cy)})">' + sky_scene(L, lt) + ali(ax, ay, A) + "</g>")
+        else:
+            scene = (f'<g transform="translate({e(cx)},{e(cy)}) scale({e(z)}) translate({e(-cx)},{e(-cy)})">' + bg + dk
+                     + (side_scene(L, tt, starts[k]) if act == "namaz" else ali(ax, ay, A) if act == "salaam" else dada(DX, SEATY, D) + ali(ax, ay, A)) + fd + "</g>")
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">' + scene + over
                + header(ep) + caption(L.get("cap", "")) + "</svg>")
         ff.stdin.write(cairosvg.svg2png(bytestring=svg.encode("utf-8"), output_width=W, output_height=H))
@@ -511,7 +575,7 @@ def build(ep_path, out):
         if L.get("act") == "wave_bye": pops.append(starts[i] + L["d"] * 0.45)
         if L.get("act") == "salaam":
             pops += [starts[i] + 0.05] + [starts[i] + L["d"] * f for f in (L.get("turns", (0.3, 0.5, 0.62, 0.82))[0], L.get("turns", (0.3, 0.5, 0.62, 0.82))[2])]
-        if L.get("act") in ("namaz", "dada_cards"):
+        if L.get("act") in ("namaz", "dada_cards", "waqt"):
             if L.get("label"): pops.append(starts[i] + 0.05)
             pops += [starts[i] + L["d"] * c[0] for c in L.get("cards", [])]
     for j, s in enumerate(pops):

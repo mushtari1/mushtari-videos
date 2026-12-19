@@ -83,7 +83,13 @@
    "id": "C006",
    "slug": "paanch-namazein",
    "topic": "Paanch namazon ke naam aur waqt",
-   "status": "todo"
+   "status": "rendered",
+   "style": "2d",
+   "file": "cartoons/C006-paanch-namazein.mp4",
+   "script": "auto/cartoons2d/C006-paanch-namazein.json",
+   "story": "cartoons/C006-story.jpg",
+   "duration": 49.7,
+   "note": "Rendered 2026-12-19 evening. New 'waqt' act in cartoon2d.py (outdoor sky per prayer time, sun/moon moves, small masjid, Ali points up). Refs Quran 4:103, Sahih Bukhari 527 (text read). Times kept general (no clock times, no Asr fiqh detail). STT: Zuhr from aerab 'ظُہر' (heard Zohar), Isha from 'عِشاء' (Latin 'Isha' was heard as 'Eesa', fixed). Durood STT OK."
   },
   {
    "id": "C007",

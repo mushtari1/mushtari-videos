@@ -1,0 +1,117 @@
+{
+ "title": "5 NAMAZEIN",
+ "sub": "Ali ke saath seekhein • Mushtari Cartoons",
+ "ref": "Quran 4:103 • Sahih Bukhari 527",
+ "scene": "prayer",
+ "voice_speed": 1.0,
+ "lines": [
+  {
+   "act": "walk_in",
+   "text": "السلام علیکم بچو! آج علی سیکھے گا: دن کی پانچ نمازیں، ان کے نام اور ان کا وقت۔",
+   "cap": "5 namazein: naam aur waqt"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Quran 4:103",
+   "cards": [
+    [
+     0.55,
+     "Namaz waqt par farz hai"
+    ]
+   ],
+   "text": "دادا ابو نے بتایا: اللہ تعالیٰ نے قرآن میں فرمایا ہے کہ نماز مومنوں پر مقرر وقت پر فرض ہے۔",
+   "cap": "Quran: namaz waqt par farz hai"
+  },
+  {
+   "act": "waqt",
+   "time": "fajr",
+   "label": "1. FAJR",
+   "cards": [
+    [
+     0.35,
+     "Subah sawere",
+     "sooraj nikalne se pehle"
+    ]
+   ],
+   "text": "ایک: فجر۔ صبح سویرے، سورج نکلنے سے پہلے۔",
+   "say": "ایک: Fajr۔ صبح سویرے، سورج نکلنے سے پہلے۔",
+   "cap": "Fajr: subah, sooraj nikalne se pehle"
+  },
+  {
+   "act": "waqt",
+   "time": "zuhr",
+   "label": "2. ZUHR",
+   "cards": [
+    [
+     0.35,
+     "Dopahar",
+     "sooraj dhalne ke baad"
+    ]
+   ],
+   "text": "دو: ظہر۔ دوپہر کو، جب سورج ڈھلنا شروع ہو۔",
+   "say": "دو: ظُہر۔ دوپہر کو، جب سورج ڈھلنا شروع ہو۔",
+   "cap": "Zuhr: dopahar ko"
+  },
+  {
+   "act": "waqt",
+   "time": "asr",
+   "label": "3. ASR",
+   "cards": [
+    [
+     0.35,
+     "Dopahar ke baad",
+     "shaam se pehle"
+    ]
+   ],
+   "text": "تین: عصر۔ دوپہر کے بعد، شام ہونے سے پہلے۔",
+   "say": "تین: Asr۔ دوپہر کے بعد، شام ہونے سے پہلے۔",
+   "cap": "Asr: dopahar ke baad, shaam se pehle"
+  },
+  {
+   "act": "waqt",
+   "time": "maghrib",
+   "label": "4. MAGHRIB",
+   "cards": [
+    [
+     0.35,
+     "Sooraj doobte hi"
+    ]
+   ],
+   "text": "چار: مغرب۔ جیسے ہی سورج ڈوبے۔",
+   "say": "چار: Maghrib۔ جیسے ہی سورج ڈوبے۔",
+   "cap": "Maghrib: sooraj doobte hi"
+  },
+  {
+   "act": "waqt",
+   "time": "isha",
+   "label": "5. ISHA",
+   "cards": [
+    [
+     0.35,
+     "Raat ko",
+     "jab andhera ho jaye"
+    ]
+   ],
+   "text": "پانچ: عشاء۔ رات کو، جب اندھیرا ہو جائے۔",
+   "say": "پانچ: عِشاء۔ رات کو، جب اندھیرا ہو جائے۔",
+   "cap": "Isha: raat ko"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Sahih Bukhari 527",
+   "cards": [
+    [
+     0.6,
+     "Namaz apne waqt par"
+    ]
+   ],
+   "text": "ہمارے نبی کریم نے فرمایا: اللہ کو سب سے پیارا عمل، نماز کو اس کے وقت پر پڑھنا ہے۔",
+   "cap": "Allah ko sab se pyara amal"
+  },
+  {
+   "act": "wave_bye",
+   "text": "شاباش علی! پانچوں نمازیں وقت پر پڑھیں گے۔ اگلی ویڈیو میں پہلا کلمہ سیکھیں گے۔ subscribe کریں!",
+   "cap": "Agli video: Pehla Kalma"
+  }
+ ]
+}
