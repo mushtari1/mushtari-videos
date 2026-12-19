@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-19",
+ "time_pkt": "18:54",
+ "market": {
+  "btc": {
+   "price": 47292.62,
+   "chg": 7.528,
+   "high": 47478.0,
+   "low": 43966.81
+  },
+  "eth": {
+   "price": 1562.85,
+   "chg": 9.64,
+   "high": 1589.97,
+   "low": 1425.01
+  },
+  "paxg": {
+   "price": 3639.2,
+   "chg": 0.415,
+   "high": 3644.48,
+   "low": 3611.43
+  },
+  "gold": {
+   "price": 3657.75,
+   "updated": "2026-12-19T13:54:11Z"
+  }
+ },
+ "liq": {
+  "total_usd_24h": 456480000,
+  "long_usd": 153860000,
+  "short_usd": 302610000,
+  "btc_usd": 219480000,
+  "source": "CoinGlass",
+  "as_of": "2026-12-19T14:00:00Z"
+ },
+ "news": [
+  {
+   "headline": "Bitcoin Surges Past $47,000 Triggering Heavy Short Liquidations",
+   "roman": "Bitcoin $47,000 ke upar chala gaya aur short trades liquidate ho gain."
+  },
+  {
+   "headline": "Spot Bitcoin ETFs Break Six-Day Outflow Streak With Inflows",
+   "roman": "Chhay dino ki girawat ke baad Bitcoin ETFs me naya paisa aaya."
+  },
+  {
+   "headline": "Gold Holds Near $3,657 as US Dollar Gains Strength",
+   "roman": "Dollar ki mazbooti ke sath Gold $3,657 par kayam hai."
+  }
+ ],
+ "events": [],
+ "sources": [
+  "https://www.coinglass.com",
+  "https://cryptoticker.io",
+  "https://www.investing.com",
+  "https://www.coinglass.com/LiquidationData",
+  "https://m.kucoin.com/news/flash/bitcoin-surpasses-47000-as-313m-in-btc-eth-shorts-liquidated",
+  "https://financefeeds.com/bitcoin-price-47255-7-saturday-jump-in-extreme-fear/"
+ ],
+ "duration": 24.7
+}
