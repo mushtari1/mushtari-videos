@@ -63,13 +63,21 @@
    "id": "C005",
    "slug": "namaz-3",
    "topic": "Namaz part 3: qaada, tashahhud, durood, salaam",
-   "status": "rendered",
+   "status": "posted",
    "style": "2d",
    "file": "cartoons/C005-namaz-3.mp4",
    "script": "auto/cartoons2d/C005-namaz-3.json",
    "story": "cartoons/C005-story.jpg",
    "duration": 55.3,
-   "note": "Rendered 2026-12-19 morning. New 'qaada' side pose and 'salaam' act (front view, face turns right then left) in cartoon2d.py. Refs Sahih Bukhari 831 (tashahhud), 6357 (durood), Sahih Muslim 582 (salaam right and left). Tashahhud/durood text shown on screen only, not voiced. Durood STT OK on both lines; 'Qaada' voiced from Latin say."
+   "note": "Rendered 2026-12-19 morning. New 'qaada' side pose and 'salaam' act (front view, face turns right then left) in cartoon2d.py. Refs Sahih Bukhari 831 (tashahhud), 6357 (durood), Sahih Muslim 582 (salaam right and left). Tashahhud/durood text shown on screen only, not voiced. Durood STT OK on both lines; 'Qaada' voiced from Latin say.",
+   "date": "2026-12-19",
+   "slot": "morning",
+   "yt_video_id": "gz2xhARS1OA",
+   "fb_video_id": "1178443431229269",
+   "fb_post_id": "1544190658774018_122093840265599013",
+   "ig_media_id": "18124302077070891",
+   "ig_first_comment_id": "18138980362774851",
+   "ig_story_id": "18019199627995491"
   },
   {
    "id": "C006",
