@@ -34,7 +34,7 @@ All times are Pakistan time (Asia/Karachi).
 | 4:47 PM | render Wafa (no posting) | — | trig_01U5JMCXU3qEiiffUX7Niabi |
 | 6:13 PM | Mushtari Cartoons 2D cartoon, EVENING (+ renders next morning's) | Cartoons YT + FB + IG | trig_013L4kbHxtMprZgWeQTNRqQR |
 | 6:41 PM | render Trader (no posting) | — | trig_01TAhWcMawVkHb9tmUr9pDvf |
-| 6:52 PM | Trader: daily Market Update (BTC, Gold, liquidations, news; picture cards + music, before NY session) | Trader IG only | TRIGGER_PENDING |
+| 6:52 PM | Trader: daily Market Update (BTC, Gold, liquidations, news; picture cards + music, before NY session) | Trader IG only | trig_016omXTuejdtnFtY7qTK8DE7 |
 | 8:07 PM | render Viral Reel (no posting) | — | trig_01DKd7yW6yuMA392NxXq3P9f |
 | 8:40 PM | Neki: Qasas ul Anbiya part | Neki IG + YT + FB | trig_01RtN4xfCjaXALMy5pCPwmY7 |
 | 9:13 PM | Viral Reel | afrozmerchant IG + YT 172109 | trig_014X42wsPE4tmc6wKxcojXcg |
