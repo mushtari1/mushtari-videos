@@ -7,6 +7,8 @@
 <meta name="claude:search" content="Mushtari Accounts (Hisaab Kitab) is a petty cash and small-business accounts app in Roman Urdu. You log daily expenses and income, track payables and receivables, see a balance sheet, expense and profit MIS reports with charts, and close each month with a report card of wasteful spending. It has a black, gold and white look and works like a simple bookkeeping or expense tracker app.">
 <meta name="theme-color" content="#0b0b0b">
 <link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -57,6 +59,7 @@ header{background:var(--band);color:#fff;border-bottom:3px solid var(--gold)}
 .tabs a[aria-current=page]{background:var(--gold);color:#111;opacity:1;font-weight:700}
 .alert{margin:8px 0 0;padding:6px 6px 6px 12px;border-radius:10px;justify-content:space-between;background:rgba(212,175,55,.14);border:1px solid rgba(212,175,55,.6);font-size:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 #demo-bar{background:light-dark(#fbf3dc,#1d180b);border-bottom:1px solid rgba(212,175,55,.6);font-size:15px}
+#get-bar{background:var(--soft);border-bottom:1px solid var(--rule);font-size:15px}#get-bar .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-block:10px}
 #demo-bar .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-block:10px}
 
 main{padding-block:22px 80px}
@@ -167,6 +170,7 @@ tr.tot td{font-weight:700;border-top:2px solid var(--ink)}
     <a href="#aaj">Rozana kharcha</a><a href="#lena-dena">Lena dena</a><a href="#balance-sheet">Balance sheet</a><a href="#mis">MIS report</a><a href="#mahina">Mahina close</a><a href="#tarteeb">Tarteeb</a>
   </nav>
 </header>
+<div id="get-bar" hidden><div class="wrap"><span><b>Mushtari Accounts</b> phone mein install karein. Free, bina internet bhi chalti hai.</span><span class="row" style="flex:none;gap:8px"><button type="button" class="pri" id="b-install">App install karein</button><a class="btn" id="b-apk" href="Mushtari-Accounts.apk">Android APK</a></span></div></div>
 <div id="demo-bar" hidden><div class="wrap"><span>Ye demo hisaab hai, taake aap app dekh sakein. Is mein apni entry na karein.</span><button type="button" class="pri" id="b-start">Apna hisaab shuru karein</button></div></div>
 
 <main class="wrap">
@@ -757,6 +761,30 @@ $('dlg').onclick=e=>{if(e.target.id==='dlg')$('dlg').hidden=true};
 document.addEventListener('keydown',e=>{if(e.key==='Escape')$('dlg').hidden=true});
 addEventListener('hashchange',route);
 addEventListener('claude:export',e=>e.detail.setRows('#tx-list',S.tx.slice().sort((a,b)=>b.d.localeCompare(a.d)).map(t=>({Tareekh:t.d,Qisam:kindText(t),Raqam:t.amt,Account:ACC[t.acc],'Kharcha qisam':t.cls?CLS[t.cls]:'',Note:t.note||''}))));
+
+/* ---------- install (only on mushtaritrader.com) ---------- */
+{
+  const site=/mushtaritrader\.com$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
+  const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true||!!window.Android;
+  let ev=null;
+  // Website only: anonymous visit/install counts in Google Analytics (no entries or amounts are ever sent)
+  const live=/mushtaritrader\.com$/.test(location.hostname);
+  if(live){window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-G9FX4MCWSB',{page_title:'Mushtari Accounts'});
+    const g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id=G-G9FX4MCWSB';document.head.appendChild(g)}
+  const ga=n=>{try{if(live)gtag('event',n)}catch(e){}};
+  if(standalone)ga('accounts_app_open');
+  $('b-apk').addEventListener('click',()=>ga('accounts_apk_download'));
+  if(site&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+  if(site&&!standalone)$('get-bar').hidden=false;
+  addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e});
+  addEventListener('appinstalled',()=>{ga('accounts_installed');$('get-bar').hidden=true;toast('Mushtari Accounts install ho gayi')});
+  $('b-install').onclick=()=>{
+    ga('accounts_install_click');
+    if(ev){ev.prompt();ev.userChoice.finally(()=>ev=null);return}
+    const ios=/iPhone|iPad|iPod/i.test(navigator.userAgent);
+    dlg('App install karein',ios?'<p><b>iPhone / iPad (Safari):</b></p><p>1. Neeche <b>Share</b> button dabayein<br>2. <b>Add to Home Screen</b> chunein<br>3. Upar <b>Add</b> dabayein</p>':'<p><b>Android (Chrome):</b></p><p>1. Upar kone mein <b>3 dots</b> dabayein<br>2. <b>Install app</b> ya <b>Add to Home screen</b> chunein<br>3. <b>Install</b> dabayein</p><p class="note">Ya neeche wala "Android APK" button daba kar app download karein.</p>');
+  };
+}
 
 /* ---------- start ---------- */
 if(!load())demo();
