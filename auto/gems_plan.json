@@ -63,12 +63,17 @@
    "slug": "moti",
    "stone": "Moti / Lu'lu' (Pearl)",
    "note": "Quran 55:22, 52:24, 56:23, 76:19",
-   "status": "rendered",
+   "status": "posted",
    "file": "gems/G003-moti.mp4",
    "script": "auto/gems/G003-moti.json",
    "story_image": "gems/G003-story.jpg",
    "duration": 79.5,
-   "rendered": "2026-12-19"
+   "rendered": "2026-12-19",
+   "date": "2026-12-19",
+   "ig_media_id": "18587598706078108",
+   "ig_first_comment_id": "18000469715842830",
+   "ig_story_id": "18381708535213036",
+   "yt_video_id": "Ya5x40QiLVw"
   },
   {
    "id": "G008",
