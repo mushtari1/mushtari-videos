@@ -1,7 +1,20 @@
 {
   "rule": "User's request 2026-12-19: send every Neki video (Seerat + Qasas) and the daily Viral Reel in the chat with SendUserFile so he can put them on his WhatsApp status. Cut with auto/tools/status_pack.py (parts of at most 59 s). One send per video; record it here.",
   "sent": [
-    {"date": "2026-12-19", "video": "seerat/S007-al-ameen.mp4", "parts": 2},
-    {"date": "2026-12-19", "video": "viral/V004-der-se-aane-wala-beta.mp4", "parts": 1}
+    {
+      "date": "2026-12-19",
+      "video": "seerat/S007-al-ameen.mp4",
+      "parts": 2
+    },
+    {
+      "date": "2026-12-19",
+      "video": "viral/V004-der-se-aane-wala-beta.mp4",
+      "parts": 1
+    },
+    {
+      "date": "2026-12-19",
+      "video": "islamic/009-nuh-4.mp4",
+      "parts": 2
+    }
   ]
 }
