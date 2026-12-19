@@ -63,12 +63,15 @@
    "id": "L006",
    "slug": "ray-kroc",
    "person": "Ray Kroc (McDonald's)",
-   "status": "rendered",
+   "status": "posted",
    "duration": 83.0,
    "script": "auto/legends/L006-ray-kroc.json",
    "file": "legends/L006-ray-kroc.mp4",
    "rendered": "2026-12-19",
-   "note": "Veo on scene 0 only (scene 7 Veo failed, scene 10 skipped for daily budget: free motion used)"
+   "note": "Veo on scene 0 only (scene 7 Veo failed, scene 10 skipped for daily budget: free motion used)",
+   "posted": "2026-12-19",
+   "ig_media_id": "18430346476157039",
+   "yt_video_id": "M-lsg7-7Sns"
   },
   {
    "id": "L007",
@@ -81,10 +84,15 @@
    "slug": "thomas-edison",
    "person": "Thomas Edison",
    "status": "todo"
+  },
+  {
+   "id": "L009",
+   "slug": "walt-disney",
+   "person": "Walt Disney",
+   "status": "todo"
   }
  ],
  "more_people": [
-  "Walt Disney",
   "Steve Jobs",
   "Jack Ma",
   "Abdul Sattar Edhi",
