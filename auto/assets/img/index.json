@@ -139,6 +139,13 @@
   "group": "gems",
   "shadow": false
  },
+ "legends-a-1960s-office-desk-with-a-f1bc6d.jpg": {
+  "chars": [],
+  "desc": "A 1960s office desk with a fountain pen resting on a thick plain document with no readable writing, a handshake of two men in suits seen only as hands and sleeves above the desk, warm window light. No logos, no brand names, no readable text anywhere.",
+  "from": "L006/i11",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-a-caribbean-cricket-ground-at-golden-b6ac2e.jpg": {
   "chars": [],
   "desc": "A Caribbean cricket ground at golden sunset, empty green outfield, palm trees and hills behind the stands, a single cricket bat leaning against the wickets in the middle, cinematic wide shot. No people. No logos, no brand names, no text anywhere.",
@@ -227,6 +234,22 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-a-middle-aged-travelling-salesman-standi-f7082c.jpg": {
+  "chars": [
+   "l006_salesman"
+  ],
+  "desc": "A middle-aged travelling salesman standing alone beside an empty two-lane desert highway in the 1950s at golden sunset, holding a brown leather sample case, a 1950s car parked behind him, long shadows, hopeful cinematic mood. No logos, no brand names, no readable text anywhere.",
+  "from": "L006/i0",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-modern-city-street-at-dusk-d6521b.jpg": {
+  "chars": [],
+  "desc": "A modern city street at dusk filled with busy restaurants and warm glowing windows, people walking and families eating together, soft golden evening light, peaceful mood. No logos, no brand names, no arches, no readable text anywhere.",
+  "from": "L006/i13",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-a-modest-1950s-american-roadside-diner-34c1fe.jpg": {
   "chars": [],
   "desc": "A modest 1950s American roadside diner at dusk with warm windows glowing, a few parked cars, mountains far behind, hopeful mood. No people close up. No logos, no brand names, no readable signboard text anywhere.",
@@ -254,6 +277,13 @@
   "chars": [],
   "desc": "A quiet 1980s suburban New York street in autumn, a modest two-storey family house with a small side door, orange leaves falling, soft morning light, cinematic wide shot. No people. No logos, no brand names, no readable text anywhere.",
   "from": "L005/i1",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-quiet-early-1900s-small-town-illinois-72e58b.jpg": {
+  "chars": [],
+  "desc": "A quiet early 1900s small-town Illinois street with modest wooden family houses, a horse cart and bare autumn trees, soft sepia morning light, cinematic wide shot. No people. No logos, no brand names, no readable text anywhere.",
+  "from": "L006/i1",
   "group": "legends",
   "shadow": false
  },
@@ -412,12 +442,26 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-eight-plain-shiny-silver-milkshake-mixer-115060.jpg": {
+  "chars": [],
+  "desc": "Eight plain shiny silver milkshake mixer machines lined up in a neat row on a gleaming steel counter in a bright 1950s kitchen, morning sunlight, cinematic close-up. No people. No logos, no brand names, no readable text anywhere.",
+  "from": "L006/i6",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-inside-a-cramped-garage-the-young-76f099.jpg": {
   "chars": [
    "l002_man"
   ],
   "desc": "Inside a cramped garage, the young man working at a simple desk made from an old wooden door on two supports, an old computer, cardboard boxes and packing tape everywhere, a single hanging bulb. No logos, no brand names, no text anywhere.",
   "from": "L002/i7",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-inside-a-spotless-small-1950s-fast-cbe26e.jpg": {
+  "chars": [],
+  "desc": "Inside a spotless small 1950s fast kitchen, cooks in plain white uniforms and paper hats seen from behind working quickly at a long steel grill and counter, burgers and fries lined up neatly, bright clean light, energetic mood. No logos, no brand names, no readable text anywhere.",
+  "from": "L006/i8",
   "group": "legends",
   "shadow": false
  },
@@ -436,6 +480,15 @@
   ],
   "desc": "Night sky over the ocean with a broken streak of rocket fire fading out, the man alone on a beach watching, his silhouette small against the sky. No logos, no brand names, no text on the rocket or anywhere.",
   "from": "L001/i9",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-opening-day-of-a-small-new-92c720.jpg": {
+  "chars": [
+   "l006_salesman"
+  ],
+  "desc": "Opening day of a small new red-and-white tiled 1950s roadside burger restaurant with no signs, a small happy crowd of families in 1950s clothes waiting outside, the salesman in an apron smiling at the door, spring sunshine. No logos, no brand names, no arches, no readable text anywhere.",
+  "from": "L006/i10",
   "group": "legends",
   "shadow": false
  },
@@ -461,6 +514,15 @@
   ],
   "desc": "The boy sitting at an old beige 1990s home computer in a cosy family study at night, a kind adult man seen only from behind pointing at the glowing screen, the screen showing only abstract colourful blocks, warm lamp light, wonder on the boy's face. No logos, no brand names, no readable text anywhere.",
   "from": "L005/i2",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-the-boy-sitting-at-an-old-db059a.jpg": {
+  "chars": [
+   "l006_boy"
+  ],
+  "desc": "The boy sitting at an old wooden upright piano in a cosy early 1900s parlour, a woman in a long plain dress seen only from behind guiding his hands on the keys, warm lamp light, lace curtains. No logos, no brand names, no readable text or sheet music anywhere.",
+  "from": "L006/i2",
   "group": "legends",
   "shadow": false
  },
@@ -545,6 +607,15 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-the-grey-haired-salesman-seen-from-behin-93f5d6.jpg": {
+  "chars": [
+   "l006_salesman"
+  ],
+  "desc": "The grey-haired salesman seen from behind standing on a hill at sunrise looking out over a wide town waking up below, holding his sample case, golden light flooding the sky, hopeful epic mood. No logos, no brand names, no readable text anywhere.",
+  "from": "L006/i14",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-the-man-in-a-busy-early-2000s-c0f51e.jpg": {
   "chars": [
    "l002_man"
@@ -590,10 +661,46 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-the-salesman-alone-in-a-small-febbdf.jpg": {
+  "chars": [
+   "l006_salesman"
+  ],
+  "desc": "The salesman alone in a small dim 1950s roadside motel room at night, sitting on the bed beside an open sample case with a plain shiny silver five-spindle milkshake mixer machine, tired face, a single lamp, rain on the window. No logos, no brand names, no readable text anywhere.",
+  "from": "L006/i5",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-the-salesman-standing-alone-at-night-52e2de.jpg": {
+  "chars": [
+   "l006_salesman"
+  ],
+  "desc": "The salesman standing alone at night outside the small white roadside burger stand under a warm street lamp, looking up at a starry sky with a hopeful thoughtful face, palm trees in silhouette. No logos, no brand names, no arches, no readable text anywhere.",
+  "from": "L006/i9",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-the-salesman-stepping-out-of-a-d1217c.jpg": {
+  "chars": [
+   "l006_salesman"
+  ],
+  "desc": "The salesman stepping out of a 1950s car in a sunny small California town with palm trees, looking across the street with curiosity at a small plain white roadside burger stand with no signs, bright summer light. No logos, no brand names, no arches, no readable text anywhere.",
+  "from": "L006/i7",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-the-same-small-roadside-restaurant-now-baa20f.jpg": {
   "chars": [],
   "desc": "The same small roadside restaurant now empty and closed on a grey rainy day, chairs upside down on tables seen through the dusty window, an empty parking lot, and in the distance a new highway full of cars passing far away. No people. No logos, no readable text anywhere.",
   "from": "L004/i7",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-the-teenage-boy-standing-proudly-beside-d966f4.jpg": {
+  "chars": [
+   "l006_teen"
+  ],
+  "desc": "The teenage boy standing proudly beside a plain olive-green 1917 motor ambulance with no markings, symbols or crosses on it, in a muddy training yard with other plain trucks, grey misty morning. No logos, no brand names, no emblems, no readable text anywhere.",
+  "from": "L006/i3",
   "group": "legends",
   "shadow": false
  },
@@ -612,6 +719,15 @@
   ],
   "desc": "The young man alone at his desk late at night in an empty startup office, a single desk lamp, a whiteboard behind him covered with abstract boxes and arrows only, determined face, rain on the window. No logos, no brand names, no readable text anywhere.",
   "from": "L005/i11",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-the-young-man-in-a-1920s-9e4b5e.jpg": {
+  "chars": [
+   "l006_young"
+  ],
+  "desc": "The young man in a 1920s soda fountain shop showing a stack of plain white paper cups to a shopkeeper seen from behind, marble counter, brass taps, warm afternoon light. No logos, no brand names, no readable text anywhere.",
+  "from": "L006/i4",
   "group": "legends",
   "shadow": false
  },

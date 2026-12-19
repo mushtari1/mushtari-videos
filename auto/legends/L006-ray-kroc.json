@@ -1,0 +1,192 @@
+{
+ "id": "L006",
+ "slug": "ray-kroc",
+ "person": "Ray Kroc (McDonald's)",
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "rise",
+ "music_volume": 0.2,
+ "sfx_volume": 0.3,
+ "series": "کامیابی کی کہانیاں",
+ "title": "رے کروک",
+ "subtitle": "",
+ "part": "چھٹی کہانی",
+ "subs": true,
+ "engine": "cinema_engine",
+ "length": [70, 88],
+ "yt_title": "Ray Kroc Ki Kahani | 50 Ke Baad Nayi Shuruaat | McDonald's | Success #shorts",
+ "sources": [
+  "https://corporate.mcdonalds.com/corpmcd/our-company/who-we-are/our-history.html",
+  "https://pbssocal.org/food-living/the-real-mcdonalds-the-san-bernardino-origins-of-a-fast-food-empire",
+  "https://www.biography.com/business-figure/ray-kroc",
+  "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/raymond-albert-kroc",
+  "https://ebsco.com/research-starters/history/ray-kroc",
+  "https://time.com/3817181/mcdonalds-history-gallery/",
+  "https://scholarblogs.emory.edu/gbsl/?p=1396"
+ ],
+ "fact_notes": "Birth: sources differ on exact date/town (Oct 5 Oak Park vs Oct 2 Chicago), so only '1902, Illinois' is said. Age at the 1954 visit was 51-52, so only 'over fifty' is said. Health problems and restaurant count at death were not found in the sources and are left out.",
+ "characters": {
+  "l006_boy": "a generic fictional American boy about 10 years old around 1912, short light-brown hair, a plain white collared shirt with dark suspenders (an invented character, not resembling any real person)",
+  "l006_teen": "a generic fictional American teenage boy about 15 years old in 1917, short light-brown hair, a plain khaki driver's uniform with no badges, emblems or symbols (an invented character, not resembling any real person)",
+  "l006_young": "a generic fictional American young man about 21 years old in the early 1920s, short light-brown hair parted to the side, a plain brown three-piece suit and a flat cap (an invented character, not resembling any real person)",
+  "l006_salesman": "a generic fictional American travelling salesman in his early fifties in the 1950s, short neatly combed grey hair, clean-shaven, a plain light-grey suit with a plain dark tie, carrying a brown leather sample case (an invented character, not resembling any real person)"
+ },
+ "scenes": [
+  {
+   "text": "ہائے Merchant Family! پچاس سال سے زیادہ عمر، اور کام صرف milkshake machines بیچنا۔ پھر ایک سفر نے سب کچھ بدل دیا۔",
+   "roman": "Hi Merchant Family! Pachaas saal se zyada umar, aur kaam sirf milkshake machines bechna. Phir ek safar ne sab kuch badal diya.",
+   "hl": ["pachaas saal", "ek safar"],
+   "img": "A middle-aged travelling salesman standing alone beside an empty two-lane desert highway in the 1950s at golden sunset, holding a brown leather sample case, a 1950s car parked behind him, long shadows, hopeful cinematic mood. No logos, no brand names, no readable text anywhere.",
+   "chars": ["l006_salesman"],
+   "move": "in",
+   "fx": "dust",
+   "veo": "Slow cinematic push-in as the salesman lifts his sample case and looks down the long desert highway toward the setting sun, warm wind moves his tie, dust drifts across the road. The face stays the same, no text appears.",
+   "sfx": "desert wind, a distant car passing"
+  },
+  {
+   "text": "یہ کہانی ہے Ray Kroc کی، جو انیس سو دو میں امریکہ کے Illinois میں پیدا ہوئے۔",
+   "roman": "Yeh kahani hai Ray Kroc ki, jo 1902 mein America ke Illinois mein paida hue.",
+   "hl": ["ray kroc", "1902"],
+   "img": "A quiet early 1900s small-town Illinois street with modest wooden family houses, a horse cart and bare autumn trees, soft sepia morning light, cinematic wide shot. No people. No logos, no brand names, no readable text anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "horse hooves on a quiet street, birds"
+  },
+  {
+   "text": "ان کی ماں piano سکھاتی تھیں، اور انہوں نے بیٹے کو بھی piano بجانا سکھایا۔",
+   "roman": "Un ki maa piano sikhati thin, aur unhon ne bete ko bhi piano bajana sikhaya.",
+   "hl": ["piano"],
+   "img": "The boy sitting at an old wooden upright piano in a cosy early 1900s parlour, a woman in a long plain dress seen only from behind guiding his hands on the keys, warm lamp light, lace curtains. No logos, no brand names, no readable text or sheet music anywhere.",
+   "chars": ["l006_boy"],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft old piano notes"
+  },
+  {
+   "text": "پہلی جنگِ عظیم کے دنوں میں، صرف پندرہ سال کی عمر میں، عمر چھپا کر ambulance driver بننے کی training لی۔",
+   "roman": "Pehli jang-e-azeem ke dinon mein, sirf pandrah saal ki umar mein, umar chhupa kar ambulance driver banne ki training li.",
+   "hl": ["pandrah saal", "ambulance driver"],
+   "img": "The teenage boy standing proudly beside a plain olive-green 1917 motor ambulance with no markings, symbols or crosses on it, in a muddy training yard with other plain trucks, grey misty morning. No logos, no brand names, no emblems, no readable text anywhere.",
+   "chars": ["l006_teen"],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "old engine starting, distant shouts"
+  },
+  {
+   "text": "جنگ کے بعد انیس سو بیس کی دہائی میں وہ paper cups بیچنے لگے۔",
+   "roman": "Jang ke baad 1920s mein woh paper cups bechne lage.",
+   "hl": ["1920s", "paper cups"],
+   "img": "The young man in a 1920s soda fountain shop showing a stack of plain white paper cups to a shopkeeper seen from behind, marble counter, brass taps, warm afternoon light. No logos, no brand names, no readable text anywhere.",
+   "chars": ["l006_young"],
+   "move": "out",
+   "fx": "light",
+   "sfx": "busy old shop, glasses clinking"
+  },
+  {
+   "text": "سالوں بعد وہ milkshake بنانے والی Multimixer machine بیچنے لگے۔ شہر شہر سفر، مگر بڑی کامیابی نہیں۔",
+   "roman": "Saalon baad woh milkshake banane wali Multimixer machine bechne lage. Shehar shehar safar, magar bari kamyabi nahi.",
+   "hl": ["multimixer", "safar"],
+   "img": "The salesman alone in a small dim 1950s roadside motel room at night, sitting on the bed beside an open sample case with a plain shiny silver five-spindle milkshake mixer machine, tired face, a single lamp, rain on the window. No logos, no brand names, no readable text anywhere.",
+   "chars": ["l006_salesman"],
+   "move": "in",
+   "fx": "rain",
+   "sfx": "rain on a window, a lonely clock ticking"
+  },
+  {
+   "text": "انیس سو چون میں California کے ایک چھوٹے سے restaurant نے ان کی آٹھ machines خرید لیں۔",
+   "roman": "1954 mein California ke ek chhote se restaurant ne un ki aath machines khareed lin.",
+   "hl": ["1954", "aath machines"],
+   "img": "Eight plain shiny silver milkshake mixer machines lined up in a neat row on a gleaming steel counter in a bright 1950s kitchen, morning sunlight, cinematic close-up. No people. No logos, no brand names, no readable text anywhere.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "mixers whirring, a cheerful bell"
+  },
+  {
+   "text": "وہ حیران ہوئے، اور خود San Bernardino پہنچ گئے یہ دیکھنے کہ اتنی machines کیوں چاہییں۔",
+   "roman": "Woh hairaan hue, aur khud San Bernardino pohanch gaye yeh dekhne ke itni machines kyun chahiyein.",
+   "hl": ["san bernardino", "kyun"],
+   "img": "The salesman stepping out of a 1950s car in a sunny small California town with palm trees, looking across the street with curiosity at a small plain white roadside burger stand with no signs, bright summer light. No logos, no brand names, no arches, no readable text anywhere.",
+   "chars": ["l006_salesman"],
+   "move": "in",
+   "fx": "light",
+   "veo": "The salesman closes the car door and slowly takes off his hat, looking across the sunny street at the small white burger stand with curiosity, palm trees sway gently. The face stays the same, no text appears.",
+   "sfx": "car door closing, street noise, birds"
+  },
+  {
+   "text": "وہاں دو بھائیوں کا restaurant تھا، جہاں کھانا بہت تیزی سے تیار ہوتا تھا۔",
+   "roman": "Wahan do bhaiyon ka restaurant tha, jahan khana bohat tezi se tayyar hota tha.",
+   "hl": ["do bhaiyon", "tezi se"],
+   "img": "Inside a spotless small 1950s fast kitchen, cooks in plain white uniforms and paper hats seen from behind working quickly at a long steel grill and counter, burgers and fries lined up neatly, bright clean light, energetic mood. No logos, no brand names, no readable text anywhere.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "sizzling grill, busy kitchen"
+  },
+  {
+   "text": "اس عمر میں لوگ آرام کا سوچتے ہیں، مگر انہوں نے اس system کو پورے ملک میں پھیلانے کا خواب دیکھا۔",
+   "roman": "Is umar mein log aaraam ka sochte hain, magar unhon ne is system ko poore mulk mein phailane ka khwab dekha.",
+   "hl": ["aaraam", "khwab"],
+   "img": "The salesman standing alone at night outside the small white roadside burger stand under a warm street lamp, looking up at a starry sky with a hopeful thoughtful face, palm trees in silhouette. No logos, no brand names, no arches, no readable text anywhere.",
+   "chars": ["l006_salesman"],
+   "move": "in",
+   "fx": "stars",
+   "sfx": "night crickets, a rising hopeful tone"
+  },
+  {
+   "text": "وہ ان کے franchise agent بن گئے، اور پندرہ April انیس سو پچپن کو Illinois کے Des Plaines میں اپنا پہلا restaurant کھولا۔",
+   "roman": "Woh un ke franchise agent ban gaye, aur 15 April 1955 ko Illinois ke Des Plaines mein apna pehla restaurant khola.",
+   "hl": ["franchise", "15 april 1955"],
+   "img": "Opening day of a small new red-and-white tiled 1950s roadside burger restaurant with no signs, a small happy crowd of families in 1950s clothes waiting outside, the salesman in an apron smiling at the door, spring sunshine. No logos, no brand names, no arches, no readable text anywhere.",
+   "chars": ["l006_salesman"],
+   "move": "out",
+   "fx": "light",
+   "veo": "Gentle camera glide toward the restaurant door as the smiling salesman opens it and welcomes the first families inside, children laughing, spring sunlight. The face stays the same, no text appears.",
+   "sfx": "cheerful crowd, a door bell ringing"
+  },
+  {
+   "text": "انیس سو اکسٹھ میں انہوں نے دونوں بھائیوں سے پورے حقوق دو اعشاریہ سات million dollar میں خرید لیے۔",
+   "roman": "1961 mein unhon ne dono bhaiyon se poore huqooq 2.7 million dollar mein khareed liye.",
+   "hl": ["1961", "2.7 million"],
+   "img": "A 1960s office desk with a fountain pen resting on a thick plain document with no readable writing, a handshake of two men in suits seen only as hands and sleeves above the desk, warm window light. No logos, no brand names, no readable text anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "pen signing paper, a firm handshake"
+  },
+  {
+   "text": "پھر ایک چھوٹے سے شہر کا یہ restaurant دنیا بھر میں پھیل گیا۔",
+   "roman": "Phir ek chhote se shehar ka yeh restaurant duniya bhar mein phail gaya.",
+   "hl": ["duniya bhar"],
+   "img": "Planet Earth seen from space at night with countless warm golden city lights spreading across every continent, connected by thin glowing lines, the sun rising at the edge, epic hopeful mood. No logos, no brand names, no readable text anywhere.",
+   "move": "out",
+   "fx": "stars",
+   "sfx": "uplifting swell, soft chime"
+  },
+  {
+   "text": "چودہ January انیس سو چوراسی کو ان کا انتقال ہوا، مگر ان کا شروع کیا ہوا کام آج بھی چل رہا ہے۔",
+   "roman": "14 January 1984 ko un ka inteqaal hua, magar un ka shuru kiya hua kaam aaj bhi chal raha hai.",
+   "hl": ["1984", "aaj bhi"],
+   "img": "A modern city street at dusk filled with busy restaurants and warm glowing windows, people walking and families eating together, soft golden evening light, peaceful mood. No logos, no brand names, no arches, no readable text anywhere.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "gentle city evening ambience"
+  },
+  {
+   "text": "سبق یہ ہے Merchant Family: نئی شروعات کے لیے کبھی دیر نہیں ہوتی۔",
+   "roman": "Sabaq yeh hai Merchant Family: nayi shuruaat ke liye kabhi der nahi hoti.",
+   "hl": ["nayi shuruaat", "kabhi der nahi"],
+   "img": "The grey-haired salesman seen from behind standing on a hill at sunrise looking out over a wide town waking up below, holding his sample case, golden light flooding the sky, hopeful epic mood. No logos, no brand names, no readable text anywhere.",
+   "chars": ["l006_salesman"],
+   "move": "out",
+   "fx": "light",
+   "sfx": "wind and a rising hopeful tone"
+  }
+ ],
+ "outro": {
+  "text": "comment میں بتائیں، آپ کون سی نئی شروعات کرنا چاہتے ہیں؟ کل کہانی Stephen Hawking کی۔ اللہ حافظ۔",
+  "roman": "Comment mein batayein, aap kaun si nayi shuruaat karna chahte hain? Kal kahani Stephen Hawking ki. Allah Hafiz.",
+  "hl": ["comment"],
+  "big1": "کل کی کہانی",
+  "big2": "سٹیفن ہاکنگ",
+  "line": "روز ایک کامیابی کی کہانی",
+  "img_from_scene": 14
+ }
+}

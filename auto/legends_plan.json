@@ -63,7 +63,12 @@
    "id": "L006",
    "slug": "ray-kroc",
    "person": "Ray Kroc (McDonald's)",
-   "status": "todo"
+   "status": "rendered",
+   "duration": 83.0,
+   "script": "auto/legends/L006-ray-kroc.json",
+   "file": "legends/L006-ray-kroc.mp4",
+   "rendered": "2026-12-19",
+   "note": "Veo on scene 0 only (scene 7 Veo failed, scene 10 skipped for daily budget: free motion used)"
   },
   {
    "id": "L007",

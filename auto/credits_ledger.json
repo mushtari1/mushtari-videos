@@ -32,5 +32,13 @@
    "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 6787
   },
   "spent": 40196
+ },
+ "2026-12-19": {
+  "calls": {
+   "/v1/flows/video": 8484,
+   "/v1/sound-generation": 899,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 675
+  },
+  "spent": 10058
  }
 }
