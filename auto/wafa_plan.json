@@ -156,11 +156,18 @@
   {
    "id": "010",
    "topic": "زندگی",
-   "status": "rendered",
+   "status": "posted",
    "file": "wafa/010-zindagi.mp4",
    "script": "auto/wafa/010-zindagi.json",
    "duration": 13.2,
-   "note": "rendered 2026-12-19 by the 4:51 PM render task, 2 original ashaar, Laksh voice"
+   "note": "rendered 2026-12-19 by the 4:51 PM render task, 2 original ashaar, Laksh voice",
+   "date": "2026-12-19",
+   "ig_media": "18164632525513506",
+   "ig_story": "18160270738533942",
+   "ig_first_comment": "18183776650449437",
+   "youtube": "https://www.youtube.com/watch?v=mq-N247lpsQ",
+   "fb_post": "107850922254910_1145596855150338",
+   "fb_story": "3041684636192633"
   }
  ]
 }
