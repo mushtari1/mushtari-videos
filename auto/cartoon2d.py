@@ -79,10 +79,11 @@ def ali(x, y, st):
     g += f'<path d="M-100,{hc-30} Q-90,{hc-100} 0,{hc-104} Q90,{hc-100} 100,{hc-30} Q60,{hc-62} 20,{hc-50} Q-30,{hc-70} -100,{hc-30} Z" fill="#1c1410"/>'
     g += cap(0, hc - 150, 196, 78)
     g += f'<path d="M-62,{hc-40} Q-38,{hc-54} -16,{hc-42}" stroke="{OUT}" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M16,{hc-42} Q38,{hc-54} 62,{hc-40}" stroke="{OUT}" stroke-width="7" fill="none" stroke-linecap="round"/>'
-    g += eyes(0, hc - 6, 38, 22, 27, st.get("blink", 0), st.get("look", 0))
-    g += f'<path d="M-6,{hc+22} Q0,{hc+32} 6,{hc+22}" stroke="{SKIN_D}" stroke-width="5" fill="none"/>'
-    g += f'<circle cx="-62" cy="{hc+34}" r="17" fill="#f59a9a" opacity="0.55"/><circle cx="62" cy="{hc+34}" r="17" fill="#f59a9a" opacity="0.55"/>'
-    g += mouth(0, hc + 52, 46, st.get("mouth", 0))
+    tx = 34 * st.get("turn", 0)  # salaam: + = face turns to screen-right (Ali's LEFT), - = screen-left (Ali's RIGHT)
+    g += eyes(tx, hc - 6, 38, 22, 27, st.get("blink", 0), st.get("look", 0))
+    g += f'<path d="M{e(tx-6)},{hc+22} Q{e(tx)},{hc+32} {e(tx+6)},{hc+22}" stroke="{SKIN_D}" stroke-width="5" fill="none"/>'
+    g += f'<circle cx="{e(tx-62)}" cy="{hc+34}" r="17" fill="#f59a9a" opacity="0.55"/><circle cx="{e(tx+62)}" cy="{hc+34}" r="17" fill="#f59a9a" opacity="0.55"/>'
+    g += mouth(tx, hc + 52, 46, st.get("mouth", 0))
     if "eat" in st:  # Ali's RIGHT hand (screen-left) goes from the plate to his mouth
         u = st["eat"]
         g += arm2(-88, top + 18, 20 + 42 * u, 30 + 148 * u, 95, 105 + 10 * (1 - u), 44, kurta, 24)
@@ -143,6 +144,7 @@ POSES = {
     "ruku":  dict(th=-4, sh=4, to=92, hd=-4, ho=-2, hand="knee", toes=0),
     "sajda": dict(th=0, sh=-90, to=78, hd=17, ho=25, hand=(196, 100), toes=1),
     "jalsa": dict(th=80, sh=-90, to=178, hd=-4, ho=0, hand=(84, 2), toes=1),
+    "qaada": dict(th=80, sh=-90, to=176, hd=-8, ho=0, hand=(90, 4), toes=1),
 }
 TH, SH, TO, UA, FA = 100, 100, 215, 118, 112
 
@@ -451,6 +453,31 @@ def build(ep_path, out):
                 p = pop(starts[k] + L["d"] * c[0], tt)
                 if p: over += card(520 + n * 200, p, c[1], None, c[2] if len(c) > 2 else None)
             L["_side"] = (pz, side_st)
+        elif act == "salaam":  # Ali (front view) sits on the mat and turns his face: first right, then left
+            ax, ay = 540, 1650; A.update(la=6, ra=-6, look=0, bob=0)
+            r0, r1, l0, l1 = (L["d"] * f for f in L.get("turns", (0.3, 0.5, 0.62, 0.82)))
+            sm = lambda u: u * u * (3 - 2 * u)
+            if lt < r0: tn = 0
+            elif lt < r0 + 0.6: tn = -sm((lt - r0) / 0.6)
+            elif lt < l0: tn = -1
+            elif lt < l0 + 0.9: tn = -1 + 2 * sm((lt - l0) / 0.9)
+            elif lt < l1: tn = 1
+            else: tn = 1 - sm(min(1, (lt - l1) / 0.6))
+            A["turn"] = tn; A["look"] = 1.6 * tn; A["mouth"] = 0.3 * abs(math.sin(lt * 7)) if (r0 + 0.6 < lt < r1 or l0 + 0.9 < lt < l1) else 0
+            cam = (1.18 + 0.06 * min(1, lt / max(1, L["d"])), 540, 1500)
+            p = pop(starts[k] + 0.05, tt)
+            if p and L.get("label"):
+                over += (f'<g transform="translate(540,330) scale({e(p)}) rotate({e(3*math.sin(tt*3))})"><rect x="-300" y="-70" width="600" height="130" rx="65" fill="#ffd23f" stroke="#2b1d14" stroke-width="8"/>'
+                         + text(0, 26, L["label"], 74, "#1d2b4a", 800, sw=0) + "</g>")
+            for n, (at, side, word) in enumerate(((r0, -1, "DAAYEIN"), (l0, 1, "BAAYEIN"))):
+                p = pop(starts[k] + at, tt)
+                if p:
+                    x = 540 + side * 250; wob = 14 * math.sin(tt * 6)
+                    over += (f'<g transform="translate({e(x + side * wob)},{560 + n * 0}) scale({e(p)})"><rect x="-200" y="-60" width="400" height="120" rx="40" fill="#2a9d4b" stroke="#2b1d14" stroke-width="7"/>'
+                             + text(-side * 20, 22, word, 58, "#ffffff", 800, sw=0)
+                             + f'<path d="M{side*130},-34 L{side*190},0 L{side*130},34 Z" fill="#ffd23f" stroke="#2b1d14" stroke-width="5"/></g>')
+                    if (n == 0 and lt < l0) or (n == 1 and lt >= l0):
+                        over += card(760, p, "Assalamu alaikum", None, "wa rahmatullah")
         elif act == "dada_cards":
             D["mouth"] = amp; D["la"] = 20 + 14 * math.sin(lt * 3); A["look"] = 0.9; A["bob"] = 6 * abs(math.sin(lt * 2.5))
             cam = (1.0 + 0.04 * min(1, lt / max(1, L["d"])), 540, 1400)
@@ -462,7 +489,7 @@ def build(ep_path, out):
             A.update(mouth=0); D.update(mouth=0)
         z, cx, cy = cam
         scene = (f'<g transform="translate({e(cx)},{e(cy)}) scale({e(z)}) translate({e(-cx)},{e(-cy)})">' + bg + dk
-                 + (side_scene(L, tt, starts[k]) if act == "namaz" else dada(DX, SEATY, D) + ali(ax, ay, A)) + fd + "</g>")
+                 + (side_scene(L, tt, starts[k]) if act == "namaz" else ali(ax, ay, A) if act == "salaam" else dada(DX, SEATY, D) + ali(ax, ay, A)) + fd + "</g>")
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">' + scene + over
                + header(ep) + caption(L.get("cap", "")) + "</svg>")
         ff.stdin.write(cairosvg.svg2png(bytestring=svg.encode("utf-8"), output_width=W, output_height=H))
@@ -482,6 +509,8 @@ def build(ep_path, out):
         if L.get("act") == "ali_bismillah": pops.append(starts[i] + L["d"] * 0.38)
         if L.get("act") == "hadith": pops += [starts[i] + L["d"] * a for a in (0.40, 0.62, 0.80)]
         if L.get("act") == "wave_bye": pops.append(starts[i] + L["d"] * 0.45)
+        if L.get("act") == "salaam":
+            pops += [starts[i] + 0.05] + [starts[i] + L["d"] * f for f in (L.get("turns", (0.3, 0.5, 0.62, 0.82))[0], L.get("turns", (0.3, 0.5, 0.62, 0.82))[2])]
         if L.get("act") in ("namaz", "dada_cards"):
             if L.get("label"): pops.append(starts[i] + 0.05)
             pops += [starts[i] + L["d"] * c[0] for c in L.get("cards", [])]

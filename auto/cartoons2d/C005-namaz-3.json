@@ -1,0 +1,119 @@
+{
+ "title": "NAMAZ PART 3",
+ "sub": "Ali ke saath seekhein • Mushtari Cartoons",
+ "ref": "Sahih Bukhari 831, 6357",
+ "scene": "prayer",
+ "voice_speed": 1.0,
+ "lines": [
+  {
+   "act": "walk_in",
+   "text": "السلام علیکم بچو! آج علی نماز کا تیسرا حصہ سیکھے گا: قعدہ، تشہد، درود اور سلام۔",
+   "cap": "Qaada • Tashahhud • Durood • Salaam"
+  },
+  {
+   "act": "namaz",
+   "label": "1. QAADA",
+   "poses": [
+    [
+     0,
+     "sajda"
+    ],
+    [
+     0.3,
+     "qaada"
+    ]
+   ],
+   "cards": [
+    [
+     0.62,
+     "Haath raanon par"
+    ]
+   ],
+   "text": "ایک: قعدہ۔ دوسری رکعت کے دونوں سجدوں کے بعد، Allahu Akbar کہہ کر آرام سے بیٹھ جاؤ، دونوں ہاتھ رانوں پر۔",
+   "cap": "Sajdon ke baad aaram se baitho",
+   "ax": 300,
+   "say": "ایک: Qaada۔ دوسری رکعت کے دونوں سجدوں کے بعد، Allahu Akbar کہہ کر آرام سے بیٹھ جاؤ، دونوں ہاتھ رانوں پر۔"
+  },
+  {
+   "act": "namaz",
+   "label": "2. TASHAHHUD",
+   "poses": [
+    [
+     0,
+     "qaada"
+    ]
+   ],
+   "cards": [
+    [
+     0.35,
+     "At-Tahiyyatu lillahi...",
+     "(Sahih Bukhari 831)"
+    ]
+   ],
+   "text": "دو: تشہد۔ بیٹھ کر At-Tahiyyat پڑھو۔ یہ دعا ہمارے نبی کریم نے سکھائی ہے۔",
+   "cap": "Baith kar At-Tahiyyat parho",
+   "ax": 300
+  },
+  {
+   "act": "namaz",
+   "label": "3. DUROOD",
+   "poses": [
+    [
+     0,
+     "qaada"
+    ]
+   ],
+   "cards": [
+    [
+     0.4,
+     "Allahumma salli ala...",
+     "(Sahih Bukhari 6357)"
+    ],
+    [
+     0.72,
+     "Phir dua"
+    ]
+   ],
+   "text": "تین: آخری رکعت میں At-Tahiyyat کے بعد Durood-e-Ibrahim پڑھو، اور پھر دعا۔",
+   "cap": "Aakhri rakat: Durood, phir dua",
+   "ax": 300
+  },
+  {
+   "act": "salaam",
+   "label": "4. SALAAM",
+   "turns": [
+    0.3,
+    0.52,
+    0.6,
+    0.85
+   ],
+   "text": "چار: سلام۔ پہلے دائیں طرف منہ پھیر کر سلام کہو، پھر بائیں طرف۔ نماز مکمل!",
+   "cap": "Pehle daayein, phir baayein"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Sahih Muslim 582",
+   "cards": [
+    [
+     0.45,
+     "Daayein salaam"
+    ],
+    [
+     0.62,
+     "Baayein salaam"
+    ],
+    [
+     0.8,
+     "Namaz mukammal!"
+    ]
+   ],
+   "text": "شاباش علی! ہمارے نبی کریم نماز کے آخر میں دائیں اور بائیں سلام پھیرتے تھے۔",
+   "cap": "Nabi Kareem (S.A.W) ka tareeqa"
+  },
+  {
+   "act": "wave_bye",
+   "text": "اگلی بار: پانچ نمازوں کے نام اور وقت۔ ایسے اور cartoons کے لیے Mushtari Cartoons کو subscribe کریں۔",
+   "cap": "Agli baar: Paanch namazein"
+  }
+ ]
+}

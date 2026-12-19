@@ -1,111 +1,117 @@
 {
-  "note": "Mushtari Cartoons (YouTube 214801, @MUSHTARICARTOONS): 1-minute Islamic cartoon for kids, original scripts only (never copy other channels). Invented characters Ali (7-year-old boy) and Dada Abbu. Never depict prophets, Sahaba, angels; no invented hadith. Engine SINCE 2026-12-18: auto/cartoon2d.py (2D cut-out, no AI images), files auto/cartoons2d/<id>-<slug>.json -> cartoons/<id>-<slug>.mp4 (C001-C002 were 3D kahani_engine). Post to YouTube 214801 + Mushtari Cartoons Facebook + Instagram (see CARTOONS_AUTOMATION.md). YouTube made_for_kids TRUE. status: todo -> rendered -> posted.",
-  "episodes": [
-    {
-      "id": "C001",
-      "slug": "wuzu",
-      "topic": "Wuzu ka tareeqa",
-      "status": "posted",
-      "date": "2026-12-17",
-      "yt_video_id": "EmafUxWjq4E"
-    },
-    {
-      "id": "C002",
-      "slug": "namaz-1",
-      "topic": "Namaz part 1: niyyat, takbeer, qiyam, Sana, Surah Fatiha",
-      "status": "posted",
-      "date": "2026-12-17",
-      "file": "cartoons/C002-namaz-1.mp4",
-      "script": "auto/cartoons/C002-namaz-1.json",
-      "duration": 66.0,
-      "note": "Fatiha ayah removed from narration (TTS pronunciation of ح/ع not exact); Sana checked OK",
-      "youtube": "https://www.youtube.com/watch?v=llu1qELSNlM"
-    },
-    {
-      "id": "C003",
-      "slug": "khane-ka-adab",
-      "topic": "Khane ka adab: Bismillah, seedhe haath se, apne saamne se (Sahih Bukhari 5376)",
-      "status": "posted",
-      "style": "2d",
-      "file": "cartoons/C003-khane-ka-adab.mp4",
-      "script": "auto/cartoons2d/C003-khane-ka-adab.json",
-      "story": "cartoons/C003-story.jpg",
-      "duration": 31.3,
-      "note": "First 2D cut-out episode (auto/cartoon2d.py), user approved the style 2026-12-18. Replaces the old C007 bismillah topic.",
-      "date": "2026-12-18",
-      "yt_video_id": "SCExVjdAPlk",
-      "fb_post_id": "1544190658774018_122093238339599013",
-      "ig_media_id": "17892999780689379",
-      "ig_first_comment_id": "18120406814137559",
-      "ig_story_id": "18036229523865921"
-    },
-    {
-      "id": "C004",
-      "slug": "namaz-2",
-      "topic": "Namaz part 2: ruku, qauma, sajda, jalsa",
-      "status": "posted",
-      "style": "2d",
-      "file": "cartoons/C004-namaz-2.mp4",
-      "script": "auto/cartoons2d/C004-namaz-2.json",
-      "story": "cartoons/C004-story.jpg",
-      "duration": 58.8,
-      "note": "Rendered 2026-12-18 (C003 already posted that day, so posting waits for the next daily run). New side-view namaz poses in cartoon2d.py (stand/ruku/sajda/jalsa). Refs Sahih Bukhari 757 (itminan), 812 (seven bones). Tasbeeh shown on screen only, not voiced.",
-      "date": "2026-12-18",
-      "slot": "evening",
-      "yt_video_id": "kpf2PpWSZVE",
-      "fb_video_id": "1735335241479603",
-      "fb_post_id": "1544190658774018_122093522979599013",
-      "ig_media_id": "18122922839026951",
-      "ig_first_comment_id": "18142975798721472",
-      "ig_story_id": "18020003078981392"
-    },
-    {
-      "id": "C005",
-      "slug": "namaz-3",
-      "topic": "Namaz part 3: qaada, tashahhud, durood, salaam",
-      "status": "todo"
-    },
-    {
-      "id": "C006",
-      "slug": "paanch-namazein",
-      "topic": "Paanch namazon ke naam aur waqt",
-      "status": "todo"
-    },
-    {
-      "id": "C007",
-      "slug": "kalma",
-      "topic": "Pehla kalma aur us ka matlab",
-      "status": "todo"
-    },
-    {
-      "id": "C008",
-      "slug": "khane-ki-dua",
-      "topic": "Khane se pehle aur baad ki dua, seedhe haath se khana",
-      "status": "todo"
-    },
-    {
-      "id": "C009",
-      "slug": "sone-ki-dua",
-      "topic": "Sone aur jaagne ki dua",
-      "status": "todo"
-    },
-    {
-      "id": "C010",
-      "slug": "salaam",
-      "topic": "Salaam karna aur jawab dena",
-      "status": "todo"
-    },
-    {
-      "id": "C011",
-      "slug": "sach-bolna",
-      "topic": "Hamesha sach bolna",
-      "status": "todo"
-    },
-    {
-      "id": "C012",
-      "slug": "maa-baap",
-      "topic": "Maa baap ki izzat aur khidmat",
-      "status": "todo"
-    }
-  ]
+ "note": "Mushtari Cartoons (YouTube 214801, @MUSHTARICARTOONS): 1-minute Islamic cartoon for kids, original scripts only (never copy other channels). Invented characters Ali (7-year-old boy) and Dada Abbu. Never depict prophets, Sahaba, angels; no invented hadith. Engine SINCE 2026-12-18: auto/cartoon2d.py (2D cut-out, no AI images), files auto/cartoons2d/<id>-<slug>.json -> cartoons/<id>-<slug>.mp4 (C001-C002 were 3D kahani_engine). Post to YouTube 214801 + Mushtari Cartoons Facebook + Instagram (see CARTOONS_AUTOMATION.md). YouTube made_for_kids TRUE. status: todo -> rendered -> posted.",
+ "episodes": [
+  {
+   "id": "C001",
+   "slug": "wuzu",
+   "topic": "Wuzu ka tareeqa",
+   "status": "posted",
+   "date": "2026-12-17",
+   "yt_video_id": "EmafUxWjq4E"
+  },
+  {
+   "id": "C002",
+   "slug": "namaz-1",
+   "topic": "Namaz part 1: niyyat, takbeer, qiyam, Sana, Surah Fatiha",
+   "status": "posted",
+   "date": "2026-12-17",
+   "file": "cartoons/C002-namaz-1.mp4",
+   "script": "auto/cartoons/C002-namaz-1.json",
+   "duration": 66.0,
+   "note": "Fatiha ayah removed from narration (TTS pronunciation of ح/ع not exact); Sana checked OK",
+   "youtube": "https://www.youtube.com/watch?v=llu1qELSNlM"
+  },
+  {
+   "id": "C003",
+   "slug": "khane-ka-adab",
+   "topic": "Khane ka adab: Bismillah, seedhe haath se, apne saamne se (Sahih Bukhari 5376)",
+   "status": "posted",
+   "style": "2d",
+   "file": "cartoons/C003-khane-ka-adab.mp4",
+   "script": "auto/cartoons2d/C003-khane-ka-adab.json",
+   "story": "cartoons/C003-story.jpg",
+   "duration": 31.3,
+   "note": "First 2D cut-out episode (auto/cartoon2d.py), user approved the style 2026-12-18. Replaces the old C007 bismillah topic.",
+   "date": "2026-12-18",
+   "yt_video_id": "SCExVjdAPlk",
+   "fb_post_id": "1544190658774018_122093238339599013",
+   "ig_media_id": "17892999780689379",
+   "ig_first_comment_id": "18120406814137559",
+   "ig_story_id": "18036229523865921"
+  },
+  {
+   "id": "C004",
+   "slug": "namaz-2",
+   "topic": "Namaz part 2: ruku, qauma, sajda, jalsa",
+   "status": "posted",
+   "style": "2d",
+   "file": "cartoons/C004-namaz-2.mp4",
+   "script": "auto/cartoons2d/C004-namaz-2.json",
+   "story": "cartoons/C004-story.jpg",
+   "duration": 58.8,
+   "note": "Rendered 2026-12-18 (C003 already posted that day, so posting waits for the next daily run). New side-view namaz poses in cartoon2d.py (stand/ruku/sajda/jalsa). Refs Sahih Bukhari 757 (itminan), 812 (seven bones). Tasbeeh shown on screen only, not voiced.",
+   "date": "2026-12-18",
+   "slot": "evening",
+   "yt_video_id": "kpf2PpWSZVE",
+   "fb_video_id": "1735335241479603",
+   "fb_post_id": "1544190658774018_122093522979599013",
+   "ig_media_id": "18122922839026951",
+   "ig_first_comment_id": "18142975798721472",
+   "ig_story_id": "18020003078981392"
+  },
+  {
+   "id": "C005",
+   "slug": "namaz-3",
+   "topic": "Namaz part 3: qaada, tashahhud, durood, salaam",
+   "status": "rendered",
+   "style": "2d",
+   "file": "cartoons/C005-namaz-3.mp4",
+   "script": "auto/cartoons2d/C005-namaz-3.json",
+   "story": "cartoons/C005-story.jpg",
+   "duration": 55.3,
+   "note": "Rendered 2026-12-19 morning. New 'qaada' side pose and 'salaam' act (front view, face turns right then left) in cartoon2d.py. Refs Sahih Bukhari 831 (tashahhud), 6357 (durood), Sahih Muslim 582 (salaam right and left). Tashahhud/durood text shown on screen only, not voiced. Durood STT OK on both lines; 'Qaada' voiced from Latin say."
+  },
+  {
+   "id": "C006",
+   "slug": "paanch-namazein",
+   "topic": "Paanch namazon ke naam aur waqt",
+   "status": "todo"
+  },
+  {
+   "id": "C007",
+   "slug": "kalma",
+   "topic": "Pehla kalma aur us ka matlab",
+   "status": "todo"
+  },
+  {
+   "id": "C008",
+   "slug": "khane-ki-dua",
+   "topic": "Khane se pehle aur baad ki dua, seedhe haath se khana",
+   "status": "todo"
+  },
+  {
+   "id": "C009",
+   "slug": "sone-ki-dua",
+   "topic": "Sone aur jaagne ki dua",
+   "status": "todo"
+  },
+  {
+   "id": "C010",
+   "slug": "salaam",
+   "topic": "Salaam karna aur jawab dena",
+   "status": "todo"
+  },
+  {
+   "id": "C011",
+   "slug": "sach-bolna",
+   "topic": "Hamesha sach bolna",
+   "status": "todo"
+  },
+  {
+   "id": "C012",
+   "slug": "maa-baap",
+   "topic": "Maa baap ki izzat aur khidmat",
+   "status": "todo"
+  }
+ ]
 }
