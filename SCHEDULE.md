@@ -34,6 +34,7 @@ All times are Pakistan time (Asia/Karachi).
 | 4:47 PM | render Wafa (no posting) | — | trig_01U5JMCXU3qEiiffUX7Niabi |
 | 6:13 PM | Mushtari Cartoons 2D cartoon, EVENING (+ renders next morning's) | Cartoons YT + FB + IG | trig_013L4kbHxtMprZgWeQTNRqQR |
 | 6:41 PM | render Trader (no posting) | — | trig_01TAhWcMawVkHb9tmUr9pDvf |
+| 6:52 PM | Trader: daily Market Update (BTC, Gold, liquidations, news; picture cards + music, before NY session) | Trader IG only | TRIGGER_PENDING |
 | 8:07 PM | render Viral Reel (no posting) | — | trig_01DKd7yW6yuMA392NxXq3P9f |
 | 8:40 PM | Neki: Qasas ul Anbiya part | Neki IG + YT + FB | trig_01RtN4xfCjaXALMy5pCPwmY7 |
 | 9:13 PM | Viral Reel | afrozmerchant IG + YT 172109 | trig_014X42wsPE4tmc6wKxcojXcg |
@@ -52,7 +53,7 @@ All times are Pakistan time (Asia/Karachi).
 
 | Platform | Posts per day | Which |
 |---|---|---|
-| Instagram | 11 | Neki 2, afrozmerchant 2, Cartoons 2, Perfume 1, Fancy Lights 1, Trader 1, Gems 1, Wafa 1 |
+| Instagram | 12 | Neki 2, afrozmerchant 2, Cartoons 2, Trader 2 (ICT part + Market Update), Perfume 1, Fancy Lights 1, Gems 1, Wafa 1 |
 | YouTube | 8 | Neki 2, Afroz Merchant 2, Cartoons 2, Trader 1, Wafa 1 |
 | Facebook | 6 | Neki 2, Cartoons 2, Trader 1, Wafa 1 |
 | **Total** | **25 posts/day** | from 11 different videos |
@@ -66,3 +67,5 @@ Friday: 25 + 15 (Jumma) = 40 posts.
 - Personal accounts get only: Kamyabi ki Kahani, Viral Reel, Jumma/Islamic-day video, or what the user himself asks.
 - Islamic videos never go to Trader/Wafa, except the Friday Jumma video (user's request).
 - Voice: Laksh only (VOICE LOCK). Cartoons: 2D cut-out style only (CARTOONS_AUTOMATION.md).
+
+**Change 2026-12-19 (user asked):** daily Mushtari Trader Market Update at 6:52 PM PKT (ready by 7 PM, before the New York session): BTC + Gold + 24h crypto liquidations + headlines as news-style picture cards with music, Trader Instagram only. Instructions: MARKET_UPDATE.md.
