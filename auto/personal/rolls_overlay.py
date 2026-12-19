@@ -6,7 +6,7 @@ W, H = 1080, 1920
 GOLD = (232, 190, 92); WHITE = (255, 255, 255)
 B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 R = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
-PAGES = [("AFROZ MERCHANT", "@afrozmerchant"), ("MUSHTARI TRADER", "@ushtaritrader"), ("MUSHTARI GEMSTONE", "@mushtarigems"),
+PAGES = [("AFROZ MERCHANT", "@afrozmerchant"), ("MUSHTARI TRADER", "@mushtaritrader"), ("MUSHTARI GEMSTONE", "@mushtarigems"),
          ("MUSHTARI NEKI", "@mushtarieneki"), ("MUSHTARI-E-WAFA", "@mushtariewafa"), ("MUSHTARI PERFUME", "@mushtariperfume"),
          ("MUSHTARI FANCY LIGHTS", "@mushtarifancylights")]
 

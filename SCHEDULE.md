@@ -12,7 +12,7 @@ All times are Pakistan time (Asia/Karachi).
 |---|---|---|---|
 | Mushtari Neki | @mushtarieneki 17841442568883333 | 178188 | CHALO NEKI KE TARAF 1531020293434977 |
 | Mushtari Wafa | @mushtariewafa 17841473670198525 | 178209 | Wafa-e-Mushtari 107850922254910 |
-| Mushtari Trader | @ushtaritrader 17841437644369584 | 178215 | Mushtari Trading Academy 1442612532274194 |
+| Mushtari Trader | @mushtaritrader 17841437644369584 | 178215 | Mushtari Trading Academy 1442612532274194 |
 | Mushtari Cartoons | @mushtaricartoon 17841467610315623 | 214801 (made for kids) | Mushtaricartoon 1544190658774018 |
 | Mushtari Gems | @mushtarigems 17841415252777362 | 222732 (in use since 2026-12-19) | — |
 | Mushtari Perfume | @mushtariperfume 17841457082493521 | — | — |
@@ -38,6 +38,7 @@ All times are Pakistan time (Asia/Karachi).
 | 6:41 PM | render Trader (no posting) | — | trig_01TAhWcMawVkHb9tmUr9pDvf |
 | 6:52 PM | Trader: daily Market Update (BTC, Gold, liquidations, news; picture cards + music, before NY session) | Trader IG only | trig_016omXTuejdtnFtY7qTK8DE7 |
 | 8:07 PM | render Viral Reel (no posting) | — | trig_01DKd7yW6yuMA392NxXq3P9f |
+| 8:21 PM | Promo STORY: best brand reel of the last 48 h with "follow @brand" (PROMO_STORY.md) | afrozmerchant IG story only | (see change note) |
 | 8:40 PM | Neki: Qasas ul Anbiya part | Neki IG + YT + FB | trig_01RtN4xfCjaXALMy5pCPwmY7 |
 | 9:13 PM | Viral Reel | afrozmerchant IG + YT 172109 | trig_014X42wsPE4tmc6wKxcojXcg |
 | 9:27 PM | Perfume reel + Fancy Lights reel (1 each) | Perfume IG, Fancy Lights IG | trig_01HaA9mfDYDC964RbwcdBY3W |
@@ -68,10 +69,12 @@ Friday: 29 + 15 (Jumma) = 44 posts.
 
 ## 5. Fixed rules (unchanged)
 - One post per brand per slot; check Windsor get_action_history before every post; never post twice.
-- Personal accounts get only: Kamyabi ki Kahani, Viral Reel, Jumma/Islamic-day video, or what the user himself asks.
+- Personal accounts get only: Kamyabi ki Kahani, Viral Reel, Jumma/Islamic-day video, the daily promo story (user 2026-12-19), or what the user himself asks.
 - Islamic videos never go to Trader/Wafa, except the Friday Jumma video (user's request).
 - Voice: Laksh only (VOICE LOCK). Cartoons: 2D cut-out style only (CARTOONS_AUTOMATION.md).
 
 **Change 2026-12-19 (user asked):** daily Mushtari Trader Market Update at 6:52 PM PKT (ready by 7 PM, before the New York session): BTC + Gold + 24h crypto liquidations + headlines as news-style picture cards with music, Trader Instagram only. Instructions: MARKET_UPDATE.md.
 
 **Change 2026-12-19 (user approved the growth plan, goal 10,000 views a day):** new 1:23 PM comment-reply task (replies only, brand accounts only). Trader ICT parts now go to Instagram and Facebook as the short 50-60 s cut (same file as YouTube). Post counts are unchanged.
+
+**Change 2026-12-19 (user: "Haan story lagao"):** daily 8:21 PM promo story on afrozmerchant Instagram: the best brand reel of the last 48 h with "Is page ko follow karein @brand" and a tappable tag (PROMO_STORY.md). A story is not a post: the post totals stay the same. Trader's Instagram handle is @mushtaritrader (the old "@ushtaritrader" in captions was wrong and is fixed).

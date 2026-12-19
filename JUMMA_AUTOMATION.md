@@ -23,7 +23,7 @@ User's request 2026-12-18: "har Jumma Mubarak mein koi achhi si hadith, cinemati
 ## 3. Post (check Windsor get_action_history for every account first; never twice; on a timeout check get_data for today before any retry)
 URL: https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/specials/jumma-<date>-cinema.mp4
 - Instagram create_video_post (share_to_feed true) + first comment + story (story JPEG):
-  mushtarieneki 17841442568883333, mushtariewafa 17841473670198525, ushtaritrader 17841437644369584, mushtarigems 17841415252777362, mushtariperfume 17841457082493521, mushtarifancylights 17841420956014876, afrozmerchant 17841402361889169 (personal: Jumma is allowed).
+  mushtarieneki 17841442568883333, mushtariewafa 17841473670198525, mushtaritrader 17841437644369584, mushtarigems 17841415252777362, mushtariperfume 17841457082493521, mushtarifancylights 17841420956014876, afrozmerchant 17841402361889169 (personal: Jumma is allowed).
 - Facebook organic create_reel: CHALO NEKI KE TARAF 1531020293434977, Mushtari Trading Academy 1442612532274194, Wafa-e-Mushtari 107850922254910.
 - YouTube upload_video (public, title "Jumma Mubarak | <theme> | Sahih Bukhari <n> #shorts"): Neki 178188, Afroz Merchant 172109, Wafa 178209, Trader 178215, Mushtari Cartoons 214801 (made_for_kids TRUE). If YouTube refuses (daily limit), skip that channel and report it; still post the rest.
 - Caption (fit each page, short): "جمعہ مبارک 🌙" + theme line + Urdu meaning of the hadith + "(Sahih Bukhari <n>)" + "Is hadith ko apne ghar walon aur doston ke saath share karein 🤲" + 3-5 hashtags (#JummaMubarak #Hadith #Islam + page tag). Personal accounts: add the brand-page links (as in the scheduled task). Perfume/Lights/Gems: no product talk, no prices.

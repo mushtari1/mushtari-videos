@@ -37,7 +37,7 @@ MONO = lambda s: F("NotoSansMono-ExtraBold.ttf", s)
 
 GOLD, GOLD2, WHITE, GREY = (232, 185, 49), (245, 208, 97), (243, 244, 246), (150, 156, 168)
 GREEN, RED, BG = (52, 211, 153), (248, 113, 113), (6, 6, 5)
-HANDLE, SITE = "@ushtaritrader", "mushtaritrader.com"
+HANDLE, SITE = "@mushtaritrader", "mushtaritrader.com"
 PKT = dt.timezone(dt.timedelta(hours=5))
 BIN = "https://data-api.binance.vision/api/v3"
 
