@@ -1227,6 +1227,13 @@
   "group": "perfume",
   "shadow": false
  },
+ "perfume-a-dark-sleek-desk-at-night-9ca300.jpg": {
+  "chars": [],
+  "desc": "A dark sleek desk at night with three monitors glowing with steep rising orange and green candlestick shapes, a phone lying on the desk with its screen glowing orange, cool blue and warm orange neon light in a modern dark room. No people. No wristwatch, no jewellery, no logos, no coins with symbols. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+  "from": "P004/i0",
+  "group": "perfume",
+  "shadow": false
+ },
  "perfume-a-relaxed-well-dressed-young-man-in-8019df.jpg": {
   "chars": [],
   "desc": "A relaxed well-dressed young man in a crisp dark shirt seen from behind on a quiet rooftop terrace at night, one hand in his pocket, calm and confident, looking at glowing golden city lights below, soft warm light, elegant peaceful mood. An invented person, face not visible. No wristwatch, no jewellery, no logos. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
@@ -1245,6 +1252,13 @@
   "chars": [],
   "desc": "A well-dressed young man in a black suit seen from behind walking slowly through a grand luxury hotel lobby at night under glowing golden chandeliers, polished marble floor reflecting warm gold light, elegant and confident mood. An invented person, face not visible. No wristwatch, no jewellery, no logos. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
   "from": "P003/i3",
+  "group": "perfume",
+  "shadow": false
+ },
+ "perfume-a-young-man-in-a-black-d3eb03.jpg": {
+  "chars": [],
+  "desc": "A young man in a black hoodie seen from behind sitting at a desk by a large window at dawn, city lights fading outside, a monitor in front of him glowing with a big rising green candlestick shape, he raises one fist quietly in joy. An invented person, face not visible. No wristwatch, no jewellery, no logos, no coins with symbols. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+  "from": "P004/i1",
   "group": "perfume",
   "shadow": false
  },

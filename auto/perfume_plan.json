@@ -63,7 +63,12 @@
    "photo": "branding/assets/perfume/bitcoin.jpg",
    "site_hook": "Crypto lover? Ye lagao",
    "site_line": "Crypto ke deewanon ke liye, black aur gold.",
-   "status": "todo"
+   "status": "rendered",
+   "file": "perfume/P004-bitcoin.mp4",
+   "script": "auto/perfume/P004-bitcoin.json",
+   "story_image": "perfume/P004-story.jpg",
+   "duration": 20.2,
+   "rendered": "2026-12-19"
   },
   {
    "id": "P005",
