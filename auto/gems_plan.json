@@ -66,6 +66,18 @@
    "status": "todo"
   },
   {
+   "id": "G008",
+   "slug": "pukhraj",
+   "stone": "Pukhraj (Yellow Sapphire / Topaz)",
+   "status": "todo"
+  },
+  {
+   "id": "G007",
+   "slug": "neelam",
+   "stone": "Neelam (Blue Sapphire)",
+   "status": "todo"
+  },
+  {
    "id": "G004",
    "slug": "marjan",
    "stone": "Marjan / Moonga (Coral)",
@@ -85,18 +97,6 @@
    "status": "todo"
   },
   {
-   "id": "G007",
-   "slug": "neelam",
-   "stone": "Neelam (Blue Sapphire)",
-   "status": "todo"
-  },
-  {
-   "id": "G008",
-   "slug": "pukhraj",
-   "stone": "Pukhraj (Yellow Sapphire / Topaz)",
-   "status": "todo"
-  },
-  {
    "id": "G009",
    "slug": "heera",
    "stone": "Heera (Diamond)",
@@ -106,6 +106,66 @@
    "id": "G010",
    "slug": "durr-e-najaf",
    "stone": "Durr-e-Najaf (Clear Quartz)",
+   "status": "todo"
+  },
+  {
+   "id": "G011",
+   "slug": "katela",
+   "stone": "Katela / Jamuniya (Amethyst)",
+   "status": "todo"
+  },
+  {
+   "id": "G012",
+   "slug": "blue-topaz",
+   "stone": "Blue Topaz",
+   "status": "todo"
+  },
+  {
+   "id": "G013",
+   "slug": "zabarjad",
+   "stone": "Zabarjad (Peridot)",
+   "status": "todo"
+  },
+  {
+   "id": "G014",
+   "slug": "lahsunia",
+   "stone": "Lahsunia (Cat's Eye)",
+   "status": "todo"
+  },
+  {
+   "id": "G015",
+   "slug": "gomed",
+   "stone": "Gomed (Hessonite Garnet)",
+   "status": "todo"
+  },
+  {
+   "id": "G016",
+   "slug": "sunela",
+   "stone": "Sunela (Citrine)",
+   "status": "todo"
+  },
+  {
+   "id": "G017",
+   "slug": "lajward",
+   "stone": "Lajward (Lapis Lazuli)",
+   "status": "todo"
+  },
+  {
+   "id": "G018",
+   "slug": "aquamarine",
+   "stone": "Aquamarine",
+   "status": "todo"
+  },
+  {
+   "id": "G019",
+   "slug": "tourmaline",
+   "stone": "Tourmaline",
+   "status": "todo"
+  },
+  {
+   "id": "G020",
+   "slug": "garnet",
+   "stone": "Garnet (Yaman)",
    "status": "todo"
   }
  ],

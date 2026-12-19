@@ -1,6 +1,8 @@
 # Mushtari Gems — daily "Aaj ka Pathar" reel (Instagram @mushtarigems)
 
-**YOUTUBE (2026-12-18):** the MUSHTARI GEMS YouTube channel (mushtrigemstone@gmail.com) is now connected in Windsor as youtube **222732**. Not used yet: the user said keep the Gems schedule as it is (Instagram only). Use it only when the user asks.
+**YOUTUBE (2026-12-19, user: "dono pe jainge gems ke post"):** every Gems post now goes to Instagram AND the MUSHTARI GEMS YouTube channel (Windsor youtube **222732**, public, made_for_kids false, category 26). G001, G002 and AD001 were uploaded there on 2026-12-19.
+
+**ONE STONE A DAY, ONE AFTER ANOTHER (user 2026-12-19: "yellow sapphire, neelam, jitne bhi pathar hain ek ek karke daalte jao"):** order in gems_plan.json is Moti, Pukhraj, Neelam, Marjan, Feroza, Zamurrad, Heera, Durr-e-Najaf, then G011-G020. Ads and the collection reels (GEMS_COLLECTION.md) do NOT count for this guard.
 
 
 **JUMMA (2026-12-18):** the Friday cinematic hadith video (JUMMA_AUTOMATION.md) is posted to this account too, but it does NOT count toward the one-post-per-day guard: the daily post still goes out on Friday.

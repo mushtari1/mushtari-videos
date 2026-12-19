@@ -14,12 +14,12 @@ All times are Pakistan time (Asia/Karachi).
 | Mushtari Wafa | @mushtariewafa 17841473670198525 | 178209 | Wafa-e-Mushtari 107850922254910 |
 | Mushtari Trader | @ushtaritrader 17841437644369584 | 178215 | Mushtari Trading Academy 1442612532274194 |
 | Mushtari Cartoons | @mushtaricartoon 17841467610315623 | 214801 (made for kids) | Mushtaricartoon 1544190658774018 |
-| Mushtari Gems | @mushtarigems 17841415252777362 | 222732 (connected, NOT used — only if the user asks) | — |
+| Mushtari Gems | @mushtarigems 17841415252777362 | 222732 (in use since 2026-12-19) | — |
 | Mushtari Perfume | @mushtariperfume 17841457082493521 | — | — |
 | Mushtari Fancy Lights | @mushtarifancylights 17841420956014876 | — | — |
 | Afroz Merchant (personal) | @afrozmerchant 17841402361889169 | 172109 | personal profile: no auto posting |
 
-**Totals: Instagram 8 · YouTube 6 (5 in use) · Facebook 4 = 18 accounts.**
+**Totals: Instagram 8 · YouTube 6 (all in use) · Facebook 4 = 18 accounts.**
 
 ## 2. Daily timeline (every day)
 
@@ -30,6 +30,7 @@ All times are Pakistan time (Asia/Karachi).
 | 8:37 AM | Kamyabi ki Kahani (success story) | afrozmerchant IG + YT 172109 | trig_01TV9sA8ekL19bUrK1X7Raaz |
 | 9:47 AM | Jumma / Islamic-day check (see §3) | Friday: ALL channels | trig_01HdjZqvjCSEzk3Y685NoFh1 |
 | 10:13 AM | Mushtari Cartoons 2D cartoon, MORNING (Ali + Dada Abbu) | Cartoons YT + FB + IG | trig_013ry3vxKYF45S5uAhrEHFuH |
+| 2:43 PM | Gems: collection reel (user's own stone videos, GEMS_COLLECTION.md) | Gems IG + YT 222732 | trig_01TGLdZPTKY9Wke5uwHewnNh |
 | 3:31 PM | render Neki Qasas (no posting) | — | trig_01NZgudqVy6uwGAkabHrrRvK |
 | 4:47 PM | render Wafa (no posting) | — | trig_01U5JMCXU3qEiiffUX7Niabi |
 | 6:13 PM | Mushtari Cartoons 2D cartoon, EVENING (+ renders next morning's) | Cartoons YT + FB + IG | trig_013L4kbHxtMprZgWeQTNRqQR |
@@ -40,7 +41,7 @@ All times are Pakistan time (Asia/Karachi).
 | 9:13 PM | Viral Reel | afrozmerchant IG + YT 172109 | trig_014X42wsPE4tmc6wKxcojXcg |
 | 9:27 PM | Perfume reel + Fancy Lights reel (1 each) | Perfume IG, Fancy Lights IG | trig_01HaA9mfDYDC964RbwcdBY3W |
 | 9:45 PM | Trader: ICT course part | Trader IG + YT + FB | trig_018y3pd6UgF1gP19xhNT1PdQ |
-| 9:53 PM | Gems: "Aaj ka Pathar" | Gems IG only | trig_01TiKjdkeK2w8S8Pn9c6UnUX |
+| 9:53 PM | Gems: "Aaj ka Pathar" (one stone a day, in order) | Gems IG + YT 222732 | trig_01TiKjdkeK2w8S8Pn9c6UnUX |
 | 10:42 PM | Wafa: shayari (1-2 ashaar, ~15 s) | Wafa IG + YT + FB | trig_01Grhi4Pg6JaBfc6SS5GMReM |
 | 11:07 PM | render next day's Seerat (no posting) | — | trig_01B9o7JZdMrVWeM8KNCrJ9oF |
 | 11:37 PM | Growth agent: stats + comment replies (read-only, no posting) | — | trig_01CTddjR65XH9J8uk1LxUvZW |
@@ -53,12 +54,14 @@ All times are Pakistan time (Asia/Karachi).
 
 | Platform | Posts per day | Which |
 |---|---|---|
-| Instagram | 12 | Neki 2, afrozmerchant 2, Cartoons 2, Trader 2 (ICT part + Market Update), Perfume 1, Fancy Lights 1, Gems 1, Wafa 1 |
-| YouTube | 8 | Neki 2, Afroz Merchant 2, Cartoons 2, Trader 1, Wafa 1 |
+| Instagram | 13 | Neki 2, afrozmerchant 2, Cartoons 2, Trader 2 (ICT part + Market Update), Gems 2 (stone + collection), Perfume 1, Fancy Lights 1, Wafa 1 |
+| YouTube | 10 | Neki 2, Afroz Merchant 2, Cartoons 2, Gems 2, Trader 1, Wafa 1 |
 | Facebook | 6 | Neki 2, Cartoons 2, Trader 1, Wafa 1 |
-| **Total** | **25 posts/day** | from 11 different videos |
+| **Total** | **29 posts/day** | from 12 different videos |
 
-Friday: 25 + 15 (Jumma) = 40 posts.
+Friday: 29 + 15 (Jumma) = 44 posts.
+
+**Change 2026-12-19 (user asked):** Mushtari Gems YouTube 222732 is now used ("dono pe jainge gems ke post"): the 9:53 PM stone reel goes to IG + YT, one stone a day in order ("ek ek karke daalte jao"), and a new 2:43 PM collection reel from the user's own 18 stone videos (gems/raw) goes to IG + YT.
 
 **Change 2026-12-18 (user asked):** Mushtari Cartoons now TWO a day, morning 10:13 AM + evening 6:13 PM (was one at 2:17 PM), because views are good on FB, IG and YT.
 
