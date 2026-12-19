@@ -1244,10 +1244,24 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-a-dark-rocky-mountain-peak-rising-024980.jpg": {
+  "chars": [],
+  "desc": "A dark rocky mountain peak rising out of a vast churning flood under black storm clouds, water climbing its slopes, rain and mist, no people.",
+  "from": "009/i11",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-a-dry-cracked-brown-field-under-a30f5b.jpg": {
   "chars": [],
   "desc": "A dry cracked brown field under a pale sky in which soft grey rain clouds are just beginning to gather, a single thin green sprout in the cracked earth, hopeful light. No people.",
   "from": "006/i10",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-a-gigantic-dark-wave-crashing-over-5c6da6.jpg": {
+  "chars": [],
+  "desc": "A gigantic dark wave crashing over the rocky slope of a mountain in a flood, white spray exploding, grey storm light, no people.",
+  "from": "009/i13",
   "group": "qasas",
   "shadow": false
  },
@@ -1284,6 +1298,13 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-a-huge-ancient-wooden-ark-riding-715191.jpg": {
+  "chars": [],
+  "desc": "A huge ancient wooden ark riding enormous dark mountain-like waves under a black storm sky, torrential rain pouring down, lightning splitting the clouds, epic wide cinematic shot, no people visible.",
+  "from": "009/i0",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-a-large-ancient-olive-tree-standing-f17652.jpg": {
   "chars": [],
   "desc": "A large ancient olive tree standing firm and still on a hilltop while strong wind bends the grass around it, dramatic sky, steadfast mood. No people.",
@@ -1306,6 +1327,13 @@
   "from": "ibrahim-aag/i5",
   "group": "qasas",
   "shadow": false
+ },
+ "qasas-a-lone-man-at-the-wooden-33d032.jpg": {
+  "chars": [],
+  "desc": "A lone man at the wooden railing of a huge ark, seen only as a pure black featureless shadow shape against a bright white lightning-lit sky, looking toward a dark distant shore across stormy water. Wide shot, the shadow figure small in the frame, no other people.",
+  "from": "009/i10",
+  "group": "qasas",
+  "shadow": true
  },
  "qasas-a-lone-man-in-sajdah-prostration-fc0ca5.jpg": {
   "chars": [],
@@ -1332,6 +1360,20 @@
   "chars": [],
   "desc": "A lone man standing beside the huge wooden ship under construction, seen only as a pure black featureless shadow shape against the bright setting sun, the tall curved wooden ribs above him. Wide shot, the shadow figure small in the frame.",
   "from": "008/i10",
+  "group": "qasas",
+  "shadow": true
+ },
+ "qasas-a-lone-man-standing-in-the-06273d.jpg": {
+  "chars": [],
+  "desc": "A lone man standing in the open doorway of a huge wooden ark, seen only as a pure black featureless shadow shape against bright golden lantern light behind him, rain falling outside. Wide shot, the shadow figure small in the frame.",
+  "from": "009/i7",
+  "group": "qasas",
+  "shadow": true
+ },
+ "qasas-a-lone-man-standing-in-the-57747b.jpg": {
+  "chars": [],
+  "desc": "A lone man standing in the open doorway of a huge wooden ark, seen only as a pure black featureless shadow shape against bright golden lantern light behind him. Inside the ark only empty wooden beams, hay bales and hanging lanterns, absolutely no other people or animals inside. Rain falling outside. Wide shot, the shadow figure small in the frame.",
+  "from": "009/i7",
   "group": "qasas",
   "shadow": true
  },
@@ -1395,6 +1437,13 @@
   "chars": [],
   "desc": "A quiet narrow lane in an ancient mud-brick town at dusk, a single warm oil lamp glowing in an open wooden doorway, deep blue twilight sky above, soft lamp light on the walls. One single full-frame image, not a collage or split panel. No people.",
   "from": "006/i9",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-a-single-beam-of-soft-golden-1634de.jpg": {
+  "chars": [],
+  "desc": "A single beam of soft golden light breaking through black storm clouds onto the wooden ark floating on rising flood water, dramatic and hopeful, no people.",
+  "from": "009/i8",
   "group": "qasas",
   "shadow": false
  },
@@ -1589,6 +1638,15 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-close-shot-of-the-younger-arrogant-dd34c7.jpg": {
+  "chars": [
+   "nuh_sardar2"
+  ],
+  "desc": "Close shot of the younger arrogant nobleman shouting angrily with a raised fist in a torch-lit ancient hall, veins on his neck, dramatic shadows.",
+  "from": "009/i2",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-close-up-of-dry-cracked-earth-receiving-217132.jpg": {
   "chars": [],
   "desc": "Close-up of dry cracked earth receiving the first drops of rain, one small fresh green sprout emerging from the soil, soft dawn light. No people.",
@@ -1749,6 +1807,13 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-pairs-of-animals-two-camels-two-8a60bf.jpg": {
+  "chars": [],
+  "desc": "Pairs of animals, two camels, two lions, two deer, two goats and two birds, walking up a long wooden ramp into the side door of a huge ancient wooden ark in light rain, warm lantern light in the doorway, no people.",
+  "from": "009/i5",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-soft-morning-light-breaking-through-part-7fa886.jpg": {
   "chars": [],
   "desc": "Soft morning light breaking through parting clouds high in the sky, radiant golden sunbeams pouring downward, hopeful and merciful mood. No people.",
@@ -1772,12 +1837,38 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-the-huge-wooden-ark-seen-from-fa5fed.jpg": {
+  "chars": [],
+  "desc": "The huge wooden ark seen from a low angle sailing between giant towering waves as tall as mountains, white foam, grey storm light, rain sweeping across, no people visible.",
+  "from": "009/i9",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-the-old-chief-and-the-younger-40aa80.jpg": {
+  "chars": [
+   "nuh_sardar",
+   "nuh_sardar2"
+  ],
+  "desc": "The old chief and the younger nobleman laughing mockingly together on the steps of an idol temple at dusk, stone idols behind them, dark clouds gathering above.",
+  "from": "009/i3",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-the-old-chief-standing-up-angrily-30b9cf.jpg": {
   "chars": [
    "nuh_sardar"
   ],
   "desc": "The old chief standing up angrily from his carved seat in the torch-lit hall, arms spread wide, the other chiefs nodding behind him.",
   "from": "007/i6",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-the-proud-old-chief-standing-in-1a4583.jpg": {
+  "chars": [
+   "nuh_sardar"
+  ],
+  "desc": "The proud old chief standing in a torch-lit mud-brick hall, sneering with contempt and waving his hand dismissively, other noblemen behind him in shadow, dramatic warm torchlight.",
+  "from": "009/i1",
   "group": "qasas",
   "shadow": false
  },
@@ -1805,6 +1896,13 @@
   ],
   "desc": "The temple chief standing among the broken idols, furious, shouting, fists clenched, angry worshippers behind him holding torches.",
   "from": "ibrahim-aag/i4",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-the-wet-wooden-ramp-of-a-f43611.jpg": {
+  "chars": [],
+  "desc": "The wet wooden ramp of a huge ancient ark in the rain at dusk, a few muddy footprints going up, simple oil lanterns glowing in the open doorway, no people.",
+  "from": "009/i6",
   "group": "qasas",
   "shadow": false
  },
@@ -1854,6 +1952,13 @@
   "chars": [],
   "desc": "Two simple offerings wrapped in plain cloth placed on two separate flat stones on a quiet hilltop at dawn, misty hills behind, humble and solemn mood. No people.",
   "from": "004/i2",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-water-violently-gushing-up-out-of-b8cc1c.jpg": {
+  "chars": [],
+  "desc": "Water violently gushing up out of an old round clay bread oven in an empty ancient mud-brick courtyard at dusk, water spilling over the ground, dark storm sky above, no people.",
+  "from": "009/i4",
   "group": "qasas",
   "shadow": false
  },

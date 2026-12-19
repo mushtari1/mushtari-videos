@@ -1,0 +1,224 @@
+{
+ "id": "009",
+ "series": "قصص الانبیاء",
+ "title": "حضرت نوح",
+ "subtitle": "علیہ السلام",
+ "part": "پارٹ 4",
+ "source": "ماخذ: قرآن مجید، سورۃ ہود، سورۃ القمر",
+ "handle": "@mushtarieneki",
+ "yt_title": "Hazrat Nooh (AS) Ka Qissa Part 4 | Toofan, Kashti Aur Pahar Jaisi Lehrein",
+ "refs": "Hud 11:40-43; Hud 11:32; Al-Qamar 54:9-12",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "subs": true,
+ "characters": {
+  "nuh_sardar": "a proud ancient Mesopotamian tribal chief in his 60s, long grey-black beard, deep-set scornful eyes, weathered tanned skin, heavy brown wool robe with a dark red sash, leather headband",
+  "nuh_sardar2": "a younger arrogant ancient Mesopotamian nobleman in his 40s, short black curled beard, sharp mocking eyes, tanned skin, fine dark blue wool robe with gold-thread trim, bronze armband"
+ },
+ "scenes": [
+  {
+   "text": "آسمان کے دروازے کھل گئے، زمین سے چشمے پھوٹ پڑے، اور لہریں پہاڑوں جیسی تھیں! دیکھیے حضرت نوح علیہ السلام کا قصہ، Part 4۔",
+   "roman": "Aasman ke darwaze khul gaye, zameen se chashme phoot pade, aur lehrein paharon jaisi thin! Dekhiye Hazrat Nooh alaihissalam ka qissa, Part 4.",
+   "hl": [
+    "aasman",
+    "lehrein"
+   ],
+   "img": "A huge ancient wooden ark riding enormous dark mountain-like waves under a black storm sky, torrential rain pouring down, lightning splitting the clouds, epic wide cinematic shot, no people visible.",
+   "veo": "The giant wooden ark rises and falls on enormous dark waves, heavy rain lashes down, lightning flashes across the black sky. No people, no glow.",
+   "fx": "rain",
+   "sfx": "roaring ocean waves, heavy rain, thunder"
+  },
+  {
+   "text": "قوم کے سرداروں نے کہا تھا: یہ تو دیوانہ ہے!",
+   "roman": "Qaum ke sardaron ne kaha tha: ye to deewana hai!",
+   "hl": [
+    "deewana"
+   ],
+   "img": "The proud old chief standing in a torch-lit mud-brick hall, sneering with contempt and waving his hand dismissively, other noblemen behind him in shadow, dramatic warm torchlight.",
+   "chars": [
+    "nuh_sardar"
+   ],
+   "move": "in",
+   "fx": "embers",
+   "sfx": "crackling torches, scornful murmuring men"
+  },
+  {
+   "text": "اے نوح! تم نے ہم سے بہت جھگڑا کر لیا،",
+   "roman": "Aye Nooh! Tum ne hum se bohat jhagda kar liya,",
+   "hl": [
+    "jhagda"
+   ],
+   "img": "Close shot of the younger arrogant nobleman shouting angrily with a raised fist in a torch-lit ancient hall, veins on his neck, dramatic shadows.",
+   "chars": [
+    "nuh_sardar2"
+   ],
+   "move": "in",
+   "fx": "embers",
+   "sfx": "angry man shouting in a stone hall"
+  },
+  {
+   "text": "اب لے آؤ وہ عذاب، جس سے ہمیں ڈراتے ہو، اگر تم سچے ہو!",
+   "roman": "Ab le aao wo azaab, jis se humein daraate ho, agar tum sachche ho!",
+   "hl": [
+    "azaab",
+    "sachche"
+   ],
+   "img": "The old chief and the younger nobleman laughing mockingly together on the steps of an idol temple at dusk, stone idols behind them, dark clouds gathering above.",
+   "chars": [
+    "nuh_sardar",
+    "nuh_sardar2"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "mocking laughter, rising wind"
+  },
+  {
+   "text": "پھر اللہ کا حکم آ گیا، اور تنور جوش مارنے لگا۔",
+   "roman": "Phir Allah ka hukm aa gaya, aur tanoor josh maarne laga.",
+   "hl": [
+    "hukm",
+    "tanoor"
+   ],
+   "img": "Water violently gushing up out of an old round clay bread oven in an empty ancient mud-brick courtyard at dusk, water spilling over the ground, dark storm sky above, no people.",
+   "veo": "Water bursts upward out of the round clay oven and floods across the courtyard floor, rain starts to fall hard. No people, no glow.",
+   "fx": "rain",
+   "sfx": "water gushing and bubbling, rain starting"
+  },
+  {
+   "text": "حکم ہوا: ہر قسم کے جانوروں کا ایک ایک جوڑا کشتی میں سوار کر لو،",
+   "roman": "Hukm hua: har qism ke jaanwaron ka ek ek joda kashti mein sawaar kar lo,",
+   "hl": [
+    "joda",
+    "kashti"
+   ],
+   "img": "Pairs of animals, two camels, two lions, two deer, two goats and two birds, walking up a long wooden ramp into the side door of a huge ancient wooden ark in light rain, warm lantern light in the doorway, no people.",
+   "move": "in",
+   "fx": "rain",
+   "sfx": "animals walking on wood, light rain, birds"
+  },
+  {
+   "text": "اور ایمان والوں کو بھی۔ مگر آپ کے ساتھ تھوڑے ہی لوگ ایمان لائے تھے۔",
+   "roman": "Aur imaan waalon ko bhi. Magar aap ke saath thode hi log imaan laaye the.",
+   "hl": [
+    "imaan",
+    "thode"
+   ],
+   "img": "The wet wooden ramp of a huge ancient ark in the rain at dusk, a few muddy footprints going up, simple oil lanterns glowing in the open doorway, no people.",
+   "move": "up",
+   "fx": "rain",
+   "sfx": "rain on wood, creaking ramp"
+  },
+  {
+   "text": "آپ نے فرمایا: اس میں سوار ہو جاؤ، اللہ ہی کے نام سے ہے اس کا چلنا اور اس کا ٹھہرنا۔",
+   "roman": "Aap ne farmaya: is mein sawaar ho jao, Allah hi ke naam se hai iska chalna aur iska thehrna.",
+   "hl": [
+    "Allah ke naam",
+    "chalna"
+   ],
+   "shadow": true,
+   "img": "A lone man standing in the open doorway of a huge wooden ark, seen only as a pure black featureless shadow shape against bright golden lantern light behind him. Inside the ark only empty wooden beams, hay bales and hanging lanterns, absolutely no other people or animals inside. Rain falling outside. Wide shot, the shadow figure small in the frame.",
+   "move": "out",
+   "fx": "rain",
+   "sfx": "rain, wind, wooden door creaking"
+  },
+  {
+   "text": "بے شک میرا رب بہت بخشنے والا، بہت مہربان ہے۔",
+   "roman": "Be-shak mera Rab bohat bakhshne waala, bohat meharbaan hai.",
+   "hl": [
+    "Rab",
+    "meharbaan"
+   ],
+   "img": "A single beam of soft golden light breaking through black storm clouds onto the wooden ark floating on rising flood water, dramatic and hopeful, no people.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "rain easing, deep calm hum"
+  },
+  {
+   "text": "اور کشتی انہیں لے کر، پہاڑ جیسی لہروں میں چلنے لگی۔",
+   "roman": "Aur kashti unhein le kar, pahar jaisi lehron mein chalne lagi.",
+   "hl": [
+    "pahar",
+    "lehron"
+   ],
+   "img": "The huge wooden ark seen from a low angle sailing between giant towering waves as tall as mountains, white foam, grey storm light, rain sweeping across, no people visible.",
+   "veo": "The wooden ark climbs a giant wave and slides down the other side, foam sprays, rain sweeps across the dark sea. No people, no glow.",
+   "fx": "rain",
+   "sfx": "huge waves crashing, wood creaking, storm wind"
+  },
+  {
+   "text": "آپ کا بیٹا الگ تھا۔ آپ نے پکارا: اے میرے بیٹے، ہمارے ساتھ سوار ہو جاؤ، کافروں کے ساتھ نہ رہو۔",
+   "roman": "Aap ka beta alag tha. Aap ne pukara: aye mere bete, hamare saath sawaar ho jao, kaafiron ke saath na raho.",
+   "hl": [
+    "bete",
+    "sawaar"
+   ],
+   "shadow": true,
+   "img": "A lone man at the wooden railing of a huge ark, seen only as a pure black featureless shadow shape against a bright white lightning-lit sky, looking toward a dark distant shore across stormy water. Wide shot, the shadow figure small in the frame, no other people.",
+   "move": "in",
+   "fx": "rain",
+   "sfx": "storm wind, waves against wood"
+  },
+  {
+   "text": "اس نے کہا: میں کسی پہاڑ پر پناہ لے لوں گا، وہ مجھے پانی سے بچا لے گا۔",
+   "roman": "Us ne kaha: main kisi pahar par panaah le loonga, wo mujhe paani se bacha lega.",
+   "hl": [
+    "pahar",
+    "panaah"
+   ],
+   "img": "A dark rocky mountain peak rising out of a vast churning flood under black storm clouds, water climbing its slopes, rain and mist, no people.",
+   "move": "out",
+   "fx": "rain",
+   "sfx": "rushing flood water, distant thunder"
+  },
+  {
+   "text": "آپ نے فرمایا: آج اللہ کے حکم سے کوئی بچانے والا نہیں، سوائے اس کے جس پر وہ رحم کرے۔",
+   "roman": "Aap ne farmaya: aaj Allah ke hukm se koi bachaane waala nahi, siwaaye uske jis par wo reham kare.",
+   "hl": [
+    "bachaane",
+    "reham"
+   ],
+   "img": "A vast dark stormy sky over a wide empty river plain, heavy clouds lit from inside by lightning, ominous and endless.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "deep thunder, rain beginning"
+  },
+  {
+   "text": "اور دونوں کے بیچ ایک لہر آ گئی، اور وہ ڈوبنے والوں میں سے ہو گیا۔",
+   "roman": "Aur dono ke beech ek lehar aa gayi, aur wo doobne waalon mein se ho gaya.",
+   "hl": [
+    "lehar",
+    "doobne"
+   ],
+   "img": "A gigantic dark wave crashing over the rocky slope of a mountain in a flood, white spray exploding, grey storm light, no people.",
+   "move": "in",
+   "fx": "rain",
+   "sfx": "massive wave crashing, then silence"
+  },
+  {
+   "text": "سبق یہ ہے: اللہ کے حکم سے کوئی پہاڑ نہیں بچا سکتا۔ بچانے والی صرف اللہ کی رحمت ہے، اس لیے ایمان والوں کے ساتھ رہیں۔",
+   "roman": "Sabaq ye hai: Allah ke hukm se koi pahar nahi bacha sakta. Bachaane waali sirf Allah ki rehmat hai, is liye imaan waalon ke saath rahein.",
+   "hl": [
+    "rehmat",
+    "imaan"
+   ],
+   "img": "An ordinary man seen from behind raising his hands in dua on a quiet hill at sunrise, a simple wool cloak, the wide valley below filled with golden light, peaceful and hopeful.",
+   "move": "in",
+   "fx": "light",
+   "sticker": "like",
+   "sfx": "soft morning birds, gentle wind"
+  }
+ ],
+ "outro": {
+  "text": "پھر حضرت نوح نے اپنے رب سے کیا عرض کیا؟ دیکھیے Part 5 میں۔ مشتری نیکی کو follow کریں۔",
+  "roman": "Phir Hazrat Nooh ne apne Rab se kya arz kiya? Dekhiye Part 5 mein. Mushtari Neki ko follow karein.",
+  "hl": [
+   "Rab",
+   "part 5"
+  ],
+  "big1": "پارٹ 5",
+  "big2": "حضرت نوح علیہ السلام",
+  "line": "پارٹ 5 جلد آ رہا ہے",
+  "img_from_scene": 8
+ }
+}
