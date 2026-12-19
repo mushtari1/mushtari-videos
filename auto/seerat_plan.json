@@ -140,13 +140,17 @@
     "Sahih Bukhari 7",
     "Sahih Bukhari 2079"
    ],
-   "notes": "Trade journey for Khadija (RA): she is never shown; caravans and goods only. Rendered 2026-12-18 (11:07 PM render task, not posted). Laksh voice. Bukhari 7 and 2079 downloaded and read (auto/hadith/bukhari). Maysarah's monk story left out (weak chain). No Veo (budget). All 16 pictures checked: no people; i13 (Heraclius hall) redone because the first had mosaic figures and crosses, and that picture was removed from the library.",
-   "status": "rendered",
+   "notes": "Trade journey for Khadija (RA): she is never shown; caravans and goods only. Rendered 2026-12-18 (11:07 PM render task, not posted). Laksh voice. Bukhari 7 and 2079 downloaded and read (auto/hadith/bukhari). Maysarah's monk story left out (weak chain). No Veo (budget). All 16 pictures checked: no people; i13 (Heraclius hall) redone because the first had mosaic figures and crosses, and that picture was removed from the library. Posted Fajr 2026-12-19 (IG reel+comment+story, FB reel+story, YT short); caption per GROWTH.md (surprising-fact hook, 4-5 hashtags, comment without hashtags).",
+   "status": "posted",
    "script": "auto/seerat/S007-al-ameen.json",
    "file": "seerat/S007-al-ameen.mp4",
    "length_s": 85.9,
    "yt_title": "Seerat-un-Nabi (SAW) Part 7 | Al-Ameen: Tijarat Aur Amanat",
-   "story_jpg": "seerat/S007-story.jpg"
+   "story_jpg": "seerat/S007-story.jpg",
+   "posted_date": "2026-12-19",
+   "youtube_url": "https://www.youtube.com/watch?v=zvC4Dw7aZZs",
+   "fb_post_id": "1531020293434977_122107315503578572",
+   "ig_media_id": "17970037566214921"
   },
   {
    "id": "S008",
