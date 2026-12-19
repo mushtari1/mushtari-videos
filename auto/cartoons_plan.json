@@ -121,5 +121,21 @@
    "topic": "Maa baap ki izzat aur khidmat",
    "status": "todo"
   }
+ ],
+ "compilations": [
+  {
+   "slug": "wuzu-aur-namaz",
+   "ids": [
+    "C001",
+    "C002",
+    "C003",
+    "C004",
+    "C005"
+   ],
+   "file": "cartoons/compilations/wuzu-aur-namaz.mp4",
+   "yt_video_id": "DTin8a6UKhg",
+   "date": "2026-12-19",
+   "duration": 274.3
+  }
  ]
 }
