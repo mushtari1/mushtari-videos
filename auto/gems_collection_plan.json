@@ -7,10 +7,15 @@
       "name": "Do Rang Wala Pathar (Hara + Surkh)",
       "hook": "Ek pathar mein do rang!",
       "clip": "gems/raw/1000470568.mp4",
-      "status": "rendered",
+      "status": "posted",
       "file": "gems/collection/GC01-do-rang-hara-surkh.mp4",
       "story_image": "gems/collection/GC01-story.jpg",
-      "duration": 17.7
+      "duration": 17.7,
+      "posted_date": "2026-12-19",
+      "ig_media_id": "17923512942543031",
+      "ig_first_comment_id": "18362272852172385",
+      "ig_story_id": "18021114581967442",
+      "yt_video_id": "K6WVudk6UVo"
     },
     {
       "id": "GC02",
