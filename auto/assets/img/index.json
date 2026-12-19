@@ -2382,6 +2382,16 @@
   "group": "viral",
   "shadow": false
  },
+ "viral-a-small-neighbourhood-pharmacy-counter-i-fb65c2.jpg": {
+  "chars": [
+   "v004_chemist",
+   "v004_maa"
+  ],
+  "desc": "A small neighbourhood pharmacy counter in the morning, the pharmacist behind the counter speaking kindly to the mother, his hand resting on a small pile of loose coins next to a plain medicine box, shelves of plain boxes behind him. No logos, no brand names, no readable labels or text anywhere.",
+  "from": "V004/i5",
+  "group": "viral",
+  "shadow": false
+ },
  "viral-an-empty-roadside-spot-in-karachi-01225b.jpg": {
   "chars": [],
   "desc": "An empty roadside spot in Karachi at night under one street lamp, a few dry leaves and old newspaper pages blowing across the pavement, a sense of passing years, moody blue and amber light. No people. No logos, no readable text anywhere.",
@@ -2399,6 +2409,16 @@
   "group": "viral",
   "shadow": false
  },
+ "viral-at-the-open-wooden-door-at-5cd0d1.jpg": {
+  "chars": [
+   "v004_maa",
+   "v004_bilal"
+  ],
+  "desc": "At the open wooden door at night under one yellow bulb, the mother hugging her surprised young son tightly with tears in her eyes, his cloth bag slipping off his shoulder, warm emotional light. No logos, no readable text anywhere.",
+  "from": "V004/i7",
+  "group": "viral",
+  "shadow": false
+ },
  "viral-close-up-of-a-skilled-pakistani-craftsma-a2b71b.jpg": {
   "chars": [],
   "desc": "Close-up of a skilled Pakistani craftsman's hands stitching the panels of a white leather football with two needles and waxed thread in a small workshop in Sialkot, warm window light, leather panels around. Only hands visible, no face. No logos, no brand names, no readable text anywhere.",
@@ -2410,6 +2430,15 @@
   "chars": [],
   "desc": "Close-up of coarse pink rock salt crystals pouring from a wooden scoop into a glass jar on a kitchen counter, soft morning light making the crystals sparkle. The jar has no label. No logos, no brand names, no readable text anywhere.",
   "from": "V003/i5",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-close-up-of-the-mother-s-wrinkled-hands-c73d82.jpg": {
+  "chars": [
+   "v004_maa"
+  ],
+  "desc": "Close-up of the mother's wrinkled hands holding an old pair of black men's shoes with worn-through torn soles, dim bulb light at night, shallow depth of field. No logos, no brand names, no text anywhere.",
+  "from": "V004/i4",
   "group": "viral",
   "shadow": false
  },
@@ -2451,6 +2480,16 @@
   "group": "viral",
   "shadow": false
  },
+ "viral-inside-a-small-simple-room-at-f3003c.jpg": {
+  "chars": [
+   "v004_maa",
+   "v004_bilal"
+  ],
+  "desc": "Inside a small simple room at night, the mother pointing a finger in mild anger while the young man stands at the door with a tired gentle smile, a dim bulb, a plain wall clock without readable numbers. No logos, no readable text anywhere.",
+  "from": "V004/i2",
+  "group": "viral",
+  "shadow": false
+ },
  "viral-inside-a-vast-underground-salt-mine-7380ec.jpg": {
   "chars": [],
   "desc": "Inside a vast underground salt mine tunnel with glowing pink and orange rock-salt walls lit by warm lamps, a long passage disappearing into the distance, magical atmosphere. No people. No logos, no readable text anywhere.",
@@ -2482,6 +2521,34 @@
   ],
   "desc": "The dignified woman at the counter of the small shawl shop, holding a newly folded maroon shawl under her arm and handing a folded banknote to the shopkeeper while already turning to leave in a hurry, warm bulb light. The banknote is folded and plain, no readable numbers or text. No logos, no readable text anywhere.",
   "from": "V002/i2",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-the-mother-alone-at-night-by-274114.jpg": {
+  "chars": [
+   "v004_maa"
+  ],
+  "desc": "The mother alone at night by a small window, looking out at a street lamp with a doubtful, hurt expression, moody blue and amber light. No logos, no readable text anywhere.",
+  "from": "V004/i3",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-the-mother-and-the-young-son-23bb9e.jpg": {
+  "chars": [
+   "v004_maa",
+   "v004_bilal"
+  ],
+  "desc": "The mother and the young son sitting together on the charpai at night sharing dinner from one steel plate, she puts a morsel in his hand, warm golden light, a quiet happy moment. No logos, no readable text anywhere.",
+  "from": "V004/i8",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-the-mother-sitting-alone-on-a-c1feee.jpg": {
+  "chars": [
+   "v004_maa"
+  ],
+  "desc": "The mother sitting alone on a woven charpai near the open wooden door of a small old Karachi house at night, waiting and looking toward the dark street, one yellow bulb above the door, a covered steel dinner pot beside her, cinematic and emotional. No logos, no brand names, no readable text anywhere.",
+  "from": "V004/i0",
   "group": "viral",
   "shadow": false
  },
@@ -2555,6 +2622,24 @@
   ],
   "desc": "The young bank manager at a neat wooden desk with an open plain file in front of him, looking up across the desk with a frozen, emotional expression, soft window light, a plain office behind him. No logos, no brand names, no readable text anywhere.",
   "from": "V001/i5",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-the-young-man-leaving-the-plain-b10fac.jpg": {
+  "chars": [
+   "v004_bilal"
+  ],
+  "desc": "The young man leaving the plain gate of a small workshop area at dusk with other blurred workers, a cloth bag on his shoulder, tired face, orange evening sky, dusty road. No logos, no brand names, no readable text anywhere.",
+  "from": "V004/i1",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-the-young-man-walking-alone-on-119b54.jpg": {
+  "chars": [
+   "v004_bilal"
+  ],
+  "desc": "The young man walking alone on a long dusty roadside at night under sodium street lamps, cloth bag on his shoulder, a crowded bus passing him by in a blur, cinematic wide shot. No logos, no brand names, no readable text anywhere.",
+  "from": "V004/i6",
   "group": "viral",
   "shadow": false
  },

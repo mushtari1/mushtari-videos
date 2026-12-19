@@ -1,90 +1,101 @@
 {
-  "note": "Afroz Merchant daily VIRAL REEL (user's request 2026-12-17, from his reference reel): ONE short 35-50 s reel every day on Instagram afrozmerchant (17841402361889169) and YouTube Afroz Merchant (172109), separate from the 8:37 AM Kamyabi ki Kahani. Guide: VIRAL_AUTOMATION.md. Scripts auto/viral/<id>-<slug>.json, videos viral/<id>-<slug>.mp4. status: todo -> rendered -> posted. Rotate formats: kahani-twist, sabaq (merchant/life lesson), facts (sourced), pakistan (sourced heritage/places).",
-  "episodes": [
-    {
-      "id": "V001",
-      "slug": "ek-plate-chane",
-      "format": "kahani-twist",
-      "title": "Ek plate chane ka qarz",
-      "status": "posted",
-      "file": "viral/V001-ek-plate-chane.mp4",
-      "script": "auto/viral/V001-ek-plate-chane.json",
-      "story_image": "viral/V001-story.jpg",
-      "duration": 50.0,
-      "posted": "2026-12-17",
-      "ig_media_id": "18152395573496486",
-      "ig_first_comment": "18086098340356477",
-      "ig_story": "17908021374608518",
-      "yt_video_id": "92f2WgM9GeA",
-      "note": "posted by hand at 00:37 PKT on the user's request; daily schedule starts 2026-12-17 21:13"
-    },
-    {
-      "id": "V002",
-      "slug": "chaar-hazaar",
-      "format": "sabaq",
-      "title": "Chaar hazaar ki imaandari",
-      "status": "posted",
-      "file": "viral/V002-chaar-hazaar.mp4",
-      "script": "auto/viral/V002-chaar-hazaar.json",
-      "story_image": "viral/V002-story.jpg",
-      "duration": 48.2,
-      "rendered": "2026-12-17",
-      "yt_title": "4000 Rupay Wapas Kiye, Phir Ye Hua | Imaandari Ki Kahani #shorts",
-      "why": "Last 30 days: the top story reel was Neki's 'chori ki roti ne zindagi badal di' (1027 views: small act -> big result hook, emotional twist); afrozmerchant's 'sabaq' style reels got the most shares (8-13). So: result-first hook, one small honest act, twist at ~70%, one lesson line, a yes/no comment question. Set in a Karachi winter (PMD: colder Karachi nights from mid-December). Fiction; no Veo (daily budget used, free motion).",
-      "posted": "2026-12-17",
-      "ig_media_id": "18097342337507020",
-      "ig_first_comment": "18144190678526896",
-      "ig_story": "17960514621318384",
-      "yt_video_id": "oRvHhHstK9E"
-    },
-    {
-      "id": "V003",
-      "slug": "pakistan-ki-3-cheezein",
-      "format": "facts",
-      "title": "Pakistan ki 3 cheezein jo duniya use karti hai",
-      "status": "posted",
-      "file": "viral/V003-pakistan-ki-3-cheezein.mp4",
-      "script": "auto/viral/V003-pakistan-ki-3-cheezein.json",
-      "story_image": "viral/V003-story.jpg",
-      "duration": 50.1,
-      "rendered": "2026-12-18",
-      "yt_title": "Pakistan Ki 3 Cheezein Jo Poori Duniya Use Karti Hai | Kya Aap Jante Hain? #shorts",
-      "why": "Last 30 days: afrozmerchant reels with a strong 'kya aap jaante hain' style hook and saveable info got the most saves/shares; the facts format had never been used. Sourced facts (2+ sources each, listed in the script): Sialkot hand-stitched footballs (60-70%) and the 2022 World Cup ball, Khewra the second-largest salt mine and pink 'Himalayan' salt, Sialkot surgical instruments exported to the US/Germany/UK. Not fiction. No Veo (EL daily budget used, free motion); images via ElevenLabs fallback (Gemini 402).",
-      "posted": "2026-12-18",
-      "ig_media_id": "18108632393677990",
-      "ig_first_comment": "18154187326487070",
-      "ig_story": "18174299605470916",
-      "yt_video_id": "VbhAHWvaCzo"
-    }
-  ],
-  "ideas": [
-    {
-      "format": "kahani-twist",
-      "idea": "Beta roz maa ke liye khaana late laata tha; raaz khula to sab ro pade (fiction)"
-    },
-    {
-      "format": "pakistan",
-      "idea": "Karachi ki Burns Road: khane ki gali ki kahani (sourced history)"
-    },
-    {
-      "format": "sabaq",
-      "idea": "Do bhai, ek dukaan: ek ne udhaar diya, ek ne izzat; 10 saal baad (fiction, business lesson)"
-    },
-    {
-      "format": "kahani-twist",
-      "idea": "Rickshaw wale ne bhoola hua bag wapas kiya; bag mein kya tha (fiction)"
-    },
-    {
-      "format": "facts",
-      "idea": "Paisa bachane ke 5 asaan tareeqe jo ameer log apnate hain (general, no investment promises)"
-    },
-    {
-      "format": "sabaq",
-      "idea": "Darzi ne shaadi ka jora waqt par dene ke liye apni neend qurban ki; baad mein kya mila (fiction, work-ethic lesson)"
-    },
-    {
-      "format": "facts",
-      "idea": "Pakistan ke 3 record jo duniya mein mashhoor hain: K2, Karakoram Highway, Tarbela Dam (sourced)"
-    }
-  ]
+ "note": "Afroz Merchant daily VIRAL REEL (user's request 2026-12-17, from his reference reel): ONE short 35-50 s reel every day on Instagram afrozmerchant (17841402361889169) and YouTube Afroz Merchant (172109), separate from the 8:37 AM Kamyabi ki Kahani. Guide: VIRAL_AUTOMATION.md. Scripts auto/viral/<id>-<slug>.json, videos viral/<id>-<slug>.mp4. status: todo -> rendered -> posted. Rotate formats: kahani-twist, sabaq (merchant/life lesson), facts (sourced), pakistan (sourced heritage/places).",
+ "episodes": [
+  {
+   "id": "V001",
+   "slug": "ek-plate-chane",
+   "format": "kahani-twist",
+   "title": "Ek plate chane ka qarz",
+   "status": "posted",
+   "file": "viral/V001-ek-plate-chane.mp4",
+   "script": "auto/viral/V001-ek-plate-chane.json",
+   "story_image": "viral/V001-story.jpg",
+   "duration": 50.0,
+   "posted": "2026-12-17",
+   "ig_media_id": "18152395573496486",
+   "ig_first_comment": "18086098340356477",
+   "ig_story": "17908021374608518",
+   "yt_video_id": "92f2WgM9GeA",
+   "note": "posted by hand at 00:37 PKT on the user's request; daily schedule starts 2026-12-17 21:13"
+  },
+  {
+   "id": "V002",
+   "slug": "chaar-hazaar",
+   "format": "sabaq",
+   "title": "Chaar hazaar ki imaandari",
+   "status": "posted",
+   "file": "viral/V002-chaar-hazaar.mp4",
+   "script": "auto/viral/V002-chaar-hazaar.json",
+   "story_image": "viral/V002-story.jpg",
+   "duration": 48.2,
+   "rendered": "2026-12-17",
+   "yt_title": "4000 Rupay Wapas Kiye, Phir Ye Hua | Imaandari Ki Kahani #shorts",
+   "why": "Last 30 days: the top story reel was Neki's 'chori ki roti ne zindagi badal di' (1027 views: small act -> big result hook, emotional twist); afrozmerchant's 'sabaq' style reels got the most shares (8-13). So: result-first hook, one small honest act, twist at ~70%, one lesson line, a yes/no comment question. Set in a Karachi winter (PMD: colder Karachi nights from mid-December). Fiction; no Veo (daily budget used, free motion).",
+   "posted": "2026-12-17",
+   "ig_media_id": "18097342337507020",
+   "ig_first_comment": "18144190678526896",
+   "ig_story": "17960514621318384",
+   "yt_video_id": "oRvHhHstK9E"
+  },
+  {
+   "id": "V003",
+   "slug": "pakistan-ki-3-cheezein",
+   "format": "facts",
+   "title": "Pakistan ki 3 cheezein jo duniya use karti hai",
+   "status": "posted",
+   "file": "viral/V003-pakistan-ki-3-cheezein.mp4",
+   "script": "auto/viral/V003-pakistan-ki-3-cheezein.json",
+   "story_image": "viral/V003-story.jpg",
+   "duration": 50.1,
+   "rendered": "2026-12-18",
+   "yt_title": "Pakistan Ki 3 Cheezein Jo Poori Duniya Use Karti Hai | Kya Aap Jante Hain? #shorts",
+   "why": "Last 30 days: afrozmerchant reels with a strong 'kya aap jaante hain' style hook and saveable info got the most saves/shares; the facts format had never been used. Sourced facts (2+ sources each, listed in the script): Sialkot hand-stitched footballs (60-70%) and the 2022 World Cup ball, Khewra the second-largest salt mine and pink 'Himalayan' salt, Sialkot surgical instruments exported to the US/Germany/UK. Not fiction. No Veo (EL daily budget used, free motion); images via ElevenLabs fallback (Gemini 402).",
+   "posted": "2026-12-18",
+   "ig_media_id": "18108632393677990",
+   "ig_first_comment": "18154187326487070",
+   "ig_story": "18174299605470916",
+   "yt_video_id": "VbhAHWvaCzo"
+  },
+  {
+   "id": "V004",
+   "slug": "der-se-aane-wala-beta",
+   "format": "kahani-twist",
+   "title": "Der se aane wala beta",
+   "status": "rendered",
+   "file": "viral/V004-der-se-aane-wala-beta.mp4",
+   "script": "auto/viral/V004-der-se-aane-wala-beta.json",
+   "story_image": "viral/V004-story.jpg",
+   "duration": 49.8,
+   "rendered": "2026-12-19",
+   "fiction": true,
+   "yt_title": "Beta Roz Der Se Kyun Aata Tha? | Wajah Jaan Kar Maa Ro Pari | Kahani #shorts",
+   "why": "Rotation would pick 'pakistan' (never used), but this session cannot open news sites to read 2+ sources, so the sourced Burns Road idea waits; took kahani-twist (oldest of the used formats). Data: emotional neki/sacrifice stories lead (Neki 'chori ki roti' 1,027; afrozmerchant reels 300-1,400). Hook = the result before the reason. Fiction. No Veo/new sfx (ElevenLabs budget for extras used), images via Gemini."
+  }
+ ],
+ "ideas": [
+  {
+   "format": "pakistan",
+   "idea": "Karachi ki Burns Road: khane ki gali ki kahani (sourced history)"
+  },
+  {
+   "format": "sabaq",
+   "idea": "Do bhai, ek dukaan: ek ne udhaar diya, ek ne izzat; 10 saal baad (fiction, business lesson)"
+  },
+  {
+   "format": "kahani-twist",
+   "idea": "Rickshaw wale ne bhoola hua bag wapas kiya; bag mein kya tha (fiction)"
+  },
+  {
+   "format": "facts",
+   "idea": "Paisa bachane ke 5 asaan tareeqe jo ameer log apnate hain (general, no investment promises)"
+  },
+  {
+   "format": "sabaq",
+   "idea": "Darzi ne shaadi ka jora waqt par dene ke liye apni neend qurban ki; baad mein kya mila (fiction, work-ethic lesson)"
+  },
+  {
+   "format": "facts",
+   "idea": "Pakistan ke 3 record jo duniya mein mashhoor hain: K2, Karakoram Highway, Tarbela Dam (sourced)"
+  }
+ ]
 }

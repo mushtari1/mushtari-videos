@@ -1,0 +1,122 @@
+{
+ "id": "V004",
+ "slug": "der-se-aane-wala-beta",
+ "format": "kahani-twist",
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.08,
+ "music": "sad",
+ "music_volume": 0.18,
+ "sfx_volume": 0.3,
+ "length": [35, 52],
+ "series": "ایک کہانی",
+ "title": "دیر سے آنے والا بیٹا",
+ "subtitle": "",
+ "part": "آخر تک دیکھیں",
+ "subs": true,
+ "engine": "cinema_engine",
+ "fiction": true,
+ "yt_title": "Beta Roz Der Se Kyun Aata Tha? | Wajah Jaan Kar Maa Ro Pari | Kahani #shorts",
+ "characters": {
+  "v004_maa": "a fictional Pakistani mother about 60 years old, gentle wrinkled face, kind worried eyes, grey hair under a plain white cotton dupatta, a simple faded maroon shalwar kameez (an invented character, not resembling any real person)",
+  "v004_bilal": "a fictional thin Pakistani young man about 24 years old, short black hair, light stubble, tired but kind eyes, a plain dusty grey work shirt with rolled sleeves and dark trousers (an invented character, not resembling any real person)",
+  "v004_chemist": "a fictional Pakistani man about 50 years old, round face, trimmed salt-and-pepper beard, rectangular glasses, a plain white shirt (an invented character, not resembling any real person)"
+ },
+ "scenes": [
+  {
+   "text": "ماں روز بیٹے کو ڈانٹتی تھی کہ دیر سے کیوں آتا ہے… جس دن وجہ پتا چلی، وہ رو پڑی۔",
+   "roman": "Maa roz bete ko daant'ti thi ke der se kyun aata hai… jis din wajah pata chali, woh ro pari.",
+   "hl": ["der se", "ro pari"],
+   "img": "The mother sitting alone on a woven charpai near the open wooden door of a small old Karachi house at night, waiting and looking toward the dark street, one yellow bulb above the door, a covered steel dinner pot beside her, cinematic and emotional. No logos, no brand names, no readable text anywhere.",
+   "chars": ["v004_maa"],
+   "veo": "The bulb above the door flickers softly, the mother slowly turns her head toward the dark street, her dupatta moves slightly in the night breeze.",
+   "fx": "dust",
+   "sfx": "quiet night street, distant dogs barking"
+  },
+  {
+   "text": "بلال ایک کارخانے میں کام کرتا تھا۔ چھٹی شام چھ بجے ہوتی، مگر وہ گھر رات دس بجے پہنچتا۔",
+   "roman": "Bilal ek kaarkhane mein kaam karta tha. Chhutti shaam chhe baje hoti, magar woh ghar raat das baje pohanchta.",
+   "hl": ["chhe baje", "das baje"],
+   "img": "The young man leaving the plain gate of a small workshop area at dusk with other blurred workers, a cloth bag on his shoulder, tired face, orange evening sky, dusty road. No logos, no brand names, no readable text anywhere.",
+   "chars": ["v004_bilal"],
+   "move": "in",
+   "sfx": "workshop machines winding down, evening street"
+  },
+  {
+   "text": "ماں کہتی: بیٹا، تجھے میری فکر ہی نہیں۔ بلال مسکرا کر بس اتنا کہتا: کل جلدی آؤں گا، اماں۔",
+   "roman": "Maa kehti: beta, tujhe meri fikr hi nahi. Bilal muskura kar bas itna kehta: kal jaldi aaunga, Amma.",
+   "hl": ["fikr", "kal jaldi"],
+   "img": "Inside a small simple room at night, the mother pointing a finger in mild anger while the young man stands at the door with a tired gentle smile, a dim bulb, a plain wall clock without readable numbers. No logos, no readable text anywhere.",
+   "chars": ["v004_maa", "v004_bilal"],
+   "move": "in",
+   "sfx": "soft room tone, a clock ticking"
+  },
+  {
+   "text": "مہینوں یہی ہوتا رہا۔ ماں کو لگا، بیٹا دوستوں میں وقت ضائع کرتا ہے۔",
+   "roman": "Maheenon yahi hota raha. Maa ko laga, beta doston mein waqt zaya karta hai.",
+   "hl": ["maheenon", "zaya"],
+   "img": "The mother alone at night by a small window, looking out at a street lamp with a doubtful, hurt expression, moody blue and amber light. No logos, no readable text anywhere.",
+   "chars": ["v004_maa"],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "night wind, a distant motorbike"
+  },
+  {
+   "text": "ایک رات بلال سو گیا تو ماں کی نظر اس کے جوتوں پر پڑی۔ تلوے گھس کر پھٹ چکے تھے۔",
+   "roman": "Ek raat Bilal so gaya to maa ki nazar us ke joton par pari. Talwe ghis kar phat chuke the.",
+   "hl": ["joton", "phat chuke"],
+   "img": "Close-up of the mother's wrinkled hands holding an old pair of black men's shoes with worn-through torn soles, dim bulb light at night, shallow depth of field. No logos, no brand names, no text anywhere.",
+   "chars": ["v004_maa"],
+   "move": "in",
+   "fx": "light",
+   "sfx": "a single deep cinematic boom then silence"
+  },
+  {
+   "text": "صبح medical store والے نے بتایا: آپ کا بیٹا ہر مہینے یہیں سے آپ کی دوائی لیتا ہے، کھلے سکوں میں۔",
+   "roman": "Subah medical store wale ne bataya: aap ka beta har maheene yahin se aap ki dawai leta hai, khule sikkon mein.",
+   "hl": ["dawai", "khule sikkon"],
+   "img": "A small neighbourhood pharmacy counter in the morning, the pharmacist behind the counter speaking kindly to the mother, his hand resting on a small pile of loose coins next to a plain medicine box, shelves of plain boxes behind him. No logos, no brand names, no readable labels or text anywhere.",
+   "chars": ["v004_chemist", "v004_maa"],
+   "move": "in",
+   "sfx": "morning street outside a small shop"
+  },
+  {
+   "text": "وہ bus کا کرایہ بچاتا ہے… اور روز دو گھنٹے پیدل چل کر گھر آتا ہے۔",
+   "roman": "Woh bus ka kiraya bachata hai… aur roz do ghante paidal chal kar ghar aata hai.",
+   "hl": ["kiraya", "paidal"],
+   "img": "The young man walking alone on a long dusty roadside at night under sodium street lamps, cloth bag on his shoulder, a crowded bus passing him by in a blur, cinematic wide shot. No logos, no brand names, no readable text anywhere.",
+   "chars": ["v004_bilal"],
+   "veo": "The young man keeps walking along the dusty roadside while a crowded bus drives past him, its lights streaking, dust rising in the lamp light.",
+   "sfx": "a bus passing, footsteps on a dusty road"
+  },
+  {
+   "text": "اس رات بلال دیر سے آیا تو ماں دروازے پر کھڑی تھی۔ اس نے ڈانٹا نہیں… بس گلے لگا لیا۔",
+   "roman": "Us raat Bilal der se aaya to maa darwaze par khari thi. Us ne daanta nahi… bas gale laga liya.",
+   "hl": ["daanta nahi", "gale laga"],
+   "img": "At the open wooden door at night under one yellow bulb, the mother hugging her surprised young son tightly with tears in her eyes, his cloth bag slipping off his shoulder, warm emotional light. No logos, no readable text anywhere.",
+   "chars": ["v004_maa", "v004_bilal"],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft emotional silence"
+  },
+  {
+   "text": "جو لوگ دیر سے آتے ہیں، کبھی کبھی وہی سب سے بڑی قربانی دے رہے ہوتے ہیں۔",
+   "roman": "Jo log der se aate hain, kabhi kabhi wohi sab se bari qurbani de rahe hote hain.",
+   "hl": ["qurbani"],
+   "img": "The mother and the young son sitting together on the charpai at night sharing dinner from one steel plate, she puts a morsel in his hand, warm golden light, a quiet happy moment. No logos, no readable text anywhere.",
+   "chars": ["v004_maa", "v004_bilal"],
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft night ambience, crickets"
+  }
+ ],
+ "outro": {
+  "text": "comment میں لکھیں: آپ کے گھر میں کون خاموشی سے قربانی دیتا ہے؟ follow کریں، روز ایک نئی کہانی۔",
+  "roman": "Comment mein likhein: aap ke ghar mein kaun khamoshi se qurbani deta hai? Follow karein, roz ek nayi kahani.",
+  "hl": ["comment", "follow"],
+  "big1": "آپ کے گھر میں کون؟",
+  "big2": "کمنٹ میں لکھیں",
+  "line": "روز ایک نئی کہانی",
+  "img_from_scene": 8
+ }
+}
