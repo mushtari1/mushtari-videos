@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hisaab Kitab</title>
-<meta name="claude:search" content="Hisaab Kitab is a petty cash and small-business accounts app in Roman Urdu. You log daily expenses and income, track payables and receivables, see a balance sheet, expense and profit MIS reports with charts, and close each month with a report card of wasteful spending. It works like a simple bookkeeping or expense tracker app.">
-<meta name="theme-color" content="#0b5d63">
+<title>Mushtari Accounts</title>
+<meta name="claude:search" content="Mushtari Accounts (Hisaab Kitab) is a petty cash and small-business accounts app in Roman Urdu. You log daily expenses and income, track payables and receivables, see a balance sheet, expense and profit MIS reports with charts, and close each month with a report card of wasteful spending. It has a black, gold and white look and works like a simple bookkeeping or expense tracker app.">
+<meta name="theme-color" content="#0b0b0b">
 <link rel="icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6edef);--mut:light-dark(#56616b,#9aa9ae);
---rule:light-dark(#e2e6e8,#243230);--soft:light-dark(#f2f6f6,#122023);--field:light-dark(#ffffff,#0a1113);
---band:light-dark(#0b5d63,#0a3e42);--acc:light-dark(#0b5d63,#6cc3c9);
---s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);
+--bg:light-dark(#ffffff,#0b0b0b);--ink:light-dark(#111111,#f4f0e6);--mut:light-dark(#5e584c,#aaa293);
+--rule:light-dark(#e9e2d0,#2b271f);--soft:light-dark(#fbf7ec,#161410);--field:light-dark(#ffffff,#0b0b0b);
+--band:#0b0b0b;--gold:#d4af37;--acc:light-dark(#111111,#d4af37);--accink:light-dark(#d4af37,#111111);
+--s1:light-dark(#c99a1e,#bf9426);--s2:light-dark(#e0463f,#dc3c3d);--s3:light-dark(#257de0,#338ced);
 --good:light-dark(#006c10,#53c556);--crit:#dc3c3d;--warn:#fbb315;
 --grid:light-dark(#e7e7e7,#303030);--axis:light-dark(#c2c2c2,#474747)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -27,8 +27,8 @@ h2{font-size:24px;margin-bottom:12px}h3{font-size:19px;margin:22px 0 10px}
 [hidden]{display:none!important}
 button,.btn,select,input,textarea{font:inherit;color:inherit}
 button,.btn{min-height:44px;border-radius:10px;padding:8px 16px;border:1px solid var(--rule);background:var(--bg);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:6px}
-button:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--s1);outline-offset:2px}
-.pri{background:var(--acc);border-color:var(--acc);color:light-dark(#fff,#0d1416);font-weight:700}
+button:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.pri{background:var(--acc);border-color:var(--acc);color:var(--accink);font-weight:700}
 .ghost{background:transparent}
 .danger{color:var(--crit);border-color:color-mix(in srgb,var(--crit) 40%,transparent)}
 input,select,textarea{font-size:16px;min-height:44px;width:100%;border:1px solid var(--rule);border-radius:10px;padding:8px 12px;background:var(--field)}
@@ -37,37 +37,40 @@ label{display:block;font-size:14px;color:var(--mut)}label>input,label>select,lab
 .lab{display:block;font-size:14px;color:var(--mut);margin-bottom:6px}
 
 /* header band */
-header{background:var(--band);color:#fff}
+header{background:var(--band);color:#fff;border-bottom:3px solid var(--gold)}
+.brand{display:flex;gap:12px;align-items:center}.jup{width:48px;height:48px;flex:none;filter:drop-shadow(0 0 8px rgba(212,175,55,.45))}
+.jup .spin{animation:jspin 9s linear infinite}@keyframes jspin{to{transform:translateX(-63.6px)}}
+.top h1{color:var(--gold)}
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:16px}
 .top h1{font-size:22px}.top p{margin:2px 0 0;font-size:14px;opacity:.85}
 .alert{flex-wrap:nowrap}.alert span{flex:1}.alert .btn,.alert button{flex:none;min-height:36px;padding:4px 12px;font-size:14px}
 #h-alert{padding-bottom:8px}
-.top button{white-space:nowrap;background:transparent;border-color:rgba(255,255,255,.35);color:#fff;font-size:14px}
+.top button{white-space:nowrap;background:transparent;border-color:var(--gold);color:var(--gold);font-size:14px}
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr);gap:24px;padding:22px 0 18px;align-items:end}
 .big .lbl{font-size:15px;opacity:.85}
-.big b{display:block;font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;font-size:clamp(38px,7vw,56px);line-height:1.05;margin:4px 0}
+.big b{display:block;color:#fff;font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;font-size:clamp(38px,7vw,56px);line-height:1.05;margin:4px 0}
 .big small{font-size:14px;opacity:.9}
-.hk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.25)}
+.hk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(212,175,55,.45)}
 .hk div{padding:10px 10px 4px 0}.hk span{display:block;font-size:13px;opacity:.8}.hk b{font-size:19px;font-weight:600}
 .tabs{display:flex;gap:4px;padding-bottom:0}
-.tabs a{color:#fff;text-decoration:none;padding:12px 14px;border-radius:10px 10px 0 0;font-size:15px;white-space:nowrap;opacity:.85}
-.tabs a[aria-current=page]{background:var(--bg);color:var(--ink);opacity:1;font-weight:600}
-.alert{margin:8px 0 0;padding:6px 6px 6px 12px;border-radius:10px;justify-content:space-between;background:rgba(251,179,21,.18);border:1px solid rgba(251,179,21,.6);font-size:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-#demo-bar{background:light-dark(#fff6dd,#2a2208);border-bottom:1px solid rgba(251,179,21,.6);font-size:15px}
+.tabs a{color:#f4f0e6;text-decoration:none;padding:12px 14px;border-radius:10px 10px 0 0;font-size:15px;white-space:nowrap;opacity:.85}
+.tabs a[aria-current=page]{background:var(--gold);color:#111;opacity:1;font-weight:700}
+.alert{margin:8px 0 0;padding:6px 6px 6px 12px;border-radius:10px;justify-content:space-between;background:rgba(212,175,55,.14);border:1px solid rgba(212,175,55,.6);font-size:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#demo-bar{background:light-dark(#fbf3dc,#1d180b);border-bottom:1px solid rgba(212,175,55,.6);font-size:15px}
 #demo-bar .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-block:10px}
 
 main{padding-block:22px 80px}
 .grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:28px;align-items:start}
-.panel{border-top:3px solid var(--acc);padding-top:14px}
+.panel{border-top:3px solid var(--gold);padding-top:14px}
 .form{background:var(--soft);border-radius:0 0 14px 14px;padding:14px 16px 18px}
 .form>*+*{margin-top:14px}
 .row{display:flex;gap:12px;flex-wrap:wrap}.row>*{flex:1 1 150px}
 .seg{display:flex;flex-wrap:wrap;gap:6px}
 .seg button{flex:1 1 auto;font-size:15px}
-.seg button.on{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.seg button.on{background:var(--acc);color:var(--accink);border-color:var(--acc);font-weight:700}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chips button{min-height:40px;padding:6px 12px;border-radius:999px;font-size:14px}
-.chips button.on{background:var(--acc);border-color:var(--acc);color:light-dark(#fff,#0d1416)}
+.chips button.on{background:var(--acc);border-color:var(--acc);color:var(--accink)}
 .amt input{font-size:30px;font-weight:700;min-height:60px;font-family:"Libre Caslon Text",Georgia,serif}
 .msg{margin:0;font-size:14px;min-height:1.4em}.msg.err{color:var(--crit)}.msg.ok{color:var(--good)}
 .lhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
@@ -120,7 +123,7 @@ tr.tot td{font-weight:700;border-top:2px solid var(--ink)}
 
 /* report card */
 .card{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;background:var(--soft);border-radius:14px;padding:18px 20px;margin-bottom:18px}
-.grade{font-family:"Libre Caslon Text",Georgia,serif;font-size:72px;line-height:1;width:1.4em;height:1.4em;border-radius:50%;display:grid;place-items:center;background:var(--band);color:#fff}
+.grade{font-family:"Libre Caslon Text",Georgia,serif;font-size:72px;line-height:1;width:1.4em;height:1.4em;border-radius:50%;display:grid;place-items:center;background:#0b0b0b;color:var(--gold);border:3px solid var(--gold)}
 .card p{margin:6px 0 0}
 .list{margin:0;padding:0;list-style:none}.list li{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) auto;gap:4px 12px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--rule)}.list li>:last-child{text-align:right;white-space:nowrap}
 .list li span{color:var(--mut);font-size:14px}
@@ -135,7 +138,7 @@ tr.tot td{font-weight:700;border-top:2px solid var(--ink)}
 .foot{color:var(--mut);font-size:13px;border-top:1px solid var(--rule);padding-top:14px;margin-top:40px}
 @media(max-width:820px){.hero,.grid2{grid-template-columns:minmax(0,1fr)}.hk{grid-template-columns:repeat(2,minmax(0,1fr))}.card{grid-template-columns:minmax(0,1fr)}.grade{font-size:52px}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}.stack td.n{text-align:start}.bar{grid-template-columns:minmax(0,7em) minmax(0,1fr) auto}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.jup .spin{animation:none}}
 @media print{header nav,#demo-bar,.form,.acts,button{display:none!important}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -144,7 +147,9 @@ tr.tot td{font-weight:700;border-top:2px solid var(--ink)}
 <header>
   <div class="wrap">
     <div class="top">
-      <div><h1>Hisaab Kitab</h1><p id="biz">Rozana kharcha, petty cash aur MIS report</p></div>
+      <div class="brand"><svg class="jup" viewBox="0 0 64 64" role="img" aria-label="Mushtari (Jupiter)"><defs><clipPath id="jc"><circle cx="32" cy="32" r="26"/></clipPath><radialGradient id="js" cx="38%" cy="34%" r="70%"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></radialGradient>
+<g id="jb"><rect x="0" y="0" width="64" height="64" fill="#e8c98f"/><rect y="10" width="64" height="5" fill="#b9874a"/><rect y="19" width="64" height="7" fill="#d9a35c"/><rect y="29" width="64" height="4" fill="#f3e3bd"/><rect y="35" width="64" height="7" fill="#c07a3f"/><rect y="45" width="64" height="4" fill="#d9b071"/><rect y="51" width="64" height="5" fill="#a8743f"/><ellipse cx="18" cy="39" rx="6" ry="3.2" fill="#b4432c"/><path d="M0 22q16 3 32 0t32 0" stroke="#f6e7c4" stroke-width="1.2" fill="none" opacity=".7"/><path d="M0 47q16-2 32 0t32 0" stroke="#8d5a2b" stroke-width="1" fill="none" opacity=".6"/></g></defs>
+<circle cx="32" cy="32" r="30" fill="none" stroke="#d4af37" stroke-width="1.5" opacity=".7"/><g clip-path="url(#jc)"><g class="spin"><use href="#jb"/><use href="#jb" x="63.6"/></g><circle cx="32" cy="32" r="26" fill="url(#js)"/></g></svg><div><h1>Mushtari Accounts</h1><p id="biz">Hisaab Kitab • rozana kharcha, petty cash aur MIS</p></div></div>
       <button type="button" id="b-new">Apna hisaab</button>
     </div>
     <div class="hero">
@@ -285,7 +290,7 @@ tr.tot td{font-weight:700;border-top:2px solid var(--ink)}
     </div>
   </div>
 </section>
-<p class="foot">Hisaab Kitab by Mushtari. Data aap ke phone mein rehta hai, kahin bheja nahi jata. Ye app hisaab rakhne ke liye hai, tax ya qanooni mashware ke liye nahi.</p>
+<p class="foot">Mushtari Accounts (Hisaab Kitab). Data aap ke phone mein rehta hai, kahin bheja nahi jata. Ye app hisaab rakhne ke liye hai, tax ya qanooni mashware ke liye nahi.</p>
 </main>
 
 <div id="dlg" class="dlg" hidden><div role="dialog" aria-modal="true" aria-labelledby="dlg-t"><h2 id="dlg-t"></h2><div id="dlg-b"></div><div class="row"><button type="button" class="pri" id="dlg-ok">Theek hai</button><button type="button" id="dlg-no">Cancel</button></div></div></div>
@@ -380,7 +385,7 @@ function guardDemo(){if(!S.demo)return false;dlg('Pehle apna hisaab shuru karein
 /* ---------- header ---------- */
 function head(){
   const t=today(),b=bal(t),m=pl(mon(t));
-  $('biz').textContent=(S.set.name?S.set.name+' • ':'')+'Rozana kharcha, petty cash aur MIS report';
+  $('biz').textContent=(S.set.name?S.set.name+' • ':'')+(S.set.name?'Hisaab Kitab':'Hisaab Kitab • rozana kharcha, petty cash aur MIS');
   $('h-cash').textContent=money(b.cash);$('h-bank').textContent=money(b.bank);
   $('h-today').textContent=money(sum(expItems(d=>d===t)));$('h-month').textContent=money(m.e);
   $('h-profit').textContent=money(m.p);
@@ -488,7 +493,7 @@ function renderLD(){
   $('ld-list').innerHTML=h||'<p class="note">Koi baqi bill nahi.</p>';
   const by={};for(const r of arr){const rem=r.amt-paidOf(r);if(rem>0.5)by[r.party]=(by[r.party]||0)+rem}
   const ps=Object.entries(by).sort((a,b)=>b[1]-a[1]),mx=ps.length?ps[0][1]:1;
-  $('ld-party-sum').innerHTML=ps.length?'<div class="bars">'+ps.map(([n,v])=>`<div class="bar"><span>${esc(n)}</span><div class="tr"><div class="f" style="width:${v/mx*100}%;background:${ldSide==='pay'?'var(--s2)':'var(--s1)'}"></div></div><span class="v">${money(v)}</span></div>`).join('')+'</div>':'<p class="note">Sab clear hai.</p>';
+  $('ld-party-sum').innerHTML=ps.length?'<div class="bars">'+ps.map(([n,v])=>`<div class="bar"><span>${esc(n)}</span><div class="tr"><div class="f" style="width:${v/mx*100}%;background:${ldSide==='pay'?'var(--s3)':'var(--s1)'}"></div></div><span class="v">${money(v)}</span></div>`).join('')+'</div>':'<p class="note">Sab clear hai.</p>';
   const names=[...new Set(S.pay.concat(S.rec).map(r=>r.party))];$('parties').innerHTML=names.map(n=>`<option value="${esc(n)}">`).join('');
 }
 function partDlg(id){
@@ -582,8 +587,8 @@ function plMIS(m){
   let h=`<h3 class="finding">${mLabel(m)}: ${c.p>=0?'munafa / bachat':'nuqsan'} ${money(Math.abs(c.p))}</h3>
   <p class="note">Aamdani minus kharcha. Udhaar bikri aur udhaar kharid usi mahine mein gini jaati hai jab hui.</p>
   <div class="kpis"><div><span>Aamdani</span><b>${money(c.i)}</b></div><div><span>Kharcha</span><b>${money(c.e)}</b></div><div><span>${c.p>=0?'Munafa':'Nuqsan'}</span><b class="${c.p>=0?'st-good':'st-crit'}">${money(c.p)}</b></div><div><span>Margin</span><b>${marg==null?'—':marg+'%'}</b><small>har 100 ki aamdani mein se bacha</small></div></div>
-  <h3>Pichle 6 mahine</h3><div class="legend"><span><i style="background:var(--s1)"></i>Aamdani</span><span><i style="background:var(--s2)"></i>Kharcha</span></div>
-  ${rows.map(r=>`<div class="gb"><span>${mLabel(r.m)}</span><div class="ts"><div style="width:${r.i/mx*100}%;background:var(--s1)" title="Aamdani ${money(r.i)}"></div><div style="width:${r.e/mx*100}%;background:var(--s2)" title="Kharcha ${money(r.e)}"></div></div><b class="${r.p>=0?'st-good':'st-crit'}">${money(r.p)}</b></div>`).join('')}
+  <h3>Pichle 6 mahine</h3><div class="legend"><span><i style="background:var(--s1)"></i>Aamdani</span><span><i style="background:var(--s3)"></i>Kharcha</span></div>
+  ${rows.map(r=>`<div class="gb"><span>${mLabel(r.m)}</span><div class="ts"><div style="width:${r.i/mx*100}%;background:var(--s1)" title="Aamdani ${money(r.i)}"></div><div style="width:${r.e/mx*100}%;background:var(--s3)" title="Kharcha ${money(r.e)}"></div></div><b class="${r.p>=0?'st-good':'st-crit'}">${money(r.p)}</b></div>`).join('')}
   <h3>Aamdani kahan se aayi</h3>${is.length?'<div class="bars">'+is.map(([k,v])=>`<div class="bar"><span>${esc(k)}</span><div class="tr"><div class="f" style="width:${v/imx*100}%"></div></div><span class="v">${money(v)}</span></div>`).join('')+'</div>':'<p class="note">Is mahine koi aamdani nahi likhi gayi.</p>'}
   <h3>Table</h3><table class="stack"><thead><tr><th>Mahina</th><th class="n">Aamdani</th><th class="n">Kharcha</th><th class="n">Munafa</th><th class="n">Margin</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${mLabel(r.m)}</td><td class="n">${money(r.i)}</td><td class="n">${money(r.e)}</td><td class="n">${money(r.p)}</td><td class="n">${r.i?Math.round(r.p/r.i*100)+'%':'—'}</td></tr>`).join('')}</tbody></table>`;
   return h;
@@ -591,7 +596,7 @@ function plMIS(m){
 function misText(m){
   const c=pl(m),it=expItems(inM(m)),by={need:0,want:0,waste:0},bc={};for(const x of it){by[x.cls]+=x.amt;bc[x.cat]=(bc[x.cat]||0)+x.amt}
   const cs=Object.entries(bc).sort((a,b)=>b[1]-a[1]).slice(0,8);
-  return `*MIS report: ${mLabel(m)}*${S.set.name?'\n'+S.set.name:''}\nAamdani: ${money(c.i)}\nKharcha: ${money(c.e)}\n${c.p>=0?'Munafa':'Nuqsan'}: ${money(c.p)}\n\nZaroori: ${money(by.need)}\nTheek hai: ${money(by.want)}\nFazool: ${money(by.waste)} (${pct(by.waste,c.e)}%)\n\nCategory:\n${cs.map(([k,v])=>'- '+k+': '+money(v)).join('\n')}\n\n(Hisaab Kitab app)`;
+  return `*MIS report: ${mLabel(m)}*${S.set.name?'\n'+S.set.name:''}\nAamdani: ${money(c.i)}\nKharcha: ${money(c.e)}\n${c.p>=0?'Munafa':'Nuqsan'}: ${money(c.p)}\n\nZaroori: ${money(by.need)}\nTheek hai: ${money(by.want)}\nFazool: ${money(by.waste)} (${pct(by.waste,c.e)}%)\n\nCategory:\n${cs.map(([k,v])=>'- '+k+': '+money(v)).join('\n')}\n\n(Mushtari Accounts app)`;
 }
 function renderMIS(){
   const m=$('mis-mon').value;for(const b of $('mis-side').children)b.classList.toggle('on',b.dataset.s===misSide);
@@ -644,7 +649,7 @@ function renderClose(){
   $('mc-hist').innerHTML=hs.length?`<table class="stack"><thead><tr><th>Mahina</th><th>Grade</th><th class="n">Kharcha</th><th class="n">Fazool</th><th class="n">Bachat</th></tr></thead><tbody>${hs.map(([k,o])=>`<tr><td>${mLabel(k)}</td><td><b>${o.g}</b></td><td class="n">${money(o.e)}</td><td class="n">${money(o.w)}</td><td class="n">${money(o.p)}</td></tr>`).join('')}</tbody></table>`:'<p class="note">Abhi koi mahina close nahi hua. Mahina khatam hone par close karein; phir us ki entries badli nahi ja sakti.</p>';
 }
 function closeText(m){const r=review(m);const wc=Object.entries(r.wcat).sort((a,b)=>b[1]-a[1]).slice(0,5);
-  return `*Mahina report: ${mLabel(m)}* (Grade ${r.g})${S.set.name?'\n'+S.set.name:''}\nAamdani: ${money(r.c.i)}\nKharcha: ${money(r.c.e)}\nBachat: ${money(r.c.p)}\nFazool: ${money(r.W)} (${Math.round(r.wp)}%)\nBach sakta tha: ${money(r.save)}\n${wc.length?'\nFazool kahan gaya:\n'+wc.map(([k,v])=>'- '+k+': '+money(v)).join('\n')+'\n':''}${r.over.length?'\nBudget se zyada:\n'+r.over.map(o=>'- '+o.k+': +'+money(o.x)).join('\n')+'\n':''}\n(Hisaab Kitab app)`}
+  return `*Mahina report: ${mLabel(m)}* (Grade ${r.g})${S.set.name?'\n'+S.set.name:''}\nAamdani: ${money(r.c.i)}\nKharcha: ${money(r.c.e)}\nBachat: ${money(r.c.p)}\nFazool: ${money(r.W)} (${Math.round(r.wp)}%)\nBach sakta tha: ${money(r.save)}\n${wc.length?'\nFazool kahan gaya:\n'+wc.map(([k,v])=>'- '+k+': '+money(v)).join('\n')+'\n':''}${r.over.length?'\nBudget se zyada:\n'+r.over.map(o=>'- '+o.k+': +'+money(o.x)).join('\n')+'\n':''}\n(Mushtari Accounts app)`}
 function toggleClose(){
   const m=$('mc-mon').value;
   if(S.closed[m]){dlg('Mahina dobara kholein?',`<p>${mLabel(m)} ki entries phir se badli ja sakengi.</p>`,true,()=>{delete S.closed[m];save();renderAll()},'Haan, kholein');return}

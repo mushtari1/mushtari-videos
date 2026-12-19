@@ -1,5 +1,5 @@
 #!/bin/bash
-# Builds Hisaab-Kitab.apk from ../web/index.html (no Gradle). Needs Android SDK build-tools 36 + platform 34 in $SDK,
+# Builds Mushtari-Accounts.apk from ../web/index.html (no Gradle). Needs Android SDK build-tools 36 + platform 34 in $SDK,
 # and the signing key (NOT in git): KEYSTORE=<path to mushtari-apps.jks> KSP=<its password>. Raise versionCode for every update.
 set -e; SDK=${SDK:-/opt/android-sdk}; BT=${BT:-$SDK/build-tools/36.0.0}; JAR=$SDK/platforms/android-34/android.jar
 cd "$(dirname "$0")"; rm -rf build; mkdir -p build/classes build/assets; cp ../web/index.html ../web/icon-192.png build/assets/
@@ -9,5 +9,5 @@ javac -source 8 -target 8 -bootclasspath $JAR -classpath $JAR -d build/classes $
 $BT/d8 --release --min-api 21 --lib $JAR --output build $(find build/classes -name "*.class")
 cp build/base.apk build/unsigned.apk; (cd build && zip -q -j unsigned.apk classes.dex)
 $BT/zipalign -f -p 4 build/unsigned.apk build/aligned.apk
-$BT/apksigner sign --ks "$KEYSTORE" --ks-key-alias mushtari --ks-pass env:KSP --key-pass env:KSP --out ../Hisaab-Kitab.apk build/aligned.apk
-rm -rf build; echo "OK ../Hisaab-Kitab.apk"
+$BT/apksigner sign --ks "$KEYSTORE" --ks-key-alias mushtari --ks-pass env:KSP --key-pass env:KSP --out ../Mushtari-Accounts.apk build/aligned.apk
+rm -rf build; echo "OK ../Mushtari-Accounts.apk"

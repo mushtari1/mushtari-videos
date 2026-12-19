@@ -1,4 +1,4 @@
-# Hisaab Kitab (Mushtari)
+# Mushtari Accounts (Hisaab Kitab)
 
 Petty cash aur chhote business / ghar ke hisaab ki app, Roman Urdu mein. Har bande ka data sirf us ke apne phone mein rehta hai.
 
@@ -9,6 +9,15 @@ Petty cash aur chhote business / ghar ke hisaab ki app, Roman Urdu mein. Har ban
 - **Mahina close:** report card (grade A-D), fazool kharcha kahan gaya, budget se zyada, pichle mahine se izafa, choti choti kharchiyan, agle mahine ka plan. Close kiya mahina lock ho jata hai.
 - **Tarteeb:** naam, currency, shuru ka cash/bank, budget, apni category, backup copy/restore, CSV.
 
-Download (Android): https://github.com/mushtari1/mushtari-videos/raw/main/apps/hisaab/Hisaab-Kitab.apk
+Black, gold aur white theme; upar ghoomta hua Jupiter (Mushtari).
 
-`web/` is the app; `android/` wraps it in a WebView (package com.mushtari.hisaab) with share and backup-file support. Build with `android/build_apk.sh` (signing key is kept outside git).
+Download (Android): https://github.com/mushtari1/mushtari-videos/raw/main/apps/hisaab/Mushtari-Accounts.apk (purana link `Hisaab-Kitab.apk` bhi yahi app deta hai)
+
+## Google Play Store
+
+- `play/` is the Gradle project for Play (package com.mushtari.hisaab, targetSdk 36). It uses the same `web/`, `android/src` and `android/res`.
+- `play/release/Mushtari-Accounts-1.1.aab`: upload this to Play Console. Signed with the Mushtari upload key (same as the Trader app, kept outside git).
+- Build: `cd play && UPLOAD_KEYSTORE=/path/trader-upload.jks KSP=<password> gradle bundleRelease`. Raise versionCode in `play/app/build.gradle` and `android/AndroidManifest.xml` for every update.
+- Privacy policy: https://mushtaritrader.com/accounts-privacy.html
+
+`web/` is the app; `android/` wraps it in a WebView (package com.mushtari.hisaab) with share and backup-file support. Sideload APK: build with `android/build_apk.sh` (signing key is kept outside git).
