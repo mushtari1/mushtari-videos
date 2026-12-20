@@ -1,0 +1,17 @@
+{
+ "title": "KHANE KI DUA",
+ "sub": "Ali ke saath seekhein • Mushtari Cartoons",
+ "ref": "Sahih Bukhari 5376 • Sahih Muslim 2734",
+ "voice_speed": 1.0,
+ "lines": [
+  {"act": "walk_in", "text": "السلام علیکم بچو! آج علی سیکھے گا کھانے سے پہلے اور کھانے کے بعد کیا کہتے ہیں۔", "cap": "Aaj: Khane se pehle aur baad"},
+  {"act": "dada_asks", "text": "دادا ابو نے پوچھا: علی بیٹا، کھانا شروع کرنے سے پہلے کیا کہتے ہیں؟", "cap": "Khane se pehle kya kehte hain?"},
+  {"act": "ali_bismillah", "bubble": "BISMILLAH!", "text": "علی نے خوش ہو کر کہا: Bismillah!", "cap": "Ali: BISMILLAH!"},
+  {"act": "hadith", "ref": "Sahih Bukhari 5376", "text": "شاباش! ہمارے نبی کریم، صَلَّی اللّٰہُ عَلَیْہِ وَسَلَّم، نے ایک بچے کو سکھایا: اللہ کا نام لو، سیدھے ہاتھ سے کھاؤ، اور اپنے سامنے سے کھاؤ۔", "cap": "Nabi Kareem (S.A.W) ki seekh"},
+  {"act": "ali_eats", "cards": [[0.35, "Seedha haath"]], "text": "علی نے مزے سے سیدھے ہاتھ سے کھانا کھایا۔ یم یم!", "cap": "Seedhe haath se, mazay se!"},
+  {"act": "dada_asks", "text": "کھانا ختم ہوا تو دادا ابو نے پوچھا: اور اب، کھانے کے بعد کیا کہتے ہیں؟", "cap": "Khane ke baad kya kehte hain?"},
+  {"act": "ali_bismillah", "bubble": "ALHAMDULILLAH!", "text": "علی نے کہا: Alhamdulillah!", "cap": "Ali: ALHAMDULILLAH!"},
+  {"act": "dada_cards", "ref": "Sahih Muslim 2734", "cards": [[0.3, "Alhamdulillah kaho"], [0.65, "Allah khush hota hai"]], "text": "دادا ابو نے بتایا: نبی کریم نے فرمایا: اللہ اس بندے سے خوش ہوتا ہے جو کھا کر Alhamdulillah کہتا ہے، اور پی کر بھی Alhamdulillah کہتا ہے۔", "cap": "Allah khush hota hai!"},
+  {"act": "wave_bye", "text": "بچو، آپ بھی کھانے سے پہلے Bismillah اور بعد میں Alhamdulillah کہنا! اگلی ویڈیو میں سونے کی دعا۔ subscribe کریں!", "cap": "Agli video: Sone ki dua"}
+ ]
+}

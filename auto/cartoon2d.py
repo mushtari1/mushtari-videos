@@ -465,7 +465,7 @@ def build(ep_path, out):
             if p:
                 over += (f'<g transform="translate({AX+40},700) scale({e(p)})"><rect x="-260" y="-80" width="520" height="150" rx="75" fill="#ffffff" stroke="#2b1d14" stroke-width="8"/>'
                          f'<path d="M-40,66 L-70,130 L20,66 Z" fill="#fff" stroke="#2b1d14" stroke-width="8"/><path d="M-36,62 L16,62" stroke="#fff" stroke-width="12"/>'
-                         + text(0, 22, "BISMILLAH!", 76, "#2a9d4b", 800, sw=0) + "</g>")
+                         + text(0, 22, L.get("bubble", "BISMILLAH!"), 76 if len(L.get("bubble", "BISMILLAH!")) < 12 else 58, "#2a9d4b", 800, sw=0) + "</g>")
                 for j in range(6):
                     a = j * 1.05 + tt * 2; r = 300 + 20 * math.sin(tt * 6 + j)
                     over += f'<text x="{e(AX+40+r*math.cos(a))}" y="{e(700+r*0.45*math.sin(a))}" font-size="54" text-anchor="middle" fill="#ffd23f" font-family="DejaVu Sans">✦</text>'
@@ -475,7 +475,7 @@ def build(ep_path, out):
             if eat:  # Ali eats with his RIGHT hand (screen-left arm)
                 ph = (math.sin((lt - L["d"] * 0.62) * 3.5) + 1) / 2
                 A["eat"] = ph; A["mouth"] = 0.45 * ph
-            over += '<rect x="330" y="248" width="420" height="62" rx="31" fill="#2a9d4b" stroke="#2b1d14" stroke-width="5"/>' + text(540, 292, ep["ref"], 38, "#ffffff", 800, sw=0)
+            over += '<rect x="330" y="248" width="420" height="62" rx="31" fill="#2a9d4b" stroke="#2b1d14" stroke-width="5"/>' + text(540, 292, L.get("ref", ep["ref"]), 38, "#ffffff", 800, sw=0)
             cards = [("1", "Bismillah parho", 0.40), ("2", "Seedhe haath se khao", 0.62), ("3", "Apne saamne se khao", 0.80)]
             for n, (num, txt_, at) in enumerate(cards):
                 p = pop(starts[k] + L["d"] * at, tt)
@@ -484,6 +484,15 @@ def build(ep_path, out):
                     over += (f'<g transform="translate(540,{y}) scale({e(p)})"><rect x="-440" y="-58" width="880" height="122" rx="40" fill="#ffffff" stroke="#2b1d14" stroke-width="7"/>'
                              f'<circle cx="-370" cy="3" r="44" fill="#2a9d4b" stroke="#2b1d14" stroke-width="6"/>' + text(-370, 24, num, 58, "#fff", 800, sw=0)
                              + text(40, 24, txt_, 56, "#1d2b4a", 800, sw=0) + "</g>")
+        elif act == "ali_eats":  # C008: Ali eats happily with his RIGHT hand, Dada smiles, sparkles + one card
+            ph = (math.sin(lt * 3.5) + 1) / 2; A["eat"] = ph; A["mouth"] = max(0.45 * ph, amp * 0.3); A["look"] = 0.3
+            D["look"] = -0.9; D["la"] = 18 + 10 * math.sin(lt * 2); cam = (1.0 + 0.05 * min(1, lt / max(1, L["d"])), AX, 1350)
+            for j in range(5):
+                a = j * 1.26 + tt * 1.6; r = 230 + 15 * math.sin(tt * 5 + j)
+                over += f'<text x="{e(AX+r*math.cos(a))}" y="{e(1000+r*0.4*math.sin(a))}" font-size="46" text-anchor="middle" fill="#ffd23f" font-family="DejaVu Sans">✦</text>'
+            for n, c in enumerate(L.get("cards", [])):
+                p = pop(starts[k] + L["d"] * c[0], tt)
+                if p: over += card(390 + n * 150, p, c[1], str(n + 1))
         elif act == "wave_bye":
             A["mouth"] = amp; A["la"] = 140 + 20 * math.sin(lt * 8); D["ra"] = -130 - 20 * math.sin(lt * 7); A["look"] = 0; D["look"] = 0
             p = pop(starts[k] + L["d"] * 0.45, tt)

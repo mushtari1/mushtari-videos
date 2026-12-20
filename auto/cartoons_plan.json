@@ -123,7 +123,13 @@
    "id": "C008",
    "slug": "khane-ki-dua",
    "topic": "Khane se pehle aur baad ki dua, seedhe haath se khana",
-   "status": "todo"
+   "status": "rendered",
+   "style": "2d",
+   "file": "cartoons/C008-khane-ki-dua.mp4",
+   "script": "auto/cartoons2d/C008-khane-ki-dua.json",
+   "story": "cartoons/C008-story.jpg",
+   "duration": 59.1,
+   "note": "Rendered 2026-12-20 evening. New act 'ali_eats' and configurable bubble ('ALHAMDULILLAH!') in cartoon2d.py (C003 defaults unchanged). Refs: Sahih Bukhari 5376 (Bismillah, right hand, eat from in front; text read) and Sahih Muslim 2734 (Allah is pleased with the servant who says Alhamdulillah after eating and drinking; text read, eng-muslim edition no. 6932). Full-audio STT OK, durood STT OK (2 lines)."
   },
   {
    "id": "C009",
