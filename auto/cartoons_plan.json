@@ -137,7 +137,8 @@
    "fb_post_id": "1544190658774018_122094872439599013",
    "ig_posted_at": "2026-12-20T13:23:28Z",
    "ig_story_id": "18127325378068660",
-   "pending": "IG create_video_post timed out but Windsor history shows it succeeded (13:23 UTC); media id not in Windsor's cache yet, so the first comment is still to do (find media_id with get_data, then comment once)."
+   "ig_media_id": "17930901336205874",
+   "ig_comment_id": "18118034255133354"
   },
   {
    "id": "C009",
