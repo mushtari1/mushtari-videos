@@ -172,7 +172,12 @@
    "part": "پارٹ 5",
    "topic": "Earth swallows the water, Ark rests on Judi; Nuh's du'a for his son and Allah's answer; lesson",
    "refs": "Hud 11:44-48",
-   "status": "todo"
+   "status": "rendered",
+   "file": "islamic/010-nuh-5.mp4",
+   "script": "auto/episodes/010-nuh-5.json",
+   "duration": 85.1,
+   "story_image": "islamic/010-story.jpg",
+   "note": "rendered 2026-12-20 by the 3:31 PM render task. Laksh voice (VOICE LOCK). Dialogue: chiefs' words from Hud 11:27 (recap); Nuh's du'a and Allah's answer narrated only; son never shown. Veo skipped by the engine's daily budget guard, free motion used. Scene 12 picture redone (shadow figure too large)."
   },
   {
    "id": "011",

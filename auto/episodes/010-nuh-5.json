@@ -1,0 +1,223 @@
+{
+ "id": "010",
+ "series": "قصص الانبیاء",
+ "title": "حضرت نوح",
+ "subtitle": "علیہ السلام",
+ "part": "پارٹ 5",
+ "source": "ماخذ: قرآن مجید، سورۃ ہود",
+ "handle": "@mushtarieneki",
+ "yt_title": "Hazrat Nooh (AS) Ka Qissa Part 5 | Kashti Judi Pahar Par Aur Beta",
+ "refs": "Hud 11:44-48; Hud 11:27",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "subs": true,
+ "characters": {
+  "nuh_sardar": "a proud ancient Mesopotamian tribal chief in his 60s, long grey-black beard, deep-set scornful eyes, weathered tanned skin, heavy brown wool robe with a dark red sash, leather headband",
+  "nuh_sardar2": "a younger arrogant ancient Mesopotamian nobleman in his 40s, short black curled beard, sharp mocking eyes, tanned skin, fine dark blue wool robe with gold-thread trim, bronze armband"
+ },
+ "scenes": [
+  {
+   "text": "طوفان ختم ہونے والا تھا… پھر آسمان سے ایک حکم آیا! دیکھیے حضرت نوح علیہ السلام کا قصہ، پارٹ 5۔",
+   "roman": "Toofan khatam hone waala tha… phir aasman se ek hukm aaya! Dekhiye Hazrat Nooh alaihissalam ka qissa, Part 5.",
+   "hl": [
+    "toofan",
+    "hukm"
+   ],
+   "img": "A huge ancient wooden ark floating alone on a vast calm grey flood sea under breaking storm clouds, first rays of light piercing through, epic wide cinematic shot, no people visible.",
+   "veo": "The wooden ark drifts slowly on the calm flood water as the dark clouds slowly part and rays of light spread across the sea. No people, no glow.",
+   "fx": "light",
+   "sfx": "calm waves, distant thunder fading"
+  },
+  {
+   "text": "کل تک قوم کے سردار کہتے تھے: ہم تو تمہیں اپنے جیسا ایک انسان ہی دیکھتے ہیں!",
+   "roman": "Kal tak qaum ke sardar kehte the: hum to tumhein apne jaisa ek insaan hi dekhte hain!",
+   "hl": [
+    "sardar",
+    "insaan"
+   ],
+   "img": "The proud old chief standing in a torch-lit mud-brick hall, pointing scornfully with a sneer, other noblemen behind him in shadow, dramatic warm torchlight.",
+   "chars": [
+    "nuh_sardar"
+   ],
+   "move": "in",
+   "fx": "embers",
+   "sfx": "crackling torches, scornful murmuring men"
+  },
+  {
+   "text": "تمہارے پیچھے تو صرف ہمارے کم تر لوگ چلے ہیں، بغیر سوچے سمجھے!",
+   "roman": "Tumhare peeche to sirf hamare kam-tar log chale hain, baghair soche samjhe!",
+   "hl": [
+    "kam-tar",
+    "soche"
+   ],
+   "img": "Close shot of the younger arrogant nobleman laughing mockingly in a torch-lit ancient hall, his hand on his chest in pride, dramatic shadows.",
+   "chars": [
+    "nuh_sardar2"
+   ],
+   "move": "in",
+   "fx": "embers",
+   "sfx": "mocking laughter in a stone hall"
+  },
+  {
+   "text": "بلکہ ہم تو تمہیں جھوٹا سمجھتے ہیں!",
+   "roman": "Balke hum to tumhein jhoota samajhte hain!",
+   "hl": [
+    "jhoota"
+   ],
+   "img": "The old chief and the younger nobleman standing together on the steps of an idol temple at dusk, arms crossed, arrogant faces, stone idols behind them, dark clouds above.",
+   "chars": [
+    "nuh_sardar",
+    "nuh_sardar2"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "rising wind, murmuring crowd"
+  },
+  {
+   "text": "آج وہ سب پانی کے نیچے تھے۔ اور حکم ہوا: اے زمین! اپنا پانی نگل لے،",
+   "roman": "Aaj wo sab paani ke neeche the. Aur hukm hua: aye zameen! Apna paani nigal le,",
+   "hl": [
+    "zameen",
+    "nigal"
+   ],
+   "img": "Flood water swirling down and draining into deep cracks in the earth across a vast drowned plain, the tops of ruined mud-brick walls appearing, grey light, no people.",
+   "veo": "The flood water swirls and drains down into the cracks of the earth, the tops of ruined walls slowly appear. No people, no glow.",
+   "fx": "dust",
+   "sfx": "deep rushing drain of water"
+  },
+  {
+   "text": "اور اے آسمان! تھم جا۔",
+   "roman": "Aur aye aasman! Tham ja.",
+   "hl": [
+    "aasman",
+    "tham"
+   ],
+   "img": "Heavy black storm clouds pulling apart over a quiet sea to reveal a clear pale blue sky, the last raindrops falling, majestic wide shot.",
+   "move": "up",
+   "fx": "light",
+   "sfx": "rain stopping, silence, soft wind"
+  },
+  {
+   "text": "پانی اتر گیا، فیصلہ ہو چکا تھا، اور کشتی جودی پہاڑ پر جا ٹھہری۔",
+   "roman": "Paani utar gaya, faisla ho chuka tha, aur kashti Judi pahar par ja thehri.",
+   "hl": [
+    "Judi",
+    "thehri"
+   ],
+   "img": "A huge ancient wooden ark resting on top of a green rocky mountain, the water far below going down, morning sun lighting the mountain, mist around it, wide shot, no people.",
+   "veo": "Mist drifts slowly around the wooden ark resting on the mountain top while the water far below keeps going down in the morning sun. No people, no glow.",
+   "fx": "light",
+   "sfx": "soft wind on a mountain, birds"
+  },
+  {
+   "text": "اور کہا گیا: دور ہوں ظالم لوگ!",
+   "roman": "Aur kaha gaya: door hon zaalim log!",
+   "hl": [
+    "zaalim"
+   ],
+   "img": "The muddy ruins of a drowned ancient city with toppled stone idols lying broken in the wet mud, silent grey light, no people.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "dripping water, empty silence"
+  },
+  {
+   "text": "پھر حضرت نوح علیہ السلام نے اپنے رب کو پکارا:",
+   "roman": "Phir Hazrat Nooh alaihissalam ne apne Rab ko pukara:",
+   "hl": [
+    "Rab",
+    "pukara"
+   ],
+   "img": "On a mountain top beside a huge resting wooden ark, a lone man seen only as a pure black featureless shadow shape against the bright light of a golden sunrise sky behind him, his hands raised in prayer. Wide shot, the shadow figure small in the frame, no other people.",
+   "shadow": true,
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind, distant birds"
+  },
+  {
+   "text": "اے میرے رب! میرا بیٹا میرے گھر والوں میں سے ہے، اور تیرا وعدہ سچا ہے، اور تو سب سے بڑا حاکم ہے۔",
+   "roman": "Aye mere Rab! Mera beta mere ghar waalon mein se hai, aur tera waada sachcha hai, aur tu sab se bada haakim hai.",
+   "hl": [
+    "waada",
+    "haakim"
+   ],
+   "img": "A vast quiet sea at sunrise seen from a mountain top, gentle waves, soft golden light, an empty rocky shore below, peaceful and sad, no people.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "gentle waves, soft wind"
+  },
+  {
+   "text": "اللہ نے فرمایا: اے نوح! وہ تمہارے گھر والوں میں سے نہیں، اس کے عمل نیک نہیں تھے۔",
+   "roman": "Allah ne farmaya: aye Nooh! Wo tumhare ghar waalon mein se nahi, uske amal nek nahi the.",
+   "hl": [
+    "amal",
+    "nek"
+   ],
+   "img": "A single bright beam of sunlight shining down from parting clouds onto a calm endless sea, majestic and solemn, no people.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "deep calm hum"
+  },
+  {
+   "text": "تو مجھ سے وہ نہ مانگو جس کا تمہیں علم نہیں۔",
+   "roman": "To mujh se wo na maango jis ka tumhein ilm nahi.",
+   "hl": [
+    "ilm"
+   ],
+   "img": "The rocky slope of a mountain washed clean by the flood, wet stones shining in the morning light, the sea calm below, no people.",
+   "move": "up",
+   "fx": "dust",
+   "sfx": "soft wind"
+  },
+  {
+   "text": "آپ نے عرض کیا: اے میرے رب! میں تیری پناہ مانگتا ہوں… اگر تو نے مجھے نہ بخشا اور رحم نہ کیا، تو میں نقصان اٹھانے والوں میں ہو جاؤں گا۔",
+   "roman": "Aap ne arz kiya: aye mere Rab! Main teri panaah maangta hoon… agar tu ne mujhe na bakhsha aur reham na kiya, to main nuqsaan uthaane waalon mein ho jaunga.",
+   "hl": [
+    "panaah",
+    "reham"
+   ],
+   "img": "An extremely wide shot of a vast mountain range at golden sunrise, and very far away on a small rocky ledge, a lone man in a long loose robe seen only as a pure black featureless shadow shape against the bright light, kneeling with his head bowed in humble prayer. The shadow figure is tiny in the frame, no face, no details, no other people.",
+   "shadow": true,
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind, a few birds"
+  },
+  {
+   "text": "حکم ہوا: اے نوح! ہماری طرف سے سلامتی اور برکتوں کے ساتھ اترو، تم پر بھی اور تمہارے ساتھ والوں پر بھی۔",
+   "roman": "Hukm hua: aye Nooh! Hamari taraf se salaamti aur barkaton ke saath utro, tum par bhi aur tumhare saath waalon par bhi.",
+   "hl": [
+    "salaamti",
+    "barkaton"
+   ],
+   "img": "Pairs of animals, two deer, two goats, two camels and birds, walking down a wooden ramp from a huge ark onto fresh green grass on a mountain slope in bright morning light, flowers, clear blue sky, no people.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "animals on grass, birds singing"
+  },
+  {
+   "text": "سبق یہ ہے: نجات خون کے رشتے سے نہیں، ایمان اور نیک عمل سے ہے۔ اور غلطی ہو تو فوراً اللہ سے معافی مانگیں۔",
+   "roman": "Sabaq ye hai: najaat khoon ke rishte se nahi, imaan aur nek amal se hai. Aur ghalti ho to foran Allah se maafi maangein.",
+   "hl": [
+    "imaan",
+    "maafi"
+   ],
+   "img": "An ordinary man seen from behind raising his hands in dua on a green hill at sunrise, a simple wool cloak, a fresh valley below with new grass and a small stream, peaceful and hopeful.",
+   "move": "in",
+   "fx": "light",
+   "sticker": "like",
+   "sfx": "soft morning birds, gentle stream"
+  }
+ ],
+ "outro": {
+  "text": "اب اگلا قصہ: قومِ عاد اور حضرت ہود علیہ السلام، پارٹ 1۔ مشتری نیکی کو follow کریں۔",
+  "roman": "Ab agla qissa: qaum-e-Aad aur Hazrat Hood alaihissalam, Part 1. Mushtari Neki ko follow karein.",
+  "hl": [
+   "Aad",
+   "part 1"
+  ],
+  "big1": "اگلا قصہ",
+  "big2": "حضرت ہود علیہ السلام",
+  "line": "پارٹ 1 جلد آ رہا ہے",
+  "img_from_scene": 6
+ }
+}

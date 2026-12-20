@@ -1556,6 +1556,13 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-a-huge-ancient-wooden-ark-resting-7c1a69.jpg": {
+  "chars": [],
+  "desc": "A huge ancient wooden ark resting on top of a green rocky mountain, the water far below going down, morning sun lighting the mountain, mist around it, wide shot, no people.",
+  "from": "010/i6",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-a-huge-ancient-wooden-ark-riding-715191.jpg": {
   "chars": [],
   "desc": "A huge ancient wooden ark riding enormous dark mountain-like waves under a black storm sky, torrential rain pouring down, lightning splitting the clouds, epic wide cinematic shot, no people visible.",
@@ -1705,6 +1712,13 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-a-single-bright-beam-of-sunlight-ccb509.jpg": {
+  "chars": [],
+  "desc": "A single bright beam of sunlight shining down from parting clouds onto a calm endless sea, majestic and solemn, no people.",
+  "from": "010/i10",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-a-single-strong-old-tree-standing-6feec3.jpg": {
   "chars": [],
   "desc": "A single strong old tree standing firm on a hill in a howling sandstorm, branches bending but trunk unmoved, dramatic dusty orange light. No people.",
@@ -1775,6 +1789,13 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-a-vast-quiet-sea-at-sunrise-0ecefa.jpg": {
+  "chars": [],
+  "desc": "A vast quiet sea at sunrise seen from a mountain top, gentle waves, soft golden light, an empty rocky shore below, peaceful and sad, no people.",
+  "from": "010/i9",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-a-view-from-above-the-clouds-6e31cc.jpg": {
   "chars": [],
   "desc": "A view from above the clouds: an endless sea of white clouds glowing gold at sunrise, high mountain summits piercing through, vast and serene. No people.",
@@ -1823,6 +1844,13 @@
   "from": "ibrahim-aag/i3",
   "group": "qasas",
   "shadow": false
+ },
+ "qasas-an-extremely-wide-shot-of-a-6cf60d.jpg": {
+  "chars": [],
+  "desc": "An extremely wide shot of a vast mountain range at golden sunrise, and very far away on a small rocky ledge, a lone man in a long loose robe seen only as a pure black featureless shadow shape against the bright light, kneeling with his head bowed in humble prayer. The shadow figure is tiny in the frame, no face, no details, no other people.",
+  "from": "010/i12",
+  "group": "qasas",
+  "shadow": true
  },
  "qasas-an-ordinary-man-seen-from-behind-defcec.jpg": {
   "chars": [],
@@ -1886,6 +1914,15 @@
   ],
   "desc": "Close portrait of the proud tribal chief with both index fingers pushed into his ears, eyes squeezed shut, face scornful and stubborn, standing in a dusty ancient street, warm side light.",
   "from": "006/i7",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-close-shot-of-the-younger-arrogant-7e1066.jpg": {
+  "chars": [
+   "nuh_sardar2"
+  ],
+  "desc": "Close shot of the younger arrogant nobleman laughing mockingly in a torch-lit ancient hall, his hand on his chest in pride, dramatic shadows.",
+  "from": "010/i2",
   "group": "qasas",
   "shadow": false
  },
@@ -1995,10 +2032,24 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-flood-water-swirling-down-and-draining-4b2de5.jpg": {
+  "chars": [],
+  "desc": "Flood water swirling down and draining into deep cracks in the earth across a vast drowned plain, the tops of ruined mud-brick walls appearing, grey light, no people.",
+  "from": "010/i4",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-great-stacks-of-fresh-cut-timber-61db7c.jpg": {
   "chars": [],
   "desc": "Great stacks of fresh cut timber logs and long wooden planks lying on open ground at sunrise, ancient hand tools, wooden mallets and ropes beside them, warm golden light, no people.",
   "from": "008/i5",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-heavy-black-storm-clouds-pulling-apart-06c00f.jpg": {
+  "chars": [],
+  "desc": "Heavy black storm clouds pulling apart over a quiet sea to reveal a clear pale blue sky, the last raindrops falling, majestic wide shot.",
+  "from": "010/i5",
   "group": "qasas",
   "shadow": false
  },
@@ -2058,10 +2109,31 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-on-a-mountain-top-at-sunrise-31fb53.jpg": {
+  "chars": [],
+  "desc": "On a mountain top at sunrise, a lone man seen only as a pure black featureless shadow shape against the bright light kneeling with his head bowed low in humble prayer, golden sky behind him. Wide shot, the shadow figure small in the frame, no other people.",
+  "from": "010/i12",
+  "group": "qasas",
+  "shadow": true
+ },
+ "qasas-on-a-mountain-top-beside-a-495ab6.jpg": {
+  "chars": [],
+  "desc": "On a mountain top beside a huge resting wooden ark, a lone man seen only as a pure black featureless shadow shape against the bright light of a golden sunrise sky behind him, his hands raised in prayer. Wide shot, the shadow figure small in the frame, no other people.",
+  "from": "010/i8",
+  "group": "qasas",
+  "shadow": true
+ },
  "qasas-pairs-of-animals-two-camels-two-8a60bf.jpg": {
   "chars": [],
   "desc": "Pairs of animals, two camels, two lions, two deer, two goats and two birds, walking up a long wooden ramp into the side door of a huge ancient wooden ark in light rain, warm lantern light in the doorway, no people.",
   "from": "009/i5",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-pairs-of-animals-two-deer-two-f08506.jpg": {
+  "chars": [],
+  "desc": "Pairs of animals, two deer, two goats, two camels and birds, walking down a wooden ramp from a huge ark onto fresh green grass on a mountain slope in bright morning light, flowers, clear blue sky, no people.",
+  "from": "010/i13",
   "group": "qasas",
   "shadow": false
  },
@@ -2095,6 +2167,13 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-the-muddy-ruins-of-a-drowned-86272c.jpg": {
+  "chars": [],
+  "desc": "The muddy ruins of a drowned ancient city with toppled stone idols lying broken in the wet mud, silent grey light, no people.",
+  "from": "010/i7",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-the-old-chief-and-the-younger-40aa80.jpg": {
   "chars": [
    "nuh_sardar",
@@ -2102,6 +2181,16 @@
   ],
   "desc": "The old chief and the younger nobleman laughing mockingly together on the steps of an idol temple at dusk, stone idols behind them, dark clouds gathering above.",
   "from": "009/i3",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-the-old-chief-and-the-younger-5a4cfd.jpg": {
+  "chars": [
+   "nuh_sardar",
+   "nuh_sardar2"
+  ],
+  "desc": "The old chief and the younger nobleman standing together on the steps of an idol temple at dusk, arms crossed, arrogant faces, stone idols behind them, dark clouds above.",
+  "from": "010/i3",
   "group": "qasas",
   "shadow": false
  },
@@ -2123,12 +2212,28 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-the-proud-old-chief-standing-in-2accf7.jpg": {
+  "chars": [
+   "nuh_sardar"
+  ],
+  "desc": "The proud old chief standing in a torch-lit mud-brick hall, pointing scornfully with a sneer, other noblemen behind him in shadow, dramatic warm torchlight.",
+  "from": "010/i1",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-the-proud-tribal-chief-and-a-57ce1b.jpg": {
   "chars": [
    "nuh_sardar"
   ],
   "desc": "The proud tribal chief and a group of men pulling their heavy cloaks over their heads and turning away arrogantly, chins raised, in an ancient mud-brick square, dramatic late light. One single full-frame image, not a collage or split panel.",
   "from": "006/i8",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-the-rocky-slope-of-a-mountain-d41034.jpg": {
+  "chars": [],
+  "desc": "The rocky slope of a mountain washed clean by the flood, wet stones shining in the morning light, the sea calm below, no people.",
+  "from": "010/i11",
   "group": "qasas",
   "shadow": false
  },
