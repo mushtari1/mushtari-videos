@@ -59,13 +59,17 @@
  "2026-12-21": {
   "calls": {
    "/v1/sound-generation": 863,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 682
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 706
   },
   "gemini_calls": {
    "gemini-3.1-flash-image": 11,
    "gemini-3.5-flash": 18
   },
   "gemini_usd": 1.4242,
-  "spent": 1545
+  "notes": [
+   "Veo flow Ua9vrYwZVc7pv5GARvdW moderated (input image), ElevenLabs: not charged; estimate removed",
+   "Veo flow wGbAiEz87ELcvSqjTJea moderated again, not charged; estimate 4848 removed"
+  ],
+  "spent": 1569
  }
 }
