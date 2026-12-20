@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-20",
+ "time_pkt": "18:52",
+ "market": {
+  "btc": {
+   "price": 47219.58,
+   "chg": -0.207,
+   "high": 47453.42,
+   "low": 46147.98
+  },
+  "eth": {
+   "price": 1568.5,
+   "chg": 0.286,
+   "high": 1584.89,
+   "low": 1531.21
+  },
+  "paxg": {
+   "price": 3635.13,
+   "chg": -0.112,
+   "high": 3639.34,
+   "low": 3628.27
+  },
+  "gold": {
+   "price": 3657.75,
+   "updated": "2026-12-20T13:52:31Z"
+  }
+ },
+ "liq": null,
+ "news": [
+  {
+   "headline": "Bitcoin Rebounds Above $47,000 Amid Pre-Christmas Volatility",
+   "roman": "Bitcoin mein recovery aayi hai aur price 47k dollar tak pohanch gaya."
+  },
+  {
+   "headline": "Gold Extends Slide for Third Straight Week to $3,658",
+   "roman": "Dollar ki tezi ki wajah se gold lagataar teesre hafte neeche gira."
+  },
+  {
+   "headline": "US Dollar Index Reaches 21-Month High Above 106",
+   "roman": "Fed ke sakht mawaqif ki wajah se dollar index mazboot hua."
+  }
+ ],
+ "events": [],
+ "sources": [
+  "https://www.coinglass.com/LiquidationData",
+  "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-above-46k-as-etf-outflows-and-bearish-2027-forecasts-weigh-3783931",
+  "https://www.kitco.com/news/article/2026-12-18/golds-resilience-faces-another-test-us-dollar-hits-21-month-high",
+  "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFimGUCKWVPsn0g0fVzrF95IjCkIH6YkdQnFU7z0xF5A1YZ-skQkejtr1Wc_0tCQaoXAcEc8-_RUPY3iRGNn3RvCUnH4Vurfwc1fjlhMsyuxpNpdkV1MB4KOD07SXR4ucO0F7ivC-AD7wCnYNkfiWRmz1pcF6Yfv05l_WFFkbtGhNrEw5dCUz30SE0qjYZ33566tclmpBP0GTljWmtTKvEQply00suipl1z0S7f",
+  "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIiz1GgjsrqRSobA0QOric6k6aGoK6FBkGkWmkNz08A4Ael6hftxHCEAJ_TucTLOGc04jk1W4NQf67cjJQv1SqLw6r089gGRNNuFyNcI0wWOIUO8G2N5LPJB0OW5Gf1tIJcmx0dMUVths36p-tNpkV_maQ3BYGKXfG",
+  "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGb6u0vnI-7MOYHz2mIe3gPQOwh7y4cBK0JMu0mLH2s1v6x6kLdy1hI1YLeY1D2T0fkH_NZ5Mp_hltDioR8FFF3EDss_St7HlSswNNLj4gXkzvLuuE0JOs-6rj6EU1pbhERkEqh--3hNqwi8PfVVjiq9WI8JmZ9ixP0JSaCB9xk_a1Q6-HaQxupeAbMkw=="
+ ],
+ "duration": 20.3
+}
