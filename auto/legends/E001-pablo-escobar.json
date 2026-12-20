@@ -1,0 +1,174 @@
+{
+ "id": "E001",
+ "slug": "pablo-escobar",
+ "person": "Pablo Escobar",
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "suspense",
+ "music_volume": 0.2,
+ "sfx_volume": 0.3,
+ "voice_speed": 1.1,
+ "series": "عبرت کی کہانی",
+ "title": "پابلو ایسکوبار",
+ "subtitle": "",
+ "part": "پوری کہانی",
+ "subs": true,
+ "engine": "cinema_engine",
+ "length": [80, 115],
+ "yt_title": "Pablo Escobar Ki Poori Kahani | 30 Billion Dollar, Anjaam Ek Chhat Par #shorts",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pablo_Escobar",
+  "https://en.wikipedia.org/wiki/La_Catedral",
+  "https://insightcrime.org/noticias-crimen-organizado-colombia/pablo-escobar/"
+ ],
+ "fact_notes": "User asked 2026-12-20 for the full story after sending another creator's (@DHANDHA_SAMJO) clip; that clip is NOT used. Original script, cautionary. All facts from en.wikipedia Pablo_Escobar / La_Catedral (born 1 Dec 1949 Rionegro; father small farmer, mother teacher; tombstones, car theft; founded Medellin Cartel 1976; arrested May 1976, 39 kg in spare tire, arresting agent killed next year; houses, football stadiums, hospitals; Congress 1982, kicked out of politics; Avianca 203 1989, 107 killed; surrender 1991, no extradition, own prison La Catedral with football pitch, bar, Jacuzzi, waterfall; transfer attempt 22 July 1992, escaped; 2 Dec 1993 traced after a call to his family, killed on the roof, day after 44th birthday; net worth est. US$30 billion; 4 hippos, 16 by 2007). Rubber-band / rats / burnt-cash anecdotes left out (not in the sources read). The real person is never shown: places and objects only.",
+ "characters": {},
+ "scenes": [
+  {
+   "text": "ہائے Merchant Family! ایک شخص کے پاس اتنی دولت تھی کہ اندازہ تیس billion dollar لگایا گیا۔ مگر اس کا انجام ایک چھت پر ہوا۔",
+   "roman": "Hi Merchant Family! Ek shakhs ke paas itni daulat thi ke andaza 30 billion dollar lagaya gaya. Magar us ka anjaam ek chhat par hua.",
+   "hl": ["30 billion", "chhat"],
+   "img": "A dark empty warehouse at night filled with tall stacks of plain paper money bundles wrapped in plastic, a single bare bulb hanging over an empty wooden chair in the middle, dust in the light beam, ominous cinematic mood. No people. No logos, no readable text anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "low ominous drone, distant thunder"
+  },
+  {
+   "text": "یہ کہانی ہے Pablo Escobar کی۔ ایک December انیس سو انچاس کو Colombia کے شہر Rionegro میں پیدا ہوا۔ باپ ایک چھوٹا کسان، اور ماں teacher۔",
+   "roman": "Yeh kahani hai Pablo Escobar ki. 1 December 1949 ko Colombia ke shehar Rionegro mein paida hua. Baap ek chhota kisaan, aur maa teacher.",
+   "hl": ["pablo escobar", "colombia"],
+   "img": "Green misty Andes hills in Colombia in the early 1950s, a small simple farmhouse with a tin roof, a cow grazing, a winding dirt road, soft morning light, cinematic wide shot. No people. No logos, no readable text anywhere.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "rooster crow, soft morning birds"
+  },
+  {
+   "text": "پڑھائی بیچ میں چھوڑ دی، اور چھوٹے جرم شروع کیے: قبروں کے کتبے چرا کر بیچنا، گاڑیاں چرانا۔",
+   "roman": "Parhai beech mein chhor di, aur chhote jurm shuru kiye: qabron ke kutbe chura kar bechna, gaariyan churana.",
+   "hl": ["chhote jurm"],
+   "img": "An old hillside cemetery at night under moonlight, plain blank stone headstones, one empty gap where a headstone was taken, a wheelbarrow left on the path, fog, cinematic. No people. No crosses with text, no logos, no readable text anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "night crickets, soft wind"
+  },
+  {
+   "text": "انیس سو چھہتر میں اس نے Medellín Cartel بنایا: نشہ Peru اور Bolivia سے Colombia، اور پھر America۔",
+   "roman": "1976 mein us ne Medellín Cartel banaya: nasha Peru aur Bolivia se Colombia, aur phir America.",
+   "hl": ["medellín cartel", "america"],
+   "img": "A small old propeller plane on a hidden dirt airstrip in a dark jungle at night, plain wooden crates stacked beside it, lanterns glowing, mist over the trees, tense cinematic mood. No people visible. No logos, no readable text anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "propeller engine starting, jungle insects"
+  },
+  {
+   "text": "اسی سال police نے اسے پکڑا، گاڑی کے tyre میں انتالیس kilo نشہ ملا۔ اگلے سال پکڑنے والا افسر قتل کر دیا گیا۔",
+   "roman": "Usi saal police ne use pakra, gaari ke tyre mein 39 kilo nasha mila. Agle saal pakarne wala afsar qatl kar diya gaya.",
+   "hl": ["39 kilo", "qatl"],
+   "img": "A 1970s sedan stopped on a dark mountain roadside at night, its spare tyre lying open on the asphalt, beams of police flashlights and red and blue light on the wet road, cinematic. No faces visible. No logos, no license plate text, no readable text anywhere.",
+   "move": "in",
+   "fx": "rain",
+   "sfx": "police siren far away, rain on road"
+  },
+  {
+   "text": "دولت اتنی آئی کہ غریب محلوں میں گھر، football ground اور hospital بنوائے۔ لوگ اسے Robin Hood کہنے لگے۔",
+   "roman": "Daulat itni aayi ke ghareeb mohallon mein ghar, football ground aur hospital banwaye. Log use Robin Hood kehne lage.",
+   "hl": ["robin hood"],
+   "img": "A small floodlit football pitch on a hillside in a poor Latin American neighborhood at dusk, colorful brick houses stacked up the hill behind it, warm lights coming on, cinematic wide shot. No people. No logos, no readable text anywhere.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "distant crowd cheer, evening breeze"
+  },
+  {
+   "text": "انیس سو بیاسی میں وہ Colombia کی Congress تک پہنچ گیا۔ مگر جلد ہی اسے سیاست سے نکال دیا گیا۔",
+   "roman": "1982 mein woh Colombia ki Congress tak pohanch gaya. Magar jald hi use siyasat se nikaal diya gaya.",
+   "hl": ["congress", "nikaal"],
+   "img": "A grand empty parliament hall with rows of dark wooden seats and green leather, one seat in the middle left empty with a single spotlight on it, dim dramatic light, cinematic. No people. No flags, no logos, no readable text anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "echoing footsteps, heavy door closing"
+  },
+  {
+   "text": "پھر اس نے ملک سے جنگ چھیڑ دی۔ judges، police، سیاستدان قتل ہوئے۔ انیس سو نواسی میں ایک جہاز میں bomb، ایک سو سات لوگ مارے گئے۔",
+   "roman": "Phir us ne mulk se jang chhed di. Judges, police, siyasatdaan qatl hue. 1989 mein ek jahaz mein bomb, 107 log maare gaye.",
+   "hl": ["jang", "107"],
+   "img": "Hundreds of small memorial candles burning on a dark wet city square at night, white flowers laid among them, soft smoke, somber cinematic mood. No people. No logos, no readable text anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft somber wind, distant church bell"
+  },
+  {
+   "text": "انیس سو اکانوے میں اس نے ایک شرط پر خود کو حوالے کیا: اسے America نہیں بھیجا جائے گا، اور وہ اپنی بنائی ہوئی جیل میں رہے گا۔",
+   "roman": "1991 mein us ne ek shart par khud ko hawale kiya: use America nahi bheja jayega, aur woh apni banayi hui jail mein rahega.",
+   "hl": ["shart", "apni jail"],
+   "img": "A lonely fortified building on top of a green mountain at night, fences and guard towers, the glittering lights of a big valley city far below, clouds drifting, cinematic wide shot. No people. No logos, no readable text anywhere.",
+   "move": "out",
+   "fx": "stars",
+   "sfx": "mountain wind, distant dogs barking"
+  },
+  {
+   "text": "نام تھا La Catedral۔ اندر football ground، bar، Jacuzzi، اور آبشار تک تھا۔",
+   "roman": "Naam tha La Catedral. Andar football ground, bar, Jacuzzi, aur aabshaar tak tha.",
+   "hl": ["la catedral", "jacuzzi"],
+   "img": "Inside a strange luxury prison compound on a mountain: a small football pitch, a bubbling jacuzzi and a little waterfall beside plain concrete walls topped with barbed wire, evening light, ironic cinematic mood. No people. No logos, no readable text anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "water bubbling, small waterfall"
+  },
+  {
+   "text": "جیل کے اندر سے بھی جرم چلتے رہے۔ بائیس July انیس سو بانوے کو حکومت نے اسے عام جیل بھیجنا چاہا، تو وہ بھاگ نکلا۔",
+   "roman": "Jail ke andar se bhi jurm chalte rahe. 22 July 1992 ko hukumat ne use aam jail bhejna chaha, to woh bhaag nikla.",
+   "hl": ["bhaag nikla"],
+   "img": "A broken section of a prison fence on a foggy mountain slope at dawn, footprints in the mud leading into dark forest, soldiers' flashlights glowing far behind in the fog, tense cinematic. No faces visible. No logos, no readable text anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "helicopter far away, alarm in distance"
+  },
+  {
+   "text": "ڈیڑھ سال وہ چھپتا رہا۔ دو December انیس سو ترانوے، اپنی چوالیسویں سالگرہ کے اگلے دن، گھر والوں کو ایک phone call کی، اور police نے اسے ڈھونڈ لیا۔",
+   "roman": "Dairh saal woh chhupta raha. 2 December 1993, apni 44vi saalgirah ke agle din, ghar walon ko ek phone call ki, aur police ne use dhoond liya.",
+   "hl": ["phone call", "dhoond"],
+   "img": "An old 1990s telephone with a coiled cord on a small table in a dim room, the receiver off the hook, curtains drawn, a thin line of daylight, tense cinematic close-up. No people. No logos, no readable text anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "phone line beep, clock ticking"
+  },
+  {
+   "text": "وہ چھت کے راستے بھاگا، اور وہیں مارا گیا۔ اربوں کی دولت، اور انجام ایک چھت پر۔",
+   "roman": "Woh chhat ke raaste bhaaga, aur wahin maara gaya. Arbon ki daulat, aur anjaam ek chhat par.",
+   "hl": ["anjaam", "chhat"],
+   "img": "Empty red clay-tile rooftops of a middle-class city neighborhood at grey dusk, one rooftop with a few broken tiles, a lone pigeon, overcast sky, quiet somber cinematic wide shot. No people. No logos, no readable text anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "pigeons fluttering, distant traffic"
+  },
+  {
+   "text": "اس کے چار hippo آج بھی Colombia میں ہیں۔ دو ہزار سات تک وہ سولہ ہو چکے تھے۔ دولت چلی گئی، مصیبت رہ گئی۔",
+   "roman": "Us ke 4 hippo aaj bhi Colombia mein hain. 2007 tak woh 16 ho chuke thay. Daulat chali gayi, museebat reh gayi.",
+   "hl": ["hippo", "museebat"],
+   "img": "Several hippopotamuses half-submerged in a wide brown tropical river at golden sunset, green jungle banks, mist on the water, cinematic wide shot. No people. No logos, no readable text anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "river water, hippo grunt"
+  },
+  {
+   "text": "سبق، Merchant Family: حرام کی دولت چاہے اربوں میں ہو، سکون اور عزت نہیں دیتی۔ حلال رزق تھوڑا ہو، مگر سر اٹھا کر جینے دیتا ہے۔",
+   "roman": "Sabaq, Merchant Family: haraam ki daulat chahe arbon mein ho, sukoon aur izzat nahi deti. Halal rizq thora ho, magar sar utha kar jeene deta hai.",
+   "hl": ["haraam", "halal rizq"],
+   "say": "سبق، Merchant Family: حرام کی دولت چاہے اربوں میں ہو، سکون اور عزت نہیں دیتی۔ حلال رزق تھوڑا ہو، مگر سر اُٹھا کر جینے دیتا ہے۔",
+   "img": "A small honest shop opening at sunrise on a quiet street, a shopkeeper seen from behind lifting the shutter, warm golden light pouring in, hopeful peaceful cinematic mood. No faces visible. No logos, no readable text anywhere.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "shutter rolling up, morning birds"
+  }
+ ],
+ "outro": {
+  "text": "comment میں بتائیں: دولت زیادہ ضروری ہے یا سکون؟ follow کریں @afrozmerchant۔ اللہ حافظ۔",
+  "roman": "Comment mein batayein: daulat zyada zaroori hai ya sukoon? Follow karein @afrozmerchant. Allah Hafiz.",
+  "say": "comment میں بتائیں: دولت زیادہ ضروری ہے یا سکون؟ follow کریں Afroz Merchant کو۔ اللہ حافظ۔",
+  "hl": ["sukoon"],
+  "big1": "عبرت کی کہانی",
+  "big2": "پابلو ایسکوبار",
+  "line": "Daulat ya sukoon?",
+  "img_from_scene": 12
+ }
+}
