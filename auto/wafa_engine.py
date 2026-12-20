@@ -153,16 +153,53 @@ async def tts_all(texts, wd):
         out.append((f, float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]))))
     return out
 
+# TALAFFUZ (user 2026-12-20: "dhoop ko dhaup, dariya ko ghalat parh raha hai, sher talaffuz mein bole").
+# ElevenLabs reads Urdu script without zer/zabar/pesh and guesses vowels (دھوپ -> "dhaup"). Hindi script is an
+# officially supported language and carries every vowel, so the VOICE reads a Devanagari copy of each misra
+# (with nukta: क़ ख़ ग़ ज़ फ़) while the SCREEN still shows Urdu. The copy is made once with Gemini (no ElevenLabs
+# credits) and saved in the episode JSON as m1_say / m2_say, so it can be checked or corrected by hand.
+SAY_FIX = {"धौप": "धूप", "दर्या": "दरिया"}
+
+def translit(lines):
+    import urllib.request
+    prompt = ("Transliterate each Urdu line into Devanagari (Hindi script) EXACTLY as a native Urdu speaker pronounces it, for a "
+              "text-to-speech voice. Rules: keep the same words (do not translate or change any word); use nukta for Urdu sounds "
+              "(क़ ख़ ग़ ज़ फ़); long vowels correct (دھوپ=धूप, دریا=दरिया, باقی=बाक़ी, سخت=सख़्त, وقت=वक़्त); keep punctuation; "
+              "'۔' becomes '।'. Return ONLY a JSON array of strings, same order.\n" + json.dumps(lines, ensure_ascii=False))
+    body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseMimeType": "application/json", "temperature": 0}}
+    for model in ("gemini-3.1-pro-preview", "gemini-2.5-flash"):
+        try:
+            req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": os.environ.get("GEMINI_API_KEY") or "proxy"})
+            out = json.loads(json.load(urllib.request.urlopen(req, timeout=180))["candidates"][0]["content"]["parts"][0]["text"])
+            if isinstance(out, list) and len(out) == len(lines) and all(isinstance(x, str) and x.strip() for x in out): return out
+        except Exception as e: print("  translit", model, e)
+    return None
+
+def ensure_say(ep, epf):
+    """Adds m1_say/m2_say (Devanagari) to every sher that lacks them and saves the JSON."""
+    need = [a for a in ep["ashaar"] if not (a.get("m1_say") and a.get("m2_say"))]
+    if not need: return
+    hi = translit([x for a in need for x in (a["m1"], a["m2"])])
+    if not hi: print("  translit failed: voice reads Urdu script"); return
+    for i, a in enumerate(need): a["m1_say"], a["m2_say"] = hi[2 * i], hi[2 * i + 1]
+    json.dump(ep, open(epf, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+def said(a, k):
+    t = a.get(k + "_say") or a[k]
+    for x, y in SAY_FIX.items(): t = t.replace(x, y)
+    return t
+
 def items_of(ep):
     if ep.get("short", True):
         sh = ep["ashaar"][:2]; out = []  # 1 or 2 ashaar (user's rule: never more)
         for a in sh:
-            s = dict(a); s["say"] = s["m1"] + "۔ ۔ ۔ " + s["m2"] + "۔"; s["_short"] = True
+            s = dict(a); s["say"] = said(s, "m1") + "। । । " + said(s, "m2") + "।"; s["_short"] = True
             s["_tail"] = 3.0 if len(sh) == 1 else 1.5; out.append(("sher", s))
         return out
     it = [("title", {"say": ep["intro"]})]
     for s in ep["ashaar"]:
-        s = dict(s); s["say"] = s["m1"] + "۔ ۔ " + s["m2"] + "۔"; it.append(("sher", s))
+        s = dict(s); s["say"] = said(s, "m1") + "। । " + said(s, "m2") + "।"; it.append(("sher", s))
     it.append(("outro", {"say": ep["outro"]}))
     return it
 
@@ -183,7 +220,7 @@ def render_scene(args):
 
 def main(epf, outf):
     from multiprocessing import Pool
-    ep = json.load(open(epf, encoding="utf-8")); wd = tempfile.mkdtemp(); items = items_of(ep)
+    ep = json.load(open(epf, encoding="utf-8")); wd = tempfile.mkdtemp(); ensure_say(ep, epf); items = items_of(ep)
     make_bgs(ep)
     aud = asyncio.run(tts_all([s["say"] for _, s in items], wd))
     import cinema_engine as C  # keep the clip <= 20 s whatever the voice's pace (user's rule)
