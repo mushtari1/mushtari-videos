@@ -46,12 +46,12 @@
    "/v1/flows/image": 2448,
    "/v1/flows/video": 8484,
    "/v1/sound-generation": 1964,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 4354
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 5000
   },
   "gemini_calls": {
    "gemini-3.1-pro-preview": 1
   },
   "gemini_usd": 0.0016,
-  "spent": 17250
+  "spent": 17896
  }
 }

@@ -1,0 +1,117 @@
+{
+ "title": "KILLZONES",
+ "subtitle": "ICT Smart Money Concepts",
+ "part": "ICT PART 10",
+ "handle": "@mushtaritrader",
+ "ig_caption_title": "ICT Lesson 10: Killzones",
+ "hook": "MARKET KAB SAB SE ZYADA CHALTI?",
+ "hook_chart": "killzone",
+ "yt_keep": [
+  0,
+  2,
+  3,
+  5,
+  6,
+  8,
+  10,
+  12
+ ],
+ "scenes": [
+  {
+   "say": "Market کس وقت سب سے زیادہ چلتی ہے؟ آج کا سبق ہے Killzones۔",
+   "sub": ""
+  },
+  {
+   "say": "پچھلے سبق میں سیکھا: Entry کہاں لیں، یعنی OTE۔ آج سیکھیں گے: Entry کب لیں۔",
+   "sub": "Recap: OTE = entry KAHAN. Aaj: entry KAB.",
+   "chart": "premium_discount",
+   "label": "RECAP: OTE"
+  },
+  {
+   "say": "Killzones دن کے وہ خاص اوقات ہیں جب بڑے Institutions Active ہوتے ہیں، اور Volume اور Movement سب سے زیادہ ہوتی ہے۔",
+   "sub": "Killzones = din ke wo waqt jab bade INSTITUTIONS active hote hain, Volume sab se zyada.",
+   "chart": "killzone",
+   "label": "WHAT IS A KILLZONE?"
+  },
+  {
+   "say": "ICT کے چار اہم Killzones ہیں۔ اوقات New York Time میں یاد رکھیں۔",
+   "sub": "ICT ke 4 Killzones. Waqt New York Time mein:",
+   "chart": "list",
+   "label": "4 KILLZONES (NY TIME)",
+   "items": [
+    "Asian: 8 PM - 12 AM",
+    "London Open: 2 AM - 5 AM",
+    "New York Open: 7 AM - 10 AM",
+    "London Close: 10 AM - 12 PM"
+   ]
+  },
+  {
+   "say": "Asian Session میں عام طور پر قیمت ایک چھوٹی Range میں رہتی ہے۔ اس Range کا High اور Low، Liquidity بن جاتے ہیں۔",
+   "sub": "ASIAN: chhoti Range. Is Range ka High aur Low = LIQUIDITY.",
+   "chart": "liquidity",
+   "label": "ASIAN RANGE"
+  },
+  {
+   "say": "London Open پر اکثر Asian Range کی ایک طرف کی Liquidity لی جاتی ہے، اور کئی بار دن کا High یا Low یہیں بنتا ہے۔",
+   "sub": "LONDON OPEN: aksar Asian Range ki Liquidity li jaati hai; kai baar din ka High ya Low yahin.",
+   "chart": "killzone",
+   "label": "LONDON OPEN"
+  },
+  {
+   "say": "New York Open پر بڑی News آتی ہے اور تیز Moves بنتے ہیں۔ یہ London کا Move آگے بڑھا سکتا ہے یا پلٹ سکتا ہے۔",
+   "sub": "NEW YORK OPEN: News + tez Moves. London ka move aage ya ulta.",
+   "chart": "displacement",
+   "label": "NEW YORK OPEN"
+  },
+  {
+   "say": "London Close پر Traders منافع سمیٹتے ہیں، اس لیے یہاں اکثر Retracement یا پلٹاؤ آتا ہے۔",
+   "sub": "LONDON CLOSE: Profit booking, aksar Retracement ya reversal.",
+   "chart": "text",
+   "label": "LONDON CLOSE"
+  },
+  {
+   "say": "پاکستان کے وقت سے، سردیوں میں: London Open دوپہر بارہ سے تین، اور New York Open شام پانچ سے آٹھ۔",
+   "sub": "Pakistan time (sardiyon mein): London 12 PM - 3 PM, New York 5 PM - 8 PM.",
+   "chart": "list",
+   "label": "PAKISTAN TIME (WINTER)",
+   "items": [
+    "Asian: 6 AM - 10 AM",
+    "London Open: 12 PM - 3 PM",
+    "New York Open: 5 PM - 8 PM",
+    "London Close: 8 PM - 10 PM"
+   ]
+  },
+  {
+   "say": "دھیان رکھیں: مارچ سے نومبر تک امریکہ میں گھڑی ایک گھنٹہ آگے ہوتی ہے، تو پاکستان میں یہ اوقات ایک گھنٹہ پہلے ہو جاتے ہیں۔",
+   "sub": "Dhyan: March se November America mein DST; Pakistan mein ye waqt 1 ghanta PEHLE.",
+   "chart": "text",
+   "label": "SUMMER: 1 HOUR EARLIER"
+  },
+  {
+   "say": "طریقہ: Asian Range مارک کریں، پھر London یا New York Killzone میں Liquidity Sweep اور Setup کا انتظار کریں۔",
+   "sub": "Tareeqa: Asian Range mark karein, phir Killzone mein Liquidity SWEEP + Setup ka intezar.",
+   "chart": "sellside",
+   "label": "HOW TO USE IT"
+  },
+  {
+   "say": "یاد رکھیں: صرف وقت Signal نہیں۔ Trend، Setup اور Stop Loss ہمیشہ ساتھ رکھیں۔",
+   "sub": "Yaad rakhein: sirf WAQT signal nahi. Trend + Setup + Stop Loss zaroori.",
+   "chart": "text",
+   "label": "NOT A SIGNAL ALONE"
+  },
+  {
+   "say": "آج کا ہوم ورک: تین دن کے Chart پر Asian Range کا High اور Low مارک کریں، اور دیکھیں London اور New York میں کیا ہوا۔",
+   "sub": "Homework: 3 din ke chart par Asian Range High/Low mark karein, dekhein London aur NY mein kya hua.",
+   "chart": "text",
+   "label": "HOMEWORK"
+  }
+ ],
+ "outro": {
+  "say": "اگلے سبق میں سیکھیں گے Power of Three، یعنی ایک Daily Candle کے تین حصے۔ فالو ضرور کریں۔",
+  "sub": "",
+  "big1": "NEXT: PART 11",
+  "big2": "POWER OF 3",
+  "line": "Follow karein @mushtaritrader"
+ },
+ "voice_speed": 1.0
+}

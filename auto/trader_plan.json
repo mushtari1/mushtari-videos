@@ -188,7 +188,13 @@
    "part": "ICT PART 10",
    "points": "Asia range, London open, New York open killzones; times in New York time and Pakistan time (London ~ 12pm-3pm PKT, NY ~ 5pm-8pm PKT in winter; mention DST changes)",
    "charts": "killzone",
-   "status": "todo"
+   "status": "rendered",
+   "file": "trading/010-killzones.mp4",
+   "length_s": 85.9,
+   "yt_file": "trading/010-killzones-yt.mp4",
+   "yt_length_s": 55.1,
+   "script": "auto/trader/010-killzones.json",
+   "note": "Rendered 2026-12-20 by the 6:41 PM task. ICT killzones in NY time (Asian 8PM-12AM, London Open 2-5AM, NY Open 7-10AM, London Close 10AM-12PM) and Pakistan winter time; DST note (1 hour earlier Mar-Nov). Laksh voice; STT checked."
   },
   {
    "id": "011",
