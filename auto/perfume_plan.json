@@ -1,1 +1,124 @@
-{"note": "Mushtari Perfume daily reel (one perfume per day), Instagram @mushtariperfume (Windsor instagram account 17841457082493521). See PERFUME_AUTOMATION.md. Facts only from site/mushtari-perfume/index.html: Eau de Parfum 100 ml, Price: DM karein, WhatsApp 0325 1556666, mushtariperfume.com. Never invent notes, ingredients, longevity or prices. The bottle is always the REAL photo. status: todo -> rendered -> posted. After P009, start round 2 with new trader moments (new hooks, new AI scenes) for the same 9 perfumes.", "episodes": [{"id": "P001", "slug": "tp-hit", "perfume": "MUSHTARI TP HIT", "photo": "branding/assets/perfume/tphit.jpg", "site_hook": "TP hit hua? Ye lagao", "site_line": "Jeet ka jashn. Jis din target lage, us din ki khushboo.", "status": "posted", "file": "perfume/P001-tp-hit.mp4", "script": "auto/perfume/P001-tp-hit.json", "story_image": "perfume/P001-story.jpg", "duration": 21.6, "rendered": "2026-12-17", "post_note": "Instagram @mushtariperfume not connected to Windsor yet: post when it is (see PERFUME_AUTOMATION.md 4).", "posted_date": "2026-12-17", "ig_media_id": "18114664637191865", "ig_first_comment_id": "18137067142664826", "ig_story_id": "17919815631664724"}, {"id": "P002", "slug": "mood-swing", "perfume": "MUSHTARI MOOD SWING", "photo": "branding/assets/perfume/moodswing.jpg", "site_hook": "Loss hua? Ye lagao", "site_line": "Tension nahi. Ek spray, aur mood wapas set.", "status": "posted", "file": "perfume/P002-mood-swing.mp4", "script": "auto/perfume/P002-mood-swing.json", "story_image": "perfume/P002-story.jpg", "duration": 20.5, "rendered": "2026-12-17", "posted_date": "2026-12-18", "ig_media_id": "18198830074354609", "ig_first_comment_id": "18665599120017224", "ig_story_id": "18090834881711433"}, {"id": "P003", "slug": "gold", "perfume": "MUSHTARI GOLD", "photo": "branding/assets/perfume/gold.jpg", "site_hook": "Gold trader? Ye lagao", "site_line": "Gold traders ke liye, sone jaisi shaan.", "status": "posted", "file": "perfume/P003-gold.mp4", "script": "auto/perfume/P003-gold.json", "story_image": "perfume/P003-story.jpg", "duration": 20.1, "rendered": "2026-12-18", "posted_date": "2026-12-19", "ig_media_id": "17883393039633643", "ig_first_comment_id": "18151177447572480", "ig_story_id": "18097224089202514"}, {"id": "P004", "slug": "bitcoin", "perfume": "MUSHTARI BITCOIN", "photo": "branding/assets/perfume/bitcoin.jpg", "site_hook": "Crypto lover? Ye lagao", "site_line": "Crypto ke deewanon ke liye, black aur gold.", "status": "posted", "file": "perfume/P004-bitcoin.mp4", "script": "auto/perfume/P004-bitcoin.json", "story_image": "perfume/P004-story.jpg", "duration": 20.2, "rendered": "2026-12-19", "posted_date": "2026-12-20", "ig_media_id": "18042062588897540", "ig_first_comment_id": "18104989904390352", "ig_story_id": "18121328666036703"}, {"id": "P005", "slug": "stop-loss-hunt", "perfume": "MUSHTARI STOP LOSS HUNT", "photo": "branding/assets/perfume/stoploss.jpg", "site_hook": "Stop hunt hua? Ye lagao", "site_line": "Market ne shikaar kiya? Ab aap ki baari.", "status": "todo"}, {"id": "P006", "slug": "silver", "perfume": "MUSHTARI SILVER", "photo": "branding/assets/perfume/silver.jpg", "site_hook": "Silver lover? Ye lagao", "site_line": "Saaf, sharp aur classy, silver lovers ke liye.", "status": "todo"}, {"id": "P007", "slug": "cpi", "perfume": "MUSHTARI CPI", "photo": "branding/assets/perfume/cpi.jpg", "site_hook": "CPI ka din? Ye lagao", "site_line": "News ka din, market garam, aur aap ka style us se bhi zyada.", "status": "todo"}, {"id": "P008", "slug": "ethereum", "perfume": "MUSHTARI ETHEREUM", "photo": "branding/assets/perfume/ethereum.jpg", "site_hook": "Crypto lover? Ye lagao", "site_line": "Crypto ki doosri pehchaan, deep purple style.", "status": "todo"}, {"id": "P009", "slug": "ppi", "perfume": "MUSHTARI PPI", "photo": "branding/assets/perfume/ppi.jpg", "site_hook": "PPI news? Ye lagao", "site_line": "Badi news ke waqt bhi poora confidence.", "status": "todo"}], "ig_account": "17841457082493521"}
+{
+ "note": "Mushtari Perfume daily reel (one perfume per day), Instagram @mushtariperfume (Windsor instagram account 17841457082493521). See PERFUME_AUTOMATION.md. Facts only from site/mushtari-perfume/index.html: Eau de Parfum 100 ml, Price: DM karein, WhatsApp 0325 1556666, mushtariperfume.com. Never invent notes, ingredients, longevity or prices. The bottle is always the REAL photo. status: todo -> rendered -> posted. After P009, start round 2 with new trader moments (new hooks, new AI scenes) for the same 9 perfumes.",
+ "episodes": [
+  {
+   "id": "P001",
+   "slug": "tp-hit",
+   "perfume": "MUSHTARI TP HIT",
+   "photo": "branding/assets/perfume/tphit.jpg",
+   "site_hook": "TP hit hua? Ye lagao",
+   "site_line": "Jeet ka jashn. Jis din target lage, us din ki khushboo.",
+   "status": "posted",
+   "file": "perfume/P001-tp-hit.mp4",
+   "script": "auto/perfume/P001-tp-hit.json",
+   "story_image": "perfume/P001-story.jpg",
+   "duration": 21.6,
+   "rendered": "2026-12-17",
+   "post_note": "Instagram @mushtariperfume not connected to Windsor yet: post when it is (see PERFUME_AUTOMATION.md 4).",
+   "posted_date": "2026-12-17",
+   "ig_media_id": "18114664637191865",
+   "ig_first_comment_id": "18137067142664826",
+   "ig_story_id": "17919815631664724"
+  },
+  {
+   "id": "P002",
+   "slug": "mood-swing",
+   "perfume": "MUSHTARI MOOD SWING",
+   "photo": "branding/assets/perfume/moodswing.jpg",
+   "site_hook": "Loss hua? Ye lagao",
+   "site_line": "Tension nahi. Ek spray, aur mood wapas set.",
+   "status": "posted",
+   "file": "perfume/P002-mood-swing.mp4",
+   "script": "auto/perfume/P002-mood-swing.json",
+   "story_image": "perfume/P002-story.jpg",
+   "duration": 20.5,
+   "rendered": "2026-12-17",
+   "posted_date": "2026-12-18",
+   "ig_media_id": "18198830074354609",
+   "ig_first_comment_id": "18665599120017224",
+   "ig_story_id": "18090834881711433"
+  },
+  {
+   "id": "P003",
+   "slug": "gold",
+   "perfume": "MUSHTARI GOLD",
+   "photo": "branding/assets/perfume/gold.jpg",
+   "site_hook": "Gold trader? Ye lagao",
+   "site_line": "Gold traders ke liye, sone jaisi shaan.",
+   "status": "posted",
+   "file": "perfume/P003-gold.mp4",
+   "script": "auto/perfume/P003-gold.json",
+   "story_image": "perfume/P003-story.jpg",
+   "duration": 20.1,
+   "rendered": "2026-12-18",
+   "posted_date": "2026-12-19",
+   "ig_media_id": "17883393039633643",
+   "ig_first_comment_id": "18151177447572480",
+   "ig_story_id": "18097224089202514"
+  },
+  {
+   "id": "P004",
+   "slug": "bitcoin",
+   "perfume": "MUSHTARI BITCOIN",
+   "photo": "branding/assets/perfume/bitcoin.jpg",
+   "site_hook": "Crypto lover? Ye lagao",
+   "site_line": "Crypto ke deewanon ke liye, black aur gold.",
+   "status": "posted",
+   "file": "perfume/P004-bitcoin.mp4",
+   "script": "auto/perfume/P004-bitcoin.json",
+   "story_image": "perfume/P004-story.jpg",
+   "duration": 20.2,
+   "rendered": "2026-12-19",
+   "posted_date": "2026-12-20",
+   "ig_media_id": "18042062588897540",
+   "ig_first_comment_id": "18104989904390352",
+   "ig_story_id": "18121328666036703"
+  },
+  {
+   "id": "P005",
+   "slug": "stop-loss-hunt",
+   "perfume": "MUSHTARI STOP LOSS HUNT",
+   "photo": "branding/assets/perfume/stoploss.jpg",
+   "site_hook": "Stop hunt hua? Ye lagao",
+   "site_line": "Market ne shikaar kiya? Ab aap ki baari.",
+   "status": "todo"
+  },
+  {
+   "id": "P006",
+   "slug": "silver",
+   "perfume": "MUSHTARI SILVER",
+   "photo": "branding/assets/perfume/silver.jpg",
+   "site_hook": "Silver lover? Ye lagao",
+   "site_line": "Saaf, sharp aur classy, silver lovers ke liye.",
+   "status": "todo"
+  },
+  {
+   "id": "P007",
+   "slug": "cpi",
+   "perfume": "MUSHTARI CPI",
+   "photo": "branding/assets/perfume/cpi.jpg",
+   "site_hook": "CPI ka din? Ye lagao",
+   "site_line": "News ka din, market garam, aur aap ka style us se bhi zyada.",
+   "status": "todo"
+  },
+  {
+   "id": "P008",
+   "slug": "ethereum",
+   "perfume": "MUSHTARI ETHEREUM",
+   "photo": "branding/assets/perfume/ethereum.jpg",
+   "site_hook": "Crypto lover? Ye lagao",
+   "site_line": "Crypto ki doosri pehchaan, deep purple style.",
+   "status": "todo"
+  },
+  {
+   "id": "P009",
+   "slug": "ppi",
+   "perfume": "MUSHTARI PPI",
+   "photo": "branding/assets/perfume/ppi.jpg",
+   "site_hook": "PPI news? Ye lagao",
+   "site_line": "Badi news ke waqt bhi poora confidence.",
+   "status": "todo"
+  }
+ ],
+ "ig_account": "17841457082493521"
+}
