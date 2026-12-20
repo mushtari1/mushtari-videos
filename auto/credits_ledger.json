@@ -44,9 +44,9 @@
  "2026-12-20": {
   "calls": {
    "/v1/flows/video": 8484,
-   "/v1/sound-generation": 1153,
+   "/v1/sound-generation": 1335,
    "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 2236
   },
-  "spent": 11873
+  "spent": 12055
  }
 }
