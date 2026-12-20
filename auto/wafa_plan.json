@@ -168,6 +168,15 @@
    "youtube": "https://www.youtube.com/watch?v=mq-N247lpsQ",
    "fb_post": "107850922254910_1145596855150338",
    "fb_story": "3041684636192633"
+  },
+  {
+   "id": "011",
+   "topic": "تنہائی",
+   "status": "rendered",
+   "file": "wafa/011-tanhai.mp4",
+   "script": "auto/wafa/011-tanhai.json",
+   "duration": 13.5,
+   "note": "rendered 2026-12-20 by the 4:47 PM task. Gemini prepaid credit was empty (402): no new picture, sher 1 reuses a saved library night-sky picture, sher 2 reuses the 010 sunrise picture. Voice: eleven_v3 Urdu (user's choice C), STT checked."
   }
  ]
 }

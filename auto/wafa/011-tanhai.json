@@ -1,0 +1,24 @@
+{
+ "handle": "@mushtariewafa",
+ "topic": "تنہائی",
+ "caption_title": "Aaj ki shayari: Tanhai",
+ "short": true,
+ "music": "wafa_piano",
+ "ashaar": [
+  {
+   "m1": "چاند تاروں سے بھری اس رات میں",
+   "m2": "دل اکیلا ہی رہا ہر بات میں",
+   "img": "A young man seen only from behind standing alone on an old stone bridge at night, looking up at a sky full of bright stars and the Milky Way, misty river below, lonely but calm mood",
+   "fx": "stars",
+   "bg": "night",
+   "reuse_from": "auto/assets/img/legends-a-young-university-student-in-a-df5488.jpg"
+  },
+  {
+   "m1": "تنہائی نے سکھایا یہ ہنر مشتری",
+   "m2": "خود سے ملنا بھی ضروری ہے حیات میں",
+   "img": "A person seen only from behind standing on a green hilltop at sunrise, warm golden sunlight spreading over a misty valley below, a long road winding ahead, hopeful peaceful mood",
+   "fx": "light",
+   "bg": "night"
+  }
+ ]
+}
