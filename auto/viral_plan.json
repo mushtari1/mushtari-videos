@@ -75,6 +75,21 @@
    "ig_first_comment": "17893286937690879",
    "ig_story": "18112998059245825",
    "yt_video_id": "x3D2JyDPEx4"
+  },
+  {
+   "id": "V005",
+   "slug": "din-mein-solah-sooraj",
+   "format": "facts",
+   "title": "Din mein 16 baar sooraj (space facts)",
+   "status": "rendered",
+   "file": "viral/V005-din-mein-solah-sooraj.mp4",
+   "script": "auto/viral/V005-din-mein-solah-sooraj.json",
+   "story_image": "viral/V005-story.jpg",
+   "duration": 49.7,
+   "rendered": "2026-12-20",
+   "fiction": false,
+   "yt_title": "Din Mein 16 Baar Sooraj Nikalta Hai? | Space Facts Urdu | Kya Aap Jante Hain #shorts",
+   "why": "The 8:07 PM render task left no V005, so the posting task made it. Gemini daily cap ($1.47/$1.50) and ElevenLabs budget were used, so no new pictures were possible: sabaq/pakistan ideas need new pictures, so took a sourced 'kya aap jaante hain' facts reel (V003's save/share style) built only from saved people-free pictures (legends/gems). Facts from NASA, Smithsonian, EarthSky etc. (see script sources); one lesson line. Not fiction. Veo/sfx free fallbacks."
   }
  ],
  "ideas": [

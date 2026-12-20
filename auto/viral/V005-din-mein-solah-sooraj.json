@@ -1,0 +1,134 @@
+{
+ "id": "V005",
+ "slug": "din-mein-solah-sooraj",
+ "format": "facts",
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.08,
+ "music": "rise",
+ "music_volume": 0.18,
+ "sfx_volume": 0.3,
+ "length": [35, 52],
+ "series": "کیا آپ جانتے ہیں؟",
+ "title": "دن میں سولہ بار سورج",
+ "subtitle": "",
+ "part": "آخر تک دیکھیں",
+ "subs": true,
+ "engine": "cinema_engine",
+ "fiction": false,
+ "yt_title": "Din Mein 16 Baar Sooraj Nikalta Hai? | Space Facts Urdu | Kya Aap Jante Hain #shorts",
+ "sources": [
+  "NASA, 'Year in Space crew will see 10,944 sunrises/sunsets' (ISS: 16 sunrises and sunsets a day) https://www.nasa.gov/image-article/year-space-crew-will-see-10944-sunrises-sunsets/",
+  "NASA Earth Observatory, 'Sunrise to sunset aboard the Space Station' (orbit ~90-92 min, 15-16 sunrises a day) https://science.nasa.gov/earth/earth-observatory/sunrise-to-sunset-aboard-the-space-station-44425",
+  "Smithsonian NASM 'How Things Fly': light from the Sun takes about 8 minutes 20 seconds to reach Earth https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth",
+  "Universe Today / phys.org: sunlight takes ~8 min 20 s (490-507 s over the year) https://phys.org/news/2013-04-sunlight-earth.html",
+  "NASA Hubble Messier 31: Andromeda ~2.5 million light-years away, visible to the naked eye under dark skies https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/",
+  "EarthSky, Andromeda galaxy, the closest spiral, light left it ~2.5 million years ago https://earthsky.org/clusters-nebulae-galaxies/andromeda-galaxy-closest-spiral-to-milky-way/",
+  "NASA, 'What is a black hole?' (gravity so strong that not even light can get out) https://www.nasa.gov/learning-resources/what-is-a-black-hole/",
+  "NASA Imagine the Universe, Black holes https://imagine.gsfc.nasa.gov/science/objects/black_holes1.html"
+ ],
+ "characters": {},
+ "scenes": [
+  {
+   "text": "کچھ لوگ ایک ہی دن میں سولہ بار سورج نکلتا دیکھتے ہیں… اور یہ کوئی کہانی نہیں۔",
+   "roman": "Kuch log ek hi din mein solah baar sooraj nikalta dekhte hain… aur ye koi kahani nahi.",
+   "hl": ["solah baar", "kahani nahi"],
+   "reuse_img": "legends-planet-earth-seen-from-space-at-842899.jpg",
+   "img": "Planet Earth seen from space at night, countless tiny golden lights on every continent.",
+   "veo": "Slow drift over the night side of the Earth, city lights twinkling, a thin line of golden sunrise appearing on the curved horizon.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "cinematic whoosh"
+  },
+  {
+   "text": "یہ ہیں space station کے astronaut۔ ان کا station تقریباً نوے منٹ میں زمین کا ایک چکر پورا کر لیتا ہے۔",
+   "say": "یہ ہیں space station کے astronaut۔ ان کا station تقریباً نوّے منٹ میں زمین کا ایک چکر پورا کر لیتا ہے۔",
+   "roman": "Ye hain space station ke astronaut. Un ka station taqreeban nabbe minute mein zameen ka ek chakkar poora kar leta hai.",
+   "hl": ["nabbe minute", "ek chakkar"],
+   "reuse_img": "legends-a-white-rocket-roaring-upward-from-428ea1.jpg",
+   "img": "A white rocket roaring upward from a launch pad into a golden sunset sky.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "rocket launch rumble"
+  },
+  {
+   "text": "یعنی ہر چکر میں ایک نئی صبح… اور ایک نئی شام۔",
+   "roman": "Yaani har chakkar mein ek nayi subah… aur ek nayi shaam.",
+   "hl": ["nayi subah", "nayi shaam"],
+   "reuse_img": "gems-a-calm-turquoise-tropical-lagoon-at-4adea4.jpg",
+   "img": "A calm turquoise lagoon at sunrise, green hills.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft wind"
+  },
+  {
+   "text": "اور جو دھوپ آج آپ پر پڑی، وہ سورج سے تقریباً آٹھ منٹ پہلے نکلی تھی۔",
+   "roman": "Aur jo dhoop aaj aap par pari, woh sooraj se taqreeban aath minute pehle nikli thi.",
+   "hl": ["aath minute"],
+   "reuse_img": "gems-majestic-snow-capped-karakoram-mountain--c0af72.jpg",
+   "img": "Snow-capped Karakoram peaks above a green valley in golden light.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind"
+  },
+  {
+   "text": "اندھیری رات میں آسمان پر ایک دھندلا سا داغ دکھتا ہے، Andromeda galaxy۔ اس کی روشنی پچیس لاکھ سال پہلے چلی تھی۔",
+   "roman": "Andheri raat mein aasman par ek dhundla sa daagh dikhta hai, Andromeda galaxy. Us ki roshni pachees lakh saal pehle chali thi.",
+   "hl": ["Andromeda", "pachees lakh saal"],
+   "reuse_img": "legends-a-breathtaking-view-of-a-galaxy-b65e4f.jpg",
+   "img": "A galaxy rising over a calm dark sea at night, stars reflected in the water.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "calm sea waves at night"
+  },
+  {
+   "text": "یعنی آپ آسمان کو ویسا نہیں دیکھتے جیسا وہ آج ہے… بلکہ ویسا، جیسا وہ برسوں پہلے تھا۔",
+   "roman": "Yaani aap aasman ko waisa nahi dekhte jaisa woh aaj hai… balke waisa, jaisa woh barson pehle tha.",
+   "hl": ["barson pehle"],
+   "reuse_img": "legends-an-antique-brass-telescope-standing-by-3812ab.jpg",
+   "img": "An antique brass telescope by an open window at night, star charts and a candle.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "quiet night crickets"
+  },
+  {
+   "text": "اور کائنات میں black hole بھی ہیں، جن کی کشش اتنی تیز ہے کہ روشنی بھی باہر نہیں نکل سکتی۔",
+   "roman": "Aur kainaat mein black hole bhi hain, jin ki kashish itni tez hai ke roshni bhi bahar nahi nikal sakti.",
+   "hl": ["black hole", "roshni bhi"],
+   "reuse_img": "legends-a-huge-black-hole-in-deep-262e46.jpg",
+   "img": "A huge black hole with a glowing golden accretion disk in deep space.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "deep space low rumble"
+  },
+  {
+   "text": "مگر سوچیں… جو روشنی لاکھوں سال سفر کر کے آپ کی آنکھ تک پہنچی، وہ راستے میں کبھی رکی نہیں۔",
+   "roman": "Magar sochein… jo roshni laakhon saal safar kar ke aap ki aankh tak pohnchi, woh raaste mein kabhi ruki nahi.",
+   "hl": ["ruki nahi"],
+   "reuse_img": "legends-an-old-university-lecture-hall-blackboar-8b6334.jpg",
+   "img": "An old lecture hall blackboard covered in chalk diagrams of curved space, warm afternoon light.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft cinematic riser"
+  },
+  {
+   "text": "آپ کی محنت کی روشنی بھی دیر سے پہنچتی ہے… مگر پہنچتی ضرور ہے۔",
+   "roman": "Aap ki mehnat ki roshni bhi der se pohnchti hai… magar pohnchti zaroor hai.",
+   "hl": ["mehnat", "zaroor"],
+   "reuse_img": "legends-a-cluttered-study-desk-at-night-f57c50.jpg",
+   "img": "A cluttered study desk at night, papers, a reading lamp glowing, a cup of tea.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "quiet room, clock ticking"
+  }
+ ],
+ "outro": {
+  "text": "comment میں لکھیں: ان میں سے کون سی بات آپ کو پہلے سے پتا تھی؟ follow کریں، روز کچھ نیا۔",
+  "roman": "Comment mein likhein: in mein se kaun si baat aap ko pehle se pata thi? Follow karein, roz kuch naya.",
+  "hl": ["comment", "follow"],
+  "big1": "کون سی بات پتا تھی؟",
+  "big2": "کمنٹ میں لکھیں",
+  "line": "روز کچھ نیا",
+  "img_from_scene": 0
+ }
+}
