@@ -195,7 +195,7 @@ def ensure_say(ep, epf):
     json.dump(ep, open(epf, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 # Voice = the Afroz Merchant page setting (user 2026-12-20: "wahi awaaz isme bhi lagao"): Laksh on eleven_v3 with
-# language_code "ur", reading the Urdu text itself. A few words get a pesh/zabar so v3 cannot guess the vowel wrong.
+# language_code "ur", reading the Urdu text itself. User heard samples A/B/C and chose "C" (this one) on 2026-12-20. A few words get a pesh/zabar so v3 cannot guess the vowel wrong.
 # If v3 fails, the Devanagari copy (m1_say/m2_say) is read by eleven_multilingual_v2 instead.
 UR_FIX = {"دھوپ": "دُھوپ", "دریا": "دَریا", "دریاؤں": "دَریاؤں"}
 
