@@ -209,6 +209,13 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-a-breathtaking-view-of-a-galaxy-b65e4f.jpg": {
+  "chars": [],
+  "desc": "A breathtaking view of a galaxy rising over a calm dark sea at night, millions of stars reflected in the water, a single lighthouse beam on the shore, hopeful and powerful mood, cinematic wide shot. No people. No logos, no readable text anywhere.",
+  "from": "L007/i13",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-a-caribbean-cricket-ground-at-golden-b6ac2e.jpg": {
   "chars": [],
   "desc": "A Caribbean cricket ground at golden sunset, empty green outfield, palm trees and hills behind the stands, a single cricket bat leaning against the wickets in the middle, cinematic wide shot. No people. No logos, no brand names, no text anywhere.",
@@ -220,6 +227,20 @@
   "chars": [],
   "desc": "A cinematic early-1900s American scene: an old steam locomotive in a rail yard with coal smoke rising, a farm field beyond the tracks, warm dusty light, sense of many hard jobs. No people close up, no logos, no readable text anywhere.",
   "from": "L004/i3",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-close-view-of-a-computer-b823b2.jpg": {
+  "chars": [],
+  "desc": "A close view of a computer screen glowing softly on a desk in a dim study at night, a blinking cursor, an old style keyboard and a small switch beside it, stars visible through the window, calm hopeful mood, cinematic. No people. No logos, no readable text anywhere.",
+  "from": "L007/i10",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-cluttered-study-desk-at-night-f57c50.jpg": {
+  "chars": [],
+  "desc": "A cluttered study desk at night in an old college room, stacks of physics papers covered in equations, a reading lamp glowing, a cup of tea, rain outside the window, focused determined mood, cinematic still life. No people. No logos, no readable text anywhere.",
+  "from": "L007/i6",
   "group": "legends",
   "shadow": false
  },
@@ -236,6 +257,15 @@
   ],
   "desc": "A crowded mission control room exploding with joy, engineers jumping, hugging and cheering in front of screens, the man in the middle with both fists raised, tears of joy. No logos, no brand names, no text on the rocket or anywhere.",
   "from": "L001/i12",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-curious-english-schoolboy-with-round-3d7481.jpg": {
+  "chars": [
+   "l007_boy"
+  ],
+  "desc": "A curious English schoolboy with round glasses sitting at a wooden kitchen table in the early 1950s, carefully opening an old clock with a small screwdriver, gears spread on the table, warm window light, cinematic. No logos, no readable text anywhere.",
+  "from": "L007/i3",
   "group": "legends",
   "shadow": false
  },
@@ -260,6 +290,13 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-a-grand-old-wood-panelled-university-hal-8ed4c5.jpg": {
+  "chars": [],
+  "desc": "A grand old wood-panelled university hall with tall arched stained-glass windows of plain coloured geometric glass, long oak tables and portraits frames left blank, golden evening light, cinematic. No people. No logos, no readable text anywhere.",
+  "from": "L007/i9",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-a-grand-outdoor-university-graduation-ce-3a4616.jpg": {
   "chars": [],
   "desc": "A grand outdoor university graduation ceremony under tall green trees on a sunny day, rows of graduates in plain black gowns and caps seen from behind, a stage far ahead, confetti in the air, old brick buildings around. No logos, no brand names, no readable text anywhere.",
@@ -271,6 +308,13 @@
   "chars": [],
   "desc": "A green hilly Caribbean village valley in Trinidad in the early 1970s, small colourful wooden houses on a slope, banana and coconut trees, morning mist, wide view. No people. No logos, no text anywhere.",
   "from": "L003/i1",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-huge-black-hole-in-deep-262e46.jpg": {
+  "chars": [],
+  "desc": "A huge black hole in deep space with a glowing golden accretion disk bending the starlight around it, faint particles of light escaping from its edge, cinematic space art. No people. No logos, no readable text anywhere.",
+  "from": "L007/i7",
   "group": "legends",
   "shadow": false
  },
@@ -455,10 +499,42 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-a-young-university-student-in-a-df5488.jpg": {
+  "chars": [
+   "l007_student"
+  ],
+  "desc": "A young university student in a tweed jacket seen from behind, standing alone on an old stone college bridge at night, looking up at a sky full of bright stars and the Milky Way, misty river below, cinematic, hopeful and mysterious mood. No logos, no brand names, no readable text anywhere.",
+  "from": "L007/i0",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-young-university-student-with-thick-fr-d332c6.jpg": {
+  "chars": [
+   "l007_student"
+  ],
+  "desc": "A young university student with thick-framed glasses walking through a grand old stone college courtyard in autumn, books under his arm, golden leaves on the grass, early 1960s, cinematic. No logos, no readable text anywhere.",
+  "from": "L007/i4",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-an-antique-brass-telescope-standing-by-3812ab.jpg": {
+  "chars": [],
+  "desc": "An antique brass telescope standing by an open wooden window at night, old handwritten star charts and a candle on the desk, a bright moon and stars outside, warm and cool light, cinematic still life. No people. No logos, no readable text anywhere.",
+  "from": "L007/i2",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-an-empty-cricket-stadium-at-night-7138db.jpg": {
   "chars": [],
   "desc": "An empty cricket stadium at night, floodlights switching off one by one, a single bat lying on the grass, dramatic shadows, a feeling of loss. No people. No logos, no text anywhere.",
   "from": "L003/i9",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-an-empty-old-hospital-corridor-in-c21dc4.jpg": {
+  "chars": [],
+  "desc": "An empty old hospital corridor in the 1960s at dusk, long shadows, a single wooden bench, rain streaking the tall windows, quiet heavy mood, cinematic. No people. No logos, no readable text anywhere.",
+  "from": "L007/i5",
   "group": "legends",
   "shadow": false
  },
@@ -468,6 +544,13 @@
   ],
   "desc": "An English county cricket ground on a grey cloudy June day, red brick pavilion, green grass, a lone batsman far away in the middle with his bat raised, small crowd. No logos, no text anywhere.",
   "from": "L003/i8",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-an-old-university-lecture-hall-blackboar-8b6334.jpg": {
+  "chars": [],
+  "desc": "An old university lecture hall blackboard covered in chalk diagrams of curved space and black holes, warm afternoon light through tall windows, chalk dust floating in the air, cinematic. No people. No logos, no readable words anywhere.",
+  "from": "L007/i8",
   "group": "legends",
   "shadow": false
  },
@@ -546,6 +629,13 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-old-stone-spires-and-college-towers-93844e.jpg": {
+  "chars": [],
+  "desc": "Old stone spires and college towers of an English university town on a cold misty winter morning in the 1940s, frost on rooftops, soft pale light, cinematic wide shot. No people. No logos, no brand names, no readable text anywhere.",
+  "from": "L007/i1",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-opening-day-of-a-small-new-92c720.jpg": {
   "chars": [
    "l006_salesman"
@@ -559,6 +649,13 @@
   "chars": [],
   "desc": "Planet Earth seen from space at night, countless tiny golden lights on every continent connected by thin glowing lines, epic and hopeful, the sun rising at the edge. No logos, no brand names, no readable text anywhere.",
   "from": "L005/i12",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-tall-stacks-of-plain-dark-blue-hardcover-302e0a.jpg": {
+  "chars": [],
+  "desc": "Tall stacks of plain dark-blue hardcover books with starry covers on a bookshop table, warm shop lights, people's blurred shapes in the background, cinematic shallow depth of field. No logos, no readable titles or text anywhere.",
+  "from": "L007/i11",
   "group": "legends",
   "shadow": false
  },
@@ -755,6 +852,13 @@
   "chars": [],
   "desc": "The same small roadside restaurant now empty and closed on a grey rainy day, chairs upside down on tables seen through the dusty window, an empty parking lot, and in the distance a new highway full of cars passing far away. No people. No logos, no readable text anywhere.",
   "from": "L004/i7",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-the-tall-gothic-stone-nave-of-ddeb56.jpg": {
+  "chars": [],
+  "desc": "The tall gothic stone nave of an ancient abbey with soft light falling through high windows onto a plain stone floor, candles glowing, peaceful and respectful mood, cinematic. No people. No logos, no readable text anywhere.",
+  "from": "L007/i12",
   "group": "legends",
   "shadow": false
  },

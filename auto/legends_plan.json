@@ -77,7 +77,12 @@
    "id": "L007",
    "slug": "stephen-hawking",
    "person": "Stephen Hawking",
-   "status": "todo"
+   "status": "rendered",
+   "duration": 85.9,
+   "script": "auto/legends/L007-stephen-hawking.json",
+   "file": "legends/L007-stephen-hawking.mp4",
+   "rendered": "2026-12-20",
+   "note": "Veo on scenes 0 and 7. Real person never shown: invented boy/student for early years (seen mostly from behind), then places, objects and space. Voice fitted x1.17."
   },
   {
    "id": "L008",

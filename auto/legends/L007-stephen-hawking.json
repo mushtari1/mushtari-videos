@@ -1,0 +1,172 @@
+{
+ "id": "L007",
+ "slug": "stephen-hawking",
+ "person": "Stephen Hawking",
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "rise",
+ "music_volume": 0.2,
+ "sfx_volume": 0.3,
+ "series": "کامیابی کی کہانیاں",
+ "title": "سٹیفن ہاکنگ",
+ "subtitle": "",
+ "part": "ساتویں کہانی",
+ "subs": true,
+ "engine": "cinema_engine",
+ "length": [70, 88],
+ "yt_title": "Stephen Hawking Ki Kahani | Doctors Ne Kaha 2 Saal, Wo 55 Saal Jiye | Success #shorts",
+ "sources": [
+  "https://www.hawking.org.uk/biography",
+  "https://mathshistory.st-andrews.ac.uk/Biographies/Hawking/",
+  "https://www.cam.ac.uk/news/professor-stephen-hawking-1942-2018",
+  "https://www.westminster-abbey.org/abbey-commemorations/stephen-hawking",
+  "https://www.history.com/this-day-in-history/july-2/stephen-hawking-breaks-british-bestseller-records"
+ ],
+ "fact_notes": "Diagnosis year 1963 (age 21) per hawking.org.uk / St Andrews; one outlet says 1964. 'Two years to live' is the doctors' estimate as told on hawking.org.uk, said here as 'doctors ka andaza'. Book sales: 'more than 10 million' (higher figures not corroborated). No quotes of Hawking used. The real person is never shown: invented student only for the early years, then objects, places and stars.",
+ "characters": {
+  "l007_boy": "a generic fictional English schoolboy about 12 years old in the early 1950s, untidy dark-blond hair, round glasses, a plain grey school jumper with no badge or emblem (an invented character, not resembling any real person)",
+  "l007_student": "a generic fictional English university student about 20 years old around 1962, wavy dark-brown hair, thick-framed glasses, a plain tweed jacket over a white shirt, a plain dark tie (an invented character, not resembling any real person)"
+ },
+ "scenes": [
+  {
+   "text": "ہائے Merchant Family! اکیس سال کی عمر میں doctors کا اندازہ تھا کہ اس نوجوان کے پاس شاید صرف دو سال ہیں۔ مگر وہ پچاس سال سے زیادہ جیا، اور دنیا کو کائنات سمجھا گیا۔",
+   "roman": "Hi Merchant Family! 21 saal ki umar mein doctors ka andaza tha ke is naujawan ke paas shayad sirf do saal hain. Magar woh pachaas saal se zyada jiya, aur duniya ko kainaat samjha gaya.",
+   "hl": ["do saal", "pachaas saal"],
+   "img": "A young university student in a tweed jacket seen from behind, standing alone on an old stone college bridge at night, looking up at a sky full of bright stars and the Milky Way, misty river below, cinematic, hopeful and mysterious mood. No logos, no brand names, no readable text anywhere.",
+   "chars": ["l007_student"],
+   "move": "in",
+   "fx": "stars",
+   "veo": "Slow cinematic push-in from behind as the student tilts his head up toward the glittering Milky Way, mist drifts over the river, a shooting star crosses the sky. The figure stays seen from behind, no face, no text appears.",
+   "sfx": "soft night wind, gentle river water"
+  },
+  {
+   "text": "یہ کہانی ہے Stephen Hawking کی، جو آٹھ January انیس سو بیالیس کو England کے شہر Oxford میں پیدا ہوئے۔",
+   "roman": "Yeh kahani hai Stephen Hawking ki, jo 8 January 1942 ko England ke shehar Oxford mein paida hue.",
+   "hl": ["stephen hawking", "oxford"],
+   "img": "Old stone spires and college towers of an English university town on a cold misty winter morning in the 1940s, frost on rooftops, soft pale light, cinematic wide shot. No people. No logos, no brand names, no readable text anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "distant church bells, winter wind"
+  },
+  {
+   "text": "دلچسپ بات: ان کی پیدائش کا دن ٹھیک تین سو سال بعد آیا، اُس دن کے جب مشہور سائنسدان Galileo کا انتقال ہوا تھا۔",
+   "roman": "Dilchasp baat: unki paidaish ka din theek teen sau saal baad aaya, us din ke jab mashhoor scientist Galileo ka inteqal hua tha.",
+   "hl": ["teen sau saal", "galileo"],
+   "img": "An antique brass telescope standing by an open wooden window at night, old handwritten star charts and a candle on the desk, a bright moon and stars outside, warm and cool light, cinematic still life. No people. No logos, no readable text anywhere.",
+   "move": "in",
+   "fx": "stars",
+   "sfx": "candle flicker, soft night crickets"
+  },
+  {
+   "text": "بچپن سے انہیں یہ جاننے کا شوق تھا کہ چیزیں کام کیسے کرتی ہیں۔",
+   "roman": "Bachpan se unhein yeh jaanne ka shauq tha ke cheezein kaam kaise karti hain.",
+   "hl": ["shauq"],
+   "img": "A curious English schoolboy with round glasses sitting at a wooden kitchen table in the early 1950s, carefully opening an old clock with a small screwdriver, gears spread on the table, warm window light, cinematic. No logos, no readable text anywhere.",
+   "chars": ["l007_boy"],
+   "move": "in",
+   "fx": "light",
+   "sfx": "ticking clock, small metal clicks"
+  },
+  {
+   "text": "صرف سترہ سال کی عمر میں وہ Oxford University میں physics پڑھنے پہنچ گئے، اور پھر Cambridge میں کائنات پر research شروع کی۔",
+   "roman": "Sirf satrah saal ki umar mein woh Oxford University mein physics parhne pohanch gaye, aur phir Cambridge mein kainaat par research shuru ki.",
+   "hl": ["satrah saal", "cambridge"],
+   "img": "A young university student with thick-framed glasses walking through a grand old stone college courtyard in autumn, books under his arm, golden leaves on the grass, early 1960s, cinematic. No logos, no readable text anywhere.",
+   "chars": ["l007_student"],
+   "move": "out",
+   "fx": "light",
+   "sfx": "footsteps on stone, leaves rustling"
+  },
+  {
+   "text": "پھر انیس سو تریسٹھ میں بری خبر آئی: ایک ایسی بیماری، motor neurone disease، جو آہستہ آہستہ جسم کے پٹھے کمزور کر دیتی ہے۔",
+   "roman": "Phir 1963 mein buri khabar aayi: ek aisi bimari, motor neurone disease, jo aahista aahista jism ke patthe kamzor kar deti hai.",
+   "hl": ["1963", "motor neurone disease"],
+   "img": "An empty old hospital corridor in the 1960s at dusk, long shadows, a single wooden bench, rain streaking the tall windows, quiet heavy mood, cinematic. No people. No logos, no readable text anywhere.",
+   "move": "in",
+   "fx": "rain",
+   "sfx": "rain on windows, distant hospital footsteps"
+  },
+  {
+   "text": "کوئی اور ہوتا تو ہار مان لیتا۔ مگر انہوں نے پڑھائی نہیں چھوڑی، اور انیس سو چھیاسٹھ میں PhD مکمل کر لی۔",
+   "roman": "Koi aur hota to haar maan leta. Magar unhon ne parhai nahi chhori, aur 1966 mein PhD mukammal kar li.",
+   "hl": ["haar", "phd"],
+   "img": "A cluttered study desk at night in an old college room, stacks of physics papers covered in equations, a reading lamp glowing, a cup of tea, rain outside the window, focused determined mood, cinematic still life. No people. No logos, no readable text anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "pen scratching on paper, soft rain"
+  },
+  {
+   "text": "انیس سو چوہتر میں انہوں نے دنیا کو حیران کر دیا: black hole بھی بالکل کالا نہیں، اس سے بھی radiation نکلتی ہے۔",
+   "roman": "1974 mein unhon ne duniya ko hairaan kar diya: black hole bhi bilkul kaala nahi, us se bhi radiation nikalti hai.",
+   "hl": ["1974", "black hole"],
+   "img": "A huge black hole in deep space with a glowing golden accretion disk bending the starlight around it, faint particles of light escaping from its edge, cinematic space art. No people. No logos, no readable text anywhere.",
+   "move": "in",
+   "fx": "stars",
+   "veo": "Slow majestic orbit around the black hole as the glowing disk swirls and tiny sparks of light drift away from its edge into space, stars twinkle. No text appears.",
+   "sfx": "deep space hum, low rumble"
+  },
+  {
+   "text": "آج اسے Hawking radiation کہتے ہیں۔ اس دریافت نے physics کی سوچ بدل دی۔",
+   "roman": "Aaj isse Hawking radiation kehte hain. Is daryaft ne physics ki soch badal di.",
+   "hl": ["hawking radiation"],
+   "img": "An old university lecture hall blackboard covered in chalk diagrams of curved space and black holes, warm afternoon light through tall windows, chalk dust floating in the air, cinematic. No people. No logos, no readable words anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "chalk tapping, quiet hall echo"
+  },
+  {
+   "text": "انیس سو اناسی میں وہ Cambridge میں Lucasian Professor بنے، وہی عہدہ جو کبھی Isaac Newton کے پاس تھا۔",
+   "roman": "1979 mein woh Cambridge mein Lucasian Professor bane, wahi ohda jo kabhi Isaac Newton ke paas tha.",
+   "hl": ["lucasian professor", "isaac newton"],
+   "img": "A grand old wood-panelled university hall with tall arched stained-glass windows of plain coloured geometric glass, long oak tables and portraits frames left blank, golden evening light, cinematic. No people. No logos, no readable text anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "grand hall ambience, soft organ note"
+  },
+  {
+   "text": "بیماری بڑھتی گئی، wheelchair آ گئی، آواز بھی چلی گئی۔ پھر وہ computer کی آواز سے بولنے لگے، اور آخر میں صرف گال کے ایک پٹھے سے۔",
+   "roman": "Bimari barhti gayi, wheelchair aa gayi, aawaz bhi chali gayi. Phir woh computer ki aawaz se bolne lage, aur aakhir mein sirf gaal ke ek patthe se.",
+   "hl": ["computer ki aawaz", "ek patthe"],
+   "img": "A close view of a computer screen glowing softly on a desk in a dim study at night, a blinking cursor, an old style keyboard and a small switch beside it, stars visible through the window, calm hopeful mood, cinematic. No people. No logos, no readable text anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft computer beeps, quiet room"
+  },
+  {
+   "text": "انیس سو اٹھاسی میں ان کی کتاب A Brief History of Time آئی، عام لوگوں کے لیے لکھی گئی۔ ایک کروڑ سے زیادہ copies بکیں۔",
+   "roman": "1988 mein unki kitaab A Brief History of Time aayi, aam logon ke liye likhi gayi. Ek crore se zyada copies bikeen.",
+   "hl": ["a brief history of time", "ek crore"],
+   "img": "Tall stacks of plain dark-blue hardcover books with starry covers on a bookshop table, warm shop lights, people's blurred shapes in the background, cinematic shallow depth of field. No logos, no readable titles or text anywhere.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "bookshop murmur, pages turning"
+  },
+  {
+   "text": "چودہ March دو ہزار اٹھارہ کو چھہتر سال کی عمر میں ان کا انتقال ہوا۔ ان کی راکھ Westminster Abbey میں Isaac Newton اور Charles Darwin کی قبروں کے درمیان رکھی گئی۔",
+   "roman": "14 March 2018 ko 76 saal ki umar mein unka inteqal hua. Unki raakh Westminster Abbey mein Isaac Newton aur Charles Darwin ki qabron ke darmiyan rakhi gayi.",
+   "hl": ["76 saal", "newton", "darwin"],
+   "img": "The tall gothic stone nave of an ancient abbey with soft light falling through high windows onto a plain stone floor, candles glowing, peaceful and respectful mood, cinematic. No people. No logos, no readable text anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "quiet cathedral echo, soft choir hum"
+  },
+  {
+   "text": "سبق یہ ہے Merchant Family: جسم کمزور ہو سکتا ہے، مگر ارادہ اور علم کی کوئی حد نہیں۔",
+   "roman": "Sabaq yeh hai Merchant Family: jism kamzor ho sakta hai, magar iraada aur ilm ki koi had nahi.",
+   "hl": ["iraada", "ilm"],
+   "img": "A breathtaking view of a galaxy rising over a calm dark sea at night, millions of stars reflected in the water, a single lighthouse beam on the shore, hopeful and powerful mood, cinematic wide shot. No people. No logos, no readable text anywhere.",
+   "move": "out",
+   "fx": "stars",
+   "sfx": "calm waves, soft wind"
+  }
+ ],
+ "outro": {
+  "text": "comment میں بتائیں، آپ کی کون سی مشکل آپ کو روک رہی ہے؟ کل کہانی Thomas Edison کی۔ اللہ حافظ۔",
+  "roman": "Comment mein batayein, aap ki kaun si mushkil aap ko rok rahi hai? Kal kahani Thomas Edison ki. Allah Hafiz.",
+  "hl": ["comment"],
+  "big1": "کل کی کہانی",
+  "big2": "تھامس ایڈیسن",
+  "line": "روز ایک کامیابی کی کہانی",
+  "img_from_scene": 13
+ }
+}
