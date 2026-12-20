@@ -2,6 +2,8 @@
 
 Petty cash aur chhote business / ghar ke hisaab ki app, Roman Urdu mein. Har bande ka data sirf us ke apne phone mein rehta hai.
 
+**Version 1.2 (2026-12-20, user: "easy karo, simple in/out" + ledger):** shuru mein **Asaan hisaab**: tabs Hisaab (➕ Paisa aaya / ➖ Paisa gaya), **Khate** (har bande ka ledger: naya khata kholein, Maine diya / Maine liya, paisa ya maal udhaar; Lena hai = receivable, Dena hai = payable), **Kharcha Book** (mahine ke saare kharche, category-wise), **Balance sheet** (Cash + Lena hai − Dena hai = Asal raqam) aur Tarteeb. Purane hisse (Lena dena bills, poori Balance sheet, MIS, Mahina close, Bank, Petty cash refill) Tarteeb → "Pura hisaab" switch se khulte hain. Ledger mein maal/kaam udhaar wali entry kharcha ya aamdani mein bhi gini jati hai.
+
 - **Rozana kharcha (petty cash):** kharcha, aamdani, petty cash refill (bank se cash), capital daala / nikala. Har kharche par Zaroori / Theek hai / Fazool. Petty cash kam hone par warning.
 - **Lena dena:** accounts payable (udhaar kharida, qarz liya) aur accounts receivable (udhaar becha, qarz diya), due tareekh, overdue, qist mein payment / wasooli, party-wise summary.
 - **Balance sheet:** kisi bhi tareekh tak assets, liabilities aur capital, "hisaab barabar hai" check. Doosre assets aur purana qarz bhi.
