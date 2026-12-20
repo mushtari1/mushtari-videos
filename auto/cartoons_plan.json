@@ -103,13 +103,21 @@
    "id": "C007",
    "slug": "kalma",
    "topic": "Pehla kalma aur us ka matlab",
-   "status": "rendered",
+   "status": "posted",
    "style": "2d",
    "file": "cartoons/C007-kalma.mp4",
    "script": "auto/cartoons2d/C007-kalma.json",
    "story": "cartoons/C007-story.jpg",
    "duration": 43.7,
-   "note": "Rendered 2026-12-20 morning. New 'kalma' act in cartoon2d.py (Ali stands, raises right index finger; green kalma board in Latin letters, highlighted part; sparkles). Kalma shown on screen only (Arabic not voiced); Urdu meaning voiced. Refs Quran 47:19, Quran 48:29, Sahih Bukhari 8 (texts read). STT all 7 lines OK, durood STT OK (2 lines)."
+   "note": "Rendered 2026-12-20 morning. New 'kalma' act in cartoon2d.py (Ali stands, raises right index finger; green kalma board in Latin letters, highlighted part; sparkles). Kalma shown on screen only (Arabic not voiced); Urdu meaning voiced. Refs Quran 47:19, Quran 48:29, Sahih Bukhari 8 (texts read). STT all 7 lines OK, durood STT OK (2 lines).",
+   "date": "2026-12-20",
+   "slot": "morning",
+   "yt_video_id": "iHqLYkQ6ApA",
+   "fb_video_id": "4258776124420516",
+   "fb_post_id": "1544190658774018_122094566373599013",
+   "ig_media_id": "18125535581321042",
+   "ig_first_comment_id": "18145577170614828",
+   "ig_story_id": "17926459089462962"
   },
   {
    "id": "C008",
