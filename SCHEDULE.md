@@ -33,10 +33,12 @@ All times are Pakistan time (Asia/Karachi).
 | 1:23 PM | Comment replies on the morning posts (brand accounts only, no posting) | — | trig_01EQwYY3brgqCNJn1rrJPBpw |
 | 2:43 PM | Gems: collection reel (user's own stone videos, GEMS_COLLECTION.md) | Gems IG + YT 222732 | trig_01TGLdZPTKY9Wke5uwHewnNh |
 | 3:31 PM | render Neki Qasas (no posting) | — | trig_01NZgudqVy6uwGAkabHrrRvK |
+| 4:09 PM | render Family Mini Movie (no posting, FAMILY_AUTOMATION.md) | — | trig_01FDUKZ9wSaH5QtJRHXxw7Qp |
 | 4:47 PM | render Wafa (no posting) | — | trig_01U5JMCXU3qEiiffUX7Niabi |
 | 6:13 PM | Mushtari Cartoons 2D cartoon, EVENING (+ renders next morning's) | Cartoons YT + FB + IG | trig_013L4kbHxtMprZgWeQTNRqQR |
 | 6:41 PM | render Trader (no posting) | — | trig_01TAhWcMawVkHb9tmUr9pDvf |
 | 6:52 PM | Trader: daily Market Update (BTC, Gold, liquidations, news; picture cards + music, before NY session) | Trader IG only | trig_016omXTuejdtnFtY7qTK8DE7 |
+| 6:56 PM | Mushtari Cartoons: Family Mini Movie (1.5–2 min, 3D, ~7 PM) | Cartoons YT + FB + IG | trig_01Sp7MNXZrNc4sg5BspxybB5 |
 | 8:07 PM | render Viral Reel (no posting) | — | trig_01DKd7yW6yuMA392NxXq3P9f |
 | 8:21 PM | Promo STORY: best brand reel of the last 48 h with "follow @brand" (PROMO_STORY.md) | afrozmerchant IG story only | trig_01AyMRp5xViMe6bWeWubSYvg |
 | 8:40 PM | Neki: Qasas ul Anbiya part | Neki IG + YT + FB | trig_01RtN4xfCjaXALMy5pCPwmY7 |
@@ -56,12 +58,14 @@ All times are Pakistan time (Asia/Karachi).
 
 | Platform | Posts per day | Which |
 |---|---|---|
-| Instagram | 13 | Neki 2, afrozmerchant 2, Cartoons 2, Trader 2 (ICT part + Market Update), Gems 2 (stone + collection), Perfume 1, Fancy Lights 1, Wafa 1 |
-| YouTube | 10 | Neki 2, Afroz Merchant 2, Cartoons 2, Gems 2, Trader 1, Wafa 1 |
-| Facebook | 6 | Neki 2, Cartoons 2, Trader 1, Wafa 1 |
-| **Total** | **29 posts/day** | from 12 different videos |
+| Instagram | 14 | Neki 2, afrozmerchant 2, Cartoons 3 (2 kids + 1 family movie), Trader 2 (ICT part + Market Update), Gems 2 (stone + collection), Perfume 1, Fancy Lights 1, Wafa 1 |
+| YouTube | 11 | Neki 2, Afroz Merchant 2, Cartoons 3, Gems 2, Trader 1, Wafa 1 |
+| Facebook | 7 | Neki 2, Cartoons 3, Trader 1, Wafa 1 |
+| **Total** | **32 posts/day** | from 13 different videos |
 
-Friday: 29 + 15 (Jumma) = 44 posts.
+Friday: 32 + 15 (Jumma) = 47 posts.
+
+**Change 2026-12-20 (user asked):** one Family Mini Movie a day on Mushtari Cartoons YT + FB + IG at ~7 PM (6:56 PM task; render at 4:09 PM). "1 bar bas shaam 7 baje". YouTube made_for_kids FALSE for these. Guide: FAMILY_AUTOMATION.md, plan: auto/family_plan.json.
 
 **Change 2026-12-19 (user asked):** Mushtari Gems YouTube 222732 is now used ("dono pe jainge gems ke post"): the 9:53 PM stone reel goes to IG + YT, one stone a day in order ("ek ek karke daalte jao"), and a new 2:43 PM collection reel from the user's own 18 stone videos (gems/raw) goes to IG + YT.
 

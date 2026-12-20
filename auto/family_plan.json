@@ -14,6 +14,105 @@
    "ig_first_comment_id": "18190092421425238",
    "pending": "IG story was held for the user's OK (not posted)",
    "yt_video_id": "oFVd32HNdEc"
+  },
+  {
+   "id": "F002",
+   "slug": "ammi-ki-neend",
+   "title": "Ammi Kab Soti Hain?",
+   "idea": "Ammi raat ko sab se baad mein soti, subah sab se pehle uthti; Sara ek din Ammi ka kaam kar ke dekhti hai",
+   "status": "todo"
+  },
+  {
+   "id": "F003",
+   "slug": "jhoot-ka-cricket-ball",
+   "title": "Toota Hua Sheesha",
+   "idea": "Hamza ka ball se padosi ka sheesha toot jata hai; jhoot ya sach; sach bolne ki himmat",
+   "status": "todo"
+  },
+  {
+   "id": "F004",
+   "slug": "bure-dost",
+   "title": "Ghalat Dost",
+   "idea": "Naya dost Hamza ko class bunk aur cigarette ki taraf le jata hai; Abbu pyaar se samjhate hain",
+   "status": "todo"
+  },
+  {
+   "id": "F005",
+   "slug": "dada-ki-ainak",
+   "title": "Dada Ki Ainak",
+   "idea": "Bachche Dada ka mazaak udate hain; phir pata chalta hai Dada ne Abbu ko kaise paala",
+   "status": "todo"
+  },
+  {
+   "id": "F006",
+   "slug": "abbu-ka-tiffin",
+   "title": "Abbu Ka Khali Tiffin",
+   "idea": "Abbu apna khana chhod kar bachchon ki fees bharte hain; Sara ko pata chalta hai",
+   "status": "todo"
+  },
+  {
+   "id": "F007",
+   "slug": "mobile-ki-lat",
+   "title": "Mobile Ka Nasha",
+   "idea": "Hamza raat bhar mobile; namaz aur padhai chhoot jati hai; Ammi ka sabr",
+   "status": "todo"
+  },
+  {
+   "id": "F008",
+   "slug": "imandar-dukandar",
+   "title": "Zyada Paise Wapas",
+   "idea": "Dukan par ghalti se zyada paise milte hain; Sara wapas karti hai",
+   "status": "todo"
+  },
+  {
+   "id": "F009",
+   "slug": "ammi-bimar",
+   "title": "Jab Ammi Bimar Huin",
+   "idea": "Ammi bimar; bachche ghar sambhalte hain aur samajhte hain Ammi kitna karti hain",
+   "status": "todo"
+  },
+  {
+   "id": "F010",
+   "slug": "bhai-behan",
+   "title": "Bhai Behan Ka Jhagra",
+   "idea": "Hamza aur Sara ka jhagra; Abbu ki seekh; maafi aur mohabbat",
+   "status": "todo"
+  },
+  {
+   "id": "F011",
+   "slug": "ghareeb-dost",
+   "title": "Naye Jootay Kis Ke Liye",
+   "idea": "Hamza apne ghareeb dost ke liye apni bachat deta hai",
+   "status": "todo"
+  },
+  {
+   "id": "F012",
+   "slug": "buzurg-padosi",
+   "title": "Akele Chacha",
+   "idea": "Akele buzurg padosi ki madad; padosi ka haq",
+   "status": "todo"
+  },
+  {
+   "id": "F013",
+   "slug": "imtihan-ki-nakal",
+   "title": "Nakal Ka Parcha",
+   "idea": "Imtihan mein nakal ka mauqa; Hamza mana kar deta hai",
+   "status": "todo"
+  },
+  {
+   "id": "F014",
+   "slug": "abbu-ki-thakan",
+   "title": "Abbu Ki Thakan",
+   "idea": "Hamza pehli baar Abbu ke saath dukan/kaam par jata hai aur unki mehnat dekhta hai",
+   "status": "todo"
+  },
+  {
+   "id": "F015",
+   "slug": "ammi-ka-shukriya",
+   "title": "Shukriya Ammi",
+   "idea": "Bachche Ammi ke liye surprise karte hain; shukr guzari",
+   "status": "todo"
   }
- ]
+ ],
+ "schedule": "One a day: render ~4:09 PM PKT (render-only), post ~6:56 PM PKT on Cartoons YT 214801 + FB 1544190658774018 + IG 17841467610315623. Guide: FAMILY_AUTOMATION.md."
 }

@@ -1,0 +1,73 @@
+# Family Mini Movies (Mushtari Cartoons)
+
+User's request, 2026-12-20: "1 bar bas shaam 7 baje".
+One family mini movie a day, about 7 PM PKT, on all three Mushtari Cartoons accounts.
+
+## What a movie is
+- An original story about a Pakistani family. Ideas from the user:
+  - Abbu's hard work.
+  - Ammi's effort.
+  - Respecting parents.
+  - Staying away from bad deeds and bad company.
+  - Honesty.
+- Never copy another channel's story, design, naat or voice.
+- Length 90–120 s (the user wants 1.5–2 min), about 18–22 scenes.
+- Style: 3D cartoon stills in `auto/kahani_engine.py`, the same as F001.
+  - Copy the format of `auto/family/F001-abbu-ki-chappal.json`.
+  - brand "Mushtari Cartoons", handle "@mushtaricartoon", follow "Family movies • follow karein".
+- Characters: reuse `f_abbu`, `f_ammi`, `f_hamza`, `f_sara` and `f_dost` (kahani char library) so the family looks the same every day. New invented characters are fine.
+- Every woman and girl has her hair fully covered by a dupatta. Write that into every img prompt where she appears.
+- Voice: Laksh only (VOICE LOCK).
+- Music: our own `nasheed`, music_volume about 0.32. Never someone else's naat or song.
+
+## Truth rules
+- The ending lesson is one Quran ayah with its exact reference, or a Sahih Bukhari/Muslim hadith.
+  - Read the hadith text first. No invented hadith.
+- Arabic is never voiced by TTS. Show it in the caption only; voice the Urdu meaning.
+- Never depict prophets, Sahaba, angels or the Prophet's family. No real person's likeness, no logos.
+- No "bell dabayein" / "notification on karein".
+
+## Render (render-only task, ~4:09 PM PKT)
+1. Plan: `auto/family_plan.json`.
+   - If an episode is already `rendered`, stop.
+   - Otherwise take the first `todo` and write `auto/family/<id>-<slug>.json`.
+2. Budget check: run `python3 auto/library.py budget`.
+   - One movie costs about 2,400 credits.
+   - If the movie would push today's spend above 20,000, stop and tell the user.
+   - Above 14,000, use no Veo and no new sfx.
+3. Render:
+   `python3 auto/kahani_engine.py auto/family/<id>-<slug>.json cartoons/family/<id>-<slug>.mp4`
+   Wait until it finishes.
+4. Check the result:
+   - 8 frames: faces consistent, dupatta on, no text glitches.
+   - STT-check a few voice lines.
+   - Duration is 90–120 s.
+5. Make the story JPEG `cartoons/family/<id>-story.jpg` (a strong frame).
+6. Mark the episode `rendered`, then commit and push. Never post in this task.
+
+## Post (~6:56 PM PKT)
+Check Windsor `get_action_history` first, so nothing is posted twice.
+Public URL: `https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/cartoons/family/<id>-<slug>.mp4`
+
+**YouTube 214801**
+- upload_video: public, made_for_kids FALSE (user's choice for family movies), category 1.
+- Title: `<Title> | Family Mini Movie #shorts`
+- Description: short story line, lesson + reference, "Subscribe aur share karein".
+
+**Facebook 1544190658774018**
+- Video longer than 90 s: `facebook_organic_create_video_post`.
+- 90 s or less: `facebook_organic_create_reel`.
+
+**Instagram 17841467610315623**
+1. `create_video_post` with share_to_feed true.
+2. A first comment with a question for the family.
+3. `create_story` with the story JPEG.
+
+**If something goes wrong**
+- If an IG call times out, verify with get_data (media_id, timestamp, media_caption) before any retry. Never repost.
+- If one account fails, still post the others and tell the user.
+- If the safety classifier blocks a call, do not work around it. Tell the user what is waiting for their OK.
+
+**Afterwards**
+- Mark the episode `posted` with the date and the yt/fb/ig ids. Commit and push.
+- Only one family movie a day. If one is already `posted` with today's PKT date, stop.
