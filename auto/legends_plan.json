@@ -98,6 +98,19 @@
    "slug": "walt-disney",
    "person": "Walt Disney",
    "status": "todo"
+  },
+  {
+   "id": "E001",
+   "slug": "pablo-escobar",
+   "person": "Pablo Escobar",
+   "status": "posted",
+   "posted_date": "2026-12-20",
+   "special": "user asked 2026-12-20 (full story, original; another creator's clip NOT used)",
+   "file": "legends/E001-pablo-escobar.mp4",
+   "yt_video_id": "zojmYmpiD6g",
+   "ig_posted_at": "2026-12-20T15:29:30Z",
+   "ig_media_id": null,
+   "note": "IG create_video_post timed out, confirmed in action history; media id pending (stale cache)"
   }
  ],
  "more_people": [
