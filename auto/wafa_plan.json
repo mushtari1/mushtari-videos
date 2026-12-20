@@ -172,11 +172,18 @@
   {
    "id": "011",
    "topic": "تنہائی",
-   "status": "rendered",
+   "status": "posted",
    "file": "wafa/011-tanhai.mp4",
    "script": "auto/wafa/011-tanhai.json",
    "duration": 13.5,
-   "note": "rendered 2026-12-20 by the 4:47 PM task. Gemini prepaid credit was empty (402): no new picture, sher 1 reuses a saved library night-sky picture, sher 2 reuses the 010 sunrise picture. Voice: eleven_v3 Urdu (user's choice C), STT checked."
+   "note": "rendered 2026-12-20 by the 4:47 PM task. Gemini prepaid credit was empty (402): no new picture, sher 1 reuses a saved library night-sky picture, sher 2 reuses the 010 sunrise picture. Voice: eleven_v3 Urdu (user's choice C), STT checked.",
+   "date": "2026-12-20",
+   "ig_media": "17943579948402074",
+   "ig_story": "18108346004530073",
+   "ig_first_comment": "17984123060915164",
+   "youtube": "https://www.youtube.com/watch?v=C08o7XInZQ8",
+   "fb_post": "107850922254910_1146664725043551",
+   "fb_story": "1674424058063256"
   }
  ]
 }
