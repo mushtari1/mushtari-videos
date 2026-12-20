@@ -249,6 +249,21 @@ def room():
           '<path d="M995,1080 q-60,-90 -30,-170 q30,60 30,170 q20,-120 60,-150 q0,90 -60,150" fill="#3f9b52" stroke="#2b1d14" stroke-width="4"/>')
     return s
 
+NIGHT_WIN = ('<rect x="112" y="382" width="296" height="356" fill="#1b2a52"/><circle cx="330" cy="470" r="40" fill="#fff4c2"/>'
+             '<circle cx="348" cy="458" r="36" fill="#1b2a52"/>' + "".join(f'<circle cx="{x}" cy="{y}" r="5" fill="#fff4c2"/>'
+             for x, y in ((150, 420), (210, 470), (170, 640), (240, 600), (380, 600), (300, 690), (390, 410)))
+             + '<path d="M260,382 V738 M112,560 H408" stroke="#ffffff" stroke-width="12"/>')
+MORNING_WIN = ('<rect x="112" y="382" width="296" height="356" fill="#ffd9a0"/><rect x="112" y="600" width="296" height="138" fill="#ffc37a"/>'
+               '<circle cx="260" cy="640" r="62" fill="#ffb020"/><path d="M260,382 V738 M112,560 H408" stroke="#ffffff" stroke-width="12"/>')
+
+def bistar():  # C009 (sleep): a floor mattress with pillows and a blue blanket, dim night wall
+    return ('<rect width="1080" height="1250" fill="#0b1630" opacity="0.28"/>'
+            '<rect x="90" y="1470" width="900" height="250" rx="40" fill="#f4f1e8" stroke="#2b1d14" stroke-width="6"/>'
+            '<path d="M90,1590 H990 V1700 Q990,1720 970,1720 H110 Q90,1720 90,1700 Z" fill="#4a78c8" stroke="#2b1d14" stroke-width="6"/>'
+            '<path d="M140,1630 H940" stroke="#a9c4f0" stroke-width="8" stroke-dasharray="30 18"/>'
+            '<rect x="110" y="1440" width="200" height="70" rx="30" fill="#fffdf5" stroke="#2b1d14" stroke-width="5"/>'
+            '<rect x="770" y="1440" width="200" height="70" rx="30" fill="#fffdf5" stroke="#2b1d14" stroke-width="5"/>')
+
 def dastarkhwan():
     s = ('<path d="M150,1500 L930,1500 L1030,1760 L50,1760 Z" fill="#d8443b" stroke="#2b1d14" stroke-width="6"/>'
          '<path d="M175,1520 L905,1520 L992,1740 L88,1740 Z" fill="none" stroke="#ffe3a3" stroke-width="8" stroke-dasharray="26 14"/>')
@@ -435,8 +450,9 @@ def build(ep_path, out):
     total = t + 1.6
     N = int(total * FPS)
     AX, DX, SEATY = 330, 760, 1520
-    prayer = ep.get("scene") == "prayer"
-    bg = room(); dk = prayer_mat() if prayer else dastarkhwan(); fd = "" if prayer else food(AX, DX)
+    prayer = ep.get("scene") == "prayer"; night = ep.get("scene") == "night"
+    bg = room() + (NIGHT_WIN if night else ""); dk = prayer_mat() if prayer else bistar() if night else dastarkhwan()
+    fd = "" if (prayer or night) else food(AX, DX)
     ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "image2pipe", "-framerate", str(FPS), "-i", "-",
                            "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", os.path.join(work, "video.mp4")],
                           stdin=subprocess.PIPE)
@@ -493,7 +509,23 @@ def build(ep_path, out):
             for n, c in enumerate(L.get("cards", [])):
                 p = pop(starts[k] + L["d"] * c[0], tt)
                 if p: over += card(390 + n * 150, p, c[1], str(n + 1))
+        elif act in ("sleepy", "wake_up"):  # C009: Ali yawns (zzz) at night / stretches in the morning sun; Dada talks; cards
+            if act == "sleepy":
+                yawn = max(0, math.sin(min(1, lt / 1.6) * math.pi)); A["mouth"] = 0.9 * yawn; A["ra"] = -60 * yawn - 8; A["look"] = 0.2
+                A["blink"] = 1.0 if (lt % 2.2) < 0.5 else A["blink"]
+                for j in range(3):
+                    ph = ((lt * 0.6 + j / 3) % 1)
+                    over += f'<text x="{e(AX+90+ph*120)}" y="{e(1010-ph*220)}" font-size="{e(40+40*ph)}" opacity="{e(1-ph)}" fill="#ffffff" stroke="#2b1d14" stroke-width="3" font-family="DejaVu Sans" font-weight="bold">z</text>'
+            else:
+                over += '<g>' + MORNING_WIN + '</g>'
+                st_ = min(1, lt / 1.2); A["la"] = 8 + 150 * st_; A["ra"] = -8 - 150 * st_; A["mouth"] = 0.3 * st_ if lt < 1.5 else 0; A["look"] = 0
+            D["mouth"] = amp; D["la"] = 18 + 10 * math.sin(lt * 2.5); D["look"] = -0.8; cam = (1.0 + 0.04 * min(1, lt / max(1, L["d"])), 540, 1400) if act == "sleepy" else (1.0, 540, 1400)
+            if L.get("ref"): over += '<rect x="330" y="248" width="420" height="62" rx="31" fill="#2a9d4b" stroke="#2b1d14" stroke-width="5"/>' + text(540, 292, L["ref"], 38, "#ffffff", 800, sw=0)
+            for n, c in enumerate(L.get("cards", [])):
+                p = pop(starts[k] + L["d"] * c[0], tt)
+                if p: over += card(390 + n * 190, p, c[1], None, c[2] if len(c) > 2 else None)
         elif act == "wave_bye":
+            if ep.get("scene") == "night": over += MORNING_WIN  # the night episode ends in the morning
             A["mouth"] = amp; A["la"] = 140 + 20 * math.sin(lt * 8); D["ra"] = -130 - 20 * math.sin(lt * 7); A["look"] = 0; D["look"] = 0
             p = pop(starts[k] + L["d"] * 0.45, tt)
             if p:
@@ -613,7 +645,7 @@ def build(ep_path, out):
         if L.get("act") == "wave_bye": pops.append(starts[i] + L["d"] * 0.45)
         if L.get("act") == "salaam":
             pops += [starts[i] + 0.05] + [starts[i] + L["d"] * f for f in (L.get("turns", (0.3, 0.5, 0.62, 0.82))[0], L.get("turns", (0.3, 0.5, 0.62, 0.82))[2])]
-        if L.get("act") in ("namaz", "dada_cards", "waqt", "kalma"):
+        if L.get("act") in ("namaz", "dada_cards", "waqt", "kalma", "sleepy", "wake_up", "ali_eats"):
             if L.get("label"): pops.append(starts[i] + 0.05)
             pops += [starts[i] + L["d"] * c[0] for c in L.get("cards", [])]
     for j, s in enumerate(pops):

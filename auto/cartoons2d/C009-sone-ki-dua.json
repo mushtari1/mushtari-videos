@@ -1,0 +1,86 @@
+{
+ "title": "SONE KI DUA",
+ "sub": "Ali ke saath seekhein • Mushtari Cartoons",
+ "ref": "Sahih Bukhari 6312",
+ "scene": "night",
+ "voice_speed": 1.0,
+ "lines": [
+  {
+   "act": "walk_in",
+   "text": "السلام علیکم بچو! رات ہو گئی ہے۔ آج علی سیکھے گا سونے کی دعا، اور جاگنے کی دعا۔",
+   "cap": "Aaj: Sone aur jaagne ki dua"
+  },
+  {
+   "act": "sleepy",
+   "text": "علی کو نیند آ رہی تھی۔ دادا ابو نے کہا: بیٹا، سونے سے پہلے دعا پڑھتے ہیں۔",
+   "cap": "Sone se pehle dua"
+  },
+  {
+   "act": "sleepy",
+   "ref": "Sahih Bukhari 6312",
+   "cards": [
+    [
+     0.45,
+     "Bismika amutu wa ahya",
+     "Sone ki dua"
+    ]
+   ],
+   "text": "ہمارے نبی کریم، صَلَّی اللّٰہُ عَلَیْہِ وَسَلَّم، سوتے وقت یہ دعا پڑھتے تھے۔ اسے screen پر دیکھیں۔",
+   "cap": "Nabi Kareem (S.A.W) ki dua"
+  },
+  {
+   "act": "sleepy",
+   "cards": [
+    [
+     0.2,
+     "Bismika amutu wa ahya",
+     "Tere naam ke saath"
+    ]
+   ],
+   "text": "اس کا مطلب ہے: اے اللہ، تیرے نام کے ساتھ میں مرتا ہوں اور جیتا ہوں۔ یعنی سونا بھی اللہ کے نام سے، اور جاگنا بھی۔",
+   "cap": "Allah ke naam ke saath"
+  },
+  {
+   "act": "wake_up",
+   "text": "صبح ہو گئی! علی جاگا، اور اس نے انگڑائی لی۔",
+   "cap": "Subah ho gayi!"
+  },
+  {
+   "act": "wake_up",
+   "ref": "Sahih Bukhari 6312",
+   "cards": [
+    [
+     0.3,
+     "Alhamdu lillahil-ladhi ahyana",
+     "Jaagne ki dua"
+    ],
+    [
+     0.5,
+     "ba'da ma amatana"
+    ],
+    [
+     0.65,
+     "wa ilaihin-nushur"
+    ]
+   ],
+   "text": "اور جاگ کر یہ دعا پڑھی۔ اسے بھی screen پر دیکھیں۔",
+   "cap": "Jaagne ki dua"
+  },
+  {
+   "act": "wake_up",
+   "cards": [
+    [
+     0.2,
+     "Sab tareef Allah ki"
+    ]
+   ],
+   "text": "مطلب: سب تعریف اللہ کی، جس نے ہمیں مارنے کے بعد زندہ کیا، یعنی سلانے کے بعد جگایا، اور اسی کی طرف لوٹ کر جانا ہے۔",
+   "cap": "Sab tareef Allah ki!"
+  },
+  {
+   "act": "wave_bye",
+   "text": "بچو، آپ بھی آج رات سے یہ دعائیں پڑھنا! اگلی ویڈیو میں سلام کرنا سیکھیں گے۔ subscribe کریں!",
+   "cap": "Agli video: Salaam"
+  }
+ ]
+}

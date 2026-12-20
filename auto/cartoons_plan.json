@@ -123,19 +123,33 @@
    "id": "C008",
    "slug": "khane-ki-dua",
    "topic": "Khane se pehle aur baad ki dua, seedhe haath se khana",
-   "status": "rendered",
+   "status": "posted",
    "style": "2d",
    "file": "cartoons/C008-khane-ki-dua.mp4",
    "script": "auto/cartoons2d/C008-khane-ki-dua.json",
    "story": "cartoons/C008-story.jpg",
    "duration": 59.1,
-   "note": "Rendered 2026-12-20 evening. New act 'ali_eats' and configurable bubble ('ALHAMDULILLAH!') in cartoon2d.py (C003 defaults unchanged). Refs: Sahih Bukhari 5376 (Bismillah, right hand, eat from in front; text read) and Sahih Muslim 2734 (Allah is pleased with the servant who says Alhamdulillah after eating and drinking; text read, eng-muslim edition no. 6932). Full-audio STT OK, durood STT OK (2 lines)."
+   "note": "Rendered 2026-12-20 evening. New act 'ali_eats' and configurable bubble ('ALHAMDULILLAH!') in cartoon2d.py (C003 defaults unchanged). Refs: Sahih Bukhari 5376 (Bismillah, right hand, eat from in front; text read) and Sahih Muslim 2734 (Allah is pleased with the servant who says Alhamdulillah after eating and drinking; text read, eng-muslim edition no. 6932). Full-audio STT OK, durood STT OK (2 lines).",
+   "date": "2026-12-20",
+   "slot": "evening",
+   "yt_video_id": "gGaqqkIpF2I",
+   "fb_video_id": "1502715408720726",
+   "fb_post_id": "1544190658774018_122094872439599013",
+   "ig_posted_at": "2026-12-20T13:23:28Z",
+   "ig_story_id": "18127325378068660",
+   "pending": "IG create_video_post timed out but Windsor history shows it succeeded (13:23 UTC); media id not in Windsor's cache yet, so the first comment is still to do (find media_id with get_data, then comment once)."
   },
   {
    "id": "C009",
    "slug": "sone-ki-dua",
    "topic": "Sone aur jaagne ki dua",
-   "status": "todo"
+   "status": "rendered",
+   "style": "2d",
+   "file": "cartoons/C009-sone-ki-dua.mp4",
+   "script": "auto/cartoons2d/C009-sone-ki-dua.json",
+   "story": "cartoons/C009-story.jpg",
+   "duration": 51.1,
+   "note": "Rendered 2026-12-20 evening for the next morning. New 'night' scene in cartoon2d.py (night window with moon and stars, floor mattress; ends with the morning window) and acts 'sleepy' (yawn, zzz) / 'wake_up' (stretch, sunrise). Ref Sahih Bukhari 6312 (text read: 'Bismika amutu wa ahya' and 'Al-hamdu lillahil-ladhi ahyana ba'da ma amatana wa ilaihin-nushur'); Arabic shown on cards only, Urdu meaning voiced. Full-audio STT OK, durood STT OK on try 2."
   },
   {
    "id": "C010",
