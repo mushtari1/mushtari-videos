@@ -179,15 +179,21 @@
     {
       "id": "S009",
       "part": "9",
-      "slug": "hajr-e-aswad",
+      "slug": "kaaba-tameer",
       "title": "Kaaba ki tameer aur Hajr-e-Aswad ka faisla",
       "place": "MAKKAH · c. 605 CE",
       "sources": [
         "Seerat Ibn Hisham",
-        "Sahih Bukhari 1582-1584 (rebuilding of the Kaaba)"
+        "Ar-Raheeq al-Makhtum",
+        "Sahih Bukhari 1582, 1584"
       ],
-      "notes": "Show the Kaaba under construction and tribal chiefs as tiny anonymous silhouettes; the Prophet (SAW) never shown.",
-      "status": "todo"
+      "notes": "Rendered 2026-12-21 00:01 PKT (11:07 PM render task waited for the new day's budget). Laksh voice, epic music, no Veo; 7 saved Seerat pictures reused, 10 new. Bukhari 1582 (Prophet and Abbas carried stones; the izar part not narrated) and 1584 (Hateem left out for lack of money, high door) downloaded and read. Flood, halal-money rule, 4-5 nights dispute, first-to-enter, Al-Ameen, cloth and placing the stone told as seerat riwayat; age 35 'mashhoor riwayat'. All 17 pictures checked: no people, no hands.",
+      "status": "rendered",
+      "script": "auto/seerat/S009-kaaba-tameer.json",
+      "file": "seerat/S009-kaaba-tameer.mp4",
+      "length_s": 85.6,
+      "yt_title": "Seerat-un-Nabi (SAW) Part 9 | Kaaba Ki Tameer Aur Hajr-e-Aswad Ka Faisla",
+      "story_jpg": "seerat/S009-story.jpg"
     },
     {
       "id": "S010",

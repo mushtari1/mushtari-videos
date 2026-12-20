@@ -2423,10 +2423,31 @@
   "group": "seerat",
   "shadow": false
  },
+ "seerat-a-dark-smooth-black-stone-resting-042752.jpg": {
+  "chars": [],
+  "desc": "A dark smooth black stone resting in the centre of a large plain cloth spread flat on clean sand, the four corners of the cloth neatly visible, soft morning light from above. Absolutely no people, no hands, no figure of the Prophet, his family or companions.",
+  "from": "S009/i13",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-a-dark-smooth-black-stone-set-29e090.jpg": {
+  "chars": [],
+  "desc": "A dark smooth black stone set firmly into the corner of a finished ancient stone wall, warm golden sunlight on it, calm. Absolutely no people, no hands, no figure of the Prophet, his family or companions.",
+  "from": "S009/i14",
+  "group": "seerat",
+  "shadow": false
+ },
  "seerat-a-healthy-flock-of-goats-walking-753868.jpg": {
   "chars": [],
   "desc": "A healthy flock of goats walking home at sunset toward black Bedouin tents across a dry desert valley, golden dusty light. No people, no figure of the Prophet, his family or companions.",
   "from": "S003/i8",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-a-heavy-old-wooden-door-set-5f3d27.jpg": {
+  "chars": [],
+  "desc": "A heavy old wooden door set high above the ground in a plain ancient stone wall, no stairs below it, warm dusk light. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+  "from": "S009/i7",
   "group": "seerat",
   "shadow": false
  },
@@ -2469,6 +2490,20 @@
   "chars": [],
   "desc": "A long empty desert road winding toward the dark mountains of Makkah far away, one camel with luggage and no rider walking on it, cloudy grey sky, melancholy mood. No people, no figure of the Prophet, his family or companions.",
   "from": "S004/i7",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-a-low-curved-semicircular-stone-wall-8593c4.jpg": {
+  "chars": [],
+  "desc": "A low curved semicircular stone wall standing on open sand beside a simple ancient stone building in Makkah at golden hour, long shadows. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+  "from": "S009/i6",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-a-muddy-flash-flood-rushing-through-aa325f.jpg": {
+  "chars": [],
+  "desc": "A muddy flash flood rushing through a dry rocky valley of ancient Makkah at stormy dusk, brown water swirling around the base of a simple old roofless stone structure, dark clouds. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+  "from": "S009/i2",
   "group": "seerat",
   "shadow": false
  },
@@ -2549,6 +2584,13 @@
   "group": "seerat",
   "shadow": false
  },
+ "seerat-a-small-honest-pile-of-old-778e30.jpg": {
+  "chars": [],
+  "desc": "A small honest pile of old silver coins on a plain cloth on a wooden table beside a clay oil lamp, warm light, an ancient Arabian room. Absolutely no people, no hands, no figure of the Prophet, his family or companions.",
+  "from": "S009/i4",
+  "group": "seerat",
+  "shadow": false
+ },
  "seerat-a-steep-empty-rocky-mountain-path-241ec7.jpg": {
   "chars": [],
   "desc": "A steep empty rocky mountain path climbing up a bare desert mountainside at sunset, loose stones and dust blowing in the wind, only rocks and sky and distant bare mountains in view, no city, no buildings, no towers, no mosque, dramatic golden-red light, ancient Arabia 6th century. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
@@ -2602,6 +2644,13 @@
   "chars": [],
   "desc": "An old thin tired she-camel and a weak small grey donkey standing alone in a dusty desert at dusk, ribs showing, sad mood. No people, no figure of the Prophet, his family or companions.",
   "from": "S003/i3",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-an-unfinished-ancient-stone-wall-corner-7cb57d.jpg": {
+  "chars": [],
+  "desc": "An unfinished ancient stone wall corner rising against a red sunset sky, wooden beams and ropes beside it, dust in the air. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+  "from": "S009/i8",
   "group": "seerat",
   "shadow": false
  },
@@ -2696,10 +2745,24 @@
   "group": "seerat",
   "shadow": false
  },
+ "seerat-old-curved-swords-in-plain-leather-f1dd83.jpg": {
+  "chars": [],
+  "desc": "Old curved swords in plain leather scabbards lying on a woven mat in flickering firelight, tense and dark. No blood. Absolutely no people, no hands, no figure of the Prophet, his family or companions.",
+  "from": "S009/i10",
+  "group": "seerat",
+  "shadow": false
+ },
  "seerat-peaceful-courtyard-of-an-old-arabian-6c5415.jpg": {
   "chars": [],
   "desc": "Peaceful courtyard of an old Arabian stone house at night, warm oil lamps in wall niches, a small date palm, woven mats and cushions, all empty and calm. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
   "from": "S008/i8",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-rough-cut-building-stones-stacked-in-0f02b5.jpg": {
+  "chars": [],
+  "desc": "Rough cut building stones stacked in neat piles beside a dusty path at golden morning, ancient Makkah mountains behind. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+  "from": "S009/i5",
   "group": "seerat",
   "shadow": false
  },
@@ -2714,6 +2777,13 @@
   "chars": [],
   "desc": "Several small wooden chests and cloth bundles tied with cord, neatly kept on a shelf in a dim old Makkan stone room at night, a single oil lamp glowing, safe and trusted mood. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
   "from": "S007/i12",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-soft-dawn-light-falling-through-an-462594.jpg": {
+  "chars": [],
+  "desc": "Soft dawn light falling through an empty ancient stone gateway onto sand, mountains of Makkah beyond. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
+  "from": "S009/i11",
   "group": "seerat",
   "shadow": false
  },
