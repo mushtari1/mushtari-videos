@@ -94,6 +94,19 @@ CREDITS_LOG = []
 def log(*a): print(*a, flush=True)
 
 def http(method, url, body=None, headers=None, timeout=600):
+    if url.startswith(GEM) and ":generateContent" in url:  # daily Gemini cap (user 2026-12-20: max ~$1.5 a day)
+        model = url.split("/models/")[-1].split(":")[0]; kind = "image" if "image" in model else "text"
+        if not library.gemini_can_spend(kind):
+            log(f"  gemini skipped: daily budget ${library.gemini_spent_today():.2f} of ${library.GEMINI_DAILY_USD:.2f} used")
+            return 429, b'{"error": "daily Gemini budget reached"}', {}
+        s, b, hd = _http(method, url, body, headers, timeout)
+        if s == 200:
+            try: library.gemini_record(model, json.loads(b).get("usageMetadata"), search=bool((body or {}).get("tools")))
+            except Exception as e: log("  gemini ledger", e)
+        return s, b, hd
+    return _http(method, url, body, headers, timeout)
+
+def _http(method, url, body=None, headers=None, timeout=600):
     h = {"Content-Type": "application/json"}; h.update(headers or {})
     req = urllib.request.Request(url, method=method, data=json.dumps(body).encode() if body is not None else None, headers=h)
     for attempt in range(4):  # retry dropped connections (reset / timeout), not HTTP errors
@@ -156,6 +169,8 @@ def gemini_image(prompt, out, refs=(), size="2K", aspect="9:16"):
     return False
 
 def xi_image(prompt, out, refs=(), aspect="9:16"):
+    if os.environ.get("XI_IMAGES") != "1":  # user 2026-12-20 (fixed monthly budget): saved pictures before paid ElevenLabs images
+        log("  xi image off (set XI_IMAGES=1 to allow) -> saved pictures are used"); return False
     if not library.can_spend(library.EST["/v1/flows/image"]):  # Gemini down -> ElevenLabs image costs ~612 credits each
         log(f"  xi image skipped: daily ElevenLabs budget ({library.spent_today()} of {library.DAILY_BUDGET} spent)"); return False
     """Fallback: ElevenLabs image (costs credits)."""

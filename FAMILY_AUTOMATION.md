@@ -34,8 +34,8 @@ One family mini movie a day, about 7 PM PKT, on all three Mushtari Cartoons acco
    - Otherwise take the first `todo` and write `auto/family/<id>-<slug>.json`.
 2. Budget check: run `python3 auto/library.py budget`.
    - One movie costs about 2,400 credits.
-   - If the movie would push today's spend above 20,000, stop and tell the user.
-   - Above 14,000, use no Veo and no new sfx.
+   - If the movie would push today's ElevenLabs spend above 16,000, stop and tell the user.
+   - Above 11,000, no Veo and no new sfx. Gemini cap $1.50 a day: a movie needs ~20 new pictures (~$2), so reuse the family's saved cartoon frames from `auto/cache/kahani/F*/` where a scene fits (copy to the new i<k>.png before rendering).
 3. Render:
    `python3 auto/kahani_engine.py auto/family/<id>-<slug>.json cartoons/family/<id>-<slug>.mp4`
    Wait until it finishes.

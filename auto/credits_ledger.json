@@ -48,6 +48,10 @@
    "/v1/sound-generation": 1964,
    "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 3584
   },
+  "gemini_calls": {
+   "gemini-3.1-pro-preview": 1
+  },
+  "gemini_usd": 0.0016,
   "spent": 16480
  }
 }

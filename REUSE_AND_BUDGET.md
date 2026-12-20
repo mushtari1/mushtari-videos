@@ -6,7 +6,15 @@ The user's words: use what is already saved, make new things only when they are 
 Veo, sound effects, music and the image fallback all stay ON; they are just not made again when a
 saved one fits, and extras stop once the day's ElevenLabs budget is used.
 
-## Daily ElevenLabs budget: 20,000 credits for ALL videos together
+## Monthly money rule (user 2026-12-20)
+He pays about $250 a month in total: ElevenLabs $100 subscription, Gemini $100 prepaid, plus other subscriptions. It must last the whole month (at least 20 days):
+- **ElevenLabs: 16,000 credits a day** for ALL videos together (about 500,000 a month). Extras (Veo, new sfx, new music) stop at 11,000; voice is always made.
+- **Gemini: at most $1.50 a day** (hard cap in `cinema_engine.http`, real cost from usageMetadata, ledger `auto/credits_ledger.json` → `gemini_usd`). That is about 15 new pictures a day. When the cap is reached, the engines build from saved pictures (offline reuse, below).
+- Paid ElevenLabs pictures are OFF (`XI_IMAGES=1` only if the user asks).
+- Check both with `python3 auto/library.py budget`.
+- So: reuse saved pictures first everywhere. New pictures go first to scenes that cannot be reused (family movie characters, Qasas shadows).
+
+## Daily ElevenLabs budget (old heading, now 16,000 credits — see above)
 - `auto/credits_ledger.json` counts every paid ElevenLabs call by Pakistan date (exact cost when ElevenLabs
   reports it, else an estimate). Check with `python3 auto/library.py budget`.
 - **Voice is essential** and is always made (it is what the user wants most).

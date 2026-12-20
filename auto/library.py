@@ -135,8 +135,10 @@ def best_sfx(prompt):
 # Voice is essential and always made; Veo clips, new sound effects and new music are extras that
 # are only made while the day's budget allows (otherwise free motion / nearest saved sound).
 LEDGER = os.path.join(AUTO, "credits_ledger.json")
-DAILY_BUDGET = int(os.environ.get("EL_DAILY_BUDGET", "20000"))
-VOICE_RESERVE = 6000  # kept free for the day's narrations (Neki, Wafa, Trader, Seerat, Legends)
+# User 2026-12-20: he pays ElevenLabs $100/month (about 500,000 credits) and it must last the whole month
+# (at least 20 days) -> 16,000 a day. Extras (Veo, new sfx, ElevenLabs images) stop at 16,000 - 5,000 = 11,000.
+DAILY_BUDGET = int(os.environ.get("EL_DAILY_BUDGET", "16000"))
+VOICE_RESERVE = 5000  # kept free for the day's narrations (Neki, Wafa, Trader, Seerat, Legends, Family)
 EST = {"/v1/flows/image": 612, "/v1/sound-generation": 120, "/v1/music": 3000}
 
 def today():
@@ -154,6 +156,31 @@ def record(path, cost):
 def can_spend(cost, essential=False):
     room = DAILY_BUDGET - (0 if essential else VOICE_RESERVE) - spent_today()
     return cost <= room
+
+# ------------------------------------------------------------------ daily Gemini budget (USD)
+# User 2026-12-20: Gemini is prepaid ($100) and must not cut more than $1-1.5 a day -> hard cap $1.50.
+# Every Gemini call goes through cinema_engine.http, which asks gemini_can_spend() first and records the
+# real cost from the response's usageMetadata. When the cap is reached, new pictures are not made: the
+# engines build from saved pictures (offline reuse) and text checks are skipped.
+GEMINI_DAILY_USD = float(os.environ.get("GEMINI_DAILY_USD", "1.5"))
+GEM_PRICE = {  # USD per 1M tokens (input, output); image models bill the picture as output tokens
+    "gemini-3.1-pro-preview": (2.0, 12.0), "gemini-3.5-flash": (0.5, 3.0), "gemini-2.5-flash": (0.3, 2.5),
+    "gemini-3.1-flash-image": (0.5, 60.0), "gemini-3-pro-image": (2.0, 120.0)}
+GEM_EST = {"image": 0.10, "text": 0.01}  # checked before a call
+
+def gemini_spent_today(): return float(_load(LEDGER).get(today(), {}).get("gemini_usd", 0.0))
+
+def gemini_can_spend(kind="text"): return gemini_spent_today() + GEM_EST.get(kind, 0.01) <= GEMINI_DAILY_USD
+
+def gemini_record(model, usage, search=False):
+    pi, po = GEM_PRICE.get(model, (2.0, 12.0)); u = usage or {}
+    usd = (u.get("promptTokenCount", 0) * pi + (u.get("candidatesTokenCount", 0) + u.get("thoughtsTokenCount", 0)) * po) / 1e6
+    if not u: usd = GEM_EST["image"] if "image" in model else GEM_EST["text"]
+    if search: usd += 0.014  # Google Search grounding
+    d = _load(LEDGER); e = d.setdefault(today(), {"spent": 0, "calls": {}})
+    e["gemini_usd"] = round(float(e.get("gemini_usd", 0.0)) + usd, 4)
+    g = e.setdefault("gemini_calls", {}); g[model] = int(g.get(model, 0)) + 1
+    _save(LEDGER, d); return usd
 
 # ------------------------------------------------------------------ CLI
 def _backfill():
@@ -177,7 +204,7 @@ def _backfill():
 if __name__ == "__main__":
     cmd, q = (sys.argv[1] if len(sys.argv) > 1 else ""), " ".join(sys.argv[2:])
     if cmd == "backfill": _backfill()
-    elif cmd == "budget": print(f"{today()}: spent {spent_today()} of {DAILY_BUDGET} ElevenLabs credits (extras stop at {DAILY_BUDGET - VOICE_RESERVE})")
+    elif cmd == "budget": print(f"{today()}: spent {spent_today()} of {DAILY_BUDGET} ElevenLabs credits (extras stop at {DAILY_BUDGET - VOICE_RESERVE}); Gemini ${gemini_spent_today():.2f} of ${GEMINI_DAILY_USD:.2f}")
     elif cmd == "img":
         w = words(q)
         for name, e in sorted(_load(IMG_INDEX).items(), key=lambda x: -len(w & words(x[1]["desc"] + " " + x[1]["group"]))):
