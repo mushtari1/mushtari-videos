@@ -58,5 +58,35 @@
   "img": "dada.jpg",
   "first_story": "C001",
   "setting": "a clean, bright modern Pakistani family home, cute colourful 3D cartoon style for children, soft warm light"
+ },
+ "f_abbu": {
+  "desc": "a hardworking Pakistani father about 42 years old, short black hair with a little grey, a neat short black beard, tired kind eyes, a plain faded light-brown shalwar kameez, worn-out old leather sandals (an invented character, not resembling any real person)",
+  "img": "f_abbu.jpg",
+  "first_story": "F001",
+  "setting": "South Asian (Pakistani) setting and clothes"
+ },
+ "f_ammi": {
+  "desc": "a loving Pakistani mother about 38 years old, a plain maroon dupatta covering her hair, a simple cream shalwar kameez, gentle face (an invented character, not resembling any real person)",
+  "img": "f_ammi.jpg",
+  "first_story": "F001",
+  "setting": "South Asian (Pakistani) setting and clothes"
+ },
+ "f_hamza": {
+  "desc": "a Pakistani boy about 13 years old, short black hair, a white school shirt and dark-blue trousers, expressive face (an invented character, not resembling any real person)",
+  "img": "f_hamza.jpg",
+  "first_story": "F001",
+  "setting": "South Asian (Pakistani) setting and clothes"
+ },
+ "f_sara": {
+  "desc": "his little sister about 7 years old, two short black braids, a pink frock (an invented character, not resembling any real person)",
+  "img": "f_sara.jpg",
+  "first_story": "F001",
+  "setting": "South Asian (Pakistani) setting and clothes"
+ },
+ "f_dost": {
+  "desc": "a mischievous Pakistani schoolboy about 13 years old, messy hair, school uniform with the shirt untucked, a cheeky grin (an invented character, not resembling any real person)",
+  "img": "f_dost.jpg",
+  "first_story": "F001",
+  "setting": "South Asian (Pakistani) setting and clothes"
  }
 }

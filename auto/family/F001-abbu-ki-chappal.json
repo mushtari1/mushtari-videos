@@ -1,0 +1,283 @@
+{
+ "id": "F001",
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "follow": "Family movies • follow karein",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "sad",
+ "music_volume": 0.3,
+ "sfx_volume": 0.35,
+ "ref": "Quran 17:23-24",
+ "title": [
+  "ABBU ki purani CHAPPAL",
+  "ne beta badal diya"
+ ],
+ "yt_title": "Abbu Ki Purani Chappal | Family Mini Movie | Maa Baap Ki Qadar | Mushtari Cartoons",
+ "audience": "family (general audience, not made for kids)",
+ "characters": {
+  "f_abbu": "a hardworking Pakistani father about 42 years old, short black hair with a little grey, a neat short black beard, tired kind eyes, a plain faded light-brown shalwar kameez, worn-out old leather sandals (an invented character, not resembling any real person)",
+  "f_ammi": "a loving Pakistani mother about 38 years old, a plain maroon dupatta covering her hair, a simple cream shalwar kameez, gentle face (an invented character, not resembling any real person)",
+  "f_hamza": "a Pakistani boy about 13 years old, short black hair, a white school shirt and dark-blue trousers, expressive face (an invented character, not resembling any real person)",
+  "f_sara": "his little sister about 7 years old, two short black braids, a pink frock (an invented character, not resembling any real person)",
+  "f_dost": "a mischievous Pakistani schoolboy about 13 years old, messy hair, school uniform with the shirt untucked, a cheeky grin (an invented character, not resembling any real person)"
+ },
+ "scenes": [
+  {
+   "text": "Hamza تیرہ سال کا تھا۔ ایک دن school سے آ کر غصے میں بستہ پھینکا اور بولا: میرے سب دوستوں کے پاس نئے جوتے ہیں، صرف میرے پاس پرانے!",
+   "roman": "Hamza terah saal ka tha. Ek din school se aa kar gusse mein basta phenka aur bola: mere sab doston ke paas naye joote hain, sirf mere paas purane!",
+   "hl": [
+    "gusse",
+    "naye joote"
+   ],
+   "img": "A 13-year-old boy in school uniform throwing his school bag on the floor of a modest Pakistani home living room, angry face, his mother in the kitchen doorway looking worried, afternoon light",
+   "chars": [
+    "f_hamza",
+    "f_ammi"
+   ],
+   "sfx": "a school bag thudding on the floor"
+  },
+  {
+   "text": "Ammi نے پیار سے کہا: بیٹا، اس مہینے مشکل ہے، ان شاء اللہ اگلے مہینے لے دیں گے۔",
+   "roman": "Ammi ne pyaar se kaha: beta, is mahine mushkil hai, in sha Allah agle mahine le denge.",
+   "hl": [
+    "agle mahine"
+   ],
+   "img": "The mother gently touching the shoulder of her upset son in a simple Pakistani living room, soft warm light, she is calm and loving",
+   "chars": [
+    "f_ammi",
+    "f_hamza"
+   ]
+  },
+  {
+   "text": "رات کو Abbu گھر آئے۔ تھکے ہوئے، پسینے میں بھیگے ہوئے۔ دروازے پر انہوں نے اپنی پرانی، ٹوٹی ہوئی چپل اتاری۔",
+   "roman": "Raat ko Abbu ghar aaye. Thake hue, paseene mein bheege hue. Darwaze par unhon ne apni purani, tooti hui chappal utaari.",
+   "hl": [
+    "thake hue",
+    "tooti hui chappal"
+   ],
+   "img": "A tired father coming home at night, sweaty, taking off very worn and broken old leather sandals at the doorstep of a modest Pakistani house, a dim yellow bulb above the door",
+   "chars": [
+    "f_abbu"
+   ]
+  },
+  {
+   "text": "Ammi نے پوچھا: آج کھانا کھایا تھا؟ Abbu مسکرا کر بولے: ہاں ہاں، کھا لیا تھا۔",
+   "roman": "Ammi ne poocha: aaj khana khaya tha? Abbu muskura kar bole: haan haan, kha liya tha.",
+   "hl": [
+    "khana"
+   ],
+   "img": "The mother handing a glass of water to the tired father sitting on a simple charpai, he smiles to hide his tiredness, warm night lamp light",
+   "chars": [
+    "f_ammi",
+    "f_abbu"
+   ]
+  },
+  {
+   "text": "اگلی صبح دوست Bilal بولا: آج school نہیں جاتے، game zone چلتے ہیں۔ Hamza غصے میں تھا، مان گیا۔",
+   "roman": "Agli subah dost Bilal bola: aaj school nahi jaate, game zone chalte hain. Hamza gusse mein tha, maan gaya.",
+   "hl": [
+    "school nahi",
+    "game zone"
+   ],
+   "img": "Two schoolboys standing at a street corner in the morning, the mischievous friend whispering and pointing away from the school gate, the other boy unsure",
+   "chars": [
+    "f_dost",
+    "f_hamza"
+   ]
+  },
+  {
+   "text": "بازار میں اچانک Hamza رک گیا۔ سامنے دھوپ میں ایک آدمی بھاری بوریاں کندھے پر اٹھا رہا تھا۔",
+   "roman": "Bazaar mein achanak Hamza ruk gaya. Saamne dhoop mein ek aadmi bhaari boriyan kandhe par utha raha tha.",
+   "hl": [
+    "achanak",
+    "bhaari boriyan"
+   ],
+   "img": "In a hot sunny wholesale market a labourer carrying a heavy sack on his shoulder, seen from behind, while a schoolboy in the foreground stops in shock",
+   "chars": [
+    "f_hamza"
+   ]
+  },
+  {
+   "text": "وہ آدمی کوئی اور نہیں، اس کے Abbu تھے۔ وہی پرانی چپل، جس کا ایک پٹا ٹوٹا ہوا تھا۔",
+   "roman": "Woh aadmi koi aur nahi, us ke Abbu the. Wahi purani chappal, jis ka ek patta toota hua tha.",
+   "hl": [
+    "abbu",
+    "toota hua"
+   ],
+   "img": "Close view of the father's tired feet in broken old leather sandals on a dusty hot market road, a heavy sack on his shoulder, sweat dripping",
+   "chars": [
+    "f_abbu"
+   ]
+  },
+  {
+   "text": "دوپہر ہوئی۔ سب مزدوروں نے کھانا کھولا۔ Abbu ایک کونے میں بیٹھ کر صرف پانی پینے لگے۔",
+   "roman": "Dopahar hui. Sab mazdooron ne khana khola. Abbu ek kone mein baith kar sirf paani peene lage.",
+   "hl": [
+    "sirf paani"
+   ],
+   "img": "At noon workers eating lunch in the shade of a market, while the father sits alone in a corner drinking only water from a steel glass, looking at a small cloth bundle of money",
+   "chars": [
+    "f_abbu"
+   ]
+  },
+  {
+   "text": "کسی نے پوچھا: کھانا کیوں نہیں؟ Abbu بولے: بچوں کی fees اور بیٹے کے نئے جوتے لینے ہیں۔",
+   "roman": "Kisi ne poocha: khana kyun nahi? Abbu bole: bachon ki fees aur bete ke naye joote lene hain.",
+   "hl": [
+    "fees",
+    "naye joote"
+   ],
+   "img": "An older fellow worker asking the father something, the father smiling softly while counting a few small banknotes in his rough hands",
+   "chars": [
+    "f_abbu"
+   ]
+  },
+  {
+   "text": "Hamza کی آنکھوں میں آنسو آ گئے۔ کل رات Abbu نے جھوٹ بولا تھا، کھانا نہیں کھایا تھا۔",
+   "roman": "Hamza ki aankhon mein aansoo aa gaye. Kal raat Abbu ne jhoot bola tha, khana nahi khaya tha.",
+   "hl": [
+    "aansoo"
+   ],
+   "img": "Emotional close-up of the schoolboy hiding behind a market stall, tears in his eyes, watching his father from a distance",
+   "chars": [
+    "f_hamza"
+   ]
+  },
+  {
+   "text": "Bilal بولا: چلو یار! Hamza نے کہا: نہیں، میں school جا رہا ہوں۔ میرے Abbu کا پسینہ game کے لیے نہیں ہے۔",
+   "roman": "Bilal bola: chalo yaar! Hamza ne kaha: nahi, main school ja raha hoon. Mere Abbu ka paseena game ke liye nahi hai.",
+   "hl": [
+    "school ja raha",
+    "paseena"
+   ],
+   "img": "The schoolboy firmly saying no to his mischievous friend in the market, turning back toward school, determined face",
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ]
+  },
+  {
+   "text": "شام کو گھر آیا تو دیکھا Ammi سلائی مشین پر لوگوں کے کپڑے سی رہی تھیں، تاکہ اس کے جوتوں میں مدد ہو سکے۔",
+   "roman": "Shaam ko ghar aaya to dekha Ammi silai machine par logon ke kapde si rahi thin, taake us ke jooton mein madad ho sake.",
+   "hl": [
+    "silai machine"
+   ],
+   "img": "The mother sitting at an old hand sewing machine in a small room at dusk, piles of other people's clothes around her, tired but working",
+   "chars": [
+    "f_ammi"
+   ],
+   "sfx": "old sewing machine running"
+  },
+  {
+   "text": "Hamza بھاگ کر Ammi کے گلے لگ گیا: Ammi، مجھے معاف کر دیں۔ مجھے نئے جوتے نہیں چاہییں۔",
+   "roman": "Hamza bhaag kar Ammi ke gale lag gaya: Ammi, mujhe maaf kar dein. Mujhe naye joote nahi chahiye.",
+   "hl": [
+    "maaf",
+    "nahi chahiye"
+   ],
+   "img": "The son hugging his surprised mother tightly beside the sewing machine, both emotional, warm lamp light",
+   "chars": [
+    "f_hamza",
+    "f_ammi"
+   ]
+  },
+  {
+   "text": "رات کو Hamza نے Abbu کو پانی دیا، پاؤں دبائے، اور سر جھکا کر کہا: آج میں نے آپ کو بازار میں دیکھا تھا۔",
+   "roman": "Raat ko Hamza ne Abbu ko paani diya, paon dabaye, aur sar jhuka kar kaha: aaj main ne aap ko bazaar mein dekha tha.",
+   "hl": [
+    "paani",
+    "paon"
+   ],
+   "img": "The son offering a glass of water to his tired father sitting on a charpai and then gently pressing his father's tired feet, little sister watching with a smile",
+   "chars": [
+    "f_hamza",
+    "f_abbu",
+    "f_sara"
+   ]
+  },
+  {
+   "text": "Abbu نے بیٹے کو سینے سے لگا لیا۔ کچھ نہیں بولے۔ بس آنکھیں نم تھیں۔",
+   "roman": "Abbu ne bete ko seene se laga liya. Kuch nahi bole. Bas aankhein nam thin.",
+   "hl": [
+    "seene se"
+   ],
+   "img": "The father hugging his son tightly, eyes wet with tears, the mother and little sister watching from the doorway, very emotional warm scene",
+   "chars": [
+    "f_abbu",
+    "f_hamza",
+    "f_ammi",
+    "f_sara"
+   ]
+  },
+  {
+   "text": "اس دن کے بعد Hamza نے دل لگا کر پڑھنا شروع کیا، اور بری صحبت چھوڑ دی۔",
+   "roman": "Us din ke baad Hamza ne dil laga kar parhna shuru kiya, aur buri sohbat chhor di.",
+   "hl": [
+    "dil laga kar",
+    "buri sohbat"
+   ],
+   "img": "The boy studying seriously at a small desk at night with books and a lamp, his little sister sitting beside him with her own book",
+   "chars": [
+    "f_hamza",
+    "f_sara"
+   ]
+  },
+  {
+   "text": "Eid آئی۔ Hamza نے سال بھر کی عیدی جمع کی تھی۔ وہ بازار گیا، مگر اپنے لیے نہیں۔",
+   "roman": "Eid aayi. Hamza ne saal bhar ki eidi jama ki thi. Woh bazaar gaya, magar apne liye nahi.",
+   "hl": [
+    "eidi",
+    "apne liye nahi"
+   ],
+   "img": "The boy counting saved small banknotes from a clay piggy bank on Eid morning, a festive decorated Pakistani home in the background",
+   "chars": [
+    "f_hamza"
+   ]
+  },
+  {
+   "text": "اس نے Abbu کے لیے نئی چپل خریدی، اور Ammi کے لیے ایک گرم شال۔",
+   "roman": "Us ne Abbu ke liye nayi chappal khareedi, aur Ammi ke liye ek garam shawl.",
+   "hl": [
+    "nayi chappal",
+    "shawl"
+   ],
+   "img": "The boy at a small market shoe shop happily paying for a pair of new brown leather sandals, a folded warm shawl in a bag in his other hand",
+   "chars": [
+    "f_hamza"
+   ]
+  },
+  {
+   "text": "Abbu نے نئی چپل پہنی تو مسکرا دیے۔ بولے: آج میں دنیا کا سب سے امیر باپ ہوں۔",
+   "roman": "Abbu ne nayi chappal pehni to muskura diye. Bole: aaj main duniya ka sab se ameer baap hoon.",
+   "hl": [
+    "sab se ameer baap"
+   ],
+   "img": "The father wearing new brown sandals and smiling with joy, the mother wrapped in a new warm shawl beside him, the son and little sister hugging them, festive Eid home",
+   "chars": [
+    "f_abbu",
+    "f_ammi",
+    "f_hamza",
+    "f_sara"
+   ]
+  },
+  {
+   "text": "Quran میں اللہ فرماتا ہے: ماں باپ کو اُف تک نہ کہو، ان سے عزت سے بات کرو، اور ان کے لیے دعا کرو: اے رب، ان پر رحم فرما۔",
+   "roman": "Quran mein Allah farmata hai: maa baap ko uff tak na kaho, un se izzat se baat karo, aur un ke liye dua karo: aye Rab, un par reham farma.",
+   "hl": [
+    "uff tak na kaho",
+    "izzat"
+   ],
+   "img": "A peaceful family scene at sunset on a simple rooftop, parents sitting together and their children beside them, soft golden light, calm and grateful mood",
+   "chars": [
+    "f_abbu",
+    "f_ammi",
+    "f_hamza",
+    "f_sara"
+   ]
+  }
+ ],
+ "outro": {
+  "text": "آج اپنے ماں باپ کو ایک بار ضرور کہیں: شکریہ۔ ایسی اور family movies کے لیے Mushtari Cartoons کو follow کریں۔",
+  "roman": "Aaj apne maa baap ko ek baar zaroor kahein: shukriya. Aisi aur family movies ke liye Mushtari Cartoons ko follow karein."
+ }
+}
