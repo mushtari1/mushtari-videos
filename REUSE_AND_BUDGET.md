@@ -10,6 +10,7 @@ saved one fits, and extras stop once the day's ElevenLabs budget is used.
 He pays about $250 a month in total: ElevenLabs $100 subscription, Gemini $100 prepaid, plus other subscriptions. It must last the whole month (at least 20 days):
 - **ElevenLabs: 16,000 credits a day** for ALL videos together (about 500,000 a month). Extras (Veo, new sfx, new music) stop at 11,000; voice is always made.
 - **Gemini: at most $1.50 a day** (hard cap in `cinema_engine.http`, real cost from usageMetadata, ledger `auto/credits_ledger.json` → `gemini_usd`). That is about 15 new pictures a day. When the cap is reached, the engines build from saved pictures (offline reuse, below).
+- **User's decision 2026-12-21: Gemini stays at $1.50 a day** (asked: $1.50 or $3; answer "1.50"). Do not ask again; when the cap is reached, reuse saved pictures or wait for the next Pakistan day.
 - Paid ElevenLabs pictures are OFF (`XI_IMAGES=1` only if the user asks).
 - Check both with `python3 auto/library.py budget`.
 - So: reuse saved pictures first everywhere. New pictures go first to scenes that cannot be reused (family movie characters, Qasas shadows).
