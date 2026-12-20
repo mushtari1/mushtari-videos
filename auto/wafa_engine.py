@@ -144,12 +144,21 @@ def frame(ep, kind, sc, t, dur):
     header(lay, ep); img.alpha_composite(lay)
     return img
 
-async def tts_all(texts, wd):
-    """Real ElevenLabs voice (user's request 2026-12-11); cinema_engine.voice falls back to edge-tts on failure."""
+def voice_v3(t, f):
+    import cinema_engine as C
+    s, b = C.xi("POST", f"/v1/text-to-speech/{C.LOCKED_VOICE}?output_format=mp3_44100_128", {"text": t, "model_id": "eleven_v3",
+               "language_code": "ur", "voice_settings": {"stability": 0.5, "similarity_boost": 0.85, "style": 0.3}})
+    if s == 200 and len(b) > 2000: open(f, "wb").write(b); return True
+    print("  v3 voice failed", s, b[:150]); return False
+
+async def tts_all(texts, wd, hi=None):
+    """Afroz-page voice (eleven_v3, Urdu); fallback: Devanagari copy on multilingual_v2 (then edge-tts inside C.voice)."""
     import cinema_engine as C
     out = []
     for i, t in enumerate(texts):
-        f = os.path.join(wd, f"l{i}.mp3"); await asyncio.to_thread(C.voice, t, f, EL_VOICE, speed=0.95, stability=0.5, style=0.3)  # thread: edge-tts fallback needs its own loop
+        f = os.path.join(wd, f"l{i}.mp3")
+        if not await asyncio.to_thread(voice_v3, t, f):
+            await asyncio.to_thread(C.voice, (hi or texts)[i], f, EL_VOICE, speed=0.95, stability=0.5, style=0.3)  # thread: edge-tts fallback needs its own loop
         out.append((f, float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]))))
     return out
 
@@ -185,6 +194,17 @@ def ensure_say(ep, epf):
     for i, a in enumerate(need): a["m1_say"], a["m2_say"] = hi[2 * i], hi[2 * i + 1]
     json.dump(ep, open(epf, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
+# Voice = the Afroz Merchant page setting (user 2026-12-20: "wahi awaaz isme bhi lagao"): Laksh on eleven_v3 with
+# language_code "ur", reading the Urdu text itself. A few words get a pesh/zabar so v3 cannot guess the vowel wrong.
+# If v3 fails, the Devanagari copy (m1_say/m2_say) is read by eleven_multilingual_v2 instead.
+UR_FIX = {"دھوپ": "دُھوپ", "دریا": "دَریا", "دریاؤں": "دَریاؤں"}
+
+def said_ur(a, k):
+    import re
+    t = a[k]
+    for x, y in UR_FIX.items(): t = re.sub(rf"(?<![\u0600-\u06FF]){x}(?![\u0600-\u06FF])", y, t)
+    return t
+
 def said(a, k):
     t = a.get(k + "_say") or a[k]
     for x, y in SAY_FIX.items(): t = t.replace(x, y)
@@ -194,12 +214,12 @@ def items_of(ep):
     if ep.get("short", True):
         sh = ep["ashaar"][:2]; out = []  # 1 or 2 ashaar (user's rule: never more)
         for a in sh:
-            s = dict(a); s["say"] = said(s, "m1") + "। । । " + said(s, "m2") + "।"; s["_short"] = True
+            s = dict(a); s["say"] = said_ur(s, "m1") + "۔ ۔ ۔ " + said_ur(s, "m2") + "۔"; s["say_hi"] = said(s, "m1") + "। । । " + said(s, "m2") + "।"; s["_short"] = True
             s["_tail"] = 3.0 if len(sh) == 1 else 1.5; out.append(("sher", s))
         return out
     it = [("title", {"say": ep["intro"]})]
     for s in ep["ashaar"]:
-        s = dict(s); s["say"] = said(s, "m1") + "। । " + said(s, "m2") + "।"; it.append(("sher", s))
+        s = dict(s); s["say"] = said_ur(s, "m1") + "۔ ۔ " + said_ur(s, "m2") + "۔"; s["say_hi"] = said(s, "m1") + "। । " + said(s, "m2") + "।"; it.append(("sher", s))
     it.append(("outro", {"say": ep["outro"]}))
     return it
 
@@ -222,7 +242,7 @@ def main(epf, outf):
     from multiprocessing import Pool
     ep = json.load(open(epf, encoding="utf-8")); wd = tempfile.mkdtemp(); ensure_say(ep, epf); items = items_of(ep)
     make_bgs(ep)
-    aud = asyncio.run(tts_all([s["say"] for _, s in items], wd))
+    aud = asyncio.run(tts_all([s["say"] for _, s in items], wd, [s.get("say_hi") or s["say"] for _, s in items]))
     import cinema_engine as C  # keep the clip <= 20 s whatever the voice's pace (user's rule)
     _tails = [s.get("_tail", 3.0) if s.get("_short") else GAP for _, s in items]
     _fit = C.fit_voices([f for f, _ in aud], 19.6, extra=sum(_tails))
