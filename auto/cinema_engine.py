@@ -284,7 +284,8 @@ def fit_voices(files, max_total, gap=0.0, extra=0.0):
 # Urdu-script spellings of English words (واٹس ایپ ...) are read wrongly by the TTS. The screen text is not changed.
 SAY = {"واٹس ایپ": "WhatsApp", "وٹس ایپ": "WhatsApp", "واٹس اپ": "WhatsApp", "انسٹاگرام": "Instagram", "یوٹیوب": "YouTube",
        "فیس بک": "Facebook", "ڈی ایم": "DM", "فالو": "follow", "سبسکرائب": "subscribe", "ویب سائٹ": "website",
-       "پرفیوم": "perfume", "ٹریڈر": "trader", "ٹریڈنگ": "trading", "چارٹ": "chart", "لائک": "like", "شیئر": "share"}
+       "پرفیوم": "perfume", "ٹریڈر": "trader", "ٹریڈنگ": "trading", "چارٹ": "chart", "لائک": "like", "شیئر": "share",
+       "rickshaw": "رکشہ", "Rickshaw": "رکشہ"}  # user 2026-12-21: say "rickshaa", never "rikshaw"
 
 SAY.update({"لیپ ٹاپ": "laptop", "ٹینشن": "tension", "اسپرے": "spray", "سپرے": "spray", "موڈ": "mood", "لاس": "loss",
             "ٹیک پرافٹ": "take profit", "اسٹاپ لاس": "stop loss", "مارکیٹ": "market", "گولڈ": "gold", "بٹ کوائن": "Bitcoin",

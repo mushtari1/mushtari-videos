@@ -40,15 +40,14 @@
    "hl": [
     "rickshaw"
    ],
-   "say": "Afroz Merchant کی گاڑی خراب ہوئی، تو انہوں نے rickshaw لے لیا۔ ساتھ میں وہی bag تھا۔",
+   "say": "Afroz Merchant کی گاڑی خراب ہوئی، تو انہوں نے رکشہ لے لیا۔ ساتھ میں وہی bag تھا۔",
    "img": "Medium shot of the man from the reference photo (exactly the same face, beard, swept-back black hair and black aviator sunglasses) wearing a plain black zip bomber jacket with silver zips and black trousers, sitting on the back seat of a Pakistani auto-rickshaw at night in heavy rain, a black leather bag on the seat beside him, rain streaks and blurred warm street lights and neon behind, serious thoughtful face looking out. Plain clothes with no logos, no brand names, no text anywhere.",
    "chars": [
     "afroz"
    ],
    "move": "in",
    "fx": "light",
-   "sfx": "auto rickshaw engine idling in rain",
-   "veo": "The man in black sunglasses sits in the back of the moving auto-rickshaw at night in heavy rain; the rickshaw gently rocks and vibrates as it drives, rain streams down the clear plastic curtains, blurred warm street lights and neon signs slide past outside, he slowly turns his head from the window toward the camera with a serious calm face, then looks down at the black bag beside him."
+   "sfx": "auto rickshaw engine idling in rain"
   }
  ],
  "outro": {
@@ -61,6 +60,6 @@
   "big2": "افروز مرچنٹ",
   "line": "پوری فلم جلد",
   "img_from_scene": 1,
-  "say": "گھر پہنچ کر یاد آیا… bag تو rickshaw میں ہی رہ گیا! آگے کیا ہوا؟ پوری film جلد۔"
+  "say": "گھر پہنچ کر یاد آیا… bag تو رکشے میں ہی رہ گیا! آگے کیا ہوا؟ پوری film جلد۔"
  }
 }
