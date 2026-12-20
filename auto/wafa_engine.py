@@ -72,7 +72,14 @@ def make_bgs(ep):
         if not a.get("img"): continue
         f = bg_file(a)
         if os.path.exists(f): continue
-        tmp = f[:-4] + ".png"; C.make_image(f"{a['img']} {WAFA_LOOK}", tmp, check=True)
+        tmp = f[:-4] + ".png"
+        try: C.make_image(f"{a['img']} {WAFA_LOOK}", tmp, check=True)
+        except SystemExit as e:  # user 2026-12-20: Gemini credit empty -> a saved library picture that fits
+            if not str(e).startswith("image failed"): raise
+            import library
+            c = library.similar_candidates(a, "wafa", set(), k=1, floor=0.1)
+            if not c: print("  OFFLINE: no saved picture fits, drawn background used"); a.pop("img"); continue
+            library.restore(c[0][0], tmp); print("  OFFLINE reuse (Gemini down), check it:", os.path.basename(c[0][0]))
         Image.open(tmp).convert("RGB").save(f, quality=90); os.remove(tmp); print("  wafa bg", os.path.basename(f))
 
 def photo_bg(sc, t, p):

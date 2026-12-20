@@ -144,12 +144,18 @@ def main(epf, outf):
     speaks = [C.dur(f) for f in vfiles]
     durs = [x + GAP for x in speaks]; durs[0] += 0.4; durs[-1] += 1.0
     total = sum(durs); print(f"narration {total:.1f}s", flush=True)
-    first = os.path.join(wd, "i0.png")
+    first = os.path.join(wd, "i0.png"); used_off = set()
     for k, s in enumerate(ep["scenes"]):
         f = os.path.join(wd, f"i{k}.png")
         refs = [first] if k and os.path.exists(first) else []
         keep = " Match the art style, colour palette and silhouette look of the reference image exactly." if refs else ""
-        C.make_image(f"{s['img']}{keep} {STYLE} {GUARD}", f, refs, aspect="9:16")
+        try: C.make_image(f"{s['img']}{keep} {STYLE} {GUARD}", f, refs, aspect="9:16")
+        except SystemExit as e:  # user 2026-12-20: Gemini credit empty -> build from saved Seerat pictures
+            if os.path.exists(f) or not str(e).startswith("image failed"): raise
+            import library
+            c = library.similar_candidates(s, "seerat", used_off, k=1, floor=0.1)
+            if not c: raise SystemExit(f"{e} - Gemini is down and no saved Seerat picture fits scene {k}: set a reuse by hand")
+            library.restore(c[0][0], f); used_off.add(os.path.basename(c[0][0])); print("  OFFLINE reuse (Gemini down), check frame", k, os.path.basename(c[0][0]), flush=True)
     last = os.path.join(wd, f"i{len(ep['scenes']) - 1}.png")
     jobs = [(ep, k, kind, s, os.path.join(wd, f"i{k}.png") if kind == "scene" else last, durs[k], speaks[k], os.path.join(wd, f"p{k}.mp4"))
             for k, (kind, s) in enumerate(items)]

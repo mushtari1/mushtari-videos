@@ -41,3 +41,11 @@ saved one fits, and extras stop once the day's ElevenLabs budget is used.
 ## Music and characters
 - Music tracks (`auto/assets/music`) and character portraits (`auto/assets/chars`) are always reused.
   Reuse a character name from an earlier episode when it is the same kind of person.
+
+## When Gemini credit is empty (user 2026-12-20: "jo tasveerein hain unse banao")
+- Do not wait for a Gemini top-up. Build videos from the saved pictures.
+- cinema_engine, seerat_engine and wafa_engine do this by themselves. If a new picture fails, they take the closest saved picture from `auto/assets/img/` (word match) and log `OFFLINE reuse ... check this frame`.
+- Always look at those frames. If one does not fit the line, set `"reuse_img"` on that scene by hand (`python3 auto/library.py img <words>`) and render again.
+- Never guessed: scenes with characters or a shadow. The engine stops there, so pick a picture by eye or change the scene to a no-people shot.
+- Seerat uses Seerat pictures only. Islamic pictures (seerat/qasas/neki) never go to Wafa, Trader, viral or brand videos.
+- ElevenLabs fallback images (~612 credits each) are allowed only while the daily budget has room.

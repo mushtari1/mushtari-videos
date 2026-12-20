@@ -563,7 +563,14 @@ def main(epf, outf):
                 src = pick_similar(s["img"], library.similar_candidates(s, grp, used))
                 if src: log("  similar picture reused (checked by Gemini)", os.path.basename(src))
             if src: library.restore(src, out); fresh = False; used.add(os.path.basename(src)); log("  image reused", os.path.basename(src))
-        make_image(f"{s['img']}{keep} {ep.get('look', LOOK)} {GUARD_SHADOW if sh else GUARD}", out, r, check=True, shadow=sh)
+        try: make_image(f"{s['img']}{keep} {ep.get('look', LOOK)} {GUARD_SHADOW if sh else GUARD}", out, r, check=True, shadow=sh)
+        except SystemExit as e:  # user 2026-12-20 ("jo tasveerein hain unse banao"): Gemini credit empty -> build from saved pictures
+            if not fresh or not str(e).startswith("image failed"): raise
+            c = library.similar_candidates(s, grp, used, k=1, floor=0.1)
+            if not c: raise SystemExit(f"{e} - Gemini is down and no saved picture fits scene {k} (characters/shadow scenes are never "
+                                       f"guessed): pick one by eye with \"reuse_img\" (python3 auto/library.py img <words>)")
+            library.restore(c[0][0], out); fresh = False; used.add(os.path.basename(c[0][0]))
+            log("  OFFLINE reuse (Gemini down), check this frame:", k, os.path.basename(c[0][0]))
         if fresh: library.add_image(out, s["img"], grp, sh, s.get("chars"), f"{eid}/i{k}")
     outro_src = ep["outro"].get("img_from_scene", len(ep["scenes"]) - 1)
 
