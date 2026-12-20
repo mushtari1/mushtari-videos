@@ -1,0 +1,8 @@
+{
+ "note": "Family mini movies on Mushtari Cartoons (user 2026-12-20: 'family ke liye, baap ye karta hai, maa mehnat karti hai, maa baap ki izzat, bure kaam se bachna'; 1.5-2 min; 3D cartoon style like his reference reel; Laksh voice; our own nasheed background, never someone else's naat/voice). YouTube 214801 made_for_kids FALSE (general/family audience). Engine: auto/kahani_engine.py, scripts auto/family/<id>-<slug>.json, videos cartoons/family/.",
+ "episodes": [
+  {"id": "F001", "slug": "abbu-ki-chappal", "title": "Abbu Ki Purani Chappal", "status": "posted_partial", "file": "cartoons/family/F001-abbu-ki-chappal.mp4", "duration": 114.9,
+   "posted_date": "2026-12-20", "fb_post_id": "1544190658774018_122094713847599013", "ig_media_id": "18151338268581566", "ig_first_comment_id": "18190092421425238",
+   "pending": "YouTube 214801 upload and IG story were held for the user's OK"}
+ ]
+}
