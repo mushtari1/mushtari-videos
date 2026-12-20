@@ -209,10 +209,24 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-a-1970s-sedan-stopped-on-a-8119df.jpg": {
+  "chars": [],
+  "desc": "A 1970s sedan stopped on a dark mountain roadside at night, its spare tyre lying open on the asphalt, beams of police flashlights and red and blue light on the wet road, cinematic. No faces visible. No logos, no license plate text, no readable text anywhere.",
+  "from": "E001/i4",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-a-breathtaking-view-of-a-galaxy-b65e4f.jpg": {
   "chars": [],
   "desc": "A breathtaking view of a galaxy rising over a calm dark sea at night, millions of stars reflected in the water, a single lighthouse beam on the shore, hopeful and powerful mood, cinematic wide shot. No people. No logos, no readable text anywhere.",
   "from": "L007/i13",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-broken-section-of-a-prison-bac996.jpg": {
+  "chars": [],
+  "desc": "A broken section of a prison fence on a foggy mountain slope at dawn, footprints in the mud leading into dark forest, soldiers' flashlights glowing far behind in the fog, tense cinematic. No faces visible. No logos, no readable text anywhere.",
+  "from": "E001/i10",
   "group": "legends",
   "shadow": false
  },
@@ -269,6 +283,13 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-a-dark-empty-warehouse-at-night-f94713.jpg": {
+  "chars": [],
+  "desc": "A dark empty warehouse at night filled with tall stacks of plain paper money bundles wrapped in plastic, a single bare bulb hanging over an empty wooden chair in the middle, dust in the light beam, ominous cinematic mood. No people. No logos, no readable text anywhere.",
+  "from": "E001/i0",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-a-dark-stormy-city-financial-district-df3af0.jpg": {
   "chars": [],
   "desc": "A dark stormy city financial district at dusk, newspapers blowing across a wet empty street, red light from a distant screen reflecting in puddles, gloomy atmosphere. No people in the frame. No logos, no brand names, no text anywhere.",
@@ -287,6 +308,13 @@
   "chars": [],
   "desc": "A glowing night map of North America on an old wooden desk covered with hundreds of small golden pins and light points spreading across many cities, a pair of reading glasses and a fountain pen beside it, warm lamp light. No logos, no readable text or labels anywhere.",
   "from": "L004/i11",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-grand-empty-parliament-hall-with-e42432.jpg": {
+  "chars": [],
+  "desc": "A grand empty parliament hall with rows of dark wooden seats and green leather, one seat in the middle left empty with a single spotlight on it, dim dramatic light, cinematic. No people. No flags, no logos, no readable text anywhere.",
+  "from": "E001/i6",
   "group": "legends",
   "shadow": false
  },
@@ -322,6 +350,13 @@
   "chars": [],
   "desc": "A joyful Caribbean crowd in small cricket stands throwing caps in the air and waving plain colourful flags without symbols, confetti in the sunlight, celebration. No logos, no text anywhere.",
   "from": "L003/i7",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-lonely-fortified-building-on-top-848b6b.jpg": {
+  "chars": [],
+  "desc": "A lonely fortified building on top of a green mountain at night, fences and guard towers, the glittering lights of a big valley city far below, clouds drifting, cinematic wide shot. No people. No logos, no readable text anywhere.",
+  "from": "E001/i8",
   "group": "legends",
   "shadow": false
  },
@@ -419,12 +454,26 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-a-small-floodlit-football-pitch-on-ab45e3.jpg": {
+  "chars": [],
+  "desc": "A small floodlit football pitch on a hillside in a poor Latin American neighborhood at dusk, colorful brick houses stacked up the hill behind it, warm lights coming on, cinematic wide shot. No people. No logos, no readable text anywhere.",
+  "from": "E001/i5",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-a-small-local-cricket-ground-on-a1162b.jpg": {
   "chars": [
    "l003_boy"
   ],
   "desc": "A small local cricket ground on a sunny Sunday morning in Trinidad, the boy in oversized white clothes holding a proper bat for the first time, other small children practising in the background, a wooden pavilion. No logos, no text anywhere.",
   "from": "L003/i3",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-small-old-propeller-plane-on-45b78d.jpg": {
+  "chars": [],
+  "desc": "A small old propeller plane on a hidden dirt airstrip in a dark jungle at night, plain wooden crates stacked beside it, lanterns glowing, mist over the trees, tense cinematic mood. No people visible. No logos, no readable text anywhere.",
+  "from": "E001/i3",
   "group": "legends",
   "shadow": false
  },
@@ -547,6 +596,13 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-an-old-hillside-cemetery-at-night-b2816d.jpg": {
+  "chars": [],
+  "desc": "An old hillside cemetery at night under moonlight, plain blank stone headstones, one empty gap where a headstone was taken, a wheelbarrow left on the path, fog, cinematic. No people. No crosses with text, no logos, no readable text anywhere.",
+  "from": "E001/i2",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-an-old-university-lecture-hall-blackboar-8b6334.jpg": {
   "chars": [],
   "desc": "An old university lecture hall blackboard covered in chalk diagrams of curved space and black holes, warm afternoon light through tall windows, chalk dust floating in the air, cinematic. No people. No logos, no readable words anywhere.",
@@ -595,6 +651,20 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-green-misty-andes-hills-in-colombia-811651.jpg": {
+  "chars": [],
+  "desc": "Green misty Andes hills in Colombia in the early 1950s, a small simple farmhouse with a tin roof, a cow grazing, a winding dirt road, soft morning light, cinematic wide shot. No people. No logos, no readable text anywhere.",
+  "from": "E001/i1",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-hundreds-of-small-memorial-candles-burni-e29e68.jpg": {
+  "chars": [],
+  "desc": "Hundreds of small memorial candles burning on a dark wet city square at night, white flowers laid among them, soft smoke, somber cinematic mood. No people. No logos, no readable text anywhere.",
+  "from": "E001/i7",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-inside-a-cramped-garage-the-young-76f099.jpg": {
   "chars": [
    "l002_man"
@@ -608,6 +678,13 @@
   "chars": [],
   "desc": "Inside a spotless small 1950s fast kitchen, cooks in plain white uniforms and paper hats seen from behind working quickly at a long steel grill and counter, burgers and fries lined up neatly, bright clean light, energetic mood. No logos, no brand names, no readable text anywhere.",
   "from": "L006/i8",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-inside-a-strange-luxury-prison-compound-8513f4.jpg": {
+  "chars": [],
+  "desc": "Inside a strange luxury prison compound on a mountain: a small football pitch, a bubbling jacuzzi and a little waterfall beside plain concrete walls topped with barbed wire, evening light, ironic cinematic mood. No people. No logos, no readable text anywhere.",
+  "from": "E001/i9",
   "group": "legends",
   "shadow": false
  },
