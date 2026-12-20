@@ -1,0 +1,318 @@
+{
+ "id": "F002",
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "follow": "Family movies • follow karein",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "nasheed",
+ "music_volume": 0.32,
+ "sfx_volume": 0.35,
+ "ref": "Quran 31:14",
+ "title": [
+  "AMMI kab SOTI hain?",
+  "bachon ne ek din kaam kiya"
+ ],
+ "yt_title": "Ammi Kab Soti Hain? | Family Mini Movie | Maa Ki Mehnat | Mushtari Cartoons",
+ "audience": "family (general audience, not made for kids)",
+ "characters": {
+  "f_abbu": "a hardworking Pakistani father about 42 years old, short black hair with a little grey, a neat short black beard, tired kind eyes, a plain faded light-brown shalwar kameez, worn-out old leather sandals (an invented character, not resembling any real person)",
+  "f_ammi": "a loving Pakistani mother about 38 years old, a plain maroon dupatta covering her hair, a simple cream shalwar kameez, gentle face (an invented character, not resembling any real person)",
+  "f_hamza": "a Pakistani boy about 13 years old, short black hair, a white school shirt and dark-blue trousers, expressive face (an invented character, not resembling any real person)",
+  "f_sara": "his little sister about 7 years old, two short black braids, a pink frock (an invented character, not resembling any real person)",
+  "f_dost": "a mischievous Pakistani schoolboy about 13 years old, messy hair, school uniform with the shirt untucked, a cheeky grin (an invented character, not resembling any real person)"
+ },
+ "scenes": [
+  {
+   "text": "رات کے بارہ بجے Sara کی آنکھ کھلی۔ پورا گھر سو رہا تھا… بس kitchen کی بتی جل رہی تھی۔",
+   "roman": "Raat ke barah baje Sara ki aankh khuli. Poora ghar so raha tha… bas kitchen ki batti jal rahi thi.",
+   "hl": [
+    "barah baje",
+    "batti"
+   ],
+   "img": "A 7-year-old girl in a pink frock sitting up sleepily in bed in a dark modest Pakistani bedroom at midnight, the little girl's hair fully covered by a small pink dupatta, looking at a thin line of yellow light coming from the kitchen door",
+   "chars": [
+    "f_sara"
+   ],
+   "sfx": "clock ticking at night"
+  },
+  {
+   "text": "اس نے دیکھا: Ammi اکیلی کھڑی برتن دھو رہی تھیں۔",
+   "roman": "Us ne dekha: Ammi akeli khadi bartan dho rahi thin.",
+   "hl": [
+    "akeli",
+    "bartan"
+   ],
+   "img": "A tired mother washing a big pile of dishes alone at a small kitchen sink late at night, her hair fully covered by a maroon dupatta, a single yellow bulb, a clock on the wall showing midnight, seen from the doorway",
+   "chars": [
+    "f_ammi"
+   ],
+   "sfx": "water running, dishes clinking"
+  },
+  {
+   "text": "صبح فجر سے پہلے Sara پھر جاگی۔ Ammi پہلے سے اٹھی ہوئی تھیں، چائے اور پراٹھے بن رہے تھے۔",
+   "roman": "Subah Fajr se pehle Sara phir jaagi. Ammi pehle se uthi hui thin, chai aur parathe ban rahe the.",
+   "hl": [
+    "Fajr",
+    "parathe"
+   ],
+   "img": "Early dark morning before dawn, the mother making parathas on a griddle in a small Pakistani kitchen, steam from a tea pot, her hair fully covered by a maroon dupatta, the little girl rubbing her eyes in the doorway, the little girl's hair fully covered by a small pink dupatta",
+   "chars": [
+    "f_ammi",
+    "f_sara"
+   ],
+   "sfx": "sizzling paratha on a pan"
+  },
+  {
+   "text": "Sara نے سوچا: Ammi آخر سوتی کب ہیں؟",
+   "roman": "Sara ne socha: Ammi aakhir soti kab hain?",
+   "hl": [
+    "soti kab"
+   ],
+   "img": "Close-up of the little girl's thoughtful face, the little girl's hair fully covered by a small pink dupatta, a small question in her eyes, soft dawn light from a window",
+   "chars": [
+    "f_sara"
+   ]
+  },
+  {
+   "text": "Sara نے گنتی کی: Ammi سب سے پہلے اٹھتی ہیں، اور سب سے آخر میں سوتی ہیں۔ روز۔",
+   "roman": "Sara ne ginti ki: Ammi sab se pehle uthti hain, aur sab se aakhir mein soti hain. Roz.",
+   "hl": [
+    "sab se pehle",
+    "aakhir"
+   ],
+   "img": "The little girl counting on her small fingers while watching her mother sweeping the courtyard in early morning light, the girl's hair fully covered by a small pink dupatta, the mother's hair fully covered by a maroon dupatta",
+   "chars": [
+    "f_sara",
+    "f_ammi"
+   ]
+  },
+  {
+   "text": "ناشتے پر Hamza نے لاپروائی سے کہا: Ammi تو سارا دن گھر پر ہی ہوتی ہیں، ان کا کام ہی کیا ہے!",
+   "roman": "Naashte par Hamza ne laparwaahi se kaha: Ammi to saara din ghar par hi hoti hain, un ka kaam hi kya hai!",
+   "hl": [
+    "laparwaahi",
+    "kaam hi kya"
+   ],
+   "img": "Breakfast at a simple floor mat in a Pakistani home, the 13-year-old boy in school uniform talking carelessly with his mouth full, the mother serving tea and quietly listening, her hair fully covered by a maroon dupatta, the little girl looking at her brother IMPORTANT: the little girl wears a small pink dupatta wrapped over her head that fully covers all her hair, no braids or hair visible.",
+   "chars": [
+    "f_hamza",
+    "f_ammi",
+    "f_sara"
+   ]
+  },
+  {
+   "text": "Ammi کچھ نہیں بولیں۔ بس ہلکا سا مسکرا دیں۔",
+   "roman": "Ammi kuch nahi bolin. Bas halka sa muskura din.",
+   "hl": [
+    "muskura"
+   ],
+   "img": "The mother with a small quiet smile pouring tea, her hair fully covered by a maroon dupatta, her eyes a little tired, soft morning light",
+   "chars": [
+    "f_ammi"
+   ]
+  },
+  {
+   "text": "رات کو Sara نے بھائی سے کہا: کل Ammi کی چھٹی! سارا کام ہم دونوں کریں گے۔",
+   "roman": "Raat ko Sara ne bhai se kaha: kal Ammi ki chhutti! Saara kaam hum dono karenge.",
+   "hl": [
+    "chhutti",
+    "hum dono"
+   ],
+   "img": "The little girl whispering a plan to her older brother on the bed at night, the little girl's hair fully covered by a small pink dupatta, the boy shrugging confidently as if it is easy, a small lamp",
+   "chars": [
+    "f_sara",
+    "f_hamza"
+   ]
+  },
+  {
+   "text": "Hamza ہنسا: اس میں کیا مشکل ہے؟",
+   "roman": "Hamza hansa: is mein kya mushkil hai?",
+   "hl": [
+    "kya mushkil"
+   ],
+   "img": "The 13-year-old boy laughing confidently with his hands behind his head, lying on a bed, cheeky look",
+   "chars": [
+    "f_hamza"
+   ]
+  },
+  {
+   "text": "اگلی صبح دونوں نے Ammi سے کہا: آج آپ آرام کریں۔",
+   "roman": "Agli subah dono ne Ammi se kaha: aaj aap aaraam karein.",
+   "hl": [
+    "aaraam"
+   ],
+   "img": "The boy and the little girl gently pushing their surprised smiling mother to sit on a sofa in the morning, her hair fully covered by a maroon dupatta, the little girl's hair fully covered by a small pink dupatta, a cushion behind her",
+   "chars": [
+    "f_hamza",
+    "f_sara",
+    "f_ammi"
+   ]
+  },
+  {
+   "text": "پہلا پراٹھا جل گیا۔ پورا kitchen دھوئیں سے بھر گیا!",
+   "roman": "Pehla paratha jal gaya. Poora kitchen dhuein se bhar gaya!",
+   "hl": [
+    "jal gaya",
+    "dhuein"
+   ],
+   "img": "Funny scene: the boy coughing in a small kitchen full of grey smoke, holding a burnt black paratha with tongs, the little girl waving a towel at the smoke, the little girl's hair fully covered by a small pink dupatta",
+   "chars": [
+    "f_hamza",
+    "f_sara"
+   ],
+   "sfx": "pan sizzling, coughing"
+  },
+  {
+   "text": "کپڑے دھوئے تو صابن کی جھاگ ہر طرف!",
+   "roman": "Kapde dhoye to sabun ki jhaag har taraf!",
+   "hl": [
+    "jhaag"
+   ],
+   "img": "Funny scene: soap foam overflowing from a bucket all over a small bathroom floor, the boy slipping and the little girl laughing covered in bubbles, the little girl's hair fully covered by a small pink dupatta",
+   "chars": [
+    "f_hamza",
+    "f_sara"
+   ],
+   "sfx": "splashing water, bubbles"
+  },
+  {
+   "text": "جھاڑو لگائی تو ساری دھول واپس انہی پر۔",
+   "roman": "Jhaadu lagaayi to saari dhool wapas unhi par.",
+   "hl": [
+    "dhool"
+   ],
+   "img": "The little girl sweeping a courtyard with a long broom, a cloud of dust blowing back into her face, the little girl's hair fully covered by a small pink dupatta, the boy sneezing",
+   "chars": [
+    "f_sara",
+    "f_hamza"
+   ]
+  },
+  {
+   "text": "دوپہر کو Abbu کے لیے دال بنائی، مگر نمک اتنا کہ Abbu کا منہ بن گیا!",
+   "roman": "Dopahar ko Abbu ke liye daal banaayi, magar namak itna ke Abbu ka munh ban gaya!",
+   "hl": [
+    "daal",
+    "namak"
+   ],
+   "img": "The father at lunch tasting daal and making a funny salty face, trying to be polite, the boy and the girl watching him nervously IMPORTANT: the little girl wears a small pink dupatta wrapped over her head that fully covers all her hair, no braids or hair visible.",
+   "chars": [
+    "f_abbu",
+    "f_hamza",
+    "f_sara"
+   ]
+  },
+  {
+   "text": "شام تک دونوں تھک کر چور ہو گئے۔",
+   "roman": "Shaam tak dono thak kar choor ho gaye.",
+   "hl": [
+    "choor"
+   ],
+   "img": "The boy and the little girl lying exhausted on the floor of a living room in the evening, a broom and a bucket beside them, the little girl's hair fully covered by a small pink dupatta, orange evening light",
+   "chars": [
+    "f_hamza",
+    "f_sara"
+   ]
+  },
+  {
+   "text": "Sara رو پڑی: Ammi، یہ تو بہت مشکل ہے! آپ روز یہ سب کیسے کرتی ہیں؟",
+   "roman": "Sara ro padi: Ammi, ye to bohat mushkil hai! Aap roz ye sab kaise karti hain?",
+   "hl": [
+    "bohat mushkil",
+    "roz"
+   ],
+   "img": "The little girl crying and hugging her mother on the sofa, the little girl's hair fully covered by a small pink dupatta, the mother stroking her head, her hair fully covered by a maroon dupatta",
+   "chars": [
+    "f_sara",
+    "f_ammi"
+   ]
+  },
+  {
+   "text": "Ammi نے کہا: جب تم لوگوں کو خوش دیکھتی ہوں، تو ساری تھکن بھول جاتی ہوں۔",
+   "roman": "Ammi ne kaha: jab tum logon ko khush dekhti hoon, to saari thakan bhool jaati hoon.",
+   "hl": [
+    "khush",
+    "thakan"
+   ],
+   "img": "Close-up of the loving mother smiling with teary eyes, her hair fully covered by a maroon dupatta, warm lamp light",
+   "chars": [
+    "f_ammi"
+   ]
+  },
+  {
+   "text": "Hamza کا سر جھک گیا: Ammi، میں نے کہا تھا آپ کا کام ہی کیا ہے… مجھے معاف کر دیں۔",
+   "roman": "Hamza ka sar jhuk gaya: Ammi, main ne kaha tha aap ka kaam hi kya hai… mujhe maaf kar dein.",
+   "hl": [
+    "maaf"
+   ],
+   "img": "The 13-year-old boy standing ashamed with his head bowed in front of his mother, the mother reaching out her arms, her hair fully covered by a maroon dupatta",
+   "chars": [
+    "f_hamza",
+    "f_ammi"
+   ]
+  },
+  {
+   "text": "Ammi نے دونوں کو گلے لگا لیا۔ اور اس رات برتن بچوں نے دھوئے، اور Ammi کو جلدی سلا دیا۔",
+   "roman": "Ammi ne dono ko gale laga liya. Aur us raat bartan bachon ne dhoye, aur Ammi ko jaldi sula diya.",
+   "hl": [
+    "gale",
+    "jaldi sula"
+   ],
+   "img": "Night: the boy washing dishes and the little girl drying them with a towel in the small kitchen, the little girl's hair fully covered by a small pink dupatta, through the door the mother resting peacefully in bed with a blanket, her hair fully covered by a maroon dupatta",
+   "chars": [
+    "f_hamza",
+    "f_sara",
+    "f_ammi"
+   ],
+   "sfx": "dishes clinking softly"
+  },
+  {
+   "text": "Abbu نے دیکھا تو آنکھیں بھر آئیں: آج ہمارے بچے سچ میں بڑے ہو گئے۔",
+   "roman": "Abbu ne dekha to aankhein bhar aayin: aaj hamare bache sach mein bade ho gaye.",
+   "hl": [
+    "bade ho gaye"
+   ],
+   "img": "The father standing in the kitchen doorway at night with tears of pride in his eyes, watching his two children washing dishes",
+   "chars": [
+    "f_abbu",
+    "f_hamza",
+    "f_sara"
+   ]
+  },
+  {
+   "text": "اس دن کے بعد گھر کا کام سب مل کر کرتے ہیں: کوئی برتن، کوئی جھاڑو، کوئی چائے۔ اور Ammi اب وقت پر سوتی ہیں۔",
+   "roman": "Us din ke baad ghar ka kaam sab mil kar karte hain: koi bartan, koi jhaadu, koi chai. Aur Ammi ab waqt par soti hain.",
+   "hl": [
+    "mil kar",
+    "waqt par"
+   ],
+   "img": "A happy Pakistani family working together in a bright morning home: the father fixing a shelf, the boy sweeping, the little girl carrying a tea tray carefully, her hair fully covered by a small pink dupatta, the mother smiling and folding clothes, her hair fully covered by a maroon dupatta",
+   "chars": [
+    "f_abbu",
+    "f_hamza",
+    "f_sara",
+    "f_ammi"
+   ]
+  },
+  {
+   "text": "Quran میں اللہ فرماتا ہے: ماں نے کمزوری پر کمزوری اٹھا کر اسے پیٹ میں رکھا… میرا شکر ادا کرو، اور اپنے ماں باپ کا بھی۔",
+   "roman": "Quran mein Allah farmata hai: maa ne kamzori par kamzori utha kar use pet mein rakha… mera shukr ada karo, aur apne maa baap ka bhi.",
+   "hl": [
+    "kamzori",
+    "shukr"
+   ],
+   "img": "A peaceful family scene in the evening on a simple rooftop, the father and the mother sitting together, her hair fully covered by a maroon dupatta, the boy and the little girl serving them tea, the little girl's hair fully covered by a small pink dupatta, soft golden light, calm and grateful mood",
+   "chars": [
+    "f_abbu",
+    "f_ammi",
+    "f_hamza",
+    "f_sara"
+   ]
+  }
+ ],
+ "outro": {
+  "text": "آج اپنی Ammi کا ایک کام آپ کر دیں۔ ایسی اور family movies کے لیے Mushtari Cartoons کو follow کریں۔",
+  "roman": "Aaj apni Ammi ka ek kaam aap kar dein. Aisi aur family movies ke liye Mushtari Cartoons ko follow karein."
+ },
+ "max_len": 118,
+ "min_len": 90
+}

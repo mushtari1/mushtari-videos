@@ -11,7 +11,8 @@ One family mini movie a day, about 7 PM PKT, on all three Mushtari Cartoons acco
   - Staying away from bad deeds and bad company.
   - Honesty.
 - Never copy another channel's story, design, naat or voice.
-- Length 90–120 s (the user wants 1.5–2 min), about 18–22 scenes.
+- Length 90–120 s (the user wants 1.5–2 min), about 20–23 scenes. Put `"max_len": 118, "min_len": 90` in the script, or the engine squeezes the voice to 87.5 s.
+- Brand on the end card is Latin ("Mushtari Cartoons"): the engine now draws it in Poppins (F001's end card showed boxes).
 - Style: 3D cartoon stills in `auto/kahani_engine.py`, the same as F001.
   - Copy the format of `auto/family/F001-abbu-ki-chappal.json`.
   - brand "Mushtari Cartoons", handle "@mushtaricartoon", follow "Family movies • follow karein".

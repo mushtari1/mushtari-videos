@@ -137,7 +137,12 @@ def render_scene(job):
         for i in range(n):
             t = i / FPS; img = bg.copy(); lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); dd = ImageDraw.Draw(lay)
             a = min(1, t / .6)
-            C.ctext(lay, 760, ep.get("brand", "مشتری نیکی"), C.F(110), fill=C.GOLD)
+            br = ep.get("brand", "مشتری نیکی")
+            if br.isascii():  # Latin brand name: the Urdu font has no Latin letters (F001 showed boxes)
+                fb = P(96)
+                while dd.textlength(br, font=fb) > W - 120 and fb.size > 50: fb = P(fb.size - 6)
+                dd.text(((W - dd.textlength(br, font=fb)) / 2, 830), br, font=fb, fill=C.GOLD)
+            else: C.ctext(lay, 760, br, C.F(110), fill=C.GOLD)
             f = P(44); hd = ep.get("handle", "@mushtarieneki"); dd.text(((W - dd.textlength(hd, font=f)) / 2, 1000), hd, font=f, fill=WHITE)
             f2 = P(38); tx = ep.get("follow", "Aise aur sabaq ke liye follow karein")
             dd.text(((W - dd.textlength(tx, font=f2)) / 2, 1080), tx, font=f2, fill=(230, 230, 235))
@@ -182,7 +187,7 @@ def main(epf, outf):
     items = [("scene", s) for s in ep["scenes"]] + [("outro", ep["outro"])]
     vname = ep.get("voice", "amjid")
     for k, (_, s) in enumerate(items): C.voice(C.spoken(s), os.path.join(wd, f"v{k}.mp3"), vname, speed=1.05, stability=0.45, style=0.4)
-    vfiles = C.fit_voices([os.path.join(wd, f"v{k}.mp3") for k in range(len(items))], 87.5, GAP, extra=0.8)
+    vfiles = C.fit_voices([os.path.join(wd, f"v{k}.mp3") for k in range(len(items))], ep.get("max_len", 87.5), GAP, extra=0.8)  # family movies: "max_len": 118
     speaks = [C.dur(f) for f in vfiles]
     durs = [x + GAP for x in speaks]; durs[-1] += 0.8
     total = sum(durs); print(f"narration {total:.1f}s", flush=True)
@@ -238,7 +243,8 @@ def main(epf, outf):
                     "-c:v", "libx264", "-preset", "slow", "-crf", "23", "-maxrate", "6M", "-bufsize", "12M", "-c:a", "copy", "-shortest",
                     "-movflags", "+faststart", outf], check=True)
     L = C.dur(outf)
-    print(f"OK {outf} {L:.1f}s  {'LENGTH OK' if 70 <= L <= 88 else 'LENGTH OUTSIDE 70-88 s: add/trim a line'}")
+    lo, hi = ep.get("min_len", 70), ep.get("max_len", 87.5) + 0.5
+    print(f"OK {outf} {L:.1f}s  {'LENGTH OK' if lo <= L <= hi else f'LENGTH OUTSIDE {lo}-{hi:.0f} s: add/trim a line'}")
     if C.CREDITS_LOG: print("ElevenLabs calls:", ", ".join(f"{p}:{s}" + (f"({c})" if c else "") for p, s, c in C.CREDITS_LOG))
 
 if __name__ == "__main__":

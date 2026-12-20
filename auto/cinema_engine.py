@@ -156,6 +156,8 @@ def gemini_image(prompt, out, refs=(), size="2K", aspect="9:16"):
     return False
 
 def xi_image(prompt, out, refs=(), aspect="9:16"):
+    if not library.can_spend(library.EST["/v1/flows/image"]):  # Gemini down -> ElevenLabs image costs ~612 credits each
+        log(f"  xi image skipped: daily ElevenLabs budget ({library.spent_today()} of {library.DAILY_BUDGET} spent)"); return False
     """Fallback: ElevenLabs image (costs credits)."""
     imgs = [{"type": "inline_base64", "content_base64": base64.b64encode(open(r, "rb").read()).decode(), "mime_type": "image/png"} for r in refs]
     body = {"model_id": "gemini-3.1-flash-image", "prompt": prompt, "aspect_ratio": aspect, "resolution": "2K"}
@@ -189,7 +191,9 @@ def image_ok(path, shadow=False):
             "generationConfig": {"responseMimeType": "application/json"}}
     gk = os.environ.get("GEMINI_API_KEY")
     s, b, _ = http("POST", f"{GEM}/gemini-3.5-flash:generateContent", body, {"x-goog-api-key": gk} if gk else None)
-    if s != 200: return True  # checker unavailable: do not block the render
+    if s != 200:  # checker unavailable: do not block a normal render, but never pass an unchecked shadow (prophet) picture
+        if shadow: raise SystemExit(f"shadow picture could not be face-checked (Gemini {s}): {path} - render again when Gemini works")
+        return True
     try:
         j = json.loads(json.loads(b)["candidates"][0]["content"]["parts"][0]["text"])
         return bool(j.get("upright", True)) and bool(j.get("single", True)) and (not shadow or bool(j.get("faceless", False)))

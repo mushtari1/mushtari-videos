@@ -20,7 +20,14 @@
    "slug": "ammi-ki-neend",
    "title": "Ammi Kab Soti Hain?",
    "idea": "Ammi raat ko sab se baad mein soti, subah sab se pehle uthti; Sara ek din Ammi ka kaam kar ke dekhti hai",
-   "status": "todo"
+   "status": "rendered",
+   "file": "cartoons/family/F002-ammi-ki-neend.mp4",
+   "script": "auto/family/F002-ammi-ki-neend.json",
+   "duration": 113.6,
+   "story_image": "cartoons/family/F002-story.jpg",
+   "ref": "Quran 31:14",
+   "yt_title": "Ammi Kab Soti Hain? | Family Mini Movie #shorts",
+   "note": "rendered 2026-12-20 by the 4:09 PM render task; ~3,300 ElevenLabs credits because Gemini prepaid credit ran out mid-render (402) and 4 pictures fell back to ElevenLabs images. Two frames redone (Sara's dupatta)."
   },
   {
    "id": "F003",
