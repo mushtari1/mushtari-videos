@@ -1,0 +1,65 @@
+{
+ "id": "amanat-sample",
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "music_volume": 0.25,
+ "sfx_volume": 0.35,
+ "length": [
+  14,
+  26
+ ],
+ "series": "امانت",
+ "title": "25 لاکھ کا امتحان",
+ "subtitle": "",
+ "part": "Sample",
+ "subs": true,
+ "engine": "cinema_engine",
+ "note": "User's request 2026-12-21: a 20-30 s sample of the original film 'Amanat' with his own photo as the lead (his own likeness only). Not for posting.",
+ "look": "Photorealistic cinematic film still, vertical 9:16, Karachi at night in the rain, wet streets reflecting warm street lamps and neon, moody teal and amber tones, shallow depth of field, shot on a cinema camera. One single full-frame upright image, never a collage, no borders.",
+ "characters": {
+  "afroz": "file:assets/chars/afroz-black-jacket.png"
+ },
+ "scenes": [
+  {
+   "text": "کراچی کی ایک بارش والی رات… اور ایک بیگ، جس میں پچیس لاکھ روپے تھے۔",
+   "roman": "Karachi ki ek baarish wali raat… aur ek bag, jis mein pachees lakh rupay thay.",
+   "hl": [
+    "pachees lakh"
+   ],
+   "img": "An empty roadside spot in Karachi at night under one street lamp. No people.",
+   "reuse_img": "viral-an-empty-roadside-spot-in-karachi-01225b.jpg",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "heavy rain on a street, distant thunder"
+  },
+  {
+   "text": "Afroz Merchant کی گاڑی خراب ہوئی، تو انہوں نے رکشہ لے لیا۔ ساتھ میں وہی بیگ تھا۔",
+   "roman": "Afroz Merchant ki gaari kharab hui, to unhon ne rickshaw le liya. Saath mein wohi bag tha.",
+   "hl": [
+    "rickshaw"
+   ],
+   "say": "Afroz Merchant کی گاڑی خراب ہوئی، تو انہوں نے rickshaw لے لیا۔ ساتھ میں وہی bag تھا۔",
+   "img": "Medium shot of the man from the reference photo (exactly the same face, beard, swept-back black hair and black aviator sunglasses) wearing a plain black zip bomber jacket with silver zips and black trousers, sitting on the back seat of a Pakistani auto-rickshaw at night in heavy rain, a black leather bag on the seat beside him, rain streaks and blurred warm street lights and neon behind, serious thoughtful face looking out. Plain clothes with no logos, no brand names, no text anywhere.",
+   "chars": [
+    "afroz"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "auto rickshaw engine idling in rain"
+  }
+ ],
+ "outro": {
+  "text": "گھر پہنچ کر یاد آیا… بیگ تو رکشے میں ہی رہ گیا! آگے کیا ہوا؟ پوری فلم جلد۔",
+  "roman": "Ghar pahunch kar yaad aaya… bag to rickshaw mein hi reh gaya! Aage kya hua? Poori film jald.",
+  "hl": [
+   "reh gaya"
+  ],
+  "big1": "امانت",
+  "big2": "افروز مرچنٹ",
+  "line": "پوری فلم جلد",
+  "img_from_scene": 1,
+  "say": "گھر پہنچ کر یاد آیا… bag تو rickshaw میں ہی رہ گیا! آگے کیا ہوا؟ پوری film جلد۔"
+ }
+}
