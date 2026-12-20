@@ -45,8 +45,8 @@
   "calls": {
    "/v1/flows/video": 8484,
    "/v1/sound-generation": 1153,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 1064
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 1330
   },
-  "spent": 10701
+  "spent": 10967
  }
 }

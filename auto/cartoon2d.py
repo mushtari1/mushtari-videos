@@ -17,11 +17,14 @@ SKIN, SKIN_D = "#f3c9a1", "#e2ad84"
 def e(x): return f"{x:.1f}"
 
 # ---------------------------------------------------------------- characters
-def arm(px, py, ang, length, width, sleeve, hand_r):
-    """Arm hanging from shoulder (px,py); ang in degrees, 0 = straight down, + = towards screen-right."""
+def arm(px, py, ang, length, width, sleeve, hand_r, finger=False):
+    """Arm hanging from shoulder (px,py); ang in degrees, 0 = straight down, + = towards screen-right.
+    finger=True adds an index finger pointing along the arm (kalma / shahada gesture, C007)."""
+    f = (f'<rect x="{e(-hand_r*0.28)}" y="{e(length+hand_r*0.9)}" width="{e(hand_r*0.56)}" height="{e(hand_r*1.5)}" rx="{e(hand_r*0.28)}" fill="{SKIN}" stroke="{OUT}" stroke-width="5"/>'
+         if finger else "")
     return (f'<g transform="translate({e(px)},{e(py)}) rotate({e(-ang)})">'
             f'<rect x="{e(-width/2)}" y="0" width="{e(width)}" height="{e(length)}" rx="{e(width/2)}" fill="{sleeve}" stroke="{OUT}" stroke-width="5"/>'
-            f'<circle cx="0" cy="{e(length+hand_r*0.55)}" r="{e(hand_r)}" fill="{SKIN}" stroke="{OUT}" stroke-width="5"/></g>')
+            + f + f'<circle cx="0" cy="{e(length+hand_r*0.55)}" r="{e(hand_r)}" fill="{SKIN}" stroke="{OUT}" stroke-width="5"/></g>')
 
 def arm2(px, py, a1, a2, l1, l2, width, sleeve, hand_r):
     """Bent arm: upper arm angle a1, forearm absolute angle a2 (degrees, 0 = down, + = towards screen-right)."""
@@ -69,7 +72,7 @@ def ali(x, y, st):
             g += (f'<g transform="translate({sx*32},{hip}) rotate({e(a)})"><rect x="-26" y="0" width="52" height="185" rx="22" fill="{shalwar}" stroke="{OUT}" stroke-width="5"/>'
                   f'<ellipse cx="8" cy="188" rx="36" ry="17" fill="#5b3a29" stroke="{OUT}" stroke-width="4"/></g>')
     top = hip - 260
-    g += arm(-88, top + 18, ra, 175, 46, kurta, 25) if "eat" not in st else ""
+    g += arm(-88, top + 18, ra, 175, 46, kurta, 25, st.get("finger", False)) if "eat" not in st else ""
     g += arm(88, top + 18, la, 175, 46, kurta, 25)
     g += (f'<path d="M-92,{top+10} Q0,{top-14} 92,{top+10} L108,{hip+40} Q0,{hip+60} -108,{hip+40} Z" fill="{kurta}" stroke="{OUT}" stroke-width="5"/>'
           f'<path d="M0,{top} L0,{top+90}" stroke="#7fb3dc" stroke-width="5"/><circle cx="0" cy="{top+30}" r="5" fill="#fff"/><circle cx="0" cy="{top+60}" r="5" fill="#fff"/>')
@@ -539,6 +542,32 @@ def build(ep_path, out):
             for n, c in enumerate(L.get("cards", [])):
                 p = pop(starts[k] + L["d"] * c[0], tt)
                 if p: over += card(560 + n * 0, p, c[1], None, c[2] if len(c) > 2 else None)
+        elif act == "kalma":  # C007: Ali stands and raises his RIGHT index finger; kalma board (Latin letters), line hl highlighted
+            ax, ay = 300, 1640
+            up = min(1, lt / 0.6)
+            A.update(sit=0, finger=True, ra=-30 - 135 * up + 8 * math.sin(lt * 4), la=10 + 10 * math.sin(lt * 3), look=0.5,
+                     bob=-8 * abs(math.sin(lt * 3)))
+            if L.get("who") == "ali": A["mouth"] = amp
+            else: D["mouth"] = amp; D["la"] = 20 + 14 * math.sin(lt * 3)
+            cam = (1.0 + 0.05 * min(1, lt / max(1, L["d"])), 540, 1200)
+            if L.get("ref"):
+                over += '<rect x="290" y="236" width="500" height="58" rx="29" fill="#2a9d4b" stroke="#2b1d14" stroke-width="5"/>' + text(540, 278, L["ref"], 36, "#ffffff", 800, sw=0)
+            p = pop(starts[k] + 0.05, tt)
+            if p:
+                hl = L.get("hl", 0)
+                over += (f'<g transform="translate(540,480) scale({e(p)})"><rect x="-480" y="-160" width="960" height="320" rx="44" fill="#1f7a3e" stroke="#2b1d14" stroke-width="9"/>'
+                         f'<rect x="-456" y="-136" width="912" height="272" rx="32" fill="none" stroke="#ffd23f" stroke-width="5" stroke-dasharray="18 10"/>')
+                for n, (ln, y) in enumerate((("LA ILAHA ILLALLAH", -30), ("MUHAMMADUR RASOOLULLAH", 82))):
+                    on = hl == n + 1; sc = 1 + (0.06 * math.sin(tt * 6) if on else 0)
+                    bar = f'<rect x="-440" y="-62" width="880" height="84" rx="42" fill="#ffd23f" opacity="{e(0.28 + 0.12 * math.sin(tt * 6))}"/>' if on else ""
+                    over += (f'<g transform="translate(0,{y}) scale({e(sc)})">' + bar + text(0, 0, ln, 64 if n == 0 else 52, "#ffffff" if on or not hl else "#8fc9a2", 800, sw=0) + "</g>")
+                over += "</g>"
+                for j in range(8):
+                    a = j * 0.785 + tt * 1.6; r = 520 + 18 * math.sin(tt * 5 + j)
+                    over += f'<text x="{e(540+r*math.cos(a))}" y="{e(480+r*0.36*math.sin(a))}" font-size="50" text-anchor="middle" fill="#ffd23f" font-family="DejaVu Sans" opacity="{e(0.5+0.5*abs(math.sin(tt*3+j)))}">✦</text>'
+            for n, c in enumerate(L.get("cards", [])):
+                p = pop(starts[k] + L["d"] * c[0], tt)
+                if p: over += card(760 + n * 190, p, c[1], None, c[2] if len(c) > 2 else None)
         elif act == "dada_cards":
             D["mouth"] = amp; D["la"] = 20 + 14 * math.sin(lt * 3); A["look"] = 0.9; A["bob"] = 6 * abs(math.sin(lt * 2.5))
             cam = (1.0 + 0.04 * min(1, lt / max(1, L["d"])), 540, 1400)
@@ -575,7 +604,7 @@ def build(ep_path, out):
         if L.get("act") == "wave_bye": pops.append(starts[i] + L["d"] * 0.45)
         if L.get("act") == "salaam":
             pops += [starts[i] + 0.05] + [starts[i] + L["d"] * f for f in (L.get("turns", (0.3, 0.5, 0.62, 0.82))[0], L.get("turns", (0.3, 0.5, 0.62, 0.82))[2])]
-        if L.get("act") in ("namaz", "dada_cards", "waqt"):
+        if L.get("act") in ("namaz", "dada_cards", "waqt", "kalma"):
             if L.get("label"): pops.append(starts[i] + 0.05)
             pops += [starts[i] + L["d"] * c[0] for c in L.get("cards", [])]
     for j, s in enumerate(pops):
