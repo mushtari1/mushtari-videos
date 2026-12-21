@@ -1,0 +1,142 @@
+{
+ "id": "V007",
+ "slug": "pakistan-ke-3-record",
+ "format": "pakistan",
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.08,
+ "music": "epic",
+ "music_volume": 0.16,
+ "sfx_volume": 0.3,
+ "length": [
+  35,
+  52
+ ],
+ "series": "کیا آپ جانتے ہیں؟",
+ "title": "پاکستان کے تین ریکارڈ",
+ "subtitle": "",
+ "part": "آخر تک دیکھیں",
+ "subs": true,
+ "engine": "cinema_engine",
+ "fiction": false,
+ "yt_title": "Pakistan Ke 3 World Record: K2, Karakoram Highway, Tarbela Dam | Kya Aap Jante Hain? #shorts",
+ "sources": [
+  "Guinness World Records, 'First winter ascent of K2' (K2 8,611 m, 16 Jan 2021) https://www.guinnessworldrecords.com/world-records/665319-first-winter-ascent-of-k2",
+  "Dawn, 'Nepalese team makes history, scales K2 in winter' https://www.dawn.com/news/1601953",
+  "Wikipedia, Khunjerab Pass (4,693 m, highest paved international border crossing) https://en.wikipedia.org/wiki/Khunjerab_Pass",
+  "Wikipedia, Karakoram Highway (about 1,300 km, Pakistan to China) https://en.wikipedia.org/wiki/Karakoram_Highway",
+  "World Bank factsheet 2020, Tarbela: largest earth-filled dam in the world https://www.worldbank.org/en/news/factsheet/2020/02/25/tarbela-fourth-hydropower-extension-project-t4hp",
+  "WAPDA, Tarbela Dam (construction 1968-1976) https://wapda.gov.pk/?p=2455",
+  "Wikipedia, List of largest dams (Tarbela rank 1 by structural volume, 1976) https://en.wikipedia.org/wiki/List_of_largest_dams"
+ ],
+ "characters": {},
+ "scenes": [
+  {
+   "text": "تین ایسے ریکارڈ جو دنیا میں پاکستان کے نام ہیں… اور بہت سے پاکستانی بھی نہیں جانتے۔",
+   "roman": "Teen aise record jo duniya mein Pakistan ke naam hain… aur bohat se Pakistani bhi nahi jaante.",
+   "hl": [
+    "teen record",
+    "Pakistan"
+   ],
+   "img": "The giant snow-covered pyramid-shaped peak of K2 in the Karakoram range of Pakistan towering above a vast glacier at sunrise, wisps of cloud blowing off the summit, golden light on the snow, epic wide shot. No logos, no brand names, no readable text anywhere, no people close up.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "cinematic whoosh"
+  },
+  {
+   "text": "نمبر ایک: K2۔ آٹھ ہزار چھ سو گیارہ میٹر اونچا، دنیا کا دوسرا سب سے اونچا پہاڑ۔",
+   "say": "نمبر ایک: کے ٹو۔ آٹھ ہزار چھ سو گیارہ میٹر اونچا، دنیا کا دوسرا سب سے اونچا پہاڑ۔",
+   "roman": "Number ek: K2. 8,611 meter ooncha, duniya ka doosra sab se ooncha pahar.",
+   "hl": [
+    "number ek",
+    "8,611"
+   ],
+   "img": "The giant snow-covered pyramid-shaped peak of K2 in the Karakoram range of Pakistan towering above a vast glacier at sunrise, wisps of cloud blowing off the summit, golden light on the snow, epic wide shot. No logos, no brand names, no readable text anywhere, no people close up.",
+   "move": "out",
+   "sfx": "strong mountain wind"
+  },
+  {
+   "text": "کوہ پیما اسے Savage Mountain کہتے ہیں۔ سردیوں میں اس کی چوٹی تک انسان پہلی بار دو ہزار اکیس میں پہنچے۔",
+   "roman": "Koh-paima ise Savage Mountain kehte hain. Sardiyon mein is ki choti tak insaan pehli baar 2021 mein pohanche.",
+   "hl": [
+    "Savage Mountain",
+    "2021"
+   ],
+   "img": "Majestic snow-capped Karakoram mountain peaks above a green terraced valley in autumn",
+   "reuse_img": "gems-majestic-snow-capped-karakoram-mountain--c0af72.jpg",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "howling snowstorm wind"
+  },
+  {
+   "text": "نمبر دو: Karakoram Highway۔ پاکستان کو چین سے ملانے والی یہ سڑک تقریباً تیرہ سو کلومیٹر لمبی ہے۔",
+   "roman": "Number do: Karakoram Highway. Pakistan ko China se milane wali ye sarak taqreeban 1,300 kilometer lambi hai.",
+   "hl": [
+    "number do",
+    "1,300 km"
+   ],
+   "img": "A long paved mountain highway winding through a deep rocky gorge of the Karakoram in northern Pakistan, a wild river below, huge brown and snow-capped mountains on both sides, one small colourful truck far away on the road, golden afternoon light, epic aerial view. No logos, no brand names, no readable text anywhere, no people close up.",
+   "move": "in",
+   "sfx": "distant truck engine echoing in a valley"
+  },
+  {
+   "text": "اس کا سب سے اونچا مقام خنجراب پاس: چار ہزار چھ سو ترانوے میٹر۔ دنیا کی سب سے اونچی پکی سرحدی گزرگاہ۔",
+   "roman": "Is ka sab se ooncha maqaam Khunjerab Pass: 4,693 meter. Duniya ki sab se oonchi pakki sarhadi guzargah.",
+   "hl": [
+    "Khunjerab",
+    "4,693"
+   ],
+   "img": "A smooth paved road climbing over a very high snowy mountain pass in the Karakoram at about 4700 metres, snow banks on both sides, a few yaks grazing near the road, thin clouds, bright blue sky, cold crisp air. No gate, no signs. No logos, no brand names, no readable text anywhere, no people close up.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "cold high mountain wind"
+  },
+  {
+   "text": "نمبر تین: تربیلا ڈیم۔ دریائے سندھ پر بنا یہ ڈیم، دنیا کا سب سے بڑا مٹی سے بھرا ڈیم ہے۔",
+   "roman": "Number teen: Tarbela Dam. Darya-e-Sindh par bana ye dam, duniya ka sab se bara mitti se bhara dam hai.",
+   "hl": [
+    "number teen",
+    "Tarbela"
+   ],
+   "img": "A huge earth-filled dam holding back a vast blue reservoir lake between brown hills in northern Pakistan, the long sloping embankment and big spillway gates releasing white water into the Indus river below, aerial wide view at golden hour. No logos, no brand names, no readable text anywhere, no people close up.",
+   "move": "in",
+   "sfx": "powerful rushing water"
+  },
+  {
+   "text": "یہ انیس سو چھہتر میں مکمل ہوا، اور آج بھی پاکستان کو پانی اور بجلی دیتا ہے۔",
+   "roman": "Ye 1976 mein mukammal hua, aur aaj bhi Pakistan ko paani aur bijli deta hai.",
+   "hl": [
+    "1976",
+    "paani aur bijli"
+   ],
+   "img": "A huge earth-filled dam holding back a vast blue reservoir lake between brown hills in northern Pakistan, the long sloping embankment and big spillway gates releasing white water into the Indus river below, aerial wide view at golden hour. No logos, no brand names, no readable text anywhere, no people close up.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "river water flowing"
+  },
+  {
+   "text": "پہاڑ، سڑک اور ڈیم… تینوں بتاتے ہیں: ہمت ہو تو ناممکن بھی ممکن بن جاتا ہے۔",
+   "roman": "Pahar, sarak aur dam… teenon batate hain: himmat ho to na-mumkin bhi mumkin ban jata hai.",
+   "hl": [
+    "himmat",
+    "mumkin"
+   ],
+   "img": "A long paved mountain highway winding through a deep rocky gorge of the Karakoram in northern Pakistan, a wild river below, huge brown and snow-capped mountains on both sides, one small colourful truck far away on the road, golden afternoon light, epic aerial view. No logos, no brand names, no readable text anywhere, no people close up.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft wind"
+  }
+ ],
+ "outro": {
+  "text": "comment کریں: ان تینوں میں سے آپ کہاں جانا چاہیں گے؟ follow کریں، روز کچھ نیا۔",
+  "roman": "Comment karein: in teenon mein se aap kahan jana chahenge? Follow karein, roz kuch naya.",
+  "hl": [
+   "comment",
+   "follow"
+  ],
+  "big1": "آپ کہاں جائیں گے؟",
+  "big2": "کمنٹ میں لکھیں",
+  "line": "روز کچھ نیا",
+  "img_from_scene": 7
+ }
+}

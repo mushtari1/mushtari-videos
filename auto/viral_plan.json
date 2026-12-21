@@ -95,9 +95,28 @@
    "ig_first_comment": "18125509339744369",
    "ig_story": "17981167143175005",
    "yt_video_id": "LCWePdcX5Ww"
+  },
+  {
+   "id": "V006",
+   "slug": "baadal-ke-3-raaz",
+   "format": "facts",
+   "title": "Baadal, baarish aur bijli ke 3 raaz",
+   "status": "rendered",
+   "file": "viral/V006-baadal-ke-3-raaz.mp4",
+   "script": "auto/viral/V006-baadal-ke-3-raaz.json",
+   "story_image": "viral/V006-story.jpg",
+   "duration": 49.9,
+   "rendered": "2026-12-21",
+   "fiction": false,
+   "yt_title": "Ek Chhota Baadal 100 Haathiyon Jitna Bhaari? | Baarish Ke 3 Raaz #shorts",
+   "why": "Last 7 days: V003 (Pakistan facts, 'kya aap jaante hain' hook) was the best viral reel (222 views, 2 saves); story reels got 29-49. Planned format was 'pakistan' (K2 / Karakoram Highway / Tarbela, script kept as V007), but the day's Gemini budget was used ($1.48/$1.50) and paid ElevenLabs pictures are off, with no saved pictures of those places. So a facts reel built only from saved sky/rain/storm pictures (0 new pictures, no Veo). Facts from USGS, EarthDate, ZME, NASA GPM, NOAA (listed in the script). STT checked."
   }
  ],
  "ideas": [
+  {
+   "format": "pakistan",
+   "idea": "Pakistan ke 3 record: K2, Karakoram Highway (Khunjerab 4,693 m), Tarbela Dam. SCRIPT READY: auto/viral/V007-pakistan-ke-3-record.json (sources inside). Needs 4 new pictures (K2, KKH gorge, Khunjerab pass, Tarbela) on a day with picture budget; render as V007."
+  },
   {
    "format": "pakistan",
    "idea": "Karachi ki Burns Road: khane ki gali ki kahani (sourced history)"
@@ -117,10 +136,6 @@
   {
    "format": "sabaq",
    "idea": "Darzi ne shaadi ka jora waqt par dene ke liye apni neend qurban ki; baad mein kya mila (fiction, work-ethic lesson)"
-  },
-  {
-   "format": "facts",
-   "idea": "Pakistan ke 3 record jo duniya mein mashhoor hain: K2, Karakoram Highway, Tarbela Dam (sourced)"
   }
  ]
 }

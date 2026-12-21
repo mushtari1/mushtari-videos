@@ -1,0 +1,147 @@
+{
+ "id": "V006",
+ "slug": "baadal-ke-3-raaz",
+ "format": "facts",
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.08,
+ "music": "epic",
+ "music_volume": 0.16,
+ "sfx_volume": 0.3,
+ "length": [
+  35,
+  52
+ ],
+ "series": "کیا آپ جانتے ہیں؟",
+ "title": "بادل کے تین راز",
+ "subtitle": "",
+ "part": "آخر تک دیکھیں",
+ "subs": true,
+ "engine": "cinema_engine",
+ "fiction": false,
+ "yt_title": "Ek Chhota Baadal 100 Haathiyon Jitna Bhaari? | Baarish Ke 3 Raaz #shorts",
+ "sources": [
+  "USGS Water Science School, 'How much does a cloud weigh?' (about 1.1 million pounds of water in a 1 km cube cumulus) https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh",
+  "EarthDate, 'Puffy clouds weigh in' (about 500 million grams) https://www.earthdate.org/episodes/puffy-clouds-weigh-in",
+  "ZME Science, 'How much do clouds weigh' (about one hundred elephants) https://www.zmescience.com/science/how-much-do-clouds-weigh",
+  "USGS, 'Are raindrops shaped like teardrops?' (small drops spherical, larger like a hamburger bun) https://www.usgs.gov/water-science-school/science/are-raindrops-shaped-teardrops",
+  "NASA GPM, 'Anatomy of a raindrop' https://gpm.nasa.gov/science/anatomy-of-a-raindrop",
+  "NOAA National Weather Service, lightning temperature (about 50,000 F, about five times the sun's surface) https://weather.gov/safety/lightning-temperature",
+  "NOAA SciJinks, lightning (about 30,000 C; heated air expands and makes thunder) https://scijinks.gov/lightning/"
+ ],
+ "characters": {},
+ "scenes": [
+  {
+   "text": "آپ کے سر کے اوپر اڑتا ایک چھوٹا سا بادل… تقریباً سو ہاتھیوں جتنا بھاری ہوتا ہے۔",
+   "roman": "Aap ke sar ke upar urta ek chhota sa baadal… taqreeban sau haathiyon jitna bhaari hota hai.",
+   "hl": [
+    "sau haathiyon",
+    "bhaari"
+   ],
+   "img": "A view from above the clouds: an endless sea of white clouds glowing gold at sunrise",
+   "reuse_img": "qasas-a-view-from-above-the-clouds-6e31cc.jpg",
+   "move": "in",
+   "sfx": "cinematic whoosh",
+   "fx": "dust"
+  },
+  {
+   "text": "راز نمبر ایک: ایک کلومیٹر کے چھوٹے بادل میں تقریباً پانچ سو ٹن پانی ہوتا ہے۔",
+   "roman": "Raaz number ek: ek kilometer ke chhote baadal mein taqreeban 500 ton paani hota hai.",
+   "hl": [
+    "raaz number ek",
+    "500 ton"
+   ],
+   "img": "Soft morning light breaking through parting clouds high in the sky",
+   "reuse_img": "qasas-soft-morning-light-breaking-through-part-7fa886.jpg",
+   "move": "out",
+   "sfx": "soft high wind"
+  },
+  {
+   "text": "پھر بھی وہ گرتا کیوں نہیں؟ کیونکہ یہ پانی کروڑوں ننھے قطروں میں بکھرا ہوتا ہے، اور نیچے سے اٹھتی گرم ہوا انہیں تھامے رکھتی ہے۔",
+   "roman": "Phir bhi woh girta kyun nahi? Kyunke ye paani karoron nanhe qatron mein bikhra hota hai, aur neeche se uthti garam hawa unhein thaame rakhti hai.",
+   "hl": [
+    "girta kyun nahi",
+    "garam hawa"
+   ],
+   "img": "Majestic rays of golden light breaking through dark clouds over a wide quiet valley at dawn",
+   "reuse_img": "qasas-majestic-rays-of-golden-light-breaking-a723fe.jpg",
+   "move": "in",
+   "sfx": "gentle rising wind",
+   "fx": "light"
+  },
+  {
+   "text": "راز نمبر دو: بارش کا قطرہ آنسو جیسا نہیں ہوتا۔",
+   "roman": "Raaz number do: baarish ka qatra aansu jaisa nahi hota.",
+   "hl": [
+    "raaz number do",
+    "aansu jaisa nahi"
+   ],
+   "img": "Heavy rain falling over a lush green valley with fruit trees and a sparkling river",
+   "reuse_img": "qasas-heavy-blessed-rain-falling-over-a-c1a8a2.jpg",
+   "move": "in",
+   "sfx": "steady rain on leaves"
+  },
+  {
+   "text": "چھوٹا قطرہ بالکل گول ہوتا ہے، اور بڑا قطرہ گرتے ہوئے نیچے سے چپٹا ہو جاتا ہے، burger کے بن جیسا!",
+   "roman": "Chhota qatra bilkul gol hota hai, aur bara qatra girte hue neeche se chapta ho jata hai, burger ke bun jaisa!",
+   "hl": [
+    "bilkul gol",
+    "burger ke bun"
+   ],
+   "img": "Close-up of large water drops slowly sliding down broad green leaves at dusk",
+   "reuse_img": "qasas-close-up-of-large-dew-drops-slowly-7183d9.jpg",
+   "move": "in",
+   "sfx": "water drops dripping"
+  },
+  {
+   "text": "راز نمبر تین: آسمانی بجلی ہوا کو تقریباً تیس ہزار ڈگری تک گرم کر دیتی ہے۔",
+   "roman": "Raaz number teen: aasmani bijli hawa ko taqreeban 30,000 degree tak garam kar deti hai.",
+   "hl": [
+    "raaz number teen",
+    "30,000 degree"
+   ],
+   "img": "A vast dark stormy sky over a wide empty plain, heavy clouds lit from inside by lightning",
+   "reuse_img": "qasas-a-vast-dark-stormy-sky-over-701dea.jpg",
+   "move": "in",
+   "sfx": "thunder crack",
+   "fx": "dust"
+  },
+  {
+   "text": "یعنی سورج کی سطح سے تقریباً پانچ گنا زیادہ! اور یہی گرم ہوا اچانک پھیلتی ہے، تو گرج کی آواز آتی ہے۔",
+   "roman": "Yaani sooraj ki satah se taqreeban paanch guna zyada! Aur yahi garam hawa achanak phailti hai, to garaj ki aawaz aati hai.",
+   "hl": [
+    "paanch guna",
+    "garaj"
+   ],
+   "img": "Dark heavy storm clouds rolling over barren rocky hills at dusk, a dull red glow on the horizon",
+   "reuse_img": "qasas-dark-heavy-storm-clouds-rolling-over-ebcee6.jpg",
+   "move": "out",
+   "sfx": "deep rolling thunder"
+  },
+  {
+   "text": "اور ہر طوفان کے بعد آسمان پھر صاف ہو جاتا ہے۔ مشکل وقت بھی ہمیشہ نہیں رہتا۔",
+   "roman": "Aur har toofan ke baad aasman phir saaf ho jata hai. Mushkil waqt bhi hamesha nahi rehta.",
+   "hl": [
+    "aasman saaf",
+    "hamesha nahi"
+   ],
+   "img": "Heavy black storm clouds pulling apart over a quiet sea to reveal a clear pale blue sky",
+   "reuse_img": "qasas-heavy-black-storm-clouds-pulling-apart-06c00f.jpg",
+   "move": "out",
+   "sfx": "calm sea after rain",
+   "fx": "light"
+  }
+ ],
+ "outro": {
+  "text": "comment کریں: ان تینوں میں سے کون سی بات آپ کو پتا نہیں تھی؟ follow کریں، روز کچھ نیا۔",
+  "roman": "Comment karein: in teenon mein se kaun si baat aap ko pata nahi thi? Follow karein, roz kuch naya.",
+  "hl": [
+   "comment",
+   "follow"
+  ],
+  "big1": "کون سی بات نئی تھی؟",
+  "big2": "کمنٹ میں لکھیں",
+  "line": "روز کچھ نیا",
+  "img_from_scene": 7
+ }
+}
