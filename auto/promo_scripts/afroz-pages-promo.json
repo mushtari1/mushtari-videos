@@ -3,8 +3,8 @@
  "photo": "cache/afroz-pages-promo/room1.png",
  "lines": [
   {
-   "say": "अस्सलामु अलैकुम, मर्चेंट फ़ैमिली! आज मैं आप को बताता हूँ कि हमारे किस पेज पर क्या चल रहा है।",
-   "ro": "Assalam-o-Alaikum, Merchant Family! Aaj main aap ko batata hoon ke hamare kis page par kya chal raha hai.",
+   "say": "अस्सलामु अलैकुम, मर्चेंट फ़ैमिली! कैसे हो आप लोग? आज मैं आप को बताता हूँ कि हमारे किस पेज पर क्या चल रहा है।",
+   "ro": "Assalam-o-Alaikum, Merchant Family! Kaise ho aap log? Aaj main aap ko batata hoon ke hamare kis page par kya chal raha hai.",
    "card": null
   },
   {
@@ -144,5 +144,5 @@
   }
  ],
  "whatsapp_channel": "https://whatsapp.com/channel/0029Vb9LZrtJuyA6GVYKgL2X",
- "lipsync_until": 105.7
+ "lipsync_until": 107.37
 }
