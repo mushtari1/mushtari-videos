@@ -1,0 +1,29 @@
+{
+ "handle": "@mushtariewafa",
+ "topic": "وعدہ",
+ "caption_title": "Aaj ki shayari: Waada",
+ "short": true,
+ "music": "wafa_strings",
+ "ashaar": [
+  {
+   "m1": "دہلیز پہ رکھا ہے دیا آج بھی میں نے",
+   "m2": "وعدہ تھا یہی، شام ڈھلے لوٹ کے آنا",
+   "img": "A single small clay oil lamp glowing on the worn stone doorstep of an old house at dusk, the wooden door half open, an empty wooden chair beside it, quiet empty lane, warm amber light against cool blue evening, lonely and tender mood",
+   "fx": "dust",
+   "bg": "night",
+   "m1_say": "दहलीज़ पे रखा है दिया आज भी मैं ने",
+   "m2_say": "वादा था यही, शाम ढले लौट के आना",
+   "reuse_from": "auto/assets/wafa_bg/b62074ff5411.jpg"
+  },
+  {
+   "m1": "مشتری عمر کٹی، راہ وہی، دل بھی وہی",
+   "m2": "سیکھا ہے وفا والوں سے وعدہ نبھانا",
+   "img": "An elderly man seen only from behind standing at the start of a long open road at sunrise, holding a worn suitcase, hat on, golden light flooding the hills ahead, faithful hopeful mood",
+   "fx": "light",
+   "bg": "night",
+   "m1_say": "मुश्तरी उम्र कटी, राह वही, दिल भी वही",
+   "m2_say": "सीखा है वफ़ा वालों से वादा निभाना",
+   "reuse_from": "auto/assets/img/legends-the-elderly-man-seen-from-behind-44d673.jpg"
+  }
+ ]
+}
