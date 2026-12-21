@@ -1,0 +1,224 @@
+{
+ "id": "011",
+ "series": "قصص الانبیاء",
+ "title": "حضرت ہود",
+ "subtitle": "علیہ السلام",
+ "part": "پارٹ 1",
+ "source": "ماخذ: قرآن مجید، سورۃ الشعراء، الفجر، فصلت",
+ "handle": "@mushtarieneki",
+ "yt_title": "Hazrat Hood Ka Waqia Part 1 | Qaum-e-Aad Aur Iram",
+ "refs": "Al-Fajr 89:6-8; Ash-Shu'ara 26:123-134; extra: Ash-Shu'ara 26:135-136, Fussilat 41:15",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "subs": true,
+ "characters": {
+  "aad_sardar": "a very tall, powerfully built ancient Arabian tribal chief in his 50s, thick black beard with grey streaks, hard proud eyes, sun-weathered brown skin, heavy dark red and sand-coloured robe, wide leather belt with bronze plates, plain dark head wrap"
+ },
+ "scenes": [
+  {
+   "text": "ایک قوم نے پوچھا: ہم سے بڑھ کر طاقتور کون ہے؟ سنیے حضرت ہود علیہ السلام کا قصہ، پارٹ 1۔",
+   "roman": "Ek qaum ne poocha: hum se barh kar taaqatwar kaun hai? Suniye Hazrat Hood alaihissalam ka qissa, Part 1.",
+   "hl": [
+    "taaqatwar"
+   ],
+   "img": "An ancient desert city of gigantic carved stone pillars towering into the sky among golden sand dunes at sunrise, monumental gates and tall stone buildings, epic wide cinematic shot, no people.",
+   "veo": "Golden dust drifts slowly between the gigantic stone pillars as the sunrise light moves across the ancient city. No people, no glow.",
+   "fx": "dust",
+   "sfx": "deep desert wind, low rumble"
+  },
+  {
+   "text": "یہ قومِ عاد تھی۔ اِرم والے، بلند ستونوں والے۔ قرآن کہتا ہے: ان جیسا ملکوں میں پیدا ہی نہیں کیا گیا۔",
+   "roman": "Ye qaum-e-Aad thi. Iram waale, buland sutoonon waale. Quran kehta hai: un jaisa mulkon mein paida hi nahi kiya gaya.",
+   "hl": [
+    "aad",
+    "iram"
+   ],
+   "img": "Endless desert dunes meeting rocky mountains under a pale early-morning sky, wind-rippled sand, solemn and vast. No people.",
+   "move": "left",
+   "fx": "sand",
+   "sfx": "deep desert wind, low rumble",
+   "reuse_img": "qasas-endless-desert-dunes-meeting-rocky-mount-2ddb6d.jpg"
+  },
+  {
+   "text": "اللہ نے انہیں مویشی دیے، بیٹے دیے، باغ اور چشمے دیے۔",
+   "roman": "Allah ne unhein maweshi diye, bete diye, baagh aur chashme diye.",
+   "hl": [
+    "baagh",
+    "chashme"
+   ],
+   "img": "Heavy blessed rain falling over a lush green valley full of date palm gardens and fruit trees, sparkling rivers winding through.",
+   "reuse_img": "qasas-heavy-blessed-rain-falling-over-a-c1a8a2.jpg",
+   "move": "right",
+   "fx": "light",
+   "sticker": "follow",
+   "sfx": "gentle stream, birds"
+  },
+  {
+   "text": "مگر شکر کے بجائے وہ زمین میں ناحق تکبر کرنے لگے۔",
+   "roman": "Magar shukr ke bajaye wo zameen mein na-haq takabbur karne lage.",
+   "hl": [
+    "takabbur"
+   ],
+   "img": "A powerful arrogant ancient Arabian tribal chief standing on a high stone terrace of a pillared desert city at golden hour, chin raised, robe moving in the wind, the city behind him.",
+   "chars": [
+    "aad_sardar"
+   ],
+   "veo": "The chief slowly raises his chin and spreads his arms with pride, his robe moving in the wind, dust drifting past the stone pillars behind him.",
+   "fx": "dust",
+   "sfx": "crowd murmuring in a stone palace hall"
+  },
+  {
+   "text": "ہم سے بڑھ کر قوت میں کون ہے؟",
+   "roman": "Hum se barh kar quwwat mein kaun hai?",
+   "hl": [
+    "quwwat"
+   ],
+   "img": "Close-up of the same arrogant chief looking down with cold pride, strong torchlight on his face, huge stone pillars blurred behind him.",
+   "chars": [
+    "aad_sardar"
+   ],
+   "move": "in",
+   "fx": "embers",
+   "sfx": "crackling torches, scornful murmuring men"
+  },
+  {
+   "text": "کیا انہوں نے نہ دیکھا کہ جس اللہ نے انہیں پیدا کیا، وہ ان سے کہیں زیادہ طاقتور ہے؟",
+   "roman": "Kya unhon ne na dekha ke jis Allah ne unhein paida kiya, wo un se kahin zyada taaqatwar hai?",
+   "hl": [
+    "allah",
+    "paida kiya"
+   ],
+   "img": "Majestic golden light beams breaking through heavy clouds above towering ancient mountain peaks at dawn. No people.",
+   "reuse_img": "qasas-majestic-golden-light-beams-breaking-thr-cea296.jpg",
+   "move": "up",
+   "fx": "light",
+   "sfx": "deep calm hum"
+  },
+  {
+   "text": "پھر اللہ نے انہی میں سے حضرت ہود علیہ السلام کو بھیجا۔",
+   "roman": "Phir Allah ne unhi mein se Hazrat Hood alaihissalam ko bheja.",
+   "hl": [
+    "hood"
+   ],
+   "img": "A lone man standing on a rocky ridge, seen only as a pure black featureless shadow shape against a huge bright golden sky, the dark town far below. Wide shot, the shadow figure small in the frame.",
+   "reuse_img": "qasas-a-lone-man-standing-on-a-f92c5c.jpg",
+   "shadow": true,
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind"
+  },
+  {
+   "text": "آپ نے فرمایا: کیا تم ڈرتے نہیں؟ میں تمہارا امانت دار رسول ہوں۔ اللہ سے ڈرو، اور میری بات مانو۔",
+   "roman": "Aap ne farmaya: kya tum darte nahi? Main tumhara amanat-daar Rasool hoon. Allah se daro, aur meri baat maano.",
+   "hl": [
+    "amanat-daar",
+    "allah"
+   ],
+   "img": "Majestic rays of golden light breaking through dark clouds over a wide quiet valley at dawn, no people.",
+   "reuse_img": "qasas-majestic-rays-of-golden-light-breaking-a723fe.jpg",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind"
+  },
+  {
+   "text": "میں تم سے کوئی اجر نہیں مانگتا، میرا اجر تو رب العالمین کے ذمے ہے۔",
+   "roman": "Main tum se koi ajr nahi maangta, mera ajr to Rabb-ul-Aalameen ke zimme hai.",
+   "hl": [
+    "ajr"
+   ],
+   "img": "A calm sunrise over a quiet ancient town with a skyline of simple flat-roofed houses, warm golden light, birds flying. No people.",
+   "reuse_img": "qasas-a-calm-sunrise-over-a-quiet-d9dcca.jpg",
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft morning birds"
+  },
+  {
+   "text": "کیا تم ہر اونچی جگہ پر بے فائدہ نشان بناتے ہو؟ اور بڑے بڑے محل، جیسے تم ہمیشہ رہو گے؟",
+   "roman": "Kya tum har oonchi jagah par be-faida nishaan banate ho? Aur bade bade mahal, jaise tum hamesha rahoge?",
+   "hl": [
+    "mahal",
+    "hamesha"
+   ],
+   "img": "Huge ancient stone fortresses and tall monuments standing on every hilltop of a desert landscape at sunset, long shadows, grand and lonely, no people.",
+   "veo": "Clouds and long sunset shadows move slowly across the stone fortresses on the desert hilltops, sand blowing in the wind. No people, no glow.",
+   "fx": "sand",
+   "sfx": "desert wind"
+  },
+  {
+   "text": "اور جب کسی کو پکڑتے ہو، تو ظالموں کی طرح پکڑتے ہو۔",
+   "roman": "Aur jab kisi ko pakadte ho, to zaalimon ki tarah pakadte ho.",
+   "hl": [
+    "zaalimon"
+   ],
+   "img": "Barren black volcanic mountains under a dark sky at night, a distant deep red glow behind the peaks, grave and ominous. No people.",
+   "reuse_img": "qasas-barren-black-volcanic-mountains-under-a-aa35aa.jpg",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "desert wind"
+  },
+  {
+   "text": "اس اللہ سے ڈرو جس نے تمہیں یہ سب نعمتیں دیں، جنہیں تم خود جانتے ہو۔",
+   "roman": "Us Allah se daro jis ne tumhein ye sab nematein deen, jinhein tum khud jaante ho.",
+   "hl": [
+    "nematein"
+   ],
+   "img": "First golden light of sunrise touching a perfectly calm lake surrounded by misty hills, gentle reflections, tranquil and hopeful. No people.",
+   "reuse_img": "qasas-first-golden-light-of-sunrise-touching-f8449c.jpg",
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft morning birds"
+  },
+  {
+   "text": "مجھے تم پر ایک بڑے دن کے عذاب کا ڈر ہے۔",
+   "roman": "Mujhe tum par ek bade din ke azaab ka dar hai.",
+   "hl": [
+    "azaab"
+   ],
+   "img": "Ominous dark storm clouds gathering over the ancient idol town on the river plain, cold grey light, the river running high, palm trees bending in the wind. People only as tiny distant dots.",
+   "reuse_img": "qasas-ominous-dark-storm-clouds-gathering-over-f74122.jpg",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "distant thunder"
+  },
+  {
+   "text": "قوم نے کہا: تم نصیحت کرو یا نہ کرو، ہمارے لیے سب برابر ہے!",
+   "roman": "Qaum ne kaha: tum naseehat karo ya na karo, hamare liye sab barabar hai!",
+   "hl": [
+    "naseehat",
+    "barabar"
+   ],
+   "img": "Ancient townspeople in wool robes hurrying away down a narrow dusty mud-brick street, all seen from behind, backs turned, dust rising from their feet, late afternoon light.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "rising wind, murmuring crowd",
+   "reuse_img": "qasas-ancient-townspeople-in-wool-robes-hurryi-ed8333.jpg"
+  },
+  {
+   "text": "سبق یہ ہے: طاقت، گھر، اولاد، سب اللہ کی نعمت ہے۔ نعمت پر تکبر نہیں، شکر کریں۔",
+   "roman": "Sabaq ye hai: taaqat, ghar, aulaad, sab Allah ki nemat hai. Nemat par takabbur nahi, shukr karein.",
+   "hl": [
+    "nemat",
+    "shukr"
+   ],
+   "img": "An ordinary man seen from behind raising his hands in dua on a quiet hill at sunrise, a simple wool cloak, the wide valley below filled with golden light.",
+   "reuse_img": "qasas-an-ordinary-man-seen-from-behind-defcec.jpg",
+   "move": "in",
+   "fx": "light",
+   "sticker": "like",
+   "sfx": "soft morning birds"
+  }
+ ],
+ "outro": {
+  "text": "آگے کیا ہوا؟ پارٹ 2 میں: حضرت ہود علیہ السلام نے قوم سے بارش کا کون سا وعدہ کیا؟ مشتری نیکی کو follow کریں۔",
+  "roman": "Aage kya hua? Part 2 mein: Hazrat Hood alaihissalam ne qaum se barish ka kaun sa waada kiya? Mushtari Neki ko follow karein.",
+  "hl": [
+   "part 2",
+   "barish"
+  ],
+  "big1": "اگلا پارٹ",
+  "big2": "استغفار اور بارش کا وعدہ",
+  "line": "پارٹ 2 جلد آ رہا ہے",
+  "img_from_scene": 5
+ }
+}
