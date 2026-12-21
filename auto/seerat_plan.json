@@ -187,13 +187,17 @@
         "Ar-Raheeq al-Makhtum",
         "Sahih Bukhari 1582, 1584"
       ],
-      "notes": "Rendered 2026-12-21 00:01 PKT (11:07 PM render task waited for the new day's budget). Laksh voice, epic music, no Veo; 7 saved Seerat pictures reused, 10 new. Bukhari 1582 (Prophet and Abbas carried stones; the izar part not narrated) and 1584 (Hateem left out for lack of money, high door) downloaded and read. Flood, halal-money rule, 4-5 nights dispute, first-to-enter, Al-Ameen, cloth and placing the stone told as seerat riwayat; age 35 'mashhoor riwayat'. All 17 pictures checked: no people, no hands.",
-      "status": "rendered",
+      "notes": "Rendered 2026-12-21 00:01 PKT (11:07 PM render task waited for the new day's budget). Laksh voice, epic music, no Veo; 7 saved Seerat pictures reused, 10 new. Bukhari 1582 (Prophet and Abbas carried stones; the izar part not narrated) and 1584 (Hateem left out for lack of money, high door) downloaded and read. Flood, halal-money rule, 4-5 nights dispute, first-to-enter, Al-Ameen, cloth and placing the stone told as seerat riwayat; age 35 'mashhoor riwayat'. All 17 pictures checked: no people, no hands. Posted Fajr 2026-12-21 (IG reel+comment+story, FB reel+story, YT short).",
+      "status": "posted",
       "script": "auto/seerat/S009-kaaba-tameer.json",
       "file": "seerat/S009-kaaba-tameer.mp4",
       "length_s": 85.6,
       "yt_title": "Seerat-un-Nabi (SAW) Part 9 | Kaaba Ki Tameer Aur Hajr-e-Aswad Ka Faisla",
-      "story_jpg": "seerat/S009-story.jpg"
+      "story_jpg": "seerat/S009-story.jpg",
+      "posted_date": "2026-12-21",
+      "youtube_url": "https://www.youtube.com/watch?v=O_zfncOU4bw",
+      "fb_post_id": "1531020293434977_122108165217578572",
+      "ig_media_id": "18130104638010660"
     },
     {
       "id": "S010",
