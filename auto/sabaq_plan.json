@@ -1,0 +1,66 @@
+{
+ "note": "Afroz Merchant SABAQ KAHANI (user 2026-12-22): emotional sabaq-amoz ORIGINAL kahani, 2D painted look (kahani_engine.py with \"look\":\"2d\"), posted daily 6 AM PKT on Afroz Merchant Instagram (and Afroz Merchant Facebook once that Page is connected in Windsor). See SABAQ_AUTOMATION.md. Neki series are NOT changed by this.",
+ "stories": [
+  {
+   "id": "AS001",
+   "slug": "kam-tolne-wala",
+   "idea": "Dukaandaar kam tolta hai; bewa nani sab jaanti thi phir bhi dua deti rahi (Quran 83:1 ka mafhoom)",
+   "status": "rendered",
+   "duration": 131.3
+  },
+  {
+   "id": "AS002",
+   "slug": "abbu-ki-purani-cycle",
+   "idea": "Beta abbu ki purani cycle se sharmata hai; pata chalta hai abbu ne apni motorcycle bech kar uski fees di thi",
+   "status": "todo"
+  },
+  {
+   "id": "AS003",
+   "slug": "ek-roti-ka-qarz",
+   "idea": "Bhooka bachcha tandoor se roti churata hai; tandoor wala maaf karke kaam deta hai; barson baad wahi bachcha uska sahara banta hai",
+   "status": "todo"
+  },
+  {
+   "id": "AS004",
+   "slug": "ammi-ki-missed-calls",
+   "idea": "Naujawan ammi ki calls ignore karta hai; ek din call nahi aati; sabaq: maa ki awaaz ki qadr",
+   "status": "todo"
+  },
+  {
+   "id": "AS005",
+   "slug": "imaandaar-rickshaw-wala",
+   "idea": "Garib rickshaw wala sawari ka paison wala bag lauta deta hai; ghar mein bimar beti; badle mein izzat aur rizq",
+   "status": "todo"
+  },
+  {
+   "id": "AS006",
+   "slug": "ustaad-ki-sakhti",
+   "idea": "Sakht ustaad se nafrat; baad mein pata chalta hai ustaad chupke se uski fees bharta tha",
+   "status": "todo"
+  },
+  {
+   "id": "AS007",
+   "slug": "padosi-ka-thanda-chulha",
+   "idea": "Ghar wale roz khana bachate hain; padosi ka chulha kai din se thanda; beti chupke se khana de aati hai",
+   "status": "todo"
+  },
+  {
+   "id": "AS008",
+   "slug": "yateem-ka-eid-ka-joota",
+   "idea": "Eid par ek bachcha naye joote dikhata hai; doosra yateem bachcha chup; sabaq: khushi baantna",
+   "status": "todo"
+  },
+  {
+   "id": "AS009",
+   "slug": "baap-ki-khamoshi",
+   "idea": "Beta baap ko kanjoos samajhta hai; baap ki diary se pata chalta hai har cheez beton ke liye bachayi",
+   "status": "todo"
+  },
+  {
+   "id": "AS010",
+   "slug": "masjid-ke-joote",
+   "idea": "Lalchi ladka masjid ke bahar se joote uthata hai; ek boodhe namazi ka rawaiya use badal deta hai",
+   "status": "todo"
+  }
+ ]
+}

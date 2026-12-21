@@ -42,6 +42,10 @@ YELLOW, WHITE = (255, 205, 60), (255, 255, 255)
 SETTING = "South Asian (Pakistani) setting and clothes"
 STYLE = ("Stylized 3D animated feature-film still, Pixar-like CGI look, expressive characters with big warm eyes, "
          f"{SETTING}, warm cinematic golden lighting, rich detail, soft depth of field.")
+STYLE_2D = ("Hand-painted 2D anime-style illustration, soft cel shading, painterly detailed backgrounds, expressive gentle faces, "
+            f"{SETTING}, warm cinematic dawn or lamp light, emotional storybook mood, film still composition.")
+# "look": "2d" in the episode JSON = the 2D painted style of the user's 2026-12-22 reference (Neki sabaq kahani).
+# "same": <scene index> on a scene = reuse that scene's picture (no new image, saves Gemini credit).
 LIB = os.path.join(AUTO, "assets", "chars", "kahani")
 
 def library():
@@ -192,7 +196,9 @@ def main(epf, outf):
     durs = [x + GAP for x in speaks]; durs[-1] += 0.8
     total = sum(durs); print(f"narration {total:.1f}s", flush=True)
     global STYLE
-    setting = ep.get("setting", SETTING); STYLE = STYLE.replace(SETTING, setting)
+    setting = ep.get("setting", SETTING)
+    if ep.get("look") == "2d": STYLE = STYLE_2D
+    STYLE = STYLE.replace(SETTING, setting)
     refs, lib = {}, library()
     for name, desc in ep.get("characters", {}).items():
         if desc.startswith("lib:"):
@@ -203,9 +209,14 @@ def main(epf, outf):
         C.make_image(f"Character reference sheet: full body and clear face of {desc}. Plain neutral background, even light. {STYLE} {GUARD}", f, aspect="4:5")
         refs[name] = f; print(f"  character {name} saved to library as {save_to_library(name, desc, f, eid, setting)}", flush=True)
     for k, s in enumerate(ep["scenes"]):
+        if s.get("same") is not None:
+            continue
         r = [refs[c] for c in s.get("chars", []) if c in refs]
         keep = " Keep every character's face, age, beard, clothes and colours exactly as in the reference image(s)." if r else ""
         C.make_image(f"{s['img']}{keep} {STYLE} {GUARD}", os.path.join(wd, f"i{k}.png"), r, aspect="4:5")
+    for k, s in enumerate(ep["scenes"]):
+        if s.get("same") is not None:
+            __import__("shutil").copyfile(os.path.join(wd, f"i{s['same']}.png"), os.path.join(wd, f"i{k}.png"))
     last_img = os.path.join(wd, f"i{len(ep['scenes']) - 1}.png")
     jobs = [(ep, k, kind, s, os.path.join(wd, f"i{k}.png") if kind == "scene" else last_img, durs[k], speaks[k], os.path.join(wd, f"p{k}.mp4"))
             for k, (kind, s) in enumerate(items)]

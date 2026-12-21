@@ -26,16 +26,18 @@ All times are Pakistan time (Asia/Karachi).
 | Time | What | Where it goes | Scheduled task |
 |---|---|---|---|
 | 5:31 AM | Neki: Seerat-un-Nabi (S.A.W) part | Neki IG + YT + FB | trig_015qZjzJD9KH9SvnaSaMNeYn |
-| 7:21 AM | render Kamyabi ki Kahani (no posting) | — | trig_01MviQK7Tjj1HWohubFLYdE3 |
-| 8:37 AM | Kamyabi ki Kahani (success story) | afrozmerchant IG + YT 172109 | trig_01TV9sA8ekL19bUrK1X7Raaz |
+| 5:57 AM | Afroz Merchant: Sabaq Kahani (emotional, original, 2D; SABAQ_AUTOMATION.md) | afrozmerchant IG (+ Afroz FB once connected) | trig_0128u3LEnj35oS8v6c36ZuDb |
+| 7:21 AM | render Kamyabi ki Kahani (no posting; posts 6:29 PM) | — | trig_01MviQK7Tjj1HWohubFLYdE3 |
 | 9:47 AM | Jumma / Islamic-day check (see §3) | Friday: ALL channels | trig_01HdjZqvjCSEzk3Y685NoFh1 |
 | 10:13 AM | Mushtari Cartoons 2D cartoon, MORNING (Ali + Dada Abbu) | Cartoons YT + FB + IG | trig_013ry3vxKYF45S5uAhrEHFuH |
+| 12:47 PM | render Sabaq Kahani for next 6 AM (no posting) | — | trig_01BqbjZ6VHSsTiNQjg43viXN |
 | 1:23 PM | Comment replies on the morning posts (brand accounts only, no posting) | — | trig_01EQwYY3brgqCNJn1rrJPBpw |
 | 2:43 PM | Gems: collection reel (user's own stone videos, GEMS_COLLECTION.md) | Gems IG + YT 222732 | trig_01TGLdZPTKY9Wke5uwHewnNh |
 | 3:31 PM | render Neki Qasas (no posting) | — | trig_01NZgudqVy6uwGAkabHrrRvK |
 | 4:09 PM | render Family Mini Movie (no posting, FAMILY_AUTOMATION.md) | — | trig_01FDUKZ9wSaH5QtJRHXxw7Qp |
 | 4:47 PM | render Wafa (no posting) | — | trig_01U5JMCXU3qEiiffUX7Niabi |
 | 6:13 PM | Mushtari Cartoons 2D cartoon, EVENING (+ renders next morning's) | Cartoons YT + FB + IG | trig_013L4kbHxtMprZgWeQTNRqQR |
+| 6:29 PM | Kamyabi ki Kahani (motivational; moved to evening 2026-12-22) | afrozmerchant IG + YT 172109 (+ Afroz FB once connected) | trig_01TV9sA8ekL19bUrK1X7Raaz |
 | 6:41 PM | render Trader (no posting) | — | trig_01TAhWcMawVkHb9tmUr9pDvf |
 | 6:52 PM | Trader: daily Market Update (ONE picture: BTC, Gold, ETH, Silver, DXY, S&P 500, Nasdaq + liquidations + US events; ~12 s with our own music, before NY session) | Trader IG only | trig_016omXTuejdtnFtY7qTK8DE7 |
 | 6:56 PM | Mushtari Cartoons: Family Mini Movie (1.5–2 min, 3D, ~7 PM) | Cartoons YT + FB + IG | trig_01Sp7MNXZrNc4sg5BspxybB5 |
@@ -74,7 +76,7 @@ Friday: 32 + 15 (Jumma) = 47 posts, and 22 + 10 (Jumma teasers: 7 IG + 3 FB) = 3
 
 ## 5. Fixed rules (unchanged)
 - One post per brand per slot; check Windsor get_action_history before every post; never post twice.
-- Personal accounts get only: Kamyabi ki Kahani, Viral Reel, Jumma/Islamic-day video, the daily promo story (user 2026-12-19), or what the user himself asks.
+- Personal accounts get only: Kamyabi ki Kahani, Sabaq Kahani (6 AM, user 2026-12-22), Viral Reel, Jumma/Islamic-day video, the daily promo story (user 2026-12-19), or what the user himself asks.
 - Islamic videos never go to Trader/Wafa, except the Friday Jumma video (user's request).
 - Voice: Laksh only (VOICE LOCK). Cartoons: 2D cut-out style only (CARTOONS_AUTOMATION.md).
 

@@ -1,0 +1,310 @@
+{
+ "id": "AS001",
+ "slug": "kam-tolne-wala",
+ "look": "2d",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "follow": "Aise aur sabaq ke liye follow karein",
+ "voice": "laksh",
+ "music": "nasheed",
+ "music_volume": 0.24,
+ "min_len": 110,
+ "max_len": 160,
+ "title": [
+  "Kam TOLNE wala dukaandaar…",
+  "aur ek BEWA ki dua"
+ ],
+ "yt_title": "Kam Tolne Wala Dukaandaar Aur Ek Bewa Ki Dua | Sabaq Amoz Kahani | Afroz Merchant",
+ "moral": "Poora tolo, poora do: haraam ka ek gram halaal ki barkat kha jaata hai",
+ "note": "Original sabaq-amoz kahani (fiction). Quran line = Surah Al-Mutaffifin 83:1 meaning only, no Arabic recitation.",
+ "characters": {
+  "bilal": "a 20-year-old Pakistani young man, slim, short messy black hair, light stubble, olive-green shalwar kameez with sleeves rolled up, brown sandals",
+  "nani": "a frail 75-year-old Pakistani widow, kind wrinkled face, small round glasses, plain white cotton dupatta covering her head, faded light-grey shalwar kameez, wooden walking stick",
+  "hamza": "a 9-year-old Pakistani boy, thin, big honest eyes, neatly combed black hair, worn sky-blue kurta shalwar"
+ },
+ "scenes": [
+  {
+   "text": "آج میں نے اپنی دکان کا پرانا ترازو، اپنے ہی ہاتھوں سے توڑ دیا۔",
+   "say": "आज मैंने अपनी दुकान का पुराना तराज़ू, अपने ही हाथों से तोड़ दिया।",
+   "roman": "Aaj maine apni dukaan ka purana tarazu, apne hi haathon se tod diya.",
+   "hl": [
+    "tarazu"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "img": "Night inside a small neighbourhood grocery shop lit by one bare bulb, the young man smashing an old brass balance scale on the floor, pain and regret on his face."
+  },
+  {
+   "text": "یہ وہی ترازو تھا، جس سے میں دو سال تک لوگوں کو کم تول کر دیتا رہا۔",
+   "say": "ये वही तराज़ू था, जिससे मैं दो साल तक लोगों को कम तोल कर देता रहा।",
+   "roman": "Ye wahi tarazu tha, jis se main do saal tak logon ko KAM tol kar deta raha.",
+   "hl": [
+    "kam"
+   ],
+   "chars": [],
+   "img": "Close-up of an old brass hanging balance scale with iron weights on a worn wooden shop counter, dim warm light, dust in the air. No people."
+  },
+  {
+   "text": "ابّا کے جانے کے بعد، محلّے کی یہ چھوٹی سی کریانے کی دکان میں ہی چلاتا تھا۔",
+   "say": "अब्बा के जाने के बाद, मोहल्ले की ये छोटी सी किरयाने की दुकान मैं ही चलाता था।",
+   "roman": "Abba ke jaane ke baad, mohalle ki ye chhoti si kiryane ki dukaan main hi chalata tha.",
+   "hl": [
+    "dukaan"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "img": "Daytime, the young man sitting behind the counter of a small old neighbourhood grocery shop, sacks of flour and rice, shelves with jars, a narrow street outside."
+  },
+  {
+   "text": "ہر کلو میں بس پچاس گرام کم۔ کسی کو پتا ہی نہیں چلتا تھا۔",
+   "say": "हर किलो में बस पचास ग्राम कम। किसी को पता ही नहीं चलता था।",
+   "roman": "Har kilo mein bas PACHAAS GRAM kam. Kisi ko pata hi nahi chalta tha.",
+   "hl": [],
+   "chars": [
+    "bilal"
+   ],
+   "img": "Close-up of a young man's hand secretly pressing one pan of a brass balance scale with one finger while flour is being weighed on the other pan."
+  },
+  {
+   "text": "روز صبح، سب سے پہلے صغریٰ نانی آتی تھیں۔ ایک بوڑھی بیوہ، جو دو یتیم پوتوں کو پال رہی تھیں۔",
+   "say": "रोज़ सुबह, सबसे पहले सुग़रा नानी आती थीं। एक बूढ़ी बेवा, जो दो यतीम पोतों को पाल रही थीं।",
+   "roman": "Roz subah, sab se pehle Sughra Nani aati thin. Ek boodhi bewa, jo do YATEEM poton ko paal rahi thin.",
+   "hl": [
+    "sughra",
+    "nani"
+   ],
+   "chars": [
+    "nani",
+    "bilal"
+   ],
+   "img": "Early soft morning light, the old widow with her walking stick standing at the shop counter, the young man behind the counter."
+  },
+  {
+   "text": "وہ گن گن کر سکّے رکھتیں، ایک کلو آٹا لیتیں، اور جاتے ہوئے روز کہتیں…",
+   "say": "वो गिन-गिन कर सिक्के रखतीं, एक किलो आटा लेतीं, और जाते हुए रोज़ कहतीं…",
+   "roman": "Woh gin gin kar sikke rakhtin, ek kilo aata letin, aur jaate hue roz kehtin…",
+   "hl": [
+    "sikke"
+   ],
+   "chars": [
+    "nani"
+   ],
+   "img": "(same picture as scene 4)",
+   "same": 4
+  },
+  {
+   "text": "’’بیٹا، اللہ تمہارے رزق میں برکت دے۔‘‘",
+   "say": "“बेटा, अल्लाह तुम्हारे रिज़्क़ में बरकत दे।”",
+   "roman": "“Beta, Allah tumhare rizq mein BARKAT de.”",
+   "hl": [
+    "barkat"
+   ],
+   "chars": [
+    "nani"
+   ],
+   "same": 4,
+   "img": "(same picture as scene 4)"
+  },
+  {
+   "text": "میں مسکرا دیتا۔ مگر دل میں سوچتا، برکت تو میرے ترازو میں ہے۔",
+   "say": "मैं मुस्कुरा देता। मगर दिल में सोचता, बरकत तो मेरे तराज़ू में है।",
+   "roman": "Main muskura deta. Magar dil mein sochta, barkat to mere TARAZU mein hai.",
+   "hl": [],
+   "chars": [
+    "bilal"
+   ],
+   "img": "(same picture as scene 2)",
+   "same": 2
+  },
+  {
+   "text": "پھر عجیب بات ہونے لگی۔ پیسہ آتا تھا، مگر ٹکتا نہیں تھا۔",
+   "say": "फिर अजीब बात होने लगी। पैसा आता था, मगर टिकता नहीं था।",
+   "roman": "Phir ajeeb baat hone lagi. Paisa aata tha, magar TIKTA nahi tha.",
+   "hl": [
+    "paisa"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "img": "Night, ONLY ONE person in the picture: the young man sitting alone behind the counter of the closed shop, counting a few crumpled banknotes in his hands, worried face, one bare bulb above. No second person, no reflection, no twin."
+  },
+  {
+   "text": "کبھی بیماری، کبھی نقصان، کبھی مال خراب۔ دکان چل رہی تھی، مگر برکت چلی گئی تھی۔",
+   "say": "कभी बीमारी, कभी नुक़सान, कभी माल ख़राब। दुकान चल रही थी, मगर बरकत चली गई थी।",
+   "roman": "Kabhi bimari, kabhi nuqsaan, kabhi maal kharab. Dukaan chal rahi thi, magar BARKAT chali gayi thi.",
+   "hl": [],
+   "chars": [
+    "bilal"
+   ],
+   "img": "(same picture as scene 8)",
+   "same": 8
+  },
+  {
+   "text": "پھر ایک دن صغریٰ نانی نہیں آئیں۔ اگلے دن بھی نہیں۔",
+   "say": "फिर एक दिन सुग़रा नानी नहीं आईं। अगले दिन भी नहीं।",
+   "roman": "Phir ek din Sughra Nani NAHI aayin. Agle din bhi nahi.",
+   "hl": [],
+   "chars": [
+    "bilal"
+   ],
+   "img": "Early morning, an empty narrow street in front of the small shop, the young man standing at the shop door looking down the lane."
+  },
+  {
+   "text": "میں آٹا اٹھا کر اُن کے گھر چلا گیا۔",
+   "say": "मैं आटा उठा कर उनके घर चला गया।",
+   "roman": "Main aata utha kar unke GHAR chala gaya.",
+   "hl": [],
+   "chars": [
+    "bilal"
+   ],
+   "img": "(same picture as scene 12)",
+   "same": 12
+  },
+  {
+   "text": "دروازہ اُن کے پوتے حمزہ نے کھولا۔ نانی بخار میں چارپائی پر لیٹی تھیں۔",
+   "say": "दरवाज़ा उनके पोते हमज़ा ने खोला। नानी बुख़ार में चारपाई पर लेटी थीं।",
+   "roman": "Darwaza unke pote Hamza ne khola. Nani BUKHAR mein chaarpai par leti thin.",
+   "hl": [
+    "hamza"
+   ],
+   "chars": [
+    "nani",
+    "hamza",
+    "bilal"
+   ],
+   "img": "A small humble room with cracked walls, the old widow lying on a woven charpai under a thin blanket, the boy standing by the open wooden door, the young man entering with the flour bag."
+  },
+  {
+   "text": "دیوار پر ایک پرانا کاغذ چپکا تھا۔ ہر روز کی تاریخ، اور ساتھ ایک ہی بات لکھی تھی: نو سو پچاس گرام۔",
+   "say": "दीवार पर एक पुराना काग़ज़ चिपका था। हर रोज़ की तारीख़, और साथ एक ही बात लिखी थी: नौ सौ पचास ग्राम।",
+   "roman": "Deewar par ek purana kaghaz chipka tha. Har roz ki tareekh, aur saath ek hi baat likhi thi: NAU SAU PACHAAS GRAM.",
+   "hl": [
+    "kaghaz"
+   ],
+   "chars": [],
+   "img": "Close-up of an old sheet of paper taped to a cracked wall, covered in many rows of tiny illegible pencil scribbles, a small kitchen scale on a shelf below it. No readable words or numbers. No people."
+  },
+  {
+   "text": "حمزہ بولا: ’’بھائی جان، نانی روز گھر آ کر آٹا تولتی ہیں۔ ہر روز پچاس گرام کم ہوتا ہے۔‘‘",
+   "say": "हमज़ा बोला: “भाई जान, नानी रोज़ घर आ कर आटा तोलती हैं। हर रोज़ पचास ग्राम कम होता है।”",
+   "roman": "Hamza bola: “Bhai jaan, Nani roz ghar aa kar aata tolti hain. Har roz pachaas gram KAM hota hai.”",
+   "hl": [
+    "hamza"
+   ],
+   "chars": [
+    "hamza",
+    "bilal"
+   ],
+   "img": "Inside the humble room, the boy looking up and talking innocently to the young man, the young man frozen in shock."
+  },
+  {
+   "text": "میرا سر جھک گیا۔ میں نے پوچھا: ’’نانی، آپ کو پتا تھا؟ پھر بھی آپ روز دعا کیوں دیتی رہیں؟‘‘",
+   "say": "मेरा सर झुक गया। मैंने पूछा: “नानी, आपको पता था? फिर भी आप रोज़ दुआ क्यों देती रहीं?”",
+   "roman": "Mera sar jhuk gaya. Maine poocha: “Nani, aap ko pata tha? Phir bhi aap roz DUA kyun deti rahin?”",
+   "hl": [
+    "dua"
+   ],
+   "chars": [
+    "bilal",
+    "nani"
+   ],
+   "img": "The young man kneeling beside the charpai with his head bowed in shame, the sick old widow looking at him gently."
+  },
+  {
+   "text": "انہوں نے کانپتے ہاتھ سے میرا ہاتھ پکڑا اور بولیں…",
+   "say": "उन्होंने काँपते हाथ से मेरा हाथ पकड़ा और बोलीं…",
+   "roman": "Unhon ne kaanpte haath se mera HAATH pakda aur boleen…",
+   "hl": [],
+   "chars": [
+    "nani",
+    "bilal"
+   ],
+   "img": "(same picture as scene 15)",
+   "same": 15
+  },
+  {
+   "text": "’’بیٹا، تمہارا ابّا اس محلّے کا سب سے ایماندار آدمی تھا۔ میں روز دعا کرتی تھی کہ اللہ اُس کے بیٹے کو بھی وہی راستہ دکھا دے۔‘‘",
+   "say": "“बेटा, तुम्हारा अब्बा इस मोहल्ले का सबसे ईमानदार आदमी था। मैं रोज़ दुआ करती थी कि अल्लाह उसके बेटे को भी वही रास्ता दिखा दे।”",
+   "roman": "“Beta, tumhara abba is mohalle ka sab se IMAANDAAR aadmi tha. Main roz dua karti thi ke Allah uske bete ko bhi wahi RAASTA dikha de.”",
+   "hl": [],
+   "chars": [
+    "bilal",
+    "nani"
+   ],
+   "same": 15,
+   "img": "(same picture as scene 15)"
+  },
+  {
+   "text": "میں وہاں سے روتا ہوا نکلا۔ دو سال سے میں سمجھتا رہا کہ میں انہیں کم دے رہا ہوں۔",
+   "say": "मैं वहाँ से रोता हुआ निकला। दो साल से मैं समझता रहा कि मैं उन्हें कम दे रहा हूँ।",
+   "roman": "Main wahan se rota hua nikla. Do saal se main samajhta raha ke main unhein KAM de raha hoon.",
+   "hl": [],
+   "chars": [
+    "bilal"
+   ],
+   "img": "Evening, the young man walking out of the narrow brick lane, tears on his face, orange sunset sky."
+  },
+  {
+   "text": "مگر اصل میں، میں اپنی ہی برکت کم تول رہا تھا۔",
+   "say": "मगर असल में, मैं अपनी ही बरकत कम तोल रहा था।",
+   "roman": "Magar asal mein, main apni hi BARKAT kam tol raha tha.",
+   "hl": [],
+   "chars": [
+    "bilal"
+   ],
+   "same": 18,
+   "img": "(same picture as scene 18)"
+  },
+  {
+   "text": "قرآن میں اللہ فرماتا ہے: تباہی ہے ناپ تول میں کمی کرنے والوں کے لیے۔",
+   "say": "क़ुरआन में अल्लाह फ़रमाता है: तबाही है नाप-तोल में कमी करने वालों के लिए।",
+   "roman": "Quran mein Allah farmata hai: TABAAHI hai naap tol mein kami karne walon ke liye.",
+   "hl": [
+    "quran"
+   ],
+   "chars": [],
+   "img": "An open Quran resting on a carved wooden rehal stand on a prayer mat, soft dawn light from a window, pages shown softly blurred with no readable script. No people."
+  },
+  {
+   "text": "اسی دن میں نے نیا ترازو لیا۔ اب ہر کلو پورا جاتا ہے۔",
+   "say": "उसी दिन मैंने नया तराज़ू लिया। अब हर किलो पूरा जाता है।",
+   "roman": "Usi din maine naya tarazu liya. Ab har kilo POORA jaata hai.",
+   "hl": [],
+   "chars": [
+    "bilal",
+    "nani",
+    "hamza"
+   ],
+   "img": "Bright morning, the young man smiling as he places a bag of flour on a new shiny scale, the old widow, now well, and the boy smiling at the counter."
+  },
+  {
+   "text": "صغریٰ نانی اب بھی روز آتی ہیں، وہی دعا دیتی ہیں۔ اور اب دکان میں برکت بھی نظر آتی ہے۔",
+   "say": "सुग़रा नानी अब भी रोज़ आती हैं, वही दुआ देती हैं। और अब दुकान में बरकत भी नज़र आती है।",
+   "roman": "Sughra Nani ab bhi roz aati hain, wahi dua deti hain. Aur ab dukaan mein BARKAT bhi nazar aati hai.",
+   "hl": [],
+   "chars": [
+    "bilal"
+   ],
+   "img": "(same picture as scene 21)",
+   "same": 21
+  },
+  {
+   "text": "دوستو، حرام کا ایک گرام بھی، حلال کی پوری برکت کھا جاتا ہے۔ پورا تولو، پورا دو۔ کیا پتا، کون چپکے سے آپ کے لیے دعا کر رہا ہو۔",
+   "say": "दोस्तो, हराम का एक ग्राम भी, हलाल की पूरी बरकत खा जाता है। पूरा तोलो, पूरा दो। क्या पता, कौन चुपके से आपके लिए दुआ कर रहा हो।",
+   "roman": "Doston, haraam ka ek gram bhi, halaal ki poori barkat kha jaata hai. POORA tolo, POORA do. Kya pata, kaun chupke se aap ke liye DUA kar raha ho.",
+   "hl": [],
+   "chars": [
+    "bilal"
+   ],
+   "same": 21,
+   "img": "(same picture as scene 21)"
+  }
+ ],
+ "outro": {
+  "text": "ایسے اور سبق کے لیے، افروز مرچنٹ کو فالو کریں۔",
+  "say": "ऐसे और सबक़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "roman": "Aise aur sabaq ke liye, Afroz Merchant ko follow karein."
+ }
+}

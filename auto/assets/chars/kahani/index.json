@@ -88,5 +88,23 @@
   "img": "f_dost.jpg",
   "first_story": "F001",
   "setting": "South Asian (Pakistani) setting and clothes"
+ },
+ "bilal": {
+  "desc": "a 20-year-old Pakistani young man, slim, short messy black hair, light stubble, olive-green shalwar kameez with sleeves rolled up, brown sandals",
+  "img": "bilal.jpg",
+  "first_story": "AS001",
+  "setting": "South Asian (Pakistani) setting and clothes"
+ },
+ "nani": {
+  "desc": "a frail 75-year-old Pakistani widow, kind wrinkled face, small round glasses, plain white cotton dupatta covering her head, faded light-grey shalwar kameez, wooden walking stick",
+  "img": "nani.jpg",
+  "first_story": "AS001",
+  "setting": "South Asian (Pakistani) setting and clothes"
+ },
+ "hamza": {
+  "desc": "a 9-year-old Pakistani boy, thin, big honest eyes, neatly combed black hair, worn sky-blue kurta shalwar",
+  "img": "hamza.jpg",
+  "first_story": "AS001",
+  "setting": "South Asian (Pakistani) setting and clothes"
  }
 }
