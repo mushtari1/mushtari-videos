@@ -1,0 +1,104 @@
+{
+ "title": "POWER OF 3",
+ "subtitle": "ICT Smart Money Concepts",
+ "part": "ICT PART 11",
+ "handle": "@mushtaritrader",
+ "ig_caption_title": "ICT Lesson 11: Power of 3 (AMD)",
+ "hook": "EK CANDLE KE 3 RAAZ",
+ "hook_chart": "displacement",
+ "yt_keep": [
+  0,
+  2,
+  3,
+  4,
+  5,
+  6,
+  10,
+  11
+ ],
+ "scenes": [
+  {
+   "say": "ایک Daily Candle کے اندر تین راز چھپے ہیں۔ آج کا سبق ہے Power of Three۔",
+   "sub": ""
+  },
+  {
+   "say": "پچھلے سبق میں سیکھا: Killzones، یعنی Entry کب لیں۔ آج دیکھیں گے پورا دن کیسے بنتا ہے۔",
+   "sub": "Recap: Killzones = entry KAB. Aaj: poora din kaise banta hai.",
+   "chart": "killzone",
+   "label": "RECAP: KILLZONES"
+  },
+  {
+   "say": "Power of Three کو AMD بھی کہتے ہیں: Accumulation، Manipulation، اور Distribution۔",
+   "sub": "Power of 3 = AMD: Accumulation, Manipulation, Distribution.",
+   "chart": "list",
+   "label": "POWER OF 3 = AMD",
+   "items": [
+    "A: Accumulation",
+    "M: Manipulation",
+    "D: Distribution"
+   ]
+  },
+  {
+   "say": "Accumulation: دن کے شروع میں قیمت Open کے آس پاس ایک چھوٹی Range میں رہتی ہے۔ یہاں بڑے Players Position بناتے ہیں۔",
+   "sub": "ACCUMULATION: din ke shuru mein price Open ke paas chhoti RANGE mein.",
+   "chart": "liquidity",
+   "label": "A: ACCUMULATION"
+  },
+  {
+   "say": "Manipulation: پھر قیمت اصل Direction کے الٹ ایک جھوٹی Move کرتی ہے، اور Stop Loss کی Liquidity لے لیتی ہے۔",
+   "sub": "MANIPULATION: asal direction ke ULTA jhooti move, Stop Loss LIQUIDITY li jaati hai.",
+   "chart": "sellside",
+   "label": "M: MANIPULATION"
+  },
+  {
+   "say": "Distribution: اس کے بعد تیز Move اصل Direction میں آتا ہے، اور دن کا بڑا حصہ یہیں بنتا ہے۔",
+   "sub": "DISTRIBUTION: phir tez move ASAL direction mein, din ka bada hissa yahin.",
+   "chart": "displacement",
+   "label": "D: DISTRIBUTION"
+  },
+  {
+   "say": "Bullish دن میں: قیمت Open کے نیچے جاتی ہے، Low بناتی ہے، پھر اوپر جا کر High کے پاس بند ہوتی ہے۔",
+   "sub": "BULLISH din: Open ke NEECHE Low, phir upar ja kar High ke paas close.",
+   "chart": "uptrend",
+   "label": "BULLISH DAY"
+  },
+  {
+   "say": "Bearish دن میں الٹا: قیمت Open کے اوپر جا کر High بناتی ہے، پھر نیچے آ کر Low کے پاس بند ہوتی ہے۔",
+   "sub": "BEARISH din: Open ke UPAR High, phir neeche Low ke paas close.",
+   "chart": "downtrend",
+   "label": "BEARISH DAY"
+  },
+  {
+   "say": "ICT اکثر New York کی آدھی رات والے Open کو Reference لیتے ہیں۔ Bullish دن میں Open کے نیچے Discount میں Buy دیکھیں۔",
+   "sub": "Reference: NY midnight OPEN. Bullish din: Open ke neeche DISCOUNT mein buy dekhein.",
+   "chart": "premium_discount",
+   "label": "MIDNIGHT OPEN"
+  },
+  {
+   "say": "Killzones سے جوڑیں: Accumulation اکثر Asian Session، Manipulation London، اور Distribution New York میں ہوتی ہے۔",
+   "sub": "Asian = A, London = M, New York = D (aksar, hamesha nahi).",
+   "chart": "killzone",
+   "label": "AMD + KILLZONES"
+  },
+  {
+   "say": "یاد رکھیں: یہ ہر دن ایسا نہیں ہوتا۔ پہلے Daily Bias، پھر Setup اور Stop Loss۔",
+   "sub": "Yaad rakhein: har din aisa nahi. Pehle Daily Bias, phir Setup + Stop Loss.",
+   "chart": "text",
+   "label": "NOT EVERY DAY"
+  },
+  {
+   "say": "آج کا ہوم ورک: پانچ Daily Candles لیں، اور ہر ایک میں Accumulation، Manipulation اور Distribution مارک کریں۔",
+   "sub": "Homework: 5 Daily Candles par A, M aur D mark karein.",
+   "chart": "text",
+   "label": "HOMEWORK"
+  }
+ ],
+ "outro": {
+  "say": "اگلے سبق میں سیکھیں گے Judas Swing، یعنی وہ جھوٹی Move جو Traders کو پھنساتی ہے۔ فالو ضرور کریں۔",
+  "sub": "",
+  "big1": "NEXT: PART 12",
+  "big2": "JUDAS SWING",
+  "line": "Follow karein @mushtaritrader"
+ },
+ "voice_speed": 1.0
+}

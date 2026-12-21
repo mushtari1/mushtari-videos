@@ -59,7 +59,7 @@
  "2026-12-21": {
   "calls": {
    "/v1/sound-generation": 863,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 1478
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 2682
   },
   "gemini_calls": {
    "gemini-3.1-flash-image": 11,
@@ -70,6 +70,6 @@
    "Veo flow Ua9vrYwZVc7pv5GARvdW moderated (input image), ElevenLabs: not charged; estimate removed",
    "Veo flow wGbAiEz87ELcvSqjTJea moderated again, not charged; estimate 4848 removed"
   ],
-  "spent": 2341
+  "spent": 3545
  }
 }
