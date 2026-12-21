@@ -37,7 +37,7 @@ All times are Pakistan time (Asia/Karachi).
 | 4:47 PM | render Wafa (no posting) | — | trig_01U5JMCXU3qEiiffUX7Niabi |
 | 6:13 PM | Mushtari Cartoons 2D cartoon, EVENING (+ renders next morning's) | Cartoons YT + FB + IG | trig_013L4kbHxtMprZgWeQTNRqQR |
 | 6:41 PM | render Trader (no posting) | — | trig_01TAhWcMawVkHb9tmUr9pDvf |
-| 6:44 PM | Trader: daily Market Update picture (BTC, Gold, ETH, Silver, DXY, S&P 500, Nasdaq + liquidations + US events) SENT to the user in chat by 6:50; he posts it from the Instagram app with a trending song | not auto-posted | trig_016omXTuejdtnFtY7qTK8DE7 |
+| 6:52 PM | Trader: daily Market Update (ONE picture: BTC, Gold, ETH, Silver, DXY, S&P 500, Nasdaq + liquidations + US events; ~12 s with our own music, before NY session) | Trader IG only | trig_016omXTuejdtnFtY7qTK8DE7 |
 | 6:56 PM | Mushtari Cartoons: Family Mini Movie (1.5–2 min, 3D, ~7 PM) | Cartoons YT + FB + IG | trig_01Sp7MNXZrNc4sg5BspxybB5 |
 | 8:07 PM | render Viral Reel (no posting) | — | trig_01DKd7yW6yuMA392NxXq3P9f |
 | 8:21 PM | Promo STORY: best brand reel of the last 48 h with "follow @brand" (PROMO_STORY.md) | afrozmerchant IG story only | trig_01AyMRp5xViMe6bWeWubSYvg |
@@ -78,7 +78,7 @@ Friday: 32 + 15 (Jumma) = 47 posts.
 - Voice: Laksh only (VOICE LOCK). Cartoons: 2D cut-out style only (CARTOONS_AUTOMATION.md).
 
 **Change 2026-12-19 (user asked):** daily Mushtari Trader Market Update at 6:52 PM PKT (ready by 7 PM, before the New York session): BTC + Gold + 24h crypto liquidations + headlines as news-style picture cards with music, Trader Instagram only. Instructions: MARKET_UPDATE.md.
-**Change 2026-12-21 (user asked):** the Market Update is now ONE picture (7 markets: BTC, Gold, ETH, Silver, DXY, S&P 500, Nasdaq) shown as a ~12 s reel with our own saved music; still Trader IG only. **Later 2026-12-21 (user "Ok"): not auto-posted; the picture + caption are sent to the user in chat by 6:50 PM and he posts it from the Instagram app with a trending song (Instagram songs cannot be added through the API).** January 2027 USD high-impact calendar poster: `auto/tools/usd_calendar_poster.py` + `trader/calendar/2027-01.json`.
+**Change 2026-12-21 (user asked):** the Market Update is now ONE picture (7 markets: BTC, Gold, ETH, Silver, DXY, S&P 500, Nasdaq) shown as a ~12 s reel with our own saved music; still Trader IG only. January 2027 USD high-impact calendar poster: `auto/tools/usd_calendar_poster.py` + `trader/calendar/2027-01.json`.
 
 **Change 2026-12-19 (user approved the growth plan, goal 10,000 views a day):** new 1:23 PM comment-reply task (replies only, brand accounts only). Trader ICT parts now go to Instagram and Facebook as the short 50-60 s cut (same file as YouTube). Post counts are unchanged.
 

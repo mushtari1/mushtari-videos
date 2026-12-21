@@ -1,8 +1,6 @@
 # Mushtari Trader: daily Market Update (7 PM PKT, before the New York session)
 
-**CHANGE 2026-12-21 (user: "Ok"): NOT auto-posted any more.** The user wants Instagram's trending song on the picture, which only the Instagram app can add.
-So the 6:44 PM task makes the picture and SENDS it (plus the caption text) to the user in chat by 6:50 PM; he posts it himself as a Reel
-from the Instagram app with a trending song. Steps 5-6 below (posting) are VOID; record `"sent": true` in auto/market_plan.json instead.
+**2026-12-21 final (user: "automatic post kar dena, khud andar koi music laga dena"): auto-post continues, with our own saved music.**
 
 User's request 2026-12-19: "Mushtari Trader ki Insta par daily ek market update, shaam mein New York session se pehle 7 baje.
 Bitcoin aur gold ki jo bhi liquidation hoti hai, news pattern mein, achha sa music laga ke, picture form mein post ho."
