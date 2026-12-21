@@ -188,11 +188,18 @@
   {
    "id": "012",
    "topic": "وعدہ",
-   "status": "rendered",
+   "status": "posted",
    "file": "wafa/012-waada.mp4",
    "script": "auto/wafa/012-waada.json",
    "duration": 17.2,
-   "note": "rendered 2026-12-21 by the 4:51 PM task. No new Gemini picture (Neki-first budget): sher 1 reuses the 001 lamp-doorstep picture, sher 2 reuses library legends L004 elderly man on road (from behind). Devanagari say lines written by hand (no translit call). Voice Laksh eleven_v3, STT checked."
+   "note": "rendered 2026-12-21 by the 4:51 PM task. No new Gemini picture (Neki-first budget): sher 1 reuses the 001 lamp-doorstep picture, sher 2 reuses library legends L004 elderly man on road (from behind). Devanagari say lines written by hand (no translit call). Voice Laksh eleven_v3, STT checked.",
+   "date": "2026-12-21",
+   "ig_media": "18118941982869191",
+   "ig_story": "17962476336278009",
+   "ig_first_comment": "18162020407524434",
+   "youtube": "https://www.youtube.com/watch?v=vpo9kWY2Ab4",
+   "fb_post": "107850922254910_1147666348276722",
+   "fb_story": "2331775164338292"
   }
  ]
 }
