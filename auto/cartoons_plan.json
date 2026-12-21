@@ -184,7 +184,13 @@
    "id": "C011",
    "slug": "sach-bolna",
    "topic": "Hamesha sach bolna",
-   "status": "todo"
+   "status": "rendered",
+   "style": "2d",
+   "file": "cartoons/C011-sach-bolna.mp4",
+   "script": "auto/cartoons2d/C011-sach-bolna.json",
+   "story": "cartoons/C011-story.jpg",
+   "duration": 55.9,
+   "note": "Rendered 2026-12-21 evening for the next morning. New act 'oops' (Ali's hand knocks the water glass over, puddle, '!' marks) and line flag 'spill' in cartoon2d.py; reuses ali_salaam/dada_reply bubbles. Refs read: Sahih Bukhari 6094 (truth leads to righteousness and Paradise; falsehood to wickedness), Quran 9:119 (be with the truthful). All lines STT OK; durood STT OK on try 1."
   },
   {
    "id": "C012",

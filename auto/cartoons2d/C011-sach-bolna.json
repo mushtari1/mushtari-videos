@@ -1,0 +1,88 @@
+{
+ "title": "HAMESHA SACH BOLNA",
+ "sub": "Ali ke saath seekhein • Mushtari Cartoons",
+ "ref": "Sahih Bukhari 6094",
+ "voice_speed": 1.0,
+ "lines": [
+  {
+   "act": "walk_in",
+   "text": "السلام علیکم بچو! آج علی سیکھے گا: ہمیشہ سچ بولنا۔",
+   "cap": "Aaj: Hamesha sach bolna"
+  },
+  {
+   "act": "oops",
+   "at": 0.4,
+   "text": "کھانے کے وقت علی کا ہاتھ لگا، اور پانی کا گلاس گر گیا! اوہو!",
+   "cap": "Oh ho! Glass gir gaya"
+  },
+  {
+   "act": "ali_salaam",
+   "spill": true,
+   "at": 0.45,
+   "bubble": "MUJH SE GIRA HAI!",
+   "text": "علی گھبرا گیا، لیکن اس نے سچ بتایا: دادا ابو، یہ گلاس مجھ سے گرا ہے۔",
+   "cap": "Ali ne sach bataya"
+  },
+  {
+   "act": "dada_reply",
+   "spill": true,
+   "at": 0.2,
+   "bubble": "SHABASH ALI!",
+   "text": "دادا ابو مسکرائے: شاباش علی! سچ بولنے پر مجھے تم پر فخر ہے۔ چلو، مل کر صاف کرتے ہیں۔",
+   "cap": "Shabash Ali!"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Sahih Bukhari 6094",
+   "cards": [
+    [
+     0.42,
+     "Sach se neki"
+    ],
+    [
+     0.6,
+     "Neki se Jannat"
+    ],
+    [
+     0.82,
+     "Sach bolne wala sachcha"
+    ]
+   ],
+   "text": "ہمارے نبی کریم نے فرمایا: سچ نیکی کی طرف لے جاتا ہے، اور نیکی جنت کی طرف۔ اور جو سچ بولتا رہے، وہ سچا بن جاتا ہے۔",
+   "cap": "Nabi Kareem (S.A.W) ne farmaya"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Sahih Bukhari 6094",
+   "cards": [
+    [
+     0.2,
+     "Jhoot se buraai"
+    ],
+    [
+     0.6,
+     "Jhoot se door raho"
+    ]
+   ],
+   "text": "اور جھوٹ برائی کی طرف لے جاتا ہے۔ اس لیے بچو، جھوٹ سے ہمیشہ دور رہو۔",
+   "cap": "Jhoot se door"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Quran 9:119",
+   "cards": [
+    [
+     0.6,
+     "Sachchon ke saath raho"
+    ]
+   ],
+   "text": "اور قرآن پاک میں ہے: اے ایمان والو، اللہ سے ڈرو، اور سچوں کے ساتھ رہو۔",
+   "cap": "Quran Pak ka hukm"
+  },
+  {
+   "act": "wave_bye",
+   "text": "بچو، آپ بھی ہمیشہ سچ بولنا، چاہے غلطی ہو جائے! اگلی ویڈیو میں: ماں باپ کی عزت۔ subscribe کریں!",
+   "cap": "Agli video: Maa baap ki izzat"
+  }
+ ]
+}

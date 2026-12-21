@@ -269,7 +269,13 @@ def dastarkhwan():
          '<path d="M175,1520 L905,1520 L992,1740 L88,1740 Z" fill="none" stroke="#ffe3a3" stroke-width="8" stroke-dasharray="26 14"/>')
     return s
 
-def food(ali_x, dada_x):
+def spilled_glass(a, w):
+    """C011: the water glass tipped over toward Dada. a = tilt 0..1 (0 upright, 1 lying), w = puddle size 0..1."""
+    s = (f'<ellipse cx="{e(630)}" cy="1640" rx="{e(95*w)}" ry="{e(22*w)}" fill="#7fc8f0" stroke="#4a9ccc" stroke-width="3" opacity="0.85"/>' if w > 0 else "")
+    return s + (f'<g transform="rotate({e(82*a)} 566 1630)"><rect x="520" y="1560" width="46" height="70" rx="6" fill="#cdeefc" stroke="#2b1d14" stroke-width="4" opacity="0.95"/>'
+                f'<rect x="524" y="{e(1590+30*a)}" width="38" height="{e(36-30*a)}" fill="#7fc8f0"/></g>')
+
+def food(ali_x, dada_x, glass=True):
     s = ""
     for x, big in ((ali_x, 0), (dada_x, 1)):
         y = 1630
@@ -277,8 +283,9 @@ def food(ali_x, dada_x):
         s += f'<ellipse cx="{x-30}" cy="{y-8}" rx="62" ry="22" fill="#e9c27c" stroke="#a86f2c" stroke-width="4"/>'
         for dx in (-50, -26, -8): s += f'<circle cx="{x+dx}" cy="{y-10}" r="5" fill="#a86f2c"/>'
         s += f'<ellipse cx="{x+60}" cy="{y-6}" rx="42" ry="18" fill="#e3762b" stroke="#2b1d14" stroke-width="4"/>'
-    s += ('<rect x="520" y="1560" width="46" height="70" rx="6" fill="#cdeefc" stroke="#2b1d14" stroke-width="4" opacity="0.95"/>'
-          '<rect x="524" y="1590" width="38" height="36" fill="#7fc8f0"/>')
+    if glass:
+        s += ('<rect x="520" y="1560" width="46" height="70" rx="6" fill="#cdeefc" stroke="#2b1d14" stroke-width="4" opacity="0.95"/>'
+              '<rect x="524" y="1590" width="38" height="36" fill="#7fc8f0"/>')
     return s
 
 # ---------------------------------------------------------------- text helpers
@@ -465,6 +472,8 @@ def build(ep_path, out):
         D = dict(blink=blink(1.3), look=-0.6, la=10, ra=-10)
         ax, ay = AX, SEATY
         act, over, cam = L.get("act"), "", (1.0, 540, 1300)
+        fdx = fd
+        if fd and L.get("spill"): fdx = food(AX, DX, glass=False) + spilled_glass(1, 1)
         if act == "walk_in":
             u = min(1, lt / max(0.1, L["d"] * 0.75))
             if u < 1:
@@ -485,6 +494,20 @@ def build(ep_path, out):
                 for j in range(6):
                     a = j * 1.05 + tt * 2; r = 300 + 20 * math.sin(tt * 6 + j)
                     over += f'<text x="{e(AX+40+r*math.cos(a))}" y="{e(700+r*0.45*math.sin(a))}" font-size="54" text-anchor="middle" fill="#ffd23f" font-family="DejaVu Sans">✦</text>'
+        elif act == "oops":  # C011: Ali's left hand (screen-right) knocks the water glass over; puddle spreads; "!" marks; Ali surprised
+            t0 = L["d"] * L.get("at", 0.35); reach = min(1, lt / max(0.1, t0))
+            A["la"] = 8 + 45 * reach if lt < t0 + 0.4 else 8; A["look"] = 0.8
+            a = min(1, max(0, (lt - t0) / 0.35)); w = min(1, max(0, (lt - t0 - 0.2) / 0.8))
+            fdx = food(AX, DX, glass=False) + spilled_glass(a, w)
+            if lt > t0:
+                A["mouth"] = 0.8; A["bob"] = 4 * math.sin(lt * 30) * max(0, 1 - (lt - t0) / 0.8); D["look"] = -0.9
+                p = pop(starts[k] + t0, tt)
+                for j, dx in enumerate((-50, 0, 50)):
+                    over += f'<g transform="translate({AX+dx},{e(1010 - 30*(j == 1))}) scale({e(p)})">' + text(0, 0, "!", 90, "#e62117", 800, sw=6) + "</g>"
+                for j in range(3):  # splash drops
+                    ph = min(1, (lt - t0) / 0.6)
+                    if ph < 1: over += f'<circle cx="{e(600 + (j - 1) * 40 * ph + 30)}" cy="{e(1620 - 60 * math.sin(ph * math.pi) * (1 + j * 0.3))}" r="9" fill="#7fc8f0" stroke="#2b1d14" stroke-width="2"/>'
+            D["mouth"] = 0
         elif act in ("ali_salaam", "dada_reply"):  # C010: Ali greets (right hand up, bounce) / Dada answers (hand up); auto-width bubble + sparkles
             at = L.get("at", 0.35); on = lt > L["d"] * at
             if act == "ali_salaam":
@@ -639,7 +662,7 @@ def build(ep_path, out):
             scene = (f'<g transform="translate({e(cx)},{e(cy)}) scale({e(z)}) translate({e(-cx)},{e(-cy)})">' + sky_scene(L, lt) + ali(ax, ay, A) + "</g>")
         else:
             scene = (f'<g transform="translate({e(cx)},{e(cy)}) scale({e(z)}) translate({e(-cx)},{e(-cy)})">' + bg + dk
-                     + (side_scene(L, tt, starts[k]) if act == "namaz" else ali(ax, ay, A) if act == "salaam" else dada(DX, SEATY, D) + ali(ax, ay, A)) + fd + "</g>")
+                     + (side_scene(L, tt, starts[k]) if act == "namaz" else ali(ax, ay, A) if act == "salaam" else dada(DX, SEATY, D) + ali(ax, ay, A)) + fdx + "</g>")
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">' + scene + over
                + header(ep) + caption(L.get("cap", "")) + "</svg>")
         ff.stdin.write(cairosvg.svg2png(bytestring=svg.encode("utf-8"), output_width=W, output_height=H))
@@ -659,6 +682,7 @@ def build(ep_path, out):
         if L.get("act") == "ali_bismillah": pops.append(starts[i] + L["d"] * 0.38)
         if L.get("act") == "hadith": pops += [starts[i] + L["d"] * a for a in (0.40, 0.62, 0.80)]
         if L.get("act") == "wave_bye": pops.append(starts[i] + L["d"] * 0.45)
+        if L.get("act") == "oops": pops.append(starts[i] + L["d"] * L.get("at", 0.35))
         if L.get("act") in ("ali_salaam", "dada_reply"): pops.append(starts[i] + L["d"] * L.get("at", 0.35))
         if L.get("act") == "salaam":
             pops += [starts[i] + 0.05] + [starts[i] + L["d"] * f for f in (L.get("turns", (0.3, 0.5, 0.62, 0.82))[0], L.get("turns", (0.3, 0.5, 0.62, 0.82))[2])]
