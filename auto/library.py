@@ -184,8 +184,14 @@ CURRENT_GROUP = None
 
 def gemini_other_spent_today(): return float(_load(LEDGER).get(today(), {}).get("gemini_other_usd", 0.0))
 
-def gemini_can_spend(kind="text"):
+# User 2026-12-21: "budget thoda upar neeche ho jaye, video koi bhi nahi rukni chahiye". $1.50 stays the daily
+# target, but a picture a video cannot be made without (characters/shadow scene, no saved picture fits) may still be
+# made past it (must=True), up to GEMINI_HARD_USD. No render waits for the next day because of the budget.
+GEMINI_HARD_USD = float(os.environ.get("GEMINI_HARD_USD", "3.0"))
+
+def gemini_can_spend(kind="text", must=False):
     est = GEM_EST.get(kind, 0.01)
+    if must: return gemini_spent_today() + est <= GEMINI_HARD_USD
     if gemini_spent_today() + est > GEMINI_DAILY_USD: return False
     if CURRENT_GROUP not in NEKI_GROUPS and gemini_other_spent_today() + est > GEMINI_OTHER_USD: return False
     return True

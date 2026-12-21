@@ -88,6 +88,7 @@ MUSIC = {  # one-time library prompts (instrumental, no percussion-heavy beats)
            "emotional, no drums, instrumental.",
 }
 CREDITS_LOG = []
+MUST_SPEND = False  # True only while making a picture the video cannot be made without (library.GEMINI_HARD_USD)
 
 
 # ---------------------------------------------------------------- helpers
@@ -96,7 +97,7 @@ def log(*a): print(*a, flush=True)
 def http(method, url, body=None, headers=None, timeout=600):
     if url.startswith(GEM) and ":generateContent" in url:  # daily Gemini cap (user 2026-12-20: max ~$1.5 a day)
         model = url.split("/models/")[-1].split(":")[0]; kind = "image" if "image" in model else "text"
-        if not library.gemini_can_spend(kind):
+        if not library.gemini_can_spend(kind, must=MUST_SPEND):
             log(f"  gemini skipped: daily budget ${library.gemini_spent_today():.2f} of ${library.GEMINI_DAILY_USD:.2f} used")
             return 429, b'{"error": "daily Gemini budget reached"}', {}
         s, b, hd = _http(method, url, body, headers, timeout)
@@ -584,6 +585,13 @@ def main(epf, outf):
         except SystemExit as e:  # user 2026-12-20 ("jo tasveerein hain unse banao"): Gemini credit empty -> build from saved pictures
             if not fresh or not str(e).startswith("image failed"): raise
             c = library.similar_candidates(s, grp, used, k=1, floor=0.1)
+            if not c and not library.gemini_can_spend("image"):  # user 2026-12-21: no video stops for the budget
+                global MUST_SPEND
+                MUST_SPEND = True; log(f"  budget over, but scene {k} needs its own picture: making it anyway (hard cap ${library.GEMINI_HARD_USD:.2f})")
+                try: make_image(f"{s['img']}{keep} {ep.get('look', LOOK)} {GUARD_SHADOW if sh else GUARD}", out, r, check=True, shadow=sh)
+                except SystemExit: pass
+                finally: MUST_SPEND = False
+                if os.path.exists(out): library.add_image(out, s["img"], grp, sh, s.get("chars"), f"{eid}/i{k}"); continue
             if not c: raise SystemExit(f"{e} - Gemini is down and no saved picture fits scene {k} (characters/shadow scenes are never "
                                        f"guessed): pick one by eye with \"reuse_img\" (python3 auto/library.py img <words>)")
             library.restore(c[0][0], out); fresh = False; used.add(os.path.basename(c[0][0]))

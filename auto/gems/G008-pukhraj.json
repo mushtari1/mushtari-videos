@@ -1,0 +1,173 @@
+{
+ "handle": "@mushtarigems",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "length": [
+  60,
+  88
+ ],
+ "series": "آج کا پتھر",
+ "subtitle": "",
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "G008",
+ "slug": "pukhraj",
+ "stone": "Pukhraj (Yellow Sapphire / Topaz)",
+ "title": "پکھراج",
+ "part": "پتھر نمبر ۴",
+ "yt_title": "Pukhraj (Yellow Sapphire) Ka Sach | 3 Baatein Jo Log Ghalat Samajhte Hain | Aaj Ka Pathar #shorts",
+ "sources": [
+  "Colour of natural yellow sapphire: iron (Fe3+) and/or a trapped-hole/iron centre; Sri Lankan stones low-iron (GIA Gems & Gemology Fall 2023 'Yellow sapphire chromophores', gia.edu; GIA G&G Spring 2022 GemNews 'Spectacular yellow sapphire, Sri Lanka')",
+  "Sources: Sri Lanka (most celebrated), Madagascar, Thailand, Australia (basalt-related) (GIA G&G Winter 2019 sapphire origin; IGC 2025 Seneewong Na Ayutthaya et al., 'Geographic origin determination of natural yellow sapphires')",
+  "Corundum (ruby, sapphire) Mohs 9, second only to diamond; topaz Mohs 8 is a different mineral (GIA gem encyclopedia: sapphire, topaz)",
+  "Topaz from Katlang/Ghundao Hill, Mardan District, Khyber Pakhtunkhwa, Pakistan (GIA G&G Fall 1986, Gubelin, Graziani & Kazmi, 'Pink topaz from Pakistan'; Spengler 1985 Journal of Gemmology)",
+  "Quran 55:58 mentions al-yaqut (rubies, as a simile); no mention of pukhraj/yellow sapphire specifically in the Quran or Sahih Bukhari/Muslim",
+  "Sahih Muslim 2230 (eng-muslim edition no. 5821, fawazahmed0/hadith-api, read 2026-12-21): 'He who visits a diviner ('Arraf) and asks him about anything, his prayers extending to forty nights will not be accepted.' Linking Pukhraj to Jupiter (Brihaspati) and luck/marriage/rizq is jyotish (astrology), not Islam.",
+  "Gold rings forbidden for men: Sahih Bukhari 5863/5864; the Prophet's (SAW) ring was silver: Bukhari 5870, Muslim 2094"
+ ],
+ "scenes": [
+  {
+   "text": "پکھراج… جسے لوگ مشتری کا پتھر کہتے ہیں۔ مگر سچ کیا ہے؟ آج تین باتیں جو لوگ غلط سمجھتے ہیں۔",
+   "roman": "Pukhraj… jise log Mushtari ka pathar kehte hain. Magar sach kya hai? Aaj teen baatein jo log ghalat samajhte hain.",
+   "say": "پُکھراج… جسے لوگ مُشتری کا پتھر کہتے ہیں۔ مگر سچ کیا ہے؟ آج تین باتیں جو لوگ غلط سمجھتے ہیں۔",
+   "hl": [
+    "mushtari ka pathar",
+    "ghalat"
+   ],
+   "img": "Extreme macro close-up of a single brilliant cushion-cut golden yellow sapphire glowing on dark black velvet, rich honey-yellow colour, sharp facets catching soft light, dark elegant background. No hands, no people, no faces, no text, no logos anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft magical shimmer"
+  },
+  {
+   "text": "انگریزی میں اسے yellow sapphire کہتے ہیں، اور عربی میں یاقوتِ اصفر، یعنی پیلا یاقوت۔",
+   "roman": "English mein ise yellow sapphire kehte hain, aur Arabi mein yaqoot-e-asfar, yaani peela yaqoot.",
+   "say": "English میں اسے yellow sapphire کہتے ہیں، اور عربی میں یاقُوتِ اَصفَر، یعنی پیلا یاقُوت۔",
+   "hl": [
+    "yellow sapphire",
+    "peela yaqoot"
+   ],
+   "img": "Several loose oval and round faceted yellow sapphires of light lemon to deep golden shades scattered on dark grey silk, soft side light, sparkling reflections. No hands, no people, no faces, no text, no logos anywhere.",
+   "move": "out",
+   "sfx": "small stones clinking softly"
+  },
+  {
+   "text": "پہلی غلط فہمی: ہر پیلا پتھر پکھراج نہیں۔ اصل پکھراج اسی معدن سے ہے جس سے یاقوت اور نیلم بنتے ہیں۔",
+   "roman": "Pehli ghalat fehmi: har peela pathar Pukhraj nahi. Asal Pukhraj usi maadan se hai jis se yaqoot aur neelam bante hain.",
+   "say": "پہلی غلط فہمی: ہر پیلا پتھر پُکھراج نہیں۔ اصل پُکھراج اُسی معدنیات سے ہے جس سے یاقُوت اور نیلم بنتے ہیں۔",
+   "hl": [
+    "pehli ghalat fehmi",
+    "yaqoot aur neelam"
+   ],
+   "img": "Three polished oval gemstones side by side on a dark slate surface: a red ruby, a blue sapphire and a golden yellow sapphire, the same cut and size, soft studio light, glossy reflections. No hands, no people, no faces, no text, no logos anywhere.",
+   "move": "in",
+   "sfx": "small stones clinking softly"
+  },
+  {
+   "text": "اس کا پیلا رنگ ذرا سے لوہے سے آتا ہے۔ اور سختی میں یہ ہیرے کے بعد سب سے مضبوط پتھروں میں ہے۔",
+   "roman": "Is ka peela rang zara se lohe se aata hai. Aur sakhti mein yeh heere ke baad sab se mazboot pattharon mein hai.",
+   "hl": [
+    "lohe",
+    "heere ke baad"
+   ],
+   "img": "A rough natural yellow sapphire crystal, barrel-shaped and translucent golden, embedded in grey rock, dramatic cave-like lighting, fine dust in the air. No hands, no people, no faces, no text, no logos anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "deep cave ambience, distant water drip"
+  },
+  {
+   "text": "سب سے مشہور پکھراج سری لنکا سے آتا ہے، اور مڈغاسکر، تھائی لینڈ اور آسٹریلیا سے بھی۔",
+   "roman": "Sab se mashhoor Pukhraj Sri Lanka se aata hai, aur Madagascar, Thailand aur Australia se bhi.",
+   "say": "سب سے مشہور پُکھراج Sri Lanka سے آتا ہے، اور Madagascar، Thailand اور Australia سے بھی۔",
+   "hl": [
+    "sri lanka",
+    "madagascar"
+   ],
+   "img": "Wide view of a lush green tropical mountain valley at misty sunrise, forested hills, small open gem-mining pit",
+   "reuse_img": "gems-wide-view-of-a-lush-green-67d54e.jpg",
+   "move": "out",
+   "sfx": "birds at dawn, gentle wind"
+  },
+  {
+   "text": "دوسری غلط فہمی: بازار میں topaz کو بھی پکھراج کہہ کر بیچا جاتا ہے۔ یہ الگ پتھر ہے، اور اس کی مشہور کان پاکستان میں ہے، مردان کے قریب کٹلنگ میں۔",
+   "roman": "Doosri ghalat fehmi: bazaar mein topaz ko bhi Pukhraj keh kar becha jata hai. Yeh alag pathar hai, aur is ki mashhoor kaan Pakistan mein hai, Mardan ke qareeb Katlang mein.",
+   "say": "دوسری غلط فہمی: بازار میں topaz کو بھی پُکھراج کہہ کر بیچا جاتا ہے۔ یہ الگ پتھر ہے، اور اس کی مشہور کان Pakistan میں ہے، مردان کے قریب کٹلنگ میں۔",
+   "hl": [
+    "doosri ghalat fehmi",
+    "katlang"
+   ],
+   "img": "A long natural golden-orange topaz crystal prism standing on white calcite rock, dry brown hills softly blurred in the background, warm afternoon light. No hands, no people, no faces, no text, no logos anywhere.",
+   "move": "in",
+   "sfx": "gentle wind over hills"
+  },
+  {
+   "text": "قرآن مجید میں یاقوت کا ذکر ہے، مگر خاص پکھراج کا نام قرآن یا صحیح بخاری و مسلم میں نہیں ملتا۔",
+   "roman": "Quran Majeed mein yaqoot ka zikr hai, magar khaas Pukhraj ka naam Quran ya Sahih Bukhari o Muslim mein nahi milta.",
+   "say": "قرآنِ مجید میں یاقُوت کا ذکر ہے، مگر خاص پُکھراج کا نام قرآن یا صحیح بخاری و مسلم میں نہیں ملتا۔",
+   "hl": [
+    "nahi milta",
+    "sahih bukhari"
+   ],
+   "img": "An old closed leather-bound book with plain worn covers lying on a simple wooden reading stand beside a softly glowing lamp",
+   "reuse_img": "gems-an-old-closed-leather-bound-book-with-6d9c17.jpg",
+   "move": "in",
+   "fx": "light",
+   "sfx": "quiet room, soft lamp flicker"
+  },
+  {
+   "text": "تیسری غلط فہمی: کہ پکھراج سے قسمت، رشتہ یا رزق کھلتا ہے۔ یہ نجوم کی بات ہے، دین کی نہیں۔ صحیح مسلم میں ہے: جو غیب بتانے والے سے کچھ پوچھے، چالیس راتوں کی نماز قبول نہیں ہوتی۔",
+   "roman": "Teesri ghalat fehmi: ke Pukhraj se qismat, rishta ya rizq khulta hai. Yeh nujoom ki baat hai, deen ki nahi. Sahih Muslim mein hai: jo ghaib batane wale se kuch poochhe, chalees raaton ki namaz qubool nahi hoti.",
+   "say": "تیسری غلط فہمی: کہ پُکھراج سے قسمت، رشتہ یا رزق کھلتا ہے۔ یہ نُجُوم کی بات ہے، دین کی نہیں۔ صحیح مسلم میں ہے: جو غیب بتانے والے سے کچھ پوچھے، چالیس راتوں کی نماز قبول نہیں ہوتی۔",
+   "hl": [
+    "teesri ghalat fehmi",
+    "sahih muslim"
+   ],
+   "img": "An antique brass telescope standing by an open wooden window at night, old handwritten star charts and a candle",
+   "reuse_img": "legends-an-antique-brass-telescope-standing-by-3812ab.jpg",
+   "move": "in",
+   "sfx": "night crickets, soft wind"
+  },
+  {
+   "text": "پہچان: اصلی پکھراج کے اندر loupe سے قدرتی نشان دکھتے ہیں، شیشے میں گول بلبلے۔ پکی پہچان صرف gem lab کرتی ہے۔",
+   "roman": "Pehchaan: asli Pukhraj ke andar loupe se qudrati nishaan dikhte hain, sheeshe mein gol bulbule. Pakki pehchaan sirf gem lab karti hai.",
+   "say": "پہچان: اصلی پُکھراج کے اندر loupe سے قدرتی نشان دکھتے ہیں، شیشے میں گول بُلبُلے۔ پکی پہچان صرف gem lab کرتی ہے۔",
+   "hl": [
+    "loupe",
+    "gem lab"
+   ],
+   "img": "A plain unmarked black jeweller's loupe magnifying glass held above a golden yellow sapphire on a white cloth, fine natural silky lines visible inside the stone through the lens, soft daylight. No hands, no people, no faces, no text, no logos anywhere.",
+   "move": "in",
+   "sfx": "soft click of tweezers"
+  },
+  {
+   "text": "مردوں کے لیے سونا منع ہے، صحیح بخاری۔ اس لیے آج کا design چاندی میں: پیلے پکھراج والی نفیس مردانہ انگوٹھی۔",
+   "roman": "Mardon ke liye sona mana hai, Sahih Bukhari. Is liye aaj ka design chandi mein: peele Pukhraj wali nafees mardana angoothi.",
+   "say": "مردوں کے لیے سونا منع ہے، صحیح بخاری۔ اس لیے آج کا design چاندی میں: پیلے پُکھراج والی نفیس مردانہ انگوٹھی۔",
+   "hl": [
+    "chandi",
+    "aaj ka design"
+   ],
+   "img": "Luxury product photo of an elegant handcrafted men's sterling silver ring with a cushion-cut golden yellow sapphire held in a clean four-prong silver setting, a fine engraved geometric pattern on the shoulders of the polished silver band, standing upright on dark velvet, soft studio light, sparkle on the silver. No hands, no people, no faces, no text, no logos anywhere.",
+   "veo": "Slow 180 degree turn around the silver ring, light glinting on the silver and glowing on the golden yellow stone.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft magical shimmer"
+  }
+ ],
+ "outro": {
+  "text": "ایسی انگوٹھی یا اصلی پتھر کے لیے WhatsApp کریں۔ follow کریں، روز ایک نیا پتھر۔",
+  "roman": "Aisi angoothi ya asli pathar ke liye WhatsApp karein. Follow karein, roz ek naya pathar.",
+  "hl": [
+   "whatsapp",
+   "follow"
+  ],
+  "big1": "آج کا پتھر",
+  "big2": "پکھراج",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 9
+ }
+}

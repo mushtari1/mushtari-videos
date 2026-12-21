@@ -6,16 +6,28 @@ The user's words: use what is already saved, make new things only when they are 
 Veo, sound effects, music and the image fallback all stay ON; they are just not made again when a
 saved one fits, and extras stop once the day's ElevenLabs budget is used.
 
+## 🔒 NO VIDEO STOPS FOR THE BUDGET (user 2026-12-21, overrides everything below)
+User: "budget thoda upar neeche ho jaye, video koi bhi nahi rukni chahiye."
+- Every scheduled video is rendered and posted on time, even when the day's ElevenLabs or Gemini budget is already used.
+  Never defer, skip or "wait until 00:01 / tomorrow" because of the budget.
+- The numbers below stay as **daily targets**: extras (Veo, new sfx, new music) still stop at the target, saved pictures are
+  still used first, and voice is always made.
+- Gemini: past $1.50 a picture the video cannot be made without (characters/shadow scene, no saved picture fits) is still
+  made (`cinema_engine.MUST_SPEND`), up to a hard ceiling of **$3.00 a day** (`GEMINI_HARD_USD`). Only past that ceiling,
+  pick a saved picture by eye (`reuse_img`) or change the scene to a no-people shot, and still finish the video.
+- ElevenLabs: voice has no daily stop. Render with `EL_DAILY_BUDGET` raised for that run if a step would otherwise refuse.
+- Report the overspend in one line in the task's reply.
+
 ## Monthly money rule (user 2026-12-20)
 He pays about $250 a month in total: ElevenLabs $100 subscription, Gemini $100 prepaid, plus other subscriptions. It must last the whole month (at least 20 days):
 - **ElevenLabs: 16,000 credits a day** for ALL videos together (about 500,000 a month). Extras (Veo, new sfx, new music) stop at 11,000; voice is always made.
 - **Gemini: at most $1.50 a day** (hard cap in `cinema_engine.http`, real cost from usageMetadata, ledger `auto/credits_ledger.json` → `gemini_usd`). That is about 15 new pictures a day. When the cap is reached, the engines build from saved pictures (offline reuse, below).
-- **User's decision 2026-12-21: Gemini stays at $1.50 a day** (asked: $1.50 or $3; answer "1.50"). Do not ask again; when the cap is reached, reuse saved pictures or wait for the next Pakistan day.
+- **User's decision 2026-12-21: Gemini stays at $1.50 a day** (asked: $1.50 or $3; answer "1.50"). Do not ask again; when the cap is reached, reuse saved pictures (never wait, see the rule above).
 - **NEKI FIRST (user 2026-12-21: "Neki meri first priority hai"; pictures should also serve Viral and motivation videos):**
   - Neki (Seerat, Qasas, other Neki) may use the whole $1.50. All other videos together get at most **$0.30 a day** (`GEMINI_OTHER_USD`, enforced in `library.gemini_can_spend` via `library.CURRENT_GROUP`); past that they build from saved pictures.
   - Two Neki videos a day (Seerat + Qasas) must share $1.50: **at most 5 new pictures per Neki video** (about $0.65); use `reuse_img` for every general shot (sky, desert, mountains, sea, town street, lamp, book, rain).
   - Write Neki picture prompts **general and reusable** (no story-only details in landscape/city/object shots), so the same picture can later serve a Viral or Kamyabi/motivation video. Saved Neki/Qasas/Seerat pictures without people or shadows may be reused by viral, legends and kahani videos (never holy places: Kaaba, masjid, Quran, Makkah/Madinah; never Wafa/Trader/brands).
-  - The 11:07 PM Seerat render waits until 00:01 PKT when the day's cap is already used, so it spends the new day's budget (one Seerat + one Qasas per Pakistan day).
+  - ~~The 11:07 PM Seerat render waits until 00:01 PKT~~ VOID (2026-12-21): it renders at 11:07 PM like every other video.
 - Paid ElevenLabs pictures are OFF (`XI_IMAGES=1` only if the user asks).
 - Check both with `python3 auto/library.py budget`.
 - So: reuse saved pictures first everywhere. New pictures go first to scenes that cannot be reused (family movie characters, Qasas shadows).
