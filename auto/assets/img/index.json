@@ -300,6 +300,13 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-a-cluttered-1879-laboratory-workbench-at-1f39a1.jpg": {
+  "chars": [],
+  "desc": "A cluttered 1879 laboratory workbench at night covered with dozens of burnt-out and broken early glass bulbs, blackened thin filaments, wires and small tools, one candle burning, tired but determined mood. No people. No logos, no brand names, no readable text anywhere.",
+  "from": "L008/i7",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-a-cluttered-study-desk-at-night-f57c50.jpg": {
   "chars": [],
   "desc": "A cluttered study desk at night in an old college room, stacks of physics papers covered in equations, a reading lamp glowing, a cup of tea, rain outside the window, focused determined mood, cinematic still life. No people. No logos, no readable text anywhere.",
@@ -418,6 +425,13 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-a-long-wooden-1870s-laboratory-room-533c1b.jpg": {
+  "chars": [],
+  "desc": "A long wooden 1870s laboratory room with shelves full of glass bottles and jars, workbenches covered with wires, batteries, tools and early machines, morning light through many windows. No people. No logos, no brand names, no readable text anywhere.",
+  "from": "L008/i6",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-a-mid-1990s-car-driving-on-an-0543d7.jpg": {
   "chars": [],
   "desc": "A mid-1990s car driving on an empty highway across wide American plains at sunset, long road stretching to the horizon, mountains far away, cinematic wide aerial view. No logos, no brand names, no text anywhere.",
@@ -478,6 +492,13 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-a-single-early-1880s-glass-light-8fa1af.jpg": {
+  "chars": [],
+  "desc": "A single early 1880s glass light bulb with a glowing carbon filament standing on an old dark wooden table in a pitch-dark room, warm golden glow spreading into the darkness, cinematic still life. No people. No logos, no brand names, no readable text anywhere.",
+  "from": "L008/i0",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-a-sleek-dark-boardroom-table-at-7c1a49.jpg": {
   "chars": [],
   "desc": "A sleek dark boardroom table at night with a single plain white folder lying in the middle, two empty leather chairs facing each other, city lights through tall windows, tense cinematic mood. No people. No logos, no brand names, no readable text anywhere.",
@@ -519,6 +540,13 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-a-small-old-hand-printing-press-6c7916.jpg": {
+  "chars": [],
+  "desc": "A small old hand printing press inside a dim wooden 1860s railway baggage car, stacks of freshly printed newspaper sheets with blurred unreadable columns, ink rollers, light through slatted windows. No people. No logos, no brand names, no readable text anywhere.",
+  "from": "L008/i3",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-a-small-old-propeller-plane-on-45b78d.jpg": {
   "chars": [],
   "desc": "A small old propeller plane on a hidden dirt airstrip in a dark jungle at night, plain wooden crates stacked beside it, lanterns glowing, mist over the trees, tense cinematic mood. No people visible. No logos, no readable text anywhere.",
@@ -530,6 +558,13 @@
   "chars": [],
   "desc": "A small poor wooden farmhouse in rural Indiana in the 1890s on a grey autumn day, bare trees, a muddy path, smoke from the chimney, lonely mood. No people. No logos, no text anywhere.",
   "from": "L004/i1",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-small-quiet-1840s-american-village-b0f0ec.jpg": {
+  "chars": [],
+  "desc": "A small quiet 1840s American village by a canal on a cold winter morning, wooden houses with smoking chimneys, snow on rooftops, soft pale light, cinematic wide shot. No people. No logos, no brand names, no readable text anywhere.",
+  "from": "L008/i1",
   "group": "legends",
   "shadow": false
  },
@@ -612,6 +647,20 @@
   ],
   "desc": "A young university student with thick-framed glasses walking through a grand old stone college courtyard in autumn, books under his arm, golden leaves on the grass, early 1960s, cinematic. No logos, no readable text anywhere.",
   "from": "L007/i4",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-an-antique-1860s-brass-telegraph-key-d8ad62.jpg": {
+  "chars": [],
+  "desc": "An antique 1860s brass telegraph key and a paper-tape register machine on a worn wooden desk in an old railway station office at night, an oil lamp glowing, long paper strip with dots and dashes. No people. No logos, no brand names, no readable text anywhere.",
+  "from": "L008/i4",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-an-antique-1860s-wooden-and-brass-3b9dd1.jpg": {
+  "chars": [],
+  "desc": "An antique 1860s wooden and brass voting machine with two rows of small switches and a metal roller, standing alone on a long table in an empty grand old government hearing room, dusty light from tall windows. No people. No logos, no brand names, no readable text anywhere.",
+  "from": "L008/i5",
   "group": "legends",
   "shadow": false
  },
@@ -1876,6 +1925,15 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-a-powerful-arrogant-ancient-arabian-trib-dc0802.jpg": {
+  "chars": [
+   "aad_sardar"
+  ],
+  "desc": "A powerful arrogant ancient Arabian tribal chief standing on a high stone terrace of a pillared desert city at golden hour, chin raised, robe moving in the wind, the city behind him.",
+  "from": "011/i3",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-a-quiet-narrow-lane-in-an-b21728.jpg": {
   "chars": [],
   "desc": "A quiet narrow lane in an ancient mud-brick town at dusk, a single warm oil lamp glowing in an open wooden doorway, deep blue twilight sky above, soft lamp light on the walls. One single full-frame image, not a collage or split panel. No people.",
@@ -2006,6 +2064,13 @@
   "chars": [],
   "desc": "An ancient bronze and wood hourglass on a rough stone table, golden sand slowly falling, warm oil lamp light, dark background, quiet and serious mood.",
   "from": "006/i4",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-an-ancient-desert-city-of-gigantic-8c7778.jpg": {
+  "chars": [],
+  "desc": "An ancient desert city of gigantic carved stone pillars towering into the sky among golden sand dunes at sunrise, monumental gates and tall stone buildings, epic wide cinematic shot, no people.",
+  "from": "011/i0",
   "group": "qasas",
   "shadow": false
  },
@@ -2152,6 +2217,15 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-close-up-of-the-same-arrogant-chief-75d138.jpg": {
+  "chars": [
+   "aad_sardar"
+  ],
+  "desc": "Close-up of the same arrogant chief looking down with cold pride, strong torchlight on his face, huge stone pillars blurred behind him.",
+  "from": "011/i4",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-close-up-of-the-temple-chief-standing-f1d0bc.jpg": {
   "chars": [
    "sardar"
@@ -2242,6 +2316,13 @@
   "chars": [],
   "desc": "Heavy blessed rain falling over a lush green valley full of date palm gardens and fruit trees, sparkling rivers winding through, sunlight breaking through the clouds, abundant and peaceful. No people.",
   "from": "006/i11",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-huge-ancient-stone-fortresses-and-tall-1d71bc.jpg": {
+  "chars": [],
+  "desc": "Huge ancient stone fortresses and tall monuments standing on every hilltop of a desert landscape at sunset, long shadows, grand and lonely, no people.",
+  "from": "011/i9",
   "group": "qasas",
   "shadow": false
  },

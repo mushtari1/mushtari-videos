@@ -61,18 +61,18 @@
    "/v1/flows/image": 3672,
    "/v1/flows/video": 21816,
    "/v1/sound-generation": 1969,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 4579
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 6002
   },
   "gemini_calls": {
-   "gemini-3.1-flash-image": 18,
-   "gemini-3.5-flash": 33
+   "gemini-3.1-flash-image": 31,
+   "gemini-3.5-flash": 46
   },
-  "gemini_other_usd": 0.9695,
-  "gemini_usd": 2.3937,
+  "gemini_other_usd": 2.0047,
+  "gemini_usd": 4.0616,
   "notes": [
    "Veo flow Ua9vrYwZVc7pv5GARvdW moderated (input image), ElevenLabs: not charged; estimate removed",
    "Veo flow wGbAiEz87ELcvSqjTJea moderated again, not charged; estimate 4848 removed"
   ],
-  "spent": 32036
+  "spent": 33459
  }
 }

@@ -52,7 +52,8 @@
    "move": "right",
    "fx": "light",
    "sticker": "follow",
-   "sfx": "gentle stream, birds"
+   "sfx": "gentle stream, birds",
+   "say": "अल्लाह ने उन्हें मवेशी दिए, बेटे दिए, बाग़ और चश्मे दिए।"
   },
   {
    "text": "مگر شکر کے بجائے وہ زمین میں ناحق تکبر کرنے لگے۔",
@@ -66,7 +67,8 @@
    ],
    "veo": "The chief slowly raises his chin and spreads his arms with pride, his robe moving in the wind, dust drifting past the stone pillars behind him.",
    "fx": "dust",
-   "sfx": "crowd murmuring in a stone palace hall"
+   "sfx": "crowd murmuring in a stone palace hall",
+   "say": "मगर शुक्र के बजाय वो ज़मीन में नाहक़ तकब्बुर करने लगे।"
   },
   {
    "text": "ہم سے بڑھ کر قوت میں کون ہے؟",
@@ -119,7 +121,8 @@
    "reuse_img": "qasas-majestic-rays-of-golden-light-breaking-a723fe.jpg",
    "move": "in",
    "fx": "light",
-   "sfx": "soft wind"
+   "sfx": "soft wind",
+   "say": "आप ने फ़रमाया: क्या तुम डरते नहीं? मैं तुम्हारा अमानत-दार रसूल हूँ। अल्लाह से डरो, और मेरी बात मानो।"
   },
   {
    "text": "میں تم سے کوئی اجر نہیں مانگتا، میرا اجر تو رب العالمین کے ذمے ہے۔",
@@ -131,7 +134,8 @@
    "reuse_img": "qasas-a-calm-sunrise-over-a-quiet-d9dcca.jpg",
    "move": "out",
    "fx": "light",
-   "sfx": "soft morning birds"
+   "sfx": "soft morning birds",
+   "say": "मैं तुम से कोई अज्र नहीं माँगता, मेरा अज्र तो रब्बुल-आलमीन के ज़िम्मे है।"
   },
   {
    "text": "کیا تم ہر اونچی جگہ پر بے فائدہ نشان بناتے ہو؟ اور بڑے بڑے محل، جیسے تم ہمیشہ رہو گے؟",
@@ -206,7 +210,8 @@
    "move": "in",
    "fx": "light",
    "sticker": "like",
-   "sfx": "soft morning birds"
+   "sfx": "soft morning birds",
+   "say": "सबक़ ये है: ताक़त, घर, औलाद, सब अल्लाह की नेमत है। नेमत पर तकब्बुर नहीं, शुक्र करें।"
   }
  ],
  "outro": {
@@ -219,6 +224,7 @@
   "big1": "اگلا پارٹ",
   "big2": "استغفار اور بارش کا وعدہ",
   "line": "پارٹ 2 جلد آ رہا ہے",
-  "img_from_scene": 5
+  "img_from_scene": 5,
+  "say": "आगे क्या हुआ? पार्ट दो में: हज़रत हूद अलैहिस्सलाम ने क़ौम से बारिश का कौन सा वादा किया? मुश्तरी नेकी को follow करें।"
  }
 }

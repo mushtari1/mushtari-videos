@@ -192,9 +192,12 @@
    "part": "پارٹ 1",
    "topic": "Aad: Iram of lofty pillars, strong people, buildings and blessings",
    "refs": "Al-Fajr 89:6-8; Ash-Shu'ara 26:123-134",
-   "status": "todo",
+   "status": "rendered",
    "script": "auto/episodes/011-hud-1.json",
-   "note": "NOT posted 2026-12-21: no video was rendered (Gemini day budget $1.48 of $1.50 used) and the 8:40 PM posting session has no ElevenLabs/Gemini keys (401/403), so Laksh voice was impossible (VOICE LOCK, no fallback voice). Script is READY: do not write a new one, re-check it against the refs and just render it (4 new pictures + 1 character portrait, the other scenes use reuse_img; check length 80-88 s), then set status `rendered`."
+   "note": "Rendered late 2026-12-21 after the user's rule 'video koi bhi nahi rukni chahiye'. Hood (AS) only as a small pure black shadow (scene 6, saved picture). Devanagari say lines for shukr/takabbur/ajr/amanat-daar (STT checked).",
+   "file": "islamic/011-hud-1.mp4",
+   "duration": 82.4,
+   "story_image": "islamic/011-story.jpg"
   },
   {
    "id": "012",
