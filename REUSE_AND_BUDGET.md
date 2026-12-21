@@ -29,6 +29,10 @@ Where the credits went (ledger): Veo clips 8-22k/day (606 credits per second!), 
 - **Gemini:** saved pictures first (`python3 auto/library.py img <words>`); new pictures only where nothing fits; general, reusable prompts. Never re-render a whole video for one bad picture: delete only that `i{k}.png`/`p{k}.mp4`.
 - Target: ElevenLabs about 12-14k credits a day (~400k a month), Gemini about $1.50 a day.
 
+## Monthly money rule — UPDATE (user 2026-12-22)
+User: first month was costly (setup). From now: Gemini consumer subscription downgraded (no use); he keeps the **Gemini API**, **ElevenLabs**, and the **Claude** subscription, and the **total must stay within about $200-300 a month**.
+Plan: ElevenLabs Pro (~$99, ~500k credits) at ~12-14k credits/day (KAM CREDIT MODE above); Gemini API ~$1.50/day (~$45/month); the rest is Claude. No video stops; report the month's real total at month end.
+
 ## Monthly money rule (user 2026-12-20)
 He pays about $250 a month in total: ElevenLabs $100 subscription, Gemini $100 prepaid, plus other subscriptions. It must last the whole month (at least 20 days):
 - **ElevenLabs: 16,000 credits a day** for ALL videos together (about 500,000 a month). Extras (Veo, new sfx, new music) stop at 11,000; voice is always made.
