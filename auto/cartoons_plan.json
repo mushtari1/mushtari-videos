@@ -164,13 +164,21 @@
    "id": "C010",
    "slug": "salaam",
    "topic": "Salaam karna aur jawab dena",
-   "status": "rendered",
+   "status": "posted",
    "style": "2d",
    "file": "cartoons/C010-salaam.mp4",
    "script": "auto/cartoons2d/C010-salaam.json",
    "story": "cartoons/C010-story.jpg",
    "duration": 50.1,
-   "note": "Rendered 2026-12-21 evening. New acts 'ali_salaam' (right hand up, bounce, auto-width bubble) and 'dada_reply' in cartoon2d.py. Refs read: Sahih Bukhari 6234 (young greets old, walker greets sitting, small group greets large), Sahih Bukhari 12 (greet those you know and those you don't), Quran 4:86 (reply better or equal). All 7 lines STT OK; durood STT OK on try 1."
+   "note": "Rendered 2026-12-21 evening. New acts 'ali_salaam' (right hand up, bounce, auto-width bubble) and 'dada_reply' in cartoon2d.py. Refs read: Sahih Bukhari 6234 (young greets old, walker greets sitting, small group greets large), Sahih Bukhari 12 (greet those you know and those you don't), Quran 4:86 (reply better or equal). All 7 lines STT OK; durood STT OK on try 1. IG create_video_post timed out but succeeded (verified via action history + get_data, not reposted).",
+   "date": "2026-12-21",
+   "slot": "evening",
+   "yt_video_id": "6hU7cSjgOks",
+   "fb_video_id": "1161293856538270",
+   "fb_post_id": "1544190658774018_122095670253599013",
+   "ig_media_id": "18103548467401912",
+   "ig_comment_id": "18124341107071306",
+   "ig_story_id": "18121803104275236"
   },
   {
    "id": "C011",
