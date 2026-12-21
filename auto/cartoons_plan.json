@@ -197,6 +197,24 @@
    "slug": "maa-baap",
    "topic": "Maa baap ki izzat aur khidmat",
    "status": "todo"
+  },
+  {
+   "id": "C013",
+   "slug": "janwaron-par-reham",
+   "topic": "Janwaron par reham karna",
+   "status": "todo"
+  },
+  {
+   "id": "C014",
+   "slug": "safai",
+   "topic": "Safai aur paaki",
+   "status": "todo"
+  },
+  {
+   "id": "C015",
+   "slug": "mehmaan",
+   "topic": "Mehmaan ki izzat",
+   "status": "todo"
   }
  ],
  "compilations": [
