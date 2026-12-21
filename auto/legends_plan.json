@@ -91,12 +91,15 @@
    "id": "L008",
    "slug": "thomas-edison",
    "person": "Thomas Edison",
-   "status": "rendered",
+   "status": "posted",
    "script": "auto/legends/L008-thomas-edison.json",
    "file": "legends/L008-thomas-edison.mp4",
    "duration": 85.7,
    "rendered": "2026-12-21",
-   "note": "Made late 2026-12-21 after the user's rule 'video koi bhi nahi rukni chahiye'. No people shown at all (objects/places only). Veo skipped (budget), free motion. Devanagari say for votes/sunne ki taaqat/rukne (STT checked)."
+   "note": "Made late 2026-12-21 after the user's rule 'video koi bhi nahi rukni chahiye'. No people shown at all (objects/places only). Veo skipped (budget), free motion. Devanagari say for votes/sunne ki taaqat/rukne (STT checked).",
+   "posted": "2026-12-21",
+   "ig_media_id": "pending (IG create_video_post succeeded 18:07:31Z; id not yet in Windsor cache)",
+   "yt_video_id": "BZBJbLgg0fs"
   },
   {
    "id": "L009",
