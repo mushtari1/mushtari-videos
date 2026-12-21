@@ -72,10 +72,14 @@
    "hook": "Modern ghar ke liye modern roshni",
    "clip": "lights/raw/1000465966.mp4",
    "landscape": true,
-   "status": "rendered",
+   "status": "posted",
    "file": "lights/L005-zigzag-led.mp4",
    "story_image": "lights/L005-story.jpg",
-   "duration": 14.7
+   "duration": 14.7,
+   "posted_date": "2026-12-21",
+   "ig_media_id": "18219014131366078",
+   "ig_first_comment_id": "17898727179433105",
+   "ig_story_id": "18442009234196725"
   },
   {
    "id": "L006",
