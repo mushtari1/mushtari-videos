@@ -39,8 +39,10 @@ import library  # reuse of images and sound effects already paid for
 
 AUTO = os.path.dirname(os.path.abspath(__file__))
 W, H, FPS, GAP = 1080, 1920, 30, 0.35
-MAX_VEO = int(os.environ.get("MAX_VEO", "3"))  # user 2026-12-21: a one-off "full live" video may raise it for one render
-SFX_REUSE = 0.5  # word overlap at which an existing sound effect is reused instead of making a new one
+MAX_VEO = int(os.environ.get("MAX_VEO", "1"))  # user 2026-12-22 "kam credit kharch ho": 1 Veo clip per video (was 3); a one-off "full live" video may raise it
+VEO_GROUPS = tuple(os.environ.get("VEO_GROUPS", "seerat,qasas").split(","))  # Veo only on Neki (first priority); others get free motion
+VEO_SECS = int(os.environ.get("VEO_SECS", "4"))  # 4 s clip (606 credits/s) slowed to fit the scene
+SFX_REUSE = 0.3  # 2026-12-22 credit saving (was 0.5); word overlap at which an existing sound effect is reused instead of making a new one
 GOLD = (232, 190, 92)
 FONT_DIR = "/usr/share/fonts/truetype/noto"
 NAS, NASR = f"{FONT_DIR}/NotoNastaliqUrdu-Bold.ttf", f"{FONT_DIR}/NotoNastaliqUrdu-Regular.ttf"
@@ -368,7 +370,9 @@ def sfx(prompt, seconds):
 
 def veo(img, prompt, out, seconds):
     if os.path.exists(out): return True
-    secs = 4 if seconds <= 4.6 else 6 if seconds <= 6.6 else 8
+    if library.CURRENT_GROUP not in VEO_GROUPS:
+        log(f"  veo off for {library.CURRENT_GROUP} (credit saving 2026-12-22, VEO_GROUPS={','.join(VEO_GROUPS)}) -> free motion"); return False
+    secs = min(VEO_SECS, 4 if seconds <= 4.6 else 6 if seconds <= 6.6 else 8)
     if not library.can_spend(606 * secs):
         log(f"  veo skipped: daily ElevenLabs budget ({library.spent_today()} of {library.DAILY_BUDGET} spent) -> free motion"); return False
     jpg = out[:-4] + "_start.jpg"; Image.open(img).convert("RGB").save(jpg, quality=92)
@@ -436,7 +440,7 @@ def still_frames(img_path, n, move):
         yield base.resize((W, H), Image.BILINEAR, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
 
 def video_frames(clip, n, scene_dur):
-    cd = dur(clip); speed = min(1.25, max(1.0, scene_dur / max(.1, cd)))  # stretch at most 25%, then hold
+    cd = dur(clip); speed = min(1.6, max(1.0, scene_dur / max(.1, cd)))  # stretch at most 60% (4 s Veo clips), then hold
     p = subprocess.Popen(["ffmpeg", "-v", "quiet", "-i", clip, "-vf",
                           f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setpts={speed:.4f}*PTS,fps={FPS}",
                           "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)

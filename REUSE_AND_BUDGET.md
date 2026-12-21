@@ -18,6 +18,17 @@ User: "budget thoda upar neeche ho jaye, video koi bhi nahi rukni chahiye."
 - ElevenLabs: voice has no daily stop. Render with `EL_DAILY_BUDGET` raised for that run if a step would otherwise refuse.
 - Report the overspend in one line in the task's reply.
 
+## 💰 KAM CREDIT MODE (user 2026-12-22, after the monthly ElevenLabs quota ran out)
+User: "koi bhi videos rukni nahi chahiye, lekin aise tareeqe se banao ke kam credit kharch ho, Gemini ki bhi, API ki aur 11 Lab ki bhi."
+Where the credits went (ledger): Veo clips 8-22k/day (606 credits per second!), voice ~7k/day, sfx ~2k/day, lip-sync was not even logged.
+- **Veo only on Neki (Seerat + Qasas), 1 clip per video, 4 seconds** (`cinema_engine`: `MAX_VEO=1`, `VEO_GROUPS=seerat,qasas`, `VEO_SECS=4`; the clip is slowed up to 1.6x to fit). Every other video uses free motion (zoom/pan). Raise only when the user asks for one special "full live" video.
+- **Lip-sync (own-photo talking videos) only when the user asks**; it is ~606 credits per second of speech. Now logged in the ledger (`motivation_engine.lipsync`).
+- **Sound effects:** a saved sound is reused at 30% word match (was 50%); make a new one only when nothing is close.
+- **Music:** never generate a new track; use the saved ones in `auto/assets/music/` (unless the user asks).
+- **Voice:** keep scripts tight (no padding lines); a line is re-voiced only when its text changed (cache key). STT-check whole videos once, not line by line, except for lines that were changed.
+- **Gemini:** saved pictures first (`python3 auto/library.py img <words>`); new pictures only where nothing fits; general, reusable prompts. Never re-render a whole video for one bad picture: delete only that `i{k}.png`/`p{k}.mp4`.
+- Target: ElevenLabs about 12-14k credits a day (~400k a month), Gemini about $1.50 a day.
+
 ## Monthly money rule (user 2026-12-20)
 He pays about $250 a month in total: ElevenLabs $100 subscription, Gemini $100 prepaid, plus other subscriptions. It must last the whole month (at least 20 days):
 - **ElevenLabs: 16,000 credits a day** for ALL videos together (about 500,000 a month). Extras (Veo, new sfx, new music) stop at 11,000; voice is always made.

@@ -105,6 +105,9 @@ def lipsync(img_b64, audio, out, photo_small):
             "image": {"type": "inline_base64", "content_base64": img_b64, "mime_type": "image/jpeg"},
             "audio": {"type": "inline_base64", "content_base64": base64.b64encode(open(audio, "rb").read()).decode(), "mime_type": "audio/mpeg"}}
     gid = api("/v1/flows/video", body)["id"]
+    try:
+        import library; library.record("/v1/flows/video", int(606 * max(1.0, float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", audio])))))
+    except Exception as e: print("  ledger", e, flush=True)
     for _ in range(90):
         time.sleep(10)
         r = api(f"/v1/flows/video/{gid}")
