@@ -61,9 +61,10 @@ All times are Pakistan time (Asia/Karachi).
 | Instagram | 14 | Neki 2, afrozmerchant 2, Cartoons 3 (2 kids + 1 family movie), Trader 2 (ICT part + Market Update), Gems 2 (stone + collection), Perfume 1, Fancy Lights 1, Wafa 1 |
 | YouTube | 11 | Neki 2, Afroz Merchant 2, Cartoons 3, Gems 2, Trader 1, Wafa 1 |
 | Facebook | 7 | Neki 2, Cartoons 3, Trader 1, Wafa 1 |
-| **Total** | **32 posts/day** | from 13 different videos |
+| **Total** | **32 posts/day** | from 14 different videos |
+| Stories (since 2026-12-21) | 22/day | 14 IG "NAYI POST" teasers (one per IG post) + 7 FB page teasers (one per FB post) + 1 promo story on afrozmerchant |
 
-Friday: 32 + 15 (Jumma) = 47 posts.
+Friday: 32 + 15 (Jumma) = 47 posts, and 22 + 10 (Jumma teasers: 7 IG + 3 FB) = 32 stories.
 
 **Change 2026-12-20 (user asked):** one Family Mini Movie a day on Mushtari Cartoons YT + FB + IG at ~7 PM (6:56 PM task; render at 4:09 PM). "1 bar bas shaam 7 baje". YouTube made_for_kids FALSE for these. Guide: FAMILY_AUTOMATION.md, plan: auto/family_plan.json.
 
