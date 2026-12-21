@@ -1,5 +1,8 @@
 # Daily Mushtari Trader ICT Part (runs 8 PM PKT)
 
+**📣 NEW-POST STORY (user 2026-12-21): after every post, a 10 s teaser story on the same Instagram account (+ the Facebook Page if posted there): see STORIES.md. It replaces the story JPEG.**
+
+
 **🔒 VOICE LOCK (user 2026-12-17, final, chosen after hearing samples — "baar baar nahi bolunga"): EVERY video on EVERY channel uses ONLY the Perfume P002 voice = **Laksh** (ElevenLabs `X0Kc6dUd5Kws5uwEyOnL`), with the P002 pronunciation (English words in English letters: Loss, Profit, WhatsApp, Laptop …). No Amjid, Kamran, Saira, character or dialogue voices anywhere (dialogue lines are narrated by Laksh too). `cinema_engine.voice()` enforces this for all engines (LOCKED_VOICE). Older lines in this guide that name another voice are VOID.**
 **PRONUNCIATION (user 2026-12-17):** write every English trading word in English letters in `say` (Loss, Profit, Stop Loss, Chart, Market, Target, WhatsApp …), never in Urdu script; the engine also switches common ones automatically (`spoken()` in cinema_engine.py). "Loss" must sound like loss, not "laas".
 

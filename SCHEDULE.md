@@ -83,3 +83,5 @@ Friday: 32 + 15 (Jumma) = 47 posts.
 **Change 2026-12-19 (user approved the growth plan, goal 10,000 views a day):** new 1:23 PM comment-reply task (replies only, brand accounts only). Trader ICT parts now go to Instagram and Facebook as the short 50-60 s cut (same file as YouTube). Post counts are unchanged.
 
 **Change 2026-12-19 (user: "Haan story lagao"):** daily 8:21 PM promo story on afrozmerchant Instagram: the best brand reel of the last 48 h with "Is page ko follow karein @brand" and a tappable tag (PROMO_STORY.md). A story is not a post: the post totals stay the same. Trader's Instagram handle is @mushtaritrader (the old "@ushtaritrader" in captions was wrong and is fixed).
+
+**Change 2026-12-21 (user asked: "jo bhi posting ho rahi hai, us ki story bhi laga diya karo, poori nahi"):** every post on every Instagram account (and the brand's Facebook Page where the post went) is followed by ONE short 10 s teaser story with a "NAYI POST" banner (STORIES.md, auto/tools/post_story.py). It replaces the old story JPEG. Stories are not posts: post counts and times are unchanged.

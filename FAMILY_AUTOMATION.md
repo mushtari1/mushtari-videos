@@ -1,5 +1,8 @@
 # Family Mini Movies (Mushtari Cartoons)
 
+**📣 NEW-POST STORY (user 2026-12-21): after every post, a 10 s teaser story on the same Instagram account (+ the Facebook Page if posted there): see STORIES.md. It replaces the story JPEG.**
+
+
 User's request, 2026-12-20: "1 bar bas shaam 7 baje".
 One family mini movie a day, about 7 PM PKT, on all three Mushtari Cartoons accounts.
 

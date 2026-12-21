@@ -1,5 +1,8 @@
 # JUMMA CINEMATIC HADITH VIDEO (every Friday, all channels)
 
+**📣 NEW-POST STORY (user 2026-12-21): after every post, a 10 s teaser story on the same Instagram account (+ the Facebook Page if posted there): see STORIES.md. It replaces the story JPEG.**
+
+
 User's request 2026-12-18: "har Jumma Mubarak mein koi achhi si hadith, cinematic video (jaise pichli cinematic banayi thi), sab channels pe, aur logon ke saath share." This REPLACES the old Friday image posts and the old engine.py personal video. One video, posted to every account below. (Islamic-day videos on other days: see the scheduled task; unchanged.)
 
 🗣️ DUROOD (user 2026-12-18): always say "نبی کریم، صَلَّی اللّٰہُ عَلَیْہِ وَسَلَّم" in full and clearly (in `say`, with aerab), never just ﷺ; set "voice_speed": 1.0 (engine default 1.15 is too fast for hadith); STT-check that line (ElevenLabs scribe_v1) before posting.

@@ -1,5 +1,8 @@
 # Mushtari Cartoons — daily 1-minute Islamic cartoon for kids (YouTube + Facebook + Instagram)
 
+**📣 NEW-POST STORY (user 2026-12-21): after every post, a 10 s teaser story on the same Instagram account (+ the Facebook Page if posted there): see STORIES.md. It replaces the story JPEG.**
+
+
 **🔒 DUROOD TALAFFUZ (user 2026-12-18: "Nabi Kareem sallallahu alaihi wasallam ka talaffuz har video mein sahi rakhna, check karke daalna"):** `auto/cartoon2d.py` now does this by itself: every line naming the Prophet (نبی کریم / رسول اللہ / نبی پاک / حضور) gets the full durood "صَلَّی اللّٰہُ عَلَیْہِ وَسَلَّم", and its voice is STT-checked (ElevenLabs scribe_v1). If "sallallahu alaihi wasallam" is not heard clearly it re-voices up to 4 times; if it still fails the build STOPS with "DUROOD PRONUNCIATION NOT CLEAR". Never post a cartoon whose build log lacks "durood STT ... OK" for such a line, and never bypass this check. Listen-check result goes in the episode note.
 
 

@@ -1,5 +1,8 @@
 # Mushtari Trader: daily Market Update (7 PM PKT, before the New York session)
 
+**📣 NEW-POST STORY (user 2026-12-21): after every post, a 10 s teaser story on the same Instagram account (+ the Facebook Page if posted there): see STORIES.md. It replaces the story JPEG.**
+
+
 **2026-12-21 final (user: "automatic post kar dena, khud andar koi music laga dena"): auto-post continues, with our own saved music.**
 
 User's request 2026-12-19: "Mushtari Trader ki Insta par daily ek market update, shaam mein New York session se pehle 7 baje.

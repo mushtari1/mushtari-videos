@@ -1,5 +1,8 @@
 **ONE POST PER DAY (2026-12-17):** before making or posting anything, check the plan file: if an episode was already marked `posted` with today's Pakistan date (Asia/Karachi), stop quietly.
 
+**📣 NEW-POST STORY (user 2026-12-21): after every post, a 10 s teaser story on the same Instagram account (+ the Facebook Page if posted there): see STORIES.md. It replaces the story JPEG.**
+
+
 **ADS (2026-12-18):** website ad `perfume/ads/perfume-ad.mp4` (builder `auto/tools/brand_ad.py perfume`) posted on user approval 2026-12-18, IG media 18032286464864395, first comment 17916110562669499. Ads are not in the plan file and do NOT count toward the one-post guard: the daily P-episode still goes out.
 
 **JUMMA (2026-12-18):** the Friday cinematic hadith video (JUMMA_AUTOMATION.md) is posted to this account too, but it does NOT count toward the one-post-per-day guard: the daily post still goes out on Friday.

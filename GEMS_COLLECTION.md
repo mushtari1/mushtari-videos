@@ -1,5 +1,8 @@
 # Mushtari Gems: daily collection reel (user's own stone videos)
 
+**📣 NEW-POST STORY (user 2026-12-21): after every post, a 10 s teaser story on the same Instagram account (+ the Facebook Page if posted there): see STORIES.md. It replaces the story JPEG.**
+
+
 User's request 2026-12-19: "jo mere paas collection hai gemstone ka, wo videos bhej raha hoon (25-30) … safe rakh lo …
 daily jo aap pathar ki video banate ho wo to banana hi, aur ye daily ek post karna." Destinations (user 2026-12-19,
 "dono pe jainge gems ke post"): **Gems Instagram 17841415252777362** and **Gems YouTube 222732**. No other account, ever.

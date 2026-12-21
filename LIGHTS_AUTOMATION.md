@@ -1,5 +1,8 @@
 # Mushtari Fancy Lights: one real shop reel per day (Instagram, Mushtari Fancy Lights account ONLY)
 
+**📣 NEW-POST STORY (user 2026-12-21): after every post, a 10 s teaser story on the same Instagram account (+ the Facebook Page if posted there): see STORIES.md. It replaces the story JPEG.**
+
+
 **ADS (2026-12-18):** website ad `lights/ads/lights-ad.mp4` (builder `auto/tools/brand_ad.py lights`, real clips only) posted on user approval 2026-12-18, IG media 18143900563728628, first comment 17895428397619871. Ads are not in the plan file and do NOT count toward the one-post guard: the daily L-reel still goes out.
 
 **JUMMA (2026-12-18):** the Friday cinematic hadith video (JUMMA_AUTOMATION.md) is posted to this account too, but it does NOT count toward the one-post-per-day guard: the daily post still goes out on Friday.
