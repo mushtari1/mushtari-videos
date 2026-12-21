@@ -58,8 +58,10 @@
  },
  "2026-12-21": {
   "calls": {
-   "/v1/sound-generation": 1313,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 3422
+   "/v1/flows/image": 3672,
+   "/v1/flows/video": 21816,
+   "/v1/sound-generation": 1969,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 3734
   },
   "gemini_calls": {
    "gemini-3.1-flash-image": 11,
@@ -71,6 +73,6 @@
    "Veo flow Ua9vrYwZVc7pv5GARvdW moderated (input image), ElevenLabs: not charged; estimate removed",
    "Veo flow wGbAiEz87ELcvSqjTJea moderated again, not charged; estimate 4848 removed"
   ],
-  "spent": 4735
+  "spent": 31191
  }
 }

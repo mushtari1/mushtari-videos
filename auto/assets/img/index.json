@@ -1205,6 +1205,15 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-full-body-shot-from-outside-of-the-db40a1.jpg": {
+  "chars": [
+   "afroz"
+  ],
+  "desc": "Full-body shot from outside of the man from the reference photo (exactly the same face, beard, black studded bandana, black sunglasses and thick silver chain) in an all-black shirt and black trousers walking out through large automatic glass doors of a modern airport terminal at night, warm light behind him, wet pavement reflections. No logos, no airport names, no text anywhere.",
+  "from": "afroz-jet-arrival/i4",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-full-body-shot-of-the-man-from-504891.jpg": {
   "chars": [
    "afroz"
@@ -1220,6 +1229,15 @@
   ],
   "desc": "Full-body shot of the man from the reference photo (same face, beard, black studded bandana, black sunglasses, silver chain) in a sharp all-black suit with a black shirt, walking confidently into the luxury car showroom between rows of shiny supercars, white LED light lines on the black ceiling. No logos, no brand badges, no text anywhere.",
   "from": "afroz-showroom-skit/i1",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-full-body-shot-of-the-man-from-f22913.jpg": {
+  "chars": [
+   "afroz"
+  ],
+  "desc": "Full-body shot of the man from the reference photo (exactly the same face, beard, black studded bandana, black sunglasses and thick silver chain) in an all-black shirt and black trousers, walking confidently toward the camera through a modern glass jet bridge tube at night, city lights through the glass. No logos, no text anywhere.",
+  "from": "afroz-jet-arrival/i2",
   "group": "neki",
   "shadow": false
  },
@@ -1299,10 +1317,35 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-medium-shot-of-the-man-from-ba4ff4.jpg": {
+  "chars": [
+   "afroz"
+  ],
+  "desc": "Medium shot of the man from the reference photo (exactly the same face, beard, black studded bandana, black sunglasses and thick silver chain) in an all-black shirt and black trousers standing at a modern airport immigration counter, an officer in a plain dark uniform behind the glass stamping a passport, warm terminal lights. No flags, no logos, no readable text on documents.",
+  "from": "afroz-jet-arrival/i3",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-night-outside-the-glass-entrance-of-2d959d.jpg": {
   "chars": [],
   "desc": "Night outside the glass entrance of a huge modern luxury car showroom, two staff men in white shirts carrying a wooden pallet stacked with bundles of cash notes toward the open glass doors, bright showroom light spilling onto the dark pavement. No logos, no readable currency text, no text anywhere.",
   "from": "afroz-showroom-skit/i0",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-night-shot-at-the-airport-kerb-e70948.jpg": {
+  "chars": [
+   "afroz"
+  ],
+  "desc": "Night shot at the airport kerb: a huge glossy black ultra-luxury sedan has stopped, a chauffeur in a black suit holds the rear door open, the man from the reference photo (exactly the same face, beard, black studded bandana, black sunglasses and thick silver chain) in an all-black shirt and black trousers stepping in, warm lights reflecting on the car. Generic car design, no badges, no hood ornament, no number plate, no text anywhere.",
+  "from": "afroz-jet-arrival/i5",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-night-shot-of-the-same-black-7ab846.jpg": {
+  "chars": [],
+  "desc": "Night shot of the same black and gold private jet parked at a modern airport terminal gate, a glass jet bridge tube extending and connecting to its door, warm terminal lights. No logos, no airline names, no other text except MUSHTARI PRIVATE LIMITED in gold letters on the jet.",
+  "from": "afroz-jet-arrival/i1",
   "group": "neki",
   "shadow": false
  },
@@ -1456,6 +1499,13 @@
   ],
   "desc": "Wide low-angle hero shot of the man from the reference photo (same face, beard, black studded bandana, black sunglasses, silver chain, black shirt and black trousers) standing confidently beside the glossy black-and-silver ultra-luxury sedan right under the Burj Khalifa tower in Dubai at night, the tower rising high and glowing above them, arms crossed, boss pose. No car brand badges, no hood ornament, no number plate, no other text anywhere.",
   "from": "afroz-rolls-ad/i8",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-wide-night-shot-of-a-sleek-b1ffea.jpg": {
+  "chars": [],
+  "desc": "Wide night shot of a sleek all-black private jet with thin gold stripes landing on a lit runway, the words MUSHTARI PRIVATE LIMITED in clean gold capital letters along the fuselage, city lights glowing in the distance. No other logos, no airline names, no other text.",
+  "from": "afroz-jet-arrival/i0",
   "group": "neki",
   "shadow": false
  },

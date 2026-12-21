@@ -39,7 +39,7 @@ import library  # reuse of images and sound effects already paid for
 
 AUTO = os.path.dirname(os.path.abspath(__file__))
 W, H, FPS, GAP = 1080, 1920, 30, 0.35
-MAX_VEO = 3
+MAX_VEO = int(os.environ.get("MAX_VEO", "3"))  # user 2026-12-21: a one-off "full live" video may raise it for one render
 SFX_REUSE = 0.5  # word overlap at which an existing sound effect is reused instead of making a new one
 GOLD = (232, 190, 92)
 FONT_DIR = "/usr/share/fonts/truetype/noto"
