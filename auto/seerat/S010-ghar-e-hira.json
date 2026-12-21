@@ -1,0 +1,216 @@
+{
+ "id": "S010",
+ "series": "سیرت النبی ﷺ",
+ "title": "غارِ حرا: تنہائی اور عبادت",
+ "subtitle": "",
+ "part": "پارٹ 10",
+ "source": "ماخذ: صحیح بخاری 3، سیرت ابن ہشام، الرحیق المختوم",
+ "handle": "@mushtarieneki",
+ "yt_title": "Seerat-un-Nabi (SAW) Part 10 | Ghar-e-Hira: Tanhai Aur Ibadat",
+ "sources": [
+  "Sahih Bukhari 3 (Aisha RA: revelation began with true dreams like the light of dawn; love of seclusion; worship in the cave of Hira for many nights, taking provisions, returning to Khadija RA for more)",
+  "Ar-Raheeq al-Makhtum (age near forty; idol worship in Makkah; cave 4 cubits long and 1.75 cubits wide; spent Ramadan there and fed the poor who came; reflected on the universe; true dreams for six months per some scholars)",
+  "Seerat Ibn Hisham (yearly retreat at Hira in Ramadan, feeding the poor)"
+ ],
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.05,
+ "music": "calm",
+ "subs": true,
+ "characters": {},
+ "scenes": [
+  {
+   "text": "مکہ کے قریب ایک پہاڑ… اور اس کی چوٹی کے پاس ایک چھوٹا سا غار۔ سیرت النبی ﷺ، پارٹ 10۔",
+   "roman": "Makkah ke qareeb ek pahaar… aur us ki choti ke paas ek chhota sa ghaar. Seerat-un-Nabi (SAW), Part 10.",
+   "hl": [
+    "ghaar"
+   ],
+   "img": "A tall steep bare rocky desert mountain peak at night under a sky full of stars, a small dark cave opening in the rocks near the top, the faint lights of ancient Makkah far below in the valley, cinematic wide shot. Absolutely no people and no figures of any kind, no hands, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "stars",
+   "sfx": "a single deep cinematic boom, night wind"
+  },
+  {
+   "text": "آپ ﷺ کی عمر مبارک چالیس سال کے قریب تھی۔ مکہ میں بت پرستی عام تھی۔",
+   "roman": "Aap (SAW) ki umar mubarak chaalees saal ke qareeb thi. Makkah mein but-parasti aam thi.",
+   "hl": [
+    "chaalees"
+   ],
+   "img": "Ancient Makkah valley at dawn. Absolutely no people and no figures of any kind, no hands, no figure of the Prophet, his family or companions.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "morning wind",
+   "reuse_img": "seerat-ancient-makkah-valley-at-dawn-about-309722.jpg",
+   "say": "आप की उम्र मुबारक चालीस साल के क़रीब थी। मक्का में बुत-परस्ती आम थी।"
+  },
+  {
+   "text": "صحیح بخاری میں حضرت عائشہ رضی اللہ عنہا بیان کرتی ہیں: وحی کی ابتدا سچے خوابوں سے ہوئی۔",
+   "roman": "Sahih Bukhari mein Hazrat Aisha (RA) bayan karti hain: wahi ki ibtida sachche khwabon se hui.",
+   "hl": [
+    "khwabon"
+   ],
+   "img": "Wide view of a quiet desert at dawn. Absolutely no people and no figures of any kind, no hands, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind",
+   "reuse_img": "seerat-wide-view-of-a-quiet-desert-6bc14b.jpg"
+  },
+  {
+   "text": "جو خواب دیکھتے، وہ صبح کی روشنی کی طرح صاف صاف پورا ہوتا۔",
+   "roman": "Jo khwab dekhte, woh subah ki roshni ki tarah saaf saaf poora hota.",
+   "hl": [
+    "roshni"
+   ],
+   "img": "Soft dawn light falling through an empty ancient stone gateway. Absolutely no people and no figures of any kind, no hands, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "birds at dawn",
+   "reuse_img": "seerat-soft-dawn-light-falling-through-an-462594.jpg"
+  },
+  {
+   "text": "پھر آپ ﷺ کو تنہائی پیاری ہو گئی۔",
+   "roman": "Phir Aap (SAW) ko tanhai pyaari ho gayi.",
+   "hl": [
+    "tanhai"
+   ],
+   "img": "A calm night sky over the desert mountains of Makkah. Absolutely no people and no figures of any kind, no hands, no figure of the Prophet, his family or companions.",
+   "move": "out",
+   "fx": "stars",
+   "sfx": "calm night breeze",
+   "reuse_img": "seerat-a-calm-night-sky-over-the-34518e.jpg"
+  },
+  {
+   "text": "آپ ﷺ غارِ حرا جاتے، اور کئی کئی راتیں وہاں اللہ کی عبادت کرتے۔",
+   "roman": "Aap (SAW) Ghar-e-Hira jaate, aur kai kai raatein wahan Allah ki ibadat karte.",
+   "hl": [
+    "hira"
+   ],
+   "img": "The narrow dark mouth of a small cave between huge leaning boulders high on a bare rocky mountain at dusk, seen from outside, warm orange sky and the desert valley far below, empty and silent. Absolutely no people and no figures of any kind, no hands, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "soft mountain wind",
+   "say": "आप ग़ारे हिरा जाते, और कई कई रातें वहाँ अल्लाह की इबादत करते।"
+  },
+  {
+   "text": "ساتھ کھانے پینے کا سامان لے جاتے۔",
+   "roman": "Saath khaane peene ka saamaan le jaate.",
+   "hl": [
+    "saamaan"
+   ],
+   "img": "A few dates on a plain cloth and an old leather water skin resting on a flat rock at the entrance of a small mountain cave, warm evening light, simple and humble. Absolutely no people and no figures of any kind, no hands, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind",
+   "reuse": false
+  },
+  {
+   "text": "جب سامان ختم ہوتا تو حضرت خدیجہ رضی اللہ عنہا کے پاس آتے، اور پھر سامان لے کر لوٹ جاتے۔",
+   "roman": "Jab saamaan khatam hota to Hazrat Khadija (RA) ke paas aate, aur phir saamaan le kar laut jaate.",
+   "hl": [
+    "khadija"
+   ],
+   "img": "A steep empty rocky mountain path. Absolutely no people and no figures of any kind, no hands, no figure of the Prophet, his family or companions.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "footsteps on gravel, wind",
+   "reuse_img": "seerat-a-steep-empty-rocky-mountain-path-241ec7.jpg"
+  },
+  {
+   "text": "سیرت کی روایت ہے کہ یہ غار بہت چھوٹا تھا: لمبائی چار ہاتھ، چوڑائی پونے دو ہاتھ۔",
+   "roman": "Seerat ki riwayat hai ke ye ghaar bohat chhota tha: lambai chaar haath, chaurai paune do haath.",
+   "hl": [
+    "chhota"
+   ],
+   "img": "View from inside a very small narrow empty rock cave looking out through its opening at a wide desert valley and distant mountains under a deep blue evening sky, rough stone walls framing the view. Absolutely no people and no figures of any kind, no hands, no figure of the Prophet, his family or companions.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "echoing soft wind",
+   "reuse": false
+  },
+  {
+   "text": "رمضان کا مہینہ اکثر وہیں گزارتے، اور آنے والے مسکینوں کو کھانا کھلاتے۔",
+   "roman": "Ramzan ka mahina aksar wahin guzaarte, aur aane wale miskeenon ko khana khilaate.",
+   "hl": [
+    "ramzan"
+   ],
+   "img": "A single oil lamp burning steadily on a stone windowsill. Absolutely no people and no figures of any kind, no hands, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "calm night breeze",
+   "reuse_img": "seerat-a-single-oil-lamp-burning-steadily-8613c9.jpg",
+   "say": "रमज़ान का महीना अक्सर वहीं गुज़ारते, और आने वाले मिस्कीनों को खाना खिलाते।"
+  },
+  {
+   "text": "آسمان، ستارے، اور یہ ساری کائنات… آپ ﷺ اللہ کی قدرت پر غور فرماتے۔",
+   "roman": "Aasmaan, sitaare, aur ye saari kainaat… Aap (SAW) Allah ki qudrat par ghaur farmaate.",
+   "hl": [
+    "qudrat"
+   ],
+   "img": "A breathtaking deep night sky full of countless stars and the glowing Milky Way arching over dark bare desert mountains near ancient Makkah, silent and vast. Absolutely no people and no figures of any kind, no hands, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "stars",
+   "sfx": "deep calm ambience",
+   "reuse": false
+  },
+  {
+   "text": "ایک طرف مکہ کا شور تھا… دوسری طرف حرا کی خاموشی۔",
+   "roman": "Ek taraf Makkah ka shor tha… doosri taraf Hira ki khamoshi.",
+   "hl": [
+    "khamoshi"
+   ],
+   "img": "A calm starry night sky over the dark mountains and quiet houses of ancient Makkah. Absolutely no people and no figures of any kind, no hands, no figure of the Prophet, his family or companions.",
+   "move": "out",
+   "fx": "stars",
+   "sfx": "night crickets",
+   "reuse_img": "seerat-a-calm-starry-night-sky-over-12d56e.jpg",
+   "say": "एक तरफ़ मक्का का शोर था… दूसरी तरफ़ हिरा की ख़ामोशी।"
+  },
+  {
+   "text": "کتنا عرصہ یہ سلسلہ چلا؟ اس میں اختلاف ہے۔ بعض علما کے مطابق سچے خواب چھ مہینے رہے۔",
+   "roman": "Kitna arsa ye silsila chala? Is mein ikhtilaf hai. Baaz ulama ke mutabiq sachche khwab chhe maheene rahe.",
+   "hl": [
+    "ikhtilaf"
+   ],
+   "img": "A peaceful night over a desert valley with Bedouin tents. Absolutely no people and no figures of any kind, no hands, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "stars",
+   "sfx": "calm night breeze",
+   "reuse_img": "seerat-a-peaceful-night-over-a-desert-ff0804.jpg",
+   "say": "कितना अरसा ये सिलसिला चला? इस में इख़्तिलाफ़ है। बाज़ उलमा के मुताबिक़ सच्चे ख़्वाब छह महीने रहे।"
+  },
+  {
+   "text": "سبق: بڑی ذمہ داری سے پہلے، دل کو تنہائی میں اللہ سے جوڑنا۔",
+   "roman": "Sabaq: bari zimmedari se pehle, dil ko tanhai mein Allah se jorna.",
+   "hl": [
+    "sabaq"
+   ],
+   "img": "First golden sunrise light touching the top of a tall bare rocky desert mountain, soft mist in the valley below, peaceful and hopeful, plain solid rock with no holes and no glowing spots. Absolutely no people and no figures of any kind, no hands, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft choir swell",
+   "reuse": false
+  },
+  {
+   "text": "پھر رمضان کی ایک رات… اسی غار میں… سب کچھ بدل گیا۔",
+   "roman": "Phir Ramzan ki ek raat… isi ghaar mein… sab kuch badal gaya.",
+   "hl": [
+    "raat"
+   ],
+   "img": "A thin crescent moon low over the dark silhouette of a tall rocky mountain at night, a small completely dark cave opening near the peak with no light and no glow inside, deep blue sky with a few bright stars, quiet and mysterious. Absolutely no people and no figures of any kind, no hands, no figure of the Prophet, his family or companions.",
+   "move": "in",
+   "fx": "stars",
+   "sfx": "a single deep cinematic boom",
+   "reuse": false
+  }
+ ],
+ "outro": {
+  "text": "آگے کیا ہوا؟ کل فجر میں، پارٹ 11۔ مشتری نیکی کو فالو کریں۔",
+  "roman": "Aage kya hua? Kal Fajr mein, Part 11. Mushtari Neki ko follow karein.",
+  "hl": [
+   "fajr"
+  ],
+  "big1": "سیرت النبی ﷺ",
+  "big2": "مشتری نیکی",
+  "line": "کل فجر میں پارٹ 11",
+  "img_from_scene": 0
+ }
+}

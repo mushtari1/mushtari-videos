@@ -25,7 +25,8 @@
    "img": "An ancient desert city of gigantic carved stone pillars towering into the sky among golden sand dunes at sunrise, monumental gates and tall stone buildings, epic wide cinematic shot, no people.",
    "veo": "Golden dust drifts slowly between the gigantic stone pillars as the sunrise light moves across the ancient city. No people, no glow.",
    "fx": "dust",
-   "sfx": "deep desert wind, low rumble"
+   "sfx": "deep desert wind, low rumble",
+   "say": "एक क़ौम ने पूछा: हम से बढ़ कर ताक़तवर कौन है? सुनिए हज़रत हूद अलैहिस्सलाम का क़िस्सा, पार्ट वन।"
   },
   {
    "text": "یہ قومِ عاد تھی۔ اِرم والے، بلند ستونوں والے۔ قرآن کہتا ہے: ان جیسا ملکوں میں پیدا ہی نہیں کیا گیا۔",
@@ -68,7 +69,7 @@
    "veo": "The chief slowly raises his chin and spreads his arms with pride, his robe moving in the wind, dust drifting past the stone pillars behind him.",
    "fx": "dust",
    "sfx": "crowd murmuring in a stone palace hall",
-   "say": "मगर शुक्र के बजाय वो ज़मीन में नाहक़ तकब्बुर करने लगे।"
+   "say": "मगर शुक्र के बजाय वो ज़मीन में ना-हक़ तकब्बुर करने लगे।"
   },
   {
    "text": "ہم سے بڑھ کر قوت میں کون ہے؟",
@@ -171,7 +172,8 @@
    "reuse_img": "qasas-first-golden-light-of-sunrise-touching-f8449c.jpg",
    "move": "out",
    "fx": "light",
-   "sfx": "soft morning birds"
+   "sfx": "soft morning birds",
+   "say": "उस अल्लाह से डरो जिस ने तुम्हें ये सब नेमतें दीं, जिन्हें तुम ख़ुद जानते हो।"
   },
   {
    "text": "مجھے تم پر ایک بڑے دن کے عذاب کا ڈر ہے۔",
