@@ -211,13 +211,28 @@
    "part": "ICT PART 11",
    "points": "AMD: Accumulation, Manipulation, Distribution within a daily candle",
    "charts": "sellside, displacement",
-   "status": "rendered",
+   "status": "posted",
    "script": "auto/trader/011-power-of-3.json",
    "file": "trading/011-power-of-3.mp4",
    "length_s": 85.4,
    "yt_file": "trading/011-power-of-3-yt.mp4",
    "yt_length_s": 57.4,
-   "note": "Rendered 2026-12-21 by the 6:41 PM task. AMD (Accumulation, Manipulation, Distribution), bullish/bearish day shape, NY midnight open, link to killzones; homework 5 daily candles. 'سمت' was heard as 'samajh' in STT, changed to 'Direction'; STT re-checked OK."
+   "note": "Rendered 2026-12-21 by the 6:41 PM task. AMD (Accumulation, Manipulation, Distribution), bullish/bearish day shape, NY midnight open, link to killzones; homework 5 daily candles. 'سمت' was heard as 'samajh' in STT, changed to 'Direction'; STT re-checked OK.",
+   "date": "2026-12-21",
+   "ig_media": "18053955593828470",
+   "ig_story": "18121305164027405",
+   "ig_first_comment": "18004829925030642",
+   "fb_post": "1442612532274194_122108418771578932",
+   "fb_video": "1003118159210731",
+   "fb_story": "1651961286733316",
+   "youtube": "https://www.youtube.com/watch?v=QXYp7f202LQ",
+   "posted_file": "trading/011-power-of-3-yt.mp4",
+   "fb_followers_test": {
+    "date": "2026-12-21",
+    "done": true,
+    "text": "@followers as last line of the FB description only",
+    "result": "pending: user to check in the Facebook app if it is a blue link or plain text. Do not repeat unless he asks."
+   }
   },
   {
    "id": "012",
