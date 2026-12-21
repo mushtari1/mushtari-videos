@@ -63,9 +63,10 @@
   },
   "gemini_calls": {
    "gemini-3.1-flash-image": 11,
-   "gemini-3.5-flash": 18
+   "gemini-3.5-flash": 20
   },
-  "gemini_usd": 1.4242,
+  "gemini_other_usd": 0.0512,
+  "gemini_usd": 1.4754,
   "notes": [
    "Veo flow Ua9vrYwZVc7pv5GARvdW moderated (input image), ElevenLabs: not charged; estimate removed",
    "Veo flow wGbAiEz87ELcvSqjTJea moderated again, not charged; estimate 4848 removed"
