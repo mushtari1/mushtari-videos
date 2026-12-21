@@ -49,7 +49,7 @@ def get(url):
 
 def market():
     m = {}
-    for k, sym in (("btc", "BTCUSDT"), ("eth", "ETHUSDT"), ("paxg", "PAXGUSDT"), ("dydx", "DYDXUSDT")):
+    for k, sym in (("btc", "BTCUSDT"), ("eth", "ETHUSDT"), ("paxg", "PAXGUSDT")):
         t = get(f"{BIN}/ticker/24hr?symbol={sym}")
         m[k] = {"price": float(t["lastPrice"]), "chg": float(t["priceChangePercent"]),
                 "high": float(t["highPrice"]), "low": float(t["lowPrice"])}
@@ -60,7 +60,25 @@ def market():
     m["gold"] = {"price": float(g["price"]), "updated": g.get("updatedAt")}
     s = get("https://api.gold-api.com/price/XAG")  # user 2026-12-21: silver too (spot only; change = vs the last saved update)
     m["silver"] = {"price": float(s["price"]), "updated": s.get("updatedAt"), "chg": None}
+    # user 2026-12-21: DXY, S&P 500 and Nasdaq too, from Yahoo Finance (daily change = last price vs previous close)
+    for k, sym in (("dxy", "DX-Y.NYB"), ("spx", "%5EGSPC"), ("ndx", "%5EIXIC"), ("si_fut", "SI%3DF")):
+        try: m[k] = yahoo(sym)
+        except Exception as e: print("yahoo", sym, "failed:", e); m[k] = None
+    if m.get("si_fut"): m["silver"]["chg"] = m["si_fut"]["chg"]; m["silver"]["chg_src"] = "SI=F daily"
     return m
+
+def yahoo(sym):
+    import time
+    for t in range(3):  # Yahoo answers 429 to clients without a browser User-Agent, and sometimes when busy
+        st, body, _ = ce.http("GET", f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?interval=1d&range=5d", None, {"User-Agent": "Mozilla/5.0"}, 30)
+        if st == 200: break
+        time.sleep(3 + 4 * t)
+    if st != 200: raise RuntimeError(f"yahoo {sym} -> {st}")
+    r = json.loads(body)["chart"]["result"][0]
+    closes = [c for c in r["indicators"]["quote"][0]["close"] if c is not None]
+    price = float(r["meta"].get("regularMarketPrice") or closes[-1])
+    prev = closes[-2] if len(closes) >= 2 else None
+    return {"price": price, "chg": (price - prev) / prev * 100 if prev else None, "time": r["meta"].get("regularMarketTime")}
 
 def silver_change(m, out_dir, date):
     """gold-api gives no 24h change for silver: compare with the newest earlier saved update (trader/market/<date>.json)."""
@@ -297,33 +315,37 @@ def card_single(now, m, liq, events, news, weekend, gold_series, gold_hi, gold_l
         d.text((W - 90 - d.textlength(f"L {ap}{money(lo, dec)}", font=MONO(26)), y + 146), f"L {ap}{money(lo, dec)}", font=MONO(26), fill=GREY)
         mini(d, ser, (90, y + 200, W - 90, y + 280), GREEN if chg >= 0 else RED)
         y += 318
-    # three small boxes: Ethereum, Silver, dYdX
-    sv, dy, e = m["silver"], m["dydx"], m["eth"]
-    smalls = (("ETHEREUM", money(e["price"], 2), e["chg"], "24h"),
-              ("SILVER", money(sv["price"], 2), sv.get("chg"), "kal se"),
-              ("DYDX", money(dy["price"], 4), dy["chg"], "24h"))
+    # two rows of small boxes (user 2026-12-21): Ethereum, Silver, DXY / S&P 500, Nasdaq, liquidations
+    def opt(k, dec): v = m.get(k); return (money(v["price"], dec) if dec is not None else f"{v['price']:,.2f}", v["chg"]) if v else ("--", None)
+    sv, e = m["silver"], m["eth"]
+    dx, spx, ndx = opt("dxy", None), opt("spx", 2), opt("ndx", 2)
+    spx = (spx[0].replace("$", ""), spx[1]); ndx = (ndx[0].replace("$", ""), ndx[1])
+    smalls = [("ETHEREUM", money(e["price"], 2), e["chg"], "24h"),
+              ("SILVER", money(sv["price"], 2), sv.get("chg"), "aaj"),
+              ("DXY", dx[0], dx[1], "aaj"),
+              ("S&P 500", spx[0], spx[1], "aaj"),
+              ("NASDAQ", ndx[0], ndx[1], "aaj")]
     bw = (W - 100 - 2 * 16) / 3
-    for i, (nm, pr, ch, lab) in enumerate(smalls):
-        x = 50 + i * (bw + 16)
-        d.rounded_rectangle((x, y, x + bw, y + 160), 20, fill=(0, 0, 0, 205), outline=GOLD + (110,), width=2)
-        d.text((x + 22, y + 16), nm, font=XB(30), fill=GOLD2)
-        f = MONO(40) if len(pr) <= 9 else MONO(34)
-        d.text((x + 22, y + 62), pr, font=f, fill=WHITE)
-        t = (pct(ch) + " " + lab) if ch is not None else "--"
-        d.text((x + 22, y + 116), t, font=XB(26), fill=GREY if ch is None else (GREEN if ch >= 0 else RED))
-    y += 176
-    # liquidations strip
-    d.rounded_rectangle((50, y, W - 50, y + 90), 20, fill=(0, 0, 0, 205), outline=GOLD + (110,), width=2)
-    d.text((80, y + 24), "LIQUIDATIONS 24H", font=XB(32), fill=GOLD2)
-    if liq:
-        L, S = liq["long_usd"], liq["short_usd"]; tot = (L + S) or 1
-        d.text((420, y + 18), big_money(liq["total_usd_24h"]), font=MONO(44), fill=WHITE)
-        t1, t2 = f"L {L / tot * 100:.0f}%", f"S {S / tot * 100:.0f}%"
-        d.text((W - 80 - d.textlength(t2, font=XB(32)), y + 26), t2, font=XB(32), fill=RED)
-        d.text((W - 110 - d.textlength(t2, font=XB(32)) - d.textlength(t1, font=XB(32)), y + 26), t1, font=XB(32), fill=GREEN)
-    else:
-        d.text((420, y + 26), "aaj data confirm nahi hua", font=SB(30), fill=GREY)
-    y += 108
+    for i in range(6):
+        x = 50 + (i % 3) * (bw + 16); yy0 = y + (i // 3) * 176
+        d.rounded_rectangle((x, yy0, x + bw, yy0 + 160), 20, fill=(0, 0, 0, 205), outline=GOLD + (110,), width=2)
+        if i < 5:
+            nm, pr, ch, lab = smalls[i]
+            d.text((x + 22, yy0 + 16), nm, font=XB(30), fill=GOLD2)
+            f = MONO(40) if len(pr) <= 9 else MONO(34)
+            d.text((x + 22, yy0 + 62), pr, font=f, fill=WHITE)
+            t = (pct(ch) + " " + lab) if ch is not None else "--"
+            d.text((x + 22, yy0 + 116), t, font=XB(26), fill=GREY if ch is None else (GREEN if ch >= 0 else RED))
+        else:
+            d.text((x + 22, yy0 + 16), "LIQUIDATION", font=XB(30), fill=GOLD2)
+            if liq:
+                L, S = liq["long_usd"], liq["short_usd"]; tot = (L + S) or 1
+                d.text((x + 22, yy0 + 62), big_money(liq["total_usd_24h"]), font=MONO(40), fill=WHITE)
+                d.text((x + 22, yy0 + 116), f"L {L / tot * 100:.0f}%", font=XB(26), fill=GREEN)
+                t = f"S {S / tot * 100:.0f}%"; d.text((x + bw - 22 - d.textlength(t, font=XB(26)), yy0 + 116), t, font=XB(26), fill=RED)
+            else:
+                d.text((x + 22, yy0 + 66), "24h data", font=SB(28), fill=GREY); d.text((x + 22, yy0 + 104), "confirm nahi", font=SB(28), fill=GREY)
+    y += 2 * 176 + 4
     # today's US events (or the top headline)
     d.rounded_rectangle((50, y, W - 50, H - 145), 24, fill=(0, 0, 0, 205), outline=GOLD + (110,), width=2)
     d.text((90, y + 22), "AAJ NEW YORK SESSION MEIN", font=XB(36), fill=GOLD2)
@@ -379,7 +401,7 @@ def main():
     except Exception as e:
         print("PRICES FAILED:", e); sys.exit(2)
     nd = news_data(date, now.strftime("%A"))
-    silver_change(m, out_dir, date)
+    if m["silver"].get("chg") is None: silver_change(m, out_dir, date)
     b, g, px = m["btc"], m["gold"], m["paxg"]
     btc_note = ("Bitcoin 24 ghante mein " + pct(b["chg"]) + (" upar gaya." if b["chg"] >= 0 else " neeche aaya.") +
                 f" Range {money(b['low'])} se {money(b['high'])}.")
@@ -406,16 +428,17 @@ def main():
     cap = [f"📊 Market Update | {now.strftime('%d %b %Y')} | New York session se pehle", "",
            f"🟠 Bitcoin: {money(b['price'])} ({pct(b['chg'])} 24h)",
            f"🟡 Gold: {money(g['price'], 2)} ({pct(px['chg'])} 24h)",
-           f"⚪ Silver: {money(m['silver']['price'], 2)}" + (f" ({pct(m['silver']['chg'])} kal se)" if m['silver'].get('chg') is not None else ""),
+           f"⚪ Silver: {money(m['silver']['price'], 2)}" + (f" ({pct(m['silver']['chg'])})" if m['silver'].get('chg') is not None else ""),
            f"🔷 Ethereum: {money(m['eth']['price'], 2)} ({pct(m['eth']['chg'])} 24h)",
-           f"🟣 dYdX: {money(m['dydx']['price'], 4)} ({pct(m['dydx']['chg'])} 24h)"]
+           ] + [f"{ic} {nm}: {(money(m[k]['price'], 2) if k != 'dxy' else f'{m[k]["price"]:,.2f}').replace('$', '' if k != 'dxy' else '')}" + (f" ({pct(m[k]['chg'])})" if m[k].get('chg') is not None else "")
+                for ic, nm, k in (("💵", "DXY (Dollar Index)", "dxy"), ("🇺🇸", "S&P 500", "spx"), ("💻", "Nasdaq", "ndx")) if m.get(k)]
     if nd["liq"]:
         cap.append(f"💥 24h liquidations: {big_money(nd['liq']['total_usd_24h'])} (Longs {big_money(nd['liq']['long_usd'])} • Shorts {big_money(nd['liq']['short_usd'])})")
     if nd["news"]:
         cap += ["", "📰 Aaj ki khabrein:"] + [f"• {n['headline']}" for n in nd["news"]]
     cap += ["", "📈 Live charts + Alpha Engine: mushtaritrader.com", "🔔 Roz shaam 7 baje market update ke liye follow karein " + HANDLE, "",
             "⚠️ Sirf maloomat ke liye, financial advice nahi.", "",
-            "#MushtariTrader #MarketUpdate #Bitcoin #Gold #XAUUSD #Silver #XAGUSD #dYdX #BTC #CryptoNews #Liquidation #Trading #Forex #Pakistan"]
+            "#MushtariTrader #MarketUpdate #Bitcoin #Gold #XAUUSD #Silver #XAGUSD #DXY #SP500 #Nasdaq #BTC #CryptoNews #Liquidation #Trading #Forex #Pakistan"]
     open(os.path.join(out_dir, f"{date}-caption.txt"), "w").write("\n".join(cap))
     print(f"OK {mp4} {total:.1f}s cards={len(cards)} liq={'yes' if nd['liq'] else 'no'} news={len(nd['news'])} events={len(nd['events'])}")
 
