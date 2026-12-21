@@ -1,0 +1,177 @@
+{
+ "handle": "@mushtarigems",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "length": [
+  60,
+  88
+ ],
+ "series": "آج کا پتھر",
+ "subtitle": "",
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "G007",
+ "slug": "neelam",
+ "stone": "Neelam (Blue Sapphire)",
+ "title": "نیلم",
+ "part": "پتھر نمبر ۵",
+ "yt_title": "Neelam (Blue Sapphire) Ka Sach | Kya Ye Khatarnak Pathar Hai? | Aaj Ka Pathar #shorts",
+ "sources": [
+  "Blue colour of sapphire from trace iron and titanium (a few hundredths of a percent); more iron = darker blue (GIA Sapphire Description, gia.edu/sapphire-description; JCK 'Natural Color Sapphire')",
+  "Kashmir sapphires found around 1881 after a landslide in the Himalaya exposed velvety cornflower-blue crystals; Sri Lanka, Myanmar and Madagascar also produce top blue sapphire (GIA Sapphire Description; GIA G&G Winter 2019 'Blue sapphire geographic origin determination')",
+  "Corundum (ruby, sapphire) Mohs 9, second only to diamond (GIA gem encyclopedia)",
+  "Sapphire from Batakundi/Basil, Kaghan Valley, Pakistan, mostly pink to purplish (GIA research 'Sapphires reportedly from the Batakundi/Basil area', archive.gia.edu/doc/batakundi_sapphire.pdf; mindat.org locality 156982)",
+  "Quran 55:58 mentions al-yaqut (as a simile); no mention of neelam/blue sapphire specifically in the Quran or Sahih Bukhari/Muslim",
+  "Sahih Muslim 2230 (eng-muslim no. 5821, read 2026-12-21 for G008): visiting a diviner ('Arraf) -> prayers of forty nights not accepted. Neelam = Saturn (Shani) and the '3-day trial' is jyotish (astrology), not Islam.",
+  "Gold rings forbidden for men: Sahih Bukhari 5863/5864; the Prophet's (SAW) ring was silver: Bukhari 5870, Muslim 2094"
+ ],
+ "scenes": [
+  {
+   "text": "نیلم… جسے لوگ خطرناک پتھر کہتے ہیں، کہ پہلے تین دن پہن کر آزماؤ۔ مگر سچ کیا ہے؟",
+   "roman": "Neelam… jise log khatarnak pathar kehte hain, ke pehle teen din pehen kar aazmao. Magar sach kya hai?",
+   "hl": [
+    "khatarnak",
+    "sach"
+   ],
+   "img": "Extreme macro close-up of a single brilliant oval-cut deep royal blue sapphire glowing on dark black velvet, rich velvety blue colour, sharp facets catching soft light, dark elegant background. No hands, no people, no faces, no text, no logos anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft magical shimmer",
+   "reuse": false
+  },
+  {
+   "text": "انگریزی میں اسے blue sapphire کہتے ہیں، اور عربی میں یاقوتِ ازرق، یعنی نیلا یاقوت۔",
+   "roman": "English mein ise blue sapphire kehte hain, aur Arabi mein yaqoot-e-azraq, yaani neela yaqoot.",
+   "say": "English میں اسے blue sapphire کہتے ہیں، اور عربی میں یاقُوتِ اَزرَق، یعنی نیلا یاقُوت۔",
+   "hl": [
+    "blue sapphire",
+    "neela yaqoot"
+   ],
+   "img": "Several loose oval and cushion faceted blue sapphires from light cornflower blue to deep royal blue scattered on dark grey silk, soft side light, sparkling reflections. No hands, no people, no faces, no text, no logos anywhere.",
+   "move": "out",
+   "sfx": "small stones clinking softly",
+   "reuse": false
+  },
+  {
+   "text": "نیلم بھی اُسی معدن سے ہے جس سے یاقوت اور پکھراج بنتے ہیں۔ سختی میں یہ ہیرے کے بعد آتا ہے۔",
+   "roman": "Neelam bhi usi maadan se hai jis se yaqoot aur Pukhraj bante hain. Sakhti mein yeh heere ke baad aata hai.",
+   "say": "نیلم بھی اُسی معدنیات سے ہے جس سے یاقُوت اور پُکھراج بنتے ہیں۔ سختی میں یہ ہیرے کے بعد آتا ہے۔",
+   "hl": [
+    "yaqoot aur pukhraj",
+    "heere ke baad"
+   ],
+   "img": "Three polished oval gemstones side by side on a dark slate surface: a red ruby, a blue sapphire and a golden yellow sapphire",
+   "reuse_img": "gems-three-polished-oval-gemstones-side-by-44a113.jpg",
+   "move": "in",
+   "sfx": "small stones clinking softly"
+  },
+  {
+   "text": "اس کا نیلا رنگ ذرا سے لوہے اور titanium سے آتا ہے۔ لوہا زیادہ ہو تو رنگ اور گہرا۔",
+   "roman": "Is ka neela rang zara se lohe aur titanium se aata hai. Loha zyada ho to rang aur gehra.",
+   "hl": [
+    "lohe aur titanium",
+    "gehra"
+   ],
+   "img": "A rough natural blue sapphire crystal, hexagonal barrel shape, translucent deep blue, embedded in grey marble rock, dramatic cave-like lighting, fine dust in the air. No hands, no people, no faces, no text, no logos anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "deep cave ambience, distant water drip",
+   "reuse": false
+  },
+  {
+   "text": "سب سے مشہور نیلم کشمیر کا ہے۔ کہتے ہیں سن اٹھارہ سو اکاسی کے قریب، ہمالیہ میں ایک پہاڑ کھسکا، اور نیچے سے نیلے پتھر نکل آئے۔",
+   "roman": "Sab se mashhoor Neelam Kashmir ka hai. Kehte hain san 1881 ke qareeb, Himalaya mein ek pahaar khiska, aur neeche se neele pathar nikal aaye.",
+   "hl": [
+    "kashmir",
+    "1881"
+   ],
+   "img": "Majestic snow-capped mountain peaks above a green valley",
+   "reuse_img": "gems-majestic-snow-capped-karakoram-mountain--c0af72.jpg",
+   "move": "out",
+   "sfx": "gentle wind over hills"
+  },
+  {
+   "text": "آج Sri Lanka، Myanmar اور Madagascar سے بھی بہترین نیلم آتا ہے۔ اور پاکستان میں وادیِ کاغان کے بٹاکنڈی سے بھی sapphire نکلتا ہے۔",
+   "roman": "Aaj Sri Lanka, Myanmar aur Madagascar se bhi behtareen Neelam aata hai. Aur Pakistan mein Wadi-e-Kaghan ke Batakundi se bhi sapphire nikalta hai.",
+   "say": "آج Sri Lanka، Myanmar اور Madagascar سے بھی بہترین نیلم آتا ہے۔ اور Pakistan میں وادیِ کاغان کے بٹا کُنڈی سے بھی sapphire نکلتا ہے۔",
+   "hl": [
+    "sri lanka",
+    "kaghan"
+   ],
+   "img": "Wide view of a lush green tropical mountain valley at misty sunrise",
+   "reuse_img": "gems-wide-view-of-a-lush-green-67d54e.jpg",
+   "move": "out",
+   "sfx": "birds at dawn, gentle wind"
+  },
+  {
+   "text": "قرآن مجید میں یاقوت کا ذکر ہے، مگر خاص نیلم کا نام قرآن یا صحیح بخاری و مسلم میں نہیں ملتا۔",
+   "roman": "Quran Majeed mein yaqoot ka zikr hai, magar khaas Neelam ka naam Quran ya Sahih Bukhari o Muslim mein nahi milta.",
+   "say": "قرآنِ مجید میں یاقُوت کا ذکر ہے، مگر خاص نیلم کا نام قرآن یا صحیح بخاری و مسلم میں نہیں ملتا۔",
+   "hl": [
+    "nahi milta",
+    "sahih bukhari"
+   ],
+   "img": "An old closed leather-bound book on a wooden reading stand beside a softly glowing lamp",
+   "reuse_img": "gems-an-old-closed-leather-bound-book-with-6d9c17.jpg",
+   "move": "in",
+   "fx": "light",
+   "sfx": "quiet room, soft lamp flicker"
+  },
+  {
+   "text": "مشہور بات: نیلم زحل کا پتھر ہے، راس نہ آئے تو نقصان۔ یہ نجوم کی بات ہے، دین کی نہیں۔ صحیح مسلم میں ہے: جو غیب بتانے والے سے کچھ پوچھے، چالیس راتوں کی نماز قبول نہیں ہوتی۔",
+   "roman": "Mashhoor baat: Neelam Zuhal ka pathar hai, raas na aaye to nuqsaan. Yeh nujoom ki baat hai, deen ki nahi. Sahih Muslim mein hai: jo ghaib batane wale se kuch poochhe, chalees raaton ki namaz qubool nahi hoti.",
+   "say": "مشہور بات: نیلم زُحَل کا پتھر ہے، راس نہ آئے تو نقصان۔ یہ نُجُوم کی بات ہے، دین کی نہیں۔ صحیح مسلم میں ہے: جو غیب بتانے والے سے کچھ پوچھے، چالیس راتوں کی نماز قبول نہیں ہوتی۔",
+   "hl": [
+    "nujoom ki baat",
+    "sahih muslim"
+   ],
+   "img": "A calm night sky full of stars over quiet desert dunes, a faint ringed planet visible as a small bright point high in the sky, deep blue tones, peaceful and still. No people, no faces, no text, no logos anywhere.",
+   "move": "in",
+   "sfx": "night crickets, soft wind",
+   "reuse": false
+  },
+  {
+   "text": "پہچان: اصلی نیلم میں عدسے سے باریک ریشمی لکیریں اور رنگ کی پٹیاں دکھتی ہیں، شیشے میں گول بلبلے۔ یقینی پہچان صرف gem lab کرتی ہے۔",
+   "roman": "Pehchaan: asli Neelam mein adse se bareek reshmi lakeerein aur rang ki pattiyan dikhti hain, sheeshe mein gol bulbule. Yaqeeni pehchaan sirf gem lab karti hai.",
+   "say": "پہچان: اصلی نیلم میں عدسے سے باریک ریشمی لکیریں اور رنگ کی پٹیاں دکھتی ہیں، شیشے میں گول بُلبُلے۔ یقینی پہچان صرف gem lab کرتی ہے۔",
+   "hl": [
+    "reshmi lakeerein",
+    "gem lab"
+   ],
+   "img": "A plain unmarked black jeweller's loupe magnifying glass held on a small stand above a deep blue sapphire on a white cloth, fine silky needle lines and straight colour bands visible inside the stone through the lens, soft daylight. No hands, no people, no faces, no text, no logos anywhere.",
+   "move": "in",
+   "sfx": "soft click of tweezers",
+   "reuse": false
+  },
+  {
+   "text": "مردوں کے لیے سونا منع ہے، صحیح بخاری۔ اس لیے آج کا design چاندی میں: نیلے نیلم والی نفیس مردانہ انگوٹھی۔",
+   "roman": "Mardon ke liye sona mana hai, Sahih Bukhari. Is liye aaj ka design chandi mein: neele Neelam wali nafees mardana angoothi.",
+   "hl": [
+    "chandi",
+    "aaj ka design"
+   ],
+   "img": "Luxury product photo of an elegant handcrafted men's sterling silver ring with an oval deep royal blue sapphire in a bezel setting framed by a thin twisted silver rope border, smooth polished wide silver band, standing upright on dark velvet, soft studio light, sparkle on the silver. No hands, no people, no faces, no text, no logos anywhere.",
+   "veo": "Slow 180 degree turn around the silver ring, light glinting on the silver and glowing in the deep blue stone.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft magical shimmer",
+   "reuse": false
+  }
+ ],
+ "outro": {
+  "text": "ایسی انگوٹھی یا اصلی پتھر کے لیے WhatsApp کریں۔ follow کریں، روز ایک نیا پتھر۔",
+  "roman": "Aisi angoothi ya asli pathar ke liye WhatsApp karein. Follow karein, roz ek naya pathar.",
+  "hl": [
+   "whatsapp",
+   "follow"
+  ],
+  "big1": "آج کا پتھر",
+  "big2": "نیلم",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 9
+ }
+}

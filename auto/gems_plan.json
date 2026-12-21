@@ -97,7 +97,13 @@
    "id": "G007",
    "slug": "neelam",
    "stone": "Neelam (Blue Sapphire)",
-   "status": "todo"
+   "status": "rendered",
+   "file": "gems/G007-neelam.mp4",
+   "script": "auto/gems/G007-neelam.json",
+   "story_image": "gems/G007-story.jpg",
+   "duration": 85.4,
+   "rendered": "2026-12-22",
+   "note": "Gemini over the old share was raised for needed pictures (user rule: no video stops for the budget)."
   },
   {
    "id": "G004",

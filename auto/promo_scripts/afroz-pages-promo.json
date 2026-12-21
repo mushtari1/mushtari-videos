@@ -103,9 +103,46 @@
    "card": "lights"
   },
   {
+   "say": "अरे, एक और बात बताना तो भूल गया! बच्चों के लिए मुश्तरी कार्टून्स भी है: फ़ेसबुक, इंस्टाग्राम और यूट्यूब पर।",
+   "ro": "Arey, ek aur baat batana to bhool gaya! Bachon ke liye Mushtari Cartoons bhi hai: Facebook, Instagram aur YouTube par.",
+   "card": "cartoons"
+  },
+  {
+   "say": "अगर आप बच्चों को नेकी की तरफ़ ले जाना चाहते हैं, उन्हें इस्लामी बातें दिखाना चाहते हैं, तो ज़रूर दिखाएँ।",
+   "ro": "Agar aap bachon ko neki ki taraf le jana chahte hain, unhein Islami baatein dikhana chahte hain, to zaroor dikhayein.",
+   "card": "cartoons"
+  },
+  {
+   "say": "मोबाइल के अंदर, इस से अच्छा कंटेंट आप को नहीं मिलेगा।",
+   "ro": "Mobile ke andar, is se achha content aap ko nahi milega.",
+   "card": "cartoons"
+  },
+  {
+   "say": "और अकाउंट्स के लिए, मुश्तरी ट्रेडर की वेबसाइट से मुश्तरी अकाउंट्स की ऐप डाउनलोड करें।",
+   "ro": "Aur accounts ke liye, Mushtari Trader ki website se Mushtari Accounts ki app download karein.",
+   "card": "accounts"
+  },
+  {
+   "say": "इस में आप अपना डेली पेटी कैश और पूरा डेली बजट मैनेज कर सकते हैं। और ये बिल्कुल फ़्री है।",
+   "ro": "Is mein aap apna daily petty cash aur poora daily budget manage kar sakte hain. Aur ye bilkul free hai.",
+   "card": "accounts"
+  },
+  {
+   "say": "और भी अच्छी चीज़ें आने वाली हैं, तो इस के लिए साथ रहिए।",
+   "ro": "Aur bhi achhi cheezein aane wali hain, to is ke liye saath rahiye.",
+   "card": "accounts"
+  },
+  {
+   "say": "हमारा व्हाट्सऐप चैनल भी ज़रूर जॉइन करें। स्क्रीन पर QR कोड स्कैन करें, या लिंक डिस्क्रिप्शन में है।",
+   "ro": "Hamara WhatsApp channel bhi zaroor join karein. Screen par QR code scan karein, ya link description mein hai.",
+   "card": "whatsapp"
+  },
+  {
    "say": "तो मर्चेंट फ़ैमिली, फ़ॉलो करें, सब्सक्राइब करें। अल्लाह हाफ़िज़!",
    "ro": "To Merchant Family, follow karein, subscribe karein. Allah Hafiz!",
    "card": "follow"
   }
- ]
+ ],
+ "whatsapp_channel": "https://whatsapp.com/channel/0029Vb9LZrtJuyA6GVYKgL2X",
+ "lipsync_until": 105.7
 }
