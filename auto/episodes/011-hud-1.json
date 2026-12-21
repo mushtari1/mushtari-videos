@@ -39,7 +39,8 @@
    "move": "left",
    "fx": "sand",
    "sfx": "deep desert wind, low rumble",
-   "reuse_img": "qasas-endless-desert-dunes-meeting-rocky-mount-2ddb6d.jpg"
+   "reuse_img": "qasas-endless-desert-dunes-meeting-rocky-mount-2ddb6d.jpg",
+   "say": "ये क़ौमे आद थी। इरम वाले, बुलंद सुतूनों वाले। क़ुरआन कहता है: उन जैसा मुल्कों में पैदा ही नहीं किया गया।"
   },
   {
    "text": "اللہ نے انہیں مویشی دیے، بیٹے دیے، باغ اور چشمے دیے۔",
@@ -57,8 +58,8 @@
    "say": "अल्लाह ने उन्हें मवेशी दिए, बेटे दिए, बाग़ और चश्मे दिए।"
   },
   {
-   "text": "مگر شکر کے بجائے وہ زمین میں ناحق تکبر کرنے لگے۔",
-   "roman": "Magar shukr ke bajaye wo zameen mein na-haq takabbur karne lage.",
+   "text": "مگر شکر کے بجائے وہ زمین میں ناجائز طور پر تکبر کرنے لگے۔",
+   "roman": "Magar shukr ke bajaye wo zameen mein najaiz taur par takabbur karne lage.",
    "hl": [
     "takabbur"
    ],
@@ -69,7 +70,7 @@
    "veo": "The chief slowly raises his chin and spreads his arms with pride, his robe moving in the wind, dust drifting past the stone pillars behind him.",
    "fx": "dust",
    "sfx": "crowd murmuring in a stone palace hall",
-   "say": "मगर शुक्र के बजाय वो ज़मीन में ना-हक़ तकब्बुर करने लगे।"
+   "say": "मगर शुक्र के बजाय वो ज़मीन में नाजायज़ तौर पर तकब्बुर करने लगे।"
   },
   {
    "text": "ہم سے بڑھ کر قوت میں کون ہے؟",
