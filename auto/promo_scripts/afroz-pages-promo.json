@@ -78,6 +78,31 @@
    "card": "steps4"
   },
   {
+   "say": "और मेरी चार वेबसाइट्स हैं: मुश्तरी ट्रेडर, मुश्तरी जेमस्टोन, मुश्तरी परफ़्यूम, और मुश्तरी फ़ैंसी लाइट्स।",
+   "ro": "Aur meri chaar websites hain: Mushtari Trader, Mushtari Gemstone, Mushtari Perfume, aur Mushtari Fancy Lights.",
+   "card": "sites4"
+  },
+  {
+   "say": "मुश्तरी जेमस्टोन पर आप अपना पत्थर देख सकते हैं।",
+   "ro": "Mushtari Gemstone par aap apna pathar dekh sakte hain.",
+   "card": "gemsite"
+  },
+  {
+   "say": "अपनी डेट ऑफ़ बर्थ और टाइम डाल कर अपना ज़ाइचा भी बना सकते हैं, और ये भी देख सकते हैं कि कौन सा पत्थर किस के लिए है।",
+   "ro": "Apni date of birth aur time daal kar apna zaicha bhi bana sakte hain, aur ye bhi dekh sakte hain ke kaun sa pathar kis ke liye hai.",
+   "card": "gemsite"
+  },
+  {
+   "say": "परफ़्यूम के लिए, मुश्तरी परफ़्यूम की वेबसाइट पर जाएँ।",
+   "ro": "Perfume ke liye, Mushtari Perfume ki website par jayein.",
+   "card": "perfume"
+  },
+  {
+   "say": "और फ़ैंसी लाइट्स चाहिएँ, तो आप मुश्तरी फ़ैंसी लाइट्स की वेबसाइट से ऑनलाइन ऑर्डर कर सकते हैं।",
+   "ro": "Aur fancy lights chahiyein, to aap Mushtari Fancy Lights ki website se online order kar sakte hain.",
+   "card": "lights"
+  },
+  {
    "say": "तो मर्चेंट फ़ैमिली, फ़ॉलो करें, सब्सक्राइब करें। अल्लाह हाफ़िज़!",
    "ro": "To Merchant Family, follow karein, subscribe karein. Allah Hafiz!",
    "card": "follow"

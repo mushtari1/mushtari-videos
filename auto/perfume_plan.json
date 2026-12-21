@@ -81,7 +81,12 @@
    "photo": "branding/assets/perfume/stoploss.jpg",
    "site_hook": "Stop hunt hua? Ye lagao",
    "site_line": "Market ne shikaar kiya? Ab aap ki baari.",
-   "status": "todo"
+   "status": "rendered",
+   "file": "perfume/P005-stop-loss-hunt.mp4",
+   "script": "auto/perfume/P005-stop-loss-hunt.json",
+   "story_image": "perfume/P005-story.jpg",
+   "duration": 20.9,
+   "rendered": "2026-12-22"
   },
   {
    "id": "P006",

@@ -1,0 +1,111 @@
+{
+  "id": "P005",
+  "slug": "stop-loss-hunt",
+  "perfume": "STOP LOSS HUNT",
+  "photo": "branding/assets/perfume/stoploss.jpg",
+  "handle": "@mushtariperfume",
+  "voice": "X0Kc6dUd5Kws5uwEyOnL",
+  "voice_speed": 1.0,
+  "music": "perfume_lux",
+  "music_volume": 0.2,
+  "sfx_volume": 0.35,
+  "length": [
+    20,
+    30
+  ],
+  "series": "مشتری پرفیوم",
+  "title": "اسٹاپ ہنٹ ہوا؟",
+  "subtitle": "",
+  "part": "روز ایک خوشبو",
+  "subs": true,
+  "engine": "cinema_engine",
+  "look": "Photorealistic luxury cinematic film still, vertical 9:16, dark moody interior with rich black and warm gold tones, soft golden rim light, shallow depth of field, elegant premium perfume-commercial look, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage, no split screen, no borders.",
+  "note": "Scenes with 'real' use the REAL product photo: run auto/tools/perfume_frames.py on this file BEFORE cinema_engine.py (otherwise the engine would generate a fake bottle).",
+  "scenes": [
+    {
+      "text": "اسٹاپ ہنٹ ہوا؟ مارکیٹ نے شکار کیا؟",
+      "roman": "Stop hunt hua? Market ne shikaar kiya?",
+      "hl": [
+        "stop hunt",
+        "shikaar"
+      ],
+      "say": "Stop hunt ہوا؟ market نے شکار کیا؟",
+      "img": "A dark trading desk at night, a large monitor showing one long sharp red candlestick wick spiking down then the price shooting back up, red warning glow on the desk, dramatic moody light in a modern dark room. No people. No wristwatch, no jewellery, no logos, no coins with symbols. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+      "move": "in",
+      "fx": "light",
+      "sfx": "a single deep cinematic boom then silence"
+    },
+    {
+      "text": "ایک وِک آئی، اور اسٹاپ لاس اُڑ گیا۔",
+      "roman": "Ek wick aayi, aur stop loss ud gaya.",
+      "hl": [
+        "wick",
+        "stop loss"
+      ],
+      "say": "ایک wick آئی، اور stop loss اُڑ گیا۔",
+      "img": "A young man in a black shirt seen from behind sitting at a desk with his hands on his head, a monitor in front glowing with a sudden red downward candlestick shape, dark room lit by red screen light, tense quiet moment. An invented person, face not visible. No wristwatch, no jewellery, no logos, no coins with symbols. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+      "move": "right",
+      "fx": "dust",
+      "sfx": "tense low cinematic hit"
+    },
+    {
+      "text": "ایسے دن کی خوشبو: مشتری اسٹاپ لاس ہنٹ۔",
+      "roman": "Aise din ki khushboo: Mushtari STOP LOSS HUNT.",
+      "hl": [
+        "mushtari",
+        "stop loss hunt"
+      ],
+      "img": "REAL PRODUCT PHOTO, pre-placed by auto/tools/perfume_frames.py, never generated.",
+      "real": "wide",
+      "move": "in",
+      "fx": "light",
+      "sfx": "two quick perfume spray mist sprays close up",
+      "say": "ایسے دن کی خوشبو: مشتری Stop Loss Hunt۔"
+    },
+    {
+      "text": "مارکیٹ نے شکار کیا؟ اب آپ کی باری۔",
+      "roman": "Market ne shikaar kiya? Ab aap ki baari.",
+      "hl": [
+        "ab aap ki baari"
+      ],
+      "say": "market نے شکار کیا؟ اب آپ کی باری۔",
+      "img": "A confident well-dressed young man in a dark suit seen from behind walking out of a dark modern office building at night toward glowing city streets, black and warm gold tones, calm determined mood. An invented person, face not visible. No wristwatch, no jewellery, no logos, no coins with symbols. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+      "move": "in",
+      "fx": "light",
+      "sfx": "elegant hotel lobby ambience, soft footsteps"
+    },
+    {
+      "text": "Eau de Parfum، سو ملی لیٹر۔ ہر ٹریڈر کا، ہر موڈ۔",
+      "roman": "Eau de Parfum, 100 ml. Har trader ka, har mood.",
+      "hl": [
+        "trader",
+        "mood"
+      ],
+      "img": "REAL PRODUCT PHOTO, pre-placed by auto/tools/perfume_frames.py, never generated.",
+      "real": "close",
+      "move": "in",
+      "fx": "dust",
+      "sfx": "magical sparkle shimmer chime",
+      "say": "O de Parfum، سو milliliter۔ ہر trader کا، ہر mood۔"
+    },
+    {
+      "text": "قیمت کے لیے DM کریں، یا WhatsApp کریں۔",
+      "img": "REAL PRODUCT PHOTO END CARD, pre-placed by auto/tools/perfume_frames.py, never generated.",
+      "real": "card",
+      "move": "out",
+      "fx": "dust",
+      "sfx": "two quick perfume spray mist sprays close up"
+    }
+  ],
+  "outro": {
+    "text": "فالو کریں، روز ایک نئی خوشبو۔",
+    "roman": "Follow karein, roz ek nayi khushboo.",
+    "hl": [
+      "follow"
+    ],
+    "big1": "مشتری پرفیوم",
+    "big2": "اسٹاپ لاس ہنٹ",
+    "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+    "img_from_scene": 99
+  }
+}
