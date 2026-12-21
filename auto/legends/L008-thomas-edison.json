@@ -1,0 +1,200 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "rise",
+ "music_volume": 0.2,
+ "sfx_volume": 0.3,
+ "series": "کامیابی کی کہانیاں",
+ "subtitle": "",
+ "subs": true,
+ "engine": "cinema_engine",
+ "length": [
+  70,
+  88
+ ],
+ "id": "L008",
+ "slug": "thomas-edison",
+ "person": "Thomas Edison",
+ "title": "تھامس ایڈیسن",
+ "part": "آٹھویں کہانی",
+ "yt_title": "Thomas Edison Ki Kahani | Pehli Invention Fail, Phir Duniya Roshan | Success #shorts",
+ "sources": [
+  "https://www.thehenryford.org/collections-and-research/digital-collections/artifact/251711",
+  "https://www.mentalfloss.com/article/625265/thomas-edison-vote-recorder-first-patent",
+  "https://edison.rutgers.edu/life-of-edison/biographical-essays/education/learning-to-do-business-early-entrepreneuship",
+  "https://www.thehenryford.org/collections/explore/artifact/261526",
+  "https://edisondigital.rutgers.edu/document/SB510018A",
+  "https://www.nps.gov/edis/blogs/crafting-a-new-exhibit-edisons-fire-companies-and-the-great-fire-of-1914.htm",
+  "https://www.history.com/articles/thomas-edison",
+  "https://www.pbs.org/newshour/amp/health/the-medical-mystery-that-helped-make-thomas-edison-an-inventor"
+ ],
+ "fact_notes": "Born 1847 Milan, Ohio; hearing problems from childhood; train boy on the Grand Trunk from 12 (Port Huron-Detroit); printed the Weekly Herald in the baggage car at about 14 (name differs by source, so not named); telegraph: Morse written on paper, deafness no handicap; first patent US 90,646 (1 June 1869) electrographic vote recorder, rejected by a Congressional committee, never manufactured; museum lesson 'consult the marketplace first' (paraphrased, not quoted); Menlo Park 1876; practical incandescent bulb 1879, demo 31 Dec 1879 (he did not invent the first electric light, said so); fire 9 Dec 1914 at West Orange, more than half the buildings, rebuilding began next morning; 1,093 US patents. No quotes of Edison (the '10,000 ways' line is not verified). Real person never shown: no people at all.",
+ "characters": {},
+ "scenes": [
+  {
+   "text": "ہائے Merchant Family! ایک لڑکا جو بچپن سے ٹھیک سے سن نہیں پاتا تھا، اس نے دنیا کی راتیں روشن کر دیں۔",
+   "roman": "Hi Merchant Family! Ek larka jo bachpan se theek se sun nahi paata tha, us ne duniya ki raatein roshan kar dein.",
+   "hl": [
+    "sun nahi paata",
+    "roshan"
+   ],
+   "img": "A single early 1880s glass light bulb with a glowing carbon filament standing on an old dark wooden table in a pitch-dark room, warm golden glow spreading into the darkness, cinematic still life. No people. No logos, no brand names, no readable text anywhere.",
+   "veo": "The old filament bulb slowly flickers to life and brightens, warm light spreading across the dark wooden table, dust floating in the glow. No people, no text appears.",
+   "fx": "light",
+   "sfx": "soft electric hum",
+   "move": "in"
+  },
+  {
+   "text": "یہ کہانی ہے Thomas Edison کی، جو 1847 میں America کے Milan, Ohio میں پیدا ہوئے۔ بچپن سے ہی ان کی سماعت کمزور تھی۔",
+   "roman": "Yeh kahani hai Thomas Edison ki, jo 1847 mein America ke Milan, Ohio mein paida hue. Bachpan se hi unki samaa'at kamzor thi.",
+   "hl": [
+    "thomas edison",
+    "samaa'at"
+   ],
+   "img": "A small quiet 1840s American village by a canal on a cold winter morning, wooden houses with smoking chimneys, snow on rooftops, soft pale light, cinematic wide shot. No people. No logos, no brand names, no readable text anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "winter wind, distant church bell",
+   "say": "ये कहानी है Thomas Edison की, जो अठारह सौ सैंतालीस में America के Milan, Ohio में पैदा हुए। बचपन से ही उनकी सुनने की ताक़त कमज़ोर थी।"
+  },
+  {
+   "text": "بارہ سال کی عمر میں وہ train میں اخبار اور candy بیچنے لگے، Port Huron سے Detroit تک، روز۔",
+   "roman": "Baarah saal ki umar mein woh train mein akhbaar aur candy bechne lage, Port Huron se Detroit tak, roz.",
+   "hl": [
+    "baarah saal",
+    "train"
+   ],
+   "img": "A cinematic early-1900s American scene: an old steam locomotive in a rail yard with coal smoke rising",
+   "reuse_img": "legends-a-cinematic-early-1900s-american-scene-a-da95f0.jpg",
+   "move": "in",
+   "sfx": "steam train whistle and chugging"
+  },
+  {
+   "text": "چودہ سال کی عمر میں انہوں نے train کے ایک ڈبے میں اپنا اخبار خود چھاپا اور بیچا۔",
+   "roman": "Chaudah saal ki umar mein unhon ne train ke ek dabbe mein apna akhbaar khud chhaapa aur becha.",
+   "hl": [
+    "chaudah saal",
+    "khud chhaapa"
+   ],
+   "img": "A small old hand printing press inside a dim wooden 1860s railway baggage car, stacks of freshly printed newspaper sheets with blurred unreadable columns, ink rollers, light through slatted windows. No people. No logos, no brand names, no readable text anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "train rattling on tracks"
+  },
+  {
+   "text": "پھر وہ telegraph operator بنے۔ وہاں Morse code کاغذ پر لکھا آتا تھا، اس لیے کم سننا رکاوٹ نہ بنا۔",
+   "roman": "Phir woh telegraph operator bane. Wahan Morse code kaghaz par likha aata tha, is liye kam sunna rukawat na bana.",
+   "hl": [
+    "telegraph",
+    "rukawat"
+   ],
+   "img": "An antique 1860s brass telegraph key and a paper-tape register machine on a worn wooden desk in an old railway station office at night, an oil lamp glowing, long paper strip with dots and dashes. No people. No logos, no brand names, no readable text anywhere.",
+   "move": "in",
+   "sfx": "telegraph clicking"
+  },
+  {
+   "text": "1869 میں ان کا پہلا patent آیا: ووٹ گننے کی electric machine۔ مگر Congress کی committee نے اسے رد کر دیا، اور وہ کبھی بنی ہی نہیں۔",
+   "roman": "1869 mein unka pehla patent aaya: vote ginne ki electric machine. Magar Congress ki committee ne use radd kar diya, aur woh kabhi bani hi nahi.",
+   "hl": [
+    "pehla patent",
+    "radd"
+   ],
+   "img": "An antique 1860s wooden and brass voting machine with two rows of small switches and a metal roller, standing alone on a long table in an empty grand old government hearing room, dusty light from tall windows. No people. No logos, no brand names, no readable text anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "quiet hall, distant footsteps",
+   "say": "अठारह सौ उनहत्तर में उनका पहला patent आया: votes गिनने की एक electric machine। मगर Congress की committee ने उसे रद्द कर दिया, और वो कभी बनी ही नहीं।"
+  },
+  {
+   "text": "سبق ملا: پہلے دیکھو لوگوں کو کس چیز کی ضرورت ہے، پھر بناؤ۔ 1876 میں انہوں نے Menlo Park میں اپنی lab بنائی۔",
+   "roman": "Sabaq mila: pehle dekho logon ko kis cheez ki zaroorat hai, phir banao. 1876 mein unhon ne Menlo Park mein apni lab banayi.",
+   "hl": [
+    "zaroorat",
+    "menlo park"
+   ],
+   "img": "A long wooden 1870s laboratory room with shelves full of glass bottles and jars, workbenches covered with wires, batteries, tools and early machines, morning light through many windows. No people. No logos, no brand names, no readable text anywhere.",
+   "move": "in",
+   "sfx": "workshop ambience, tools clinking",
+   "say": "سبق ملا: پہلے دیکھو لوگوں کو کس چیز کی ضرورت ہے، پھر بناؤ۔ اٹھارہ سو چھہتر میں انہوں نے Menlo Park میں اپنی lab بنائی۔"
+  },
+  {
+   "text": "پہلا بلب Edison نے نہیں بنایا تھا، مگر وہ دیر تک جلنے والا بلب چاہتے تھے۔ filament پر filament آزمایا، بار بار ناکام ہوئے۔",
+   "roman": "Pehla bulb Edison ne nahi banaya tha, magar woh der tak jalne wala bulb chahte the. Filament par filament aazmaya, baar baar nakaam hue.",
+   "hl": [
+    "der tak",
+    "nakaam"
+   ],
+   "img": "A cluttered 1879 laboratory workbench at night covered with dozens of burnt-out and broken early glass bulbs, blackened thin filaments, wires and small tools, one candle burning, tired but determined mood. No people. No logos, no brand names, no readable text anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "glass clinking, candle flicker",
+   "reuse": false
+  },
+  {
+   "text": "آخرکار 1879 میں کام کا بلب بن گیا، اور اکتیس December کو Menlo Park روشنی سے جگمگا اٹھا۔",
+   "roman": "Aakhirkaar 1879 mein kaam ka bulb ban gaya, aur 31 December ko Menlo Park roshni se jagmaga utha.",
+   "hl": [
+    "1879",
+    "jagmaga"
+   ],
+   "img": "A snowy small American village at night in 1879, a row of wooden poles and glowing early electric bulbs lighting the snowy road and wooden houses, magical warm light against the dark blue sky. No people. No logos, no brand names, no readable text anywhere.",
+   "veo": "The early electric bulbs along the snowy village road light up one after another, warm glow spreading over the snow, gentle snowfall. No people, no text appears.",
+   "fx": "light",
+   "sfx": "soft winter wind, gentle electric hum",
+   "move": "in",
+   "say": "آخرکار اٹھارہ سو اناسی میں کام کا بلب بن گیا، اور اکتیس December کو Menlo Park روشنی سے جگمگا اٹھا۔",
+   "reuse": false
+  },
+  {
+   "text": "December 1914 میں ان کے کارخانے میں خوفناک آگ لگی، آدھی سے زیادہ عمارتیں جل گئیں۔ تب ان کی عمر سڑسٹھ سال تھی۔",
+   "roman": "December 1914 mein unke kaarkhane mein khaufnaak aag lagi, aadhi se zyada imaaratein jal gayin. Tab unki umar sarsath saal thi.",
+   "hl": [
+    "aag",
+    "sarsath saal"
+   ],
+   "img": "A huge fire at night engulfing a large early-1900s brick and concrete factory complex, tall orange flames and black smoke against the night sky, sparks flying, seen from a distance. No people. No logos, no brand names, no readable text anywhere.",
+   "move": "in",
+   "fx": "embers",
+   "sfx": "roaring fire, crackling",
+   "say": "December انیس سو چودہ میں ان کے کارخانے میں خوفناک آگ لگی، آدھی سے زیادہ عمارتیں جل گئیں۔ تب ان کی عمر سڑسٹھ سال تھی۔",
+   "reuse": false
+  },
+  {
+   "text": "اور اگلی ہی صبح دوبارہ تعمیر شروع ہو گئی۔ زندگی میں ان کے نام ایک ہزار ترانوے American patents ہوئے۔",
+   "roman": "Aur agli hi subah dobara taameer shuru ho gayi. Zindagi mein unke naam 1,093 American patents hue.",
+   "hl": [
+    "agli hi subah",
+    "1,093"
+   ],
+   "img": "The same large early-1900s brick factory at sunrise the morning after a fire, blackened walls still standing, wooden scaffolding and fresh new bricks stacked in front, golden morning light and thin smoke, hopeful mood. No people. No logos, no brand names, no readable text anywhere.",
+   "move": "out",
+   "sfx": "morning birds, distant hammering",
+   "reuse": false
+  },
+  {
+   "text": "سبق یہ ہے Merchant Family: ناکامی رکنے کی وجہ نہیں، اگلی کوشش کا راستہ ہے۔",
+   "roman": "Sabaq yeh hai Merchant Family: nakaami rukne ki wajah nahi, agli koshish ka raasta hai.",
+   "hl": [
+    "nakaami",
+    "agli koshish"
+   ],
+   "img": "A breathtaking view of a galaxy rising over a calm dark sea at night",
+   "reuse_img": "legends-a-breathtaking-view-of-a-galaxy-b65e4f.jpg",
+   "move": "out",
+   "fx": "stars",
+   "sfx": "calm waves, soft wind",
+   "say": "सबक़ ये है Merchant Family: नाकामी रुकने की वजह नहीं, अगली कोशिश का रास्ता है।"
+  }
+ ],
+ "outro": {
+  "text": "comment میں بتائیں، آپ کی کس ناکامی نے آپ کو سب سے زیادہ سکھایا؟ کل کہانی Walt Disney کی۔ اللہ حافظ۔",
+  "roman": "Comment mein batayein, aap ki kis nakaami ne aap ko sab se zyada sikhaya? Kal kahani Walt Disney ki. Allah Hafiz.",
+  "hl": [
+   "comment"
+  ],
+  "big1": "کل کی کہانی",
+  "big2": "والٹ ڈزنی",
+  "line": "روز ایک کامیابی کی کہانی",
+  "img_from_scene": 8
+ }
+}

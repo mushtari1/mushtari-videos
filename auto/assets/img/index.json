@@ -402,6 +402,13 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-a-huge-fire-at-night-engulfing-b0408f.jpg": {
+  "chars": [],
+  "desc": "A huge fire at night engulfing a large early-1900s brick and concrete factory complex, tall orange flames and black smoke against the night sky, sparks flying, seen from a distance. No people. No logos, no brand names, no readable text anywhere.",
+  "from": "L008/i9",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-a-joyful-caribbean-crowd-in-small-23a6b4.jpg": {
   "chars": [],
   "desc": "A joyful Caribbean crowd in small cricket stands throwing caps in the air and waving plain colourful flags without symbols, confetti in the sunlight, celebration. No logos, no text anywhere.",
@@ -586,6 +593,13 @@
   "chars": [],
   "desc": "A small white rocket breaking apart in a burst of fire and smoke above a remote tropical island launch pad at dusk, palm trees and ocean below, dramatic wide shot. No people in the frame. No logos, no brand names, no text on the rocket or anywhere.",
   "from": "L001/i0",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-snowy-small-american-village-at-2067b4.jpg": {
+  "chars": [],
+  "desc": "A snowy small American village at night in 1879, a row of wooden poles and glowing early electric bulbs lighting the snowy road and wooden houses, magical warm light against the dark blue sky. No people. No logos, no brand names, no readable text anywhere.",
+  "from": "L008/i8",
   "group": "legends",
   "shadow": false
  },
@@ -1020,6 +1034,13 @@
   ],
   "desc": "The salesman stepping out of a 1950s car in a sunny small California town with palm trees, looking across the street with curiosity at a small plain white roadside burger stand with no signs, bright summer light. No logos, no brand names, no arches, no readable text anywhere.",
   "from": "L006/i7",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-the-same-large-early-1900s-brick-factory-2ae73a.jpg": {
+  "chars": [],
+  "desc": "The same large early-1900s brick factory at sunrise the morning after a fire, blackened walls still standing, wooden scaffolding and fresh new bricks stacked in front, golden morning light and thin smoke, hopeful mood. No people. No logos, no brand names, no readable text anywhere.",
+  "from": "L008/i10",
   "group": "legends",
   "shadow": false
  },
