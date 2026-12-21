@@ -144,13 +144,21 @@
    "id": "C009",
    "slug": "sone-ki-dua",
    "topic": "Sone aur jaagne ki dua",
-   "status": "rendered",
+   "status": "posted",
    "style": "2d",
    "file": "cartoons/C009-sone-ki-dua.mp4",
    "script": "auto/cartoons2d/C009-sone-ki-dua.json",
    "story": "cartoons/C009-story.jpg",
    "duration": 51.1,
-   "note": "Rendered 2026-12-20 evening for the next morning. New 'night' scene in cartoon2d.py (night window with moon and stars, floor mattress; ends with the morning window) and acts 'sleepy' (yawn, zzz) / 'wake_up' (stretch, sunrise). Ref Sahih Bukhari 6312 (text read: 'Bismika amutu wa ahya' and 'Al-hamdu lillahil-ladhi ahyana ba'da ma amatana wa ilaihin-nushur'); Arabic shown on cards only, Urdu meaning voiced. Full-audio STT OK, durood STT OK on try 2."
+   "note": "Rendered 2026-12-20 evening for the next morning. New 'night' scene in cartoon2d.py (night window with moon and stars, floor mattress; ends with the morning window) and acts 'sleepy' (yawn, zzz) / 'wake_up' (stretch, sunrise). Ref Sahih Bukhari 6312 (text read: 'Bismika amutu wa ahya' and 'Al-hamdu lillahil-ladhi ahyana ba'da ma amatana wa ilaihin-nushur'); Arabic shown on cards only, Urdu meaning voiced. Full-audio STT OK, durood STT OK on try 2.",
+   "date": "2026-12-21",
+   "slot": "morning",
+   "yt_video_id": "L_K8_br26DI",
+   "fb_video_id": "3177674002611384",
+   "fb_post_id": "1544190658774018_122095389219599013",
+   "ig_media_id": "17886219702632387",
+   "ig_comment_id": "18178409290459860",
+   "ig_story_id": "18106380914661374"
   },
   {
    "id": "C010",
