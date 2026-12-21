@@ -23,6 +23,12 @@
   "gold": {
    "price": 3626.75,
    "updated": "2026-12-21T13:52:34Z"
+  },
+  "silver": {
+   "price": 42.191002,
+   "updated": "2026-12-21T16:02:03Z",
+   "chg": null,
+   "note": "added 2026-12-21 21:02 PKT as the first silver baseline"
   }
  },
  "liq": {

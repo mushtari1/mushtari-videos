@@ -7,10 +7,13 @@ Reply/notify in **Roman Urdu**. Target: ONLY Mushtari Trader Instagram (Windsor 
 Never the personal accounts (afrozmerchant 17841402361889169, YouTube 172109), never Neki/Wafa/Cartoons/Gems/Perfume/Lights.
 
 ## What it is
-A ~25 s Reel of news-style picture cards (black/gold, no voice) with the `trader_beat` music:
-cover (BTC, Gold, ETH) → Bitcoin price + 24h chart → crypto liquidations 24h (longs vs shorts, BTC share) →
-Gold spot + 24h chart → today's 3 headlines + today's US events in PKT → follow / mushtaritrader.com / "financial advice nahi".
+**Since 2026-12-21 (user: "khali ek picture form mein", "ye 5 cheez ki daily update"): ONE picture card**, shown as a ~12 s Reel
+(slow zoom, our own saved `trader_beat` music, no voice). The card has the 5 assets: Bitcoin and Gold (price, 24h %, H/L, mini chart),
+then Ethereum, Silver and dYdX (DYDXUSDT) in three small boxes, the 24h crypto liquidations strip, and today's US events in PKT + up to 3 headlines.
+Silver comes from api.gold-api.com (XAG, spot only); its change is "kal se" = against the newest earlier saved `<date>.json`.
 Gold has no public liquidation data, so gold shows price, range and chart only (do not invent gold liquidations).
+**Music:** the Instagram API cannot pick Instagram's trending songs, and other people's songs are never used (rule). Always our own saved music.
+The old 6-card reel is still in the script (`python3 market_update.py --cards`) only if the user asks for it again.
 
 ## Steps
 1. Attach repo `mushtari1/mushtari-videos` (push) with add_repo, clone to /home/claude/mushtari-videos.
@@ -20,7 +23,7 @@ Gold has no public liquidation data, so gold shows price, range and chart only (
 3. `cd auto && python3 market_update.py` → writes `trader/market/<date>-market-update.mp4`, `<date>-cover.jpg`, `<date>.json`, `<date>-caption.txt`.
    - Exit code 2 = live prices could not be read: do NOT post anything; tell the user (Roman Urdu) and stop.
    - The liquidation card appears only when two Gemini searches agree; if it is missing, post without it.
-   - Look at 3 frames (cover, Bitcoin, news) before posting: numbers readable, nothing cut off, no empty card.
+   - Look at the picture (`<date>-cover.jpg`, it is the card) before posting: all 5 numbers readable, nothing cut off.
 4. Commit the four files + `auto/market_plan.json` (git -c user.name="Claude" -c user.email="noreply@anthropic.com", usual Co-Authored-By/Claude-Session trailer) and push
    (`git -c push.negotiate=true push origin HEAD:main`; on rejection `git pull --rebase` and push again).
    Wait until `https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/trader/market/<date>-market-update.mp4` returns 200.
