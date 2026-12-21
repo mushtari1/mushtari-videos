@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-21",
+ "time_pkt": "18:52",
+ "market": {
+  "btc": {
+   "price": 45068.56,
+   "chg": -4.578,
+   "high": 47269.74,
+   "low": 44900.01
+  },
+  "eth": {
+   "price": 1483.2,
+   "chg": -5.446,
+   "high": 1569.9,
+   "low": 1480.01
+  },
+  "paxg": {
+   "price": 3607.2,
+   "chg": -0.768,
+   "high": 3666.7,
+   "low": 3605.58
+  },
+  "gold": {
+   "price": 3626.75,
+   "updated": "2026-12-21T13:52:34Z"
+  }
+ },
+ "liq": {
+  "total_usd_24h": 329000000,
+  "long_usd": 227010000,
+  "short_usd": 101990000,
+  "btc_usd": null,
+  "source": "CoinGlass",
+  "as_of": "15:41 IST"
+ },
+ "news": [
+  {
+   "headline": "Bitcoin Drops Below $46k As Liquidations Hit $329M",
+   "roman": "Bitcoin 46k se neeche gir gaya hai aur market mein bara liquidation hua hai."
+  },
+  {
+   "headline": "US Spot Bitcoin ETFs End Six-Day Outflow Streak",
+   "roman": "Bitcoin ETFs mein chhe din ke baad dubara paisa aana shuru hua hai."
+  },
+  {
+   "headline": "Gold Faces Downward Pressure Below Key Resistance Levels",
+   "roman": "Gold par neeche ka dabao hai, is liye price filhal neeche ja rahi hai."
+  }
+ ],
+ "events": [
+  {
+   "time_utc": "13:30",
+   "event": "Chicago Fed National Activity Index"
+  }
+ ],
+ "sources": [
+  "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxtwlJpbfqg_NcDiCwH1e81mkp328VhZiD-rLGGhW7MbX2FnFVywYXcSq08l51SK3Z5qKIx317dipg_Fy8PMRGy5X6d32cacNiuXa-cp0rAL2QBx0jcjj-I3EpjWkUTsKq2xTCgsZc-q47DfOAI-als_1Q",
+  "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjf1z-8udJTeb-rS_vP7u37SJG0v9NQ9Rh1iTwUoxubHPgwbVVdUMkfWNi89V4rnAUPljyVJGs3VHmtZMMVixS-kYvSq_F8hXiE4H2KrRrfLTgFqtDLhjSpSsCM99XVeK8pVLw6wilhg==",
+  "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfkrpC2ypufMdd-UqycGeTroqzYsElEDuFvS2ceAF38caVBaKTps6ry0dyPtB8M0K9dQ_vD_C2dg2sYw69s52HkKd1Ns_27ct-HmL9F4KKdf1Ltx5PVCjGmiP6tBak8BjuPcBZwPHnQ21lcT7Z81ffzjsnzHVqDmutay-QB4WrfjcE9FrHfPnh6T-wD4Kb",
+  "https://www.coinperps.com",
+  "https://coinglass.com",
+  "https://www.markets.com",
+  "https://www.theblock.co"
+ ],
+ "duration": 24.7
+}
