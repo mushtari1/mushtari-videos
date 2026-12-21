@@ -92,7 +92,7 @@
    ],
    "sfx": "soft luxury car interior hum",
    "reuse_img": "neki-inside-the-rear-cabin-of-an-ee059a.jpg",
-   "say": "السلام علیکم، کیسی ہے میری Merchant family؟ کچھ کرنے کے لیے کچھ کھونا پڑتا ہے، اور جو ہار کر بھی نہ رُکے، وہی اصلی جیتنے والا ہے۔",
+   "say": "अस्सलाम-ओ-अलैकुम, कैसी है मेरी Merchant family? कुछ करने के लिए कुछ खोना पड़ता है, और जो हार कर भी न रुके, वही असली जीतने वाला है।",
    "move": "in"
   },
   {
@@ -105,11 +105,12 @@
    "reuse_img": "neki-rear-view-of-a-huge-glossy-3c8be6.jpg",
    "move": "in",
    "fx": "light",
-   "sfx": "smooth luxury car driving away at night"
+   "sfx": "smooth luxury car driving away at night",
+   "say": "तो क्या समझे आप लोग? जलने वाले जलते रहेंगे, आप काम करते रहें। किसी की फ़िक्र न करें, कि लोग क्या सोचेंगे।"
   },
   {
    "text": "لوگوں کا کام ہے سوچنا، آپ کا کام ہے کرنا۔ مشتری فیملی کے ساتھ جڑے رہیے، اور subscribe اور follow ضرور کریں۔",
-   "say": "لوگوں کا کام ہے سوچنا، آپ کا کام ہے کرنا۔ مشتری family کے ساتھ جڑے رہیے، اور subscribe اور follow ضرور کریں۔",
+   "say": "लोगों का काम है सोचना, आप का काम है करना। मुश्तरी family के साथ जुड़े रहिए, और subscribe और follow ज़रूर करें।",
    "roman": "Logon ka kaam hai sochna, aap ka kaam hai karna. Mushtari family ke saath jude rahiye, aur subscribe aur follow zaroor karein.",
    "hl": [
     "aap ka kaam hai karna",
