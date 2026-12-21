@@ -1,0 +1,86 @@
+{
+ "id": "afroz-pages-promo",
+ "photo": "cache/afroz-pages-promo/room1.png",
+ "lines": [
+  {
+   "say": "अस्सलामु अलैकुम, मर्चेंट फ़ैमिली! आज मैं आप को बताता हूँ कि हमारे किस पेज पर क्या चल रहा है।",
+   "ro": "Assalam-o-Alaikum, Merchant Family! Aaj main aap ko batata hoon ke hamare kis page par kya chal raha hai.",
+   "card": null
+  },
+  {
+   "say": "मुश्तरी नेकी पर अभी सीरतुन्नबी की सीरीज़ चल रही है, और हम ग़ारे हिरा तक पहुँच गए हैं।",
+   "ro": "Mushtari Neki par abhi Seerat-un-Nabi ﷺ ki series chal rahi hai, aur hum Ghar-e-Hira tak pahunch gaye hain.",
+   "card": "neki"
+  },
+  {
+   "say": "आगे पहली वही, हब्शा की हिजरत, ताइफ़ का सफ़र और मदीना की हिजरत आने वाली है।",
+   "ro": "Aage Pehli Wahi, Habsha ki hijrat, Taif ka safar aur Madinah ki hijrat aane wali hai.",
+   "card": "neki"
+  },
+  {
+   "say": "इस्लाम के बारे में जानने के लिए, काइंडली मुश्तरी नेकी को फ़ॉलो करें।",
+   "ro": "Islam ke baare mein jaanne ke liye, kindly Mushtari Neki ko follow karein.",
+   "card": "neki"
+  },
+  {
+   "say": "मुश्तरी जेम्स पर आप जानेंगे कि कौन सा पत्थर कहाँ से निकलता है, और शरीअत में उस के बारे में क्या है।",
+   "ro": "Mushtari Gems par aap jaanenge ke kaun sa pathar kahan se nikalta hai, aur Shariat mein us ke baare mein kya hai.",
+   "card": "gems"
+  },
+  {
+   "say": "इस के लिए मुश्तरी जेम्स को फ़ॉलो करें। यूट्यूब भी है, फ़ेसबुक भी है।",
+   "ro": "Is ke liye Mushtari Gems ko follow karein. YouTube bhi hai, Facebook bhi hai.",
+   "card": "gems"
+  },
+  {
+   "say": "और मोटिवेशनल वीडियोज़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+   "ro": "Aur motivational videos ke liye, Afroz Merchant ko follow karein.",
+   "card": "afroz"
+  },
+  {
+   "say": "मुश्तरी ट्रेडर की वेबसाइट पर नई अपडेट आई है, आप ज़रूर जा कर देखें।",
+   "ro": "Mushtari Trader ki website par nayi update aayi hai, aap zaroor ja kar dekhein.",
+   "card": "site"
+  },
+  {
+   "say": "ट्रेडिंग सीखना कोई बड़ी बात नहीं है, बस मेहनत माँगती है।",
+   "ro": "Trading seekhna koi badi baat nahi hai, bas mehnat maangti hai.",
+   "card": "mehnat"
+  },
+  {
+   "say": "लॉस बहुत होंगे, फिर जा कर आप सीखोगे। पर आप को लॉस नहीं करना।",
+   "ro": "Loss bahut honge, phir ja kar aap seekhoge. Par aap ko loss nahi karna.",
+   "card": "mehnat"
+  },
+  {
+   "say": "अगर ट्रेडिंग थोड़ी सी भी नहीं आती, तो पहले आई सी टी का पूरा कोर्स पढ़ें।",
+   "ro": "Agar trading thodi si bhi nahi aati, to pehle ICT ka poora course parhein.",
+   "card": "steps1"
+  },
+  {
+   "say": "मेरी वेबसाइट में मैंने अपना सारा एक्सपीरियंस डाल दिया है, और उस में सिग्नल्स भी आते हैं।",
+   "ro": "Meri website mein maine apna saara experience daal diya hai, aur us mein signals bhi aate hain.",
+   "card": "steps2"
+  },
+  {
+   "say": "आप पहले डेमो में ट्राई करें, मैंने डेमो सॉफ़्टवेयर भी लगाया है। उस में प्रैक्टिस करें।",
+   "ro": "Aap pehle demo mein try karein, maine demo software bhi lagaya hai. Us mein practice karein.",
+   "card": "steps3"
+  },
+  {
+   "say": "आगे जा कर ये सिग्नल्स ब्लॉक हो जाएँगे, तो सिर्फ़ थोड़े दिन ही हैं। देख लें आप को कैसे लगते हैं।",
+   "ro": "Aage ja kar ye signals block ho jayenge, to sirf thode din hi hain. Dekh lein aap ko kaise lagte hain.",
+   "card": "limited"
+  },
+  {
+   "say": "प्रैक्टिस के बाद ही, रियल मनी से ट्रेड करें।",
+   "ro": "Practice ke baad hi, real money se trade karein.",
+   "card": "steps4"
+  },
+  {
+   "say": "तो मर्चेंट फ़ैमिली, फ़ॉलो करें, सब्सक्राइब करें। अल्लाह हाफ़िज़!",
+   "ro": "To Merchant Family, follow karein, subscribe karein. Allah Hafiz!",
+   "card": "follow"
+  }
+ ]
+}
