@@ -1,413 +1,413 @@
 {
- "note": "Seerat-un-Nabi (SAW) series for the Fajr slot (user's choice 2026-12-12, from a reference reel; replaces the Fajr Bukhari kahani, which is paused). One part per day in this order. Sources: Quran, Sahih Bukhari/Muslim (check the text: auto/hadith/bukhari or the hadith-api files) and mainstream seerat books (Seerat Ibn Hisham, Ar-Raheeq al-Makhtum). Say 'seerat ki riwayat hai' for history that is only in seerat books; mention ikhtilaf on dates. No weak or invented stories. NEVER depict Rasool Allah (SAW), any prophet, angel, the Prophet's family or the Sahaba in any form. When fewer than 5 todo remain, append the next events of the seerah in order (Badr, Uhud, Khandaq, Hudaybiyah, Fath Makkah, Hajjatul Wida, Wafat).",
- "episodes": [
-  {
-   "id": "S001",
-   "part": "1",
-   "slug": "aam-ul-feel",
-   "title": "Aam-ul-Feel: Abraha ka lashkar aur haathi",
-   "place": "MAKKAH · c. 570 CE",
-   "sources": [
-    "Quran 105:1-5",
-    "Sahih Bukhari 2434",
-    "Seerat Ibn Hisham"
-   ],
-   "notes": "Rendered 2026-12-12; posted Fajr 2026-12-13 (IG reel+comment+story, FB reel+story, YT short).",
-   "status": "posted",
-   "posted_date": "2026-12-13",
-   "youtube_url": "https://www.youtube.com/watch?v=AQfQL7UbgGE",
-   "fb_post_id": "1531020293434977_122101123773578572",
-   "ig_media_id": "18073727816518907"
-  },
-  {
-   "id": "S002",
-   "part": "2",
-   "slug": "wiladat",
-   "title": "Wiladat-e-Mustafa (SAW): Peer ka din, walid Abdullah ki wafat pehle hi",
-   "place": "MAKKAH · c. 570 CE",
-   "sources": [
-    "Sahih Muslim 1162 (= hadith-api 2747/2750: Peer ke din wiladat)",
-    "Sahih Bukhari 3532 (naam Muhammad, Ahmad, Al-Aaqib)",
-    "Quran 93:6",
-    "Seerat Ibn Hisham / Ar-Raheeq al-Makhtum (Abdullah ki wafat, naam Muhammad; 12 ya 9 Rabi-ul-Awwal)"
-   ],
-   "notes": "Date: mention ikhtilaf (9 or 12 Rabi ul Awwal). No miracles from weak reports (no palace-of-Kisra stories). Scenery only: Makkah at dawn, a house with a lamp. Rendered+posted 2026-12-14 by the Fajr posting task: 84.3 s; Gemini/ElevenLabs keys refused (403/401) and the 11:07 PM render task had not rendered it, so pictures came from auto/tools/silhouette_art.py (procedural flat silhouettes, scenery only) and the voice from edge-tts (Asad) instead of Amjid. IG reel+comment+story, FB reel+story, YT short.",
-   "status": "posted",
-   "posted_date": "2026-12-14",
-   "youtube_url": "https://www.youtube.com/watch?v=FDffrGh7930",
-   "fb_post_id": "1531020293434977_122102085561578572",
-   "ig_media_id": "18119548784616086"
-  },
-  {
-   "id": "S003",
-   "part": "3",
-   "slug": "bani-saad",
-   "title": "Bani Saad ke sehra mein: Halima Sadia ke ghar barkat",
-   "place": "BANI SAAD DESERT",
-   "sources": [
-    "Seerat Ibn Hisham (Halima Sadia ki riwayat)",
-    "Ar-Raheeq al-Makhtum",
-    "Sahih Muslim 162 (hadith-api 413, read; saved auto/hadith/muslim/162.json)"
-   ],
-   "notes": "Shaqq-e-Sadr: narrate only from Muslim 162; NEVER show angels or the child. Pictures: tents, goats, a thin she-camel growing strong. Posted Fajr 2026-12-15 (IG reel+comment+story, FB reel+story, YT short).",
-   "status": "posted",
-   "script": "auto/seerat/S003-bani-saad.json",
-   "file": "seerat/S003-bani-saad.mp4",
-   "duration": 86.8,
-   "yt_title": "Seerat-un-Nabi (SAW) Part 3 | Bani Saad Ka Sehra Aur Halima Sadia Ke Ghar Barkat",
-   "posted_date": "2026-12-15",
-   "youtube_url": "https://www.youtube.com/watch?v=A8YKA_WfuWc",
-   "fb_post_id": "1531020293434977_122103128133578572",
-   "ig_media_id": "18454866241135081"
-  },
-  {
-   "id": "S004",
-   "part": "4",
-   "slug": "amina-ki-wafat",
-   "title": "Abwa ka safar: walida ki wafat, phir dada aur chacha ki kafalat",
-   "place": "ABWA · c. 576 CE",
-   "sources": [
-    "Seerat Ibn Hisham",
-    "Ar-Raheeq al-Makhtum",
-    "Quran 93:6"
-   ],
-   "notes": "Family never shown: only a lone grave on a road, camels, a desert dusk. Rendered 2026-12-15 (86.1s, scenery only, all 15 pictures checked); story seerat/S004-story.jpg. Posted Fajr 2026-12-16 (IG reel+comment+story, FB reel+story, YT short).",
-   "status": "posted",
-   "script": "auto/seerat/S004-amina-ki-wafat.json",
-   "file": "seerat/S004-amina-ki-wafat.mp4",
-   "length_s": 86.1,
-   "posted_date": "2026-12-16",
-   "youtube_url": "https://www.youtube.com/watch?v=1yffjpQMOss",
-   "fb_post_id": "1531020293434977_122104134117578572",
-   "ig_media_id": "18024065492734871"
-  },
-  {
-   "id": "S005",
-   "part": "5",
-   "slug": "bakriyan",
-   "title": "Makkah ki pahariyon par bakriyan charana",
-   "place": "MAKKAH",
-   "sources": [
-    "Sahih Bukhari 2262",
-    "Sahih Bukhari 3406, 5453 (Jabir, peelu/kabath at Marr az-Zahran)",
-    "Seerat Ibn Hisham",
-    "Ar-Raheeq al-Makhtum"
-   ],
-   "notes": "Lesson from the hadith itself: every prophet shepherded sheep. Rendered+posted Fajr 2026-12-17 by the Fajr task: ElevenLabs key 401 and Gemini 403, so voice is edge-tts fallback (not Amjid) and all 15 pictures reused from auto/assets/img (seerat, no people, checked). Qirat ikhtilaf mentioned. IG reel+comment+story, FB reel+story, YT short.",
-   "status": "posted",
-   "script": "auto/seerat/S005-bakriyan.json",
-   "file": "seerat/S005-bakriyan.mp4",
-   "length_s": 84.3,
-   "yt_title": "Seerat-un-Nabi (SAW) Part 5 | Har Nabi Ne Bakriyan Charayin",
-   "posted_date": "2026-12-17",
-   "youtube_url": "https://www.youtube.com/watch?v=nd4ZgSIdSps",
-   "fb_post_id": "1531020293434977_122105225523578572",
-   "ig_media_id": "18657444307004020"
-  },
-  {
-   "id": "S006",
-   "part": "6",
-   "slug": "hilf-ul-fudul",
-   "title": "Hilf-ul-Fudul: mazloom ke haq mein ek muahida",
-   "place": "MAKKAH · c. 590 CE",
-   "sources": [
-    "Seerat Ibn Hisham (Ibn Ishaq: the pact in Abdullah bin Jud'an's house, the Prophet's praise of it, reported as seerat)",
-    "Ar-Raheeq al-Makhtum (the Zabidi merchant and Al-As bin Wa'il)",
-    "Sahih Bukhari 2444"
-   ],
-   "notes": "Rendered 2026-12-17 (evening render task, not posted). Amjid voice (ElevenLabs 200) + one Kamran line for the unnamed Zabidi merchant's call (meaning of his reported verse). Ahmad/Bayhaqi narration not cited (hadith-api has no Musnad Ahmad, so not read): the Prophet's praise is given as 'Seerat Ibn Hisham mein hai'. Age ikhtilaf mentioned (aksar: ~20). No Veo (budget). All pictures checked: no people; i4/i5 redone (first versions showed the modern Haram and tiny figures), via ElevenLabs image fallback because Gemini image credits are depleted (402). Re-voiced with Laksh (voice lock) 2026-12-17. Posted Fajr 2026-12-18 (IG reel+comment+story, FB reel+story, YT short).",
-   "status": "posted",
-   "script": "auto/seerat/S006-hilf-ul-fudul.json",
-   "file": "seerat/S006-hilf-ul-fudul.mp4",
-   "length_s": 85.9,
-   "yt_title": "Seerat-un-Nabi (SAW) Part 6 | Hilf-ul-Fudul: Mazloom Ke Haq Mein Muahida",
-   "story_jpg": "seerat/S006-story.jpg",
-   "posted_date": "2026-12-18",
-   "youtube_url": "https://www.youtube.com/watch?v=msyqbHpVzRM",
-   "fb_post_id": "1531020293434977_122106332025578572",
-   "ig_media_id": "18077800772785188"
-  },
-  {
-   "id": "S007",
-   "part": "7",
-   "slug": "al-ameen",
-   "title": "Al-Ameen: tijarat aur imandari",
-   "place": "MAKKAH · SHAAM ROAD",
-   "sources": [
-    "Quran 106:2",
-    "Seerat Ibn Hisham (Ibn Ishaq: Khadija's offer, Maysarah, profit, title Al-Amin, trusts at the Hijrah)",
-    "Ar-Raheeq al-Makhtum (age ~25)",
-    "Sahih Bukhari 7",
-    "Sahih Bukhari 2079"
-   ],
-   "notes": "Trade journey for Khadija (RA): she is never shown; caravans and goods only. Rendered 2026-12-18 (11:07 PM render task, not posted). Laksh voice. Bukhari 7 and 2079 downloaded and read (auto/hadith/bukhari). Maysarah's monk story left out (weak chain). No Veo (budget). All 16 pictures checked: no people; i13 (Heraclius hall) redone because the first had mosaic figures and crosses, and that picture was removed from the library. Posted Fajr 2026-12-19 (IG reel+comment+story, FB reel+story, YT short); caption per GROWTH.md (surprising-fact hook, 4-5 hashtags, comment without hashtags).",
-   "status": "posted",
-   "script": "auto/seerat/S007-al-ameen.json",
-   "file": "seerat/S007-al-ameen.mp4",
-   "length_s": 85.9,
-   "yt_title": "Seerat-un-Nabi (SAW) Part 7 | Al-Ameen: Tijarat Aur Amanat",
-   "story_jpg": "seerat/S007-story.jpg",
-   "posted_date": "2026-12-19",
-   "youtube_url": "https://www.youtube.com/watch?v=zvC4Dw7aZZs",
-   "fb_post_id": "1531020293434977_122107315503578572",
-   "ig_media_id": "17970037566214921"
-  },
-  {
-   "id": "S008",
-   "part": "8",
-   "slug": "nikah-khadija",
-   "title": "Hazrat Khadija (RA) se nikah",
-   "place": "MAKKAH · c. 595 CE",
-   "sources": [
-    "Seerat Ibn Hisham",
-    "Ar-Raheeq al-Makhtum",
-    "Sahih Bukhari 3815, 3818, 3820",
-    "Sahih Muslim 2436"
-   ],
-   "notes": "Ummul Momineen never shown in any form; scenery only. Rendered 2026-12-19 (11:07 PM render task, not posted). Laksh voice, calm music, no Veo (budget). Bukhari 3815/3818/3820 and Muslim 2436 (hadith-api eng-muslim #6281) downloaded and read. Hamza going along, mahr of 20 camels and the proposal are introduced as seerat riwayat; her age 40 with ikhtilaf. All 16 pictures checked: no people. Posted Fajr 2026-12-20 (IG reel+comment+story, FB reel+story, YT short); caption per GROWTH.md (surprising-fact hook, 5 hashtags, question comment).",
-   "status": "posted",
-   "script": "auto/seerat/S008-nikah-khadija.json",
-   "file": "seerat/S008-nikah-khadija.mp4",
-   "length_s": 86.0,
-   "yt_title": "Seerat-un-Nabi (SAW) Part 8 | Hazrat Khadija (RA) Se Nikah",
-   "story_jpg": "seerat/S008-story.jpg",
-   "posted_date": "2026-12-20",
-   "youtube_url": "https://www.youtube.com/watch?v=eRIJyZpPhrI",
-   "fb_post_id": "1531020293434977_122107776669578572",
-   "ig_media_id": "17892752472547978"
-  },
-  {
-   "id": "S009",
-   "part": "9",
-   "slug": "kaaba-tameer",
-   "title": "Kaaba ki tameer aur Hajr-e-Aswad ka faisla",
-   "place": "MAKKAH · c. 605 CE",
-   "sources": [
-    "Seerat Ibn Hisham",
-    "Ar-Raheeq al-Makhtum",
-    "Sahih Bukhari 1582, 1584"
-   ],
-   "notes": "Rendered 2026-12-21 00:01 PKT (11:07 PM render task waited for the new day's budget). Laksh voice, epic music, no Veo; 7 saved Seerat pictures reused, 10 new. Bukhari 1582 (Prophet and Abbas carried stones; the izar part not narrated) and 1584 (Hateem left out for lack of money, high door) downloaded and read. Flood, halal-money rule, 4-5 nights dispute, first-to-enter, Al-Ameen, cloth and placing the stone told as seerat riwayat; age 35 'mashhoor riwayat'. All 17 pictures checked: no people, no hands. Posted Fajr 2026-12-21 (IG reel+comment+story, FB reel+story, YT short).",
-   "status": "posted",
-   "script": "auto/seerat/S009-kaaba-tameer.json",
-   "file": "seerat/S009-kaaba-tameer.mp4",
-   "length_s": 85.6,
-   "yt_title": "Seerat-un-Nabi (SAW) Part 9 | Kaaba Ki Tameer Aur Hajr-e-Aswad Ka Faisla",
-   "story_jpg": "seerat/S009-story.jpg",
-   "posted_date": "2026-12-21",
-   "youtube_url": "https://www.youtube.com/watch?v=O_zfncOU4bw",
-   "fb_post_id": "1531020293434977_122108165217578572",
-   "ig_media_id": "18130104638010660"
-  },
-  {
-   "id": "S010",
-   "part": "10",
-   "slug": "ghar-e-hira",
-   "title": "Ghar-e-Hira: tanhai aur ibadat",
-   "place": "JABAL AN-NOOR · c. 610 CE",
-   "sources": [
-    "Sahih Bukhari 3",
-    "Ar-Raheeq al-Makhtum",
-    "Seerat Ibn Hisham"
-   ],
-   "notes": "Rendered 2026-12-21 ~23:55 PKT without waiting for 00:01 (user: no video stops for the budget). Laksh voice, calm music, no Veo. Bukhari 3 (saved file) read: true dreams like daybreak, love of seclusion, many nights of worship in Hira, provisions, back to Khadija RA. Cave size, Ramadan + feeding the poor, reflection, 6-month dreams (some ulama, ikhtilaf) told as seerat riwayat (Ar-Raheeq). 15 pictures checked: no people, no hands, no glow in the cave (scenes 13-14 redone). STT checked: but-parasti, Hira, miskeen, ulama fixed with Devanagari say.",
-   "status": "rendered",
-   "script": "auto/seerat/S010-ghar-e-hira.json",
-   "file": "seerat/S010-ghar-e-hira.mp4",
-   "length_s": 82.0,
-   "yt_title": "Seerat-un-Nabi (SAW) Part 10 | Ghar-e-Hira: Tanhai Aur Ibadat",
-   "story_jpg": "seerat/S010-story.jpg"
-  },
-  {
-   "id": "S011",
-   "part": "11",
-   "slug": "pehli-wahi",
-   "title": "Pehli wahi: Iqra",
-   "place": "GHAR-E-HIRA · 610 CE",
-   "sources": [
-    "Sahih Bukhari 3",
-    "Quran 96:1-5"
-   ],
-   "notes": "Angel Jibreel (AS) NEVER shown (no light-being); narrate the hadith closely.",
-   "status": "todo"
-  },
-  {
-   "id": "S012",
-   "part": "12",
-   "slug": "waraqa",
-   "title": "Hazrat Khadija (RA) ki tasalli aur Waraqa bin Nawfal",
-   "place": "MAKKAH · 610 CE",
-   "sources": [
-    "Sahih Bukhari 3"
-   ],
-   "notes": "Her words of comfort are in Bukhari 3; quote meaning faithfully.",
-   "status": "todo"
-  },
-  {
-   "id": "S013",
-   "part": "13",
-   "slug": "khufiya-dawat",
-   "title": "Teen saal ki khufiya dawat aur pehle Musalman",
-   "place": "MAKKAH · 610-613 CE",
-   "sources": [
-    "Seerat Ibn Hisham",
-    "Ar-Raheeq al-Makhtum"
-   ],
-   "notes": "Sahaba never shown.",
-   "status": "todo"
-  },
-  {
-   "id": "S014",
-   "part": "14",
-   "slug": "koh-e-safa",
-   "title": "Koh-e-Safa ki pukaar",
-   "place": "MAKKAH · c. 613 CE",
-   "sources": [
-    "Sahih Bukhari 4770",
-    "Quran 26:214, Surah Al-Masad"
-   ],
-   "notes": "Crowd as tiny silhouettes at the foot of Safa; the hill top empty, light only.",
-   "status": "todo"
-  },
-  {
-   "id": "S015",
-   "part": "15",
-   "slug": "zulm-o-sitam",
-   "title": "Quraysh ka zulm aur sabr",
-   "place": "MAKKAH",
-   "sources": [
-    "Seerat Ibn Hisham",
-    "Sahih Bukhari 3852 (Khabbab's complaint)"
-   ],
-   "notes": "No violence shown; hot sand, chains, rocks as symbols only.",
-   "status": "todo"
-  },
-  {
-   "id": "S016",
-   "part": "16",
-   "slug": "habsha",
-   "title": "Habsha ki hijrat aur Najashi ka darbar",
-   "place": "AKSUM, ABYSSINIA · c. 615 CE",
-   "sources": [
-    "Seerat Ibn Hisham (Jafar's speech, Musnad Ahmad 1740)",
-    "Sahih Bukhari 3877 (Najashi)"
-   ],
-   "notes": "Najashi's court as architecture and tiny anonymous silhouettes.",
-   "status": "todo"
-  },
-  {
-   "id": "S017",
-   "part": "17",
-   "slug": "hamza-umar",
-   "title": "Hazrat Hamza (RA) aur Hazrat Umar (RA) ka Islam",
-   "place": "MAKKAH · c. 616 CE",
-   "sources": [
-    "Seerat Ibn Hisham",
-    "Sahih Bukhari 3863-3865"
-   ],
-   "notes": "Companions never shown.",
-   "status": "todo"
-  },
-  {
-   "id": "S018",
-   "part": "18",
-   "slug": "shib-e-abi-talib",
-   "title": "Shib-e-Abi Talib: teen saal ka boycott",
-   "place": "MAKKAH · 616-619 CE",
-   "sources": [
-    "Seerat Ibn Hisham",
-    "Sahih Bukhari 1590 (the pact of boycott)"
-   ],
-   "notes": "",
-   "status": "todo"
-  },
-  {
-   "id": "S019",
-   "part": "19",
-   "slug": "aam-ul-huzn",
-   "title": "Aam-ul-Huzn: gham ka saal",
-   "place": "MAKKAH · 619 CE",
-   "sources": [
-    "Seerat Ibn Hisham",
-    "Sahih Bukhari 3884 (Abu Talib)"
-   ],
-   "notes": "",
-   "status": "todo"
-  },
-  {
-   "id": "S020",
-   "part": "20",
-   "slug": "taif",
-   "title": "Taif ka safar",
-   "place": "TAIF · 619 CE",
-   "sources": [
-    "Sahih Bukhari 3231"
-   ],
-   "notes": "The angel of the mountains is NEVER shown; narrate his words only over mountain scenery.",
-   "status": "todo"
-  },
-  {
-   "id": "S021",
-   "part": "21",
-   "slug": "isra-miraj",
-   "title": "Isra o Miraj",
-   "place": "MAKKAH → BAYT AL-MAQDIS",
-   "sources": [
-    "Quran 17:1, 53:13-18",
-    "Sahih Bukhari 3887"
-   ],
-   "notes": "Scenery only (night sky, Masjid al-Aqsa silhouette). No Buraq, no angels, no prophets shown.",
-   "status": "todo"
-  },
-  {
-   "id": "S022",
-   "part": "22",
-   "slug": "aqaba",
-   "title": "Bait-e-Aqaba: Madinah walon ka ahad",
-   "place": "MINA, AQABA · 621-622 CE",
-   "sources": [
-    "Seerat Ibn Hisham",
-    "Sahih Bukhari 3892"
-   ],
-   "notes": "",
-   "status": "todo"
-  },
-  {
-   "id": "S023",
-   "part": "23",
-   "slug": "hijrat",
-   "title": "Hijrat ki raat aur Ghar-e-Saur",
-   "place": "MAKKAH → THAWR · 622 CE",
-   "sources": [
-    "Quran 9:40",
-    "Sahih Bukhari 3653, 3905"
-   ],
-   "notes": "Cave from outside, spider-web and pigeons are weak reports: do NOT include them.",
-   "status": "todo"
-  },
-  {
-   "id": "S024",
-   "part": "24",
-   "slug": "quba-madinah",
-   "title": "Quba aur Madinah mein aamad",
-   "place": "YATHRIB · 622 CE",
-   "sources": [
-    "Sahih Bukhari 3906, 3911"
-   ],
-   "notes": "Welcoming crowds as tiny silhouettes, palm groves.",
-   "status": "todo"
-  },
-  {
-   "id": "S025",
-   "part": "25",
-   "slug": "masjid-e-nabawi",
-   "title": "Masjid-e-Nabawi ki tameer aur mawakhat",
-   "place": "MADINAH · 622 CE",
-   "sources": [
-    "Sahih Bukhari 428, 3937"
-   ],
-   "notes": "",
-   "status": "todo"
-  }
- ]
+  "note": "Seerat-un-Nabi (SAW) series for the Fajr slot (user's choice 2026-12-12, from a reference reel; replaces the Fajr Bukhari kahani, which is paused). One part per day in this order. Sources: Quran, Sahih Bukhari/Muslim (check the text: auto/hadith/bukhari or the hadith-api files) and mainstream seerat books (Seerat Ibn Hisham, Ar-Raheeq al-Makhtum). Say 'seerat ki riwayat hai' for history that is only in seerat books; mention ikhtilaf on dates. No weak or invented stories. NEVER depict Rasool Allah (SAW), any prophet, angel, the Prophet's family or the Sahaba in any form. When fewer than 5 todo remain, append the next events of the seerah in order (Badr, Uhud, Khandaq, Hudaybiyah, Fath Makkah, Hajjatul Wida, Wafat).",
+  "episodes": [
+    {
+      "id": "S001",
+      "part": "1",
+      "slug": "aam-ul-feel",
+      "title": "Aam-ul-Feel: Abraha ka lashkar aur haathi",
+      "place": "MAKKAH · c. 570 CE",
+      "sources": [
+        "Quran 105:1-5",
+        "Sahih Bukhari 2434",
+        "Seerat Ibn Hisham"
+      ],
+      "notes": "Rendered 2026-12-12; posted Fajr 2026-12-13 (IG reel+comment+story, FB reel+story, YT short).",
+      "status": "posted",
+      "posted_date": "2026-12-13",
+      "youtube_url": "https://www.youtube.com/watch?v=AQfQL7UbgGE",
+      "fb_post_id": "1531020293434977_122101123773578572",
+      "ig_media_id": "18073727816518907"
+    },
+    {
+      "id": "S002",
+      "part": "2",
+      "slug": "wiladat",
+      "title": "Wiladat-e-Mustafa (SAW): Peer ka din, walid Abdullah ki wafat pehle hi",
+      "place": "MAKKAH · c. 570 CE",
+      "sources": [
+        "Sahih Muslim 1162 (= hadith-api 2747/2750: Peer ke din wiladat)",
+        "Sahih Bukhari 3532 (naam Muhammad, Ahmad, Al-Aaqib)",
+        "Quran 93:6",
+        "Seerat Ibn Hisham / Ar-Raheeq al-Makhtum (Abdullah ki wafat, naam Muhammad; 12 ya 9 Rabi-ul-Awwal)"
+      ],
+      "notes": "Date: mention ikhtilaf (9 or 12 Rabi ul Awwal). No miracles from weak reports (no palace-of-Kisra stories). Scenery only: Makkah at dawn, a house with a lamp. Rendered+posted 2026-12-14 by the Fajr posting task: 84.3 s; Gemini/ElevenLabs keys refused (403/401) and the 11:07 PM render task had not rendered it, so pictures came from auto/tools/silhouette_art.py (procedural flat silhouettes, scenery only) and the voice from edge-tts (Asad) instead of Amjid. IG reel+comment+story, FB reel+story, YT short.",
+      "status": "posted",
+      "posted_date": "2026-12-14",
+      "youtube_url": "https://www.youtube.com/watch?v=FDffrGh7930",
+      "fb_post_id": "1531020293434977_122102085561578572",
+      "ig_media_id": "18119548784616086"
+    },
+    {
+      "id": "S003",
+      "part": "3",
+      "slug": "bani-saad",
+      "title": "Bani Saad ke sehra mein: Halima Sadia ke ghar barkat",
+      "place": "BANI SAAD DESERT",
+      "sources": [
+        "Seerat Ibn Hisham (Halima Sadia ki riwayat)",
+        "Ar-Raheeq al-Makhtum",
+        "Sahih Muslim 162 (hadith-api 413, read; saved auto/hadith/muslim/162.json)"
+      ],
+      "notes": "Shaqq-e-Sadr: narrate only from Muslim 162; NEVER show angels or the child. Pictures: tents, goats, a thin she-camel growing strong. Posted Fajr 2026-12-15 (IG reel+comment+story, FB reel+story, YT short).",
+      "status": "posted",
+      "script": "auto/seerat/S003-bani-saad.json",
+      "file": "seerat/S003-bani-saad.mp4",
+      "duration": 86.8,
+      "yt_title": "Seerat-un-Nabi (SAW) Part 3 | Bani Saad Ka Sehra Aur Halima Sadia Ke Ghar Barkat",
+      "posted_date": "2026-12-15",
+      "youtube_url": "https://www.youtube.com/watch?v=A8YKA_WfuWc",
+      "fb_post_id": "1531020293434977_122103128133578572",
+      "ig_media_id": "18454866241135081"
+    },
+    {
+      "id": "S004",
+      "part": "4",
+      "slug": "amina-ki-wafat",
+      "title": "Abwa ka safar: walida ki wafat, phir dada aur chacha ki kafalat",
+      "place": "ABWA · c. 576 CE",
+      "sources": [
+        "Seerat Ibn Hisham",
+        "Ar-Raheeq al-Makhtum",
+        "Quran 93:6"
+      ],
+      "notes": "Family never shown: only a lone grave on a road, camels, a desert dusk. Rendered 2026-12-15 (86.1s, scenery only, all 15 pictures checked); story seerat/S004-story.jpg. Posted Fajr 2026-12-16 (IG reel+comment+story, FB reel+story, YT short).",
+      "status": "posted",
+      "script": "auto/seerat/S004-amina-ki-wafat.json",
+      "file": "seerat/S004-amina-ki-wafat.mp4",
+      "length_s": 86.1,
+      "posted_date": "2026-12-16",
+      "youtube_url": "https://www.youtube.com/watch?v=1yffjpQMOss",
+      "fb_post_id": "1531020293434977_122104134117578572",
+      "ig_media_id": "18024065492734871"
+    },
+    {
+      "id": "S005",
+      "part": "5",
+      "slug": "bakriyan",
+      "title": "Makkah ki pahariyon par bakriyan charana",
+      "place": "MAKKAH",
+      "sources": [
+        "Sahih Bukhari 2262",
+        "Sahih Bukhari 3406, 5453 (Jabir, peelu/kabath at Marr az-Zahran)",
+        "Seerat Ibn Hisham",
+        "Ar-Raheeq al-Makhtum"
+      ],
+      "notes": "Lesson from the hadith itself: every prophet shepherded sheep. Rendered+posted Fajr 2026-12-17 by the Fajr task: ElevenLabs key 401 and Gemini 403, so voice is edge-tts fallback (not Amjid) and all 15 pictures reused from auto/assets/img (seerat, no people, checked). Qirat ikhtilaf mentioned. IG reel+comment+story, FB reel+story, YT short.",
+      "status": "posted",
+      "script": "auto/seerat/S005-bakriyan.json",
+      "file": "seerat/S005-bakriyan.mp4",
+      "length_s": 84.3,
+      "yt_title": "Seerat-un-Nabi (SAW) Part 5 | Har Nabi Ne Bakriyan Charayin",
+      "posted_date": "2026-12-17",
+      "youtube_url": "https://www.youtube.com/watch?v=nd4ZgSIdSps",
+      "fb_post_id": "1531020293434977_122105225523578572",
+      "ig_media_id": "18657444307004020"
+    },
+    {
+      "id": "S006",
+      "part": "6",
+      "slug": "hilf-ul-fudul",
+      "title": "Hilf-ul-Fudul: mazloom ke haq mein ek muahida",
+      "place": "MAKKAH · c. 590 CE",
+      "sources": [
+        "Seerat Ibn Hisham (Ibn Ishaq: the pact in Abdullah bin Jud'an's house, the Prophet's praise of it, reported as seerat)",
+        "Ar-Raheeq al-Makhtum (the Zabidi merchant and Al-As bin Wa'il)",
+        "Sahih Bukhari 2444"
+      ],
+      "notes": "Rendered 2026-12-17 (evening render task, not posted). Amjid voice (ElevenLabs 200) + one Kamran line for the unnamed Zabidi merchant's call (meaning of his reported verse). Ahmad/Bayhaqi narration not cited (hadith-api has no Musnad Ahmad, so not read): the Prophet's praise is given as 'Seerat Ibn Hisham mein hai'. Age ikhtilaf mentioned (aksar: ~20). No Veo (budget). All pictures checked: no people; i4/i5 redone (first versions showed the modern Haram and tiny figures), via ElevenLabs image fallback because Gemini image credits are depleted (402). Re-voiced with Laksh (voice lock) 2026-12-17. Posted Fajr 2026-12-18 (IG reel+comment+story, FB reel+story, YT short).",
+      "status": "posted",
+      "script": "auto/seerat/S006-hilf-ul-fudul.json",
+      "file": "seerat/S006-hilf-ul-fudul.mp4",
+      "length_s": 85.9,
+      "yt_title": "Seerat-un-Nabi (SAW) Part 6 | Hilf-ul-Fudul: Mazloom Ke Haq Mein Muahida",
+      "story_jpg": "seerat/S006-story.jpg",
+      "posted_date": "2026-12-18",
+      "youtube_url": "https://www.youtube.com/watch?v=msyqbHpVzRM",
+      "fb_post_id": "1531020293434977_122106332025578572",
+      "ig_media_id": "18077800772785188"
+    },
+    {
+      "id": "S007",
+      "part": "7",
+      "slug": "al-ameen",
+      "title": "Al-Ameen: tijarat aur imandari",
+      "place": "MAKKAH · SHAAM ROAD",
+      "sources": [
+        "Quran 106:2",
+        "Seerat Ibn Hisham (Ibn Ishaq: Khadija's offer, Maysarah, profit, title Al-Amin, trusts at the Hijrah)",
+        "Ar-Raheeq al-Makhtum (age ~25)",
+        "Sahih Bukhari 7",
+        "Sahih Bukhari 2079"
+      ],
+      "notes": "Trade journey for Khadija (RA): she is never shown; caravans and goods only. Rendered 2026-12-18 (11:07 PM render task, not posted). Laksh voice. Bukhari 7 and 2079 downloaded and read (auto/hadith/bukhari). Maysarah's monk story left out (weak chain). No Veo (budget). All 16 pictures checked: no people; i13 (Heraclius hall) redone because the first had mosaic figures and crosses, and that picture was removed from the library. Posted Fajr 2026-12-19 (IG reel+comment+story, FB reel+story, YT short); caption per GROWTH.md (surprising-fact hook, 4-5 hashtags, comment without hashtags).",
+      "status": "posted",
+      "script": "auto/seerat/S007-al-ameen.json",
+      "file": "seerat/S007-al-ameen.mp4",
+      "length_s": 85.9,
+      "yt_title": "Seerat-un-Nabi (SAW) Part 7 | Al-Ameen: Tijarat Aur Amanat",
+      "story_jpg": "seerat/S007-story.jpg",
+      "posted_date": "2026-12-19",
+      "youtube_url": "https://www.youtube.com/watch?v=zvC4Dw7aZZs",
+      "fb_post_id": "1531020293434977_122107315503578572",
+      "ig_media_id": "17970037566214921"
+    },
+    {
+      "id": "S008",
+      "part": "8",
+      "slug": "nikah-khadija",
+      "title": "Hazrat Khadija (RA) se nikah",
+      "place": "MAKKAH · c. 595 CE",
+      "sources": [
+        "Seerat Ibn Hisham",
+        "Ar-Raheeq al-Makhtum",
+        "Sahih Bukhari 3815, 3818, 3820",
+        "Sahih Muslim 2436"
+      ],
+      "notes": "Ummul Momineen never shown in any form; scenery only. Rendered 2026-12-19 (11:07 PM render task, not posted). Laksh voice, calm music, no Veo (budget). Bukhari 3815/3818/3820 and Muslim 2436 (hadith-api eng-muslim #6281) downloaded and read. Hamza going along, mahr of 20 camels and the proposal are introduced as seerat riwayat; her age 40 with ikhtilaf. All 16 pictures checked: no people. Posted Fajr 2026-12-20 (IG reel+comment+story, FB reel+story, YT short); caption per GROWTH.md (surprising-fact hook, 5 hashtags, question comment).",
+      "status": "posted",
+      "script": "auto/seerat/S008-nikah-khadija.json",
+      "file": "seerat/S008-nikah-khadija.mp4",
+      "length_s": 86.0,
+      "yt_title": "Seerat-un-Nabi (SAW) Part 8 | Hazrat Khadija (RA) Se Nikah",
+      "story_jpg": "seerat/S008-story.jpg",
+      "posted_date": "2026-12-20",
+      "youtube_url": "https://www.youtube.com/watch?v=eRIJyZpPhrI",
+      "fb_post_id": "1531020293434977_122107776669578572",
+      "ig_media_id": "17892752472547978"
+    },
+    {
+      "id": "S009",
+      "part": "9",
+      "slug": "kaaba-tameer",
+      "title": "Kaaba ki tameer aur Hajr-e-Aswad ka faisla",
+      "place": "MAKKAH · c. 605 CE",
+      "sources": [
+        "Seerat Ibn Hisham",
+        "Ar-Raheeq al-Makhtum",
+        "Sahih Bukhari 1582, 1584"
+      ],
+      "notes": "Rendered 2026-12-21 00:01 PKT (11:07 PM render task waited for the new day's budget). Laksh voice, epic music, no Veo; 7 saved Seerat pictures reused, 10 new. Bukhari 1582 (Prophet and Abbas carried stones; the izar part not narrated) and 1584 (Hateem left out for lack of money, high door) downloaded and read. Flood, halal-money rule, 4-5 nights dispute, first-to-enter, Al-Ameen, cloth and placing the stone told as seerat riwayat; age 35 'mashhoor riwayat'. All 17 pictures checked: no people, no hands. Posted Fajr 2026-12-21 (IG reel+comment+story, FB reel+story, YT short).",
+      "status": "posted",
+      "script": "auto/seerat/S009-kaaba-tameer.json",
+      "file": "seerat/S009-kaaba-tameer.mp4",
+      "length_s": 85.6,
+      "yt_title": "Seerat-un-Nabi (SAW) Part 9 | Kaaba Ki Tameer Aur Hajr-e-Aswad Ka Faisla",
+      "story_jpg": "seerat/S009-story.jpg",
+      "posted_date": "2026-12-21",
+      "youtube_url": "https://www.youtube.com/watch?v=O_zfncOU4bw",
+      "fb_post_id": "1531020293434977_122108165217578572",
+      "ig_media_id": "18130104638010660"
+    },
+    {
+      "id": "S010",
+      "part": "10",
+      "slug": "ghar-e-hira",
+      "title": "Ghar-e-Hira: tanhai aur ibadat",
+      "place": "JABAL AN-NOOR · c. 610 CE",
+      "sources": [
+        "Sahih Bukhari 3",
+        "Ar-Raheeq al-Makhtum",
+        "Seerat Ibn Hisham"
+      ],
+      "notes": "Rendered 2026-12-21 ~23:55 PKT without waiting for 00:01 (user: no video stops for the budget). Laksh voice, calm music, no Veo. Bukhari 3 (saved file) read: true dreams like daybreak, love of seclusion, many nights of worship in Hira, provisions, back to Khadija RA. Cave size, Ramadan + feeding the poor, reflection, 6-month dreams (some ulama, ikhtilaf) told as seerat riwayat (Ar-Raheeq). 15 pictures checked: no people, no hands, no glow in the cave (scenes 13-14 redone). STT checked: but-parasti, Hira, miskeen, ulama fixed with Devanagari say.",
+      "status": "rendered",
+      "script": "auto/seerat/S010-ghar-e-hira.json",
+      "file": "seerat/S010-ghar-e-hira.mp4",
+      "length_s": 82.0,
+      "yt_title": "Seerat-un-Nabi (SAW) Part 10 | Ghar-e-Hira: Tanhai Aur Ibadat",
+      "story_jpg": "seerat/S010-story.jpg"
+    },
+    {
+      "id": "S011",
+      "part": "11",
+      "slug": "pehli-wahi",
+      "title": "Pehli wahi: Iqra",
+      "place": "GHAR-E-HIRA · 610 CE",
+      "sources": [
+        "Sahih Bukhari 3",
+        "Quran 96:1-5"
+      ],
+      "notes": "Angel Jibreel (AS) NEVER shown (no light-being); narrate the hadith closely.",
+      "status": "todo"
+    },
+    {
+      "id": "S012",
+      "part": "12",
+      "slug": "waraqa",
+      "title": "Hazrat Khadija (RA) ki tasalli aur Waraqa bin Nawfal",
+      "place": "MAKKAH · 610 CE",
+      "sources": [
+        "Sahih Bukhari 3"
+      ],
+      "notes": "Her words of comfort are in Bukhari 3; quote meaning faithfully.",
+      "status": "todo"
+    },
+    {
+      "id": "S013",
+      "part": "13",
+      "slug": "khufiya-dawat",
+      "title": "Teen saal ki khufiya dawat aur pehle Musalman",
+      "place": "MAKKAH · 610-613 CE",
+      "sources": [
+        "Seerat Ibn Hisham",
+        "Ar-Raheeq al-Makhtum"
+      ],
+      "notes": "Sahaba never shown.",
+      "status": "todo"
+    },
+    {
+      "id": "S014",
+      "part": "14",
+      "slug": "koh-e-safa",
+      "title": "Koh-e-Safa ki pukaar",
+      "place": "MAKKAH · c. 613 CE",
+      "sources": [
+        "Sahih Bukhari 4770",
+        "Quran 26:214, Surah Al-Masad"
+      ],
+      "notes": "Crowd as tiny silhouettes at the foot of Safa; the hill top empty, light only.",
+      "status": "todo"
+    },
+    {
+      "id": "S015",
+      "part": "15",
+      "slug": "zulm-o-sitam",
+      "title": "Quraysh ka zulm aur sabr",
+      "place": "MAKKAH",
+      "sources": [
+        "Seerat Ibn Hisham",
+        "Sahih Bukhari 3852 (Khabbab's complaint)"
+      ],
+      "notes": "No violence shown; hot sand, chains, rocks as symbols only.",
+      "status": "todo"
+    },
+    {
+      "id": "S016",
+      "part": "16",
+      "slug": "habsha",
+      "title": "Habsha ki hijrat aur Najashi ka darbar",
+      "place": "AKSUM, ABYSSINIA · c. 615 CE",
+      "sources": [
+        "Seerat Ibn Hisham (Jafar's speech, Musnad Ahmad 1740)",
+        "Sahih Bukhari 3877 (Najashi)"
+      ],
+      "notes": "Najashi's court as architecture and tiny anonymous silhouettes.",
+      "status": "todo"
+    },
+    {
+      "id": "S017",
+      "part": "17",
+      "slug": "hamza-umar",
+      "title": "Hazrat Hamza (RA) aur Hazrat Umar (RA) ka Islam",
+      "place": "MAKKAH · c. 616 CE",
+      "sources": [
+        "Seerat Ibn Hisham",
+        "Sahih Bukhari 3863-3865"
+      ],
+      "notes": "Companions never shown.",
+      "status": "todo"
+    },
+    {
+      "id": "S018",
+      "part": "18",
+      "slug": "shib-e-abi-talib",
+      "title": "Shib-e-Abi Talib: teen saal ka boycott",
+      "place": "MAKKAH · 616-619 CE",
+      "sources": [
+        "Seerat Ibn Hisham",
+        "Sahih Bukhari 1590 (the pact of boycott)"
+      ],
+      "notes": "",
+      "status": "todo"
+    },
+    {
+      "id": "S019",
+      "part": "19",
+      "slug": "aam-ul-huzn",
+      "title": "Aam-ul-Huzn: gham ka saal",
+      "place": "MAKKAH · 619 CE",
+      "sources": [
+        "Seerat Ibn Hisham",
+        "Sahih Bukhari 3884 (Abu Talib)"
+      ],
+      "notes": "",
+      "status": "todo"
+    },
+    {
+      "id": "S020",
+      "part": "20",
+      "slug": "taif",
+      "title": "Taif ka safar",
+      "place": "TAIF · 619 CE",
+      "sources": [
+        "Sahih Bukhari 3231"
+      ],
+      "notes": "The angel of the mountains is NEVER shown; narrate his words only over mountain scenery.",
+      "status": "todo"
+    },
+    {
+      "id": "S021",
+      "part": "21",
+      "slug": "isra-miraj",
+      "title": "Isra o Miraj",
+      "place": "MAKKAH → BAYT AL-MAQDIS",
+      "sources": [
+        "Quran 17:1, 53:13-18",
+        "Sahih Bukhari 3887"
+      ],
+      "notes": "Scenery only (night sky, Masjid al-Aqsa silhouette). No Buraq, no angels, no prophets shown.",
+      "status": "todo"
+    },
+    {
+      "id": "S022",
+      "part": "22",
+      "slug": "aqaba",
+      "title": "Bait-e-Aqaba: Madinah walon ka ahad",
+      "place": "MINA, AQABA · 621-622 CE",
+      "sources": [
+        "Seerat Ibn Hisham",
+        "Sahih Bukhari 3892"
+      ],
+      "notes": "",
+      "status": "todo"
+    },
+    {
+      "id": "S023",
+      "part": "23",
+      "slug": "hijrat",
+      "title": "Hijrat ki raat aur Ghar-e-Saur",
+      "place": "MAKKAH → THAWR · 622 CE",
+      "sources": [
+        "Quran 9:40",
+        "Sahih Bukhari 3653, 3905"
+      ],
+      "notes": "Cave from outside, spider-web and pigeons are weak reports: do NOT include them.",
+      "status": "todo"
+    },
+    {
+      "id": "S024",
+      "part": "24",
+      "slug": "quba-madinah",
+      "title": "Quba aur Madinah mein aamad",
+      "place": "YATHRIB · 622 CE",
+      "sources": [
+        "Sahih Bukhari 3906, 3911"
+      ],
+      "notes": "Welcoming crowds as tiny silhouettes, palm groves.",
+      "status": "todo"
+    },
+    {
+      "id": "S025",
+      "part": "25",
+      "slug": "masjid-e-nabawi",
+      "title": "Masjid-e-Nabawi ki tameer aur mawakhat",
+      "place": "MADINAH · 622 CE",
+      "sources": [
+        "Sahih Bukhari 428, 3937"
+      ],
+      "notes": "",
+      "status": "todo"
+    }
+  ]
 }
