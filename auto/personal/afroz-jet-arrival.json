@@ -1,0 +1,78 @@
+{
+ "id": "afroz-jet-arrival",
+ "handle": "@afrozmerchant",
+ "status": "planned, NOT rendered: waiting for the user to choose 3 nights or one day (all scenes are Veo, ~21,000 ElevenLabs credits in total)",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "mass",
+ "music_volume": 0.5,
+ "sfx_volume": 0.4,
+ "length": [34, 46],
+ "title": "",
+ "subs": true,
+ "engine": "cinema_engine",
+ "note": "User's request 2026-12-21: his own original 'full live video' (every scene moving): a black private jet with MUSHTARI PRIVATE LIMITED on it lands at night, docks at the jet bridge (tube), he walks out through the tube, immigration stamp, out of the airport, a black Rolls-Royce-style car arrives (generic ultra-luxury sedan, no real badges or hood ornament), he sits in it, then his closing line. He sent a reel of another creator's jet (THE INSA FAMILY branding, Tradingpapa watermark): that clip is NOT used. His own photo only. Closing line agreed 2026-12-21 (the Baazigar film dialogue replaced by his own words). Voice: his own voice note if he sends one, otherwise Laksh. Every scene needs 'veo' (MAX_VEO is 3 a day, so either 3 nights or a one-day exception approved by the user). The jet lettering may come out garbled in pictures: check, and if needed write MUSHTARI PRIVATE LIMITED onto the still with code before Veo.",
+ "look": "Photorealistic cinematic film still, vertical 9:16, luxury night mood at a modern international airport, warm gold runway and terminal lights, cool blue night sky, glossy wet tarmac reflections, high contrast, rich blacks, sharp detail, shot on a cinema camera, premium commercial.",
+ "characters": {
+  "afroz": "file:assets/chars/afroz-black-jacket.png"
+ },
+ "scenes": [
+  {
+   "text": "", "dur": 5.0,
+   "img": "Wide night shot of a sleek all-black private jet with thin gold stripes landing on a lit runway, the words MUSHTARI PRIVATE LIMITED in clean gold capital letters along the fuselage, city lights glowing in the distance. No other logos, no airline names, no other text.",
+   "veo": "The black private jet touches down on the runway, light tyre smoke, runway lights streak past, the camera tracks alongside.",
+   "sfx": "jet engine roar and tyres touching the runway"
+  },
+  {
+   "text": "", "dur": 5.0,
+   "img": "Night shot of the same black and gold private jet parked at a modern airport terminal gate, a glass jet bridge tube extending and connecting to its door, warm terminal lights. No logos, no airline names, no text except MUSHTARI on the jet.",
+   "veo": "The glass jet bridge slowly moves forward and connects to the jet door, lights on the tube glow, the engines wind down.",
+   "sfx": "jet engines winding down, mechanical hum of the jet bridge"
+  },
+  {
+   "text": "", "dur": 5.0,
+   "img": "Full-body shot of the man from the reference photo (exactly the same face, beard, swept-back black hair and black aviator sunglasses) in a plain black zip bomber jacket and black trousers, walking confidently toward the camera through a modern glass jet bridge tube at night, city lights through the glass. Plain clothes with no logos, no text anywhere.",
+   "chars": ["afroz"],
+   "veo": "The man walks slowly and confidently toward the camera through the jet bridge, his jacket moves slightly, lights pass overhead.",
+   "sfx": "footsteps in a corridor, soft airport announcement chime"
+  },
+  {
+   "text": "", "dur": 5.0,
+   "img": "Medium shot of the man from the reference photo standing at a modern airport immigration counter, an officer in a plain dark uniform behind the glass stamping a passport, warm terminal lights. No flags, no logos, no readable text on documents.",
+   "chars": ["afroz"],
+   "veo": "The officer stamps the passport and hands it back, the man takes it with a small confident nod.",
+   "sfx": "a passport stamp thud"
+  },
+  {
+   "text": "", "dur": 5.0,
+   "img": "Full-body shot from outside of the man from the reference photo walking out through large automatic glass doors of a modern airport terminal at night, warm light behind him, wet pavement reflections. No logos, no airport names, no text anywhere.",
+   "chars": ["afroz"],
+   "veo": "The glass doors slide open and the man walks out toward the camera, adjusting his sunglasses.",
+   "sfx": "automatic doors sliding open, night city ambience"
+  },
+  {
+   "text": "", "dur": 5.5,
+   "img": "Night shot at the airport kerb: a huge glossy black ultra-luxury sedan has stopped, a chauffeur in a black suit holds the rear door open, the man from the reference photo stepping in, warm lights reflecting on the car. Generic car design, no badges, no hood ornament, no number plate, no text anywhere.",
+   "chars": ["afroz"],
+   "veo": "The black luxury sedan glides to a stop, the chauffeur opens the rear door and the man sits inside, the door closes.",
+   "sfx": "a heavy car door closing, smooth engine idle"
+  },
+  {
+   "text": "اسلام علیکم، کیسی ہے میری مرچنٹ فیملی؟ کچھ کرنے کے لیے کچھ کھونا پڑتا ہے، اور جو ہار کر بھی نہ رکے، وہی اصلی جیتنے والا ہے۔ مشتری فیملی کے ساتھ جڑنے کے لیے، ساتھ جڑیں ہمارے۔",
+   "roman": "Assalam o Alaikum, kaisi hai meri Merchant family? Kuch karne ke liye kuch khona padta hai, aur jo haar kar bhi na ruke, wohi asli jeetne wala hai. Mushtari family ke saath judne ke liye, saath judein humare.",
+   "hl": ["asli jeetne wala", "Mushtari family"],
+   "dur": 11.0,
+   "img": "Close-up of the man from the reference photo sitting on the cream leather back seat of the luxury car at night, city lights passing outside the window, looking into the camera with a calm confident smile. No logos, no text anywhere.",
+   "chars": ["afroz"],
+   "veo": "The car drives through the night city, lights slide across the window and his face, he looks into the camera and smiles slightly.",
+   "sfx": "soft luxury car interior hum"
+  }
+ ],
+ "outro": {
+  "text": "", "dur": 3.0,
+  "big1": "مشتری پرائیویٹ لمیٹڈ",
+  "big2": "مرچنٹ فیملی",
+  "line": "ساتھ جڑیں ہمارے",
+  "img_from_scene": 0
+ }
+}
