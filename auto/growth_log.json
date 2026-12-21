@@ -202,6 +202,59 @@
     "YouTube Shorts: Neki 4,164 and Wafa 2,084 views in 28 days; subscribers far below 1,000 except the personal channel (968)"
    ],
    "comments": "IG brand posts 18-20 Dec: all 16 returned comments are our own first comments; YouTube brand videos: no new comments in 48 h. Nothing to reply to."
+  },
+  {
+   "date": "2026-12-21",
+   "window": "IG last 7 days incl. today (pull ~18:55 UTC); YT last 28 days per channel",
+   "instagram_views_7d": {
+    "mushtarigems": 5224,
+    "mushtaricartoon": 5219,
+    "afrozmerchant": 2875,
+    "mushtarieneki": 2118,
+    "mushtaritrader": 623,
+    "mushtariewafa": 573,
+    "mushtariperfume": 248,
+    "mushtarifancylights": 185
+   },
+   "instagram_7d_total": 17065,
+   "instagram_7d_avg_per_day": 2438,
+   "instagram_views_posts_last_24h": 3913,
+   "goal_per_day": 10000,
+   "youtube_views_28d": {
+    "neki_178188": 4300,
+    "afroz_172109": 4117,
+    "wafa_178209": 2623,
+    "gems_222732": 539,
+    "trader_178215": 38,
+    "cartoons_214801": 20
+   },
+   "youtube_subscribers_gained_28d": {
+    "neki_178188": 27,
+    "afroz_172109": 20,
+    "wafa_178209": 8,
+    "gems_222732": 0,
+    "trader_178215": 0,
+    "cartoons_214801": 0
+   },
+   "best": {
+    "mushtaricartoon": "Family movie F002 'Ammi aakhir soti kab hain? 🥹' 2,389 views / 2,068 reach in ~5 h (F001 Abbu ki chappal 146 in 33 h) = best post of all pages ever in its first hours",
+    "mushtarigems": "G002 Yaqoot 2,001 (7d); today G008 Pukhraj 'Mushtari ka pathar' 324 in ~1.5 h; collection posts 119-132",
+    "mushtarieneki": "Seerat S008 'Allah ne khud unhein salaam bheja… kaun thin woh?' 288; Qasas Nuh 5 197; S009 Hateem 161; Hood 1 95 in 1 h",
+    "afrozmerchant": "Dubai parachute 300 (7d); today user's own reel 123, AI viral/Edison 5-11 in first 1-2 h",
+    "mushtaritrader": "ICT Part 1 'Gold ki ek Daily Candle mein 3 raaz' 184 in 2 h vs market update 17 and Jan calendar image 1",
+    "mushtariewafa": "16 Dec 142; 20 Dec 'Ye sher sirf wahi samjhega jo akela raha ho' 101",
+    "mushtariperfume": "'Loss hua? Ek spray' 55",
+    "mushtarifancylights": "'Deewar khaali lag rahi hai?' 50"
+   },
+   "insights": [
+    "IG 7-day average 2,438/day (yesterday 1,937, +26%): 24% of the 10,000 goal; posts of the last 24 h already 3,913",
+    "Cartoons family movie F002 with an emotional question hook about Ammi (2,389 in 5 h) beat every other post: parents'-sacrifice question hooks are the strongest format we have",
+    "Trader: teaching content (ICT Part 1, 184) gets 10x the daily market update (17) and 100x a static calendar image (1)",
+    "Gems 'X ka sach / Quran mein zikr' stone posts keep winning (Pukhraj 324 in 1.5 h); collection posts stay ~120",
+    "YouTube 28d: Neki 4,300, Wafa 2,623 views; no brand channel near 1,000 subscribers yet"
+   ],
+   "comments": "IG brand posts 19-21 Dec: no post has more than our own first comment. YouTube brand channels (Neki/Wafa/Trader/Gems) last 3 days: 1 comment (Gems, 'zabardast'), already answered on 2026-12-20. Cartoons YT never replied (rule). Nothing new to reply to.",
+   "change_made": "GROWTH.md evidence #14 + family_plan.json hook ideas: every family movie line 1 = an emotional question about Ammi/Abbu's sacrifice with 🥹"
   }
  ],
  "experiments": [
