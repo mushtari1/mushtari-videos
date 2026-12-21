@@ -3,10 +3,59 @@
  "sources": "BLS • BEA • Federal Reserve",
  "note": "Checked 2026-12-21: BLS (Employment Situation Jan 8, CPI Jan 13, PPI Jan 14, 8:30 AM ET), Fed FOMC Jan 26-27 (decision 2:00 PM ET, press conference 2:30 PM ET), BEA GDP advance Q4 2026 Jan 28 8:30 AM ET. 8:30 AM EST = 6:30 PM PKT; 2:00 PM EST = 12:00 AM PKT next day. December PCE date not confirmed, left out.",
  "events": [
-  {"day": "FRI", "date": "08", "mon": "JAN", "code": "NFP", "name": "Non-Farm Payrolls", "urdu": "Naukriyon ki report", "time": "6:30 PM", "time2": ""},
-  {"day": "WED", "date": "13", "mon": "JAN", "code": "CPI", "name": "Consumer Price Index", "urdu": "Mehngai (inflation)", "time": "6:30 PM", "time2": ""},
-  {"day": "THU", "date": "14", "mon": "JAN", "code": "PPI", "name": "Producer Price Index", "urdu": "Factory level mehngai", "time": "6:30 PM", "time2": ""},
-  {"day": "WED", "date": "27", "mon": "JAN", "code": "FOMC", "name": "Interest Rate Decision", "urdu": "Press conf. 12:30 AM", "time": "12:00 AM", "time2": "27/28 Jan ki raat, PKT"},
-  {"day": "THU", "date": "28", "mon": "JAN", "code": "GDP", "name": "Q4 2026 Advance", "urdu": "Economy ki growth", "time": "6:30 PM", "time2": ""}
- ]
+  {
+   "day": "FRI",
+   "date": "08",
+   "mon": "JAN",
+   "code": "NFP",
+   "name": "Non-Farm Payrolls",
+   "urdu": "Naukriyon ki report",
+   "time": "6:30 PM",
+   "time2": ""
+  },
+  {
+   "day": "WED",
+   "date": "13",
+   "mon": "JAN",
+   "code": "CPI",
+   "name": "Consumer Price Index",
+   "urdu": "Mehngai (inflation)",
+   "time": "6:30 PM",
+   "time2": ""
+  },
+  {
+   "day": "THU",
+   "date": "14",
+   "mon": "JAN",
+   "code": "PPI",
+   "name": "Producer Price Index",
+   "urdu": "Factory level mehngai",
+   "time": "6:30 PM",
+   "time2": ""
+  },
+  {
+   "day": "WED",
+   "date": "27",
+   "mon": "JAN",
+   "code": "FOMC",
+   "name": "Interest Rate Decision",
+   "urdu": "Press conf. 12:30 AM",
+   "time": "12:00 AM",
+   "time2": "27/28 Jan ki raat, PKT"
+  },
+  {
+   "day": "THU",
+   "date": "28",
+   "mon": "JAN",
+   "code": "GDP",
+   "name": "Q4 2026 Advance",
+   "urdu": "Economy ki growth",
+   "time": "6:30 PM",
+   "time2": ""
+  }
+ ],
+ "posted": {
+  "ig_trader_media": "18091014788709465",
+  "date": "2026-12-21"
+ }
 }
