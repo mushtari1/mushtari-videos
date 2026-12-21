@@ -546,6 +546,7 @@ def render_scene(job):
 def main(epf, outf):
     ensure_fonts()
     ep = json.load(open(epf, encoding="utf-8"))
+    library.CURRENT_GROUP = library.group_of(epf, ep)  # Neki-first Gemini budget (user 2026-12-21)
     eid = ep.get("id") or os.path.basename(epf).split("-")[0]
     wd = os.path.join(AUTO, "cache", eid); os.makedirs(wd, exist_ok=True)
     items = [("scene", s) for s in ep["scenes"]] + [("outro", ep["outro"])]

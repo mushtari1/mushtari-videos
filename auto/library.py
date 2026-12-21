@@ -79,6 +79,8 @@ BOILER = re.compile(r"(no (logos?|brand names?|readable text|text|people|person|
                     r"|(an invented person[^.]*\.)|(any screens show[^.]*\.)", re.I)
 
 ISLAMIC = ("seerat", "qasas", "neki")
+SHARE_WITH_NEKI = ("viral", "legends", "kahani")
+HOLY = re.compile(r"kaaba|ka'ba|mosque|masjid|minaret|mihrab|quran|qur'an|prayer|hajr|black stone|makkah|mecca|madinah|medina", re.I)
 
 def similar_candidates(scene, grp, used=(), k=4, floor=0.2):
     """Library pictures that MAY show the same thing (user 2026-12-18: reuse whatever can be reused, on every page).
@@ -91,7 +93,10 @@ def similar_candidates(scene, grp, used=(), k=4, floor=0.2):
     for name, e in _load(IMG_INDEX).items():
         if name in used or e.get("chars") or e.get("shadow"): continue
         if grp == "seerat" and e["group"] != "seerat": continue
-        if grp not in ISLAMIC and e["group"] in ISLAMIC: continue  # Islamic pictures never go to Wafa/Trader/viral/brands
+        if grp not in ISLAMIC and e["group"] in ISLAMIC:
+            # User 2026-12-21: general Neki pictures (sky, desert, city, lamp, book ...) may also serve the Viral and
+            # Kamyabi/motivation videos; never holy places, and never on Wafa/Trader/brands.
+            if grp not in SHARE_WITH_NEKI or HOLY.search(e["desc"]): continue
         if not os.path.exists(os.path.join(IMG, name)): continue
         w2 = words(BOILER.sub(" ", e["desc"])); sc = len(w & w2) / max(1, len(w | w2))
         if sc >= floor: out.append((sc, name, e["desc"]))
@@ -170,7 +175,20 @@ GEM_EST = {"image": 0.10, "text": 0.01}  # checked before a call
 
 def gemini_spent_today(): return float(_load(LEDGER).get(today(), {}).get("gemini_usd", 0.0))
 
-def gemini_can_spend(kind="text"): return gemini_spent_today() + GEM_EST.get(kind, 0.01) <= GEMINI_DAILY_USD
+# User 2026-12-21: "Neki meri first priority hai". Neki (Seerat, Qasas, other Neki) may use the whole daily cap;
+# every other video together (viral, legends/Kamyabi, family, gems, perfume, trader, wafa ...) only GEMINI_OTHER_USD,
+# so Neki always finds money left. Engines set CURRENT_GROUP (library.group_of) before their first Gemini call.
+NEKI_GROUPS = ("seerat", "qasas", "neki")
+GEMINI_OTHER_USD = float(os.environ.get("GEMINI_OTHER_USD", "0.30"))
+CURRENT_GROUP = None
+
+def gemini_other_spent_today(): return float(_load(LEDGER).get(today(), {}).get("gemini_other_usd", 0.0))
+
+def gemini_can_spend(kind="text"):
+    est = GEM_EST.get(kind, 0.01)
+    if gemini_spent_today() + est > GEMINI_DAILY_USD: return False
+    if CURRENT_GROUP not in NEKI_GROUPS and gemini_other_spent_today() + est > GEMINI_OTHER_USD: return False
+    return True
 
 def gemini_record(model, usage, search=False):
     pi, po = GEM_PRICE.get(model, (2.0, 12.0)); u = usage or {}
@@ -179,6 +197,7 @@ def gemini_record(model, usage, search=False):
     if search: usd += 0.014  # Google Search grounding
     d = _load(LEDGER); e = d.setdefault(today(), {"spent": 0, "calls": {}})
     e["gemini_usd"] = round(float(e.get("gemini_usd", 0.0)) + usd, 4)
+    if CURRENT_GROUP not in NEKI_GROUPS: e["gemini_other_usd"] = round(float(e.get("gemini_other_usd", 0.0)) + usd, 4)
     g = e.setdefault("gemini_calls", {}); g[model] = int(g.get(model, 0)) + 1
     _save(LEDGER, d); return usd
 
