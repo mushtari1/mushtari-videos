@@ -79,13 +79,19 @@
    "id": "G008",
    "slug": "pukhraj",
    "stone": "Pukhraj (Yellow Sapphire / Topaz)",
-   "status": "rendered",
+   "status": "posted",
    "file": "gems/G008-pukhraj.mp4",
    "script": "auto/gems/G008-pukhraj.json",
    "story_image": "gems/G008-story.jpg",
    "duration": 85.7,
    "rendered": "2026-12-21",
-   "note": "Made late on 2026-12-21 after the user's rule 'video koi bhi nahi rukni chahiye' (over budget)."
+   "note": "Made late on 2026-12-21 after the user's rule 'video koi bhi nahi rukni chahiye' (over budget).",
+   "date": "2026-12-21",
+   "ig_media_id": "18131631211901248",
+   "ig_first_comment_id": "17925531729534165",
+   "ig_story_id": "18123697214615448",
+   "yt_video_id": "37TlVzkPmds",
+   "yt_date": "2026-12-21"
   },
   {
    "id": "G007",
