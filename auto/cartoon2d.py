@@ -485,6 +485,22 @@ def build(ep_path, out):
                 for j in range(6):
                     a = j * 1.05 + tt * 2; r = 300 + 20 * math.sin(tt * 6 + j)
                     over += f'<text x="{e(AX+40+r*math.cos(a))}" y="{e(700+r*0.45*math.sin(a))}" font-size="54" text-anchor="middle" fill="#ffd23f" font-family="DejaVu Sans">✦</text>'
+        elif act in ("ali_salaam", "dada_reply"):  # C010: Ali greets (right hand up, bounce) / Dada answers (hand up); auto-width bubble + sparkles
+            at = L.get("at", 0.35); on = lt > L["d"] * at
+            if act == "ali_salaam":
+                A["ra"] = -150 if on else -8; A["look"] = 0.4; A["bob"] = -10 * abs(math.sin(lt * 5)) if on else A["bob"]; A["mouth"] = amp * 0.6 if on else 0
+                D["look"] = -0.9; D["mouth"] = 0; cam = (1.06, AX + 60, 1300); bx = AX + 60; bcol = "#2a9d4b"
+            else:
+                D["mouth"] = amp; D["ra"] = -130 if on else -10; D["la"] = 15 + 8 * math.sin(lt * 3); D["look"] = -0.9
+                A["look"] = 0.9; A["bob"] = 5 * abs(math.sin(lt * 3)); cam = (1.06, DX - 60, 1300); bx = DX - 80; bcol = "#1d5fa8"
+            p = pop(starts[k] + L["d"] * at, tt)
+            if p:
+                bt = L.get("bubble", "ASSALAMU ALAIKUM!"); fs = 60; bw = max(420, int(len(bt) * fs * 0.62) + 90); bx = min(max(bx, bw / 2 + 20), W - bw / 2 - 20)
+                over += (f'<g transform="translate({e(bx)},700) scale({e(p)})"><rect x="{-bw/2}" y="-80" width="{bw}" height="150" rx="75" fill="#ffffff" stroke="#2b1d14" stroke-width="8"/>'
+                         + text(0, 20, bt, fs, bcol, 800, sw=0) + "</g>")
+                for j in range(6):
+                    a = j * 1.05 + tt * 2; r = 330 + 20 * math.sin(tt * 6 + j)
+                    over += f'<text x="{e(bx+r*math.cos(a))}" y="{e(700+r*0.45*math.sin(a))}" font-size="50" text-anchor="middle" fill="#ffd23f" font-family="DejaVu Sans">✦</text>'
         elif act == "hadith":
             D["mouth"] = amp; D["la"] = 20 + 14 * math.sin(lt * 3); A["look"] = 0.9
             eat = lt > L["d"] * 0.62
@@ -643,6 +659,7 @@ def build(ep_path, out):
         if L.get("act") == "ali_bismillah": pops.append(starts[i] + L["d"] * 0.38)
         if L.get("act") == "hadith": pops += [starts[i] + L["d"] * a for a in (0.40, 0.62, 0.80)]
         if L.get("act") == "wave_bye": pops.append(starts[i] + L["d"] * 0.45)
+        if L.get("act") in ("ali_salaam", "dada_reply"): pops.append(starts[i] + L["d"] * L.get("at", 0.35))
         if L.get("act") == "salaam":
             pops += [starts[i] + 0.05] + [starts[i] + L["d"] * f for f in (L.get("turns", (0.3, 0.5, 0.62, 0.82))[0], L.get("turns", (0.3, 0.5, 0.62, 0.82))[2])]
         if L.get("act") in ("namaz", "dada_cards", "waqt", "kalma", "sleepy", "wake_up", "ali_eats"):

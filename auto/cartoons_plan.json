@@ -164,7 +164,13 @@
    "id": "C010",
    "slug": "salaam",
    "topic": "Salaam karna aur jawab dena",
-   "status": "todo"
+   "status": "rendered",
+   "style": "2d",
+   "file": "cartoons/C010-salaam.mp4",
+   "script": "auto/cartoons2d/C010-salaam.json",
+   "story": "cartoons/C010-story.jpg",
+   "duration": 50.1,
+   "note": "Rendered 2026-12-21 evening. New acts 'ali_salaam' (right hand up, bounce, auto-width bubble) and 'dada_reply' in cartoon2d.py. Refs read: Sahih Bukhari 6234 (young greets old, walker greets sitting, small group greets large), Sahih Bukhari 12 (greet those you know and those you don't), Quran 4:86 (reply better or equal). All 7 lines STT OK; durood STT OK on try 1."
   },
   {
    "id": "C011",
