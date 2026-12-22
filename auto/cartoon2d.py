@@ -398,6 +398,41 @@ def sky_scene(L, lt):
           f'<path d="M250,2100 Q330,1700 460,1450 L520,1450 Q470,1700 600,2100 Z" fill="#e8d3a8" opacity="0.85"/>')
     return g
 
+# ---------------------------------------------------------------- C013: a kitten (invented, cute) and a water bowl
+def kitten(x, y, st):
+    """Orange kitten seen from the side, facing screen-right. (x,y) = feet line. st: walk (phase), hd (head down 0..1),
+    tail (phase), blink, lap (tongue 0..1), flip (True = faces screen-left)."""
+    walk, hd = st.get("walk", 0), st.get("hd", 0)
+    fur, dark, belly = "#f4a340", "#d9822b", "#ffe2bd"
+    g = f'<g transform="translate({e(x)},{e(y)}) scale({e(-st.get("sc", 1) if st.get("flip") else st.get("sc", 1))},{e(st.get("sc", 1))})">'
+    sw = 18 * math.sin(st.get("tail", 0))
+    g += (f'<path d="M-70,-62 Q-125,{e(-90 - sw)} {e(-110 + sw)},-150" stroke="{OUT}" stroke-width="26" fill="none" stroke-linecap="round"/>'
+          f'<path d="M-70,-62 Q-125,{e(-90 - sw)} {e(-110 + sw)},-150" stroke="{fur}" stroke-width="16" fill="none" stroke-linecap="round"/>')
+    for k, lx in enumerate((-48, -22, 28, 54)):
+        a = (18 * math.sin(walk + (k % 2) * math.pi)) if walk else 0
+        g += f'<g transform="translate({lx},-34) rotate({e(a)})"><rect x="-11" y="0" width="22" height="38" rx="10" fill="{fur}" stroke="{OUT}" stroke-width="4"/></g>'
+    g += f'<ellipse cx="0" cy="-62" rx="80" ry="44" fill="{fur}" stroke="{OUT}" stroke-width="5"/><ellipse cx="8" cy="-44" rx="50" ry="18" fill="{belly}"/>'
+    for sx in (-30, -5, 20): g += f'<path d="M{sx},-102 Q{sx+8},-84 {sx},-70" stroke="{dark}" stroke-width="7" fill="none" stroke-linecap="round"/>'
+    hx, hy = 78, -112 + 62 * hd
+    g += f'<g transform="translate({hx},{e(hy)}) rotate({e(25 * hd)})">'
+    g += (f'<path d="M-40,-24 L-34,-66 L-8,-40 Z" fill="{fur}" stroke="{OUT}" stroke-width="5" stroke-linejoin="round"/><path d="M-32,-34 L-30,-54 L-16,-40 Z" fill="#f7b3b3"/>'
+          f'<path d="M8,-40 L34,-66 L40,-24 Z" fill="{fur}" stroke="{OUT}" stroke-width="5" stroke-linejoin="round"/><path d="M16,-40 L30,-54 L32,-34 Z" fill="#f7b3b3"/>')
+    g += f'<ellipse cx="0" cy="0" rx="50" ry="44" fill="{fur}" stroke="{OUT}" stroke-width="5"/><ellipse cx="14" cy="16" rx="26" ry="18" fill="{belly}"/>'
+    if st.get("blink", 0) > 0.5 or hd > 0.6:
+        g += f'<path d="M-12,-6 Q-4,0 4,-6" stroke="{OUT}" stroke-width="5" fill="none"/><path d="M18,-6 Q26,0 34,-6" stroke="{OUT}" stroke-width="5" fill="none"/>'
+    else:
+        g += (f'<ellipse cx="-4" cy="-6" rx="9" ry="12" fill="{OUT}"/><ellipse cx="26" cy="-6" rx="9" ry="12" fill="{OUT}"/>'
+              f'<circle cx="-1" cy="-10" r="3.5" fill="#fff"/><circle cx="29" cy="-10" r="3.5" fill="#fff"/>')
+    g += f'<path d="M8,10 L18,10 L13,17 Z" fill="#f27c8f" stroke="{OUT}" stroke-width="2"/><path d="M13,17 Q8,25 2,22 M13,17 Q18,25 24,22" stroke="{OUT}" stroke-width="3" fill="none"/>'
+    for wy in (12, 20): g += f'<path d="M30,{wy} L62,{wy-4}" stroke="{OUT}" stroke-width="2.5"/><path d="M-4,{wy} L-34,{wy-4}" stroke="{OUT}" stroke-width="2.5"/>'
+    if st.get("lap", 0) > 0.05: g += f'<ellipse cx="13" cy="{e(26 + 10 * st["lap"])}" rx="7" ry="{e(6 + 6 * st["lap"])}" fill="#f27c8f" stroke="{OUT}" stroke-width="2"/>'
+    return g + "</g></g>"
+
+def water_bowl(x, y, full=1.0):
+    return (f'<g transform="translate({e(x)},{e(y)})"><path d="M-62,-30 L62,-30 L48,8 Q0,18 -48,8 Z" fill="#3a7bd5" stroke="{OUT}" stroke-width="5"/>'
+            f'<ellipse cx="0" cy="-30" rx="62" ry="14" fill="#2c5fa8" stroke="{OUT}" stroke-width="5"/>'
+            + (f'<ellipse cx="0" cy="-29" rx="{e(52 * full)}" ry="{e(10 * full)}" fill="#8fd3f5"/>' if full > 0 else "") + '</g>')
+
 # ---------------------------------------------------------------- durood guard (user 2026-12-18)
 # "Nabi Kareem sallallahu alaihi wasallam ka talaffuz har video mein sahi rakhna, check karke daalna."
 # Every line that names the Prophet gets the full durood with aerab, and its voice is checked with ElevenLabs
@@ -457,9 +492,9 @@ def build(ep_path, out):
     total = t + 1.6
     N = int(total * FPS)
     AX, DX, SEATY = 330, 760, 1520
-    prayer = ep.get("scene") == "prayer"; night = ep.get("scene") == "night"
-    bg = room() + (NIGHT_WIN if night else ""); dk = prayer_mat() if prayer else bistar() if night else dastarkhwan()
-    fd = "" if (prayer or night) else food(AX, DX)
+    prayer = ep.get("scene") == "prayer"; night = ep.get("scene") == "night"; plain = ep.get("scene") == "plain"  # plain (C013): bare floor, no food
+    bg = room() + (NIGHT_WIN if night else ""); dk = "" if plain else prayer_mat() if prayer else bistar() if night else dastarkhwan()
+    fd = "" if (prayer or night or plain) else food(AX, DX)
     ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "image2pipe", "-framerate", str(FPS), "-i", "-",
                            "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", os.path.join(work, "video.mp4")],
                           stdin=subprocess.PIPE)
@@ -556,6 +591,37 @@ def build(ep_path, out):
                     ph = ((lt - t2) * 0.7 + j / 6) % 1
                     hx_ = 560 + 260 * math.sin(j * 2.1 + ph * 2); hy_ = 1250 - ph * 420
                     over += f'<text x="{e(hx_)}" y="{e(hy_)}" font-size="{e(50 + 30 * ph)}" opacity="{e(1 - ph)}" text-anchor="middle" fill="#e63950" stroke="#2b1d14" stroke-width="2" font-family="DejaVu Sans">♥</text>'
+        elif act in ("kitten_in", "ali_bowl", "kitten_drinks"):  # C013: a thirsty kitten walks in; Ali gives it a bowl of water; it drinks
+            KX, KY, BX, BY = 150, 1735, 345, 1735
+            kst = dict(tail=tt * 3, blink=blink(0.7), sc=1.3)
+            A["look"] = -0.8; D["look"] = -0.9; D["mouth"] = 0
+            if act == "kitten_in":
+                u = min(1, lt / max(0.1, L["d"] * 0.5)); kx = -160 + (KX + 160) * u
+                if u < 1: kst["walk"] = lt * 10
+                kst["lap"] = 0.6 * max(0, math.sin(lt * 5)) * (u >= 1)  # panting
+                front = kitten(kx, KY, kst); A["mouth"] = 0; cam = (1.15, 330, 1600)
+                if u >= 1:
+                    p = pop(starts[k] + L["d"] * 0.5, tt)
+                    if p: over += f'<g transform="translate({KX-20},1460) scale({e(p)})">' + text(0, 0, L.get("bubble", "MEOW..."), 64, "#e67e22", 800, sw=7) + "</g>"
+            elif act == "ali_bowl":
+                t1 = L["d"] * L.get("at", 0.4); v = min(1, max(0, (lt - t1) / 0.6)); v = v * v * (3 - 2 * v)
+                A["ra"] = -8 - 50 * min(1, lt / max(0.1, t1)) if v < 1 else -58 + 50 * min(1, (lt - t1 - 0.6) / 0.5); A["mouth"] = amp * 0.6
+                shx, shy = ax - 88, ay + A["bob"] - 260 + 18; Lh = 175 + 25 * 0.55
+                hx, hy = shx + Lh * math.sin(math.radians(A["ra"])), shy + Lh * math.cos(math.radians(A["ra"])) + 20
+                bx_, by_ = hx + (BX - hx) * v, hy + (BY - hy) * v
+                front = water_bowl(bx_, by_) + kitten(KX, KY, dict(kst, hd=0.0, lap=0.6 * max(0, math.sin(lt * 5))))
+                cam = (1.15, 330, 1600)
+                if v >= 1:
+                    for j in range(5):
+                        a = j * 1.26 + tt * 1.8; r = 130 + 10 * math.sin(tt * 5 + j)
+                        over += f'<text x="{e(BX + r*math.cos(a))}" y="{e(1690 + r*0.35*math.sin(a))}" font-size="40" text-anchor="middle" fill="#ffd23f" font-family="DejaVu Sans">✦</text>'
+            else:
+                lap = max(0, math.sin(lt * 7)); front = water_bowl(BX, BY, 1 - 0.5 * min(1, lt / max(1, L["d"]))) + kitten(KX + 60, KY, dict(kst, hd=1.0, lap=lap))
+                A["mouth"] = amp; A["look"] = -0.6; A["bob"] = 5 * abs(math.sin(lt * 3)); cam = (1.15 + 0.05 * min(1, lt / max(1, L["d"])), 300, 1600)
+                for j in range(5):
+                    ph = (lt * 0.6 + j / 5) % 1
+                    over += f'<text x="{e(110 + 60 * math.sin(j * 2.3 + ph * 2))}" y="{e(1600 - ph * 330)}" font-size="{e(46 + 26 * ph)}" opacity="{e(1 - ph)}" text-anchor="middle" fill="#e63950" stroke="#2b1d14" stroke-width="2" font-family="DejaVu Sans">♥</text>'
+            L["_front"] = front
         elif act == "hadith":
             D["mouth"] = amp; D["la"] = 20 + 14 * math.sin(lt * 3); A["look"] = 0.9
             eat = lt > L["d"] * 0.62
@@ -695,7 +761,8 @@ def build(ep_path, out):
         else:
             scene = (f'<g transform="translate({e(cx)},{e(cy)}) scale({e(z)}) translate({e(-cx)},{e(-cy)})">' + bg + dk
                      + (side_scene(L, tt, starts[k]) if act == "namaz" else ali(ax, ay, A) if act == "salaam" else dada(DX, SEATY, D) + ali(ax, ay, A)) + fdx
-                     + (L.get("_glass", "") if act == "ali_serves" else "") + "</g>")
+                     + (L.get("_glass", "") if act == "ali_serves" else "")
+                     + (L.get("_front", "") if act in ("kitten_in", "ali_bowl", "kitten_drinks") else "") + "</g>")
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">' + scene + over
                + header(ep) + caption(L.get("cap", "")) + "</svg>")
         ff.stdin.write(cairosvg.svg2png(bytestring=svg.encode("utf-8"), output_width=W, output_height=H))
@@ -718,6 +785,8 @@ def build(ep_path, out):
         if L.get("act") == "oops": pops.append(starts[i] + L["d"] * L.get("at", 0.35))
         if L.get("act") in ("ali_salaam", "dada_reply"): pops.append(starts[i] + L["d"] * L.get("at", 0.35))
         if L.get("act") == "ali_serves": pops.append(starts[i] + L["d"] * L.get("walk_to", 0.45))
+        if L.get("act") == "kitten_in": pops.append(starts[i] + L["d"] * 0.5)
+        if L.get("act") == "ali_bowl": pops.append(starts[i] + L["d"] * L.get("at", 0.4) + 0.6)
         if L.get("act") == "salaam":
             pops += [starts[i] + 0.05] + [starts[i] + L["d"] * f for f in (L.get("turns", (0.3, 0.5, 0.62, 0.82))[0], L.get("turns", (0.3, 0.5, 0.62, 0.82))[2])]
         if L.get("act") in ("namaz", "dada_cards", "waqt", "kalma", "sleepy", "wake_up", "ali_eats"):

@@ -223,7 +223,10 @@
    "id": "C013",
    "slug": "janwaron-par-reham",
    "topic": "Janwaron par reham karna",
-   "status": "todo"
+   "status": "rendered",
+   "file": "cartoons/C013-janwaron-par-reham.mp4",
+   "script": "auto/cartoons2d/C013-janwaron-par-reham.json",
+   "note": "2D cut-out; new acts kitten_in/ali_bowl/kitten_drinks + scene plain; ref Sahih Bukhari 2363 (text read); durood STT OK; billi fixed via say; all lines STT clean; for 2026-12-23 morning"
   },
   {
    "id": "C014",
@@ -236,6 +239,24 @@
    "slug": "mehmaan",
    "topic": "Mehmaan ki izzat",
    "status": "todo"
+  },
+  {
+   "id": "C016",
+   "status": "todo",
+   "slug": "baantna",
+   "title": "Doosron ke saath baantna (sharing)"
+  },
+  {
+   "id": "C017",
+   "status": "todo",
+   "slug": "padosi",
+   "title": "Padosi ka khayal rakhna"
+  },
+  {
+   "id": "C018",
+   "status": "todo",
+   "slug": "paani-bachana",
+   "title": "Paani zaya na karna"
   }
  ],
  "compilations": [

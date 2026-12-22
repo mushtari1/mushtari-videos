@@ -1,0 +1,82 @@
+{
+ "scene": "plain",
+ "title": "JANWARON PAR REHAM",
+ "sub": "Ali ke saath seekhein • Mushtari Cartoons",
+ "ref": "Sahih Bukhari 2363",
+ "voice_speed": 1.0,
+ "lines": [
+  {
+   "act": "walk_in",
+   "text": "السلام علیکم بچو! آج علی سیکھے گا: جانوروں پر رحم کرنا۔",
+   "say": "السلام علیکم بچو! آج علی سیکھے گا: جانوروں پر رَحْم کرنا۔",
+   "cap": "Aaj: Janwaron par reham"
+  },
+  {
+   "act": "kitten_in",
+   "bubble": "MEOW...",
+   "text": "اچانک ایک ننھی سی بلی آئی۔ وہ بہت پیاسی تھی، اور میاؤں میاؤں کر رہی تھی۔",
+   "cap": "Ek pyaasi billi aayi"
+  },
+  {
+   "act": "ali_bowl",
+   "at": 0.35,
+   "text": "علی نے فوراً ایک پیالے میں پانی ڈالا، اور پیار سے بلی کے سامنے رکھ دیا۔",
+   "cap": "Ali ne paani diya",
+   "say": "علی نے فوراً ایک پیالے میں پانی ڈالا، اور پیار سے بِلّی کے سامنے رکھ دیا۔"
+  },
+  {
+   "act": "kitten_drinks",
+   "text": "بلی نے مزے سے پانی پیا! اور علی بہت خوش ہوا۔",
+   "cap": "Billi ne paani piya",
+   "say": "بِلّی نے مزے سے پانی پیا! اور علی بہت خوش ہوا۔"
+  },
+  {
+   "act": "dada_reply",
+   "at": 0.2,
+   "bubble": "SHABASH ALI!",
+   "text": "دادا ابو مسکرائے: شاباش علی! تم نے بہت نیکی کا کام کیا۔",
+   "cap": "Shabash Ali!"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Sahih Bukhari 2363",
+   "cards": [
+    [
+     0.35,
+     "Pyaasa kutta"
+    ],
+    [
+     0.6,
+     "Joote mein paani pilaya"
+    ],
+    [
+     0.86,
+     "Allah ne maaf kar diya"
+    ]
+   ],
+   "text": "ہمارے نبی کریم نے ایک قصہ سنایا: ایک آدمی نے ایک پیاسے کتے کو دیکھا۔ اس نے کنویں سے اپنے جوتے میں پانی بھرا، اور کتے کو پلایا۔ اللہ نے اس کی قدر کی، اور اسے معاف کر دیا۔",
+   "cap": "Nabi Kareem (S.A.W) ne farmaya"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Sahih Bukhari 2363",
+   "cards": [
+    [
+     0.55,
+     "Har jaandaar ki khidmat"
+    ],
+    [
+     0.8,
+     "Us mein sawab hai"
+    ]
+   ],
+   "text": "لوگوں نے پوچھا: کیا جانوروں کی خدمت میں بھی ثواب ہے؟ آپ نے فرمایا: ہاں، ہر جاندار کی خدمت میں ثواب ہے۔",
+   "cap": "Har jaandaar par reham"
+  },
+  {
+   "act": "wave_bye",
+   "text": "بچو، آپ بھی جانوروں کو پانی دینا، اور انہیں کبھی تنگ نہ کرنا! اگلی ویڈیو میں: صفائی اور پاکی۔ subscribe کریں!",
+   "cap": "Agli video: Safai aur paaki"
+  }
+ ]
+}
