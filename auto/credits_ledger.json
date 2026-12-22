@@ -84,10 +84,10 @@
   },
   "gemini_calls": {
    "gemini-3.1-flash-image": 66,
-   "gemini-3.5-flash": 33
+   "gemini-3.5-flash": 35
   },
-  "gemini_other_usd": 7.8948,
-  "gemini_usd": 8.2784,
+  "gemini_other_usd": 7.9431,
+  "gemini_usd": 8.3267,
   "spent": 19921
  }
 }
