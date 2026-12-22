@@ -1,0 +1,332 @@
+{
+ "id": "AS002",
+ "slug": "abbu-ki-purani-cycle",
+ "look": "2d",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "follow": "Aise aur sabaq ke liye follow karein",
+ "voice": "laksh",
+ "music": "nasheed",
+ "music_volume": 0.24,
+ "min_len": 110,
+ "max_len": 160,
+ "title": [
+  "Abbu ki PURANI cycle…",
+  "jis par mujhe SHARAM aati thi"
+ ],
+ "yt_title": "Abbu Ki Purani Cycle | Sabaq Amoz Kahani | Afroz Merchant",
+ "moral": "Maa baap ki qurbani aksar khamosh hoti hai; jis cheez par sharam aaye, wahi izzat ki wajah ho sakti hai",
+ "note": "Original sabaq-amoz kahani (fiction). Quran line = Surah Bani Isra'il 17:24 meaning only, no Arabic recitation.",
+ "characters": {
+  "bilal": "lib:bilal",
+  "nani": "lib:nani",
+  "abbu": "lib:abbu"
+ },
+ "scenes": [
+  {
+   "text": "جس سائیکل پر بیٹھ کر مجھے شرم آتی تھی، آج اسی کو میں روز اپنے ہاتھوں سے صاف کرتا ہوں۔",
+   "say": "जिस साइकिल पर बैठ कर मुझे शर्म आती थी, आज उसी को मैं रोज़ अपने हाथों से साफ़ करता हूँ।",
+   "roman": "Jis cycle par baith kar mujhe SHARAM aati thi, aaj usi ko main roz apne haathon se saaf karta hoon.",
+   "hl": [
+    "sharam"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "img": "Early morning in a small Pakistani courtyard, the young man kneeling and lovingly wiping an old black bicycle with a cloth, soft golden dawn light, emotional quiet mood. ONLY ONE person."
+  },
+  {
+   "text": "یہ ہے میرے ابو کی پرانی کالی سائیکل۔",
+   "say": "ये है मेरे अब्बू की पुरानी काली साइकिल।",
+   "roman": "Ye hai mere Abbu ki purani kaali cycle.",
+   "hl": [
+    "cycle"
+   ],
+   "chars": [],
+   "img": "An old black bicycle with a rusty chain and a worn leather seat, leaning against a plain whitewashed courtyard wall, soft light. No people."
+  },
+  {
+   "text": "کالج کے پہلے دن، ابو مجھے اسی سائیکل پر چھوڑنے گئے۔",
+   "say": "कॉलेज के पहले दिन, अब्बू मुझे इसी साइकिल पर छोड़ने गए।",
+   "roman": "College ke pehle din, Abbu mujhe isi cycle par chhorne gaye.",
+   "hl": [
+    "college"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "img": "Morning on a narrow Pakistani street, the father pedalling the old black bicycle with the young man sitting sideways on the rear carrier holding a file, the father smiling proudly."
+  },
+  {
+   "text": "گیٹ پر میرے دوست موٹر سائیکلوں اور گاڑیوں سے اتر رہے تھے۔",
+   "say": "गेट पर मेरे दोस्त मोटर साइकिलों और गाड़ियों से उतर रहे थे।",
+   "roman": "Gate par mere dost motorcycle aur gaariyon se utar rahe the.",
+   "hl": [
+    "motorcycle"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "img": "In front of a college gate, students in the background getting off shiny motorcycles and cars (seen from behind, no faces), in the foreground the young man stepping off the old bicycle looking embarrassed while the father holds the handle."
+  },
+  {
+   "text": "میں نے ابو سے کہا: ابو، آپ مجھے یہیں چھوڑ دیں۔ گیٹ تک مت آئیں۔",
+   "say": "मैंने अब्बू से कहा: अब्बू, आप मुझे यहीं छोड़ दें। गेट तक मत आएँ।",
+   "roman": "Maine Abbu se kaha: Abbu, aap mujhe yahin chhor dein. Gate tak mat aayein.",
+   "hl": [
+    "yahin"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "same": 3,
+   "img": "(same picture as scene 3)"
+  },
+  {
+   "text": "ابو مسکرائے، کچھ نہیں بولے، اور چپ چاپ واپس مڑ گئے۔",
+   "say": "अब्बू मुस्कुराए, कुछ नहीं बोले, और चुपचाप वापस मुड़ गए।",
+   "roman": "Abbu muskuraye, kuch nahi bole, aur chupchaap wapas mur gaye.",
+   "hl": [
+    "chupchaap"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "img": "The father seen from behind, slowly pedalling the old black bicycle away down a dusty street, his shoulders a little low, morning light. ONLY ONE person."
+  },
+  {
+   "text": "ان کی سائیکل کی چین ہر پیڈل پر آواز کرتی تھی۔ چرر، چرر۔",
+   "say": "उनकी साइकिल की चेन हर पैडल पर आवाज़ करती थी। चर्र, चर्र।",
+   "roman": "Un ki cycle ki chain har pedal par awaaz karti thi. Charr… charr.",
+   "hl": [
+    "charr"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "same": 5,
+   "img": "(same picture as scene 5)"
+  },
+  {
+   "text": "گھر میں بھی میں شکایت کرتا: سب کے ابو کے پاس موٹر سائیکل ہے، آپ کے پاس یہ کباڑ۔",
+   "say": "घर में भी मैं शिकायत करता: सब के अब्बू के पास मोटर साइकिल है, आपके पास ये कबाड़।",
+   "roman": "Ghar mein bhi main shikayat karta: sab ke Abbu ke paas motorcycle hai, aap ke paas ye KABAAR.",
+   "hl": [
+    "kabaar"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "img": "Evening inside a simple Pakistani home, the young man standing and complaining angrily, the father sitting quietly on a woven charpai looking down, a single bulb light."
+  },
+  {
+   "text": "ابو بس اتنا کہتے: بیٹا، وقت آنے دو۔",
+   "say": "अब्बू बस इतना कहते: बेटा, वक़्त आने दो।",
+   "roman": "Abbu bas itna kehte: Beta, WAQT aane do.",
+   "hl": [
+    "waqt"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "same": 7,
+   "img": "(same picture as scene 7)"
+  },
+  {
+   "text": "پھر فیس جمع کروانے کا آخری دن آیا۔ میں بہت پریشان تھا۔",
+   "say": "फिर फ़ीस जमा करवाने का आख़िरी दिन आया। मैं बहुत परेशान था।",
+   "roman": "Phir FEES jama karwane ka aakhri din aaya. Main bohat pareshan tha.",
+   "hl": [
+    "fees"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "img": "Evening in the courtyard, the worried young man sitting on the steps, the father handing him a folded paper with a calm gentle smile."
+  },
+  {
+   "text": "ابو نے چپکے سے پوری فیس جمع کروا دی۔ میں نے پوچھا، پیسے کہاں سے آئے؟ بولے: بس، انتظام ہو گیا۔",
+   "say": "अब्बू ने चुपके से पूरी फ़ीस जमा करवा दी। मैंने पूछा, पैसे कहाँ से आए? बोले: बस, इंतज़ाम हो गया।",
+   "roman": "Abbu ne chupke se poori fees jama karwa di. Maine poocha, paise kahan se aaye? Bole: Bas, INTEZAM ho gaya.",
+   "hl": [
+    "intezam"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "same": 9,
+   "img": "(same picture as scene 9)"
+  },
+  {
+   "text": "کچھ دن بعد، محلے کی صغریٰ نانی نے باتوں باتوں میں بتایا۔",
+   "say": "कुछ दिन बाद, मोहल्ले की सुग़रा नानी ने बातों बातों में बताया।",
+   "roman": "Kuch din baad, mohalle ki Sughra Nani ne baaton baaton mein bataya.",
+   "hl": [
+    "sughra nani"
+   ],
+   "chars": [
+    "nani",
+    "bilal"
+   ],
+   "img": "Afternoon at the doorway of an old house in a narrow lane, the elderly widow with her walking stick talking softly to the young man, who listens in shock."
+  },
+  {
+   "text": "بیٹا، تیرے ابو نے اپنی موٹر سائیکل بیچ دی تھی۔ تیری فیس کے لیے۔",
+   "say": "बेटा, तेरे अब्बू ने अपनी मोटर साइकिल बेच दी थी। तेरी फ़ीस के लिए।",
+   "roman": "Beta, tere Abbu ne apni MOTORCYCLE BECH di thi. Teri fees ke liye.",
+   "hl": [
+    "bech"
+   ],
+   "chars": [
+    "nani",
+    "bilal"
+   ],
+   "same": 11,
+   "img": "(same picture as scene 11)"
+  },
+  {
+   "text": "مجھے یاد آیا، صحن کے کونے میں ابو کی ایک پرانی موٹر سائیکل کپڑے سے ڈھکی کھڑی رہتی تھی۔",
+   "say": "मुझे याद आया, सहन के कोने में अब्बू की एक पुरानी मोटर साइकिल कपड़े से ढकी खड़ी रहती थी।",
+   "roman": "Mujhe yaad aaya, sehan ke kone mein Abbu ki ek purani motorcycle kapre se dhaki khari rehti thi.",
+   "hl": [
+    "yaad"
+   ],
+   "chars": [],
+   "img": "An empty corner of a Pakistani courtyard: a dusty folded grey cloth lying on the floor and faint old tyre marks on the cement where something used to stand. No people."
+  },
+  {
+   "text": "وہ دادا ابو کی آخری نشانی تھی۔ ابو اسے کبھی بیچنا نہیں چاہتے تھے۔",
+   "say": "वो दादा अब्बू की आख़िरी निशानी थी। अब्बू उसे कभी बेचना नहीं चाहते थे।",
+   "roman": "Woh Dada Abbu ki AAKHRI NISHANI thi. Abbu use kabhi bechna nahi chahte the.",
+   "hl": [
+    "aakhri nishani"
+   ],
+   "chars": [],
+   "same": 13,
+   "img": "(same picture as scene 13)"
+  },
+  {
+   "text": "اس رات میں دیر تک جاگتا رہا۔",
+   "say": "उस रात मैं देर तक जागता रहा।",
+   "roman": "Us raat main der tak jaagta raha.",
+   "hl": [
+    "raat"
+   ],
+   "chars": [],
+   "same": 1,
+   "img": "(same picture as scene 1)"
+  },
+  {
+   "text": "فجر کے وقت دیکھا، ابو سردی میں سائیکل کی چین کو تیل دے رہے تھے۔",
+   "say": "फ़ज्र के वक़्त देखा, अब्बू सर्दी में साइकिल की चेन को तेल दे रहे थे।",
+   "roman": "Fajr ke waqt dekha, Abbu sardi mein cycle ki chain ko TEL de rahe the.",
+   "hl": [
+    "fajr"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "img": "Cold misty dawn in the courtyard, the father in a thin shawl crouching beside the old black bicycle and oiling its chain with a small oil can, his breath visible in the cold. ONLY ONE person."
+  },
+  {
+   "text": "میں نے پہلی بار ان کے پھٹے ہوئے ہاتھ دیکھے، اور گھسی ہوئی چپل۔",
+   "say": "मैंने पहली बार उनके फटे हुए हाथ देखे, और घिसी हुई चप्पल।",
+   "roman": "Maine pehli baar un ke PHATE HUE HAATH dekhe, aur ghisi hui chappal.",
+   "hl": [
+    "phate hue haath"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "same": 16,
+   "img": "(same picture as scene 16)"
+  },
+  {
+   "text": "میں ان کے قدموں میں بیٹھ گیا، اور رو پڑا۔",
+   "say": "मैं उनके क़दमों में बैठ गया, और रो पड़ा।",
+   "roman": "Main un ke qadmon mein baith gaya, aur ro para.",
+   "hl": [
+    "ro para"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "img": "Dawn in the courtyard, the young man kneeling and hugging his seated father tightly, crying, the father gently placing his hand on his son's head, deeply emotional, the old bicycle beside them."
+  },
+  {
+   "text": "ابو نے سر پر ہاتھ رکھا اور بولے: پگلے، باپ کی عزت سائیکل سے نہیں، بیٹے کی کامیابی سے ہوتی ہے۔",
+   "say": "अब्बू ने सर पर हाथ रखा और बोले: पगले, बाप की इज़्ज़त साइकिल से नहीं, बेटे की कामयाबी से होती है।",
+   "roman": "Abbu ne sar par haath rakha aur bole: Pagle, baap ki IZZAT cycle se nahi, bete ki KAMYABI se hoti hai.",
+   "hl": [
+    "izzat",
+    "kamyabi"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "same": 18,
+   "img": "(same picture as scene 18)"
+  },
+  {
+   "text": "قرآن میں اللہ فرماتا ہے: ماں باپ کے لیے دعا کرو: اے میرے رب، ان پر رحم فرما، جیسے انہوں نے مجھے بچپن میں پالا۔",
+   "say": "क़ुरआन में अल्लाह फ़रमाता है: माँ बाप के लिए दुआ करो: ऐ मेरे रब, उन पर रहम फ़रमा, जैसे उन्होंने मुझे बचपन में पाला।",
+   "roman": "Quran mein Allah farmata hai: maa baap ke liye dua karo: Ae mere Rab, un par REHM farma, jaise unhon ne mujhe bachpan mein paala.",
+   "hl": [
+    "rehm"
+   ],
+   "chars": [],
+   "img": "An open Quran resting on a carved wooden rehal stand on a prayer mat, soft dawn light from a window, pages shown softly blurred with no readable script. No people."
+  },
+  {
+   "text": "آج میں نوکری کرتا ہوں۔ ابو کے لیے نئی موٹر سائیکل بھی لے آیا ہوں۔",
+   "say": "आज मैं नौकरी करता हूँ। अब्बू के लिए नई मोटर साइकिल भी ले आया हूँ।",
+   "roman": "Aaj main naukri karta hoon. Abbu ke liye NAYI MOTORCYCLE bhi le aaya hoon.",
+   "hl": [
+    "nayi motorcycle"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "img": "Daytime in the courtyard, the young man now in a neat office shirt proudly showing a new plain red motorcycle (no logos, no badges) to his surprised smiling father."
+  },
+  {
+   "text": "مگر ابو آج بھی مسجد اسی پرانی سائیکل پر جاتے ہیں۔ اور میں روز اسے خود صاف کرتا ہوں۔",
+   "say": "मगर अब्बू आज भी मस्जिद इसी पुरानी साइकिल पर जाते हैं। और मैं रोज़ इसे ख़ुद साफ़ करता हूँ।",
+   "roman": "Magar Abbu aaj bhi masjid isi purani cycle par jaate hain. Aur main roz ise khud saaf karta hoon.",
+   "hl": [
+    "purani cycle"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "same": 0,
+   "img": "(same picture as scene 0)"
+  },
+  {
+   "text": "سبق: ماں باپ کی قربانی اکثر خاموش ہوتی ہے۔ جس چیز پر آپ شرمندہ ہیں، ہو سکتا ہے وہی آپ کی عزت کی وجہ ہو۔",
+   "say": "सबक़: माँ बाप की क़ुर्बानी अक्सर ख़ामोश होती है। जिस चीज़ पर आप शर्मिंदा हैं, हो सकता है वही आपकी इज़्ज़त की वजह हो।",
+   "roman": "Sabaq: maa baap ki QURBANI aksar khamosh hoti hai. Jis cheez par aap sharminda hain, ho sakta hai wahi aap ki izzat ki wajah ho.",
+   "hl": [
+    "qurbani"
+   ],
+   "chars": [],
+   "same": 1,
+   "img": "(same picture as scene 1)"
+  }
+ ],
+ "outro": {
+  "text": "ایسے اور سبق کے لیے، افروز مرچنٹ کو فالو کریں۔",
+  "say": "ऐसे और सबक़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "roman": "Aise aur sabaq ke liye, Afroz Merchant ko follow karein."
+ }
+}

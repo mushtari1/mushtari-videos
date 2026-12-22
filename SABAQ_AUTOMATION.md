@@ -18,10 +18,16 @@ Afroz Merchant ke page pe, Insta pe aur Facebook pe."
   Ordinary Pakistani people, mohalla life. No prophet, sahabi, angel or holy figure. No invented hadith; a Quran line only
   as a well-known meaning in Urdu (no Arabic recitation) with the surah:ayah in the plan; no fatwas, no medical/money claims.
   Family-friendly; no real person's likeness.
-- CREDIT (KAM CREDIT MODE): characters are saved in the library (auto/assets/chars/kahani: bilal, nani, hamza ...) —
-  reuse them with "lib:<name>" when they fit (a recurring mohalla cast). At most ~12 NEW pictures a story: use
-  "same": <scene index> for lines that continue the same moment. No Veo, no lip-sync, no new music.
-  If the Gemini cap stops a needed picture, run that render with GEMINI_OTHER_USD=1.2 and report the overspend.
+- FIXED CAST (user 2026-12-22: "sabaq wali video mein yahi 2 character rakhna, yahi dono sabaq sikhate rahein … taake credit
+  kam kharch ho; thodi bahut changing kar dena, zyada nahi"): EVERY Sabaq Kahani has ONLY these two characters:
+  "bilal": "lib:bilal" (the young son, narrator, "main") and "abbu": "lib:abbu" (his father, who teaches the sabaq).
+  Never make a new character sheet. Small changes are fine (clothes for a season/Eid/office, place, time of day, Bilal as a
+  child in a flashback described in the img prompt); others (shopkeeper, neighbour, crowd) only spoken about or seen far
+  away from behind, never a new main face. Write "ONLY TWO people" / "ONLY ONE person" in img prompts.
+- CREDIT (KAM CREDIT MODE): at most ~10 NEW pictures a story: use "same": <scene index> for lines that continue the same
+  moment; reuse saved pictures (e.g. the Quran picture from auto/assets/img) by copying them into the cache.
+  No Veo, no lip-sync, no new music. If the Gemini cap stops a needed picture, raise GEMINI_OTHER_USD for that render
+  and report the overspend.
 - CHECKS before `rendered`: look at a frame sheet (no doubled person, no text in pictures) and STT the audio
   (scribe_v1, language_code urd); reword any line the STT mishears.
 - POSTING: check Windsor get_action_history first (never post twice; on a timeout verify, never repost). IG Reel with

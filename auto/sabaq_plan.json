@@ -1,5 +1,5 @@
 {
- "note": "Afroz Merchant SABAQ KAHANI (user 2026-12-22): emotional sabaq-amoz ORIGINAL kahani, 2D painted look (kahani_engine.py with \"look\":\"2d\"), posted daily 6 AM PKT on Afroz Merchant Instagram (and Afroz Merchant Facebook once that Page is connected in Windsor). See SABAQ_AUTOMATION.md. Neki series are NOT changed by this.",
+ "note": "Afroz Merchant SABAQ KAHANI (user 2026-12-22): emotional sabaq-amoz ORIGINAL kahani, 2D painted look (kahani_engine.py with \"look\":\"2d\"), posted daily 6 AM PKT on Afroz Merchant Instagram (and Afroz Merchant Facebook once that Page is connected in Windsor). See SABAQ_AUTOMATION.md. Neki series are NOT changed by this. | 2026-12-22 user: har Sabaq Kahani mein sirf yahi 2 kirdar: Bilal (lib:bilal) aur Abbu (lib:abbu); thodi badli hui cheezein (kapde, jagah, mausam) theek, naya kirdar nahi.",
  "stories": [
   {
    "id": "AS001",
@@ -16,54 +16,56 @@
    "id": "AS002",
    "slug": "abbu-ki-purani-cycle",
    "idea": "Beta abbu ki purani cycle se sharmata hai; pata chalta hai abbu ne apni motorcycle bech kar uski fees di thi",
-   "status": "todo"
+   "status": "rendered",
+   "duration": 121.5,
+   "file": "personal/AS002-abbu-ki-purani-cycle.mp4"
   },
   {
    "id": "AS003",
-   "slug": "ek-roti-ka-qarz",
-   "idea": "Bhooka bachcha tandoor se roti churata hai; tandoor wala maaf karke kaam deta hai; barson baad wahi bachcha uska sahara banta hai",
+   "slug": "roti-ka-qarz",
+   "idea": "Bilal ne bachpan mein tandoor se ek roti churayi thi; Abbu usay wapas le gaye, paise diye aur maafi mangwayi; sabaq: haraam ka ek luqma bhi nahi",
    "status": "todo"
   },
   {
    "id": "AS004",
-   "slug": "ammi-ki-missed-calls",
-   "idea": "Naujawan ammi ki calls ignore karta hai; ek din call nahi aati; sabaq: maa ki awaaz ki qadr",
+   "slug": "abbu-ki-missed-calls",
+   "idea": "Bilal Abbu ki calls ignore karta hai; ek din call nahi aati, woh daud kar ghar aata hai; sabaq: walidain ki awaaz ki qadr",
    "status": "todo"
   },
   {
    "id": "AS005",
-   "slug": "imaandaar-rickshaw-wala",
-   "idea": "Garib rickshaw wala sawari ka paison wala bag lauta deta hai; ghar mein bimar beti; badle mein izzat aur rizq",
+   "slug": "paison-wala-bag",
+   "idea": "Bilal ko raste mein paison wala bag milta hai; tangi ke din, phir bhi Abbu kehte hain lautao; malik tak pahunchate hain; sabaq: imaandaari se rizq aur izzat",
    "status": "todo"
   },
   {
    "id": "AS006",
-   "slug": "ustaad-ki-sakhti",
-   "idea": "Sakht ustaad se nafrat; baad mein pata chalta hai ustaad chupke se uski fees bharta tha",
+   "slug": "abbu-ki-sakhti",
+   "idea": "Bilal ko Abbu ki sakhti se chidh; pata chalta hai Abbu raat ko overtime karke uski tuition bharte the; sabaq: sakhti ke peeche mohabbat",
    "status": "todo"
   },
   {
    "id": "AS007",
    "slug": "padosi-ka-thanda-chulha",
-   "idea": "Ghar wale roz khana bachate hain; padosi ka chulha kai din se thanda; beti chupke se khana de aati hai",
+   "idea": "Bilal dekhta hai Abbu roz raat chupke se padosi ke darwaze par khana rakh aate hain; padosi ka chulha kai din se thanda tha; sabaq: chupa hua sadqa",
    "status": "todo"
   },
   {
    "id": "AS008",
-   "slug": "yateem-ka-eid-ka-joota",
-   "idea": "Eid par ek bachcha naye joote dikhata hai; doosra yateem bachcha chup; sabaq: khushi baantna",
+   "slug": "eid-ka-joota",
+   "idea": "Bilal Eid par naye joote ki zid karta hai; Eid ki subah dekhta hai Abbu ne apne liye kuch nahi liya; sabaq: khushi baantna",
    "status": "todo"
   },
   {
    "id": "AS009",
-   "slug": "baap-ki-khamoshi",
-   "idea": "Beta baap ko kanjoos samajhta hai; baap ki diary se pata chalta hai har cheez beton ke liye bachayi",
+   "slug": "abbu-ki-diary",
+   "idea": "Bilal Abbu ko kanjoos samajhta hai; Abbu ki purani diary se pata chalta hai har paisa beton ke liye bachaya; sabaq: baap ki khamoshi",
    "status": "todo"
   },
   {
    "id": "AS010",
    "slug": "masjid-ke-joote",
-   "idea": "Lalchi ladka masjid ke bahar se joote uthata hai; ek boodhe namazi ka rawaiya use badal deta hai",
+   "idea": "Bilal lalach mein masjid ke bahar se joote uthane lagta hai; Abbu ka narm rawaiya usay badal deta hai; sabaq: narmi se islah",
    "status": "todo"
   }
  ]

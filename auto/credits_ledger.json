@@ -80,14 +80,14 @@
   "calls": {
    "/v1/flows/video": 4848,
    "/v1/sound-generation": 921,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 6237
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 7261
   },
   "gemini_calls": {
-   "gemini-3.1-flash-image": 35,
+   "gemini-3.1-flash-image": 48,
    "gemini-3.5-flash": 29
   },
-  "gemini_other_usd": 4.4175,
-  "gemini_usd": 4.4175,
-  "spent": 12006
+  "gemini_other_usd": 6.026,
+  "gemini_usd": 6.026,
+  "spent": 13030
  }
 }

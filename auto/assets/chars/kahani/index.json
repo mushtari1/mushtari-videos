@@ -106,5 +106,11 @@
   "img": "hamza.jpg",
   "first_story": "AS001",
   "setting": "South Asian (Pakistani) setting and clothes"
+ },
+ "abbu": {
+  "desc": "a thin 55-year-old Pakistani father, tired kind eyes, short neat grey-and-white beard, thin grey hair, plain off-white kurta shalwar, an old brown shawl, worn-out rubber sandals, rough cracked hands",
+  "img": "abbu.jpg",
+  "first_story": "AS002",
+  "setting": "South Asian (Pakistani) setting and clothes"
  }
 }
