@@ -20,20 +20,20 @@ F = lambda p, s: ImageFont.truetype(p if os.path.exists(p) else ce.DEJ, s)
 # (roman caption, Urdu text for the voice). English words are written the way they are spoken.
 # "Accounts" stays in English letters: in Urdu letters the voice sometimes said "Accountants" (user 2026-12-19).
 SEG = {
- 1: ("Assalam-o-Alaikum Merchant Family, kaise ho aap log? Pesh hai Mushtari TV.",
-     "السلام علیکم مرچنٹ فیملی، کیسے ہو آپ لوگ؟ پیش ہے، مشتری ٹی وی۔"),
- 2: ("Star Plus aur Sony ke purane mashhoor drame, ek hi jagah: Kyunki Saas Bhi Kabhi Bahu Thi, Kasautii Zindagii Kay, Shararat, Ssshhh Koi Hai, Hatim, Aahat, Hum Paanch aur CID.",
-     "اسٹار پلس اور سونی کے پرانے مشہور ڈرامے، ایک ہی جگہ: کیونکی ساس بھی کبھی بہو تھی، کسوٹی زندگی کی، شرارت، شش، کوئی ہے، حاتم، آہٹ، ہم پانچ، اور سی آئی ڈی۔"),
- 3: ("Bollywood ki purani filmein: Devdas, Naya Daur, Amar Akbar Anthony, Namak Halaal, aur Hollywood bhi.",
-     "بالی وُڈ کی پرانی فلمیں: دیوداس، نیا دور، امر اکبر انتھونی، نمک حلال، اور ہالی وُڈ بھی۔"),
- 4: ("Live news: Geo, ARY, BBC, CNBC, Al Jazeera, aur Indian news bhi.",
-     "لائیو نیوز: جیو، اے آر وائی، بی بی سی، سی این بی سی، الجزیرہ، اور انڈین نیوز بھی۔"),
- 5: ("Islamic: Makkah aur Madinah live, aur Hazrat Yousuf alaihissalam ki series.",
-     "اسلامک میں: مکہ اور مدینہ لائیو، اور حضرت یوسف علیہ السلام کی سیریز۔"),
- 6: ("Ab dhoondne ki zaroorat nahi. Sirf ek click par poori qistein non-stop dekhein, woh bhi bilkul free.",
-     "اب ڈھونڈنے کی ضرورت نہیں۔ صرف ایک کلک پر، پوری قسطیں نان اسٹاپ دیکھیں، وہ بھی بالکل فری۔"),
- 7: ("Mushtari TV abhi download karein: mushtaritrader.com/tv. To aaiye, Mushtari ke saath judiye.",
-     "مشتری ٹی وی ابھی ڈاؤن لوڈ کریں، مشتری ٹریڈر ڈاٹ کام سلیش ٹی وی سے۔ تو آئیے، مشتری کے ساتھ جڑیے۔"),
+ 1: ("Assalam-o-Alaikum Merchant Family, kaise ho aap log sab? Maine sab purane drame, ek hi jagah, Mushtari TV mein daal diye hain.",
+     "السلام علیکم مرچنٹ فیملی، کیسے ہو آپ لوگ سب؟ میں نے سب پرانے ڈرامے، ایک ہی جگہ، مشتری ٹی وی میں ڈال دیے ہیں۔"),
+ 2: ("Kyunki Saas Bhi Kabhi Bahu Thi. Kasautii Zindagii Kay. Shararat. Hatim. Aahat. Hum Paanch. Aur CID.",
+     "کیونکہ ساس بھی کبھی بہو تھی۔ کسوٹی زندگی کی۔ شرارت۔ حاتم۔ آہٹ۔ ہم پانچ۔ اور سی آئی ڈی۔"),
+ 3: ("Aur Bollywood, Hollywood ki filmein bhi: Devdas, Naya Daur, Amar Akbar Anthony.",
+     "और बॉलीवुड, हॉलीवुड की फ़िल्में भी: देवदास, नया दौर, अमर अकबर एंथनी।"),
+ 4: ("Aur live news bhi: Geo, ARY, BBC, CNBC.",
+     "और लाइव न्यूज़ भी: जियो, ए आर वाई, बी बी सी, सी एन बी सी।"),
+ 5: ("Aur Islamic programs bhi.",
+     "اور اسلامک پروگرام بھی۔"),
+ 6: ("Aap ko jo bhi dekhna ho, bas us par click karein aur dekhein. Poori qistein non-stop, woh bhi bilkul free.",
+     "آپ کو جو بھی دیکھنا ہو، بس اس پر کلک کریں، اور دیکھیں۔ پوری قسطیں نان اسٹاپ، وہ بھی بالکل فری۔"),
+ 7: ("Iske liye Mushtari TV application download karein: mushtaritrader.com/tv. To aaiye, Mushtari ke saath judiye.",
+     "اس کے لیے مشتری ٹی وی ایپلیکیشن ڈاؤن لوڈ کریں، مشتری ٹریڈر ڈاٹ کام سلیش ٹی وی سے۔ تو آئیے، مشتری کے ساتھ جُڑیے۔"),
 }
 PAD = 0.55  # silence after each line
 
