@@ -66,7 +66,8 @@
    "reuse_img": "gems-majestic-snow-capped-karakoram-mountain--c0af72.jpg",
    "move": "in",
    "fx": "dust",
-   "sfx": "howling snowstorm wind"
+   "sfx": "howling snowstorm wind",
+   "say": "کوہ پیما اسے Savage Mountain کہتے ہیں۔ سردیوں میں اس کی چوٹی تک انسان پہلی بار، سن دو ہزار اِکّیس میں پہنچے۔"
   },
   {
    "text": "نمبر دو: Karakoram Highway۔ پاکستان کو چین سے ملانے والی یہ سڑک تقریباً تیرہ سو کلومیٹر لمبی ہے۔",
@@ -100,7 +101,8 @@
    ],
    "img": "A huge earth-filled dam holding back a vast blue reservoir lake between brown hills in northern Pakistan, the long sloping embankment and big spillway gates releasing white water into the Indus river below, aerial wide view at golden hour. No logos, no brand names, no readable text anywhere, no people close up.",
    "move": "in",
-   "sfx": "powerful rushing water"
+   "sfx": "powerful rushing water",
+   "say": "نمبر تین: تربیلا ڈیم۔ سِندھ دریا پر بنا یہ ڈیم، دنیا کا سب سے بڑا مٹی سے بھرا ڈیم ہے۔"
   },
   {
    "text": "یہ انیس سو چھہتر میں مکمل ہوا، اور آج بھی پاکستان کو پانی اور بجلی دیتا ہے۔",
@@ -112,7 +114,8 @@
    "img": "A huge earth-filled dam holding back a vast blue reservoir lake between brown hills in northern Pakistan, the long sloping embankment and big spillway gates releasing white water into the Indus river below, aerial wide view at golden hour. No logos, no brand names, no readable text anywhere, no people close up.",
    "move": "out",
    "fx": "light",
-   "sfx": "river water flowing"
+   "sfx": "river water flowing",
+   "say": "یہ سن اُنّیس سو چھہتّر میں مکمل ہوا، اور آج بھی پاکستان کو پانی اور بجلی دیتا ہے۔"
   },
   {
    "text": "پہاڑ، سڑک اور ڈیم… تینوں بتاتے ہیں: ہمت ہو تو ناممکن بھی ممکن بن جاتا ہے۔",
