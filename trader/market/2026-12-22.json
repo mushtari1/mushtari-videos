@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-22",
+ "time_pkt": "18:53",
+ "market": {
+  "btc": {
+   "price": 45164.96,
+   "chg": 0.267,
+   "high": 45917.13,
+   "low": 44468.0
+  },
+  "eth": {
+   "price": 1466.69,
+   "chg": -0.986,
+   "high": 1515.0,
+   "low": 1446.31
+  },
+  "paxg": {
+   "price": 3567.24,
+   "chg": -1.12,
+   "high": 3615.49,
+   "low": 3555.16
+  },
+  "gold": {
+   "price": 3579.689941,
+   "updated": "2026-12-22T13:53:06Z"
+  },
+  "silver": {
+   "price": 40.822498,
+   "updated": "2026-12-22T13:53:05Z",
+   "chg": -2.1705408553857097,
+   "chg_src": "SI=F daily"
+  },
+  "dxy": {
+   "price": 106.098,
+   "chg": -0.05840585905283495,
+   "time": 1797946998
+  },
+  "spx": {
+   "price": 7349.16,
+   "chg": 0.6550850511237631,
+   "time": 1797889434
+  },
+  "ndx": {
+   "price": 25017.283,
+   "chg": 0.5187334474479108,
+   "time": 1797891359
+  },
+  "si_fut": {
+   "price": 41.015,
+   "chg": -2.1705408553857097,
+   "time": 1797946993
+  },
+  "kse": {
+   "price": 167507.72,
+   "chg": 0.14
+  }
+ },
+ "liq": null,
+ "news": [
+  {
+   "headline": "Bitcoin falls below $45,000 as ETF outflows continue",
+   "roman": "Bitcoin $45,000 se neechay gir gaya kyun ke ETF outflows jaari hain."
+  },
+  {
+   "headline": "Gold retreats as rising US yields strengthen US dollar",
+   "roman": "Yields barhnay aur dollar mazboot honay se gold neeche aaya."
+  },
+  {
+   "headline": "US Dollar remains strong ahead of key PCE data",
+   "roman": "Ahem PCE data se pehle dollar ki qeemat mazboot hai."
+  }
+ ],
+ "events": [
+  {
+   "time_utc": "13:15",
+   "event": "ADP Weekly Employment Change"
+  },
+  {
+   "time_utc": "15:00",
+   "event": "CB Consumer Confidence Index"
+  },
+  {
+   "time_utc": "15:00",
+   "event": "Richmond Fed Manufacturing Index"
+  }
+ ],
+ "sources": [
+  "https://www.coinglass.com/LiquidationData",
+  "https://fxnx.com/en/blog/economic-calendar-tuesday-22-december-2026-key-releases",
+  "https://www.newyorkfed.org/research/policy/economic_indicators",
+  "https://tradersunion.com/news/crypto-news/show/1594239-crypto-market-today-can-digital-assets-recover-without-wall-street/",
+  "https://www.theguardian.com/business/2026/dec/22/gold-poised-worst-year-since-2013-first-annual-fall-four-years"
+ ],
+ "duration": 12.0
+}
