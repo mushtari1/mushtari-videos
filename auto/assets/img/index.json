@@ -293,6 +293,20 @@
   "group": "gems",
   "shadow": false
  },
+ "legends-a-1920s-railway-platform-with-a-fbccdc.jpg": {
+  "chars": [],
+  "desc": "A 1920s railway platform with a steam train, a lone young man in a worn coat seen from behind carrying a small suitcase and a round film can, steam and golden evening light. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+  "from": "L009/i4",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-1950s-amusement-park-at-night-703363.jpg": {
+  "chars": [],
+  "desc": "A 1950s amusement park at night with a glowing carousel and a Ferris wheel under bright fireworks, happy families seen from far away, magical warm colours, cinematic wide shot. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+  "from": "L009/i9",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-a-1960s-office-desk-with-a-f1bc6d.jpg": {
   "chars": [],
   "desc": "A 1960s office desk with a fountain pen resting on a thick plain document with no readable writing, a handshake of two men in suits seen only as hands and sleeves above the desk, warm window light. No logos, no brand names, no readable text anywhere.",
@@ -318,6 +332,13 @@
   "chars": [],
   "desc": "A broken section of a prison fence on a foggy mountain slope at dawn, footprints in the mud leading into dark forest, soldiers' flashlights glowing far behind in the fog, tense cinematic. No faces visible. No logos, no readable text anywhere.",
   "from": "E001/i10",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-busy-early-1900s-american-city-street-732f23.jpg": {
+  "chars": [],
+  "desc": "A busy early-1900s American city street with horse carriages, brick buildings and gas lamps, soft morning haze, cinematic wide shot. No close faces. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+  "from": "L009/i1",
   "group": "legends",
   "shadow": false
  },
@@ -395,10 +416,24 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-a-dim-empty-small-1920s-drawing-c0bff3.jpg": {
+  "chars": [],
+  "desc": "A dim, empty small 1920s drawing studio at dusk: wooden drawing desks with glass light boxes, loose blank paper sheets scattered on the floor, dust in a beam of window light, melancholic cinematic still. No people. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+  "from": "L009/i0",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-a-gigantic-modern-warehouse-with-endless-65a0f5.jpg": {
   "chars": [],
   "desc": "A gigantic modern warehouse with endless rows of shelves and conveyor belts carrying plain brown cardboard boxes, robots moving between aisles, bright clean light, epic wide shot. No people in the frame. No logos, no brand names, no text anywhere.",
   "from": "L002/i12",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-glamorous-1930s-hollywood-movie-premie-c142f8.jpg": {
+  "chars": [],
+  "desc": "A glamorous 1930s Hollywood movie premiere at night: crowds outside a grand art-deco theatre, sweeping searchlights in the sky, vintage cars, festive lights, cinematic wide shot. Marquee letters blurred and unreadable. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+  "from": "L009/i8",
   "group": "legends",
   "shadow": false
  },
@@ -455,6 +490,13 @@
   "chars": [],
   "desc": "A joyful Caribbean crowd in small cricket stands throwing caps in the air and waving plain colourful flags without symbols, confetti in the sunlight, celebration. No logos, no text anywhere.",
   "from": "L003/i7",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-a-lone-man-in-a-1920s-3a4b8e.jpg": {
+  "chars": [],
+  "desc": "A lone man in a 1920s suit seen from behind standing at a tall office window on a rainy night, city lights blurred below, empty chairs around a long meeting table, cold blue light. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+  "from": "L009/i6",
   "group": "legends",
   "shadow": false
  },
@@ -679,6 +721,13 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-a-young-1920s-american-artist-invented-2d415a.jpg": {
+  "chars": [],
+  "desc": "A young 1920s American artist (invented person, not resembling any real person) seen from behind and side, sketching simple pencil lines on paper at a wooden desk with a glowing light box, small rented room, warm lamp light. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+  "from": "L009/i2",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-a-young-man-seen-from-behind-4957c6.jpg": {
   "chars": [
    "l005_student"
@@ -773,6 +822,13 @@
   "group": "legends",
   "shadow": false
  },
+ "legends-close-up-of-a-pile-of-unpaid-0e911a.jpg": {
+  "chars": [],
+  "desc": "Close-up of a pile of unpaid bills and empty coin purse on a dusty wooden desk next to a cold oil lamp, 1920s, grim moody light. Papers show only blurred illegible marks. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+  "from": "L009/i3",
+  "group": "legends",
+  "shadow": false
+ },
  "legends-close-up-of-eleven-small-bowls-of-2f902d.jpg": {
   "chars": [],
   "desc": "Close-up of eleven small bowls of different ground herbs and spices arranged on an old wooden kitchen table, golden fried chicken on a plain plate beside them, warm lamp light. No logos, no packaging, no readable text anywhere.",
@@ -816,6 +872,13 @@
   "chars": [],
   "desc": "Hundreds of small memorial candles burning on a dark wet city square at night, white flowers laid among them, soft smoke, somber cinematic mood. No people. No logos, no readable text anywhere.",
   "from": "E001/i7",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-inside-a-1920s-train-compartment-at-a642f2.jpg": {
+  "chars": [],
+  "desc": "Inside a 1920s train compartment at night: an open sketchbook with blank pages and a pencil on a small table, rain streaks on the window, a man's hand resting on the sketchbook, warm lamp light. The sketchbook pages are empty. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+  "from": "L009/i7",
   "group": "legends",
   "shadow": false
  },
@@ -1205,6 +1268,13 @@
   ],
   "desc": "The young man standing in a library aisle between tall shelves full of books, holding one book, deep in thought, a soft beam of light falling on him. No logos, no brand names, no text anywhere.",
   "from": "L002/i5",
+  "group": "legends",
+  "shadow": false
+ },
+ "legends-two-invented-young-men-in-1920s-de60c2.jpg": {
+  "chars": [],
+  "desc": "Two invented young men in 1920s clothes seen from behind working late in a small garage turned into a drawing studio, stacks of paper and a hand-cranked film camera, warm bulb light, palm trees outside the window. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+  "from": "L009/i5",
   "group": "legends",
   "shadow": false
  },
