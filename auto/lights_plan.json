@@ -88,10 +88,14 @@
    "hook": "Mehmaan poochenge: kahan se li?",
    "clip": "lights/raw/1000465965.mp4",
    "landscape": false,
-   "status": "rendered",
+   "status": "posted",
    "file": "lights/L006-crystal-petal.mp4",
    "story_image": "lights/L006-story.jpg",
-   "duration": 10.4
+   "duration": 10.4,
+   "posted_date": "2026-12-22",
+   "ig_media_id": "18422055052094029",
+   "ig_first_comment_id": "18133628266893301",
+   "ig_story_id": "18152393551573391"
   },
   {
    "id": "L007",
