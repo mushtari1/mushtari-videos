@@ -1,0 +1,90 @@
+{
+ "title": "MAA BAAP KI IZZAT",
+ "sub": "Ali ke saath seekhein • Mushtari Cartoons",
+ "ref": "Quran 17:23-24 • Sahih Bukhari 5971",
+ "voice_speed": 1.0,
+ "lines": [
+  {
+   "act": "walk_in",
+   "text": "السلام علیکم بچو! آج علی سیکھے گا: ماں باپ کی عزت اور خدمت۔",
+   "cap": "Aaj: Maa baap ki izzat"
+  },
+  {
+   "act": "dada_asks",
+   "text": "دادا ابو تھکے ہوئے تھے۔ انہوں نے کہا: علی بیٹا، ذرا پانی تو لا دو۔",
+   "cap": "Dada Abbu ko pyaas lagi"
+  },
+  {
+   "act": "ali_serves",
+   "walk_to": 0.45,
+   "bubble": "JI DADA ABBU!",
+   "text": "علی فوراً اٹھا، پانی لایا، اور ادب سے پیش کیا: جی دادا ابو، یہ لیجیے!",
+   "cap": "Ali foran paani laya"
+  },
+  {
+   "act": "dada_reply",
+   "at": 0.25,
+   "bubble": "JAZAKALLAH ALI!",
+   "text": "دادا ابو خوش ہو گئے: JazakAllah علی! تم نے بہت اچھا کام کیا۔",
+   "cap": "Dada Abbu khush ho gaye"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Quran 17:23",
+   "cards": [
+    [
+     0.3,
+     "Maa baap se achha sulook"
+    ],
+    [
+     0.6,
+     "Unhein uff tak na kaho"
+    ],
+    [
+     0.82,
+     "Narmi aur izzat se baat"
+    ]
+   ],
+   "text": "اللہ نے قرآن پاک میں فرمایا: ماں باپ کے ساتھ اچھا سلوک کرو۔ انہیں اُف تک نہ کہو، اور ان سے نرمی اور عزت سے بات کرو۔",
+   "cap": "Quran Pak ka hukm"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Quran 17:24",
+   "cards": [
+    [
+     0.35,
+     "Ya Rab, in par reham farma"
+    ],
+    [
+     0.7,
+     "Jaise bachpan mein pala"
+    ]
+   ],
+   "text": "اور ان کے لیے یہ دعا کرو: اے میرے رب، ان دونوں پر رحم فرما، جیسے انہوں نے مجھے بچپن میں پالا۔",
+   "cap": "Maa baap ke liye dua",
+   "say": "اور ان کے لیے یہ دعا کرو: اے میرے رب، ان دونوں پر رَحْم فرما، جیسے انہوں نے مجھے بچپن میں پالا۔"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Sahih Bukhari 5971",
+   "cards": [
+    [
+     0.62,
+     "Teri Maa, teri Maa, teri Maa"
+    ],
+    [
+     0.88,
+     "Phir tera Baap"
+    ]
+   ],
+   "text": "ہمارے نبی کریم سے پوچھا گیا: سب سے زیادہ اچھے سلوک کا حق دار کون ہے؟ آپ نے تین بار فرمایا: تمہاری ماں، پھر فرمایا: تمہارے والد۔",
+   "cap": "Nabi Kareem (S.A.W) ne farmaya"
+  },
+  {
+   "act": "wave_bye",
+   "text": "بچو، آج اپنے امی ابو کا ایک کام ضرور کرنا! اگلی ویڈیو میں: جانوروں پر رحم۔ subscribe کریں!",
+   "cap": "Agli video: Janwaron par reham"
+  }
+ ]
+}

@@ -524,6 +524,38 @@ def build(ep_path, out):
                 for j in range(6):
                     a = j * 1.05 + tt * 2; r = 330 + 20 * math.sin(tt * 6 + j)
                     over += f'<text x="{e(bx+r*math.cos(a))}" y="{e(700+r*0.45*math.sin(a))}" font-size="50" text-anchor="middle" fill="#ffd23f" font-family="DejaVu Sans">✦</text>'
+        elif act == "ali_serves":  # C012: Ali walks over carrying a glass of water in his LEFT hand (screen-right), sets it before Dada; hearts
+            t1 = L["d"] * L.get("walk_to", 0.45); t2 = t1 + 0.45
+            u = min(1, lt / max(0.1, t1)); x0, x1 = -180, 470
+            ax, ay = x0 + (x1 - x0) * u, 1495
+            if lt < t1:
+                A.update(sit=0, walk=lt * 9, bob=-abs(math.sin(lt * 9)) * 10, look=0.4, ra=-14 * math.sin(lt * 9), la=48)
+            else:
+                A.update(sit=0, walk=0, look=0.6, ra=-8, bob=-8 * abs(math.sin((lt - t1) * 5)) if lt > t2 else 0,
+                         la=48 - 20 * min(1, (lt - t1) / 0.45))
+            A["mouth"] = amp * 0.6 if lt > t1 else 0
+            sh_x, sh_y = ax + 88, ay + A["bob"] - 190 - 260 + 18; Lh = 175 + 25 * 0.55
+            hx, hy = sh_x + Lh * math.sin(math.radians(A["la"])), sh_y + Lh * math.cos(math.radians(A["la"]))
+            gx0, gy0 = hx - 23, hy - 62; gx1, gy1 = 640, 1560
+            v = 0 if lt < t1 else min(1, (lt - t1) / 0.45); v = v * v * (3 - 2 * v)
+            gx, gy = gx0 + (gx1 - gx0) * v, gy0 + (gy1 - gy0) * v
+            glass_svg = (f'<rect x="{e(gx)}" y="{e(gy)}" width="46" height="70" rx="6" fill="#cdeefc" stroke="#2b1d14" stroke-width="4" opacity="0.95"/>'
+                         f'<rect x="{e(gx+4)}" y="{e(gy+30)}" width="38" height="36" fill="#7fc8f0"/>')
+            fdx = food(AX, DX, glass=False)
+            L["_glass"] = glass_svg
+            D["look"] = -1; D["mouth"] = 0; D["la"] = 12 + 6 * math.sin(lt * 2)
+            if lt > t2: D["ra"] = -120 - 10 * math.sin(lt * 6)
+            cam = (1.04, 560, 1300)
+            p = pop(starts[k] + t1, tt)
+            if p and L.get("bubble"):
+                bt = L["bubble"]; fs = 60; bw = max(420, int(len(bt) * fs * 0.62) + 90); bx = min(max(ax + 40, bw / 2 + 20), W - bw / 2 - 20)
+                over += (f'<g transform="translate({e(bx)},700) scale({e(p)})"><rect x="{-bw/2}" y="-80" width="{bw}" height="150" rx="75" fill="#ffffff" stroke="#2b1d14" stroke-width="8"/>'
+                         + text(0, 20, bt, fs, "#2a9d4b", 800, sw=0) + "</g>")
+            if lt > t2:
+                for j in range(6):
+                    ph = ((lt - t2) * 0.7 + j / 6) % 1
+                    hx_ = 560 + 260 * math.sin(j * 2.1 + ph * 2); hy_ = 1250 - ph * 420
+                    over += f'<text x="{e(hx_)}" y="{e(hy_)}" font-size="{e(50 + 30 * ph)}" opacity="{e(1 - ph)}" text-anchor="middle" fill="#e63950" stroke="#2b1d14" stroke-width="2" font-family="DejaVu Sans">♥</text>'
         elif act == "hadith":
             D["mouth"] = amp; D["la"] = 20 + 14 * math.sin(lt * 3); A["look"] = 0.9
             eat = lt > L["d"] * 0.62
@@ -662,7 +694,8 @@ def build(ep_path, out):
             scene = (f'<g transform="translate({e(cx)},{e(cy)}) scale({e(z)}) translate({e(-cx)},{e(-cy)})">' + sky_scene(L, lt) + ali(ax, ay, A) + "</g>")
         else:
             scene = (f'<g transform="translate({e(cx)},{e(cy)}) scale({e(z)}) translate({e(-cx)},{e(-cy)})">' + bg + dk
-                     + (side_scene(L, tt, starts[k]) if act == "namaz" else ali(ax, ay, A) if act == "salaam" else dada(DX, SEATY, D) + ali(ax, ay, A)) + fdx + "</g>")
+                     + (side_scene(L, tt, starts[k]) if act == "namaz" else ali(ax, ay, A) if act == "salaam" else dada(DX, SEATY, D) + ali(ax, ay, A)) + fdx
+                     + (L.get("_glass", "") if act == "ali_serves" else "") + "</g>")
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">' + scene + over
                + header(ep) + caption(L.get("cap", "")) + "</svg>")
         ff.stdin.write(cairosvg.svg2png(bytestring=svg.encode("utf-8"), output_width=W, output_height=H))
@@ -684,6 +717,7 @@ def build(ep_path, out):
         if L.get("act") == "wave_bye": pops.append(starts[i] + L["d"] * 0.45)
         if L.get("act") == "oops": pops.append(starts[i] + L["d"] * L.get("at", 0.35))
         if L.get("act") in ("ali_salaam", "dada_reply"): pops.append(starts[i] + L["d"] * L.get("at", 0.35))
+        if L.get("act") == "ali_serves": pops.append(starts[i] + L["d"] * L.get("walk_to", 0.45))
         if L.get("act") == "salaam":
             pops += [starts[i] + 0.05] + [starts[i] + L["d"] * f for f in (L.get("turns", (0.3, 0.5, 0.62, 0.82))[0], L.get("turns", (0.3, 0.5, 0.62, 0.82))[2])]
         if L.get("act") in ("namaz", "dada_cards", "waqt", "kalma", "sleepy", "wake_up", "ali_eats"):

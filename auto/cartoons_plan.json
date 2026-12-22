@@ -206,7 +206,10 @@
    "id": "C012",
    "slug": "maa-baap",
    "topic": "Maa baap ki izzat aur khidmat",
-   "status": "todo"
+   "status": "rendered",
+   "file": "cartoons/C012-maa-baap.mp4",
+   "script": "auto/cartoons2d/C012-maa-baap.json",
+   "note": "2D cut-out; new act ali_serves; refs Quran 17:23-24, Sahih Bukhari 5971 (text read); durood STT OK; all lines STT clean (rahm fixed via say)"
   },
   {
    "id": "C013",
