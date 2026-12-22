@@ -106,7 +106,10 @@
    "id": "L009",
    "slug": "walt-disney",
    "person": "Walt Disney",
-   "status": "todo"
+   "status": "rendered",
+   "duration": 71.9,
+   "file": "legends/L009-walt-disney.mp4",
+   "rendered_date": "2026-12-22"
   },
   {
    "id": "E001",
@@ -120,6 +123,12 @@
    "ig_posted_at": "2026-12-20T15:29:30Z",
    "ig_media_id": null,
    "note": "IG create_video_post timed out, confirmed in action history; media id pending (stale cache)"
+  },
+  {
+   "id": "L010",
+   "slug": "jack-ma",
+   "person": "Jack Ma",
+   "status": "todo"
   }
  ],
  "more_people": [

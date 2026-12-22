@@ -1,0 +1,181 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "rise",
+ "music_volume": 0.2,
+ "sfx_volume": 0.3,
+ "series": "کامیابی کی کہانیاں",
+ "subtitle": "",
+ "subs": true,
+ "engine": "cinema_engine",
+ "length": [
+  70,
+  88
+ ],
+ "id": "L009",
+ "slug": "walt-disney",
+ "person": "Walt Disney",
+ "title": "والٹ ڈزنی",
+ "part": "نویں کہانی",
+ "yt_title": "Walt Disney Ki Kahani | Studio Diwaliya, Phir 22 Oscar | Success #shorts",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Laugh-O-Gram_Studio",
+  "https://www.waltdisney.org/blog/mickeys-follies-walts-distribution-deals-defeats-and-decisions",
+  "https://silentfilm.org/oswald-the-lucky-rabbit-1927-1928",
+  "https://www.pbs.org/wgbh/americanexperience/features/walt-disneys-empire",
+  "https://www.history.com/this-day-in-history/july-17/disneyland-opens",
+  "https://www.guinnessworldrecords.com/world-records/most-oscar-nominations",
+  "https://d23.com/walt-disney-archives/disney-history/"
+ ],
+ "fact_notes": "Born 1901 Chicago. Laugh-O-Gram (Kansas City) bankrupt July 1923; sold his camera, went to Hollywood with an unfinished Alice reel; studio with brother Roy. Early 1928: Universal/Mintz kept Oswald rights and hired away most staff. Mickey Mouse 1928. Snow White premiere 21 Dec 1937; earnings paid off ~$2.3M debt (PBS). Disneyland opened 17 Jul 1955. 22 competitive Oscars from 59 nominations, individual record. No Disney characters, castle or logos shown; the person is never shown (invented figures from behind only); no quotes.",
+ "characters": {},
+ "scenes": [
+  {
+   "text": "ہائے Merchant Family! ایک نوجوان جس کا پہلا studio دیوالیہ ہو گیا، اسی نے دنیا کو خواب دکھانا سکھا دیا۔",
+   "say": "हाय Merchant Family! एक नौजवान जिसका पहला studio दीवालिया हो गया, उसी ने दुनिया को ख़्वाब दिखाना सिखा दिया।",
+   "roman": "Hi Merchant Family! Ek naujawan jis ka pehla studio DIWALIYA ho gaya, usi ne duniya ko KHWAB dikhana sikha diya.",
+   "hl": [
+    "diwaliya",
+    "khwab"
+   ],
+   "img": "A dim, empty small 1920s drawing studio at dusk: wooden drawing desks with glass light boxes, loose blank paper sheets scattered on the floor, dust in a beam of window light, melancholic cinematic still. No people. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+   "move": "in",
+   "sfx": "quiet room tone, paper rustle",
+   "fx": "dust"
+  },
+  {
+   "text": "یہ کہانی ہے Walt Disney کی، جو 1901 میں America کے شہر Chicago میں پیدا ہوئے۔",
+   "say": "ये कहानी है Walt Disney की, जो उन्नीस सौ एक में America के शहर Chicago में पैदा हुए।",
+   "roman": "Yeh kahani hai Walt Disney ki, jo 1901 mein America ke shehar Chicago mein paida hue.",
+   "hl": [
+    "walt disney",
+    "1901"
+   ],
+   "img": "A busy early-1900s American city street with horse carriages, brick buildings and gas lamps, soft morning haze, cinematic wide shot. No close faces. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+   "move": "out",
+   "sfx": "city street ambience, horse hooves",
+   "fx": "dust"
+  },
+  {
+   "text": "جوانی میں Kansas City میں انہوں نے Laugh-O-Gram نام کا ایک چھوٹا سا cartoon studio بنایا۔",
+   "say": "जवानी में Kansas City में उन्होंने Laugh-O-Gram नाम का एक छोटा सा cartoon studio बनाया।",
+   "roman": "Jawani mein Kansas City mein unhon ne Laugh-O-Gram naam ka ek chhota sa cartoon STUDIO banaya.",
+   "hl": [
+    "studio"
+   ],
+   "img": "A young 1920s American artist (invented person, not resembling any real person) seen from behind and side, sketching simple pencil lines on paper at a wooden desk with a glowing light box, small rented room, warm lamp light. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+   "move": "in",
+   "sfx": "pencil scratching on paper"
+  },
+  {
+   "text": "مگر پیسہ ختم ہو گیا، اور July 1923 میں studio دیوالیہ ہو گیا۔",
+   "say": "मगर पैसा ख़त्म हो गया, और July उन्नीस सौ तेईस में studio दीवालिया हो गया।",
+   "roman": "Magar paisa khatam ho gaya, aur July 1923 mein studio DIWALIYA ho gaya.",
+   "hl": [
+    "paisa khatam"
+   ],
+   "img": "Close-up of a pile of unpaid bills and empty coin purse on a dusty wooden desk next to a cold oil lamp, 1920s, grim moody light. Papers show only blurred illegible marks. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+   "move": "in",
+   "sfx": "clock ticking slowly",
+   "fx": "dust"
+  },
+  {
+   "text": "انہوں نے اپنا camera بیچا، اور ایک ادھوری film لے کر Hollywood کی train پکڑ لی۔",
+   "say": "उन्होंने अपना camera बेचा, और एक अधूरी film ले कर Hollywood की train पकड़ ली।",
+   "roman": "Unhon ne apna CAMERA becha, aur ek adhoori film le kar Hollywood ki TRAIN pakad li.",
+   "hl": [
+    "camera",
+    "train"
+   ],
+   "img": "A 1920s railway platform with a steam train, a lone young man in a worn coat seen from behind carrying a small suitcase and a round film can, steam and golden evening light. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+   "move": "out",
+   "sfx": "steam train whistle and station bustle"
+  },
+  {
+   "text": "Hollywood میں بڑے بھائی Roy کے ساتھ نیا studio بنایا۔ ان کا ایک خرگوش والا cartoon، Oswald، مشہور ہونے لگا۔",
+   "say": "Hollywood में बड़े भाई Roy के साथ नया studio बनाया। उनका एक ख़रगोश वाला cartoon, Oswald, मशहूर होने लगा।",
+   "roman": "Hollywood mein bade bhai Roy ke saath naya studio banaya. Un ka ek khargosh wala cartoon, Oswald, MASHHOOR hone laga.",
+   "hl": [
+    "roy",
+    "mashhoor"
+   ],
+   "img": "Two invented young men in 1920s clothes seen from behind working late in a small garage turned into a drawing studio, stacks of paper and a hand-cranked film camera, warm bulb light, palm trees outside the window. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+   "move": "in",
+   "sfx": "film projector whirring"
+  },
+  {
+   "text": "پھر 1928 میں سب چھن گیا۔ Oswald کے حقوق distributor کے پاس تھے، اور ان کے زیادہ تر artists بھی توڑ لیے گئے۔",
+   "say": "फिर उन्नीस सौ अट्ठाईस में सब छिन गया। Oswald के हक़ूक़ distributor के पास थे, और उनके ज़्यादातर artists भी तोड़ लिए गए।",
+   "roman": "Phir 1928 mein sab CHHIN gaya. Oswald ke huqooq distributor ke paas the, aur un ke zyada tar artists bhi tod liye gaye.",
+   "hl": [
+    "chhin"
+   ],
+   "img": "A lone man in a 1920s suit seen from behind standing at a tall office window on a rainy night, city lights blurred below, empty chairs around a long meeting table, cold blue light. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+   "move": "in",
+   "sfx": "rain on window, distant thunder",
+   "fx": "rain"
+  },
+  {
+   "text": "واپسی کی train میں، خالی ہاتھ، انہوں نے ہار نہیں مانی، اور ایک نیا character سوچا: Mickey Mouse۔",
+   "say": "वापसी की train में, ख़ाली हाथ, उन्होंने हार नहीं मानी, और एक नया character सोचा: Mickey Mouse।",
+   "roman": "Wapsi ki train mein, khaali haath, unhon ne HAAR NAHI MAANI, aur ek naya character socha: Mickey Mouse.",
+   "hl": [
+    "haar nahi maani"
+   ],
+   "img": "Inside a 1920s train compartment at night: an open sketchbook with blank pages and a pencil on a small table, rain streaks on the window, a man's hand resting on the sketchbook, warm lamp light. The sketchbook pages are empty. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+   "move": "in",
+   "sfx": "train on tracks at night"
+  },
+  {
+   "text": "پھر 1937 میں Snow White آئی، Disney کی پہلی full-length animated film۔ اس کی کمائی سے studio کا بڑا قرض اتر گیا۔",
+   "say": "फिर उन्नीस सौ सैंतीस में Snow White आई, Disney की पहली full-length animated film। उसकी कमाई से studio का बड़ा क़र्ज़ उतर गया।",
+   "roman": "Phir 1937 mein Snow White aayi, Disney ki pehli full-length animated FILM. Us ki kamai se studio ka bada QARZ utar gaya.",
+   "hl": [
+    "film",
+    "qarz"
+   ],
+   "img": "A glamorous 1930s Hollywood movie premiere at night: crowds outside a grand art-deco theatre, sweeping searchlights in the sky, vintage cars, festive lights, cinematic wide shot. Marquee letters blurred and unreadable. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+   "move": "out",
+   "sfx": "crowd cheering, camera flashes",
+   "fx": "sparkle"
+  },
+  {
+   "text": "1955 میں Disneyland کھلا، اور Walt Disney نے 22 Oscar جیتے، جو آج تک کسی ایک انسان کا record ہے۔",
+   "say": "उन्नीस सौ पचपन में Disneyland खुला, और Walt Disney ने बाईस Oscar जीते, जो आज तक किसी एक इंसान का record है।",
+   "roman": "1955 mein Disneyland khula, aur Walt Disney ne 22 OSCAR jeete, jo aaj tak kisi ek insaan ka RECORD hai.",
+   "hl": [
+    "oscar",
+    "record"
+   ],
+   "img": "A 1950s amusement park at night with a glowing carousel and a Ferris wheel under bright fireworks, happy families seen from far away, magical warm colours, cinematic wide shot. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+   "move": "out",
+   "sfx": "fireworks and distant cheering",
+   "fx": "sparkle"
+  },
+  {
+   "text": "سبق: پہلا studio ڈوبا، پہلا character چھن گیا، مگر خواب نہیں چھنا۔ ناکامی آخری stop نہیں، نئی شروعات ہے۔",
+   "say": "सबक़: पहला studio डूबा, पहला character छिन गया, मगर ख़्वाब नहीं छिना। नाकामी आख़िरी stop नहीं, नई शुरुआत है।",
+   "roman": "Sabaq: pehla studio dooba, pehla character chhin gaya, magar KHWAB nahi chhina. Nakaami aakhri stop nahi, NAYI SHURUAAT hai.",
+   "hl": [
+    "khwab",
+    "nayi shuruaat"
+   ],
+   "img": "Sunrise light pouring through a window onto an empty wooden drawing desk with a fresh stack of blank paper and sharpened pencils, hopeful golden glow, cinematic still life. No people. No logos, no brand names, no readable text anywhere. No cartoon characters, no mouse or rabbit characters, no castle.",
+   "move": "in",
+   "sfx": "soft morning birds",
+   "fx": "light"
+  }
+ ],
+ "outro": {
+  "text": "comment میں بتائیں، آپ کا کون سا خواب ابھی باقی ہے؟ کل کہانی Jack Ma کی۔ اللہ حافظ۔",
+  "say": "comment में बताएँ, आपका कौन सा ख़्वाब अभी बाक़ी है? कल कहानी Jack Ma की। अल्लाह हाफ़िज़।",
+  "roman": "Comment mein batayein, aap ka kaun sa khwab abhi baqi hai? Kal kahani Jack Ma ki. Allah Hafiz.",
+  "hl": [
+   "comment"
+  ],
+  "big1": "کل کی کہانی",
+  "big2": "جیک ما",
+  "line": "روز ایک کامیابی کی کہانی",
+  "img_from_scene": 10
+ }
+}

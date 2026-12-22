@@ -191,6 +191,11 @@ GEMINI_HARD_USD = float(os.environ.get("GEMINI_HARD_USD", "3.0"))
 
 def gemini_can_spend(kind="text", must=False):
     est = GEM_EST.get(kind, 0.01)
+    if CURRENT_GROUP in NEKI_GROUPS:
+        # 2026-12-22: Neki keeps its OWN daily share, so other videos (or a one-off overspend) can never starve
+        # it ("Neki meri first priority hai"; "video koi bhi nahi rukni chahiye").
+        neki = gemini_spent_today() - gemini_other_spent_today()
+        return neki + est <= (GEMINI_HARD_USD if must else GEMINI_DAILY_USD)
     if must: return gemini_spent_today() + est <= GEMINI_HARD_USD
     if gemini_spent_today() + est > GEMINI_DAILY_USD: return False
     if CURRENT_GROUP not in NEKI_GROUPS and gemini_other_spent_today() + est > GEMINI_OTHER_USD: return False
