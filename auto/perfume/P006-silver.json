@@ -30,7 +30,7 @@
         "chaandi"
       ],
       "say": "Silver lover ہو؟ آج چاندی چمکی؟",
-      "img": "Close-up of a stack of plain unmarked shiny silver bars on a dark marble desk at night, cool white and silver highlights with warm gold rim light, a softly blurred monitor behind glowing with a rising green candlestick shape, dramatic premium mood. No people. No wristwatch, no jewellery, no logos, no coins with symbols. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+      "img": "Close-up of a stack of plain unmarked bright SILVER metal bars (white-grey polished silver colour, definitely not gold, not yellow) on a black marble desk at night, cool white and blue-grey moonlight reflections, a softly blurred monitor behind glowing with a rising green candlestick shape, premium moody look. No people. No gold-coloured objects. No wristwatch, no jewellery, no logos, no coins with symbols. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
       "move": "in",
       "fx": "light",
       "sfx": "a single deep cinematic boom then silence"
@@ -63,13 +63,14 @@
       "say": "ایسے دن کی خوشبو: مشتری Silver۔"
     },
     {
-      "text": "صاف، شارپ اور کلاسی۔",
-      "roman": "Saaf, sharp aur classy.",
+      "text": "صاف، شارپ اور کلاسی، سلور لورز کے لیے۔",
+      "roman": "Saaf, sharp aur classy, silver lovers ke liye.",
       "hl": [
         "sharp",
-        "classy"
+        "classy",
+        "silver lovers"
       ],
-      "say": "صاف، sharp اور classy۔",
+      "say": "صاف، sharp اور classy، silver lovers کے لیے۔",
       "img": "A well-dressed young man in a grey suit seen from behind walking through a sleek dark modern hotel lobby at night with silver and warm gold lights, calm confident mood. An invented person, face not visible. No wristwatch, no jewellery, no logos, no coins with symbols. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
       "move": "in",
       "fx": "light",

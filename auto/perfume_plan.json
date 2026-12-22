@@ -99,7 +99,12 @@
    "photo": "branding/assets/perfume/silver.jpg",
    "site_hook": "Silver lover? Ye lagao",
    "site_line": "Saaf, sharp aur classy, silver lovers ke liye.",
-   "status": "todo"
+   "status": "rendered",
+   "file": "perfume/P006-silver.mp4",
+   "script": "auto/perfume/P006-silver.json",
+   "story_image": "perfume/P006-story.jpg",
+   "duration": 20.3,
+   "rendered": "2026-12-22"
   },
   {
    "id": "P007",
