@@ -240,13 +240,27 @@
    "part": "ICT PART 12",
    "points": "False move at session open in opposite direction of true daily move, grabs liquidity",
    "charts": "sellside, liquidity",
-   "status": "rendered",
+   "status": "posted",
    "script": "auto/trader/012-judas-swing.json",
    "file": "trading/012-judas-swing.mp4",
    "length_s": 85.3,
    "yt_file": "trading/012-judas-swing-yt.mp4",
    "yt_length_s": 54.1,
-   "note": "Rendered 2026-12-22 by the 6:41 PM task. Judas Swing = Manipulation of AMD, false move at session open, bullish/bearish examples, killzones, confirmation (sweep + displacement + MSS), entry on FVG/OB, homework 5 days London open. Full STT clean."
+   "note": "Rendered 2026-12-22 by the 6:41 PM task. Judas Swing = Manipulation of AMD, false move at session open, bullish/bearish examples, killzones, confirmation (sweep + displacement + MSS), entry on FVG/OB, homework 5 days London open. Full STT clean.",
+   "date": "2026-12-22",
+   "ig_media": "18122450087100598",
+   "ig_first_comment": "17926750995453116",
+   "ig_story": "18135914938760948",
+   "ig_user_tags": [
+    "afrozmerchant",
+    "mushtarigems"
+   ],
+   "fb_post": "1442612532274194_122108888337578932",
+   "fb_video": "3026417521074588",
+   "fb_story": "2128959631135336",
+   "youtube": "https://www.youtube.com/watch?v=6Sm050mjSHQ",
+   "posted_file": "trading/012-judas-swing-yt.mp4",
+   "story_file": "stories/new/2026-12-22-trader-012-judas-swing-yt.mp4"
   },
   {
    "id": "013",
