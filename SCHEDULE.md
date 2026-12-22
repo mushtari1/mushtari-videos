@@ -39,6 +39,7 @@ All times are Pakistan time (Asia/Karachi).
 | 5:23 PM | Market Cycle explainer (13-day series from 22 Dec 2026, one global + one PSX video by turns: summary, KSE-100, gold, PSO, silver, HBL, DXY, FFC, bitcoin, Meezan, crude oil, SCB, Sazgar; CYCLES_AUTOMATION.md) | Trader IG + YT + FB, afrozmerchant IG + YT 172109 | trig_016QtqUx81hp37iH84Tpov3W |
 | 11:41 AM | BOOST: Trial Reel (one older afrozmerchant reel re-shared to non-followers; BOOST_ENGINE.md part 1) | afrozmerchant IG | trig_01QQmtpdx3TL9aZnsjpKu5gM |
 | Sun 12:19 PM | BOOST: weekly analytics report (read-only; BOOST_ENGINE.md part 4) | none (report to user) | trig_019pTmw9tWJBMJVfZ2YBtiC7 |
+| Mon 11:17 AM | PSX IPO list on mushtaritrader.com tab 21 (web search, website only) | none (website) | trig_01TSuscLAwFtrg9nErERXKXU |
 | 6:13 PM | Mushtari Cartoons 2D cartoon, EVENING (+ renders next morning's) | Cartoons YT + FB + IG | trig_013L4kbHxtMprZgWeQTNRqQR |
 | 6:29 PM | Kamyabi ki Kahani (motivational; moved to evening 2026-12-22) | afrozmerchant IG + YT 172109 (+ Afroz FB once connected) | trig_01TV9sA8ekL19bUrK1X7Raaz |
 | 6:41 PM | render Trader (no posting) | — | trig_01TAhWcMawVkHb9tmUr9pDvf |
@@ -97,3 +98,5 @@ Friday: 33 + 15 (Jumma) = 48 posts, and 23 + 10 (Jumma teasers: 7 IG + 3 FB) = 3
 **Change 2026-12-22 (user asked: "Ha sab mein lagao boost engine"):** BOOST ENGINE added (BOOST_ENGINE.md). (1) Daily 11:41 AM Trial Reel on afrozmerchant: +1 IG trial post a day (brands join when they pass 1,000 followers). (2) Every IG post tags afrozmerchant + a sister page. (3) Every IG post gets a question as its first comment. (4) Sunday 12:19 PM weekly analytics report. No other time or account changes.
 
 **Change 2026-12-22 (user asked: "Mushtari Trader pe hi sab upload maro… ek din gold ki, ek din stock exchange ki"):** the 5:23 PM Market Cycle series now has 13 videos (7 Pakistan Stock Exchange videos added between the global ones), same accounts, same time; it now runs until about 3 Jan 2027. No new channels. Everything else unchanged.
+
+**Change 2026-12-22 (user asked):** mushtaritrader.com tab 21 "Pakistan Stock Exchange" (live KSE-100 chart + sector rates via TradingView + IPO list); IPO list refreshed every Monday 11:17 AM. The 6:52 PM Market Update now also shows the KSE-100 close on PSX trading days.
