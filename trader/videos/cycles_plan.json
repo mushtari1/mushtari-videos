@@ -1,5 +1,5 @@
 {
- "note": "Market-cycle explainer series (user 2026-12-22): ONE video a day at 5:23 PM PKT, in this order, to Trader IG + YT + FB and Afroz Merchant IG + YT. Each post gets the NAYI POST teaser story (Trader IG, Trader FB, afrozmerchant IG). Files: trader/videos/cycle-<key>.mp4. status: rendered -> posted.",
+ "note": "Market-cycle explainer series (user 2026-12-22): ONE video a day at 5:23 PM PKT, in this order, to Trader IG + YT + FB and Afroz Merchant IG + YT. Each post gets the NAYI POST teaser story (Trader IG, Trader FB, afrozmerchant IG). Files: trader/videos/cycle-<key>.mp4. status: rendered -> posted. | 2026-12-22 user: PSX videos bhi isi series mein, Mushtari Trader + Afroz Merchant par; roz ek: ek din global (gold/silver/dxy/btc/oil), ek din PSX. 13 videos.",
  "episodes": [
   {
    "day": 1,
@@ -27,7 +27,29 @@
    "checked": "STT clean + frames checked 2026-12-22"
   },
   {
+   "key": "kse",
+   "file": "trader/videos/psx-kse.mp4",
+   "status": "rendered",
+   "hook": "KSE-100: 1991 se aaj tak 🇵🇰",
+   "caption": "KSE-100: 1991 se aaj tak 🇵🇰\n\n1,000 points se shuru hua, 1998 mein 945, phir 2025 mein 1 lakh 74 hazaar!\nHar bari girawat ke baad naya record.\n21 Dec 2026: 167,273.\nCycle samjho, jazbaat se trade mat karo.\n\nAap ke khayal mein KSE-100 2027 mein kidhar jayega? 👇\n\n📊 Trading seekhiye: mushtaritrader.com\n👉 Follow @mushtaritrader · @afrozmerchant\n⚠️ Sirf taleem ke liye, financial advice nahi.\n\n#psx #kse100 #pakistanstockexchange #stocks #marketcycle #mushtaritrader #tradingurdu",
+   "yt_title": "KSE-100 Ka 35 Saala Cycle | 945 Se 1,74,000 Tak | Urdu #shorts",
+   "yt_description": "1,000 points se shuru hua, 1998 mein 945, phir 2025 mein 1 lakh 74 hazaar!\nHar bari girawat ke baad naya record.\n21 Dec 2026: 167,273.\n\nSubscribe karein, roz market ki taleem.\nWebsite: https://mushtaritrader.com\nData: KSE-100 annual closes (Wikipedia/PSX), 21 Dec 2026 close (news reports).\nSirf taleem ke liye, financial advice nahi.\n\n#psx #kse100 #pakistanstockexchange",
+   "yt_tags": [
+    "psx",
+    "kse100",
+    "pakistan stock exchange",
+    "stocks urdu",
+    "mushtari trader",
+    "trading urdu",
+    "market cycle",
+    "kse"
+   ],
    "day": 2,
+   "duration": 90.3,
+   "checked": "STT clean + frames checked 2026-12-22"
+  },
+  {
+   "day": 3,
    "key": "gold",
    "file": "trader/videos/cycle-gold.mp4",
    "status": "rendered",
@@ -52,7 +74,27 @@
    "checked": "STT clean + frames checked 2026-12-22"
   },
   {
-   "day": 3,
+   "key": "pso",
+   "file": "trader/videos/psx-pso.mp4",
+   "status": "todo",
+   "hook": "PSO share ka cycle ⛽",
+   "caption": "PSO share ka cycle ⛽\n\nRs 195 se Rs 44 (2008), phir Rs 269, phir Rs 99, phir record Rs 474 (Nov 2025).\nAaj Rs 347.\nCycle samjho, jazbaat se trade mat karo.\n\nAap ke paas PSO ka share hai? 👇\n\n📊 Trading seekhiye: mushtaritrader.com\n👉 Follow @mushtaritrader · @afrozmerchant\n⚠️ Sirf taleem ke liye, financial advice nahi.\n\n#psx #pso #pakistanstockexchange #stocks #marketcycle #mushtaritrader #tradingurdu",
+   "yt_title": "PSO Share Ka Cycle | Rs 44 Se Rs 474 Tak | PSX Urdu #shorts",
+   "yt_description": "Rs 195 se Rs 44 (2008), phir Rs 269, phir Rs 99, phir record Rs 474 (Nov 2025).\nAaj Rs 347.\n\nSubscribe karein, roz market ki taleem.\nWebsite: https://mushtaritrader.com\nData: Yahoo Finance monthly closes (bonus/split adjusted), Nov 2026 tak. Sazgar news: ProPakistani, TechJuice, Bloom Pakistan.\nSirf taleem ke liye, financial advice nahi.\n\n#psx #pso #pakistanstockexchange",
+   "yt_tags": [
+    "psx",
+    "kse100",
+    "pakistan stock exchange",
+    "stocks urdu",
+    "mushtari trader",
+    "trading urdu",
+    "market cycle",
+    "pso"
+   ],
+   "day": 4
+  },
+  {
+   "day": 5,
    "key": "silver",
    "file": "trader/videos/cycle-silver.mp4",
    "status": "rendered",
@@ -77,7 +119,27 @@
    "checked": "STT clean + frames checked 2026-12-22"
   },
   {
-   "day": 4,
+   "key": "hbl",
+   "file": "trader/videos/psx-hbl.mp4",
+   "status": "todo",
+   "hook": "HBL share ka cycle 🏦",
+   "caption": "HBL share ka cycle 🏦\n\nRs 164 se Rs 35 (2008), phir Rs 276 (2017), phir Rs 64 (2022), phir record Rs 344.\nAaj Rs 289.\nCycle samjho, jazbaat se trade mat karo.\n\nBank shares par aap ka kya khayal hai? 👇\n\n📊 Trading seekhiye: mushtaritrader.com\n👉 Follow @mushtaritrader · @afrozmerchant\n⚠️ Sirf taleem ke liye, financial advice nahi.\n\n#psx #hbl #pakistanstockexchange #stocks #marketcycle #mushtaritrader #tradingurdu",
+   "yt_title": "HBL Share Ka Cycle | 2008 Se 2026 Tak | PSX Urdu #shorts",
+   "yt_description": "Rs 164 se Rs 35 (2008), phir Rs 276 (2017), phir Rs 64 (2022), phir record Rs 344.\nAaj Rs 289.\n\nSubscribe karein, roz market ki taleem.\nWebsite: https://mushtaritrader.com\nData: Yahoo Finance monthly closes (bonus/split adjusted), Nov 2026 tak. Sazgar news: ProPakistani, TechJuice, Bloom Pakistan.\nSirf taleem ke liye, financial advice nahi.\n\n#psx #hbl #pakistanstockexchange",
+   "yt_tags": [
+    "psx",
+    "kse100",
+    "pakistan stock exchange",
+    "stocks urdu",
+    "mushtari trader",
+    "trading urdu",
+    "market cycle",
+    "hbl"
+   ],
+   "day": 6
+  },
+  {
+   "day": 7,
    "key": "dxy",
    "file": "trader/videos/cycle-dxy.mp4",
    "status": "rendered",
@@ -102,7 +164,27 @@
    "checked": "STT clean + frames checked 2026-12-22"
   },
   {
-   "day": 5,
+   "key": "ffc",
+   "file": "trader/videos/psx-ffc.mp4",
+   "status": "todo",
+   "hook": "Fauji Fertilizer (FFC) ka cycle 🌾",
+   "caption": "Fauji Fertilizer (FFC) ka cycle 🌾\n\nRs 23 (2008) se Rs 149 (2015), phir Rs 71, phir 8 saal ki teizi: Rs 591.\nAaj Rs 577.\nCycle samjho, jazbaat se trade mat karo.\n\nFFC lambi muddat ke liye kaisa laga? 👇\n\n📊 Trading seekhiye: mushtaritrader.com\n👉 Follow @mushtaritrader · @afrozmerchant\n⚠️ Sirf taleem ke liye, financial advice nahi.\n\n#psx #ffc #pakistanstockexchange #stocks #marketcycle #mushtaritrader #tradingurdu",
+   "yt_title": "Fauji Fertilizer FFC Ka Cycle | Rs 23 Se Rs 591 | PSX Urdu #shorts",
+   "yt_description": "Rs 23 (2008) se Rs 149 (2015), phir Rs 71, phir 8 saal ki teizi: Rs 591.\nAaj Rs 577.\n\nSubscribe karein, roz market ki taleem.\nWebsite: https://mushtaritrader.com\nData: Yahoo Finance monthly closes (bonus/split adjusted), Nov 2026 tak. Sazgar news: ProPakistani, TechJuice, Bloom Pakistan.\nSirf taleem ke liye, financial advice nahi.\n\n#psx #ffc #pakistanstockexchange",
+   "yt_tags": [
+    "psx",
+    "kse100",
+    "pakistan stock exchange",
+    "stocks urdu",
+    "mushtari trader",
+    "trading urdu",
+    "market cycle",
+    "ffc"
+   ],
+   "day": 8
+  },
+  {
+   "day": 9,
    "key": "btc",
    "file": "trader/videos/cycle-btc.mp4",
    "status": "rendered",
@@ -127,7 +209,27 @@
    "checked": "STT clean + frames checked 2026-12-22"
   },
   {
-   "day": 6,
+   "key": "mebl",
+   "file": "trader/videos/psx-mebl.mp4",
+   "status": "todo",
+   "hook": "Meezan Bank: 17 saal mein 115 guna 🕌",
+   "caption": "Meezan Bank: 17 saal mein 115 guna 🕌\n\nRs 5 (2009) se Rs 578 (July 2026).\nBeech mein girawat bhi aayi, magar trend upar raha. Aaj Rs 539.\nCycle samjho, jazbaat se trade mat karo.\n\nIslamic banking par aap ka kya khayal hai? 👇\n\n📊 Trading seekhiye: mushtaritrader.com\n👉 Follow @mushtaritrader · @afrozmerchant\n⚠️ Sirf taleem ke liye, financial advice nahi.\n\n#psx #meezanbank #pakistanstockexchange #stocks #marketcycle #mushtaritrader #tradingurdu",
+   "yt_title": "Meezan Bank Share Ka Safar | 115 Guna | PSX Urdu #shorts",
+   "yt_description": "Rs 5 (2009) se Rs 578 (July 2026).\nBeech mein girawat bhi aayi, magar trend upar raha. Aaj Rs 539.\n\nSubscribe karein, roz market ki taleem.\nWebsite: https://mushtaritrader.com\nData: Yahoo Finance monthly closes (bonus/split adjusted), Nov 2026 tak. Sazgar news: ProPakistani, TechJuice, Bloom Pakistan.\nSirf taleem ke liye, financial advice nahi.\n\n#psx #meezanbank #pakistanstockexchange",
+   "yt_tags": [
+    "psx",
+    "kse100",
+    "pakistan stock exchange",
+    "stocks urdu",
+    "mushtari trader",
+    "trading urdu",
+    "market cycle",
+    "mebl"
+   ],
+   "day": 10
+  },
+  {
+   "day": 11,
    "key": "oil",
    "file": "trader/videos/cycle-oil.mp4",
    "status": "rendered",
@@ -150,6 +252,46 @@
    ],
    "duration": 75.4,
    "checked": "STT clean + frames checked 2026-12-22"
+  },
+  {
+   "key": "scbpl",
+   "file": "trader/videos/psx-scbpl.mp4",
+   "status": "todo",
+   "hook": "Standard Chartered Pakistan ka cycle 🏦",
+   "caption": "Standard Chartered Pakistan ka cycle 🏦\n\nRs 43 se Rs 6.5 (2010), phir Rs 36, phir Rs 19, phir record Rs 79 (2025).\nAaj Rs 60.\nCycle samjho, jazbaat se trade mat karo.\n\nAap ko kaunsa bank share pasand hai? 👇\n\n📊 Trading seekhiye: mushtaritrader.com\n👉 Follow @mushtaritrader · @afrozmerchant\n⚠️ Sirf taleem ke liye, financial advice nahi.\n\n#psx #scbpl #pakistanstockexchange #stocks #marketcycle #mushtaritrader #tradingurdu",
+   "yt_title": "Standard Chartered Pakistan Share Ka Cycle | PSX Urdu #shorts",
+   "yt_description": "Rs 43 se Rs 6.5 (2010), phir Rs 36, phir Rs 19, phir record Rs 79 (2025).\nAaj Rs 60.\n\nSubscribe karein, roz market ki taleem.\nWebsite: https://mushtaritrader.com\nData: Yahoo Finance monthly closes (bonus/split adjusted), Nov 2026 tak. Sazgar news: ProPakistani, TechJuice, Bloom Pakistan.\nSirf taleem ke liye, financial advice nahi.\n\n#psx #scbpl #pakistanstockexchange",
+   "yt_tags": [
+    "psx",
+    "kse100",
+    "pakistan stock exchange",
+    "stocks urdu",
+    "mushtari trader",
+    "trading urdu",
+    "market cycle",
+    "scbpl"
+   ],
+   "day": 12
+  },
+  {
+   "key": "sazew",
+   "file": "trader/videos/psx-sazew.mp4",
+   "status": "todo",
+   "hook": "Sazgar (Haval) ka zawal 🚗📉",
+   "caption": "Sazgar (Haval) ka zawal 🚗📉\n\n3 saal mein 49 guna: Rs 45 se Rs 2,217 (April 2026).\nPhir auto policy khatam, tax ki chhoot band, gaariyon ki qeematein kam… aaj Rs 1,279 (−42%).\nCycle samjho, jazbaat se trade mat karo.\n\nKya aap ne Sazgar ka share dekha tha? 👇\n\n📊 Trading seekhiye: mushtaritrader.com\n👉 Follow @mushtaritrader · @afrozmerchant\n⚠️ Sirf taleem ke liye, financial advice nahi.\n\n#psx #sazgar #haval #stocks #marketcycle #mushtaritrader #tradingurdu",
+   "yt_title": "Sazgar Ka Zawal | Rs 2,217 Se Rs 1,279 Kaise Gira | PSX Urdu #shorts",
+   "yt_description": "3 saal mein 49 guna: Rs 45 se Rs 2,217 (April 2026).\nPhir auto policy khatam, tax ki chhoot band, gaariyon ki qeematein kam… aaj Rs 1,279 (−42%).\n\nSubscribe karein, roz market ki taleem.\nWebsite: https://mushtaritrader.com\nData: Yahoo Finance monthly closes (bonus/split adjusted), Nov 2026 tak. Sazgar news: ProPakistani, TechJuice, Bloom Pakistan.\nSirf taleem ke liye, financial advice nahi.\n\n#psx #sazgar #haval",
+   "yt_tags": [
+    "psx",
+    "kse100",
+    "pakistan stock exchange",
+    "stocks urdu",
+    "mushtari trader",
+    "trading urdu",
+    "market cycle",
+    "sazew"
+   ],
+   "day": 13
   }
  ]
 }

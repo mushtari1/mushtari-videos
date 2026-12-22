@@ -4,8 +4,10 @@
 
 User: "6 video ban jaye to phir daily ek post karna Mushtari Trader pe, YouTube pe, Insta pe aur Afroz Merchant pe."
 
-- 6 videos, `trader/videos/cycle-<key>.mp4`, order and captions in `trader/videos/cycles_plan.json` (indent 1):
-  summary, gold, silver, dxy, btc, oil. ONE a day at 5:23 PM PKT until all 6 are posted.
+- 13 videos (user 2026-12-22: "Mushtari Trader pe hi sab upload maro… ek din gold ki, ek din stock exchange ki"):
+  global `trader/videos/cycle-<key>.mp4` and Pakistan Stock Exchange `trader/videos/psx-<key>.mp4`, order and captions in
+  `trader/videos/cycles_plan.json` (indent 1): summary, kse, gold, pso, silver, hbl, dxy, ffc, btc, mebl, oil, scbpl, sazew.
+  ONE a day at 5:23 PM PKT, in that order, until all are posted. Only post an episode whose status is `rendered`.
 - Each day post the FIRST episode with status `rendered`:
   1. Trader Instagram 17841437644369584: `instagram_create_video_post`, share_to_feed true, caption = `caption`.
   2. Trader YouTube 178215: `youtube_upload_video`, public, category 27 (Education), made_for_kids false, title `yt_title`, description `yt_description`, tags `yt_tags`.

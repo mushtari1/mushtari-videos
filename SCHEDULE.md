@@ -36,7 +36,7 @@ All times are Pakistan time (Asia/Karachi).
 | 3:31 PM | render Neki Qasas (no posting) | — | trig_01NZgudqVy6uwGAkabHrrRvK |
 | 4:09 PM | render Family Mini Movie (no posting, FAMILY_AUTOMATION.md) | — | trig_01FDUKZ9wSaH5QtJRHXxw7Qp |
 | 4:47 PM | render Wafa (no posting) | — | trig_01U5JMCXU3qEiiffUX7Niabi |
-| 5:23 PM | Market Cycle explainer (6-day series, 22-27 Dec 2026: summary, gold, silver, DXY, bitcoin, crude oil; CYCLES_AUTOMATION.md) | Trader IG + YT + FB, afrozmerchant IG + YT 172109 | trig_016QtqUx81hp37iH84Tpov3W |
+| 5:23 PM | Market Cycle explainer (13-day series from 22 Dec 2026, one global + one PSX video by turns: summary, KSE-100, gold, PSO, silver, HBL, DXY, FFC, bitcoin, Meezan, crude oil, SCB, Sazgar; CYCLES_AUTOMATION.md) | Trader IG + YT + FB, afrozmerchant IG + YT 172109 | trig_016QtqUx81hp37iH84Tpov3W |
 | 11:41 AM | BOOST: Trial Reel (one older afrozmerchant reel re-shared to non-followers; BOOST_ENGINE.md part 1) | afrozmerchant IG | trig_01QQmtpdx3TL9aZnsjpKu5gM |
 | Sun 12:19 PM | BOOST: weekly analytics report (read-only; BOOST_ENGINE.md part 4) | none (report to user) | trig_019pTmw9tWJBMJVfZ2YBtiC7 |
 | 6:13 PM | Mushtari Cartoons 2D cartoon, EVENING (+ renders next morning's) | Cartoons YT + FB + IG | trig_013L4kbHxtMprZgWeQTNRqQR |
@@ -95,3 +95,5 @@ Friday: 33 + 15 (Jumma) = 48 posts, and 23 + 10 (Jumma teasers: 7 IG + 3 FB) = 3
 **Change 2026-12-22 (user asked):** 6-day Market Cycle explainer series (40-year charts of Gold, Silver, DXY, Bitcoin since 2016, Crude Oil with wars), one video a day at 5:23 PM PKT to Trader IG + YT + FB and afrozmerchant IG + YT, each with NAYI POST stories. While it runs: +2 IG, +2 YT, +1 FB posts and +3 stories a day; the task switches itself off after the 6th video.
 
 **Change 2026-12-22 (user asked: "Ha sab mein lagao boost engine"):** BOOST ENGINE added (BOOST_ENGINE.md). (1) Daily 11:41 AM Trial Reel on afrozmerchant: +1 IG trial post a day (brands join when they pass 1,000 followers). (2) Every IG post tags afrozmerchant + a sister page. (3) Every IG post gets a question as its first comment. (4) Sunday 12:19 PM weekly analytics report. No other time or account changes.
+
+**Change 2026-12-22 (user asked: "Mushtari Trader pe hi sab upload maro… ek din gold ki, ek din stock exchange ki"):** the 5:23 PM Market Cycle series now has 13 videos (7 Pakistan Stock Exchange videos added between the global ones), same accounts, same time; it now runs until about 3 Jan 2027. No new channels. Everything else unchanged.

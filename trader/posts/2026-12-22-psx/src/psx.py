@@ -5,7 +5,11 @@ def yh(name):
     r = json.load(open(f'{name}.KA.json'))['chart']['result'][0]; o = {}
     for t, c in zip(r['timestamp'], r['indicators']['quote'][0]['close']):
         if c: dt = D.datetime.utcfromtimestamp(t); o[(dt.year, dt.month)] = c
-    return dict(sorted(o.items()))
+    o = dict(sorted(o.items())); ks = list(o)
+    for i in range(1, len(ks) - 1):  # drop one-month glitches (more than 50% away from both neighbours)
+        a, b, c = o[ks[i-1]], o[ks[i]], o[ks[i+1]]
+        if (b < 0.5 * a and b < 0.5 * c) or (b > 2 * a and b > 2 * c): o[ks[i]] = (a * c) ** 0.5
+    return o
 k = {tuple(map(int, a.split('-'))): v for a, v in json.load(open('kse_annual.json')).items()}
 k.update({(2008, 4): 15737.32, (2017, 5): 53124.0, (2020, 3): 27200.0, (2026, 3): 151973.0, (2026, 12): 167273.37})
 S['kse'] = dict(sorted(k.items()))
@@ -29,7 +33,7 @@ ALL = {
    tps=[('H', (2008, 3), (2008, 3)), ('L', (2008, 11), (2008, 11)), ('H', (2015, 5), (2015, 5)), ('L', (2017, 7), (2017, 7)), ('H', (2025, 11), (2025, 11), (-12, 0, 'right'))],
    ev=[((2020, 3), "2020\nCOVID", 0.8, 0.55)], start=(2008, 1), foot=FOOT_SH),
  'mebl': dict(t1='MEEZAN', t2='BANK', sub='Meezan Bank: 2008 se 2026 tak ka safar', fmt=RS,
-   tps=[('H', (2008, 2), (2008, 2)), ('L', (2008, 10), (2008, 10)), ('H', (2026, 7), (2026, 7), (-12, 0, 'right'))],
+   tps=[('H', (2008, 2), (2008, 2)), ('L', (2009, 1), (2009, 12)), ('H', (2026, 7), (2026, 7), (-12, 0, 'right'))],
    ev=[((2020, 3), "2020\nCOVID", 1.5, 0.45)], start=(2008, 1), foot=FOOT_SH),
  'scbpl': dict(t1='STANDARD', t2='CHARTERED', sub='SCBPL: 2008 se 2026 tak ka cycle', fmt=RS,
    tps=[('H', (2008, 1), (2008, 3)), ('L', (2010, 8), (2010, 8)), ('H', (2021, 11), (2021, 11)), ('L', (2022, 5), (2022, 5)), ('H', (2025, 7), (2025, 7), (-12, 0, 'right'))],
