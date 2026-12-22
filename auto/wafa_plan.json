@@ -204,11 +204,20 @@
   {
    "id": "013",
    "topic": "خواب",
-   "status": "rendered",
+   "status": "posted",
    "file": "wafa/013-khwab.mp4",
    "script": "auto/wafa/013-khwab.json",
    "duration": 17.2,
-   "note": "rendered 2026-12-22 by the 4:51 PM task. No new Gemini picture: sher 1 reuses library legends galaxy-over-sea, sher 2 reuses wafa_bg e8f876 (person from behind on hilltop at sunrise). Music wafa_cello. 'mi-ri' was heard as 'mari' in STT, so the say line uses 'meri'; final STT clean."
+   "note": "rendered 2026-12-22 by the 4:51 PM task. No new Gemini picture: sher 1 reuses library legends galaxy-over-sea, sher 2 reuses wafa_bg e8f876 (person from behind on hilltop at sunrise). Music wafa_cello. 'mi-ri' was heard as 'mari' in STT, so the say line uses 'meri'; final STT clean.",
+   "date": "2026-12-22",
+   "ig_media": "18143343466654887",
+   "ig_first_comment": "18054217637820753",
+   "youtube": "https://www.youtube.com/watch?v=-5tu2aLVF0o",
+   "fb_post": "107850922254910_1148699838173373",
+   "ig_user_tags": [
+    "afrozmerchant",
+    "mushtarieneki"
+   ]
   }
  ]
 }
