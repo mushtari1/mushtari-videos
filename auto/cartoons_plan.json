@@ -206,10 +206,18 @@
    "id": "C012",
    "slug": "maa-baap",
    "topic": "Maa baap ki izzat aur khidmat",
-   "status": "rendered",
+   "status": "posted",
    "file": "cartoons/C012-maa-baap.mp4",
    "script": "auto/cartoons2d/C012-maa-baap.json",
-   "note": "2D cut-out; new act ali_serves; refs Quran 17:23-24, Sahih Bukhari 5971 (text read); durood STT OK; all lines STT clean (rahm fixed via say)"
+   "note": "2D cut-out; new act ali_serves; refs Quran 17:23-24, Sahih Bukhari 5971 (text read); durood STT OK; all lines STT clean (rahm fixed via say)",
+   "date": "2026-12-22",
+   "slot": "evening",
+   "yt_video_id": "f68GtrHHVHc",
+   "fb_post_id": "1544190658774018_122096533473599013",
+   "ig_media_id": "18052445564841685",
+   "ig_comment_id": "18000048420060300",
+   "ig_story_id": "18063052790810188",
+   "fb_story_id": "2158048931499590"
   },
   {
    "id": "C013",
