@@ -255,6 +255,52 @@
    ],
    "comments": "IG brand posts 19-21 Dec: no post has more than our own first comment. YouTube brand channels (Neki/Wafa/Trader/Gems) last 3 days: 1 comment (Gems, 'zabardast'), already answered on 2026-12-20. Cartoons YT never replied (rule). Nothing new to reply to.",
    "change_made": "GROWTH.md evidence #14 + family_plan.json hook ideas: every family movie line 1 = an emotional question about Ammi/Abbu's sacrifice with 🥹"
+  },
+  {
+   "date": "2026-12-22",
+   "window": "IG last 7 days incl. today (pull ~18:40 UTC); YT last 28 days per channel",
+   "instagram_views_7d": {
+    "mushtarigems": 7555,
+    "mushtaricartoon": 6498,
+    "afrozmerchant": 3260,
+    "mushtarieneki": 2271,
+    "mushtaritrader": 831,
+    "mushtariewafa": 603,
+    "mushtariperfume": 231,
+    "mushtarifancylights": 179
+   },
+   "instagram_7d_total": 21428,
+   "instagram_7d_avg_per_day": 3061,
+   "instagram_views_posts_last_24h": 3903,
+   "goal_per_day": 10000,
+   "youtube_views_28d": {
+    "neki_178188": 4459,
+    "afroz_172109": 4153,
+    "wafa_178209": 2802,
+    "gems_222732": 746,
+    "trader_178215": 40,
+    "cartoons_214801": 20
+   },
+   "youtube_subscribers_gained_28d": {
+    "neki_178188": 25,
+    "afroz_172109": 20,
+    "wafa_178209": 8,
+    "gems_222732": 1,
+    "trader_178215": 0,
+    "cartoons_214801": 0
+   },
+   "best": {
+    "afrozmerchant": "Fajr sabaq kahani 'Do saal tak har kilo mein 50 gram kam tola… phir ek bewa ki deewar par likha kaghaz' 1,169 (best non-user reel on afroz); AI explainers same day 12-15",
+    "mushtarigems": "G007 Neelam 'khatarnak pathar… magar sach kya hai?' 1,134 in ~2 h; 4th Quran/myth-buster hook in a row above 1,000; collection post 122",
+    "mushtaricartoon": "F002 Ammi aakhir soti kab hain 2,708 (7d); today 'Jhoot ya sach? 🥹' 379, Ali glass 235",
+    "mushtarieneki": "Seerat S010 'Ye ghaar sirf chaar haath lamba tha… magar duniya yahin se badli' 339 = best Seerat so far; Hood 2 ayah hook 19 in 3 h",
+    "mushtaritrader": "ICT 'Gold ki ek Daily Candle mein 3 raaz' 279; today 'pehli move DHOKA kyun' 67 in 2 h; TV promo 1, cycles 2",
+    "mushtariewafa": "today 8 in 1 h; 7d best still the user's 16 Dec reel 146",
+    "mushtariperfume": "Stop hunt 26",
+    "mushtarifancylights": "Mehmaan poochenge 3"
+   },
+   "insight": "Hooks with one exact small number + a twist ('50 gram kam tola… phir', 'chaar haath lamba… magar') beat generic hooks 5-50x on Afroz and Neki; Gems myth-buster hook keeps winning; IG 7d avg 3,061/day vs goal 10,000 (up from 2,438 yesterday).",
+   "comments": "No unanswered viewer comments on brand IG (last 3 days) or Neki/Wafa/Trader YouTube; nothing to reply or hide."
   }
  ],
  "experiments": [
