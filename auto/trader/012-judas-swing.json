@@ -1,0 +1,104 @@
+{
+ "title": "JUDAS SWING",
+ "subtitle": "ICT Smart Money Concepts",
+ "part": "ICT PART 12",
+ "handle": "@mushtaritrader",
+ "ig_caption_title": "ICT Lesson 12: Judas Swing",
+ "hook": "SUBAH KI MOVE DHOKA THI?",
+ "hook_chart": "sellside",
+ "yt_keep": [
+  0,
+  2,
+  3,
+  4,
+  5,
+  6,
+  10,
+  11
+ ],
+ "scenes": [
+  {
+   "say": "Session کھلتے ہی جو Move آئی، کیا وہ دھوکا تھی؟ آج کا سبق ہے Judas Swing۔",
+   "sub": ""
+  },
+  {
+   "say": "پچھلے سبق میں سیکھا: Power of Three، یعنی Accumulation، Manipulation اور Distribution۔ آج اس کا M، یعنی Manipulation، تفصیل سے دیکھیں گے۔",
+   "sub": "Recap: Power of 3 = Accumulation, Manipulation, Distribution.",
+   "chart": "list",
+   "label": "RECAP: AMD",
+   "items": [
+    "A: Accumulation",
+    "M: Manipulation",
+    "D: Distribution"
+   ]
+  },
+  {
+   "say": "Judas Swing وہی Manipulation ہے: Session کے شروع میں اصل Direction کے الٹ ایک جھوٹی Move۔",
+   "sub": "JUDAS SWING = session ke shuru mein ASAL direction ke ULTA jhooti move.",
+   "chart": "text",
+   "label": "JUDAS = FAKE MOVE"
+  },
+  {
+   "say": "یہ Move Traders کو غلط طرف کھینچتی ہے، اور ان کے Stop Loss کی Liquidity لے لیتی ہے۔",
+   "sub": "Traders ghalat taraf phanste hain, unke STOP LOSS ki LIQUIDITY li jaati hai.",
+   "chart": "liquidity",
+   "label": "LIQUIDITY GRAB"
+  },
+  {
+   "say": "Bullish دن میں: قیمت پہلے نیچے جاتی ہے، Asian Low یا پچھلی Low کے نیچے Sell Side Liquidity لیتی ہے، پھر اوپر جاتی ہے۔",
+   "sub": "BULLISH din: pehle NEECHE, Asian Low ke neeche SELL SIDE sweep, phir UPAR.",
+   "chart": "sellside",
+   "label": "BULLISH JUDAS"
+  },
+  {
+   "say": "Bearish دن میں الٹا: قیمت پہلے اوپر جاتی ہے، Buy Side Liquidity لیتی ہے، پھر نیچے آتی ہے۔",
+   "sub": "BEARISH din: pehle UPAR, BUY SIDE sweep, phir NEECHE.",
+   "chart": "liquidity",
+   "label": "BEARISH JUDAS"
+  },
+  {
+   "say": "یہ اکثر London یا New York Session کے کھلنے پر ہوتی ہے، یعنی Killzone کے شروع میں۔",
+   "sub": "Aksar LONDON ya NEW YORK open par, yaani KILLZONE ke shuru mein.",
+   "chart": "killzone",
+   "label": "WHEN? KILLZONES"
+  },
+  {
+   "say": "پہچان: Sweep کے بعد تیز Displacement اور Market Structure Shift آئے، تب Judas Swing کی تصدیق ہوتی ہے۔",
+   "sub": "Pehchaan: SWEEP ke baad DISPLACEMENT + structure shift (CHoCH).",
+   "chart": "displacement",
+   "label": "CONFIRMATION"
+  },
+  {
+   "say": "پھر واپسی پر Fair Value Gap یا Order Block میں Entry دیکھی جاتی ہے، Stop Loss Sweep کے پیچھے۔",
+   "sub": "Entry: wapsi par FVG ya ORDER BLOCK, Stop Loss SWEEP ke peeche.",
+   "chart": "entry",
+   "label": "ENTRY IDEA"
+  },
+  {
+   "say": "غلطی نہ کریں: Session کی پہلی Move کے پیچھے جلدی میں نہ بھاگیں۔ پہلے Daily Bias دیکھیں۔",
+   "sub": "Ghalti na karein: pehli move ke peeche jaldi na bhaagein. Pehle DAILY BIAS.",
+   "chart": "text",
+   "label": "DON'T CHASE"
+  },
+  {
+   "say": "یاد رکھیں: ہر Sweep، Judas Swing نہیں ہوتا۔ Confirmation کا انتظار کریں۔",
+   "sub": "Har sweep Judas Swing nahi. CONFIRMATION ka intezar karein.",
+   "chart": "text",
+   "label": "WAIT FOR PROOF"
+  },
+  {
+   "say": "آج کا ہوم ورک: پانچ دن کے Chart پر London Open کی پہلی Move دیکھیں: کیا وہ دن کی اصل Direction کے الٹ تھی؟",
+   "sub": "Homework: 5 din London Open ki pehli move dekhein: kya woh ULTI thi?",
+   "chart": "text",
+   "label": "HOMEWORK"
+  }
+ ],
+ "outro": {
+  "say": "اگلے سبق میں سیکھیں گے Daily Bias، یعنی دن کی Direction کیسے طے کریں۔ فالو ضرور کریں۔",
+  "sub": "",
+  "big1": "NEXT: PART 13",
+  "big2": "DAILY BIAS",
+  "line": "Follow karein @mushtaritrader"
+ },
+ "voice_speed": 1.0
+}
