@@ -1,0 +1,235 @@
+{
+  "id": "S011",
+  "series": "سیرت النبی ﷺ",
+  "title": "پہلی وحی: پڑھو",
+  "subtitle": "",
+  "part": "پارٹ 11",
+  "source": "ماخذ: صحیح بخاری 3، قرآن 96:1-3، سیرت ابن ہشام، الرحیق المختوم",
+  "handle": "@mushtarieneki",
+  "yt_title": "Seerat-un-Nabi (SAW) Part 11 | Pehli Wahi: Iqra (Parho)",
+  "sources": [
+    "Sahih Bukhari 3 (Aisha RA: the Truth came in the cave of Hira; the angel said 'Read', the Prophet SAW said 'I do not know how to read'; pressed three times; Quran 96:1-3; returned with heart beating; 'Cover me, cover me' to Khadija RA; covered till his fear was over)",
+    "Quran 96:1-3 (Urdu meaning only, no Arabic recitation)",
+    "Seerat Ibn Hisham and Ar-Raheeq al-Makhtum (month of Ramadan, age forty; the exact date differs among scholars)"
+  ],
+  "voice": "X0Kc6dUd5Kws5uwEyOnL",
+  "voice_speed": 1.05,
+  "music": "calm",
+  "subs": true,
+  "characters": {},
+  "scenes": [
+    {
+      "text": "ایک رات، ایک چھوٹے سے غار میں، ایک لفظ اترا جس نے دنیا بدل دی: پڑھو! سیرت النبی ﷺ، پارٹ 11۔",
+      "roman": "Ek raat, ek chhote se ghaar mein, ek lafz utra jis ne duniya badal di: PARHO! Seerat-un-Nabi (SAW), Part 11.",
+      "hl": [
+        "parho"
+      ],
+      "img": "A thin crescent moon over a dark rocky mountain at night with a small dark cave near the peak. Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+      "move": "in",
+      "fx": "stars",
+      "sfx": "a single deep cinematic boom, night wind",
+      "reuse_img": "seerat-a-thin-crescent-moon-low-over-b0dbd4.jpg"
+    },
+    {
+      "text": "سیرت کی روایت ہے کہ رمضان کا مہینہ تھا، تاریخ میں اختلاف ہے۔ آپ ﷺ کی عمر مبارک چالیس سال تھی۔",
+      "roman": "Seerat ki riwayat hai ke Ramzan ka mahina tha, tareekh mein ikhtilaf hai. Aap (SAW) ki umar mubarak chaalees saal thi.",
+      "hl": [
+        "ramzan"
+      ],
+      "img": "A calm night sky over the desert mountains of Makkah. Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+      "move": "out",
+      "fx": "stars",
+      "sfx": "calm night breeze",
+      "reuse_img": "seerat-a-calm-night-sky-over-the-34518e.jpg",
+      "say": "सीरत की रिवायत है कि रमज़ान का महीना था, तारीख़ में इख़्तिलाफ़ है। आप की उम्र मुबारक चालीस साल थी।"
+    },
+    {
+      "text": "صحیح بخاری میں حضرت عائشہ رضی اللہ عنہا بیان کرتی ہیں: آپ ﷺ غارِ حرا میں عبادت کر رہے تھے کہ اچانک حق آ گیا۔",
+      "roman": "Sahih Bukhari mein Hazrat Aisha (RA) bayan karti hain: Aap (SAW) Ghar-e-Hira mein ibadat kar rahe the ke achanak Haq aa gaya.",
+      "hl": [
+        "hira"
+      ],
+      "img": "The narrow dark mouth of a small cave between huge boulders at dusk. Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+      "move": "in",
+      "fx": "dust",
+      "sfx": "soft wind",
+      "reuse_img": "seerat-the-narrow-dark-mouth-of-a-110925.jpg",
+      "say": "सहीह बुख़ारी में हज़रत आइशा रज़ियल्लाहु अन्हा बयान करती हैं: आप ग़ारे हिरा में इबादत कर रहे थे कि अचानक हक़ आ गया।"
+    },
+    {
+      "text": "فرشتہ آیا اور کہا: پڑھو!",
+      "roman": "Farishta aaya aur kaha: Parho!",
+      "hl": [
+        "parho"
+      ],
+      "img": "A sudden strong wind blowing sand and dust across the dark rocky entrance of a small mountain cave at night, dramatic swirling dust, the cave mouth completely dark inside, deep blue starry sky, cinematic. Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+      "move": "in",
+      "fx": "dust",
+      "sfx": "sudden gust of wind, deep boom",
+      "reuse": false
+    },
+    {
+      "text": "آپ ﷺ نے فرمایا: میں پڑھنا نہیں جانتا۔",
+      "roman": "Aap (SAW) ne farmaya: main parhna nahi jaanta.",
+      "hl": [
+        "nahi"
+      ],
+      "img": "View from inside a small empty rock cave looking out. Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+      "move": "out",
+      "fx": "none",
+      "sfx": "quiet cave echo",
+      "reuse_img": "seerat-view-from-inside-a-very-small-ed4b4d.jpg",
+      "say": "आप ने फ़रमाया: मैं पढ़ना नहीं जानता।"
+    },
+    {
+      "text": "فرشتے نے آپ ﷺ کو زور سے بھینچا، یہاں تک کہ طاقت جواب دے گئی۔ پھر چھوڑ کر کہا: پڑھو!",
+      "roman": "Farishte ne Aap (SAW) ko zor se bheencha, yahan tak ke taqat jawab de gayi. Phir chhor kar kaha: Parho!",
+      "hl": [
+        "bheencha"
+      ],
+      "img": "Two huge dark boulders leaning tightly against each other at the narrow mouth of a mountain cave at night, dust hanging in the air, intense tense dramatic mood, cinematic low angle, the gap between them completely dark. Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+      "move": "in",
+      "fx": "dust",
+      "sfx": "low rumble, heavy heartbeat",
+      "reuse": false,
+      "say": "फ़रिश्ते ने आप को ज़ोर से भींचा, यहाँ तक कि ताक़त जवाब दे गई। फिर छोड़ कर कहा: पढ़ो!"
+    },
+    {
+      "text": "دوسری بار بھی یہی ہوا… پھر تیسری بار بھی۔",
+      "roman": "Doosri baar bhi yahi hua… phir teesri baar bhi.",
+      "hl": [
+        "teesri"
+      ],
+      "img": "A tall bare rocky mountain peak at night with a small dark cave. Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+      "move": "out",
+      "fx": "stars",
+      "sfx": "heartbeat, wind",
+      "reuse_img": "seerat-a-tall-steep-bare-rocky-desert-e40556.jpg"
+    },
+    {
+      "text": "تیسری بار چھوڑ کر فرشتے نے یہ آیات پڑھیں:",
+      "roman": "Teesri baar chhor kar farishte ne yeh aayaat parhein:",
+      "hl": [
+        "aayaat"
+      ],
+      "img": "A breathtaking night sky full of stars and the Milky Way over desert mountains. Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+      "move": "in",
+      "fx": "stars",
+      "sfx": "soft choir swell",
+      "reuse_img": "seerat-a-breathtaking-deep-night-sky-full-8b32bb.jpg"
+    },
+    {
+      "text": "پڑھو اپنے رب کے نام سے، جس نے پیدا کیا۔ انسان کو جمے ہوئے خون سے پیدا کیا۔",
+      "roman": "Parho apne Rab ke naam se, jis ne paida kiya. Insaan ko jame hue khoon se paida kiya.",
+      "hl": [
+        "rab"
+      ],
+      "img": "An open blank parchment, a reed pen and a small clay inkpot resting on a flat rock at the entrance of a mountain cave under a starry night sky, soft moonlight, no writing on the parchment, calm and sacred mood. Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+      "move": "in",
+      "fx": "light",
+      "sfx": "soft choir, gentle wind",
+      "reuse": false
+    },
+    {
+      "text": "پڑھو، اور تمہارا رب بڑا کریم ہے۔",
+      "roman": "Parho, aur tumhara Rab bara Kareem hai.",
+      "hl": [
+        "kareem"
+      ],
+      "img": "First golden sunrise light on a rocky mountain with a small cave near its peak. Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+      "move": "in",
+      "fx": "light",
+      "sfx": "soft choir swell",
+      "reuse_img": "seerat-first-golden-sunrise-light-touching-the-b55839.jpg"
+    },
+    {
+      "text": "یہ قرآن کی سب سے پہلی آیات تھیں، جو اس غار میں اتریں۔",
+      "roman": "Yeh Quran ki sab se pehli aayaat thin, jo is ghaar mein utrin.",
+      "hl": [
+        "pehli"
+      ],
+      "img": "Ancient Makkah at sunrise seen from a mountainside. Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+      "move": "out",
+      "fx": "light",
+      "sfx": "morning wind",
+      "reuse_img": "seerat-ancient-makkah-at-sunrise-seen-from-9562b1.jpg",
+      "say": "यह क़ुरआन की सब से पहली आयात थीं, जो इस ग़ार में उतरीं।"
+    },
+    {
+      "text": "آپ ﷺ ان آیات کے ساتھ واپس لوٹے، اور دل مبارک زور زور سے دھڑک رہا تھا۔",
+      "roman": "Aap (SAW) in aayaat ke saath wapas laute, aur dil mubarak zor zor se dharak raha tha.",
+      "hl": [
+        "dil"
+      ],
+      "img": "A steep empty rocky mountain path with dust blowing. Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+      "move": "in",
+      "fx": "dust",
+      "sfx": "fast heartbeat, wind",
+      "reuse_img": "seerat-a-steep-empty-rocky-mountain-path-241ec7.jpg",
+      "say": "आप इन आयात के साथ वापस लौटे, और दिल मुबारक ज़ोर ज़ोर से धड़क रहा था।"
+    },
+    {
+      "text": "گھر پہنچ کر حضرت خدیجہ رضی اللہ عنہا سے فرمایا: مجھے چادر اوڑھا دو، مجھے چادر اوڑھا دو۔",
+      "roman": "Ghar pahunch kar Hazrat Khadija (RA) se farmaya: mujhe chaadar orha do, mujhe chaadar orha do.",
+      "hl": [
+        "chaadar"
+      ],
+      "img": "The wooden door of a simple old Makkan stone house with a warm lamp. Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+      "move": "in",
+      "fx": "none",
+      "sfx": "door creak, soft night",
+      "reuse_img": "seerat-the-wooden-door-of-a-simple-0ff71b.jpg",
+      "say": "घर पहुँच कर हज़रत ख़दीजा रज़ियल्लाहु अन्हा से फ़रमाया: मुझे चादर ओढ़ा दो, मुझे चादर ओढ़ा दो।"
+    },
+    {
+      "text": "انہوں نے چادر اوڑھا دی، یہاں تک کہ خوف کی کیفیت ختم ہو گئی۔",
+      "roman": "Unhon ne chaadar orha di, yahan tak ke khauf ki kefiyat khatam ho gayi.",
+      "hl": [
+        "khauf"
+      ],
+      "img": "A plain folded soft woolen blanket resting on a woven mat beside a small clay oil lamp in a quiet room of an ancient Arabian stone house at night, warm calm light, peaceful. Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+      "move": "out",
+      "fx": "light",
+      "sfx": "soft calm night, lamp flicker",
+      "reuse": false,
+      "say": "उन्होंने चादर ओढ़ा दी, यहाँ तक कि ख़ौफ़ की कैफ़ियत ख़त्म हो गई।"
+    },
+    {
+      "text": "سبق: اسلام کی پہلی وحی کا پہلا لفظ تھا: پڑھو۔ علم، اللہ کے نام سے شروع ہوتا ہے۔",
+      "roman": "Sabaq: Islam ki pehli wahi ka pehla lafz tha: Parho. Ilm, Allah ke naam se shuru hota hai.",
+      "hl": [
+        "sabaq"
+      ],
+      "img": "Close-up of a single brass oil lamp burning on a stone table at night. Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+      "move": "in",
+      "fx": "light",
+      "sfx": "soft choir swell",
+      "reuse_img": "seerat-close-up-of-a-single-brass-oil-f09e0a.jpg",
+      "say": "सबक़: इस्लाम की पहली वही का पहला लफ़्ज़ था: पढ़ो। इल्म, अल्लाह के नाम से शुरू होता है।"
+    },
+    {
+      "text": "پھر حضرت خدیجہ رضی اللہ عنہا نے کیا کہا؟ اور ورقہ بن نوفل کون تھے؟",
+      "roman": "Phir Hazrat Khadija (RA) ne kya kaha? Aur Waraqa bin Nawfal kaun the?",
+      "hl": [
+        "waraqa"
+      ],
+      "img": "Peaceful courtyard of an old Arabian stone house at night with lamps. Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+      "move": "in",
+      "fx": "stars",
+      "sfx": "a single deep cinematic boom",
+      "reuse_img": "seerat-peaceful-courtyard-of-an-old-arabian-6c5415.jpg",
+      "say": "फिर हज़रत ख़दीजा रज़ियल्लाहु अन्हा ने क्या कहा? और वरक़ा बिन नौफ़ल कौन थे?"
+    }
+  ],
+  "outro": {
+    "text": "آگے کیا ہوا؟ کل فجر میں، پارٹ 12۔ مشتری نیکی کو فالو کریں۔",
+    "roman": "Aage kya hua? Kal Fajr mein, Part 12. Mushtari Neki ko follow karein.",
+    "hl": [
+      "fajr"
+    ],
+    "big1": "سیرت النبی ﷺ",
+    "big2": "مشتری نیکی",
+    "line": "کل فجر میں پارٹ 12",
+    "img_from_scene": 0
+  }
+}
