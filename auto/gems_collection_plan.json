@@ -55,10 +55,15 @@
    "name": "Hara Emerald-Cut Pathar",
    "hook": "Ye hara rang dekh kar kya kahenge?",
    "clip": "gems/raw/1000470550.mp4",
-   "status": "rendered",
+   "status": "posted",
    "file": "gems/collection/GC04-hara-emerald-cut.mp4",
    "story_image": "gems/collection/GC04-story.jpg",
-   "duration": 21.4
+   "duration": 21.4,
+   "posted_date": "2026-12-22",
+   "ig_media_id": "18090650522711522",
+   "ig_first_comment_id": "17987057787135993",
+   "ig_story_id": "18012601125039841",
+   "yt_video_id": "GFtuvkO8vvA"
   },
   {
    "id": "GC05",
