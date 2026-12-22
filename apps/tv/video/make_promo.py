@@ -32,8 +32,8 @@ SEG = {
      "Islamic: مکہ اور مدینہ Live۔"),
  6: ("Aap ko jo bhi dekhna ho, bas us par click karein aur dekhein. Poori qistein non-stop, woh bhi bilkul free.",
      "آپ کو جو بھی دیکھنا ہو، بس اس پر کلک کریں، اور دیکھیں۔ پوری قسطیں نان اسٹاپ، وہ بھی بالکل فری۔"),
- 7: ("Iske liye Mushtari TV application download karein: mushtaritrader.com/tv. To aaiye, Mushtari ke saath judiye.",
-     "اس کے لیے مشتری ٹی وی ایپلیکیشن ڈاؤن لوڈ کریں، مشتری ٹریڈر ڈاٹ کام سلیش ٹی وی سے۔ تو آئیے، مشتری کے ساتھ جُڑیے۔"),
+ 7: ("Iske liye Mushtari TV application download karein. Bas ek click karein, aur Mushtari Family ke saath judein. Website: mushtaritrader.com",
+     "इसके लिए मुश्तरी टीवी application download करें। बस एक click करें, और मुश्तरी फ़ैमिली के साथ जुड़ें। Website: Mushtari Trader dot com."),
 }
 PAD = 0.55  # silence after each line
 
