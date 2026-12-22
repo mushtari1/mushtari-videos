@@ -1,0 +1,248 @@
+{
+ "id": "012",
+ "series": "قصص الانبیاء",
+ "title": "حضرت ہود",
+ "subtitle": "علیہ السلام",
+ "part": "پارٹ 2",
+ "source": "ماخذ: قرآن مجید، سورۃ ہود، الاعراف، الشعراء",
+ "handle": "@mushtarieneki",
+ "yt_title": "Hazrat Hood Ka Waqia Part 2 | Istighfar Aur Barish Ka Waada",
+ "refs": "Hud 11:50-52; extra: Al-A'raf 7:66, Ash-Shu'ara 26:137-138",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "subs": true,
+ "characters": {
+  "aad_sardar": "a very tall, powerfully built ancient Arabian tribal chief in his 50s, thick black beard with grey streaks, hard proud eyes, sun-weathered brown skin, heavy dark red and sand-coloured robe, wide leather belt with bronze plates, plain dark head wrap"
+ },
+ "scenes": [
+  {
+   "text": "توبہ کرو، تو آسمان تم پر خوب برسے گا! سنیے حضرت ہود علیہ السلام کا قصہ، پارٹ 2۔",
+   "roman": "Tauba karo, to aasmaan tum par khoob barsega! Suniye Hazrat Hood alaihissalam ka qissa, Part 2.",
+   "hl": [
+    "tauba",
+    "barsega"
+   ],
+   "img": "Close-up of dry cracked earth receiving the first drops of rain, one small fresh green sprout emerging.",
+   "reuse_img": "qasas-close-up-of-dry-cracked-earth-receiving-217132.jpg",
+   "move": "in",
+   "fx": "rain",
+   "sfx": "first raindrops on dry earth, distant thunder",
+   "say": "तौबा करो, तो आसमान तुम पर ख़ूब बरसेगा! सुनिए हज़रत हूद अलैहिस्सलाम का क़िस्सा, पार्ट टू।"
+  },
+  {
+   "text": "قومِ عاد اپنی طاقت اور اونچے محلوں پر بہت مغرور تھی۔",
+   "roman": "Qaum-e-Aad apni taaqat aur oonche mahalon par bohat maghroor thi.",
+   "hl": [
+    "aad",
+    "maghroor"
+   ],
+   "img": "An ancient desert city of gigantic carved stone pillars towering into the sky among golden sand dunes at sunrise.",
+   "reuse_img": "qasas-an-ancient-desert-city-of-gigantic-8c7778.jpg",
+   "move": "left",
+   "fx": "dust",
+   "sfx": "deep desert wind, low rumble",
+   "say": "क़ौमे आद अपनी ताक़त और ऊँचे महलों पर बहुत मग़रूर थी।"
+  },
+  {
+   "text": "اللہ نے انہیں باغ، چشمے، مویشی اور اولاد، سب کچھ دیا تھا۔ مگر وہ شکر بھول گئے۔",
+   "roman": "Allah ne unhein baagh, chashme, maweshi aur aulaad, sab kuch diya tha. Magar wo shukr bhool gaye.",
+   "hl": [
+    "baagh",
+    "shukr"
+   ],
+   "img": "Majestic golden light beams breaking through heavy clouds above towering ancient mountain peaks at dawn. No people.",
+   "reuse_img": "qasas-majestic-golden-light-beams-breaking-thr-cea296.jpg",
+   "move": "up",
+   "fx": "light",
+   "sfx": "deep calm hum",
+   "say": "अल्लाह ने उन्हें बाग़, चश्मे, मवेशी और औलाद, सब कुछ दिया था। मगर वो शुक्र भूल गए।"
+  },
+  {
+   "text": "اللہ نے انہی کے بھائی، حضرت ہود علیہ السلام کو ان کی طرف بھیجا۔",
+   "roman": "Allah ne unhi ke bhai, Hazrat Hood alaihissalam ko un ki taraf bheja.",
+   "hl": [
+    "hood"
+   ],
+   "img": "A lone man standing on a rocky ridge, seen only as a pure black featureless shadow shape against a huge bright golden sky, the dark town far below. Wide shot, the shadow figure small in the frame.",
+   "reuse_img": "qasas-a-lone-man-standing-on-a-f92c5c.jpg",
+   "shadow": true,
+   "move": "in",
+   "fx": "light",
+   "sticker": "follow",
+   "sfx": "soft wind",
+   "say": "अल्लाह ने उन्हीं के भाई, हज़रत हूद अलैहिस्सलाम को उनकी तरफ़ भेजा।"
+  },
+  {
+   "text": "آپ نے فرمایا: اے میری قوم! اللہ کی عبادت کرو، اس کے سوا تمہارا کوئی معبود نہیں۔",
+   "roman": "Aap ne farmaya: aye meri qaum! Allah ki ibadat karo, us ke siwa tumhara koi mabood nahi.",
+   "hl": [
+    "allah",
+    "ibadat"
+   ],
+   "img": "Majestic rays of golden light breaking through dark clouds over a wide quiet valley at dawn, no people.",
+   "reuse_img": "qasas-majestic-rays-of-golden-light-breaking-a723fe.jpg",
+   "move": "in",
+   "fx": "light",
+   "sfx": "deep calm hum",
+   "say": "आप ने फ़रमाया: ऐ मेरी क़ौम! अल्लाह की इबादत करो, उसके सिवा तुम्हारा कोई माबूद नहीं।"
+  },
+  {
+   "text": "یہ بت جو تم نے بنا رکھے ہیں، یہ سب تمہاری اپنی گھڑی ہوئی باتیں ہیں۔",
+   "roman": "Ye but jo tum ne bana rakhe hain, ye sab tumhari apni ghadi hui baatein hain.",
+   "hl": [
+    "but",
+    "ghadi hui"
+   ],
+   "img": "Tall rough carved stone idols standing in the square of an ancient desert city of huge stone pillars at dusk, burning torches at their feet, dust in the air, dark orange sky. No people.",
+   "move": "up",
+   "fx": "embers",
+   "sfx": "crackling torches, desert wind",
+   "say": "ये बुत जो तुम ने बना रखे हैं, ये सब तुम्हारी अपनी घड़ी हुई बातें हैं।"
+  },
+  {
+   "text": "میں تم سے کوئی اجر نہیں مانگتا۔ میرا اجر اسی کے ذمے ہے جس نے مجھے پیدا کیا۔ کیا تم سمجھتے نہیں؟",
+   "roman": "Main tum se koi ajr nahi maangta. Mera ajr usi ke zimme hai jis ne mujhe paida kiya. Kya tum samajhte nahi?",
+   "hl": [
+    "ajr",
+    "samajhte"
+   ],
+   "img": "A calm sunrise over a quiet ancient town with a skyline of simple flat-roofed houses, warm golden light, birds flying. No people.",
+   "reuse_img": "qasas-a-calm-sunrise-over-a-quiet-d9dcca.jpg",
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft morning birds",
+   "say": "मैं तुम से कोई अज्र नहीं माँगता। मेरा अज्र उसी के ज़िम्मे है जिस ने मुझे पैदा किया। क्या तुम समझते नहीं?"
+  },
+  {
+   "text": "مگر قوم کے مغرور سردار ہنسنے لگے، اور بولے:",
+   "roman": "Magar qaum ke maghroor sardar hansne lage, aur bole:",
+   "hl": [
+    "sardar"
+   ],
+   "img": "A group of proud ancient Arabian tribal chiefs in heavy dark red and sand-coloured robes laughing scornfully together on a high stone terrace of a pillared desert city at golden hour, the tallest chief in front.",
+   "chars": [
+    "aad_sardar"
+   ],
+   "move": "right",
+   "fx": "dust",
+   "sfx": "scornful laughter of men, desert wind",
+   "say": "मगर क़ौम के मग़रूर सरदार हँसने लगे, और बोले:"
+  },
+  {
+   "text": "ہم تو تمہیں بے وقوفی میں دیکھتے ہیں، اور ہمارا خیال ہے تم جھوٹے ہو!",
+   "roman": "Hum to tumhein bewaqoofi mein dekhte hain, aur hamara khayal hai tum jhoote ho!",
+   "hl": [
+    "bewaqoofi",
+    "jhoote"
+   ],
+   "img": "Close-up of the same arrogant chief looking down with cold pride, strong torchlight on his face, huge stone pillars blurred behind him.",
+   "reuse_img": "qasas-close-up-of-the-same-arrogant-chief-75d138.jpg",
+   "chars": [
+    "aad_sardar"
+   ],
+   "move": "in",
+   "fx": "embers",
+   "sfx": "crackling torches, scornful murmuring men",
+   "say": "हम तो तुम्हें बेवक़ूफ़ी में देखते हैं, और हमारा ख़याल है तुम झूटे हो!"
+  },
+  {
+   "text": "آپ نے پھر بھی فرمایا: اے میری قوم! اپنے رب سے استغفار کرو، پھر اسی کی طرف توبہ کرو۔",
+   "roman": "Aap ne phir bhi farmaya: aye meri qaum! Apne Rab se istighfar karo, phir usi ki taraf tauba karo.",
+   "hl": [
+    "istighfar",
+    "tauba"
+   ],
+   "img": "A dry cracked brown field under a pale sky in which soft grey rain clouds are just beginning to gather.",
+   "reuse_img": "qasas-a-dry-cracked-brown-field-under-a30f5b.jpg",
+   "move": "up",
+   "fx": "dust",
+   "sfx": "soft wind, distant thunder",
+   "say": "आप ने फिर भी फ़रमाया: ऐ मेरी क़ौम! अपने रब से इस्तिग़फ़ार करो, फिर उसी की तरफ़ तौबा करो।"
+  },
+  {
+   "text": "وہ تم پر آسمان سے موسلا دھار بارش برسائے گا، اور تمہاری طاقت میں اور طاقت بڑھا دے گا۔",
+   "roman": "Wo tum par aasmaan se moosla-dhaar barish barsaega, aur tumhari taaqat mein aur taaqat barha dega.",
+   "hl": [
+    "barish",
+    "taaqat"
+   ],
+   "img": "Heavy blessed rain falling over a lush green valley full of date palm gardens and fruit trees, sparkling rivers winding through.",
+   "reuse_img": "qasas-heavy-blessed-rain-falling-over-a-c1a8a2.jpg",
+   "veo": "Heavy rain keeps falling over the green palm valley, palm leaves sway in the wind, the rivers sparkle and flow. No people, no glow.",
+   "fx": "rain",
+   "sfx": "heavy rain on palm leaves, flowing water",
+   "say": "वो तुम पर आसमान से मूसलाधार बारिश बरसाएगा, और तुम्हारी ताक़त में और ताक़त बढ़ा देगा।"
+  },
+  {
+   "text": "اور مجرم بن کر منہ نہ موڑو۔",
+   "roman": "Aur mujrim ban kar munh na modo.",
+   "hl": [
+    "mujrim"
+   ],
+   "img": "Barren black volcanic mountains under a dark sky at night, a distant deep red glow behind the peaks, grave and ominous. No people.",
+   "reuse_img": "qasas-barren-black-volcanic-mountains-under-a-aa35aa.jpg",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "desert wind",
+   "say": "और मुजरिम बन कर मुँह न मोड़ो।"
+  },
+  {
+   "text": "مگر قوم نے آپ کی بات ٹھکرا دی، اور کہنے لگی:",
+   "roman": "Magar qaum ne aap ki baat thukra di, aur kehne lagi:",
+   "hl": [
+    "thukra"
+   ],
+   "img": "Ancient townspeople in wool robes hurrying away down a narrow dusty mud-brick street, all seen from behind, backs turned, dust rising from their feet, late afternoon light.",
+   "reuse_img": "qasas-ancient-townspeople-in-wool-robes-hurryi-ed8333.jpg",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "rising wind, murmuring crowd",
+   "say": "मगर क़ौम ने आप की बात ठुकरा दी, और कहने लगी:"
+  },
+  {
+   "text": "یہ تو بس پرانے لوگوں کی ریت ہے، اور ہم پر کوئی عذاب نہیں آئے گا!",
+   "roman": "Ye to bas puraane logon ki reet hai, aur hum par koi azaab nahi aayega!",
+   "hl": [
+    "reet",
+    "azaab"
+   ],
+   "img": "The same arrogant ancient Arabian tribal chief turning his back with arms crossed in front of gigantic stone pillars at dusk, his heavy robe moving in the wind, dust in the air, the other chiefs walking away behind him.",
+   "chars": [
+    "aad_sardar"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "rising wind, murmuring crowd",
+   "say": "ये तो बस पुराने लोगों की रीत है, और हम पर कोई अज़ाब नहीं आएगा!"
+  },
+  {
+   "text": "سبق یہ ہے: استغفار سے گناہ معاف ہوتے ہیں، اور اللہ رحمت کی بارش بھی برساتا ہے۔",
+   "roman": "Sabaq ye hai: istighfar se gunaah maaf hote hain, aur Allah rehmat ki barish bhi barsata hai.",
+   "hl": [
+    "istighfar",
+    "rehmat"
+   ],
+   "img": "An ordinary man seen from behind raising his hands in dua on a quiet hill at sunrise, a simple wool cloak, the wide valley below filled with golden light.",
+   "reuse_img": "qasas-an-ordinary-man-seen-from-behind-defcec.jpg",
+   "move": "in",
+   "fx": "light",
+   "sticker": "like",
+   "sfx": "soft morning birds",
+   "say": "इस क़िस्से का सबक़: इस्तिग़फ़ार से गुनाह माफ़ होते हैं, और अल्लाह रहमत की बारिश भी बरसाता है।"
+  }
+ ],
+ "outro": {
+  "text": "آگے کیا ہوا؟ پارٹ 3 میں: قومِ عاد نے کیا جواب دیا؟ مشتری نیکی کو follow کریں۔",
+  "roman": "Aage kya hua? Part 3 mein: qaum-e-Aad ne kya jawab diya? Mushtari Neki ko follow karein.",
+  "hl": [
+   "part 3",
+   "jawab"
+  ],
+  "big1": "اگلا پارٹ",
+  "big2": "قوم کا انکار، ہود کا توکل",
+  "line": "پارٹ 3 جلد آ رہا ہے",
+  "img_from_scene": 10,
+  "say": "आगे क्या हुआ? पार्ट थ्री में: क़ौमे आद ने क्या जवाब दिया? मुश्तरी नेकी को follow करें।"
+ }
+}

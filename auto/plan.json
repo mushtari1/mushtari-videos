@@ -212,7 +212,12 @@
    "part": "پارٹ 2",
    "topic": "Hud calls Aad to tawheed and istighfar; promise of rain and strength",
    "refs": "Hud 11:50-52",
-   "status": "todo"
+   "status": "rendered",
+   "script": "auto/episodes/012-hud-2.json",
+   "file": "islamic/012-hud-2.mp4",
+   "duration": 83.1,
+   "story_image": "islamic/012-story.jpg",
+   "note": "Rendered 2026-12-22. Hood (AS) only as a small pure black shadow (scene 3, saved picture). Veo skipped (ElevenLabs daily budget) -> free motion. Dialogue from Al-A'raf 7:66 and Ash-Shu'ara 26:137-138. STT clean (sabaq line fixed)."
   },
   {
    "id": "013",

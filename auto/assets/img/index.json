@@ -1897,6 +1897,15 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-a-group-of-proud-ancient-arabian-5c08ea.jpg": {
+  "chars": [
+   "aad_sardar"
+  ],
+  "desc": "A group of proud ancient Arabian tribal chiefs in heavy dark red and sand-coloured robes laughing scornfully together on a high stone terrace of a pillared desert city at golden hour, the tallest chief in front.",
+  "from": "012/i6",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-a-group-of-proud-ancient-mesopotamian-da0505.jpg": {
   "chars": [
    "nuh_sardar"
@@ -2543,6 +2552,13 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-tall-rough-carved-stone-idols-standing-37577d.jpg": {
+  "chars": [],
+  "desc": "Tall rough carved stone idols standing in the square of an ancient desert city of huge stone pillars at dusk, burning torches at their feet, dust in the air, dark orange sky. No people.",
+  "from": "012/i4",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-the-ancient-crowd-at-dawn-standing-80b33e.jpg": {
   "chars": [],
   "desc": "The ancient crowd at dawn standing frozen in shock on the walls, staring at a ring of cold grey ashes with thin smoke, mouths open in disbelief.",
@@ -2633,6 +2649,15 @@
   "chars": [],
   "desc": "The rocky slope of a mountain washed clean by the flood, wet stones shining in the morning light, the sea calm below, no people.",
   "from": "010/i11",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-the-same-arrogant-ancient-arabian-tribal-057ffa.jpg": {
+  "chars": [
+   "aad_sardar"
+  ],
+  "desc": "The same arrogant ancient Arabian tribal chief turning his back with arms crossed in front of gigantic stone pillars at dusk, his heavy robe moving in the wind, dust in the air, the other chiefs walking away behind him.",
+  "from": "012/i11",
   "group": "qasas",
   "shadow": false
  },
