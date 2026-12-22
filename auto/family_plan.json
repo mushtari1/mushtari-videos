@@ -37,10 +37,13 @@
   },
   {
    "id": "F003",
-   "slug": "jhoot-ka-cricket-ball",
+   "slug": "toota-sheesha",
    "title": "Toota Hua Sheesha",
    "idea": "Hamza ka ball se padosi ka sheesha toot jata hai; jhoot ya sach; sach bolne ki himmat",
-   "status": "todo"
+   "status": "rendered",
+   "file": "cartoons/family/F003-toota-sheesha.mp4",
+   "script": "auto/family/F003-toota-sheesha.json",
+   "note": "Rendered 2026-12-22: 116.0 s, 20 scenes, 6 reused frames from F001; STT clean; ref Quran 9:119 (voiced in Urdu only). New neighbour character f_chacha."
   },
   {
    "id": "F004",

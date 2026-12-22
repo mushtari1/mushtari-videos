@@ -112,5 +112,11 @@
   "img": "abbu.jpg",
   "first_story": "AS002",
   "setting": "South Asian (Pakistani) setting and clothes"
+ },
+ "f_chacha": {
+  "desc": "an elderly Pakistani neighbour about 70 years old, a neat white beard, round glasses, a white prayer cap, a plain grey shalwar kameez with a dark brown waistcoat, kind but tired face (an invented character, not resembling any real person)",
+  "img": "f_chacha.jpg",
+  "first_story": "F003",
+  "setting": "South Asian (Pakistani) setting and clothes"
  }
 }

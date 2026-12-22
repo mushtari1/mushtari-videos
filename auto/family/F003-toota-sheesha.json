@@ -1,0 +1,282 @@
+{
+ "id": "F003",
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "follow": "Family movies • follow karein",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "nasheed",
+ "music_volume": 0.32,
+ "sfx_volume": 0.35,
+ "ref": "Quran 9:119",
+ "title": [
+  "TOOTA hua SHEESHA",
+  "jhoot ya sach?"
+ ],
+ "yt_title": "Toota Hua Sheesha | Family Mini Movie | Sach Bolne Ki Himmat | Mushtari Cartoons",
+ "audience": "family (general audience, not made for kids)",
+ "characters": {
+  "f_abbu": "lib:f_abbu",
+  "f_ammi": "lib:f_ammi",
+  "f_hamza": "lib:f_hamza",
+  "f_sara": "lib:f_sara",
+  "f_dost": "lib:f_dost",
+  "f_chacha": "an elderly Pakistani neighbour about 70 years old, a neat white beard, round glasses, a white prayer cap, a plain grey shalwar kameez with a dark brown waistcoat, kind but tired face (an invented character, not resembling any real person)"
+ },
+ "scenes": [
+  {
+   "text": "شام کا وقت تھا۔ Hamza اور اس کا دوست گلی میں cricket کھیل رہے تھے۔",
+   "roman": "Shaam ka waqt tha. Hamza aur us ka dost gali mein cricket khel rahe the.",
+   "hl": [
+    "cricket"
+   ],
+   "img": "Two 13-year-old Pakistani boys happily playing street cricket in a narrow residential lane at golden evening light, one batting with a plain wooden bat, the other bowling a tennis ball, simple brick houses with windows on both sides",
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "sfx": "kids playing street cricket, bat hitting ball"
+  },
+  {
+   "text": "Hamza نے زور سے shot مارا… اور گیند سیدھی Rasheed Chacha کی کھڑکی میں جا لگی۔ چھن! شیشہ ٹوٹ گیا۔",
+   "roman": "Hamza ne zor se shot maara… aur gend seedhi Rasheed Chacha ki khidki mein ja lagi. Chhan! Sheesha toot gaya.",
+   "hl": [
+    "sheesha toot gaya"
+   ],
+   "img": "A tennis ball smashing through the glass window of a simple old Pakistani house in a narrow lane at evening, glass pieces flying, dramatic moment, no people visible",
+   "sfx": "glass window shattering"
+  },
+  {
+   "text": "دوست چلایا: بھاگو! کسی نے نہیں دیکھا!",
+   "roman": "Dost chillaya: bhaago! Kisi ne nahi dekha!",
+   "hl": [
+    "bhaago"
+   ],
+   "img": "The mischievous schoolboy grabbing the arm of the shocked 13-year-old boy and pulling him to run away down a narrow lane at dusk, the wooden bat dropped on the ground",
+   "chars": [
+    "f_dost",
+    "f_hamza"
+   ],
+   "sfx": "running footsteps"
+  },
+  {
+   "text": "Hamza گھر آ کر اپنے کمرے میں چھپ گیا۔ دل زور زور سے دھڑک رہا تھا۔",
+   "roman": "Hamza ghar aa kar apne kamre mein chhup gaya. Dil zor zor se dhadak raha tha.",
+   "hl": [
+    "dil",
+    "dhadak"
+   ],
+   "img": "The 13-year-old boy hiding behind the door of his small simple bedroom in a modest Pakistani home at dusk, breathing fast, scared and guilty face",
+   "chars": [
+    "f_hamza"
+   ],
+   "sfx": "fast heartbeat"
+  },
+  {
+   "text": "چھوٹی Sara نے پوچھا: بھائی، آپ اتنے گھبرائے ہوئے کیوں ہو؟",
+   "roman": "Chhoti Sara ne poocha: bhai, aap itne ghabraye hue kyun ho?",
+   "hl": [
+    "ghabraye"
+   ],
+   "img": "The 7-year-old girl in a pink frock, her hair fully covered by a small pink dupatta, peeking into the room and asking her nervous older brother a question with a curious innocent face, simple Pakistani bedroom, evening lamp light",
+   "chars": [
+    "f_sara",
+    "f_hamza"
+   ]
+  },
+  {
+   "text": "Hamza نے کہا: کچھ نہیں! یہ اس کا پہلا جھوٹ تھا۔",
+   "roman": "Hamza ne kaha: kuch nahi! Ye us ka pehla jhoot tha.",
+   "hl": [
+    "pehla jhoot"
+   ],
+   "img": "The 13-year-old boy turning his face away and waving his hand dismissively at his little sister, her hair fully covered by a small pink dupatta, his eyes avoiding hers, guilt on his face, evening lamp light",
+   "chars": [
+    "f_hamza",
+    "f_sara"
+   ]
+  },
+  {
+   "text": "باہر Rasheed Chacha اکیلے ٹوٹا ہوا شیشہ اٹھا رہے تھے۔ سرد ہوا کمرے میں آ رہی تھی۔",
+   "roman": "Bahar Rasheed Chacha akele toota hua sheesha utha rahe the. Sard hawa kamre mein aa rahi thi.",
+   "hl": [
+    "akele",
+    "sard hawa"
+   ],
+   "img": "An elderly neighbour carefully picking up broken glass pieces from the floor below a broken window in his simple old room at night, a cold wind blowing the curtain, his shawl wrapped tightly, lonely and sad",
+   "chars": [
+    "f_chacha"
+   ],
+   "sfx": "cold night wind through a broken window"
+  },
+  {
+   "text": "اگلے دن دوست نے کان میں کہا: چپ رہنا، ورنہ بہت مار پڑے گی۔",
+   "roman": "Agle din dost ne kaan mein kaha: chup rehna, warna bohat maar padegi.",
+   "hl": [
+    "chup rehna"
+   ],
+   "chars": [
+    "f_dost",
+    "f_hamza"
+   ],
+   "img": "Two schoolboys standing at a street corner in the morning, the mischievous friend whispering and pointing away from the school gate, the other boy unsure"
+  },
+  {
+   "text": "مگر اس رات Hamza کو نیند نہیں آئی۔ بار بار Chacha کا ٹوٹا شیشہ یاد آتا رہا۔",
+   "roman": "Magar us raat Hamza ko neend nahi aayi. Baar baar Chacha ka toota sheesha yaad aata raha.",
+   "hl": [
+    "neend nahi"
+   ],
+   "img": "The 13-year-old boy lying awake in bed at night in a dark simple bedroom, eyes open, staring at the ceiling, worried, moonlight from the window",
+   "chars": [
+    "f_hamza"
+   ],
+   "sfx": "night crickets, clock ticking"
+  },
+  {
+   "text": "رات کو Abbu کام سے تھکے ہوئے گھر آئے۔",
+   "roman": "Raat ko Abbu kaam se thake hue ghar aaye.",
+   "hl": [
+    "thake hue"
+   ],
+   "chars": [
+    "f_abbu"
+   ],
+   "img": "A tired father coming home at night, sweaty, taking off very worn and broken old leather sandals at the doorstep of a modest Pakistani house, a dim yellow bulb above the door"
+  },
+  {
+   "text": "کھانے پر Abbu نے بتایا: آج کسی نے Rasheed Chacha کا شیشہ توڑ دیا۔ بیچارے بوڑھے ہیں، رات بھر ٹھنڈ میں رہے۔",
+   "roman": "Khane par Abbu ne bataya: aaj kisi ne Rasheed Chacha ka sheesha tod diya. Bechare boodhe hain, raat bhar thand mein rahe.",
+   "hl": [
+    "thand"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_ammi"
+   ],
+   "img": "The mother handing a glass of water to the tired father sitting on a simple charpai, he smiles to hide his tiredness, warm night lamp light"
+  },
+  {
+   "text": "Hamza کا دل بیٹھ گیا۔ اندر سے آواز آئی: سچ بول دو۔",
+   "roman": "Hamza ka dil baith gaya. Andar se awaaz aayi: sach bol do.",
+   "hl": [
+    "sach bol do"
+   ],
+   "img": "Emotional close-up of the 13-year-old boy at a simple dinner floor mat, eyes wet, biting his lip, struggling inside, warm lamp light",
+   "chars": [
+    "f_hamza"
+   ],
+   "sfx": "soft heartbeat"
+  },
+  {
+   "text": "وہ ہمت کر کے اٹھا، سر جھکا کر بولا: Abbu، وہ شیشہ میں نے توڑا تھا۔ میں ڈر کر بھاگ گیا تھا۔",
+   "roman": "Wo himmat kar ke utha, sar jhuka kar bola: Abbu, wo sheesha main ne toda tha. Main dar kar bhaag gaya tha.",
+   "hl": [
+    "himmat",
+    "main ne toda"
+   ],
+   "img": "The 13-year-old boy standing with his head bowed in front of his seated father in a simple Pakistani living room at night, confessing, the father listening silently, warm lamp light",
+   "chars": [
+    "f_hamza",
+    "f_abbu"
+   ]
+  },
+  {
+   "text": "Abbu کچھ دیر چپ رہے، پھر اسے گلے لگا لیا۔ بولے: مجھے فخر ہے کہ تم نے سچ بولا۔",
+   "roman": "Abbu kuch der chup rahe, phir use gale laga liya. Bole: mujhe fakhr hai ke tum ne sach bola.",
+   "hl": [
+    "fakhr",
+    "sach"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "The father hugging his son tightly, eyes wet with tears, the mother and little sister watching from the doorway, very emotional warm scene"
+  },
+  {
+   "text": "مگر غلطی کی ذمہ داری بھی لینی ہوتی ہے۔ صبح Abbu اور Hamza، Chacha کے دروازے پر گئے۔",
+   "roman": "Magar ghalti ki zimmedari bhi leni hoti hai. Subah Abbu aur Hamza, Chacha ke darwaze par gaye.",
+   "hl": [
+    "zimmedari"
+   ],
+   "img": "Morning: the father and his 13-year-old son standing at the old wooden door of a neighbour's simple house in a narrow lane, the boy nervously knocking, soft morning light",
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "sfx": "knocking on a wooden door"
+  },
+  {
+   "text": "Hamza نے کہا: Chacha، مجھے معاف کر دیں۔ شیشہ میں نے توڑا تھا۔ میں اپنی بچت سے نیا لگواؤں گا۔",
+   "roman": "Hamza ne kaha: Chacha, mujhe maaf kar dein. Sheesha main ne toda tha. Main apni bachat se naya lagwaunga.",
+   "hl": [
+    "maaf",
+    "bachat"
+   ],
+   "img": "The 13-year-old boy apologising with folded hands to the elderly neighbour standing in his open doorway, the father standing behind the boy with a hand on his shoulder, morning light",
+   "chars": [
+    "f_hamza",
+    "f_chacha",
+    "f_abbu"
+   ]
+  },
+  {
+   "text": "اس نے اپنا مٹی کا گلّہ توڑا، اور سارے پیسے Chacha کے شیشے کے لیے دے دیے۔",
+   "roman": "Us ne apna mitti ka gulla toda, aur saare paise Chacha ke sheeshe ke liye de diye.",
+   "hl": [
+    "gulla",
+    "saare paise"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "The boy counting saved small banknotes from a clay piggy bank on Eid morning, a festive decorated Pakistani home in the background"
+  },
+  {
+   "text": "Chacha مسکرائے، اس کے سر پر ہاتھ رکھا: شیشہ تو نیا آ جائے گا، مگر آج تم نے میرا دل جیت لیا۔",
+   "roman": "Chacha muskuraye, us ke sar par haath rakha: sheesha to naya aa jayega, magar aaj tum ne mera dil jeet liya.",
+   "hl": [
+    "dil jeet liya"
+   ],
+   "img": "The elderly neighbour smiling warmly and placing his hand on the head of the 13-year-old boy, blessing him, the father smiling behind, a newly fixed clean glass window in the background, bright morning light",
+   "chars": [
+    "f_chacha",
+    "f_hamza",
+    "f_abbu"
+   ]
+  },
+  {
+   "text": "اس رات Hamza سکون سے سویا۔ جھوٹ سے دل پر بوجھ تھا، سچ سے سکون ملا۔",
+   "roman": "Us raat Hamza sukoon se soya. Jhoot se dil par bojh tha, sach se sukoon mila.",
+   "hl": [
+    "bojh",
+    "sukoon"
+   ],
+   "img": "The 13-year-old boy sleeping peacefully with a soft smile in his simple bed at night, a blanket over him, calm moonlight through the window",
+   "chars": [
+    "f_hamza"
+   ],
+   "sfx": "soft night crickets"
+  },
+  {
+   "text": "Quran میں اللہ فرماتا ہے: اے ایمان والو! اللہ سے ڈرو، اور سچوں کے ساتھ رہو۔ سورۃ التوبہ، آیت ایک سو انیس۔",
+   "roman": "Quran mein Allah farmata hai: aye imaan walo! Allah se daro, aur sachon ke saath raho. Surah At-Tawbah, aayat 119.",
+   "hl": [
+    "sachon ke saath"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_ammi",
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "A peaceful family scene at sunset on a simple rooftop, parents sitting together and their children beside them, soft golden light, calm and grateful mood"
+  }
+ ],
+ "outro": {
+  "text": "آپ نے کبھی ڈر کے باوجود سچ بولا؟ ایسی اور family movies کے لیے Mushtari Cartoons کو follow کریں۔",
+  "roman": "Aap ne kabhi dar ke bawajood sach bola? Aisi aur family movies ke liye Mushtari Cartoons ko follow karein."
+ },
+ "max_len": 118,
+ "min_len": 90
+}
