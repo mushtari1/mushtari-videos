@@ -1,5 +1,7 @@
 # 🔒 New-post story after EVERY post (user 2026-12-21)
 
+> **BOOST ENGINE (2026-12-22):** on every Instagram post also apply BOOST_ENGINE.md parts 2 and 3 (user_tags cross-tags + a question as the first comment).
+
 User's words: "सब चैनल्स पे जो भी पोस्टिंग हो रही है ना, फिर उसकी स्टोरी भी लगा दिया करो, ठीक है? पूरी नहीं, ताकि सबको नोटिफिकेशन भी मिले ना कि ये लगाई है।"
 
 **Rule for every posting task (all brands, personal accounts included for the posts they are allowed to get):**

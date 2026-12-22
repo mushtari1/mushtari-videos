@@ -1,5 +1,7 @@
 # Market Cycle explainer series (user 2026-12-22)
 
+> **BOOST ENGINE (2026-12-22):** on every Instagram post also apply BOOST_ENGINE.md parts 2 and 3 (user_tags cross-tags + a question as the first comment).
+
 User: "6 video ban jaye to phir daily ek post karna Mushtari Trader pe, YouTube pe, Insta pe aur Afroz Merchant pe."
 
 - 6 videos, `trader/videos/cycle-<key>.mp4`, order and captions in `trader/videos/cycles_plan.json` (indent 1):

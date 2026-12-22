@@ -1,5 +1,7 @@
 **🔒 MASTER SCHEDULE (LOCKED 2026-12-18): see `SCHEDULE.md` for every time, account and total. Never change a scheduled task's time, accounts or count unless the user himself asks.**
 
+> **BOOST ENGINE (2026-12-22):** on every Instagram post also apply BOOST_ENGINE.md parts 2 and 3 (user_tags cross-tags + a question as the first comment).
+
 # Growth rules (apply to EVERY post of every brand)
 
 ## 🎯 GOAL 2026-12-19: 10,000 views a day (user approved GROWTH_PLAN.md) — overrides older lines below where they differ

@@ -1,5 +1,7 @@
 # Afroz Merchant: Sabaq Kahani (emotional, original) — since 2026-12-22
 
+> **BOOST ENGINE (2026-12-22):** on every Instagram post also apply BOOST_ENGINE.md parts 2 and 3 (user_tags cross-tags + a question as the first comment).
+
 User (2026-12-22, after sending a reference reel): "Imotional sabaq wali aur motivational ye Afroz Merchant pe lagao.
 Neki pe jo series chal rahi hai wo chalne do." / "Emotional video Fajr mein 6 baje, motivational shaam mein,
 Afroz Merchant ke page pe, Insta pe aur Facebook pe."

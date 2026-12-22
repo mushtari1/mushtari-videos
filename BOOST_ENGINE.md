@@ -1,0 +1,43 @@
+# BOOST ENGINE (user asked 2026-12-22: "aisa koi engine lagao sab ke saath jo video boost ho… sab har jagah Mushtari ho"; approved all 4 parts: "Ha sab mein lagao boost engine")
+
+Every POSTING task reads this file and applies parts 2 and 3 to every Instagram post it makes.
+Legit growth only: never buy views, followers, likes or comments; no follow/unfollow tricks; no comment spam on other people's posts.
+
+## 1. Trial Reels (daily 11:41 AM PKT task, "BOOST: Trial Reel")
+- Instagram only allows Trial Reels on accounts with about 1,000+ followers. On 2026-12-22 only afrozmerchant qualifies (3,376). Brands: Gems 302, Neki 28, Cartoons 16, Wafa 10, Trader 9, Perfume 8, Lights 1. They refused `trial_params` on 2026-12-18.
+- So each day: ONE Trial Reel on afrozmerchant (17841402361889169). It re-shares one of its OWN older reels to non-followers. Use only reels from the allowed personal series: Kamyabi ki Kahani (legends/), Viral Reel (viral/), Sabaq Kahani (personal/AS*), Market Cycle (trader/videos/cycle-*). Never brand-only content (Neki/Wafa/Gems/Perfume/Lights/Cartoons) and never Islamic-only content outside the Sabaq series.
+- Pick: Windsor get_data instagram on 17841402361889169 (media_id, media_caption, timestamp, media_views, media_reach, media_shares, media_saved; last_30dT). Take the best reel by views + 3x shares + 2x saves that is at least 5 days old, has its mp4 in the repo, and is not in auto/boost_plan.json yet. Map the caption to the plan file to find the mp4.
+- Post with instagram_create_video_post: video_url = its raw.githubusercontent.com URL, a NEW short caption (new hook line + same hashtags), trial_params {"graduation_strategy": "MANUAL"} (MANUAL so followers never get a double; the user can share a winner from the app), user_tags per part 2.
+- If Instagram refuses trial_params, do not post a normal duplicate: log the error and stop.
+- When the weekly report (part 4) sees a brand pass 1,000 followers, add that brand here (its own reels only) and tell the user.
+
+## 2. Cross-tags (user_tags on every Instagram post)
+Each tag puts the post in that account's "Tagged" tab and notifies it, so followers flow between our pages.
+
+| Posting account | user_tags |
+|---|---|
+| Neki (mushtarieneki) | afrozmerchant, mushtariewafa |
+| Wafa (mushtariewafa) | afrozmerchant, mushtarieneki |
+| Trader (mushtaritrader) | afrozmerchant, mushtarigems |
+| Gems (mushtarigems) | afrozmerchant, mushtariperfume |
+| Perfume (mushtariperfume) | afrozmerchant, mushtarigems |
+| Fancy Lights (mushtarifancylights) | afrozmerchant, mushtariperfume |
+| Cartoons (mushtaricartoon) | afrozmerchant, mushtarieneki |
+| afrozmerchant: Market Cycle | mushtaritrader |
+| afrozmerchant: Sabaq / Jumma | mushtarieneki |
+| afrozmerchant: Kamyabi / Viral / promo | (none) |
+
+- Stories: no user_tags unless the story task already sets them (promo_story.py does).
+- If a call fails because of a tag, post again ONLY after get_action_history / get_data shows nothing was published, and then without user_tags.
+
+## 3. First comment = a question (every Instagram post, brands and afrozmerchant)
+- Right after the post, instagram_create_comment on the new media: one short Roman Urdu question that people can answer in one word, tied to the video (e.g. Trader: "Aap ke hisaab se agla bada move Gold ka upar ya neeche? 👇"; Neki: "Is waqiye se aap ne kya seekha? Ek lafz mein likhein 👇"; Gems: "Aap ka pasandeeda pathar kaunsa hai? 💎").
+- Plus one line pointing to the sister page, e.g. "Aur sabaq: @mushtarieneki".
+- Rules stay: Gems no prices and no fate/health/money claims; Trader no signals; Cartoons: never ask kids to comment on YouTube (YouTube 214801 is made for kids; this part is Instagram only).
+- Never reply to other people's comments on the personal accounts (the comment-reply tasks skip them).
+
+## 4. Weekly report (Sunday 12:19 PM PKT task, "BOOST: Weekly analytics")
+- Windsor get_data for the last 7 days vs the 7 days before: Instagram per account (views, reach, shares, saves, follows by post), YouTube per channel (views, engaged views, subscribers if available), Facebook pages, follower counts.
+- Find the best hour, length, hook style and topic per brand; check whether tagged/first-comment posts did better; check Trial Reel results in auto/boost_plan.json.
+- May edit caption / hook / hashtag / topic guidance in the brand guides and this file. It must NOT change posting times or SCHEDULE.md by itself: it suggests time changes to the user, who decides.
+- Append the week to auto/boost_plan.json ("weeks"), commit, push, and send the user a short Roman Urdu report (top post per brand, followers +/-, one suggestion).

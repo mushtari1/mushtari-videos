@@ -1,5 +1,7 @@
 # Daily Fajr Seerat-un-Nabi (SAW) series — Mushtari Neki (runs 5:31 AM PKT, posted around Fajr)
 
+> **BOOST ENGINE (2026-12-22):** on every Instagram post also apply BOOST_ENGINE.md parts 2 and 3 (user_tags cross-tags + a question as the first comment).
+
 **📣 NEW-POST STORY (user 2026-12-21): after every post, a 10 s teaser story on the same Instagram account (+ the Facebook Page if posted there): see STORIES.md. It replaces the story JPEG.**
 
 
