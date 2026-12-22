@@ -1,0 +1,60 @@
+# (wipe-to year, Roman caption, Devanagari say)
+END=2027.0
+FOLLOW=("Follow karein Mushtari Trader. Ye sirf taleem hai, financial advice nahi.","Follow करें Mushtari Trader। ये सिर्फ़ तालीम है, financial advice नहीं।")
+S={
+'gold':[
+ (1986.0,"Hi Merchant Family! Sona 40 saal mein kaise chala? Aaiye chart se samajhte hain.","हाय Merchant Family! सोना चालीस साल में कैसे चला? आइए chart से समझते हैं।"),
+ (1988.1,"1987 mein sona 486 dollar par tha.","उन्नीस सौ सत्तासी में सोना चार सौ छियासी dollar पर था।"),
+ (1999.8,"Phir 12 saal girta raha, aur 1999 mein sirf 256 dollar reh gaya. Yani 47% girawat.","फिर बारह साल गिरता रहा, और उन्नीस सौ निन्यानवे में सिर्फ़ दो सौ छप्पन dollar रह गया। यानी सैंतालीस percent गिरावट।"),
+ (2011.9,"Phir 12 saal ki zabardast teizi. 2008 ke maali bohran mein log sone ki taraf bhaage, aur 2011 mein sona 1,772 dollar ho gaya.","फिर बारह साल की ज़बरदस्त तेज़ी। दो हज़ार आठ के माली बोहरान में लोग सोने की तरफ़ भागे, और दो हज़ार ग्यारह में सोना सत्रह सौ बहत्तर dollar हो गया।"),
+ (2016.1,"Phir 4 saal mein 39% gira, aur 2015 mein 1,076 dollar par aa gaya.","फिर चार साल में उनतालीस percent गिरा, और दो हज़ार पंद्रह में एक हज़ार छिहत्तर dollar पर आ गया।"),
+ (2026.2,"Phir COVID aaya, Russia-Ukraine jung hui, aur February 2026 mein sona 5,020 dollar ki record bulandi par pohancha.","फिर COVID आया, Russia-Ukraine जंग हुई, और February दो हज़ार छब्बीस में सोना पाँच हज़ार बीस dollar की record बुलंदी पर पहुँचा।"),
+ (END,"Phir March mein US-Iran jung shuru hui, aur ab tak sona 28% gir kar aaj 3,612 dollar par hai.","फिर March में US-Iran जंग शुरू हुई, और अब तक सोना अट्ठाईस percent गिर कर आज तीन हज़ार छह सौ बारह dollar पर है।"),
+ (END,"Sabaq: har teizi ke baad girawat aati hai, aur har girawat ke baad teizi. Cycle samjho, jazbaat se trade mat karo.","सबक़: हर तेज़ी के बाद गिरावट आती है, और हर गिरावट के बाद तेज़ी। Cycle समझो, जज़्बात से trade मत करो।"),
+ (END,)+FOLLOW],
+'silver':[
+ (1986.0,"Hi Merchant Family! Chandi ka 40 saala cycle dekhiye. Ye sone se zyada tez bhaagti hai, aur zyada tez girti bhi hai.","हाय Merchant Family! चाँदी का चालीस साला cycle देखिए। ये सोने से ज़्यादा तेज़ भागती है, और ज़्यादा तेज़ गिरती भी है।"),
+ (1993.4,"1987 mein chandi 8.5 dollar thi. Phir 6 saal mein 57% gir kar 1993 mein sirf 3.6 dollar reh gayi.","उन्नीस सौ सत्तासी में चाँदी साढ़े आठ dollar थी। फिर छह साल में सत्तावन percent गिर कर उन्नीस सौ तिरानवे में सिर्फ़ तीन dollar साठ cent रह गई।"),
+ (2011.5,"Phir 18 saal ki lambi teizi, aur 2011 mein chandi 43 dollar par pohanch gayi. Yani 1,071% upar!","फिर अठारह साल की लंबी तेज़ी, और दो हज़ार ग्यारह में चाँदी तैंतालीस dollar पर पहुँच गई। यानी एक हज़ार इकहत्तर percent ऊपर!"),
+ (2016.2,"Phir 5 saal mein 67% girawat, aur 2016 mein 14 dollar.","फिर पाँच साल में सड़सठ percent गिरावट, और दो हज़ार सोलह में चौदह dollar।"),
+ (2026.2,"COVID ke baad phir teizi shuru hui, aur February 2026 mein chandi 93 dollar ki bulandi par thi.","COVID के बाद फिर तेज़ी शुरू हुई, और February दो हज़ार छब्बीस में चाँदी तिरानवे dollar की बुलंदी पर थी।"),
+ (END,"Lekin sirf 10 mahine mein 55% gir kar aaj 42 dollar par hai.","लेकिन सिर्फ़ दस महीने में पचपन percent गिर कर आज बयालीस dollar पर है।"),
+ (END,"Sabaq: chandi mein munafa bhi bara hai aur risk bhi. Hamesha stop loss lagayein.","सबक़: चाँदी में मुनाफ़ा भी बड़ा है और risk भी। हमेशा stop loss लगाएँ।"),
+ (END,)+FOLLOW],
+'dxy':[
+ (1986.0,"Hi Merchant Family! Dollar Index, yani DXY, duniya ki 6 bari currencies ke muqable mein dollar ki taaqat batata hai.","हाय Merchant Family! Dollar Index, यानी D X Y, दुनिया की छह बड़ी currencies के मुक़ाबले में dollar की ताक़त बताता है।"),
+ (1992.8,"1985 ke Plaza Accord ke baad dollar gira, aur 1992 mein DXY 79 par aa gaya.","उन्नीस सौ पचासी के Plaza Accord के बाद dollar गिरा, और उन्नीस सौ बानवे में D X Y उनासी पर आ गया।"),
+ (2002.2,"Phir 9 saal mein 52% mazboot ho kar 2002 mein 120 tak gaya.","फिर नौ साल में बावन percent मज़बूत हो कर दो हज़ार दो में एक सौ बीस तक गया।"),
+ (2008.4,"Phir 6 saal girawat, aur 2008 mein sirf 72.","फिर छह साल गिरावट, और दो हज़ार आठ में सिर्फ़ बहत्तर।"),
+ (2022.9,"Phir 14 saal ki teizi. 2022 mein interest rate barhne se DXY 112 tak gaya.","फिर चौदह साल की तेज़ी। दो हज़ार बाईस में interest rate बढ़ने से D X Y एक सौ बारह तक गया।"),
+ (2026.15,"Phir 3 saal mein 13% gira, aur January 2026 mein 97.","फिर तीन साल में तेरह percent गिरा, और January दो हज़ार छब्बीस में सत्तानवे।"),
+ (END,"US-Iran jung ke baad dollar phir mazboot hua, aur aaj 106 par hai.","US-Iran जंग के बाद dollar फिर मज़बूत हुआ, और आज एक सौ छह पर है।"),
+ (END,"Yaad rakhein: jab dollar mazboot hota hai, to aksar sona aur doosri cheezein dabaav mein aati hain.","याद रखें: जब dollar मज़बूत होता है, तो अक्सर सोना और दूसरी चीज़ें दबाव में आती हैं।"),
+ (END,)+FOLLOW],
+'btc':[
+ (2016.0,"Hi Merchant Family! Bitcoin ka cycle har 4 saal mein dohraata hai, aur iski wajah hai halving.","हाय Merchant Family! Bitcoin का cycle हर चार साल में दोहराता है, और इसकी वजह है halving।"),
+ (2016.7,"Halving mein naye bitcoin banne ki raftaar aadhi ho jaati hai. July 2016 mein halving hui.","Halving में नए bitcoin बनने की रफ़्तार आधी हो जाती है। July दो हज़ार सोलह में halving हुई।"),
+ (2018.05,"Uske baad sirf 2 saal mein bitcoin 369 dollar se 14 hazaar dollar tak gaya.","उसके बाद सिर्फ़ दो साल में bitcoin तीन सौ उनहत्तर dollar से चौदह हज़ार dollar तक गया।"),
+ (2019.15,"Phir 76% girawat, aur bitcoin 3 hazaar dollar par aa gaya.","फिर छिहत्तर percent गिरावट, और bitcoin तीन हज़ार dollar पर आ गया।"),
+ (2021.9,"May 2020 ki halving ke baad phir teizi, aur October 2021 mein 61 hazaar dollar.","मई दो हज़ार बीस की halving के बाद फिर तेज़ी, और October दो हज़ार इक्कीस में इकसठ हज़ार dollar।"),
+ (2023.05,"Phir FTX dooba, aur bitcoin 73% gir kar 17 hazaar par aa gaya.","फिर FTX डूबा, और bitcoin तिहत्तर percent गिर कर सत्रह हज़ार पर आ गया।"),
+ (2025.65,"April 2024 ki halving ke baad July 2025 mein bitcoin 1 lakh 16 hazaar dollar par tha.","April दो हज़ार चौबीस की halving के बाद July दो हज़ार पच्चीस में bitcoin एक लाख सोलह हज़ार dollar पर था।"),
+ (END,"Aur ab tak 61% gir kar aaj 45 hazaar dollar par hai.","और अब तक इकसठ percent गिर कर आज पैंतालीस हज़ार dollar पर है।"),
+ (END,"Har cycle ka pattern ek hi hai: halving, bari teizi, phir bari girawat.","हर cycle का pattern एक ही है: halving, बड़ी तेज़ी, फिर बड़ी गिरावट।"),
+ (END,)+FOLLOW],
+'oil':[
+ (1986.0,"Hi Merchant Family! Tel ki qeemat jangon aur bohranon ke saath kaise badalti hai? 40 saal ka chart dekhiye.","हाय Merchant Family! तेल की क़ीमत जंगों और बोहरानों के साथ कैसे बदलती है? चालीस साल का chart देखिए।"),
+ (1986.8,"1986 mein Saudi price war se tel 12 dollar tak gir gaya.","उन्नीस सौ छियासी में Saudi price war से तेल बारह dollar तक गिर गया।"),
+ (1991.2,"1990 mein Iraq ne Kuwait par hamla kiya, Gulf War hui, aur tel teizi se upar gaya.","उन्नीस सौ नब्बे में Iraq ने Kuwait पर हमला किया, Gulf War हुई, और तेल तेज़ी से ऊपर गया।"),
+ (1999.1,"1998 ke Asian bohran mein tel sirf 11 dollar reh gaya.","उन्नीस सौ अट्ठानवे के Asian बोहरान में तेल सिर्फ़ ग्यारह dollar रह गया।"),
+ (2008.6,"Phir 9/11 hua, 2003 mein Iraq jung hui, aur June 2008 mein tel 134 dollar ki record bulandi par tha.","फिर nine eleven हुआ, दो हज़ार तीन में Iraq जंग हुई, और June दो हज़ार आठ में तेल एक सौ चौंतीस dollar की record बुलंदी पर था।"),
+ (2016.3,"Phir maali bohran aaya, tel teizi se gira, aur 2016 mein sirf 30 dollar.","फिर माली बोहरान आया, तेल तेज़ी से गिरा, और दो हज़ार सोलह में सिर्फ़ तीस dollar।"),
+ (2020.5,"April 2020 mein COVID ki wajah se ek din tel minus 37 dollar par chala gaya. Yani bechne wala khud paise de raha tha!","April दो हज़ार बीस में COVID की वजह से एक दिन तेल minus सैंतीस dollar पर चला गया। यानी बेचने वाला ख़ुद पैसे दे रहा था!"),
+ (2022.7,"2022 mein Russia-Ukraine jung hui, aur tel 115 dollar.","दो हज़ार बाईस में Russia-Ukraine जंग हुई, और तेल एक सौ पंद्रह dollar।"),
+ (2026.05,"Phir girte girte December 2025 mein 58 dollar.","फिर गिरते गिरते December दो हज़ार पच्चीस में अट्ठावन dollar।"),
+ (END,"Aur 2026 ki US-Iran jung ke baad tel 100 dollar se upar gaya. Aaj 82 dollar par hai.","और दो हज़ार छब्बीस की US-Iran जंग के बाद तेल सौ dollar से ऊपर गया। आज बयासी dollar पर है।"),
+ (END,"Sabaq: jang aur bohran sab se pehle tel ko hilaate hain. Khabron par nazar rakhein.","सबक़: जंग और बोहरान सब से पहले तेल को हिलाते हैं। ख़बरों पर नज़र रखें।"),
+ (END,)+FOLLOW],
+}
+TITLE={'gold':("GOLD","CYCLE","40 saal: urooj aur zawaal"),'silver':("SILVER","CYCLE","40 saal ki chandi"),'dxy':("DOLLAR","(DXY)","40 saal: dollar ki taaqat"),
+ 'btc':("BITCOIN","CYCLE","2016 se: halving cycle"),'oil':("CRUDE OIL","& JANG","40 saal: jangein aur tel")}

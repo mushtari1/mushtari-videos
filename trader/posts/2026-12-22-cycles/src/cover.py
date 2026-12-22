@@ -23,7 +23,10 @@ rows=[("GOLD",'gold','H',(2025,6),(2026,6),lambda v:f"${v:,.0f}"),("SILVER",'sil
 y0=510; d.rounded_rectangle((40,y0,W-40,y0+56),14,fill=(28,24,14))
 for x,t in ((70,"MARKET"),(360,"AAKHRI MOR"),(640,"AAJ"),(850,"CHANGE")): d.text((x,y0+13),t,font=F(PB,24),fill=GOLD)
 y=y0+70; rh=104
+import os
+KMAX=int(os.environ.get('K','5'))
 for i,(n,k,t,a,b,f) in enumerate(rows):
+    if i>=KMAX: y+=rh; continue
     p,v,now=ex(k,t,a,b); ch=(now/v-1)*100; up=ch>0; col=GREEN if up else RED
     d.rounded_rectangle((40,y,W-40,y+rh-14),18,fill=(18,22,32) if i%2==0 else (14,17,26),outline=(60,52,30),width=2)
     d.rectangle((40,y+12,48,y+rh-26),fill=col)
@@ -38,4 +41,4 @@ ct(y+18,"Har market cycle mein chalti hai: teizi ke baad girawat, girawat ke baa
 ct(y+56,"Har chart mein 40 saal ke urooj, zawaal aur jangon ka asar dekhein · Swipe karein »",F(PB,24),GOLD)
 ct(H-104,"Mahana data: World Bank, EIA/LBMA (datahub.io), Yahoo Finance · Aaj = 21 Dec 2026",F(PB,19),GREY)
 ct(H-62,"@mushtaritrader · mushtaritrader.com · Sirf taleem ke liye, financial advice nahi",F(PB,21),GOLD)
-img.save('out/0-cover.jpg',quality=93)
+img.save(os.environ.get('OUTF','out/0-cover.jpg'),quality=93)
