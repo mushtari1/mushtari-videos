@@ -346,6 +346,13 @@ def card_single(now, m, liq, events, news, weekend, gold_series, gold_hi, gold_l
             else:
                 d.text((x + 22, yy0 + 66), "24h data", font=SB(28), fill=GREY); d.text((x + 22, yy0 + 104), "confirm nahi", font=SB(28), fill=GREY)
     y += 2 * 176 + 4
+    kse = m.get("kse")  # user 2026-12-22: Pakistan Stock Exchange in the daily update (close confirmed from 2 news sources)
+    if kse:
+        d.rounded_rectangle((50, y, W - 50, y + 96), 22, fill=(0, 0, 0, 205), outline=GOLD + (140,), width=2)
+        d.text((80, y + 24), "PSX KSE-100", font=XB(36), fill=GOLD2)
+        v = f"{kse['price']:,.2f}"; d.text((80 + d.textlength("PSX KSE-100", font=XB(36)) + 28, y + 20), v, font=MONO(44), fill=WHITE)
+        pill(d, W - 90 - d.textlength(pct(kse["chg"]), font=XB(46)) - 50, y + 16, pct(kse["chg"]), kse["chg"] >= 0)
+        y += 112
     # today's US events (or the top headline)
     d.rounded_rectangle((50, y, W - 50, H - 145), 24, fill=(0, 0, 0, 205), outline=GOLD + (110,), width=2)
     d.text((90, y + 22), "AAJ NEW YORK SESSION MEIN", font=XB(36), fill=GOLD2)
@@ -401,6 +408,10 @@ def main():
     except Exception as e:
         print("PRICES FAILED:", e); sys.exit(2)
     nd = news_data(date, now.strftime("%A"))
+    for a in sys.argv[1:]:  # --kse=167273.37,-1.07 : today's KSE-100 close and % change, confirmed by the agent from 2 news sources
+        if a.startswith("--kse="):
+            try: p_, c_ = a[6:].split(","); m["kse"] = {"price": float(p_), "chg": float(c_)}
+            except Exception as e: print("bad --kse", e)
     if m["silver"].get("chg") is None: silver_change(m, out_dir, date)
     b, g, px = m["btc"], m["gold"], m["paxg"]
     btc_note = ("Bitcoin 24 ghante mein " + pct(b["chg"]) + (" upar gaya." if b["chg"] >= 0 else " neeche aaya.") +
@@ -432,13 +443,15 @@ def main():
            f"🔷 Ethereum: {money(m['eth']['price'], 2)} ({pct(m['eth']['chg'])} 24h)",
            ] + [f"{ic} {nm}: {(money(m[k]['price'], 2) if k != 'dxy' else f'{m[k]["price"]:,.2f}').replace('$', '' if k != 'dxy' else '')}" + (f" ({pct(m[k]['chg'])})" if m[k].get('chg') is not None else "")
                 for ic, nm, k in (("💵", "DXY (Dollar Index)", "dxy"), ("🇺🇸", "S&P 500", "spx"), ("💻", "Nasdaq", "ndx")) if m.get(k)]
+    if m.get("kse"):
+        cap.append(f"🇵🇰 KSE-100 (PSX close): {m['kse']['price']:,.2f} ({pct(m['kse']['chg'])})")
     if nd["liq"]:
         cap.append(f"💥 24h liquidations: {big_money(nd['liq']['total_usd_24h'])} (Longs {big_money(nd['liq']['long_usd'])} • Shorts {big_money(nd['liq']['short_usd'])})")
     if nd["news"]:
         cap += ["", "📰 Aaj ki khabrein:"] + [f"• {n['headline']}" for n in nd["news"]]
     cap += ["", "📈 Live charts + Alpha Engine: mushtaritrader.com", "🔔 Roz shaam 7 baje market update ke liye follow karein " + HANDLE, "",
             "⚠️ Sirf maloomat ke liye, financial advice nahi.", "",
-            "#MushtariTrader #MarketUpdate #Bitcoin #Gold #XAUUSD #Silver #XAGUSD #DXY #SP500 #Nasdaq #BTC #CryptoNews #Liquidation #Trading #Forex #Pakistan"]
+            "#MushtariTrader #MarketUpdate #Bitcoin #Gold #XAUUSD #Silver #XAGUSD #DXY #SP500 #Nasdaq #PSX #KSE100 #BTC #CryptoNews #Liquidation #Trading #Forex #Pakistan"]
     open(os.path.join(out_dir, f"{date}-caption.txt"), "w").write("\n".join(cap))
     print(f"OK {mp4} {total:.1f}s cards={len(cards)} liq={'yes' if nd['liq'] else 'no'} news={len(nd['news'])} events={len(nd['events'])}")
 

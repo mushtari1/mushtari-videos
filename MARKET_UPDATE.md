@@ -7,6 +7,12 @@
 
 **2026-12-21 final (user: "automatic post kar dena, khud andar koi music laga dena"): auto-post continues, with our own saved music.**
 
+**PSX / KSE-100 (user 2026-12-22: "Pakistan Stock Exchange ki bhi update diya karo Mushtari Trader par"):** on PSX trading days
+(Mon-Fri) the agent finds TODAY's KSE-100 closing level and % change with a web search and confirms it in 2 reliable sources
+(Business Recorder, Dawn, Express Tribune, Profit, PSX). Then run `python3 market_update.py --kse=<close>,<pct>` (e.g.
+`--kse=167273.37,-1.07`). It adds a "PSX KSE-100" bar to the card and a line to the caption. If the close is not confirmed in
+2 sources, or it is a weekend/holiday, run without `--kse` (never guess the number). Never scrape dps.psx.com.pk.
+
 User's request 2026-12-19: "Mushtari Trader ki Insta par daily ek market update, shaam mein New York session se pehle 7 baje.
 Bitcoin aur gold ki jo bhi liquidation hoti hai, news pattern mein, achha sa music laga ke, picture form mein post ho."
 
