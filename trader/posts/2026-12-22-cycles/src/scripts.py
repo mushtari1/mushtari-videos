@@ -1,6 +1,6 @@
 # (wipe-to year, Roman caption, Devanagari say)
 END=2027.0
-FOLLOW=("Follow karein Mushtari Trader. Ye sirf taleem hai, financial advice nahi.","Follow करें Mushtari Trader। ये सिर्फ़ तालीम है, financial advice नहीं।")
+FOLLOW=("Follow karein Mushtari Trader. Ye sirf taleem hai, financial advice nahi.","फ़ॉलो करें मुश्तरी ट्रेडर। ये सिर्फ़ तालीम है, फ़ाइनैंशियल एडवाइस नहीं।")
 S={
 'gold':[
  (1986.0,"Hi Merchant Family! Sona 40 saal mein kaise chala? Aaiye chart se samajhte hain.","हाय Merchant Family! सोना चालीस साल में कैसे चला? आइए chart से समझते हैं।"),
