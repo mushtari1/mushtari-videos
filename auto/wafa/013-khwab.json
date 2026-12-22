@@ -1,0 +1,29 @@
+{
+ "handle": "@mushtariewafa",
+ "topic": "خواب",
+ "caption_title": "Aaj ki shayari: Khwab",
+ "short": true,
+ "music": "wafa_cello",
+ "ashaar": [
+  {
+   "m1": "آنکھوں میں سجائے تھے جو خواب ستاروں جیسے",
+   "m2": "ٹوٹ کر بھی وہ میری راہ میں روشن رہے",
+   "img": "A breathtaking view of a galaxy rising over a calm dark sea at night, millions of stars reflected in the water, dreamy and tender mood",
+   "fx": "stars",
+   "bg": "night",
+   "m1_say": "आँखों में सजाए थे जो ख़्वाब सितारों जैसे",
+   "m2_say": "टूट कर भी वो मेरी राह में रौशन रहे",
+   "reuse_from": "auto/assets/img/legends-a-breathtaking-view-of-a-galaxy-b65e4f.jpg"
+  },
+  {
+   "m1": "مشتری خواب کی تعبیر بھی مل جائے گی",
+   "m2": "شرط اتنی ہے کہ آنکھوں میں یقیں زندہ رہے",
+   "img": "A person seen only from behind standing on a green hilltop at misty sunrise, looking at a winding path through the valley below, hopeful faithful mood",
+   "fx": "light",
+   "bg": "night",
+   "m1_say": "मुश्तरी ख़्वाब की ताबीर भी मिल जाएगी",
+   "m2_say": "शर्त इतनी है कि आँखों में यक़ीं ज़िंदा रहे",
+   "reuse_from": "auto/assets/wafa_bg/e8f876e32c5f.jpg"
+  }
+ ]
+}

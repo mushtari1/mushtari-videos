@@ -200,6 +200,15 @@
    "youtube": "https://www.youtube.com/watch?v=vpo9kWY2Ab4",
    "fb_post": "107850922254910_1147666348276722",
    "fb_story": "2331775164338292"
+  },
+  {
+   "id": "013",
+   "topic": "خواب",
+   "status": "rendered",
+   "file": "wafa/013-khwab.mp4",
+   "script": "auto/wafa/013-khwab.json",
+   "duration": 17.2,
+   "note": "rendered 2026-12-22 by the 4:51 PM task. No new Gemini picture: sher 1 reuses library legends galaxy-over-sea, sher 2 reuses wafa_bg e8f876 (person from behind on hilltop at sunrise). Music wafa_cello. 'mi-ri' was heard as 'mari' in STT, so the say line uses 'meri'; final STT clean."
   }
  ]
 }
