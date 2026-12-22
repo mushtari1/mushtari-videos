@@ -25,6 +25,19 @@
    "btc": 45068.56,
    "gold": 3626.75,
    "liq_total": 329000000
+  },
+  {
+   "date": "2026-12-22",
+   "file": "trader/market/2026-12-22-market-update.mp4",
+   "ig_media": "17994499491094441",
+   "ig_comment": "17947876191388810",
+   "ig_story": "18192900058414779",
+   "btc": 45165,
+   "gold": 3579.69,
+   "dxy": 106.1,
+   "kse100": 167507.72,
+   "kse_pct": 0.14,
+   "liq_total": null
   }
  ]
 }
