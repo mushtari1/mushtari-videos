@@ -217,7 +217,7 @@
   {
    "key": "mebl",
    "file": "trader/videos/psx-mebl.mp4",
-   "status": "todo",
+   "status": "rendered",
    "hook": "Meezan Bank: 17 saal mein 115 guna 🕌",
    "caption": "Meezan Bank: 17 saal mein 115 guna 🕌\n\nRs 5 (2009) se Rs 578 (July 2026).\nBeech mein girawat bhi aayi, magar trend upar raha. Aaj Rs 539.\nCycle samjho, jazbaat se trade mat karo.\n\nIslamic banking par aap ka kya khayal hai? 👇\n\n📊 Trading seekhiye: mushtaritrader.com\n👉 Follow @mushtaritrader · @afrozmerchant\n⚠️ Sirf taleem ke liye, financial advice nahi.\n\n#psx #meezanbank #pakistanstockexchange #stocks #marketcycle #mushtaritrader #tradingurdu",
    "yt_title": "Meezan Bank Share Ka Safar | 115 Guna | PSX Urdu #shorts",
@@ -232,7 +232,9 @@
     "market cycle",
     "mebl"
    ],
-   "day": 10
+   "day": 10,
+   "duration": 52.3,
+   "checked": "STT clean + frames checked 2026-12-22"
   },
   {
    "day": 11,
@@ -262,7 +264,7 @@
   {
    "key": "scbpl",
    "file": "trader/videos/psx-scbpl.mp4",
-   "status": "todo",
+   "status": "rendered",
    "hook": "Standard Chartered Pakistan ka cycle 🏦",
    "caption": "Standard Chartered Pakistan ka cycle 🏦\n\nRs 43 se Rs 6.5 (2010), phir Rs 36, phir Rs 19, phir record Rs 79 (2025).\nAaj Rs 60.\nCycle samjho, jazbaat se trade mat karo.\n\nAap ko kaunsa bank share pasand hai? 👇\n\n📊 Trading seekhiye: mushtaritrader.com\n👉 Follow @mushtaritrader · @afrozmerchant\n⚠️ Sirf taleem ke liye, financial advice nahi.\n\n#psx #scbpl #pakistanstockexchange #stocks #marketcycle #mushtaritrader #tradingurdu",
    "yt_title": "Standard Chartered Pakistan Share Ka Cycle | PSX Urdu #shorts",
@@ -277,12 +279,14 @@
     "market cycle",
     "scbpl"
    ],
-   "day": 12
+   "day": 12,
+   "duration": 57.1,
+   "checked": "STT clean + frames checked 2026-12-22"
   },
   {
    "key": "sazew",
    "file": "trader/videos/psx-sazew.mp4",
-   "status": "todo",
+   "status": "rendered",
    "hook": "Sazgar (Haval) ka zawal 🚗📉",
    "caption": "Sazgar (Haval) ka zawal 🚗📉\n\n3 saal mein 49 guna: Rs 45 se Rs 2,217 (April 2026).\nPhir auto policy khatam, tax ki chhoot band, gaariyon ki qeematein kam… aaj Rs 1,279 (−42%).\nCycle samjho, jazbaat se trade mat karo.\n\nKya aap ne Sazgar ka share dekha tha? 👇\n\n📊 Trading seekhiye: mushtaritrader.com\n👉 Follow @mushtaritrader · @afrozmerchant\n⚠️ Sirf taleem ke liye, financial advice nahi.\n\n#psx #sazgar #haval #stocks #marketcycle #mushtaritrader #tradingurdu",
    "yt_title": "Sazgar Ka Zawal | Rs 2,217 Se Rs 1,279 Kaise Gira | PSX Urdu #shorts",
@@ -297,7 +301,9 @@
     "market cycle",
     "sazew"
    ],
-   "day": 13
+   "day": 13,
+   "duration": 76.3,
+   "checked": "STT clean + frames checked 2026-12-22"
   }
  ]
 }
