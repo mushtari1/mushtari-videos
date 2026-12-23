@@ -1,3 +1,5 @@
+**CAPTION HOOK (growth agent 2026-12-23):** line 1 of the Instagram caption is a short QUESTION about the day's biggest confirmed move (e.g. "Bitcoin ek din mein 3.8% upar kyun gaya? 👀"), written from the card's own numbers; the '📊 Market Update | <date> | New York session se pehle' line becomes line 2. No predictions, no signals.
+
 # Mushtari Trader: daily Market Update (7 PM PKT, before the New York session)
 
 > **BOOST ENGINE (2026-12-22):** on every Instagram post also apply BOOST_ENGINE.md parts 2 and 3 (user_tags cross-tags + a question as the first comment).
