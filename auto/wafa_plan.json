@@ -220,6 +220,16 @@
    ],
    "ig_story": "17963337996270449",
    "fb_story": "1912306916887481"
+  },
+  {
+   "id": "014",
+   "slug": "dil",
+   "topic": "دل",
+   "status": "rendered",
+   "file": "wafa/014-dil.mp4",
+   "script": "auto/wafa/014-dil.json",
+   "duration": 12.7,
+   "rendered_date": "2026-12-23"
   }
  ]
 }

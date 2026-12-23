@@ -1,0 +1,28 @@
+{
+ "handle": "@mushtariewafa",
+ "topic": "دل",
+ "caption_title": "Aaj ki shayari: Dil",
+ "short": true,
+ "music": "wafa_cello",
+ "ashaar": [
+  {
+   "m1": "دل میں اک دیپ جلا رکھا ہے",
+   "m2": "ہر درد کو گلے سے لگا رکھا ہے",
+   "img": "A single small clay oil lamp glowing warmly on an old stone windowsill at night, soft dark blue night outside, tender quiet hopeful mood, no people",
+   "fx": "light",
+   "bg": "night",
+   "m1_say": "दिल में इक दीप जला रखा है",
+   "m2_say": "हर दर्द को गले से लगा रखा है"
+  },
+  {
+   "m1": "مشتری ٹوٹ کے بھی ہنستا ہے",
+   "m2": "ہم نے دل ایسا بنا رکھا ہے",
+   "img": "A relaxed young man seen only from behind on a quiet rooftop terrace at night, city lights far away, calm strong mood",
+   "fx": "stars",
+   "bg": "night",
+   "m1_say": "मुश्तरी टूट के भी हँसता है",
+   "m2_say": "हम ने दिल ऐसा बना रखा है",
+   "reuse_from": "auto/assets/img/perfume-a-relaxed-well-dressed-young-man-in-8019df.jpg"
+  }
+ ]
+}
