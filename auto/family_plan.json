@@ -57,7 +57,14 @@
    "slug": "bure-dost",
    "title": "Ghalat Dost",
    "idea": "Naya dost Hamza ko class bunk aur cigarette ki taraf le jata hai; Abbu pyaar se samjhate hain",
-   "status": "todo"
+   "status": "rendered",
+   "file": "cartoons/family/F004-bure-dost.mp4",
+   "script": "auto/family/F004-bure-dost.json",
+   "duration": 116.2,
+   "story": "cartoons/family/F004-story.jpg",
+   "rendered_date": "2026-12-23",
+   "stt_checked": true,
+   "ref": "Sahih Bukhari 5534"
   },
   {
    "id": "F005",

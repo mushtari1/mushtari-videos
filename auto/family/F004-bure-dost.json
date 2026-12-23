@@ -1,0 +1,332 @@
+{
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "follow": "Family movies • follow karein",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "nasheed",
+ "music_volume": 0.32,
+ "sfx_volume": 0.35,
+ "audience": "family (general audience, not made for kids)",
+ "max_len": 118,
+ "min_len": 90,
+ "id": "F004",
+ "ref": "Sahih Bukhari 5534",
+ "title": [
+  "GHALAT dost…",
+  "khushboo ya DHUAAN?"
+ ],
+ "yt_title": "Ghalat Dost | Family Mini Movie | Khushboo Ya Dhuaan? | Mushtari Cartoons",
+ "note": "Original family story (fiction). Hadith: Sahih Bukhari 5534 (also 2101; Muslim 2628): the good companion is like the musk seller, the bad like the blacksmith's bellows; meaning only, no Arabic voiced. Cigarette shown only as a plain box and smoke haze, never smoked on screen by the main boy.",
+ "characters": {
+  "f_abbu": "lib:f_abbu",
+  "f_ammi": "lib:f_ammi",
+  "f_hamza": "lib:f_hamza",
+  "f_sara": "lib:f_sara",
+  "f_dost": "lib:f_dost"
+ },
+ "scenes": [
+  {
+   "text": "Abbu کہتے تھے: دوست کا اثر کپڑوں تک آ جاتا ہے۔ Hamza کو یہ بات ایک دن سمجھ آئی۔",
+   "say": "अब्बू कहते थे: दोस्त का असर कपड़ों तक आ जाता है। हमज़ा को ये बात एक दिन समझ आई।",
+   "roman": "Abbu kehte the: DOST ka asar kapron tak aa jata hai. Hamza ko ye baat ek din samajh aayi.",
+   "hl": [
+    "dost"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "Morning at a simple Pakistani school gate, the 13-year-old boy in a white school shirt and grey trousers with a school bag, the mischievous schoolboy friend with his arm around his shoulder grinning, other students far behind as blurred shapes, warm sunlight. No signboard, no writing."
+  },
+  {
+   "text": "Class میں ایک نیا دوست آیا تھا، Faraz۔ بہت مزے دار، اور بہت بے باک۔",
+   "say": "क्लास में एक नया दोस्त आया था, फ़राज़। बहुत मज़ेदार, और बहुत बेबाक।",
+   "roman": "Class mein ek naya dost aaya tha, Faraz. Bohat mazedaar, aur bohat BEBAAK.",
+   "hl": [
+    "bebaak"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "Inside a simple Pakistani classroom with wooden desks, the mischievous schoolboy friend sitting next to the 13-year-old boy, leaning over and whispering a joke, both laughing, a plain green chalkboard behind with nothing written on it."
+  },
+  {
+   "text": "ایک دن Faraz نے کہا: چلو، آج maths کی class چھوڑتے ہیں۔ کوئی نہیں دیکھے گا۔",
+   "say": "एक दिन फ़राज़ ने कहा: चलो, आज maths की क्लास छोड़ते हैं। कोई नहीं देखेगा।",
+   "roman": "Ek din Faraz ne kaha: chalo, aaj maths ki class CHHORTE hain. Koi nahi dekhega.",
+   "hl": [
+    "chhorte"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "the mischievous schoolboy friend pulling the 13-year-old boy by the hand, both sneaking along the back wall of a school building, looking over their shoulders, school bags on their backs, afternoon light.",
+   "sfx": "school bell ringing far away"
+  },
+  {
+   "text": "Hamza کا دل نہیں مانا، مگر دوست کے سامنے 'نا' کہنا مشکل لگا۔",
+   "say": "हमज़ा का दिल नहीं माना, मगर दोस्त के सामने 'ना' कहना मुश्किल लगा।",
+   "roman": "Hamza ka dil nahi maana, magar dost ke saamne 'NA' kehna mushkil laga.",
+   "hl": [
+    "na"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(same picture as scene 2)",
+   "same": 2
+  },
+  {
+   "text": "دونوں school کی پچھلی دیوار پر بیٹھ گئے۔ Faraz نے جیب سے cigarette نکالی۔",
+   "say": "दोनों school की पिछली दीवार पर बैठ गए। फ़राज़ ने जेब से cigarette निकाली।",
+   "roman": "Dono school ki pichhli deewar par baith gaye. Faraz ne jeb se CIGARETTE nikaali.",
+   "hl": [
+    "cigarette"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "Two schoolboys sitting on a low brick wall behind a school, the mischievous schoolboy friend taking a small plain white paper box out of his pocket with a sly grin, the 13-year-old boy looking at it nervously, dusty empty ground, afternoon light."
+  },
+  {
+   "text": "بولا: لے، ایک کش لے۔ بڑا آدمی بن جائے گا!",
+   "say": "बोला: ले, एक कश ले। बड़ा आदमी बन जाएगा!",
+   "roman": "Bola: le, ek kash le. BARA AADMI ban jayega!",
+   "hl": [
+    "bara aadmi"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(same picture as scene 4)",
+   "same": 4
+  },
+  {
+   "text": "Hamza نے منع کر دیا، مگر Faraz کا دھواں اس کے کپڑوں میں بس گیا۔",
+   "say": "हमज़ा ने मना कर दिया, मगर फ़राज़ का धुआँ उसके कपड़ों में बस गया।",
+   "roman": "Hamza ne mana kar diya, magar Faraz ka DHUAAN us ke kapron mein bas gaya.",
+   "hl": [
+    "dhuaan"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "the 13-year-old boy sitting on the low brick wall, coughing and waving grey smoke away from his face with his hand, a haze of grey smoke drifting around his white school shirt, unhappy face. ONLY ONE clear person.",
+   "sfx": "boy coughing, wind"
+  },
+  {
+   "text": "شام کو Ammi نے کپڑے اٹھائے… اور رک گئیں۔ قمیض سے cigarette کی بو آ رہی تھی۔",
+   "say": "शाम को अम्मी ने कपड़े उठाए… और रुक गईं। क़मीज़ से cigarette की बू आ रही थी।",
+   "roman": "Shaam ko Ammi ne kapre uthaye… aur ruk gayin. Qameez se cigarette ki BOO aa rahi thi.",
+   "hl": [
+    "boo"
+   ],
+   "chars": [
+    "f_ammi"
+   ],
+   "img": "Evening in a modest Pakistani home, the mother, her hair fully covered by her dupatta, holding up a white school shirt near her face, sniffing it with a shocked and worried expression, a laundry basket beside her. ONLY ONE person."
+  },
+  {
+   "text": "اسی وقت school سے phone آیا: Hamza آج maths کی class میں نہیں تھا۔",
+   "say": "उसी वक़्त school से phone आया: हमज़ा आज maths की क्लास में नहीं था।",
+   "roman": "Usi waqt school se phone aaya: Hamza aaj maths ki class mein NAHI tha.",
+   "hl": [
+    "nahi tha"
+   ],
+   "chars": [
+    "f_ammi",
+    "f_hamza"
+   ],
+   "img": "The mother, her hair fully covered by her dupatta, listening to a simple mobile phone at her ear with a serious face, the 13-year-old boy frozen in the doorway behind her, guilty and scared, evening lamp light.",
+   "sfx": "phone ringing"
+  },
+  {
+   "text": "رات کو Abbu کام سے تھکے ہوئے گھر آئے۔",
+   "say": "रात को अब्बू काम से थके हुए घर आए।",
+   "roman": "Raat ko Abbu kaam se THAKE HUE ghar aaye.",
+   "hl": [
+    "thake hue"
+   ],
+   "chars": [
+    "f_abbu"
+   ],
+   "img": "(reused F003 picture: the tired father at the door at night)"
+  },
+  {
+   "text": "Hamza ڈر گیا۔ سوچا، آج تو بہت ڈانٹ پڑے گی۔",
+   "say": "हमज़ा डर गया। सोचा, आज तो बहुत डाँट पड़ेगी।",
+   "roman": "Hamza dar gaya. Socha, aaj to bohat DAANT padegi.",
+   "hl": [
+    "daant"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F003 picture: the scared boy hiding behind his bedroom door)"
+  },
+  {
+   "text": "مگر Abbu نے آواز اونچی نہیں کی۔ بس کہا: کل صبح میرے ساتھ بازار چلنا۔",
+   "say": "मगर अब्बू ने आवाज़ ऊँची नहीं की। बस कहा: कल सुबह मेरे साथ बाज़ार चलना।",
+   "roman": "Magar Abbu ne awaaz oonchi nahi ki. Bas kaha: kal subah mere saath BAZAAR chalna.",
+   "hl": [
+    "bazaar"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "Night in a modest Pakistani home, the calm father sitting on a floor mat and gently placing his hand on the shoulder of the 13-year-old boy who sits with his head bowed, a soft yellow lamp, peaceful serious mood. ONLY TWO people."
+  },
+  {
+   "text": "صبح Abbu اسے ایک عطر کی دکان پر لے گئے۔ دکاندار نے پیار سے تھوڑی سی خوشبو ان کے ہاتھ پر لگا دی۔",
+   "say": "सुबह अब्बू उसे एक इत्र की दुकान पर ले गए। दुकानदार ने प्यार से थोड़ी सी ख़ुशबू उनके हाथ पर लगा दी।",
+   "roman": "Subah Abbu use ek ITAR ki dukaan par le gaye. Dukaandaar ne pyaar se thori si khushboo un ke haath par laga di.",
+   "hl": [
+    "itar",
+    "khushboo"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "Morning in an old Pakistani bazaar, a small perfume shop with shelves of colourful plain glass attar bottles, a kind elderly shopkeeper in a white cap (an invented character) dabbing a little perfume on the back of the father's hand, the 13-year-old boy watching curiously beside him. No writing or labels on the bottles, no signboard.",
+   "sfx": "busy bazaar ambience"
+  },
+  {
+   "text": "Abbu بولے: ہم نے عطر خریدا بھی نہیں، پھر بھی خوشبو ساتھ آ گئی۔",
+   "say": "अब्बू बोले: हम ने इत्र ख़रीदा भी नहीं, फिर भी ख़ुशबू साथ आ गई।",
+   "roman": "Abbu bole: hum ne itar khareeda bhi nahi, phir bhi KHUSHBOO saath aa gayi.",
+   "hl": [
+    "khushboo"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "(same picture as scene 12)",
+   "same": 12
+  },
+  {
+   "text": "پھر وہ ایک لوہار کی بھٹی کے پاس سے گزرے۔ چنگاریاں اڑ رہی تھیں، کالا دھواں اٹھ رہا تھا۔",
+   "say": "फिर वो एक लोहार की भट्टी के पास से गुज़रे। चिंगारियाँ उड़ रही थीं, काला धुआँ उठ रहा था।",
+   "roman": "Phir woh ek LOHAAR ki bhatti ke paas se guzre. Chingariyan ur rahi theen, kaala dhuaan uth raha tha.",
+   "hl": [
+    "lohaar"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "A blacksmith's open workshop in an old bazaar lane, a glowing coal forge with orange sparks flying and thick black smoke rising, an invented blacksmith seen from behind hammering, the father and the 13-year-old boy walking past close by, the boy covering his nose. No signboard, no writing.",
+   "sfx": "hammer on metal, crackling fire"
+  },
+  {
+   "text": "Hamza کی قمیض پر کالا نشان لگ گیا، اور کپڑوں سے دھوئیں کی بو آنے لگی۔",
+   "say": "हमज़ा की क़मीज़ पर काला निशान लग गया, और कपड़ों से धुएँ की बू आने लगी।",
+   "roman": "Hamza ki qameez par KAALA NISHAAN lag gaya, aur kapron se dhuein ki boo aane lagi.",
+   "hl": [
+    "kaala nishaan"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "(same picture as scene 14)",
+   "same": 14
+  },
+  {
+   "text": "Abbu مسکرائے: بیٹا، دوست بھی ایسے ہی ہوتے ہیں۔ اچھا دوست خوشبو دیتا ہے، برا دوست دھواں۔",
+   "say": "अब्बू मुस्कुराए: बेटा, दोस्त भी ऐसे ही होते हैं। अच्छा दोस्त ख़ुशबू देता है, बुरा दोस्त धुआँ।",
+   "roman": "Abbu muskuraye: beta, dost bhi aise hi hote hain. Achha dost KHUSHBOO deta hai, bura dost DHUAAN.",
+   "hl": [
+    "khushboo",
+    "dhuaan"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "The father and the 13-year-old boy walking side by side through a sunny old bazaar lane, the father smiling gently and explaining with one hand raised, the boy looking up at him thoughtfully, a small black soot mark on the boy's white shirt. ONLY TWO clear people, no signboard."
+  },
+  {
+   "text": "Hamza کی آنکھیں بھر آئیں: Abbu، مجھے معاف کر دیں۔ میں آگے سے class نہیں چھوڑوں گا۔",
+   "say": "हमज़ा की आँखें भर आईं: अब्बू, मुझे माफ़ कर दें। मैं आगे से क्लास नहीं छोड़ूँगा।",
+   "roman": "Hamza ki aankhein bhar aayin: Abbu, mujhe MAAF kar dein. Main aage se class nahi chhorunga.",
+   "hl": [
+    "maaf"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "(reused F003 picture: the father hugging his son)"
+  },
+  {
+   "text": "اگلے دن Faraz نے پھر کہا: چل یار، آج بھی bunk کرتے ہیں۔",
+   "say": "अगले दिन फ़राज़ ने फिर कहा: चल यार, आज भी bunk करते हैं।",
+   "roman": "Agle din Faraz ne phir kaha: chal yaar, aaj bhi BUNK karte hain.",
+   "hl": [
+    "bunk"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(same picture as scene 2)",
+   "same": 2
+  },
+  {
+   "text": "Hamza نے مسکرا کر کہا: نہیں یار، چل class چلتے ہیں۔ اور Faraz بھی اس کے ساتھ چل پڑا۔",
+   "say": "हमज़ा ने मुस्कुरा कर कहा: नहीं यार, चल क्लास चलते हैं। और फ़राज़ भी उसके साथ चल पड़ा।",
+   "roman": "Hamza ne muskura kar kaha: nahi yaar, chal CLASS chalte hain. Aur Faraz bhi us ke saath chal para.",
+   "hl": [
+    "class"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "the 13-year-old boy smiling and leading the mischievous schoolboy friend by the arm into a simple school corridor toward an open classroom door, both carrying school bags, the friend smiling a little shyly, bright morning light."
+  },
+  {
+   "text": "نبی کریم (S.A.W) نے فرمایا: نیک اور برے دوست کی مثال، مشک رکھنے والے اور بھٹی دھونکنے والے جیسی ہے۔ مشک والا خوشبو دے گا، بھٹی والا کپڑے جلائے گا یا بدبو دے گا۔ صحیح بخاری، پانچ ہزار پانچ سو چونتیس۔",
+   "say": "नबी करीम, सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: नेक और बुरे दोस्त की मिसाल, मुश्क रखने वाले और भट्टी धौंकने वाले जैसी है। मुश्क वाला ख़ुशबू देगा, भट्टी वाला कपड़े जलाएगा या बदबू देगा। सहीह बुख़ारी, पाँच हज़ार पाँच सौ चौंतीस।",
+   "roman": "Nabi Kareem (S.A.W) ne farmaya: nek aur bure DOST ki misaal, mushk rakhne wale aur bhatti dhaunkne wale jaisi hai. Sahih Bukhari 5534.",
+   "hl": [
+    "dost"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_ammi",
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "(reused F003 picture: the family together)"
+  },
+  {
+   "text": "سبق: دوست سوچ سمجھ کر چنیں، کیونکہ دوست کا رنگ ضرور چڑھتا ہے۔",
+   "say": "सबक़: दोस्त सोच समझ कर चुनें, क्योंकि दोस्त का रंग ज़रूर चढ़ता है।",
+   "roman": "Sabaq: dost SOCH SAMAJH kar chunein, kyunke dost ka rang zaroor charhta hai.",
+   "hl": [
+    "soch samajh"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(same picture as scene 19)",
+   "same": 19
+  }
+ ],
+ "outro": {
+  "text": "آپ کا سب سے اچھا دوست کون ہے؟ ایسی اور family movies کے لیے Mushtari Cartoons کو follow کریں۔",
+  "roman": "Aap ka sab se achha dost kaun hai? Aisi aur family movies ke liye Mushtari Cartoons ko follow karein.",
+  "say": "आपका सब से अच्छा दोस्त कौन है? ऐसी और family movies के लिए Mushtari Cartoons को follow करें।"
+ },
+ "hadith_file": "auto/hadith/bukhari/5534.json"
+}
