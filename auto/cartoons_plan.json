@@ -241,11 +241,20 @@
    "id": "C014",
    "slug": "safai",
    "topic": "Safai aur paaki",
-   "status": "rendered",
+   "status": "posted",
    "file": "cartoons/C014-safai.mp4",
    "script": "auto/cartoons2d/C014-safai.json",
    "duration": 48.0,
-   "note": "2D cut-out; new act tidy (modes messy/clean/wash: scraps, dustbin, soap bubbles); refs Sahih Muslim 223 (text read, auto/hadith/muslim/223.json) + Quran 2:222; durood STT OK; all lines STT clean"
+   "note": "2D cut-out; new act tidy (modes messy/clean/wash: scraps, dustbin, soap bubbles); refs Sahih Muslim 223 (text read, auto/hadith/muslim/223.json) + Quran 2:222; durood STT OK; all lines STT clean",
+   "date": "2026-12-23",
+   "slot": "evening",
+   "yt_video_id": "o9Czdubfi60",
+   "fb_post_id": "1544190658774018_122097458679599013",
+   "fb_video_id": "1832337184689329",
+   "ig_media_id": "17915907717569339",
+   "ig_comment_id": "18120593987601002",
+   "ig_story_id": "18121130555035333",
+   "fb_story_id": "1566135071994508"
   },
   {
    "id": "C015",
