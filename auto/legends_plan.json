@@ -134,7 +134,11 @@
    "id": "L010",
    "slug": "jack-ma",
    "person": "Jack Ma",
-   "status": "todo"
+   "status": "rendered",
+   "duration": 71.5,
+   "file": "legends/L010-jack-ma.mp4",
+   "rendered_date": "2026-12-23",
+   "stt_checked": true
   }
  ],
  "more_people": [

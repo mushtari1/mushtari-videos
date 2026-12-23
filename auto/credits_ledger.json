@@ -89,5 +89,18 @@
   "gemini_other_usd": 8.5873,
   "gemini_usd": 9.4698,
   "spent": 23550
+ },
+ "2026-12-23": {
+  "calls": {
+   "/v1/sound-generation": 231,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 548
+  },
+  "gemini_calls": {
+   "gemini-3.1-flash-image": 11,
+   "gemini-3.5-flash": 21
+  },
+  "gemini_other_usd": 1.4438,
+  "gemini_usd": 1.4438,
+  "spent": 779
  }
 }
