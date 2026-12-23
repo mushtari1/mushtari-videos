@@ -1,0 +1,178 @@
+{
+ "handle": "@mushtarigems",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "length": [
+  60,
+  88
+ ],
+ "series": "آج کا پتھر",
+ "subtitle": "",
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "G005",
+ "slug": "feroza",
+ "stone": "Feroza (Turquoise)",
+ "title": "فیروزہ",
+ "part": "پتھر نمبر ۶",
+ "yt_title": "Feroza (Turquoise) Ka Sach | Rang Badle To Musibat? | Aaj Ka Pathar #shorts",
+ "sources": [
+  "Turquoise = hydrated copper-aluminium phosphate, Mohs 5-6, porous; Nishapur (Iran) the traditional source of top sky-blue (GIA turquoise description + gem overview, gia.edu/turquoise-description; Wikipedia 'Turquoise')",
+  "Ancient Egyptians mined turquoise in southwest Sinai (Wadi Maghara, Serabit el-Khadim) (Metropolitan Museum essay 'Turquoise in Ancient Egypt'; Wikipedia)",
+  "Name: French 'pierre turquoise' = Turkish stone, reached Europe via Turkey (Merriam-Webster word history; GIA turquoise history and lore); Persian firuzeh from firuz = victorious (Wikipedia; etymologist.ai)",
+  "Porous: perfume, cosmetics and skin oils can be absorbed and change/darken its colour (GIA gem care 'Turquoise care and cleaning')",
+  "Imitations and treatments: dyed stones sold as turquoise; most turquoise stabilized (GIA buyers guide; Lang Antiques)",
+  "No mention of feroza/turquoise in the Quran or Sahih Bukhari/Muslim",
+  "Sahih Muslim 2230 (eng-muslim 5821, read 2026-12-23): diviner ('Arraf) -> prayers of forty nights not accepted",
+  "Sahih Bukhari 5863 (read 2026-12-23): forbade gold rings; Bukhari 5870: the Prophet's (SAW) ring was silver"
+ ],
+ "scenes": [
+  {
+   "text": "فیروزہ… لوگ کہتے ہیں اس کا رنگ بدلے تو مصیبت آنے والی ہے۔ مگر سچ کیا ہے؟",
+   "roman": "Feroza… log kehte hain is ka rang badle to musibat aane wali hai. Magar sach kya hai?",
+   "hl": [
+    "musibat",
+    "sach"
+   ],
+   "move": "in",
+   "img": "Extreme macro close-up of a single polished oval cabochon of bright sky-blue robin's-egg turquoise with no matrix, glowing on dark black velvet, smooth waxy lustre, soft studio light, dark elegant background. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "fx": "light",
+   "sfx": "soft magical shimmer"
+  },
+  {
+   "text": "فارسی میں فیروزہ کا مطلب ہے جیت۔ انگریزی میں turquoise، یعنی ترکی کا پتھر، کیونکہ یہ Turkey کے راستے Europe پہنچا۔",
+   "roman": "Farsi mein Feroza ka matlab hai jeet. English mein turquoise, yaani Turkey ka pathar, kyunke yeh Turkey ke raaste Europe pahuncha.",
+   "hl": [
+    "jeet",
+    "turquoise"
+   ],
+   "move": "out",
+   "say": "فارسی میں فیروزہ کا مطلب ہے جیت۔ English میں turquoise، یعنی Turkey کا پتھر، کیونکہ یہ Turkey کے راستے Europe پہنچا۔",
+   "img": "Several polished turquoise cabochons and beads in sky blue and greenish blue, some with fine dark brown spiderweb matrix lines, scattered on dark grey silk, soft side light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft cinematic whoosh"
+  },
+  {
+   "text": "یہ تانبے اور aluminium کا phosphate ہے۔ اس کا آسمانی نیلا رنگ تانبے سے آتا ہے۔",
+   "roman": "Yeh taanbe aur aluminium ka phosphate hai. Is ka aasmani neela rang taanbe se aata hai.",
+   "hl": [
+    "taanbe",
+    "aasmani"
+   ],
+   "move": "in",
+   "say": "یہ تانبے اور aluminium کا phosphate ہے۔ اس کا آسمانی نیلا رنگ تانبے سے آتا ہے۔",
+   "img": "A rough natural turquoise nugget, opaque sky blue with dark brown host-rock veins, embedded in brown desert rock, dramatic warm side light, fine dust in the air. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "fx": "dust",
+   "sfx": "deep cave ambience, distant water drip"
+  },
+  {
+   "text": "سب سے مشہور ایران کے نیشاپور کا فیروزہ ہے، صاف آسمانی نیلا۔ اور پرانے مصر والے اسے صحرائے سینا سے نکالتے تھے۔",
+   "roman": "Sab se mashhoor Iran ke Nishapur ka Feroza hai, saaf aasmani neela. Aur purane Misr wale ise Sehra-e-Sina se nikalte the.",
+   "hl": [
+    "nishapur",
+    "sina"
+   ],
+   "move": "out",
+   "say": "سب سے مشہور Iran کے نیشا پُور کا فیروزہ ہے، صاف آسمانی نیلا۔ اور پرانے مِصر والے اسے صحرائے سِینا سے نکالتے تھے۔",
+   "img": "Wide view of dry brown desert mountains under a clear blue sky at golden hour, rocky slopes and a dusty valley, vast empty landscape. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "gentle wind over hills"
+  },
+  {
+   "text": "یہ نرم پتھر ہے، سختی صرف پانچ سے چھ۔ اور اس میں باریک مسام ہوتے ہیں۔",
+   "roman": "Yeh naram pathar hai, sakhti sirf paanch se chhe. Aur is mein bareek masaam hote hain.",
+   "hl": [
+    "naram",
+    "masaam"
+   ],
+   "move": "in",
+   "say": "یہ نرم پتھر ہے، سختی صرف پانچ سے چھ۔ اور اس میں باریک مَسام ہوتے ہیں۔",
+   "img": "Extreme macro of the matte porous surface of a natural turquoise stone, tiny pores and fine texture visible, sky blue with thin brown veins, soft raking light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft shimmer"
+  },
+  {
+   "text": "فیروزہ کا نام قرآن مجید یا صحیح بخاری و مسلم میں نہیں ملتا۔",
+   "roman": "Feroza ka naam Quran Majeed ya Sahih Bukhari o Muslim mein nahi milta.",
+   "hl": [
+    "nahi milta",
+    "sahih bukhari"
+   ],
+   "move": "in",
+   "say": "فیروزہ کا نام قرآنِ مجید یا صحیح بخاری و مسلم میں نہیں ملتا۔",
+   "img": "An old closed leather-bound book on a wooden reading stand beside a softly glowing lamp",
+   "reuse_img": "gems-an-old-closed-leather-bound-book-with-6d9c17.jpg",
+   "fx": "light",
+   "sfx": "quiet room, soft lamp hum"
+  },
+  {
+   "text": "رنگ کیوں بدلتا ہے؟ perfume، cream اور جِلد کا تیل اس کے مسام میں جذب ہوتا ہے، تو رنگ گہرا یا ہرا ہو جاتا ہے۔ یہ کیمیا ہے، نحوست نہیں۔",
+   "roman": "Rang kyun badalta hai? Perfume, cream aur jild ka tel is ke masaam mein jazb hota hai, to rang gehra ya hara ho jata hai. Yeh kimiya hai, nahoosat nahi.",
+   "hl": [
+    "kimiya",
+    "nahoosat nahi"
+   ],
+   "move": "in",
+   "say": "رنگ کیوں بدلتا ہے؟ perfume، cream اور جِلد کا تیل اس کے مَسام میں جذب ہوتا ہے، تو رنگ گہرا یا ہرا ہو جاتا ہے۔ یہ کیمیا ہے، نُحوست نہیں۔",
+   "img": "Two polished turquoise cabochons side by side on dark slate: one bright sky blue, the other darker greenish blue, soft studio light, a small glass perfume atomizer blurred far in the background with no label. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer"
+  },
+  {
+   "text": "پتھر سے قسمت کا حال بتانا نجوم ہے، دین نہیں۔ صحیح مسلم میں ہے: جو غیب بتانے والے سے کچھ پوچھے، چالیس راتوں کی نماز قبول نہیں ہوتی۔",
+   "roman": "Pathar se qismat ka haal batana nujoom hai, deen nahi. Sahih Muslim mein hai: jo ghaib batane wale se kuch poochhe, chalees raaton ki namaz qubool nahi hoti.",
+   "hl": [
+    "nujoom",
+    "chalees raaton"
+   ],
+   "move": "out",
+   "say": "پتھر سے قسمت کا حال بتانا نُجُوم ہے، دین نہیں۔ صحیح مسلم میں ہے: جو غیب بتانے والے سے کچھ پوچھے، چالیس راتوں کی نماز قبول نہیں ہوتی۔",
+   "img": "An old closed leather-bound book on a wooden reading stand beside a softly glowing lamp",
+   "reuse_img": "gems-an-old-closed-leather-bound-book-with-6d9c17.jpg",
+   "sfx": "quiet room, soft lamp hum"
+  },
+  {
+   "text": "پہچان: بازار میں رنگا ہوا نقلی پتھر بھی فیروزہ کہہ کر بکتا ہے۔ یقینی پہچان صرف gem lab کرتی ہے۔",
+   "roman": "Pehchaan: bazaar mein ranga hua naqli pathar bhi Feroza keh kar bikta hai. Yaqeeni pehchaan sirf gem lab karti hai.",
+   "hl": [
+    "naqli",
+    "gem lab"
+   ],
+   "move": "in",
+   "img": "A plain unmarked black jeweller's loupe magnifying glass held on a small stand above a sky-blue turquoise cabochon on a white gem tray, clean laboratory light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft click, quiet lab ambience"
+  },
+  {
+   "text": "مردوں کے لیے سونا منع ہے، صحیح بخاری۔ اس لیے آج کا design چاندی میں: آسمانی فیروزہ والی نفیس مردانہ انگوٹھی۔",
+   "roman": "Mardon ke liye sona mana hai, Sahih Bukhari. Is liye aaj ka design chandi mein: aasmani Feroza wali nafees mardana angoothi.",
+   "hl": [
+    "chandi",
+    "aaj ka design"
+   ],
+   "move": "in",
+   "img": "Luxury product photo of an elegant handcrafted men's sterling silver ring with a large oval sky-blue turquoise cabochon in a bezel setting, fine engraved geometric pattern on the polished wide silver shoulders, standing upright on dark velvet, soft studio light, sparkle on the silver. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "fx": "light",
+   "sfx": "magical sparkle shimmer chime"
+  }
+ ],
+ "outro": {
+  "text": "ایسی انگوٹھی یا اصلی پتھر کے لیے WhatsApp کریں۔ follow کریں، روز ایک نیا پتھر۔",
+  "roman": "Aisi angoothi ya asli pathar ke liye WhatsApp karein. Follow karein, roz ek naya pathar.",
+  "hl": [
+   "whatsapp",
+   "follow"
+  ],
+  "big1": "آج کا پتھر",
+  "big2": "فیروزہ",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 9
+ }
+}
