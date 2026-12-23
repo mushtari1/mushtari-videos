@@ -3559,6 +3559,13 @@
   "group": "viral",
   "shadow": false
  },
+ "viral-a-small-glowing-red-dwarf-star-9fa0e2.jpg": {
+  "chars": [],
+  "desc": "A small glowing red dwarf star with a fiery red surface in deep black space, a few distant stars around, cinematic, photorealistic, no text.",
+  "from": "V009/i6",
+  "group": "viral",
+  "shadow": false
+ },
  "viral-a-small-neighbourhood-pharmacy-counter-i-fb65c2.jpg": {
   "chars": [
    "v004_chemist",
@@ -3569,10 +3576,38 @@
   "group": "viral",
   "shadow": false
  },
+ "viral-a-small-old-space-probe-with-fc5a86.jpg": {
+  "chars": [],
+  "desc": "A small old space probe with a large white dish antenna and long thin booms drifting alone in dark interstellar space, the Sun a faint distant star, cinematic, photorealistic, no text, no logos, no flags.",
+  "from": "V009/i4",
+  "group": "viral",
+  "shadow": false
+ },
  "viral-a-smooth-paved-road-climbing-over-2a5bc0.jpg": {
   "chars": [],
   "desc": "A smooth paved road climbing over a very high snowy mountain pass in the Karakoram at about 4700 metres, snow banks on both sides, a few yaks grazing near the road, thin clouds, bright blue sky, cold crisp air. No gate, no signs. No logos, no brand names, no readable text anywhere, no people close up.",
   "from": "V007/i4",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-a-thin-glowing-beam-of-white-gold-7acddb.jpg": {
+  "chars": [],
+  "desc": "A thin glowing beam of white-gold light racing around planet Earth in space, leaving a bright curved trail around the globe, deep black starry space, cinematic, photorealistic, no text.",
+  "from": "V009/i1",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-a-vast-cosmic-web-of-countless-872d3b.jpg": {
+  "chars": [],
+  "desc": "A vast cosmic web of countless glowing galaxies connected by faint golden filaments stretching into infinite darkness, cinematic, photorealistic, no text.",
+  "from": "V009/i8",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-a-vast-faint-spherical-shell-of-7d1893.jpg": {
+  "chars": [],
+  "desc": "A vast faint spherical shell of countless tiny icy comets surrounding a tiny bright Sun in deep space, seen from far outside, cinematic, photorealistic, no text.",
+  "from": "V009/i5",
   "group": "viral",
   "shadow": false
  },
@@ -3765,6 +3800,13 @@
   "group": "viral",
   "shadow": false
  },
+ "viral-the-deep-blue-planet-neptune-floating-4b7e1e.jpg": {
+  "chars": [],
+  "desc": "The deep blue planet Neptune floating in black space with faint thin rings, the Sun a tiny bright star far behind it, cinematic, photorealistic, no text.",
+  "from": "V009/i3",
+  "group": "viral",
+  "shadow": false
+ },
  "viral-the-dignified-woman-at-the-counter-449494.jpg": {
   "chars": [
    "v002_principal",
@@ -3882,6 +3924,13 @@
   "group": "viral",
   "shadow": false
  },
+ "viral-the-sun-seen-up-close-from-4d50cf.jpg": {
+  "chars": [],
+  "desc": "The Sun seen up close from space, huge glowing orange surface with flares and solar prominences, black space around it, cinematic, photorealistic, no text.",
+  "from": "V009/i2",
+  "group": "viral",
+  "shadow": false
+ },
  "viral-the-thin-schoolboy-standing-a-few-986ba2.jpg": {
   "chars": [
    "v001_boy",
@@ -3889,6 +3938,13 @@
   ],
   "desc": "The thin schoolboy standing a few steps from the chickpea cart on the roadside, looking at the steaming pot with hungry eyes, one hand inside his empty trouser pocket, the old vendor behind the cart noticing him, warm evening light. No logos, no readable text anywhere.",
   "from": "V001/i1",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-the-whole-milky-way-spiral-galaxy-b4919f.jpg": {
+  "chars": [],
+  "desc": "The whole Milky Way spiral galaxy seen from above, a bright golden core and glowing blue spiral arms full of stars, deep black space, cinematic, photorealistic, no text, no arrows.",
+  "from": "V009/i7",
   "group": "viral",
   "shadow": false
  },

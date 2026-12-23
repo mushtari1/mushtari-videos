@@ -1,0 +1,205 @@
+{
+ "id": "V009",
+ "slug": "roshni-ka-safar",
+ "format": "facts",
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.08,
+ "music": "rise",
+ "music_volume": 0.18,
+ "sfx_volume": 0.3,
+ "length": [
+  45,
+  62
+ ],
+ "series": "کیا آپ جانتے ہیں؟",
+ "title": "روشنی کا سفر",
+ "subtitle": "",
+ "part": "آخر تک دیکھیں",
+ "subs": true,
+ "engine": "cinema_engine",
+ "fiction": false,
+ "yt_title": "Roshni Ki Raftaar Se Kainaat Ka Safar | Aakhir Mein SubhanAllah | Space Facts Urdu #shorts",
+ "sources": [
+  "Smithsonian NASM: sunlight takes about 8 min 20 s to reach Earth https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth",
+  "NASA Neptune facts: ~30 AU from the Sun, sunlight takes about 4 hours to reach Neptune https://science.nasa.gov/neptune/facts/",
+  "NASA/JPL Voyager: Voyager 1 launched 1977, farthest human-made object; about one light-day from Earth in November 2026 https://science.nasa.gov/mission/voyager/",
+  "NASA Oort Cloud: thought to begin 2,000-5,000 AU and extend to 10,000-100,000 AU from the Sun (100,000 AU = ~1.6 light-years) https://science.nasa.gov/solar-system/oort-cloud/",
+  "NASA Proxima Centauri: nearest star, 4.25 light-years https://science.nasa.gov/resource/proxima-centauri/",
+  "NASA Milky Way: Sun ~26,000 light-years from the centre, galaxy ~100,000 light-years across https://science.nasa.gov/resource/the-milky-way-galaxy/",
+  "Observable universe radius ~46.5 billion light-years (comoving), e.g. NASA/WMAP & standard cosmology references",
+  "Light travels ~300,000 km/s, about 7.5 times around the Earth in one second (Earth circumference ~40,075 km)",
+  "Quran 17:1 (Surah Bani Israil / Al-Isra): 'Glory be to Him who took His servant by night from al-Masjid al-Haram to al-Masjid al-Aqsa'",
+  "Sahih Bukhari 349 (auto/hadith/bukhari/349.json): Gabriel took the Prophet (S.A.W) and ascended with him to the nearest heaven, then the higher heavens, up to Sidrat-ul-Muntaha"
+ ],
+ "characters": {},
+ "scenes": [
+  {
+   "text": "اگر آپ روشنی کی رفتار سے زمین سے نکلیں… تو کائنات کے کنارے تک کتنا وقت لگے گا؟",
+   "roman": "Agar aap roshni ki raftaar se zameen se niklein… to kainaat ke kinare tak kitna waqt lagega?",
+   "hl": [
+    "roshni ki raftaar",
+    "kitna waqt"
+   ],
+   "reuse_img": "legends-planet-earth-seen-from-space-at-842899.jpg",
+   "img": "Planet Earth seen from space at night.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "cinematic whoosh",
+   "say": "اگر آپ روشنی کی رفتار سے زمین سے نکلیں… تو کائنات کے آخری کِنارے تک کتنا وقت لگے گا؟"
+  },
+  {
+   "text": "روشنی ایک سیکنڈ میں زمین کے ساڑھے سات چکر لگا لیتی ہے۔",
+   "roman": "Roshni ek second mein zameen ke saarhe saat chakkar laga leti hai.",
+   "hl": [
+    "ek second",
+    "saarhe saat"
+   ],
+   "img": "A thin glowing beam of white-gold light racing around planet Earth in space, leaving a bright curved trail around the globe, deep black starry space, cinematic, photorealistic, no text.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "deep space low rumble"
+  },
+  {
+   "text": "صرف آٹھ منٹ بیس سیکنڈ میں آپ سورج کے پاس ہوں گے۔",
+   "roman": "Sirf aath minute bees second mein aap sooraj ke paas honge.",
+   "hl": [
+    "aath minute"
+   ],
+   "img": "The Sun seen up close from space, huge glowing orange surface with flares and solar prominences, black space around it, cinematic, photorealistic, no text.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "deep space low rumble"
+  },
+  {
+   "text": "چار گھنٹے بعد Neptune سے آگے، ہمارے نظامِ شمسی کا سب سے دور سیارہ۔",
+   "say": "چار گھنٹے بعد Neptune سے آگے، ہمارے نظامِ شمسی کا سب سے دُور سیّارہ۔",
+   "roman": "Chaar ghante baad Neptune se aage, hamare nizam-e-shamsi ka sab se door sayyara.",
+   "hl": [
+    "chaar ghante",
+    "Neptune"
+   ],
+   "img": "The deep blue planet Neptune floating in black space with faint thin rings, the Sun a tiny bright star far behind it, cinematic, photorealistic, no text.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "deep space low rumble"
+  },
+  {
+   "text": "تقریباً ایک دن بعد Voyager 1، جسے انسان نے سب سے دور بھیجا۔",
+   "say": "تقریباً ایک دن بعد Voyager one، جسے انسان نے سب سے دور بھیجا۔",
+   "roman": "Taqreeban ek din baad Voyager 1, jise insaan ne sab se door bheja.",
+   "hl": [
+    "ek din",
+    "Voyager 1"
+   ],
+   "img": "A small old space probe with a large white dish antenna and long thin booms drifting alone in dark interstellar space, the Sun a faint distant star, cinematic, photorealistic, no text, no logos, no flags.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "deep space low rumble"
+  },
+  {
+   "text": "پھر برف کا بہت بڑا بادل، Oort cloud۔ اسے پار کرنے میں ایک سال سے زیادہ۔",
+   "say": "پھر برف کا بہت بڑا بادل، اُورٹ cloud۔ اسے پار کرنے میں ایک سال سے زیادہ۔",
+   "roman": "Phir barf ka bohat bara baadal, Oort cloud. Ise paar karne mein ek saal se zyada.",
+   "hl": [
+    "Oort cloud",
+    "ek saal"
+   ],
+   "img": "A vast faint spherical shell of countless tiny icy comets surrounding a tiny bright Sun in deep space, seen from far outside, cinematic, photorealistic, no text.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "deep space low rumble"
+  },
+  {
+   "text": "سوا چار سال بعد سب سے قریبی ستارہ، Proxima Centauri۔",
+   "say": "سوا چار سال بعد سب سے قریبی ستارہ، پراکسیما سینٹوری۔",
+   "roman": "Sawa chaar saal baad sab se qareebi sitara, Proxima Centauri.",
+   "hl": [
+    "sawa chaar saal",
+    "qareebi sitara"
+   ],
+   "img": "A small glowing red dwarf star with a fiery red surface in deep black space, a few distant stars around, cinematic, photorealistic, no text.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "deep space low rumble"
+  },
+  {
+   "text": "اپنی کہکشاں کے بیچ تک… چھبیس ہزار سال۔",
+   "roman": "Apni kehkashan ke beech tak… chhabbees hazaar saal.",
+   "hl": [
+    "chhabbees hazaar"
+   ],
+   "img": "The whole Milky Way spiral galaxy seen from above, a bright golden core and glowing blue spiral arms full of stars, deep black space, cinematic, photorealistic, no text, no arrows.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "deep space low rumble"
+  },
+  {
+   "text": "اور جو کائنات ہم دیکھ سکتے ہیں، اس کا کنارہ چھیالیس ارب نوری سال دور ہے۔",
+   "say": "اور جو کائنات ہم دیکھ سکتے ہیں، اس کا کنارہ چھیالیس ارب نُوری سال دُور ہے۔",
+   "roman": "Aur jo kainaat hum dekh sakte hain, us ka kinara chhiyalees arab noori saal door hai.",
+   "hl": [
+    "chhiyalees arab"
+   ],
+   "img": "A vast cosmic web of countless glowing galaxies connected by faint golden filaments stretching into infinite darkness, cinematic, photorealistic, no text.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "deep space low rumble"
+  },
+  {
+   "text": "قرآن میں ہے: پاک ہے وہ جو رات کے ایک حصے میں اپنے بندے کو مسجدِ حرام سے مسجدِ اقصیٰ لے گیا۔",
+   "say": "قرآن میں ہے: پاک ہے وہ، جو رات کے ایک حصّے میں اپنے بندے کو مسجدِ حرام سے مسجدِ اقصیٰ لے گیا۔",
+   "roman": "Quran mein hai: paak hai woh jo raat ke ek hisse mein apne bande ko Masjid-e-Haram se Masjid-e-Aqsa le gaya.",
+   "hl": [
+    "Quran",
+    "raat ke ek hisse"
+   ],
+   "reuse_img": "seerat-a-calm-night-sky-over-the-34518e.jpg",
+   "img": "A calm night sky over the desert mountains of Makkah.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft wind"
+  },
+  {
+   "text": "اور صحیح بخاری میں ہے کہ پھر نبی پاک (S.A.W) کو آسمانوں پر لے جایا گیا۔",
+   "say": "اور صحیح بخاری میں ہے کہ پھر نبی پاک، صلی اللہ علیہ وسلم، کو آسمانوں پر لے جایا گیا۔",
+   "roman": "Aur Sahih Bukhari mein hai ke phir Nabi Pak (S.A.W) ko aasmanon par le jaya gaya.",
+   "hl": [
+    "Sahih Bukhari",
+    "aasmanon"
+   ],
+   "reuse_img": "qasas-a-breathtaking-deep-night-sky-full-6dcda1.jpg",
+   "img": "A deep night sky full of stars and the Milky Way above a dark desert.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft cinematic riser"
+  },
+  {
+   "text": "جو فاصلے روشنی اربوں سال میں طے نہ کرے، وہ اللہ کی قدرت کے آگے کچھ نہیں۔ سبحان اللہ۔",
+   "say": "جو فاصلے روشنی اربوں سال میں طے نہ کرے، وہ اللہ کی قدرت کے آگے کچھ نہیں۔ سبحان اللہ۔",
+   "roman": "Jo faasle roshni arbon saal mein tay na kare, woh Allah ki qudrat ke aage kuch nahi. SubhanAllah.",
+   "hl": [
+    "Allah ki qudrat",
+    "SubhanAllah"
+   ],
+   "reuse_img": "seerat-a-breathtaking-deep-night-sky-full-8b32bb.jpg",
+   "img": "A breathtaking night sky with the Milky Way over a desert.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft wind"
+  }
+ ],
+ "outro": {
+  "text": "comment میں لکھیں سبحان اللہ، اور follow کریں۔",
+  "say": "comment میں لکھیں سبحان اللہ، اور follow کریں۔",
+  "roman": "Comment mein likhein SubhanAllah, aur follow karein.",
+  "hl": [
+   "comment",
+   "follow"
+  ],
+  "big1": "سبحان اللہ",
+  "big2": "کمنٹ میں لکھیں",
+  "line": "روز کچھ نیا",
+  "img_from_scene": 8
+ }
+}
