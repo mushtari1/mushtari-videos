@@ -134,6 +134,21 @@
    "ig_first_comment": "18107496689531997",
    "ig_story_id": "18086471666746832",
    "yt_video_id": "kTC0RIsuTm8"
+  },
+  {
+   "id": "V008",
+   "slug": "darzi-ki-neend",
+   "format": "sabaq",
+   "title": "Darzi ki do raatein",
+   "status": "rendered",
+   "file": "viral/V008-darzi-ki-neend.mp4",
+   "script": "auto/viral/V008-darzi-ki-neend.json",
+   "story_image": "viral/V008-story.jpg",
+   "duration": 49.7,
+   "rendered": "2026-12-23",
+   "yt_title": "Darzi Ne 2 Raat Neend Qurban Ki, Phir Ye Hua | Sabaq Ki Kahani #shorts",
+   "fiction": true,
+   "why": "Last 30 days: top story reels on afrozmerchant were emotional sabaq stories with a twist (tola-kam dukaandaar 1175 views, Abbu ki cycle 1085). Sabaq format least recently used (V002). Shaadi season (Decemberistan) fits a wedding-dress story. Result-first hook, one small kind act, twist ~70%, one lesson line, comment question. Fiction; 1 Veo scene (hook). STT: fixed 'dulhe' (heard as 'daulat') with say."
   }
  ],
  "ideas": [
@@ -154,12 +169,12 @@
    "idea": "Paisa bachane ke 5 asaan tareeqe jo ameer log apnate hain (general, no investment promises)"
   },
   {
-   "format": "sabaq",
-   "idea": "Darzi ne shaadi ka jora waqt par dene ke liye apni neend qurban ki; baad mein kya mila (fiction, work-ethic lesson)"
-  },
-  {
    "format": "pakistan",
    "idea": "Pakistan ki 3 qudrati jagahen jo duniya mein mashhoor hain: Attabad jheel, Deosai, Shandur (sourced facts)"
+  },
+  {
+   "format": "kahani-twist",
+   "idea": "Chaiwale ne roz ek budhe ko muft chai di; ek din budha nahi aaya, phir ek khat aaya (fiction)"
   }
  ]
 }

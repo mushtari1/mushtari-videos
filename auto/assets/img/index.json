@@ -3444,6 +3444,16 @@
   "group": "seerat",
   "shadow": false
  },
+ "viral-a-colourful-simple-pakistani-wedding-hal-d411c4.jpg": {
+  "chars": [
+   "v008_sasur",
+   "v008_baap"
+  ],
+  "desc": "A colourful simple Pakistani wedding hall at night with flowers and lights, the well-dressed businessman looking closely and impressed at the fine golden embroidery, the poor father beside him, blurred guests. No logos, no brand names, no readable text anywhere.",
+  "from": "V008/i6",
+  "group": "viral",
+  "shadow": false
+ },
  "viral-a-dramatic-cinematic-flat-lay-on-a-df01f1.jpg": {
   "chars": [],
   "desc": "A dramatic cinematic flat-lay on a dark wooden table under one warm spotlight: a classic white and black hand-stitched football, a rough chunk of glowing pink rock salt, and a set of shiny steel surgical scissors and forceps, dust in the light beam. No logos, no brand names, no readable text anywhere.",
@@ -3588,6 +3598,25 @@
   "group": "viral",
   "shadow": false
  },
+ "viral-close-view-of-the-old-tailor-s-4e7340.jpg": {
+  "chars": [
+   "v008_rafiq"
+  ],
+  "desc": "Close view of the old tailor's tired hands doing fine golden hand embroidery on the red bridal dress late at night, his glasses pushed up, a cup of tea gone cold beside him. No logos, no brand names, no readable text anywhere.",
+  "from": "V008/i4",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-daytime-in-the-old-bazaar-lane-af0929.jpg": {
+  "chars": [
+   "v008_sasur",
+   "v008_rafiq"
+  ],
+  "desc": "Daytime in the old bazaar lane, the well-dressed businessman standing at the doorway of the tiny tailor shop, the old tailor rising from his sewing machine in surprise. No logos, no brand names, no readable text anywhere.",
+  "from": "V008/i7",
+  "group": "viral",
+  "shadow": false
+ },
  "viral-daytime-in-the-old-karachi-market-10c875.jpg": {
   "chars": [
    "v002_principal",
@@ -3595,6 +3624,15 @@
   ],
   "desc": "Daytime in the old Karachi market lane: a plain white car without any badge stopped in front of the small shawl shop, the dignified woman stepping out with a confident smile, the shopkeeper in the doorway frozen in surprise. No logos, no brand names, no number plate text, no readable signboards anywhere.",
   "from": "V002/i6",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-evening-in-a-busy-old-karachi-4e11dc.jpg": {
+  "chars": [
+   "v008_baap"
+  ],
+  "desc": "Evening in a busy old Karachi cloth bazaar lit with string lights, the poor father walking with a folded red fabric held carefully against his chest, worried face, blurred crowds. No logos, no brand names, no readable text anywhere.",
+  "from": "V008/i1",
   "group": "viral",
   "shadow": false
  },
@@ -3622,6 +3660,45 @@
   ],
   "desc": "Inside the small shawl shop, the dignified woman speaking warmly to the shopkeeper across the counter, gesturing to the stacked shawls, the shopkeeper listening with moved, shining eyes, warm daylight. No logos, no readable text anywhere.",
   "from": "V002/i7",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-inside-the-tiny-tailor-shop-the-7a2d28.jpg": {
+  "chars": [
+   "v008_sasur",
+   "v008_rafiq"
+  ],
+  "desc": "Inside the tiny tailor shop, the businessman shaking hands warmly with the old tailor, whose eyes shine with tears behind his glasses, warm daylight through the door. No logos, no brand names, no readable text anywhere.",
+  "from": "V008/i8",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-inside-the-tiny-tailor-shop-the-e7e09a.jpg": {
+  "chars": [
+   "v008_rafiq",
+   "v008_baap"
+  ],
+  "desc": "Inside the tiny tailor shop, the old tailor holding the red fabric in both hands and looking up kindly over his glasses at the poor father across the wooden counter, warm bulb light. No logos, no brand names, no readable text anywhere.",
+  "from": "V008/i3",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-morning-at-the-tailor-shop-counter-8e797a.jpg": {
+  "chars": [
+   "v008_rafiq",
+   "v008_baap"
+  ],
+  "desc": "Morning at the tailor shop counter, the poor father holding out a few folded notes with shame, the old tailor gently pushing his hand back with a warm smile, the finished red dress folded in a cloth bag between them. No logos, no brand names, no readable text anywhere.",
+  "from": "V008/i5",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-night-inside-a-tiny-old-tailor-1ce8bf.jpg": {
+  "chars": [
+   "v008_rafiq"
+  ],
+  "desc": "Night inside a tiny old tailor shop in a Karachi bazaar, the old tailor bent over an old black sewing machine under a single hanging bulb, stitching a shimmering deep red bridal dress, everything else dark, cinematic and emotional. No logos, no brand names, no readable text anywhere.",
+  "from": "V008/i0",
   "group": "viral",
   "shadow": false
  },
@@ -3686,6 +3763,15 @@
   "group": "viral",
   "shadow": false
  },
+ "viral-the-old-tailor-at-golden-hour-01347c.jpg": {
+  "chars": [
+   "v008_rafiq"
+  ],
+  "desc": "The old tailor at golden hour in a bright clean workshop, teaching two young apprentices at sewing machines, a proud gentle smile, warm light. No logos, no brand names, no readable text anywhere.",
+  "from": "V008/i9",
+  "group": "viral",
+  "shadow": false
+ },
  "viral-the-old-vendor-now-older-and-2e5a96.jpg": {
   "chars": [
    "v001_baba"
@@ -3701,6 +3787,15 @@
   ],
   "desc": "The old vendor standing proudly in front of a small newly opened roadside food shop in Karachi at golden hour, his old wooden cart parked beside it, a few customers blurred, warm hopeful light. No logos, no brand names, no readable signboard text anywhere.",
   "from": "V001/i8",
+  "group": "viral",
+  "shadow": false
+ },
+ "viral-the-poor-father-standing-outside-a-1e4b7c.jpg": {
+  "chars": [
+   "v008_baap"
+  ],
+  "desc": "The poor father standing outside a crowded tailor shop full of hanging clothes, a blurred busy tailor shaking his head, the father's shoulders dropping in disappointment. No logos, no brand names, no readable text anywhere.",
+  "from": "V008/i2",
   "group": "viral",
   "shadow": false
  },

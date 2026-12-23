@@ -1,0 +1,193 @@
+{
+ "id": "V008",
+ "slug": "darzi-ki-neend",
+ "format": "sabaq",
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.08,
+ "music": "rise",
+ "music_volume": 0.18,
+ "sfx_volume": 0.3,
+ "length": [
+  35,
+  52
+ ],
+ "series": "ایک کہانی",
+ "title": "درزی کی دو راتیں",
+ "subtitle": "",
+ "part": "آخر تک دیکھیں",
+ "subs": true,
+ "engine": "cinema_engine",
+ "fiction": true,
+ "yt_title": "Darzi Ne 2 Raat Neend Qurban Ki, Phir Ye Hua | Sabaq Ki Kahani #shorts",
+ "characters": {
+  "v008_rafiq": "a fictional Pakistani tailor about 60 years old, thin face, short neat white beard, thick black-framed reading glasses, a measuring tape around his neck, a plain off-white kurta with a brown sleeveless waistcoat (an invented character, not resembling any real person)",
+  "v008_baap": "a fictional poor Pakistani father about 50 years old, worn tired face, thin moustache, greying short hair, a faded brown shalwar kameez and an old grey shawl over his shoulders (an invented character, not resembling any real person)",
+  "v008_sasur": "a fictional well-dressed Pakistani businessman about 58 years old, broad calm face, neatly trimmed grey beard, a crisp cream shalwar kameez with a dark navy waistcoat (an invented character, not resembling any real person)"
+ },
+ "scenes": [
+  {
+   "text": "ایک بوڑھے درزی نے دو راتیں نیند قربان کی… اور ایک شادی نے اس کی زندگی بدل دی۔",
+   "roman": "Ek boorhe darzi ne do raatein neend qurban ki… aur ek shaadi ne us ki zindagi badal di.",
+   "hl": [
+    "do raatein",
+    "zindagi badal"
+   ],
+   "img": "Night inside a tiny old tailor shop in a Karachi bazaar, the old tailor bent over an old black sewing machine under a single hanging bulb, stitching a shimmering deep red bridal dress, everything else dark, cinematic and emotional. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "v008_rafiq"
+   ],
+   "veo": "The sewing machine needle moves fast, the red fabric slides forward under his hands, the hanging bulb sways slightly, dust floats in the light.",
+   "fx": "dust",
+   "sfx": "sewing machine running at night"
+  },
+  {
+   "text": "شادی سے دو دن پہلے، ایک غریب باپ بیٹی کے جوڑے کا کپڑا لے کر بازار گھوما۔",
+   "roman": "Shaadi se do din pehle, ek ghareeb baap beti ke jore ka kapra le kar bazaar ghooma.",
+   "hl": [
+    "do din pehle",
+    "ghareeb baap"
+   ],
+   "img": "Evening in a busy old Karachi cloth bazaar lit with string lights, the poor father walking with a folded red fabric held carefully against his chest, worried face, blurred crowds. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "v008_baap"
+   ],
+   "move": "in",
+   "sfx": "busy evening bazaar"
+  },
+  {
+   "text": "ہر درزی نے کہا: شادیوں کا موسم ہے، ایک مہینے سے پہلے نہیں۔",
+   "roman": "Har darzi ne kaha: shaadiyon ka mausam hai, ek maheene se pehle nahi.",
+   "hl": [
+    "shaadiyon ka mausam",
+    "ek maheene"
+   ],
+   "img": "The poor father standing outside a crowded tailor shop full of hanging clothes, a blurred busy tailor shaking his head, the father's shoulders dropping in disappointment. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "v008_baap"
+   ],
+   "move": "out",
+   "sfx": "crowded shop chatter"
+  },
+  {
+   "text": "آخری دکان رفیق چاچا کی تھی۔ انہوں نے کپڑا دیکھا، پھر باپ کی آنکھیں… اور کہا: پرسوں لے جانا۔",
+   "say": "آخری دکان رفیق چاچا کی تھی۔ اُنہوں نے کپڑا دیکھا، پھر باپ کی آنکھیں… اور کہا: پرسوں لے جانا۔",
+   "roman": "Aakhri dukaan Rafiq Chacha ki thi. Unhon ne kapra dekha, phir baap ki aankhein… aur kaha: parson le jaana.",
+   "hl": [
+    "Rafiq Chacha",
+    "parson"
+   ],
+   "img": "Inside the tiny tailor shop, the old tailor holding the red fabric in both hands and looking up kindly over his glasses at the poor father across the wooden counter, warm bulb light. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "v008_rafiq",
+    "v008_baap"
+   ],
+   "move": "in",
+   "fx": "light"
+  },
+  {
+   "text": "دو راتیں وہ سویا نہیں۔ آنکھیں جلتی رہیں، مگر ہر ٹانکا پیار سے لگایا۔",
+   "roman": "Do raatein woh soya nahi. Aankhein jalti rahin, magar har taanka pyaar se lagaya.",
+   "hl": [
+    "soya nahi",
+    "har taanka"
+   ],
+   "img": "Close view of the old tailor's tired hands doing fine golden hand embroidery on the red bridal dress late at night, his glasses pushed up, a cup of tea gone cold beside him. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "v008_rafiq"
+   ],
+   "move": "in",
+   "sfx": "soft night, clock ticking"
+  },
+  {
+   "text": "باپ کے پاس پوری سلائی کے پیسے نہیں تھے۔ رفیق چاچا مسکرائے: بیٹی کو دعا دینا، بس۔",
+   "roman": "Baap ke paas poori silaai ke paise nahi the. Rafiq Chacha muskuraaye: beti ko dua dena, bas.",
+   "hl": [
+    "paise nahi",
+    "dua dena"
+   ],
+   "img": "Morning at the tailor shop counter, the poor father holding out a few folded notes with shame, the old tailor gently pushing his hand back with a warm smile, the finished red dress folded in a cloth bag between them. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "v008_rafiq",
+    "v008_baap"
+   ],
+   "move": "out",
+   "fx": "light"
+  },
+  {
+   "text": "شادی والے دن دولہے کے والد نے جوڑا دیکھا، اور پوچھا: یہ کس نے سیا ہے؟",
+   "roman": "Shaadi wale din dulhe ke walid ne jora dekha, aur poocha: ye kis ne siya hai?",
+   "hl": [
+    "dulhe ke walid",
+    "kis ne siya"
+   ],
+   "img": "A colourful simple Pakistani wedding hall at night with flowers and lights, the well-dressed businessman looking closely and impressed at the fine golden embroidery, the poor father beside him, blurred guests. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "v008_sasur",
+    "v008_baap"
+   ],
+   "move": "in",
+   "sfx": "wedding hall crowd, soft dhol in distance",
+   "say": "شادی والے دن، دُلہا کے والد نے جوڑا دیکھا، اور پوچھا: یہ کس نے سیا ہے؟"
+  },
+  {
+   "text": "اگلے ہفتے وہ رفیق چاچا کی دکان پر آئے۔ وہ کپڑوں کی ایک بڑی فیکٹری کے مالک تھے۔",
+   "say": "اگلے ہفتے وہ رفیق چاچا کی دکان پر آئے۔ وہ کپڑوں کی ایک بڑی factory کے مالک تھے۔",
+   "roman": "Agle hafte woh Rafiq Chacha ki dukaan par aaye. Woh kapron ki ek bari factory ke maalik the.",
+   "hl": [
+    "agle hafte",
+    "factory ke maalik"
+   ],
+   "img": "Daytime in the old bazaar lane, the well-dressed businessman standing at the doorway of the tiny tailor shop, the old tailor rising from his sewing machine in surprise. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "v008_sasur",
+    "v008_rafiq"
+   ],
+   "move": "in",
+   "sfx": "a single deep cinematic boom then silence"
+  },
+  {
+   "text": "مجھے اپنے کارخانے کے لیے ایک استاد چاہیے، جو ہر ٹانکا پیار سے لگائے۔",
+   "roman": "Mujhe apne kaarkhane ke liye ek ustaad chahiye, jo har taanka pyaar se lagaye.",
+   "hl": [
+    "ustaad",
+    "pyaar se"
+   ],
+   "voice": "kamran",
+   "img": "Inside the tiny tailor shop, the businessman shaking hands warmly with the old tailor, whose eyes shine with tears behind his glasses, warm daylight through the door. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "v008_sasur",
+    "v008_rafiq"
+   ],
+   "move": "in",
+   "fx": "light"
+  },
+  {
+   "text": "کسی کی مجبوری میں کیا گیا کام… کبھی ضائع نہیں جاتا۔",
+   "roman": "Kisi ki majboori mein kiya gaya kaam… kabhi zaya nahi jaata.",
+   "hl": [
+    "majboori",
+    "zaya nahi"
+   ],
+   "img": "The old tailor at golden hour in a bright clean workshop, teaching two young apprentices at sewing machines, a proud gentle smile, warm light. No logos, no brand names, no readable text anywhere.",
+   "chars": [
+    "v008_rafiq"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "warm workshop, soft machines"
+  }
+ ],
+ "outro": {
+  "text": "comment کریں: آپ رفیق چاچا ہوتے تو کیا کرتے؟ follow کریں، روز نئی کہانی۔",
+  "roman": "Comment karein: aap Rafiq Chacha hote to kya karte? Follow karein, roz nayi kahani.",
+  "hl": [
+   "comment",
+   "follow"
+  ],
+  "big1": "آپ کیا کرتے؟",
+  "big2": "کمنٹ میں لکھیں",
+  "line": "روز ایک نئی کہانی",
+  "img_from_scene": 9
+ }
+}
