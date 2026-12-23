@@ -1,0 +1,180 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "rise",
+ "music_volume": 0.2,
+ "sfx_volume": 0.3,
+ "series": "کامیابی کی کہانیاں",
+ "subtitle": "",
+ "subs": true,
+ "engine": "cinema_engine",
+ "length": [
+  70,
+  88
+ ],
+ "id": "L010",
+ "slug": "jack-ma",
+ "person": "Jack Ma",
+ "title": "جیک ما",
+ "part": "دسویں کہانی",
+ "yt_title": "Jack Ma Ki Kahani | 30 Naukriyon Se Inkaar, Phir Alibaba | Success #shorts",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Jack_Ma",
+  "https://en.wikipedia.org/wiki/Alibaba_Group"
+ ],
+ "fact_notes": "Born 10 Sep 1964 Hangzhou. Gaokao failed 1982 (1 in math) and 1983, entered 1984 Hangzhou Normal University, BA English 1988. Rejected for 31 jobs; KFC: 24 applied, 23 accepted, he was rejected (his own account to Charlie Rose). Harvard Business School rejected him 10 times (his claim, said as 'un ke kehne ke mutabiq'). English lecturer at Hangzhou Dianzi University. First US trip early 1995, first saw internet, found no data from China; China Pages 1995. Alibaba founded 28 Jun 1999 in his Hangzhou apartment with 17 friends and students (Alibaba_Group page; Jack Ma page says 18 friends). IPO NYSE 19 Sep 2014, US$25 billion, then the largest IPO in history. KFC brand not named in the video (only 'ek job'); no logos; the person never shown (invented figures from behind only); no quotes.",
+ "characters": {},
+ "scenes": [
+  {
+   "text": "ہائے Merchant Family! ایک job کے لیے 24 لوگ گئے، 23 رکھ لیے گئے۔ صرف ایک کو منع کیا گیا… اور وہی آگے چل کر Alibaba کا بانی بنا۔",
+   "say": "हाय Merchant Family! एक job के लिए चौबीस लोग गए, तेईस रख लिए गए। सिर्फ़ एक को मना किया गया… और वही आगे चल कर Alibaba का बानी बना।",
+   "roman": "Hi Merchant Family! Ek job ke liye 24 log gaye, 23 rakh liye gaye. Sirf EK ko mana kiya gaya… aur wohi aage chal kar Alibaba ka baani bana.",
+   "hl": [
+    "ek",
+    "24"
+   ],
+   "img": "A line of twenty-four empty wooden chairs in a plain 1980s waiting room, twenty-three of them with a small white paper slip on the seat and one chair left without, a single beam of window light falling on that empty chair, dramatic cinematic still. No people. No logos, no brand names, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "in",
+   "sfx": "a single deep cinematic boom",
+   "fx": "dust"
+  },
+  {
+   "text": "یہ کہانی ہے Jack Ma کی، جو 1964 میں China کے شہر Hangzhou میں پیدا ہوئے۔",
+   "say": "ये कहानी है Jack Ma की, जो उन्नीस सौ चौंसठ में China के शहर Hangzhou में पैदा हुए।",
+   "roman": "Yeh kahani hai Jack Ma ki, jo 1964 mein China ke shehar Hangzhou mein paida hue.",
+   "hl": [
+    "jack ma",
+    "1964"
+   ],
+   "img": "A calm 1960s Chinese lakeside city at misty dawn, old wooden boats on a still lake, willow trees, pagoda silhouettes on distant hills, soft cinematic wide shot. Tiny far-away figures only. No logos, no brand names, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "out",
+   "sfx": "morning birds, gentle water",
+   "fx": "dust"
+  },
+  {
+   "text": "University کے داخلے کے exam میں وہ دو بار fail ہوئے۔ پہلی بار math میں صرف ایک number آیا۔",
+   "say": "University के दाख़िले के exam में वो दो बार fail हुए। पहली बार math में सिर्फ़ एक number आया।",
+   "roman": "University ke daakhle ke EXAM mein woh do baar FAIL hue. Pehli baar math mein sirf EK number aaya.",
+   "hl": [
+    "fail",
+    "ek"
+   ],
+   "img": "A 1980s exam hall with rows of old wooden desks, one desk in the foreground holding a pencil and an answer sheet covered only with blurred illegible marks, a teenage student (invented person) seen only from behind with his head down, grey gloomy light, cinematic. No logos, no brand names, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "in",
+   "sfx": "clock ticking slowly",
+   "fx": "dust"
+  },
+  {
+   "text": "مگر وہ رکے نہیں۔ تیسری کوشش میں داخلہ ملا، اور 1988 میں English میں degree لی۔",
+   "say": "मगर वो रुके नहीं। तीसरी कोशिश में दाख़िला मिला, और उन्नीस सौ अठासी में English में degree ली।",
+   "roman": "Magar woh ruke nahi. TEESRI koshish mein daakhla mila, aur 1988 mein English mein DEGREE li.",
+   "hl": [
+    "teesri",
+    "degree"
+   ],
+   "img": "An old 1980s Chinese college gate at golden morning, bicycles parked in a row, autumn leaves on the path, students far away seen from behind walking in, hopeful warm light, cinematic wide shot. No logos, no brand names, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "out",
+   "sfx": "bicycle bells, morning wind",
+   "fx": "dust"
+  },
+  {
+   "text": "پھر نوکری کے لیے 30 سے زیادہ جگہ گئے، اور ہر جگہ سے انکار ملا۔",
+   "say": "फिर नौकरी के लिए तीस से ज़्यादा जगह गए, और हर जगह से इनकार मिला।",
+   "roman": "Phir naukri ke liye 30 se zyada jagah gaye, aur har jagah se INKAAR mila.",
+   "hl": [
+    "inkaar"
+   ],
+   "img": "A thick stack of old paper job application letters tied with string on a small wooden table, each sheet marked only with blurred illegible stamps, a cold cup of tea beside it, dim evening lamp light, sad cinematic still life. No people. No logos, no brand names, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "in",
+   "sfx": "papers rustling, slow clock",
+   "fx": "dust"
+  },
+  {
+   "text": "ان کے کہنے کے مطابق Harvard Business School نے بھی انہیں دس بار منع کیا۔",
+   "say": "उनके कहने के मुताबिक़ Harvard Business School ने भी उन्हें दस बार मना किया।",
+   "roman": "Un ke kehne ke mutabiq Harvard Business School ne bhi unhein DAS baar mana kiya.",
+   "hl": [
+    "das"
+   ],
+   "img": "Ten sealed plain envelopes laid out in a neat row on an old desk under a lamp, no writing visible on them, rain on the dark window behind, melancholic cinematic still life. No people. No logos, no brand names, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "out",
+   "sfx": "rain on window",
+   "fx": "dust"
+  },
+  {
+   "text": "وہ English کے استاد بن گئے۔ پھر 1995 میں پہلی بار America گئے، اور وہاں پہلی بار internet دیکھا۔",
+   "say": "वो English के उस्ताद बन गए। फिर उन्नीस सौ पचानवे में पहली बार America गए, और वहाँ पहली बार internet देखा।",
+   "roman": "Woh English ke ustad ban gaye. Phir 1995 mein pehli baar America gaye, aur wahan pehli baar INTERNET dekha.",
+   "hl": [
+    "internet",
+    "1995"
+   ],
+   "img": "A 1990s office corner with a bulky beige computer monitor glowing blue in a dark room, an invented Asian man in a simple jacket seen from behind looking at the screen, the screen shows only soft blurred light, curious hopeful mood, cinematic. No logos, no brand names, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "in",
+   "sfx": "old computer hum, keyboard clicks",
+   "fx": "light"
+  },
+  {
+   "text": "Internet پر China کی کوئی website نظر نہیں آئی۔ واپس آ کر انہوں نے China Pages نام کی website بنائی۔",
+   "say": "Internet पर China की कोई website नज़र नहीं आई। वापस आ कर उन्होंने China Pages नाम की website बनाई।",
+   "roman": "Internet par China ki koi WEBSITE nazar nahi aayi. Wapas aa kar unhon ne China Pages naam ki website banayi.",
+   "hl": [
+    "website"
+   ],
+   "img": "A small cramped 1990s Chinese room at night with one old computer on a wooden table, cables on the floor, a thermos and a notebook beside it, warm desk lamp, a feeling of a new beginning, cinematic still. No people. No logos, no brand names, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "out",
+   "sfx": "keyboard clicks, night crickets",
+   "fx": "light"
+  },
+  {
+   "text": "پھر 1999 میں Hangzhou کے اپنے flat میں، 17 دوستوں اور students کے ساتھ، Alibaba شروع کی۔",
+   "say": "फिर उन्नीस सौ निन्यानवे में Hangzhou के अपने flat में, सत्रह दोस्तों और students के साथ, Alibaba शुरू की।",
+   "roman": "Phir 1999 mein Hangzhou ke apne FLAT mein, 17 doston aur students ke saath, Alibaba shuru ki.",
+   "hl": [
+    "flat",
+    "1999"
+   ],
+   "img": "A crowded small 1990s apartment living room turned into an office: several old computers on folding tables, papers, noodle cups, a group of invented young people seen from behind and far away working late at night, excited energy, warm light, cinematic wide shot. No logos, no brand names, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "in",
+   "sfx": "busy keyboard typing, soft chatter",
+   "fx": "dust"
+  },
+  {
+   "text": "2014 میں New York Stock Exchange پر Alibaba کا IPO آیا: 25 billion dollar، اُس وقت دنیا کا سب سے بڑا IPO۔",
+   "say": "दो हज़ार चौदह में New York Stock Exchange पर Alibaba का IPO आया: पच्चीस billion dollar, उस वक़्त दुनिया का सब से बड़ा IPO।",
+   "roman": "2014 mein New York Stock Exchange par Alibaba ka IPO aaya: 25 BILLION dollar, us waqt duniya ka sab se bara IPO.",
+   "hl": [
+    "25 billion"
+   ],
+   "img": "A grand old stock exchange trading floor with tall columns, golden confetti falling in the air, rows of screens glowing with blurred green lines, tiny far-away crowd cheering, triumphant cinematic wide shot. No logos, no brand names, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "out",
+   "sfx": "crowd cheering, bell ringing",
+   "fx": "sparkle"
+  },
+  {
+   "text": "سبق: 'نہ' سننا ہار نہیں۔ ہر انکار آپ کو اگلے دروازے کی طرف بھیجتا ہے۔",
+   "say": "सबक़: 'ना' सुनना हार नहीं। हर इनकार आपको अगले दरवाज़े की तरफ़ भेजता है।",
+   "roman": "Sabaq: 'NA' sunna haar nahi. Har inkaar aap ko AGLE DARWAZE ki taraf bhejta hai.",
+   "hl": [
+    "na",
+    "agle darwaze"
+   ],
+   "img": "A long quiet corridor of closed old wooden doors at sunrise, the last door at the far end standing half open with golden light pouring out, hopeful cinematic still. No people. No logos, no brand names, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "in",
+   "sfx": "soft rising music swell",
+   "fx": "light"
+  }
+ ],
+ "outro": {
+  "text": "comment میں بتائیں، آپ نے زندگی میں سب سے بڑا 'نہ' کب سنا؟ کل ایک نئی کہانی۔ اللہ حافظ۔",
+  "say": "comment में बताएँ, आपने ज़िंदगी में सब से बड़ा 'ना' कब सुना? कल एक नई कहानी। अल्लाह हाफ़िज़।",
+  "roman": "Comment mein batayein, aap ne zindagi mein sab se bara 'NA' kab suna? Kal ek nayi kahani. Allah Hafiz.",
+  "hl": [
+   "comment"
+  ],
+  "big1": "کامیابی کی کہانیاں",
+  "big2": "جیک ما",
+  "line": "روز ایک کامیابی کی کہانی",
+  "img_from_scene": 9
+ }
+}
