@@ -115,8 +115,16 @@
    "id": "G005",
    "slug": "feroza",
    "stone": "Feroza (Turquoise)",
-   "status": "todo",
-   "note": "user 2026-12-23: 'aaj bhi firoza ka daal dena', Feroza moved before Marjan for 2026-12-23"
+   "status": "posted",
+   "note": "Gemini credits depleted; 8 pictures made with ElevenLabs images on user OK ('jo balance hai isi mai karo'). IG call timed out, verified via get_data, not retried.",
+   "posted_date": "2026-12-23",
+   "file": "gems/G005-feroza.mp4",
+   "script": "auto/gems/G005-feroza.json",
+   "duration": 81.0,
+   "ig_media_id": "18505871119109028",
+   "ig_first_comment_id": "18459546754132608",
+   "ig_story_id": "18507708472100323",
+   "yt_video_id": "dD553Rr9HaQ"
   },
   {
    "id": "G004",
