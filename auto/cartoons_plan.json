@@ -223,11 +223,10 @@
    "id": "C013",
    "slug": "janwaron-par-reham",
    "topic": "Janwaron par reham karna",
-   "status": "rendered",
+   "status": "posted",
    "file": "cartoons/C013-janwaron-par-reham.mp4",
    "script": "auto/cartoons2d/C013-janwaron-par-reham.json",
-   "note": "2D cut-out; new acts kitten_in/ali_bowl/kitten_drinks + scene plain; ref Sahih Bukhari 2363 (text read); durood STT OK; billi fixed via say; all lines STT clean; for 2026-12-23 morning"
-  },
+   "note": "2D cut-out; new acts kitten_in/ali_bowl/kitten_drinks + scene plain; ref Sahih Bukhari 2363 (text read); durood STT OK; billi fixed via say; all lines STT clean; for 2026-12-23 morning", "date": "2026-12-23", "slot": "morning", "yt_video_id": "zrPbjGlIojk", "fb_video_id": "1189949153391153", "fb_post_id": "1544190658774018_122097149535599013", "ig_media_id": "18120468821231501", "ig_comment_id": "18020081927978784", "ig_story_id": "18003701508029519", "fb_story_id": "1115486351541935"},
   {
    "id": "C014",
    "slug": "safai",
