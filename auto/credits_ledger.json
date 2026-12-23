@@ -107,8 +107,8 @@
  },
  "2026-12-24": {
   "calls": {
-   "/v1/flows/image": 4896
+   "/v1/flows/image": 6732
   },
-  "spent": 4896
+  "spent": 6732
  }
 }
