@@ -104,5 +104,11 @@
   "gemini_other_usd": 5.969,
   "gemini_usd": 6.737,
   "spent": 14817
+ },
+ "2026-12-24": {
+  "calls": {
+   "/v1/flows/image": 1836
+  },
+  "spent": 1836
  }
 }
