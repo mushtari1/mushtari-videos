@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-23",
+ "time_pkt": "18:53",
+ "market": {
+  "btc": {
+   "price": 46897.82,
+   "chg": 3.837,
+   "high": 49588.0,
+   "low": 44952.53
+  },
+  "eth": {
+   "price": 1507.85,
+   "chg": 2.797,
+   "high": 1584.57,
+   "low": 1457.07
+  },
+  "paxg": {
+   "price": 3567.18,
+   "chg": 0.009,
+   "high": 3607.1,
+   "low": 3564.95
+  },
+  "gold": {
+   "price": 3585.899902,
+   "updated": "2026-12-23T13:53:08Z"
+  },
+  "silver": {
+   "price": 40.835999,
+   "updated": "2026-12-23T13:53:07Z",
+   "chg": 0.1781458078780404,
+   "chg_src": "SI=F daily"
+  },
+  "dxy": {
+   "price": 106.352,
+   "chg": 0.18085562478098915,
+   "time": 1798033405
+  },
+  "spx": {
+   "price": 7318.07,
+   "chg": 0.22927222431914163,
+   "time": 1797975415
+  },
+  "ndx": {
+   "price": 24745.98,
+   "chg": -0.5713543107028424,
+   "time": 1797977759
+  },
+  "si_fut": {
+   "price": 41.05,
+   "chg": 0.1781458078780404,
+   "time": 1798033406
+  },
+  "kse": {
+   "price": 167471.17,
+   "chg": -0.02
+  }
+ },
+ "liq": null,
+ "news": [
+  {
+   "headline": "Bitcoin spikes to $49.6K before pulling back",
+   "roman": "Bitcoin pehle $49.6K tak gaya, phir wapas neeche aaya"
+  },
+  {
+   "headline": "US dollar and yields weigh on gold prices",
+   "roman": "Dollar aur yields mazboot hone se gold par dabao hai"
+  },
+  {
+   "headline": "Markets await US PCE inflation and GDP reports",
+   "roman": "Traders US ke mehangai aur GDP data ka intezaar kar rahe hain"
+  }
+ ],
+ "events": [
+  {
+   "time_utc": "13:30",
+   "event": "US Core PCE Price Index"
+  },
+  {
+   "time_utc": "13:30",
+   "event": "US Q3 GDP Third Estimate"
+  },
+  {
+   "time_utc": "13:30",
+   "event": "US Durable Goods Orders"
+  }
+ ],
+ "sources": [
+  "https://news.bitcoin.com/bitcoin-price-hits-49-6k-then-fades-as-50k-odds-slip-below-50/",
+  "https://www.fxstreet.com/news/gold-under-pressure-as-markets-await-pce-and-gdp-data-202612230713",
+  "https://www.bea.gov/news/schedule",
+  "https://www.coinglass.com/LiquidationData",
+  "https://www.tradingpedia.com/2026/12/23/bitcoin-pulls-back-after-6-bounce-eth-xrp-hold/",
+  "https://www.fool.com/investing/2026/12/23/why-strategys-lower-bitcoin-floor-isnt-good-news/",
+  "https://www.newyorkfed.org/research/calendar"
+ ],
+ "duration": 12.0
+}
