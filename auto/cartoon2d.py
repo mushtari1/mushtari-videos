@@ -433,6 +433,35 @@ def water_bowl(x, y, full=1.0):
             f'<ellipse cx="0" cy="-30" rx="62" ry="14" fill="#2c5fa8" stroke="{OUT}" stroke-width="5"/>'
             + (f'<ellipse cx="0" cy="-29" rx="{e(52 * full)}" ry="{e(10 * full)}" fill="#8fd3f5"/>' if full > 0 else "") + '</g>')
 
+
+# ---------------------------------------------------------------- C014 (safai): paper scraps, banana peel, dustbin, soap bubbles
+SCRAPS = [(110, 1655, 0, -20), (470, 1650, 1, 15), (640, 1695, 0, 40), (960, 1660, 1, -30), (245, 1700, 0, 10)]
+BIN_X, BIN_Y = 545, 1745
+
+def scrap(x, y, kind, rot, sc=1.0):
+    sc = sc * 1.5
+    if kind == 0:  # crumpled paper ball
+        return (f'<g transform="translate({e(x)},{e(y)}) rotate({e(rot)}) scale({e(sc)})"><path d="M-30,-4 Q-26,-30 2,-30 Q30,-28 30,-2 Q32,26 4,28 Q-28,30 -30,-4 Z" fill="#fbfbf4" stroke="{OUT}" stroke-width="5"/>'
+                f'<path d="M-16,-12 L4,-4 L-6,10 M8,-18 L14,4 L-2,18" fill="none" stroke="#9a9a8a" stroke-width="3"/></g>')
+    return (f'<g transform="translate({e(x)},{e(y)}) rotate({e(rot)}) scale({e(sc)})"><path d="M0,-6 Q-40,-36 -46,4 Q-26,-8 -6,8 Z" fill="#ffd23f" stroke="{OUT}" stroke-width="5"/>'
+            f'<path d="M0,-6 Q40,-36 46,4 Q26,-8 6,8 Z" fill="#f4c22b" stroke="{OUT}" stroke-width="5"/><path d="M-10,4 Q0,-12 10,4 Q0,14 -10,4 Z" fill="#fff3b0" stroke="{OUT}" stroke-width="4"/>'
+            f'<rect x="-5" y="-22" width="10" height="16" rx="3" fill="#7a5a2a" stroke="{OUT}" stroke-width="3"/></g>')
+
+def dustbin(x, y, lid=0.0, sc=1.0):
+    sc = sc * 1.2
+    return (f'<g transform="translate({e(x)},{e(y)}) scale({e(sc)})"><path d="M-62,-130 L62,-130 L50,0 L-50,0 Z" fill="#2a9d4b" stroke="{OUT}" stroke-width="6"/>'
+            f'<path d="M-30,-110 L-26,-20 M0,-110 L0,-20 M30,-110 L26,-20" stroke="#1f7a39" stroke-width="7" stroke-linecap="round"/>'
+            f'<g transform="translate(-70,-134) rotate({e(-55 * lid)})"><rect x="0" y="-16" width="140" height="20" rx="8" fill="#38b75c" stroke="{OUT}" stroke-width="6"/>'
+            f'<rect x="56" y="-30" width="28" height="16" rx="6" fill="#38b75c" stroke="{OUT}" stroke-width="5"/></g></g>')
+
+def bubbles(cx, cy, tt, n=9):
+    out = ""
+    for j in range(n):
+        ph = (tt * 0.55 + j / n) % 1; x = cx + 120 * math.sin(j * 2.4 + ph * 3); y = cy - ph * 380; r = 14 + 22 * ((j * 7) % 5) / 4
+        out += (f'<circle cx="{e(x)}" cy="{e(y)}" r="{e(r)}" fill="#e8f7ff" fill-opacity="0.45" stroke="#7fc8f0" stroke-width="4" opacity="{e(1 - ph)}"/>'
+                f'<circle cx="{e(x - r*0.35)}" cy="{e(y - r*0.35)}" r="{e(r*0.22)}" fill="#ffffff" opacity="{e(1 - ph)}"/>')
+    return out
+
 # ---------------------------------------------------------------- durood guard (user 2026-12-18)
 # "Nabi Kareem sallallahu alaihi wasallam ka talaffuz har video mein sahi rakhna, check karke daalna."
 # Every line that names the Prophet gets the full durood with aerab, and its voice is checked with ElevenLabs
@@ -622,6 +651,56 @@ def build(ep_path, out):
                     ph = (lt * 0.6 + j / 5) % 1
                     over += f'<text x="{e(110 + 60 * math.sin(j * 2.3 + ph * 2))}" y="{e(1600 - ph * 330)}" font-size="{e(46 + 26 * ph)}" opacity="{e(1 - ph)}" text-anchor="middle" fill="#e63950" stroke="#2b1d14" stroke-width="2" font-family="DejaVu Sans">♥</text>'
             L["_front"] = front
+        elif act == "tidy":  # C014: mode messy (scraps pop onto the floor, Dada asks to clean) / clean (Ali throws them in the bin) / wash (soap bubbles)
+            mode = L.get("mode", "messy"); front = ""
+            if mode == "messy":
+                for j, (sx, sy, kd, rt) in enumerate(SCRAPS):
+                    p = pop(starts[k] + L["d"] * (0.08 + 0.09 * j), tt)
+                    if p: front += scrap(sx, sy + 4 * math.sin(tt * 4 + j), kd, rt + 6 * math.sin(tt * 3 + j), p)
+                A["look"] = -0.5; A["mouth"] = 0; A["bob"] = 3 * math.sin(tt * 5)
+                on = lt > L["d"] * L.get("at", 0.55)
+                D["mouth"] = amp if on else 0; D["look"] = -0.9; D["ra"] = -110 - 15 * math.sin(lt * 4) if on else -10
+                cam = (1.08, 520, 1560) if not on else (1.04, 600, 1450)
+                if on:
+                    p = pop(starts[k] + L["d"] * L.get("at", 0.55), tt)
+                    bt = L.get("bubble", "AAO SAFAI KAREIN!"); fs = 56; bw = max(420, int(len(bt) * fs * 0.62) + 90); bx = min(max(DX - 80, bw / 2 + 20), W - bw / 2 - 20)
+                    if p: over += (f'<g transform="translate({e(bx)},700) scale({e(p)})"><rect x="{-bw/2}" y="-80" width="{bw}" height="150" rx="75" fill="#ffffff" stroke="#2b1d14" stroke-width="8"/>'
+                                   + text(0, 20, bt, fs, "#1d5fa8", 800, sw=0) + "</g>")
+                else:
+                    for j, (sx, sy, kd, rt) in enumerate(SCRAPS[:3]):
+                        p = pop(starts[k] + L["d"] * (0.1 + 0.09 * j), tt)
+                        if p: over += f'<g transform="translate({e(sx)},{e(sy - 90)}) scale({e(p)})">' + text(0, 0, "!", 70, "#e62117", 800, sw=6) + "</g>"
+            elif mode == "clean":
+                t0, t1 = L["d"] * 0.12, L["d"] * 0.85; n = len(SCRAPS); seg = (t1 - t0) / n
+                pb = pop(starts[k], tt); lid = 0.0
+                for j, (sx, sy, kd, rt) in enumerate(SCRAPS):
+                    u = (lt - t0 - j * seg) / (seg * 0.9)
+                    if u <= 0: front += scrap(sx, sy, kd, rt)
+                    elif u < 1:
+                        x = sx + (BIN_X - sx) * u; y = sy + (BIN_Y - 175 - sy) * u - 260 * math.sin(u * math.pi)
+                        front += scrap(x, y, kd, rt + 540 * u, 1 - 0.3 * u); lid = 1.0
+                    elif u < 1.3: lid = max(lid, 1 - (u - 1) / 0.3)
+                front = dustbin(BIN_X, BIN_Y, lid, max(0.01, pb)) + front
+                sw = math.sin(lt * 6); A["ra"] = -20 - 45 * max(0, sw); A["la"] = 20 + 30 * max(0, -sw); A["look"] = 0.3
+                A["bob"] = -8 * abs(math.sin(lt * 6)); A["mouth"] = amp * 0.5
+                D["look"] = -0.8; D["mouth"] = 0; D["la"] = 12 + 6 * math.sin(lt * 2)
+                cam = (1.06, 520, 1520)
+                if lt > t1:
+                    for j in range(7):
+                        a = j * 0.9 + tt * 2; r = 300 + 20 * math.sin(tt * 6 + j)
+                        over += f'<text x="{e(540+r*math.cos(a))}" y="{e(1450+r*0.4*math.sin(a))}" font-size="54" text-anchor="middle" fill="#ffd23f" font-family="DejaVu Sans">✦</text>'
+            else:  # wash: Ali rubs his hands, soap bubbles float up
+                front = dustbin(BIN_X, BIN_Y) + bubbles(AX, 1380, tt)
+                rub = math.sin(lt * 9); A["la"] = 40 + 14 * rub; A["ra"] = -40 + 14 * rub; A["look"] = 0.2
+                A["mouth"] = amp * 0.4; A["bob"] = 4 * math.sin(lt * 9)
+                D["look"] = -0.9; D["mouth"] = 0; D["ra"] = -10 - 20 * max(0, math.sin(lt * 2))
+                cam = (1.12 + 0.04 * min(1, lt / max(1, L["d"])), AX + 40, 1400)
+                p = pop(starts[k] + L["d"] * 0.3, tt)
+                if p and L.get("bubble"):
+                    bt = L["bubble"]; fs = 60; bw = max(420, int(len(bt) * fs * 0.62) + 90); bx = min(max(AX + 60, bw / 2 + 20), W - bw / 2 - 20)
+                    over += (f'<g transform="translate({e(bx)},700) scale({e(p)})"><rect x="{-bw/2}" y="-80" width="{bw}" height="150" rx="75" fill="#ffffff" stroke="#2b1d14" stroke-width="8"/>'
+                             + text(0, 20, bt, fs, "#2a9d4b", 800, sw=0) + "</g>")
+            L["_front"] = front
         elif act == "hadith":
             D["mouth"] = amp; D["la"] = 20 + 14 * math.sin(lt * 3); A["look"] = 0.9
             eat = lt > L["d"] * 0.62
@@ -762,7 +841,7 @@ def build(ep_path, out):
             scene = (f'<g transform="translate({e(cx)},{e(cy)}) scale({e(z)}) translate({e(-cx)},{e(-cy)})">' + bg + dk
                      + (side_scene(L, tt, starts[k]) if act == "namaz" else ali(ax, ay, A) if act == "salaam" else dada(DX, SEATY, D) + ali(ax, ay, A)) + fdx
                      + (L.get("_glass", "") if act == "ali_serves" else "")
-                     + (L.get("_front", "") if act in ("kitten_in", "ali_bowl", "kitten_drinks") else "") + "</g>")
+                     + (L.get("_front", "") if act in ("kitten_in", "ali_bowl", "kitten_drinks", "tidy") else "") + "</g>")
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">' + scene + over
                + header(ep) + caption(L.get("cap", "")) + "</svg>")
         ff.stdin.write(cairosvg.svg2png(bytestring=svg.encode("utf-8"), output_width=W, output_height=H))
@@ -786,6 +865,11 @@ def build(ep_path, out):
         if L.get("act") in ("ali_salaam", "dada_reply"): pops.append(starts[i] + L["d"] * L.get("at", 0.35))
         if L.get("act") == "ali_serves": pops.append(starts[i] + L["d"] * L.get("walk_to", 0.45))
         if L.get("act") == "kitten_in": pops.append(starts[i] + L["d"] * 0.5)
+        if L.get("act") == "tidy":
+            m = L.get("mode", "messy")
+            if m == "messy": pops += [starts[i] + L["d"] * (0.08 + 0.09 * j) for j in range(5)] + [starts[i] + L["d"] * L.get("at", 0.55)]
+            elif m == "clean": pops += [starts[i] + L["d"] * (0.12 + 0.146 * j) + 0.15 for j in range(5)]
+            elif L.get("bubble"): pops.append(starts[i] + L["d"] * 0.3)
         if L.get("act") == "ali_bowl": pops.append(starts[i] + L["d"] * L.get("at", 0.4) + 0.6)
         if L.get("act") == "salaam":
             pops += [starts[i] + 0.05] + [starts[i] + L["d"] * f for f in (L.get("turns", (0.3, 0.5, 0.62, 0.82))[0], L.get("turns", (0.3, 0.5, 0.62, 0.82))[2])]

@@ -1,0 +1,64 @@
+{
+ "scene": "plain",
+ "title": "SAFAI AUR PAAKI",
+ "sub": "Ali ke saath seekhein • Mushtari Cartoons",
+ "ref": "Sahih Muslim 223",
+ "voice_speed": 1.0,
+ "lines": [
+  {
+   "act": "walk_in",
+   "text": "السلام علیکم بچو! آج علی سیکھے گا: صفائی اور پاکی۔",
+   "cap": "Aaj: Safai aur paaki"
+  },
+  {
+   "act": "tidy",
+   "mode": "messy",
+   "at": 0.55,
+   "bubble": "AAO SAFAI KAREIN!",
+   "text": "کھیل کے بعد کمرے میں کاغذ اور چھلکے بکھرے پڑے تھے۔ دادا ابو نے پیار سے کہا: آؤ، مل کر صفائی کریں!",
+   "cap": "Kamra ganda ho gaya"
+  },
+  {
+   "act": "tidy",
+   "mode": "clean",
+   "text": "علی نے ایک ایک کاغذ اٹھایا، اور کوڑے دان میں ڈال دیا۔ کمرہ چمک اٹھا!",
+   "cap": "Kachra dustbin mein"
+  },
+  {
+   "act": "tidy",
+   "mode": "wash",
+   "bubble": "SAAF HAATH!",
+   "text": "پھر علی نے صابن سے اچھی طرح ہاتھ دھوئے۔",
+   "cap": "Sabun se haath dhoye"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Sahih Muslim 223",
+   "cards": [
+    [
+     0.55,
+     "Safai aadha imaan hai"
+    ]
+   ],
+   "text": "دادا ابو نے بتایا: ہمارے نبی کریم نے فرمایا: صفائی آدھا ایمان ہے۔",
+   "cap": "Nabi Kareem (S.A.W) ne farmaya"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Quran 2:222",
+   "cards": [
+    [
+     0.5,
+     "Allah ko safai pasand hai"
+    ]
+   ],
+   "text": "اور اللہ پاک صاف رہنے والوں سے محبت کرتا ہے۔ سورۃ البقرہ، آیت دو سو بائیس۔",
+   "cap": "Allah paak saaf logon se mohabbat karta hai"
+  },
+  {
+   "act": "wave_bye",
+   "text": "بچو، آپ بھی اپنا کمرہ صاف رکھنا، اور کھانے سے پہلے ہاتھ دھونا! اگلی ویڈیو میں: مہمان کی عزت۔ subscribe کریں!",
+   "cap": "Agli video: Mehmaan ki izzat"
+  }
+ ]
+}
