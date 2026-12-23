@@ -1,0 +1,244 @@
+{
+ "id": "013",
+ "series": "قصص الانبیاء",
+ "title": "حضرت ہود",
+ "subtitle": "علیہ السلام",
+ "part": "پارٹ 3",
+ "source": "ماخذ: قرآن مجید، سورۃ ہود (11:53-57)",
+ "handle": "@mushtarieneki",
+ "yt_title": "Hazrat Hood Ka Waqia Part 3 | Qaum Ka Inkaar Aur Allah Par Bharosa",
+ "refs": "Hud 11:53-57",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "subs": true,
+ "characters": {
+  "aad_sardar": "a very tall, powerfully built ancient Arabian tribal chief in his 50s, thick black beard with grey streaks, hard proud eyes, sun-weathered brown skin, heavy dark red and sand-coloured robe, wide leather belt with bronze plates, plain dark head wrap"
+ },
+ "scenes": [
+  {
+   "text": "ایک نبی نے پوری قوم سے کہا: تم سب مل کر میرے خلاف چال چل لو! سنیے حضرت ہود علیہ السلام کا قصہ، پارٹ 3۔",
+   "roman": "Ek Nabi ne poori qaum se kaha: tum sab mil kar mere khilaaf chaal chal lo! Suniye Hazrat Hood alaihissalam ka qissa, Part 3.",
+   "hl": [
+    "chaal",
+    "part 3"
+   ],
+   "img": "Wide dusk shot: on a high rocky ridge stands a lone man seen only as a pure black featureless shadow shape against a huge bright golden sky, far below him a large crowd of ancient desert townspeople holding burning torches, gigantic stone pillars of their city behind them. The shadow figure is small in the frame.",
+   "move": "in",
+   "fx": "embers",
+   "sfx": "crowd murmuring, crackling torches, wind",
+   "say": "एक नबी ने पूरी क़ौम से कहा: तुम सब मिल कर मेरे ख़िलाफ़ चाल चल लो! सुनिए हज़रत हूद अलैहिस्सलाम का क़िस्सा, पार्ट थ्री।",
+   "shadow": true,
+   "sticker": "follow"
+  },
+  {
+   "text": "قومِ عاد نے حضرت ہود علیہ السلام کی دعوت سنی، مگر اپنے دل نہیں کھولے۔",
+   "roman": "Qaum-e-Aad ne Hazrat Hood alaihissalam ki dawat suni, magar apne dil nahi khole.",
+   "hl": [
+    "aad",
+    "dil"
+   ],
+   "img": "An ancient desert city of gigantic carved stone pillars towering into the sky among golden sand dunes at sunrise.",
+   "move": "left",
+   "fx": "dust",
+   "sfx": "desert wind",
+   "say": "क़ौमे आद ने हज़रत हूद अलैहिस्सलाम की दावत सुनी, मगर अपने दिल नहीं खोले।",
+   "reuse_img": "qasas-an-ancient-desert-city-of-gigantic-8c7778.jpg"
+  },
+  {
+   "text": "سردار آگے بڑھے، اور غرور سے بولے:",
+   "roman": "Sardar aage barhe, aur ghuroor se bole:",
+   "hl": [
+    "ghuroor"
+   ],
+   "img": "A group of proud ancient Arabian tribal chiefs in heavy dark red and sand-coloured robes laughing scornfully together on a high stone terrace of a pillared desert city at golden hour, the tallest chief in front.",
+   "move": "right",
+   "fx": "dust",
+   "sfx": "scornful laughter of men, desert wind",
+   "say": "सरदार आगे बढ़े, और ग़ुरूर से बोले:",
+   "reuse_img": "qasas-a-group-of-proud-ancient-arabian-5c08ea.jpg",
+   "chars": [
+    "aad_sardar"
+   ]
+  },
+  {
+   "text": "اے ہود! تم ہمارے پاس کوئی کھلی دلیل لے کر نہیں آئے۔",
+   "roman": "Aye Hood! Tum hamare paas koi khuli daleel le kar nahi aaye.",
+   "hl": [
+    "daleel"
+   ],
+   "img": "Close-up of the same arrogant chief looking down with cold pride, strong torchlight on his face, huge stone pillars blurred behind him.",
+   "move": "in",
+   "fx": "embers",
+   "sfx": "crackling torches",
+   "say": "ऐ हूद! तुम हमारे पास कोई खुली दलील ले कर नहीं आए।",
+   "reuse_img": "qasas-close-up-of-the-same-arrogant-chief-75d138.jpg",
+   "chars": [
+    "aad_sardar"
+   ]
+  },
+  {
+   "text": "ہم تمہارے کہنے سے اپنے معبودوں کو نہیں چھوڑیں گے، اور نہ ہم تم پر ایمان لائیں گے!",
+   "roman": "Hum tumhare kehne se apne maboodon ko nahi chhorenge, aur na hum tum par imaan layenge!",
+   "hl": [
+    "maboodon",
+    "imaan"
+   ],
+   "img": "Tall rough carved stone idols standing in the square of an ancient desert city of huge stone pillars at dusk, burning torches at their feet, dust in the air, dark orange sky. No people.",
+   "move": "up",
+   "fx": "embers",
+   "sfx": "crackling torches, desert wind",
+   "say": "हम तुम्हारे कहने से अपने माबूदों को नहीं छोड़ेंगे, और न हम तुम पर ईमान लाएँगे!",
+   "reuse_img": "qasas-tall-rough-carved-stone-idols-standing-37577d.jpg"
+  },
+  {
+   "text": "ہم تو بس یہ کہتے ہیں، کہ ہمارے کسی معبود نے تمہیں کسی برائی میں ڈال دیا ہے!",
+   "roman": "Hum to bas ye kehte hain, ke hamare kisi mabood ne tumhein kisi buraai mein daal diya hai!",
+   "hl": [
+    "buraai"
+   ],
+   "img": "The same arrogant ancient Arabian tribal chief pointing his finger accusingly into the distance in the torch-lit square of a pillared desert city at night, a crowd of men in wool robes behind him nodding and jeering, smoke and dust in the air.",
+   "move": "in",
+   "fx": "embers",
+   "sfx": "jeering crowd, crackling torches",
+   "say": "हम तो बस ये कहते हैं, कि हमारे किसी माबूद ने तुम्हें किसी बुराई में डाल दिया है!",
+   "chars": [
+    "aad_sardar"
+   ]
+  },
+  {
+   "text": "آپ نے فرمایا: میں اللہ کو گواہ بناتا ہوں، اور تم بھی گواہ رہو،",
+   "roman": "Aap ne farmaya: main Allah ko gawah banata hoon, aur tum bhi gawah raho,",
+   "hl": [
+    "gawah"
+   ],
+   "img": "A lone man standing on a rocky ridge, seen only as a pure black featureless shadow shape against a huge bright golden sky, the dark town far below. Wide shot, the shadow figure small in the frame.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind",
+   "say": "आप ने फ़रमाया: मैं अल्लाह को गवाह बनाता हूँ, और तुम भी गवाह रहो,",
+   "reuse_img": "qasas-a-lone-man-standing-on-a-f92c5c.jpg",
+   "shadow": true
+  },
+  {
+   "text": "کہ میں ان سب سے بیزار ہوں، جنہیں تم اللہ کے سوا پوجتے ہو۔",
+   "roman": "Ke main un sab se bezaar hoon, jinhein tum Allah ke siwa poojte ho.",
+   "hl": [
+    "bezaar",
+    "siwa"
+   ],
+   "img": "Close view of rough carved stone idols at night, the torches at their feet burning low and almost out, cold blue moonlight, long dark shadows, dust drifting. No people.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "dying fire crackle, cold wind",
+   "say": "कि मैं उन सब से बेज़ार हूँ, जिन्हें तुम अल्लाह के सिवा पूजते हो।"
+  },
+  {
+   "text": "تو تم سب مل کر میرے خلاف جو چال چلنی ہے چل لو، پھر مجھے مہلت بھی نہ دو۔",
+   "roman": "To tum sab mil kar mere khilaaf jo chaal chalni hai chal lo, phir mujhe mohlat bhi na do.",
+   "hl": [
+    "chaal",
+    "mohlat"
+   ],
+   "img": "Many strong ancient Arabian warriors of a desert tribe gathering at night in a torch-lit square among gigantic stone pillars, holding spears and round leather shields, whispering and plotting in small groups, seen from a distance.",
+   "move": "right",
+   "fx": "embers",
+   "sfx": "low whispering men, clinking spears, torches",
+   "say": "तो तुम सब मिल कर मेरे ख़िलाफ़ जो चाल चलनी है चल लो, फिर मुझे मोहलत भी न दो।"
+  },
+  {
+   "text": "بے شک میں نے اللہ پر بھروسہ کیا، جو میرا بھی رب ہے، اور تمہارا بھی۔",
+   "roman": "Beshak main ne Allah par BHAROSA kiya, jo mera bhi Rab hai, aur tumhara bhi.",
+   "hl": [
+    "bharosa",
+    "rab"
+   ],
+   "img": "Majestic golden light beams breaking through heavy clouds above towering ancient mountain peaks at dawn. No people.",
+   "move": "up",
+   "fx": "light",
+   "sfx": "deep calm hum",
+   "say": "बेशक मैं ने अल्लाह पर भरोसा किया, जो मेरा भी रब है, और तुम्हारा भी।",
+   "reuse_img": "qasas-majestic-golden-light-beams-breaking-thr-cea296.jpg",
+   "veo": "The heavy clouds slowly drift apart and the golden light beams grow wider and brighter over the mountain peaks. No people, no glow on any figure."
+  },
+  {
+   "text": "زمین پر چلنے والا کوئی جاندار ایسا نہیں، جس کی پیشانی اللہ کے قبضے میں نہ ہو۔",
+   "roman": "Zameen par chalne wala koi jaandar aisa nahi, jis ki peshani Allah ke qabze mein na ho.",
+   "hl": [
+    "jaandar",
+    "qabze"
+   ],
+   "img": "A wide golden desert plain at sunset with many animals: a herd of camels walking in a line, wild deer, goats, and flocks of birds flying above, long soft shadows, dust glowing in the light. No people.",
+   "move": "left",
+   "fx": "light",
+   "sfx": "camel bells far away, birds, soft wind",
+   "say": "ज़मीन पर चलने वाला कोई जानदार ऐसा नहीं, जिस की पेशानी अल्लाह के क़ब्ज़े में न हो।"
+  },
+  {
+   "text": "بے شک میرا رب سیدھے راستے پر ہے۔",
+   "roman": "Beshak mera Rab SEEDHE RAASTE par hai.",
+   "hl": [
+    "seedhe raaste"
+   ],
+   "img": "One straight ancient stone road running perfectly straight across a vast empty desert toward a bright rising sun on the horizon, calm and clear sky. No people.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft morning wind",
+   "say": "बेशक मेरा रब सीधे रास्ते पर है।"
+  },
+  {
+   "text": "اگر تم منہ موڑو، تو میں نے وہ پیغام تم تک پہنچا دیا، جو دے کر مجھے تمہاری طرف بھیجا گیا۔",
+   "roman": "Agar tum munh modo, to main ne woh paighaam tum tak pohncha diya, jo de kar mujhe tumhari taraf bheja gaya.",
+   "hl": [
+    "paighaam"
+   ],
+   "img": "Ancient townspeople in wool robes hurrying away down a narrow dusty mud-brick street, all seen from behind, backs turned, dust rising from their feet, late afternoon light.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "rising wind, murmuring crowd",
+   "say": "अगर तुम मुँह मोड़ो, तो मैं ने वो पैग़ाम तुम तक पहुँचा दिया, जो दे कर मुझे तुम्हारी तरफ़ भेजा गया।",
+   "reuse_img": "qasas-ancient-townspeople-in-wool-robes-hurryi-ed8333.jpg"
+  },
+  {
+   "text": "میرا رب تمہاری جگہ کسی اور قوم کو لے آئے گا، اور تم اس کا کچھ نہیں بگاڑ سکو گے۔",
+   "roman": "Mera Rab tumhari jagah kisi aur qaum ko le aayega, aur tum us ka kuch nahi bigaad sakoge.",
+   "hl": [
+    "aur qaum"
+   ],
+   "img": "Barren black volcanic mountains under a dark sky at night, a distant deep red glow behind the peaks, grave and ominous. No people.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "deep ominous wind, distant thunder",
+   "say": "मेरा रब तुम्हारी जगह किसी और क़ौम को ले आएगा, और तुम उस का कुछ नहीं बिगाड़ सकोगे।",
+   "reuse_img": "qasas-barren-black-volcanic-mountains-under-a-aa35aa.jpg"
+  },
+  {
+   "text": "سبق یہ ہے: حق بات کہتے ہوئے ڈرو نہیں، بس اللہ پر بھروسہ رکھو، وہی ہر چیز کا نگہبان ہے۔",
+   "roman": "Sabaq ye hai: haq baat kehte hue daro nahi, bas Allah par bharosa rakho, wohi har cheez ka nigehbaan hai.",
+   "hl": [
+    "bharosa",
+    "nigehbaan"
+   ],
+   "img": "An ordinary man seen from behind raising his hands in dua on a quiet hill at sunrise, a simple wool cloak, the wide valley below filled with golden light.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft morning birds",
+   "say": "इस क़िस्से का सबक़: हक़ बात कहते हुए डरो नहीं, बस अल्लाह पर भरोसा रखो, वही हर चीज़ का निगहबान है।",
+   "reuse_img": "qasas-an-ordinary-man-seen-from-behind-defcec.jpg",
+   "sticker": "like"
+  }
+ ],
+ "outro": {
+  "text": "آگے کیا ہوا؟ پارٹ 4 میں: وہ بادل جسے انہوں نے بارش سمجھا! مشتری نیکی کو follow کریں۔",
+  "roman": "Aage kya hua? Part 4 mein: woh baadal jise unhon ne barish samjha! Mushtari Neki ko follow karein.",
+  "hl": [
+   "part 4",
+   "baadal"
+  ],
+  "big1": "اگلا پارٹ",
+  "big2": "بادل یا عذاب؟",
+  "line": "پارٹ 4 جلد آ رہا ہے",
+  "img_from_scene": 11,
+  "say": "आगे क्या हुआ? पार्ट फ़ोर में: वो बादल जिसे उन्हों ने बारिश समझा! मुश्तरी नेकी को follow करें।"
+ }
+}

@@ -233,7 +233,12 @@
    "part": "پارٹ 3",
    "topic": "Aad reject: 'you brought no clear proof'; Hud puts trust in Allah",
    "refs": "Hud 11:53-57",
-   "status": "todo"
+   "status": "rendered",
+   "script": "auto/episodes/013-hud-3.json",
+   "file": "islamic/013-hud-3.mp4",
+   "duration": 82.2,
+   "story": "islamic/013-story.jpg",
+   "stt_checked": true
   },
   {
    "id": "014",

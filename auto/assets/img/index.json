@@ -2272,6 +2272,13 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-a-wide-golden-desert-plain-at-89d671.jpg": {
+  "chars": [],
+  "desc": "A wide golden desert plain at sunset with many animals: a herd of camels walking in a line, wild deer, goats, and flocks of birds flying above, long soft shadows, dust glowing in the light. No people.",
+  "from": "013/i10",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-aerial-view-of-a-pristine-untouched-2421a7.jpg": {
   "chars": [],
   "desc": "Aerial view of a pristine, untouched primeval earth at first light: wide empty valleys, rugged mountains, a winding river, no roads, no buildings, morning haze. No people.",
@@ -2461,6 +2468,13 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-close-view-of-rough-carved-stone-532520.jpg": {
+  "chars": [],
+  "desc": "Close view of rough carved stone idols at night, the torches at their feet burning low and almost out, cold blue moonlight, long dark shadows, dust drifting. No people.",
+  "from": "013/i7",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-close-view-of-thick-wooden-planks-589c89.jpg": {
   "chars": [],
   "desc": "Close view of thick wooden planks being joined on the curved side of a huge ancient wooden ship, large hand-forged iron nails, a wooden mallet resting on a plank, sawdust in warm sunlight, no faces.",
@@ -2594,6 +2608,13 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-many-strong-ancient-arabian-warriors-of-d69e31.jpg": {
+  "chars": [],
+  "desc": "Many strong ancient Arabian warriors of a desert tribe gathering at night in a torch-lit square among gigantic stone pillars, holding spears and round leather shields, whispering and plotting in small groups, seen from a distance.",
+  "from": "013/i8",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-ominous-dark-storm-clouds-gathering-over-f74122.jpg": {
   "chars": [],
   "desc": "Ominous dark storm clouds gathering over the ancient idol town on the river plain, cold grey light, the river running high, palm trees bending in the wind. People only as tiny distant dots.",
@@ -2614,6 +2635,13 @@
   "from": "010/i8",
   "group": "qasas",
   "shadow": true
+ },
+ "qasas-one-straight-ancient-stone-road-running-1e9609.jpg": {
+  "chars": [],
+  "desc": "One straight ancient stone road running perfectly straight across a vast empty desert toward a bright rising sun on the horizon, calm and clear sky. No people.",
+  "from": "013/i11",
+  "group": "qasas",
+  "shadow": false
  },
  "qasas-pairs-of-animals-two-camels-two-8a60bf.jpg": {
   "chars": [],
@@ -2745,6 +2773,15 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-the-same-arrogant-ancient-arabian-tribal-ea0f10.jpg": {
+  "chars": [
+   "aad_sardar"
+  ],
+  "desc": "The same arrogant ancient Arabian tribal chief pointing his finger accusingly into the distance in the torch-lit square of a pillared desert city at night, a crowd of men in wool robes behind him nodding and jeering, smoke and dust in the air.",
+  "from": "013/i5",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-the-temple-chief-raising-a-burning-9a34e5.jpg": {
   "chars": [
    "sardar"
@@ -2825,6 +2862,13 @@
   "from": "009/i4",
   "group": "qasas",
   "shadow": false
+ },
+ "qasas-wide-dusk-shot-on-a-high-006a02.jpg": {
+  "chars": [],
+  "desc": "Wide dusk shot: on a high rocky ridge stands a lone man seen only as a pure black featureless shadow shape against a huge bright golden sky, far below him a large crowd of ancient desert townspeople holding burning torches, gigantic stone pillars of their city behind them. The shadow figure is small in the frame.",
+  "from": "013/i0",
+  "group": "qasas",
+  "shadow": true
  },
  "qasas-worshippers-in-the-torchlit-temple-lower-f0f7c7.jpg": {
   "chars": [],
