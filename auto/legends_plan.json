@@ -146,13 +146,27 @@
    "file": "legends/L010-jack-ma.mp4",
    "rendered_date": "2026-12-23",
    "stt_checked": true
+  },
+  {
+   "id": "L011",
+   "slug": "steve-jobs",
+   "person": "Steve Jobs",
+   "status": "todo"
+  },
+  {
+   "id": "L012",
+   "slug": "abdul-sattar-edhi",
+   "person": "Abdul Sattar Edhi",
+   "status": "todo"
+  },
+  {
+   "id": "L013",
+   "slug": "abdul-kalam",
+   "person": "Abdul Kalam",
+   "status": "todo"
   }
  ],
  "more_people": [
-  "Steve Jobs",
-  "Jack Ma",
-  "Abdul Sattar Edhi",
-  "Abdul Kalam",
   "J.K. Rowling",
   "Henry Ford",
   "Michael Jordan",
