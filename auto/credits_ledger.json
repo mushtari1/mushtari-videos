@@ -92,9 +92,10 @@
  },
  "2026-12-23": {
   "calls": {
+   "/v1/flows/image": 4896,
    "/v1/flows/video": 2424,
    "/v1/sound-generation": 693,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 5029
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 5097
   },
   "gemini_calls": {
    "gemini-3.1-flash-image": 53,
@@ -102,6 +103,6 @@
   },
   "gemini_other_usd": 5.969,
   "gemini_usd": 6.737,
-  "spent": 8146
+  "spent": 13110
  }
 }
