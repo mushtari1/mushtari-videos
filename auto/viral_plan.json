@@ -159,7 +159,7 @@
    "slug": "roshni-ka-safar",
    "format": "facts",
    "title": "Roshni ka safar",
-   "status": "rendered",
+   "status": "posted",
    "file": "viral/V009-roshni-ka-safar.mp4",
    "script": "auto/viral/V009-roshni-ka-safar.json",
    "story_image": "viral/V009-story.jpg",
@@ -167,7 +167,13 @@
    "rendered": "2026-12-23",
    "yt_title": "Roshni Ki Raftaar Se Kainaat Ka Safar | Aakhir Mein SubhanAllah | Space Facts Urdu #shorts",
    "fiction": false,
-   "why": "User asked (2026-12-23) for an ORIGINAL video on the light-speed journey topic from a reference reel, for Afroz Merchant. Own script, corrected facts (galactic centre ~26,000 ly, observable universe radius is distance not years), ending only with Quran 17:1 and Sahih Bukhari 349, no claim about the Miraj distance. Extra post on top of the daily viral (V008 already posted today)."
+   "why": "User asked (2026-12-23) for an ORIGINAL video on the light-speed journey topic from a reference reel, for Afroz Merchant. Own script, corrected facts (galactic centre ~26,000 ly, observable universe radius is distance not years), ending only with Quran 17:1 and Sahih Bukhari 349, no claim about the Miraj distance. Extra post on top of the daily viral (V008 already posted today).",
+   "posted": "2026-12-23",
+   "ig_media_id": "18039481535909406",
+   "ig_comment_id": "18119030330595614",
+   "ig_story_id": "17949041535090954",
+   "yt_video_id": "PT4B9EOQT5M",
+   "note": "IG create timed out; verified single post via get_data before continuing."
   }
  ],
  "ideas": [
