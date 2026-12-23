@@ -71,10 +71,17 @@
    "name": "Gulabi Oval Pathar",
    "hook": "Roshni mein ye gulabi chamak dekhein",
    "clip": "gems/raw/1000470494.mp4",
-   "status": "rendered",
+   "status": "posted",
    "file": "gems/collection/GC05-gulabi-oval.mp4",
    "story_image": "gems/collection/GC05-story.jpg",
-   "duration": 21.4
+   "duration": 21.4,
+   "posted_date": "2026-12-23",
+   "ig_media_id": "18139114111741089",
+   "ig_first_comment_id": "18064382948558853",
+   "ig_story_id": "18079801361780636",
+   "ig_story_file": "stories/new/2026-12-23-gems-GC05-gulabi-oval.mp4",
+   "yt_video_id": "Xu6TdsJVeDQ",
+   "ig_note": "create_video_post timed out; Windsor history + get_data confirmed one post"
   },
   {
    "id": "GC06",
