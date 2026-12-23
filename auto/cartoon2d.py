@@ -462,6 +462,19 @@ def bubbles(cx, cy, tt, n=9):
                 f'<circle cx="{e(x - r*0.35)}" cy="{e(y - r*0.35)}" r="{e(r*0.22)}" fill="#ffffff" opacity="{e(1 - ph)}"/>')
     return out
 
+
+# ---------------------------------------------------------------- C015 (mehmaan): Hamid, Ali's cousin (invented guest, same body as Ali, green clothes)
+GX, GY = 585, 1495
+
+def hamid(x, y, st):
+    return ali(x, y, st).replace("#a9d3f2", "#8fd19a").replace("#cfe6f7", "#e2f3e4").replace("#7fb3dc", "#5fae6c")
+
+def guest_plate(x, y):
+    return (f'<g transform="translate({e(x)},{e(y)})"><ellipse cx="0" cy="0" rx="78" ry="22" fill="#ffffff" stroke="{OUT}" stroke-width="5"/>'
+            f'<circle cx="-30" cy="-10" r="17" fill="#d39b52" stroke="{OUT}" stroke-width="3"/><circle cx="4" cy="-14" r="17" fill="#c98a3e" stroke="{OUT}" stroke-width="3"/>'
+            f'<circle cx="-12" cy="-24" r="15" fill="#e0ad65" stroke="{OUT}" stroke-width="3"/>'
+            f'<rect x="30" y="-62" width="34" height="56" rx="5" fill="#cdeefc" stroke="{OUT}" stroke-width="4" opacity="0.95"/><rect x="33" y="-38" width="28" height="30" fill="#7fc8f0"/></g>')
+
 # ---------------------------------------------------------------- durood guard (user 2026-12-18)
 # "Nabi Kareem sallallahu alaihi wasallam ka talaffuz har video mein sahi rakhna, check karke daalna."
 # Every line that names the Prophet gets the full durood with aerab, and its voice is checked with ElevenLabs
@@ -521,6 +534,7 @@ def build(ep_path, out):
     total = t + 1.6
     N = int(total * FPS)
     AX, DX, SEATY = 330, 760, 1520
+    DX = ep.get("dada_x", DX); GXe = ep.get("guest_x", GX)  # C015: Dada moves right when a guest sits between
     prayer = ep.get("scene") == "prayer"; night = ep.get("scene") == "night"; plain = ep.get("scene") == "plain"  # plain (C013): bare floor, no food
     bg = room() + (NIGHT_WIN if night else ""); dk = "" if plain else prayer_mat() if prayer else bistar() if night else dastarkhwan()
     fd = "" if (prayer or night or plain) else food(AX, DX)
@@ -701,6 +715,25 @@ def build(ep_path, out):
                     over += (f'<g transform="translate({e(bx)},700) scale({e(p)})"><rect x="{-bw/2}" y="-80" width="{bw}" height="150" rx="75" fill="#ffffff" stroke="#2b1d14" stroke-width="8"/>'
                              + text(0, 20, bt, fs, "#2a9d4b", 800, sw=0) + "</g>")
             L["_front"] = front
+        elif act == "guest_in":  # C015: doorbell, Hamid walks in from the right; Ali waves with his LEFT hand (screen-right)
+            on = lt > L["d"] * 0.6
+            A["look"] = 0.9; A["la"] = 150 + 12 * math.sin(lt * 8) if on else 8; A["bob"] = -6 * abs(math.sin(lt * 5)) if on else A["bob"]; A["mouth"] = 0
+            D["look"] = 0.6; D["mouth"] = 0; cam = (1.03, 620, 1350)
+            p = pop(starts[k] + 0.05, tt)
+            if p and lt < L["d"] * 0.6:
+                over += f'<g transform="translate(860,700) scale({e(p)})">' + text(0, 0, L.get("bubble", "DING DONG!"), 80, "#e67e22", 800, sw=8) + "</g>"
+        elif act == "guest_serve":  # C015: Ali hands a plate (biscuits + water) to Hamid; hearts
+            t1 = L["d"] * L.get("at", 0.35); v = min(1, max(0, (lt - t1) / 0.7)); v = v * v * (3 - 2 * v)
+            A["la"] = 8 + 62 * min(1, lt / max(0.1, t1)) if v < 1 else 70 - 50 * min(1, (lt - t1 - 0.7) / 0.5); A["look"] = 0.9; A["mouth"] = amp * 0.6
+            shx, shy = ax + 88, ay + A["bob"] - 260 + 18; Lh = 189
+            hx, hy = shx + Lh * math.sin(math.radians(min(A["la"], 70))), shy + Lh * math.cos(math.radians(min(A["la"], 70)))
+            px, py = hx + (GXe - 115 - hx) * v, hy + (1405 - hy) * v
+            L["_plate"] = guest_plate(px, py)
+            D["look"] = -0.4; D["mouth"] = 0; cam = (1.06, 470, 1350)
+            if v >= 1:
+                for j in range(6):
+                    ph = ((lt - t1 - 0.7) * 0.7 + j / 6) % 1
+                    over += f'<text x="{e(460 + 200 * math.sin(j * 2.1 + ph * 2))}" y="{e(1200 - ph * 420)}" font-size="{e(50 + 30 * ph)}" opacity="{e(1 - ph)}" text-anchor="middle" fill="#e63950" stroke="#2b1d14" stroke-width="2" font-family="DejaVu Sans">♥</text>'
         elif act == "hadith":
             D["mouth"] = amp; D["la"] = 20 + 14 * math.sin(lt * 3); A["look"] = 0.9
             eat = lt > L["d"] * 0.62
@@ -832,6 +865,22 @@ def build(ep_path, out):
             for n, c in enumerate(L.get("cards", [])):
                 p = pop(starts[k] + L["d"] * c[0], tt)
                 if p: over += card(390 + n * 150, p, c[1], str(n + 1))
+        G = ""
+        gi = next((i for i, x in enumerate(lines) if x.get("act") == "guest_in"), None)
+        if gi is not None and k >= gi:
+            gs = dict(sit=1, blink=blink(0.5), look=-0.7, la=8, ra=-8, bob=1.5 * math.sin(tt * 2.4)); gx, gy = GXe, SEATY
+            if k == gi:
+                gs["sit"] = 0; gy = GY
+                u = min(1, lt / max(0.1, L["d"] * 0.6)); gx = 1260 + (GXe - 1260) * u
+                if u < 1: gs.update(walk=lt * 9, bob=-abs(math.sin(lt * 9)) * 10, la=14 * math.sin(lt * 9), ra=-14 * math.sin(lt * 9), look=-0.4)
+                else: gs.update(ra=-150 - 12 * math.sin(lt * 8), mouth=amp * 0.3)
+            elif act == "guest_serve":
+                t1 = L["d"] * L.get("at", 0.35)
+                if lt > t1 + 0.7: gs.update(ra=-40, mouth=0.4, bob=-5 * abs(math.sin(lt * 4)))
+            elif act == "wave_bye": gs.update(ra=-150 - 14 * math.sin(lt * 7))
+            elif act == "ali_salaam" and lt > L["d"] * L.get("at", 0.35) + 0.6: gs.update(ra=-130, mouth=0.35)
+            G = hamid(gx, gy, gs)
+            L["_guest"] = G
         if tt >= starts[-1] + lines[-1]["d"] + 0.3:  # end hold
             A.update(mouth=0); D.update(mouth=0)
         z, cx, cy = cam
@@ -841,6 +890,7 @@ def build(ep_path, out):
             scene = (f'<g transform="translate({e(cx)},{e(cy)}) scale({e(z)}) translate({e(-cx)},{e(-cy)})">' + bg + dk
                      + (side_scene(L, tt, starts[k]) if act == "namaz" else ali(ax, ay, A) if act == "salaam" else dada(DX, SEATY, D) + ali(ax, ay, A)) + fdx
                      + (L.get("_glass", "") if act == "ali_serves" else "")
+                     + G + (L.get("_plate", "") if act == "guest_serve" else "")
                      + (L.get("_front", "") if act in ("kitten_in", "ali_bowl", "kitten_drinks", "tidy") else "") + "</g>")
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">' + scene + over
                + header(ep) + caption(L.get("cap", "")) + "</svg>")
@@ -865,6 +915,8 @@ def build(ep_path, out):
         if L.get("act") in ("ali_salaam", "dada_reply"): pops.append(starts[i] + L["d"] * L.get("at", 0.35))
         if L.get("act") == "ali_serves": pops.append(starts[i] + L["d"] * L.get("walk_to", 0.45))
         if L.get("act") == "kitten_in": pops.append(starts[i] + L["d"] * 0.5)
+        if L.get("act") == "guest_in": pops.append(starts[i] + 0.05)
+        if L.get("act") == "guest_serve": pops.append(starts[i] + L["d"] * L.get("at", 0.35) + 0.7)
         if L.get("act") == "tidy":
             m = L.get("mode", "messy")
             if m == "messy": pops += [starts[i] + L["d"] * (0.08 + 0.09 * j) for j in range(5)] + [starts[i] + L["d"] * L.get("at", 0.55)]

@@ -260,7 +260,11 @@
    "id": "C015",
    "slug": "mehmaan",
    "topic": "Mehmaan ki izzat",
-   "status": "todo"
+   "status": "rendered",
+   "file": "cartoons/C015-mehmaan.mp4",
+   "script": "auto/cartoons2d/C015-mehmaan.json",
+   "duration": 46.7,
+   "note": "2D cut-out; new guest Hamid (Ali's cousin, green clothes) + acts guest_in/guest_serve, dada_x/guest_x options; ref Sahih Bukhari 6018 (text read, saved); durood STT OK; all lines STT clean; for 2026-12-24 morning"
   },
   {
    "id": "C016",
