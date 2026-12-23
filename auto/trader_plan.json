@@ -268,13 +268,27 @@
    "part": "ICT PART 13",
    "points": "Determine bullish/bearish bias from HTF structure, draw on liquidity, previous day high/low",
    "charts": "uptrend, liquidity",
-   "status": "rendered",
+   "status": "posted",
    "script": "auto/trader/013-daily-bias.json",
    "file": "trading/013-daily-bias.mp4",
    "length_s": 84.8,
    "yt_file": "trading/013-daily-bias-yt.mp4",
    "yt_length_s": 55.0,
-   "note": "Rendered 2026-12-23 by the 6:41 PM task. Daily Bias = likely direction (not guarantee); 4 steps: daily structure, draw on liquidity, PDH/PDL, premium/discount; no bias = no trade; risk first; homework write bias before open. Frames checked."
+   "note": "Rendered 2026-12-23 by the 6:41 PM task. Daily Bias = likely direction (not guarantee); 4 steps: daily structure, draw on liquidity, PDH/PDL, premium/discount; no bias = no trade; risk first; homework write bias before open. Frames checked.",
+   "date": "2026-12-23",
+   "ig_media": "18111382880203501",
+   "ig_first_comment": "18181709533459375",
+   "ig_story": "17890898595502216",
+   "ig_user_tags": [
+    "afrozmerchant",
+    "mushtarigems"
+   ],
+   "fb_post": "1442612532274194_122109347055578932",
+   "fb_video": "1173090085588936",
+   "fb_story": "1229560026064746",
+   "youtube": "https://www.youtube.com/watch?v=M_fdwGJmmzo",
+   "posted_file": "trading/013-daily-bias-yt.mp4",
+   "story_file": "stories/new/2026-12-23-trader-013-daily-bias-yt.mp4"
   },
   {
    "id": "014",
