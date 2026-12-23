@@ -1,0 +1,312 @@
+{
+ "id": "AS003",
+ "slug": "roti-ka-qarz",
+ "look": "2d",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "follow": "Aise aur sabaq ke liye follow karein",
+ "voice": "laksh",
+ "music": "nasheed",
+ "music_volume": 0.24,
+ "min_len": 110,
+ "max_len": 160,
+ "title": [
+  "Sirf EK roti churayi thi…",
+  "Abbu ne poore mohalle mein maafi mangwayi"
+ ],
+ "yt_title": "Roti Ka Qarz | Sabaq Amoz Kahani | Afroz Merchant",
+ "moral": "Haraam chhota ho ya bara, haraam hai; bacha sach bole to saza nahi, sahi raasta dikhayein",
+ "note": "Original sabaq-amoz kahani (fiction). Quran line = Surah Al-Baqarah 2:188 meaning only, no Arabic recitation. Fixed cast Bilal + Abbu (Bilal as a child in flashback); the baker is only a blurred figure from behind.",
+ "characters": {
+  "bilal": "lib:bilal",
+  "abbu": "lib:abbu"
+ },
+ "scenes": [
+  {
+   "text": "آج بھی جب میں تندور سے روٹی لیتا ہوں، تو پورے پیسے گن کر دیتا ہوں۔",
+   "say": "आज भी जब मैं तंदूर से रोटी लेता हूँ, तो पूरे पैसे गिन कर देता हूँ।",
+   "roman": "Aaj bhi jab main tandoor se roti leta hoon, to POORE PAISE gin kar deta hoon.",
+   "hl": [
+    "poore paise"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "img": "Winter evening at a small roadside tandoor in a Pakistani mohalla, the young man standing at the counter carefully counting coins into his palm, a stack of fresh hot naan wrapped in paper, the baker only a blurred figure far behind the tandoor seen from behind, warm orange glow, steam. ONLY ONE clear person. No signboard, no writing."
+  },
+  {
+   "text": "کیونکہ نو سال کی عمر میں، میں نے یہیں سے صرف ایک روٹی چرائی تھی۔",
+   "say": "क्योंकि नौ साल की उम्र में, मैंने यहीं से सिर्फ़ एक रोटी चुराई थी।",
+   "roman": "Kyunke nau saal ki umar mein, maine yahin se sirf EK ROTI churayi thi.",
+   "hl": [
+    "ek roti"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "same": 0,
+   "img": "(same picture as scene 0)"
+  },
+  {
+   "text": "سردی کی شام تھی۔ گرم گرم روٹیوں کی خوشبو پوری گلی میں پھیلی تھی۔",
+   "say": "सर्दी की शाम थी। गरम गरम रोटियों की ख़ुशबू पूरी गली में फैली थी।",
+   "roman": "Sardi ki shaam thi. Garam garam rotiyon ki KHUSHBOO poori gali mein phaili thi.",
+   "hl": [
+    "khushboo"
+   ],
+   "chars": [],
+   "img": "Close-up of a glowing clay tandoor at dusk, fresh round naan stacked on a wooden board beside it, steam rising, a narrow old mohalla lane behind, cosy warm light. No people. No signboard, no writing."
+  },
+  {
+   "text": "تندور والے چچا مڑ کر آٹا گوندھ رہے تھے۔ میں نے جلدی سے ایک روٹی اٹھائی، اور بھاگ گیا۔",
+   "say": "तंदूर वाले चचा मुड़ कर आटा गूँध रहे थे। मैंने जल्दी से एक रोटी उठाई, और भाग गया।",
+   "roman": "Tandoor wale chacha mur kar aata goondh rahe the. Maine jaldi se ek roti uthayi, aur BHAAG gaya.",
+   "hl": [
+    "bhaag"
+   ],
+   "chars": [],
+   "img": "Bilal as a 9-year-old boy (a child version of the young man: same face shape, short black hair, simple old sweater) seen from behind, running away down a narrow evening mohalla lane clutching one round naan to his chest, dust behind his feet, streetlight glow. ONLY ONE person. No signboard, no writing."
+  },
+  {
+   "text": "گھر آ کر صحن کے کونے میں چھپ کر کھانے لگا۔",
+   "say": "घर आ कर सहन के कोने में छुप कर खाने लगा।",
+   "roman": "Ghar aa kar sehan ke kone mein CHHUP kar khaane laga.",
+   "hl": [
+    "chhup"
+   ],
+   "chars": [],
+   "img": "Bilal as a 9-year-old boy (a child version of the young man: same face shape, short black hair, simple old sweater) crouching in a dim corner of a simple Pakistani courtyard behind a water drum, nervously eating a round naan, looking over his shoulder, evening shadows. ONLY ONE person."
+  },
+  {
+   "text": "تبھی ابو آ گئے۔ انہوں نے روٹی دیکھی، اور پوچھا: بیٹا، یہ روٹی کہاں سے آئی؟",
+   "say": "तभी अब्बू आ गए। उन्होंने रोटी देखी, और पूछा: बेटा, ये रोटी कहाँ से आई?",
+   "roman": "Tabhi Abbu aa gaye. Unhon ne roti dekhi, aur poocha: Beta, yeh roti KAHAN se aayi?",
+   "hl": [
+    "kahan"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "img": "Evening in the simple courtyard, the father (younger, about 40, simple shalwar kameez) standing and looking down calmly at Bilal as a 9-year-old boy (a child version of the young man: same face shape, short black hair, simple old sweater) who hides a half-eaten naan behind his back, a lantern on the wall. ONLY TWO people."
+  },
+  {
+   "text": "میں نے جھوٹ بولا: دوست نے دی ہے۔",
+   "say": "मैंने झूठ बोला: दोस्त ने दी है।",
+   "roman": "Maine JHOOTH bola: dost ne di hai.",
+   "hl": [
+    "jhooth"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "same": 5,
+   "img": "(same picture as scene 5)"
+  },
+  {
+   "text": "ابو خاموش رہے۔ پھر پیار سے بولے: سچ بتاؤ، میں ناراض نہیں ہوں گا۔",
+   "say": "अब्बू ख़ामोश रहे। फिर प्यार से बोले: सच बताओ, मैं नाराज़ नहीं हूँगा।",
+   "roman": "Abbu khamosh rahe. Phir pyaar se bole: SACH batao, main naraz nahi hounga.",
+   "hl": [
+    "sach"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "same": 5,
+   "img": "(same picture as scene 5)"
+  },
+  {
+   "text": "میں رو پڑا، اور سب کچھ بتا دیا۔",
+   "say": "मैं रो पड़ा, और सब कुछ बता दिया।",
+   "roman": "Main RO PARA, aur sab kuch bata diya.",
+   "hl": [
+    "ro para"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "same": 5,
+   "img": "(same picture as scene 5)"
+  },
+  {
+   "text": "ابو نے میرا ہاتھ پکڑا اور کہا: چلو، تندور پر چلتے ہیں۔",
+   "say": "अब्बू ने मेरा हाथ पकड़ा और कहा: चलो, तंदूर पर चलते हैं।",
+   "roman": "Abbu ne mera haath pakra aur kaha: Chalo, TANDOOR par chalte hain.",
+   "hl": [
+    "tandoor"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "img": "Dusk in a narrow Pakistani mohalla lane, the father (about 40, simple shalwar kameez and shawl) walking and holding the hand of Bilal as a 9-year-old boy (a child version of the young man: same face shape, short black hair, simple old sweater) who walks with his head down, seen from the side, streetlights coming on. ONLY TWO people. No signboard, no writing."
+  },
+  {
+   "text": "راستے بھر میرا دل دھک دھک کر رہا تھا۔ لگتا تھا پورا محلہ مجھے دیکھ رہا ہے۔",
+   "say": "रास्ते भर मेरा दिल धक धक कर रहा था। लगता था पूरा मोहल्ला मुझे देख रहा है।",
+   "roman": "Raaste bhar mera dil DHAK DHAK kar raha tha. Lagta tha poora mohalla mujhe dekh raha hai.",
+   "hl": [
+    "dhak dhak"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "same": 9,
+   "img": "(same picture as scene 9)"
+  },
+  {
+   "text": "تندور پر ابو نے جیب سے پیسے نکالے، روٹی کے پیسے دیے، اور مجھ سے کہا: معافی مانگو۔",
+   "say": "तंदूर पर अब्बू ने जेब से पैसे निकाले, रोटी के पैसे दिए, और मुझसे कहा: माफ़ी माँगो।",
+   "roman": "Tandoor par Abbu ne jeb se paise nikale, roti ke paise diye, aur mujh se kaha: MAAFI maango.",
+   "hl": [
+    "maafi"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "img": "At the glowing tandoor counter at night, the father (about 40, shawl) placing a few coins on the counter, Bilal as a 9-year-old boy (a child version of the young man: same face shape, short black hair, simple old sweater) standing beside him with his head bowed and hands folded, the baker only a blurred shape behind the tandoor steam seen from behind, warm orange light. ONLY TWO clear people. No signboard, no writing."
+  },
+  {
+   "text": "میں نے سر جھکا کر کہا: چچا، مجھے معاف کر دیں۔",
+   "say": "मैंने सर झुका कर कहा: चचा, मुझे माफ़ कर दें।",
+   "roman": "Maine sar jhuka kar kaha: Chacha, mujhe MAAF kar dein.",
+   "hl": [
+    "maaf"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "same": 11,
+   "img": "(same picture as scene 11)"
+  },
+  {
+   "text": "چچا ہنس پڑے، اور ایک اور گرم روٹی میرے ہاتھ میں رکھ دی۔",
+   "say": "चचा हँस पड़े, और एक और गरम रोटी मेरे हाथ में रख दी।",
+   "roman": "Chacha hans pare, aur ek aur GARAM ROTI mere haath mein rakh di.",
+   "hl": [
+    "garam roti"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "same": 11,
+   "img": "(same picture as scene 11)"
+  },
+  {
+   "text": "واپس آتے ہوئے ابو نے کہا:",
+   "say": "वापस आते हुए अब्बू ने कहा:",
+   "roman": "Wapas aate hue Abbu ne kaha:",
+   "hl": [
+    "abbu"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "img": "Night, a quiet lane under one yellow streetlight, the father walking with his arm around the shoulder of Bilal as a 9-year-old boy (a child version of the young man: same face shape, short black hair, simple old sweater) who holds a warm naan, both seen from behind walking home, gentle peaceful mood. ONLY TWO people. No signboard, no writing."
+  },
+  {
+   "text": "بیٹا، چوری کی ایک روٹی چھوٹی لگتی ہے، مگر حرام کا ایک لقمہ بھی عادت بن جاتا ہے۔",
+   "say": "बेटा, चोरी की एक रोटी छोटी लगती है, मगर हराम का एक लुक़मा भी आदत बन जाता है।",
+   "roman": "Beta, chori ki ek roti chhoti lagti hai, magar HARAAM ka ek luqma bhi AADAT ban jaata hai.",
+   "hl": [
+    "haraam",
+    "aadat"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "same": 14,
+   "img": "(same picture as scene 14)"
+  },
+  {
+   "text": "بھوک لگے تو مجھ سے مانگنا۔ میں بھوکا رہ لوں گا، تمہیں حرام نہیں کھانے دوں گا۔",
+   "say": "भूक लगे तो मुझसे माँगना। मैं भूका रह लूँगा, तुम्हें हराम नहीं खाने दूँगा।",
+   "roman": "Bhook lage to mujh se maangna. Main BHOOKA reh loonga, tumhein haraam nahi khaane doonga.",
+   "hl": [
+    "bhooka"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "same": 14,
+   "img": "(same picture as scene 14)"
+  },
+  {
+   "text": "اس رات ابو نے اپنی روٹی بھی مجھے دے دی، اور خود صرف چائے پی کر سو گئے۔",
+   "say": "उस रात अब्बू ने अपनी रोटी भी मुझे दे दी, और ख़ुद सिर्फ़ चाय पी कर सो गए।",
+   "roman": "Us raat Abbu ne APNI ROTI bhi mujhe de di, aur khud sirf chai pi kar so gaye.",
+   "hl": [
+    "apni roti"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "img": "Night inside a simple Pakistani room, a plain cloth spread on the floor mat with one small bowl of daal, the father (about 40) gently handing his own naan to Bilal as a 9-year-old boy (a child version of the young man: same face shape, short black hair, simple old sweater), the father holding only a cup of tea, a lantern glowing, warm emotional light. ONLY TWO people."
+  },
+  {
+   "text": "برسوں بعد پتہ چلا، اس دن گھر میں صرف دو روٹیاں تھیں۔",
+   "say": "बरसों बाद पता चला, उस दिन घर में सिर्फ़ दो रोटियाँ थीं।",
+   "roman": "Barson baad pata chala, us din ghar mein sirf DO ROTIYAN thin.",
+   "hl": [
+    "do rotiyan"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "same": 17,
+   "img": "(same picture as scene 17)"
+  },
+  {
+   "text": "قرآن میں اللہ فرماتا ہے: آپس میں ایک دوسرے کا مال ناحق طریقے سے نہ کھاؤ۔",
+   "say": "क़ुरआन में अल्लाह फ़रमाता है: आपस में एक दूसरे का माल नाहक़ तरीक़े से न खाओ।",
+   "roman": "Quran mein Allah farmata hai: aapas mein ek doosre ka maal NAAHAQ tareeqe se na khao.",
+   "hl": [
+    "naahaq"
+   ],
+   "chars": [],
+   "img": "An open Quran resting on a carved wooden rehal stand on a prayer mat, soft dawn light from a window, pages shown softly blurred with no readable script. No people."
+  },
+  {
+   "text": "آج میں بھی ابو کی طرح، ہر لقمے سے پہلے سوچتا ہوں: یہ حلال ہے یا نہیں؟",
+   "say": "आज मैं भी अब्बू की तरह, हर लुक़मे से पहले सोचता हूँ: ये हलाल है या नहीं?",
+   "roman": "Aaj main bhi Abbu ki tarah, har luqme se pehle sochta hoon: yeh HALAL hai ya nahi?",
+   "hl": [
+    "halal"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "same": 0,
+   "img": "(same picture as scene 0)"
+  },
+  {
+   "text": "اور جب بھی اس تندور سے گزرتا ہوں، چچا کے لیے دعا کرتا ہوں۔",
+   "say": "और जब भी उस तंदूर से गुज़रता हूँ, चचा के लिए दुआ करता हूँ।",
+   "roman": "Aur jab bhi us tandoor se guzarta hoon, chacha ke liye DUA karta hoon.",
+   "hl": [
+    "dua"
+   ],
+   "chars": [],
+   "same": 2,
+   "img": "(same picture as scene 2)"
+  },
+  {
+   "text": "سبق: حرام چھوٹا ہو یا بڑا، حرام ہے۔ اور بچہ سچ بولے، تو اسے سزا نہیں، صحیح راستہ دکھائیں۔",
+   "say": "सबक़: हराम छोटा हो या बड़ा, हराम है। और बच्चा सच बोले, तो उसे सज़ा नहीं, सही रास्ता दिखाएँ।",
+   "roman": "Sabaq: haraam chhota ho ya bara, HARAAM hai. Aur bacha sach bole, to use saza nahi, SAHI RAASTA dikhayein.",
+   "hl": [
+    "haraam",
+    "sahi raasta"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "same": 14,
+   "img": "(same picture as scene 14)"
+  }
+ ],
+ "outro": {
+  "text": "ایسے اور سبق کے لیے، افروز مرچنٹ کو فالو کریں۔",
+  "say": "ऐसे और सबक़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "roman": "Aise aur sabaq ke liye, Afroz Merchant ko follow karein."
+ }
+}

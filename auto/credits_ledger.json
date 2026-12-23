@@ -93,14 +93,14 @@
  "2026-12-23": {
   "calls": {
    "/v1/sound-generation": 231,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 548
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 1262
   },
   "gemini_calls": {
-   "gemini-3.1-flash-image": 11,
+   "gemini-3.1-flash-image": 20,
    "gemini-3.5-flash": 21
   },
-  "gemini_other_usd": 1.4438,
-  "gemini_usd": 1.4438,
-  "spent": 779
+  "gemini_other_usd": 2.5699,
+  "gemini_usd": 2.5699,
+  "spent": 1493
  }
 }
