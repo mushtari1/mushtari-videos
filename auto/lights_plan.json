@@ -104,10 +104,14 @@
    "hook": "Seedhi ya gallery ke liye perfect",
    "clip": "lights/raw/1000465956.mp4",
    "landscape": false,
-   "status": "rendered",
+   "status": "posted",
    "file": "lights/L007-glass-lantern-wall.mp4",
    "story_image": "lights/L007-story.jpg",
-   "duration": 10.3
+   "duration": 10.3,
+   "posted_date": "2026-12-23",
+   "ig_media_id": "18060686354588087",
+   "ig_first_comment_id": "18043872386652821",
+   "ig_story_id": "17911927128671430"
   },
   {
    "id": "L008",

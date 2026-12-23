@@ -99,12 +99,16 @@
    "photo": "branding/assets/perfume/silver.jpg",
    "site_hook": "Silver lover? Ye lagao",
    "site_line": "Saaf, sharp aur classy, silver lovers ke liye.",
-   "status": "rendered",
+   "status": "posted",
    "file": "perfume/P006-silver.mp4",
    "script": "auto/perfume/P006-silver.json",
    "story_image": "perfume/P006-story.jpg",
    "duration": 20.3,
-   "rendered": "2026-12-22"
+   "rendered": "2026-12-22",
+   "posted_date": "2026-12-23",
+   "ig_media_id": "18018635156994873",
+   "ig_story_id": "18149404183634095",
+   "note_post": "create_video_post timed out; history + get_data showed one post, not retried"
   },
   {
    "id": "P007",
@@ -113,7 +117,12 @@
    "photo": "branding/assets/perfume/cpi.jpg",
    "site_hook": "CPI ka din? Ye lagao",
    "site_line": "News ka din, market garam, aur aap ka style us se bhi zyada.",
-   "status": "todo"
+   "status": "rendered",
+   "file": "perfume/P007-cpi.mp4",
+   "script": "auto/perfume/P007-cpi.json",
+   "story_image": "perfume/P007-story.jpg",
+   "duration": 20.8,
+   "rendered": "2026-12-23"
   },
   {
    "id": "P008",

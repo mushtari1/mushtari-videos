@@ -1,0 +1,112 @@
+{
+  "id": "P007",
+  "slug": "cpi",
+  "perfume": "CPI",
+  "photo": "branding/assets/perfume/cpi.jpg",
+  "handle": "@mushtariperfume",
+  "voice": "X0Kc6dUd5Kws5uwEyOnL",
+  "voice_speed": 1.0,
+  "music": "perfume_lux",
+  "music_volume": 0.2,
+  "sfx_volume": 0.35,
+  "length": [
+    20,
+    30
+  ],
+  "series": "مشتری پرفیوم",
+  "title": "سی پی آئی کا دن؟",
+  "subtitle": "",
+  "part": "روز ایک خوشبو",
+  "subs": true,
+  "engine": "cinema_engine",
+  "look": "Photorealistic luxury cinematic film still, vertical 9:16, dark moody interior with rich black and warm gold tones, soft golden rim light, shallow depth of field, elegant premium perfume-commercial look, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage, no split screen, no borders.",
+  "note": "Scenes with 'real' use the REAL product photo: run auto/tools/perfume_frames.py on this file BEFORE cinema_engine.py (otherwise the engine would generate a fake bottle).",
+  "scenes": [
+    {
+      "text": "CPI کا دن؟ آج market گرم ہے؟",
+      "roman": "CPI ka din? Aaj market garam hai?",
+      "hl": [
+        "CPI",
+        "garam"
+      ],
+      "say": "CPI کا دن؟ آج market گرم ہے؟",
+      "img": "A dark trading desk at night with two monitors glowing with fast-moving red and green candlestick shapes, a cup of coffee steaming beside a keyboard, dramatic warm gold and red light, tense exciting news-day mood. No people. No wristwatch, no jewellery, no logos, no coins with symbols. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+      "move": "in",
+      "fx": "light",
+      "sfx": "a single deep cinematic boom then silence"
+    },
+    {
+      "text": "خبر آئی، اور chart نے رفتار پکڑ لی۔",
+      "roman": "Khabar aayi, aur chart ne raftaar pakar li.",
+      "hl": [
+        "khabar",
+        "raftaar"
+      ],
+      "say": "خبر آئی، اور chart نے رفتار پکڑ لی۔",
+      "img": "A well-dressed young man in a dark blazer seen from behind standing confidently in front of a big glowing monitor with a sharp candlestick move, warm gold rim light, calm and in control. An invented person, face not visible. No wristwatch, no jewellery, no logos, no coins with symbols. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+      "move": "right",
+      "fx": "dust",
+      "sfx": "soft cinematic whoosh rising"
+    },
+    {
+      "text": "ایسے دن کی خوشبو: مشتری CPI۔",
+      "roman": "Aise din ki khushboo: Mushtari CPI.",
+      "hl": [
+        "mushtari",
+        "CPI"
+      ],
+      "img": "REAL PRODUCT PHOTO, pre-placed by auto/tools/perfume_frames.py, never generated.",
+      "real": "wide",
+      "move": "in",
+      "fx": "light",
+      "sfx": "two quick perfume spray mist sprays close up",
+      "say": "ایسے دن کی خوشبو: مشتری CPI۔"
+    },
+    {
+      "text": "News کا دن، market گرم، اور آپ کا style اس سے بھی زیادہ۔",
+      "roman": "News ka din, market garam, aur aap ka style us se bhi zyada.",
+      "hl": [
+        "news",
+        "style"
+      ],
+      "say": "News کا دن، market گرم، اور آپ کا style اس سے بھی زیادہ۔",
+      "img": "A stylish young man in a tailored dark suit seen from behind walking out of a modern glass office lobby at night into warm golden city lights, confident stride, premium cinematic mood. An invented person, face not visible. No wristwatch, no jewellery, no logos, no coins with symbols. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+      "move": "in",
+      "fx": "light",
+      "sfx": "elegant hotel lobby ambience, soft footsteps"
+    },
+    {
+      "text": "Eau de Parfum، سو ملی لیٹر۔ ہر ٹریڈر کا، ہر موڈ۔",
+      "roman": "Eau de Parfum, 100 ml. Har trader ka, har mood.",
+      "hl": [
+        "trader",
+        "mood"
+      ],
+      "img": "REAL PRODUCT PHOTO, pre-placed by auto/tools/perfume_frames.py, never generated.",
+      "real": "close",
+      "move": "in",
+      "fx": "dust",
+      "sfx": "magical sparkle shimmer chime",
+      "say": "O de Parfum، سو milliliter۔ ہر trader کا، ہر mood۔"
+    },
+    {
+      "text": "قیمت کے لیے DM کریں، یا WhatsApp کریں۔",
+      "img": "REAL PRODUCT PHOTO END CARD, pre-placed by auto/tools/perfume_frames.py, never generated.",
+      "real": "card",
+      "move": "out",
+      "fx": "dust",
+      "sfx": "two quick perfume spray mist sprays close up"
+    }
+  ],
+  "outro": {
+    "text": "فالو کریں، روز ایک نئی خوشبو۔",
+    "roman": "Follow karein, roz ek nayi khushboo.",
+    "hl": [
+      "follow"
+    ],
+    "big1": "مشتری پرفیوم",
+    "big2": "سی پی آئی",
+    "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+    "img_from_scene": 99
+  }
+}
