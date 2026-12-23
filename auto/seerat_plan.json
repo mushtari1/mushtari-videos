@@ -262,7 +262,13 @@
     "Sahih Bukhari 3"
    ],
    "notes": "Her words of comfort are in Bukhari 3; quote meaning faithfully.",
-   "status": "todo"
+   "status": "rendered",
+   "file": "seerat/S012-waraqa.mp4",
+   "script": "auto/seerat/S012-waraqa.json",
+   "story_image": "seerat/S012-story.jpg",
+   "duration": 85.3,
+   "rendered": "2026-12-23",
+   "yt_title": "Seerat-un-Nabi (SAW) Part 12 | Hazrat Khadija (RA) ki Tasalli aur Waraqa bin Nawfal"
   },
   {
    "id": "S013",
