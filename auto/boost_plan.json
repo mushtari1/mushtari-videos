@@ -1,4 +1,13 @@
 {
- "trial_reels": [],
+ "trial_reels": [
+  {
+   "date": "2026-12-23",
+   "source_media_id": "18092752526298315",
+   "file": "legends/L002-jeff-bezos.mp4",
+   "trial_media_id": null,
+   "posted_at": "2026-12-23T06:44:03Z",
+   "note": "call timed out; Windsor history shows create_video_post with trial_params succeeded once. Media id not returned (Windsor data cache ~6 h old), so the first-comment question was skipped; never repost."
+  }
+ ],
  "weeks": []
 }
