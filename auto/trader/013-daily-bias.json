@@ -1,0 +1,104 @@
+{
+ "title": "DAILY BIAS",
+ "subtitle": "ICT Smart Money Concepts",
+ "part": "ICT PART 13",
+ "handle": "@mushtaritrader",
+ "ig_caption_title": "ICT Lesson 13: Daily Bias",
+ "hook": "AAJ MARKET UPAR YA NEECHE?",
+ "hook_chart": "uptrend",
+ "yt_keep": [
+  0,
+  2,
+  3,
+  4,
+  5,
+  7,
+  10,
+  11
+ ],
+ "scenes": [
+  {
+   "say": "آج Market اوپر جائے گی یا نیچے؟ آج کا سبق ہے Daily Bias۔",
+   "sub": ""
+  },
+  {
+   "say": "پچھلے سبق میں سیکھا: Judas Swing، یعنی Session کی جھوٹی Move۔ اس سے بچنے کے لیے پہلے دن کی Direction چاہیے۔",
+   "sub": "Recap: JUDAS SWING se bachne ke liye pehle din ki DIRECTION chahiye.",
+   "chart": "text",
+   "label": "RECAP: JUDAS"
+  },
+  {
+   "say": "Daily Bias کا مطلب: آج قیمت کا زیادہ امکان کس طرف ہے، اوپر یا نیچے۔ یہ اندازہ ہے، گارنٹی نہیں۔",
+   "sub": "DAILY BIAS = aaj price ka zyada imkaan kis taraf. Andaza hai, guarantee nahi.",
+   "chart": "text",
+   "label": "BIAS = DIRECTION"
+  },
+  {
+   "say": "پہلا قدم: Daily Chart کا Structure دیکھیں۔ Higher High اور Higher Low بن رہے ہوں تو Bullish Bias۔",
+   "sub": "Step 1: DAILY STRUCTURE. Higher High + Higher Low = BULLISH bias.",
+   "chart": "uptrend",
+   "label": "STEP 1: STRUCTURE"
+  },
+  {
+   "say": "Lower High اور Lower Low بن رہے ہوں تو Bearish Bias۔",
+   "sub": "Lower High + Lower Low = BEARISH bias.",
+   "chart": "downtrend",
+   "label": "BEARISH STRUCTURE"
+  },
+  {
+   "say": "دوسرا قدم: Draw on Liquidity، یعنی قیمت کس Liquidity کی طرف کھنچ رہی ہے؟ پرانے Highs یا پرانے Lows؟",
+   "sub": "Step 2: DRAW ON LIQUIDITY. Price kis taraf khinch rahi: purane HIGHS ya LOWS?",
+   "chart": "liquidity",
+   "label": "STEP 2: DRAW ON LIQ"
+  },
+  {
+   "say": "تیسرا قدم: Previous Day High اور Previous Day Low نشان لگائیں۔ یہ دن کے اہم Target اور Sweep کی جگہ ہوتے ہیں۔",
+   "sub": "Step 3: PDH aur PDL mark karein. Ye aham TARGET aur SWEEP ki jagah hain.",
+   "chart": "list",
+   "label": "STEP 3: PDH / PDL",
+   "items": [
+    "PDH: Previous Day High",
+    "PDL: Previous Day Low",
+    "Target ya Sweep"
+   ]
+  },
+  {
+   "say": "مثال: Bullish Bias میں قیمت پہلے PDL کے پاس Sell Side لے سکتی ہے، پھر PDH کی طرف جاتی ہے۔",
+   "sub": "Misaal: BULLISH bias: pehle PDL ke paas sweep, phir PDH ki taraf.",
+   "chart": "sellside",
+   "label": "BULLISH EXAMPLE"
+  },
+  {
+   "say": "چوتھا قدم: Premium اور Discount۔ Bullish Bias میں Discount سے Buy دیکھیں، Premium میں نہیں۔",
+   "sub": "Step 4: BULLISH bias mein DISCOUNT se buy dekhein, PREMIUM mein nahi.",
+   "chart": "premium_discount",
+   "label": "STEP 4: P / D"
+  },
+  {
+   "say": "اگر Structure اور Liquidity الگ الگ بتائیں، تو اس دن Trade نہ کرنا بھی ایک فیصلہ ہے۔",
+   "sub": "Signals ulte hon to us din TRADE NA KARNA bhi ek faisla hai.",
+   "chart": "text",
+   "label": "NO BIAS = NO TRADE"
+  },
+  {
+   "say": "Bias غلط ہو سکتا ہے، اس لیے ہمیشہ Stop Loss اور Risk Management رکھیں۔",
+   "sub": "Bias ghalat bhi ho sakta hai: hamesha STOP LOSS + RISK MANAGEMENT.",
+   "chart": "text",
+   "label": "RISK FIRST"
+  },
+  {
+   "say": "آج کا ہوم ورک: روز Market کھلنے سے پہلے Daily Chart دیکھ کر Bias لکھیں، اور شام کو چیک کریں صحیح تھا یا نہیں۔",
+   "sub": "Homework: roz market se pehle BIAS likhein, shaam ko check karein.",
+   "chart": "text",
+   "label": "HOMEWORK"
+  }
+ ],
+ "outro": {
+  "say": "اگلے سبق میں سیکھیں گے Top-Down Analysis، یعنی بڑے Timeframe سے چھوٹے تک۔ فالو ضرور کریں۔",
+  "sub": "",
+  "big1": "NEXT: PART 14",
+  "big2": "TOP-DOWN ANALYSIS",
+  "line": "Follow karein @mushtaritrader"
+ },
+ "voice_speed": 1.0
+}

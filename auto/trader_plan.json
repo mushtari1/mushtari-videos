@@ -268,7 +268,13 @@
    "part": "ICT PART 13",
    "points": "Determine bullish/bearish bias from HTF structure, draw on liquidity, previous day high/low",
    "charts": "uptrend, liquidity",
-   "status": "todo"
+   "status": "rendered",
+   "script": "auto/trader/013-daily-bias.json",
+   "file": "trading/013-daily-bias.mp4",
+   "length_s": 84.8,
+   "yt_file": "trading/013-daily-bias-yt.mp4",
+   "yt_length_s": 55.0,
+   "note": "Rendered 2026-12-23 by the 6:41 PM task. Daily Bias = likely direction (not guarantee); 4 steps: daily structure, draw on liquidity, PDH/PDL, premium/discount; no bias = no trade; risk first; homework write bias before open. Frames checked."
   },
   {
    "id": "014",
