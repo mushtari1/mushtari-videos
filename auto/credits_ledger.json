@@ -108,8 +108,8 @@
  "2026-12-24": {
   "calls": {
    "/v1/flows/image": 16524,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 710
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 1830
   },
-  "spent": 17234
+  "spent": 18354
  }
 }

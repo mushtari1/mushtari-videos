@@ -1,0 +1,732 @@
+{
+ "id": "V010",
+ "slug": "roshni-ka-safar-motion",
+ "handle": "@afrozmerchant",
+ "voice_speed": 1.0,
+ "music": "epic",
+ "music_volume": 0.15,
+ "yt_title": "Roshni Ki Raftaar Se Kainaat Ka Safar (Full Animation) | Aakhir Mein SubhanAllah #shorts",
+ "sources": [
+  "Smithsonian NASM: sunlight takes about 8 min 20 s to reach Earth https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth",
+  "NASA Neptune facts: ~30 AU from the Sun, sunlight takes about 4 hours to reach Neptune https://science.nasa.gov/neptune/facts/",
+  "NASA/JPL Voyager: Voyager 1 launched 1977, farthest human-made object; about one light-day from Earth in November 2026 https://science.nasa.gov/mission/voyager/",
+  "NASA Oort Cloud: thought to begin 2,000-5,000 AU and extend to 10,000-100,000 AU from the Sun (100,000 AU = ~1.6 light-years) https://science.nasa.gov/solar-system/oort-cloud/",
+  "NASA Proxima Centauri: nearest star, 4.25 light-years https://science.nasa.gov/resource/proxima-centauri/",
+  "NASA Milky Way: Sun ~26,000 light-years from the centre, galaxy ~100,000 light-years across https://science.nasa.gov/resource/the-milky-way-galaxy/",
+  "Observable universe radius ~46.5 billion light-years (comoving), e.g. NASA/WMAP & standard cosmology references",
+  "Light travels ~300,000 km/s, about 7.5 times around the Earth in one second (Earth circumference ~40,075 km)",
+  "Quran 17:1 (Surah Bani Israil / Al-Isra): 'Glory be to Him who took His servant by night from al-Masjid al-Haram to al-Masjid al-Aqsa'",
+  "Sahih Bukhari 349 (auto/hadith/bukhari/349.json): Gabriel took the Prophet (S.A.W) and ascended with him to the nearest heaven, then the higher heavens, up to Sidrat-ul-Muntaha",
+  "NASA: Sagittarius A* about 4 million solar masses https://science.nasa.gov/resource/sagittarius-a/",
+  "Milky Way contains 100-400 billion stars (NASA)",
+  "Radio broadcasts since the 1920s: ~100 light-year bubble",
+  "Andromeda ~2.5 million light-years (NASA Hubble M31)",
+  "Cosmic event horizon: light emitted today can never reach galaxies beyond ~16 billion light-years (expanding universe)",
+  "Sahih Bukhari 349: Gabriel ascended with the Prophet (S.A.W) through the heavens up to Sidrat-ul-Muntaha"
+ ],
+ "segments": [
+  {
+   "say": "روشنی ایک سیکنڈ میں تین لاکھ کلومیٹر چلتی ہے۔ آئیے، اسی رفتار سے زمین سے نکلتے ہیں، اور دیکھتے ہیں کہ کائنات کے آخری کِنارے تک کتنا وقت لگتا ہے۔",
+   "text": "روشنی ایک سیکنڈ میں تین لاکھ کلومیٹر چلتی ہے۔ آئیے، اسی رفتار سے زمین سے نکلتے ہیں، اور دیکھتے ہیں کہ کائنات کے آخری کِنارے تک کتنا وقت لگتا ہے۔",
+   "roman": "Roshni ek second mein teen lakh kilometer chalti hai. Aaiye, isi raftaar se zameen se nikalte hain, aur dekhte hain ke kainaat ke aakhri kinare tak kitna waqt lagta hai.",
+   "hl": [
+    "teen lakh",
+    "kinare"
+   ],
+   "t": [
+    0,
+    0
+   ],
+   "cam": [
+    [
+     [
+      -0.5299192642332049,
+      -0.848048096156426
+     ],
+     0.0016
+    ],
+    [
+     [
+      -0.5299192642332049,
+      -0.848048096156426
+     ],
+     0.0019
+    ]
+   ],
+   "no_beam": true,
+   "labels": [
+    {
+     "pt": [
+      -0.5299192642332049,
+      -0.848048096156426
+     ],
+     "txt": "ZAMEEN",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "say": "تین… دو… ایک… اور صرف سوا ایک سیکنڈ میں ہم چاند کے پاس سے گزر گئے۔",
+   "text": "تین… دو… ایک… اور صرف سوا ایک سیکنڈ میں ہم چاند کے پاس سے گزر گئے۔",
+   "roman": "Teen… do… ek… aur sirf sawa ek second mein hum chaand ke paas se guzar gaye.",
+   "hl": [
+    "sawa ek second",
+    "chaand"
+   ],
+   "t": [
+    0,
+    1.28
+   ],
+   "countdown": 2.6,
+   "cam": [
+    [
+     [
+      -0.5299192642332049,
+      -0.848048096156426
+     ],
+     0.0019
+    ],
+    [
+     [
+      -0.5285573717241255,
+      -0.8458686125493039
+     ],
+     0.0026
+    ]
+   ],
+   "labels": [
+    {
+     "pt": [
+      -0.5285573717241255,
+      -0.8458686125493039
+     ],
+     "txt": "CHAAND",
+     "sub": "1.3 second",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "say": "آٹھ منٹ بیس سیکنڈ بعد ہم سورج کے پاس ہیں۔ یعنی جو دھوپ آپ پر پڑتی ہے، وہ آٹھ منٹ پہلے سورج سے نکلی تھی۔",
+   "text": "آٹھ منٹ بیس سیکنڈ بعد ہم سورج کے پاس ہیں۔ یعنی جو دھوپ آپ پر پڑتی ہے، وہ آٹھ منٹ پہلے سورج سے نکلی تھی۔",
+   "roman": "Aath minute bees second baad hum sooraj ke paas hain. Yaani jo dhoop aap par parti hai, woh aath minute pehle sooraj se nikli thi.",
+   "hl": [
+    "aath minute",
+    "sooraj"
+   ],
+   "t": [
+    1.28,
+    499.004784
+   ],
+   "cam": "follow_earth",
+   "labels": [
+    {
+     "pt": [
+      0,
+      0
+     ],
+     "txt": "SOORAJ",
+     "sub": "8 min 20 sec",
+     "at": 0.85,
+     "side": 1
+    }
+   ],
+   "cam_log": true
+  },
+  {
+   "say": "اب سورج سے آگے۔ باون منٹ میں Jupiter، اور تقریباً ڈیڑھ گھنٹے میں Saturn۔",
+   "text": "اب سورج سے آگے۔ باون منٹ میں Jupiter، اور تقریباً ڈیڑھ گھنٹے میں Saturn۔",
+   "roman": "Ab sooraj se aage. Baawan minute mein Jupiter, aur taqreeban dedh ghante mein Saturn.",
+   "hl": [
+    "Jupiter",
+    "Saturn"
+   ],
+   "t": [
+    499.004784,
+    5289.4507103999995
+   ],
+   "cam": "auto",
+   "labels": [
+    {
+     "pt": [
+      0.8054772816344714,
+      1.2890331061577676
+     ],
+     "txt": "MARS",
+     "r": 1.52,
+     "side": -1
+    },
+    {
+     "pt": [
+      2.7555801740126658,
+      4.409850100013415
+     ],
+     "txt": "JUPITER",
+     "sub": "52 min",
+     "r": 5.2
+    },
+    {
+     "pt": [
+      5.055429780784774,
+      8.090378837332302
+     ],
+     "txt": "SATURN",
+     "sub": "1 ghanta 28 min",
+     "r": 9.54,
+     "side": -1
+    }
+   ]
+  },
+  {
+   "say": "سَوا چار گھنٹے بعد Neptune، ہمارے نظامِ شمسی کا آخری سیّارہ۔",
+   "text": "سوا چار گھنٹے بعد Neptune، ہمارے نظامِ شمسی کا آخری سیّارہ۔",
+   "roman": "Sawa chaar ghante baad Neptune, hamare nizam-e-shamsi ka aakhri sayyara.",
+   "hl": [
+    "Neptune",
+    "aakhri"
+   ],
+   "t": [
+    5289.4507103999995,
+    15618.849739199999
+   ],
+   "cam": "auto",
+   "labels": [
+    {
+     "pt": [
+      10.174449873277533,
+      16.282523446203378
+     ],
+     "txt": "URANUS",
+     "r": 19.2,
+     "side": -1
+    },
+    {
+     "pt": [
+      15.934672275492472,
+      25.50080625142373
+     ],
+     "txt": "NEPTUNE",
+     "sub": "4 ghante 18 min",
+     "r": 30.07
+    }
+   ]
+  },
+  {
+   "say": "اس کے بعد برفیلے پتھروں کی ایک پٹی، کائپر belt، جہاں Pluto بھی ہے۔",
+   "text": "اس کے بعد برفیلے پتھروں کی ایک پٹی، کائپر belt، جہاں Pluto بھی ہے۔",
+   "roman": "Is ke baad barfeele pattharon ki ek patti, Kuiper belt, jahan Pluto bhi hai.",
+   "hl": [
+    "Kuiper belt",
+    "Pluto"
+   ],
+   "t": [
+    15618.849739199999,
+    27445.26312
+   ],
+   "cam": "auto",
+   "labels": [
+    {
+     "pt": [
+      56.17853294405164,
+      14.421249469241694
+     ],
+     "txt": "KUIPER BELT",
+     "r": 36,
+     "side": -1
+    }
+   ]
+  },
+  {
+   "say": "تقریباً ایک دن بعد Voyager one ملتا ہے، جسے انسان نے سب سے دور بھیجا ہے۔ یہ اُنّیس سو ستتّر میں روانہ ہوا تھا۔",
+   "text": "تقریباً ایک دن بعد Voyager one ملتا ہے، جسے انسان نے سب سے دور بھیجا ہے۔ یہ اُنّیس سو ستتّر میں روانہ ہوا تھا۔",
+   "roman": "Taqreeban ek din baad Voyager 1 milta hai, jise insaan ne sab se door bheja hai. Ye 1977 mein rawana hua tha.",
+   "hl": [
+    "ek din",
+    "Voyager"
+   ],
+   "t": [
+    27445.26312,
+    86826.83241599999
+   ],
+   "cam": "auto",
+   "labels": [
+    {
+     "pt": [
+      86.5877441354059,
+      149.89183622046093
+     ],
+     "txt": "VOYAGER 1",
+     "sub": "1977 mein rawana hua",
+     "r": 160,
+     "side": -1
+    }
+   ]
+  },
+  {
+   "say": "پھر شروع ہوتا ہے اُورٹ cloud، اربوں برفیلے ٹکڑوں کا ایک بہت بڑا گولا۔ اسے پار کرنے میں روشنی کو بھی ڈیڑھ سال سے زیادہ لگتا ہے۔",
+   "text": "پھر شروع ہوتا ہے اُورٹ cloud، اربوں برفیلے ٹکڑوں کا ایک بہت بڑا گولا۔ اسے پار کرنے میں روشنی کو بھی ڈیڑھ سال سے زیادہ لگتا ہے۔",
+   "roman": "Phir shuru hota hai Oort cloud, arbon barfeele tukron ka ek bohat bara gola. Ise paar karne mein roshni ko bhi dedh saal se zyada lagta hai.",
+   "hl": [
+    "Oort cloud",
+    "dedh saal"
+   ],
+   "t": [
+    86826.83241599999,
+    49900977.404783994
+   ],
+   "cam": "auto",
+   "labels": [
+    {
+     "pt": [
+      62540.22321559958,
+      -3704.1166481334876
+     ],
+     "txt": "OORT CLOUD",
+     "r": 30000,
+     "side": -1
+    }
+   ]
+  },
+  {
+   "say": "سوا چار سال بعد سب سے قریبی ستارہ، پراکسیما سینٹوری۔",
+   "text": "سوا چار سال بعد سب سے قریبی ستارہ، Proxima Centauri۔",
+   "roman": "Sawa chaar saal baad sab se qareebi sitara, Proxima Centauri.",
+   "hl": [
+    "sawa chaar saal",
+    "Proxima"
+   ],
+   "t": [
+    49900977.404783994,
+    133804224.0
+   ],
+   "cam": "auto",
+   "labels": [
+    {
+     "pt": [
+      202947.83861111113,
+      175249.52567030367
+     ],
+     "txt": "PROXIMA CENTAURI",
+     "sub": "sab se qareebi sitara",
+     "r": 227667.8772,
+     "side": -1
+    }
+   ]
+  },
+  {
+   "say": "سو سال بعد ہم اس دائرے کے کنارے پر ہیں جہاں تک انسان کے radio signal پہنچے ہیں۔",
+   "text": "سو سال بعد ہم اس دائرے کے کنارے پر ہیں جہاں تک انسان کے radio signal پہنچے ہیں۔",
+   "roman": "Sau saal baad hum is daaire ke kinare par hain jahan tak insaan ke radio signal pohanche hain.",
+   "hl": [
+    "sau saal",
+    "radio"
+   ],
+   "t": [
+    133804224.0,
+    3155760000.0
+   ],
+   "cam": "auto",
+   "bubble": true,
+   "labels": [
+    {
+     "pt": [
+      -5363147.494873194,
+      3351266.499315546
+     ],
+     "txt": "RADIO BUBBLE",
+     "sub": "100 noori saal",
+     "r": 5059286.16,
+     "side": -1
+    }
+   ]
+  },
+  {
+   "say": "مگر پوری کہکشاں کے سامنے… یہ دائرہ ایک ننھا سا نقطہ ہے۔",
+   "text": "مگر پوری کہکشاں کے سامنے… یہ دائرہ ایک ننھا سا نقطہ ہے۔",
+   "roman": "Magar poori kehkashan ke saamne… ye daaira ek nanha sa nuqta hai.",
+   "hl": [
+    "nanha sa nuqta"
+   ],
+   "t": [
+    3155760000.0,
+    3471336000.0
+   ],
+   "tlog": false,
+   "cam": [
+    [
+     [
+      2010759.8995893272,
+      3217888.496923916
+     ],
+     10750983.09
+    ],
+    [
+     [
+      435664644.91102093,
+      697209174.3335152
+     ],
+     4047428928.0
+    ]
+   ],
+   "cam_log": true,
+   "bubble": true,
+   "labels": [
+    {
+     "pt": [
+      0,
+      0
+     ],
+     "txt": "HUM YAHAN HAIN",
+     "at": 0.75,
+     "side": -1
+    }
+   ]
+  },
+  {
+   "say": "یہ ہے ہماری کہکشاں، Milky Way، جس میں سو ارب سے زیادہ ستارے ہیں۔",
+   "text": "یہ ہے ہماری کہکشاں، Milky Way، جس میں سو ارب سے زیادہ ستارے ہیں۔",
+   "roman": "Ye hai hamari kehkashan, Milky Way, jis mein sau arab se zyada sitare hain.",
+   "hl": [
+    "Milky Way",
+    "sau arab"
+   ],
+   "t": [
+    3471336000.0,
+    18934560000.0
+   ],
+   "cam": [
+    [
+     [
+      435664644.91102093,
+      697209174.3335152
+     ],
+     4047428928.0
+    ],
+    [
+     [
+      435664644.91102093,
+      697209174.3335152
+     ],
+     3667982466.0
+    ]
+   ],
+   "labels": [
+    {
+     "pt": [
+      0,
+      0
+     ],
+     "txt": "HUM YAHAN HAIN",
+     "side": -1
+    }
+   ]
+  },
+  {
+   "say": "کہکشاں کے بیچ تک پہنچنے میں روشنی کو چھبیس ہزار سال لگتے ہیں۔",
+   "text": "کہکشاں کے بیچ تک پہنچنے میں روشنی کو چھبیس ہزار سال لگتے ہیں۔",
+   "roman": "Kehkashan ke beech tak pohanchne mein roshni ko chhabbees hazaar saal lagte hain.",
+   "hl": [
+    "chhabbees hazaar"
+   ],
+   "t": [
+    18934560000.0,
+    820497600000.0
+   ],
+   "cam": [
+    [
+     [
+      435664644.91102093,
+      697209174.3335152
+     ],
+     3667982466.0
+    ],
+    [
+     [
+      871329289.8220419,
+      1394418348.6670303
+     ],
+     1011857232.0
+    ]
+   ],
+   "labels": [
+    {
+     "pt": [
+      871329289.8220419,
+      1394418348.6670303
+     ],
+     "txt": "MARKAZ",
+     "sub": "26,000 saal",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "say": "اور بیچ میں ہے ایک بہت بڑا black hole، Sagittarius A star، جو سورج سے چالیس لاکھ گنا بھاری ہے۔ اس کی کشش سے روشنی بھی نہیں بچ سکتی۔",
+   "text": "اور بیچ میں ہے ایک بہت بڑا black hole، Sagittarius A star، جو سورج سے چالیس لاکھ گنا بھاری ہے۔ اس کی کشش سے روشنی بھی نہیں بچ سکتی۔",
+   "roman": "Aur beech mein hai ek bohat bara black hole, Sagittarius A*, jo sooraj se chalees lakh guna bhaari hai. Us ki kashish se roshni bhi nahi bach sakti.",
+   "hl": [
+    "black hole",
+    "chalees lakh"
+   ],
+   "t": [
+    820497600000.0,
+    820497600000.0
+   ],
+   "bh": true,
+   "hud_time": "26,000 saal",
+   "dist_fixed": 1644268002.0,
+   "big": [
+    [
+     "SAGITTARIUS A*",
+     64,
+     [
+      255,
+      205,
+      60
+     ]
+    ],
+    [
+     "Sooraj se 40 lakh guna bhaari",
+     40,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ]
+  },
+  {
+   "say": "بیچ سے گزر کر، کہکشاں کے دوسرے کنارے تک… تقریباً چھہتّر ہزار سال۔",
+   "text": "بیچ سے گزر کر، کہکشاں کے دوسرے کنارے تک… تقریباً چھہتّر ہزار سال۔",
+   "roman": "Beech se guzar kar, kehkashan ke doosre kinare tak… taqreeban chhihattar hazaar saal.",
+   "hl": [
+    "doosre kinare",
+    "chhihattar hazaar"
+   ],
+   "t": [
+    820497600000.0,
+    2398377600000.0
+   ],
+   "cam": [
+    [
+     [
+      871329289.8220419,
+      1394418348.6670303
+     ],
+     1264821540.0
+    ],
+    [
+     [
+      871329289.8220419,
+      1394418348.6670303
+     ],
+     3920946774.0
+    ]
+   ],
+   "labels": [
+    {
+     "pt": [
+      2546962539.4798145,
+      4075992096.103627
+     ],
+     "txt": "DOOSRA KINARA",
+     "sub": "76,000 saal",
+     "at": 0.85,
+     "side": -1
+    }
+   ]
+  },
+  {
+   "say": "سب سے قریبی بڑی کہکشاں Andromeda تک… پچیس لاکھ سال۔",
+   "text": "سب سے قریبی بڑی کہکشاں Andromeda تک… پچیس لاکھ سال۔",
+   "roman": "Sab se qareebi bari kehkashan Andromeda tak… pachees lakh saal.",
+   "hl": [
+    "Andromeda",
+    "pachees lakh"
+   ],
+   "t": [
+    2398377600000.0,
+    2398377600000.0
+   ],
+   "no_beam": true,
+   "hud_time": "25 lakh saal",
+   "hud_dist": "Andromeda: 25 lakh noori saal",
+   "cam": [
+    [
+     [
+      871329289.8220419,
+      1394418348.6670303
+     ],
+     3920946774.0
+    ],
+    [
+     [
+      -74613273740.04593,
+      -26114645809.01607
+     ],
+     91699561650.0
+    ]
+   ],
+   "labels": [
+    {
+     "pt": [
+      -149226547480.09186,
+      -52229291618.03214
+     ],
+     "txt": "ANDROMEDA",
+     "at": 0.6
+    }
+   ],
+   "link_and": true
+  },
+  {
+   "say": "اور جو کائنات ہم دیکھ سکتے ہیں، اس کا کنارہ چھیالیس ارب نُوری سال دُور ہے۔ کائنات پھیل رہی ہے، اس لیے آج نکلی روشنی وہاں کبھی نہیں پہنچ پائے گی۔",
+   "text": "اور جو کائنات ہم دیکھ سکتے ہیں، اس کا کنارہ چھیالیس ارب نُوری سال دُور ہے۔ کائنات پھیل رہی ہے، اس لیے آج نکلی روشنی وہاں کبھی نہیں پہنچ پائے گی۔",
+   "roman": "Aur jo kainaat hum dekh sakte hain, us ka kinara chhiyalees arab noori saal door hai. Kainaat phail rahi hai, is liye aaj nikli roshni wahan kabhi nahi pohanch paayegi.",
+   "hl": [
+    "chhiyalees arab",
+    "kabhi nahi"
+   ],
+   "t": [
+    2398377600000.0,
+    2398377600000.0
+   ],
+   "no_beam": true,
+   "no_world": true,
+   "web": "cache/V009/i8.png",
+   "ring_edge": true,
+   "hud_time": "Kabhi nahi pohanchegi",
+   "hud_dist": "Kinara: 46.5 arab noori saal",
+   "cam": [
+    [
+     [
+      0,
+      0
+     ],
+     632410770000.0
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     632410770000.0
+    ]
+   ]
+  },
+  {
+   "say": "اب سوچیں… قرآن میں ہے: پاک ہے وہ، جو رات کے ایک حصّے میں اپنے بندے کو مسجدِ حرام سے مسجدِ اَقصیٰ تک لے گیا۔",
+   "text": "اب سوچیں… قرآن میں ہے: پاک ہے وہ، جو رات کے ایک حصّے میں اپنے بندے کو مسجدِ حرام سے مسجدِ اقصیٰ لے گیا۔",
+   "roman": "Ab sochein… Quran mein hai: paak hai woh, jo raat ke ek hisse mein apne bande ko Masjid-e-Haram se Masjid-e-Aqsa tak le gaya.",
+   "hl": [
+    "Quran",
+    "raat ke ek hisse"
+   ],
+   "t": [
+    0,
+    0
+   ],
+   "bg_img": "seerat-a-calm-night-sky-over-the-34518e.jpg",
+   "no_hud": true,
+   "big": [
+    [
+     "QURAN · SURAH BANI ISRAIL 17:1",
+     40,
+     [
+      255,
+      205,
+      60
+     ]
+    ]
+   ]
+  },
+  {
+   "say": "اور صحیح بخاری میں ہے کہ پھر جبریل علیہ السلام، نبی پاک صلی اللہ علیہ وسلم کو آسمانوں پر لے گئے، یہاں تک کہ سِدرَۃُ المُنتَہا تک۔",
+   "text": "اور صحیح بخاری میں ہے کہ پھر جبریل علیہ السلام، نبی پاک صلی اللہ علیہ وسلم کو آسمانوں پر لے گئے، یہاں تک کہ سدرۃ المنتہیٰ تک۔",
+   "roman": "Aur Sahih Bukhari mein hai ke phir Jibreel (A.S), Nabi Pak (S.A.W) ko aasmanon par le gaye, yahan tak ke Sidrat-ul-Muntaha tak.",
+   "hl": [
+    "Sahih Bukhari",
+    "aasmanon"
+   ],
+   "t": [
+    0,
+    0
+   ],
+   "bg_img": "qasas-a-breathtaking-deep-night-sky-full-6dcda1.jpg",
+   "no_hud": true,
+   "big": [
+    [
+     "SAHIH BUKHARI 349",
+     44,
+     [
+      255,
+      205,
+      60
+     ]
+    ]
+   ]
+  },
+  {
+   "say": "جو فاصلے روشنی اربوں سال میں بھی طے نہ کر سکے، وہ اللہ کی قدرت کے آگے کچھ بھی نہیں۔ سبحان اللہ۔",
+   "text": "جو فاصلے روشنی اربوں سال میں بھی طے نہ کر سکے، وہ اللہ کی قدرت کے آگے کچھ بھی نہیں۔ سبحان اللہ۔",
+   "roman": "Jo faasle roshni arbon saal mein bhi tay na kar sake, woh Allah ki qudrat ke aage kuch bhi nahi. SubhanAllah.",
+   "hl": [
+    "Allah ki qudrat",
+    "SubhanAllah"
+   ],
+   "t": [
+    0,
+    0
+   ],
+   "bg_img": "seerat-a-breathtaking-deep-night-sky-full-8b32bb.jpg",
+   "no_hud": true,
+   "big": [
+    [
+     "SUBHANALLAH",
+     80,
+     [
+      255,
+      205,
+      60
+     ]
+    ]
+   ]
+  },
+  {
+   "say": "comment میں لکھیں سبحان اللہ، اور follow کریں۔",
+   "text": "comment میں لکھیں سبحان اللہ، اور follow کریں۔",
+   "roman": "Comment mein likhein SubhanAllah, aur follow karein.",
+   "hl": [
+    "comment",
+    "follow"
+   ],
+   "t": [
+    0,
+    0
+   ],
+   "bg_img": "seerat-a-breathtaking-deep-night-sky-full-8b32bb.jpg",
+   "no_hud": true,
+   "big": [
+    [
+     "Comment: SubhanAllah",
+     56,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "Follow @afrozmerchant",
+     48,
+     [
+      255,
+      205,
+      60
+     ]
+    ]
+   ]
+  }
+ ]
+}
