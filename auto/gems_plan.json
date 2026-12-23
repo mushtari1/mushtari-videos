@@ -112,16 +112,17 @@
    "yt_date": "2026-12-22"
   },
   {
+   "id": "G005",
+   "slug": "feroza",
+   "stone": "Feroza (Turquoise)",
+   "status": "todo",
+   "note": "user 2026-12-23: 'aaj bhi firoza ka daal dena', Feroza moved before Marjan for 2026-12-23"
+  },
+  {
    "id": "G004",
    "slug": "marjan",
    "stone": "Marjan / Moonga (Coral)",
    "note": "Quran 55:22, 55:58",
-   "status": "todo"
-  },
-  {
-   "id": "G005",
-   "slug": "feroza",
-   "stone": "Feroza (Turquoise)",
    "status": "todo"
   },
   {
