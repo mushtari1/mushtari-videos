@@ -107,19 +107,20 @@
  },
  "2026-12-24": {
   "calls": {
-   "/v1/flows/image": 79560,
+   "/v1/flows/image": 93636,
    "/v1/flows/video": 2424,
-   "/v1/sound-generation": 533,
-   "/v1/text-to-speech/GnmcdQ5D9NktfEwK2h3j": 92,
+   "/v1/sound-generation": 642,
+   "/v1/text-to-speech/GnmcdQ5D9NktfEwK2h3j": 146,
    "/v1/text-to-speech/UT6USLtoAlXHj5k4sOLY": 20,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 7968,
-   "/v1/text-to-speech/loam69dWMuO02Rk0RG3L": 63,
-   "/v1/text-to-speech/o85TqPN3F4P7dWae2paA": 37,
-   "/v1/text-to-speech/qdco8xGXiMJZ4OMhnmh8": 65,
-   "/v1/text-to-speech/vS4crih74vZSDabYRsKh": 44,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 8373,
+   "/v1/text-to-speech/loam69dWMuO02Rk0RG3L": 110,
+   "/v1/text-to-speech/o85TqPN3F4P7dWae2paA": 101,
+   "/v1/text-to-speech/qdco8xGXiMJZ4OMhnmh8": 126,
+   "/v1/text-to-speech/vS4crih74vZSDabYRsKh": 161,
+   "/v1/text-to-speech/vamP8SB8evZBLrSqB3oW": 53,
    "/v1/text-to-speech/wSMP2ehaozb5I36yi8vg": 63,
    "/v1/text-to-speech/zrZlxsY1nfEVjan39rYm": 20
   },
-  "spent": 90889
+  "spent": 105875
  }
 }

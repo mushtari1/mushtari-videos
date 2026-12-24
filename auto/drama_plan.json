@@ -50,7 +50,11 @@
    "ep": 1,
    "script": "auto/drama/MKW01-mitti-ka-wada-1.json",
    "file": "personal/MKW01-mitti-ka-wada-1.mp4",
-   "status": "todo"
+   "status": "rendered",
+   "duration": 113.6,
+   "rendered_date": "2026-12-24",
+   "stt_checked": true,
+   "note": "3 pictures remade (wrong face with sister, signboard, writing on ledger); 22+ ElevenLabs pictures (Gemini 402)"
   }
  ]
 }

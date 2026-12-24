@@ -114,7 +114,7 @@
    "voice": "cast_behen",
    "text": "بھائی، منشی رؤف کہتا ہے ابو پر دو لاکھ کا قرض ہے۔ مگر ابو نے کبھی قرض لیا ہی نہیں!",
    "say": "भाई, मुंशी रऊफ़ कहता है अब्बू पर दो लाख का क़र्ज़ है। मगर अब्बू ने कभी क़र्ज़ लिया ही नहीं!",
-   "img": "Afroz's sister stands in the courtyard holding a few school books, speaking with an upset face to her brother",
+   "img": "Afroz's sister stands alone in the mud-walled village courtyard holding a few school books with plain covers, looking straight at the camera with an upset, worried face, soft evening light. No other person in the frame. No signboards, no readable writing or letters anywhere, plain book covers, no logos.",
    "chars": [
     "mkw_behen"
    ],
@@ -179,7 +179,7 @@
    "voice": "cast_afroz",
    "text": "انگوٹھے کا نشان دیکھ کر میرا دل دھک سے رہ گیا…",
    "say": "अँगूठे का निशान देख कर मेरा दिल धक से रह गया…",
-   "img": "Extreme close-up of an old ledger page with an inked thumbprint, blurred handwriting that cannot be read, oil lamp light",
+   "img": "Extreme close-up of an old yellowed paper sheet with a single dark inked thumbprint in the middle, the rest of the paper blank and stained, no writing or letters at all, warm oil lamp light, shallow depth of field. No people, no text, no logos.",
    "chars": [],
    "move": "in"
   },
@@ -225,9 +225,9 @@
   },
   {
    "voice": "cast_behen",
-   "text": "بھائی… رؤف نے اسکول بند کروا دیا۔ کہتا ہے یہ زمین اس کی ہے۔",
-   "say": "भाई… रऊफ़ ने स्कूल बंद करवा दिया। कहता है ये ज़मीन उसकी है।",
-   "img": "Night, Afroz's sister stands beside the locked school gate holding her books, sad eyes, lantern light",
+   "text": "بھائی… رؤف نے اسکول بند کروا دیا۔ کہتا ہے یہ زمین اس کی ہے۔ گاؤں کے بچے اب کہاں پڑھیں گے؟",
+   "say": "भाई… रऊफ़ ने स्कूल बंद करवा दिया। कहता है ये ज़मीन उसकी है। गाँव के बच्चे अब कहाँ पढ़ेंगे?",
+   "img": "Night, Afroz's sister stands alone beside a plain locked iron gate in a brick wall, a padlock on the gate, holding books with plain covers, sad eyes, lantern light. No other person in the frame. No signboards, no readable writing or letters anywhere, plain book covers, no logos.",
    "chars": [
     "mkw_behen"
    ],
@@ -248,8 +248,8 @@
   },
   {
    "voice": "cast_afroz",
-   "text": "اسی رات کسی نے ہمارے دروازے کے نیچے سے ایک خط سرکا دیا…",
-   "say": "उसी रात किसी ने हमारे दरवाज़े के नीचे से एक ख़त सरका दिया…",
+   "text": "اسی رات، جب سب سو رہے تھے، کسی نے ہمارے دروازے کے نیچے سے ایک خط سرکا دیا…",
+   "say": "उसी रात, जब सब सो रहे थे, किसी ने हमारे दरवाज़े के नीचे से एक ख़त सरका दिया…",
    "img": "Night, a folded paper letter slides under an old wooden door into a dark room, thin lantern light from outside, mysterious",
    "chars": [],
    "move": "in",
@@ -257,8 +257,8 @@
   },
   {
    "voice": "cast_afroz",
-   "text": "اس پر بس ایک جملہ لکھا تھا: سچ جاننا ہے تو پرانے کنویں پر آؤ… اکیلے۔",
-   "say": "उस पर बस एक जुमला लिखा था: सच जानना है तो पुराने कुँए पर आओ… अकेले।",
+   "text": "اس پر نہ کوئی نام تھا، نہ پتہ۔ بس ایک جملہ: سچ جاننا ہے تو پرانے کنویں پر آؤ… اکیلے۔",
+   "say": "उस पर न कोई नाम था, न पता। बस एक जुमला: सच जानना है तो पुराने कुँए पर आओ… अकेले।",
    "img": "Afroz holds an open letter close to a lantern, his face shocked and thoughtful, dark room behind him. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a white kurta shalwar with a dark brown waistcoat, not the blue blazer.",
    "chars": [
     "afroz"
