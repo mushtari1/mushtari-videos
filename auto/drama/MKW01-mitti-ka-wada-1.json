@@ -14,7 +14,7 @@
   140
  ],
  "yt_title": "Mitti Ka Wada | Episode 1 | Pakistani Drama | Afroz Merchant",
- "note": "Original drama series (fiction). Lead = the user himself (his own photo). All other family members are AI-made fictional people (user 2026-12-24: 'sirf meri picture rakho', family photos removed). private. User 2026-12-24: 'poori film chahiye, moveable': every scene is a Veo clip (approved ~74k credits).",
+ "note": "Original drama series (fiction), rewritten 2026-12-24 night. User: 'aisi hi kahani banao, khali lead role mein mujhe rakho, baaki sabko chhodo' (same TYPE as his Rural Dreams reference: poverty, sick Ammi, honesty, Chaudhry's daughter). Our own story and lines, nothing copied. Lead = the user (own photo); everyone else AI-made fictional. Clean drama: no touching between Afroz and Zoya. Every scene a Veo clip; no walking motion (user: 'chalna phirna sahi nahi').",
  "look": "Photorealistic cinematic film still, vertical 9:16, natural skin texture, real Pakistani village drama look, warm natural light, highly detailed, shot on a cinema camera. One single full-frame upright image, no collage, no split screen, no borders.",
  "characters": {
   "afroz": "file:assets/chars/drama/afroz.png",
@@ -27,273 +27,255 @@
   "mkw_bhai": "Afroz's younger brother: a Pakistani boy about 10, short curly black hair, bright curious eyes, white shalwar kameez with a small brown waistcoat",
   "mkw_beta1": "Afroz's eldest son: a Pakistani boy about 9, straight black hair with a side parting, sky-blue shalwar kameez",
   "mkw_beta2": "Afroz's middle son: a Pakistani boy about 7, spiky black hair, mustard-yellow shalwar kameez",
-  "mkw_beta3": "Afroz's youngest son: a Pakistani little boy about 4, chubby cheeks, light-brown hair, small green shalwar kameez"
+  "mkw_beta3": "Afroz's youngest son: a Pakistani little boy about 4, chubby cheeks, light-brown hair, small green shalwar kameez",
+  "mkw_zoya": "Zoya, Chaudhry Nawaz's daughter: a graceful Pakistani woman about 28, oval face, kind large brown eyes, a cream silk dupatta over her head, modest elegant peach shalwar kameez with light embroidery"
  },
  "scenes": [
   {
    "voice": "cast_afroz",
-   "text": "کراچی کی روشنیوں میں دس سال گزر گئے… مگر ایک فون نے سب کچھ بدل دیا۔",
-   "say": "कराची की रौशनियों में दस साल गुज़र गए… मगर एक फ़ोन ने सब कुछ बदल दिया।",
-   "img": "Night, Afroz stands at a high apartment window in Karachi with glowing city lights behind him, holding a phone to his ear, worried face. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a white kurta shalwar with a dark brown waistcoat, not the blue blazer.",
+   "text": "یا اللہ… آج امی کی دوا کے پیسوں کا کوئی راستہ بنا دے۔",
+   "say": "या अल्लाह… आज अम्मी की दवा के पैसों का कोई रास्ता बना दे।",
+   "img": "Dawn, Afroz sits on a simple prayer mat in a mud-brick village courtyard with both hands raised in dua, eyes closed, soft golden first light, a few birds. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
    "chars": [
     "afroz"
    ],
    "move": "in",
-   "sfx": "distant city traffic at night",
-   "veo": "The man slowly lowers the phone from his ear, his worried face turns toward the window, city lights twinkle behind him, slight camera push in. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
+   "veo": "The man softly moves his lips in prayer with raised hands, then slowly lowers his hands over his face, birds fly in the soft dawn light, very slow camera push in. He stays seated. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text.",
+   "sfx": "soft morning birds"
   },
   {
    "voice": "cast_ammi",
-   "text": "افروز بیٹا… تمہارے ابو کی طبیعت ٹھیک نہیں۔ بس گاؤں آ جاؤ۔",
-   "say": "अफ़रोज़ बेटा… तुम्हारे अब्बू की तबीयत ठीक नहीं। बस गाँव आ जाओ।",
-   "img": "Night, Ammi sits in a simple village courtyard under a lantern, speaking on an old mobile phone, eyes wet with worry",
+   "text": "بیٹا، میری فکر چھوڑ… تو اپنی دکان کا سوچ۔ تیرے ابو ہوتے تو آج یہ دن نہ دیکھنا پڑتا۔",
+   "say": "बेटा, मेरी फ़िक्र छोड़… तू अपनी दुकान का सोच। तेरे अब्बू होते तो आज ये दिन न देखना पड़ता।",
+   "img": "Morning, Ammi lies weak on a wooden charpai in a small mud room, a brown shawl over her, a few plain medicine bottles on a stool beside her, tired loving eyes. No readable writing, letters or numbers anywhere, no signboards, no logos.",
    "chars": [
     "mkw_ammi"
    ],
    "move": "in",
-   "sfx": "crickets at night in a village",
-   "veo": "The old woman speaks softly into the phone, her tired wet eyes blink, the lantern flame flickers, her chador moves gently. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
-  },
-  {
-   "voice": "cast_biwi",
-   "text": "آپ فکر نہ کریں۔ ہم سب ساتھ چلیں گے، بچے بھی دادا سے ملنا چاہتے ہیں۔",
-   "say": "आप फ़िक्र न करें। हम सब साथ चलेंगे, बच्चे भी दादा से मिलना चाहते हैं।",
-   "img": "Night, inside a Karachi apartment, Begum packs a suitcase on a bed while the three young sons stand beside her holding small bags",
-   "chars": [
-    "mkw_begum",
-    "mkw_beta1",
-    "mkw_beta2",
-    "mkw_beta3"
-   ],
-   "move": "left",
-   "veo": "The woman folds a shirt and places it in the suitcase, the boys shift their small bags and look up at her, lamp light glows warmly. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
+   "veo": "The old woman coughs softly, then smiles weakly and speaks, her hand moves slightly on the shawl, soft window light. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_afroz",
-   "text": "اگلی صبح ہماری گاڑی گاؤں کی کچی سڑک پر دوڑ رہی تھی۔",
-   "say": "अगली सुबह हमारी गाड़ी गाँव की कच्ची सड़क पर दौड़ रही थी।",
-   "img": "Sunrise, a white car drives on a dusty village road between bright green wheat fields, Afroz at the wheel seen through the windscreen. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a white kurta shalwar with a dark brown waistcoat, not the blue blazer.",
-   "chars": [
-    "afroz"
-   ],
-   "move": "right",
-   "fx": "dust",
-   "sfx": "car driving on a dirt road",
-   "veo": "The white car moves forward along the dusty village road, dust rises behind the wheels, the man steers calmly, wheat sways in the breeze. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
-  },
-  {
-   "voice": "cast_abbu",
-   "text": "آ گیا میرا شیر… اللہ کا شکر ہے۔",
-   "say": "आ गया मेरा शेर… अल्लाह का शुक्र है।",
-   "img": "Morning, Abbu sits weak on a wooden charpai in a mud-brick village courtyard, smiling with tears as Afroz bends down to hug him. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a white kurta shalwar with a dark brown waistcoat, not the blue blazer.",
-   "chars": [
-    "mkw_abbu",
-    "afroz"
-   ],
-   "move": "in",
-   "sfx": "birds in a village morning",
-   "veo": "The son bends down and hugs his old father gently, the father smiles with tears and pats his back, soft morning light, slow camera push in. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
-  },
-  {
-   "voice": "cast_afroz",
-   "text": "ابو، آپ نے بتایا کیوں نہیں کہ آپ اتنے بیمار ہیں؟",
-   "say": "अब्बू, आप ने बताया क्यों नहीं कि आप इतने बीमार हैं?",
-   "img": "Close-up, Afroz kneels by the charpai holding Abbu's hand in both hands, emotional eyes, soft morning light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a white kurta shalwar with a dark brown waistcoat, not the blue blazer.",
+   "text": "امی، دکان تو چودھری کے آدمیوں نے بند کروا دی… مگر آج کوئی کام ڈھونڈ کر ہی لوٹوں گا۔",
+   "say": "अम्मी, दुकान तो चौधरी के आदमियों ने बंद करवा दी… मगर आज कोई काम ढूँढ कर ही लौटूँगा।",
+   "img": "Afroz sits on the edge of the charpai holding his weak mother Ammi's hand in both hands, determined but worried face, soft morning light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
    "chars": [
     "afroz",
-    "mkw_abbu"
-   ],
-   "move": "in",
-   "veo": "The son holds his father's hand in both hands and gently presses it, his eyes fill with tears, slow camera push in. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
-  },
-  {
-   "voice": "cast_abbu",
-   "text": "بیماری نہیں ہے بیٹا… فکر ہے۔ زمین کا حساب ٹھیک نہیں آ رہا۔",
-   "say": "बीमारी नहीं है बेटा… फ़िक्र है। ज़मीन का हिसाब ठीक नहीं आ रहा।",
-   "img": "Abbu on the charpai looks down sadly at a bundle of old papers and receipts in his lap, worried face",
-   "chars": [
-    "mkw_abbu"
-   ],
-   "move": "in",
-   "veo": "The old man slowly turns a paper in his lap and sighs sadly, his shawl moves slightly, soft light. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
-  },
-  {
-   "voice": "cast_behen",
-   "text": "بھائی، منشی رؤف کہتا ہے ابو پر دو لاکھ کا قرض ہے۔ مگر ابو نے کبھی قرض لیا ہی نہیں!",
-   "say": "भाई, मुंशी रऊफ़ कहता है अब्बू पर दो लाख का क़र्ज़ है। मगर अब्बू ने कभी क़र्ज़ लिया ही नहीं!",
-   "img": "Afroz's sister stands alone in the mud-walled village courtyard holding a few school books with plain covers, looking straight at the camera with an upset, worried face, soft evening light. No other person in the frame. No signboards, no readable writing or letters anywhere, plain book covers, no logos.",
-   "chars": [
-    "mkw_behen"
-   ],
-   "move": "in",
-   "veo": "The young woman speaks with an upset face, her hand tightens on the books, her dupatta moves in a light evening breeze. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
-  },
-  {
-   "voice": "cast_ammi",
-   "text": "ہم نے ساری زندگی حلال کی روٹی کھائی ہے بیٹا۔ کسی کا ایک روپیہ نہیں رکھا۔",
-   "say": "हम ने सारी ज़िंदगी हलाल की रोटी खाई है बेटा। किसी का एक रुपया नहीं रखा।",
-   "img": "Ammi sits by a clay stove in the village kitchen holding prayer beads, teary but proud face, warm fire light",
-   "chars": [
     "mkw_ammi"
    ],
    "move": "in",
-   "fx": "fire",
-   "veo": "The old woman slowly moves the prayer beads through her fingers, the stove fire flickers and lights her proud teary face. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
+   "veo": "The son gently presses his mother's hand and speaks with a determined face, she looks at him with love, very slow camera push in. Nobody stands up. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_afroz",
-   "text": "شام کو میں سیدھا چوہدری صاحب کی حویلی پہنچا۔",
-   "say": "शाम को मैं सीधा चौधरी साहब की हवेली पहुँचा।",
+   "text": "بازار میں صبح سے شام ہو گئی… ہر دکان پر گیا، ہر دروازہ کھٹکھٹایا، مگر ہر دروازہ بند ملا۔",
+   "say": "बाज़ार में सुबह से शाम हो गई… हर दुकान पर गया, हर दरवाज़ा खटखटाया, मगर हर दरवाज़ा बंद मिला।",
+   "img": "Afternoon, in a small-town bazaar Afroz stands at a cloth shop counter with folded hands, the plump shopkeeper behind the counter shakes his head no, rolls of plain cloth on shelves. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "move": "in",
+   "veo": "The shopkeeper shakes his head no, the man lowers his eyes in disappointment and slowly nods, people blur in the background. Nobody walks. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "تھک کر بس اڈے کی بینچ پر بیٹھا، تو پاؤں کے پاس ایک پرس پڑا تھا۔",
+   "say": "थक कर बस अड्डे की बेंच पर बैठा, तो पाँव के पास एक पर्स पड़ा था।",
+   "img": "Dusk, Afroz sits tired on an old wooden bench at an empty village bus stop, looking down at a ladies' brown leather purse lying on the dusty ground near his feet. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "move": "in",
+   "veo": "The man slowly leans forward and looks at the purse on the ground with surprise, dust drifts in the dusk wind, very slow camera push in. He stays seated. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text.",
+   "sfx": "evening wind and distant traffic"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "اتنے سارے پیسے… اور امی کی دوا کے لیے میرے پاس ایک روپیہ نہیں۔",
+   "say": "इतने सारे पैसे… और अम्मी की दवा के लिए मेरे पास एक रुपया नहीं।",
+   "img": "Close-up, Afroz holds the open brown purse in his hands, inside are thick plain bundles of paper money with no readable print, his face torn and tempted, dusk light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "move": "in",
+   "veo": "The man stares at the money in the open purse, swallows, his hands tremble slightly, dusk light, very slow camera push in. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "ایک پل کو دل ڈولا… پھر امی کی بات یاد آئی: حرام کا لقمہ، سو دکھ لاتا ہے۔",
+   "say": "एक पल को दिल डोला… फिर अम्मी की बात याद आई: हराम का लुक़्मा, सौ दुख लाता है।",
+   "img": "Afroz sits on the bench with eyes closed, holding the closed purse against his chest with both hands, the orange sun setting behind him. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "move": "in",
+   "veo": "The man closes his eyes, takes a deep breath and holds the purse tighter to his chest, the sun sets slowly behind him. He stays seated. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "پرس میں ایک پتہ تھا… چودھری نواز کی حویلی۔ وہی چودھری، جس نے میری دکان پر تالا لگوایا تھا۔",
+   "say": "पर्स में एक पता था… चौधरी नवाज़ की हवेली। वही चौधरी, जिसने मेरी दुकान पर ताला लगवाया था।",
+   "img": "Evening, a small closed village tailor shop with an old wooden door shut with a heavy padlock, a sewing machine visible through a dusty window, empty street, lantern light. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [],
+   "move": "in",
+   "veo": "The lantern beside the locked shop door sways slightly, dust floats in the light, very slow camera push in. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text.",
+   "sfx": "night crickets"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "دل نے کہا مت جا… پھر بھی، امانت، امانت ہوتی ہے۔",
+   "say": "दिल ने कहा मत जा… फिर भी, अमानत, अमानत होती है।",
    "img": "Dusk, Afroz walks through the big wooden gate into the courtyard of an old grand village haveli with arches and oil lamps. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a white kurta shalwar with a dark brown waistcoat, not the blue blazer.",
    "chars": [
     "afroz"
    ],
    "move": "in",
-   "fx": "dust",
-   "sfx": "footsteps on a stone courtyard",
-   "veo": "The man walks forward through the big wooden gate into the haveli courtyard, oil lamp flames flicker, camera follows slowly. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
+   "veo": "The man stands still at the open haveli gate, takes a deep breath and looks ahead with a serious face, oil lamp flames flicker, very slow camera push in. He does not walk and does not move his feet. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
+  },
+  {
+   "voice": "cast_behen",
+   "text": "آپ؟ میرا پرس آپ کے پاس کیسے؟",
+   "say": "आप? मेरा पर्स आपके पास कैसे?",
+   "img": "In the haveli courtyard at evening, Zoya, the Chaudhry's daughter, stands surprised, a few steps away from Afroz who respectfully holds out a brown leather purse with both hands, oil lamps behind, a respectful distance between them. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "mkw_zoya",
+    "afroz"
+   ],
+   "move": "in",
+   "veo": "The young woman looks surprised and lifts her hand slightly, the man keeps holding out the purse respectfully, oil lamp flames flicker. Nobody walks. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "بس اڈے پر گرا تھا، بی بی۔ گن لیجیے، پورے ہیں۔",
+   "say": "बस अड्डे पर गिरा था, बीबी। गिन लीजिए, पूरे हैं।",
+   "img": "Close-up of Afroz in the haveli courtyard, calm honest face, looking down respectfully as he speaks, warm oil lamp light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "move": "in",
+   "veo": "The man speaks calmly and lowers his eyes respectfully, oil lamp light flickers on his face, very slow camera push in. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
+  },
+  {
+   "voice": "cast_behen",
+   "text": "اس میں دو لاکھ تھے… آپ چاہتے تو…",
+   "say": "इसमें दो लाख थे… आप चाहते तो…",
+   "img": "Zoya holds the brown purse in both hands, looking up with astonished teary eyes, haveli courtyard with oil lamps behind her. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "mkw_zoya"
+   ],
+   "move": "in",
+   "veo": "The young woman looks up with astonished eyes that fill with tears, her dupatta moves slightly, oil lamps flicker. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "چاہتا تو امی کی دوا آ جاتی… مگر پھر میں امی سے نظر کیسے ملاتا؟ انہوں نے مجھے بھوکا رہنا سکھایا ہے، بے ایمان ہونا نہیں۔",
+   "say": "चाहता तो अम्मी की दवा आ जाती… मगर फिर मैं अम्मी से नज़र कैसे मिलाता? उन्होंने मुझे भूखा रहना सिखाया है, बेईमान होना नहीं।",
+   "img": "Afroz stands in the haveli courtyard with a teary but proud face, one hand on his heart, warm oil lamp light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "move": "in",
+   "veo": "The man puts his hand on his heart, his eyes fill with tears but he smiles with pride, oil lamp light flickers, very slow camera push in. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_chaudhry",
-   "text": "آؤ افروز! شہر جا کر تو تم ہمیں بھول ہی گئے۔",
-   "say": "आओ अफ़रोज़! शहर जा कर तो तुम हमें भूल ही गए।",
-   "img": "Inside the haveli, Chaudhry sits on a carved wooden chair and opens his hand in welcome, oil lamps behind him",
+   "text": "زویا! کون ہے یہ؟",
+   "say": "ज़ोया! कौन है ये?",
+   "img": "Chaudhry Nawaz stands on the haveli verandah between carved wooden pillars, a stern frowning face, brown shawl over his shoulders, oil lamps behind. No readable writing, letters or numbers anywhere, no signboards, no logos.",
    "chars": [
     "chaudhry"
    ],
    "move": "in",
-   "veo": "The seated man opens his hand in a slow welcoming gesture and smiles, oil lamp flames flicker behind him. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
+   "veo": "The older man frowns and speaks sharply, his hand tightens on his shawl, oil lamp flames flicker. He does not walk. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
-   "voice": "cast_afroz",
-   "text": "چوہدری صاحب، ابو کے کھاتے میں قرض لکھا ہے۔ میں وہ کاغذ دیکھنا چاہتا ہوں۔",
-   "say": "चौधरी साहब, अब्बू के खाते में क़र्ज़ लिखा है। मैं वो काग़ज़ देखना चाहता हूँ।",
+   "voice": "cast_behen",
+   "text": "ابا، انہوں نے میرا پرس لوٹایا ہے… پورے پیسوں کے ساتھ۔",
+   "say": "अब्बा, इन्होंने मेरा पर्स लौटाया है… पूरे पैसों के साथ।",
+   "img": "Zoya turns to her father on the haveli verandah, holding up the brown purse, speaking with a soft respectful face, oil lamps behind. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "mkw_zoya",
+    "chaudhry"
+   ],
+   "move": "in",
+   "veo": "The young woman speaks softly to her father and shows the purse, the father looks at it in surprise, oil lamps flicker. Nobody walks. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
+  },
+  {
+   "voice": "cast_chaudhry",
+   "text": "تم… درزی افروز ہو نا؟ جس کی دکان میں نے بند کروائی؟",
+   "say": "तुम… दर्ज़ी अफ़रोज़ हो ना? जिसकी दुकान मैंने बंद करवाई?",
    "img": "Afroz stands respectfully but firmly in front of the seated Chaudhry in the haveli hall. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a white kurta shalwar with a dark brown waistcoat, not the blue blazer.",
    "chars": [
     "afroz",
     "chaudhry"
    ],
-   "move": "right",
-   "veo": "The standing man speaks firmly with a small hand gesture, the seated man listens and adjusts his shawl, lamp light flickers. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
-  },
-  {
-   "voice": "cast_rauf",
-   "text": "کاغذ تو سب صاف ہیں جی… یہ دیکھیں، انگوٹھا بھی لگا ہوا ہے۔",
-   "say": "काग़ज़ तो सब साफ़ हैं जी… ये देखें, अँगूठा भी लगा हुआ है।",
-   "img": "Munshi Rauf opens a thick cloth-bound ledger on a low wooden desk and points at a page with a sly polite smile",
-   "chars": [
-    "rauf"
-   ],
    "move": "in",
-   "sfx": "pages of an old book turning",
-   "veo": "The man runs his finger down the open ledger page and looks up with a sly polite smile. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
+   "veo": "The seated older man looks up at the standing man in surprise and speaks slowly, lamp light flickers. Nobody walks. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_afroz",
-   "text": "انگوٹھے کا نشان دیکھ کر میرا دل دھک سے رہ گیا…",
-   "say": "अँगूठे का निशान देख कर मेरा दिल धक से रह गया…",
-   "img": "Extreme close-up of an old yellowed paper sheet with a single dark inked thumbprint in the middle, the rest of the paper blank and stained, no writing or letters at all, warm oil lamp light, shallow depth of field. No people, no text, no logos.",
-   "chars": [],
-   "move": "in",
-   "veo": "Very slow camera push in on the old paper with the thumbprint, the oil lamp light flickers softly across it. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
-  },
-  {
-   "voice": "cast_afroz",
-   "text": "یہ تاریخ… اس دن تو ابو کراچی میں میرے پاس تھے، ہسپتال میں!",
-   "say": "ये तारीख़… उस दिन तो अब्बू कराची में मेरे पास थे, हस्पताल में!",
-   "img": "Afroz stares at the ledger with a sudden shocked realization, lamp light on his face. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a white kurta shalwar with a dark brown waistcoat, not the blue blazer.",
+   "text": "جی چودھری صاحب۔ دکان آپ نے بند کی تھی… ایمان نہیں۔",
+   "say": "जी चौधरी साहब। दुकान आपने बंद की थी… ईमान नहीं।",
+   "img": "Close-up, Afroz with a firm calm face and teary eyes, looking straight ahead, warm haveli lamp light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
    "chars": [
     "afroz"
    ],
    "move": "in",
-   "veo": "The man leans closer to the ledger, his eyes widen in sudden shock, lamp light flickers on his face. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
+   "veo": "The man speaks firmly with teary eyes, his jaw tightens, lamp light flickers on his face, very slow camera push in. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
-   "voice": "cast_rauf",
-   "text": "ارے… تاریخ میں غلطی ہو گئی ہوگی جی۔ میں ٹھیک کر دوں گا۔",
-   "say": "अरे… तारीख़ में ग़लती हो गई होगी जी। मैं ठीक कर दूँगा।",
-   "img": "Munshi Rauf, nervous and sweating, quickly snaps the ledger shut and hugs it to his chest",
+   "voice": "cast_afroz",
+   "text": "گھر لوٹا تو امی دروازے پر میری راہ دیکھ رہی تھیں۔",
+   "say": "घर लौटा तो अम्मी दरवाज़े पर मेरी राह देख रही थीं।",
+   "img": "Night, Ammi stands at the old wooden door of a small mud house holding a lantern, a shawl over her head, waiting with a worried loving face. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "mkw_ammi"
+   ],
+   "move": "in",
+   "veo": "The old woman lifts the lantern a little and looks ahead with hope, the flame flickers, night wind moves her shawl. She does not walk. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
+  },
+  {
+   "voice": "cast_ammi",
+   "text": "خالی ہاتھ آیا ہے نا، پُتر؟ کوئی بات نہیں۔ تو سچا ہے، اللہ راستہ کھول دے گا۔",
+   "say": "ख़ाली हाथ आया है ना, पुत्तर? कोई बात नहीं। तू सच्चा है, अल्लाह रास्ता खोल देगा।",
+   "img": "Night, at the mud house door Ammi holds her son Afroz's face lovingly in both hands, both teary, lantern light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "mkw_ammi",
+    "afroz"
+   ],
+   "move": "in",
+   "veo": "The mother gently strokes her son's face with tears of love, he closes his eyes and smiles, the lantern flame flickers. Nobody walks. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "اسی رات دروازے پر دستک ہوئی… چودھری کا منشی کھڑا تھا، ہاتھ میں ایک لفافہ۔",
+   "say": "उसी रात दरवाज़े पर दस्तक हुई… चौधरी का मुंशी खड़ा था, हाथ में एक लिफ़ाफ़ा।",
+   "img": "Night, Munshi Rauf stands outside the old wooden door of the mud house holding a plain white envelope, a lantern on the ground beside him, mysterious face. No readable writing, letters or numbers anywhere, no signboards, no logos.",
    "chars": [
     "rauf"
    ],
    "move": "in",
-   "veo": "The nervous man quickly snaps the ledger shut and hugs it to his chest, sweat on his face, he glances away. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
-  },
-  {
-   "voice": "cast_chaudhry",
-   "text": "رؤف! مجھے ہر حساب صاف چاہیے۔ کل صبح سارے کھاتے میرے سامنے لاؤ۔",
-   "say": "रऊफ़! मुझे हर हिसाब साफ़ चाहिए। कल सुबह सारे खाते मेरे सामने लाओ।",
-   "img": "Chaudhry rises from his chair with a stern face and points his finger at the nervous munshi Rauf",
-   "chars": [
-    "chaudhry",
-    "rauf"
-   ],
-   "move": "in",
-   "veo": "The older man points his finger sharply at the munshi and speaks sternly, the munshi steps back nervously. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
+   "veo": "The man holds out the envelope and raises his eyebrows, the lantern flame flickers, night wind. He does not walk. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text.",
+   "sfx": "knock on a wooden door"
   },
   {
    "voice": "cast_afroz",
-   "text": "واپسی پر دیکھا، گاؤں کے اسکول کے دروازے پر ایک نیا تالا لگا تھا۔",
-   "say": "वापसी पर देखा, गाँव के स्कूल के दरवाज़े पर एक नया ताला लगा था।",
-   "img": "Night, an old plain iron gate in a brick wall of a small village school, a heavy new padlock and chain on it, a lantern hanging nearby, empty and quiet. Plain blank wall above the gate, no signboard, no plaque, no letters, no numbers, no readable writing anywhere, no logos, no people.",
-   "chars": [],
-   "move": "in",
-   "sfx": "crickets at night in a village",
-   "veo": "The lantern sways slightly beside the locked gate, the padlock chain moves a little, night wind, slow camera push in. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
-  },
-  {
-   "voice": "cast_behen",
-   "text": "بھائی… رؤف نے اسکول بند کروا دیا۔ کہتا ہے یہ زمین اس کی ہے۔ گاؤں کے بچے اب کہاں پڑھیں گے؟",
-   "say": "भाई… रऊफ़ ने स्कूल बंद करवा दिया। कहता है ये ज़मीन उसकी है। गाँव के बच्चे अब कहाँ पढ़ेंगे?",
-   "img": "Night, Afroz's sister stands alone beside a plain locked iron gate in a brick wall, a padlock on the gate, holding books with plain covers, sad eyes, lantern light. No other person in the frame. No signboards, no readable writing or letters anywhere, plain book covers, no logos.",
-   "chars": [
-    "mkw_behen"
-   ],
-   "move": "left",
-   "veo": "The young woman lowers her sad eyes and holds her books tighter, the lantern flame flickers at her feet. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
-  },
-  {
-   "voice": "cast_biwi",
-   "text": "ہمارے بچے بھی اسی اسکول میں پڑھیں گے۔ ہم ہار نہیں مانیں گے۔",
-   "say": "हमारे बच्चे भी इसी स्कूल में पढ़ेंगे। हम हार नहीं मानेंगे।",
-   "img": "Night, Begum stands at the locked school gate with the three young sons beside her, calm and determined face",
-   "chars": [
-    "mkw_begum",
-    "mkw_beta1",
-    "mkw_beta2",
-    "mkw_beta3"
-   ],
-   "move": "in",
-   "veo": "The woman lifts her chin with calm determination and puts a hand on her son's shoulder, the boys look up at her, lantern light flickers. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
-  },
-  {
-   "voice": "cast_afroz",
-   "text": "اسی رات، جب سب سو رہے تھے، کسی نے ہمارے دروازے کے نیچے سے ایک خط سرکا دیا…",
-   "say": "उसी रात, जब सब सो रहे थे, किसी ने हमारे दरवाज़े के नीचे से एक ख़त सरका दिया…",
-   "img": "Night, a folded paper letter slides under an old wooden door into a dark room, thin lantern light from outside, mysterious",
-   "chars": [],
-   "move": "in",
-   "sfx": "paper sliding under a door",
-   "veo": "A folded paper letter slowly slides in under the wooden door across the floor, thin lantern light moves outside. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
-  },
-  {
-   "voice": "cast_afroz",
-   "text": "اس پر نہ کوئی نام تھا، نہ پتہ۔ بس ایک جملہ: سچ جاننا ہے تو پرانے کنویں پر آؤ… اکیلے۔",
-   "say": "उस पर न कोई नाम था, न पता। बस एक जुमला: सच जानना है तो पुराने कुँए पर आओ… अकेले।",
+   "text": "لفافے میں بس ایک جملہ تھا: کل صبح حویلی آؤ… ایک کام ہے، جو صرف ایک ایماندار آدمی کر سکتا ہے۔",
+   "say": "लिफ़ाफ़े में बस एक जुमला था: कल सुबह हवेली आओ… एक काम है, जो सिर्फ़ एक ईमानदार आदमी कर सकता है।",
    "img": "Afroz holds an open letter close to a lantern, his face shocked and thoughtful, dark room behind him. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a white kurta shalwar with a dark brown waistcoat, not the blue blazer.",
    "chars": [
     "afroz"
    ],
    "move": "in",
-   "veo": "The man slowly brings the letter closer to the lantern, his eyes read it, his face turns shocked and thoughtful, slow camera push in. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
+   "veo": "The man slowly brings the letter closer to the lantern, his eyes read it, his face turns surprised and thoughtful, slow camera push in. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   }
  ],
  "outro": {
   "voice": "cast_afroz",
-  "text": "کنویں پر کون انتظار کر رہا ہے؟ episode دو، کل صبح آٹھ بجے۔ افروز مرچنٹ کو فالو کریں۔",
-  "say": "कुँए पर कौन इंतज़ार कर रहा है? episode दो, कल सुबह आठ बजे। अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "text": "چودھری کو کیا کام ہے؟ قسط دو، کل صبح آٹھ بجے۔ افروز مرچنٹ کو فالو کریں۔",
+  "say": "चौधरी को क्या काम है? क़िस्त दो, कल सुबह आठ बजे। अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
   "big1": "مٹی کا وعدہ",
   "big2": "ایپیسوڈ 2 کل صبح 8 بجے",
-  "line": "کنویں پر کون ہے؟"
+  "line": "چودھری کو کیا کام ہے؟"
  }
 }

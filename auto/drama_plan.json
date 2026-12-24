@@ -4,18 +4,18 @@
  "slot": "7:57 AM PKT daily from 2026-12-25 (user: \"subah 8 baje\"), IG afrozmerchant + YouTube 172109 (category 24, made_for_kids false); no Afroz FB Page in Windsor",
  "total_episodes": 10,
  "length": "110-140 s each, voice_speed 1.0, private: true",
- "rules": "Original story (ours). Cast = the user himself (lead, from his own photo, auto/assets/chars/drama/afroz.png, gitignored) + AI-made FICTIONAL family (mkw_begum, mkw_abbu, mkw_ammi, mkw_behen, mkw_bhai, mkw_beta1-3, text descriptions in MKW01 'characters') + fictional Chaudhry and Munshi Rauf. User 2026-12-24: 'sirf meri picture rakho' - NEVER use any photo of his family again. Story family: Afroz, Begum, 3 sons, Ammi, Abbu, chhoti behen, chhota bhai (about 10, 'mkw_bhai'). Kids (3 sons and bhai) never speak; bhai can help with actions (e.g. finds the diary in episode 3). No romance, no violence shown, clean family drama. Each episode ends on a new twist + 'Qist N+1 kal subah 8 baje'. Last episode (10) ends 'Series khatam' + follow line. User 2026-12-24: 'pehle mujhe do, main dekh loon phir daalo' - any NEW kind of video (teaser, Episode 1, a changed style) goes to the user first (SendUserFile) and is posted only after his yes.",
+ "rules": "Original story (ours). Cast = the user himself (lead, from his own photo, auto/assets/chars/drama/afroz.png, gitignored) + AI-made FICTIONAL family (mkw_begum, mkw_abbu, mkw_ammi, mkw_behen, mkw_bhai, mkw_beta1-3, text descriptions in MKW01 'characters') + fictional Chaudhry and Munshi Rauf. User 2026-12-24: 'sirf meri picture rakho' - NEVER use any photo of his family again. Story family: Afroz, Begum, 3 sons, Ammi, Abbu, chhoti behen, chhota bhai (about 10, 'mkw_bhai'). Kids (3 sons and bhai) never speak; bhai can help with actions (e.g. finds the diary in episode 3). No romance, no violence shown, clean family drama. Each episode ends on a new twist + 'Qist N+1 kal subah 8 baje'. Last episode (10) ends 'Series khatam' + follow line. User 2026-12-24: 'pehle mujhe do, main dekh loon phir daalo' - any NEW kind of video (teaser, Episode 1, a changed style) goes to the user first (SendUserFile) and is posted only after his yes. REWRITTEN 2026-12-24 night (user: 'aisi hi kahani banao, khali lead role mein mujhe rakho, baaki sabko chhodo'): new story of the same TYPE as his Rural Dreams reference (our own plot and lines). Cast now: Afroz (user), Ammi (mkw_ammi, AI), Zoya (mkw_zoya, AI, Chaudhry's daughter), Chaudhry Nawaz (chaudhry.png, AI), Munshi Rauf (rauf.png, AI). Abbu has passed away in this story. Clean: Afroz and Zoya never touch, respectful distance; romance only as respect, ends in a family-approved rishta/nikah. Motion: every scene a Veo clip, NO walking (user: 'chalna phirna sahi nahi').",
  "outline": [
-  "1 Wapsi: Ammi ka phone, family gaon aati hai, Abbu par jhoota qarz, khaate mein angootha par tareekh ghalat, school par tala, darwaze ke neeche khat: purane kunwen par aao akele",
-  "2 Kunwan: kunwen par purana kisan Rahmat Chacha (fictional) milta hai; batata hai Rauf ne 5 kisanon ke angoothe soote hue lagwaye; saboot Rauf ki puraani diary mein hai",
-  "3 Diary: behen school ke purane record se pata lagati hai ke school ki zameen Chaudhry ke Abba ne waqf ki thi; chhota bhai khel khel mein Rauf ki chhupayi hui diary ki jagah dekh leta hai; Rauf diary wahan se hata deta hai; Abbu ki tabiyat bigarti hai",
-  "4 Hospital: Afroz Abbu ko shehar ke hospital le jata hai; Begum ghar sambhalti hain; Rauf Afroz ki ghair mojoodgi mein Ammi ko kaghaz par angootha lagane ka dabao dalta hai, Ammi inkaar karti hain",
-  "5 Inkaar: Ammi ki himmat; bete school ke bahar darakht ke neeche padhne lagte hain, behen padhati hai; gaon ke bachche bhi aa jate hain; Rauf gussa",
-  "6 Chaudhry ka shak: Chaudhry khaate milate hain, Rauf jhooti raseedein dikhata hai; Afroz wapas aa kar raseedon ka kaghaz naya hone ki baat pakadta hai",
-  "7 Raat ka chor: Rauf raat ko khaate jalane ki koshish karta hai; Begum aur behen dhuaan dekh kar shor machati hain; aadha khaata bach jata hai",
-  "8 Panchayat: Chaudhry panchayat bulate hain; Rahmat Chacha aur doosre kisan gawahi dete hain; Rauf aakhri chaal: ek jhoota gawah",
-  "9 Sach: Abbu hospital se laut kar hospital ki parchi dikhate hain jo us din ki tareekh ki hai; jhoota gawah toot jata hai; Rauf bhaagne lagta hai",
-  "10 Mitti ka wada: Rauf pakda jata hai aur kisanon ka paisa wapas; Chaudhry school ka tala khud kholte hain; Afroz gaon mein rehne ka wada karta hai; family ek saath"
+  "1 Imaandaari: Afroz (gareeb darzi, dukaan Chaudhry Nawaz ke aadmiyon ne band karwa di) bimar Ammi ki dawa ke liye kaam dhoondta hai; bus adde par do lakh wala purse milta hai; Ammi ki seekh yaad kar ke haveli lauta deta hai; purse Chaudhry ki beti Zoya ka; 'dukaan aap ne band ki thi, imaan nahi'; raat ko Munshi Rauf lifafa laata hai: kal haveli aao, ek kaam sirf imaandaar aadmi kar sakta hai",
+  "2 Kaam: Chaudhry batata hai haveli ke khaaton se paisa ghayab ho raha hai; Afroz ko hisaab check karne ka kaam milta hai; Rauf ki nazrein badalti hain; Zoya chupke se Ammi ke liye dawa bhijwati hai, Afroz izzat se paise lauta deta hai: 'kaam ke badle lunga, khairat nahi'",
+  "3 Rauf ki chaal: Afroz khaate mein gadbad pakadne lagta hai; Rauf raat ko tijori se paise nikaal kar Afroz ki dukaan ke paas chhupa deta hai",
+  "4 Ilzaam: haveli mein chori ka shor; paise Afroz ki dukaan ke paas milte hain; Chaudhry ka gussa; Ammi ki aankhon mein aansu, magar yaqeen: 'mera beta chor nahi'",
+  "5 Zoya ki gawahi: Zoya ne raat ko Rauf ko lalten ke saath dekha tha; woh abba ke saamne sach bolne ki himmat jutati hai; Rauf inkaar karta hai",
+  "6 Ammi ki tabiyat: Ammi ki halat bigarti hai, operation ki zaroorat; Afroz apni silai machine bechne nikalta hai; gaon wale mil kar madad karte hain",
+  "7 Sach ka saboot: Afroz Rauf ki puraani raseedon mein us ki apni likhai pakad leta hai; Chaudhry ko pehli baar shak Rauf par hota hai",
+  "8 Panchayat: Chaudhry panchayat bulata hai; Rauf ki aakhri chaal, ek jhoota gawah; Zoya aur ek bachcha (jise Afroz ne pehle bachaya tha) sach batate hain",
+  "9 Maafi: Rauf ka jhoot khulta hai; Chaudhry sab ke saamne Afroz se maafi maangta hai aur dukaan ka tala khud kholta hai; Ammi ka operation kamyab",
+  "10 Mitti ka wada: Chaudhry izzat se Ammi ke paas Zoya ka rishta le kar aata hai: 'daulat bohot dekhi, imaandaar aaj dekha'; Ammi ki dua; nikah ki khushi; 'Series khatam' + follow line"
  ],
  "episodes": [
   {
@@ -28,7 +28,8 @@
    "duration": 27.4,
    "posted_date": "2026-12-24",
    "ig_media_id": "18081042728494653",
-   "ig_first_comment_id": "18121770593614847"
+   "ig_first_comment_id": "18121770593614847",
+   "removed": "2026-12-24: user asked to delete (old family story). Windsor cannot delete IG media on this account (Instagram Login) -> user deletes in the Instagram app."
   },
   {
    "id": "MKWT3",
@@ -43,7 +44,8 @@
    "ig_media_id": "18119638040241323",
    "ig_first_comment_id": "18231443737337144",
    "youtube": "https://www.youtube.com/watch?v=nwVxMQRLttA",
-   "ig_story": "stories/new/2026-12-24-afroz-MKWT3-mitti-ka-wada-teaser-3.mp4"
+   "ig_story": "stories/new/2026-12-24-afroz-MKWT3-mitti-ka-wada-teaser-3.mp4",
+   "removed": "2026-12-24: user asked to delete (old family story). YouTube nwVxMQRLttA set PRIVATE; IG 18119638040241323 must be deleted by the user in the Instagram app (Windsor cannot)."
   },
   {
    "id": "MKW01",
@@ -57,5 +59,17 @@
    "note": "3 pictures remade (wrong face with sister, signboard, writing on ledger); 22+ ElevenLabs pictures (Gemini 402); scene 17 picture remade (school signboard text)",
    "motion": "full: all 22 scenes Veo (user 2026-12-24 \"poori film banao, mujhe pehle dikhana\")"
   }
+ ],
+ "outline_old_family_version": [
+  "1 Wapsi: Ammi ka phone, family gaon aati hai, Abbu par jhoota qarz, khaate mein angootha par tareekh ghalat, school par tala, darwaze ke neeche khat: purane kunwen par aao akele",
+  "2 Kunwan: kunwen par purana kisan Rahmat Chacha (fictional) milta hai; batata hai Rauf ne 5 kisanon ke angoothe soote hue lagwaye; saboot Rauf ki puraani diary mein hai",
+  "3 Diary: behen school ke purane record se pata lagati hai ke school ki zameen Chaudhry ke Abba ne waqf ki thi; chhota bhai khel khel mein Rauf ki chhupayi hui diary ki jagah dekh leta hai; Rauf diary wahan se hata deta hai; Abbu ki tabiyat bigarti hai",
+  "4 Hospital: Afroz Abbu ko shehar ke hospital le jata hai; Begum ghar sambhalti hain; Rauf Afroz ki ghair mojoodgi mein Ammi ko kaghaz par angootha lagane ka dabao dalta hai, Ammi inkaar karti hain",
+  "5 Inkaar: Ammi ki himmat; bete school ke bahar darakht ke neeche padhne lagte hain, behen padhati hai; gaon ke bachche bhi aa jate hain; Rauf gussa",
+  "6 Chaudhry ka shak: Chaudhry khaate milate hain, Rauf jhooti raseedein dikhata hai; Afroz wapas aa kar raseedon ka kaghaz naya hone ki baat pakadta hai",
+  "7 Raat ka chor: Rauf raat ko khaate jalane ki koshish karta hai; Begum aur behen dhuaan dekh kar shor machati hain; aadha khaata bach jata hai",
+  "8 Panchayat: Chaudhry panchayat bulate hain; Rahmat Chacha aur doosre kisan gawahi dete hain; Rauf aakhri chaal: ek jhoota gawah",
+  "9 Sach: Abbu hospital se laut kar hospital ki parchi dikhate hain jo us din ki tareekh ki hai; jhoota gawah toot jata hai; Rauf bhaagne lagta hai",
+  "10 Mitti ka wada: Rauf pakda jata hai aur kisanon ka paisa wapas; Chaudhry school ka tala khud kholte hain; Afroz gaon mein rehne ka wada karta hai; family ek saath"
  ]
 }
