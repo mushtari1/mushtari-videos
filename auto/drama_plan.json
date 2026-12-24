@@ -2,8 +2,8 @@
  "series": "Mitti Ka Wada",
  "brand": "Afroz Merchant",
  "slot": "7:57 AM PKT daily from 2026-12-25 (user: \"subah 8 baje\"), IG afrozmerchant + YouTube 172109 (category 24, made_for_kids false); no Afroz FB Page in Windsor",
- "total_episodes": 10,
- "length": "110-140 s each, voice_speed 1.0, private: true",
+ "total_episodes": 5,
+ "length": "about 240 s (4 min) each (user 2026-12-25: 'pehla episode 4 minute ka… 5 episode mein khatam'), dialogue only, no narration",
  "rules": "Original story (ours). Cast = the user himself (lead, from his own photo, auto/assets/chars/drama/afroz.png, gitignored) + AI-made FICTIONAL family (mkw_begum, mkw_abbu, mkw_ammi, mkw_behen, mkw_bhai, mkw_beta1-3, text descriptions in MKW01 'characters') + fictional Chaudhry and Munshi Rauf. User 2026-12-24: 'sirf meri picture rakho' - NEVER use any photo of his family again. Story family: Afroz, Begum, 3 sons, Ammi, Abbu, chhoti behen, chhota bhai (about 10, 'mkw_bhai'). Kids (3 sons and bhai) never speak; bhai can help with actions (e.g. finds the diary in episode 3). No romance, no violence shown, clean family drama. Each episode ends on a new twist + 'Qist N+1 kal subah 8 baje'. Last episode (10) ends 'Series khatam' + follow line. User 2026-12-24: 'pehle mujhe do, main dekh loon phir daalo' - any NEW kind of video (teaser, Episode 1, a changed style) goes to the user first (SendUserFile) and is posted only after his yes. REWRITTEN 2026-12-24 night (user: 'aisi hi kahani banao, khali lead role mein mujhe rakho, baaki sabko chhodo'): new story of the same TYPE as his Rural Dreams reference (our own plot and lines). Cast now: Afroz (user), Ammi (mkw_ammi, AI), Zoya (mkw_zoya, AI, Chaudhry's daughter), Chaudhry Nawaz (chaudhry.png, AI), Munshi Rauf (rauf.png, AI). Abbu has passed away in this story. Clean: Afroz and Zoya never touch, respectful distance; romance only as respect, ends in a family-approved rishta/nikah. Motion: every scene a Veo clip, NO walking (user: 'chalna phirna sahi nahi'). User 2026-12-25 after full-motion Episode 1: \"next video mein lip sync aur correction nahi hai… accuracy kam hai, next mein aur achha karenge\": from Episode 2 the speaking shots should show the speaker's mouth moving in time with the line (try a lip-sync step on dialogue close-ups; check the cost first and report it).\nSOUND EFFECTS (user 2026-12-25: 'Haan Episode 2 se sound effects laga do'): from Episode 2 every scene gets an \"sfx\" in plain English (place + action, e.g. 'rain on a tin roof at night', 'a crowd murmuring in a busy market', 'three knocks on a wooden door', 'a slow heartbeat'). They are made free by Earshot (cinema_engine earshot_sfx); render with SFX_NO_XI=1 so no ElevenLabs credits go to sound effects. Effects stay under the dialogue.",
  "outline": [
   "1 Imaandaari: Afroz (gareeb darzi, dukaan Chaudhry Nawaz ke aadmiyon ne band karwa di) bimar Ammi ki dawa ke liye kaam dhoondta hai; bus adde par do lakh wala purse milta hai; Ammi ki seekh yaad kar ke haveli lauta deta hai; purse Chaudhry ki beti Zoya ka; 'dukaan aap ne band ki thi, imaan nahi'; raat ko Munshi Rauf lifafa laata hai: kal haveli aao, ek kaam sirf imaandaar aadmi kar sakta hai",
@@ -52,16 +52,17 @@
    "ep": 1,
    "script": "auto/drama/MKW01-mitti-ka-wada-1.json",
    "file": "personal/MKW01-mitti-ka-wada-1.mp4",
-   "status": "rendered",
+   "status": "replaced",
    "duration": 116.9,
    "rendered_date": "2026-12-24",
    "stt_checked": true,
    "note": "3 pictures remade (wrong face with sister, signboard, writing on ledger); 22+ ElevenLabs pictures (Gemini 402); scene 17 picture remade (school signboard text)",
    "motion": "FULL: all 21 scenes moving (18 Veo clips + scenes 9/12/16 built from the neighbouring clips c11/c10/c15, because Veo refused their start frames twice); user 2026-12-25: \"poora A to Z moving hona chahiye\"",
    "title": "Imaandaari (new emotional story)",
-   "approved": true,
+   "approved": false,
    "approved_note": "user 2026-12-24 night: \"Ok\" then \"kal mera episode pehla wala post hoga na?\" (new emotional version, 116.9 s)",
-   "full_motion_render": "2026-12-25"
+   "full_motion_render": "2026-12-25",
+   "replaced_note": "User 2026-12-25 ~4:45 AM PKT: 'pehla episode 4 minute ka bana do, 5 episode mein khatam karte hain' + 'sab muft… puri film ki tarah… voice over nahi': this paid 117 s version is NOT posted; the free 4-minute film MKW01F replaces it (posts only after the user's yes)."
   }
  ],
  "outline_old_family_version": [
