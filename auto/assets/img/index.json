@@ -2013,6 +2013,13 @@
   "group": "perfume",
   "shadow": false
  },
+ "perfume-a-dark-modern-room-at-night-60e4ac.jpg": {
+  "chars": [],
+  "desc": "A dark modern room at night lit by deep purple and violet neon glow, a laptop on a sleek desk showing rising glowing purple candlestick shapes, dramatic purple and gold light, exciting crypto night mood. No people. No wristwatch, no jewellery, no logos, no coins with symbols. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+  "from": "P008/i0",
+  "group": "perfume",
+  "shadow": false
+ },
  "perfume-a-dark-sleek-desk-at-night-9ca300.jpg": {
   "chars": [],
   "desc": "A dark sleek desk at night with three monitors glowing with steep rising orange and green candlestick shapes, a phone lying on the desk with its screen glowing orange, cool blue and warm orange neon light in a modern dark room. No people. No wristwatch, no jewellery, no logos, no coins with symbols. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
@@ -2034,10 +2041,24 @@
   "group": "perfume",
   "shadow": false
  },
+ "perfume-a-stylish-young-man-in-a-d41064.jpg": {
+  "chars": [],
+  "desc": "A stylish young man in a dark purple velvet blazer seen from behind stepping onto a rooftop terrace at night, purple and gold city lights below, confident relaxed pose, premium cinematic mood. An invented person, face not visible. No wristwatch, no jewellery, no logos, no coins with symbols. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+  "from": "P008/i3",
+  "group": "perfume",
+  "shadow": false
+ },
  "perfume-a-well-dressed-young-man-in-a-ab00cf.jpg": {
   "chars": [],
   "desc": "A well-dressed young man in a black suit seen from behind walking slowly through a grand luxury hotel lobby at night under glowing golden chandeliers, polished marble floor reflecting warm gold light, elegant and confident mood. An invented person, face not visible. No wristwatch, no jewellery, no logos. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
   "from": "P003/i3",
+  "group": "perfume",
+  "shadow": false
+ },
+ "perfume-a-young-man-in-a-black-c18925.jpg": {
+  "chars": [],
+  "desc": "A young man in a black hoodie seen from behind sitting at a desk by a tall window over a night city, a big monitor glowing with a purple candlestick rise, violet and gold rim light, calm and focused. An invented person, face not visible. No wristwatch, no jewellery, no logos, no coins with symbols. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+  "from": "P008/i1",
   "group": "perfume",
   "shadow": false
  },
