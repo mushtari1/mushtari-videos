@@ -107,15 +107,15 @@
  },
  "2026-12-24": {
   "calls": {
-   "/v1/flows/image": 41616,
+   "/v1/flows/image": 46512,
    "/v1/sound-generation": 231,
-   "/v1/text-to-speech/GnmcdQ5D9NktfEwK2h3j": 56,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 3684,
-   "/v1/text-to-speech/loam69dWMuO02Rk0RG3L": 27,
-   "/v1/text-to-speech/qdco8xGXiMJZ4OMhnmh8": 33,
-   "/v1/text-to-speech/vS4crih74vZSDabYRsKh": 16,
-   "/v1/text-to-speech/wSMP2ehaozb5I36yi8vg": 29
+   "/v1/text-to-speech/GnmcdQ5D9NktfEwK2h3j": 74,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 3789,
+   "/v1/text-to-speech/loam69dWMuO02Rk0RG3L": 45,
+   "/v1/text-to-speech/qdco8xGXiMJZ4OMhnmh8": 49,
+   "/v1/text-to-speech/vS4crih74vZSDabYRsKh": 30,
+   "/v1/text-to-speech/wSMP2ehaozb5I36yi8vg": 46
   },
-  "spent": 45692
+  "spent": 50776
  }
 }

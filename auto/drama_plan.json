@@ -31,6 +31,16 @@
    "ig_first_comment_id": "18121770593614847"
   },
   {
+   "id": "MKWT2",
+   "kind": "teaser",
+   "script": "auto/drama/MKWT2-mitti-ka-wada-teaser-2.json",
+   "file": "personal/MKWT2-mitti-ka-wada-teaser-2.mp4",
+   "status": "rendered",
+   "duration": 32.5,
+   "rendered_date": "2026-12-24",
+   "post": "user: Afroz YouTube + Instagram, after his review"
+  },
+  {
    "id": "MKW01",
    "ep": 1,
    "script": "auto/drama/MKW01-mitti-ka-wada-1.json",

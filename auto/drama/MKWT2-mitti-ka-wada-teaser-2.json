@@ -1,0 +1,136 @@
+{
+ "id": "MKWT2",
+ "slug": "mitti-ka-wada-teaser-2",
+ "private": true,
+ "series": "مٹی کا وعدہ",
+ "title": "مٹی کا وعدہ",
+ "part": "ٹیزر 2",
+ "handle": "@afrozmerchant",
+ "voice": "cast_afroz",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "length": [
+  28,
+  45
+ ],
+ "yt_title": "Mitti Ka Wada | Family Teaser | Nayi Drama Series | Afroz Merchant",
+ "note": "Family teaser: every family member introduced + full family shot. Rauf picture = MKW01 i12. private.",
+ "look": "Photorealistic cinematic film still, vertical 9:16, natural skin texture, real Pakistani village drama look, warm natural light, highly detailed, shot on a cinema camera. One single full-frame upright image, no collage, no split screen, no borders.",
+ "characters": {
+  "afroz": "file:assets/chars/drama/afroz.png",
+  "biwi": "file:assets/chars/drama/biwi.png",
+  "abbu": "file:assets/chars/drama/abbu.png",
+  "ammi": "file:assets/chars/drama/ammi.png",
+  "behen": "file:assets/chars/drama/behen.png",
+  "beta_bara": "file:assets/chars/drama/beta_bara.png",
+  "beta_manjhla": "file:assets/chars/drama/beta_manjhla.png",
+  "beta_chhota": "file:assets/chars/drama/beta_chhota.png",
+  "chaudhry": "file:assets/chars/drama/chaudhry.png",
+  "rauf": "file:assets/chars/drama/rauf.png",
+  "bhai": "file:assets/chars/drama/bhai.png"
+ },
+ "scenes": [
+  {
+   "voice": "cast_afroz",
+   "text": "میں افروز… دس سال بعد اپنی مٹی پر واپس آیا۔",
+   "say": "मैं अफ़रोज़… दस साल बाद अपनी मिट्टी पर वापस आया।",
+   "img": "Sunrise, Afroz walks alone down a narrow mud-brick village lane with his shoulder bag, looking around with emotion, golden dust in the air",
+   "chars": [
+    "afroz"
+   ],
+   "move": "in",
+   "fx": "dust"
+  },
+  {
+   "voice": "cast_abbu",
+   "text": "بیٹا، عزت مٹی سے بڑی ہوتی ہے۔",
+   "say": "बेटा, इज़्ज़त मिट्टी से बड़ी होती है।",
+   "img": "Abbu and Ammi sit together on a wooden charpai in their village courtyard under a neem tree, Abbu speaking wisely, Ammi beside him",
+   "chars": [
+    "abbu",
+    "ammi"
+   ],
+   "move": "in"
+  },
+  {
+   "voice": "cast_ammi",
+   "text": "میری دعا ہر قدم پر تمہارے ساتھ ہے۔",
+   "say": "मेरी दुआ हर क़दम पर तुम्हारे साथ है।",
+   "img": "Ammi stands in the courtyard at dawn with both hands raised in quiet prayer, eyes closed, soft light",
+   "chars": [
+    "ammi"
+   ],
+   "move": "in"
+  },
+  {
+   "voice": "cast_biwi",
+   "text": "ہم ہر مشکل میں آپ کے ساتھ ہیں۔",
+   "say": "हम हर मुश्किल में आप के साथ हैं।",
+   "img": "Begum stands at the wooden door of the village house with the three young sons around her, warm smile, afternoon light",
+   "chars": [
+    "biwi",
+    "beta_bara",
+    "beta_manjhla",
+    "beta_chhota"
+   ],
+   "move": "in"
+  },
+  {
+   "voice": "cast_behen",
+   "text": "یہ اسکول بند نہیں ہوگا، بھائی!",
+   "say": "ये स्कूल बंद नहीं होगा, भाई!",
+   "img": "Afroz's sister teaches a small group of village girls sitting on mats under a big tree in front of a plain mud-brick school wall with no signboard and no writing anywhere, holding a book, determined face",
+   "chars": [
+    "behen"
+   ],
+   "move": "left"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "اور چھوٹا بھائی… جس نے وہ دیکھ لیا جو کسی نے نہیں دیکھا۔",
+   "say": "और छोटा भाई… जिस ने वो देख लिया जो किसी ने नहीं देखा।",
+   "img": "Dusk, Afroz's younger brother (a boy about 10) peeks carefully from behind a mud wall, eyes wide, watching something secret in the distance",
+   "chars": [
+    "bhai"
+   ],
+   "move": "in"
+  },
+  {
+   "voice": "cast_rauf",
+   "text": "اس گاؤں میں حساب صرف میرا چلتا ہے۔",
+   "say": "इस गाँव में हिसाब सिर्फ़ मेरा चलता है।",
+   "img": "Munshi Rauf opens a thick cloth-bound ledger on a low wooden desk and points at a page with a sly polite smile",
+   "chars": [
+    "rauf"
+   ],
+   "move": "in"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "ایک خاندان… ایک وعدہ۔",
+   "say": "एक ख़ानदान… एक वादा।",
+   "img": "Sunset, the whole family stands together in the village courtyard like a family portrait: Afroz in the centre, Begum beside him, Abbu and Ammi in front on a charpai, the sister and the younger brother, and the three young sons in front, warm golden light, wheat fields behind",
+   "chars": [
+    "afroz",
+    "biwi",
+    "abbu",
+    "ammi",
+    "behen",
+    "bhai",
+    "beta_bara",
+    "beta_manjhla",
+    "beta_chhota"
+   ],
+   "move": "out",
+   "fx": "dust"
+  }
+ ],
+ "outro": {
+  "voice": "cast_afroz",
+  "text": "مٹی کا وعدہ… دس episodes۔ کل صبح آٹھ بجے سے۔ یہ دیکھنے کے لیے افروز مرچنٹ کو فالو کریں۔",
+  "say": "मिट्टी का वादा… दस episodes। कल सुबह आठ बजे से। ये देखने के लिए अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "big1": "مٹی کا وعدہ",
+  "big2": "10 ایپیسوڈ",
+  "line": "کل صبح 8 بجے سے روز"
+ }
+}
