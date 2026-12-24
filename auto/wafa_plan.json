@@ -246,11 +246,24 @@
   {
    "id": "015",
    "topic": "آنسو",
-   "status": "rendered",
+   "status": "posted",
    "script": "auto/wafa/015-aansu.json",
    "file": "wafa/015-aansu.mp4",
    "duration": 12.7,
-   "rendered_date": "2026-12-24"
+   "rendered_date": "2026-12-24",
+   "slug": "aansu",
+   "date": "2026-12-24",
+   "ig_media": "17979272121187966",
+   "ig_first_comment": "18160872889546850",
+   "ig_story": "18131131162928028",
+   "ig_user_tags": [
+    "afrozmerchant",
+    "mushtarieneki"
+   ],
+   "youtube": "https://www.youtube.com/watch?v=ZL_FWfprrxM",
+   "fb_post": "107850922254910_1150777511298939",
+   "fb_story": "1936008534221847",
+   "note": "posted by the daily 10:42 PM task (IG+FB+YT, teaser stories IG+FB)"
   }
  ]
 }
