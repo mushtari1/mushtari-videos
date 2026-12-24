@@ -1,3 +1,8 @@
+**USER CREDIT PLAN (2026-12-24 night, overrides older budget lines):** "Gemini ki API use nahi karunga, sirf ek hi jagah se" — NO Gemini at all; ElevenLabs only.
+- Old pictures FIRST everywhere: Perfume, Sabaq (copy pictures from earlier auto/cache/kahani/AS00x folders), Lights, Cartoons, Neki etc. reuse saved pictures; a new picture only if nothing saved fits at all.
+- ElevenLabs credits go to: (1) the voice of every video (Laksh), (2) the moving Veo scenes of the "Mitti Ka Wada" 10 episodes, (3) "Aaj ka Pathar": ONE new picture per stone video + its voice-over, everything else reused.
+- Never another voice when credits run out: the engine now stops (quota_exceeded) instead of using edge-tts.
+
 # Reuse first + daily ElevenLabs budget (user's rule, 2026-12-16)
 
 **🔒 VOICE LOCK (user 2026-12-17, final, chosen after hearing samples — "baar baar nahi bolunga"): EVERY video on EVERY channel uses ONLY the Perfume P002 voice = **Laksh** (ElevenLabs `X0Kc6dUd5Kws5uwEyOnL`), with the P002 pronunciation (English words in English letters: Loss, Profit, WhatsApp, Laptop …). No Amjid, Kamran, Saira, character or dialogue voices anywhere (dialogue lines are narrated by Laksh too). `cinema_engine.voice()` enforces this for all engines (LOCKED_VOICE). Older lines in this guide that name another voice are VOID.**
