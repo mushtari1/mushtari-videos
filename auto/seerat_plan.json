@@ -261,7 +261,7 @@
    "sources": [
     "Sahih Bukhari 3"
    ],
-   "notes": "Her words of comfort are in Bukhari 3; quote meaning faithfully. 2026-12-24 Fajr task: NOT posted - render had no STT talaffuz check recorded, and this run could not do it (ElevenLabs STT 401 invalid key, Gemini 403). Status stays rendered; post after STT check or user OK.",
+   "notes": "Her words of comfort are in Bukhari 3; quote meaning faithfully. 2026-12-24 Fajr task: NOT posted - render had no STT talaffuz check recorded, and this run could not do it (ElevenLabs STT 401 invalid key, Gemini 403). Status stays rendered; post after STT check or user OK. 2026-12-24 01:00 UTC: STT check done from the main session (ElevenLabs scribe 200): text clean (Hazrat Khadija RA, Waraqa bin Nawfal, Ghar-e-Hira, durood all correct). Still not posted; waiting for user OK / next posting run.",
    "status": "rendered",
    "file": "seerat/S012-waraqa.mp4",
    "script": "auto/seerat/S012-waraqa.json",
@@ -269,7 +269,7 @@
    "duration": 85.3,
    "rendered": "2026-12-23",
    "yt_title": "Seerat-un-Nabi (SAW) Part 12 | Hazrat Khadija (RA) ki Tasalli aur Waraqa bin Nawfal",
-   "stt_checked": false
+   "stt_checked": true
   },
   {
    "id": "S013",
