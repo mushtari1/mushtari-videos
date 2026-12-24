@@ -81,7 +81,14 @@
    "kind": "series promo story (suspense trailer, 17.6 s, Ep1 Veo clips + text cards, no new credits)",
    "file": "stories/promo/2026-12-25-afroz-mitti-ka-wada-series-promo.mp4",
    "ig_story_id": "18502101718129413",
-   "user_request": "Is ka ek promo daal do... poori 10 qiston mein hoga kya, kya sabaq hoga, suspense wala, abhi daal do"
+   "user_request": "Is ka ek promo daal do... poori 10 qiston mein hoga kya, kya sabaq hoga, suspense wala, abhi daal do",
+   "note": "music only, no voice (user: \"is mein awaaz kahan hai?\"); replaced by v2"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "series promo story v2 (30.8 s, Episode 1 character voices + suspense music, text cards, no new credits)",
+   "file": "stories/promo/2026-12-25-afroz-mitti-ka-wada-series-promo-v2.mp4",
+   "ig_story_id": "18351611656257830"
   }
  ]
 }
