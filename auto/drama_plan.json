@@ -4,11 +4,11 @@
  "slot": "7:57 AM PKT daily from 2026-12-25 (user: \"subah 8 baje\"), IG afrozmerchant + YouTube 172109 (category 24, made_for_kids false); no Afroz FB Page in Windsor",
  "total_episodes": 10,
  "length": "110-140 s each, voice_speed 1.0, private: true",
- "rules": "Original story (ours). Cast = the user and his own family (sheets in auto/assets/chars/drama, gitignored, backup in scratchpad family-backup) + fictional Chaudhry and Munshi Rauf. Kids never speak. No romance, no violence shown, clean family drama. Each episode ends on a new twist + 'Qist N+1 kal subah 8 baje'. Last episode (10) ends 'Series khatam' + follow line.",
+ "rules": "Original story (ours). Cast = the user and his own family (sheets in auto/assets/chars/drama, gitignored, backup in scratchpad family-backup) + fictional Chaudhry and Munshi Rauf. Family (user 2026-12-24): Afroz, Begum, 3 sons, Ammi, Abbu, chhoti behen, chhota bhai (about 10 years old, character 'bhai'). Kids (3 sons and bhai) never speak; bhai can help with actions (e.g. finds the diary in episode 3). No romance, no violence shown, clean family drama. Each episode ends on a new twist + 'Qist N+1 kal subah 8 baje'. Last episode (10) ends 'Series khatam' + follow line. User 2026-12-24: 'pehle mujhe do, main dekh loon phir daalo' - any NEW kind of video (teaser, Episode 1, a changed style) goes to the user first (SendUserFile) and is posted only after his yes.",
  "outline": [
   "1 Wapsi: Ammi ka phone, family gaon aati hai, Abbu par jhoota qarz, khaate mein angootha par tareekh ghalat, school par tala, darwaze ke neeche khat: purane kunwen par aao akele",
   "2 Kunwan: kunwen par purana kisan Rahmat Chacha (fictional) milta hai; batata hai Rauf ne 5 kisanon ke angoothe soote hue lagwaye; saboot Rauf ki puraani diary mein hai",
-  "3 Diary: behen school ke purane record se pata lagati hai ke school ki zameen Chaudhry ke Abba ne waqf ki thi; Rauf diary chhupa deta hai; Abbu ki tabiyat bigarti hai",
+  "3 Diary: behen school ke purane record se pata lagati hai ke school ki zameen Chaudhry ke Abba ne waqf ki thi; chhota bhai khel khel mein Rauf ki chhupayi hui diary ki jagah dekh leta hai; Rauf diary wahan se hata deta hai; Abbu ki tabiyat bigarti hai",
   "4 Hospital: Afroz Abbu ko shehar ke hospital le jata hai; Begum ghar sambhalti hain; Rauf Afroz ki ghair mojoodgi mein Ammi ko kaghaz par angootha lagane ka dabao dalta hai, Ammi inkaar karti hain",
   "5 Inkaar: Ammi ki himmat; bete school ke bahar darakht ke neeche padhne lagte hain, behen padhati hai; gaon ke bachche bhi aa jate hain; Rauf gussa",
   "6 Chaudhry ka shak: Chaudhry khaate milate hain, Rauf jhooti raseedein dikhata hai; Afroz wapas aa kar raseedon ka kaghaz naya hone ki baat pakadta hai",
