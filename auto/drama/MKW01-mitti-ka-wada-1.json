@@ -14,20 +14,20 @@
   140
  ],
  "yt_title": "Mitti Ka Wada | Episode 1 | Pakistani Drama | Afroz Merchant",
- "note": "Original drama series (fiction) by us for Afroz Merchant 8 PM. Cast = the user and his own family from photos he gave (2026-12-24), Chaudhry and Rauf are AI-made fictional people. private: family pictures never go into the shared library.",
+ "note": "Original drama series (fiction). Lead = the user himself (his own photo). All other family members are AI-made fictional people (user 2026-12-24: 'sirf meri picture rakho', family photos removed). private.",
  "look": "Photorealistic cinematic film still, vertical 9:16, natural skin texture, real Pakistani village drama look, warm natural light, highly detailed, shot on a cinema camera. One single full-frame upright image, no collage, no split screen, no borders.",
  "characters": {
   "afroz": "file:assets/chars/drama/afroz.png",
-  "biwi": "file:assets/chars/drama/biwi.png",
-  "abbu": "file:assets/chars/drama/abbu.png",
-  "ammi": "file:assets/chars/drama/ammi.png",
-  "behen": "file:assets/chars/drama/behen.png",
-  "beta_bara": "file:assets/chars/drama/beta_bara.png",
-  "beta_manjhla": "file:assets/chars/drama/beta_manjhla.png",
-  "beta_chhota": "file:assets/chars/drama/beta_chhota.png",
   "chaudhry": "file:assets/chars/drama/chaudhry.png",
   "rauf": "file:assets/chars/drama/rauf.png",
-  "bhai": "file:assets/chars/drama/bhai.png"
+  "mkw_begum": "Begum, Afroz's wife: a kind Pakistani woman about 32 years old, gentle round face, soft brown eyes, a cream dupatta over her head and shoulders, modest light-green cotton shalwar kameez",
+  "mkw_abbu": "Abbu, Afroz's father: a thin Pakistani village man about 68, white beard trimmed short, white prayer cap, white kurta shalwar, a brown shawl, kind tired eyes",
+  "mkw_ammi": "Ammi, Afroz's mother: a Pakistani village woman about 62, warm wrinkled face, grey hair fully covered by a white chador, simple pale-blue cotton shalwar kameez",
+  "mkw_behen": "Afroz's younger sister: a Pakistani young woman about 22, a village school teacher, oval face, kohl eyes, a maroon dupatta over her head, modest maroon shalwar kameez, holding school books",
+  "mkw_bhai": "Afroz's younger brother: a Pakistani boy about 10, short curly black hair, bright curious eyes, white shalwar kameez with a small brown waistcoat",
+  "mkw_beta1": "Afroz's eldest son: a Pakistani boy about 9, straight black hair with a side parting, sky-blue shalwar kameez",
+  "mkw_beta2": "Afroz's middle son: a Pakistani boy about 7, spiky black hair, mustard-yellow shalwar kameez",
+  "mkw_beta3": "Afroz's youngest son: a Pakistani little boy about 4, chubby cheeks, light-brown hair, small green shalwar kameez"
  },
  "scenes": [
   {
@@ -47,7 +47,7 @@
    "say": "अफ़रोज़ बेटा… तुम्हारे अब्बू की तबीयत ठीक नहीं। बस गाँव आ जाओ।",
    "img": "Night, Ammi sits in a simple village courtyard under a lantern, speaking on an old mobile phone, eyes wet with worry",
    "chars": [
-    "ammi"
+    "mkw_ammi"
    ],
    "move": "in",
    "sfx": "crickets at night in a village"
@@ -58,10 +58,10 @@
    "say": "आप फ़िक्र न करें। हम सब साथ चलेंगे, बच्चे भी दादा से मिलना चाहते हैं।",
    "img": "Night, inside a Karachi apartment, Begum packs a suitcase on a bed while the three young sons stand beside her holding small bags",
    "chars": [
-    "biwi",
-    "beta_bara",
-    "beta_manjhla",
-    "beta_chhota"
+    "mkw_begum",
+    "mkw_beta1",
+    "mkw_beta2",
+    "mkw_beta3"
    ],
    "move": "left"
   },
@@ -83,7 +83,7 @@
    "say": "आ गया मेरा शेर… अल्लाह का शुक्र है।",
    "img": "Morning, Abbu sits weak on a wooden charpai in a mud-brick village courtyard, smiling with tears as Afroz bends down to hug him",
    "chars": [
-    "abbu",
+    "mkw_abbu",
     "afroz"
    ],
    "move": "in",
@@ -96,7 +96,7 @@
    "img": "Close-up, Afroz kneels by the charpai holding Abbu's hand in both hands, emotional eyes, soft morning light",
    "chars": [
     "afroz",
-    "abbu"
+    "mkw_abbu"
    ],
    "move": "in"
   },
@@ -106,7 +106,7 @@
    "say": "बीमारी नहीं है बेटा… फ़िक्र है। ज़मीन का हिसाब ठीक नहीं आ रहा।",
    "img": "Abbu on the charpai looks down sadly at a bundle of old papers and receipts in his lap, worried face",
    "chars": [
-    "abbu"
+    "mkw_abbu"
    ],
    "move": "in"
   },
@@ -116,7 +116,7 @@
    "say": "भाई, मुंशी रऊफ़ कहता है अब्बू पर दो लाख का क़र्ज़ है। मगर अब्बू ने कभी क़र्ज़ लिया ही नहीं!",
    "img": "Afroz's sister stands in the courtyard holding a few school books, speaking with an upset face to her brother",
    "chars": [
-    "behen"
+    "mkw_behen"
    ],
    "move": "in"
   },
@@ -126,7 +126,7 @@
    "say": "हम ने सारी ज़िंदगी हलाल की रोटी खाई है बेटा। किसी का एक रुपया नहीं रखा।",
    "img": "Ammi sits by a clay stove in the village kitchen holding prayer beads, teary but proud face, warm fire light",
    "chars": [
-    "ammi"
+    "mkw_ammi"
    ],
    "move": "in",
    "fx": "fire"
@@ -229,7 +229,7 @@
    "say": "भाई… रऊफ़ ने स्कूल बंद करवा दिया। कहता है ये ज़मीन उसकी है।",
    "img": "Night, Afroz's sister stands beside the locked school gate holding her books, sad eyes, lantern light",
    "chars": [
-    "behen"
+    "mkw_behen"
    ],
    "move": "left"
   },
@@ -239,10 +239,10 @@
    "say": "हमारे बच्चे भी इसी स्कूल में पढ़ेंगे। हम हार नहीं मानेंगे।",
    "img": "Night, Begum stands at the locked school gate with the three young sons beside her, calm and determined face",
    "chars": [
-    "biwi",
-    "beta_bara",
-    "beta_manjhla",
-    "beta_chhota"
+    "mkw_begum",
+    "mkw_beta1",
+    "mkw_beta2",
+    "mkw_beta3"
    ],
    "move": "in"
   },

@@ -1,10 +1,10 @@
 {
- "id": "MKWT2",
- "slug": "mitti-ka-wada-teaser-2",
+ "id": "MKWT3",
+ "slug": "mitti-ka-wada-teaser-3",
  "private": true,
  "series": "مٹی کا وعدہ",
  "title": "مٹی کا وعدہ",
- "part": "ٹیزر 2",
+ "part": "ٹیزر",
  "handle": "@afrozmerchant",
  "voice": "cast_afroz",
  "voice_speed": 1.0,
@@ -13,21 +13,21 @@
   28,
   45
  ],
- "yt_title": "Mitti Ka Wada | Family Teaser | Nayi Drama Series | Afroz Merchant",
- "note": "Family teaser: every family member introduced + full family shot. Rauf picture = MKW01 i12. private.",
+ "yt_title": "Mitti Ka Wada | Teaser | Nayi Drama Series | Afroz Merchant",
+ "note": "Original drama series (fiction). Lead = the user himself (his own photo). All other family members are AI-made fictional people (user 2026-12-24: 'sirf meri picture rakho', family photos removed). private.",
  "look": "Photorealistic cinematic film still, vertical 9:16, natural skin texture, real Pakistani village drama look, warm natural light, highly detailed, shot on a cinema camera. One single full-frame upright image, no collage, no split screen, no borders.",
  "characters": {
   "afroz": "file:assets/chars/drama/afroz.png",
-  "biwi": "file:assets/chars/drama/biwi.png",
-  "abbu": "file:assets/chars/drama/abbu.png",
-  "ammi": "file:assets/chars/drama/ammi.png",
-  "behen": "file:assets/chars/drama/behen.png",
-  "beta_bara": "file:assets/chars/drama/beta_bara.png",
-  "beta_manjhla": "file:assets/chars/drama/beta_manjhla.png",
-  "beta_chhota": "file:assets/chars/drama/beta_chhota.png",
   "chaudhry": "file:assets/chars/drama/chaudhry.png",
   "rauf": "file:assets/chars/drama/rauf.png",
-  "bhai": "file:assets/chars/drama/bhai.png"
+  "mkw_begum": "Begum, Afroz's wife: a kind Pakistani woman about 32 years old, gentle round face, soft brown eyes, a cream dupatta over her head and shoulders, modest light-green cotton shalwar kameez",
+  "mkw_abbu": "Abbu, Afroz's father: a thin Pakistani village man about 68, white beard trimmed short, white prayer cap, white kurta shalwar, a brown shawl, kind tired eyes",
+  "mkw_ammi": "Ammi, Afroz's mother: a Pakistani village woman about 62, warm wrinkled face, grey hair fully covered by a white chador, simple pale-blue cotton shalwar kameez",
+  "mkw_behen": "Afroz's younger sister: a Pakistani young woman about 22, a village school teacher, oval face, kohl eyes, a maroon dupatta over her head, modest maroon shalwar kameez, holding school books",
+  "mkw_bhai": "Afroz's younger brother: a Pakistani boy about 10, short curly black hair, bright curious eyes, white shalwar kameez with a small brown waistcoat",
+  "mkw_beta1": "Afroz's eldest son: a Pakistani boy about 9, straight black hair with a side parting, sky-blue shalwar kameez",
+  "mkw_beta2": "Afroz's middle son: a Pakistani boy about 7, spiky black hair, mustard-yellow shalwar kameez",
+  "mkw_beta3": "Afroz's youngest son: a Pakistani little boy about 4, chubby cheeks, light-brown hair, small green shalwar kameez"
  },
  "scenes": [
   {
@@ -47,8 +47,8 @@
    "say": "बेटा, इज़्ज़त मिट्टी से बड़ी होती है।",
    "img": "Abbu and Ammi sit together on a wooden charpai in their village courtyard under a neem tree, Abbu speaking wisely, Ammi beside him",
    "chars": [
-    "abbu",
-    "ammi"
+    "mkw_abbu",
+    "mkw_ammi"
    ],
    "move": "in"
   },
@@ -58,7 +58,7 @@
    "say": "मेरी दुआ हर क़दम पर तुम्हारे साथ है।",
    "img": "Ammi stands in the courtyard at dawn with both hands raised in quiet prayer, eyes closed, soft light",
    "chars": [
-    "ammi"
+    "mkw_ammi"
    ],
    "move": "in"
   },
@@ -68,10 +68,10 @@
    "say": "हम हर मुश्किल में आप के साथ हैं।",
    "img": "Begum stands at the wooden door of the village house with the three young sons around her, warm smile, afternoon light",
    "chars": [
-    "biwi",
-    "beta_bara",
-    "beta_manjhla",
-    "beta_chhota"
+    "mkw_begum",
+    "mkw_beta1",
+    "mkw_beta2",
+    "mkw_beta3"
    ],
    "move": "in"
   },
@@ -81,7 +81,7 @@
    "say": "ये स्कूल बंद नहीं होगा, भाई!",
    "img": "Afroz's sister teaches a small group of village girls sitting on mats under a big tree in front of a plain mud-brick school wall with no signboard and no writing anywhere, holding a book, determined face",
    "chars": [
-    "behen"
+    "mkw_behen"
    ],
    "move": "left"
   },
@@ -91,7 +91,7 @@
    "say": "और छोटा भाई… जिस ने वो देख लिया जो किसी ने नहीं देखा।",
    "img": "Dusk, Afroz's younger brother (a boy about 10) peeks carefully from behind a mud wall, eyes wide, watching something secret in the distance",
    "chars": [
-    "bhai"
+    "mkw_bhai"
    ],
    "move": "in"
   },
@@ -112,14 +112,14 @@
    "img": "Sunset, the whole family stands together in the village courtyard like a family portrait: Afroz in the centre, Begum beside him, Abbu and Ammi in front on a charpai, the sister and the younger brother, and the three young sons in front, warm golden light, wheat fields behind",
    "chars": [
     "afroz",
-    "biwi",
-    "abbu",
-    "ammi",
-    "behen",
-    "bhai",
-    "beta_bara",
-    "beta_manjhla",
-    "beta_chhota"
+    "mkw_begum",
+    "mkw_abbu",
+    "mkw_ammi",
+    "mkw_behen",
+    "mkw_bhai",
+    "mkw_beta1",
+    "mkw_beta2",
+    "mkw_beta3"
    ],
    "move": "out",
    "fx": "dust"

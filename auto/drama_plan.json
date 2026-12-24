@@ -4,7 +4,7 @@
  "slot": "7:57 AM PKT daily from 2026-12-25 (user: \"subah 8 baje\"), IG afrozmerchant + YouTube 172109 (category 24, made_for_kids false); no Afroz FB Page in Windsor",
  "total_episodes": 10,
  "length": "110-140 s each, voice_speed 1.0, private: true",
- "rules": "Original story (ours). Cast = the user and his own family (sheets in auto/assets/chars/drama, gitignored, backup in scratchpad family-backup) + fictional Chaudhry and Munshi Rauf. Family (user 2026-12-24): Afroz, Begum, 3 sons, Ammi, Abbu, chhoti behen, chhota bhai (about 10 years old, character 'bhai'). Kids (3 sons and bhai) never speak; bhai can help with actions (e.g. finds the diary in episode 3). No romance, no violence shown, clean family drama. Each episode ends on a new twist + 'Qist N+1 kal subah 8 baje'. Last episode (10) ends 'Series khatam' + follow line. User 2026-12-24: 'pehle mujhe do, main dekh loon phir daalo' - any NEW kind of video (teaser, Episode 1, a changed style) goes to the user first (SendUserFile) and is posted only after his yes.",
+ "rules": "Original story (ours). Cast = the user himself (lead, from his own photo, auto/assets/chars/drama/afroz.png, gitignored) + AI-made FICTIONAL family (mkw_begum, mkw_abbu, mkw_ammi, mkw_behen, mkw_bhai, mkw_beta1-3, text descriptions in MKW01 'characters') + fictional Chaudhry and Munshi Rauf. User 2026-12-24: 'sirf meri picture rakho' - NEVER use any photo of his family again. Story family: Afroz, Begum, 3 sons, Ammi, Abbu, chhoti behen, chhota bhai (about 10, 'mkw_bhai'). Kids (3 sons and bhai) never speak; bhai can help with actions (e.g. finds the diary in episode 3). No romance, no violence shown, clean family drama. Each episode ends on a new twist + 'Qist N+1 kal subah 8 baje'. Last episode (10) ends 'Series khatam' + follow line. User 2026-12-24: 'pehle mujhe do, main dekh loon phir daalo' - any NEW kind of video (teaser, Episode 1, a changed style) goes to the user first (SendUserFile) and is posted only after his yes.",
  "outline": [
   "1 Wapsi: Ammi ka phone, family gaon aati hai, Abbu par jhoota qarz, khaate mein angootha par tareekh ghalat, school par tala, darwaze ke neeche khat: purane kunwen par aao akele",
   "2 Kunwan: kunwen par purana kisan Rahmat Chacha (fictional) milta hai; batata hai Rauf ne 5 kisanon ke angoothe soote hue lagwaye; saboot Rauf ki puraani diary mein hai",
@@ -31,14 +31,12 @@
    "ig_first_comment_id": "18121770593614847"
   },
   {
-   "id": "MKWT2",
+   "id": "MKWT3",
    "kind": "teaser",
-   "script": "auto/drama/MKWT2-mitti-ka-wada-teaser-2.json",
-   "file": "personal/MKWT2-mitti-ka-wada-teaser-2.mp4",
-   "status": "rendered",
-   "duration": 32.5,
-   "rendered_date": "2026-12-24",
-   "post": "user: Afroz YouTube + Instagram, after his review"
+   "script": "auto/drama/MKWT3-mitti-ka-wada-teaser-3.json",
+   "file": "personal/MKWT3-mitti-ka-wada-teaser-3.mp4",
+   "status": "todo",
+   "post": "Afroz YouTube + Instagram after the user's review"
   },
   {
    "id": "MKW01",
