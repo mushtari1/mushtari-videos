@@ -51,6 +51,19 @@
    "kse100": 167471.17,
    "kse_pct": -0.02,
    "liq_total": null
+  },
+  {
+   "date": "2026-12-24",
+   "file": "trader/market/2026-12-24-market-update.mp4",
+   "ig_media": "17943259926122460",
+   "ig_comment": "18109134956377802",
+   "ig_story": "18292198432290097",
+   "btc": 48624,
+   "gold": 3642.42,
+   "dxy": 106.18,
+   "kse100": 167226.65,
+   "kse_pct": -0.15,
+   "liq_total": null
   }
  ]
 }
