@@ -341,7 +341,7 @@
    ]
   },
   {
-   "say": "مگر پوری کہکشاں کے سامنے… یہ دائرہ ایک ننھا سا نقطہ ہے۔",
+   "say": "مگر پوری کَہکَشاں کے سامنے… یہ دائرہ ایک ننھا سا نقطہ ہے۔",
    "text": "مگر پوری کہکشاں کے سامنے… یہ دائرہ ایک ننھا سا نقطہ ہے۔",
    "roman": "Magar poori kehkashan ke saamne… ye daaira ek nanha sa nuqta hai.",
    "hl": [
@@ -383,7 +383,7 @@
    ]
   },
   {
-   "say": "یہ ہے ہماری کہکشاں، Milky Way، جس میں سو ارب سے زیادہ ستارے ہیں۔",
+   "say": "یہ ہے ہماری کَہکَشاں، Milky Way، جس میں سو ارب سے زیادہ ستارے ہیں۔",
    "text": "یہ ہے ہماری کہکشاں، Milky Way، جس میں سو ارب سے زیادہ ستارے ہیں۔",
    "roman": "Ye hai hamari kehkashan, Milky Way, jis mein sau arab se zyada sitare hain.",
    "hl": [
@@ -422,9 +422,9 @@
    ]
   },
   {
-   "say": "کہکشاں کے بیچ تک پہنچنے میں روشنی کو چھبیس ہزار سال لگتے ہیں۔",
+   "say": "روشنی کو کَہکَشاں کے بیچ تک پہنچنے میں چھبّیس ہزار سال لگتے ہیں۔",
    "text": "کہکشاں کے بیچ تک پہنچنے میں روشنی کو چھبیس ہزار سال لگتے ہیں۔",
-   "roman": "Kehkashan ke beech tak pohanchne mein roshni ko chhabbees hazaar saal lagte hain.",
+   "roman": "Roshni ko kehkashan ke beech tak pohanchne mein chhabbees hazaar saal lagte hain.",
    "hl": [
     "chhabbees hazaar"
    ],
@@ -497,9 +497,9 @@
    ]
   },
   {
-   "say": "بیچ سے گزر کر، کہکشاں کے دوسرے کنارے تک… تقریباً چھہتّر ہزار سال۔",
-   "text": "بیچ سے گزر کر، کہکشاں کے دوسرے کنارے تک… تقریباً چھہتّر ہزار سال۔",
-   "roman": "Beech se guzar kar, kehkashan ke doosre kinare tak… taqreeban chhihattar hazaar saal.",
+   "say": "مرکز سے آگے نکل کر، کَہکَشاں کے دوسرے کنارے تک… تقریباً چھہتّر ہزار سال۔",
+   "text": "مرکز سے آگے نکل کر، کَہکَشاں کے دوسرے کنارے تک… تقریباً چھہتّر ہزار سال۔",
+   "roman": "Markaz se aage nikal kar, kehkashan ke doosre kinare tak… taqreeban chhihattar hazaar saal.",
    "hl": [
     "doosre kinare",
     "chhihattar hazaar"
@@ -616,7 +616,7 @@
    ]
   },
   {
-   "say": "اب سوچیں… قرآن میں ہے: پاک ہے وہ، جو رات کے ایک حصّے میں اپنے بندے کو مسجدِ حرام سے مسجدِ اَقصیٰ تک لے گیا۔",
+   "say": "اب سوچیں… قرآن میں ہے: پاک ہے وہ، جو رات کے ایک حصّے میں اپنے بندے کو مسجدِ حرام سے مَسجِدِ اَقصا تک لے گیا۔",
    "text": "اب سوچیں… قرآن میں ہے: پاک ہے وہ، جو رات کے ایک حصّے میں اپنے بندے کو مسجدِ حرام سے مسجدِ اقصیٰ لے گیا۔",
    "roman": "Ab sochein… Quran mein hai: paak hai woh, jo raat ke ek hisse mein apne bande ko Masjid-e-Haram se Masjid-e-Aqsa tak le gaya.",
    "hl": [
@@ -642,9 +642,9 @@
    ]
   },
   {
-   "say": "اور صحیح بخاری میں ہے کہ پھر جبریل علیہ السلام، نبی پاک صلی اللہ علیہ وسلم کو آسمانوں پر لے گئے، یہاں تک کہ سِدرَۃُ المُنتَہا تک۔",
-   "text": "اور صحیح بخاری میں ہے کہ پھر جبریل علیہ السلام، نبی پاک صلی اللہ علیہ وسلم کو آسمانوں پر لے گئے، یہاں تک کہ سدرۃ المنتہیٰ تک۔",
-   "roman": "Aur Sahih Bukhari mein hai ke phir Jibreel (A.S), Nabi Pak (S.A.W) ko aasmanon par le gaye, yahan tak ke Sidrat-ul-Muntaha tak.",
+   "say": "اور صحیح بخاری میں ہے کہ پھر جِبرِیل علیہ السلام، نبی کریم صلی اللہ علیہ وسلم کو آسمانوں پر لے گئے، یہاں تک کہ سِدرَۃُ المُنتَہا تک۔",
+   "text": "اور صحیح بخاری میں ہے کہ پھر جِبرِیل علیہ السلام، نبی کریم صلی اللہ علیہ وسلم کو آسمانوں پر لے گئے، یہاں تک کہ سِدرَۃُ المُنتَہا تک۔",
+   "roman": "Aur Sahih Bukhari mein hai ke phir Jibreel (A.S), Nabi Kareem (S.A.W) ko aasmanon par le gaye, yahan tak ke Sidrat-ul-Muntaha tak.",
    "hl": [
     "Sahih Bukhari",
     "aasmanon"
