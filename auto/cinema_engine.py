@@ -365,10 +365,33 @@ def music(name, total):
         open(f, "wb").write(b); log("  music generated", name)
     return f
 
+EARSHOT = os.environ.get("EARSHOT_BIN", "/tmp/claude-0/s/466858583335/scratchpad/es-venv/bin/earshot")
+
+def earshot_sfx(prompt):
+    """Free sound effect made on the CPU by Earshot (github.com/Leonxlnx/earshot, MIT; user OK 2026-12-25).
+    Returns None when Earshot is missing or only guesses (then the old ways are tried)."""
+    if not os.path.exists(EARSHOT): return None
+    d = os.path.join(AUTO, "assets", "sfx", "earshot"); os.makedirs(d, exist_ok=True)
+    f = os.path.join(d, f"{slug(prompt)}.mp3")
+    if os.path.exists(f): return f
+    try:
+        r = subprocess.run([EARSHOT, "make", prompt, "-o", f], capture_output=True, text=True, timeout=300)
+    except Exception as e:
+        log("  earshot failed", e); return None
+    if r.returncode != 0 or "the pick is a guess" in r.stdout or not os.path.exists(f):
+        if os.path.exists(f): os.remove(f)
+        log("  earshot has no good match:", prompt[:50]); return None
+    log("  sfx earshot (free):", r.stdout.splitlines()[0][:90] if r.stdout else prompt[:40]); return f
+
 def sfx(prompt, seconds):
     d = os.path.join(AUTO, "assets", "sfx"); os.makedirs(d, exist_ok=True)
     f = os.path.join(d, f"{slug(prompt)}.mp3")
     if not os.path.exists(f):
+        e = earshot_sfx(prompt)
+        if e: return e
+        if os.environ.get("SFX_NO_XI") == "1":  # free sounds only: reuse the nearest old one, never pay
+            sc, near = library.best_sfx(prompt)
+            return near if near and sc >= 0.2 else None
         sc, near = library.best_sfx(prompt)  # a sound with nearly the same meaning is reused, not made again
         if near and sc >= SFX_REUSE: log(f"  sfx reused ({sc:.2f})", os.path.basename(near)); return near
         if not library.can_spend(library.EST["/v1/sound-generation"]):
