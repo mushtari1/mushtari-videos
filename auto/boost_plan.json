@@ -7,6 +7,14 @@
    "trial_media_id": "18113914715193686",
    "posted_at": "2026-12-23T06:44:03Z",
    "note": "call timed out; Windsor history shows one trial post; media id found later via get_data. First comment skipped."
+  },
+  {
+   "date": "2026-12-24",
+   "source_media_id": "18108632393677990",
+   "file": "viral/V003-pakistan-ki-3-cheezein.mp4",
+   "trial_media_id": "18217570228364265",
+   "first_comment_id": "17913182655330585",
+   "pick": "best eligible (>=5 days, allowed series): 225 views, 2 saves"
   }
  ],
  "weeks": []
