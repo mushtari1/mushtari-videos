@@ -296,13 +296,27 @@
    "part": "ICT PART 14",
    "points": "Monthly/Weekly/Daily -> 4H/1H -> 15m/5m entry; align timeframes",
    "charts": "uptrend, bos, entry",
-   "status": "rendered",
+   "status": "posted",
    "script": "auto/trader/014-top-down-analysis.json",
    "file": "trading/014-top-down-analysis.mp4",
    "length_s": 82.7,
    "yt_file": "trading/014-top-down-analysis-yt.mp4",
    "yt_length_s": 57.8,
-   "note": "Rendered 2026-12-24 by the 6:41 PM task. Top-Down = HTF bias (Weekly/Daily) -> 4H/1H zone (OB/FVG) -> 15m/5m BOS entry, SL behind swing, TP at HTF liquidity; alignment rule; mistake: only 1-minute chart; no align = wait; risk first; homework 3 timeframes. Full STT clean (1-minute line fixed). Frames checked."
+   "note": "Rendered 2026-12-24 by the 6:41 PM task. Top-Down = HTF bias (Weekly/Daily) -> 4H/1H zone (OB/FVG) -> 15m/5m BOS entry, SL behind swing, TP at HTF liquidity; alignment rule; mistake: only 1-minute chart; no align = wait; risk first; homework 3 timeframes. Full STT clean (1-minute line fixed). Frames checked.",
+   "date": "2026-12-24",
+   "ig_media": "18438279562147262",
+   "ig_first_comment": "18103089281451678",
+   "ig_story": "18126835319057705",
+   "ig_user_tags": [
+    "afrozmerchant",
+    "mushtarigems"
+   ],
+   "fb_post": "1442612532274194_122109728133578932",
+   "fb_video": "1479292957731676",
+   "fb_story": "4704886876410291",
+   "youtube": "https://www.youtube.com/watch?v=X25ilr6luQU",
+   "posted_file": "trading/014-top-down-analysis-yt.mp4",
+   "story_file": "stories/new/2026-12-24-trader-014-top-down-analysis-yt.mp4"
   },
   {
    "id": "015",
