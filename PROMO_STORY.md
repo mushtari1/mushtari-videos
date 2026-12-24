@@ -2,6 +2,13 @@
 
 User's approval 2026-12-19: "Haan story lagao". Goal: the 3,119 followers of the personal Instagram afrozmerchant find the brand pages (growth plan, 10,000 views a day).
 
+> **CHANGE 2026-12-24 night (user: "Mushtari Neki, Mushtari Cartoon, Mushtari Gems, Mushtari Perfume aur Mushtari Trader, ye paanchon pe jo post hoti hai na, us ki story Afroz Merchant pe lagaya karo"): overrides "One story a day" and "Which reel" below.**
+> - EVERY new reel/video post on these 5 Instagram accounts gets ONE promo story on afrozmerchant: Neki 17841442568883333, Cartoons 17841467610315623, Gems 17841415252777362 (stone reels AND collection reels), Perfume 17841457082493521, Trader 17841437644369584. Wafa and Fancy Lights are no longer promoted here.
+> - Runs 3 times a day (12:21 PM, 6:21 PM, 11:51 PM PKT): take every reel of these 5 accounts posted in the last 26 h that has no entry in auto/promo_story_plan.json (match on ig_media_id), oldest first, one story each.
+> - NEVER on Afroz: the Market Cycle / PSX explainer series (trader/videos/cycles_plan.json, user rule), Jumma or Islamic-day greeting posts (they stay on the brand channels), image posts (stories are made from reels only). Seerat/Qasas reels are fine (they follow the depiction rules).
+> - Each story: python3 auto/tools/promo_story.py <reel.mp4> <brand> stories/promo/<date>-<brand>-<id>.mp4 (first 15 s + "Is page ko follow karein @handle" + tappable user tag). Story only: no render credits, never a feed post, never YouTube.
+> - Record each {date, brand, reel, ig_media_id, story_id} in auto/promo_story_plan.json. get_action_history before each story; on a timeout check history, never repost.
+
 ## What
 One Instagram STORY a day on afrozmerchant (Windsor instagram 17841402361889169). Never a feed post, never YouTube, never another account from this task.
 The story is the first 15 seconds of one brand reel, with the banner "AFROZ MERCHANT KI PASAND", the brand name, and a pill "Is page ko follow karein @<handle>". The brand handle is also added as a tappable user tag.
