@@ -356,6 +356,59 @@
    "time": "08:30Z",
    "run": "midday comment replies",
    "comments": "Gems IG: replied to anum050990 'Neelam sell kerte hain?' (reply 18006751041101077, DM/WhatsApp, no price). Cartoons IG _aysha_akhtar already answered 23 Dec. YT brand: 1 comment, already has a reply. FB brand pages: no comments. No spam."
+  },
+  {
+   "date": "2026-12-24",
+   "time": "18:45Z",
+   "run": "nightly growth agent",
+   "window": "IG last 7 days incl. today; YT last 28 days (Windsor lags 2-3 days)",
+   "instagram_views_7d": {
+    "mushtarigems": 12416,
+    "mushtaricartoon": 10550,
+    "afrozmerchant": 6761,
+    "mushtarieneki": 2271,
+    "mushtaritrader": 914,
+    "mushtariewafa": 441,
+    "mushtariperfume": 402,
+    "mushtarifancylights": 180
+   },
+   "instagram_7d_total": 33935,
+   "instagram_7d_avg_per_day": 4848,
+   "instagram_views_posts_last_24h": 5165,
+   "goal_per_day": 10000,
+   "youtube_views_28d": {
+    "neki_178188": 5295,
+    "afroz_172109": 4385,
+    "wafa_178209": 2970,
+    "gems_222732": 975,
+    "cartoons_214801": 277,
+    "trader_178215": 44
+   },
+   "youtube_subscribers_total": {
+    "afroz_172109": 969,
+    "neki_178188": 37,
+    "gems_222732": 19,
+    "wafa_178209": 9,
+    "cartoons_214801": 6,
+    "trader_178215": 3
+   },
+   "best": {
+    "mushtarigems": "G007 Neelam 4,263 (62 shares); G004 Marjan 'Quran mein do baar… magar kya waqai pathar hai?' 1,389 in ~3 h",
+    "mushtaricartoon": "F002 'Ammi aakhir soti kab hain?' 2,733; today 'Dada ki ainak… mazaaq ya mohabbat?' 823 in ~3.5 h",
+    "afrozmerchant": "Sabaq AS003 'Sirf EK roti churayi thi…' 1,363; AS004 'Ek din Abbu ki call NAHI aayi' 657 in ~4 h; drama teasers only 171-190",
+    "mushtarieneki": "S010 Ghar-e-Hira 349; Hood 'baadal… magar woh barish nahi thi' 55 in 3.5 h",
+    "mushtaritrader": "ICT Part 11 '3 raaz' 281; today's market/history posts 3-17",
+    "mushtariewafa": "Tootay khwab 126; today 28",
+    "mushtariperfume": "P006 Silver 161; P007 CPI 11 in 2 h",
+    "mushtarifancylights": "Deewar khaali 51"
+   },
+   "insights": [
+    "IG 7-day total 33,935 (avg 4,848/day, up from 3,911 yesterday); posts of the last 24 h 5,165 = half the 10k goal.",
+    "Drama teasers with a title-style line 1 ('MITTI KA WADA | Teaser') got 171-190 vs 1,100-1,363 for Sabaq kahaniyan with an emotional first-person hook: Episode 1 caption line 1 must be the story hook, not the series name (rule written in GROWTH.md).",
+    "Gems 'log kehte hain… magar sach kya hai / Quran mein zikr' hook stays the best format on all pages.",
+    "Trader market-update and history posts stay at 3-17; only ICT curiosity lessons work."
+   ],
+   "comments": "Gems IG: replied to anum050990 'Konsa behtar ga female ke liye' (reply 18032098712936087; suggestion + WhatsApp, no price/fate claims); her 'WhatsApp karungi' covered by it. Other brand IG comments are our own question comments. YT brand: 1 comment, already replied. No spam."
   }
  ],
  "experiments": [
