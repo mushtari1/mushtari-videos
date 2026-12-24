@@ -1,0 +1,276 @@
+{
+ "id": "MKW01",
+ "slug": "mitti-ka-wada-1",
+ "private": true,
+ "series": "مٹی کا وعدہ",
+ "title": "مٹی کا وعدہ",
+ "part": "قسط 1",
+ "handle": "@afrozmerchant",
+ "voice": "cast_afroz",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "length": [
+  110,
+  140
+ ],
+ "yt_title": "Mitti Ka Wada | Episode 1 | Pakistani Drama | Afroz Merchant",
+ "note": "Original drama series (fiction) by us for Afroz Merchant 8 PM. Cast = the user and his own family from photos he gave (2026-12-24), Chaudhry and Rauf are AI-made fictional people. private: family pictures never go into the shared library.",
+ "look": "Photorealistic cinematic film still, vertical 9:16, natural skin texture, real Pakistani village drama look, warm natural light, highly detailed, shot on a cinema camera. One single full-frame upright image, no collage, no split screen, no borders.",
+ "characters": {
+  "afroz": "file:assets/chars/drama/afroz.png",
+  "biwi": "file:assets/chars/drama/biwi.png",
+  "abbu": "file:assets/chars/drama/abbu.png",
+  "ammi": "file:assets/chars/drama/ammi.png",
+  "behen": "file:assets/chars/drama/behen.png",
+  "beta_bara": "file:assets/chars/drama/beta_bara.png",
+  "beta_manjhla": "file:assets/chars/drama/beta_manjhla.png",
+  "beta_chhota": "file:assets/chars/drama/beta_chhota.png",
+  "chaudhry": "file:assets/chars/drama/chaudhry.png",
+  "rauf": "file:assets/chars/drama/rauf.png"
+ },
+ "scenes": [
+  {
+   "voice": "cast_afroz",
+   "text": "کراچی کی روشنیوں میں دس سال گزر گئے… مگر ایک فون نے سب کچھ بدل دیا۔",
+   "say": "कराची की रौशनियों में दस साल गुज़र गए… मगर एक फ़ोन ने सब कुछ बदल दिया।",
+   "img": "Night, Afroz stands at a high apartment window in Karachi with glowing city lights behind him, holding a phone to his ear, worried face",
+   "chars": [
+    "afroz"
+   ],
+   "move": "in",
+   "sfx": "distant city traffic at night"
+  },
+  {
+   "voice": "cast_ammi",
+   "text": "افروز بیٹا… تمہارے ابو کی طبیعت ٹھیک نہیں۔ بس گاؤں آ جاؤ۔",
+   "say": "अफ़रोज़ बेटा… तुम्हारे अब्बू की तबीयत ठीक नहीं। बस गाँव आ जाओ।",
+   "img": "Night, Ammi sits in a simple village courtyard under a lantern, speaking on an old mobile phone, eyes wet with worry",
+   "chars": [
+    "ammi"
+   ],
+   "move": "in",
+   "sfx": "crickets at night in a village"
+  },
+  {
+   "voice": "cast_biwi",
+   "text": "آپ فکر نہ کریں۔ ہم سب ساتھ چلیں گے، بچے بھی دادا سے ملنا چاہتے ہیں۔",
+   "say": "आप फ़िक्र न करें। हम सब साथ चलेंगे, बच्चे भी दादा से मिलना चाहते हैं।",
+   "img": "Night, inside a Karachi apartment, Begum packs a suitcase on a bed while the three young sons stand beside her holding small bags",
+   "chars": [
+    "biwi",
+    "beta_bara",
+    "beta_manjhla",
+    "beta_chhota"
+   ],
+   "move": "left"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "اگلی صبح ہماری گاڑی گاؤں کی کچی سڑک پر دوڑ رہی تھی۔",
+   "say": "अगली सुबह हमारी गाड़ी गाँव की कच्ची सड़क पर दौड़ रही थी।",
+   "img": "Sunrise, a white car drives on a dusty village road between bright green wheat fields, Afroz at the wheel seen through the windscreen",
+   "chars": [
+    "afroz"
+   ],
+   "move": "right",
+   "fx": "dust",
+   "sfx": "car driving on a dirt road"
+  },
+  {
+   "voice": "cast_abbu",
+   "text": "آ گیا میرا شیر… اللہ کا شکر ہے۔",
+   "say": "आ गया मेरा शेर… अल्लाह का शुक्र है।",
+   "img": "Morning, Abbu sits weak on a wooden charpai in a mud-brick village courtyard, smiling with tears as Afroz bends down to hug him",
+   "chars": [
+    "abbu",
+    "afroz"
+   ],
+   "move": "in",
+   "sfx": "birds in a village morning"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "ابو، آپ نے بتایا کیوں نہیں کہ آپ اتنے بیمار ہیں؟",
+   "say": "अब्बू, आप ने बताया क्यों नहीं कि आप इतने बीमार हैं?",
+   "img": "Close-up, Afroz kneels by the charpai holding Abbu's hand in both hands, emotional eyes, soft morning light",
+   "chars": [
+    "afroz",
+    "abbu"
+   ],
+   "move": "in"
+  },
+  {
+   "voice": "cast_abbu",
+   "text": "بیماری نہیں ہے بیٹا… فکر ہے۔ زمین کا حساب ٹھیک نہیں آ رہا۔",
+   "say": "बीमारी नहीं है बेटा… फ़िक्र है। ज़मीन का हिसाब ठीक नहीं आ रहा।",
+   "img": "Abbu on the charpai looks down sadly at a bundle of old papers and receipts in his lap, worried face",
+   "chars": [
+    "abbu"
+   ],
+   "move": "in"
+  },
+  {
+   "voice": "cast_behen",
+   "text": "بھائی، منشی رؤف کہتا ہے ابو پر دو لاکھ کا قرض ہے۔ مگر ابو نے کبھی قرض لیا ہی نہیں!",
+   "say": "भाई, मुंशी रऊफ़ कहता है अब्बू पर दो लाख का क़र्ज़ है। मगर अब्बू ने कभी क़र्ज़ लिया ही नहीं!",
+   "img": "Afroz's sister stands in the courtyard holding a few school books, speaking with an upset face to her brother",
+   "chars": [
+    "behen"
+   ],
+   "move": "in"
+  },
+  {
+   "voice": "cast_ammi",
+   "text": "ہم نے ساری زندگی حلال کی روٹی کھائی ہے بیٹا۔ کسی کا ایک روپیہ نہیں رکھا۔",
+   "say": "हम ने सारी ज़िंदगी हलाल की रोटी खाई है बेटा। किसी का एक रुपया नहीं रखा।",
+   "img": "Ammi sits by a clay stove in the village kitchen holding prayer beads, teary but proud face, warm fire light",
+   "chars": [
+    "ammi"
+   ],
+   "move": "in",
+   "fx": "fire"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "شام کو میں سیدھا چوہدری صاحب کی حویلی پہنچا۔",
+   "say": "शाम को मैं सीधा चौधरी साहब की हवेली पहुँचा।",
+   "img": "Dusk, Afroz walks through the big wooden gate into the courtyard of an old grand village haveli with arches and oil lamps",
+   "chars": [
+    "afroz"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "footsteps on a stone courtyard"
+  },
+  {
+   "voice": "cast_chaudhry",
+   "text": "آؤ افروز! شہر جا کر تو تم ہمیں بھول ہی گئے۔",
+   "say": "आओ अफ़रोज़! शहर जा कर तो तुम हमें भूल ही गए।",
+   "img": "Inside the haveli, Chaudhry sits on a carved wooden chair and opens his hand in welcome, oil lamps behind him",
+   "chars": [
+    "chaudhry"
+   ],
+   "move": "in"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "چوہدری صاحب، ابو کے کھاتے میں قرض لکھا ہے۔ میں وہ کاغذ دیکھنا چاہتا ہوں۔",
+   "say": "चौधरी साहब, अब्बू के खाते में क़र्ज़ लिखा है। मैं वो काग़ज़ देखना चाहता हूँ।",
+   "img": "Afroz stands respectfully but firmly in front of the seated Chaudhry in the haveli hall",
+   "chars": [
+    "afroz",
+    "chaudhry"
+   ],
+   "move": "right"
+  },
+  {
+   "voice": "cast_rauf",
+   "text": "کاغذ تو سب صاف ہیں جی… یہ دیکھیں، انگوٹھا بھی لگا ہوا ہے۔",
+   "say": "काग़ज़ तो सब साफ़ हैं जी… ये देखें, अँगूठा भी लगा हुआ है।",
+   "img": "Munshi Rauf opens a thick cloth-bound ledger on a low wooden desk and points at a page with a sly polite smile",
+   "chars": [
+    "rauf"
+   ],
+   "move": "in",
+   "sfx": "pages of an old book turning"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "انگوٹھے کا نشان دیکھ کر میرا دل دھک سے رہ گیا…",
+   "say": "अँगूठे का निशान देख कर मेरा दिल धक से रह गया…",
+   "img": "Extreme close-up of an old ledger page with an inked thumbprint, blurred handwriting that cannot be read, oil lamp light",
+   "chars": [],
+   "move": "in"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "یہ تاریخ… اس دن تو ابو کراچی میں میرے پاس تھے، ہسپتال میں!",
+   "say": "ये तारीख़… उस दिन तो अब्बू कराची में मेरे पास थे, हस्पताल में!",
+   "img": "Afroz stares at the ledger with a sudden shocked realization, lamp light on his face",
+   "chars": [
+    "afroz"
+   ],
+   "move": "in"
+  },
+  {
+   "voice": "cast_rauf",
+   "text": "ارے… تاریخ میں غلطی ہو گئی ہوگی جی۔ میں ٹھیک کر دوں گا۔",
+   "say": "अरे… तारीख़ में ग़लती हो गई होगी जी। मैं ठीक कर दूँगा।",
+   "img": "Munshi Rauf, nervous and sweating, quickly snaps the ledger shut and hugs it to his chest",
+   "chars": [
+    "rauf"
+   ],
+   "move": "in"
+  },
+  {
+   "voice": "cast_chaudhry",
+   "text": "رؤف! مجھے ہر حساب صاف چاہیے۔ کل صبح سارے کھاتے میرے سامنے لاؤ۔",
+   "say": "रऊफ़! मुझे हर हिसाब साफ़ चाहिए। कल सुबह सारे खाते मेरे सामने लाओ।",
+   "img": "Chaudhry rises from his chair with a stern face and points his finger at the nervous munshi Rauf",
+   "chars": [
+    "chaudhry",
+    "rauf"
+   ],
+   "move": "in"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "واپسی پر دیکھا، گاؤں کے اسکول کے دروازے پر ایک نیا تالا لگا تھا۔",
+   "say": "वापसी पर देखा, गाँव के स्कूल के दरवाज़े पर एक नया ताला लगा था।",
+   "img": "Night, the old iron gate of a small village school with a heavy new padlock and chain, a lantern hanging nearby, empty and quiet",
+   "chars": [],
+   "move": "in",
+   "sfx": "crickets at night in a village"
+  },
+  {
+   "voice": "cast_behen",
+   "text": "بھائی… رؤف نے اسکول بند کروا دیا۔ کہتا ہے یہ زمین اس کی ہے۔",
+   "say": "भाई… रऊफ़ ने स्कूल बंद करवा दिया। कहता है ये ज़मीन उसकी है।",
+   "img": "Night, Afroz's sister stands beside the locked school gate holding her books, sad eyes, lantern light",
+   "chars": [
+    "behen"
+   ],
+   "move": "left"
+  },
+  {
+   "voice": "cast_biwi",
+   "text": "ہمارے بچے بھی اسی اسکول میں پڑھیں گے۔ ہم ہار نہیں مانیں گے۔",
+   "say": "हमारे बच्चे भी इसी स्कूल में पढ़ेंगे। हम हार नहीं मानेंगे।",
+   "img": "Night, Begum stands at the locked school gate with the three young sons beside her, calm and determined face",
+   "chars": [
+    "biwi",
+    "beta_bara",
+    "beta_manjhla",
+    "beta_chhota"
+   ],
+   "move": "in"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "اسی رات کسی نے ہمارے دروازے کے نیچے سے ایک خط سرکا دیا…",
+   "say": "उसी रात किसी ने हमारे दरवाज़े के नीचे से एक ख़त सरका दिया…",
+   "img": "Night, a folded paper letter slides under an old wooden door into a dark room, thin lantern light from outside, mysterious",
+   "chars": [],
+   "move": "in",
+   "sfx": "paper sliding under a door"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "اس پر بس ایک جملہ لکھا تھا: سچ جاننا ہے تو پرانے کنویں پر آؤ… اکیلے۔",
+   "say": "उस पर बस एक जुमला लिखा था: सच जानना है तो पुराने कुँए पर आओ… अकेले।",
+   "img": "Afroz holds an open letter close to a lantern, his face shocked and thoughtful, dark room behind him",
+   "chars": [
+    "afroz"
+   ],
+   "move": "in"
+  }
+ ],
+ "outro": {
+  "voice": "cast_afroz",
+  "text": "کنویں پر کون انتظار کر رہا ہے؟ قسط 2 کل رات آٹھ بجے۔ افروز مرچنٹ کو فالو کریں۔",
+  "say": "कुँए पर कौन इंतज़ार कर रहा है? क़िस्त दो कल रात आठ बजे। अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "big1": "مٹی کا وعدہ",
+  "big2": "قسط 2 کل رات 8 بجے",
+  "line": "کنویں پر کون ہے؟"
+ }
+}

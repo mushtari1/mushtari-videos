@@ -257,7 +257,7 @@ def character_refs(ep):
     refs = {}
     d = os.path.join(AUTO, "assets", "chars"); os.makedirs(d, exist_ok=True)
     for name, desc in ep.get("characters", {}).items():
-        if desc.startswith("file:"):  # a real photo the user gave of HIMSELF (his own likeness only, never anyone else)
+        if desc.startswith("file:"):  # a real photo the user gave of HIMSELF, or (user 2026-12-24) of his own family for his drama series only
             refs[name] = os.path.join(AUTO, desc[5:]); continue
         f = os.path.join(d, f"{slug(name)}.png")
         make_image(f"Character reference sheet: full-body and clear face portrait of {desc}. Plain neutral "
@@ -585,12 +585,12 @@ def main(epf, outf):
 
     # 2. images (Gemini key, character refs for consistency)
     refs = character_refs(ep); grp = library.group_of(epf, ep)
-    used = set()
+    used = set(); priv = bool(ep.get("private"))  # "private": true = family faces: never take from or add to the shared picture library
     for k, s in enumerate(ep["scenes"]):
         r = [refs[c] for c in s.get("chars", []) if c in refs]
         keep = " Keep each person's face, clothes and look exactly as in the reference image(s)." if r else ""
         sh = bool(s.get("shadow")); out = os.path.join(wd, f"i{k}.png"); fresh = not os.path.exists(out)
-        if fresh:  # reuse a picture already paid for (same scene, or "reuse_img") before making a new one
+        if fresh and not priv:  # reuse a picture already paid for (same scene, or "reuse_img") before making a new one
             src = library.find_image(s, grp)
             if not src:  # user 2026-12-18: reuse any saved picture that fits, on every page ("reuse": false forces a new one)
                 src = pick_similar(s["img"], library.similar_candidates(s, grp, used))
@@ -598,7 +598,7 @@ def main(epf, outf):
             if src: library.restore(src, out); fresh = False; used.add(os.path.basename(src)); log("  image reused", os.path.basename(src))
         try: make_image(f"{s['img']}{keep} {ep.get('look', LOOK)} {GUARD_SHADOW if sh else GUARD}", out, r, check=True, shadow=sh)
         except SystemExit as e:  # user 2026-12-20 ("jo tasveerein hain unse banao"): Gemini credit empty -> build from saved pictures
-            if not fresh or not str(e).startswith("image failed"): raise
+            if priv or not fresh or not str(e).startswith("image failed"): raise
             c = library.similar_candidates(s, grp, used, k=1, floor=0.1)
             if not c and not library.gemini_can_spend("image"):  # user 2026-12-21: no video stops for the budget
                 global MUST_SPEND
@@ -611,7 +611,7 @@ def main(epf, outf):
                                        f"guessed): pick one by eye with \"reuse_img\" (python3 auto/library.py img <words>)")
             library.restore(c[0][0], out); fresh = False; used.add(os.path.basename(c[0][0]))
             log("  OFFLINE reuse (Gemini down), check this frame:", k, os.path.basename(c[0][0]))
-        if fresh: library.add_image(out, s["img"], grp, sh, s.get("chars"), f"{eid}/i{k}")
+        if fresh and not priv: library.add_image(out, s["img"], grp, sh, s.get("chars"), f"{eid}/i{k}")
     outro_src = ep["outro"].get("img_from_scene", len(ep["scenes"]) - 1)
 
     # 3. Veo clips for the key scenes (in parallel on ElevenLabs)
