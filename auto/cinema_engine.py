@@ -311,6 +311,17 @@ def spoken(s):
     return t
 
 LOCKED_VOICE = "X0Kc6dUd5Kws5uwEyOnL"  # Laksh: the ONLY voice on all channels (user 2026-12-17)
+# DRAMA CAST (user 2026-12-24, for the Afroz Merchant 8 PM drama series "Mitti Ka Wada" ONLY: "har kirdaar ki alag awaaz").
+# A scene "voice": "cast_<name>" uses that character's voice; everything else stays on LOCKED_VOICE (Laksh).
+CAST = {
+    "cast_afroz": "X0Kc6dUd5Kws5uwEyOnL",    # Afroz (lead, the user himself) = Laksh
+    "cast_biwi": "qdco8xGXiMJZ4OMhnmh8",     # wife - Hina, young Pakistani Urdu female
+    "cast_behen": "vS4crih74vZSDabYRsKh",    # sister - Mahnoor, fresh young female
+    "cast_ammi": "wSMP2ehaozb5I36yi8vg",     # Ammi - Dulari Didi, gentle older woman
+    "cast_abbu": "loam69dWMuO02Rk0RG3L",     # Abbu - Qaiser Nadeem, deep mature
+    "cast_chaudhry": "vamP8SB8evZBLrSqB3oW", # Chaudhry (fictional) - Rehan, authoritative
+    "cast_rauf": "GnmcdQ5D9NktfEwK2h3j",     # Munshi Rauf (fictional villain) - Kamran M
+}
 
 def voice(text, out, vname, speed=1.0, stability=0.45, style=0.35):
     """ElevenLabs Urdu voice (real human-like); edge-tts only if ElevenLabs fails."""
@@ -318,7 +329,7 @@ def voice(text, out, vname, speed=1.0, stability=0.45, style=0.35):
     # ki sab videos mein, baar baar nahi bolunga" = Laksh X0Kc6dUd5Kws5uwEyOnL. Every engine (cinema, kahani, trader, wafa,
     # seerat) goes through here, so any other voice in a script (Amjid, Kamran, Saira, character voices ...) is replaced.
     # Change ONLY if the user himself asks.
-    vid = LOCKED_VOICE
+    vid = CAST.get(vname, LOCKED_VOICE)
     key = f"{vid}|{speed}|{text}"; kf = out + ".key"  # a cached line is reused only for the same voice, speed and text
     if os.path.exists(out) and (not os.path.exists(kf) or open(kf, encoding="utf-8").read() == key): return
     for old in (out, out[:-4] + ".fit.mp3"):

@@ -1,3 +1,6 @@
 auto/cache/
 __pycache__/
 status/
+
+# Family photos / character sheets of the user and his family: private, never in this public repo (user 2026-12-24)
+auto/assets/chars/drama/
