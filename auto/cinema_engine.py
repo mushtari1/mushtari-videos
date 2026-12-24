@@ -317,7 +317,7 @@ CAST = {
     "cast_afroz": "X0Kc6dUd5Kws5uwEyOnL",    # Afroz (lead, the user himself) = Laksh
     "cast_biwi": "qdco8xGXiMJZ4OMhnmh8",     # wife - Hina, young Pakistani Urdu female
     "cast_behen": "vS4crih74vZSDabYRsKh",    # sister - Mahnoor, fresh young female
-    "cast_ammi": "wSMP2ehaozb5I36yi8vg",     # Ammi - Dulari Didi, gentle older woman
+    "cast_ammi": "o85TqPN3F4P7dWae2paA",     # Ammi - Reva, soft soothing (user 2026-12-24: dadi ki awaaz halki karo; was Dulari Didi)
     "cast_abbu": "loam69dWMuO02Rk0RG3L",     # Abbu - Qaiser Nadeem, deep mature
     "cast_chaudhry": "vamP8SB8evZBLrSqB3oW", # Chaudhry (fictional) - Rehan, authoritative
     "cast_rauf": "GnmcdQ5D9NktfEwK2h3j",     # Munshi Rauf (fictional villain) - Kamran M
