@@ -35,10 +35,15 @@
    "kind": "teaser",
    "script": "auto/drama/MKWT3-mitti-ka-wada-teaser-3.json",
    "file": "personal/MKWT3-mitti-ka-wada-teaser-3.mp4",
-   "status": "rendered",
+   "status": "posted",
    "post": "Afroz YouTube + Instagram after the user's review",
-   "duration": 31.9,
-   "rendered_date": "2026-12-24"
+   "duration": 30.9,
+   "rendered_date": "2026-12-24",
+   "date": "2026-12-24",
+   "ig_media_id": "18119638040241323",
+   "ig_first_comment_id": "18231443737337144",
+   "youtube": "https://www.youtube.com/watch?v=nwVxMQRLttA",
+   "ig_story": "stories/new/2026-12-24-afroz-MKWT3-mitti-ka-wada-teaser-3.mp4"
   },
   {
    "id": "MKW01",
