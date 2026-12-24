@@ -1,0 +1,95 @@
+{
+ "title": "TOP-DOWN ANALYSIS",
+ "subtitle": "ICT Smart Money Concepts",
+ "part": "ICT PART 14",
+ "handle": "@mushtaritrader",
+ "ig_caption_title": "ICT Lesson 14: Top-Down Analysis",
+ "hook": "CHHOTA CHART DHOKA DETA HAI?",
+ "hook_chart": "uptrend",
+ "yt_keep": [0, 2, 3, 4, 5, 6, 8, 11],
+ "scenes": [
+  {
+   "say": "کیا 5 Minute کا Chart آپ کو دھوکا دیتا ہے؟ آج کا سبق ہے Top-Down Analysis۔",
+   "sub": ""
+  },
+  {
+   "say": "پچھلے سبق میں سیکھا: Daily Bias۔ آج دیکھیں گے کہ Bias سے Entry تک کیسے پہنچیں۔",
+   "sub": "Recap: DAILY BIAS. Aaj: bias se ENTRY tak kaise pahunchein.",
+   "chart": "text",
+   "label": "RECAP: BIAS"
+  },
+  {
+   "say": "Top-Down Analysis کا مطلب: پہلے بڑا Timeframe، پھر چھوٹا۔ اوپر سے نیچے کی طرف۔",
+   "sub": "TOP-DOWN = pehle BARA timeframe, phir CHHOTA. Upar se neeche.",
+   "chart": "list",
+   "label": "TOP-DOWN = 3 LEVELS",
+   "items": [
+    "Monthly / Weekly / Daily",
+    "4H / 1H",
+    "15m / 5m"
+   ]
+  },
+  {
+   "say": "پہلا قدم: Weekly اور Daily Chart پر Trend اور Draw on Liquidity دیکھیں۔ یہ بتاتا ہے کس طرف Trade کرنی ہے۔",
+   "sub": "Step 1: WEEKLY + DAILY: trend aur draw on liquidity. Direction yahan se.",
+   "chart": "uptrend",
+   "label": "STEP 1: HTF BIAS"
+  },
+  {
+   "say": "دوسرا قدم: 4 Hour اور 1 Hour پر اس Direction میں Order Block یا Fair Value Gap تلاش کریں۔",
+   "sub": "Step 2: 4H / 1H par usi direction mein ORDER BLOCK ya FVG dhoondein.",
+   "chart": "order_block",
+   "label": "STEP 2: ZONE"
+  },
+  {
+   "say": "تیسرا قدم: جب قیمت اس Zone میں آئے، تو 15 Minute یا 5 Minute پر Break of Structure کا انتظار کریں۔",
+   "sub": "Step 3: price zone mein aaye to 15m / 5m par BOS ka intezaar.",
+   "chart": "bos",
+   "label": "STEP 3: LTF BOS"
+  },
+  {
+   "say": "پھر چھوٹے Chart پر Entry، Stop Loss Swing کے پیچھے، اور Target بڑے Chart کی Liquidity پر۔",
+   "sub": "ENTRY chhote chart par, STOP LOSS swing ke peeche, TARGET bari liquidity par.",
+   "chart": "entry",
+   "label": "ENTRY + SL + TP"
+  },
+  {
+   "say": "اصول: سارے Timeframe ایک ہی طرف ہوں، جیسے Daily بھی Bullish اور 4 Hour بھی Bullish، تو Setup زیادہ مضبوط ہوتا ہے۔",
+   "sub": "Rule: saare timeframes EK HI TARAF hon to setup zyada mazboot.",
+   "chart": "text",
+   "label": "ALIGNMENT"
+  },
+  {
+   "say": "غلطی: صرف ایک Minute کا Chart دیکھ کر Trade کرنا۔ بڑا Chart Bearish ہو تو چھوٹا Buy اکثر ٹوٹ جاتا ہے۔",
+   "sub": "Ghalti: sirf 1 MINUTE dekh kar trade. Bara chart bearish ho to chhota BUY aksar toot jata hai.",
+   "chart": "downtrend",
+   "label": "COMMON MISTAKE"
+  },
+  {
+   "say": "بڑا اور چھوٹا Chart الگ الگ بتائیں، تو انتظار کریں۔ Trade نہ کرنا بھی ٹھیک فیصلہ ہے۔",
+   "sub": "Timeframes ulte hon to INTEZAAR. Trade na karna bhi theek faisla.",
+   "chart": "text",
+   "label": "NO ALIGN = WAIT"
+  },
+  {
+   "say": "یاد رکھیں، کوئی بھی Setup گارنٹی نہیں۔ ہمیشہ Stop Loss اور Risk Management رکھیں۔",
+   "sub": "Koi setup GUARANTEE nahi: hamesha STOP LOSS + RISK MANAGEMENT.",
+   "chart": "text",
+   "label": "RISK FIRST"
+  },
+  {
+   "say": "آج کا ہوم ورک: ایک Pair لیں، Daily، 1 Hour اور 5 Minute پر Bias، Zone اور BOS لکھیں۔",
+   "sub": "Homework: ek pair par DAILY, 1H, 5m: bias, zone aur BOS likhein.",
+   "chart": "text",
+   "label": "HOMEWORK"
+  }
+ ],
+ "outro": {
+  "say": "اگلے سبق میں سیکھیں گے Silver Bullet، یعنی خاص وقت کا ایک Setup۔ فالو ضرور کریں۔",
+  "sub": "",
+  "big1": "NEXT: PART 15",
+  "big2": "SILVER BULLET",
+  "line": "Follow karein @mushtaritrader"
+ },
+ "voice_speed": 1.0
+}

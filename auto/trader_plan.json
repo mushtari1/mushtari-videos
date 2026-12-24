@@ -296,7 +296,13 @@
    "part": "ICT PART 14",
    "points": "Monthly/Weekly/Daily -> 4H/1H -> 15m/5m entry; align timeframes",
    "charts": "uptrend, bos, entry",
-   "status": "todo"
+   "status": "rendered",
+   "script": "auto/trader/014-top-down-analysis.json",
+   "file": "trading/014-top-down-analysis.mp4",
+   "length_s": 82.7,
+   "yt_file": "trading/014-top-down-analysis-yt.mp4",
+   "yt_length_s": 57.8,
+   "note": "Rendered 2026-12-24 by the 6:41 PM task. Top-Down = HTF bias (Weekly/Daily) -> 4H/1H zone (OB/FVG) -> 15m/5m BOS entry, SL behind swing, TP at HTF liquidity; alignment rule; mistake: only 1-minute chart; no align = wait; risk first; homework 3 timeframes. Full STT clean (1-minute line fixed). Frames checked."
   },
   {
    "id": "015",
