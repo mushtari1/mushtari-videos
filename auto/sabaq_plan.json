@@ -48,7 +48,7 @@
    "fb": "skipped: Afroz Merchant FB page not connected",
    "ig_media_id": null,
    "ig_first_comment_id": null,
-   "todo": "first comment once media id shows in get_data"
+   "ig_first_comment": "skipped: media_id not visible in Windsor get_data by 01:49Z (cache ~99 min); retried twice"
   },
   {
    "id": "AS004",
