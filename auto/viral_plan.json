@@ -180,16 +180,23 @@
    "slug": "roshni-ka-safar-motion",
    "format": "facts-motion",
    "title": "Roshni ka safar (motion)",
-   "status": "rendered",
+   "status": "posted",
    "file": "viral/V010-roshni-ka-safar-motion.mp4",
    "script": "auto/viral/V010-roshni-ka-safar-motion.json",
    "engine": "auto/tools/light_journey.py",
    "story_image": "viral/V010-story.jpg",
-   "duration": 137.6,
+   "duration": 138.8,
    "rendered": "2026-12-23",
    "yt_title": "Roshni Ki Raftaar Se Kainaat Ka Safar (Full Animation) | Aakhir Mein SubhanAllah #shorts",
    "fiction": false,
-   "why": "User did not like V009 (stills); asked for a ~2 min motion version like his reference: light leaving Earth with a live counter, solar system, Milky Way, black hole, far edge. New procedural engine tools/light_journey.py (no image cost). Waiting for user OK before posting."
+   "why": "User did not like V009 (stills); asked for a ~2 min motion version like his reference: light leaving Earth with a live counter, solar system, Milky Way, black hole, far edge. New procedural engine tools/light_journey.py (no image cost). Waiting for user OK before posting.",
+   "posted": "2026-12-24",
+   "ig_media_id": "18000341520106260",
+   "ig_permalink": "https://www.instagram.com/reel/DhT4CUJhmKV/",
+   "ig_comment_id": "18071577686626802",
+   "ig_story_id": "18019571483994543",
+   "yt_video_id": "HGkg0WVz6P8",
+   "note": "Pronunciation fixed per user: Masjid-e-Aqsa, Nabi Kareem (S.A.W), kehkashan (aerab), markaz; per-segment STT clean. V009 kept (not deleted)."
   }
  ],
  "ideas": [
