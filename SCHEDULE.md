@@ -109,3 +109,4 @@ Friday: 33 + 15 (Jumma) = 48 posts, and 23 + 10 (Jumma teasers: 7 IG + 3 FB) = 3
 - The 6:13 PM Cartoons evening kids cartoon no longer posts: it only renders tomorrow's 8 AM cartoon (trig_013L4kbHxtMprZgWeQTNRqQR). Cartoons = 2 posts a day.
 - WhatsApp Seerat status pack moved from 5:53 AM to 8:13 AM (trig_01Wki2qRbPkkqusxwET48dv8).
 - Other brands (Wafa, Trader, Gems, Perfume, Lights) unchanged for now; the user will give their posting plan.
+- Same day, user: "Mushtari Gemstone pe jo pathar wali video hai … ye rakho (Islamic hissa rakho). 4 page pe Facebook, Insta, YouTube jod dena hai." Gems is the 4th focus page: Gems collection reel 7:57 AM (was 2:43 PM, trig_01TGLdZPTKY9Wke5uwHewnNh), Aaj ka Pathar 7:57 PM (was 9:53 PM, trig_01TiKjdkeK2w8S8Pn9c6UnUX), Islamic part kept. Afroz Sabaq now also goes to YouTube 172109 (trig_0128u3LEnj35oS8v6c36ZuDb). Facebook: Gems and Afroz Merchant have no Facebook Page in Windsor yet; add them to the tasks once connected.
