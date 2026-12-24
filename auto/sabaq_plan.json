@@ -54,7 +54,13 @@
    "id": "AS004",
    "slug": "abbu-ki-missed-calls",
    "idea": "Bilal Abbu ki calls ignore karta hai; ek din call nahi aati, woh daud kar ghar aata hai; sabaq: walidain ki awaaz ki qadr",
-   "status": "todo"
+   "status": "rendered",
+   "duration": 115.9,
+   "file": "personal/AS004-abbu-ki-missed-calls.mp4",
+   "script": "auto/sabaq/AS004-abbu-ki-missed-calls.json",
+   "rendered_date": "2026-12-24",
+   "stt_checked": true,
+   "credit_note": "10 new ElevenLabs pictures (Gemini 402, prepaid credits depleted); Quran picture reused from AS003. Daily EL guard raised to 40000 for this render."
   },
   {
    "id": "AS005",

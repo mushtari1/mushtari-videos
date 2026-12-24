@@ -1,0 +1,324 @@
+{
+ "id": "AS004",
+ "slug": "abbu-ki-missed-calls",
+ "look": "2d",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "follow": "Aise aur sabaq ke liye follow karein",
+ "voice": "laksh",
+ "music": "nasheed",
+ "music_volume": 0.24,
+ "min_len": 110,
+ "max_len": 160,
+ "title": [
+  "Ek din Abbu ki call nahi aayi…",
+  "Aur main bhaag kar ghar pohancha"
+ ],
+ "yt_title": "Abbu Ki Missed Calls | Sabaq Amoz Kahani | Afroz Merchant",
+ "moral": "Maa baap ki awaaz ki qadr karein; ek din yeh phone bajna band ho jayega",
+ "note": "Original sabaq-amoz kahani (fiction). Quran line = Surah Bani Israil 17:23 meaning only, no Arabic recitation. Fixed cast Bilal + Abbu; no other main face. Quran picture reused from AS003 (copied into cache as i19).",
+ "characters": {
+  "bilal": "lib:bilal",
+  "abbu": "lib:abbu"
+ },
+ "outro": {
+  "text": "ایسے اور سبق کے لیے، افروز مرچنٹ کو فالو کریں۔",
+  "say": "ऐसे और सबक़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "roman": "Aise aur sabaq ke liye, Afroz Merchant ko follow karein."
+ },
+ "scenes": [
+  {
+   "text": "ایک دن ابو کی call نہیں آئی… اور میں زندگی میں پہلی بار office سے بھاگ کر گھر پہنچا۔",
+   "say": "एक दिन अब्बू की call नहीं आई… और मैं ज़िंदगी में पहली बार office से भाग कर घर पहुँचा।",
+   "roman": "Ek din Abbu ki call NAHI aayi… aur main zindagi mein pehli baar office se BHAAG kar ghar pohancha.",
+   "hl": [
+    "nahi",
+    "bhaag"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "img": "Evening rush in a busy Pakistani city street, the young man in office shirt and trousers running fast with a laptop bag, worried face, blurred traffic lights behind, dramatic motion. ONLY ONE clear person. No signboard, no writing, no text on any phone screen."
+  },
+  {
+   "text": "اس دن سمجھ آیا کہ وہ روز کی calls کیا تھیں۔",
+   "say": "उस दिन समझ आया कि वो रोज़ की calls क्या थीं।",
+   "roman": "Us din samajh aaya ke woh roz ki CALLS kya thin.",
+   "hl": [
+    "calls"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "same": 0,
+   "img": "(same picture as scene 0)"
+  },
+  {
+   "text": "میں شہر میں نوکری کرتا تھا۔ ابو گاؤں والے گھر میں اکیلے رہتے تھے۔",
+   "say": "मैं शहर में नौकरी करता था। अब्बू गाँव वाले घर में अकेले रहते थे।",
+   "roman": "Main shehar mein naukri karta tha. Abbu gaon wale ghar mein AKELE rehte the.",
+   "hl": [
+    "akele"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "img": "A modern Pakistani office at evening, the young man in office shirt sitting at a desk with a laptop, busy and tired, a mobile phone lying face up on the desk lighting up with an incoming call, glass windows with city lights behind. ONLY ONE person. No signboard, no writing, no text on any phone screen."
+  },
+  {
+   "text": "روز شام سات بجے ان کی call آتی۔ ہر روز وہی سوال: بیٹا، کھانا کھایا؟",
+   "say": "रोज़ शाम सात बजे उनकी call आती। हर रोज़ वही सवाल: बेटा, खाना खाया?",
+   "roman": "Roz shaam SAAT baje un ki call aati. Har roz wohi sawal: Beta, KHANA khaya?",
+   "hl": [
+    "saat",
+    "khana"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "same": 2,
+   "img": "(same picture as scene 2)"
+  },
+  {
+   "text": "میں اکثر phone الٹا کر دیتا۔ meeting ہے، بعد میں کروں گا۔",
+   "say": "मैं अक्सर phone उल्टा कर देता। meeting है, बाद में करूँगा।",
+   "roman": "Main aksar phone ULTA kar deta. Meeting hai, baad mein karunga.",
+   "hl": [
+    "ulta"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "same": 2,
+   "img": "(same picture as scene 2)"
+  },
+  {
+   "text": "کبھی اٹھاتا بھی، تو بس اتنا کہتا: ہاں ابو، ٹھیک ہوں، ابھی busy ہوں۔",
+   "say": "कभी उठाता भी, तो बस इतना कहता: हाँ अब्बू, ठीक हूँ, अभी busy हूँ।",
+   "roman": "Kabhi uthata bhi, to bas itna kehta: Haan Abbu, theek hoon, abhi BUSY hoon.",
+   "hl": [
+    "busy"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "same": 2,
+   "img": "(same picture as scene 2)"
+  },
+  {
+   "text": "اور phone کاٹ دیتا۔ کبھی سوچا ہی نہیں کہ دوسری طرف کوئی اکیلا بیٹھا ہے۔",
+   "say": "और phone काट देता। कभी सोचा ही नहीं कि दूसरी तरफ़ कोई अकेला बैठा है।",
+   "roman": "Aur phone KAAT deta. Kabhi socha hi nahi ke doosri taraf koi AKELA baitha hai.",
+   "hl": [
+    "kaat",
+    "akela"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "same": 2,
+   "img": "(same picture as scene 2)"
+  },
+  {
+   "text": "پھر ایک دن، شام کے سات بجے… phone نہیں بجا۔",
+   "say": "फिर एक दिन, शाम के सात बजे… phone नहीं बजा।",
+   "roman": "Phir ek din, shaam ke saat baje… phone NAHI baja.",
+   "hl": [
+    "nahi baja"
+   ],
+   "chars": [],
+   "img": "An empty office desk at night, a dark silent mobile phone lying alone beside a laptop, a round wall clock behind with hands at seven o'clock and no numbers, lonely blue light, quiet mood. No people. No signboard, no writing, no text on any phone screen."
+  },
+  {
+   "text": "آٹھ بجے… نو بجے… کوئی call نہیں۔",
+   "say": "आठ बजे… नौ बजे… कोई call नहीं।",
+   "roman": "Aath baje… nau baje… koi call NAHI.",
+   "hl": [
+    "nahi"
+   ],
+   "chars": [],
+   "same": 7,
+   "img": "(same picture as scene 7)"
+  },
+  {
+   "text": "میں نے خود call کی۔ phone بند تھا۔",
+   "say": "मैंने ख़ुद call की। phone बंद था।",
+   "roman": "Maine khud call ki. Phone BAND tha.",
+   "hl": [
+    "band"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "img": "Night, the young man in office shirt standing at a large office window with the phone pressed to his ear, very worried face, city lights reflected in the glass. ONLY ONE person. No signboard, no writing, no text on any phone screen."
+  },
+  {
+   "text": "میرا دل بیٹھ گیا۔ میں اسی وقت bus پکڑ کر گاؤں کی طرف نکل گیا۔",
+   "say": "मेरा दिल बैठ गया। मैं उसी वक़्त bus पकड़ कर गाँव की तरफ़ निकल गया।",
+   "roman": "Mera dil baith gaya. Main usi waqt BUS pakar kar gaon ki taraf nikal gaya.",
+   "hl": [
+    "bus"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "img": "Inside a night bus on a dark highway, the young man sitting by the window with his laptop bag on his lap, staring out with tears in his eyes, passing headlights. ONLY ONE clear person, other seats empty. No signboard, no writing, no text on any phone screen."
+  },
+  {
+   "text": "پوری رات راستے میں صرف ایک ہی دعا تھی: یا اللہ، ابو ٹھیک ہوں۔ اور وہ ساری calls یاد آتی رہیں جو میں نے کاٹ دی تھیں۔",
+   "say": "पूरी रात रास्ते में सिर्फ़ एक ही दुआ थी: या अल्लाह, अब्बू ठीक हों। और वो सारी calls याद आती रहीं जो मैंने काट दी थीं।",
+   "roman": "Poori raat raaste mein sirf ek hi DUA thi: Ya Allah, Abbu theek hon. Aur woh saari calls yaad aati rahin jo maine kaat di thin.",
+   "hl": [
+    "dua",
+    "kaat"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "same": 10,
+   "img": "(same picture as scene 10)"
+  },
+  {
+   "text": "فجر کے وقت گھر پہنچا۔ دروازہ کھولا، تو ابو صحن میں چارپائی پر بیٹھے چائے پی رہے تھے۔",
+   "say": "फ़ज्र के वक़्त घर पहुँचा। दरवाज़ा खोला, तो अब्बू सहन में चारपाई पर बैठे चाय पी रहे थे।",
+   "roman": "Fajr ke waqt ghar pohancha. Darwaza khola, to Abbu sehan mein charpai par baithe CHAI pi rahe the.",
+   "hl": [
+    "chai"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "img": "Soft dawn in a simple village courtyard, the father sitting calmly on a woven charpai holding a cup of tea, the young man in crumpled office clothes with a bag just entering through an old wooden door, both looking at each other, birds, golden light. ONLY TWO people. No signboard, no writing, no text on any phone screen."
+  },
+  {
+   "text": "مجھے دیکھ کر حیران ہو گئے: بیٹا، تم؟ سب خیریت؟",
+   "say": "मुझे देख कर हैरान हो गए: बेटा, तुम? सब ख़ैरियत?",
+   "roman": "Mujhe dekh kar hairaan ho gaye: Beta, TUM? Sab khairiyat?",
+   "hl": [
+    "tum"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "same": 12,
+   "img": "(same picture as scene 12)"
+  },
+  {
+   "text": "پتا چلا، ان کا پرانا phone ہاتھ سے گر کر ٹوٹ گیا تھا۔",
+   "say": "पता चला, उनका पुराना phone हाथ से गिर कर टूट गया था।",
+   "roman": "Pata chala, un ka purana phone haath se gir kar TOOT gaya tha.",
+   "hl": [
+    "toot"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "img": "Close-up of the father's old wrinkled hands holding a small old keypad mobile phone with a cracked dark screen, courtyard dawn light, the charpai behind. ONLY ONE person, only hands and chest visible. No signboard, no writing, no text on any phone screen."
+  },
+  {
+   "text": "میں ان کے گلے لگ کر رو پڑا۔",
+   "say": "मैं उनके गले लग कर रो पड़ा।",
+   "roman": "Main un ke GALE LAG kar ro para.",
+   "hl": [
+    "gale lag"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "img": "Dawn in the village courtyard, the young man hugging his father tightly and crying, the father patting his back with a gentle smile, a cup of tea on the charpai, warm emotional golden light. ONLY TWO people. No signboard, no writing, no text on any phone screen."
+  },
+  {
+   "text": "ابو نے کہا: پگلے، میں تو بس تمہاری آواز سننے کے لیے call کرتا تھا۔",
+   "say": "अब्बू ने कहा: पगले, मैं तो बस तुम्हारी आवाज़ सुनने के लिए call करता था।",
+   "roman": "Abbu ne kaha: Pagle, main to bas tumhari AAWAZ sunne ke liye call karta tha.",
+   "hl": [
+    "aawaz"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "same": 15,
+   "img": "(same picture as scene 15)"
+  },
+  {
+   "text": "کھانا کھایا، یہ تو بہانہ تھا۔",
+   "say": "खाना खाया, ये तो बहाना था।",
+   "roman": "Khana khaya, yeh to BAHANA tha.",
+   "hl": [
+    "bahana"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "same": 15,
+   "img": "(same picture as scene 15)"
+  },
+  {
+   "text": "اس دن سمجھا: جو call میرے لیے ایک منٹ کی تھی، وہ ان کے پورے دن کا انتظار تھی۔",
+   "say": "उस दिन समझा: जो call मेरे लिए एक मिनट की थी, वो उनके पूरे दिन का इंतज़ार थी।",
+   "roman": "Us din samjha: jo call mere liye ek minute ki thi, woh un ke poore din ka INTEZAAR thi.",
+   "hl": [
+    "intezaar"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "img": "Evening in the village courtyard, the father sitting alone on the charpai under a lantern, holding his old keypad phone in both hands and looking at it hopefully, waiting, quiet lonely mood, dusk sky. ONLY ONE person. No signboard, no writing, no text on any phone screen."
+  },
+  {
+   "text": "قرآن میں اللہ فرماتا ہے: ماں باپ کے ساتھ اچھا سلوک کرو، اور انہیں اُف تک نہ کہو۔",
+   "say": "क़ुरआन में अल्लाह फ़रमाता है: माँ बाप के साथ अच्छा सुलूक करो, और उन्हें उफ़ तक न कहो।",
+   "roman": "Quran mein Allah farmata hai: maa baap ke saath achha sulook karo, aur unhein UFF tak na kaho.",
+   "hl": [
+    "uff"
+   ],
+   "chars": [],
+   "img": "An open Quran resting on a carved wooden rehal stand on a prayer mat, soft dawn light from a window, pages shown softly blurred with no readable script. No people."
+  },
+  {
+   "text": "میں نے ابو کو نیا phone لے کر دیا۔",
+   "say": "मैंने अब्बू को नया phone ले कर दिया।",
+   "roman": "Maine Abbu ko NAYA phone le kar diya.",
+   "hl": [
+    "naya"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "img": "Bright morning in the village courtyard, the young man smiling and handing a new simple mobile phone to his father, who holds it happily with both hands, sunlight, joyful warm mood. ONLY TWO people. No signboard, no writing, no text on any phone screen."
+  },
+  {
+   "text": "اور اب شام سات بجے، call میں کرتا ہوں، پہلی گھنٹی پر۔ اور سب سے پہلے پوچھتا ہوں: ابو، کھانا کھایا؟",
+   "say": "और अब शाम सात बजे, call मैं करता हूँ, पहली घंटी पर। और सब से पहले पूछता हूँ: अब्बू, खाना खाया?",
+   "roman": "Aur ab shaam saat baje, call MAIN karta hoon, pehli ghanti par. Aur sab se pehle poochta hoon: Abbu, KHANA khaya?",
+   "hl": [
+    "main",
+    "khana"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "same": 2,
+   "img": "(same picture as scene 2)"
+  },
+  {
+   "text": "سبق: ماں باپ کی آواز کی قدر کریں۔ ایک دن یہ phone بجنا بند ہو جائے گا، اور ہم صرف انتظار کرتے رہ جائیں گے۔",
+   "say": "सबक़: माँ बाप की आवाज़ की क़द्र करें। एक दिन ये phone बजना बंद हो जाएगा, और हम सिर्फ़ इंतज़ार करते रह जाएँगे।",
+   "roman": "Sabaq: maa baap ki aawaz ki QADR karein. Ek din yeh phone bajna band ho jayega, aur hum sirf intezaar karte reh jayenge.",
+   "hl": [
+    "qadr"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "same": 18,
+   "img": "(same picture as scene 18)"
+  }
+ ]
+}

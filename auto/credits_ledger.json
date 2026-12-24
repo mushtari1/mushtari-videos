@@ -107,10 +107,10 @@
  },
  "2026-12-24": {
   "calls": {
-   "/v1/flows/image": 23868,
+   "/v1/flows/image": 29988,
    "/v1/sound-generation": 231,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 2674
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 3466
   },
-  "spent": 26773
+  "spent": 33685
  }
 }
