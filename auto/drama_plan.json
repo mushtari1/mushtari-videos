@@ -53,12 +53,14 @@
    "script": "auto/drama/MKW01-mitti-ka-wada-1.json",
    "file": "personal/MKW01-mitti-ka-wada-1.mp4",
    "status": "rendered",
-   "duration": 116.8,
+   "duration": 116.9,
    "rendered_date": "2026-12-24",
    "stt_checked": true,
    "note": "3 pictures remade (wrong face with sister, signboard, writing on ledger); 22+ ElevenLabs pictures (Gemini 402); scene 17 picture remade (school signboard text)",
    "motion": "8 of 21 scenes Veo (0-5, 15, 20); the rest still-picture motion: ElevenLabs quota ran out (2,479 credits left)",
-   "title": "Imaandaari (new emotional story)"
+   "title": "Imaandaari (new emotional story)",
+   "approved": true,
+   "approved_note": "user 2026-12-24 night: \"Ok\" then \"kal mera episode pehla wala post hoga na?\" (new emotional version, 116.9 s)"
   }
  ],
  "outline_old_family_version": [
