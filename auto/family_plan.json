@@ -79,7 +79,13 @@
    "slug": "dada-ki-ainak",
    "title": "Dada Ki Ainak",
    "idea": "Bachche Dada ka mazaak udate hain; phir pata chalta hai Dada ne Abbu ko kaise paala",
-   "status": "todo"
+   "status": "rendered",
+   "file": "cartoons/family/F005-dada-ki-ainak.mp4",
+   "script": "auto/family/F005-dada-ki-ainak.json",
+   "story": "cartoons/family/F005-story.jpg",
+   "duration": 116.2,
+   "ref": "Quran 46:15",
+   "rendered_date": "2026-12-24"
   },
   {
    "id": "F006",

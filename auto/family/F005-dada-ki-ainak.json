@@ -1,0 +1,298 @@
+{
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "follow": "Family movies • follow karein",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "nasheed",
+ "music_volume": 0.32,
+ "sfx_volume": 0.35,
+ "audience": "family (general audience, not made for kids)",
+ "max_len": 118,
+ "min_len": 90,
+ "id": "F005",
+ "ref": "Quran 46:15",
+ "title": [
+  "DADA ki ainak…",
+  "mazaaq ya MOHABBAT?"
+ ],
+ "yt_title": "Dada Ki Ainak | Family Mini Movie | Buzurgon Ki Izzat | Mushtari Cartoons",
+ "note": "Original family story (fiction). Ending: Quran Al-Ahqaf 46:15 (meaning only, partial: the man of forty prays to be grateful for the favour on him and his parents); no Arabic voiced. Frames 6, 13, 15 reused from F004 i9, F004 i11, F003 i11.",
+ "characters": {
+  "f_abbu": "lib:f_abbu",
+  "f_ammi": "lib:f_ammi",
+  "f_hamza": "lib:f_hamza",
+  "f_sara": "lib:f_sara",
+  "f_dost": "lib:f_dost",
+  "dada": "lib:dada",
+  "dada_jawan": "a thin young Pakistani village father about 30 years old from long ago, short black hair, a small black moustache, no beard, kind tired eyes, a plain faded white kurta and shalwar, a cloth scarf on his shoulder (an invented character)"
+ },
+ "scenes": [
+  {
+   "text": "دادا کی عینک ان کے سر پر تھی، اور وہ پورے گھر میں اسے ڈھونڈ رہے تھے۔ حمزہ اور سارہ ہنس ہنس کے لوٹ پوٹ ہو گئے۔",
+   "say": "दादा की ऐनक उन के सर पर थी, और वो पूरे घर में उसे ढूँढ रहे थे। हमज़ा और सारा हँस हँस के लोट पोट हो गए।",
+   "roman": "Dada ki ainak unke sar par thi, aur woh poore ghar mein use dhoond rahe the. Hamza aur Sara hans hans ke lot pot ho gaye.",
+   "hl": [
+    "ainak"
+   ],
+   "chars": [
+    "dada",
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "Bright living room of a simple Pakistani home: the kind grandfather bending to search under sofa cushions, his round glasses pushed up on top of his white prayer cap, the 13-year-old boy and Sara, the 7-year-old girl, her hair fully covered by a pink dupatta laughing loudly on the sofa.",
+   "sfx": "child laughing, warm home ambience"
+  },
+  {
+   "text": "حمزہ بولا: دادا، عینک تو آپ کے سر پر ہے! آپ تو سب کچھ بھول جاتے ہیں۔",
+   "say": "हमज़ा बोला: दादा, ऐनक तो आप के सर पर है! आप तो सब कुछ भूल जाते हैं।",
+   "roman": "Hamza bola: Dada, ainak to aap ke sar par hai! Aap to sab kuch bhool jaate hain.",
+   "hl": [
+    "bhool"
+   ],
+   "img": "(same picture as scene 0)",
+   "same": 0
+  },
+  {
+   "text": "دادا نے اخبار آگے کیا: بیٹا، ذرا پڑھ کے سنا دو۔ حمزہ فون سے نظر ہٹائے بغیر بولا: دادا، ابھی نہیں۔",
+   "say": "दादा ने अख़बार आगे किया: बेटा, ज़रा पढ़ के सुना दो। हमज़ा फ़ोन से नज़र हटाए बग़ैर बोला: दादा, अभी नहीं।",
+   "roman": "Dada ne akhbaar aage kiya: beta, zara padh ke suna do. Hamza phone se nazar hataaye baghair bola: Dada, abhi nahi.",
+   "hl": [
+    "akhbaar"
+   ],
+   "chars": [
+    "dada",
+    "f_hamza"
+   ],
+   "img": "The grandfather sitting in an old armchair holding a folded newspaper out towards the 13-year-old boy, who sits on the sofa looking at a mobile phone and turning away. Afternoon light.",
+   "sfx": "clock ticking in an empty room"
+  },
+  {
+   "text": "دادا آہستہ آہستہ چلتے تھے، ہر کام میں انہیں دیر لگتی تھی۔",
+   "say": "दादा आहिस्ता आहिस्ता चलते थे, हर काम में उन्हें देर लगती थी।",
+   "roman": "Dada aahista aahista chalte the, har kaam mein unhein der lagti thi.",
+   "hl": [
+    "aahista"
+   ],
+   "img": "(same picture as scene 2)",
+   "same": 2
+  },
+  {
+   "text": "پھر حمزہ نے دادا کی نقل اتاری: کمر جھکا کے، ناک پر عینک رکھ کے۔ سارہ خوب ہنسی۔",
+   "say": "फिर हमज़ा ने दादा की नक़ल उतारी: कमर झुका के, नाक पर ऐनक रख के। सारा ख़ूब हँसी।",
+   "roman": "Phir Hamza ne Dada ki naqal utaari: kamar jhuka ke, naak par ainak rakh ke. Sara khoob hansi.",
+   "hl": [
+    "naqal"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "The 13-year-old boy playfully imitating an old man, back bent, holding a broom handle as a walking stick, toy glasses low on his nose, Sara, the 7-year-old girl, her hair fully covered by a pink dupatta laughing with hands over her mouth, living room.",
+   "sfx": "child laughing, warm home ambience"
+  },
+  {
+   "text": "تبھی دادا کے کانپتے ہاتھوں سے چائے کا کپ گر گیا۔ حمزہ بولا: اُف دادا! آپ سے تو کچھ ٹھیک ہوتا ہی نہیں!",
+   "say": "तभी दादा के काँपते हाथों से चाय का कप गिर गया। हमज़ा बोला: उफ़ दादा! आप से तो कुछ ठीक होता ही नहीं!",
+   "roman": "Tabhi Dada ke kaanpte haathon se chai ka cup gir gaya. Hamza bola: uff Dada! Aap se to kuch theek hota hi nahi!",
+   "hl": [
+    "cup",
+    "uff"
+   ],
+   "chars": [
+    "dada",
+    "f_hamza"
+   ],
+   "img": "A broken white teacup and spilled tea on the floor beside the grandfather's armchair, the grandfather looking down sad and ashamed with trembling hands, the 13-year-old boy standing and complaining with his arms raised."
+  },
+  {
+   "text": "دروازے پر کھڑے ابو نے سب دیکھ لیا۔ وہ کچھ نہیں بولے، بس ان کی آنکھیں بھر آئیں۔",
+   "say": "दरवाज़े पर खड़े अब्बू ने सब देख लिया। वो कुछ नहीं बोले, बस उन की आँखें भर आईं।",
+   "roman": "Darwaze par khade Abbu ne sab dekh liya. Woh kuch nahi bole, bas un ki aankhen bhar aayin.",
+   "hl": [
+    "aankhen"
+   ],
+   "img": "(reused frame)"
+  },
+  {
+   "text": "رات کو ابو حمزہ کے پاس بیٹھے، اور ایک پرانا صندوق کھولا۔",
+   "say": "रात को अब्बू हमज़ा के पास बैठे, और एक पुराना संदूक़ खोला।",
+   "roman": "Raat ko Abbu Hamza ke paas baithe, aur ek purana sandooq khola.",
+   "hl": [
+    "sandooq"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "Night in a bedroom lit by a warm lamp: the father and the 13-year-old boy sitting on the floor in front of an old open tin trunk full of faded old photographs and an old pair of round glasses.",
+   "sfx": "cloth rustle"
+  },
+  {
+   "text": "ابو بولے: چالیس سال پہلے، ایک گاؤں میں ایک غریب آدمی رہتا تھا۔ اس کا ایک چھوٹا سا بیٹا تھا۔",
+   "say": "अब्बू बोले: चालीस साल पहले, एक गाँव में एक ग़रीब आदमी रहता था। उस का एक छोटा सा बेटा था।",
+   "roman": "Abbu bole: chalees saal pehle, ek gaon mein ek ghareeb aadmi rehta tha. Us ka ek chhota sa beta tha.",
+   "hl": [
+    "gaon"
+   ],
+   "chars": [
+    "dada_jawan"
+   ],
+   "img": "Warm golden flashback: the young village father (same as reference) carrying a small 5-year-old boy in a little kurta on his shoulders along a dusty village path at sunset, mud houses and fields behind.",
+   "sfx": "dawn birds"
+  },
+  {
+   "text": "وہ آدمی صبح سے شام تک دھوپ میں مزدوری کرتا، تاکہ بیٹا اسکول جا سکے۔",
+   "say": "वो आदमी सुबह से शाम तक धूप में मज़दूरी करता, ताकि बेटा स्कूल जा सके।",
+   "roman": "Woh aadmi subah se shaam tak dhoop mein mazdoori karta, taake beta school ja sake.",
+   "hl": [
+    "mazdoori"
+   ],
+   "chars": [
+    "dada_jawan"
+   ],
+   "img": "Warm flashback: the young village father (same as reference) carrying heavy bricks on his head at a construction site in harsh midday sun, sweat on his face, tired but determined."
+  },
+  {
+   "text": "ایک رات بچے کو تیز بخار ہوا۔ وہ ساری رات جاگ کر اس کے ماتھے پر گیلی پٹی رکھتا رہا۔",
+   "say": "एक रात बच्चे को तेज़ बुख़ार हुआ। वो सारी रात जाग कर उस के माथे पर गीली पट्टी रखता रहा।",
+   "roman": "Ek raat bachche ko tez bukhaar hua. Woh saari raat jaag kar us ke maathe par geeli patti rakhta raha.",
+   "hl": [
+    "bukhaar"
+   ],
+   "chars": [
+    "dada_jawan"
+   ],
+   "img": "Warm flashback at night: inside a small mud house lit by a lantern, the young village father (same as reference) sitting awake beside a sick small 5-year-old boy sleeping on a charpai, gently placing a wet cloth on the boy's forehead.",
+   "sfx": "candle flicker, soft night crickets"
+  },
+  {
+   "text": "کتابوں کے پیسے نہیں تھے، تو اس نے اپنی سائیکل بیچ دی، اور پیدل کام پر جانے لگا۔",
+   "say": "किताबों के पैसे नहीं थे, तो उस ने अपनी साइकिल बेच दी, और पैदल काम पर जाने लगा।",
+   "roman": "Kitaabon ke paise nahi the, to us ne apni cycle bech di, aur paidal kaam par jaane laga.",
+   "hl": [
+    "cycle"
+   ],
+   "chars": [
+    "dada_jawan"
+   ],
+   "img": "Warm flashback: the young village father (same as reference) handing his old bicycle to a village shopkeeper, while the small 5-year-old boy beside him happily hugs a few new schoolbooks."
+  },
+  {
+   "text": "رات کو لالٹین کی روشنی میں وہ خود بیٹے کو لکھنا سکھاتا، اور کہتا: تم پڑھ لکھ کر بڑے آدمی بنو گے۔",
+   "say": "रात को लालटेन की रोशनी में वो ख़ुद बेटे को लिखना सिखाता, और कहता: तुम पढ़ लिख कर बड़े आदमी बनोगे।",
+   "roman": "Raat ko lalten ki roshni mein woh khud bete ko likhna sikhata, aur kehta: tum parh likh kar bade aadmi banoge.",
+   "hl": [
+    "likhna"
+   ],
+   "chars": [
+    "dada_jawan"
+   ],
+   "img": "Warm flashback at night: the young village father (same as reference) sitting on the floor beside the small 5-year-old boy, guiding his hand as he writes on a wooden slate, a lantern glowing between them."
+  },
+  {
+   "text": "ابو نے آہستہ سے کہا: وہ چھوٹا بچہ میں تھا، حمزہ۔ اور وہ آدمی تمہارے دادا ہیں۔",
+   "say": "अब्बू ने आहिस्ता से कहा: वो छोटा बच्चा मैं था, हमज़ा। और वो आदमी तुम्हारे दादा हैं।",
+   "roman": "Abbu ne aahista se kaha: woh chhota bachcha main tha, Hamza. Aur woh aadmi tumhare Dada hain.",
+   "hl": [
+    "dada"
+   ],
+   "img": "(reused frame)"
+  },
+  {
+   "text": "ان کی آنکھیں ہمارے لیے جاگ جاگ کر کمزور ہوئی ہیں۔ یہ عینک ان کی محنت کی نشانی ہے۔",
+   "say": "उन की आँखें हमारे लिए जाग जाग कर कमज़ोर हुई हैं। ये ऐनक उन की मेहनत की निशानी है।",
+   "roman": "Un ki aankhen hamare liye jaag jaag kar kamzor hui hain. Yeh ainak un ki mehnat ki nishani hai.",
+   "hl": [
+    "nishani"
+   ],
+   "img": "(same picture as scene 7)",
+   "same": 7
+  },
+  {
+   "text": "حمزہ کی آنکھوں سے آنسو بہنے لگے۔",
+   "say": "हमज़ा की आँखों से आँसू बहने लगे।",
+   "roman": "Hamza ki aankhon se aansu behne lage.",
+   "hl": [
+    "aansu"
+   ],
+   "img": "(reused frame)"
+  },
+  {
+   "text": "اگلی صبح حمزہ نے دادا کی عینک صاف کی، اور پیار سے ان کی آنکھوں پر لگائی۔",
+   "say": "अगली सुबह हमज़ा ने दादा की ऐनक साफ़ की, और प्यार से उन की आँखों पर लगाई।",
+   "roman": "Agli subah Hamza ne Dada ki ainak saaf ki, aur pyaar se un ki aankhon par lagaayi.",
+   "hl": [
+    "pyaar"
+   ],
+   "chars": [
+    "dada",
+    "f_hamza"
+   ],
+   "img": "Soft morning light: the 13-year-old boy gently placing the round glasses on the grandfather's face, the grandfather sitting in his armchair, surprised and smiling warmly.",
+   "sfx": "dawn birds"
+  },
+  {
+   "text": "حمزہ بولا: دادا، آج سے اخبار میں پڑھ کے سناؤں گا۔ مجھے معاف کر دیں۔",
+   "say": "हमज़ा बोला: दादा, आज से अख़बार मैं पढ़ के सुनाऊँगा। मुझे माफ़ कर दें।",
+   "roman": "Hamza bola: Dada, aaj se akhbaar main padh ke sunaunga. Mujhe maaf kar dein.",
+   "hl": [
+    "maaf"
+   ],
+   "chars": [
+    "dada",
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "Morning living room: the 13-year-old boy sitting next to the grandfather reading a newspaper aloud, Sara, the 7-year-old girl, her hair fully covered by a pink dupatta sitting at the grandfather's knee listening, the grandfather smiling."
+  },
+  {
+   "text": "دادا نے حمزہ کو گلے لگا لیا۔ دروازے پر ابو اور امی مسکرا رہے تھے۔",
+   "say": "दादा ने हमज़ा को गले लगा लिया। दरवाज़े पर अब्बू और अम्मी मुस्कुरा रहे थे।",
+   "roman": "Dada ne Hamza ko gale laga liya. Darwaze par Abbu aur Ammi muskura rahe the.",
+   "hl": [
+    "gale"
+   ],
+   "chars": [
+    "dada",
+    "f_hamza",
+    "f_abbu",
+    "f_ammi"
+   ],
+   "img": "The grandfather warmly hugging the 13-year-old boy in the living room, the father and Ammi with her hair fully covered by her plain maroon dupatta smiling happily in the doorway behind them."
+  },
+  {
+   "text": "قرآن میں ہے: جب انسان چالیس سال کا ہوتا ہے تو کہتا ہے: اے میرے رب، مجھے توفیق دے کہ میں تیری اس نعمت کا شکر کروں، جو تو نے مجھ پر اور میرے ماں باپ پر کی۔ سورۃ الاحقاف، آیت پندرہ۔",
+   "say": "क़ुरआन में है: जब इंसान चालीस साल का होता है तो कहता है: ऐ मेरे रब, मुझे तौफ़ीक़ दे कि मैं तेरी उस नेमत का शुक्र करूँ, जो तू ने मुझ पर और मेरे माँ बाप पर की। सूरह अल-अहक़ाफ़, आयत पंद्रह।",
+   "roman": "Quran mein hai: jab insaan chalees saal ka hota hai to kehta hai: aye mere Rabb, mujhe taufeeq de ke main teri us nemat ka shukr karoon, jo tu ne mujh par aur mere maa baap par ki. Surah Al-Ahqaf, ayat pandrah.",
+   "hl": [
+    "shukr",
+    "maa baap"
+   ],
+   "chars": [
+    "dada",
+    "f_abbu",
+    "f_ammi",
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "Evening on a rooftop at sunset: the whole family sitting together on a carpet, the grandfather in the middle, the father, Ammi with her hair fully covered by her plain maroon dupatta, the 13-year-old boy and Sara, the 7-year-old girl, her hair fully covered by a pink dupatta around him, warm golden sky over the city.",
+   "sfx": "calm night breeze"
+  },
+  {
+   "text": "سبق: بزرگوں کا مذاق مت اڑائیے۔ آج جو ہاتھ کانپتے ہیں، کل انہی ہاتھوں نے ہمیں سنبھالا تھا۔",
+   "say": "सबक़: बुज़ुर्गों का मज़ाक़ मत उड़ाइए। आज जो हाथ काँपते हैं, कल उन्हीं हाथों ने हमें संभाला था।",
+   "roman": "Sabaq: buzurgon ka mazaaq mat udaiye. Aaj jo haath kaanpte hain, kal unhi haathon ne hamein sambhala tha.",
+   "hl": [
+    "mazaaq",
+    "sambhala"
+   ],
+   "img": "(same picture as scene 19)",
+   "same": 19
+  }
+ ],
+ "outro": {
+  "text": "آپ آج اپنے دادا یا نانا کے لیے کیا کریں گے؟ ایسی اور family movies کے لیے Mushtari Cartoons کو follow کریں۔",
+  "roman": "Aap aaj apne Dada ya Nana ke liye kya karenge? Aisi aur family movies ke liye Mushtari Cartoons ko follow karein.",
+  "say": "आप आज अपने दादा या नाना के लिए क्या करेंगे? ऐसी और family movies के लिए Mushtari Cartoons को follow करें।"
+ }
+}

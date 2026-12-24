@@ -118,5 +118,11 @@
   "img": "f_chacha.jpg",
   "first_story": "F003",
   "setting": "South Asian (Pakistani) setting and clothes"
+ },
+ "dada_jawan": {
+  "desc": "a thin young Pakistani village father about 30 years old from long ago, short black hair, a small black moustache, no beard, kind tired eyes, a plain faded white kurta and shalwar, a cloth scarf on his shoulder (an invented character)",
+  "img": "dada_jawan.jpg",
+  "first_story": "F005",
+  "setting": "South Asian (Pakistani) setting and clothes"
  }
 }
