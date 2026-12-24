@@ -151,7 +151,11 @@
    "id": "L011",
    "slug": "steve-jobs",
    "person": "Steve Jobs",
-   "status": "todo"
+   "status": "rendered",
+   "duration": 72.2,
+   "file": "legends/L011-steve-jobs.mp4",
+   "rendered_date": "2026-12-24",
+   "stt_checked": true
   },
   {
    "id": "L012",

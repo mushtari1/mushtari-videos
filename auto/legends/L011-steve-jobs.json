@@ -1,0 +1,186 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "rise",
+ "music_volume": 0.2,
+ "sfx_volume": 0.3,
+ "series": "کامیابی کی کہانیاں",
+ "subtitle": "",
+ "subs": true,
+ "engine": "cinema_engine",
+ "length": [
+  70,
+  88
+ ],
+ "id": "L011",
+ "slug": "steve-jobs",
+ "person": "Steve Jobs",
+ "title": "سٹیو جابز",
+ "part": "گیارہویں کہانی",
+ "yt_title": "Steve Jobs Ki Kahani | Apni Company Se Nikale Gaye, Phir Wapsi | #shorts",
+ "sources": [
+  "https://www.biography.com/business-figure/steve-jobs",
+  "https://history.computer.org/jobs.html",
+  "https://computerhistory.org/apple-timeline/",
+  "https://www.computerworld.com/article/1476210/steve-jobs-a-timeline.html"
+ ],
+ "fact_notes": "Born 24 Feb 1955 San Francisco, adopted by Paul and Clara Jobs. Reed College one semester (1972), left because tuition used parents' savings (his own Stanford 2005 account, paraphrased, not quoted). Apple founded 1976 with Steve Wozniak; first Apple I tested in the Los Altos family garage (CHM). Macintosh 1984. 1985 lost boardroom struggle, left Apple; NeXT 1985; bought Lucasfilm graphics division 1986 -> Pixar. Toy Story 1995 first fully computer-animated feature. Apple bought NeXT Dec 1996/1997, interim CEO 1997. iPod 2001, iPhone unveiled 9 Jan 2007, iPad 2010. No quotes, person never shown, no logos, no Pixar characters.",
+ "characters": {},
+ "outro": {
+  "text": "comment میں بتائیں، کیا آپ کو کبھی کسی جگہ سے نکالا گیا، اور پھر کیا ہوا؟ کل ایک نئی کہانی۔ اللہ حافظ۔",
+  "say": "comment में बताएँ, क्या आपको कभी किसी जगह से निकाला गया, और फिर क्या हुआ? कल एक नई कहानी। अल्लाह हाफ़िज़।",
+  "roman": "Comment mein batayein, kya aap ko kabhi kisi jagah se nikala gaya, aur phir kya hua? Kal ek nayi kahani. Allah Hafiz.",
+  "hl": [
+   "comment"
+  ],
+  "big1": "کل کی کہانی",
+  "big2": "عبدالستار ایدھی",
+  "line": "روز ایک کامیابی کی کہانی",
+  "img_from_scene": 10
+ },
+ "scenes": [
+  {
+   "text": "ہائے Merchant Family! جس company کو خود بنایا، تیس سال کی عمر میں اُسی سے نکال دیے گئے… اور بارہ سال بعد واپس آ کر اُسے ڈوبنے سے بچا لیا۔",
+   "say": "हाय Merchant Family! जिस company को ख़ुद बनाया, तीस साल की उम्र में उसी से निकाल दिए गए… और बारह साल बाद वापस आ कर उसे डूबने से बचा लिया।",
+   "roman": "Hi Merchant Family! Jis company ko khud banaya, 30 saal ki umar mein usi se NIKAAL diye gaye… aur 12 saal baad wapas aa kar use doobne se BACHA liya.",
+   "hl": [
+    "nikaal",
+    "bacha"
+   ],
+   "img": "An empty 1980s corporate boardroom at dusk, one office chair pushed back from a long table, a single cardboard box of personal belongings left on it, cold blue window light, dramatic cinematic still. No people. No logos, no brand names, no apple-shaped logo, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "in",
+   "sfx": "a single deep cinematic boom",
+   "fx": "dust"
+  },
+  {
+   "text": "یہ کہانی ہے Steve Jobs کی، جو 1955 میں America کے شہر San Francisco میں پیدا ہوئے، اور پیدائش کے فوراً بعد ایک گھرانے نے انہیں گود لے لیا۔",
+   "say": "ये कहानी है Steve Jobs की, जो उन्नीस सौ पचपन में America के शहर San Francisco में पैदा हुए, और पैदाइश के फ़ौरन बाद एक घराने ने उन्हें गोद ले लिया।",
+   "roman": "Yeh kahani hai Steve Jobs ki, jo 1955 mein America ke shehar San Francisco mein paida hue, aur paidaish ke foran baad ek gharane ne unhein GOD le liya.",
+   "hl": [
+    "steve jobs",
+    "god"
+   ],
+   "img": "A 1950s San Francisco street at foggy sunrise, old cars, wooden houses on a hill, a young invented couple seen far away from behind walking with a baby blanket in their arms, warm hopeful cinematic wide shot. No logos, no brand names, no apple-shaped logo, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "out",
+   "sfx": "morning birds, distant tram bell",
+   "fx": "dust"
+  },
+  {
+   "text": "College میں صرف ایک semester پڑھا، پھر چھوڑ دیا، کیونکہ ماں باپ کی ساری بچت fees میں جا رہی تھی۔",
+   "say": "College में सिर्फ़ एक semester पढ़ा, फिर छोड़ दिया, क्योंकि माँ बाप की सारी बचत fees में जा रही थी।",
+   "roman": "College mein sirf EK semester parha, phir CHHOR diya, kyunke maa baap ki saari bachat fees mein ja rahi thi.",
+   "hl": [
+    "ek",
+    "chhor"
+   ],
+   "img": "An old 1970s American college campus path in autumn, red brick buildings, falling leaves, an invented young man with a backpack seen only from behind walking away from the gate, melancholic golden light, cinematic. No logos, no brand names, no apple-shaped logo, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "in",
+   "sfx": "wind and leaves",
+   "fx": "dust"
+  },
+  {
+   "text": "پھر 1976 میں دوست Steve Wozniak کے ساتھ، گھر کے garage سے Apple شروع کی۔",
+   "say": "फिर उन्नीस सौ छिहत्तर में दोस्त Steve Wozniak के साथ, घर के garage से Apple शुरू की।",
+   "roman": "Phir 1976 mein dost Steve Wozniak ke saath, ghar ke GARAGE se Apple shuru ki.",
+   "hl": [
+    "garage",
+    "1976"
+   ],
+   "img": "A small 1970s suburban house garage at night with the door half open, warm light spilling out, a workbench full of circuit boards, wires and a soldering iron, two invented young men seen far away from behind working, cinematic. No logos, no brand names, no apple-shaped logo, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "out",
+   "sfx": "soldering hiss, soft night crickets",
+   "fx": "light"
+  },
+  {
+   "text": "1984 میں ان کا Macintosh computer آیا، جس نے لوگوں کو computer چلانا آسان کر دیا۔",
+   "say": "उन्नीस सौ चौरासी में उनका Macintosh computer आया, जिसने लोगों को computer चलाना आसान कर दिया।",
+   "roman": "1984 mein un ka Macintosh computer aaya, jis ne logon ko computer chalana AASAAN kar diya.",
+   "hl": [
+    "aasaan",
+    "1984"
+   ],
+   "img": "A plain beige 1980s all-in-one desktop computer on a wooden desk in a sunny room, its small screen glowing with soft blurred light, a mouse beside it, nostalgic warm cinematic still life. No people. No logos, no brand names, no apple-shaped logo, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "in",
+   "sfx": "old computer startup chime-like soft tone",
+   "fx": "light"
+  },
+  {
+   "text": "مگر 1985 میں board سے جھگڑے کے بعد، انہیں اپنی ہی company چھوڑنی پڑی۔",
+   "say": "मगर उन्नीस सौ पचासी में board से झगड़े के बाद, उन्हें अपनी ही company छोड़नी पड़ी।",
+   "roman": "Magar 1985 mein board se jhagre ke baad, unhein apni hi company CHHORNI pari.",
+   "hl": [
+    "chhorni",
+    "1985"
+   ],
+   "img": "An invented man in a dark sweater seen only from behind, carrying a cardboard box down a long empty office corridor at night, harsh fluorescent light, rain on the windows, lonely cinematic shot. No logos, no brand names, no apple-shaped logo, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "out",
+   "sfx": "footsteps echoing, rain",
+   "fx": "dust"
+  },
+  {
+   "text": "وہ رکے نہیں۔ اسی سال NeXT نام کی نئی company بنائی، اور 1986 میں ایک چھوٹا graphics studio خریدا: Pixar۔",
+   "say": "वो रुके नहीं। उसी साल NeXT नाम की नई company बनाई, और उन्नीस सौ छियासी में एक छोटा graphics studio ख़रीदा: Pixar।",
+   "roman": "Woh ruke nahi. Usi saal NeXT naam ki NAYI company banayi, aur 1986 mein ek chhota graphics studio khareeda: PIXAR.",
+   "hl": [
+    "nayi",
+    "pixar"
+   ],
+   "img": "A small 1980s computer graphics studio at night, several glowing monitors showing soft blurred colourful shapes, sketches pinned on the walls, invented artists seen far away from behind, creative hopeful mood, cinematic wide shot. No logos, no brand names, no apple-shaped logo, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "in",
+   "sfx": "keyboard clicks, soft hum",
+   "fx": "light"
+  },
+  {
+   "text": "1995 میں Pixar کی Toy Story آئی، دنیا کی پہلی پوری computer سے بنی film۔",
+   "say": "उन्नीस सौ पचानवे में Pixar की Toy Story आई, दुनिया की पहली पूरी computer से बनी film।",
+   "roman": "1995 mein Pixar ki Toy Story aayi, duniya ki PEHLI poori computer se bani film.",
+   "hl": [
+    "pehli",
+    "film"
+   ],
+   "img": "A crowded 1990s cinema hall seen from the back rows, a huge glowing screen showing only soft bright blurred colours, silhouettes of families and children watching in awe, a beam of projector light, magical cinematic shot. No logos, no brand names, no apple-shaped logo, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "out",
+   "sfx": "audience laughter and applause",
+   "fx": "sparkle"
+  },
+  {
+   "text": "1997 میں Apple نے NeXT خرید لی، اور Jobs واپس آ گئے، جب company بہت مشکل میں تھی۔",
+   "say": "उन्नीस सौ सत्तानवे में Apple ने NeXT ख़रीद ली, और Jobs वापस आ गए, जब company बहुत मुश्किल में थी।",
+   "roman": "1997 mein Apple ne NeXT khareed li, aur Jobs WAPAS aa gaye, jab company bohat mushkil mein thi.",
+   "hl": [
+    "wapas",
+    "1997"
+   ],
+   "img": "The same 1980s office corridor now at sunrise, an invented man in a dark sweater seen only from behind walking back in through glass doors, golden morning light flooding in, triumphant cinematic shot. No logos, no brand names, no apple-shaped logo, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "in",
+   "sfx": "doors opening, rising strings",
+   "fx": "light"
+  },
+  {
+   "text": "پھر iPod، 2007 میں iPhone، اور پھر iPad نے دنیا بدل دی۔",
+   "say": "फिर iPod, दो हज़ार सात में iPhone, और फिर iPad ने दुनिया बदल दी।",
+   "roman": "Phir iPod, 2007 mein iPhone, aur phir iPad ne DUNIYA badal di.",
+   "hl": [
+    "duniya",
+    "2007"
+   ],
+   "img": "A modern 2007 city street at night with glass office buildings and shop windows glowing, a crowd of invented young people in jeans, jackets and hoodies seen from behind, many holding up plain black touchscreen smartphones with softly glowing blank screens, bokeh city lights, wonder and excitement, contemporary cinematic wide shot. No logos, no brand names, no apple-shaped logo, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "out",
+   "sfx": "crowd murmur, soft swell",
+   "fx": "sparkle"
+  },
+  {
+   "text": "سبق: نکال دیا جانا انجام نہیں۔ کبھی کبھی نیا دروازہ وہیں سے کھلتا ہے۔",
+   "say": "सबक़: निकाल दिया जाना अंजाम नहीं। कभी कभी नया दरवाज़ा वहीं से खुलता है।",
+   "roman": "Sabaq: nikaal diya jana ANJAAM nahi. Kabhi kabhi NAYA DARWAZA wahin se khulta hai.",
+   "hl": [
+    "anjaam",
+    "naya darwaza"
+   ],
+   "img": "A single old wooden door standing alone on an open hill at sunrise, slightly open with golden light pouring out, long grass in the wind, hopeful cinematic still. No people. No logos, no brand names, no apple-shaped logo, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "move": "in",
+   "sfx": "soft rising music swell",
+   "fx": "light"
+  }
+ ]
+}
