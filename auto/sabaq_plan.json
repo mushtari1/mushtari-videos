@@ -33,12 +33,22 @@
    "id": "AS003",
    "slug": "roti-ka-qarz",
    "idea": "Bilal ne bachpan mein tandoor se ek roti churayi thi; Abbu usay wapas le gaye, paise diye aur maafi mangwayi; sabaq: haraam ka ek luqma bhi nahi",
-   "status": "rendered",
+   "status": "posted",
    "duration": 111.1,
    "file": "personal/AS003-roti-ka-qarz.mp4",
    "script": "auto/sabaq/AS003-roti-ka-qarz.json",
    "rendered_date": "2026-12-23",
-   "stt_checked": true
+   "stt_checked": true,
+   "posted_date": "2026-12-24",
+   "ig": "posted 2026-12-24T01:00:01Z (call timed out; confirmed once via get_action_history)",
+   "ig_story_id": "18451950073183998",
+   "user_tags": [
+    "mushtarieneki"
+   ],
+   "fb": "skipped: Afroz Merchant FB page not connected",
+   "ig_media_id": null,
+   "ig_first_comment_id": null,
+   "todo": "first comment once media id shows in get_data"
   },
   {
    "id": "AS004",
