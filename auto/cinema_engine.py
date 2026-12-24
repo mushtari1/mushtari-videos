@@ -338,6 +338,10 @@ def voice(text, out, vname, speed=1.0, stability=0.45, style=0.35):
     s, b = xi("POST", f"/v1/text-to-speech/{vid}?output_format=mp3_44100_128", {"text": text, "model_id": "eleven_multilingual_v2",
               "voice_settings": {"stability": stability, "similarity_boost": 0.8, "style": style, "speed": speed}})
     if s == 200: open(out, "wb").write(b); return
+    if b"quota_exceeded" in b[:400]:  # VOICE LOCK: never swap in another voice because credits ran out (2026-12-24)
+        for f in (out, kf):
+            if os.path.exists(f): os.remove(f)
+        raise SystemExit("voice failed: ElevenLabs credits finished (quota_exceeded) - no other voice is used; top up and re-run")
     log("  voice failed", s, b[:200], "-> edge-tts fallback")
     import asyncio, certifi
     if os.path.exists("/root/.ccr/ca-bundle.crt"): certifi.where = lambda: "/root/.ccr/ca-bundle.crt"
