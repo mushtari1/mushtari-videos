@@ -27,7 +27,7 @@ All times are Pakistan time (Asia/Karachi).
 |---|---|---|---|
 | 5:31 AM | Neki: Seerat-un-Nabi (S.A.W) part | Neki IG + YT + FB | trig_015qZjzJD9KH9SvnaSaMNeYn |
 | 5:57 AM | Afroz Merchant: Sabaq Kahani (emotional, original, 2D; SABAQ_AUTOMATION.md) | afrozmerchant IG (+ Afroz FB once connected) | trig_0128u3LEnj35oS8v6c36ZuDb |
-| 7:21 AM | render Kamyabi ki Kahani (no posting; posts 6:29 PM) | — | trig_01MviQK7Tjj1HWohubFLYdE3 |
+| ~~7:21 AM~~ | ~~render Kamyabi ki Kahani~~ OFF since 2026-12-24 | — | trig_01MviQK7Tjj1HWohubFLYdE3 (disabled) |
 | 9:47 AM | Jumma / Islamic-day check (see §3) | Friday: ALL channels | trig_01HdjZqvjCSEzk3Y685NoFh1 |
 | 10:13 AM | Mushtari Cartoons 2D cartoon, MORNING (Ali + Dada Abbu) | Cartoons YT + FB + IG | trig_013ry3vxKYF45S5uAhrEHFuH |
 | 12:47 PM | render Sabaq Kahani for next 6 AM (no posting) | — | trig_01BqbjZ6VHSsTiNQjg43viXN |
@@ -36,19 +36,19 @@ All times are Pakistan time (Asia/Karachi).
 | 3:31 PM | render Neki Qasas (no posting) | — | trig_01NZgudqVy6uwGAkabHrrRvK |
 | 4:09 PM | render Family Mini Movie (no posting, FAMILY_AUTOMATION.md) | — | trig_01FDUKZ9wSaH5QtJRHXxw7Qp |
 | 4:47 PM | render Wafa (no posting) | — | trig_01U5JMCXU3qEiiffUX7Niabi |
-| 5:23 PM | Market Cycle explainer (13-day series from 22 Dec 2026, one global + one PSX video by turns: summary, KSE-100, gold, PSO, silver, HBL, DXY, FFC, bitcoin, Meezan, crude oil, SCB, Sazgar; CYCLES_AUTOMATION.md) | Trader IG + YT + FB, afrozmerchant IG + YT 172109 | trig_016QtqUx81hp37iH84Tpov3W |
-| 11:41 AM | BOOST: Trial Reel (one older afrozmerchant reel re-shared to non-followers; BOOST_ENGINE.md part 1) | afrozmerchant IG | trig_01QQmtpdx3TL9aZnsjpKu5gM |
+| 5:23 PM | Market Cycle explainer (13-day series from 22 Dec 2026, one global + one PSX video by turns: summary, KSE-100, gold, PSO, silver, HBL, DXY, FFC, bitcoin, Meezan, crude oil, SCB, Sazgar; CYCLES_AUTOMATION.md) | Trader IG + YT + FB only (afrozmerchant dropped 2026-12-24) | trig_016QtqUx81hp37iH84Tpov3W |
+| ~~11:41 AM~~ | ~~BOOST: Trial Reel~~ OFF since 2026-12-24 | — | trig_01QQmtpdx3TL9aZnsjpKu5gM (disabled) |
 | Sun 12:19 PM | BOOST: weekly analytics report (read-only; BOOST_ENGINE.md part 4) | none (report to user) | trig_019pTmw9tWJBMJVfZ2YBtiC7 |
 | Mon 11:17 AM | PSX IPO list on mushtaritrader.com tab 21 (web search, website only) | none (website) | trig_01TSuscLAwFtrg9nErERXKXU |
 | 6:13 PM | Mushtari Cartoons 2D cartoon, EVENING (+ renders next morning's) | Cartoons YT + FB + IG | trig_013L4kbHxtMprZgWeQTNRqQR |
-| 6:29 PM | Kamyabi ki Kahani (motivational; moved to evening 2026-12-22) | afrozmerchant IG + YT 172109 (+ Afroz FB once connected) | trig_01TV9sA8ekL19bUrK1X7Raaz |
+| ~~6:29 PM~~ | ~~Kamyabi ki Kahani~~ OFF since 2026-12-24 | — | trig_01TV9sA8ekL19bUrK1X7Raaz (disabled) |
 | 6:41 PM | render Trader (no posting) | — | trig_01TAhWcMawVkHb9tmUr9pDvf |
 | 6:52 PM | Trader: daily Market Update (ONE picture: BTC, Gold, ETH, Silver, DXY, S&P 500, Nasdaq + liquidations + US events; ~12 s with our own music, before NY session) | Trader IG only | trig_016omXTuejdtnFtY7qTK8DE7 |
 | 6:56 PM | Mushtari Cartoons: Family Mini Movie (1.5–2 min, 3D, ~7 PM) | Cartoons YT + FB + IG | trig_01Sp7MNXZrNc4sg5BspxybB5 |
-| 8:07 PM | render Viral Reel (no posting) | — | trig_01DKd7yW6yuMA392NxXq3P9f |
+| ~~8:07 PM~~ | ~~render Viral Reel~~ OFF since 2026-12-24 | — | trig_01DKd7yW6yuMA392NxXq3P9f (disabled) |
 | 8:21 PM | Promo STORY: best brand reel of the last 48 h with "follow @brand" (PROMO_STORY.md) | afrozmerchant IG story only | trig_01AyMRp5xViMe6bWeWubSYvg |
 | 8:40 PM | Neki: Qasas ul Anbiya part | Neki IG + YT + FB | trig_01RtN4xfCjaXALMy5pCPwmY7 |
-| 9:13 PM | Viral Reel | afrozmerchant IG + YT 172109 | trig_014X42wsPE4tmc6wKxcojXcg |
+| ~~9:13 PM~~ | ~~Viral Reel~~ OFF since 2026-12-24 | — | trig_014X42wsPE4tmc6wKxcojXcg (disabled) |
 | 9:27 PM | Perfume reel + Fancy Lights reel (1 each) | Perfume IG, Fancy Lights IG | trig_01HaA9mfDYDC964RbwcdBY3W |
 | 9:45 PM | Trader: ICT course part | Trader IG + YT + FB | trig_018y3pd6UgF1gP19xhNT1PdQ |
 | 9:53 PM | Gems: "Aaj ka Pathar" (one stone a day, in order) | Gems IG + YT 222732 | trig_01TiKjdkeK2w8S8Pn9c6UnUX |
@@ -57,15 +57,15 @@ All times are Pakistan time (Asia/Karachi).
 | 11:37 PM | Growth agent: stats + comment replies (read-only, no posting) | — | trig_01CTddjR65XH9J8uk1LxUvZW |
 
 ## 3. Weekly / special
-- **Every Friday (9:47 AM):** one cinematic Jumma hadith video (Sahih Bukhari) on ALL channels = 7 IG (Neki, Wafa, Trader, Gems, Perfume, Lights, afrozmerchant) + 3 FB (Neki, Trader, Wafa) + 5 YT (Neki, Afroz Merchant, Wafa, Trader, Cartoons) = 15 posts. The normal daily posts still go out on Friday.
-- **Major Islamic days** (Shab-e-Barat, Ramadan, Eid, Ashura, 12 Rabi ul Awwal …): one video on the personal accounts only (afrozmerchant IG + YT 172109).
+- **Every Friday (9:47 AM):** one cinematic Jumma hadith video (Sahih Bukhari) on ALL channels = 6 IG (Neki, Wafa, Trader, Gems, Perfume, Lights) + 3 FB (Neki, Trader, Wafa) + 4 YT (Neki, Wafa, Trader, Cartoons) = 13 posts (Afroz Merchant dropped 2026-12-24). The normal daily posts still go out on Friday.
+- ~~Major Islamic days video on the personal accounts~~: OFF since 2026-12-24 (user: only Sabaq on Afroz Merchant).
 
 ## 4. Daily totals (normal day)
 
 | Platform | Posts per day | Which |
 |---|---|---|
-| Instagram | 15 | Neki 2, afrozmerchant 3 (Sabaq + Kamyabi + Viral), Cartoons 3 (2 kids + 1 family movie), Trader 2 (ICT part + Market Update), Gems 2 (stone + collection), Perfume 1, Fancy Lights 1, Wafa 1 |
-| YouTube | 11 | Neki 2, Afroz Merchant 2, Cartoons 3, Gems 2, Trader 1, Wafa 1 |
+| Instagram | 13 | Neki 2, afrozmerchant 1 (Sabaq only, since 2026-12-24), Cartoons 3 (2 kids + 1 family movie), Trader 2 (ICT part + Market Update), Gems 2 (stone + collection), Perfume 1, Fancy Lights 1, Wafa 1 |
+| YouTube | 9 | Neki 2, Afroz Merchant 0, Cartoons 3, Gems 2, Trader 1, Wafa 1 |
 | Facebook | 7 | Neki 2, Cartoons 3, Trader 1, Wafa 1 |
 | **Total** | **33 posts/day** | from 15 different videos |
 | Stories (since 2026-12-21) | 23/day | 15 IG "NAYI POST" teasers (one per IG post) + 7 FB page teasers (one per FB post) + 1 promo story on afrozmerchant |
@@ -80,7 +80,7 @@ Friday: 33 + 15 (Jumma) = 48 posts, and 23 + 10 (Jumma teasers: 7 IG + 3 FB) = 3
 
 ## 5. Fixed rules (unchanged)
 - One post per brand per slot; check Windsor get_action_history before every post; never post twice.
-- Personal accounts get only: Kamyabi ki Kahani, Sabaq Kahani (6 AM, user 2026-12-22), Viral Reel, Jumma/Islamic-day video, the daily promo story (user 2026-12-19), or what the user himself asks.
+- Personal accounts get only (since 2026-12-24): the Sabaq Kahani with Bilal + Abbu (5:57 AM) and its NAYI POST teaser story, the daily promo story (user 2026-12-19), or what the user himself asks.
 - Islamic videos never go to Trader/Wafa, except the Friday Jumma video (user's request).
 - Voice: Laksh only (VOICE LOCK). Cartoons: 2D cut-out style only (CARTOONS_AUTOMATION.md).
 
@@ -100,3 +100,5 @@ Friday: 33 + 15 (Jumma) = 48 posts, and 23 + 10 (Jumma teasers: 7 IG + 3 FB) = 3
 **Change 2026-12-22 (user asked: "Mushtari Trader pe hi sab upload maro… ek din gold ki, ek din stock exchange ki"):** the 5:23 PM Market Cycle series now has 13 videos (7 Pakistan Stock Exchange videos added between the global ones), same accounts, same time; it now runs until about 3 Jan 2027. No new channels. Everything else unchanged.
 
 **Change 2026-12-22 (user asked):** mushtaritrader.com tab 21 "Pakistan Stock Exchange" (live KSE-100 chart + sector rates via TradingView + IPO list); IPO list refreshed every Monday 11:17 AM. The 6:52 PM Market Update now also shows the KSE-100 close on PSX trading days.
+
+**Change 2026-12-24 (user asked: "Afroz Merchant pe baaki saari post hi na karna, paise bhi zaya hote, bas yahi ek post karo Bilal aur Abbu wali"):** afrozmerchant IG + YT 172109 now get ONLY the 5:57 AM Sabaq Kahani (Bilal + Abbu) and its teaser story. Switched off: Kamyabi ki Kahani (post + render), Viral Reel (post + render), Trial Reel, Market Cycle on Afroz (stays on Trader), Jumma + Islamic-day video on Afroz (Jumma stays on the brand channels). The 8:21 PM promo story (a story, no render cost) stays. Reason: Sabaq ~1,200 views per post, the others 10-200.
