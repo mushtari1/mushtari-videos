@@ -54,7 +54,8 @@
    "duration": 113.6,
    "rendered_date": "2026-12-24",
    "stt_checked": true,
-   "note": "3 pictures remade (wrong face with sister, signboard, writing on ledger); 22+ ElevenLabs pictures (Gemini 402)"
+   "note": "3 pictures remade (wrong face with sister, signboard, writing on ledger); 22+ ElevenLabs pictures (Gemini 402); scene 17 picture remade (school signboard text)",
+   "motion": "full: all 22 scenes Veo (user 2026-12-24 \"poori film banao, mujhe pehle dikhana\")"
   }
  ]
 }

@@ -14,7 +14,7 @@
   140
  ],
  "yt_title": "Mitti Ka Wada | Episode 1 | Pakistani Drama | Afroz Merchant",
- "note": "Original drama series (fiction). Lead = the user himself (his own photo). All other family members are AI-made fictional people (user 2026-12-24: 'sirf meri picture rakho', family photos removed). private.",
+ "note": "Original drama series (fiction). Lead = the user himself (his own photo). All other family members are AI-made fictional people (user 2026-12-24: 'sirf meri picture rakho', family photos removed). private. User 2026-12-24: 'poori film chahiye, moveable': every scene is a Veo clip (approved ~74k credits).",
  "look": "Photorealistic cinematic film still, vertical 9:16, natural skin texture, real Pakistani village drama look, warm natural light, highly detailed, shot on a cinema camera. One single full-frame upright image, no collage, no split screen, no borders.",
  "characters": {
   "afroz": "file:assets/chars/drama/afroz.png",
@@ -39,7 +39,8 @@
     "afroz"
    ],
    "move": "in",
-   "sfx": "distant city traffic at night"
+   "sfx": "distant city traffic at night",
+   "veo": "The man slowly lowers the phone from his ear, his worried face turns toward the window, city lights twinkle behind him, slight camera push in. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_ammi",
@@ -50,7 +51,8 @@
     "mkw_ammi"
    ],
    "move": "in",
-   "sfx": "crickets at night in a village"
+   "sfx": "crickets at night in a village",
+   "veo": "The old woman speaks softly into the phone, her tired wet eyes blink, the lantern flame flickers, her chador moves gently. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_biwi",
@@ -63,7 +65,8 @@
     "mkw_beta2",
     "mkw_beta3"
    ],
-   "move": "left"
+   "move": "left",
+   "veo": "The woman folds a shirt and places it in the suitcase, the boys shift their small bags and look up at her, lamp light glows warmly. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_afroz",
@@ -75,7 +78,8 @@
    ],
    "move": "right",
    "fx": "dust",
-   "sfx": "car driving on a dirt road"
+   "sfx": "car driving on a dirt road",
+   "veo": "The white car moves forward along the dusty village road, dust rises behind the wheels, the man steers calmly, wheat sways in the breeze. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_abbu",
@@ -87,7 +91,8 @@
     "afroz"
    ],
    "move": "in",
-   "sfx": "birds in a village morning"
+   "sfx": "birds in a village morning",
+   "veo": "The son bends down and hugs his old father gently, the father smiles with tears and pats his back, soft morning light, slow camera push in. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_afroz",
@@ -98,7 +103,8 @@
     "afroz",
     "mkw_abbu"
    ],
-   "move": "in"
+   "move": "in",
+   "veo": "The son holds his father's hand in both hands and gently presses it, his eyes fill with tears, slow camera push in. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_abbu",
@@ -108,7 +114,8 @@
    "chars": [
     "mkw_abbu"
    ],
-   "move": "in"
+   "move": "in",
+   "veo": "The old man slowly turns a paper in his lap and sighs sadly, his shawl moves slightly, soft light. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_behen",
@@ -118,7 +125,8 @@
    "chars": [
     "mkw_behen"
    ],
-   "move": "in"
+   "move": "in",
+   "veo": "The young woman speaks with an upset face, her hand tightens on the books, her dupatta moves in a light evening breeze. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_ammi",
@@ -129,7 +137,8 @@
     "mkw_ammi"
    ],
    "move": "in",
-   "fx": "fire"
+   "fx": "fire",
+   "veo": "The old woman slowly moves the prayer beads through her fingers, the stove fire flickers and lights her proud teary face. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_afroz",
@@ -141,7 +150,8 @@
    ],
    "move": "in",
    "fx": "dust",
-   "sfx": "footsteps on a stone courtyard"
+   "sfx": "footsteps on a stone courtyard",
+   "veo": "The man walks forward through the big wooden gate into the haveli courtyard, oil lamp flames flicker, camera follows slowly. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_chaudhry",
@@ -151,7 +161,8 @@
    "chars": [
     "chaudhry"
    ],
-   "move": "in"
+   "move": "in",
+   "veo": "The seated man opens his hand in a slow welcoming gesture and smiles, oil lamp flames flicker behind him. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_afroz",
@@ -162,7 +173,8 @@
     "afroz",
     "chaudhry"
    ],
-   "move": "right"
+   "move": "right",
+   "veo": "The standing man speaks firmly with a small hand gesture, the seated man listens and adjusts his shawl, lamp light flickers. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_rauf",
@@ -173,7 +185,8 @@
     "rauf"
    ],
    "move": "in",
-   "sfx": "pages of an old book turning"
+   "sfx": "pages of an old book turning",
+   "veo": "The man runs his finger down the open ledger page and looks up with a sly polite smile. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_afroz",
@@ -181,7 +194,8 @@
    "say": "अँगूठे का निशान देख कर मेरा दिल धक से रह गया…",
    "img": "Extreme close-up of an old yellowed paper sheet with a single dark inked thumbprint in the middle, the rest of the paper blank and stained, no writing or letters at all, warm oil lamp light, shallow depth of field. No people, no text, no logos.",
    "chars": [],
-   "move": "in"
+   "move": "in",
+   "veo": "Very slow camera push in on the old paper with the thumbprint, the oil lamp light flickers softly across it. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_afroz",
@@ -191,7 +205,8 @@
    "chars": [
     "afroz"
    ],
-   "move": "in"
+   "move": "in",
+   "veo": "The man leans closer to the ledger, his eyes widen in sudden shock, lamp light flickers on his face. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_rauf",
@@ -201,7 +216,8 @@
    "chars": [
     "rauf"
    ],
-   "move": "in"
+   "move": "in",
+   "veo": "The nervous man quickly snaps the ledger shut and hugs it to his chest, sweat on his face, he glances away. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_chaudhry",
@@ -212,16 +228,18 @@
     "chaudhry",
     "rauf"
    ],
-   "move": "in"
+   "move": "in",
+   "veo": "The older man points his finger sharply at the munshi and speaks sternly, the munshi steps back nervously. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_afroz",
    "text": "واپسی پر دیکھا، گاؤں کے اسکول کے دروازے پر ایک نیا تالا لگا تھا۔",
    "say": "वापसी पर देखा, गाँव के स्कूल के दरवाज़े पर एक नया ताला लगा था।",
-   "img": "Night, the old iron gate of a small village school with a heavy new padlock and chain, a lantern hanging nearby, empty and quiet",
+   "img": "Night, an old plain iron gate in a brick wall of a small village school, a heavy new padlock and chain on it, a lantern hanging nearby, empty and quiet. Plain blank wall above the gate, no signboard, no plaque, no letters, no numbers, no readable writing anywhere, no logos, no people.",
    "chars": [],
    "move": "in",
-   "sfx": "crickets at night in a village"
+   "sfx": "crickets at night in a village",
+   "veo": "The lantern sways slightly beside the locked gate, the padlock chain moves a little, night wind, slow camera push in. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_behen",
@@ -231,7 +249,8 @@
    "chars": [
     "mkw_behen"
    ],
-   "move": "left"
+   "move": "left",
+   "veo": "The young woman lowers her sad eyes and holds her books tighter, the lantern flame flickers at her feet. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_biwi",
@@ -244,7 +263,8 @@
     "mkw_beta2",
     "mkw_beta3"
    ],
-   "move": "in"
+   "move": "in",
+   "veo": "The woman lifts her chin with calm determination and puts a hand on her son's shoulder, the boys look up at her, lantern light flickers. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_afroz",
@@ -253,7 +273,8 @@
    "img": "Night, a folded paper letter slides under an old wooden door into a dark room, thin lantern light from outside, mysterious",
    "chars": [],
    "move": "in",
-   "sfx": "paper sliding under a door"
+   "sfx": "paper sliding under a door",
+   "veo": "A folded paper letter slowly slides in under the wooden door across the floor, thin lantern light moves outside. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   },
   {
    "voice": "cast_afroz",
@@ -263,7 +284,8 @@
    "chars": [
     "afroz"
    ],
-   "move": "in"
+   "move": "in",
+   "veo": "The man slowly brings the letter closer to the lantern, his eyes read it, his face turns shocked and thoughtful, slow camera push in. Keep every face, body and outfit exactly the same as in the start frame. No new people appear. No text."
   }
  ],
  "outro": {
