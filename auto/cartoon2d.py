@@ -475,6 +475,45 @@ def guest_plate(x, y):
             f'<circle cx="-12" cy="-24" r="15" fill="#e0ad65" stroke="{OUT}" stroke-width="3"/>'
             f'<rect x="30" y="-62" width="34" height="56" rx="5" fill="#cdeefc" stroke="{OUT}" stroke-width="4" opacity="0.95"/><rect x="33" y="-38" width="28" height="30" fill="#7fc8f0"/></g>')
 
+
+# C016 (sharing): laddoos on two plates; Ali gives some to Hamid
+def laddoo(x, y, r=30):
+    return (f'<circle cx="{e(x)}" cy="{e(y)}" r="{r}" fill="#f4a81d" stroke="{OUT}" stroke-width="4"/>'
+            f'<circle cx="{e(x-7)}" cy="{e(y-6)}" r="3" fill="#fff3c4"/><circle cx="{e(x+6)}" cy="{e(y+3)}" r="3" fill="#c97a0e"/>'
+            f'<circle cx="{e(x+2)}" cy="{e(y-10)}" r="2.5" fill="#c97a0e"/><circle cx="{e(x-4)}" cy="{e(y+8)}" r="2.5" fill="#fff3c4"/>')
+
+def plate(x, y): return f'<ellipse cx="{e(x)}" cy="{e(y)}" rx="120" ry="32" fill="#ffffff" stroke="{OUT}" stroke-width="5"/>'
+
+SH_A = [(-50, -20), (50, -20), (0, -22), (0, -64)]   # Ali's 4 laddoos (last two are given away)
+SH_G = [(-30, -20), (30, -20)]
+
+def share_layer(lines, k, lt, tt, starts, AX, GXe):
+    """Plates + laddoos, drawn in front from the first share_think line on."""
+    si = next((i for i, x in enumerate(lines) if x.get("act") == "share_think"), None)
+    if si is None or k < si: return ""
+    gi = next((i for i, x in enumerate(lines) if x.get("act") == "share_give"), None)
+    pa, pg = (AX + 25, 1700), (GXe + 10, 1700)
+    out = plate(*pa) + plate(*pg)
+    eaten = 0.0
+    ei = next((i for i, x in enumerate(lines) if x.get("act") == "share_eat"), None)
+    if ei is not None and k > ei: eaten = 1.0
+    elif ei is not None and k == ei: eaten = min(1.0, lt / max(0.1, lines[ei]["d"] * 0.8))
+    keep = 1 if eaten > 0.5 else 2   # each child eats one laddoo during share_eat
+    for j, (ox, oy) in enumerate(SH_A[:2]):
+        if j < keep: out += laddoo(pa[0] + ox, pa[1] + oy)
+    for m in range(2):
+        src = SH_A[3 - m]; dst = SH_G[m]
+        x0, y0 = pa[0] + src[0], pa[1] + src[1]; x1, y1 = pg[0] + dst[0], pg[1] + dst[1]
+        if gi is None or k < gi: v = 0.0
+        elif k > gi: v = 1.0
+        else:
+            at = lines[gi].get("gives", [0.3, 0.55])[m] * lines[gi]["d"]; v = min(1.0, max(0.0, (lt - at) / 0.8))
+        v = v * v * (3 - 2 * v)
+        x, y = x0 + (x1 - x0) * v, y0 + (y1 - y0) * v - 260 * math.sin(math.pi * v)
+        if v >= 1 and m >= keep: continue
+        out += laddoo(x, y)
+    return out
+
 # ---------------------------------------------------------------- durood guard (user 2026-12-18)
 # "Nabi Kareem sallallahu alaihi wasallam ka talaffuz har video mein sahi rakhna, check karke daalna."
 # Every line that names the Prophet gets the full durood with aerab, and its voice is checked with ElevenLabs
@@ -734,6 +773,44 @@ def build(ep_path, out):
                 for j in range(6):
                     ph = ((lt - t1 - 0.7) * 0.7 + j / 6) % 1
                     over += f'<text x="{e(460 + 200 * math.sin(j * 2.1 + ph * 2))}" y="{e(1200 - ph * 420)}" font-size="{e(50 + 30 * ph)}" opacity="{e(1 - ph)}" text-anchor="middle" fill="#e63950" stroke="#2b1d14" stroke-width="2" font-family="DejaVu Sans">♥</text>'
+        elif act == "share_think":  # C016: Ali looks from his 4 laddoos to Hamid's empty plate; thought cloud with "?"
+            A["look"] = 0.9 * math.sin(lt * 2.2); A["mouth"] = 0; A["bob"] = 3 * math.sin(lt * 3)
+            D["look"] = -0.8; D["mouth"] = 0; cam = (1.04 + 0.03 * min(1, lt / max(1, L["d"])), 470, 1450)
+            p = pop(starts[k] + L["d"] * L.get("at", 0.5), tt)
+            if p:
+                cx, cy = 300, 880 + 10 * math.sin(tt * 3)
+                over += (f'<g transform="translate({e(cx)},{e(cy)}) scale({e(p)})">'
+                         f'<circle cx="40" cy="190" r="16" fill="#fff" stroke="{OUT}" stroke-width="5"/><circle cx="15" cy="140" r="26" fill="#fff" stroke="{OUT}" stroke-width="5"/>'
+                         f'<ellipse cx="0" cy="0" rx="210" ry="110" fill="#fff" stroke="{OUT}" stroke-width="7"/>'
+                         + laddoo(-110, 10, 26) + laddoo(-50, 10, 26) + text(40, 30, "?", 110, "#e67e22", 800, sw=6)
+                         + text(140, 30, "?", 80 + 20 * math.sin(tt * 6), "#e67e22", 800, sw=5) + "</g>")
+        elif act == "share_give":  # C016: two laddoos fly from Ali's plate to Hamid's, count pops 1, 2; then hearts
+            gv = L.get("gives", [0.3, 0.55]); A["look"] = 0.9; A["mouth"] = amp * 0.6
+            sw_ = max([math.sin(math.pi * min(1, max(0, (lt - g * L["d"]) / 0.8))) for g in gv])
+            A["la"] = 10 + 60 * sw_; A["bob"] = -6 * abs(math.sin(lt * 4))
+            D["look"] = -0.7; D["mouth"] = 0; cam = (1.05, 470, 1450)
+            for m, g in enumerate(gv):
+                p = pop(starts[k] + g * L["d"] + 0.8, tt)
+                if p: over += f'<g transform="translate({e(420 + m * 240)},820) scale({e(p)})"><circle cx="0" cy="0" r="80" fill="#2a9d4b" stroke="{OUT}" stroke-width="8"/>' + text(0, 32, str(m + 1), 96, "#fff", 800, sw=0) + "</g>"
+            p = pop(starts[k] + L["d"] * L.get("at", 0.15), tt)
+            if p and L.get("bubble"):
+                bt = L["bubble"]; fs = 60; bw = max(420, int(len(bt) * fs * 0.62) + 90)
+                over += (f'<g transform="translate(540,600) scale({e(p)})"><rect x="{-bw/2}" y="-80" width="{bw}" height="150" rx="75" fill="#ffffff" stroke="{OUT}" stroke-width="8"/>'
+                         + text(0, 20, bt, fs, "#2a9d4b", 800, sw=0) + "</g>")
+            t2 = gv[-1] * L["d"] + 0.9
+            if lt > t2:
+                for j in range(6):
+                    ph = ((lt - t2) * 0.7 + j / 6) % 1
+                    over += f'<text x="{e(470 + 220 * math.sin(j * 2.1 + ph * 2))}" y="{e(1250 - ph * 420)}" font-size="{e(50 + 30 * ph)}" opacity="{e(1 - ph)}" text-anchor="middle" fill="#e63950" stroke="#2b1d14" stroke-width="2" font-family="DejaVu Sans">♥</text>'
+        elif act == "share_eat":  # C016: both eat one laddoo happily; sparkles around them
+            ph = (math.sin(lt * 3.5) + 1) / 2; A["eat"] = ph; A["mouth"] = max(0.45 * ph, amp * 0.3); A["look"] = 0.5
+            D["look"] = -0.8; D["la"] = 16 + 8 * math.sin(lt * 2); cam = (1.0 + 0.05 * min(1, lt / max(1, L["d"])), 470, 1400)
+            for j in range(7):
+                a = j * 0.9 + tt * 1.6; r = 330 + 15 * math.sin(tt * 5 + j)
+                over += f'<text x="{e(460+r*math.cos(a))}" y="{e(1000+r*0.4*math.sin(a))}" font-size="46" text-anchor="middle" fill="#ffd23f" font-family="DejaVu Sans">✦</text>'
+            for n, c in enumerate(L.get("cards", [])):
+                p = pop(starts[k] + L["d"] * c[0], tt)
+                if p: over += card(390 + n * 150, p, c[1], None)
         elif act == "hadith":
             D["mouth"] = amp; D["la"] = 20 + 14 * math.sin(lt * 3); A["look"] = 0.9
             eat = lt > L["d"] * 0.62
@@ -878,6 +955,11 @@ def build(ep_path, out):
                 t1 = L["d"] * L.get("at", 0.35)
                 if lt > t1 + 0.7: gs.update(ra=-40, mouth=0.4, bob=-5 * abs(math.sin(lt * 4)))
             elif act == "wave_bye": gs.update(ra=-150 - 14 * math.sin(lt * 7))
+            elif act == "share_think": gs.update(look=-0.9, mouth=0, bob=2 * math.sin(lt * 2))
+            elif act == "share_give":
+                g_last = L.get("gives", [0.3, 0.55])[-1] * L["d"] + 0.8
+                if lt > g_last: gs.update(ra=-150 - 12 * math.sin(lt * 7), mouth=0.4, bob=-6 * abs(math.sin(lt * 5)))
+            elif act == "share_eat": gs.update(mouth=0.45 * (math.sin(lt * 3.5 + 1) + 1) / 2, bob=-5 * abs(math.sin(lt * 3)))
             elif act == "ali_salaam" and lt > L["d"] * L.get("at", 0.35) + 0.6: gs.update(ra=-130, mouth=0.35)
             G = hamid(gx, gy, gs)
             L["_guest"] = G
@@ -891,6 +973,7 @@ def build(ep_path, out):
                      + (side_scene(L, tt, starts[k]) if act == "namaz" else ali(ax, ay, A) if act == "salaam" else dada(DX, SEATY, D) + ali(ax, ay, A)) + fdx
                      + (L.get("_glass", "") if act == "ali_serves" else "")
                      + G + (L.get("_plate", "") if act == "guest_serve" else "")
+                     + share_layer(lines, k, lt, tt, starts, AX, GXe)
                      + (L.get("_front", "") if act in ("kitten_in", "ali_bowl", "kitten_drinks", "tidy") else "") + "</g>")
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">' + scene + over
                + header(ep) + caption(L.get("cap", "")) + "</svg>")
@@ -917,6 +1000,9 @@ def build(ep_path, out):
         if L.get("act") == "kitten_in": pops.append(starts[i] + L["d"] * 0.5)
         if L.get("act") == "guest_in": pops.append(starts[i] + 0.05)
         if L.get("act") == "guest_serve": pops.append(starts[i] + L["d"] * L.get("at", 0.35) + 0.7)
+        if L.get("act") == "share_think": pops.append(starts[i] + L["d"] * L.get("at", 0.5))
+        if L.get("act") == "share_give": pops += [starts[i] + L["d"] * g + 0.8 for g in L.get("gives", [0.3, 0.55])]
+        if L.get("act") == "share_eat": pops += [starts[i] + L["d"] * c[0] for c in L.get("cards", [])]
         if L.get("act") == "tidy":
             m = L.get("mode", "messy")
             if m == "messy": pops += [starts[i] + L["d"] * (0.08 + 0.09 * j) for j in range(5)] + [starts[i] + L["d"] * L.get("at", 0.55)]

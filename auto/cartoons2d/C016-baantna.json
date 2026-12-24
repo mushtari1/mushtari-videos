@@ -1,0 +1,65 @@
+{
+ "scene": "plain",
+ "title": "MILKAR BAANTNA",
+ "sub": "Ali ke saath seekhein • Mushtari Cartoons",
+ "ref": "Sahih Bukhari 5392",
+ "voice_speed": 1.0,
+ "lines": [
+  {
+   "act": "walk_in",
+   "text": "السلام علیکم بچو! آج علی سیکھے گا: دوسروں کے ساتھ بانٹنا۔",
+   "cap": "Aaj: Doosron ke saath baantna"
+  },
+  {
+   "act": "guest_in",
+   "bubble": "DING DONG!",
+   "text": "ڈِنگ ڈانگ! علی کا کزن حامد کھیلنے آیا۔",
+   "say": "ڈِنگ ڈانگ! علی کا cousin حامِد کھیلنے آیا۔",
+   "cap": "Hamid khelne aaya"
+  },
+  {
+   "act": "share_think",
+   "at": 0.55,
+   "text": "علی کے پاس چار لڈو تھے، اور حامد کے پاس ایک بھی نہیں۔ علی نے سوچا: اب کیا کروں؟",
+   "say": "علی کے پاس چار لَڈّو تھے، اور حامِد کے پاس ایک بھی نہیں۔ علی نے سوچا: اب کیا کروں؟",
+   "cap": "Ali ke paas 4 laddoo"
+  },
+  {
+   "act": "share_give",
+   "at": 0.08,
+   "gives": [0.45, 0.68],
+   "bubble": "YE LO HAMID!",
+   "text": "علی نے مسکرا کر کہا: یہ لو حامد! ایک لڈو، دو لڈو۔",
+   "say": "علی نے مسکرا کر کہا: یہ لو حامِد! ایک لَڈّو، دو لَڈّو۔",
+   "cap": "Ali ne 2 laddoo de diye"
+  },
+  {
+   "act": "share_eat",
+   "cards": [[0.6, "Baantne se khushi dugni!"]],
+   "text": "پھر دونوں نے Bismillah پڑھ کر مزے سے لڈو کھائے۔ بانٹنے سے خوشی دگنی ہو گئی!",
+   "say": "پھر دونوں نے Bismillah پڑھ کر مزے سے لَڈّو کھائے۔ بانٹنے سے خوشی دُگنی ہو گئی!",
+   "cap": "Mil kar khaaya"
+  },
+  {
+   "act": "dada_reply",
+   "at": 0.2,
+   "bubble": "SHABASH ALI!",
+   "text": "دادا ابو بہت خوش ہوئے: شاباش علی! تم نے بہت اچھا کام کیا۔",
+   "cap": "Shabash Ali!"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Sahih Bukhari 5392",
+   "cards": [[0.55, "2 ka khana 3 ko kaafi"], [0.8, "3 ka khana 4 ko kaafi"]],
+   "text": "ہمارے نبی کریم نے فرمایا: دو آدمیوں کا کھانا تین کے لیے کافی ہے، اور تین کا کھانا چار کے لیے کافی ہے۔",
+   "cap": "Nabi Kareem (S.A.W) ne farmaya"
+  },
+  {
+   "act": "wave_bye",
+   "text": "بچو، آپ بھی اپنی چیزیں بہن بھائیوں اور دوستوں کے ساتھ بانٹنا! اگلی ویڈیو میں: پڑوسی کا خیال رکھنا۔ subscribe کریں!",
+   "cap": "Agli video: Padosi ka khayal"
+  }
+ ],
+ "dada_x": 880,
+ "guest_x": 590
+}

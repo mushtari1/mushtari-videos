@@ -277,9 +277,14 @@
   },
   {
    "id": "C016",
-   "status": "todo",
+   "status": "rendered",
    "slug": "baantna",
-   "title": "Doosron ke saath baantna (sharing)"
+   "title": "Doosron ke saath baantna (sharing)",
+   "topic": "Doosron ke saath baantna (sharing)",
+   "file": "cartoons/C016-baantna.mp4",
+   "script": "auto/cartoons2d/C016-baantna.json",
+   "duration": 48.2,
+   "note": "2D cut-out; new acts share_think/share_give/share_eat (plates + flying laddoos, thought cloud, count 1-2); Hamid returns; ref Sahih Bukhari 5392 (text read, saved); durood STT OK; all 8 lines STT clean; 12 frames checked; for 2026-12-25 morning"
   },
   {
    "id": "C017",
