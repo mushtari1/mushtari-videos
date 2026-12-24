@@ -102,3 +102,10 @@ Friday: 33 + 15 (Jumma) = 48 posts, and 23 + 10 (Jumma teasers: 7 IG + 3 FB) = 3
 **Change 2026-12-22 (user asked):** mushtaritrader.com tab 21 "Pakistan Stock Exchange" (live KSE-100 chart + sector rates via TradingView + IPO list); IPO list refreshed every Monday 11:17 AM. The 6:52 PM Market Update now also shows the KSE-100 close on PSX trading days.
 
 **Change 2026-12-24 (user asked: "Afroz Merchant pe baaki saari post hi na karna, paise bhi zaya hote, bas yahi ek post karo Bilal aur Abbu wali"):** afrozmerchant IG + YT 172109 now get ONLY the 5:57 AM Sabaq Kahani (Bilal + Abbu) and its teaser story. Switched off: Kamyabi ki Kahani (post + render), Viral Reel (post + render), Trial Reel, Market Cycle on Afroz (stays on Trader), Jumma + Islamic-day video on Afroz (Jumma stays on the brand channels). The 8:21 PM promo story (a story, no render cost) stays. Reason: Sabaq ~1,200 views per post, the others 10-200.
+
+**Change 2026-12-24 (user asked: "Mushtari Neki, Mushtari Cartoon aur Afroz Merchant … subah sirf 8 baje hi post hogi aur shaam ko Karachi time 8 baje"):** posting times of these 3 pages (Karachi time; tasks start 7:57 so the post lands at ~8:00):
+- 7:57 AM: Neki Seerat (was 5:31 AM, trig_015qZjzJD9KH9SvnaSaMNeYn), Cartoons 2D kids cartoon (was 10:13 AM, trig_013ry3vxKYF45S5uAhrEHFuH), Afroz Sabaq Kahani (was 5:57 AM, trig_0128u3LEnj35oS8v6c36ZuDb).
+- 7:57 PM: Neki Qasas (was 8:40 PM, trig_01RtN4xfCjaXALMy5pCPwmY7), Cartoons Family Mini Movie (was 6:56 PM, trig_01Sp7MNXZrNc4sg5BspxybB5).
+- The 6:13 PM Cartoons evening kids cartoon no longer posts: it only renders tomorrow's 8 AM cartoon (trig_013L4kbHxtMprZgWeQTNRqQR). Cartoons = 2 posts a day.
+- WhatsApp Seerat status pack moved from 5:53 AM to 8:13 AM (trig_01Wki2qRbPkkqusxwET48dv8).
+- Other brands (Wafa, Trader, Gems, Perfume, Lights) unchanged for now; the user will give their posting plan.
