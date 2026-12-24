@@ -261,14 +261,15 @@
    "sources": [
     "Sahih Bukhari 3"
    ],
-   "notes": "Her words of comfort are in Bukhari 3; quote meaning faithfully.",
+   "notes": "Her words of comfort are in Bukhari 3; quote meaning faithfully. 2026-12-24 Fajr task: NOT posted - render had no STT talaffuz check recorded, and this run could not do it (ElevenLabs STT 401 invalid key, Gemini 403). Status stays rendered; post after STT check or user OK.",
    "status": "rendered",
    "file": "seerat/S012-waraqa.mp4",
    "script": "auto/seerat/S012-waraqa.json",
    "story_image": "seerat/S012-story.jpg",
    "duration": 85.3,
    "rendered": "2026-12-23",
-   "yt_title": "Seerat-un-Nabi (SAW) Part 12 | Hazrat Khadija (RA) ki Tasalli aur Waraqa bin Nawfal"
+   "yt_title": "Seerat-un-Nabi (SAW) Part 12 | Hazrat Khadija (RA) ki Tasalli aur Waraqa bin Nawfal",
+   "stt_checked": false
   },
   {
    "id": "S013",
