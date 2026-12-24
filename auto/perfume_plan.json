@@ -117,12 +117,18 @@
    "photo": "branding/assets/perfume/cpi.jpg",
    "site_hook": "CPI ka din? Ye lagao",
    "site_line": "News ka din, market garam, aur aap ka style us se bhi zyada.",
-   "status": "rendered",
+   "status": "posted",
    "file": "perfume/P007-cpi.mp4",
    "script": "auto/perfume/P007-cpi.json",
    "story_image": "perfume/P007-story.jpg",
    "duration": 20.8,
-   "rendered": "2026-12-23"
+   "rendered": "2026-12-23",
+   "posted_date": "2026-12-24",
+   "ig_media_id": "18129839279515593",
+   "ig_first_comment_id": "18053069618835649",
+   "ig_story_id": "18125170954968141",
+   "story_clip": "stories/new/2026-12-24-perfume-P007-cpi.mp4",
+   "note_post": "create_video_post timed out; history + get_data showed one post, not retried"
   },
   {
    "id": "P008",
