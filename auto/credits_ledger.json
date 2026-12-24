@@ -125,10 +125,10 @@
  },
  "2026-12-25": {
   "calls": {
-   "/v1/flows/image": 612,
+   "/v1/flows/image": 6120,
    "/v1/flows/video": 49692,
    "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 823
   },
-  "spent": 51127
+  "spent": 56635
  }
 }

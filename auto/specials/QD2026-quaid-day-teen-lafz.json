@@ -1,0 +1,214 @@
+{
+ "look": "2d",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "follow": "Aise aur sabaq ke liye follow karein",
+ "voice": "laksh",
+ "music": "nasheed",
+ "music_volume": 0.24,
+ "min_len": 60,
+ "max_len": 100,
+ "characters": {
+  "bilal": "lib:bilal",
+  "abbu": "lib:abbu"
+ },
+ "outro": {
+  "text": "ایسی اور کہانیوں کے لیے فالو کریں۔ پاکستان زندہ باد۔",
+  "say": "ऐसी और कहानियों के लिए फ़ॉलो करें। पाकिस्तान ज़िंदाबाद।",
+  "roman": "Aisi aur kahaniyon ke liye follow karein. Pakistan Zindabad."
+ },
+ "id": "QD2026",
+ "slug": "quaid-day-teen-lafz",
+ "title": [
+  "Abbu, aaj chhutti kyun hai?",
+  "Ek sawal jis ne Pakistan samjhaya"
+ ],
+ "yt_title": "Quaid-e-Azam Day | Iman, Ittehad, Nazm | Sabaq Amoz Kahani",
+ "moral": "Iman, Ittehad, Nazm: yahi Pakistan ki asal taaqat hai",
+ "note": "Original kahani (fiction) for 25 Dec 2026 Quaid-e-Azam Day, one video for Afroz Merchant + Mushtari Neki + Mushtari Cartoons (user request). Facts: born 25 Dec 1876, Karachi; national motto Iman, Ittehad, Nazm. User 2026-12-25: 'dikhao Quaid-e-Azam ki shakal, is mein masla thodi hai, hamare mulk ka woh hai' -> Quaid-e-Azam appears ONLY as a respectful framed portrait (famous karakul cap + sherwani look), never speaking, no invented quotes; his message = the national motto Iman, Ittehad, Nazm. Fixed cast Bilal + Abbu.",
+ "scenes": [
+  {
+   "text": "ایک سوال نے مجھے پاکستان سمجھا دیا: ابو، آج چھٹی کیوں ہے؟",
+   "say": "एक सवाल ने मुझे पाकिस्तान समझा दिया: अब्बू, आज छुट्टी क्यों है?",
+   "roman": "Ek sawal ne mujhe PAKISTAN samjha diya: Abbu, aaj chhutti kyun hai?",
+   "hl": [
+    "pakistan"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "img": "Winter morning, 25 December, in a simple Pakistani courtyard, Bilal as a 9-year-old boy (a child version of the young man: same face shape, short black hair, simple sweater) runs happily towards the father (younger, about 40, simple shalwar kameez and a shawl), holding a small paper copy of the Pakistan flag (dark green field, a white vertical stripe at the pole side, a white crescent and a white five-pointed star), soft golden sunlight. ONLY TWO people. No signboard, no writing, no text anywhere."
+  },
+  {
+   "text": "میں نو سال کا تھا۔ پچیس دسمبر کی صبح، اسکول کی چھٹی تھی۔",
+   "say": "मैं नौ साल का था। पच्चीस दिसंबर की सुबह, स्कूल की छुट्टी थी।",
+   "roman": "Main nau saal ka tha. Pachchees December ki subah, school ki CHHUTTI thi.",
+   "hl": [
+    "chhutti"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "same": 0,
+   "img": "(same picture as scene 0)"
+  },
+  {
+   "text": "ابو مسکرائے: آج قائدِ اعظم کی سالگرہ ہے۔ وہ پچیس دسمبر، اٹھارہ سو چھہتر کو کراچی میں پیدا ہوئے تھے۔",
+   "say": "अब्बू मुस्कुराए: आज क़ायद-ए-आज़म की सालगिरह है। वो पच्चीस दिसंबर, अठारह सौ छिहत्तर को कराची में पैदा हुए थे।",
+   "roman": "Abbu muskuraye: aaj QUAID-E-AZAM ki saalgirah hai. Woh 25 December 1876 ko Karachi mein paida hue the.",
+   "hl": [
+    "quaid-e-azam"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "img": "Close-up in the courtyard, the father (younger, about 40, simple shalwar kameez and a shawl) smiling warmly and talking to Bilal as a 9-year-old boy (a child version of the young man: same face shape, short black hair, simple sweater), who listens with big curious eyes, morning light, a cup of tea on a wooden stool, and on the wall behind them hangs a framed respectful painted portrait of Quaid-e-Azam Muhammad Ali Jinnah as in his famous official portrait (a lean dignified elderly man, neat grey hair, a grey karakul Jinnah cap, a black buttoned sherwani). ONLY TWO living people (plus the portrait on the wall). No signboard, no writing, no text anywhere."
+  },
+  {
+   "text": "پھر ابو مجھے چھت پر لے گئے، اور ہم نے مل کر جھنڈا لگایا۔",
+   "say": "फिर अब्बू मुझे छत पर ले गए, और हमने मिल कर झंडा लगाया।",
+   "roman": "Phir Abbu mujhe chhat par le gaye, aur hum ne mil kar JHANDA lagaya.",
+   "hl": [
+    "jhanda"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "img": "On the flat rooftop of a simple Pakistani house, the father (younger, about 40, simple shalwar kameez and a shawl) and Bilal as a 9-year-old boy (a child version of the young man: same face shape, short black hair, simple sweater) together tie a large the Pakistan flag (dark green field, a white vertical stripe at the pole side, a white crescent and a white five-pointed star) to a pole, the flag waving in the wind, clear blue winter sky, mohalla rooftops behind. ONLY TWO people. No signboard, no writing, no text anywhere."
+  },
+  {
+   "text": "ابو نے کہا: قائد نے ہمیں تین لفظ دیے تھے۔ ایمان، اتحاد، نظم۔",
+   "say": "अब्बू ने कहा: क़ायद ने हमें तीन लफ़्ज़ दिए थे। ईमान, इत्तेहाद, नज़्म।",
+   "roman": "Abbu ne kaha: Quaid ne humein TEEN LAFZ diye the. Iman, Ittehad, Nazm.",
+   "hl": [
+    "teen lafz"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "img": "Inside the simple room, Bilal as a 9-year-old boy (a child version of the young man: same face shape, short black hair, simple sweater) and the father (younger, about 40, simple shalwar kameez and a shawl) look up together at a framed respectful painted portrait of Quaid-e-Azam Muhammad Ali Jinnah as in his famous official portrait (a lean dignified elderly man, neat grey hair, a grey karakul Jinnah cap, a black buttoned sherwani) on the wall, the father pointing gently at it, soft light. ONLY TWO living people (plus the portrait). No signboard, no writing, no text anywhere."
+  },
+  {
+   "text": "پہلا، ایمان: اللہ پر بھروسہ، اور سچ بولنا، چاہے نقصان ہو جائے۔",
+   "say": "पहला, ईमान: अल्लाह पर भरोसा, और सच बोलना, चाहे नुक़सान हो जाए।",
+   "roman": "Pehla, IMAN: Allah par bharosa, aur sach bolna, chahe nuqsaan ho jaye.",
+   "hl": [
+    "iman"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "img": "Inside a small neighbourhood shop, Bilal as a 9-year-old boy (a child version of the young man: same face shape, short black hair, simple sweater) hands back extra change coins to an old shopkeeper seen only from behind, the father (younger, about 40, simple shalwar kameez and a shawl) standing proudly beside him, warm light. ONLY TWO people. No signboard, no writing, no text anywhere."
+  },
+  {
+   "text": "دوسرا، اتحاد: محلے کی گلی سب کی ہے، تو صفائی بھی سب مل کر کریں۔",
+   "say": "दूसरा, इत्तेहाद: मोहल्ले की गली सब की है, तो सफ़ाई भी सब मिल कर करें।",
+   "roman": "Doosra, ITTEHAD: mohalle ki gali sab ki hai, to safai bhi sab mil kar karein.",
+   "hl": [
+    "ittehad"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "img": "A narrow Pakistani mohalla lane in the morning, the father (younger, about 40, simple shalwar kameez and a shawl) and Bilal as a 9-year-old boy (a child version of the young man: same face shape, short black hair, simple sweater) sweeping the lane together with brooms, a few neighbours far away seen only from behind also cleaning, cheerful mood. ONLY TWO people. No signboard, no writing, no text anywhere."
+  },
+  {
+   "text": "تیسرا، نظم: لائن میں اپنی باری کا انتظار۔ چھوٹی سی بات… مگر قومیں اسی سے بنتی ہیں۔",
+   "say": "तीसरा, नज़्म: लाइन में अपनी बारी का इंतज़ार। छोटी सी बात… मगर क़ौमें इसी से बनती हैं।",
+   "roman": "Teesra, NAZM: line mein apni baari ka intezaar. Chhoti si baat… magar QAUMEIN isi se banti hain.",
+   "hl": [
+    "nazm",
+    "qaumein"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "img": "Outside a small bakery counter, Bilal as a 9-year-old boy (a child version of the young man: same face shape, short black hair, simple sweater) and the father (younger, about 40, simple shalwar kameez and a shawl) stand patiently at the end of a neat queue, the other people in the queue seen only from behind, morning light. ONLY TWO people. No signboard, no writing, no text anywhere."
+  },
+  {
+   "text": "میں نے پوچھا: ابو، اتنی چھوٹی باتوں سے ملک کیسے بنے گا؟",
+   "say": "मैंने पूछा: अब्बू, इतनी छोटी बातों से मुल्क कैसे बनेगा?",
+   "roman": "Main ne poocha: Abbu, itni chhoti baaton se MULK kaise banega?",
+   "hl": [
+    "mulk"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "same": 7,
+   "img": "(same picture as scene 7)"
+  },
+  {
+   "text": "ابو بولے: بیٹا، ملک صرف زمین کا ٹکڑا نہیں… ہم سب کی عادتیں ہیں۔",
+   "say": "अब्बू बोले: बेटा, मुल्क सिर्फ़ ज़मीन का टुकड़ा नहीं… हम सब की आदतें हैं।",
+   "roman": "Abbu bole: beta, mulk sirf zameen ka tukda nahi… hum sab ki AADATEIN hain.",
+   "hl": [
+    "aadatein"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "img": "Evening on the rooftop beside the waving the Pakistan flag (dark green field, a white vertical stripe at the pole side, a white crescent and a white five-pointed star), the father (younger, about 40, simple shalwar kameez and a shawl) kneels down to the level of Bilal as a 9-year-old boy (a child version of the young man: same face shape, short black hair, simple sweater) and gently places a hand on his shoulder, sunset sky. ONLY TWO people. No signboard, no writing, no text anywhere."
+  },
+  {
+   "text": "اگر ہر گھر میں ایمان، اتحاد اور نظم ہو، تو قائد کا خواب پورا ہوتا رہتا ہے۔",
+   "say": "अगर हर घर में ईमान, इत्तेहाद और नज़्म हो, तो क़ायद का ख़्वाब पूरा होता रहता है।",
+   "roman": "Agar har ghar mein iman, ittehad aur nazm ho, to Quaid ka KHWAB poora hota rehta hai.",
+   "hl": [
+    "khwab"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "same": 9,
+   "img": "(same picture as scene 9)"
+  },
+  {
+   "text": "آج میں بڑا ہو گیا ہوں۔ ہر پچیس دسمبر کو یہی تین لفظ یاد کرتا ہوں۔",
+   "say": "आज मैं बड़ा हो गया हूँ। हर पच्चीस दिसंबर को यही तीन लफ़्ज़ याद करता हूँ।",
+   "roman": "Aaj main bara ho gaya hoon. Har 25 December ko yahi TEEN LAFZ yaad karta hoon.",
+   "hl": [
+    "teen lafz"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "img": "Present day, early morning, the young man (grown-up Bilal) standing alone on a balcony fixing a the Pakistan flag (dark green field, a white vertical stripe at the pole side, a white crescent and a white five-pointed star) to the railing, calm proud smile, city rooftops behind. ONLY ONE person. No signboard, no writing, no text anywhere."
+  },
+  {
+   "text": "اور ابو کی وہ بات: قائد کو سلام، کام سے کرو… صرف باتوں سے نہیں۔",
+   "say": "और अब्बू की वो बात: क़ायद को सलाम, काम से करो… सिर्फ़ बातों से नहीं।",
+   "roman": "Aur Abbu ki woh baat: Quaid ko salaam, KAAM se karo… sirf baaton se nahi.",
+   "hl": [
+    "kaam"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "img": "Bright morning in the village courtyard, the young man smiling and handing a new simple mobile phone to his father, who holds it happily with both hands, sunlight, joyful warm mood. ONLY TWO people. No signboard, no writing, no text on any phone screen.",
+   "reused_from": "AS004/i20"
+  },
+  {
+   "text": "سبق: ایمان، اتحاد، نظم… یہی پاکستان کی اصل طاقت ہے۔ قائدِ اعظم ڈے مبارک۔",
+   "say": "सबक़: ईमान, इत्तेहाद, नज़्म… यही पाकिस्तान की असल ताक़त है। क़ायद-ए-आज़म डे मुबारक।",
+   "roman": "Sabaq: Iman, Ittehad, Nazm… yahi Pakistan ki asal TAAQAT hai. Quaid-e-Azam Day mubarak.",
+   "hl": [
+    "taaqat"
+   ],
+   "chars": [],
+   "img": "a framed respectful painted portrait of Quaid-e-Azam Muhammad Ali Jinnah as in his famous official portrait (a lean dignified elderly man, neat grey hair, a grey karakul Jinnah cap, a black buttoned sherwani) on a plain wall in soft golden light, beside it a large Pakistan flag (dark green field, a white vertical stripe at the pole side, a white crescent and a white five-pointed star) gently draped, dignified and peaceful. No living people. No writing, no text anywhere."
+  }
+ ]
+}
