@@ -137,7 +137,12 @@
    "photo": "branding/assets/perfume/ethereum.jpg",
    "site_hook": "Crypto lover? Ye lagao",
    "site_line": "Crypto ki doosri pehchaan, deep purple style.",
-   "status": "todo"
+   "status": "rendered",
+   "file": "perfume/P008-ethereum.mp4",
+   "script": "auto/perfume/P008-ethereum.json",
+   "story_image": "perfume/P008-story.jpg",
+   "duration": 20.7,
+   "rendered": "2026-12-24"
   },
   {
    "id": "P009",

@@ -1,0 +1,112 @@
+{
+  "id": "P008",
+  "slug": "ethereum",
+  "perfume": "ETHEREUM",
+  "photo": "branding/assets/perfume/ethereum.jpg",
+  "handle": "@mushtariperfume",
+  "voice": "X0Kc6dUd5Kws5uwEyOnL",
+  "voice_speed": 1.0,
+  "music": "perfume_pro",
+  "music_volume": 0.2,
+  "sfx_volume": 0.35,
+  "length": [
+    20,
+    30
+  ],
+  "series": "مشتری پرفیوم",
+  "title": "کرپٹو لور؟",
+  "subtitle": "",
+  "part": "روز ایک خوشبو",
+  "subs": true,
+  "engine": "cinema_engine",
+  "look": "Photorealistic luxury cinematic film still, vertical 9:16, dark moody interior with rich black and warm gold tones, soft golden rim light, shallow depth of field, elegant premium perfume-commercial look, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage, no split screen, no borders.",
+  "note": "Scenes with 'real' use the REAL product photo: run auto/tools/perfume_frames.py on this file BEFORE cinema_engine.py (otherwise the engine would generate a fake bottle).",
+  "scenes": [
+    {
+      "text": "Crypto lover؟ آج Ethereum چلا؟",
+      "roman": "Crypto lover? Aaj Ethereum chala?",
+      "hl": [
+        "crypto",
+        "Ethereum"
+      ],
+      "say": "Crypto lover؟ آج Ethereum چلا؟",
+      "img": "A dark modern room at night lit by deep purple and violet neon glow, a laptop on a sleek desk showing rising glowing purple candlestick shapes, dramatic purple and gold light, exciting crypto night mood. No people. No wristwatch, no jewellery, no logos, no coins with symbols. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+      "move": "in",
+      "fx": "light",
+      "sfx": "a single deep cinematic boom then silence"
+    },
+    {
+      "text": "رات گئے، chart نے نئی اڑان بھری۔",
+      "roman": "Raat gaye, chart ne nayi udaan bhari.",
+      "hl": [
+        "chart",
+        "udaan"
+      ],
+      "say": "رات گئے، chart نے نئی اُڑان بھری۔",
+      "img": "A young man in a black hoodie seen from behind sitting at a desk by a tall window over a night city, a big monitor glowing with a purple candlestick rise, violet and gold rim light, calm and focused. An invented person, face not visible. No wristwatch, no jewellery, no logos, no coins with symbols. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+      "move": "right",
+      "fx": "dust",
+      "sfx": "soft cinematic whoosh rising"
+    },
+    {
+      "text": "ایسی رات کی خوشبو: مشتری Ethereum۔",
+      "roman": "Aisi raat ki khushboo: Mushtari Ethereum.",
+      "hl": [
+        "mushtari",
+        "Ethereum"
+      ],
+      "img": "REAL PRODUCT PHOTO, pre-placed by auto/tools/perfume_frames.py, never generated.",
+      "real": "wide",
+      "move": "in",
+      "fx": "light",
+      "sfx": "two quick perfume spray mist sprays close up",
+      "say": "ایسی رات کی خوشبو: مشتری Ethereum۔"
+    },
+    {
+      "text": "Crypto کی دوسری پہچان، deep purple style۔",
+      "roman": "Crypto ki doosri pehchaan, deep purple style.",
+      "hl": [
+        "pehchaan",
+        "style"
+      ],
+      "say": "Crypto کی دوسری پہچان، deep purple style۔",
+      "img": "A stylish young man in a dark purple velvet blazer seen from behind stepping onto a rooftop terrace at night, purple and gold city lights below, confident relaxed pose, premium cinematic mood. An invented person, face not visible. No wristwatch, no jewellery, no logos, no coins with symbols. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+      "move": "in",
+      "fx": "light",
+      "sfx": "soft night city wind ambience"
+    },
+    {
+      "text": "Eau de Parfum، سو ملی لیٹر۔ ہر ٹریڈر کا، ہر موڈ۔",
+      "roman": "Eau de Parfum, 100 ml. Har trader ka, har mood.",
+      "hl": [
+        "trader",
+        "mood"
+      ],
+      "img": "REAL PRODUCT PHOTO, pre-placed by auto/tools/perfume_frames.py, never generated.",
+      "real": "close",
+      "move": "in",
+      "fx": "dust",
+      "sfx": "magical sparkle shimmer chime",
+      "say": "O de Parfum، سو milliliter۔ ہر trader کا، ہر mood۔"
+    },
+    {
+      "text": "قیمت کے لیے DM کریں، یا WhatsApp کریں۔",
+      "img": "REAL PRODUCT PHOTO END CARD, pre-placed by auto/tools/perfume_frames.py, never generated.",
+      "real": "card",
+      "move": "out",
+      "fx": "dust",
+      "sfx": "two quick perfume spray mist sprays close up"
+    }
+  ],
+  "outro": {
+    "text": "فالو کریں، روز ایک نئی خوشبو۔",
+    "roman": "Follow karein, roz ek nayi khushboo.",
+    "hl": [
+      "follow"
+    ],
+    "big1": "مشتری پرفیوم",
+    "big2": "ایتھیریم",
+    "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+    "img_from_scene": 99
+  }
+}
