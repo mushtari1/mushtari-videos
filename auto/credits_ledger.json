@@ -112,7 +112,7 @@
    "/v1/sound-generation": 642,
    "/v1/text-to-speech/GnmcdQ5D9NktfEwK2h3j": 146,
    "/v1/text-to-speech/UT6USLtoAlXHj5k4sOLY": 20,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 9134,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 9596,
    "/v1/text-to-speech/loam69dWMuO02Rk0RG3L": 110,
    "/v1/text-to-speech/o85TqPN3F4P7dWae2paA": 204,
    "/v1/text-to-speech/qdco8xGXiMJZ4OMhnmh8": 126,
@@ -121,6 +121,6 @@
    "/v1/text-to-speech/wSMP2ehaozb5I36yi8vg": 63,
    "/v1/text-to-speech/zrZlxsY1nfEVjan39rYm": 20
   },
-  "spent": 225749
+  "spent": 226211
  }
 }

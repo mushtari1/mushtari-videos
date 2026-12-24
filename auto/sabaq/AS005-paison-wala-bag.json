@@ -1,0 +1,339 @@
+{
+ "id": "AS005",
+ "slug": "paison-wala-bag",
+ "look": "2d",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "follow": "Aise aur sabaq ke liye follow karein",
+ "voice": "laksh",
+ "music": "nasheed",
+ "music_volume": 0.24,
+ "min_len": 110,
+ "max_len": 160,
+ "title": [
+  "Bus mein paison wala bag mila…",
+  "Aur ghar ka kiraya baaqi tha"
+ ],
+ "yt_title": "Paison Wala Bag | Sabaq Amoz Kahani | Afroz Merchant",
+ "moral": "Amanat lautao; imaandaari se rizq bhi milta hai aur izzat bhi",
+ "note": "Original sabaq-amoz kahani (fiction). Quran line = Surah An-Nisa 4:58 meaning only (text read from fawazahmed0 quran-api urd/eng), no Arabic recitation. Fixed cast Bilal + Abbu. ZERO new pictures (user 2026-12-24: 'purani tasveer use karo'): every picture copied from AS001-AS004 caches.",
+ "characters": {
+  "bilal": "lib:bilal",
+  "abbu": "lib:abbu"
+ },
+ "outro": {
+  "text": "ایسے اور سبق کے لیے، افروز مرچنٹ کو فالو کریں۔",
+  "say": "ऐसे और सबक़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "roman": "Aise aur sabaq ke liye, Afroz Merchant ko follow karein."
+ },
+ "scenes": [
+  {
+   "text": "اس رات bus میں میری گود میں ایک bag تھا… اور اس bag میں میری ساری مشکلوں کا حل۔",
+   "say": "उस रात bus में मेरी गोद में एक bag था… और उस bag में मेरी सारी मुश्किलों का हल।",
+   "roman": "Us raat bus mein meri god mein ek BAG tha… aur us bag mein meri saari mushkilon ka HAL.",
+   "hl": [
+    "bag",
+    "hal"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "img": "Inside a night bus on a dark highway, the young man sitting by the window with his laptop bag on his lap, staring out with tears in his eyes, passing headlights. ONLY ONE clear person, other seats empty. No signboard, no writing, no text on any phone screen.",
+   "reused_from": "AS004/i10"
+  },
+  {
+   "text": "مگر وہ bag میرا نہیں تھا۔",
+   "say": "मगर वो bag मेरा नहीं था।",
+   "roman": "Magar woh bag MERA NAHI tha.",
+   "hl": [
+    "mera nahi"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "same": 0,
+   "img": "(same picture as scene 0)"
+  },
+  {
+   "text": "تین مہینے سے تنخواہ آدھی مل رہی تھی۔ گھر کا کرایہ، ابو کی دوائی، سب رکا ہوا تھا۔",
+   "say": "तीन महीने से तनख़्वाह आधी मिल रही थी। घर का किराया, अब्बू की दवाई, सब रुका हुआ था।",
+   "roman": "Teen mahine se tankhwah AADHI mil rahi thi. Ghar ka kiraya, Abbu ki dawai, sab ruka hua tha.",
+   "hl": [
+    "aadhi"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "img": "Night, ONLY ONE person in the picture: the young man sitting alone behind the counter of the closed shop, counting a few crumpled banknotes in his hands, worried face, one bare bulb above. No second person, no reflection, no twin.",
+   "reused_from": "AS001/i8"
+  },
+  {
+   "text": "مکان مالک کا phone آیا: کل تک کرایہ دو، ورنہ گھر خالی کرو۔",
+   "say": "मकान मालिक का phone आया: कल तक किराया दो, वरना घर ख़ाली करो।",
+   "roman": "Makaan maalik ka phone aaya: kal tak kiraya do, warna ghar KHAALI karo.",
+   "hl": [
+    "khaali"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "img": "Night, the young man in office shirt standing at a large office window with the phone pressed to his ear, very worried face, city lights reflected in the glass. ONLY ONE person. No signboard, no writing, no text on any phone screen.",
+   "reused_from": "AS004/i9"
+  },
+  {
+   "text": "اسی رات واپسی کی bus میں، seat کے نیچے یہ bag پڑا ملا۔",
+   "say": "उसी रात वापसी की bus में, seat के नीचे ये bag पड़ा मिला।",
+   "roman": "Usi raat wapsi ki bus mein, seat ke neeche yeh bag para MILA.",
+   "hl": [
+    "mila"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "same": 0,
+   "img": "(same picture as scene 0)"
+  },
+  {
+   "text": "کھولا تو نوٹوں کی گڈیاں تھیں۔ اتنے پیسے میں نے کبھی ایک ساتھ نہیں دیکھے تھے۔",
+   "say": "खोला तो नोटों की गड्डियाँ थीं। इतने पैसे मैंने कभी एक साथ नहीं देखे थे।",
+   "roman": "Khola to noton ki GADDIYAN thin. Itne paise maine kabhi ek saath nahi dekhe the.",
+   "hl": [
+    "gaddiyan"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "same": 2,
+   "img": "(same picture as scene 2)"
+  },
+  {
+   "text": "صبح گھر پہنچا تو ابو چائے لیے میرا انتظار کر رہے تھے۔",
+   "say": "सुबह घर पहुँचा तो अब्बू चाय लिए मेरा इंतज़ार कर रहे थे।",
+   "roman": "Subah ghar pohancha to Abbu chai liye mera INTEZAAR kar rahe the.",
+   "hl": [
+    "intezaar"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "img": "Soft dawn in a simple village courtyard, the father sitting calmly on a woven charpai holding a cup of tea, the young man in crumpled office clothes with a bag just entering through an old wooden door, both looking at each other, birds, golden light. ONLY TWO people. No signboard, no writing, no text on any phone screen.",
+   "reused_from": "AS004/i12"
+  },
+  {
+   "text": "میں نے bag ان کے سامنے رکھ دیا: ابو، اللہ نے ہماری سن لی!",
+   "say": "मैंने bag उनके सामने रख दिया: अब्बू, अल्लाह ने हमारी सुन ली!",
+   "roman": "Maine bag unke saamne rakh diya: Abbu, Allah ne hamari SUN LI!",
+   "hl": [
+    "sun li"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "same": 6,
+   "img": "(same picture as scene 6)"
+  },
+  {
+   "text": "ابو نے bag کو ہاتھ بھی نہیں لگایا۔ بس پوچھا: بیٹا، یہ کس کا ہے؟",
+   "say": "अब्बू ने bag को हाथ भी नहीं लगाया। बस पूछा: बेटा, ये किसका है?",
+   "roman": "Abbu ne bag ko haath bhi nahi lagaya. Bas poocha: beta, yeh KISKA hai?",
+   "hl": [
+    "kiska"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "same": 6,
+   "img": "(same picture as scene 6)"
+  },
+  {
+   "text": "میں بھڑک اٹھا: ابو، کسی کا بھی ہو! ہمارے پاس کرائے کے پیسے نہیں، آپ کی دوائی نہیں!",
+   "say": "मैं भड़क उठा: अब्बू, किसी का भी हो! हमारे पास किराए के पैसे नहीं, आपकी दवाई नहीं!",
+   "roman": "Main bhadak utha: Abbu, kisi ka bhi ho! Hamare paas kiraye ke paise NAHI, aap ki dawai nahi!",
+   "hl": [
+    "nahi"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "img": "Evening inside a simple Pakistani home, the young man standing and complaining angrily, the father sitting quietly on a woven charpai looking down, a single bulb light.",
+   "reused_from": "AS002/i7"
+  },
+  {
+   "text": "ابو خاموش رہے… پھر دھیرے سے بولے:",
+   "say": "अब्बू ख़ामोश रहे… फिर धीरे से बोले:",
+   "roman": "Abbu KHAMOSH rahe… phir dheere se bole:",
+   "hl": [
+    "khamosh"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "same": 9,
+   "img": "(same picture as scene 9)"
+  },
+  {
+   "text": "یاد ہے؟ بچپن میں تنور والے نے غلطی سے زیادہ پیسے لوٹا دیے تھے، اور ہم آدھے راستے سے واپس گئے تھے۔",
+   "say": "याद है? बचपन में तंदूर वाले ने ग़लती से ज़्यादा पैसे लौटा दिए थे, और हम आधे रास्ते से वापस गए थे।",
+   "roman": "Yaad hai? Bachpan mein tandoor wale ne ghalti se zyada paise lauta diye the, aur hum aadhe raaste se WAPAS gaye the.",
+   "hl": [
+    "wapas"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "img": "At the glowing tandoor counter at night, the father (about 40, shawl) placing a few coins on the counter, Bilal as a 9-year-old boy (a child version of the young man: same face shape, short black hair, simple old sweater) standing beside him with his head bowed and hands folded, the baker only a blurred shape behind the tandoor steam seen from behind, warm orange light. ONLY TWO clear people. No signboard, no writing.",
+   "reused_from": "AS003/i11"
+  },
+  {
+   "text": "میں نے تجھے تب بھی کہا تھا: جو چیز اپنی نہ ہو، وہ پیٹ تو بھر دیتی ہے، مگر نیند چھین لیتی ہے۔",
+   "say": "मैंने तुझे तब भी कहा था: जो चीज़ अपनी न हो, वो पेट तो भर देती है, मगर नींद छीन लेती है।",
+   "roman": "Maine tujhe tab bhi kaha tha: jo cheez apni na ho, woh pet to bhar deti hai, magar NEEND chheen leti hai.",
+   "hl": [
+    "neend"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "img": "Night, a quiet lane under one yellow streetlight, the father walking with his arm around the shoulder of Bilal as a 9-year-old boy (a child version of the young man: same face shape, short black hair, simple old sweater) who holds a warm naan, both seen from behind walking home, gentle peaceful mood. ONLY TWO people. No signboard, no writing.",
+   "reused_from": "AS003/i14"
+  },
+  {
+   "text": "اللہ قرآن میں فرماتا ہے: امانتیں ان کے حقداروں کو لوٹا دو۔ سورۂ نساء، آیت اٹھاون۔",
+   "say": "अल्लाह क़ुरआन में फ़रमाता है: अमानतें उनके हक़दारों को लौटा दो। सूरह निसा, आयत अट्ठावन।",
+   "roman": "Allah Quran mein farmata hai: AMANATEIN unke haqdaron ko lauta do. Surah Nisa, ayat 58.",
+   "hl": [
+    "amanatein"
+   ],
+   "chars": [],
+   "img": "An open Quran resting on a carved wooden rehal stand on a prayer mat, soft dawn light from a window, pages shown softly blurred with no readable script. No people.",
+   "reused_from": "AS004/i19"
+  },
+  {
+   "text": "bag میں ایک پرچی ملی: ایک پتہ، اور ایک نام۔",
+   "say": "bag में एक पर्ची मिली: एक पता, और एक नाम।",
+   "roman": "Bag mein ek PARCHI mili: ek pata, aur ek naam.",
+   "hl": [
+    "parchi"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "img": "Evening in the courtyard, the worried young man sitting on the steps, the father handing him a folded paper with a calm gentle smile.",
+   "reused_from": "AS002/i9"
+  },
+  {
+   "text": "میں office چھوڑ کر سیدھا اس پتے پر بھاگا۔",
+   "say": "मैं office छोड़ कर सीधा उस पते पर भागा।",
+   "roman": "Main office chhod kar seedha us pate par BHAAGA.",
+   "hl": [
+    "bhaaga"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "img": "Evening rush in a busy Pakistani city street, the young man in office shirt and trousers running fast with a laptop bag, worried face, blurred traffic lights behind, dramatic motion. ONLY ONE clear person. No signboard, no writing, no text on any phone screen.",
+   "reused_from": "AS004/i0"
+  },
+  {
+   "text": "دروازہ ایک بوڑھی اماں نے کھولا۔ bag دیکھتے ہی ان کے ہاتھ کانپنے لگے۔",
+   "say": "दरवाज़ा एक बूढ़ी अम्माँ ने खोला। bag देखते ही उनके हाथ काँपने लगे।",
+   "roman": "Darwaza ek boorhi amma ne khola. Bag dekhte hi unke haath KAANPNE lage.",
+   "hl": [
+    "kaanpne"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "img": "Afternoon at the doorway of an old house in a narrow lane, the elderly widow with her walking stick talking softly to the young man, who listens in shock.",
+   "reused_from": "AS002/i11"
+  },
+  {
+   "text": "بیٹا، یہ میری بیٹی کے operation کے پیسے تھے… ساری زندگی کی جمع پونجی۔",
+   "say": "बेटा, ये मेरी बेटी के operation के पैसे थे… सारी ज़िंदगी की जमा पूँजी।",
+   "roman": "Beta, yeh meri beti ke OPERATION ke paise the… saari zindagi ki jama poonji.",
+   "hl": [
+    "operation"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "same": 16,
+   "img": "(same picture as scene 16)"
+  },
+  {
+   "text": "انہوں نے میرے سر پر ہاتھ رکھ کر اتنی دعائیں دیں، جتنی میں نے کبھی نہیں سنی تھیں۔",
+   "say": "उन्होंने मेरे सर पर हाथ रख कर इतनी दुआएँ दीं, जितनी मैंने कभी नहीं सुनी थीं।",
+   "roman": "Unhon ne mere sar par haath rakh kar itni DUAYEIN deen, jitni maine kabhi nahi suni thin.",
+   "hl": [
+    "duayein"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "img": "The young man kneeling beside the charpai with his head bowed in shame, the sick old widow looking at him gently.",
+   "reused_from": "AS001/i15"
+  },
+  {
+   "text": "واپسی پر میری جیب خالی تھی… مگر دل پہلی بار بھرا ہوا تھا۔",
+   "say": "वापसी पर मेरी जेब ख़ाली थी… मगर दिल पहली बार भरा हुआ था।",
+   "roman": "Wapsi par meri jeb KHAALI thi… magar dil pehli baar BHARA hua tha.",
+   "hl": [
+    "khaali",
+    "bhara"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "img": "Evening, the young man walking out of the narrow brick lane, tears on his face, orange sunset sky.",
+   "reused_from": "AS001/i18"
+  },
+  {
+   "text": "گھر پہنچا تو ابو نے گلے لگا لیا: آج تو نے میرا سر فخر سے اونچا کر دیا۔",
+   "say": "घर पहुँचा तो अब्बू ने गले लगा लिया: आज तूने मेरा सर फ़ख़्र से ऊँचा कर दिया।",
+   "roman": "Ghar pohancha to Abbu ne gale laga liya: aaj tu ne mera sar FAKHR se ooncha kar diya.",
+   "hl": [
+    "fakhr"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "img": "Dawn in the village courtyard, the young man hugging his father tightly and crying, the father patting his back with a gentle smile, a cup of tea on the charpai, warm emotional golden light. ONLY TWO people. No signboard, no writing, no text on any phone screen.",
+   "reused_from": "AS004/i15"
+  },
+  {
+   "text": "اگلے مہینے نئی نوکری ملی۔ پہلی پوری تنخواہ سے ابو کے لیے دوائی اور ایک نیا phone لایا۔",
+   "say": "अगले महीने नई नौकरी मिली। पहली पूरी तनख़्वाह से अब्बू के लिए दवाई और एक नया phone लाया।",
+   "roman": "Agle mahine NAYI NAUKRI mili. Pehli poori tankhwah se Abbu ke liye dawai aur ek naya phone laya.",
+   "hl": [
+    "nayi naukri"
+   ],
+   "chars": [
+    "bilal",
+    "abbu"
+   ],
+   "img": "Bright morning in the village courtyard, the young man smiling and handing a new simple mobile phone to his father, who holds it happily with both hands, sunlight, joyful warm mood. ONLY TWO people. No signboard, no writing, no text on any phone screen.",
+   "reused_from": "AS004/i20"
+  },
+  {
+   "text": "سبق: حرام کے پیسے سے گھر تو چل جاتا ہے، مگر برکت نہیں آتی۔ ایمانداری سے رزق بھی ملتا ہے، اور عزت بھی۔",
+   "say": "सबक़: हराम के पैसे से घर तो चल जाता है, मगर बरकत नहीं आती। ईमानदारी से रिज़्क़ भी मिलता है, और इज़्ज़त भी।",
+   "roman": "Sabaq: haraam ke paise se ghar to chal jata hai, magar BARKAT nahi aati. Imaandaari se rizq bhi milta hai, aur IZZAT bhi.",
+   "hl": [
+    "barkat",
+    "izzat"
+   ],
+   "chars": [],
+   "same": 13,
+   "img": "(same picture as scene 13)"
+  }
+ ]
+}
