@@ -14,6 +14,8 @@
 
 ADS (2026-12-18): entries with id AD### in gems_plan.json are ads (not stone episodes). Skip them when choosing the next episode, but they DO count for the one-post-per-day guard. AD001 website ad posted 12:10 PM 2026-12-18, so G003 Moti moves to 2026-12-19.
 
+**SPOKEN CTA (user 2026-12-24): every stone video ends by SAYING both: WhatsApp karein AND visit Mushtari Gem Jeweller dot com (see the outro in section 2).**
+
 SPOKEN WEBSITE (user 2026-12-18): bolte waqt domain hamesha English letters mein likho: "Mushtari Gem Jeweller dot com" (Urdu "جیم" TTS mein 'jeem' banta hai = GALAT). "زائچہ" ko "زائچہ بنوانا" jaisi line mein rakho (akela "پورا زائچہ چاہیے" 'jaiza' suna gaya). Render ke baad ElevenLabs speech-to-text (scribe_v1) se line check karo.
 
 **🔒 VOICE LOCK (user 2026-12-17, final, chosen after hearing samples — "baar baar nahi bolunga"): EVERY video on EVERY channel uses ONLY the Perfume P002 voice = **Laksh** (ElevenLabs `X0Kc6dUd5Kws5uwEyOnL`), with the P002 pronunciation (English words in English letters: Loss, Profit, WhatsApp, Laptop …). No Amjid, Kamran, Saira, character or dialogue voices anywhere (dialogue lines are narrated by Laksh too). `cinema_engine.voice()` enforces this for all engines (LOCKED_VOICE). Older lines in this guide that name another voice are VOID.**
@@ -56,7 +58,7 @@ Copy the format of `auto/gems/G001-aqeeq.json` exactly (look, handle @mushtarige
 in Urdu digits, `subs` true with roman + hl). 10 scenes + outro, 60-85 s:
 hook (the surprising truth) → names (Urdu/English/Arabic) → how it forms → where mined → Islamic mention (or "no sahih
 riwayat") → a popular saying and its real status (if any) → how to tell real from fake → **ring design** (last scene,
-`veo` slow turn: silver for men, a fitting design) → outro "ایسی انگوٹھی یا اصلی پتھر کے لیے واٹس ایپ کریں۔ follow کریں، روز ایک نیا پتھر۔"
+`veo` slow turn: silver for men, a fitting design) → outro (user 2026-12-24: "aise hi pathar ke liye WhatsApp karein ya Mushtari Gem Jeweller ki website visit karein, ye bhi aakhir mein bol diya karo"): `text` "ایسے ہی پتھر یا انگوٹھی کے لیے WhatsApp کریں، یا Mushtari Gem Jeweller dot com visit کریں۔ follow کریں، روز ایک نیا پتھر۔", `say` the same with the domain in English letters ("Mushtari Gem Jeweller dot com", never Urdu "جیم"), `roman` "Aise hi pathar ya angoothi ke liye WhatsApp karein, ya Mushtari Gem Jeweller dot com visit karein. Follow karein, roz ek naya pathar.", hl ["whatsapp","website","follow"]; STT-check this line after every render
 with `big1` "آج کا پتھر", `big2` = stone name, `line` "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶". Pictures: stones, mines, landscapes,
 jeweller's tools; no faces, no text, no logos. `reuse_img` where a saved picture fits (`python3 auto/library.py img agate`).
 
