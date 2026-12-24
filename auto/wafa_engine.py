@@ -171,8 +171,8 @@ async def tts_all(texts, wd, hi=None):
     out = []
     for i, t in enumerate(texts):
         f = os.path.join(wd, f"l{i}.mp3")
-        if not await asyncio.to_thread(voice_v3, t, f):
-            await asyncio.to_thread(C.voice, (hi or texts)[i], f, EL_VOICE, speed=0.95, stability=0.5, style=0.3)  # thread: edge-tts fallback needs its own loop
+        if C.library.FREE_MODE or not await asyncio.to_thread(voice_v3, t, f):  # FREE MODE: free voice reads the Urdu script
+            await asyncio.to_thread(C.voice, (texts if C.library.FREE_MODE else (hi or texts))[i], f, EL_VOICE, speed=0.95, stability=0.5, style=0.3)  # thread: edge-tts fallback needs its own loop
         out.append((f, float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]))))
     return out
 
@@ -185,6 +185,7 @@ SAY_FIX = {"धौप": "धूप", "दर्या": "दरिया"}
 
 def translit(lines):
     import urllib.request
+    if os.environ.get("FREE_MODE", "1") != "0": return list(lines)  # FREE MODE: no Gemini; the free voice reads Urdu script
     prompt = ("Transliterate each Urdu line into Devanagari (Hindi script) EXACTLY as a native Urdu speaker pronounces it, for a "
               "text-to-speech voice. Rules: keep the same words (do not translate or change any word); use nukta for Urdu sounds "
               "(क़ ख़ ग़ ज़ फ़); long vowels correct (دھوپ=धूप, دریا=दरिया, باقی=बाक़ी, سخت=सख़्त, وقت=वक़्त); keep punctuation; "

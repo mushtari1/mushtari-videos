@@ -1,3 +1,11 @@
+> **FREE MODE since 2026-12-25 — read FREE_MODE.md first; it wins over every line below.**
+> User: "Haan sab muft banao" / "kal se koi bhi 11 Labs ka credit use nahi karna, sab free wali mein banana".
+> No ElevenLabs credits and no Gemini money for any video: voices = free OmniVoice, sound effects = Earshot,
+> pictures = saved ones or free sd-turbo (places/objects), motion = free camera motion / saved clips, no Veo,
+> music = saved tracks, speech check = `auto/tools/stt_check.py` (never ElevenLabs scribe). The engines enforce it
+> (FREE_MODE in auto/library.py). A key check that fails no longer stops a render. If a needed picture cannot be
+> made free (e.g. a shadow scene), reuse a saved picture ("reuse_img") instead of paying.
+
 **CAPTION HOOK (growth agent 2026-12-23):** line 1 of the Instagram caption is a short QUESTION about the day's biggest confirmed move (e.g. "Bitcoin ek din mein 3.8% upar kyun gaya? 👀"), written from the card's own numbers; the '📊 Market Update | <date> | New York session se pehle' line becomes line 2. No predictions, no signals.
 
 # Mushtari Trader: daily Market Update (7 PM PKT, before the New York session)

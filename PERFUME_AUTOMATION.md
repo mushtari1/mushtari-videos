@@ -1,3 +1,11 @@
+> **FREE MODE since 2026-12-25 — read FREE_MODE.md first; it wins over every line below.**
+> User: "Haan sab muft banao" / "kal se koi bhi 11 Labs ka credit use nahi karna, sab free wali mein banana".
+> No ElevenLabs credits and no Gemini money for any video: voices = free OmniVoice, sound effects = Earshot,
+> pictures = saved ones or free sd-turbo (places/objects), motion = free camera motion / saved clips, no Veo,
+> music = saved tracks, speech check = `auto/tools/stt_check.py` (never ElevenLabs scribe). The engines enforce it
+> (FREE_MODE in auto/library.py). A key check that fails no longer stops a render. If a needed picture cannot be
+> made free (e.g. a shadow scene), reuse a saved picture ("reuse_img") instead of paying.
+
 **ONE POST PER DAY (2026-12-17):** before making or posting anything, check the plan file: if an episode was already marked `posted` with today's Pakistan date (Asia/Karachi), stop quietly.
 
 > **BOOST ENGINE (2026-12-22):** on every Instagram post also apply BOOST_ENGINE.md parts 2 and 3 (user_tags cross-tags + a question as the first comment).

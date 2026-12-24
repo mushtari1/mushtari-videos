@@ -1,3 +1,11 @@
+> **FREE MODE since 2026-12-25 — read FREE_MODE.md first; it wins over every line below.**
+> User: "Haan sab muft banao" / "kal se koi bhi 11 Labs ka credit use nahi karna, sab free wali mein banana".
+> No ElevenLabs credits and no Gemini money for any video: voices = free OmniVoice, sound effects = Earshot,
+> pictures = saved ones or free sd-turbo (places/objects), motion = free camera motion / saved clips, no Veo,
+> music = saved tracks, speech check = `auto/tools/stt_check.py` (never ElevenLabs scribe). The engines enforce it
+> (FREE_MODE in auto/library.py). A key check that fails no longer stops a render. If a needed picture cannot be
+> made free (e.g. a shadow scene), reuse a saved picture ("reuse_img") instead of paying.
+
 **USER CREDIT PLAN (2026-12-24 night, overrides older budget lines):** "Gemini ki API use nahi karunga, sirf ek hi jagah se" — NO Gemini at all; ElevenLabs only.
 - Old pictures FIRST everywhere: Perfume, Sabaq (copy pictures from earlier auto/cache/kahani/AS00x folders), Lights, Cartoons, Neki etc. reuse saved pictures; a new picture only if nothing saved fits at all.
 - ElevenLabs credits go to: (1) the voice of every video (Laksh), (2) the moving Veo scenes of the "Mitti Ka Wada" 10 episodes, (3) "Aaj ka Pathar": ONE new picture per stone video + its voice-over, everything else reused.

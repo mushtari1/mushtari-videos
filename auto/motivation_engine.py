@@ -26,6 +26,8 @@ def key():
     return os.environ.get("ELEVENLABS_API_KEY") or "proxy-injected"
 
 def api(path, body=None, raw=False, timeout=300):
+    if body is not None and os.environ.get("FREE_MODE", "1") != "0":  # FREE MODE (user 2026-12-25): no ElevenLabs credits
+        raise SystemExit("free mode: this engine needs ElevenLabs (lip-sync) - not run while FREE_MODE is on")
     req = urllib.request.Request(XI + path, data=json.dumps(body).encode() if body is not None else None,
                                  headers={"xi-api-key": key(), "Content-Type": "application/json"})
     for attempt in range(4):

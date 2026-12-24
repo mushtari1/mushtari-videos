@@ -121,6 +121,8 @@ def _http(method, url, body=None, headers=None, timeout=600):
             log("  network error, retry", type(e).__name__); time.sleep(10 * (attempt + 1))
 
 def xi(method, path, body=None):
+    if library.FREE_MODE and method == "POST":  # FREE MODE (user 2026-12-25): never spend ElevenLabs credits
+        log("  free mode: ElevenLabs call blocked", path.split("?")[0]); return 402, b'{"detail": "free mode: no ElevenLabs credits"}'
     # key from env ELEVENLABS_API_KEY (scheduled tasks: Default environment); otherwise the proxy injects it
     s, b, hd = http(method, XI + path, body, {"xi-api-key": os.environ.get("ELEVENLABS_API_KEY") or "proxy-injected"})
     hl = {k.lower(): v for k, v in hd.items()}; cost = hl.get("character-cost")
@@ -220,8 +222,10 @@ def image_ok(path, shadow=False):
 def make_image(prompt, out, refs=(), aspect="9:16", check=False, shadow=False):
     if os.path.exists(out): return
     for attempt in range(3):
-        if not (gemini_image(prompt, out, refs, aspect=aspect) or xi_image(prompt, out, refs, aspect=aspect)):
+        if not (gemini_image(prompt, out, refs, aspect=aspect) or xi_image(prompt, out, refs, aspect=aspect)
+                or (library.FREE_MODE and not shadow and free_image(prompt, out, aspect))):
             raise SystemExit(f"image failed: {out}")
+        if library.FREE_MODE: break  # no Gemini check in free mode (only places/objects are drawn free)
         if not check or image_ok(out, shadow): break
         log("  image rejected (sideways, collage, bars or a visible face on a shadow), retry", os.path.basename(out))
     else:
@@ -305,6 +309,7 @@ _UL = r"[\u0621-\u063A\u0641-\u065F\u0670-\u06D3\u06D5\u06EE-\u06FF]"
 
 def spoken(s):
     """Text the voice reads. Whole-word replacement only (e.g. لاس must not change کلاس)."""
+    if library.FREE_MODE: return s["text"]  # the free voice reads Urdu script best (Devanagari 'bag' came out as 'baag')
     t = s.get("say") or s["text"]
     for a, b in sorted(SAY.items(), key=lambda kv: -len(kv[0])):
         t = re.sub(rf"(?<!{_UL}){re.escape(a)}(?!{_UL})", b, t)
@@ -323,6 +328,39 @@ CAST = {
     "cast_rauf": "GnmcdQ5D9NktfEwK2h3j",     # Munshi Rauf (fictional villain) - Kamran M
 }
 
+FREE_PY = os.environ.get("FREE_PY", "/tmp/claude-0/s/466858583335/scratchpad/ov-venv/bin/python")  # venv with OmniVoice + sd-turbo
+FREE_VOICES = {"cast_afroz": "narrator", "cast_ammi": "mkw_ammi", "cast_behen": "mkw_zoya", "cast_chaudhry": "mkw_chaudhry",
+               "cast_rauf": "mkw_rauf", "cast_abbu": "abbu", "cast_biwi": "biwi", "dukandar": "dukandar", "amjid": "amjid"}  # anything else = narrator (Laksh's place)
+FREE_DESIGN = {"abbu": "male, elderly, low pitch", "biwi": "female, young adult, moderate pitch", "dukandar": "male, middle-aged, low pitch", "amjid": "male, middle-aged, very low pitch"}
+
+def free_voice(text, out, vname):
+    """FREE MODE voice: OmniVoice on the CPU with a fixed reference per character (auto/assets/voices/free)."""
+    name = FREE_VOICES.get(vname, "narrator"); kf = out + ".key"; key = f"free:{name}|{text}"
+    if os.path.exists(out) and os.path.exists(kf) and open(kf, encoding="utf-8").read() == key: return
+    if not os.path.exists(FREE_PY):
+        raise SystemExit(f"free voice: {FREE_PY} missing - install it (see FREE_MODE.md), never fall back to a paid voice")
+    wav = out[:-4] + ".free.wav"; jf = out + ".job.json"
+    json.dump([{"text": text, "out": os.path.abspath(wav), "voice": name, "instruct": FREE_DESIGN.get(name, "male, low pitch")}],
+              open(jf, "w", encoding="utf-8"), ensure_ascii=False)
+    r = subprocess.run([FREE_PY, "-I", os.path.join(AUTO, "tools", "free_voice.py"), jf], capture_output=True, text=True)
+    os.remove(jf)
+    if r.returncode != 0 or not os.path.exists(wav): raise SystemExit("free voice failed: " + (r.stderr or "")[-400:])
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", wav, "-ar", "44100", "-ac", "1", "-b:a", "128k", out], check=True)
+    os.remove(wav); open(kf, "w", encoding="utf-8").write(key); log("  free voice", name, text[:40])
+
+def free_stt(path):
+    """FREE MODE speech check: faster-whisper on the CPU (auto/tools/stt_check.py). Returns the heard Urdu text."""
+    r = subprocess.run([FREE_PY, "-I", os.path.join(AUTO, "tools", "stt_check.py"), os.path.abspath(path)], capture_output=True, text=True)
+    if r.returncode != 0: raise SystemExit("free speech check failed: " + (r.stderr or "")[-300:])
+    return r.stdout.split(":", 1)[-1].strip()
+
+def free_image(prompt, out, aspect="9:16"):
+    """FREE MODE picture: sd-turbo on the CPU (places and objects; it cannot keep a real face)."""
+    if not os.path.exists(FREE_PY): return False
+    r = subprocess.run([FREE_PY, "-I", os.path.join(AUTO, "tools", "free_image.py"), prompt, os.path.abspath(out), aspect],
+                       capture_output=True, text=True)
+    ok = r.returncode == 0 and os.path.exists(out); log("  free image" if ok else "  free image failed", os.path.basename(out)); return ok
+
 def voice(text, out, vname, speed=1.0, stability=0.45, style=0.35):
     """ElevenLabs Urdu voice (real human-like); edge-tts only if ElevenLabs fails."""
     # VOICE LOCK (user 2026-12-17, final, after hearing samples): "B, Perfume P002 wali awaaz aur yahi talaffuz, saare channels
@@ -330,6 +368,7 @@ def voice(text, out, vname, speed=1.0, stability=0.45, style=0.35):
     # seerat) goes through here, so any other voice in a script (Amjid, Kamran, Saira, character voices ...) is replaced.
     # Change ONLY if the user himself asks.
     vid = CAST.get(vname, LOCKED_VOICE)
+    if library.FREE_MODE: return free_voice(text, out, vname)
     key = f"{vid}|{speed}|{text}"; kf = out + ".key"  # a cached line is reused only for the same voice, speed and text
     if os.path.exists(out) and (not os.path.exists(kf) or open(kf, encoding="utf-8").read() == key): return
     for old in (out, out[:-4] + ".fit.mp3"):

@@ -158,7 +158,14 @@ def record(path, cost):
     for old in sorted(d)[:-40]: d.pop(old)
     _save(LEDGER, d)
 
+# FREE MODE (user 2026-12-25: "Haan sab muft banao" / "kal se koi bhi 11 Labs ka credit use nahi karna, sab free wali mein banana"):
+# while on, nothing may spend ElevenLabs credits or Gemini money. Voices = OmniVoice (auto/tools/free_voice.py), sound
+# effects = Earshot, pictures = saved ones or the free sd-turbo model (auto/tools/free_image.py), motion = free camera
+# motion / saved clips, music = saved tracks. Turn off only if the user himself asks: FREE_MODE=0.
+FREE_MODE = os.environ.get("FREE_MODE", "1") != "0"
+
 def can_spend(cost, essential=False):
+    if FREE_MODE: return False
     room = DAILY_BUDGET - (0 if essential else VOICE_RESERVE) - spent_today()
     return cost <= room
 
@@ -190,6 +197,7 @@ def gemini_other_spent_today(): return float(_load(LEDGER).get(today(), {}).get(
 GEMINI_HARD_USD = float(os.environ.get("GEMINI_HARD_USD", "3.0"))
 
 def gemini_can_spend(kind="text", must=False):
+    if FREE_MODE: return False
     est = GEM_EST.get(kind, 0.01)
     if CURRENT_GROUP in NEKI_GROUPS:
         # 2026-12-22: Neki keeps its OWN daily share, so other videos (or a one-off overspend) can never starve

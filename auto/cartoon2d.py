@@ -531,6 +531,7 @@ def add_durood(text):
     return text
 
 def stt(mp3):
+    if C.library.FREE_MODE: return C.free_stt(mp3)  # FREE MODE (user 2026-12-25): no ElevenLabs speech check
     import requests
     with open(mp3, "rb") as f:
         r = requests.post(C.XI + "/v1/speech-to-text", headers={"xi-api-key": os.environ.get("ELEVENLABS_API_KEY") or "proxy-injected"},
