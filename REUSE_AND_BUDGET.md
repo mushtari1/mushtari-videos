@@ -1,6 +1,7 @@
 **USER CREDIT PLAN (2026-12-24 night, overrides older budget lines):** "Gemini ki API use nahi karunga, sirf ek hi jagah se" — NO Gemini at all; ElevenLabs only.
 - Old pictures FIRST everywhere: Perfume, Sabaq (copy pictures from earlier auto/cache/kahani/AS00x folders), Lights, Cartoons, Neki etc. reuse saved pictures; a new picture only if nothing saved fits at all.
 - ElevenLabs credits go to: (1) the voice of every video (Laksh), (2) the moving Veo scenes of the "Mitti Ka Wada" 10 episodes, (3) "Aaj ka Pathar": ONE new picture per stone video + its voice-over, everything else reused.
+- USER 2026-12-25 night (after topping up to ~121,000 credits): "bas yahi ek series chalegi jo full film ki tarah hogi, baaki to sab pictures se chalegi jaise chalti aa rahi hai. Phir kal dekhte hain kitna credit total aur chahiye hoga." => ONLY the Mitti Ka Wada episodes get full Veo motion (every scene); every other brand stays on pictures (no Veo). Report the day's ElevenLabs total to the user so he can decide the monthly top-up.
 - Never another voice when credits run out: the engine now stops (quota_exceeded) instead of using edge-tts.
 
 # Reuse first + daily ElevenLabs budget (user's rule, 2026-12-16)

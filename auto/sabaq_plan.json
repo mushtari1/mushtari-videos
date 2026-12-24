@@ -72,7 +72,13 @@
    "id": "AS005",
    "slug": "paison-wala-bag",
    "idea": "Bilal ko raste mein paison wala bag milta hai; tangi ke din, phir bhi Abbu kehte hain lautao; malik tak pahunchate hain; sabaq: imaandaari se rizq aur izzat",
-   "status": "todo"
+   "status": "rendered",
+   "duration": 121.6,
+   "file": "personal/AS005-paison-wala-bag.mp4",
+   "script": "auto/sabaq/AS005-paison-wala-bag.json",
+   "rendered_date": "2026-12-25",
+   "stt_checked": true,
+   "note": "ZERO new pictures (all reused from AS001-AS004, user 2026-12-24 \"purani tasveer use karo\"); Quran 4:58 meaning only"
   },
   {
    "id": "AS006",
