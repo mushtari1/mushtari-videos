@@ -1,0 +1,29 @@
+{
+ "handle": "@mushtariewafa",
+ "topic": "آنسو",
+ "caption_title": "Aaj ki shayari: Aansu",
+ "short": true,
+ "music": "wafa_cello",
+ "ashaar": [
+  {
+   "m1": "آنسو کو کمزوری نہ سمجھو یارو",
+   "m2": "یہ دل کی خاموش زبان ہوتے ہیں",
+   "img": "A lone man seen from behind standing at a tall window on a rainy night, rain streaks on the glass, city lights blurred outside, quiet emotional mood",
+   "fx": "rain",
+   "bg": "rain",
+   "m1_say": "आँसू को कमज़ोरी न समझो यारो",
+   "m2_say": "ये दिल की ख़ामोश ज़बान होते हैं",
+   "reuse_from": "auto/assets/img/legends-a-lone-man-in-a-1920s-3a4b8e.jpg"
+  },
+  {
+   "m1": "مشتری رو کے بھی مسکرا دیتا ہے",
+   "m2": "رب کے آگے ہر غم سنا دیتا ہے",
+   "img": "An ordinary man seen only from behind on a hilltop at sunrise with both hands raised in dua, soft golden light, hopeful calm mood",
+   "fx": "light",
+   "bg": "night",
+   "m1_say": "मुश्तरी रो के भी मुस्कुरा देता है",
+   "m2_say": "रब के आगे हर ग़म सुना देता है",
+   "reuse_from": "auto/assets/img/qasas-an-ordinary-modern-man-seen-only-4e6750.jpg"
+  }
+ ]
+}

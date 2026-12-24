@@ -242,6 +242,15 @@
    "fb_post": "107850922254910_1149748461401844",
    "fb_story": "2390139195077261",
    "note": "rendered 2026-12-23; posted by the daily 10:42 PM task (IG+FB+YT, teaser stories IG+FB)"
+  },
+  {
+   "id": "015",
+   "topic": "آنسو",
+   "status": "rendered",
+   "script": "auto/wafa/015-aansu.json",
+   "file": "wafa/015-aansu.mp4",
+   "duration": 12.7,
+   "rendered_date": "2026-12-24"
   }
  ]
 }
