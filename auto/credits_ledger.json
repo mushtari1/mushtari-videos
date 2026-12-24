@@ -108,7 +108,8 @@
  "2026-12-24": {
   "calls": {
    "/v1/flows/image": 63036,
-   "/v1/sound-generation": 231,
+   "/v1/flows/video": 2424,
+   "/v1/sound-generation": 279,
    "/v1/text-to-speech/GnmcdQ5D9NktfEwK2h3j": 92,
    "/v1/text-to-speech/UT6USLtoAlXHj5k4sOLY": 20,
    "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 4437,
@@ -119,6 +120,6 @@
    "/v1/text-to-speech/wSMP2ehaozb5I36yi8vg": 63,
    "/v1/text-to-speech/zrZlxsY1nfEVjan39rYm": 20
   },
-  "spent": 68108
+  "spent": 70580
  }
 }

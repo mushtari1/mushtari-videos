@@ -253,7 +253,12 @@
       "part": "پارٹ 4",
       "topic": "They see a cloud and think it rain; a furious wind for seven nights and eight days; Hud and believers saved",
       "refs": "Al-Ahqaf 46:24-25; Al-Haqqah 69:6-8; Hud 11:58",
-      "status": "todo"
+      "status": "rendered",
+      "script": "auto/episodes/014-hud-4.json",
+      "file": "islamic/014-hud-4.mp4",
+      "duration": 84.5,
+      "story": "islamic/014-story.jpg",
+      "stt_checked": true
     },
     {
       "id": "015",

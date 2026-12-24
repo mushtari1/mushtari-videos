@@ -1,0 +1,239 @@
+{
+ "series": "قصص الانبیاء",
+ "title": "حضرت ہود",
+ "subtitle": "علیہ السلام",
+ "handle": "@mushtarieneki",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "subs": true,
+ "characters": {
+  "aad_sardar": "a very tall, powerfully built ancient Arabian tribal chief in his 50s, thick black beard with grey streaks, hard proud eyes, sun-weathered brown skin, heavy dark red and sand-coloured robe, wide leather belt with bronze plates, plain dark head wrap"
+ },
+ "id": "014",
+ "part": "پارٹ 4",
+ "source": "ماخذ: قرآن مجید، سورۃ الاحقاف (46:22-25)، الحاقہ (69:6-8)، ہود (11:58)، حم السجدہ (41:15)",
+ "yt_title": "Hazrat Hood Ka Waqia Part 4 | Baadal Ya Azaab? Qaum-e-Aad Ka Anjaam",
+ "refs": "Al-Ahqaf 46:22-25; Al-Haqqah 69:6-8; Hud 11:58; Fussilat 41:15",
+ "scenes": [
+  {
+   "text": "ایک قوم نے آسمان پر کالا بادل آتا دیکھا اور خوش ہو گئی… مگر وہ بارش نہیں تھی! سنیے حضرت ہود علیہ السلام کا قصہ، پارٹ 4۔",
+   "roman": "Ek qaum ne aasmaan par kaala baadal aata dekha aur khush ho gayi… magar woh barish nahi thi! Suniye Hazrat Hood alaihissalam ka qissa, Part 4.",
+   "hl": [
+    "baadal",
+    "part 4"
+   ],
+   "img": "Wide shot: a gigantic dark storm cloud rolling over a desert valley towards an ancient city of huge carved stone pillars, tiny townspeople on the stone terraces looking up, ominous golden-grey light.",
+   "move": "in",
+   "say": "एक क़ौम ने आसमान पर काला बादल आता देखा और ख़ुश हो गई… मगर वो बारिश नहीं थी! सुनिए हज़रत हूद अलैहिस्सलाम का क़िस्सा, पार्ट फ़ोर।",
+   "fx": "dust",
+   "sfx": "distant thunder, rising wind",
+   "sticker": "follow",
+   "veo": "The giant dark cloud rolls slowly forward over the valley, dust begins to lift from the ground, the light dims. No close faces."
+  },
+  {
+   "text": "قومِ عاد نے ہود علیہ السلام کی بات کا مذاق اڑایا، اور ان کے سردار بولے:",
+   "roman": "Qaum-e-Aad ne Hood alaihissalam ki baat ka mazaq uraya, aur un ke sardar bole:",
+   "hl": [
+    "mazaq"
+   ],
+   "img": "A group of proud ancient Arabian tribal chiefs in heavy dark red and sand-coloured robes laughing scornfully together on a high stone terrace of a pillared desert city at golden hour, the tallest chief in front.",
+   "move": "right",
+   "say": "क़ौमे आद ने हूद अलैहिस्सलाम की बात का मज़ाक़ उड़ाया, और उन के सरदार बोले:",
+   "fx": "dust",
+   "sfx": "scornful laughter of men, desert wind",
+   "chars": [
+    "aad_sardar"
+   ],
+   "reuse_img": "qasas-a-group-of-proud-ancient-arabian-5c08ea.jpg"
+  },
+  {
+   "text": "جس عذاب سے تم ہمیں ڈراتے ہو، وہ لے آؤ، اگر تم سچے ہو!",
+   "roman": "Jis azaab se tum hamein daraate ho, woh le aao, agar tum sachche ho!",
+   "hl": [
+    "azaab",
+    "sachche"
+   ],
+   "img": "Close-up of the same arrogant chief looking down with cold pride, strong torchlight on his face, huge stone pillars blurred behind him.",
+   "move": "in",
+   "say": "जिस अज़ाब से तुम हमें डराते हो, वो ले आओ, अगर तुम सच्चे हो!",
+   "fx": "embers",
+   "sfx": "crackling torches",
+   "chars": [
+    "aad_sardar"
+   ],
+   "reuse_img": "qasas-close-up-of-the-same-arrogant-chief-75d138.jpg"
+  },
+  {
+   "text": "وہ اپنی طاقت پر بہت مغرور تھے، اور کہتے تھے:",
+   "roman": "Woh apni taaqat par bohat maghroor the, aur kehte the:",
+   "hl": [
+    "taaqat"
+   ],
+   "img": "Strong ancient Arabian men carrying gigantic carved stone blocks to build towering pillars in a desert city, dust and harsh sunlight.",
+   "move": "up",
+   "say": "वो अपनी ताक़त पर बहुत मग़रूर थे, और कहते थे:",
+   "fx": "dust",
+   "sfx": "stone blocks grinding, men shouting"
+  },
+  {
+   "text": "ہم سے زیادہ طاقتور کون ہے؟",
+   "roman": "Hum se zyada taaqatwar kaun hai?",
+   "hl": [
+    "taaqatwar"
+   ],
+   "img": "The same arrogant ancient Arabian tribal chief standing with arms spread wide on top of a gigantic stone pillar, laughing at the sky, crowd of men cheering below, golden hour.",
+   "move": "in",
+   "say": "हम से ज़्यादा ताक़तवर कौन है?",
+   "fx": "dust",
+   "sfx": "crowd cheering, wind",
+   "chars": [
+    "aad_sardar"
+   ]
+  },
+  {
+   "text": "پھر ایک دن، انہوں نے دور سے ایک بادل اپنی وادیوں کی طرف آتا دیکھا۔",
+   "roman": "Phir ek din, unhon ne door se ek baadal apni waadiyon ki taraf aata dekha.",
+   "hl": [
+    "baadal",
+    "waadiyon"
+   ],
+   "img": "Ancient desert townspeople in wool robes standing on rooftops and terraces of a pillared stone city, shading their eyes and pointing at a huge dark cloud far away over dry valleys.",
+   "move": "left",
+   "say": "फिर एक दिन, उन्हों ने दूर से एक बादल अपनी वादियों की तरफ़ आता देखा।",
+   "fx": "dust",
+   "sfx": "murmuring crowd, distant thunder"
+  },
+  {
+   "text": "بولے: یہ بادل ہے، جو ہم پر بارش برسائے گا!",
+   "roman": "Bole: ye baadal hai, jo hum par barish barsayega!",
+   "hl": [
+    "barish"
+   ],
+   "img": "A happy crowd of ancient desert townspeople raising their arms and cheering towards the dark sky in a dry stone city square, dry cracked ground, dust.",
+   "move": "in",
+   "say": "बोले: ये बादल है, जो हम पर बारिश बरसाएगा!",
+   "fx": "dust",
+   "sfx": "happy crowd shouting, thunder",
+   "chars": [
+    "aad_sardar"
+   ]
+  },
+  {
+   "text": "نہیں! یہ وہی تھا جس کی وہ جلدی مچا رہے تھے: ایک آندھی، جس میں دردناک عذاب تھا۔",
+   "roman": "Nahi! Ye wohi tha jis ki woh jaldi macha rahe the: ek aandhi, jis mein dardnaak azaab tha.",
+   "hl": [
+    "aandhi",
+    "azaab"
+   ],
+   "img": "A colossal wall of a sandstorm with dark swirling wind crashing into an ancient city of giant stone pillars, cloth awnings torn away, dark brown sky. No faces.",
+   "move": "in",
+   "say": "नहीं! ये वही था जिस की वो जल्दी मचा रहे थे: एक आँधी, जिस में दर्दनाक अज़ाब था।",
+   "fx": "dust",
+   "sfx": "roaring violent wind, howling storm"
+  },
+  {
+   "text": "وہ اپنے رب کے حکم سے ہر چیز کو تباہ کرتی جا رہی تھی۔",
+   "roman": "Woh apne Rabb ke hukm se har cheez ko tabaah karti ja rahi thi.",
+   "hl": [
+    "hukm",
+    "tabaah"
+   ],
+   "img": "Violent wind tearing through empty streets of an ancient stone city, palm trees bending to the ground, clay pots and baskets flying, dust everywhere. No people.",
+   "move": "right",
+   "say": "वो अपने रब के हुक्म से हर चीज़ को तबाह करती जा रही थी।",
+   "fx": "dust",
+   "sfx": "howling wind, things crashing"
+  },
+  {
+   "text": "اللہ نے وہ سخت تیز ہوا، سات راتیں اور آٹھ دن، لگاتار ان پر چلائی۔",
+   "roman": "Allah ne woh sakht tez hawa, saat raatein aur aath din, lagataar un par chalayi.",
+   "hl": [
+    "saat raatein",
+    "aath din"
+   ],
+   "img": "Night: a furious sandstorm over an ancient desert city of stone pillars under a dark sky with a pale moon hidden behind dust, nothing but wind and sand.",
+   "move": "in",
+   "say": "अल्लाह ने वो सख़्त तेज़ हवा, सात रातें और आठ दिन, लगातार उन पर चलाई।",
+   "fx": "dust",
+   "sfx": "roaring wind at night"
+  },
+  {
+   "text": "اور تم دیکھتے کہ وہ لوگ ایسے گرے پڑے تھے، جیسے کھجور کے کھوکھلے تنے۔",
+   "roman": "Aur tum dekhte ke woh log aise gire pade the, jaise khajoor ke khokhle tane.",
+   "hl": [
+    "khajoor",
+    "khokhle"
+   ],
+   "img": "Many hollow fallen date-palm trunks lying scattered and half-buried in sand in a ruined desert city after a storm, grey dawn light. No people, no bodies.",
+   "move": "left",
+   "say": "और तुम देखते कि वो लोग ऐसे गिरे पड़े थे, जैसे खजूर के खोखले तने।",
+   "fx": "dust",
+   "sfx": "soft wind, silence"
+  },
+  {
+   "text": "پھر ان کے گھروں کے سوا، وہاں کچھ نظر نہیں آتا تھا۔",
+   "roman": "Phir un ke gharon ke siwa, wahan kuch nazar nahi aata tha.",
+   "hl": [
+    "gharon"
+   ],
+   "img": "An empty ancient city of gigantic carved stone pillars and houses half covered by sand dunes, completely silent, pale morning light, no living thing.",
+   "move": "out",
+   "say": "फिर उन के घरों के सिवा, वहाँ कुछ नज़र नहीं आता था।",
+   "fx": "dust",
+   "sfx": "soft lonely wind"
+  },
+  {
+   "text": "اور جب ہمارا حکم آیا، تو اللہ نے ہود علیہ السلام کو، اور ان کے ساتھ ایمان والوں کو، اپنی رحمت سے بچا لیا۔",
+   "roman": "Aur jab hamara hukm aaya, to Allah ne Hood alaihissalam ko, aur un ke saath imaan walon ko, apni rehmat se bacha liya.",
+   "hl": [
+    "rehmat",
+    "bacha"
+   ],
+   "img": "Calm golden morning: a small group of believers in simple robes walking peacefully on a desert path towards green hills, led by a lone man seen only as a pure black featureless shadow shape from behind, small in the frame.",
+   "move": "in",
+   "say": "और जब हमारा हुक्म आया, तो अल्लाह ने हूद अलैहिस्सलाम को, और उन के साथ ईमान वालों को, अपनी रहमत से बचा लिया।",
+   "sfx": "gentle wind, birds",
+   "shadow": true
+  },
+  {
+   "text": "کیا تمہیں ان میں سے کوئی بھی بچا ہوا نظر آتا ہے؟",
+   "roman": "Kya tumhein un mein se koi bhi bacha hua nazar aata hai?",
+   "hl": [
+    "bacha"
+   ],
+   "img": "Very wide shot of endless empty sand dunes where the tops of a few ancient stone pillars stick out of the sand, sunset sky.",
+   "move": "out",
+   "say": "क्या तुम्हें उन में से कोई भी बचा हुआ नज़र आता है?",
+   "fx": "dust",
+   "sfx": "desert wind"
+  },
+  {
+   "text": "سبق یہ ہے: طاقت اور غرور کسی کو نہیں بچاتے، صرف اللہ کی فرمانبرداری بچاتی ہے۔",
+   "roman": "Sabaq ye hai: taaqat aur ghuroor kisi ko nahi bachaate, sirf Allah ki farmanbardari bachaati hai.",
+   "hl": [
+    "ghuroor",
+    "farmanbardari"
+   ],
+   "img": "An ordinary man seen from behind, sitting on a rock at sunrise looking at the ruins of an ancient stone city in the sand.",
+   "move": "in",
+   "say": "सबक़ ये है: ताक़त और ग़ुरूर किसी को नहीं बचाते, सिर्फ़ अल्लाह की फ़रमाँबरदारी बचाती है।",
+   "sfx": "soft wind",
+   "reuse_img": "qasas-an-ordinary-man-seen-from-behind-defcec.jpg",
+   "sticker": "like"
+  }
+ ],
+ "outro": {
+  "text": "اگلا قصہ: حضرت صالح علیہ السلام، جن کی قوم پہاڑوں میں گھر تراشتی تھی۔ مشتری نیکی کو follow کریں۔",
+  "roman": "Agla qissa: Hazrat Saleh alaihissalam, jin ki qaum pahaadon mein ghar taraashti thi. Mushtari Neki ko follow karein.",
+  "hl": [
+   "saleh",
+   "pahaadon"
+  ],
+  "big1": "اگلا قصہ",
+  "big2": "حضرت صالح",
+  "line": "جلد آ رہا ہے",
+  "img_from_scene": 13,
+  "say": "अगला क़िस्सा: हज़रत सालेह अलैहिस्सलाम, जिन की क़ौम पहाड़ों में घर तराशती थी। मुश्तरी नेकी को follow करें।"
+ }
+}

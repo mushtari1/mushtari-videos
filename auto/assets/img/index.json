@@ -2069,6 +2069,13 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-a-colossal-wall-of-a-sandstorm-2fe41c.jpg": {
+  "chars": [],
+  "desc": "A colossal wall of a sandstorm with dark swirling wind crashing into an ancient city of giant stone pillars, cloth awnings torn away, dark brown sky. No faces.",
+  "from": "014/i7",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-a-council-of-ancient-mesopotamian-chiefs-88b901.jpg": {
   "chars": [
    "nuh_sardar",
@@ -2146,6 +2153,15 @@
   ],
   "desc": "A group of proud ancient Mesopotamian chiefs in rich wool robes walking along a dusty path at afternoon, the giant wooden ship frame rising behind them, servants following.",
   "from": "008/i8",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-a-happy-crowd-of-ancient-desert-ecfeff.jpg": {
+  "chars": [
+   "aad_sardar"
+  ],
+  "desc": "A happy crowd of ancient desert townspeople raising their arms and cheering towards the dark sky in a dry stone city square, dry cracked ground, dust.",
+  "from": "014/i6",
   "group": "qasas",
   "shadow": false
  },
@@ -2461,6 +2477,13 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-an-empty-ancient-city-of-gigantic-d4d0e3.jpg": {
+  "chars": [],
+  "desc": "An empty ancient city of gigantic carved stone pillars and houses half covered by sand dunes, completely silent, pale morning light, no living thing.",
+  "from": "014/i11",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-an-empty-ancient-temple-hall-at-d2d034.jpg": {
   "chars": [],
   "desc": "An empty ancient temple hall at dawn: many smashed stone idols lying broken on the floor in pieces and dust, only one giant stone idol still standing untouched at the back, shafts of light through the doorway. No people.",
@@ -2507,6 +2530,13 @@
   "chars": [],
   "desc": "An ordinary modern man seen only from behind, sitting on a rock on a hilltop at sunrise, both hands raised in dua, face not visible, soft golden light over misty hills.",
   "from": "ibrahim-aag/i13",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-ancient-desert-townspeople-in-wool-robes-9eb956.jpg": {
+  "chars": [],
+  "desc": "Ancient desert townspeople in wool robes standing on rooftops and terraces of a pillared stone city, shading their eyes and pointing at a huge dark cloud far away over dry valleys.",
+  "from": "014/i5",
   "group": "qasas",
   "shadow": false
  },
@@ -2748,10 +2778,24 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-many-hollow-fallen-date-palm-trunks-lyin-06d844.jpg": {
+  "chars": [],
+  "desc": "Many hollow fallen date-palm trunks lying scattered and half-buried in sand in a ruined desert city after a storm, grey dawn light. No people, no bodies.",
+  "from": "014/i10",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-many-strong-ancient-arabian-warriors-of-d69e31.jpg": {
   "chars": [],
   "desc": "Many strong ancient Arabian warriors of a desert tribe gathering at night in a torch-lit square among gigantic stone pillars, holding spears and round leather shields, whispering and plotting in small groups, seen from a distance.",
   "from": "013/i8",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-night-a-furious-sandstorm-over-an-fb24cb.jpg": {
+  "chars": [],
+  "desc": "Night: a furious sandstorm over an ancient desert city of stone pillars under a dark sky with a pale moon hidden behind dust, nothing but wind and sand.",
+  "from": "014/i9",
   "group": "qasas",
   "shadow": false
  },
@@ -2801,6 +2845,13 @@
   "chars": [],
   "desc": "Soft morning light breaking through parting clouds high in the sky, radiant golden sunbeams pouring downward, hopeful and merciful mood. No people.",
   "from": "003/i4",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-strong-ancient-arabian-men-carrying-giga-438b7c.jpg": {
+  "chars": [],
+  "desc": "Strong ancient Arabian men carrying gigantic carved stone blocks to build towering pillars in a desert city, dust and harsh sunlight.",
+  "from": "014/i3",
   "group": "qasas",
   "shadow": false
  },
@@ -2913,6 +2964,15 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-the-same-arrogant-ancient-arabian-tribal-862db2.jpg": {
+  "chars": [
+   "aad_sardar"
+  ],
+  "desc": "The same arrogant ancient Arabian tribal chief standing with arms spread wide on top of a gigantic stone pillar, laughing at the sky, crowd of men cheering below, golden hour.",
+  "from": "014/i4",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-the-same-arrogant-ancient-arabian-tribal-ea0f10.jpg": {
   "chars": [
    "aad_sardar"
@@ -2996,6 +3056,20 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-very-wide-shot-of-endless-empty-179b23.jpg": {
+  "chars": [],
+  "desc": "Very wide shot of endless empty sand dunes where the tops of a few ancient stone pillars stick out of the sand, sunset sky.",
+  "from": "014/i13",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-violent-wind-tearing-through-empty-stree-a968e0.jpg": {
+  "chars": [],
+  "desc": "Violent wind tearing through empty streets of an ancient stone city, palm trees bending to the ground, clay pots and baskets flying, dust everywhere. No people.",
+  "from": "014/i8",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-water-violently-gushing-up-out-of-b8cc1c.jpg": {
   "chars": [],
   "desc": "Water violently gushing up out of an old round clay bread oven in an empty ancient mud-brick courtyard at dusk, water spilling over the ground, dark storm sky above, no people.",
@@ -3009,6 +3083,13 @@
   "from": "013/i0",
   "group": "qasas",
   "shadow": true
+ },
+ "qasas-wide-shot-a-gigantic-dark-storm-126cf7.jpg": {
+  "chars": [],
+  "desc": "Wide shot: a gigantic dark storm cloud rolling over a desert valley towards an ancient city of huge carved stone pillars, tiny townspeople on the stone terraces looking up, ominous golden-grey light.",
+  "from": "014/i0",
+  "group": "qasas",
+  "shadow": false
  },
  "qasas-worshippers-in-the-torchlit-temple-lower-f0f7c7.jpg": {
   "chars": [],
