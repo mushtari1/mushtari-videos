@@ -1,0 +1,37 @@
+{
+ "series": "Mitti Ka Wada",
+ "brand": "Afroz Merchant",
+ "slot": "7:57 AM PKT daily from 2026-12-25 (user: \"subah 8 baje\"), IG afrozmerchant + YouTube 172109 (category 24, made_for_kids false); no Afroz FB Page in Windsor",
+ "total_episodes": 10,
+ "length": "110-140 s each, voice_speed 1.0, private: true",
+ "rules": "Original story (ours). Cast = the user and his own family (sheets in auto/assets/chars/drama, gitignored, backup in scratchpad family-backup) + fictional Chaudhry and Munshi Rauf. Kids never speak. No romance, no violence shown, clean family drama. Each episode ends on a new twist + 'Qist N+1 kal subah 8 baje'. Last episode (10) ends 'Series khatam' + follow line.",
+ "outline": [
+  "1 Wapsi: Ammi ka phone, family gaon aati hai, Abbu par jhoota qarz, khaate mein angootha par tareekh ghalat, school par tala, darwaze ke neeche khat: purane kunwen par aao akele",
+  "2 Kunwan: kunwen par purana kisan Rahmat Chacha (fictional) milta hai; batata hai Rauf ne 5 kisanon ke angoothe soote hue lagwaye; saboot Rauf ki puraani diary mein hai",
+  "3 Diary: behen school ke purane record se pata lagati hai ke school ki zameen Chaudhry ke Abba ne waqf ki thi; Rauf diary chhupa deta hai; Abbu ki tabiyat bigarti hai",
+  "4 Hospital: Afroz Abbu ko shehar ke hospital le jata hai; Begum ghar sambhalti hain; Rauf Afroz ki ghair mojoodgi mein Ammi ko kaghaz par angootha lagane ka dabao dalta hai, Ammi inkaar karti hain",
+  "5 Inkaar: Ammi ki himmat; bete school ke bahar darakht ke neeche padhne lagte hain, behen padhati hai; gaon ke bachche bhi aa jate hain; Rauf gussa",
+  "6 Chaudhry ka shak: Chaudhry khaate milate hain, Rauf jhooti raseedein dikhata hai; Afroz wapas aa kar raseedon ka kaghaz naya hone ki baat pakadta hai",
+  "7 Raat ka chor: Rauf raat ko khaate jalane ki koshish karta hai; Begum aur behen dhuaan dekh kar shor machati hain; aadha khaata bach jata hai",
+  "8 Panchayat: Chaudhry panchayat bulate hain; Rahmat Chacha aur doosre kisan gawahi dete hain; Rauf aakhri chaal: ek jhoota gawah",
+  "9 Sach: Abbu hospital se laut kar hospital ki parchi dikhate hain jo us din ki tareekh ki hai; jhoota gawah toot jata hai; Rauf bhaagne lagta hai",
+  "10 Mitti ka wada: Rauf pakda jata hai aur kisanon ka paisa wapas; Chaudhry school ka tala khud kholte hain; Afroz gaon mein rehne ka wada karta hai; family ek saath"
+ ],
+ "episodes": [
+  {
+   "id": "MKWT",
+   "kind": "teaser",
+   "script": "auto/drama/MKWT-mitti-ka-wada-teaser.json",
+   "file": "personal/MKWT-mitti-ka-wada-teaser.mp4",
+   "status": "todo",
+   "post": "2026-12-24 IG (user: aaj Facebook Instagram pe de do)"
+  },
+  {
+   "id": "MKW01",
+   "ep": 1,
+   "script": "auto/drama/MKW01-mitti-ka-wada-1.json",
+   "file": "personal/MKW01-mitti-ka-wada-1.mp4",
+   "status": "todo"
+  }
+ ]
+}

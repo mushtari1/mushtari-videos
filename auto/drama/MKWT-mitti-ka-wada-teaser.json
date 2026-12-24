@@ -1,0 +1,98 @@
+{
+ "id": "MKWT",
+ "slug": "mitti-ka-wada-teaser",
+ "private": true,
+ "series": "مٹی کا وعدہ",
+ "title": "مٹی کا وعدہ",
+ "part": "ٹیزر",
+ "handle": "@afrozmerchant",
+ "voice": "cast_afroz",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "length": [
+  24,
+  40
+ ],
+ "yt_title": "Mitti Ka Wada | Teaser | Nayi Drama Series | Afroz Merchant",
+ "note": "Teaser for the drama series; pictures are Episode 1 scenes (cache/MKW01) copied in. private.",
+ "look": "Photorealistic cinematic film still, vertical 9:16, natural skin texture, real Pakistani village drama look, warm natural light, highly detailed, shot on a cinema camera. One single full-frame upright image, no collage, no split screen, no borders.",
+ "characters": {
+  "afroz": "file:assets/chars/drama/afroz.png",
+  "biwi": "file:assets/chars/drama/biwi.png",
+  "abbu": "file:assets/chars/drama/abbu.png",
+  "ammi": "file:assets/chars/drama/ammi.png",
+  "behen": "file:assets/chars/drama/behen.png",
+  "beta_bara": "file:assets/chars/drama/beta_bara.png",
+  "beta_manjhla": "file:assets/chars/drama/beta_manjhla.png",
+  "beta_chhota": "file:assets/chars/drama/beta_chhota.png",
+  "chaudhry": "file:assets/chars/drama/chaudhry.png",
+  "rauf": "file:assets/chars/drama/rauf.png"
+ },
+ "scenes": [
+  {
+   "voice": "cast_afroz",
+   "text": "ایک فون… جس نے مجھے برسوں بعد واپس گاؤں بلا لیا۔",
+   "say": "एक फ़ोन… जिस ने मुझे बरसों बाद वापस गाँव बुला लिया।",
+   "img": "Morning, Abbu sits weak on a wooden charpai in a mud-brick village courtyard, smiling with tears as Afroz bends down to hug him",
+   "chars": [
+    "abbu",
+    "afroz"
+   ],
+   "move": "in",
+   "sfx": "birds in a village morning",
+   "src_scene": 4
+  },
+  {
+   "voice": "cast_rauf",
+   "text": "کاغذ تو سب صاف ہیں جی… انگوٹھا بھی لگا ہوا ہے۔",
+   "say": "काग़ज़ तो सब साफ़ हैं जी… अँगूठा भी लगा हुआ है।",
+   "img": "Munshi Rauf opens a thick cloth-bound ledger on a low wooden desk and points at a page with a sly polite smile",
+   "chars": [
+    "rauf"
+   ],
+   "move": "in",
+   "sfx": "pages of an old book turning",
+   "src_scene": 12
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "اس دن تو ابو کراچی میں میرے پاس تھے، ہسپتال میں!",
+   "say": "उस दिन तो अब्बू कराची में मेरे पास थे, हस्पताल में!",
+   "img": "Afroz stares at the ledger with a sudden shocked realization, lamp light on his face",
+   "chars": [
+    "afroz"
+   ],
+   "move": "in",
+   "src_scene": 14
+  },
+  {
+   "voice": "cast_behen",
+   "text": "بھائی… رؤف نے اسکول بند کروا دیا۔",
+   "say": "भाई… रऊफ़ ने स्कूल बंद करवा दिया।",
+   "img": "Night, the old iron gate of a small village school with a heavy new padlock and chain, a lantern hanging nearby, empty and quiet",
+   "chars": [],
+   "move": "in",
+   "sfx": "crickets at night in a village",
+   "src_scene": 17
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "اور پھر آیا ایک خط… سچ جاننا ہے تو پرانے کنویں پر آؤ… اکیلے۔",
+   "say": "और फिर आया एक ख़त… सच जानना है तो पुराने कुँए पर आओ… अकेले।",
+   "img": "Afroz holds an open letter close to a lantern, his face shocked and thoughtful, dark room behind him",
+   "chars": [
+    "afroz"
+   ],
+   "move": "in",
+   "src_scene": 21
+  }
+ ],
+ "outro": {
+  "voice": "cast_afroz",
+  "text": "مٹی کا وعدہ… دس episodes۔ کل صبح آٹھ بجے سے، روز ایک نیا episode۔ یہ دیکھنے کے لیے افروز مرچنٹ کو فالو کریں۔",
+  "say": "मिट्टी का वादा… दस episodes। कल सुबह आठ बजे से, रोज़ एक नया episode। ये देखने के लिए अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "big1": "مٹی کا وعدہ",
+  "big2": "10 ایپیسوڈ",
+  "line": "کل صبح 8 بجے سے روز"
+ }
+}
