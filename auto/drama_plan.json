@@ -57,10 +57,11 @@
    "rendered_date": "2026-12-24",
    "stt_checked": true,
    "note": "3 pictures remade (wrong face with sister, signboard, writing on ledger); 22+ ElevenLabs pictures (Gemini 402); scene 17 picture remade (school signboard text)",
-   "motion": "8 of 21 scenes Veo (0-5, 15, 20); the rest still-picture motion: ElevenLabs quota ran out (2,479 credits left)",
+   "motion": "FULL: all 21 scenes moving (18 Veo clips + scenes 9/12/16 built from the neighbouring clips c11/c10/c15, because Veo refused their start frames twice); user 2026-12-25: \"poora A to Z moving hona chahiye\"",
    "title": "Imaandaari (new emotional story)",
    "approved": true,
-   "approved_note": "user 2026-12-24 night: \"Ok\" then \"kal mera episode pehla wala post hoga na?\" (new emotional version, 116.9 s)"
+   "approved_note": "user 2026-12-24 night: \"Ok\" then \"kal mera episode pehla wala post hoga na?\" (new emotional version, 116.9 s)",
+   "full_motion_render": "2026-12-25"
   }
  ],
  "outline_old_family_version": [
