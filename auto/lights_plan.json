@@ -120,10 +120,15 @@
    "hook": "Bedroom ke liye halki, pyari roshni",
    "clip": "lights/raw/1000465957.mp4",
    "landscape": false,
-   "status": "rendered",
+   "status": "posted",
    "file": "lights/L008-crystal-tulip-wall.mp4",
    "story_image": "lights/L008-story.jpg",
-   "duration": 10.4
+   "duration": 10.4,
+   "posted_date": "2026-12-24",
+   "ig_media_id": "18142267480650281",
+   "ig_first_comment_id": "18459735319135628",
+   "story_clip": "stories/new/2026-12-24-lights-L008-crystal-tulip-wall.mp4",
+   "note_post": "story call timed out; checked history, not retried"
   },
   {
    "id": "L009",
