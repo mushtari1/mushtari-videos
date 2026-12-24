@@ -1,0 +1,166 @@
+{
+ "handle": "@mushtarigems",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "length": [
+  60,
+  88
+ ],
+ "series": "آج کا پتھر",
+ "subtitle": "",
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "G004",
+ "slug": "marjan",
+ "stone": "Marjan / Moonga (Coral)",
+ "title": "مرجان",
+ "part": "پتھر نمبر ۷",
+ "yt_title": "Marjan (Moonga) Ka Sach | Quran Mein Do Baar Aaya, Magar Pathar Nahi? | Aaj Ka Pathar #shorts",
+ "sources": [
+  "Precious coral skeleton = calcium carbonate spicules, red colour from carotenoid pigments; colonies are animals (Cnidaria, Octocorallia), bushes up to 1 m (Wikipedia 'Precious coral', read 2026-12-24)",
+  "Mohs hardness 3.5; usually cut en cabochon or beads (Wikipedia 'Precious coral' citing Jewelry Central)",
+  "Corallium rubrum mainly Mediterranean (Alghero, Sardinia 'Coral Riviera'); other Corallium species around Japan and Taiwan; overfishing has reduced shallow colonies (Wikipedia 'Precious coral')",
+  "Corals secrete calcium carbonate skeletons, colonial marine invertebrates; red coral rare because of overharvesting (Wikipedia 'Coral', read 2026-12-24)",
+  "Quran 55:22 'From both of them emerge pearl and coral' and 55:58 'As if they were rubies and coral' (fawazahmed0/quran-api: ara-quranuthmanihaf, eng-ummmuhammad, urd-fatehmuhammadja, read 2026-12-24)",
+  "Sahih Muslim 2230 (read 2026-12-23): asking a diviner -> prayers of forty nights not accepted",
+  "Sahih Bukhari 5863 (read 2026-12-23): gold rings forbidden for men"
+ ],
+ "outro": {
+  "text": "ایسی انگوٹھی یا اصلی پتھر کے لیے WhatsApp کریں۔ follow کریں، روز ایک نیا پتھر۔",
+  "roman": "Aisi angoothi ya asli pathar ke liye WhatsApp karein. Follow karein, roz ek naya pathar.",
+  "hl": [
+   "whatsapp",
+   "follow"
+  ],
+  "big1": "آج کا پتھر",
+  "big2": "مرجان",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 8
+ },
+ "scenes": [
+  {
+   "text": "مرجان… وہ چیز جس کا نام قرآنِ مجید میں دو بار آیا۔ مگر کیا یہ واقعی پتھر ہے؟",
+   "roman": "Marjan… woh cheez jis ka naam Quran Majeed mein do baar aaya. Magar kya yeh waqai pathar hai?",
+   "hl": [
+    "quran majeed",
+    "pathar"
+   ],
+   "move": "in",
+   "img": "Extreme macro close-up of a single polished branch of deep red precious coral glowing on black velvet, glossy smooth surface, soft studio light, dark elegant background. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "fx": "light",
+   "sfx": "soft magical shimmer"
+  },
+  {
+   "text": "اردو میں مونگا، عربی میں مرجان، English میں coral۔ اور سچ یہ ہے کہ یہ پتھر نہیں، سمندر کے ننھے جانداروں کا ڈھانچہ ہے۔",
+   "roman": "Urdu mein Moonga, Arabi mein Marjan, English mein coral. Aur sach yeh hai ke yeh pathar nahi, samandar ke nanhe jaandaron ka dhaancha hai.",
+   "hl": [
+    "moonga",
+    "dhaancha"
+   ],
+   "move": "out",
+   "say": "اردو میں مُونگا، عربی میں مَرجان، English میں coral۔ اور سچ یہ ہے کہ یہ پتھر نہیں، سمندر کے ننھے جانداروں کا ڈھانچہ ہے۔",
+   "img": "Several polished round red coral beads and small oval red coral cabochons scattered on dark grey silk, soft side light, rich red colour. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft cinematic whoosh"
+  },
+  {
+   "text": "یہ ننھے جاندار calcium carbonate سے اپنا سخت ڈھانچہ بناتے ہیں، اور لال رنگ قدرتی رنگت سے آتا ہے۔ ایک جھاڑی ایک meter تک اونچی ہو سکتی ہے۔",
+   "roman": "Yeh nanhe jaandar calcium carbonate se apna sakht dhaancha banate hain, aur laal rang qudrati rangat se aata hai. Ek jhaari ek meter tak oonchi ho sakti hai.",
+   "hl": [
+    "calcium carbonate",
+    "laal rang"
+   ],
+   "move": "in",
+   "img": "Underwater photo of a living red precious coral colony shaped like a small leafless bush, tiny white polyps open on its red branches, growing under a rocky ledge in deep blue water, sunbeams from above. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "fx": "dust",
+   "sfx": "underwater ambience, gentle bubbles"
+  },
+  {
+   "text": "سب سے مشہور لال مونگا بحیرۂ روم سے آتا ہے، Italy کے جزیرے Sardinia کے پاس۔ اور Japan اور Taiwan کے گہرے سمندر سے بھی۔",
+   "roman": "Sab se mashhoor laal moonga Mediterranean samandar se aata hai, Italy ke jazeere Sardinia ke paas. Aur Japan aur Taiwan ke gehre samandar se bhi.",
+   "hl": [
+    "mediterranean",
+    "japan"
+   ],
+   "move": "out",
+   "say": "سب سے مشہور لال مُونگا Mediterranean سمندر سے آتا ہے، Italy کے جزیرے Sardinia کے پاس۔ اور Japan اور Taiwan کے گہرے سمندر سے بھی۔",
+   "img": "A traditional wooden dhow sailing boat on a calm sea at golden hour",
+   "reuse_img": "gems-a-traditional-wooden-dhow-sailing-boat-748ddc.jpg",
+   "sfx": "gentle sea waves"
+  },
+  {
+   "text": "قرآنِ مجید، سورۃ الرحمٰن، آیت بائیس: دونوں دریاؤں سے موتی اور مونگے نکلتے ہیں۔",
+   "roman": "Quran Majeed, Surah Ar-Rahman, ayat 22: dono daryaon se moti aur moonge nikalte hain.",
+   "hl": [
+    "ar-rahman",
+    "moonge"
+   ],
+   "move": "in",
+   "say": "قرآنِ مجید، سورۃ الرحمٰن، آیت بائیس: دونوں دریاؤں سے موتی اور مُونگے نکلتے ہیں۔",
+   "img": "Underwater view of a living oyster on a rocky sea bed, sunbeams filtering down",
+   "reuse_img": "gems-underwater-view-of-a-living-oyster-a68289.jpg",
+   "fx": "light",
+   "sfx": "underwater ambience, gentle bubbles"
+  },
+  {
+   "text": "اور آیت اٹھاون میں جنت کی حوروں کے بارے میں: گویا وہ یاقوت اور مرجان ہیں۔",
+   "roman": "Aur ayat 58 mein Jannat ki hooron ke baare mein: goya woh yaqoot aur marjan hain.",
+   "hl": [
+    "jannat",
+    "yaqoot aur marjan"
+   ],
+   "move": "out",
+   "say": "اور آیت اٹھاون میں جنت کی حُوروں کے بارے میں: گویا وہ یاقوت اور مَرجان ہیں۔",
+   "img": "A clear deep red ruby and a few coral and pearl-like beads on cream silk beside a warm glow",
+   "reuse_img": "gems-a-clear-deep-red-ruby-and-13c66a.jpg",
+   "fx": "light",
+   "sfx": "soft magical shimmer"
+  },
+  {
+   "text": "لوگ کہتے ہیں مونگا Mars ستارے کا پتھر ہے اور قسمت بدل دیتا ہے۔ یہ نجوم ہے، دین نہیں۔ صحیح مسلم: جو غیب بتانے والے سے پوچھے، چالیس راتوں کی نماز قبول نہیں ہوتی۔",
+   "roman": "Log kehte hain moonga Mars sitare ka pathar hai aur qismat badal deta hai. Yeh nujoom hai, deen nahi. Sahih Muslim: jo ghaib batane wale se poochhe, chalees raaton ki namaz qubool nahi hoti.",
+   "hl": [
+    "nujoom",
+    "chalees raaton"
+   ],
+   "move": "in",
+   "say": "لوگ کہتے ہیں مُونگا Mars ستارے کا پتھر ہے اور قسمت بدل دیتا ہے۔ یہ نُجُوم ہے، دین نہیں۔ صحیح مسلم میں ہے: جو غَیب کی خبر بتانے والے سے کچھ پوچھے، چالیس راتوں کی نماز قبول نہیں ہوتی۔",
+   "img": "An old closed leather-bound book on a wooden reading stand beside a softly glowing lamp",
+   "reuse_img": "gems-an-old-closed-leather-bound-book-with-6d9c17.jpg",
+   "sfx": "quiet room, soft lamp hum"
+  },
+  {
+   "text": "پہچان: یہ نرم ہے، سختی صرف ساڑھے تین، اس لیے سنبھال کر پہنیں۔ بازار میں رنگا ہوا نقلی بھی مونگا کہہ کر بکتا ہے۔ یقینی پہچان صرف gem lab کرتی ہے۔",
+   "roman": "Pehchaan: yeh naram hai, sakhti sirf saadhe teen, is liye sambhal kar pehnein. Bazaar mein ranga hua naqli bhi moonga keh kar bikta hai. Yaqeeni pehchaan sirf gem lab karti hai.",
+   "hl": [
+    "naqli",
+    "gem lab"
+   ],
+   "move": "in",
+   "say": "پہچان: یہ نرم ہے، سختی صرف ساڑھے تین، اس لیے سنبھال کر پہنیں۔ بازار میں رنگا ہوا نقلی بھی مُونگا کہہ کر بکتا ہے۔ یقینی پہچان صرف gem lab کرتی ہے۔",
+   "img": "A plain unmarked black jeweller's loupe magnifying glass on a small stand above a polished oval red coral cabochon on a white gem tray, clean laboratory light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft click, quiet lab ambience"
+  },
+  {
+   "text": "مردوں کے لیے سونا منع ہے، صحیح بخاری۔ اس لیے آج کا design چاندی میں: لال مونگے والی نفیس مردانہ انگوٹھی۔",
+   "roman": "Mardon ke liye sona mana hai, Sahih Bukhari. Is liye aaj ka design chandi mein: laal moonge wali nafees mardana angoothi.",
+   "hl": [
+    "chandi",
+    "aaj ka design"
+   ],
+   "move": "in",
+   "say": "مردوں کے لیے سونا منع ہے، صحیح بخاری۔ اس لیے آج کا design چاندی میں: لال مُونگے والی نفیس مردانہ انگوٹھی۔",
+   "img": "Luxury product photo of an elegant handcrafted men's sterling silver ring with a large oval deep red coral cabochon in a clean bezel setting, fine hand-engraved pattern on the polished wide silver shoulders, standing upright on dark velvet, soft studio light, sparkle on the silver. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "fx": "light",
+   "sfx": "magical sparkle shimmer chime"
+  }
+ ]
+}

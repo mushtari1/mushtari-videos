@@ -130,8 +130,13 @@
    "id": "G004",
    "slug": "marjan",
    "stone": "Marjan / Moonga (Coral)",
-   "note": "Quran 55:22, 55:58",
-   "status": "todo"
+   "note": "Quran 55:22, 55:58 (read). 5 new ElevenLabs pictures (Gemini 402), 4 saved pictures reused.",
+   "status": "rendered",
+   "file": "gems/G004-marjan.mp4",
+   "script": "auto/gems/G004-marjan.json",
+   "duration": 85.7,
+   "rendered_date": "2026-12-24",
+   "stt_checked": true
   },
   {
    "id": "G006",
