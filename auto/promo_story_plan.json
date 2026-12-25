@@ -74,6 +74,79 @@
    "story_file": null,
    "story_id": null,
    "note": "same video already posted on Afroz Merchant: no promo story"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "trader",
+   "reel": "trader/market/2026-12-24-market-update.mp4",
+   "ig_media_id": "17943259926122460",
+   "story_file": "stories/promo/2026-12-25-trader-market-2026-12-24.mp4",
+   "story_id": "18105753950555094"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "cartoons",
+   "reel": "cartoons/family/F005-dada-ki-ainak.mp4",
+   "ig_media_id": "18114004850212123",
+   "story_file": "stories/promo/2026-12-25-cartoons-F005-dada-ki-ainak.mp4",
+   "story_id": "17999044308074476"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "gems",
+   "reel": "gems/G004-marjan.mp4",
+   "ig_media_id": "18122903522043773",
+   "story_file": "stories/promo/2026-12-25-gems-G004-marjan.mp4",
+   "story_id": "18141108097793118"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "perfume",
+   "reel": "perfume/P007-cpi.mp4",
+   "ig_media_id": "18129839279515593",
+   "story_file": "stories/promo/2026-12-25-perfume-P007-cpi.mp4",
+   "story_id": "18082489817446443"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "trader",
+   "reel": "trading/014-top-down-analysis-yt.mp4",
+   "ig_media_id": "18438279562147262",
+   "story_file": "stories/promo/2026-12-25-trader-014-top-down-analysis.mp4",
+   "story_id": "18084863468559971"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "gems",
+   "reel": "gems/collection/GC06-gehra-oval-lab-report.mp4",
+   "ig_media_id": "18256928092309408",
+   "story_file": "stories/promo/2026-12-25-gems-GC06-gehra-oval-lab-report.mp4",
+   "story_id": "18161720284473756"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "neki",
+   "reel": "seerat/S012-waraqa.mp4",
+   "ig_media_id": "18140657818680340",
+   "story_file": "stories/promo/2026-12-25-neki-S012-waraqa.mp4",
+   "story_id": "18145746472619130"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "cartoons",
+   "reel": "cartoons/C016-baantna.mp4",
+   "ig_media_id": "17995331937087653",
+   "story_file": "stories/promo/2026-12-25-cartoons-C016-baantna.mp4",
+   "story_id": "18621361564066896"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "neki",
+   "reel": "islamic/014-hud-4.mp4",
+   "ig_media_id": "18133548265935782",
+   "story_file": null,
+   "story_id": null,
+   "note": "id added for matching; promo story already posted 2026-12-24"
   }
  ]
 }
