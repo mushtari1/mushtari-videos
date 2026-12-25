@@ -453,17 +453,6 @@
    "sfx": "truck engines, wind"
   },
   {
-   "text": "ہنزہ کی خوبانیاں، برف پوش چوٹیاں، اور ہر موڑ پر ایک نیا منظر۔",
-   "roman": "Hunza ki khubaniyan, barf posh chotiyan, aur har mor par ek naya manzar.",
-   "hl": [
-    "hunza",
-    "naya manzar"
-   ],
-   "img": "Blossoming apricot trees in a green Hunza valley with a snowy pyramid peak behind, spring morning light, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
-   "move": "in",
-   "sfx": "birds, light breeze"
-  },
-  {
    "text": "آج یہ سڑک چین پاکستان اقتصادی راہداری، یعنی CPEC کا بھی ایک اہم حصہ ہے۔",
    "roman": "Aaj yeh sarak China Pakistan Economic Corridor, yaani CPEC ka bhi ek ahem hissa hai.",
    "hl": [
@@ -475,14 +464,15 @@
    "say": "आज ये सड़क चीन पाकिस्तान इक़्तिसादी राहदारी, यानी C P E C का भी एक अहम हिस्सा है।"
   },
   {
-   "text": "مگر جب بھی آپ اس سڑک پر سفر کریں، ان ہزاروں ہاتھوں کو یاد رکھیں جنہوں نے پہاڑ کاٹ کر یہ راستہ بنایا۔",
-   "roman": "Magar jab bhi aap is sarak par safar karein, un hazaron haathon ko yaad rakhein jinhon ne pahaar kaat kar yeh raasta banaya.",
+   "text": "ہنزہ کی خوبانیاں، برف پوش چوٹیاں، اور ہر موڑ پر ایک نیا منظر۔",
+   "roman": "Hunza ki khubaniyan, barf posh chotiyan, aur har mor par ek naya manzar.",
    "hl": [
-    "hazaron haathon"
+    "hunza",
+    "naya manzar"
    ],
-   "img": "Close-up of rough weathered working hands resting on a carved rock wall beside a mountain road, warm light, cinematic, no face. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
-   "move": "out",
-   "sfx": "soft wind"
+   "img": "Blossoming apricot trees in a green Hunza valley with a snowy pyramid peak behind, spring morning light, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "birds, light breeze"
   },
   {
    "text": "راستے میں راکاپوشی اور نانگا پربت جیسی چوٹیاں نظر آتی ہیں، جو دنیا کے اونچے ترین پہاڑوں میں گنی جاتی ہیں۔",
@@ -494,6 +484,16 @@
    "img": "A colossal snow-covered mountain peak glowing pink at sunrise above a green valley and a winding road, epic wide shot, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
    "move": "out",
    "sfx": "calm wind, birds"
+  },
+  {
+   "text": "مگر جب بھی آپ اس سڑک پر سفر کریں، ان ہزاروں ہاتھوں کو یاد رکھیں جنہوں نے پہاڑ کاٹ کر یہ راستہ بنایا۔",
+   "roman": "Magar jab bhi aap is sarak par safar karein, un hazaron haathon ko yaad rakhein jinhon ne pahaar kaat kar yeh raasta banaya.",
+   "hl": [
+    "hazaron haathon"
+   ],
+   "img": "An old pair of worn leather work gloves and a dusty yellow hard hat resting on a rock ledge beside a mountain road carved into the cliff, warm sunset light, shallow depth of field, cinematic still life. No people. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "soft wind"
   },
   {
    "text": "سبق یہ ہے Merchant Family: بڑے راستے آسانی سے نہیں بنتے، قربانی سے بنتے ہیں۔",
