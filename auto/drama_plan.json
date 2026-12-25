@@ -65,13 +65,14 @@
    "script": "auto/drama/MKW01F-mitti-ka-wada-1-free-film.json",
    "file": "personal/MKW01F-mitti-ka-wada-1-free-film.mp4",
    "status": "rendered",
-   "approved": false,
+   "approved": true,
    "note": "free 4-minute film, dialogue only; goes to the user first, posts only after his yes",
-   "duration": 248.0,
+   "duration": 255.6,
    "rendered_date": "2026-12-25",
    "credits_used": 0,
    "voice_lines": 47,
-   "silent_shots": 8
+   "silent_shots": 8,
+   "approved_note": "user 2026-12-25: 'Ok theek hai, episode bante hi upload kar dena' (Laksh + cast ElevenLabs voices, Wav2Lip on 42 scenes, talaffuz ok)"
   }
  ],
  "outline_old_family_version": [
