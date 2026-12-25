@@ -156,7 +156,13 @@
    "photo": "branding/assets/perfume/ppi.jpg",
    "site_hook": "PPI news? Ye lagao",
    "site_line": "Badi news ke waqt bhi poora confidence.",
-   "status": "todo"
+   "status": "rendered",
+   "file": "perfume/P009-ppi.mp4",
+   "script": "auto/perfume/P009-ppi.json",
+   "story_image": "perfume/P009-story.jpg",
+   "duration": 20.5,
+   "rendered": "2026-12-25",
+   "note_render": "FREE pictures (sd-turbo), Laksh voice from ElevenLabs, whisper check OK"
   }
  ],
  "ig_account": "17841457082493521"
