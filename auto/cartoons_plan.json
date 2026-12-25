@@ -288,12 +288,18 @@
   },
   {
    "id": "C017",
-   "status": "todo",
+   "status": "rendered",
    "slug": "padosi",
    "title": "Padosi ka khayal rakhna",
    "script": "auto/cartoons2d/C017-padosi.json",
    "topic": "Padosi ka khayal rakhna",
-   "ref": "Sahih Bukhari 6019"
+   "ref": "Sahih Bukhari 6019",
+   "file": "cartoons/C017-padosi.mp4",
+   "duration": 57.9,
+   "rendered_date": "2026-12-25",
+   "free_mode": true,
+   "credits_used": 0,
+   "story": "cartoons/C017-story.jpg"
   },
   {
    "id": "C018",

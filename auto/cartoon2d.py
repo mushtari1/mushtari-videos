@@ -543,7 +543,7 @@ def durood_heard(tr):
     t = re.sub(r"[\s\-'’.,،]", "", tr.lower())
     latin = re.search(r"sall?[ae]ll?[ae]h?(u|o)?", t) and re.search(r"w[ae]?sall?[ae]m", t)
     deva = ("सल्लल्लाहु" in t or "सल्लल्ला" in t) and "सल्लम" in t
-    urdu = re.search(r"صل+[یى]?ا?لل?[هہ]", t) and "وسلم" in t
+    urdu = re.search(r"[صس]ل+[یى]?ا?لل?[هہ]", t) and "وسلم" in t  # the free checker (whisper) often spells صلی as سلی
     return bool(latin or deva or urdu)
 
 def check_durood(text, mp3, speed):
