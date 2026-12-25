@@ -64,6 +64,19 @@
    "kse100": 167226.65,
    "kse_pct": -0.15,
    "liq_total": null
+  },
+  {
+   "date": "2026-12-25",
+   "file": "trader/market/2026-12-25-market-update.mp4",
+   "ig_media": "17931010293203644",
+   "ig_comment": "18245714416320867",
+   "ig_story": "17916978786581621",
+   "btc": 49770,
+   "gold": 3636.99,
+   "dxy": 106.06,
+   "kse100": null,
+   "kse_note": "PSX closed (Quaid-e-Azam Day); US markets closed (Christmas)",
+   "liq_total": null
   }
  ]
 }
