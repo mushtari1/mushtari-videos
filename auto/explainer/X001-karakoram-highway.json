@@ -152,6 +152,28 @@
    "say": "उन्नीस सौ छियासठ में काम शुरू हुआ। Pakistan की तरफ़ से फ़ौज का इदारा F W O, और साथ चीनी इंजीनियर और मज़दूर।"
   },
   {
+   "text": "FWO یعنی Frontier Works Organization، کہا جاتا ہے کہ یہ ادارہ بنا ہی اسی سڑک کے لیے تھا۔",
+   "roman": "FWO yaani Frontier Works Organization, kaha jaata hai ke yeh idara bana hi isi sarak ke liye tha.",
+   "hl": [
+    "fwo"
+   ],
+   "img": "Rows of old 1960s army-green construction trucks and tents at a mountain base camp beside a river, snowy peaks behind, faded vintage film look, seen from far away. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "camp sounds, distant engines",
+   "say": "F W O यानी Frontier Works Organization, कहा जाता है कि ये इदारा बना ही इसी सड़क के लिए था।"
+  },
+  {
+   "text": "یہ سڑک دریائے سندھ، پھر گلگت اور ہنزہ کے دریاؤں کے ساتھ ساتھ پہاڑوں کو چیرتی ہوئی اوپر جاتی ہے۔",
+   "roman": "Yeh sarak Darya-e-Sindh, phir Gilgit aur Hunza ke daryaon ke saath saath pahaaron ko cheerti hui oopar jaati hai.",
+   "hl": [
+    "darya-e-sindh",
+    "hunza"
+   ],
+   "img": "A road running alongside a wide grey-green river deep in a giant rocky canyon, the road cut into the cliff above the water, cinematic aerial view. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "river flowing, wind"
+  },
+  {
    "text": "لیکن یہ کوئی عام جگہ نہیں تھی۔ یہاں دنیا کے تین بڑے پہاڑی سلسلے ملتے ہیں: قراقرم، ہمالیہ اور ہندوکش۔",
    "roman": "Lekin yeh koi aam jagah nahi thi. Yahan duniya ke teen bare pahaari silsile milte hain: Karakoram, Himalaya aur Hindu Kush.",
    "hl": [
@@ -289,6 +311,37 @@
    "say": "ख़ुंजराब तक़रीबन चार हज़ार सात सौ मीटर ऊँचा है। ये दुनिया की सबसे ऊँची पक्की बैनुल-अक़वामी सरहदी गुज़रगाहों में से एक है।"
   },
   {
+   "text": "اتنی اونچائی پر ہوا میں آکسیجن بہت کم ہو جاتی ہے۔ کئی مسافروں کو یہاں سر درد اور سانس کی تکلیف ہو جاتی ہے۔",
+   "roman": "Itni oonchai par hawa mein oxygen bohat kam ho jaati hai. Kai musafiron ko yahan sar dard aur saans ki takleef ho jaati hai.",
+   "hl": [
+    "oxygen"
+   ],
+   "img": "A lonely high-altitude road under a deep dark-blue sky, thin clouds, patches of snow, a parked old jeep far away, cold sharp light, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "thin wind, heavy breathing"
+  },
+  {
+   "text": "خنجراب کے آس پاس ایک نیشنل پارک ہے، جہاں برفانی چیتے اور مارکو پولو بھیڑیں پائی جاتی ہیں۔",
+   "roman": "Khunjerab ke aas paas ek National Park hai, jahan barfani cheetay aur Marco Polo bheriyan payi jaati hain.",
+   "hl": [
+    "barfani cheetay",
+    "marco polo"
+   ],
+   "img": "A snow leopard resting on a rocky snowy ledge in the high mountains, soft winter light, wildlife photography, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "mountain wind, distant animal call"
+  },
+  {
+   "text": "اور سردیوں میں برف اتنی پڑتی ہے کہ خنجراب پاس کئی مہینے بند رہتا ہے۔",
+   "roman": "Aur sardiyon mein barf itni parti hai ke Khunjerab Pass kai mahine band rehta hai.",
+   "hl": [
+    "kai mahine band"
+   ],
+   "img": "A high mountain road completely buried under deep snow, a snowplough far away, blizzard, blue cold light, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "blizzard wind"
+  },
+  {
    "text": "تقریباً 1979 میں سڑک مکمل ہوئی، اور 1986 میں عام لوگوں کے لیے کھول دی گئی۔",
    "roman": "Taqreeban 1979 mein sarak mukammal hui, aur 1986 mein aam logon ke liye khol di gayi.",
    "hl": [
@@ -411,6 +464,17 @@
    "sfx": "birds, light breeze"
   },
   {
+   "text": "آج یہ سڑک چین پاکستان اقتصادی راہداری، یعنی CPEC کا بھی ایک اہم حصہ ہے۔",
+   "roman": "Aaj yeh sarak China Pakistan Economic Corridor, yaani CPEC ka bhi ek ahem hissa hai.",
+   "hl": [
+    "cpec"
+   ],
+   "img": "A long line of cargo trucks on a modern mountain highway winding toward the horizon at sunrise, aerial view, cinematic, no text, no logos. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "truck engines, wind",
+   "say": "आज ये सड़क चीन पाकिस्तान इक़्तिसादी राहदारी, यानी C P E C का भी एक अहम हिस्सा है।"
+  },
+  {
    "text": "مگر جب بھی آپ اس سڑک پر سفر کریں، ان ہزاروں ہاتھوں کو یاد رکھیں جنہوں نے پہاڑ کاٹ کر یہ راستہ بنایا۔",
    "roman": "Magar jab bhi aap is sarak par safar karein, un hazaron haathon ko yaad rakhein jinhon ne pahaar kaat kar yeh raasta banaya.",
    "hl": [
@@ -419,6 +483,17 @@
    "img": "Close-up of rough weathered working hands resting on a carved rock wall beside a mountain road, warm light, cinematic, no face. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
    "move": "out",
    "sfx": "soft wind"
+  },
+  {
+   "text": "راستے میں راکاپوشی اور نانگا پربت جیسی چوٹیاں نظر آتی ہیں، جو دنیا کے اونچے ترین پہاڑوں میں گنی جاتی ہیں۔",
+   "roman": "Raaste mein Rakaposhi aur Nanga Parbat jaisi chotiyan nazar aati hain, jo duniya ke oonche tareen pahaaron mein gini jaati hain.",
+   "hl": [
+    "rakaposhi",
+    "nanga parbat"
+   ],
+   "img": "A colossal snow-covered mountain peak glowing pink at sunrise above a green valley and a winding road, epic wide shot, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "calm wind, birds"
   },
   {
    "text": "سبق یہ ہے Merchant Family: بڑے راستے آسانی سے نہیں بنتے، قربانی سے بنتے ہیں۔",
