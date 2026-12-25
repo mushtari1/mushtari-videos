@@ -127,8 +127,12 @@
   "calls": {
    "/v1/flows/image": 6120,
    "/v1/flows/video": 49692,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 823
+   "/v1/text-to-speech/GnmcdQ5D9NktfEwK2h3j": 69,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 2212,
+   "/v1/text-to-speech/o85TqPN3F4P7dWae2paA": 232,
+   "/v1/text-to-speech/vS4crih74vZSDabYRsKh": 85,
+   "/v1/text-to-speech/vamP8SB8evZBLrSqB3oW": 94
   },
-  "spent": 56635
+  "spent": 58504
  }
 }
