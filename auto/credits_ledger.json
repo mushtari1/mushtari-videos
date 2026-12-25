@@ -134,5 +134,16 @@
    "/v1/text-to-speech/vamP8SB8evZBLrSqB3oW": 94
   },
   "spent": 64487
+ },
+ "2026-12-26": {
+  "calls": {
+   "/v1/text-to-speech/GnmcdQ5D9NktfEwK2h3j": 137,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 586,
+   "/v1/text-to-speech/loam69dWMuO02Rk0RG3L": 29,
+   "/v1/text-to-speech/o85TqPN3F4P7dWae2paA": 153,
+   "/v1/text-to-speech/vS4crih74vZSDabYRsKh": 101,
+   "/v1/text-to-speech/vamP8SB8evZBLrSqB3oW": 189
+  },
+  "spent": 1195
  }
 }

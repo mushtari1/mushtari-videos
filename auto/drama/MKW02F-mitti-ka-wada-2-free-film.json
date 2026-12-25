@@ -1,0 +1,675 @@
+{
+ "id": "MKW02F",
+ "slug": "mitti-ka-wada-2-free-film",
+ "private": true,
+ "series": "مٹی کا وعدہ",
+ "title": "مٹی کا وعدہ",
+ "part": "ایپیسوڈ 2",
+ "handle": "@afrozmerchant",
+ "voice": "cast_afroz",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "length": [
+  200,
+  300
+ ],
+ "yt_title": "Mitti Ka Wada | Episode 2 | Pakistani Drama | Afroz Merchant",
+ "note": "FREE FILM 2026-12-25 (user: 'puri film ki tarah… voice over mujhe nahi chahiye… peeche music… sab muft'; 'pehla episode 4 minute ka… 5 episode mein khatam'): dialogue only, free OmniVoice voices, Earshot effects, Episode 1 moving clips (mirrored/zoomed), 0 credits.",
+ "look": "Photorealistic cinematic film still, vertical 9:16, natural skin texture, real Pakistani village drama look, warm natural light, highly detailed, shot on a cinema camera. One single full-frame upright image, no collage, no split screen, no borders.",
+ "characters": {
+  "afroz": "file:assets/chars/drama/afroz.png",
+  "chaudhry": "file:assets/chars/drama/chaudhry.png",
+  "rauf": "file:assets/chars/drama/rauf.png",
+  "mkw_begum": "Begum, Afroz's wife: a kind Pakistani woman about 32 years old, gentle round face, soft brown eyes, a cream dupatta over her head and shoulders, modest light-green cotton shalwar kameez",
+  "mkw_abbu": "Abbu, Afroz's father: a thin Pakistani village man about 68, white beard trimmed short, white prayer cap, white kurta shalwar, a brown shawl, kind tired eyes",
+  "mkw_ammi": "Ammi, Afroz's mother: a Pakistani village woman about 62, warm wrinkled face, grey hair fully covered by a white chador, simple pale-blue cotton shalwar kameez",
+  "mkw_behen": "Afroz's younger sister: a Pakistani young woman about 22, a village school teacher, oval face, kohl eyes, a maroon dupatta over her head, modest maroon shalwar kameez, holding school books",
+  "mkw_bhai": "Afroz's younger brother: a Pakistani boy about 10, short curly black hair, bright curious eyes, white shalwar kameez with a small brown waistcoat",
+  "mkw_beta1": "Afroz's eldest son: a Pakistani boy about 9, straight black hair with a side parting, sky-blue shalwar kameez",
+  "mkw_beta2": "Afroz's middle son: a Pakistani boy about 7, spiky black hair, mustard-yellow shalwar kameez",
+  "mkw_beta3": "Afroz's youngest son: a Pakistani little boy about 4, chubby cheeks, light-brown hair, small green shalwar kameez",
+  "mkw_zoya": "Zoya, Chaudhry Nawaz's daughter: a graceful Pakistani woman about 28, oval face, kind large brown eyes, a cream silk dupatta over her head, modest elegant peach shalwar kameez with light embroidery"
+ },
+ "music_volume": 0.24,
+ "duck_ratio": 3,
+ "sfx_volume": 0.3,
+ "scenes": [
+  {
+   "dur": 3.0,
+   "img": "Dawn, Afroz sits on a simple prayer mat in a mud-brick village courtyard with both hands raised in dua, eyes closed, soft golden first light, a few birds. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 0,
+   "variant": "slow",
+   "sfx": "birds singing at dawn in a village"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "یا اللہ… کل حویلی میں پرس لوٹایا تھا، آج اسی حویلی نے کام کے لیے بلایا ہے۔",
+   "img": "Dawn, Afroz sits on a simple prayer mat in a mud-brick village courtyard with both hands raised in dua, eyes closed, soft golden first light, a few birds. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 0,
+   "variant": "",
+   "sfx": "birds singing at dawn in a village"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "ابو، آپ کا وعدہ نبھایا ہے… اب بس آپ کی دعا چاہیے۔",
+   "img": "Dawn, Afroz sits on a simple prayer mat in a mud-brick village courtyard with both hands raised in dua, eyes closed, soft golden first light, a few birds. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 0,
+   "variant": "zoom"
+  },
+  {
+   "voice": "cast_ammi",
+   "text": "پُتر، حویلی جا رہا ہے؟ چودھری سے ڈر کر نہیں، عزت سے بات کرنا۔",
+   "img": "Morning, Ammi lies weak on a wooden charpai in a small mud room, a brown shawl over her, a few plain medicine bottles on a stool beside her, tired loving eyes. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "mkw_ammi"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 1,
+   "variant": ""
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "امی، آپ کی دعا ساتھ ہو تو ڈر کس بات کا؟",
+   "img": "Afroz sits on the edge of the charpai holding his weak mother Ammi's hand in both hands, determined but worried face, soft morning light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz",
+    "mkw_ammi"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 2,
+   "variant": ""
+  },
+  {
+   "dur": 3.5,
+   "img": "Dusk, Afroz walks through the big wooden gate into the courtyard of an old grand village haveli with arches and oil lamps. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a white kurta shalwar with a dark brown waistcoat, not the blue blazer.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 8,
+   "variant": "",
+   "sfx": "footsteps on a dirt path and a big wooden gate creaking"
+  },
+  {
+   "voice": "cast_chaudhry",
+   "text": "آؤ افروز۔ کل تم نے جو کیا، اس گاؤں میں کوئی نہیں کرتا۔",
+   "img": "Chaudhry Nawaz stands on the haveli verandah between carved wooden pillars, a stern frowning face, brown shawl over his shoulders, oil lamps behind. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "chaudhry"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 13,
+   "variant": ""
+  },
+  {
+   "voice": "cast_chaudhry",
+   "text": "اب غور سے سنو… میری حویلی کے کھاتوں سے ہر مہینے پیسہ غائب ہو رہا ہے۔ چپکے سے۔",
+   "img": "Chaudhry Nawaz stands on the haveli verandah between carved wooden pillars, a stern frowning face, brown shawl over his shoulders, oil lamps behind. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "chaudhry"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 13,
+   "variant": "zoom",
+   "sfx": "a clock ticking"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "کب سے، چودھری صاحب؟",
+   "img": "Afroz stands respectfully but firmly in front of the seated Chaudhry in the haveli hall. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a white kurta shalwar with a dark brown waistcoat, not the blue blazer.",
+   "chars": [
+    "afroz",
+    "chaudhry"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 15,
+   "variant": "",
+   "sfx": "a clock ticking"
+  },
+  {
+   "voice": "cast_chaudhry",
+   "text": "دو سال سے۔ مجھے ایک ایماندار آدمی چاہیے… میرا حساب دیکھو گے؟",
+   "img": "Afroz stands respectfully but firmly in front of the seated Chaudhry in the haveli hall. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a white kurta shalwar with a dark brown waistcoat, not the blue blazer.",
+   "chars": [
+    "afroz",
+    "chaudhry"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 15,
+   "variant": "flip"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "جی چودھری صاحب۔ حساب سچا ہوگا… چاہے کسی کے بھی خلاف جائے۔",
+   "img": "Close-up, Afroz with a firm calm face and teary eyes, looking straight ahead, warm haveli lamp light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 16,
+   "variant": ""
+  },
+  {
+   "voice": "cast_chaudhry",
+   "text": "یہی سننا چاہتا تھا۔ آج سے حویلی کے کھاتے تمہارے حوالے۔",
+   "img": "Chaudhry Nawaz stands on the haveli verandah between carved wooden pillars, a stern frowning face, brown shawl over his shoulders, oil lamps behind. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "chaudhry"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 13,
+   "variant": "flip"
+  },
+  {
+   "dur": 3.0,
+   "img": "Afroz holds an open letter close to a lantern, his face shocked and thoughtful, dark room behind him. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a white kurta shalwar with a dark brown waistcoat, not the blue blazer.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 20,
+   "variant": "slow",
+   "sfx": "pages of an old book turning slowly"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "گندم کی فروخت… پچاس من لکھی ہے، اور رسید صرف چالیس من کی۔",
+   "img": "Afroz holds an open letter close to a lantern, his face shocked and thoughtful, dark room behind him. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a white kurta shalwar with a dark brown waistcoat, not the blue blazer.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 20,
+   "variant": "",
+   "sfx": "pages of an old book turning slowly"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "مزدوروں کی تنخواہ… ایک ہی مہینے میں دو بار لکھی گئی۔",
+   "img": "Afroz holds an open letter close to a lantern, his face shocked and thoughtful, dark room behind him. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a white kurta shalwar with a dark brown waistcoat, not the blue blazer.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 20,
+   "variant": "zoom"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "اور ہر صفحے پر ایک ہی دستخط… منشی رؤف۔",
+   "img": "Close-up, Afroz with a firm calm face and teary eyes, looking straight ahead, warm haveli lamp light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 16,
+   "variant": "flip",
+   "sfx": "a slow heartbeat"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "یعنی جس پر چودھری صاحب کو سب سے زیادہ بھروسا ہے… وہی؟",
+   "img": "Close-up, Afroz with a firm calm face and teary eyes, looking straight ahead, warm haveli lamp light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 16,
+   "variant": "zoom"
+  },
+  {
+   "voice": "cast_rauf",
+   "text": "نئے آئے ہو، افروز میاں… پرانے حساب میں زیادہ مت جھانکنا۔",
+   "img": "Night, Munshi Rauf stands outside the old wooden door of the mud house holding a plain white envelope, a lantern on the ground beside him, mysterious face. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "rauf"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 19,
+   "variant": "zoom",
+   "sfx": "crickets at night"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "حساب پرانا ہو یا نیا، رؤف صاحب… سچ تو سچ ہی رہتا ہے۔",
+   "img": "Afroz holds an open letter close to a lantern, his face shocked and thoughtful, dark room behind him. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a white kurta shalwar with a dark brown waistcoat, not the blue blazer.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 20,
+   "variant": "flip",
+   "sfx": "crickets at night"
+  },
+  {
+   "voice": "cast_rauf",
+   "text": "سچ کا بوجھ غریب کے کندھے نہیں اٹھا سکتے۔ اپنی بیمار ماں کا سوچو۔",
+   "img": "Night, Munshi Rauf stands outside the old wooden door of the mud house holding a plain white envelope, a lantern on the ground beside him, mysterious face. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "rauf"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 19,
+   "variant": "flip"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "دھمکی دے رہے ہیں؟ میری ماں کا نام بیچ میں مت لائیے۔",
+   "img": "Afroz holds an open letter close to a lantern, his face shocked and thoughtful, dark room behind him. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a white kurta shalwar with a dark brown waistcoat, not the blue blazer.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 20,
+   "variant": "flipzoom",
+   "sfx": "a slow heartbeat"
+  },
+  {
+   "voice": "cast_rauf",
+   "text": "دھمکی نہیں، مشورہ ہے… اور وہ بھی مفت۔",
+   "img": "Night, Munshi Rauf stands outside the old wooden door of the mud house holding a plain white envelope, a lantern on the ground beside him, mysterious face. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "rauf"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 19,
+   "variant": ""
+  },
+  {
+   "dur": 3.0,
+   "img": "Evening, a small closed village tailor shop with an old wooden door shut with a heavy padlock, a sewing machine visible through a dusty window, empty street, lantern light. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 7,
+   "variant": "zoom",
+   "sfx": "wind blowing through an empty village street"
+  },
+  {
+   "voice": "cast_ammi",
+   "text": "پُتر… آج دوا کی شیشی بالکل خالی ہو گئی۔",
+   "img": "Morning, Ammi lies weak on a wooden charpai in a small mud room, a brown shawl over her, a few plain medicine bottles on a stool beside her, tired loving eyes. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "mkw_ammi"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 1,
+   "variant": "zoom",
+   "sfx": "a clock ticking"
+  },
+  {
+   "voice": "cast_ammi",
+   "text": "پر تو فکر نہ کر، رات کٹ جائے گی… میں ٹھیک ہوں۔",
+   "img": "Morning, Ammi lies weak on a wooden charpai in a small mud room, a brown shawl over her, a few plain medicine bottles on a stool beside her, tired loving eyes. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "mkw_ammi"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 1,
+   "variant": "flip"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "امی، آپ کی کھانسی سے ساری رات آنکھ نہیں لگی… اور آپ کہتی ہیں ٹھیک ہوں؟",
+   "img": "Afroz sits on the edge of the charpai holding his weak mother Ammi's hand in both hands, determined but worried face, soft morning light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz",
+    "mkw_ammi"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 2,
+   "variant": "zoom"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "تنخواہ ملنے میں ابھی ایک ہفتہ ہے… میں ابھی کچھ کرتا ہوں۔",
+   "img": "Afroz sits on the edge of the charpai holding his weak mother Ammi's hand in both hands, determined but worried face, soft morning light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz",
+    "mkw_ammi"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 2,
+   "variant": "flip"
+  },
+  {
+   "dur": 3.0,
+   "img": "Afternoon, in a small-town bazaar Afroz stands at a cloth shop counter with folded hands, the plump shopkeeper behind the counter shakes his head no, rolls of plain cloth on shelves. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 3,
+   "variant": "",
+   "sfx": "a crowd murmuring in a busy market"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "سیٹھ جی، تھوڑے سے پیسے ادھار دے دیجیے… امی کی دوا لینی ہے۔ تنخواہ ملتے ہی پائی پائی لوٹا دوں گا۔",
+   "img": "Afternoon, in a small-town bazaar Afroz stands at a cloth shop counter with folded hands, the plump shopkeeper behind the counter shakes his head no, rolls of plain cloth on shelves. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 3,
+   "variant": "zoom",
+   "sfx": "a crowd murmuring in a busy market"
+  },
+  {
+   "voice": "cast_abbu",
+   "text": "بیٹا، پچھلا ادھار ابھی باقی ہے… اور آج کل میں خود مجبور ہوں۔",
+   "img": "Afternoon, in a small-town bazaar Afroz stands at a cloth shop counter with folded hands, the plump shopkeeper behind the counter shakes his head no, rolls of plain cloth on shelves. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 3,
+   "variant": "flip",
+   "sfx": "a crowd murmuring in a busy market"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "کوئی بات نہیں، سیٹھ جی… اللہ آپ کا کاروبار بڑھائے۔",
+   "img": "Afternoon, in a small-town bazaar Afroz stands at a cloth shop counter with folded hands, the plump shopkeeper behind the counter shakes his head no, rolls of plain cloth on shelves. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 3,
+   "variant": ""
+  },
+  {
+   "voice": "cast_ammi",
+   "text": "پُتر… دروازے پر کوئی یہ تھیلا رکھ کر چلا گیا۔",
+   "img": "Night, Ammi stands at the old wooden door of a small mud house holding a lantern, a shawl over her head, waiting with a worried loving face. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "mkw_ammi"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 17,
+   "variant": "",
+   "sfx": "three knocks on a wooden door"
+  },
+  {
+   "voice": "cast_ammi",
+   "text": "دیکھ تو… دوائیاں ہیں… اور ساتھ کچھ پیسے بھی۔",
+   "img": "Night, at the mud house door Ammi holds her son Afroz's face lovingly in both hands, both teary, lantern light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "mkw_ammi",
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 18,
+   "variant": "",
+   "sfx": "crickets at night"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "یہ کس نے بھیجے، امی؟ کوئی پرچی ہے ساتھ؟",
+   "img": "Night, at the mud house door Ammi holds her son Afroz's face lovingly in both hands, both teary, lantern light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "mkw_ammi",
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 18,
+   "variant": "flip",
+   "sfx": "crickets at night"
+  },
+  {
+   "voice": "cast_ammi",
+   "text": "بس اتنا لکھا ہے… امی جی کے لیے، حویلی سے۔",
+   "img": "Night, Ammi stands at the old wooden door of a small mud house holding a lantern, a shawl over her head, waiting with a worried loving face. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "mkw_ammi"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 17,
+   "variant": "zoom"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "میں جانتا ہوں یہ کس نے بھیجا ہے… زویا بی بی نے۔",
+   "img": "Afroz holds an open letter close to a lantern, his face shocked and thoughtful, dark room behind him. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a white kurta shalwar with a dark brown waistcoat, not the blue blazer.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 20,
+   "variant": "rev",
+   "sfx": "a slow heartbeat"
+  },
+  {
+   "voice": "cast_ammi",
+   "text": "دوا رکھ لے، پُتر… ماں کی جان کا سوال ہے۔",
+   "img": "Night, at the mud house door Ammi holds her son Afroz's face lovingly in both hands, both teary, lantern light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "mkw_ammi",
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 18,
+   "variant": "zoom"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "دوا رکھ لیتا ہوں امی… مگر پیسے لوٹاؤں گا۔ ابو کا وعدہ یاد ہے نا؟",
+   "img": "Night, at the mud house door Ammi holds her son Afroz's face lovingly in both hands, both teary, lantern light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "mkw_ammi",
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 18,
+   "variant": "flipzoom"
+  },
+  {
+   "dur": 3.0,
+   "img": "Close-up of Afroz in the haveli courtyard, calm honest face, looking down respectfully as he speaks, warm oil lamp light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 10,
+   "variant": "slow",
+   "sfx": "birds singing in a courtyard"
+  },
+  {
+   "voice": "cast_behen",
+   "text": "آپ؟ اتنی صبح حویلی میں؟ سب خیریت ہے؟",
+   "img": "In the haveli courtyard at evening, Zoya, the Chaudhry's daughter, stands surprised, a few steps away from Afroz who respectfully holds out a brown leather purse with both hands, oil lamps behind, a respectful distance between them. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "mkw_zoya",
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 9,
+   "variant": "",
+   "sfx": "birds singing in a courtyard"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "بی بی، کل رات آپ نے دوائیاں اور پیسے بھیجے تھے۔",
+   "img": "Close-up of Afroz in the haveli courtyard, calm honest face, looking down respectfully as he speaks, warm oil lamp light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 10,
+   "variant": "flip"
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "دوا رکھ لی ہے… اس کی قیمت میری تنخواہ سے کاٹ لیجیے گا۔ اور یہ پیسے واپس۔",
+   "img": "Close-up of Afroz in the haveli courtyard, calm honest face, looking down respectfully as he speaks, warm oil lamp light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 10,
+   "variant": ""
+  },
+  {
+   "voice": "cast_behen",
+   "text": "یہ خیرات نہیں تھی، افروز صاحب… فکر تھی۔ امی جی بیمار ہیں۔",
+   "img": "Zoya holds the brown purse in both hands, looking up with astonished teary eyes, haveli courtyard with oil lamps behind her. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "mkw_zoya"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 11,
+   "variant": ""
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "آپ کی فکر سر آنکھوں پر، بی بی… مگر میں کام کے بدلے لوں گا، خیرات نہیں۔",
+   "img": "Afroz stands in the haveli courtyard with a teary but proud face, one hand on his heart, warm oil lamp light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 12,
+   "variant": "",
+   "sfx": "a slow heartbeat"
+  },
+  {
+   "voice": "cast_behen",
+   "text": "ابا ٹھیک کہتے ہیں… آپ جیسے لوگ اب کم ملتے ہیں۔",
+   "img": "Zoya holds the brown purse in both hands, looking up with astonished teary eyes, haveli courtyard with oil lamps behind her. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "mkw_zoya"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 11,
+   "variant": "zoom"
+  },
+  {
+   "voice": "cast_chaudhry",
+   "text": "زویا، صبح صبح یہ کس سے بات ہو رہی ہے؟",
+   "img": "Zoya turns to her father on the haveli verandah, holding up the brown purse, speaking with a soft respectful face, oil lamps behind. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "mkw_zoya",
+    "chaudhry"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 14,
+   "variant": ""
+  },
+  {
+   "voice": "cast_behen",
+   "text": "ابا، افروز صاحب نے پیسے لوٹا دیے… دوا کی قیمت بھی تنخواہ سے کٹوائیں گے۔",
+   "img": "Zoya turns to her father on the haveli verandah, holding up the brown purse, speaking with a soft respectful face, oil lamps behind. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "mkw_zoya",
+    "chaudhry"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 14,
+   "variant": "flip"
+  },
+  {
+   "voice": "cast_chaudhry",
+   "text": "ہوں… ایماندار آدمی کی خودداری بھی بڑی بھاری ہوتی ہے۔",
+   "img": "Chaudhry Nawaz stands on the haveli verandah between carved wooden pillars, a stern frowning face, brown shawl over his shoulders, oil lamps behind. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "chaudhry"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 13,
+   "variant": "rev"
+  },
+  {
+   "voice": "cast_chaudhry",
+   "text": "افروز، شام تک گندم والا سارا حساب مکمل کر کے مجھے دکھانا۔",
+   "img": "Chaudhry Nawaz stands on the haveli verandah between carved wooden pillars, a stern frowning face, brown shawl over his shoulders, oil lamps behind. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "chaudhry"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 13,
+   "variant": ""
+  },
+  {
+   "voice": "cast_afroz",
+   "text": "جی چودھری صاحب، شام تک ہر من کا حساب آپ کے سامنے ہوگا۔",
+   "img": "Close-up, Afroz with a firm calm face and teary eyes, looking straight ahead, warm haveli lamp light. Afroz is the exact man in the reference photo: fair wheatish skin, a round full face, a short close-trimmed black beard with a few grey hairs (not long, not bushy, same length as in the photo), a thin black moustache, short thick black hair combed up and back, starting fairly low on the head as in the photo, so the forehead is of normal height and NOT broad or high, dark brown eyes, heavy-set build. His face must be an exact likeness of the reference photo, not a different or darker person. In this scene he wears a simple white kurta shalwar with a dark brown waistcoat. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "afroz"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 16,
+   "variant": "zoom"
+  },
+  {
+   "dur": 3.5,
+   "img": "Night, Munshi Rauf stands outside the old wooden door of the mud house holding a plain white envelope, a lantern on the ground beside him, mysterious face. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "rauf"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 19,
+   "variant": "slow",
+   "sfx": "an owl hooting at night"
+  },
+  {
+   "voice": "cast_rauf",
+   "text": "بہت ایماندار بنتا ہے… دیکھتے ہیں، چور کہلا کر کتنا ایماندار رہتا ہے۔",
+   "img": "Night, Munshi Rauf stands outside the old wooden door of the mud house holding a plain white envelope, a lantern on the ground beside him, mysterious face. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "rauf"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 19,
+   "variant": "zoom",
+   "sfx": "an owl hooting at night"
+  },
+  {
+   "dur": 3.5,
+   "img": "Evening, a small closed village tailor shop with an old wooden door shut with a heavy padlock, a sewing machine visible through a dusty window, empty street, lantern light. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 7,
+   "variant": "",
+   "sfx": "a metal box opening and coins clinking softly"
+  },
+  {
+   "voice": "cast_rauf",
+   "text": "چودھری کی تجوری کا پیسہ… اب درزی کی دکان کے پیچھے سوئے گا۔",
+   "img": "Night, Munshi Rauf stands outside the old wooden door of the mud house holding a plain white envelope, a lantern on the ground beside him, mysterious face. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [
+    "rauf"
+   ],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 19,
+   "variant": "flip",
+   "sfx": "a slow heartbeat"
+  },
+  {
+   "dur": 3.0,
+   "img": "Evening, a small closed village tailor shop with an old wooden door shut with a heavy padlock, a sewing machine visible through a dusty window, empty street, lantern light. No readable writing, letters or numbers anywhere, no signboards, no logos.",
+   "chars": [],
+   "veo": "reused Episode 1 clip",
+   "from_ep1": 7,
+   "variant": "flipzoom",
+   "sfx": "a slow heartbeat"
+  }
+ ],
+ "outro": {
+  "dur": 5.0,
+  "big1": "مٹی کا وعدہ",
+  "big2": "ایپیسوڈ 3 کل صبح 8 بجے",
+  "line": "تجوری کا پیسہ… درزی کی دکان کے پیچھے؟",
+  "img_from_scene": 54
+ }
+}
