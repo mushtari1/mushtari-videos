@@ -277,14 +277,24 @@
   },
   {
    "id": "C016",
-   "status": "rendered",
+   "status": "posted",
    "slug": "baantna",
    "title": "Doosron ke saath baantna (sharing)",
    "topic": "Doosron ke saath baantna (sharing)",
    "file": "cartoons/C016-baantna.mp4",
    "script": "auto/cartoons2d/C016-baantna.json",
    "duration": 48.2,
-   "note": "2D cut-out; new acts share_think/share_give/share_eat (plates + flying laddoos, thought cloud, count 1-2); Hamid returns; ref Sahih Bukhari 5392 (text read, saved); durood STT OK; all 8 lines STT clean; 12 frames checked; for 2026-12-25 morning"
+   "note": "2D cut-out; new acts share_think/share_give/share_eat (plates + flying laddoos, thought cloud, count 1-2); Hamid returns; ref Sahih Bukhari 5392 (text read, saved); durood STT OK; all 8 lines STT clean; 12 frames checked; for 2026-12-25 morning",
+   "date": "2026-12-25",
+   "slot": "morning",
+   "yt_video_id": "-LulFknfefY",
+   "fb_video_id": "1515445163625401",
+   "fb_post_id": "1544190658774018_122098753281599013",
+   "ig_media_id": "17995331937087653",
+   "ig_comment_id": "18220375150362430",
+   "ig_story_id": "18130020550899781",
+   "fb_story_id": "1837592468366916",
+   "story_video": "stories/new/2026-12-25-cartoons-C016-baantna.mp4"
   },
   {
    "id": "C017",
