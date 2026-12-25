@@ -6,10 +6,12 @@
    "id": "X001",
    "slug": "karakoram-highway",
    "topic": "Shahrah-e-Karakoram",
-   "status": "todo",
+   "status": "rendered",
    "script": "auto/explainer/X001-karakoram-highway.json",
    "file": "explainer/X001-karakoram-highway.mp4",
-   "approved": false
+   "approved": false,
+   "duration_s": 247.9,
+   "talaffuz": "all lines ok"
   },
   {
    "id": "X002",
