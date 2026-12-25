@@ -55,7 +55,8 @@
   }
  ],
  "used": [
-  "Bukhari 883"
+  "Bukhari 883",
+  "Bukhari 935"
  ],
  "posts": [
   {
@@ -87,6 +88,47 @@
     "trader_178215": "cFElKN9yafU",
     "cartoons_214801": "UUhJ3g9hWI0"
    }
+  },
+  {
+   "date": "2026-12-25",
+   "hadith": "Bukhari 935",
+   "theme": "Jumme ki khaas ghari (dua qubool)",
+   "script": "auto/episodes/specials/jumma-2026-12-25.json",
+   "file": null,
+   "status": "FALLBACK: cinema render failed (ElevenLabs voice key refused, 401 invalid_api_key). Jumma image posts (auto/posts/2026-12-25) with hadith 935 meaning in captions. Script ready to render once the key works.",
+   "ig": {
+    "neki": "18230827594339369",
+    "wafa": "18123508274010194",
+    "trader": "18135716843481189",
+    "gems": "18200808418392515"
+   },
+   "ig_comments": {
+    "neki": "18009821079009428",
+    "wafa": "18151072054598346",
+    "trader": "18382519117208750",
+    "gems": "18123429820792882"
+   },
+   "ig_story_id": {
+    "neki": "18100988426406785",
+    "wafa": "18142393867647065",
+    "trader": "18503269543108531",
+    "gems": "17892468540624888"
+   },
+   "fb": {
+    "chalo_neki": "1531020293434977_122109766479578572",
+    "trading_academy": "1442612532274194_122109907581578932",
+    "wafa": "107850922254910_1151240371252653"
+   },
+   "fb_story_id": {
+    "chalo_neki": "1478275973920610",
+    "trading_academy": "1593532985883948",
+    "wafa": "1154010147240633"
+   },
+   "skipped": [
+    "YouTube all channels (no video)",
+    "IG perfume + fancylights (image fallback goes to the old brand pages only)",
+    "personal accounts (rule 2026-12-24)"
+   ]
   }
  ]
 }
