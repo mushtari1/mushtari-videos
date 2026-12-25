@@ -64,7 +64,7 @@
    "ep": 1,
    "script": "auto/drama/MKW01F-mitti-ka-wada-1-free-film.json",
    "file": "personal/MKW01F-mitti-ka-wada-1-free-film.mp4",
-   "status": "rendered",
+   "status": "posted",
    "approved": true,
    "note": "free 4-minute film, dialogue only; goes to the user first, posts only after his yes",
    "duration": 255.6,
@@ -72,7 +72,15 @@
    "credits_used": 0,
    "voice_lines": 47,
    "silent_shots": 8,
-   "approved_note": "user 2026-12-25: 'Ok theek hai, episode bante hi upload kar dena' (Laksh + cast ElevenLabs voices, Wav2Lip on 42 scenes, talaffuz ok)"
+   "approved_note": "user 2026-12-25: 'Ok theek hai, episode bante hi upload kar dena' (Laksh + cast ElevenLabs voices, Wav2Lip on 42 scenes, talaffuz ok)",
+   "posted_date": "2026-12-25",
+   "ig_media_id": "18108621170188609",
+   "ig_permalink": "https://www.instagram.com/reel/DhW73v_Bd91/",
+   "ig_first_comment_id": "18138124915773840",
+   "ig_story_id": "18188467966426894",
+   "ig_story_file": "stories/new/2026-12-25-afroz-MKW01F-mitti-ka-wada-1-free-film.mp4",
+   "yt_video_id": "T6WSNHi9dgg",
+   "ig_note": "create_video_post timed out; Windsor history + get_data confirmed one post"
   }
  ],
  "outline_old_family_version": [
