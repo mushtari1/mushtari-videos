@@ -295,11 +295,12 @@
    "topic": "Padosi ka khayal rakhna",
    "ref": "Sahih Bukhari 6019",
    "file": "cartoons/C017-padosi.mp4",
-   "duration": 57.9,
+   "duration": 57.6,
    "rendered_date": "2026-12-25",
    "free_mode": true,
    "credits_used": 0,
-   "story": "cartoons/C017-story.jpg"
+   "story": "cartoons/C017-story.jpg",
+   "note": "Laksh voice (ElevenLabs), everything else free; talaffuz checked 2026-12-25"
   },
   {
    "id": "C018",

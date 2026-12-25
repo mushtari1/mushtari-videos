@@ -324,7 +324,11 @@
    "part": "ICT PART 15",
    "points": "Time-based setup: FVG entry in specific 1-hour windows (3-4am, 10-11am, 2-3pm New York time) after liquidity sweep",
    "charts": "killzone, fvg",
-   "status": "todo"
+   "status": "rendered",
+   "file": "trading/015-silver-bullet.mp4",
+   "length_s": 81.1,
+   "rendered_date": "2026-12-25",
+   "note": "Laksh voice (ElevenLabs), everything else free; talaffuz checked 2026-12-25"
   },
   {
    "id": "016",

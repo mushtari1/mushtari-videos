@@ -10,14 +10,18 @@
    "m2": "ہر آہٹ پہ لگتا ہے کہ تم لوٹ رہے ہو",
    "img": "A single small clay oil lamp glowing on the worn stone doorstep of an old house at dusk, the wooden door half open, an empty wooden chair beside it, quiet empty lane, warm amber light against cool blue evening, lonely and tender mood",
    "fx": "dust",
-   "bg": "night"
+   "bg": "night",
+   "m1_say": "دہلیز پہ رکھا ہے دیا شام سے میں نے",
+   "m2_say": "ہر آہٹ پہ لگتا ہے کہ تم لوٹ رہے ہو"
   },
   {
    "m1": "یہ رات بھی ڈھل جائے گی مشتری آخر",
    "m2": "سورج کی طرح تم بھی کسی صبح ملو گے",
    "img": "A person seen only from behind standing on a green hilltop at sunrise, warm golden sunlight spreading over a misty valley below, a long road winding ahead, hopeful peaceful mood",
    "fx": "light",
-   "bg": "night"
+   "bg": "night",
+   "m1_say": "یہ رات بھی ڈھل جائے گی مشتری آخر",
+   "m2_say": "سورج کی طرح تم بھی کسی صبح ملو گے"
   }
  ]
 }

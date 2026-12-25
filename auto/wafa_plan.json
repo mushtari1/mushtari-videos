@@ -264,6 +264,17 @@
    "fb_post": "107850922254910_1150777511298939",
    "fb_story": "1936008534221847",
    "note": "posted by the daily 10:42 PM task (IG+FB+YT, teaser stories IG+FB)"
+  },
+  {
+   "id": "016",
+   "topic": "انتظار",
+   "status": "rendered",
+   "script": "auto/wafa/016-intezaar.json",
+   "file": "wafa/016-intezaar.mp4",
+   "duration": 16.2,
+   "rendered_date": "2026-12-25",
+   "slug": "intezaar",
+   "note": "Laksh voice (ElevenLabs), everything else free; talaffuz checked 2026-12-25"
   }
  ]
 }
