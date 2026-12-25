@@ -324,11 +324,26 @@
    "part": "ICT PART 15",
    "points": "Time-based setup: FVG entry in specific 1-hour windows (3-4am, 10-11am, 2-3pm New York time) after liquidity sweep",
    "charts": "killzone, fvg",
-   "status": "rendered",
+   "status": "posted",
    "file": "trading/015-silver-bullet.mp4",
    "length_s": 81.1,
    "rendered_date": "2026-12-25",
-   "note": "Laksh voice (ElevenLabs), everything else free; talaffuz checked 2026-12-25"
+   "note": "Laksh voice (ElevenLabs), everything else free; talaffuz checked 2026-12-25",
+   "script": "auto/trader/015-silver-bullet.json",
+   "yt_file": "trading/015-silver-bullet-yt.mp4",
+   "yt_length_s": 52.2,
+   "date": "2026-12-25",
+   "ig_media": "18583510999078474",
+   "ig_first_comment": "17947766970096750",
+   "ig_user_tags": [
+    "afrozmerchant",
+    "mushtarigems"
+   ],
+   "fb_post": "1442612532274194_122110077561578932",
+   "fb_video": "2130730484312964",
+   "youtube": "https://www.youtube.com/watch?v=RbbAf_PJPxs",
+   "posted_file": "trading/015-silver-bullet-yt.mp4",
+   "story_file": "stories/new/2026-12-25-trader-015-silver-bullet-yt.mp4"
   },
   {
    "id": "016",
