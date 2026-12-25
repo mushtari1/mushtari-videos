@@ -1,0 +1,349 @@
+{
+ "id": "AS006",
+ "slug": "abbu-ki-sakhti",
+ "look": "2d",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "follow": "Aise aur sabaq ke liye follow karein",
+ "voice": "laksh",
+ "music": "nasheed",
+ "music_volume": 0.24,
+ "min_len": 110,
+ "max_len": 160,
+ "title": [
+  "Abbu itne sakht kyun the?",
+  "Ek purane kaghaz ne sab bata diya"
+ ],
+ "yt_title": "Abbu Ki Sakhti | Sabaq Amoz Kahani | Afroz Merchant",
+ "moral": "Baap ki sakhti ke peeche aksar mohabbat aur qurbani hoti hai",
+ "note": "Original sabaq-amoz kahani (fiction). Quran line = Surah Bani Isra'il 17:24 meaning only (same verified wording as AS002), no Arabic recitation. Fixed cast Bilal + Abbu. ZERO new pictures (FREE MODE): every picture copied from AS001-AS005 caches.",
+ "characters": {
+  "bilal": "lib:bilal",
+  "abbu": "lib:abbu"
+ },
+ "outro": {
+  "text": "ایسے اور سبق کے لیے، افروز مرچنٹ کو فالو کریں۔",
+  "say": "ऐसे और सबक़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "roman": "Aise aur sabaq ke liye, Afroz Merchant ko follow karein."
+ },
+ "scenes": [
+  {
+   "text": "بچپن میں مجھے لگتا تھا، میرے ابو دنیا کے سب سے سخت باپ ہیں۔",
+   "say": "बचपन में मुझे लगता था, मेरे अब्बू दुनिया के सबसे सख़्त बाप हैं।",
+   "roman": "Bachpan mein mujhe lagta tha, mere Abbu duniya ke sab se SAKHT baap hain.",
+   "hl": [
+    "sakht"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "img": "Evening in the simple courtyard, the father (younger, about 40, simple shalwar kameez) standing and looking down calmly at Bilal as a 9-year-old boy (a child version of the young man: same face shape, short black hair, simple old sweater) who hides a half-eaten naan behind his back, a lantern on the wall. ONLY TWO people.",
+   "reused_from": "AS003/i5"
+  },
+  {
+   "text": "نہ cricket، نہ TV۔ بس کتاب، اور ابو کی ایک نظر۔",
+   "say": "न cricket, न TV. बस किताब, और अब्बू की एक नज़र।",
+   "roman": "Na cricket, na TV. Bas KITAAB, aur Abbu ki ek nazar.",
+   "hl": [
+    "kitaab"
+   ],
+   "chars": [],
+   "img": "Bilal as a 9-year-old boy (a child version of the young man: same face shape, short black hair, simple old sweater) crouching in a dim corner of a simple Pakistani courtyard behind a water drum, nervously eating a round naan, looking over his shoulder, evening shadows. ONLY ONE person.",
+   "reused_from": "AS003/i4"
+  },
+  {
+   "text": "فجر کے بعد پڑھائی، مغرب کے بعد پڑھائی۔ ایک دن کی بھی چھٹی نہیں۔",
+   "say": "फ़ज्र के बाद पढ़ाई, मग़रिब के बाद पढ़ाई। एक दिन की भी छुट्टी नहीं।",
+   "roman": "Fajr ke baad padhai, Maghrib ke baad padhai. Ek din ki bhi CHHUTTI nahi.",
+   "hl": [
+    "chhutti"
+   ],
+   "chars": [],
+   "same": 1,
+   "img": "(same picture as scene 1)"
+  },
+  {
+   "text": "ایک بار test میں نمبر کم آئے، تو ابو نے بہت ڈانٹا۔",
+   "say": "एक बार test में नंबर कम आए, तो अब्बू ने बहुत डाँटा।",
+   "roman": "Ek baar test mein number KAM aaye, to Abbu ne bahut daanta.",
+   "hl": [
+    "kam"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "same": 0,
+   "img": "(same picture as scene 0)"
+  },
+  {
+   "text": "میں روتا ہوا گھر سے نکل کر گلی میں دور تک بھاگ گیا۔",
+   "say": "मैं रोता हुआ घर से निकल कर गली में दूर तक भाग गया।",
+   "roman": "Main rota hua ghar se nikal kar gali mein door tak BHAAG gaya.",
+   "hl": [
+    "bhaag"
+   ],
+   "chars": [],
+   "img": "Bilal as a 9-year-old boy (a child version of the young man: same face shape, short black hair, simple old sweater) seen from behind, running away down a narrow evening mohalla lane clutching one round naan to his chest, dust behind his feet, streetlight glow. ONLY ONE person. No signboard, no writing.",
+   "reused_from": "AS003/i3"
+  },
+  {
+   "text": "دل میں سوچا، ابو کو مجھ سے پیار ہی نہیں۔",
+   "say": "दिल में सोचा, अब्बू को मुझ से प्यार ही नहीं।",
+   "roman": "Dil mein socha, Abbu ko mujh se PYAAR hi nahi.",
+   "hl": [
+    "pyaar"
+   ],
+   "chars": [],
+   "same": 4,
+   "img": "(same picture as scene 4)"
+  },
+  {
+   "text": "ابو روز صبح اندھیرے میں اپنی پرانی cycle لے کر نکل جاتے۔",
+   "say": "अब्बू रोज़ सुबह अँधेरे में अपनी पुरानी cycle ले कर निकल जाते।",
+   "roman": "Abbu roz subah ANDHERE mein apni purani cycle le kar nikal jaate.",
+   "hl": [
+    "andhere"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "img": "Cold misty dawn in the courtyard, the father in a thin shawl crouching beside the old black bicycle and oiling its chain with a small oil can, his breath visible in the cold. ONLY ONE person.",
+   "reused_from": "AS002/i16"
+  },
+  {
+   "text": "اور رات کو بہت دیر سے لوٹتے۔ میں سمجھتا، انہیں گھر سے زیادہ کام پیارا ہے۔",
+   "say": "और रात को बहुत देर से लौटते। मैं समझता, उन्हें घर से ज़्यादा काम प्यारा है।",
+   "roman": "Aur raat ko bahut DER se lautte. Main samajhta, unhein ghar se zyada kaam pyaara hai.",
+   "hl": [
+    "der"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "img": "The father seen from behind, slowly pedalling the old black bicycle away down a dusty street, his shoulders a little low, morning light. ONLY ONE person.",
+   "reused_from": "AS002/i5"
+  },
+  {
+   "text": "وقت گزرا۔ میں پڑھ لکھ کر ایک office میں لگ گیا۔",
+   "say": "वक़्त गुज़रा। मैं पढ़ लिख कर एक office में लग गया।",
+   "roman": "Waqt guzra. Main parh likh kar ek OFFICE mein lag gaya.",
+   "hl": [
+    "office"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "img": "A modern Pakistani office at evening, the young man in office shirt sitting at a desk with a laptop, busy and tired, a mobile phone lying face up on the desk lighting up with an incoming call, glass windows with city lights behind. ONLY ONE person. No signboard, no writing, no text on any phone screen.",
+   "reused_from": "AS004/i2"
+  },
+  {
+   "text": "مگر ابو کی سختی کا گلہ دل سے نہیں گیا۔",
+   "say": "मगर अब्बू की सख़्ती का गिला दिल से नहीं गया।",
+   "roman": "Magar Abbu ki sakhti ka GILA dil se nahi gaya.",
+   "hl": [
+    "gila"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "same": 8,
+   "img": "(same picture as scene 8)"
+  },
+  {
+   "text": "ایک دن میں نے کہہ ہی دیا: ابو، آپ نے میرا بچپن چھین لیا!",
+   "say": "एक दिन मैंने कह ही दिया: अब्बू, आपने मेरा बचपन छीन लिया!",
+   "roman": "Ek din main ne keh hi diya: Abbu, aap ne mera BACHPAN chheen liya!",
+   "hl": [
+    "bachpan"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "img": "Evening inside a simple Pakistani home, the young man standing and complaining angrily, the father sitting quietly on a woven charpai looking down, a single bulb light.",
+   "reused_from": "AS002/i7"
+  },
+  {
+   "text": "ابو کچھ نہیں بولے۔ بس چپ چاپ نیچے دیکھتے رہے۔",
+   "say": "अब्बू कुछ नहीं बोले। बस चुप चाप नीचे देखते रहे।",
+   "roman": "Abbu kuch nahi bole. Bas CHUP CHAAP neeche dekhte rahe.",
+   "hl": [
+    "chup chaap"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "same": 10,
+   "img": "(same picture as scene 10)"
+  },
+  {
+   "text": "کچھ دن بعد، پرانے کمرے کی صفائی میں، دیوار پر ایک پرانا کاغذ ملا۔",
+   "say": "कुछ दिन बाद, पुराने कमरे की सफ़ाई में, दीवार पर एक पुराना काग़ज़ मिला।",
+   "roman": "Kuch din baad, purane kamre ki safai mein, deewar par ek purana KAGHAZ mila.",
+   "hl": [
+    "kaghaz"
+   ],
+   "chars": [],
+   "img": "Close-up of an old sheet of paper taped to a cracked wall, covered in many rows of tiny illegible pencil scribbles, a small kitchen scale on a shelf below it. No readable words or numbers. No people.",
+   "reused_from": "AS001/i13"
+  },
+  {
+   "text": "ابو کی لکھائی میں حساب تھا: رات کا overtime، دو گھنٹے، تین گھنٹے۔",
+   "say": "अब्बू की लिखाई में हिसाब था: रात का overtime, दो घंटे, तीन घंटे।",
+   "roman": "Abbu ki likhai mein hisaab tha: raat ka OVERTIME, do ghante, teen ghante.",
+   "hl": [
+    "overtime"
+   ],
+   "chars": [],
+   "same": 12,
+   "img": "(same picture as scene 12)"
+  },
+  {
+   "text": "اور ہر مہینے کے آخر میں بس ایک ہی بات: بلال کی tuition۔",
+   "say": "और हर महीने के आख़िर में बस एक ही बात: बिलाल की tuition.",
+   "roman": "Aur har mahine ke aakhir mein bas ek hi baat: BILAL KI TUITION.",
+   "hl": [
+    "bilal ki tuition"
+   ],
+   "chars": [],
+   "same": 12,
+   "img": "(same picture as scene 12)"
+  },
+  {
+   "text": "جن راتوں ابو دیر سے آتے تھے، وہ میری fees کے لیے جاگ رہے تھے۔",
+   "say": "जिन रातों अब्बू देर से आते थे, वो मेरी fees के लिए जाग रहे थे।",
+   "roman": "Jin raaton Abbu der se aate the, woh meri FEES ke liye jaag rahe the.",
+   "hl": [
+    "fees"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "img": "Evening in the village courtyard, the father sitting alone on the charpai under a lantern, holding his old keypad phone in both hands and looking at it hopefully, waiting, quiet lonely mood, dusk sky. ONLY ONE person. No signboard, no writing, no text on any phone screen.",
+   "reused_from": "AS004/i18"
+  },
+  {
+   "text": "مجھے ابو کے گھسے ہوئے ہاتھ یاد آئے۔ ان کی سختی، ان کے پسینے کی حفاظت تھی۔",
+   "say": "मुझे अब्बू के घिसे हुए हाथ याद आए। उनकी सख़्ती, उनके पसीने की हिफ़ाज़त थी।",
+   "roman": "Mujhe Abbu ke ghise hue HAATH yaad aaye. Un ki sakhti, un ke paseene ki hifazat thi.",
+   "hl": [
+    "haath"
+   ],
+   "chars": [
+    "abbu"
+   ],
+   "img": "Close-up of the father's old wrinkled hands holding a small old keypad mobile phone with a cracked dark screen, courtyard dawn light, the charpai behind. ONLY ONE person, only hands and chest visible. No signboard, no writing, no text on any phone screen.",
+   "reused_from": "AS004/i14"
+  },
+  {
+   "text": "میں سب چھوڑ کر ابو کی طرف بھاگا۔",
+   "say": "मैं सब छोड़ कर अब्बू की तरफ़ भागा।",
+   "roman": "Main sab chhor kar Abbu ki taraf BHAAGA.",
+   "hl": [
+    "bhaaga"
+   ],
+   "chars": [
+    "bilal"
+   ],
+   "img": "Evening rush in a busy Pakistani city street, the young man in office shirt and trousers running fast with a laptop bag, worried face, blurred traffic lights behind, dramatic motion. ONLY ONE clear person. No signboard, no writing, no text on any phone screen.",
+   "reused_from": "AS004/i0"
+  },
+  {
+   "text": "ابو صحن میں چارپائی پر بیٹھے چائے پی رہے تھے۔",
+   "say": "अब्बू सहन में चारपाई पर बैठे चाय पी रहे थे।",
+   "roman": "Abbu sehan mein charpai par baithe CHAI pi rahe the.",
+   "hl": [
+    "chai"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "img": "Soft dawn in a simple village courtyard, the father sitting calmly on a woven charpai holding a cup of tea, the young man in crumpled office clothes with a bag just entering through an old wooden door, both looking at each other, birds, golden light. ONLY TWO people. No signboard, no writing, no text on any phone screen.",
+   "reused_from": "AS004/i12"
+  },
+  {
+   "text": "ابو نے کاغذ واپس میرے ہاتھ میں رکھا اور مسکرائے: بیٹا، سختی میرے لہجے میں تھی، دل میں نہیں۔",
+   "say": "अब्बू ने काग़ज़ वापस मेरे हाथ में रखा और मुस्कुराए: बेटा, सख़्ती मेरे लहजे में थी, दिल में नहीं।",
+   "roman": "Abbu ne kaghaz wapas mere haath mein rakha aur muskuraye: Beta, sakhti mere LEHJE mein thi, DIL mein nahi.",
+   "hl": [
+    "lehje",
+    "dil"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "img": "Evening in the courtyard, the worried young man sitting on the steps, the father handing him a folded paper with a calm gentle smile.",
+   "reused_from": "AS002/i9"
+  },
+  {
+   "text": "میں ان سے لپٹ کر بچوں کی طرح رو پڑا۔",
+   "say": "मैं उनसे लिपट कर बच्चों की तरह रो पड़ा।",
+   "roman": "Main un se lipat kar bachon ki tarah RO pada.",
+   "hl": [
+    "ro"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "img": "Dawn in the village courtyard, the young man hugging his father tightly and crying, the father patting his back with a gentle smile, a cup of tea on the charpai, warm emotional golden light. ONLY TWO people. No signboard, no writing, no text on any phone screen.",
+   "reused_from": "AS004/i15"
+  },
+  {
+   "text": "قرآن میں اللہ فرماتا ہے: ماں باپ کے لیے دعا کرو: اے میرے رب، ان پر رحم فرما، جیسے انہوں نے مجھے بچپن میں پالا۔",
+   "say": "क़ुरआन में अल्लाह फ़रमाता है: माँ बाप के लिए दुआ करो: ऐ मेरे रब, उन पर रहम फ़रमा, जैसे उन्होंने मुझे बचपन में पाला।",
+   "roman": "Quran mein Allah farmata hai: maa baap ke liye dua karo: Ae mere Rab, un par REHM farma, jaise unhon ne mujhe bachpan mein paala.",
+   "hl": [
+    "rehm"
+   ],
+   "chars": [],
+   "img": "An open Quran resting on a carved wooden rehal stand on a prayer mat, soft dawn light from a window, pages shown softly blurred with no readable script. No people.",
+   "reused_from": "AS001/i20"
+  },
+  {
+   "text": "باپ کی سختی کے پیچھے اکثر ایک تھکا ہوا، محبت بھرا دل ہوتا ہے۔",
+   "say": "बाप की सख़्ती के पीछे अक्सर एक थका हुआ, मोहब्बत भरा दिल होता है।",
+   "roman": "Baap ki sakhti ke peeche aksar ek thaka hua, MOHABBAT bhara dil hota hai.",
+   "hl": [
+    "mohabbat"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "img": "Dawn in the courtyard, the young man kneeling and hugging his seated father tightly, crying, the father gently placing his hand on his son's head, deeply emotional, the old bicycle beside them.",
+   "reused_from": "AS002/i18"
+  },
+  {
+   "text": "آج اپنے ابو کو ایک بار شکریہ ضرور کہیں۔",
+   "say": "आज अपने अब्बू को एक बार शुक्रिया ज़रूर कहें।",
+   "roman": "Aaj apne Abbu ko ek baar SHUKRIYA zaroor kahein.",
+   "hl": [
+    "shukriya"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "img": "Bright morning in the village courtyard, the young man smiling and handing a new simple mobile phone to his father, who holds it happily with both hands, sunlight, joyful warm mood. ONLY TWO people. No signboard, no writing, no text on any phone screen.",
+   "reused_from": "AS004/i20"
+  },
+  {
+   "text": "کچھ محبتیں بولتی نہیں، بس چپ چاپ قربانی دیتی ہیں۔",
+   "say": "कुछ मोहब्बतें बोलती नहीं, बस चुप चाप क़ुर्बानी देती हैं।",
+   "roman": "Kuch mohabbatein bolti nahi, bas chup chaap QURBANI deti hain.",
+   "hl": [
+    "qurbani"
+   ],
+   "chars": [
+    "abbu",
+    "bilal"
+   ],
+   "same": 22,
+   "img": "(same picture as scene 22)"
+  }
+ ]
+}

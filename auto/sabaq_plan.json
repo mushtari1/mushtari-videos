@@ -90,7 +90,13 @@
    "id": "AS006",
    "slug": "abbu-ki-sakhti",
    "idea": "Bilal ko Abbu ki sakhti se chidh; pata chalta hai Abbu raat ko overtime karke uski tuition bharte the; sabaq: sakhti ke peeche mohabbat",
-   "status": "todo"
+   "status": "rendered",
+   "file": "personal/AS006-abbu-ki-sakhti.mp4",
+   "script": "auto/sabaq/AS006-abbu-ki-sakhti.json",
+   "duration": 113.3,
+   "rendered": "2026-12-25",
+   "talaffuz": "checked 2026-12-25: all lines ok",
+   "note_render": "ZERO new pictures (all from AS001-AS005), Laksh voice only paid item"
   },
   {
    "id": "AS007",
