@@ -1,96 +1,101 @@
 {
-  "rule": "User's request 2026-12-19: send every Neki video (Seerat + Qasas) and the daily Viral Reel in the chat with SendUserFile so he can put them on his WhatsApp status. Cut with auto/tools/status_pack.py (parts of at most 59 s). One send per video; record it here.",
-  "sent": [
-    {
-      "date": "2026-12-19",
-      "video": "seerat/S007-al-ameen.mp4",
-      "parts": 2
-    },
-    {
-      "date": "2026-12-19",
-      "video": "viral/V004-der-se-aane-wala-beta.mp4",
-      "parts": 1
-    },
-    {
-      "date": "2026-12-19",
-      "video": "islamic/009-nuh-4.mp4",
-      "parts": 2
-    },
-    {
-      "date": "2026-12-20",
-      "video": "seerat/S008-nikah-khadija.mp4",
-      "parts": 2
-    },
-    {
-      "date": "2026-12-20",
-      "video": "islamic/010-nuh-5.mp4",
-      "parts": 2
-    },
-    {
-      "date": "2026-12-20",
-      "video": "viral/V005-din-mein-solah-sooraj.mp4",
-      "parts": 1
-    },
-    {
-      "date": "2026-12-21",
-      "video": "seerat/S009-kaaba-tameer.mp4",
-      "parts": 2
-    },
-    {
-      "date": "2026-12-21",
-      "video": "viral/V006-baadal-ke-3-raaz.mp4",
-      "parts": 1
-    },
-    {
-      "date": "2026-12-22",
-      "video": "seerat/S010-ghar-e-hira.mp4",
-      "parts": 2
-    },
-    {
-      "date": "2026-12-22",
-      "video": "islamic/011-hud-1.mp4",
-      "parts": 2
-    },
-    {
-      "date": "2026-12-22",
-      "video": "viral/V007-pakistan-ke-3-record.mp4",
-      "parts": 1
-    },
-    {
-      "date": "2026-12-23",
-      "video": "seerat/S011-pehli-wahi.mp4",
-      "parts": 2
-    },
-    {
-      "date": "2026-12-23",
-      "video": "islamic/012-hud-2.mp4",
-      "parts": 2
-    },
-    {
-      "date": "2026-12-23",
-      "video": "islamic/013-hud-3.mp4",
-      "parts": 2
-    },
-    {
-      "date": "2026-12-23",
-      "video": "viral/V008-darzi-ki-neend.mp4",
-      "parts": 1
-    },
-    {
-      "date": "2026-12-24",
-      "video": "viral/V010-roshni-ka-safar-motion.mp4",
-      "parts": 3,
-      "note": "V009 skipped: replaced by V010 (user disliked V009)"
-    },
-    {
-      "date": "2026-12-24",
-      "video": "islamic/014-hud-4.mp4",
-      "parts": 2
-    },
-    {
-      "date": "2026-12-25",
-      "video": "seerat/S012-waraqa.mp4",
-      "parts": 2
-    }
-  ]
+ "rule": "User's request 2026-12-19: send every Neki video (Seerat + Qasas) and the daily Viral Reel in the chat with SendUserFile so he can put them on his WhatsApp status. Cut with auto/tools/status_pack.py (parts of at most 59 s). One send per video; record it here.",
+ "sent": [
+  {
+   "date": "2026-12-19",
+   "video": "seerat/S007-al-ameen.mp4",
+   "parts": 2
+  },
+  {
+   "date": "2026-12-19",
+   "video": "viral/V004-der-se-aane-wala-beta.mp4",
+   "parts": 1
+  },
+  {
+   "date": "2026-12-19",
+   "video": "islamic/009-nuh-4.mp4",
+   "parts": 2
+  },
+  {
+   "date": "2026-12-20",
+   "video": "seerat/S008-nikah-khadija.mp4",
+   "parts": 2
+  },
+  {
+   "date": "2026-12-20",
+   "video": "islamic/010-nuh-5.mp4",
+   "parts": 2
+  },
+  {
+   "date": "2026-12-20",
+   "video": "viral/V005-din-mein-solah-sooraj.mp4",
+   "parts": 1
+  },
+  {
+   "date": "2026-12-21",
+   "video": "seerat/S009-kaaba-tameer.mp4",
+   "parts": 2
+  },
+  {
+   "date": "2026-12-21",
+   "video": "viral/V006-baadal-ke-3-raaz.mp4",
+   "parts": 1
+  },
+  {
+   "date": "2026-12-22",
+   "video": "seerat/S010-ghar-e-hira.mp4",
+   "parts": 2
+  },
+  {
+   "date": "2026-12-22",
+   "video": "islamic/011-hud-1.mp4",
+   "parts": 2
+  },
+  {
+   "date": "2026-12-22",
+   "video": "viral/V007-pakistan-ke-3-record.mp4",
+   "parts": 1
+  },
+  {
+   "date": "2026-12-23",
+   "video": "seerat/S011-pehli-wahi.mp4",
+   "parts": 2
+  },
+  {
+   "date": "2026-12-23",
+   "video": "islamic/012-hud-2.mp4",
+   "parts": 2
+  },
+  {
+   "date": "2026-12-23",
+   "video": "islamic/013-hud-3.mp4",
+   "parts": 2
+  },
+  {
+   "date": "2026-12-23",
+   "video": "viral/V008-darzi-ki-neend.mp4",
+   "parts": 1
+  },
+  {
+   "date": "2026-12-24",
+   "video": "viral/V010-roshni-ka-safar-motion.mp4",
+   "parts": 3,
+   "note": "V009 skipped: replaced by V010 (user disliked V009)"
+  },
+  {
+   "date": "2026-12-24",
+   "video": "islamic/014-hud-4.mp4",
+   "parts": 2
+  },
+  {
+   "date": "2026-12-25",
+   "video": "seerat/S012-waraqa.mp4",
+   "parts": 2
+  },
+  {
+   "date": "2026-12-25",
+   "video": "islamic/015-salih-1.mp4",
+   "parts": 2
+  }
+ ]
 }
