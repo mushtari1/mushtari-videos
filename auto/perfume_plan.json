@@ -137,12 +137,17 @@
    "photo": "branding/assets/perfume/ethereum.jpg",
    "site_hook": "Crypto lover? Ye lagao",
    "site_line": "Crypto ki doosri pehchaan, deep purple style.",
-   "status": "rendered",
+   "status": "posted",
    "file": "perfume/P008-ethereum.mp4",
    "script": "auto/perfume/P008-ethereum.json",
    "story_image": "perfume/P008-story.jpg",
    "duration": 20.7,
-   "rendered": "2026-12-24"
+   "rendered": "2026-12-24",
+   "posted_date": "2026-12-25",
+   "ig_media_id": "18040368131887612",
+   "ig_first_comment_id": "18517742029100678",
+   "ig_story_id": "18165868618506147",
+   "story_clip": "stories/new/2026-12-25-perfume-P008-ethereum.mp4"
   },
   {
    "id": "P009",

@@ -137,10 +137,16 @@
    "hook": "Gold aur crystal ka milaap",
    "clip": "lights/raw/1000465955.mp4",
    "landscape": false,
-   "status": "rendered",
+   "status": "posted",
    "file": "lights/L009-gold-ring-crystal.mp4",
    "story_image": "lights/L009-story.jpg",
-   "duration": 15.4
+   "duration": 15.4,
+   "posted_date": "2026-12-25",
+   "ig_media_id": "18261490546309230",
+   "ig_first_comment_id": "17918582928484935",
+   "ig_story_id": "18454187065133890",
+   "story_clip": "stories/new/2026-12-25-lights-L009-gold-ring-crystal.mp4",
+   "note_post": "create_video_post timed out; get_data showed one post, not retried"
   },
   {
    "id": "L010",
