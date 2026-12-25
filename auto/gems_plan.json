@@ -147,12 +147,18 @@
    "id": "G006",
    "slug": "zamurrad",
    "stone": "Zamurrad (Emerald), incl. Swat emerald",
-   "status": "rendered",
+   "status": "posted",
    "file": "gems/G006-zamurrad.mp4",
    "script": "auto/gems/G006-zamurrad.json",
    "duration": 85.2,
    "rendered_date": "2026-12-25",
-   "note": "Laksh voice (ElevenLabs), everything else free; talaffuz checked (year 1958 said as انیس سو اٹھاون)"
+   "note": "Laksh voice (ElevenLabs), everything else free; talaffuz checked (year 1958 said as انیس سو اٹھاون)",
+   "posted_date": "2026-12-25",
+   "ig_media_id": "17984810307151967",
+   "ig_first_comment_id": "18124426709519476",
+   "ig_story_id": "18434899435154030",
+   "yt_video_id": "POrlf3kW0jc",
+   "note_post": "IG call timed out; history + get_data show one post"
   },
   {
    "id": "G009",

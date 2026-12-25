@@ -100,7 +100,7 @@
    "slug": "abbu-ka-tiffin",
    "title": "Abbu Ka Khali Tiffin",
    "idea": "Abbu apna khana chhod kar bachchon ki fees bharte hain; Sara ko pata chalta hai",
-   "status": "rendered",
+   "status": "posted",
    "script": "auto/family/F006-abbu-ka-tiffin.json",
    "ref": "Sahih Bukhari 55",
    "file": "cartoons/family/F006-abbu-ka-tiffin.mp4",
@@ -108,7 +108,15 @@
    "rendered_date": "2026-12-25",
    "free_mode": true,
    "credits_used": 0,
-   "note": "Laksh voice (ElevenLabs), everything else free; talaffuz checked 2026-12-25"
+   "note": "Laksh voice (ElevenLabs), everything else free; talaffuz checked 2026-12-25",
+   "posted_date": "2026-12-25",
+   "yt_video_id": "XNpj3R_6WhM",
+   "fb_post_id": "1544190658774018_122099223843599013",
+   "fb_video_id": "1203056306012956",
+   "ig_media_id": "18116516903290271",
+   "ig_first_comment_id": "17983401771170032",
+   "ig_story_id": "18119523340869140",
+   "fb_story_id": "2321820882087041"
   },
   {
    "id": "F007",
