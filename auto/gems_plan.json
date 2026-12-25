@@ -147,7 +147,12 @@
    "id": "G006",
    "slug": "zamurrad",
    "stone": "Zamurrad (Emerald), incl. Swat emerald",
-   "status": "todo"
+   "status": "rendered",
+   "file": "gems/G006-zamurrad.mp4",
+   "script": "auto/gems/G006-zamurrad.json",
+   "duration": 85.2,
+   "rendered_date": "2026-12-25",
+   "note": "Laksh voice (ElevenLabs), everything else free; talaffuz checked (year 1958 said as انیس سو اٹھاون)"
   },
   {
    "id": "G009",
