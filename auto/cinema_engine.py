@@ -333,18 +333,25 @@ FREE_VOICES = {"cast_afroz": "narrator", "cast_ammi": "mkw_ammi", "cast_behen": 
                "cast_rauf": "mkw_rauf", "cast_abbu": "abbu", "cast_biwi": "biwi", "dukandar": "dukandar", "amjid": "amjid"}  # anything else = narrator (Laksh's place)
 FREE_DESIGN = {"abbu": "male, elderly, low pitch", "biwi": "female, young adult, moderate pitch", "dukandar": "male, middle-aged, low pitch", "amjid": "male, middle-aged, very low pitch"}
 
+_FREE_SRV = None
+
 def free_voice(text, out, vname):
     """FREE MODE voice: OmniVoice on the CPU with a fixed reference per character (auto/assets/voices/free)."""
     name = FREE_VOICES.get(vname, "narrator"); kf = out + ".key"; key = f"free:{name}|{text}"
     if os.path.exists(out) and os.path.exists(kf) and open(kf, encoding="utf-8").read() == key: return
     if not os.path.exists(FREE_PY):
         raise SystemExit(f"free voice: {FREE_PY} missing - install it (see FREE_MODE.md), never fall back to a paid voice")
-    wav = out[:-4] + ".free.wav"; jf = out + ".job.json"
-    json.dump([{"text": text, "out": os.path.abspath(wav), "voice": name, "instruct": FREE_DESIGN.get(name, "male, low pitch")}],
-              open(jf, "w", encoding="utf-8"), ensure_ascii=False)
-    r = subprocess.run([FREE_PY, "-I", os.path.join(AUTO, "tools", "free_voice.py"), jf], capture_output=True, text=True)
-    os.remove(jf)
-    if r.returncode != 0 or not os.path.exists(wav): raise SystemExit("free voice failed: " + (r.stderr or "")[-400:])
+    global _FREE_SRV
+    wav = os.path.abspath(out[:-4] + ".free.wav")
+    if _FREE_SRV is None or _FREE_SRV.poll() is not None:  # start the free voice once per render (model stays loaded)
+        _FREE_SRV = subprocess.Popen([FREE_PY, "-I", os.path.join(AUTO, "tools", "free_voice.py"), "--serve"], stdin=subprocess.PIPE,
+                                     stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True, encoding="utf-8")
+        while (l := _FREE_SRV.stdout.readline()) and not l.startswith("READY"): pass  # skip any library chatter
+        if not l: raise SystemExit("free voice could not start")
+    _FREE_SRV.stdin.write(json.dumps({"text": text, "out": wav, "voice": name, "instruct": FREE_DESIGN.get(name, "male, low pitch")},
+                                     ensure_ascii=False) + "\n"); _FREE_SRV.stdin.flush()
+    while (r := _FREE_SRV.stdout.readline()) and not r.startswith(("OK", "ERR")): pass
+    if not r.startswith("OK") or not os.path.exists(wav): raise SystemExit("free voice failed: " + r[:300])
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", wav, "-ar", "44100", "-ac", "1", "-b:a", "128k", out], check=True)
     os.remove(wav); open(kf, "w", encoding="utf-8").write(key); log("  free voice", name, text[:40])
 

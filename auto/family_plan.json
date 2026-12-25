@@ -100,7 +100,9 @@
    "slug": "abbu-ka-tiffin",
    "title": "Abbu Ka Khali Tiffin",
    "idea": "Abbu apna khana chhod kar bachchon ki fees bharte hain; Sara ko pata chalta hai",
-   "status": "todo"
+   "status": "todo",
+   "script": "auto/family/F006-abbu-ka-tiffin.json",
+   "ref": "Sahih Bukhari 55"
   },
   {
    "id": "F007",

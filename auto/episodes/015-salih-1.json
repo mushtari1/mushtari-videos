@@ -1,0 +1,238 @@
+{
+ "id": "015",
+ "series": "قصص الانبیاء",
+ "title": "حضرت صالح",
+ "subtitle": "علیہ السلام",
+ "part": "پارٹ 1",
+ "source": "ماخذ: قرآن مجید، سورۃ الاعراف (7:73-74)، الشعراء (26:141-150)، ہود (11:61-62)",
+ "handle": "@mushtarieneki",
+ "yt_title": "Hazrat Saleh Ka Waqia Part 1 | Pahaadon Mein Ghar Aur Qaum-e-Samood",
+ "refs": "Al-A'raf 7:73-74; Ash-Shu'ara 26:141-150; extra: Hud 11:61-62",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "subs": true,
+ "note": "FREE MODE 2026-12-25: every picture reused from the saved Qasas library (no Gemini, no ElevenLabs, no Veo). The she-camel of 7:73 is kept for Part 2.",
+ "scenes": [
+  {
+   "text": "ایک قوم پہاڑوں کو تراش کر گھر بناتی تھی… اور سمجھتی تھی کہ وہ ہمیشہ محفوظ رہے گی۔ سنیے حضرت صالح علیہ السلام کا قصہ، پارٹ 1۔",
+   "roman": "Ek qaum pahaadon ko taraash kar ghar banati thi… aur samajhti thi ke woh hamesha mehfooz rahegi. Suniye Hazrat Saleh alaihissalam ka qissa, Part 1.",
+   "hl": [
+    "pahaadon",
+    "part 1"
+   ],
+   "img": "An empty ancient city of gigantic carved stone pillars and houses half covered by sand dunes, completely silent, pale morning light, no living thing.",
+   "reuse_img": "qasas-an-empty-ancient-city-of-gigantic-d4d0e3.jpg",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "desert wind, distant chisel on stone",
+   "sticker": "follow"
+  },
+  {
+   "text": "قومِ عاد کے بعد، اللہ نے قومِ ثمود کو زمین میں ان کا جانشین بنایا۔",
+   "roman": "Qaum-e-Aad ke baad, Allah ne Qaum-e-Samood ko zameen mein un ka jaanasheen banaya.",
+   "hl": [
+    "aad",
+    "samood"
+   ],
+   "img": "Very wide shot of endless empty sand dunes where the tops of a few ancient stone pillars stick out of the sand, sunset sky.",
+   "reuse_img": "qasas-very-wide-shot-of-endless-empty-179b23.jpg",
+   "move": "left",
+   "fx": "dust",
+   "sfx": "desert wind"
+  },
+  {
+   "text": "وہ نرم زمین پر محل بناتے، اور پہاڑوں کو تراش تراش کر گھر بناتے تھے۔",
+   "roman": "Woh naram zameen par mahal banate, aur pahaadon ko taraash taraash kar ghar banate the.",
+   "hl": [
+    "mahal",
+    "ghar"
+   ],
+   "img": "Huge ancient stone fortresses and tall monuments standing on every hilltop of a desert landscape at sunset, long shadows, grand and lonely, no people.",
+   "reuse_img": "qasas-huge-ancient-stone-fortresses-and-tall-1d71bc.jpg",
+   "move": "right",
+   "fx": "dust",
+   "sfx": "desert wind"
+  },
+  {
+   "text": "بڑی مہارت سے، اور بڑے فخر کے ساتھ۔",
+   "roman": "Badi maharat se, aur bade fakhr ke saath.",
+   "hl": [
+    "maharat",
+    "fakhr"
+   ],
+   "img": "Strong ancient Arabian men carrying gigantic carved stone blocks to build towering pillars in a desert city, dust and harsh sunlight.",
+   "reuse_img": "qasas-strong-ancient-arabian-men-carrying-giga-438b7c.jpg",
+   "move": "up",
+   "fx": "dust",
+   "sfx": "stone blocks grinding, men shouting"
+  },
+  {
+   "text": "اللہ نے انہیں باغ دیے، اور صاف میٹھے چشمے دیے۔",
+   "roman": "Allah ne unhein baagh diye, aur saaf meethe chashme diye.",
+   "hl": [
+    "baagh",
+    "chashme"
+   ],
+   "img": "A perfectly calm small pool of clear water among rocks reflecting a soft evening sky, peaceful and pure mood, gentle light. No people.",
+   "reuse_img": "qasas-a-perfectly-calm-small-pool-of-15a390.jpg",
+   "move": "in",
+   "fx": "light",
+   "sfx": "gentle stream, birds"
+  },
+  {
+   "text": "کھیتیاں دیں، اور کھجوروں کے باغ، جن کے خوشے نرم اور رس بھرے تھے۔",
+   "roman": "Kheitiyan deen, aur khajooron ke baagh, jin ke khooshe naram aur ras bhare the.",
+   "hl": [
+    "khajooron",
+    "ras bhare"
+   ],
+   "img": "Heavy blessed rain falling over a lush green valley full of date palm gardens and fruit trees, sparkling rivers winding through, sunlight breaking through the clouds, abundant and peaceful. No people.",
+   "reuse_img": "qasas-heavy-blessed-rain-falling-over-a-c1a8a2.jpg",
+   "move": "right",
+   "fx": "light",
+   "sfx": "soft rain, birds"
+  },
+  {
+   "text": "مگر وہ نعمت دینے والے کو بھول گئے، اور پتھر کے بتوں کو پوجنے لگے۔",
+   "roman": "Magar woh nemat dene wale ko bhool gaye, aur pathar ke buton ko poojne lage.",
+   "hl": [
+    "bhool gaye",
+    "buton"
+   ],
+   "img": "Tall rough carved stone idols standing in the square of an ancient desert city of huge stone pillars at dusk, burning torches at their feet, dust in the air, dark orange sky. No people.",
+   "reuse_img": "qasas-tall-rough-carved-stone-idols-standing-37577d.jpg",
+   "move": "in",
+   "fx": "embers",
+   "sfx": "crackling torches, desert wind"
+  },
+  {
+   "text": "پھر اللہ نے انہی میں سے ان کے بھائی، حضرت صالح علیہ السلام کو بھیجا۔",
+   "roman": "Phir Allah ne unhi mein se un ke bhai, Hazrat Saleh alaihissalam ko bheja.",
+   "hl": [
+    "saleh"
+   ],
+   "img": "A lone man standing on a rocky hilltop at sunrise, seen only as a pure black featureless shadow shape against the huge bright rising sun, a wide valley with mist below. Wide shot, the shadow figure small in the frame.",
+   "reuse_img": "qasas-a-lone-man-standing-on-a-865ea0.jpg",
+   "move": "out",
+   "fx": "light",
+   "sfx": "morning wind",
+   "shadow": true
+  },
+  {
+   "text": "آپ نے فرمایا: اے میری قوم! اللہ کی عبادت کرو، اس کے سوا تمہارا کوئی معبود نہیں۔",
+   "roman": "Aap ne farmaya: aye meri qaum! Allah ki ibadat karo, us ke siwa tumhara koi mabood nahi.",
+   "hl": [
+    "ibadat",
+    "mabood"
+   ],
+   "img": "Dramatic dark clouds parting high above a vast untouched primeval earth, powerful beams of light descending toward the distant ground, awe-inspiring scale. No people.",
+   "reuse_img": "qasas-dramatic-dark-clouds-parting-high-above-e984cf.jpg",
+   "move": "up",
+   "fx": "light",
+   "sfx": "deep wind, soft choir pad"
+  },
+  {
+   "text": "اسی نے تمہیں زمین سے پیدا کیا اور اسی میں بسایا۔ اس سے معافی مانگو، اس کی طرف لوٹ آؤ۔ میرا رب قریب ہے، دعا قبول کرنے والا ہے۔",
+   "roman": "Usi ne tumhein zameen se paida kiya aur usi mein basaya. Us se maafi maango, us ki taraf laut aao. Mera Rabb qareeb hai, dua qubool karne wala hai.",
+   "hl": [
+    "maafi",
+    "qareeb"
+   ],
+   "img": "Soft morning light breaking through parting clouds high in the sky, radiant golden sunbeams pouring downward, hopeful and merciful mood. No people.",
+   "reuse_img": "qasas-soft-morning-light-breaking-through-part-7fa886.jpg",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind"
+  },
+  {
+   "text": "کیا تم ڈرتے نہیں؟ میں تمہارا امانت دار رسول ہوں۔ اللہ سے ڈرو اور میری بات مانو۔ میں تم سے کوئی اجر نہیں مانگتا۔",
+   "roman": "Kya tum darte nahi? Main tumhara amanat-daar Rasool hoon. Allah se daro aur meri baat maano. Main tum se koi ajr nahi maangta.",
+   "hl": [
+    "amanat-daar",
+    "ajr"
+   ],
+   "img": "A calm sunrise over a quiet ancient town with a mosque-free skyline of simple flat-roofed houses, warm golden light, birds flying, hopeful new day. No people.",
+   "reuse_img": "qasas-a-calm-sunrise-over-a-quiet-d9dcca.jpg",
+   "move": "out",
+   "fx": "light",
+   "sfx": "birds at dawn"
+  },
+  {
+   "text": "کیا تم سمجھتے ہو کہ ان باغوں اور چشموں میں، ہمیشہ بے فکر چھوڑ دیے جاؤ گے؟",
+   "roman": "Kya tum samajhte ho ke in baaghon aur chashmon mein, hamesha be-fikr chhor diye jaoge?",
+   "hl": [
+    "hamesha",
+    "be-fikr"
+   ],
+   "img": "An ancient desert city of gigantic carved stone pillars towering into the sky among golden sand dunes at sunrise, monumental gates and tall stone buildings, epic wide cinematic shot, no people.",
+   "reuse_img": "qasas-an-ancient-desert-city-of-gigantic-8c7778.jpg",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "lonely wind"
+  },
+  {
+   "text": "اللہ کی نعمتوں کو یاد کرو، اور زمین میں فساد نہ پھیلاؤ۔",
+   "roman": "Allah ki nematon ko yaad karo, aur zameen mein fasaad na phailao.",
+   "hl": [
+    "nematon",
+    "fasaad"
+   ],
+   "img": "A vast night sky filled with countless stars and the Milky Way above a quiet dark landscape of gentle hills, deep blue and violet tones, peaceful and humble mood. No people.",
+   "reuse_img": "qasas-a-vast-night-sky-filled-with-a9d734.jpg",
+   "move": "out",
+   "fx": "light",
+   "sfx": "night crickets"
+  },
+  {
+   "text": "قوم نے کہا: اے صالح! پہلے تو ہمیں تم سے بڑی امیدیں تھیں۔",
+   "roman": "Qaum ne kaha: aye Saleh! Pehle to hamein tum se badi umeedein theen.",
+   "hl": [
+    "umeedein"
+   ],
+   "img": "A crowd of ancient townspeople in coarse wool robes standing in a dusty square, seen from behind and from the side, some listening, some whispering to each other, warm morning light and dust in the air.",
+   "reuse_img": "qasas-a-crowd-of-ancient-townspeople-in-789595.jpg",
+   "move": "right",
+   "fx": "dust",
+   "sfx": "crowd murmuring"
+  },
+  {
+   "text": "کیا تم ہمیں ان کی عبادت سے روکتے ہو، جنہیں ہمارے باپ دادا پوجتے آئے؟ ہمیں تمہاری بات میں بڑا شک ہے۔",
+   "roman": "Kya tum hamein un ki ibadat se rokte ho, jinhein hamare baap dada poojte aaye? Hamein tumhari baat mein bada shak hai.",
+   "hl": [
+    "baap dada",
+    "shak"
+   ],
+   "img": "Close view of rough carved stone idols at night, the torches at their feet burning low and almost out, cold blue moonlight, long dark shadows, dust drifting. No people.",
+   "reuse_img": "qasas-close-view-of-rough-carved-stone-532520.jpg",
+   "move": "in",
+   "fx": "embers",
+   "sfx": "torches burning low, cold wind"
+  },
+  {
+   "text": "سبق یہ ہے: مضبوط گھر اور بھرے باغ حفاظت نہیں دیتے۔ حفاظت صرف اللہ کی اطاعت میں ہے۔",
+   "roman": "Sabaq ye hai: mazboot ghar aur bhare baagh hifazat nahi dete. Hifazat sirf Allah ki itaa'at mein hai.",
+   "hl": [
+    "sabaq",
+    "itaa'at"
+   ],
+   "img": "An ordinary modern man seen only from behind, standing on a hill at sunrise with both hands raised in dua, face not visible, golden light over misty valleys.",
+   "reuse_img": "qasas-an-ordinary-modern-man-seen-only-4e6750.jpg",
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft morning wind"
+  }
+ ],
+ "outro": {
+  "text": "آگے کیا ہوا؟ پارٹ 2 میں: اللہ نے قومِ ثمود کو کون سی نشانی دی؟ مشتری نیکی کو follow کریں۔",
+  "roman": "Aage kya hua? Part 2 mein: Allah ne Qaum-e-Samood ko kaun si nishani di? Mushtari Neki ko follow karein.",
+  "hl": [
+   "part 2",
+   "nishani"
+  ],
+  "big1": "اگلا پارٹ",
+  "big2": "اللہ کی نشانی",
+  "line": "پارٹ 2 جلد آ رہا ہے",
+  "img_from_scene": 7
+ }
+}

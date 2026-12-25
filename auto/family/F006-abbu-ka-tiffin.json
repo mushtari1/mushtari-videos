@@ -1,0 +1,314 @@
+{
+ "id": "F006",
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "follow": "Family movies • follow karein",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "nasheed",
+ "music_volume": 0.32,
+ "sfx_volume": 0.35,
+ "audience": "family (general audience, not made for kids)",
+ "max_len": 120,
+ "min_len": 90,
+ "ref": "Sahih Bukhari 55",
+ "title": [
+  "ABBU ka KHAALI tiffin",
+  "roz khaali kyun aata tha?"
+ ],
+ "yt_title": "Abbu Ka Khaali Tiffin | Family Mini Movie | Baap Ki Qurbani | Mushtari Cartoons",
+ "note": "FREE MODE 2026-12-25 (user: 'Haan sab muft banao'): every picture reused from F001/F002/F003 (cache/kahani), free voice, 0 credits. Original story. Hadith: Sahih Bukhari 55 (also 5351): spending on one's family seeking reward is sadaqa; text read, saved in auto/hadith/bukhari/55.json; meaning only, no Arabic voiced.",
+ "hadith_file": "auto/hadith/bukhari/55.json",
+ "characters": {
+  "f_abbu": "lib:f_abbu",
+  "f_ammi": "lib:f_ammi",
+  "f_hamza": "lib:f_hamza",
+  "f_sara": "lib:f_sara"
+ },
+ "scenes": [
+  {
+   "text": "ہر صبح امی دو ٹفن بھرتی تھیں: ایک ابو کا، اور ایک ننھی سارہ کا۔",
+   "roman": "Har subah Ammi do TIFFIN bharti thin: ek Abbu ka, aur ek nanhi Sara ka.",
+   "hl": [
+    "tiffin"
+   ],
+   "chars": [
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 2: Early dark morning before dawn, the mother making parathas on a griddle in a small Pakistani kitchen, steam from a tea pot, her hair fully covered by )",
+   "from": "F002/i2",
+   "sfx": "birds singing at dawn in a village"
+  },
+  {
+   "text": "ناشتے پر حمزہ نے کہا: ابو، کل اسکول فیس کی آخری تاریخ ہے، ورنہ نام کٹ جائے گا۔",
+   "roman": "Naashte par Hamza ne kaha: Abbu, kal school FEES ki aakhri tareekh hai, warna naam kat jayega.",
+   "hl": [
+    "fees"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 5: Breakfast at a simple floor mat in a Pakistani home, the 13-year-old boy in school uniform talking carelessly with his mouth full, the mother serving )",
+   "from": "F002/i5"
+  },
+  {
+   "text": "امی نے خاموشی سے چائے ڈالی۔ ابو مسکرائے: فکر نہ کرو بیٹا، ان شاء اللہ ہو جائے گی۔",
+   "roman": "Ammi ne khaamoshi se chaai daali. Abbu muskuraye: FIKR na karo beta, in sha Allah ho jayegi.",
+   "hl": [
+    "fikr"
+   ],
+   "chars": [
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 6: The mother with a small quiet smile pouring tea, her hair fully covered by a maroon dupatta, her eyes a little tired, soft morning light)",
+   "from": "F002/i6"
+  },
+  {
+   "text": "سارہ نے سوچا: ابو پیسے کہاں سے لائیں گے؟ اور میرے ٹفن میں روز ایک پراٹھا زیادہ کیوں ہوتا ہے؟",
+   "roman": "Sara ne socha: Abbu paise kahan se layenge? Aur mere tiffin mein roz ek PARATHA zyada kyun hota hai?",
+   "hl": [
+    "paratha"
+   ],
+   "chars": [
+    "f_sara"
+   ],
+   "img": "(reused F002 picture 3: Close-up of the little girl's thoughtful face, the little girl's hair fully covered by a small pink dupatta, a small question in her eyes, soft dawn l)",
+   "from": "F002/i3"
+  },
+  {
+   "text": "رات کو ابو تھکے ہوئے گھر آئے، اور خالی ٹفن امی کو دے کر بولے: الحمدللہ، کھانا بہت مزے کا تھا۔",
+   "roman": "Raat ko Abbu thake hue ghar aaye, aur KHAALI TIFFIN Ammi ko de kar bole: Alhamdulillah, khana bahut maze ka tha.",
+   "hl": [
+    "khaali tiffin"
+   ],
+   "chars": [
+    "f_abbu"
+   ],
+   "img": "(reused F001 picture 2: A tired father coming home at night, sweaty, taking off very worn and broken old leather sandals at the doorstep of a modest Pakistani house, a dim ye)",
+   "from": "F001/i2",
+   "sfx": "crickets at night"
+  },
+  {
+   "text": "مگر ان کا چہرہ اترا ہوا تھا۔ وہ مسکرا کر اپنی تھکن چھپا رہے تھے۔",
+   "roman": "Magar un ka chehra utra hua tha. Woh muskura kar apni THAKAN chhupa rahe the.",
+   "hl": [
+    "thakan"
+   ],
+   "chars": [
+    "f_ammi",
+    "f_abbu"
+   ],
+   "img": "(reused F001 picture 3: The mother handing a glass of water to the tired father sitting on a simple charpai, he smiles to hide his tiredness, warm night lamp light)",
+   "from": "F001/i3"
+  },
+  {
+   "text": "آدھی رات کو سارہ کی آنکھ کھلی۔ باورچی خانے سے ابو کے صرف پانی پینے کی آواز آ رہی تھی۔",
+   "roman": "Aadhi raat ko Sara ki aankh khuli. Bawarchi khane se Abbu ke sirf PAANI peene ki awaaz aa rahi thi.",
+   "hl": [
+    "paani"
+   ],
+   "chars": [
+    "f_sara"
+   ],
+   "img": "(reused F002 picture 0: A 7-year-old girl in a pink frock sitting up sleepily in bed in a dark modest Pakistani bedroom at midnight, the little girl's hair fully covered by a)",
+   "from": "F002/i0",
+   "sfx": "a clock ticking"
+  },
+  {
+   "text": "سارہ نے حمزہ کے کان میں کہا: بھائی، مجھے لگتا ہے ابو کھانا نہیں کھاتے۔",
+   "roman": "Sara ne Hamza ke kaan mein kaha: Bhai, mujhe lagta hai Abbu KHANA NAHI khaate.",
+   "hl": [
+    "khana nahi"
+   ],
+   "chars": [
+    "f_sara",
+    "f_hamza"
+   ],
+   "img": "(reused F002 picture 7: The little girl whispering a plan to her older brother on the bed at night, the little girl's hair fully covered by a small pink dupatta, the boy shru)",
+   "from": "F002/i7"
+  },
+  {
+   "text": "حمزہ ہنسا: پاگل! ابو کا ٹفن تو روز خالی آتا ہے۔ مگر سارہ کا دل نہیں مانا۔",
+   "roman": "Hamza hansa: Pagal! Abbu ka tiffin to roz khaali aata hai. Magar Sara ka DIL nahi maana.",
+   "hl": [
+    "dil"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F002 picture 8: The 13-year-old boy laughing confidently with his hands behind his head, lying on a bed, cheeky look)",
+   "from": "F002/i8"
+  },
+  {
+   "text": "اگلے دن چھٹی کے بعد حمزہ چپکے سے بازار گیا، جہاں ابو بوریاں اٹھاتے تھے۔",
+   "roman": "Agle din chhutti ke baad Hamza chupke se BAZAAR gaya, jahan Abbu boriyan uthaate the.",
+   "hl": [
+    "bazaar"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "(reused F001 picture 5: In a hot sunny wholesale market a labourer carrying a heavy sack on his shoulder, seen from behind, while a schoolboy in the foreground stops in shock)",
+   "from": "F001/i5",
+   "sfx": "a crowd murmuring in a busy market"
+  },
+  {
+   "text": "دوپہر کو سب مزدور کھانا کھا رہے تھے… اور ابو ایک کونے میں بیٹھے صرف پانی پی رہے تھے۔",
+   "roman": "Dopahar ko sab mazdoor khana kha rahe the… aur Abbu ek kone mein baithe sirf PAANI pi rahe the.",
+   "hl": [
+    "paani"
+   ],
+   "chars": [
+    "f_abbu"
+   ],
+   "img": "(reused F001 picture 7: At noon workers eating lunch in the shade of a market, while the father sits alone in a corner drinking only water from a steel glass, looking at a sm)",
+   "from": "F001/i7",
+   "sfx": "a crowd murmuring in a busy market"
+  },
+  {
+   "text": "ایک بوڑھے ساتھی نے پوچھا: بھائی، آج بھی کھانا نہیں کھاؤ گے؟",
+   "roman": "Ek boorhe saathi ne poocha: Bhai, aaj bhi KHANA nahi khaoge?",
+   "hl": [
+    "khana"
+   ],
+   "chars": [
+    "f_abbu"
+   ],
+   "img": "(reused F001 picture 8: An older fellow worker asking the father something, the father smiling softly while counting a few small banknotes in his rough hands)",
+   "from": "F001/i8"
+  },
+  {
+   "text": "ابو نے نوٹ گنتے ہوئے کہا: میرا پراٹھا سارہ کے ٹفن میں جاتا ہے، اور کھانے کے پیسے بچوں کی فیس میں۔",
+   "roman": "Abbu ne note ginte hue kaha: Mera paratha Sara ke tiffin mein jaata hai, aur khane ke paise bachchon ki FEES mein.",
+   "hl": [
+    "fees"
+   ],
+   "chars": [
+    "f_abbu"
+   ],
+   "same": 11,
+   "img": "(same picture as scene 11)"
+  },
+  {
+   "text": "حمزہ کی آنکھوں سے آنسو بہنے لگے۔ ابو کا ٹفن خالی اس لیے آتا تھا، کیونکہ اس کا کھانا ان کے بچوں کے پاس جاتا تھا۔",
+   "roman": "Hamza ki aankhon se AANSU behne lage. Abbu ka tiffin khaali is liye aata tha, kyunke us ka khana un ke bachchon ke paas jaata tha.",
+   "hl": [
+    "aansu"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F001 picture 9: Emotional close-up of the schoolboy hiding behind a market stall, tears in his eyes, watching his father from a distance)",
+   "from": "F001/i9",
+   "sfx": "a slow heartbeat"
+  },
+  {
+   "text": "رات کو کھانے پر حمزہ کچھ نہ بول سکا۔ اس نے اپنی روٹی خاموشی سے ابو کی طرف بڑھا دی۔",
+   "roman": "Raat ko khane par Hamza kuch na bol saka. Us ne apni ROTI khaamoshi se Abbu ki taraf barha di.",
+   "hl": [
+    "roti"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F003 picture 11: Emotional close-up of the 13-year-old boy at a simple dinner floor mat, eyes wet, biting his lip, struggling inside, warm lamp light)",
+   "from": "F003/i11"
+  },
+  {
+   "text": "پھر وہ ابو کے تھکے ہوئے پاؤں دبانے لگا، اور بولا: ابو، آج میں نے آپ کو بازار میں دیکھا تھا۔",
+   "roman": "Phir woh Abbu ke thake hue paaon dabane laga, aur bola: Abbu, aaj main ne aap ko BAZAAR mein dekha tha.",
+   "hl": [
+    "bazaar"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_abbu"
+   ],
+   "img": "(reused F001 picture 13: The son offering a glass of water to his tired father sitting on a charpai and then gently pressing his father's tired feet, little sister watching wi)",
+   "from": "F001/i13"
+  },
+  {
+   "text": "ابو نے حمزہ کو گلے لگا لیا۔ امی اور سارہ دروازے پر کھڑی رو رہی تھیں۔",
+   "roman": "Abbu ne Hamza ko GALE laga liya. Ammi aur Sara darwaze par khari ro rahi thin.",
+   "hl": [
+    "gale"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza",
+    "f_ammi",
+    "f_sara"
+   ],
+   "img": "(reused F001 picture 14: The father hugging his son tightly, eyes wet with tears, the mother and little sister watching from the doorway, very emotional warm scene)",
+   "from": "F001/i14"
+  },
+  {
+   "text": "سارہ امی سے لپٹ گئی: امی، کل سے میں ایک ہی پراٹھا لے جاؤں گی، دوسرا ابو کا ہے۔",
+   "roman": "Sara Ammi se lipat gayi: Ammi, kal se main EK HI paratha le jaungi, doosra Abbu ka hai.",
+   "hl": [
+    "ek hi"
+   ],
+   "chars": [
+    "f_sara",
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 15: The little girl crying and hugging her mother on the sofa, the little girl's hair fully covered by a small pink dupatta, the mother stroking her head,)",
+   "from": "F002/i15"
+  },
+  {
+   "text": "حمزہ نے اپنی گلک توڑ دی۔ تھوڑے سے سکے تھے، مگر ابو کا ہاتھ بٹانے کی بڑی خوشی تھی۔",
+   "roman": "Hamza ne apni GULLAK tor di. Thore se sikke the, magar Abbu ka haath bataane ki bari khushi thi.",
+   "hl": [
+    "gullak"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F001 picture 16: The boy counting saved small banknotes from a clay piggy bank on Eid morning, a festive decorated Pakistani home in the background)",
+   "from": "F001/i16"
+  },
+  {
+   "text": "اس دن کے بعد حمزہ نے دل لگا کر پڑھنا شروع کیا، تاکہ ابو کی محنت ضائع نہ ہو۔",
+   "roman": "Us din ke baad Hamza ne dil laga kar PARHNA shuru kiya, taake Abbu ki mehnat zaya na ho.",
+   "hl": [
+    "parhna"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "(reused F001 picture 15: The boy studying seriously at a small desk at night with books and a lamp, his little sister sitting beside him with her own book)",
+   "from": "F001/i15"
+  },
+  {
+   "text": "نبی کریم (S.A.W) نے فرمایا: جب آدمی ثواب کی نیت سے اپنے گھر والوں پر خرچ کرتا ہے، تو وہ اس کے لیے صدقہ ہے۔ صحیح بخاری، پچپن۔",
+   "roman": "Nabi Kareem (S.A.W) ne farmaya: Jab aadmi sawaab ki niyyat se apne ghar walon par kharch karta hai, to woh us ke liye SADQA hai. Sahih Bukhari, 55.",
+   "hl": [
+    "sadqa"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_ammi",
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "(reused F001 picture 19: A peaceful family scene at sunset on a simple rooftop, parents sitting together and their children beside them, soft golden light, calm and grateful m)",
+   "from": "F001/i19"
+  },
+  {
+   "text": "سبق: ماں باپ کی خاموش قربانیوں کو پہچانیے۔ ان کا خالی ٹفن، ہمارا بھرا ہوا پیٹ ہے۔",
+   "roman": "Sabaq: maa baap ki khaamosh QURBANIYON ko pehchaaniye. Un ka khaali tiffin, hamara bhara hua pet hai.",
+   "hl": [
+    "qurbaniyon"
+   ],
+   "chars": [],
+   "same": 20,
+   "img": "(same picture as scene 20)"
+  }
+ ],
+ "outro": {
+  "text": "آپ کے ابو نے آپ کے لیے کیا قربانی دی؟ ایسی اور فیملی موویز کے لیے مشتری کارٹونز کو فالو کریں۔",
+  "roman": "Aap ke Abbu ne aap ke liye kya qurbani di? Aisi aur family movies ke liye Mushtari Cartoons ko follow karein."
+ }
+}

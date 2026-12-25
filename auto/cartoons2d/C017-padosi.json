@@ -1,0 +1,67 @@
+{
+ "scene": "plain",
+ "title": "PADOSI KA KHAYAL",
+ "sub": "Ali ke saath seekhein • Mushtari Cartoons",
+ "ref": "Sahih Bukhari 6019",
+ "voice_speed": 1.0,
+ "note": "FREE MODE 2026-12-25: free voice (OmniVoice), free speech check; Usman (neighbour's son) is drawn with the same guest figure as Hamid",
+ "lines": [
+  {
+   "act": "walk_in",
+   "text": "السلام علیکم بچو! آج علی سیکھے گا: پڑوسی کا خیال رکھنا۔",
+   "cap": "Aaj: Padosi ka khayal rakhna"
+  },
+  {
+   "act": "guest_in",
+   "bubble": "DING DONG!",
+   "text": "ڈِنگ ڈانگ! دروازے پر پڑوس والا عثمان آیا۔ وہ بہت اداس تھا۔",
+   "cap": "Padosi Usman aaya"
+  },
+  {
+   "act": "dada_asks",
+   "text": "دادا ابو نے پیار سے پوچھا: عثمان بیٹا، کیا بات ہے؟",
+   "cap": "Dada: Kya baat hai beta?"
+  },
+  {
+   "act": "share_think",
+   "at": 0.6,
+   "text": "عثمان نے آہستہ سے بتایا: میری امی بیمار ہیں، آج گھر میں کھانا نہیں بنا۔ علی نے سوچا: میں کیا کر سکتا ہوں؟",
+   "cap": "Usman ki Ammi bimar hain"
+  },
+  {
+   "act": "share_give",
+   "at": 0.08,
+   "gives": [0.45, 0.68],
+   "bubble": "YE LO USMAN!",
+   "text": "علی نے مسکرا کر کہا: یہ لو عثمان! ایک لڈو، دو لڈو۔",
+   "cap": "Ali ne 2 laddoo de diye"
+  },
+  {
+   "act": "dada_reply",
+   "at": 0.2,
+   "bubble": "SHABASH ALI!",
+   "text": "دادا ابو بولے: شاباش علی! اور ہم عثمان کی امی کے لیے گرم کھانا بھی بھیجیں گے۔",
+   "cap": "Ammi ke liye garam khana"
+  },
+  {
+   "act": "share_eat",
+   "cards": [[0.6, "Padosi ki madad = khushi!"]],
+   "text": "پھر دونوں نے Bismillah پڑھ کر لڈو کھائے، اور عثمان مسکرا دیا۔",
+   "cap": "Usman muskura diya"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Sahih Bukhari 6019",
+   "cards": [[0.55, "Allah par imaan"], [0.8, "Padosi ki izzat"]],
+   "text": "ہمارے نبی کریم، صَلَّی اللّٰہُ عَلَیْہِ وَسَلَّم، نے فرمایا: جو اللہ اور آخرت کے دن پر ایمان رکھتا ہے، وہ اپنے پڑوسی کی عزت کرے۔",
+   "cap": "Nabi Kareem (S.A.W) ne farmaya"
+  },
+  {
+   "act": "wave_bye",
+   "text": "بچو، آپ بھی اپنے پڑوسیوں کا خیال رکھنا اور ان کی مدد کرنا! اگلی ویڈیو میں: پانی ضائع نہ کرنا۔",
+   "cap": "Agli video: Paani zaya na karna"
+  }
+ ],
+ "dada_x": 880,
+ "guest_x": 590
+}

@@ -8,7 +8,7 @@
  "handle": "@afrozmerchant",
  "voice": "cast_afroz",
  "voice_speed": 1.0,
- "music": "story",
+ "music": "sad",
  "length": [
   200,
   300
@@ -30,7 +30,7 @@
   "mkw_beta3": "Afroz's youngest son: a Pakistani little boy about 4, chubby cheeks, light-brown hair, small green shalwar kameez",
   "mkw_zoya": "Zoya, Chaudhry Nawaz's daughter: a graceful Pakistani woman about 28, oval face, kind large brown eyes, a cream silk dupatta over her head, modest elegant peach shalwar kameez with light embroidery"
  },
- "music_volume": 0.24,
+ "music_volume": 0.28,
  "duck_ratio": 3,
  "sfx_volume": 0.3,
  "scenes": [

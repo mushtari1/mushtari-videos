@@ -10,17 +10,21 @@ import soundfile as sf, torch
 from omnivoice.models.omnivoice import OmniVoice
 VD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "voices", "free")
 torch.set_num_threads(os.cpu_count() or 4)
-jobs = json.load(open(sys.argv[1], encoding="utf-8"))
 m = OmniVoice.from_pretrained("k2-fsa/OmniVoice", device_map="cpu", dtype=torch.float16)
-for j in jobs:
+
+def run(j):
     name = j.get("voice", "narrator"); ref = os.path.join(VD, name + ".wav"); reft = os.path.join(VD, name + ".txt")
     kw = dict(text=j["text"], language=j.get("language", "ur"), speed=j.get("speed", 1.0))
-    if os.path.exists(ref):
-        kw.update(ref_audio=ref, ref_text=open(reft, encoding="utf-8").read())
-    else:
-        kw.update(instruct=j.get("instruct", "male, low pitch"))
-    a = m.generate(**kw)[0]
-    sf.write(j["out"], a, m.sampling_rate)
-    if not os.path.exists(ref):
-        sf.write(ref, a, m.sampling_rate); open(reft, "w", encoding="utf-8").write(j["text"])
+    if os.path.exists(ref): kw.update(ref_audio=ref, ref_text=open(reft, encoding="utf-8").read())
+    else: kw.update(instruct=j.get("instruct", "male, low pitch"))
+    a = m.generate(**kw)[0]; sf.write(j["out"], a, m.sampling_rate)
+    if not os.path.exists(ref): sf.write(ref, a, m.sampling_rate); open(reft, "w", encoding="utf-8").write(j["text"])
     print("OK", name, j["out"], flush=True)
+
+if sys.argv[1] == "--serve":  # one job (JSON) per stdin line; the model stays loaded (used by cinema_engine.free_voice)
+    print("READY", flush=True)
+    for line in sys.stdin:
+        try: run(json.loads(line))
+        except Exception as e: print("ERR", repr(e)[:300], flush=True)
+else:
+    for j in json.load(open(sys.argv[1], encoding="utf-8")): run(j)

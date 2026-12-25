@@ -1,0 +1,172 @@
+{
+ "handle": "@mushtarigems",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "length": [
+  60,
+  88
+ ],
+ "series": "آج کا پتھر",
+ "subtitle": "",
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "G006",
+ "slug": "zamurrad",
+ "stone": "Zamurrad (Emerald), incl. Swat emerald",
+ "title": "زمرد",
+ "part": "پتھر نمبر ۸",
+ "yt_title": "Zamurrad (Emerald) Ka Sach | Swat Ka Sabz Badshah | Aaj Ka Pathar #shorts",
+ "note": "FREE MODE 2026-12-25: pictures = 6 free sd-turbo shots (i0,i1,i2,i7,i8 from i1, i9) + 4 saved library pictures; no Gemini, no ElevenLabs.",
+ "sources": [
+  "Emerald = green to bluish-green beryl; colour from chromium, vanadium (and iron); Mohs 7.5-8; mossy 'jardin' (garden) inclusions (GIA gem encyclopedia gia.edu/emerald; Wikipedia 'Emerald')",
+  "Most emeralds are clarity-enhanced with oil/resin; treatment must be disclosed (GIA emerald quality factors and lab report guide; Wikipedia 'Emerald' FTC note)",
+  "Main sources Colombia, Zambia, Brazil (GIA emerald description; Wikipedia)",
+  "Swat (Pakistan): Mingora, Pakistan's earliest emerald mine, discovered 1958; Swat emeralds high in chromium (GIA Gems & Gemology Fall 2020 'Trace element characteristics of emeralds'; GIA G&G Fall 1982 Pakistan emerald)",
+  "Sahih Bukhari 7517 (eng-bukhari 7517 and ara-bukhari read 2026-12-25): in the Mi'raj narration, a river with a palace of pearls and 'zabarjad' (قصر من لؤلؤ وزبرجد), called al-Kawthar; zabarjad is translated emerald or chrysolite",
+  "No hadith in Sahih Bukhari/Muslim about wearing emerald or its benefits (searched eng/ara Bukhari and Muslim for emerald, zumurrud, zabarjad: only 7517); the Quran does not name it",
+  "Sahih Bukhari 5863/5864 (read): gold rings forbidden for men; Bukhari 5870: the Prophet's ring was silver"
+ ],
+ "scenes": [
+  {
+   "text": "زمرد… سبز رنگ کا بادشاہ۔ اور ہمارے پاکستان کی وادئ سوات کا زمرد دنیا بھر میں مشہور ہے۔ مگر کیا یہ قسمت بدلتا ہے؟",
+   "roman": "Zamurrad… sabz rang ka badshah. Aur hamare Pakistan ki Wadi-e-Swat ka zamurrad duniya bhar mein mashhoor hai. Magar kya yeh qismat badalta hai?",
+   "hl": [
+    "sabz",
+    "swat"
+   ],
+   "move": "in",
+   "img": "Extreme macro of a single brilliant emerald-cut deep green emerald glowing on dark velvet. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer",
+   "fx": "light"
+  },
+  {
+   "text": "اردو میں زمرد، انگریزی میں emerald، اور عربی میں بھی زُمُرُّد کہتے ہیں۔",
+   "roman": "Urdu mein zamurrad, English mein emerald, aur Arabi mein bhi zumurrud kehte hain.",
+   "hl": [
+    "emerald",
+    "zumurrud"
+   ],
+   "move": "out",
+   "img": "Several loose faceted green emeralds, light to deep green, scattered on dark grey silk. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft cinematic whoosh"
+  },
+  {
+   "text": "یہ beryl پتھر کی سبز قسم ہے۔ اس کا گہرا سبز رنگ chromium اور کبھی vanadium سے آتا ہے۔ سختی ساڑھے سات سے آٹھ۔",
+   "roman": "Yeh beryl pathar ki sabz qism hai. Is ka gehra sabz rang chromium aur kabhi vanadium se aata hai. Sakhti saadhe saat se aath.",
+   "hl": [
+    "beryl",
+    "chromium"
+   ],
+   "move": "in",
+   "img": "Rough natural green emerald crystals embedded in dark grey rock, dramatic cave light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "deep cave ambience, distant water drip",
+   "fx": "dust"
+  },
+  {
+   "text": "دنیا کا زیادہ تر زمرد Colombia، Zambia اور Brazil کی کانوں سے نکلتا ہے۔",
+   "roman": "Duniya ka zyada tar zamurrad Colombia, Zambia aur Brazil ki kaanon se nikalta hai.",
+   "hl": [
+    "colombia",
+    "zambia"
+   ],
+   "move": "out",
+   "img": "Wide view of a lush green tropical mountain valley with small gem-mining pits. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "gentle wind over hills"
+  },
+  {
+   "text": "اور پاکستان میں سوات کی مینگورہ کان 1958 میں ملی۔ سوات کے زمرد میں chromium بہت ہوتا ہے، اس لیے اس کا رنگ گہرا سبز ہوتا ہے۔",
+   "roman": "Aur Pakistan mein Swat ki Mingora kaan 1958 mein mili. Swat ke zamurrad mein chromium bohat hota hai, is liye is ka rang gehra sabz hota hai.",
+   "hl": [
+    "mingora",
+    "1958"
+   ],
+   "move": "out",
+   "img": "Northern Pakistan mountain valley. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "gentle wind over hills"
+  },
+  {
+   "text": "قرآن مجید میں زمرد کا نام نہیں آیا۔ صحیح بخاری کی معراج والی حدیث میں نہرِ کوثر کے پاس موتی اور زَبَرجَد کے محل کا ذکر ہے۔ زبرجد کا ترجمہ کوئی زمرد کرتا ہے، کوئی دوسرا سبز پتھر۔",
+   "roman": "Quran Majeed mein zamurrad ka naam nahi aaya. Sahih Bukhari ki Meraj wali hadith mein Nehr-e-Kausar ke paas moti aur zabarjad ke mahal ka zikr hai. Zabarjad ka tarjuma koi zamurrad karta hai, koi doosra sabz pathar.",
+   "hl": [
+    "sahih bukhari",
+    "zabarjad"
+   ],
+   "move": "in",
+   "img": "An old closed leather-bound book on a wooden reading stand beside a softly glowing lamp No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "quiet room, soft lamp hum",
+   "fx": "light"
+  },
+  {
+   "text": "زمرد پہننے یا اس کے فائدوں کے بارے میں کوئی صحیح حدیث نہیں ملتی۔ یہ کہنا کہ زمرد قسمت، صحت یا رزق بدلتا ہے، اس کی کوئی صحیح دلیل نہیں۔",
+   "roman": "Zamurrad pehenne ya is ke faaidon ke baare mein koi sahih hadith nahi milti. Yeh kehna ke zamurrad qismat, sehat ya rizq badalta hai, is ki koi sahih daleel nahi.",
+   "hl": [
+    "koi sahih hadith nahi",
+    "daleel nahi"
+   ],
+   "move": "out",
+   "img": "An old closed leather-bound book on a wooden reading stand beside a softly glowing lamp No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "quiet room, soft lamp hum"
+  },
+  {
+   "text": "اصلی زمرد کے اندر باریک قدرتی نشان ہوتے ہیں، جیسے چھوٹا سا باغ۔ جوہری انہیں jardin یعنی باغ کہتے ہیں۔",
+   "roman": "Asli zamurrad ke andar bareek qudrati nishaan hote hain, jaise chhota sa baagh. Jauhari inhen jardin yaani baagh kehte hain.",
+   "hl": [
+    "jardin",
+    "baagh"
+   ],
+   "move": "in",
+   "img": "Macro inside a green emerald: mossy garden-like natural inclusions. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft shimmer"
+  },
+  {
+   "text": "زیادہ تر زمرد پر تیل یا resin لگایا جاتا ہے، اور شیشے کا نقلی زمرد بھی بکتا ہے۔ یقینی پہچان صرف gem lab کرتی ہے۔",
+   "roman": "Zyada tar zamurrad par tel ya resin lagaya jata hai, aur sheeshe ka naqli zamurrad bhi bikta hai. Yaqeeni pehchaan sirf gem lab karti hai.",
+   "hl": [
+    "naqli",
+    "gem lab"
+   ],
+   "move": "in",
+   "img": "Loose faceted green emeralds on grey silk, closer view. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft click, quiet lab ambience"
+  },
+  {
+   "text": "مردوں کے لیے سونا منع ہے، صحیح بخاری۔ اس لیے آج کا design چاندی میں: دو گہرے سبز زمرد والی مضبوط مردانہ انگوٹھی۔",
+   "roman": "Mardon ke liye sona mana hai, Sahih Bukhari. Is liye aaj ka design chandi mein: do gehre sabz zamurrad wali mazboot mardana angoothi.",
+   "hl": [
+    "chandi",
+    "aaj ka design"
+   ],
+   "move": "in",
+   "img": "Luxury product photo of a men's sterling silver ring with two rectangular deep green emeralds in bezel settings on dark velvet. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "magical sparkle shimmer chime",
+   "fx": "light"
+  }
+ ],
+ "outro": {
+  "text": "ایسے ہی پتھر یا انگوٹھی کے لیے WhatsApp کریں، یا Mushtari Gem Jeweller dot com visit کریں۔ follow کریں، روز ایک نیا پتھر۔",
+  "roman": "Aise hi pathar ya angoothi ke liye WhatsApp karein, ya Mushtari Gem Jeweller dot com visit karein. Follow karein, roz ek naya pathar.",
+  "hl": [
+   "whatsapp",
+   "website",
+   "follow"
+  ],
+  "big1": "آج کا پتھر",
+  "big2": "زمرد",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 9
+ }
+}

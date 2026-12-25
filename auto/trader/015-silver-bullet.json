@@ -1,0 +1,95 @@
+{
+ "title": "SILVER BULLET",
+ "subtitle": "ICT Smart Money Concepts",
+ "part": "ICT PART 15",
+ "handle": "@mushtaritrader",
+ "ig_caption_title": "ICT Lesson 15: Silver Bullet",
+ "hook": "SIRF 1 GHANTA, EK SETUP",
+ "hook_chart": "killzone",
+ "yt_keep": [0, 2, 3, 5, 6, 7, 11],
+ "scenes": [
+  {
+   "say": "دن میں صرف ایک گھنٹہ، اور ایک ہی Setup۔ آج کا سبق ہے Silver Bullet۔",
+   "sub": ""
+  },
+  {
+   "say": "پچھلے سبق میں سیکھا: Top-Down Analysis۔ آج دیکھیں گے وقت پر بنا ایک خاص Setup۔",
+   "sub": "Recap: TOP-DOWN ANALYSIS. Aaj: waqt par bana ek khaas setup.",
+   "chart": "text",
+   "label": "RECAP: TOP-DOWN"
+  },
+  {
+   "say": "Silver Bullet ایک Time Based Setup ہے۔ یہ New York Time کے تین خاص ایک گھنٹے والے حصوں میں دیکھا جاتا ہے۔",
+   "sub": "SILVER BULLET = time based setup, New York time ke 3 khaas 1-ghante windows.",
+   "chart": "list",
+   "label": "3 WINDOWS (NY TIME)",
+   "items": [
+    "3 AM - 4 AM (London)",
+    "10 AM - 11 AM (New York AM)",
+    "2 PM - 3 PM (New York PM)"
+   ]
+  },
+  {
+   "say": "پاکستان میں سردیوں کے وقت یہ تقریباً دوپہر ایک سے دو، رات آٹھ سے نو، اور رات بارہ سے ایک بجے بنتا ہے۔",
+   "sub": "Pakistan (sardiyon mein): 1-2 PM, 8-9 PM aur raat 12-1 AM.",
+   "chart": "killzone",
+   "label": "PAKISTAN TIME"
+  },
+  {
+   "say": "پہلے بڑے Chart سے Bias اور Draw on Liquidity طے کریں۔ Setup صرف اسی طرف لیا جاتا ہے۔",
+   "sub": "Pehle BIAS aur DRAW ON LIQUIDITY. Setup sirf usi taraf.",
+   "chart": "uptrend",
+   "label": "STEP 1: BIAS"
+  },
+  {
+   "say": "اس ایک گھنٹے میں قیمت اکثر پہلے کسی High یا Low کی Liquidity لے لیتی ہے، یعنی Sweep۔",
+   "sub": "Window mein price pehle kisi HIGH ya LOW ki liquidity leti hai: SWEEP.",
+   "chart": "sellside",
+   "label": "STEP 2: SWEEP"
+  },
+  {
+   "say": "پھر تیز Displacement آتا ہے، اور پیچھے ایک Fair Value Gap بن جاتا ہے۔",
+   "sub": "Phir tez DISPLACEMENT, aur peeche ek FAIR VALUE GAP.",
+   "chart": "displacement",
+   "label": "STEP 3: FVG"
+  },
+  {
+   "say": "Entry اسی Fair Value Gap میں، جب قیمت واپس آئے۔ Stop Loss Swing کے پیچھے، اور Target قریب کی Liquidity۔",
+   "sub": "ENTRY FVG mein, STOP LOSS swing ke peeche, TARGET qareeb ki liquidity.",
+   "chart": "fvg",
+   "label": "ENTRY + SL + TP"
+  },
+  {
+   "say": "اصول: Fair Value Gap اسی ایک گھنٹے کے اندر بنے۔ وقت گزر جائے تو Setup ختم۔",
+   "sub": "Rule: FVG ISI 1 GHANTE ke andar bane. Waqt guzar jaye to setup khatam.",
+   "chart": "text",
+   "label": "TIME RULE"
+  },
+  {
+   "say": "غلطی: Bias کے الٹ Silver Bullet لینا، یا News کے وقت جلدی Entry کرنا۔",
+   "sub": "Ghalti: bias ke ULT setup lena, ya NEWS ke waqt jaldi entry.",
+   "chart": "text",
+   "label": "COMMON MISTAKE"
+  },
+  {
+   "say": "یاد رکھیں، کوئی بھی Setup گارنٹی نہیں۔ ہمیشہ Stop Loss اور Risk Management رکھیں۔",
+   "sub": "Koi setup GUARANTEE nahi: hamesha STOP LOSS + RISK MANAGEMENT.",
+   "chart": "text",
+   "label": "RISK FIRST"
+  },
+  {
+   "say": "آج کا ہوم ورک: پچھلے پانچ دنوں کے Chart پر رات آٹھ سے نو کا وقت دیکھیں، اور Sweep کے بعد بننے والا Fair Value Gap نشان لگائیں۔",
+   "sub": "Homework: pichhle 5 din, 8-9 PM window: SWEEP ke baad wala FVG mark karein.",
+   "chart": "text",
+   "label": "HOMEWORK"
+  }
+ ],
+ "outro": {
+  "say": "اگلے سبق میں سیکھیں گے پورا ICT Entry Model، قدم بہ قدم۔ فالو ضرور کریں۔",
+  "sub": "",
+  "big1": "NEXT: PART 16",
+  "big2": "ICT ENTRY MODEL",
+  "line": "Follow karein @mushtaritrader"
+ },
+ "voice_speed": 1.0
+}
