@@ -40,7 +40,7 @@ def gem(name, cap, sub):
     bg = Image.new("RGB", (W, H), (8, 22, 14)); bg.paste(s, (0, 420))
     d = ImageDraw.Draw(bg)
     ctext(d, 150, cap, 84); ctext(d, 290, sub, 50, (255, 255, 255))
-    ctext(d, 1560, "MUSHTRI GEMSTONE", 56)
+    ctext(d, 1560, "MUSHTARI GEMSTONE", 56)
     return bg
 
 def endcard():
@@ -50,7 +50,7 @@ def endcard():
         im = Image.open(f"{R}/branding/assets/gems/{g}.jpg").convert("RGB").resize((210, 210))
         m = Image.new("L", (210, 210), 0); ImageDraw.Draw(m).ellipse((0, 0, 210, 210), fill=255)
         x = 75 + i * 240; bg.paste(im, (x, 230), m); d.ellipse((x - 4, 226, x + 214, 444), outline=GOLD, width=5)
-    ctext(d, 520, "MUSHTRI GEMSTONE", 76)
+    ctext(d, 520, "MUSHTARI GEMSTONE", 76)
     ctext(d, 625, "Asli Pathar, Bharose ke Saath", 46, (255, 255, 255))
     qr = Image.open(f"{R}/branding/assets/qr-gems.png").convert("RGB").resize((420, 420))
     d.rounded_rectangle((W // 2 - 230, 760, W // 2 + 230, 1220), 24, fill=(255, 255, 255)); bg.paste(qr, (W // 2 - 210, 780))
