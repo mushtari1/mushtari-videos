@@ -5,6 +5,7 @@ import os, sys
 os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
 from faster_whisper import WhisperModel
 m = WhisperModel(os.environ.get("STT_MODEL", "small"), device="cpu", compute_type="int8")
+import librosa  # decode here (the installed PyAV is newer than faster-whisper expects)
 for f in sys.argv[1:]:
-    segs, _ = m.transcribe(f, language="ur", beam_size=3)
+    segs, _ = m.transcribe(librosa.load(f, sr=16000, mono=True)[0], language="ur", beam_size=3)
     print(os.path.basename(f) + ":", " ".join(s.text.strip() for s in segs), flush=True)
