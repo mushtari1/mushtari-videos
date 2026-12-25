@@ -1,0 +1,37 @@
+{
+ "series": "آنگن کی چڑیا",
+ "roman": "Aangan Ki Chiriya",
+ "status": "outline (starts after Mitti Ka Wada Episode 5)",
+ "requested": "user 2026-12-25: \"iski 5 qist poori hongi, phir next drama is pe banega… back end side pe iski ek story aap likho\" (reference reel: rural_dreams2 \"Bachpan Se Hi Farq\")",
+ "source_note": "Only the THEME is taken from the reference (parents treating a daughter and a son differently). The reel's videos could not be watched or transcribed (Instagram needs a login; no Instagram scraper in this session). Everything below is an ORIGINAL story: never copy another channel's script, scenes, names or lines.",
+ "format": "5 episodes of about 4 minutes, Afroz Merchant account, 8 AM, dialogue only (no voice-over), ElevenLabs cast voices, lip sync, sad music under the dialogue, talaffuz check before upload",
+ "theme": "Ek ghar mein beti aur bete ke saath farq, aur woh beti jo sab kuch saha kar bhi ghar ko sambhal leti hai. Paigham: beta aur beti barabar hain; pyaar aur haq dono ka ek jaisa.",
+ "characters": {
+  "noor": "Noor: the daughter. Episode 1 starts with her at 10 (flashback), then 22: a quiet, clever girl, school topper, later a village teacher. Modest shalwar kameez, dupatta over her head.",
+  "danish": "Danish: her younger brother, the spoiled son; gets everything first, wastes it, later breaks and comes back.",
+  "abba": "Abba Rasheed: the father, a small farmer; loves his son's name more than his daughter's dreams, until he learns.",
+  "amma": "Amma Saleema: the mother; quietly follows the old ways, slowly sees the truth.",
+  "dadi": "Dadi: the grandmother who says 'beta to budhape ka sahara hota hai' and changes her mind last.",
+  "masterji": "Master Ji: Noor's old school teacher who believes in her."
+ },
+ "voices": "noor = cast_behen (young female), amma = cast_ammi, abba = cast_abbu, danish = cast_rauf or another young male CAST voice, dadi = an older female CAST voice to add, masterji = cast_chaudhry. Never Laksh for two speakers in one scene.",
+ "pictures_needed": "New faces are needed (Noor child + grown, Danish child + grown, Abba, Amma, Dadi, Master Ji, the house, the school). In free mode the free picture tool cannot keep faces: before Episode 1 ask the user how to make the character sheets (one-time pictures) — do not spend credits without his OK.",
+ "outline": [
+  {"n": 1, "title": "دو گلاس دودھ", "roman": "Do Glass Doodh",
+   "story": "Flashback, Noor 10 saal ki. Har subah Amma do glass doodh nikalti hain: ek Danish ke liye, aur Noor ke liye chai ka aadha cup. Danish shehar ke English school jata hai, Noor gaon ke sarkari school. Noor result mein awwal aati hai; usi din Abba Danish ka cricket match dekhne chale jate hain. Master Ji ghar aa kar kehte hain 'is bachi ka dimagh sone ka hai'. Dadi: 'beti ne parh kar kya karna, paraya dhan hai'. Aaj mein: Noor 22 saal ki, apni purani report card dekh kar muskurati hai.",
+   "hook": "Shehar ke college se Noor ka scholarship ka khat aata hai… aur Abba use chupchap chulhe mein daal dete hain."},
+  {"n": 2, "title": "خواب کی قیمت", "roman": "Khwab Ki Qeemat",
+   "story": "Noor ko pata chalta hai ke khat jala diya gaya. Woh roti nahi, gaon ke bachon ko muft parhana shuru kar deti hai. Danish fail ho kar business ka shauq karta hai; Abba uske liye zameen ka tukda bech dete hain. Amma ki chupi; Noor sila'i karke paise jama karti hai.",
+   "hook": "Danish ka business doob jata hai, aur qarz wale darwaze par aa jate hain."},
+  {"n": 3, "title": "قرض", "roman": "Qarz",
+   "story": "Abba bimar, Danish raat ko shehar bhaag jata hai. Noor tuition aur sila'i ke paison se hospital ka bill bharti hai. Amma pehli dafa Noor ka haath pakad kar roti hain. Dadi ab bhi kehti hai 'beta lautega'.",
+   "hook": "Hospital ki raat Abba aankh kholte hain aur sunte hain: Noor usi bhai ke liye dua maang rahi hai jis ne kabhi uska khayal nahi kiya."},
+  {"n": 4, "title": "واپسی", "roman": "Wapsi",
+   "story": "Danish toot kar wapas aata hai, sharminda. Noor usay maaf karti hai aur kaam dhoondne mein madad karti hai. Abba ko purana manzar yaad aata hai: do glass doodh aur aadha cup chai. Gaon mein ek school khulne wala hai; Master Ji Noor ka naam dete hain.",
+   "hook": "Panchayat mein kuch log kehte hain 'larki parhayegi? Rasheed ki izzat ka kya hoga?' Sab Abba ki taraf dekhte hain."},
+  {"n": 5, "title": "برابر", "roman": "Barabar",
+   "story": "Abba sab ke saamne khade ho kar kehte hain: 'meri beti ne mera ghar bachaya; aaj se mere ghar mein beta beti barabar.' Noor gaon ke larkiyon ke school ki ustani banti hai; Danish uske school ki deewar khud rangta hai. Dadi apni galti maanti hai. Aakhri manzar: kuch saal baad Amma do glass doodh rakhti hain, ek pote ke liye, ek poti ke liye, bilkul barabar.",
+   "hook": "Series khatam. Silent title card: 'Beta aur beti, dono Allah ki rehmat.'"}
+ ],
+ "rules": ["original lines only", "dialogue only: every line said by the character on screen", "no hadith, no religious rulings, no real person's likeness", "say 'episode', never 'qist'", "clean: no violence shown, no touching between unrelated man and woman", "talaffuz check every line before upload"]
+}
