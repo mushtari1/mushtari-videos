@@ -19,7 +19,7 @@ Afroz Merchant ke page pe, Insta pe aur Facebook pe."
 
 - WHERE: Instagram afrozmerchant (Windsor 17841402361889169) + Facebook page "Afroz Merchant" ONLY when it appears in
   Windsor facebook_organic (not connected on 2026-12-22). Not YouTube unless the user says so. Never Neki/Wafa/Trader/Gems.
-- WHEN (user 2026-12-24, final): ONE Sabaq Kahani a day at 7:57 AM PKT (IG afrozmerchant + YouTube 172109). Render 10:47 PM the night before. The 8 PM slot on Afroz Merchant is for a separate drama SERIES the user is sending (2-min episodes, own original scripts). When the todo ideas run out, the render task writes a new ORIGINAL idea in the same spirit and appends it to the plan.
+- WHEN: ONE Sabaq Kahani a day at 7:57 PM PKT (IG afrozmerchant + YouTube 172109); since 2026-12-24 the 7:57 AM slot belongs to the drama "Mitti Ka Wada" (its own task). Render 10:47 PM the night before. User 2026-12-26: "Sabaq kahani roz lagate raho". When the todo ideas run out, the render task writes a new ORIGINAL idea in the same spirit and appends it to the plan.
 - FORMAT: auto/sabaq/<id>-<slug>.json, render `python3 auto/kahani_engine.py auto/sabaq/<id>.json personal/<id>-<slug>.mp4`
   (nohup, poll the log). Copy the keys of auto/sabaq/AS001-kam-tolne-wala.json: "look": "2d", handle @afrozmerchant,
   brand "Afroz Merchant", music "nasheed" 0.24 (our own voice-only nasheed, user 2026-12-22: "peeche halki naat"; never someone else's naat), min_len 110, max_len 160, 22-26 scenes, first-person narrator, a hook line
