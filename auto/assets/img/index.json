@@ -1614,10 +1614,24 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-a-narrow-asphalt-road-carved-into-43048d.jpg": {
+  "chars": [],
+  "desc": "A narrow asphalt road carved into the side of a sheer rocky cliff high in the Karakoram mountains, a deep gorge with a grey river far below, dramatic storm clouds, cinematic wide shot. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+  "from": "X001/i0",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-a-person-seen-only-from-behind-041835.jpg": {
   "chars": [],
   "desc": "A person seen only from behind sitting at a desk by a window at sunrise, working calmly on a laptop with soft golden light, a notebook and pen beside it, no readable text, no logos.",
   "from": "N001/i10",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-a-road-disappearing-straight-into-the-15cfad.jpg": {
+  "chars": [],
+  "desc": "A road disappearing straight into the still turquoise water of a mountain lake, the asphalt visible under the surface, steep brown mountains around, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+  "from": "X001/i5",
   "group": "neki",
   "shadow": false
  },
@@ -1653,6 +1667,27 @@
   "chars": [],
   "desc": "A vast ancient Persian desert landscape at sunrise with mud-brick fortress walls and windcatcher towers of an old town, golden dunes and soft haze, epic and historic. People only as tiny distant figures.",
   "from": "urs-gharib-nawaz-1448/i2",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-a-winding-mountain-highway-climbing-abov-30d903.jpg": {
+  "chars": [],
+  "desc": "A winding mountain highway climbing above a sea of white clouds between snow-capped peaks at sunrise, golden light, aerial cinematic view. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+  "from": "X001/i1",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-an-epic-panorama-of-the-karakoram-26e4b4.jpg": {
+  "chars": [],
+  "desc": "An epic panorama of the Karakoram Highway snaking through a vast valley under towering jagged snowy mountains, late afternoon light, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+  "from": "X001/i2",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-an-old-rusted-pickaxe-and-a-e2d16b.jpg": {
+  "chars": [],
+  "desc": "An old rusted pickaxe and a coil of rope lying on grey rocks beside a mountain road at dusk, shallow depth of field, cinematic still life. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+  "from": "X001/i4",
   "group": "neki",
   "shadow": false
  },
@@ -1721,6 +1756,13 @@
   ],
   "desc": "Full-body shot of the man from the reference photo (exactly the same face, beard, black studded bandana, black sunglasses and thick silver chain) in an all-black shirt and black trousers, walking confidently toward the camera through a modern glass jet bridge tube at night, city lights through the glass. No logos, no text anywhere.",
   "from": "afroz-jet-arrival/i2",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-giant-dark-jagged-mountain-walls-rising-50df20.jpg": {
+  "chars": [],
+  "desc": "Giant dark jagged mountain walls rising vertically into mist, a tiny road ledge visible on the cliff face, moody blue light, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+  "from": "X001/i3",
   "group": "neki",
   "shadow": false
  },
