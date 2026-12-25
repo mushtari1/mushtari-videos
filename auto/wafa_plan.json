@@ -268,13 +268,24 @@
   {
    "id": "016",
    "topic": "انتظار",
-   "status": "rendered",
+   "status": "posted",
    "script": "auto/wafa/016-intezaar.json",
    "file": "wafa/016-intezaar.mp4",
    "duration": 16.2,
    "rendered_date": "2026-12-25",
    "slug": "intezaar",
-   "note": "Laksh voice (ElevenLabs), everything else free; talaffuz checked 2026-12-25"
+   "note": "Laksh voice (ElevenLabs), everything else free; talaffuz checked 2026-12-25; posted by the daily 10:42 PM task (IG+FB+YT, teaser stories IG+FB)",
+   "date": "2026-12-25",
+   "ig_media": "18125924233990951",
+   "ig_first_comment": "18006405267111922",
+   "ig_story": "18095281238306608",
+   "ig_user_tags": [
+    "afrozmerchant",
+    "mushtarieneki"
+   ],
+   "youtube": "https://www.youtube.com/watch?v=ucZmnOyLv5c",
+   "fb_post": "107850922254910_1151869741189716",
+   "fb_story": "1878256349860743"
   }
  ]
 }
