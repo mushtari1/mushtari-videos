@@ -147,6 +147,56 @@
    "story_file": null,
    "story_id": null,
    "note": "id added for matching; promo story already posted 2026-12-24"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "trader",
+   "reel": "trader/market/2026-12-25-market-update.mp4",
+   "ig_media_id": "17931010293203644",
+   "story_id": "18124786777971779",
+   "story_file": "stories/promo/2026-12-25-trader-market-update.mp4"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "gems",
+   "reel": "gems/G006-zamurrad.mp4",
+   "ig_media_id": "17984810307151967",
+   "story_id": null,
+   "story_file": "stories/promo/2026-12-25-gems-G006.mp4",
+   "note": "story call timed out; history shows success 18:25:14Z (no id returned), not retried"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "neki",
+   "reel": "islamic/015-salih-1.mp4",
+   "ig_media_id": "18671868610056074",
+   "story_id": null,
+   "story_file": "stories/promo/2026-12-25-neki-Q015.mp4",
+   "note": "story call timed out; history shows success 18:27:11Z (no id returned), not retried"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "cartoons",
+   "reel": "cartoons/family/F006-abbu-ka-tiffin.mp4",
+   "ig_media_id": "18116516903290271",
+   "story_id": "17969858967231483",
+   "story_file": "stories/promo/2026-12-25-cartoons-F006.mp4"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "perfume",
+   "reel": "perfume/P008-ethereum.mp4",
+   "ig_media_id": "18040368131887612",
+   "story_id": "18122945078281577",
+   "story_file": "stories/promo/2026-12-25-perfume-P008.mp4"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "trader",
+   "reel": "trading/015-silver-bullet.mp4",
+   "ig_media_id": "18583510999078474",
+   "story_id": "17997725007098560",
+   "story_file": "stories/promo/2026-12-25-trader-ICT015.mp4"
   }
  ]
 }
