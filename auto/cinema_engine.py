@@ -121,7 +121,8 @@ def _http(method, url, body=None, headers=None, timeout=600):
             log("  network error, retry", type(e).__name__); time.sleep(10 * (attempt + 1))
 
 def xi(method, path, body=None):
-    if library.FREE_MODE and method == "POST":  # FREE MODE (user 2026-12-25): never spend ElevenLabs credits
+    if library.FREE_MODE and method == "POST" and not (library.PAID_VOICE and path.startswith("/v1/text-to-speech/")):
+        # FREE MODE (user 2026-12-25): no ElevenLabs credits except the voice itself (PAID_VOICE)
         log("  free mode: ElevenLabs call blocked", path.split("?")[0]); return 402, b'{"detail": "free mode: no ElevenLabs credits"}'
     # key from env ELEVENLABS_API_KEY (scheduled tasks: Default environment); otherwise the proxy injects it
     s, b, hd = http(method, XI + path, body, {"xi-api-key": os.environ.get("ELEVENLABS_API_KEY") or "proxy-injected"})
@@ -309,7 +310,7 @@ _UL = r"[\u0621-\u063A\u0641-\u065F\u0670-\u06D3\u06D5\u06EE-\u06FF]"
 
 def spoken(s):
     """Text the voice reads. Whole-word replacement only (e.g. لاس must not change کلاس)."""
-    if library.FREE_MODE: return s["text"]  # the free voice reads Urdu script best (Devanagari 'bag' came out as 'baag')
+    if library.FREE_MODE and not library.PAID_VOICE: return s["text"]  # the free voice reads Urdu script best (Devanagari 'bag' came out as 'baag')
     t = s.get("say") or s["text"]
     for a, b in sorted(SAY.items(), key=lambda kv: -len(kv[0])):
         t = re.sub(rf"(?<!{_UL}){re.escape(a)}(?!{_UL})", b, t)
@@ -375,7 +376,7 @@ def voice(text, out, vname, speed=1.0, stability=0.45, style=0.35):
     # seerat) goes through here, so any other voice in a script (Amjid, Kamran, Saira, character voices ...) is replaced.
     # Change ONLY if the user himself asks.
     vid = CAST.get(vname, LOCKED_VOICE)
-    if library.FREE_MODE: return free_voice(text, out, vname)
+    if library.FREE_MODE and not library.PAID_VOICE: return free_voice(text, out, vname)
     key = f"{vid}|{speed}|{text}"; kf = out + ".key"  # a cached line is reused only for the same voice, speed and text
     if os.path.exists(out) and (not os.path.exists(kf) or open(kf, encoding="utf-8").read() == key): return
     for old in (out, out[:-4] + ".fit.mp3"):

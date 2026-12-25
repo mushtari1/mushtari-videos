@@ -171,8 +171,8 @@ async def tts_all(texts, wd, hi=None):
     out = []
     for i, t in enumerate(texts):
         f = os.path.join(wd, f"l{i}.mp3")
-        if C.library.FREE_MODE or not await asyncio.to_thread(voice_v3, t, f):  # FREE MODE: free voice reads the Urdu script
-            await asyncio.to_thread(C.voice, (texts if C.library.FREE_MODE else (hi or texts))[i], f, EL_VOICE, speed=0.95, stability=0.5, style=0.3)  # thread: edge-tts fallback needs its own loop
+        if (C.library.FREE_MODE and not C.library.PAID_VOICE) or not await asyncio.to_thread(voice_v3, t, f):  # FREE MODE: free voice reads the Urdu script
+            await asyncio.to_thread(C.voice, (texts if (C.library.FREE_MODE and not C.library.PAID_VOICE) else (hi or texts))[i], f, EL_VOICE, speed=0.95, stability=0.5, style=0.3)  # thread: edge-tts fallback needs its own loop
         out.append((f, float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]))))
     return out
 

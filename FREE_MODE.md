@@ -16,6 +16,13 @@ Turn it off only if the user himself asks (`FREE_MODE=0`).
 | Motion | saved moving clips (e.g. `auto/cache/MKW01/c*.mp4`, mirrored/reversed for variety) and the engine's free camera motion. No Veo. |
 | Speech check | `auto/tools/stt_check.py` (faster-whisper), NOT ElevenLabs scribe |
 
+## PAID VOICE (user 2026-12-25, final)
+"Saari videos ki awaazein 11 Lab se le lo (Laksh, jo pehle thi), baaki sab free."
+- `PAID_VOICE` is on by default (env PAID_VOICE=0 turns it off). With FREE_MODE on, the ONLY paid call allowed is ElevenLabs
+  text-to-speech: Laksh on every channel, and the drama cast voices (CAST in cinema_engine.py) for Mitti Ka Wada.
+- Everything else stays free: pictures (saved / sd-turbo), no Veo, saved music, Earshot SFX, no Gemini, free speech check (whisper).
+- A voice line already paid for (same voice, speed and text) is reused from cache, never bought twice.
+
 ## Install (if the scratchpad was cleared)
 ```
 python3 -m venv /tmp/claude-0/s/466858583335/scratchpad/ov-venv

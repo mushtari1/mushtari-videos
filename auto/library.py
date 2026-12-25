@@ -163,6 +163,9 @@ def record(path, cost):
 # effects = Earshot, pictures = saved ones or the free sd-turbo model (auto/tools/free_image.py), motion = free camera
 # motion / saved clips, music = saved tracks. Turn off only if the user himself asks: FREE_MODE=0.
 FREE_MODE = os.environ.get("FREE_MODE", "1") != "0"
+# PAID VOICE (user 2026-12-25, final): "saari videos ki awaazein 11 Lab se le lo (Laksh / pehle wali cast), baaki sab free".
+# With FREE_MODE on, ONLY ElevenLabs text-to-speech is paid; pictures, video, music, SFX, Gemini and speech checks stay free.
+PAID_VOICE = os.environ.get("PAID_VOICE", "1") != "0"
 
 def can_spend(cost, essential=False):
     if FREE_MODE: return False
