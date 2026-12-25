@@ -1,0 +1,204 @@
+{
+ "id": "S013",
+ "series": "سیرت النبی ﷺ",
+ "title": "تین سال کی خفیہ دعوت",
+ "subtitle": "",
+ "part": "پارٹ 13",
+ "source": "ماخذ: صحیح بخاری 4، 3660، 3858، سیرت ابن ہشام، الرحیق المختوم",
+ "handle": "@mushtarieneki",
+ "yt_title": "Seerat-un-Nabi (SAW) Part 13 | Teen Saal ki Khufiya Dawat aur Pehle Musalman",
+ "sources": [
+  "Quran 74:1-3 (urd-fatehmuhammadja, read 2026-12-25): 'O wrapped one, arise and warn, and magnify your Lord'",
+  "Sahih Bukhari 4 (read 2026-12-25, hadith-api eng-bukhari): pause in revelation, then Surah Al-Muddaththir 74:1-5, then revelation came strongly, frequently and regularly",
+  "Sahih Bukhari 3660/3857 (read 2026-12-25): Ammar: none with him but five slaves, two women and Abu Bakr",
+  "Sahih Bukhari 3858 (read 2026-12-25): Sa'd bin Abi Waqqas: for seven days I was one of the three Muslims",
+  "Seerat Ibn Hisham / Ar-Raheeq al-Makhtum: ~3 years secret dawah; first believers Khadija, Abu Bakr, Ali, Zaid (scholars differ on who was first; common reconciliation stated); through Abu Bakr: Uthman, Zubair, Abdur Rahman bin Awf, Sa'd, Talha; praying secretly in mountain passes; Dar al-Arqam at Safa later became the meeting place"
+ ],
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.05,
+ "music": "calm",
+ "subs": true,
+ "characters": {},
+ "outro": {
+  "text": "آگے کیا ہوا؟ کل فجر میں، پارٹ 14۔ مشتری نیکی کو فالو کریں۔",
+  "roman": "Aage kya hua? Kal Fajr mein, Part 14. Mushtari Neki ko follow karein.",
+  "hl": [
+   "fajr"
+  ],
+  "big1": "سیرت النبی ﷺ",
+  "big2": "مشتری نیکی",
+  "line": "کل فجر میں پارٹ 14",
+  "img_from_scene": 0
+ },
+ "scenes": [
+  {
+   "text": "تین سال تک، اسلام کا پیغام چپکے چپکے، دل سے دل تک پہنچا۔",
+   "roman": "Teen saal tak, Islam ka paigham chupke chupke, dil se dil tak pahuncha.",
+   "hl": [
+    "chupke"
+   ],
+   "img": "A dark quiet night in an old Makkan street, a clay oil lamp on a stone ledge Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "in",
+   "fx": "none",
+   "sfx": "a single deep cinematic boom then silence",
+   "reuse_img": "seerat-a-dark-quiet-night-in-an-84039e.jpg",
+   "say": "تین سال تک، اسلام کا پیغام چپکے چپکے، دل سے دل تک پہنچا۔"
+  },
+  {
+   "text": "پہلی وحی کے بعد کچھ عرصہ وحی رکی رہی۔ پھر سورۃ المدثر نازل ہوئی۔",
+   "roman": "Pehli wahi ke baad kuch arsa wahi ruki rahi. Phir Surah Al-Muddassir nazil hui.",
+   "hl": [
+    "muddassir"
+   ],
+   "img": "A breathtaking deep night sky full of countless stars Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "in",
+   "fx": "stars",
+   "sfx": "quiet night crickets",
+   "reuse_img": "seerat-a-breathtaking-deep-night-sky-full-8b32bb.jpg",
+   "say": "پہلی وحی کے بعد کچھ عرصہ وحی رُکی رہی۔ پھر سورۃ المُدّثّر نازل ہوئی۔"
+  },
+  {
+   "text": "مفہوم: اے کپڑا لپیٹنے والے، اٹھو اور خبردار کرو، اور اپنے رب کی بڑائی بیان کرو۔",
+   "roman": "Mafhoom: Ae kapda lapetne wale, utho aur KHABARDAAR karo, aur apne Rab ki badai bayan karo.",
+   "hl": [
+    "khabardaar"
+   ],
+   "img": "A plain folded soft woolen blanket Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind",
+   "reuse_img": "seerat-a-plain-folded-soft-woolen-blanket-bb086b.jpg",
+   "say": "مفہوم: اے کپڑا لپیٹنے والے، اٹھو اور خبردار کرو، اور اپنے رب کی بڑائی بیان کرو۔"
+  },
+  {
+   "text": "اس کے بعد وحی لگاتار آنے لگی۔",
+   "roman": "Is ke baad wahi lagataar aane lagi.",
+   "hl": [
+    "lagataar"
+   ],
+   "img": "First golden sunrise light touching a bare rocky mountain Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "morning wind",
+   "reuse_img": "seerat-first-golden-sunrise-light-touching-the-32bef1.jpg",
+   "say": "اس کے بعد وحی لگاتار آنے لگی۔"
+  },
+  {
+   "text": "آپ ﷺ نے سب سے پہلے اپنے قریبی لوگوں کو، خاموشی سے دعوت دی۔",
+   "roman": "Aap (SAW) ne sab se pehle apne qareebi logon ko, KHAMOSHI se dawat di.",
+   "hl": [
+    "khamoshi"
+   ],
+   "img": "The wooden door of an old Makkan house Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "in",
+   "fx": "none",
+   "sfx": "a soft wooden door creak",
+   "reuse_img": "seerat-the-wooden-door-of-an-old-355a02.jpg",
+   "say": "آپ صلی اللہ علیہ وسلم نے سب سے پہلے اپنے قریبی لوگوں کو، خاموشی سے دعوت دی۔"
+  },
+  {
+   "text": "سب سے پہلے حضرت خدیجہ رضی اللہ عنہا ایمان لائیں۔",
+   "roman": "Sab se pehle Hazrat Khadija (RA) IMAN layin.",
+   "hl": [
+    "iman"
+   ],
+   "img": "Close-up of a single brass oil lamp Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft flame flicker",
+   "reuse_img": "seerat-close-up-of-a-single-brass-oil-f09e0a.jpg",
+   "say": "سب سے پہلے حضرت خدیجہ رضی اللہ عنہا ایمان لائیں۔"
+  },
+  {
+   "text": "پہلے کون؟ اس میں علما کا اختلاف ہے۔ اکثر یوں جمع کرتے ہیں: آزاد مردوں میں حضرت ابوبکر، بچوں میں حضرت علی، اور غلاموں میں حضرت زید بن حارثہ رضی اللہ عنہم۔",
+   "roman": "Pehle kaun? Is mein ulama ka IKHTILAF hai. Aksar yun jama karte hain: aazad mardon mein Hazrat Abu Bakr, bachon mein Hazrat Ali, aur ghulamon mein Hazrat Zaid bin Haritha (RA).",
+   "hl": [
+    "ikhtilaf"
+   ],
+   "img": "Peaceful courtyard of an old Arabian stone house Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "in",
+   "fx": "none",
+   "sfx": "quiet night crickets",
+   "reuse_img": "seerat-peaceful-courtyard-of-an-old-arabian-6c5415.jpg",
+   "say": "پہلے کون؟ اس میں عُلَما کا اختلاف ہے۔ اکثر یوں جمع کرتے ہیں: آزاد مردوں میں حضرت ابوبکر، بچوں میں حضرت علی، اور غلاموں میں حضرت زید بن حارثہ رضی اللہ عنہم۔"
+  },
+  {
+   "text": "حضرت ابوبکر رضی اللہ عنہ کی دعوت پر حضرت عثمان، زبیر، عبدالرحمن بن عوف، سعد اور طلحہ رضی اللہ عنہم مسلمان ہوئے۔",
+   "roman": "Hazrat Abu Bakr (RA) ki dawat par Hazrat Usman, Zubair, Abdur Rahman bin Auf, Saad aur Talha (RA) MUSALMAN hue.",
+   "hl": [
+    "musalman"
+   ],
+   "img": "An empty narrow street of old Makkah Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "right",
+   "fx": "dust",
+   "sfx": "soft desert wind",
+   "reuse_img": "seerat-an-empty-narrow-street-of-old-5ec674.jpg",
+   "say": "حضرت ابوبکر رضی اللہ عنہ کی دعوت پر حضرت عثمان، زبیر، عبدالرحمن بن عوف، سعد اور طلحہ رضی اللہ عنہم مسلمان ہوئے۔"
+  },
+  {
+   "text": "حضرت عمار رضی اللہ عنہ فرماتے ہیں: اُس وقت آپ ﷺ کے ساتھ صرف پانچ غلام، دو عورتیں اور ابوبکر تھے۔",
+   "roman": "Hazrat Ammar (RA) farmate hain: us waqt Aap (SAW) ke saath sirf PAANCH ghulam, do auratein aur Abu Bakr the.",
+   "hl": [
+    "paanch"
+   ],
+   "img": "The courtyard of a large old stone house at night with small oil lamps Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "in",
+   "fx": "none",
+   "sfx": "quiet night crickets",
+   "reuse_img": "seerat-the-courtyard-of-a-large-old-b9544e.jpg",
+   "say": "حضرت عمار رضی اللہ عنہ فرماتے ہیں: اُس وقت آپ صلی اللہ علیہ وسلم کے ساتھ صرف پانچ غلام، دو عورتیں اور ابوبکر تھے۔"
+  },
+  {
+   "text": "حضرت سعد رضی اللہ عنہ کہتے ہیں: سات دن تک میں ان تین مسلمانوں میں سے ایک تھا۔",
+   "roman": "Hazrat Saad (RA) kehte hain: saat din tak main un TEEN musalmanon mein se ek tha.",
+   "hl": [
+    "teen"
+   ],
+   "img": "A thin crescent moon over a dark mountain Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "in",
+   "fx": "stars",
+   "sfx": "soft desert wind",
+   "reuse_img": "seerat-a-thin-crescent-moon-low-over-300f13.jpg",
+   "say": "حضرت سعد رضی اللہ عنہ کہتے ہیں: سات دن تک میں ان تین مسلمانوں میں سے ایک تھا۔"
+  },
+  {
+   "text": "مسلمان پہاڑوں کی گھاٹیوں میں چھپ کر نماز پڑھتے تھے۔",
+   "roman": "Musalman pahadon ki ghaatiyon mein CHHUP kar namaz parhte the.",
+   "hl": [
+    "chhup"
+   ],
+   "img": "A quiet open desert valley near Makkah Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "left",
+   "fx": "dust",
+   "sfx": "soft desert wind",
+   "reuse_img": "seerat-a-quiet-open-desert-valley-near-48549e.jpg",
+   "say": "مسلمان پہاڑوں کی گھاٹیوں میں چھپ کر نماز پڑھتے تھے۔"
+  },
+  {
+   "text": "کچھ عرصے بعد صفا کے پاس دارِ ارقم ان کی خاموش درسگاہ بنا۔",
+   "roman": "Kuch arse baad Safa ke paas DAR-E-ARQAM un ki khamosh darsgah bana.",
+   "hl": [
+    "dar-e-arqam"
+   ],
+   "img": "Soft dawn light falling through an opening into a quiet room Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "quiet room ambience",
+   "reuse_img": "seerat-soft-dawn-light-falling-through-an-462594.jpg",
+   "say": "کچھ عرصے بعد صفا کے پاس دارِ اَرقم ان کی خاموش درسگاہ بنا۔"
+  },
+  {
+   "text": "سبق: حق کی شروعات چھوٹی ہو سکتی ہے، مگر سچائی کا چراغ بجھتا نہیں۔",
+   "roman": "Sabaq: haq ki shuruaat chhoti ho sakti hai, magar sachai ka CHIRAGH bujhta nahi.",
+   "hl": [
+    "chiragh"
+   ],
+   "img": "Sunrise over a desert valley Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "morning wind",
+   "reuse_img": "seerat-sunrise-over-a-desert-valley-where-72007f.jpg",
+   "say": "سبق: حق کی شروعات چھوٹی ہو سکتی ہے، مگر سچائی کا چراغ بجھتا نہیں۔"
+  }
+ ]
+}
