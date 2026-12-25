@@ -6,12 +6,22 @@
    "id": "X001",
    "slug": "karakoram-highway",
    "topic": "Shahrah-e-Karakoram",
-   "status": "rendered",
+   "status": "posted",
    "script": "auto/explainer/X001-karakoram-highway.json",
    "file": "explainer/X001-karakoram-highway.mp4",
-   "approved": false,
+   "approved": true,
    "duration_s": 247.9,
-   "talaffuz": "all lines ok"
+   "talaffuz": "all lines ok",
+   "approved_by_user": "2026-12-25 (\"Ok\")",
+   "posted_date": "2026-12-25",
+   "ig_media": "18007884773800657",
+   "ig_permalink": "https://www.instagram.com/reel/DhXseoMp13P/",
+   "ig_comment": "18187667716431111",
+   "ig_story": "18107808713428171",
+   "story_file": "stories/new/2026-12-25-afroz-X001-karakoram-highway.mp4",
+   "yt": "l43yH_JrmOI",
+   "yt_category": "27",
+   "made_for_kids": false
   },
   {
    "id": "X002",
@@ -31,5 +41,6 @@
    "topic": "Titanic doobne ki raat kya hua",
    "status": "idea"
   }
- ]
+ ],
+ "cadence": "one episode every 3 days on Afroz Merchant IG + YT; next due 2026-12-28"
 }
