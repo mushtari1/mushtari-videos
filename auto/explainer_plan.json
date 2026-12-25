@@ -1,0 +1,10 @@
+{
+ "series": "Asal Kahani (اصل کہانی)",
+ "rule": "user 2026-12-25: every 3 days one explainer video on Afroz Merchant Instagram + YouTube, Zem TV style, 4-5 minutes (\"4-5 minute ki banao\"). Our own research and script; own music (suspense), never the other channel's music. First video goes to the user for OK before any posting.",
+ "episodes": [
+  {"id": "X001", "slug": "karakoram-highway", "topic": "Shahrah-e-Karakoram", "status": "todo", "script": "auto/explainer/X001-karakoram-highway.json", "file": "explainer/X001-karakoram-highway.mp4", "approved": false},
+  {"id": "X002", "slug": "tarbela-dam", "topic": "Tarbela Dam: mitti ka sab se bara dam", "status": "idea"},
+  {"id": "X003", "slug": "bermuda-triangle", "topic": "Bermuda Triangle ka asal sach", "status": "idea"},
+  {"id": "X004", "slug": "titanic-ki-raat", "topic": "Titanic doobne ki raat kya hua", "status": "idea"}
+ ]
+}

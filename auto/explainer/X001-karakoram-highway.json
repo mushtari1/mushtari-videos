@@ -1,0 +1,445 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "suspense",
+ "music_volume": 0.2,
+ "sfx_volume": 0.28,
+ "series": "اصل کہانی",
+ "subtitle": "",
+ "subs": true,
+ "engine": "cinema_engine",
+ "length": [
+  240,
+  320
+ ],
+ "id": "X001",
+ "slug": "karakoram-highway",
+ "person": "",
+ "title": "شاہراہِ قراقرم",
+ "part": "پہلی کہانی",
+ "yt_title": "Shahrah-e-Karakoram Ki Asal Kahani | Duniya Ka 8wan Ajooba Kaise Bana? | Asal Kahani",
+ "style_note": "Zem TV style only (user 2026-12-25): cold-open scene, 3 questions, history, cost, twist, today, lesson. Our own research and words; never copy another channel's script or music.",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Karakoram_Highway",
+  "https://www.dawn.com/news/1770205",
+  "https://en.wikipedia.org/wiki/Chinese_Cemetery_(Danyor)",
+  "https://en.wikipedia.org/wiki/Attabad_Lake",
+  "https://www.dawn.com/news/1206911",
+  "https://thefridaytimes.com/05-Oct-2021/the-saga-of-khunjerab-force"
+ ],
+ "fact_notes": "Built jointly by Pakistan (FWO) and China from 1966, completed about 1979, open to the public 1986. About 1,300 km Hasan Abdal to Kashgar. Deaths: 'more than 800 Pakistanis and about 200 Chinese' is the common figure, other estimates higher (said as 'zaraye ke mutabiq'). Khunjerab about 4,700 m (sources say 4,693-4,714). Route moved to Khunjerab instead of Mintaka (not explained why). Attabad landslide January 2010, about 25 km of road and bridges flooded; five Pak-China Friendship Tunnels, about 7 km, opened 14 September 2015. Chinese cemetery near Gilgit (Danyor). No real person shown.",
+ "characters": {},
+ "scenes": [
+  {
+   "text": "ہائے Merchant Family! ایک ایسی سڑک، جس کے بارے میں کہا جاتا ہے کہ اس کا ہر کلومیٹر کسی کی جان لے کر بنا۔",
+   "roman": "Hi Merchant Family! Ek aisi sarak, jis ke baare mein kaha jata hai ke us ka har kilometer kisi ki jaan le kar bana.",
+   "hl": [
+    "har kilometer",
+    "jaan"
+   ],
+   "img": "A narrow asphalt road carved into the side of a sheer rocky cliff high in the Karakoram mountains, a deep gorge with a grey river far below, dramatic storm clouds, cinematic wide shot. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "strong mountain wind"
+  },
+  {
+   "text": "یہ سڑک بادلوں سے اوپر جاتی ہے، دریاؤں کے کنارے پہاڑ کاٹ کر نکلتی ہے، اور پاکستان کو چین سے ملاتی ہے۔",
+   "roman": "Yeh sarak baadalon se oopar jaati hai, daryaon ke kinare pahaar kaat kar nikalti hai, aur Pakistan ko China se milaati hai.",
+   "hl": [
+    "baadalon se oopar",
+    "china"
+   ],
+   "img": "A winding mountain highway climbing above a sea of white clouds between snow-capped peaks at sunrise, golden light, aerial cinematic view. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "soft wind"
+  },
+  {
+   "text": "دنیا اسے آٹھواں عجوبہ کہتی ہے۔ ہم اسے کہتے ہیں: شاہراہِ قراقرم۔",
+   "roman": "Duniya ise aathwan ajooba kehti hai. Hum ise kehte hain: Shahrah-e-Karakoram.",
+   "hl": [
+    "aathwan ajooba",
+    "shahrah-e-karakoram"
+   ],
+   "img": "An epic panorama of the Karakoram Highway snaking through a vast valley under towering jagged snowy mountains, late afternoon light, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "deep cinematic boom"
+  },
+  {
+   "text": "آخر انسان نے دنیا کے سب سے اونچے پہاڑوں کے بیچ سڑک کیسے بنائی؟",
+   "roman": "Aakhir insaan ne duniya ke sab se oonche pahaaron ke beech sarak kaise banayi?",
+   "hl": [
+    "kaise"
+   ],
+   "img": "Giant dark jagged mountain walls rising vertically into mist, a tiny road ledge visible on the cliff face, moody blue light, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "low suspense drone"
+  },
+  {
+   "text": "اس سڑک کی اصل قیمت کیا تھی، جس کا ذکر بہت کم ہوتا ہے؟",
+   "roman": "Is sarak ki asal qeemat kya thi, jis ka zikr bohat kam hota hai?",
+   "hl": [
+    "asal qeemat"
+   ],
+   "img": "An old rusted pickaxe and a coil of rope lying on grey rocks beside a mountain road at dusk, shallow depth of field, cinematic still life. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "wind, distant rocks falling"
+  },
+  {
+   "text": "اور 2010 میں اس سڑک کا ایک حصہ اچانک ایک جھیل میں کیوں ڈوب گیا؟",
+   "roman": "Aur 2010 mein is sarak ka ek hissa achanak ek jheel mein kyun doob gaya?",
+   "hl": [
+    "2010",
+    "jheel"
+   ],
+   "img": "A road disappearing straight into the still turquoise water of a mountain lake, the asphalt visible under the surface, steep brown mountains around, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "water lapping",
+   "say": "और दो हज़ार दस में इस सड़क का एक हिस्सा अचानक एक झील में क्यों डूब गया?"
+  },
+  {
+   "text": "آج کی اصل کہانی میں سب جانتے ہیں۔ آخر تک ضرور دیکھیں۔",
+   "roman": "Aaj ki Asal Kahani mein sab jaante hain. Aakhir tak zaroor dekhein.",
+   "hl": [
+    "asal kahani",
+    "aakhir tak"
+   ],
+   "img": "A dramatic moving view along a dark mountain gorge road at blue hour with the last light on the snowy peaks, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "cinematic whoosh"
+  },
+  {
+   "text": "صدیوں پہلے یہاں سے Silk Road گزرتی تھی۔ اونٹوں اور گھوڑوں کے قافلے ریشم اور مصالحے لے کر یہی پہاڑ پار کرتے تھے۔",
+   "roman": "Sadiyon pehle yahan se Silk Road guzarti thi. Oonton aur ghoron ke qaafile resham aur masale le kar yahi pahaar paar karte the.",
+   "hl": [
+    "silk road",
+    "qaafile"
+   ],
+   "img": "An ancient caravan of camels and horses loaded with bundles crossing a rocky high mountain pass, seen from far away as small silhouettes, dusty golden light, painterly cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "camel bells, wind"
+  },
+  {
+   "text": "مگر یہ راستے اتنے تنگ تھے کہ ایک غلط قدم، اور سیدھا ہزاروں فٹ نیچے دریا میں۔",
+   "roman": "Magar yeh raaste itne tang the ke ek ghalat qadam, aur seedha hazaron fut neeche darya mein.",
+   "hl": [
+    "ek ghalat qadam"
+   ],
+   "img": "A very narrow ancient footpath on a vertical cliff above a roaring river thousands of feet below, vertigo view looking down, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "roaring river far below"
+  },
+  {
+   "text": "1960 کی دہائی میں پاکستان اور چین نے فیصلہ کیا کہ ان پہاڑوں میں ایک پکی سڑک بنائی جائے گی۔",
+   "roman": "1960 ki dahai mein Pakistan aur China ne faisla kiya ke in pahaaron mein ek pakki sarak banayi jayegi.",
+   "hl": [
+    "1960",
+    "pakki sarak"
+   ],
+   "img": "An old 1960s map spread on a wooden desk with a brass compass, a pencil and an oil lamp, mountain contour lines, warm vintage light, no readable text, cinematic still life. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "paper rustle, clock ticking",
+   "say": "उन्नीस सौ साठ की दहाई में Pakistan और China ने फ़ैसला किया कि इन पहाड़ों में एक पक्की सड़क बनाई जाएगी।"
+  },
+  {
+   "text": "1966 میں کام شروع ہوا۔ پاکستان کی طرف سے فوج کا ادارہ FWO، اور ساتھ چینی انجینئر اور مزدور۔",
+   "roman": "1966 mein kaam shuru hua. Pakistan ki taraf se fauj ka idara FWO, aur saath Chinese engineer aur mazdoor.",
+   "hl": [
+    "1966",
+    "fwo"
+   ],
+   "img": "Vintage 1960s construction scene in high mountains: old yellow bulldozers and trucks on a rough dirt track cut into a cliff, tiny distant workers, dust in the air, faded film look. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "old diesel engines, rocks",
+   "say": "उन्नीस सौ छियासठ में काम शुरू हुआ। Pakistan की तरफ़ से फ़ौज का इदारा F W O, और साथ चीनी इंजीनियर और मज़दूर।"
+  },
+  {
+   "text": "لیکن یہ کوئی عام جگہ نہیں تھی۔ یہاں دنیا کے تین بڑے پہاڑی سلسلے ملتے ہیں: قراقرم، ہمالیہ اور ہندوکش۔",
+   "roman": "Lekin yeh koi aam jagah nahi thi. Yahan duniya ke teen bare pahaari silsile milte hain: Karakoram, Himalaya aur Hindu Kush.",
+   "hl": [
+    "teen bare",
+    "karakoram"
+   ],
+   "img": "Three massive snow-covered mountain ranges meeting at a river confluence, epic aerial view, clear cold light, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "deep wind"
+  },
+  {
+   "text": "یہ زمین آج بھی حرکت میں ہے۔ پہاڑ کچے ہیں، پتھر ڈھیلے ہیں، اور زلزلے عام ہیں۔",
+   "roman": "Yeh zameen aaj bhi harkat mein hai. Pahaar kachche hain, pathar dheele hain, aur zalzale aam hain.",
+   "hl": [
+    "harkat",
+    "zalzale"
+   ],
+   "img": "Loose grey scree slopes and cracked rock faces above a mountain road, small stones tumbling down, dust, ominous light, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "rocks sliding, rumble"
+  },
+  {
+   "text": "سردیوں میں پارہ منفی میں چلا جاتا، اور اونچائی پر سانس لینا بھی مشکل ہو جاتا۔",
+   "roman": "Sardiyon mein paara manfi mein chala jaata, aur oonchai par saans lena bhi mushkil ho jaata.",
+   "hl": [
+    "manfi",
+    "saans"
+   ],
+   "img": "A frozen high mountain pass in a blizzard, snow blowing across an icy rough road, icicles on the rocks, cold blue light, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "blizzard wind"
+  },
+  {
+   "text": "کئی جگہوں پر بڑی مشینیں پہنچ ہی نہیں سکتی تھیں۔ مزدور رسیوں سے لٹک کر چٹانوں میں سوراخ کرتے اور بارود بھرتے۔",
+   "roman": "Kai jagahon par bari machinein pahunch hi nahi sakti thin. Mazdoor rassiyon se latak kar chattanon mein suraakh karte aur barood bharte.",
+   "hl": [
+    "rassiyon se latak kar",
+    "barood"
+   ],
+   "img": "Tiny distant silhouettes of workers hanging on ropes against a gigantic vertical rock wall above a gorge, drilling, faded vintage film look, cinematic wide shot. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "hammer on rock, wind"
+  },
+  {
+   "text": "ایک دھماکہ، اور پورا پہاڑ نیچے۔ کبھی کبھی یہ اپنے ساتھ کام کرنے والوں کو بھی لے جاتا۔",
+   "roman": "Ek dhamaka, aur poora pahaar neeche. Kabhi kabhi yeh apne saath kaam karne walon ko bhi le jaata.",
+   "hl": [
+    "ek dhamaka"
+   ],
+   "img": "A huge controlled rock blast on a mountainside, a cloud of dust and flying rocks, seen from far away, dramatic, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "explosion, rock avalanche"
+  },
+  {
+   "text": "کہیں دریا اتنا تیز تھا کہ پل بنانے کا سامان بھی بہا لے جاتا۔",
+   "roman": "Kahin darya itna tez tha ke pul banane ka samaan bhi baha le jaata.",
+   "hl": [
+    "darya itna tez"
+   ],
+   "img": "A violent grey glacial river crashing through a narrow rocky gorge with broken wooden beams in the water, spray and mist, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "raging river"
+  },
+  {
+   "text": "اور پھر وہ قیمت، جس کا ذکر کم ہوتا ہے۔",
+   "roman": "Aur phir woh qeemat, jis ka zikr kam hota hai.",
+   "hl": [
+    "qeemat"
+   ],
+   "img": "A single small stone memorial cairn beside a lonely mountain road at dusk, prayer-like silence, soft fog, cinematic, no symbols. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "soft wind, silence"
+  },
+  {
+   "text": "ذرائع کے مطابق اس سڑک کو بناتے ہوئے 800 سے زیادہ پاکستانی اور تقریباً 200 چینی کارکن اپنی جان دے بیٹھے۔",
+   "roman": "Zaraye ke mutabiq is sarak ko banate hue 800 se zyada Pakistani aur taqreeban 200 Chinese karkun apni jaan de baithe.",
+   "hl": [
+    "800",
+    "200"
+   ],
+   "img": "Rows of old weathered hard hats and work boots laid on a stone wall in front of misty mountains, solemn, muted colours, cinematic still life. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "slow low drone",
+   "say": "ज़राए के मुताबिक़ इस सड़क को बनाते हुए आठ सौ से ज़्यादा पाकिस्तानी और तक़रीबन दो सौ चीनी कारकुन अपनी जान दे बैठे।"
+  },
+  {
+   "text": "زیادہ تر لینڈ سلائیڈ میں، یا پہاڑ سے گر کر۔ بعض اندازے اس سے بھی کہیں زیادہ ہیں۔",
+   "roman": "Zyada tar landslide mein, ya pahaar se gir kar. Baaz andaaze is se bhi kahin zyada hain.",
+   "hl": [
+    "landslide"
+   ],
+   "img": "A massive landslide of rock and mud covering a mountain road, dust still settling, broken edge of the road, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "rumble, dust"
+  },
+  {
+   "text": "اسی لیے کہا جاتا ہے کہ اس سڑک کے ہر کلومیٹر پر کسی نہ کسی کی قربانی لکھی ہے۔",
+   "roman": "Isi liye kaha jaata hai ke is sarak ke har kilometer par kisi na kisi ki qurbani likhi hai.",
+   "hl": [
+    "qurbani"
+   ],
+   "img": "A long lonely mountain highway stretching into the distance under a dark dramatic sky with a single beam of sunlight on the road, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "deep cinematic boom"
+  },
+  {
+   "text": "گلگت کے قریب آج بھی ایک چینی قبرستان ہے، جہاں ان میں سے بہت سے کارکن دفن ہیں۔",
+   "roman": "Gilgit ke qareeb aaj bhi ek Chinese qabristan hai, jahan in mein se bohat se karkun dafan hain.",
+   "hl": [
+    "gilgit"
+   ],
+   "img": "A quiet walled memorial garden with simple stone graves and tall poplar trees in a mountain valley, autumn leaves, soft light, cinematic, no text, no symbols. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "birds, soft wind"
+  },
+  {
+   "text": "شروع میں ایک اور درہ سوچا گیا تھا، مگر آخر میں راستہ خنجراب پاس سے نکالا گیا۔",
+   "roman": "Shuru mein ek aur darra socha gaya tha, magar aakhir mein raasta Khunjerab Pass se nikala gaya.",
+   "hl": [
+    "khunjerab pass"
+   ],
+   "img": "A high snowy mountain pass with a road climbing in sharp hairpin bends toward a wide saddle between peaks, clear sky, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "wind"
+  },
+  {
+   "text": "خنجراب تقریباً 4700 میٹر اونچا ہے۔ یہ دنیا کی سب سے اونچی پکی بین الاقوامی سرحدی گزرگاہوں میں سے ایک ہے۔",
+   "roman": "Khunjerab taqreeban 4700 meter ooncha hai. Yeh duniya ki sab se oonchi pakki bain-ul-aqwami sarhadi guzargahon mein se ek hai.",
+   "hl": [
+    "4700 meter"
+   ],
+   "img": "A broad high-altitude plateau road at about 4700 metres covered in patchy snow, a simple stone border arch far away, yaks grazing, thin blue sky, cinematic, no flags, no text. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "thin cold wind",
+   "say": "ख़ुंजराब तक़रीबन चार हज़ार सात सौ मीटर ऊँचा है। ये दुनिया की सबसे ऊँची पक्की बैनुल-अक़वामी सरहदी गुज़रगाहों में से एक है।"
+  },
+  {
+   "text": "تقریباً 1979 میں سڑک مکمل ہوئی، اور 1986 میں عام لوگوں کے لیے کھول دی گئی۔",
+   "roman": "Taqreeban 1979 mein sarak mukammal hui, aur 1986 mein aam logon ke liye khol di gayi.",
+   "hl": [
+    "1979",
+    "1986"
+   ],
+   "img": "A freshly paved dark mountain highway with bright white lines curving along a river valley, a few old 1980s buses and trucks far away, sunny, nostalgic film look. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "distant truck horn",
+   "say": "तक़रीबन उन्नीस सौ उन्यासी में सड़क मुकम्मल हुई, और उन्नीस सौ छियासी में आम लोगों के लिए खोल दी गई।"
+  },
+  {
+   "text": "حسن ابدال سے کاشغر تک، تقریباً 1300 کلومیٹر کا سفر۔",
+   "roman": "Hasan Abdal se Kashgar tak, taqreeban 1300 kilometer ka safar.",
+   "hl": [
+    "1300 kilometer"
+   ],
+   "img": "A long highway seen from high above, winding endlessly through valleys, deserts and snowy mountains toward the horizon, epic aerial view, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "cinematic whoosh",
+   "say": "हसन अब्दाल से काशग़र तक, तक़रीबन तेरह सौ किलोमीटर का सफ़र।"
+  },
+  {
+   "text": "پھر آیا جنوری 2010۔ ہنزہ کے گاؤں عطا آباد کے اوپر پہاڑ کا ایک بہت بڑا حصہ اچانک نیچے آ گرا۔",
+   "roman": "Phir aaya January 2010. Hunza ke gaon Attabad ke oopar pahaar ka ek bohat bara hissa achanak neeche aa gira.",
+   "hl": [
+    "january 2010",
+    "attabad"
+   ],
+   "img": "A gigantic mountainside collapsing in a huge landslide into a narrow river valley, enormous dust cloud, small village houses far away, winter light, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "huge rumble, avalanche",
+   "say": "फिर आया जनवरी दो हज़ार दस। हुंज़ा के गाँव अत्ताबाद के ऊपर पहाड़ का एक बहुत बड़ा हिस्सा अचानक नीचे आ गिरा।"
+  },
+  {
+   "text": "ملبے نے دریائے ہنزہ کا راستہ بند کر دیا۔ پانی رکا، اور بڑھتا ہی گیا۔",
+   "roman": "Malbe ne Darya-e-Hunza ka raasta band kar diya. Paani ruka, aur barhta hi gaya.",
+   "hl": [
+    "paani ruka"
+   ],
+   "img": "A river blocked by a giant wall of rubble, water pooling and rising behind it in a mountain valley, overcast, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "water rising, gurgling"
+  },
+  {
+   "text": "کچھ ہی مہینوں میں ایک نئی جھیل بن گئی، اور شاہراہ قراقرم کا تقریباً 25 کلومیٹر حصہ اور کئی پل پانی میں ڈوب گئے۔",
+   "roman": "Kuch hi mahinon mein ek nayi jheel ban gayi, aur Shahrah-e-Karakoram ka taqreeban 25 kilometer hissa aur kai pul paani mein doob gaye.",
+   "hl": [
+    "nayi jheel",
+    "25 kilometer"
+   ],
+   "img": "A mountain road and an old suspension bridge half submerged in a new turquoise lake, the tops of trees and roofs sticking out of the water, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "water lapping, wind",
+   "say": "कुछ ही महीनों में एक नई झील बन गई, और शाहराह-ए-क़राक़रम का तक़रीबन पच्चीस किलोमीटर हिस्सा और कई पुल पानी में डूब गए।"
+  },
+  {
+   "text": "لوگ گاڑیاں کشتیوں پر رکھ کر جھیل پار کرنے لگے۔ ٹرک، سامان، سب کچھ کشتیوں پر۔",
+   "roman": "Log gaariyan kashtiyon par rakh kar jheel paar karne lage. Truck, samaan, sab kuch kashtiyon par.",
+   "hl": [
+    "kashtiyon par"
+   ],
+   "img": "A wide wooden boat carrying a small old truck across a turquoise mountain lake, steep brown mountains around, seen from a distance, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "boat engine, water"
+  },
+  {
+   "text": "پانچ سال یہی چلتا رہا۔ پھر فیصلہ ہوا کہ اب راستہ پہاڑ کے اندر سے نکالا جائے گا۔",
+   "roman": "Paanch saal yahi chalta raha. Phir faisla hua ke ab raasta pahaar ke andar se nikala jayega.",
+   "hl": [
+    "pahaar ke andar se"
+   ],
+   "img": "The dark entrance of a new road tunnel being dug into a rocky mountain beside a turquoise lake, work lights glowing inside, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "drilling, echo"
+  },
+  {
+   "text": "ستمبر 2015 میں پانچ سرنگیں کھلیں، جن کی کل لمبائی تقریباً 7 کلومیٹر ہے۔ انہیں پاک چین دوستی سرنگیں کہا جاتا ہے۔",
+   "roman": "September 2015 mein paanch surangein khulin, jin ki kul lambai taqreeban 7 kilometer hai. Inhein Pak-China Dosti Surangein kaha jaata hai.",
+   "hl": [
+    "paanch surangein",
+    "7 kilometer"
+   ],
+   "img": "A modern lit road tunnel portal in a mountainside next to a turquoise lake, a smooth new road leading into it, sunny day, cinematic, no text. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "car passing through tunnel",
+   "say": "सितंबर दो हज़ार पंद्रह में पाँच सुरंगें खुलीं, जिनकी कुल लंबाई तक़रीबन सात किलोमीटर है। इन्हें पाक-चीन दोस्ती सुरंगें कहा जाता है।"
+  },
+  {
+   "text": "اور جو جھیل ایک مصیبت بن کر آئی تھی، آج وہی عطا آباد جھیل اپنے نیلے پانی کی وجہ سے سیاحوں کی پسندیدہ جگہ ہے۔",
+   "roman": "Aur jo jheel ek museebat ban kar aayi thi, aaj wahi Attabad Jheel apne neele paani ki wajah se sayyahon ki pasandeeda jagah hai.",
+   "hl": [
+    "museebat",
+    "attabad jheel"
+   ],
+   "img": "A stunning bright turquoise mountain lake surrounded by steep brown peaks, small colourful boats near the shore, perfect sunny day, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "calm water, birds"
+  },
+  {
+   "text": "آج یہی سڑک تجارت کا راستہ بھی ہے، اور سیاحوں کا خواب بھی۔",
+   "roman": "Aaj yahi sarak tijarat ka raasta bhi hai, aur sayyahon ka khwab bhi.",
+   "hl": [
+    "tijarat",
+    "khwab"
+   ],
+   "img": "Colourful decorated cargo trucks driving on a mountain highway beside snowy peaks, seen from far away, golden hour, cinematic, no text. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "truck engines, wind"
+  },
+  {
+   "text": "ہنزہ کی خوبانیاں، برف پوش چوٹیاں، اور ہر موڑ پر ایک نیا منظر۔",
+   "roman": "Hunza ki khubaniyan, barf posh chotiyan, aur har mor par ek naya manzar.",
+   "hl": [
+    "hunza",
+    "naya manzar"
+   ],
+   "img": "Blossoming apricot trees in a green Hunza valley with a snowy pyramid peak behind, spring morning light, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "birds, light breeze"
+  },
+  {
+   "text": "مگر جب بھی آپ اس سڑک پر سفر کریں، ان ہزاروں ہاتھوں کو یاد رکھیں جنہوں نے پہاڑ کاٹ کر یہ راستہ بنایا۔",
+   "roman": "Magar jab bhi aap is sarak par safar karein, un hazaron haathon ko yaad rakhein jinhon ne pahaar kaat kar yeh raasta banaya.",
+   "hl": [
+    "hazaron haathon"
+   ],
+   "img": "Close-up of rough weathered working hands resting on a carved rock wall beside a mountain road, warm light, cinematic, no face. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "soft wind"
+  },
+  {
+   "text": "سبق یہ ہے Merchant Family: بڑے راستے آسانی سے نہیں بنتے، قربانی سے بنتے ہیں۔",
+   "roman": "Sabaq yeh hai Merchant Family: bare raaste aasani se nahi bante, qurbani se bante hain.",
+   "hl": [
+    "qurbani"
+   ],
+   "img": "The Karakoram Highway at sunset glowing golden as it winds into towering mountains, epic hopeful wide shot, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "cinematic rise"
+  }
+ ],
+ "outro": {
+  "text": "comment میں بتائیں، کیا آپ نے شاہراہِ قراقرم پر سفر کیا ہے؟ اگلی اصل کہانی تین دن بعد۔ اللہ حافظ۔",
+  "roman": "Comment mein batayein, kya aap ne Shahrah-e-Karakoram par safar kiya hai? Agli Asal Kahani teen din baad. Allah Hafiz.",
+  "hl": [
+   "comment"
+  ],
+  "big1": "اگلی اصل کہانی",
+  "big2": "تین دن بعد",
+  "line": "ہر تین دن، ایک اصل کہانی",
+  "img_from_scene": 2
+ }
+}
