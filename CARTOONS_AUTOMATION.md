@@ -1,5 +1,8 @@
 # Mushtari Cartoons — daily 1-minute Islamic cartoon for kids (YouTube + Facebook + Instagram)
 
+**TREND PICK (user 2026-12-27):** before choosing the next kids Islamic cartoon topic, read auto/trend_picks.json (written nightly, see TREND_AGENT.md) and take its `cartoons` topic if it is for today: the topic that leads this week's YouTube kids Islamic searches, told as OUR OWN story with our own characters.
+
+
 > **FREE MODE since 2026-12-25 — read FREE_MODE.md first; it wins over every line below.**
 > User: "Haan sab muft banao" / "kal se koi bhi 11 Labs ka credit use nahi karna, sab free wali mein banana".
 > No ElevenLabs credits and no Gemini money for any video: voices = free OmniVoice, sound effects = Earshot,

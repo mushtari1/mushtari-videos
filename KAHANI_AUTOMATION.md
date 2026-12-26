@@ -1,5 +1,8 @@
 # Daily Fajr Kahani — Mushtari Neki
 
+**TREND PICK (user 2026-12-27):** read auto/trend_picks.json first (TREND_AGENT.md); for Neki use its `neki` hook style (the format that got the most reach on FB/IG/YT). Series order and all Islamic accuracy rules stay as they are.
+
+
 > **FREE MODE since 2026-12-25 — read FREE_MODE.md first; it wins over every line below.**
 > User: "Haan sab muft banao" / "kal se koi bhi 11 Labs ka credit use nahi karna, sab free wali mein banana".
 > No ElevenLabs credits and no Gemini money for any video: voices = free OmniVoice, sound effects = Earshot,

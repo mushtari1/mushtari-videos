@@ -1,5 +1,8 @@
 # Daily Mushtari Wafa Shayari (runs 6 PM PKT)
 
+**TREND PICK (user 2026-12-27):** read auto/trend_picks.json first (TREND_AGENT.md); if it has a `wafa` pick for today, use that mood/theme and hook form (the shayari style that got the most reach on FB/IG/YT). Original lines only.
+
+
 > **FREE MODE since 2026-12-25 — read FREE_MODE.md first; it wins over every line below.**
 > User: "Haan sab muft banao" / "kal se koi bhi 11 Labs ka credit use nahi karna, sab free wali mein banana".
 > No ElevenLabs credits and no Gemini money for any video: voices = free OmniVoice, sound effects = Earshot,
