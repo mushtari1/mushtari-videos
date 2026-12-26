@@ -81,6 +81,21 @@
    "ig_story_file": "stories/new/2026-12-25-afroz-MKW01F-mitti-ka-wada-1-free-film.mp4",
    "yt_video_id": "T6WSNHi9dgg",
    "ig_note": "create_video_post timed out; Windsor history + get_data confirmed one post"
+  },
+  {
+   "id": "MKW02F",
+   "ep": 2,
+   "script": "auto/drama/MKW02F-mitti-ka-wada-2-free-film.json",
+   "file": "personal/MKW02F-mitti-ka-wada-2-free-film.mp4",
+   "status": "rendered",
+   "duration": 240.4,
+   "rendered_date": "2026-12-26",
+   "voice_lines": 46,
+   "silent_shots": 9,
+   "voices": "ElevenLabs cast voices only (46 lines); pictures/motion = Episode 1 clips (free)",
+   "lip_sync": "Wav2Lip on 44 spoken shots (scenes 1-2 dua, hands over face, skipped)",
+   "talaffuz": "ok (46 lines, lowest 0.86)",
+   "note": "standing post (user: episode bante hi upload kar dena)"
   }
  ],
  "outline_old_family_version": [
