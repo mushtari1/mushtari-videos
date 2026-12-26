@@ -181,7 +181,11 @@
    "id": "G010",
    "slug": "durr-e-najaf",
    "stone": "Durr-e-Najaf (Clear Quartz)",
-   "status": "todo"
+   "status": "rendered",
+   "file": "gems/G010-durr-e-najaf.mp4",
+   "duration": 85.9,
+   "credits": "voice only",
+   "note": "Aqeeq template; sent to user 2026-12-27; posts 7:57 PM"
   },
   {
    "id": "G011",

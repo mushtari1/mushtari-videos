@@ -1,0 +1,182 @@
+{
+ "handle": "@mushtarigems",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "length": [
+  60,
+  88
+ ],
+ "series": "آج کا پتھر",
+ "subtitle": "",
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "G010",
+ "slug": "durr-e-najaf",
+ "stone": "Durr-e-Najaf (Clear Quartz)",
+ "title": "درِ نجف",
+ "part": "پتھر نمبر ۱۰",
+ "yt_title": "Durr-e-Najaf Ka Sach | Sheesha Ya Quartz? | Aaj Ka Pathar #shorts",
+ "outro": {
+  "text": "ایسے ہی پتھر یا انگوٹھی کے لیے WhatsApp کریں، یا Mushtari Gem Jeweller dot com visit کریں۔ follow کریں، روز ایک نیا پتھر۔",
+  "roman": "Aise hi pathar ya angoothi ke liye WhatsApp karein, ya Mushtari Gem Jeweller dot com visit karein. Follow karein, roz ek naya pathar.",
+  "hl": [
+   "whatsapp",
+   "website",
+   "follow"
+  ],
+  "big1": "آج کا پتھر",
+  "big2": "درِ نجف",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 10
+ },
+ "note": "Aqeeq template (user 2026-12-27). FREE pictures, Laksh voice only. No Quran or Sahih Bukhari/Muslim mention of Durr-e-Najaf/Najaf/crystal stone (searched eng-bukhari, eng-muslim).",
+ "sources": [
+  "Quartz = silicon dioxide (silica), Mohs 7, varieties used as gems since antiquity (Wikipedia 'Quartz', read 2026-12-27)",
+  "Durr = pearl (Arabic); Durr-e-Najaf = clear quartz / rock crystal named after Najaf, Iraq",
+  "Clear quartz sources include Brazil and Madagascar (GIA quartz)",
+  "Glass imitations: gas bubbles, warms quickly in the hand; natural quartz often has needle/cloud inclusions and feels cold longer (GIA gem identification basics)",
+  "Quran 76:15-16 read in urd-fatehmuhammadja and eng-ummmuhammad 2026-12-27: silver vessels, clear as glass, in Jannah",
+  "Sahih Bukhari 5870 (the Prophet's ring was silver) and 5863/5864 (gold rings forbidden for men), read for G009",
+  "No mention of Durr-e-Najaf or Najaf in Sahih Bukhari/Muslim (searched 2026-12-27)"
+ ],
+ "scenes": [
+  {
+   "text": "درِ نجف… لوگ کہتے ہیں یہ بس شیشہ ہے۔ مگر سچ کیا ہے؟",
+   "roman": "Durr-e-Najaf… log kehte hain yeh bas SHEESHA hai. Magar sach kya hai?",
+   "hl": [
+    "sheesha",
+    "sach"
+   ],
+   "move": "in",
+   "img": "Extreme macro of a single crystal clear faceted rock crystal gemstone sparkling on black velvet, light passing through it. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer",
+   "fx": "light"
+  },
+  {
+   "text": "درِ نجف کا مطلب ہے نجف کا موتی۔ اصل میں یہ شفاف quartz ہے، جسے English میں rock crystal کہتے ہیں۔",
+   "roman": "Durr-e-Najaf ka matlab hai Najaf ka moti. Asal mein yeh shaffaf QUARTZ hai, jise English mein rock crystal kehte hain.",
+   "hl": [
+    "quartz",
+    "crystal"
+   ],
+   "move": "out",
+   "img": "A raw transparent natural quartz crystal point standing on dark stone, soft studio light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft cinematic whoosh"
+  },
+  {
+   "text": "یہ silica سے بنتا ہے، وہی silica جو ریت میں ہوتی ہے۔ زمین کے اندر آہستہ آہستہ شفاف crystal بن جاتا ہے۔ سختی سات۔",
+   "roman": "Yeh silica se banta hai, wohi silica jo RET mein hoti hai. Zameen ke andar aahista aahista shaffaf crystal ban jaata hai. Sakhti saat.",
+   "hl": [
+    "ret",
+    "saat"
+   ],
+   "move": "in",
+   "img": "A cluster of clear quartz crystals growing inside a dark rock cavity, glowing softly. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "deep cave ambience, distant water drip",
+   "fx": "dust"
+  },
+  {
+   "text": "یہ نام عراق کے شہر نجف کی نسبت سے مشہور ہوا۔ آج صاف quartz برازیل، مڈغاسکر اور کئی ملکوں سے بھی آتا ہے۔",
+   "roman": "Yeh naam Iraq ke shehar NAJAF ki nisbat se mashhoor hua. Aaj saaf quartz Brazil, Madagascar aur kai mulkon se bhi aata hai.",
+   "hl": [
+    "najaf",
+    "brazil"
+   ],
+   "move": "out",
+   "img": "A quiet golden desert landscape at sunset with soft sand dunes and a distant river. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft desert wind"
+  },
+  {
+   "text": "لوگ کہتے ہیں: یہ بس شیشہ ہے۔ سچ: اصلی درِ نجف quartz ہے، شیشے سے سخت۔ ہاں، بازار میں شیشے کا نقلی بہت بکتا ہے۔",
+   "roman": "Log kehte hain: yeh bas sheesha hai. Sach: asli Durr-e-Najaf quartz hai, sheeshe se SAKHT. Haan, bazaar mein sheeshe ka nakli bahut bikta hai.",
+   "hl": [
+    "sakht",
+    "nakli"
+   ],
+   "move": "in",
+   "img": "Two clear stones side by side on dark slate, one a natural rock crystal with tiny inner threads, one a flawless glass imitation. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft suspense hit"
+  },
+  {
+   "text": "قرآن اور صحیح بخاری یا مسلم میں درِ نجف کا نام نہیں آتا۔ ہاں، قرآن میں جنت کے چاندی کے شفاف برتنوں کا ذکر ہے: سورہ الدہر، آیت پندرہ اور سولہ۔",
+   "roman": "Quran aur Sahih Bukhari ya Muslim mein Durr-e-Najaf ka NAAM nahi aata. Haan, Quran mein Jannat ke chandi ke shaffaf bartanon ka zikr hai: Surah Ad-Dahr, aayat pandrah aur solah.",
+   "hl": [
+    "naam",
+    "shaffaf"
+   ],
+   "move": "out",
+   "img": "Elegant silver cups and a crystal clear goblet glowing softly on a dark marble table in warm light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft chime"
+  },
+  {
+   "text": "لوگ کہتے ہیں اس کے پہننے سے ہر مشکل حل ہو جاتی ہے۔ سچ: قرآن یا صحیح بخاری اور مسلم میں ایسی کوئی بات نہیں۔",
+   "roman": "Log kehte hain is ke pehnne se har MUSHKIL hal ho jaati hai. Sach: Quran ya Sahih Bukhari aur Muslim mein aisi koi baat nahi.",
+   "hl": [
+    "mushkil",
+    "sach"
+   ],
+   "move": "in",
+   "img": "A clear quartz stone resting on an open blank old book beside a softly glowing lantern on a dark wooden table. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft suspense hit"
+  },
+  {
+   "text": "صحیح بخاری میں ہے: رسول اللہ ﷺ کی انگوٹھی چاندی کی تھی۔ اور مردوں کو سونے کی انگوٹھی سے منع فرمایا گیا۔",
+   "roman": "Sahih Bukhari mein hai: Rasool Allah ﷺ ki angoothi CHANDI ki thi. Aur mardon ko sone ki angoothi se mana farmaya gaya.",
+   "hl": [
+    "chandi"
+   ],
+   "move": "out",
+   "img": "A plain classic silver ring with a clear oval stone lying on dark green velvet, soft light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft chime"
+  },
+  {
+   "text": "لوگ کہتے ہیں جتنا صاف، اتنا اصلی۔ سچ: اصلی میں اکثر ہلکے قدرتی دھاگے یا بادل جیسے نشان ہوتے ہیں۔ گول بلبلے ہوں تو وہ شیشہ ہے۔",
+   "roman": "Log kehte hain jitna saaf, utna asli. Sach: asli mein aksar halke qudrati DHAAGE ya baadal jaise nishan hote hain. Gol bulbule hon to woh sheesha hai.",
+   "hl": [
+    "dhaage",
+    "bulbule"
+   ],
+   "move": "in",
+   "img": "Extreme macro inside a clear quartz crystal showing fine natural needle-like inclusions and wispy clouds, backlit. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer",
+   "fx": "light"
+  },
+  {
+   "text": "اصلی پہچان: ہاتھ میں لیں تو دیر تک ٹھنڈا رہتا ہے، شیشہ جلدی گرم ہو جاتا ہے۔ پکا فیصلہ lab report سے۔",
+   "roman": "Asli pehchaan: haath mein lein to der tak THANDA rehta hai, sheesha jaldi garam ho jaata hai. Pakka faisla lab report se.",
+   "hl": [
+    "thanda",
+    "lab report"
+   ],
+   "move": "out",
+   "img": "A clear polished quartz stone beside a jeweller's loupe and a small gem testing card on a dark desk. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft cinematic whoosh"
+  },
+  {
+   "text": "اور یہ رہا آج کا ڈیزائن: چاندی کی سادہ مردانہ انگوٹھی، شفاف درِ نجف کے ساتھ۔",
+   "roman": "Aur yeh raha aaj ka design: chandi ki saada mardana angoothi, shaffaf Durr-e-Najaf ke saath.",
+   "hl": [
+    "design"
+   ],
+   "move": "in",
+   "img": "A handsome men's sterling silver ring set with a large clear oval rock crystal, on black velvet, slow elegant light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer",
+   "fx": "light"
+  }
+ ]
+}
