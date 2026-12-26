@@ -20,6 +20,13 @@
   "group": "gems",
   "shadow": false
  },
+ "gems-a-closed-old-leather-bound-book-on-959da1.jpg": {
+  "chars": [],
+  "desc": "A closed old leather-bound book on a wooden reading stand beside a softly glowing oil lamp, warm light. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G009/i6",
+  "group": "gems",
+  "shadow": false
+ },
  "gems-a-dark-onyx-stone-and-a-439c5c.jpg": {
   "chars": [],
   "desc": "A dark onyx stone and a red agate stone side by side on rough natural cloth, lit by warm candle light, an ancient dry landscape softly blurred through an arched window behind. No people, no text anywhere.",
@@ -31,6 +38,13 @@
   "chars": [],
   "desc": "A few loose round white and cream pearls of different sizes scattered on dark blue silk, soft side light, gentle reflections. No hands, no people, no faces, no text, no logos anywhere.",
   "from": "G003/i1",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-a-huge-open-pit-diamond-mine-b2a795.jpg": {
+  "chars": [],
+  "desc": "A huge open pit diamond mine seen from above, terraced spiral walls, dusty daylight. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G009/i4",
   "group": "gems",
   "shadow": false
  },
@@ -59,6 +73,13 @@
   "chars": [],
   "desc": "A long natural golden-orange topaz crystal prism standing on white calcite rock, dry brown hills softly blurred in the background, warm afternoon light. No hands, no people, no faces, no text, no logos anywhere.",
   "from": "G008/i5",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-a-piece-of-black-coal-next-59505a.jpg": {
+  "chars": [],
+  "desc": "A piece of black coal next to a sparkling clear diamond on a dark stone surface, dramatic side light. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G009/i2",
   "group": "gems",
   "shadow": false
  },
@@ -146,6 +167,13 @@
   "group": "gems",
   "shadow": false
  },
+ "gems-a-single-diamond-resting-on-an-29f4d1.jpg": {
+  "chars": [],
+  "desc": "A single diamond resting on an old wooden table under a soft lamp, calm mood, shallow depth of field. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G009/i7",
+  "group": "gems",
+  "shadow": false
+ },
  "gems-a-single-enormous-glowing-white-pearl-14d95e.jpg": {
   "chars": [],
   "desc": "A single enormous glowing white pearl floating in a soft golden sky above calm clouds at dawn, gentle rays of light around it, peaceful and majestic, abstract and serene. No buildings, no figures. No hands, no people, no faces, no text, no logos anywhere.",
@@ -181,10 +209,24 @@
   "group": "gems",
   "shadow": false
  },
+ "gems-an-elegant-gold-and-diamond-necklace-5b253b.jpg": {
+  "chars": [],
+  "desc": "An elegant gold and diamond necklace resting in an open wooden jewellery box, warm soft light. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G009/i8",
+  "group": "gems",
+  "shadow": false
+ },
  "gems-an-old-closed-leather-bound-book-with-6d9c17.jpg": {
   "chars": [],
   "desc": "An old closed leather-bound book with plain worn covers lying on a simple wooden reading stand beside a softly burning clay oil lamp, warm quiet light, calm dark room. No people, no hands, no text, no letters, no calligraphy anywhere.",
   "from": "G001/i4",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-ancient-stone-fort-on-a-rocky-bd2505.jpg": {
+  "chars": [],
+  "desc": "Ancient stone fort on a rocky hill at golden sunset, old Deccan landscape, no people. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G009/i5",
   "group": "gems",
   "shadow": false
  },
@@ -237,10 +279,24 @@
   "group": "gems",
   "shadow": false
  },
+ "gems-extreme-macro-of-a-single-brilliant-469bf9.jpg": {
+  "chars": [],
+  "desc": "Extreme macro of a single brilliant round cut diamond sparkling with rainbow fire on black velvet. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G009/i0",
+  "group": "gems",
+  "shadow": false
+ },
  "gems-extreme-macro-of-the-matte-porous-bd043d.jpg": {
   "chars": [],
   "desc": "Extreme macro of the matte porous surface of a natural turquoise stone, tiny pores and fine texture visible, sky blue with thin brown veins, soft raking light. No hands, no people, no faces, no text, no logos anywhere.",
   "from": "G005/i4",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-glowing-hot-molten-rock-deep-inside-aa8184.jpg": {
+  "chars": [],
+  "desc": "Glowing hot molten rock deep inside the earth, cross-section of earth layers with red magma, cinematic. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G009/i3",
   "group": "gems",
   "shadow": false
  },
@@ -311,6 +367,13 @@
   "chars": [],
   "desc": "Several loose oval and round faceted yellow sapphires of light lemon to deep golden shades scattered on dark grey silk, soft side light, sparkling reflections. No hands, no people, no faces, no text, no logos anywhere.",
   "from": "G008/i1",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-several-loose-sparkling-diamonds-of-diff-9a3290.jpg": {
+  "chars": [],
+  "desc": "Several loose sparkling diamonds of different cuts scattered on dark grey silk. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G009/i1",
   "group": "gems",
   "shadow": false
  },
