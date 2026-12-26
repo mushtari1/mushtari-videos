@@ -114,9 +114,13 @@
   },
   {
    "id": "AS008",
-   "slug": "eid-ka-joota",
-   "idea": "Bilal Eid par naye joote ki zid karta hai; Eid ki subah dekhta hai Abbu ne apne liye kuch nahi liya; sabaq: khushi baantna",
-   "status": "todo"
+   "slug": "abbu-seedhe-nahi-the",
+   "status": "scripted",
+   "script": "auto/sabaq/AS008-abbu-seedhe-nahi-the.json",
+   "idea": "User's idea 2026-12-26: koi bhi seedha nahi hota; jo izzat karta hai woh sab jaanta hai aur bardasht karta hai; kisi ko seedha samajh kar dhoka na do",
+   "style": "animated like AS007 (paid clips + Laksh), user is buying ElevenLabs credits",
+   "target_date": "2026-12-28",
+   "note": "Render ONLY after the ElevenLabs top-up (about 70,000-80,000 credits for clips + ~1,700 voice). Status 'scripted' so the 10:47 PM free render task does not take it."
   },
   {
    "id": "AS009",
@@ -199,6 +203,13 @@
    "id": "AS024",
    "status": "todo",
    "idea": "Bilal ko Abbu ka ek purana khat milta hai jo unhon ne uski paidaish par likha tha; sabaq: baap ki duaein"
+  },
+  {
+   "id": "AS025",
+   "slug": "eid-ka-joota",
+   "idea": "Bilal Eid par naye joote ki zid karta hai; Eid ki subah dekhta hai Abbu ne apne liye kuch nahi liya; sabaq: khushi baantna",
+   "status": "todo",
+   "note_moved": "2026-12-26: id AS008 given to the user's own idea (Abbu seedhe nahi the)"
   }
  ]
 }

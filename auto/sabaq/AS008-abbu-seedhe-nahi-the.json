@@ -1,0 +1,323 @@
+{
+ "id": "AS008",
+ "slug": "abbu-seedhe-nahi-the",
+ "look": "2d animated",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "title": "ابو سیدھے نہیں تھے",
+ "subtitle": "",
+ "series": "سبق آموز کہانی",
+ "part": "افروز مرچنٹ",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  95,
+  150
+ ],
+ "yt_title": "Abbu Seedhe Nahi The | Sabaq Amoz Kahani | Afroz Merchant",
+ "moral": "Koi seedha nahi hota: jo izzat aur mohabbat karta hai woh sab jaan kar bhi bardasht karta hai; kisi ko seedha samajh kar dhoka na do",
+ "ref": "Surah Al-Anfal 8:27",
+ "note": "User idea 2026-12-26 (\"koi bhi banda seedha nahi hota… izzat karta hai to sab jaanta hai… dhoka nahi do\"). ANIMATED like AS007 (user: \"11 Lab ke wo le raha hoon, aise hi banana, baaki free\"): paid image-to-video clips from saved 2D Sabaq pictures (no new pictures needed), Laksh voice, everything else free. Quran 8:27 meaning only, no Arabic. Original story, fixed cast Bilal + Abbu.",
+ "characters": {
+  "bilal": "lib:bilal",
+  "abbu": "lib:abbu"
+ },
+ "outro": {
+  "text": "ایسے اور سبق کے لیے، افروز مرچنٹ کو فالو کریں۔",
+  "say": "ऐसे और सबक़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "roman": "Aise aur sabaq ke liye, Afroz Merchant ko follow karein.",
+  "img_from_scene": 20
+ },
+ "scenes": [
+  {
+   "text": "میں سمجھتا تھا میرے ابو بہت سیدھے ہیں… انہیں کچھ پتا نہیں چلتا۔",
+   "roman": "Main samajhta tha mere Abbu bohat SEEDHE hain… unhein kuch pata nahi chalta.",
+   "say": "मैं समझता था मेरे अब्बू बहुत सीधे हैं… उन्हें कुछ पता नहीं चलता।",
+   "hl": [
+    "seedhe"
+   ],
+   "src": "AS001/i18",
+   "veo2d": "The young man walks slowly out of the narrow brick lane at sunset, stops, looks back over his shoulder with a thoughtful sad face.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i18) The young man walks slowly out of the narrow brick lane at sunset, stops, looks back over his shoulder with a thoughtful sad face."
+  },
+  {
+   "text": "ابو کی چھوٹی سی دکان تھی، اور شام کو گلّے پر میں بیٹھتا تھا۔",
+   "roman": "Abbu ki chhoti si DUKAAN thi, aur shaam ko galle par main baithta tha.",
+   "say": "अब्बू की छोटी सी दुकान थी, और शाम को गल्ले पर मैं बैठता था।",
+   "hl": [
+    "dukaan"
+   ],
+   "src": "AS001/i2",
+   "veo2d": "The young man sits behind the shop counter, looks left and right at the empty lane, a light breeze moves dust.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i2) The young man sits behind the shop counter, looks left and right at the empty lane, a light breeze moves dust."
+  },
+  {
+   "text": "روز گلّے سے کچھ نوٹ چپکے سے اپنی جیب میں ڈال لیتا۔",
+   "roman": "Roz galle se kuch NOTE chupke se apni jeb mein daal leta.",
+   "say": "रोज़ गल्ले से कुछ नोट चुपके से अपनी जेब में डाल लेता।",
+   "hl": [
+    "note"
+   ],
+   "src": "AS001/i8",
+   "veo2d": "The young man quickly counts a few crumpled banknotes, glances at the door, then slips them into his shirt pocket, the bare bulb swings slightly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i8) The young man quickly counts a few crumpled banknotes, glances at the door, then slips them into his shirt pocket, the bare bulb swings slightly."
+  },
+  {
+   "text": "پھر گھر جا کر کہتا: ابو، کتابوں کے لیے پیسے چاہییں۔",
+   "roman": "Phir ghar ja kar kehta: Abbu, KITAABON ke liye paise chahiyein.",
+   "say": "फिर घर जा कर कहता: अब्बू, किताबों के लिए पैसे चाहिएँ।",
+   "hl": [
+    "kitaabon"
+   ],
+   "src": "AS002/i9",
+   "veo2d": "The young man sitting on the steps looks up at his father and speaks, the father listens with a calm face.",
+   "cx": 0.45,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS002/i9) The young man sitting on the steps looks up at his father and speaks, the father listens with a calm face."
+  },
+  {
+   "text": "ابو بغیر کوئی سوال کیے، جیب سے پیسے نکال کر دے دیتے۔",
+   "roman": "Abbu baghair koi SAWAAL kiye, jeb se paise nikaal kar de dete.",
+   "say": "अब्बू बग़ैर कोई सवाल किए, जेब से पैसे निकाल कर दे देते।",
+   "hl": [
+    "sawaal"
+   ],
+   "src": "AS002/i9",
+   "veo2d": "The old father smiles gently and hands the folded paper money to his son, the son takes it quickly and looks away.",
+   "cx": 0.55,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS002/i9) The old father smiles gently and hands the folded paper money to his son, the son takes it quickly and looks away."
+  },
+  {
+   "text": "کبھی کالج کا ٹور، کبھی فیس، کبھی کوئی نیا بہانہ۔",
+   "roman": "Kabhi college ka tour, kabhi fees, kabhi koi naya BAHANA.",
+   "say": "कभी कॉलेज का टूर, कभी फ़ीस, कभी कोई नया बहाना।",
+   "hl": [
+    "bahana"
+   ],
+   "src": "AS001/i10",
+   "veo2d": "The young man stands at the shop door, smiles to himself and pats his shirt pocket, then looks down the lane, pigeons fly over the rooftops.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i10) The young man stands at the shop door, smiles to himself and pats his shirt pocket, then looks down the lane, pigeons fly over the rooftops."
+  },
+  {
+   "text": "اور وہ پیسے میں دوستوں کے ساتھ اڑا دیتا۔ دل میں سوچتا: ابو کو کیا پتا۔",
+   "roman": "Aur woh paise main doston ke saath URA deta. Dil mein sochta: Abbu ko kya pata.",
+   "say": "और वो पैसे मैं दोस्तों के साथ उड़ा देता। दिल में सोचता: अब्बू को क्या पता।",
+   "hl": [
+    "ura"
+   ],
+   "src": "AS004/i0",
+   "veo2d": "The young man walks fast and carelessly through the busy evening street, smiling, swinging his bag, people blur past.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS004/i0) The young man walks fast and carelessly through the busy evening street, smiling, swinging his bag, people blur past."
+  },
+  {
+   "text": "ادھر ابو سردیوں کی صبح، پتلی سی شال میں، اپنی پرانی سائیکل ٹھیک کرتے۔",
+   "roman": "Udhar Abbu sardiyon ki subah, patli si SHAAL mein, apni purani cycle theek karte.",
+   "say": "उधर अब्बू सर्दियों की सुबह, पतली सी शॉल में, अपनी पुरानी साइकिल ठीक करते।",
+   "hl": [
+    "shaal"
+   ],
+   "src": "AS002/i16",
+   "veo2d": "In the cold misty dawn the old father shivers slightly, pulls his thin shawl tighter and keeps oiling the bicycle chain.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS002/i16) In the cold misty dawn the old father shivers slightly, pulls his thin shawl tighter and keeps oiling the bicycle chain."
+  },
+  {
+   "text": "نئی سائیکل کے پیسے کبھی نہیں ہوتے تھے۔",
+   "roman": "Nayi cycle ke paise KABHI nahi hote the.",
+   "say": "नई साइकिल के पैसे कभी नहीं होते थे।",
+   "hl": [
+    "kabhi"
+   ],
+   "src": "AS002/i5",
+   "veo2d": "The old father slowly pedals the old black bicycle away down the dusty street, his shoulders low, morning light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS002/i5) The old father slowly pedals the old black bicycle away down the dusty street, his shoulders low, morning light."
+  },
+  {
+   "text": "ایک رات مجھے اور پیسے چاہیے تھے۔ میں ابو کی الماری میں ڈھونڈنے لگا۔",
+   "roman": "Ek raat mujhe aur paise chahiye the. Main Abbu ki ALMAARI mein dhoondne laga.",
+   "say": "एक रात मुझे और पैसे चाहिए थे। मैं अब्बू की अलमारी में ढूँढने लगा।",
+   "hl": [
+    "almaari"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "The young man peeks carefully around the corner of the wall, then steps forward slowly on tiptoe.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture NEW/N2) The young man peeks carefully around the corner of the wall, then steps forward slowly on tiptoe."
+  },
+  {
+   "text": "وہاں ایک پرانا کاغذ ملا۔ اس پر ابو کی لکھائی تھی۔",
+   "roman": "Wahan ek purana KAGHAZ mila. Us par Abbu ki likhai thi.",
+   "say": "वहाँ एक पुराना काग़ज़ मिला। उस पर अब्बू की लिखाई थी।",
+   "hl": [
+    "kaghaz"
+   ],
+   "src": "AS001/i13",
+   "veo2d": "Slow push-in on the old sheet of paper covered in tiny pencil scribbles, the paper corner flutters slightly in a breeze.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i13) Slow push-in on the old sheet of paper covered in tiny pencil scribbles, the paper corner flutters slightly in a breeze."
+  },
+  {
+   "text": "ہر تاریخ، ہر رقم، جو میں نے لی تھی… اور ساتھ میں میرا ہر بہانہ۔",
+   "roman": "Har tareekh, har RAQAM, jo main ne li thi… aur saath mein mera har bahana.",
+   "say": "हर तारीख़, हर रक़म, जो मैं ने ली थी… और साथ में मेरा हर बहाना।",
+   "hl": [
+    "raqam"
+   ],
+   "src": "AS001/i13",
+   "veo2d": "Very slow camera movement down the rows of tiny pencil scribbles on the old paper, soft lamp light flickers.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i13) Very slow camera movement down the rows of tiny pencil scribbles on the old paper, soft lamp light flickers."
+  },
+  {
+   "text": "اور سب سے نیچے لکھا تھا: یا اللہ، میرے بیٹے کو ہدایت دے، اس کی عزت کبھی لوگوں کے سامنے نہ جائے۔",
+   "roman": "Aur sab se neeche likha tha: Ya Allah, mere bete ko HIDAYAT de, us ki izzat kabhi logon ke saamne na jaaye.",
+   "say": "और सबसे नीचे लिखा था: या अल्लाह, मेरे बेटे को हिदायत दे, उसकी इज़्ज़त कभी लोगों के सामने न जाए।",
+   "hl": [
+    "hidayat"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "The young man stands frozen behind the wall, his eyes fill with tears and he slowly covers his mouth with his hand.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture NEW/N2) The young man stands frozen behind the wall, his eyes fill with tears and he slowly covers his mouth with his hand."
+  },
+  {
+   "text": "میرے ہاتھ کانپنے لگے۔ ابو کو سب پتا تھا… سب کچھ۔",
+   "roman": "Mere haath kaanpne lage. Abbu ko SAB pata tha… sab kuch.",
+   "say": "मेरे हाथ काँपने लगे। अब्बू को सब पता था… सब कुछ।",
+   "hl": [
+    "sab"
+   ],
+   "src": "AS004/i18",
+   "veo2d": "The old father sits alone on the charpai under the lantern, holding his old phone, and slowly looks up toward the door with a quiet tired face.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS004/i18) The old father sits alone on the charpai under the lantern, holding his old phone, and slowly looks up toward the door with a quiet tired face."
+  },
+  {
+   "text": "میں نے کانپتی آواز میں پوچھا: ابو، آپ کو سب پتا تھا، پھر بھی آپ چپ رہے؟",
+   "roman": "Main ne kaanpti awaaz mein poocha: Abbu, aap ko sab pata tha, phir bhi aap CHUP rahe?",
+   "say": "मैं ने काँपती आवाज़ में पूछा: अब्बू, आपको सब पता था, फिर भी आप चुप रहे?",
+   "hl": [
+    "chup"
+   ],
+   "src": "AS002/i7",
+   "veo2d": "The young man stands with trembling hands and speaks, the old father sits quietly on the charpai looking down.",
+   "cx": 0.55,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS002/i7) The young man stands with trembling hands and speaks, the old father sits quietly on the charpai looking down."
+  },
+  {
+   "text": "ابو نے سر اٹھایا اور مسکرائے: بیٹا، میں سیدھا نہیں ہوں۔ میں تجھ سے محبت کرتا ہوں۔",
+   "roman": "Abbu ne sar uthaya aur muskuraye: Beta, main seedha nahi hoon. Main tujh se MOHABBAT karta hoon.",
+   "say": "अब्बू ने सर उठाया और मुस्कुराए: बेटा, मैं सीधा नहीं हूँ। मैं तुझसे मोहब्बत करता हूँ।",
+   "hl": [
+    "mohabbat"
+   ],
+   "src": "AS002/i7",
+   "veo2d": "The old father slowly raises his head and gives a small calm smile, the young man falls silent and lowers his hands.",
+   "cx": 0.45,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS002/i7) The old father slowly raises his head and gives a small calm smile, the young man falls silent and lowers his hands."
+  },
+  {
+   "text": "سوچ تو ہر کوئی سکتا ہے۔ مگر جو عزت کرتا ہے، وہ سب جان کر بھی برداشت کرتا ہے۔",
+   "roman": "Soch to har koi sakta hai. Magar jo izzat karta hai, woh sab jaan kar bhi BARDASHT karta hai.",
+   "say": "सोच तो हर कोई सकता है। मगर जो इज़्ज़त करता है, वो सब जान कर भी बर्दाश्त करता है।",
+   "hl": [
+    "bardasht"
+   ],
+   "src": "AS002/i9",
+   "veo2d": "The old father places his hand gently on his son's shoulder and talks softly, the son listens with wet eyes, the lantern glows.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS002/i9) The old father places his hand gently on his son's shoulder and talks softly, the son listens with wet eyes, the lantern glows."
+  },
+  {
+   "text": "میں ان کے قدموں میں بیٹھ کر بچوں کی طرح رو پڑا۔",
+   "roman": "Main un ke qadmon mein baith kar bachon ki tarah RO pada.",
+   "say": "मैं उनके क़दमों में बैठ कर बच्चों की तरह रो पड़ा।",
+   "hl": [
+    "ro"
+   ],
+   "src": "AS002/i18",
+   "veo2d": "The young man hugs his father tightly and cries, the father slowly pats his back and smiles gently with wet eyes.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS002/i18) The young man hugs his father tightly and cries, the father slowly pats his back and smiles gently with wet eyes."
+  },
+  {
+   "text": "قرآن میں اللہ فرماتا ہے: اے ایمان والو، جان بوجھ کر اپنی امانتوں میں خیانت نہ کرو۔",
+   "roman": "Quran mein Allah farmata hai: Ae imaan walo, jaan boojh kar apni AMANATON mein khayanat na karo.",
+   "say": "क़ुरआन में अल्लाह फ़रमाता है: ऐ ईमान वालो, जान बूझ कर अपनी अमानतों में ख़ियानत न करो।",
+   "hl": [
+    "amanaton"
+   ],
+   "src": "AS001/i20",
+   "veo2d": "Soft dawn light slowly moves across the closed resting book on the wooden stand, tiny dust particles float gently in the light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i20) Soft dawn light slowly moves across the closed resting book on the wooden stand, tiny dust particles float gently in the light."
+  },
+  {
+   "text": "یاد رکھیں: کوئی بھی سیدھا نہیں ہوتا۔ جو آپ کی عزت کرتا ہے، وہ سب جانتا ہے۔",
+   "roman": "Yaad rakhein: koi bhi SEEDHA nahi hota. Jo aap ki izzat karta hai, woh sab jaanta hai.",
+   "say": "याद रखें: कोई भी सीधा नहीं होता। जो आपकी इज़्ज़त करता है, वो सब जानता है।",
+   "hl": [
+    "seedha"
+   ],
+   "src": "AS004/i15",
+   "veo2d": "The young man hugs his father in the dawn courtyard, the father smiles and pats his back, steam rises from the cup of tea.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS004/i15) The young man hugs his father in the dawn courtyard, the father smiles and pats his back, steam rises from the cup of tea."
+  },
+  {
+   "text": "آپ کوئی بھی کھیل کھیل لیں، وہ صرف محبت کی وجہ سے آپ کے ساتھ ہے۔",
+   "roman": "Aap koi bhi khel khel lein, woh sirf MOHABBAT ki wajah se aap ke saath hai.",
+   "say": "आप कोई भी खेल खेल लें, वो सिर्फ़ मोहब्बत की वजह से आपके साथ है।",
+   "hl": [
+    "mohabbat"
+   ],
+   "src": "NEW/N4",
+   "veo2d": "The father and son walk together slowly down the lamp-lit lane toward the camera, both smiling softly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture NEW/N4) The father and son walk together slowly down the lamp-lit lane toward the camera, both smiling softly."
+  },
+  {
+   "text": "اس لیے کسی کو سیدھا سمجھ کر کبھی دھوکا نہ دیں۔",
+   "roman": "Is liye kisi ko seedha samajh kar kabhi DHOKA na dein.",
+   "say": "इसलिए किसी को सीधा समझ कर कभी धोखा न दें।",
+   "hl": [
+    "dhoka"
+   ],
+   "src": "AS001/i18",
+   "veo2d": "The young man walks slowly out of the narrow brick lane at sunset, wipes a tear and then smiles softly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i18) The young man walks slowly out of the narrow brick lane at sunset, wipes a tear and then smiles softly."
+  }
+ ]
+}
