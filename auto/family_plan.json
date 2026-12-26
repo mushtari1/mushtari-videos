@@ -123,7 +123,13 @@
    "slug": "mobile-ki-lat",
    "title": "Mobile Ka Nasha",
    "idea": "Hamza raat bhar mobile; namaz aur padhai chhoot jati hai; Ammi ka sabr",
-   "status": "todo"
+   "status": "rendered",
+   "file": "cartoons/family/F007-mobile-ka-nasha.mp4",
+   "script": "auto/family/F007-mobile-ka-nasha.json",
+   "duration": 119.4,
+   "rendered_date": "2026-12-26",
+   "story_jpg": "cartoons/family/F007-story.jpg",
+   "note": "voice-over style (Laksh), pictures reused from F001-F005, hadith Sahih Bukhari 6412 (text read), talaffuz checked"
   },
   {
    "id": "F008",

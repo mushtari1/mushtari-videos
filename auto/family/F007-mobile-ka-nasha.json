@@ -1,0 +1,314 @@
+{
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "follow": "Family movies • follow karein",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "nasheed",
+ "music_volume": 0.32,
+ "sfx_volume": 0.35,
+ "audience": "family (general audience, not made for kids)",
+ "max_len": 120,
+ "min_len": 90,
+ "id": "F007",
+ "ref": "Sahih Bukhari 6412",
+ "title": [
+  "MOBILE ka NASHA",
+  "raat bhar screen… phir kya hua?"
+ ],
+ "yt_title": "Mobile Ka Nasha | Family Mini Movie | Waqt Ki Qadar | Mushtari Cartoons",
+ "note": "FREE MODE + PAID VOICE (Laksh): every picture reused from F001-F005 (cache/kahani), 0 picture credits. Original story. Hadith: Sahih Bukhari 6412 (two blessings: health and free time); text read, saved in auto/hadith/bukhari/6412.json; meaning only, no Arabic voiced.",
+ "hadith_file": "auto/hadith/bukhari/6412.json",
+ "characters": {
+  "f_abbu": "lib:f_abbu",
+  "f_ammi": "lib:f_ammi",
+  "f_hamza": "lib:f_hamza",
+  "f_sara": "lib:f_sara",
+  "f_dost": "lib:f_dost"
+ },
+ "outro": {
+  "text": "آپ روز کتنا وقت موبائل پر گزارتے ہیں؟ ایسی اور فیملی موویز کے لیے مشتری کارٹونز کو فالو کریں۔",
+  "roman": "Aap roz kitna waqt mobile par guzaarte hain? Aisi aur family movies ke liye Mushtari Cartoons ko follow karein."
+ },
+ "scenes": [
+  {
+   "text": "جب سے حمزہ کو نیا موبائل ملا تھا، اس کی نظر اسکرین سے ہٹتی ہی نہیں تھی۔",
+   "roman": "Jab se Hamza ko naya MOBILE mila tha, us ki nazar screen se hat-ti hi nahi thi.",
+   "hl": [
+    "mobile"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F005 picture 2: The grandfather sitting in an old armchair holding a folded newspaper out towards the 13-year-old boy, who sits on the sofa looking at a mobile phone )",
+   "from": "F005/i2"
+  },
+  {
+   "text": "رات کو سب سو جاتے، مگر حمزہ بستر پر لیٹ کر گھنٹوں ویڈیوز دیکھتا رہتا۔",
+   "roman": "Raat ko sab so jaate, magar Hamza bistar par let kar ghanton VIDEOS dekhta rehta.",
+   "hl": [
+    "videos"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F002 picture 8: The 13-year-old boy laughing confidently with his hands behind his head, lying on a bed, cheeky look)",
+   "from": "F002/i8"
+  },
+  {
+   "text": "رات کے دو بج جاتے، تین بج جاتے… آنکھیں لال، مگر دل کہتا: بس ایک ویڈیو اور۔",
+   "roman": "Raat ke do baj jaate, teen baj jaate… aankhein laal, magar dil kehta: bas EK video aur.",
+   "hl": [
+    "ek"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F003 picture 8: The 13-year-old boy lying awake in bed at night in a dark simple bedroom, eyes open, staring at the ceiling, worried, moonlight from the window)",
+   "from": "F003/i8"
+  },
+  {
+   "text": "فجر کے وقت امی اٹھتیں، اور پیار سے آواز دیتیں: حمزہ بیٹا، نماز کا وقت ہے۔",
+   "roman": "Fajr ke waqt Ammi uthtin, aur pyaar se awaaz deteen: Hamza beta, NAMAZ ka waqt hai.",
+   "hl": [
+    "namaz"
+   ],
+   "chars": [
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 2: Early dark morning before dawn, the mother making parathas on a griddle in a small Pakistani kitchen, steam from a tea pot, her hair fully covered by )",
+   "from": "F002/i2"
+  },
+  {
+   "text": "سارہ جگانے آئی، تو حمزہ نے ہاتھ ہلا کر منہ پھیر لیا: ابھی نہیں، نیند آ رہی ہے۔",
+   "roman": "Sara jagane aayi, to Hamza ne haath hila kar mooh pher liya: abhi NAHI, neend aa rahi hai.",
+   "hl": [
+    "nahi"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "(reused F003 picture 5: The 13-year-old boy turning his face away and waving his hand dismissively at his little sister, her hair fully covered by a small pink dupatta, his e)",
+   "from": "F003/i5"
+  },
+  {
+   "text": "اسکول سے دیر، ہوم ورک ادھورا، اور گھر آتے ہی غصہ۔",
+   "roman": "School se der, homework adhoora, aur ghar aate hi GHUSSA.",
+   "hl": [
+    "ghussa"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_ammi"
+   ],
+   "img": "(reused F001 picture 0: A 13-year-old boy in school uniform throwing his school bag on the floor of a modest Pakistani home living room, angry face, his mother in the kitchen)",
+   "from": "F001/i0"
+  },
+  {
+   "text": "کلاس میں آنکھیں بند ہونے لگتیں، اور سبق کچھ سمجھ نہ آتا۔",
+   "roman": "Class mein aankhein band hone lagtin, aur SABAQ kuch samajh na aata.",
+   "hl": [
+    "sabaq"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(reused F004 picture 1: Inside a simple Pakistani classroom with wooden desks, the mischievous schoolboy friend sitting next to the 13-year-old boy, leaning over and whisperi)",
+   "from": "F004/i1"
+  },
+  {
+   "text": "امی نے ناراض ہونے کے بجائے پیار سے کندھے پر ہاتھ رکھا: بیٹا، تھوڑا کم کر لو۔",
+   "roman": "Ammi ne naraaz hone ke bajaye pyaar se kandhe par haath rakha: beta, thoda KAM kar lo.",
+   "hl": [
+    "kam"
+   ],
+   "chars": [
+    "f_ammi",
+    "f_hamza"
+   ],
+   "img": "(reused F001 picture 1: The mother gently touching the shoulder of her upset son in a simple Pakistani living room, soft warm light, she is calm and loving)",
+   "from": "F001/i1"
+  },
+  {
+   "text": "حمزہ ہر بار وعدہ کرتا، اور ہر رات بھول جاتا۔ مگر امی کا صبر نہ ٹوٹا۔",
+   "roman": "Hamza har baar waada karta, aur har raat bhool jaata. Magar Ammi ka SABR na toota.",
+   "hl": [
+    "sabr"
+   ],
+   "chars": [
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 6: The mother with a small quiet smile pouring tea, her hair fully covered by a maroon dupatta, her eyes a little tired, soft morning light)",
+   "from": "F002/i6"
+  },
+  {
+   "text": "وہ روز رات کو برتن دھوتے ہوئے، حمزہ کے لیے دعا کرتیں۔",
+   "roman": "Woh roz raat ko bartan dhote hue, Hamza ke liye DUA kartin.",
+   "hl": [
+    "dua"
+   ],
+   "chars": [
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 1: A tired mother washing a big pile of dishes alone at a small kitchen sink late at night, her hair fully covered by a maroon dupatta, a single yellow b)",
+   "from": "F002/i1"
+  },
+  {
+   "text": "پھر ایک دن اسکول سے فون آیا: حمزہ امتحان میں فیل ہو گیا ہے۔",
+   "roman": "Phir ek din school se phone aaya: Hamza imtihaan mein FAIL ho gaya hai.",
+   "hl": [
+    "fail"
+   ],
+   "chars": [
+    "f_ammi",
+    "f_hamza"
+   ],
+   "img": "(reused F004 picture 8: The mother, her hair fully covered by her dupatta, listening to a simple mobile phone at her ear with a serious face, the 13-year-old boy frozen in th)",
+   "from": "F004/i8"
+  },
+  {
+   "text": "رپورٹ کارڈ دیکھ کر حمزہ کی آنکھیں بھر آئیں۔",
+   "roman": "Report card dekh kar Hamza ki AANKHEIN bhar aayin.",
+   "hl": [
+    "aankhein"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F003 picture 11: Emotional close-up of the 13-year-old boy at a simple dinner floor mat, eyes wet, biting his lip, struggling inside, warm lamp light)",
+   "from": "F003/i11"
+  },
+  {
+   "text": "رات کو ابو نے پاس بٹھا کر کہا: بیٹا، موبائل برا نہیں، مگر اس کا غلام بننا برا ہے۔",
+   "roman": "Raat ko Abbu ne paas bitha kar kaha: beta, mobile bura nahi, magar us ka GHULAAM banna bura hai.",
+   "hl": [
+    "ghulaam"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "(reused F004 picture 11: Night in a modest Pakistani home, the calm father sitting on a floor mat and gently placing his hand on the shoulder of the 13-year-old boy who sits w)",
+   "from": "F004/i11"
+  },
+  {
+   "text": "حمزہ نے سر جھکا کر مانا: ابو، میں رات بھر موبائل چلاتا ہوں، نماز بھی چھوٹ جاتی ہے۔",
+   "roman": "Hamza ne sar jhuka kar maana: Abbu, main raat bhar mobile chalata hoon, NAMAZ bhi chhoot jaati hai.",
+   "hl": [
+    "namaz"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_abbu"
+   ],
+   "img": "(reused F003 picture 12: The 13-year-old boy standing with his head bowed in front of his seated father in a simple Pakistani living room at night, confessing, the father list)",
+   "from": "F003/i12"
+  },
+  {
+   "text": "پھر وہ امی کے پاس گیا: امی، مجھے معاف کر دیں۔ امی نے فوراً بانہیں پھیلا دیں۔",
+   "roman": "Phir woh Ammi ke paas gaya: Ammi, mujhe MAAF kar dein. Ammi ne foran baahein phaila deen.",
+   "hl": [
+    "maaf"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 17: The 13-year-old boy standing ashamed with his head bowed in front of his mother, the mother reaching out her arms, her hair fully covered by a maroon )",
+   "from": "F002/i17"
+  },
+  {
+   "text": "اس رات حمزہ نے موبائل امی کو دے دیا، اور جلدی سو گیا۔",
+   "roman": "Us raat Hamza ne mobile Ammi ko de diya, aur JALDI so gaya.",
+   "hl": [
+    "jaldi"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F003 picture 18: The 13-year-old boy sleeping peacefully with a soft smile in his simple bed at night, a blanket over him, calm moonlight through the window)",
+   "from": "F003/i18"
+  },
+  {
+   "text": "اگلی صبح وہ فجر میں خود اٹھا، اور دن بھر کے کام وقت پر کیے۔",
+   "roman": "Agli subah woh Fajr mein KHUD utha, aur din bhar ke kaam waqt par kiye.",
+   "hl": [
+    "khud"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "(reused F002 picture 20: A happy Pakistani family working together in a bright morning home: the father fixing a shelf, the boy sweeping, the little girl carrying a tea tray c)",
+   "from": "F002/i20"
+  },
+  {
+   "text": "اب موبائل صرف ایک گھنٹہ، اور باقی وقت پڑھائی اور گھر والوں کے ساتھ۔",
+   "roman": "Ab mobile sirf EK GHANTA, aur baaqi waqt parhai aur ghar walon ke saath.",
+   "hl": [
+    "ek ghanta"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "(reused F001 picture 15: The boy studying seriously at a small desk at night with books and a lamp, his little sister sitting beside him with her own book)",
+   "from": "F001/i15"
+  },
+  {
+   "text": "امی کی آنکھوں میں خوشی کے آنسو تھے۔ ان کا صبر رنگ لے آیا۔",
+   "roman": "Ammi ki aankhon mein KHUSHI ke aansu the. Un ka sabr rang le aaya.",
+   "hl": [
+    "khushi"
+   ],
+   "chars": [
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 16: Close-up of the loving mother smiling with teary eyes, her hair fully covered by a maroon dupatta, warm lamp light)",
+   "from": "F002/i16"
+  },
+  {
+   "text": "ابو نے حمزہ کو گلے لگا لیا۔ گھر میں پھر سے رونق لوٹ آئی۔",
+   "roman": "Abbu ne Hamza ko GALE laga liya. Ghar mein phir se ronaq laut aayi.",
+   "hl": [
+    "gale"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza",
+    "f_ammi",
+    "f_sara"
+   ],
+   "img": "(reused F003 picture 13: The father hugging his son tightly, eyes wet with tears, the mother and little sister watching from the doorway, very emotional warm scene)",
+   "from": "F003/i13"
+  },
+  {
+   "text": "نبی کریم نے فرمایا: دو نعمتیں ایسی ہیں جن کے بارے میں بہت سے لوگ گھاٹے میں ہیں: صحت اور فارغ وقت۔ صحیح بخاری، چھ ہزار چار سو بارہ۔",
+   "roman": "Nabi Kareem (S.A.W) ne farmaya: do nematein aisi hain jin ke baare mein bahut se log ghaate mein hain: SEHAT aur FAARIGH waqt. Sahih Bukhari, 6412.",
+   "hl": [
+    "sehat",
+    "faarigh"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_ammi",
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "(reused F001 picture 19: A peaceful family scene at sunset on a simple rooftop, parents sitting together and their children beside them, soft golden light, calm and grateful m)",
+   "from": "F001/i19"
+  },
+  {
+   "text": "سبق: وقت اللہ کی امانت ہے۔ موبائل کو اپنا خادم بنائیے، مالک نہیں۔",
+   "roman": "Sabaq: waqt Allah ki AMANAT hai. Mobile ko apna khaadim banaiye, maalik nahi.",
+   "hl": [
+    "amanat"
+   ],
+   "chars": [],
+   "same": 20,
+   "img": "(same picture as scene 20)"
+  }
+ ]
+}
