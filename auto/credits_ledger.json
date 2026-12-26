@@ -140,16 +140,21 @@
    "/v1/flows/image": 7956,
    "/v1/text-to-speech/2pg8v7TIQjDTP7apefCe": 299,
    "/v1/text-to-speech/3T5Zbv3ekfwIvj6wyRNC": 78,
+   "/v1/text-to-speech/6innPS5g5XsDV9RKarZV": 20,
+   "/v1/text-to-speech/EOVWRw7W6a4APRVJCVFC": 16,
    "/v1/text-to-speech/GnmcdQ5D9NktfEwK2h3j": 137,
+   "/v1/text-to-speech/NbvR1eY6Q8ivACdEO8PV": 20,
+   "/v1/text-to-speech/QqVgUvZa7Xy2xBsIUhxW": 20,
    "/v1/text-to-speech/VJLzaEMetiY2qW89X7GM": 310,
    "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 994,
    "/v1/text-to-speech/k7nOSUCadIEwB6fdJmbw": 106,
    "/v1/text-to-speech/loam69dWMuO02Rk0RG3L": 263,
+   "/v1/text-to-speech/m6ybhpNPDDgyT2aEYE04": 16,
    "/v1/text-to-speech/o85TqPN3F4P7dWae2paA": 153,
    "/v1/text-to-speech/qdco8xGXiMJZ4OMhnmh8": 83,
    "/v1/text-to-speech/vS4crih74vZSDabYRsKh": 153,
    "/v1/text-to-speech/vamP8SB8evZBLrSqB3oW": 189
   },
-  "spent": 10721
+  "spent": 10813
  }
 }
