@@ -1,0 +1,110 @@
+{
+ "id": "P010",
+ "slug": "tp-hit-subah",
+ "perfume": "TP HIT",
+ "photo": "branding/assets/perfume/tphit.jpg",
+ "handle": "@mushtariperfume",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "perfume_pro",
+ "music_volume": 0.2,
+ "sfx_volume": 0.35,
+ "length": [
+  20,
+  30
+ ],
+ "series": "مشتری پرفیوم",
+ "title": "صبح کا پہلا ٹریڈ، ٹی پی ہٹ؟",
+ "subtitle": "",
+ "part": "روز ایک خوشبو",
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury cinematic film still, vertical 9:16, dark moody interior with rich black and warm gold tones, soft golden rim light, shallow depth of field, elegant premium perfume-commercial look, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage, no split screen, no borders.",
+ "note": "Scenes with 'real' use the REAL product photo: run auto/tools/perfume_frames.py on this file BEFORE cinema_engine.py (otherwise the engine would generate a fake bottle).",
+ "scenes": [
+  {
+   "text": "صبح کا پہلا ٹریڈ، اور ٹی پی ہٹ؟",
+   "roman": "Subah ka pehla trade, aur TP hit?",
+   "hl": [
+    "subah",
+    "tp",
+    "hit"
+   ],
+   "img": "Early golden sunrise light through tall windows of a dark elegant home study, a young man in a crisp white shirt leaning back in a leather chair with a satisfied smile and eyes closed, a cup of tea steaming on the black desk, a laptop glowing soft green beside it. An invented person, not a celebrity. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "deep cinematic boom impact hit with shimmer"
+  },
+  {
+   "text": "چائے ابھی گرم ہے، اور ٹارگٹ لگ گیا۔",
+   "roman": "Chai abhi garam hai, aur target lag gaya.",
+   "hl": [
+    "chai",
+    "target"
+   ],
+   "img": "Close-up of a man's hand lifting a white porcelain tea cup with steam rising, a laptop in soft focus behind it glowing with rising green candlestick shapes, warm golden sunrise light, dark rich background. Only the hand, no face, no wristwatch. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+   "move": "right",
+   "fx": "dust",
+   "sfx": "bright cash register ka-ching"
+  },
+  {
+   "text": "ایسی صبح کی خوشبو: مشتری ٹی پی ہٹ۔",
+   "roman": "Aisi subah ki khushboo: Mushtari TP HIT.",
+   "hl": [
+    "mushtari",
+    "tp",
+    "hit"
+   ],
+   "img": "REAL PRODUCT PHOTO, pre-placed by auto/tools/perfume_frames.py, never generated.",
+   "real": "wide",
+   "move": "in",
+   "fx": "light",
+   "sfx": "two quick perfume spray mist sprays close up"
+  },
+  {
+   "text": "پورا دن جیت کے موڈ میں۔ ٹی پی ہٹ لگاؤ، اور نکلو۔",
+   "roman": "Poora din jeet ke mood mein. TP HIT lagao, aur niklo.",
+   "hl": [
+    "jeet",
+    "mood",
+    "niklo"
+   ],
+   "img": "A well-dressed young man in a navy suit seen from behind stepping out of the front door of an elegant house into bright morning light, a black car waiting in the driveway, confident successful mood, warm golden tones. An invented person, face not visible. Any screens show only abstract glowing candlestick shapes with no numbers, no labels, no words. No perfume bottles, no brand names, no logos, no text anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "night city ambience footsteps on pavement"
+  },
+  {
+   "text": "Eau de Parfum، سو ملی لیٹر۔ ہر ٹریڈر کا، ہر موڈ۔",
+   "roman": "Eau de Parfum, 100 ml. Har trader ka, har mood.",
+   "hl": [
+    "trader",
+    "mood"
+   ],
+   "img": "REAL PRODUCT PHOTO, pre-placed by auto/tools/perfume_frames.py, never generated.",
+   "real": "close",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "magical sparkle shimmer chime"
+  },
+  {
+   "text": "قیمت کے لیے DM کریں، یا WhatsApp کریں۔",
+   "img": "REAL PRODUCT PHOTO END CARD, pre-placed by auto/tools/perfume_frames.py, never generated.",
+   "real": "card",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "two quick perfume spray mist sprays close up"
+  }
+ ],
+ "outro": {
+  "text": "فالو کریں، روز ایک نئی خوشبو۔",
+  "roman": "Follow karein, roz ek nayi khushboo.",
+  "hl": [
+   "follow"
+  ],
+  "big1": "مشتری پرفیوم",
+  "big2": "ٹی پی ہٹ",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 99
+ }
+}

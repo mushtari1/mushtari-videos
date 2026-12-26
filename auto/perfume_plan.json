@@ -168,6 +168,23 @@
    "ig_first_comment_id": "17926781631532103",
    "ig_story_id": "18145885036536566",
    "story_clip": "stories/new/2026-12-26-perfume-P009-ppi.mp4"
+  },
+  {
+   "id": "P010",
+   "slug": "tp-hit-subah",
+   "perfume": "MUSHTARI TP HIT",
+   "photo": "branding/assets/perfume/tphit.jpg",
+   "site_hook": "TP hit hua? Ye lagao",
+   "site_line": "Jeet ka jashn. Jis din target lage, us din ki khushboo.",
+   "round": 2,
+   "hook": "Subah ka pehla trade, aur TP hit?",
+   "status": "rendered",
+   "script": "auto/perfume/P010-tp-hit-subah.json",
+   "file": "perfume/P010-tp-hit-subah.mp4",
+   "story_image": "perfume/P010-story.jpg",
+   "duration": 22.2,
+   "rendered": "2026-12-26",
+   "note_render": "Round 2 (new morning moment); free pictures, Laksh voice; frames checked: real bottle intact"
   }
  ],
  "ig_account": "17841457082493521"
