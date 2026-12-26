@@ -87,7 +87,7 @@
    "ep": 2,
    "script": "auto/drama/MKW02F-mitti-ka-wada-2-free-film.json",
    "file": "personal/MKW02F-mitti-ka-wada-2-free-film.mp4",
-   "status": "rendered",
+   "status": "remake",
    "duration": 240.4,
    "rendered_date": "2026-12-26",
    "voice_lines": 46,
@@ -95,7 +95,8 @@
    "voices": "ElevenLabs cast voices only (46 lines); pictures/motion = Episode 1 clips (free)",
    "lip_sync": "Wav2Lip on 44 spoken shots (scenes 1-2 dua, hands over face, skipped)",
    "talaffuz": "ok (46 lines, lowest 0.86)",
-   "note": "standing post (user: episode bante hi upload kar dena)"
+   "note": "standing post (user: episode bante hi upload kar dena)",
+   "remake_note": "user 2026-12-26 6 AM: 'Episode 2 new tasveer ke saath banao… mazaa nahi aa raha' (free version reused Episode 1 clips). Not posted; new ElevenLabs pictures, voices kept."
   }
  ],
  "outline_old_family_version": [
