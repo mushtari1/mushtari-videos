@@ -106,10 +106,16 @@
    "name": "Surkh Oval Pathar",
    "hook": "Surkh rang, carat scale aur tester par",
    "clip": "gems/raw/1000470639.mp4",
-   "status": "rendered",
+   "status": "posted",
    "file": "gems/collection/GC07-surkh-oval.mp4",
    "story_image": "gems/collection/GC07-story.jpg",
-   "duration": 21.4
+   "duration": 21.4,
+   "posted_date": "2026-12-26",
+   "ig_media_id": "17967315971996202",
+   "ig_first_comment_id": "18113746036960964",
+   "ig_story_id": "timeout; history shows create_story succeeded 2026-12-26T03:03:09Z",
+   "ig_story_file": "stories/new/2026-12-26-gems-GC07-surkh-oval.mp4",
+   "yt_video_id": "JDIAZCWoQvE"
   },
   {
    "id": "GC08",
