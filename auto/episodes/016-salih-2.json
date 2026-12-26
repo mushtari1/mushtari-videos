@@ -1,0 +1,219 @@
+{
+ "id": "016",
+ "series": "قصص الانبیاء",
+ "title": "حضرت صالح",
+ "subtitle": "علیہ السلام",
+ "part": "پارٹ 2",
+ "source": "ماخذ: قرآن مجید، سورۃ الشعراء (26:153-154)، ہود (11:63)، الاعراف (7:75-76)",
+ "handle": "@mushtarieneki",
+ "yt_title": "Hazrat Saleh Ka Waqia Part 2 | Qaum Ne Nishani Maangi",
+ "refs": "Ash-Shu'ara 26:153-154; Hud 11:63; extra: Al-A'raf 7:75-76",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "subs": true,
+ "note": "FREE MODE: every picture reused from the saved Qasas library (no Gemini, no Veo); Laksh voice only. The she-camel is kept for Part 3.",
+ "outro": {
+  "text": "آگے کیا ہوا؟ پارٹ 3 میں: اللہ کی اونٹنی، اور پانی کی باری۔ مشتری نیکی کو follow کریں۔",
+  "roman": "Aage kya hua? Part 3 mein: Allah ki oontni, aur paani ki baari. Mushtari Neki ko follow karein.",
+  "hl": [
+   "part 3",
+   "oontni"
+  ],
+  "big1": "اگلا پارٹ",
+  "big2": "اللہ کی اونٹنی",
+  "line": "پارٹ 3 جلد آ رہا ہے",
+  "img_from_scene": 13
+ },
+ "scenes": [
+  {
+   "text": "قوم نے اپنے نبی سے کہا: تم پر تو جادو کر دیا گیا ہے! سنیے حضرت صالح علیہ السلام کا قصہ، پارٹ 2۔",
+   "roman": "Qaum ne apne Nabi se kaha: tum par to jaadu kar diya gaya hai! Suniye Hazrat Saleh alaihissalam ka qissa, Part 2.",
+   "hl": [
+    "jaadu",
+    "part 2"
+   ],
+   "img": "qasas-many-strong-ancient-arabian-warriors-of-d69e31.jpg",
+   "reuse_img": "qasas-many-strong-ancient-arabian-warriors-of-d69e31.jpg",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "crowd murmuring",
+   "sticker": "follow"
+  },
+  {
+   "text": "حضرت صالح علیہ السلام نے قومِ ثمود کو صرف ایک اللہ کی عبادت کی طرف بلایا تھا۔",
+   "roman": "Hazrat Saleh alaihissalam ne Qaum-e-Samood ko sirf ek Allah ki ibadat ki taraf bulaya tha.",
+   "hl": [
+    "ek allah"
+   ],
+   "img": "qasas-a-lone-man-standing-on-a-5d5fb0.jpg",
+   "reuse_img": "qasas-a-lone-man-standing-on-a-5d5fb0.jpg",
+   "move": "out",
+   "fx": "light",
+   "sfx": "lonely wind",
+   "shadow": true
+  },
+  {
+   "text": "مگر قوم کے بڑے لوگوں کو یہ بات پسند نہ آئی۔",
+   "roman": "Magar qaum ke bade logon ko ye baat pasand na aayi.",
+   "hl": [
+    "pasand"
+   ],
+   "img": "qasas-ancient-desert-townspeople-in-wool-robes-9eb956.jpg",
+   "reuse_img": "qasas-ancient-desert-townspeople-in-wool-robes-9eb956.jpg",
+   "move": "right",
+   "fx": "dust",
+   "sfx": "desert wind"
+  },
+  {
+   "text": "وہ بولے: تم تو بس ان لوگوں میں سے ہو جن پر جادو کر دیا گیا ہے۔",
+   "roman": "Woh bole: tum to bas un logon mein se ho jin par jaadu kar diya gaya hai.",
+   "hl": [
+    "jaadu"
+   ],
+   "img": "qasas-tall-rough-carved-stone-idols-standing-37577d.jpg",
+   "reuse_img": "qasas-tall-rough-carved-stone-idols-standing-37577d.jpg",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "crowd murmuring"
+  },
+  {
+   "text": "تم تو ہمارے جیسے ہی ایک انسان ہو۔",
+   "roman": "Tum to hamare jaise hi ek insaan ho.",
+   "hl": [
+    "insaan"
+   ],
+   "img": "qasas-a-crowd-of-ancient-townspeople-in-789595.jpg",
+   "reuse_img": "qasas-a-crowd-of-ancient-townspeople-in-789595.jpg",
+   "move": "left",
+   "fx": "dust",
+   "sfx": "crowd murmuring"
+  },
+  {
+   "text": "اگر تم سچے ہو، تو کوئی نشانی لے آؤ!",
+   "roman": "Agar tum sachche ho, to koi nishani le aao!",
+   "hl": [
+    "nishani"
+   ],
+   "img": "qasas-huge-ancient-stone-fortresses-and-tall-1d71bc.jpg",
+   "reuse_img": "qasas-huge-ancient-stone-fortresses-and-tall-1d71bc.jpg",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "desert wind"
+  },
+  {
+   "text": "حضرت صالح علیہ السلام نے فرمایا: اے میری قوم! ذرا سوچو۔",
+   "roman": "Hazrat Saleh alaihissalam ne farmaya: aye meri qaum! Zara socho.",
+   "hl": [
+    "socho"
+   ],
+   "img": "qasas-a-lone-man-standing-on-a-d6e70c.jpg",
+   "reuse_img": "qasas-a-lone-man-standing-on-a-d6e70c.jpg",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind",
+   "shadow": true
+  },
+  {
+   "text": "اگر میں اپنے رب کی طرف سے ایک روشن دلیل پر ہوں، اور اس نے مجھے اپنی رحمت دی ہے…",
+   "roman": "Agar main apne Rabb ki taraf se ek roshan daleel par hoon, aur us ne mujhe apni rehmat di hai…",
+   "hl": [
+    "roshan daleel",
+    "rehmat"
+   ],
+   "img": "qasas-majestic-rays-of-golden-light-breaking-a723fe.jpg",
+   "reuse_img": "qasas-majestic-rays-of-golden-light-breaking-a723fe.jpg",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft morning wind"
+  },
+  {
+   "text": "تو اگر میں اس کی نافرمانی کروں، تو اللہ سے مجھے کون بچائے گا؟ تم تو میرا نقصان ہی بڑھاؤ گے۔",
+   "roman": "To agar main us ki nafarmani karun, to Allah se mujhe kaun bachayega? Tum to mera nuqsaan hi badhaoge.",
+   "hl": [
+    "kaun bachayega",
+    "nuqsaan"
+   ],
+   "img": "qasas-a-blood-red-sun-sinking-behind-a-1c8b4a.jpg",
+   "reuse_img": "qasas-a-blood-red-sun-sinking-behind-a-1c8b4a.jpg",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "lonely wind"
+  },
+  {
+   "text": "پھر قوم کے مغرور سرداروں نے ان کمزور لوگوں سے پوچھا جو ایمان لے آئے تھے:",
+   "roman": "Phir qaum ke maghroor sardaron ne un kamzor logon se poocha jo imaan le aaye the:",
+   "hl": [
+    "maghroor",
+    "kamzor"
+   ],
+   "img": "qasas-an-ancient-desert-city-of-gigantic-8c7778.jpg",
+   "reuse_img": "qasas-an-ancient-desert-city-of-gigantic-8c7778.jpg",
+   "move": "right",
+   "fx": "dust",
+   "sfx": "desert wind"
+  },
+  {
+   "text": "کیا تم جانتے ہو کہ صالح اپنے رب کی طرف سے بھیجے گئے ہیں؟",
+   "roman": "Kya tum jaante ho ke Saleh apne Rabb ki taraf se bheje gaye hain?",
+   "hl": [
+    "bheje gaye"
+   ],
+   "img": "qasas-a-quiet-narrow-lane-in-an-b21728.jpg",
+   "reuse_img": "qasas-a-quiet-narrow-lane-in-an-b21728.jpg",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "night crickets"
+  },
+  {
+   "text": "انہوں نے کہا: جو پیغام وہ لائے ہیں، ہم اس پر ایمان رکھتے ہیں۔",
+   "roman": "Unhon ne kaha: jo paigham woh laaye hain, hum us par imaan rakhte hain.",
+   "hl": [
+    "imaan"
+   ],
+   "img": "qasas-a-small-group-of-humble-believers-9fdece.jpg",
+   "reuse_img": "qasas-a-small-group-of-humble-believers-9fdece.jpg",
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft morning wind"
+  },
+  {
+   "text": "مغرور بولے: جس پر تم ایمان لائے ہو، ہم اس کا انکار کرتے ہیں۔",
+   "roman": "Maghroor bole: jis par tum imaan laaye ho, hum us ka inkaar karte hain.",
+   "hl": [
+    "inkaar"
+   ],
+   "img": "qasas-close-view-of-rough-carved-stone-532520.jpg",
+   "reuse_img": "qasas-close-view-of-rough-carved-stone-532520.jpg",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "torches burning low, cold wind"
+  },
+  {
+   "text": "وہ نشانی مانگ رہے تھے… اور اللہ کی نشانی آنے والی تھی۔",
+   "roman": "Woh nishani maang rahe the… aur Allah ki nishani aane wali thi.",
+   "hl": [
+    "nishani"
+   ],
+   "img": "qasas-a-wide-golden-desert-plain-at-89d671.jpg",
+   "reuse_img": "qasas-a-wide-golden-desert-plain-at-89d671.jpg",
+   "move": "right",
+   "fx": "light",
+   "sfx": "desert wind"
+  },
+  {
+   "text": "سبق یہ ہے: حق کو ماننے کے لیے ضد نہ کرو۔ ایمان والے کمزور تھے، مگر سچ کے ساتھ کھڑے رہے۔ آپ کس کے ساتھ کھڑے ہیں؟",
+   "roman": "Sabaq ye hai: haq ko maanne ke liye zid na karo. Imaan wale kamzor the, magar sach ke saath khade rahe. Aap kis ke saath khade hain?",
+   "hl": [
+    "sabaq",
+    "sach"
+   ],
+   "img": "qasas-an-ordinary-modern-man-seen-only-2b144a.jpg",
+   "reuse_img": "qasas-an-ordinary-modern-man-seen-only-2b144a.jpg",
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft morning wind",
+   "sticker": "like"
+  }
+ ]
+}

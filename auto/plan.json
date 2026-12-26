@@ -296,7 +296,13 @@
    "part": "پارٹ 2",
    "topic": "They call him bewitched and demand a sign",
    "refs": "Ash-Shu'ara 26:153-154; Hud 11:61-63",
-   "status": "todo"
+   "status": "rendered",
+   "file": "islamic/016-salih-2.mp4",
+   "script": "auto/episodes/016-salih-2.json",
+   "duration": 81.4,
+   "rendered_date": "2026-12-26",
+   "note": "Laksh voice (ElevenLabs), everything else free (saved Qasas pictures); talaffuz checked 2026-12-26",
+   "stt_checked": true
   },
   {
    "id": "017",
