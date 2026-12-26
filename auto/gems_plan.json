@@ -164,12 +164,18 @@
    "id": "G009",
    "slug": "heera",
    "stone": "Heera (Diamond)",
-   "status": "rendered",
+   "status": "posted",
    "file": "gems/G009-heera.mp4",
    "script": "auto/gems/G009-heera.json",
    "duration": 85.7,
    "rendered_date": "2026-12-26",
-   "talaffuz": "all 11 lines ok"
+   "talaffuz": "all 11 lines ok",
+   "posted_date": "2026-12-26",
+   "date": "2026-12-26",
+   "ig_media_id": "18138916315742225",
+   "ig_first_comment_id": "18041548439906284",
+   "ig_story_id": "17936693973166011",
+   "yt_video_id": "Wv-Fka5QU3E"
   },
   {
    "id": "G010",
