@@ -463,6 +463,53 @@
    ],
    "comments": "IG brand: no new genuine comment without a reply (anum050990 all answered). YT Neki: 1 new comment from @Mr.Aashiq04 with empty text (sticker/removed), not replied. No spam.",
    "change": "GROWTH.md evidence 18: never reuse the same caption line 1 on two posts of the same account within 24 h; family_plan hook_ideas +2."
+  },
+  {
+   "date": "2026-12-26",
+   "time": "18:45Z",
+   "run": "nightly growth agent",
+   "window": "IG last 7 days incl. today; YT last 28 days",
+   "instagram_views_7d": {
+    "mushtarigems": 17464,
+    "mushtaricartoon": 12571,
+    "afrozmerchant": 9206,
+    "mushtarieneki": 2392,
+    "mushtaritrader": 695,
+    "mushtariewafa": 496,
+    "mushtariperfume": 302,
+    "mushtarifancylights": 129
+   },
+   "instagram_7d_total": 43255,
+   "instagram_7d_avg_per_day": 6179,
+   "instagram_views_posts_last_24h": 3774,
+   "goal_per_day": 10000,
+   "youtube_views_28d": {
+    "neki_178188": 5629,
+    "afroz_172109": 4455,
+    "wafa_178209": 3318,
+    "gems_222732": 1206,
+    "cartoons_214801": 932,
+    "trader_178215": 71
+   },
+   "youtube_subs_gained_28d": {
+    "neki_178188": 36,
+    "afroz_172109": 21,
+    "wafa_178209": 9,
+    "cartoons_214801": 4,
+    "gems_222732": 2,
+    "trader_178215": 1
+   },
+   "best": {
+    "week": "Gems G007 Neelam 'jise log khatarnak pathar kehte hain… Magar sach kya hai?' 4,967 views, 77 shares (best post of all brands this week)",
+    "today": "Gems GC07 Surkh Oval 1,204; Afroz AS006 'Main ne Abbu se keh diya: Aap ne mera bachpan chheen liya!' 825 in ~3.5 h; Gems G009 Heera 605 in ~3 h"
+   },
+   "worst": "Afroz MKW Episode 2 72 in 14 h; Trader silver cycle 6; Perfume P009 14; Lights L010 9",
+   "insights": [
+    "Gems 'log kehte hain… magar sach kya hai' hook is the strongest pattern on all accounts (user asked the same today): now a rule in GEMS_AUTOMATION.md",
+    "Cartoons F007 child-habit hook ('Raat ke teen baj gaye… bas EK video aur') 301 in 3.5 h vs F006 parent-sacrifice question 1,535: keep the parent's hidden sacrifice question as line 1",
+    "Afroz: Sabaq kahani 825 vs drama episode 72: the drama ends tomorrow (MKW03V); Sabaq stays the main format",
+    "Comments: no unanswered real comments on brand IG or Neki/Wafa/Trader YT in 48 h"
+   ]
   }
  ],
  "experiments": [
