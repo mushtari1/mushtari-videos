@@ -1,0 +1,167 @@
+{
+ "handle": "@mushtarigems",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "length": [
+  60,
+  88
+ ],
+ "series": "آج کا پتھر",
+ "subtitle": "",
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "G009",
+ "slug": "heera",
+ "stone": "Heera (Diamond)",
+ "title": "ہیرا",
+ "part": "پتھر نمبر ۹",
+ "yt_title": "Heera (Diamond) Ka Sach | Zameen Ki Gehrai Ka Tohfa | Aaj Ka Pathar #shorts",
+ "note": "FREE pictures (engine free images / saved), Laksh voice only paid item. No Quran or Sahih Bukhari/Muslim mention of diamond (searched eng/ara).",
+ "sources": [
+  "Diamond forms 150-200 km deep in the lithospheric mantle under ancient cratons; oldest dated 3.3-3.5 billion years (Diavik/Ekati); kimberlite only carries it up (GIA Gems & Gemology Winter 2018 'How do diamonds form in the deep earth' and Summer 2019 'Kimberlites: Earth's diamond delivery system')",
+  "Diamond = pure carbon, Mohs 10, hardest natural mineral; simulants cubic zirconia and moissanite; lab-grown diamonds same material, need lab report (GIA diamond encyclopedia; Wikipedia 'Diamond')",
+  "Historical diamonds came from India (Krishna river area, Golconda); main producers today Russia, Botswana, Canada (GIA; Wikipedia 'Diamond', 'Golconda')",
+  "No mention of diamond (almas) in the Quran or in Sahih Bukhari/Muslim (searched eng-bukhari, eng-muslim, ara-bukhari, ara-muslim 2026-12-26)",
+  "Sahih Muslim 2318 (eng + ara read 2026-12-26): 'tasaddaqna ya ma'shar an-nisa wa law min huliyyikunna' = give sadaqa even from your jewellery",
+  "Sahih Bukhari 5863/5864 (read): gold rings forbidden for men; Bukhari 5870 (read): the Prophet's ring was silver"
+ ],
+ "outro": {
+  "text": "ایسے ہی پتھر یا انگوٹھی کے لیے WhatsApp کریں، یا Mushtari Gem Jeweller dot com visit کریں۔ follow کریں، روز ایک نیا پتھر۔",
+  "roman": "Aise hi pathar ya angoothi ke liye WhatsApp karein, ya Mushtari Gem Jeweller dot com visit karein. Follow karein, roz ek naya pathar.",
+  "hl": [
+   "whatsapp",
+   "website",
+   "follow"
+  ],
+  "big1": "آج کا پتھر",
+  "big2": "ہیرا",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 9
+ },
+ "scenes": [
+  {
+   "text": "ہیرا… دنیا کا سب سے سخت پتھر۔ مگر کیا اس کا ذکر قرآن یا حدیث میں ہے؟ آج سچ سنیے۔",
+   "roman": "Heera… duniya ka sab se SAKHT pathar. Magar kya is ka zikr Quran ya hadith mein hai? Aaj sach suniye.",
+   "hl": [
+    "sakht"
+   ],
+   "move": "in",
+   "img": "Extreme macro of a single brilliant round cut diamond sparkling with rainbow fire on black velvet. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer",
+   "fx": "light"
+  },
+  {
+   "text": "اردو میں ہیرا، انگریزی میں diamond، اور عربی میں الماس کہتے ہیں۔",
+   "roman": "Urdu mein heera, English mein diamond, aur Arabi mein almaas kehte hain.",
+   "hl": [
+    "diamond",
+    "almaas"
+   ],
+   "move": "out",
+   "img": "Several loose sparkling diamonds of different cuts scattered on dark grey silk. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft cinematic whoosh"
+  },
+  {
+   "text": "ہیرا صرف ایک چیز سے بنا ہے: خالص carbon۔ وہی carbon جو کوئلے میں ہوتا ہے۔ سختی پوری دس۔",
+   "roman": "Heera sirf ek cheez se bana hai: khaalis CARBON. Wohi carbon jo koyle mein hota hai. Sakhti poori das.",
+   "hl": [
+    "carbon",
+    "das"
+   ],
+   "move": "in",
+   "img": "A piece of black coal next to a sparkling clear diamond on a dark stone surface, dramatic side light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "deep cave ambience, distant water drip",
+   "fx": "dust"
+  },
+  {
+   "text": "یہ زمین کے اندر تقریباً ڈیڑھ سو سے دو سو کلومیٹر گہرائی میں، شدید گرمی اور دباؤ میں بنتا ہے۔ کچھ ہیرے تین ارب سال پرانے ہیں۔",
+   "roman": "Yeh zameen ke andar taqreeban dedh sau se do sau kilometer GEHRAI mein, shadeed garmi aur dabaao mein banta hai. Kuch heere teen arab saal purane hain.",
+   "hl": [
+    "gehrai",
+    "arab"
+   ],
+   "move": "in",
+   "img": "Glowing hot molten rock deep inside the earth, cross-section of earth layers with red magma, cinematic. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "deep rumbling earth"
+  },
+  {
+   "text": "پھر آتش فشاں کی گہری نالیاں، جنہیں kimberlite کہتے ہیں، اسے اوپر لے آتی ہیں۔",
+   "roman": "Phir aatish fishaan ki gehri naaliyan, jinhein KIMBERLITE kehte hain, ise upar le aati hain.",
+   "hl": [
+    "kimberlite"
+   ],
+   "move": "out",
+   "img": "A huge open pit diamond mine seen from above, terraced spiral walls, dusty daylight. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "wind over a quarry"
+  },
+  {
+   "text": "پرانے زمانے میں دنیا کے مشہور ہیرے ہندوستان کے گولکنڈہ کے علاقے سے نکلتے تھے۔ آج زیادہ تر روس، بوٹسوانا اور کینیڈا سے آتے ہیں۔",
+   "roman": "Purane zamane mein duniya ke mashhoor heere Hindustan ke GOLCONDA ke ilaqe se nikalte the. Aaj zyada tar Russia, Botswana aur Canada se aate hain.",
+   "hl": [
+    "golconda"
+   ],
+   "move": "left",
+   "img": "Ancient stone fort on a rocky hill at golden sunset, old Deccan landscape, no people. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "distant birds and wind"
+  },
+  {
+   "text": "اب سچ: قرآن مجید میں ہیرے کا نام نہیں آیا، اور صحیح بخاری اور صحیح مسلم میں بھی اس کے بارے میں کوئی روایت نہیں ملتی۔",
+   "roman": "Ab sach: Quran Majeed mein heere ka naam NAHI aaya, aur Sahih Bukhari aur Sahih Muslim mein bhi is ke baare mein koi riwayat nahi milti.",
+   "hl": [
+    "nahi"
+   ],
+   "move": "in",
+   "img": "A closed old leather-bound book on a wooden reading stand beside a softly glowing oil lamp, warm light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft room tone, page rustle",
+   "fx": "light"
+  },
+  {
+   "text": "کہتے ہیں ہیرا قسمت بدلتا ہے یا ہر کسی کو راس نہیں آتا۔ اس کی کوئی صحیح دلیل نہیں۔ قسمت اللہ کے ہاتھ میں ہے، پتھر کے نہیں۔",
+   "roman": "Kehte hain heera QISMAT badalta hai ya har kisi ko raas nahi aata. Is ki koi sahih daleel nahi. Qismat Allah ke haath mein hai, pathar ke nahi.",
+   "hl": [
+    "qismat"
+   ],
+   "move": "out",
+   "img": "A single diamond resting on an old wooden table under a soft lamp, calm mood, shallow depth of field. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft calm pad"
+  },
+  {
+   "text": "اور ایک خوبصورت حدیث: نبی کریم ﷺ نے عورتوں سے فرمایا، صدقہ کرو، چاہے اپنے زیور میں سے ہی کیوں نہ ہو۔ صحیح مسلم۔",
+   "roman": "Aur ek khoobsurat hadith: Nabi Kareem (SAW) ne auraton se farmaya, SADQA karo, chahe apne zewar mein se hi kyun na ho. Sahih Muslim.",
+   "hl": [
+    "sadqa"
+   ],
+   "move": "in",
+   "img": "An elegant gold and diamond necklace resting in an open wooden jewellery box, warm soft light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer",
+   "fx": "light"
+  },
+  {
+   "text": "اصلی پہچان: نقلی cubic zirconia اور moissanite بھی چمکتے ہیں۔ lab کا certificate ضرور لیں۔ مردوں کے لیے سونا منع ہے، اس لیے آج کا design چاندی میں: ایک چھوٹے ہیرے والی سادہ مردانہ انگوٹھی۔",
+   "roman": "Asli pehchaan: naqli cubic zirconia aur moissanite bhi chamakte hain. LAB ka certificate zaroor lein. Mardon ke liye sona mana hai, is liye aaj ka design chandi mein: ek chhote heere wali saada mardana angoothi.",
+   "hl": [
+    "lab",
+    "chandi"
+   ],
+   "move": "in",
+   "img": "Product photo, one single plain wide sterling silver band ring standing upright, one small round diamond set in the top centre, centered, dark velvet background, soft studio light. Only one ring. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "magical sparkle shimmer chime",
+   "fx": "light",
+   "veo": "slow turn of the ring"
+  }
+ ]
+}
