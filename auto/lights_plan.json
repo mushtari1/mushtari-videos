@@ -155,10 +155,16 @@
    "hook": "Ye deewar pe lagao, phir dekho",
    "clip": "lights/raw/1000465958.mp4",
    "landscape": false,
-   "status": "rendered",
+   "status": "posted",
    "file": "lights/L010-three-globe-wall.mp4",
    "story_image": "lights/L010-story.jpg",
-   "duration": 10.4
+   "duration": 10.4,
+   "posted_date": "2026-12-26",
+   "ig_media_id": "17910080676355816",
+   "ig_first_comment_id": "17901827373413693",
+   "ig_story_id": "18160008709551199",
+   "story_clip": "stories/new/2026-12-26-lights-L010-three-globe-wall.mp4",
+   "note_post": "story timed out; identical retry returned the existing id"
   },
   {
    "id": "L011",
