@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "id": "C018D",
+  "slug": "pani-zaya-na-karna-dialogue",
+  "series": "علی کے ساتھ سیکھیں",
+  "part": "Mushtari Cartoons",
+  "title": "پانی ضائع نہ کرنا",
+  "handle": "@mushtaricartoon",
+  "brand": "Mushtari Cartoons",
+  "music": "nasheed",
+  "music_volume": 0.2,
+  "voice_speed": 1.0,
+  "length": [
+   40,
+   80
+  ],
+  "yt_title": "Paani Zaya Na Karna | Ali Aur Dada #shorts",
+  "ref": "Sahih Bukhari 201",
+  "audience": "kids (made for kids)",
+  "moral": "Pani Allah ki nemat hai, zaya na karein",
+  "note": "SAMPLE 2026-12-26 (user: 'ye wala cartoon nahi… jo doosre lagate ho cartoon pe, waise kar do'): Ali-Dada C018 in the family-movie 3D picture style, Ali and Dada talk to each other, lip sync, no narrator. Free: saved C001 pictures, only the cast voices are ElevenLabs.",
+  "outro": {
+   "big1": "پانی ضائع نہ کرنا",
+   "big2": "پانی اللہ کی نعمت ہے",
+   "line": "صحیح بخاری 201"
+  }
+ },
+ "lines": [
+  [
+   "cast_ali",
+   "دادا ابو! دیکھیں، میں خود وضو کر رہا ہوں!",
+   "cache/kahani/C001/i7.png",
+   "",
+   0,
+   0.5,
+   "in"
+  ],
+  [
+   "",
+   "",
+   "cache/kahani/C001/i3.png",
+   "",
+   2.6,
+   0.5,
+   "in"
+  ],
+  [
+   "cast_dada",
+   "شاباش علی! مگر رکو بیٹا… نل تو پورا کھلا ہے، پانی بہتا جا رہا ہے۔",
+   "cache/kahani/C001/i5.png",
+   "",
+   0,
+   0.45,
+   "in"
+  ],
+  [
+   "cast_ali",
+   "دادا ابو، پانی تو بہت سارا ہے، ختم تھوڑی ہوگا!",
+   "cache/kahani/C002/i2.png",
+   "",
+   0,
+   0.55,
+   "out"
+  ],
+  [
+   "cast_dada",
+   "بیٹا، پانی اللہ کی بہت بڑی نعمت ہے۔ بہت سے بچوں کو تو پینے کا صاف پانی بھی نہیں ملتا۔",
+   "cache/kahani/C001/i0.png",
+   "",
+   0,
+   0.45,
+   "in"
+  ],
+  [
+   "cast_ali",
+   "اوہ! یہ تو مجھے پتا ہی نہیں تھا۔",
+   "cache/kahani/C001/i2.png",
+   "",
+   0,
+   0.5,
+   "in"
+  ],
+  [
+   "cast_dada",
+   "ہمارے نبی کریم، صَلَّی اللّٰہُ عَلَیْہِ وَسَلَّم، صرف ایک مُد پانی سے وضو فرماتے تھے، یعنی بہت تھوڑے سے پانی سے۔",
+   "cache/kahani/C001/i12.png",
+   "",
+   0,
+   0.6,
+   "in"
+  ],
+  [
+   "cast_ali",
+   "تو میں بھی نل تھوڑا سا کھولوں گا، اور کام ختم ہوتے ہی بند کر دوں گا!",
+   "cache/kahani/C001/i10.png",
+   "",
+   0,
+   0.5,
+   "in"
+  ],
+  [
+   "",
+   "",
+   "cache/kahani/C001/i4.png",
+   "",
+   2.4,
+   0.5,
+   "in"
+  ],
+  [
+   "cast_dada",
+   "شاباش میرے بیٹے! پانی بچانا بھی نیکی ہے۔",
+   "cache/kahani/C001/i1.png",
+   "",
+   0,
+   0.5,
+   "out"
+  ],
+  [
+   "cast_ali",
+   "بچو، آپ بھی پانی ضائع نہ کرنا! اگلی ویڈیو میں: شکریہ کہنا۔",
+   "cache/kahani/C002/i3.png",
+   "",
+   0,
+   0.5,
+   "in"
+  ]
+ ]
+}

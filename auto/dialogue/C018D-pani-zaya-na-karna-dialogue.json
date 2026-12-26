@@ -1,0 +1,143 @@
+{
+ "private": true,
+ "voice": "cast_bilal",
+ "voice_speed": 1.0,
+ "music_volume": 0.2,
+ "duck_ratio": 3,
+ "sfx_volume": 0.3,
+ "length": [
+  40,
+  80
+ ],
+ "look": "saved 2D cartoon pictures (no new pictures)",
+ "note": "SAMPLE 2026-12-26 (user: 'ye wala cartoon nahi… jo doosre lagate ho cartoon pe, waise kar do'): Ali-Dada C018 in the family-movie 3D picture style, Ali and Dada talk to each other, lip sync, no narrator. Free: saved C001 pictures, only the cast voices are ElevenLabs.",
+ "id": "C018D",
+ "slug": "pani-zaya-na-karna-dialogue",
+ "series": "علی کے ساتھ سیکھیں",
+ "part": "Mushtari Cartoons",
+ "title": "پانی ضائع نہ کرنا",
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "music": "nasheed",
+ "yt_title": "Paani Zaya Na Karna | Ali Aur Dada #shorts",
+ "ref": "Sahih Bukhari 201",
+ "audience": "kids (made for kids)",
+ "moral": "Pani Allah ki nemat hai, zaya na karein",
+ "outro": {
+  "big1": "پانی ضائع نہ کرنا",
+  "big2": "پانی اللہ کی نعمت ہے",
+  "line": "صحیح بخاری 201",
+  "dur": 5.0,
+  "img_from_scene": 10
+ },
+ "scenes": [
+  {
+   "voice": "cast_ali",
+   "text": "دادا ابو! دیکھیں، میں خود وضو کر رہا ہوں!",
+   "img": "saved picture cache/kahani/C001/i7.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/C001/i7.png",
+   "cx": 0.5,
+   "move_still": "in"
+  },
+  {
+   "dur": 2.6,
+   "img": "saved picture cache/kahani/C001/i3.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/C001/i3.png",
+   "cx": 0.5,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_dada",
+   "text": "شاباش علی! مگر رکو بیٹا… نل تو پورا کھلا ہے، پانی بہتا جا رہا ہے۔",
+   "img": "saved picture cache/kahani/C001/i5.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/C001/i5.png",
+   "cx": 0.45,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_ali",
+   "text": "دادا ابو، پانی تو بہت سارا ہے، ختم تھوڑی ہوگا!",
+   "img": "saved picture cache/kahani/C001/i5.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/C001/i5.png",
+   "cx": 0.55,
+   "move_still": "out"
+  },
+  {
+   "voice": "cast_dada",
+   "text": "بیٹا، پانی اللہ کی بہت بڑی نعمت ہے۔ بہت سے بچوں کو تو پینے کا صاف پانی بھی نہیں ملتا۔",
+   "img": "saved picture cache/kahani/C001/i0.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/C001/i0.png",
+   "cx": 0.45,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_ali",
+   "text": "اوہ! یہ تو مجھے پتا ہی نہیں تھا۔",
+   "img": "saved picture cache/kahani/C001/i2.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/C001/i2.png",
+   "cx": 0.5,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_dada",
+   "text": "ہمارے نبی کریم، صَلَّی اللّٰہُ عَلَیْہِ وَسَلَّم، صرف ایک مُد پانی سے وضو فرماتے تھے، یعنی بہت تھوڑے سے پانی سے۔",
+   "img": "saved picture cache/kahani/C001/i12.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/C001/i12.png",
+   "cx": 0.6,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_ali",
+   "text": "تو میں بھی نل تھوڑا سا کھولوں گا، اور کام ختم ہوتے ہی بند کر دوں گا!",
+   "img": "saved picture cache/kahani/C001/i10.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/C001/i10.png",
+   "cx": 0.5,
+   "move_still": "in"
+  },
+  {
+   "dur": 2.4,
+   "img": "saved picture cache/kahani/C001/i4.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/C001/i4.png",
+   "cx": 0.5,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_dada",
+   "text": "شاباش میرے بیٹے! پانی بچانا بھی نیکی ہے۔",
+   "img": "saved picture cache/kahani/C001/i1.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/C001/i1.png",
+   "cx": 0.5,
+   "move_still": "out"
+  },
+  {
+   "voice": "cast_ali",
+   "text": "بچو، آپ بھی پانی ضائع نہ کرنا! اگلی ویڈیو میں: شکریہ کہنا۔",
+   "img": "saved picture cache/kahani/C002/i3.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/C002/i3.png",
+   "cx": 0.5,
+   "move_still": "in"
+  }
+ ]
+}

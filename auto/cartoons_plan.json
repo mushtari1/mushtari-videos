@@ -298,7 +298,7 @@
   },
   {
    "id": "C017",
-   "status": "rendered",
+   "status": "hold",
    "slug": "padosi",
    "title": "Padosi ka khayal rakhna",
    "script": "auto/cartoons2d/C017-padosi.json",
@@ -310,13 +310,15 @@
    "free_mode": true,
    "credits_used": 0,
    "story": "cartoons/C017-story.jpg",
-   "note": "Laksh voice (ElevenLabs), everything else free; talaffuz checked 2026-12-25"
+   "note": "Laksh voice (ElevenLabs), everything else free; talaffuz checked 2026-12-25",
+   "hold_note": "2026-12-26 user: 'ye wala cartoon nahi hai, change kar do… jo doosre lagate ho cartoon pe, waise kar do' — 2D cut-out style stopped; Ali-Dada now made as 3D picture dialogue films (sample C018D). Do not post this 2D render."
   },
   {
    "id": "C018",
    "status": "todo",
    "slug": "paani-bachana",
-   "title": "Paani zaya na karna"
+   "title": "Paani zaya na karna",
+   "note_style": "Make in 3D picture dialogue style (tools/still_film.py, sample dialogue/C018D-pani-zaya-na-karna-dialogue.json), not cartoon2d.py."
   },
   {
    "id": "C019",
@@ -386,5 +388,6 @@
    "date": "2026-12-24",
    "duration": 280.2
   }
- ]
+ ],
+ "style_2026_12_26": "2D cut-out (cartoon2d.py) STOPPED by the user 2026-12-26. New style: 3D cartoon pictures of Ali and Dada (assets/chars/kahani/ali.jpg, dada.jpg), characters talk to each other, Wav2Lip lip sync, no narrator (tools/still_film.py). Waiting for the user to approve the C018D sample before daily rendering."
 }
