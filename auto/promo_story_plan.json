@@ -197,6 +197,38 @@
    "ig_media_id": "18583510999078474",
    "story_id": "17997725007098560",
    "story_file": "stories/promo/2026-12-25-trader-ICT015.mp4"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "neki",
+   "reel": "seerat/S013-khufiya-dawat.mp4",
+   "ig_media_id": "17900117808432247",
+   "story_file": "stories/promo/2026-12-26-neki-S013.mp4",
+   "story_id": "17914463949327113"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "gems",
+   "reel": "gems/collection/GC07-surkh-oval.mp4",
+   "ig_media_id": "17967315971996202",
+   "story_file": "stories/promo/2026-12-26-gems-GC07.mp4",
+   "story_id": "18102892556408462"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "gems",
+   "reel": "gems/ads/asli-pathar-ki-pehchan.mp4",
+   "ig_media_id": "18121470251019320",
+   "story_file": "stories/promo/2026-12-26-gems-pehchan.mp4",
+   "story_id": "18082460162450932"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "cartoons",
+   "reel": "cartoons/C017-padosi.mp4",
+   "ig_media_id": "17925453978545912",
+   "story_file": "stories/promo/2026-12-26-cartoons-C017.mp4",
+   "story_id": "18141176050735572"
   }
  ]
 }
