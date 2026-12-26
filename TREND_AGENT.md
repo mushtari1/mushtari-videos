@@ -32,3 +32,10 @@ Two separate daily videos, two separate topics:
 
 ## Approval
 New kind of video: auto/trend_plan.json has "approved": {"youtube": false, "instagram": false}. While false, render and SEND to the user, do not post. When the user says ok, set it true; from then on post directly (YouTube: made_for_kids false, #shorts in title; Instagram: reel + first comment).
+
+## Brand trend picks (user 2026-12-27: "Facebook ke chaaron pages bhi check karo; Neki ki kaun si videos zyada like, wahi post karo; shayari kaun si pasand, wahi; Cartoons bachche kaun se dekh rahe hain, Islamic hi, jo trend pe number 1 ho, wahi daily daalo")
+Every night the growth agent writes auto/trend_picks.json for the NEXT day: {"date", "neki": {...}, "wafa": {...}, "cartoons": {...}, "evidence": [...]}. The Neki, Wafa and Cartoons render tasks read it first and take that topic/hook (still original scripts, all Islamic and brand rules unchanged; this changes only WHICH topic and hook, not the number of posts or the times).
+- Neki: rank posts by Facebook reach (likes read 0 on our pages) + IG views + YT views. Start evidence (FB 30 days): Qasas Hood/Aad cliffhangers 2,517 and 1,935 reach, Rajab moon 1,655, Seerat Khadija (RA) 1,161, Ghar-e-Hira 852. Keep the "… magar …" cliffhanger hook.
+- Wafa: rank shayari posts the same way. Start evidence: "Ye sher sirf wahi samjhega jo akela raha ho" 262, Urdu ghazal 347, "Tootay khwab…" 232. Hook form "Ye sher sirf wahi samjhega jo …".
+- Cartoons (Islamic kids): `python3 -I auto/tools/yt_search.py "islamic cartoon urdu" "islamic stories for kids urdu" "bachon ki islamic kahani"` gives this week's top videos with views. Take the TOPIC that leads (e.g. 2026-12-27: lying/jhoot ki saza, Allah par bharosa, namaz ya mobile, Bismillah, bimari ka bahana) and write our OWN story with our own characters; never their title, characters, pictures or plot.
+- Facebook Cartoons page reach is ~0 (19 in 30 days): note it in the report, do not change posting.
