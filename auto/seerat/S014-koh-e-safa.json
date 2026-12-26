@@ -1,0 +1,190 @@
+{
+ "id": "S014",
+ "series": "سیرت النبی ﷺ",
+ "title": "کوہِ صفا کی پکار",
+ "subtitle": "",
+ "part": "پارٹ 14",
+ "source": "ماخذ: صحیح بخاری 4770، 4971، سورۃ الشعراء 26:214، سورۃ المسد",
+ "handle": "@mushtarieneki",
+ "yt_title": "Seerat-un-Nabi (SAW) Part 14 | Koh-e-Safa ki Pukaar",
+ "sources": [
+  "Quran 26:214 (urd-fatehmuhammadja + eng-ummmuhammad, read 2026-12-26): 'And warn your closest kindred'",
+  "Quran 111:1-2 (read 2026-12-26): 'May the hands of Abu Lahab be ruined, and ruined is he. His wealth will not avail him or that which he gained'",
+  "Sahih Bukhari 4770 and 4971 (Ibn Abbas, read in English + Arabic 2026-12-26): ascended Safa, called the clans of Quraysh; whoever could not come sent a messenger; 'if I told you cavalry in the valley is about to attack you, would you believe me?' 'Yes, we have never found you telling anything but the truth'; 'I am a warner to you before a severe punishment'; Abu Lahab: 'May you perish, is it for this you gathered us?'; then Surah Al-Masad was revealed"
+ ],
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.05,
+ "music": "suspense",
+ "subs": true,
+ "characters": {},
+ "outro": {
+  "text": "آگے کیا ہوا؟ کل فجر میں، پارٹ 15۔ مشتری نیکی کو فالو کریں۔",
+  "roman": "Aage kya hua? Kal Fajr mein, Part 15. Mushtari Neki ko follow karein.",
+  "hl": [
+   "fajr"
+  ],
+  "big1": "سیرت النبی ﷺ",
+  "big2": "مشتری نیکی",
+  "line": "کل فجر میں پارٹ 15",
+  "img_from_scene": 0
+ },
+ "scenes": [
+  {
+   "text": "تین سال کی خفیہ دعوت کے بعد، ایک صبح مکہ کی ایک پہاڑی سے ایک پکار اٹھی۔",
+   "roman": "Teen saal ki khufiya dawat ke baad, ek subah Makkah ki ek pahari se ek PUKAAR uthi.",
+   "hl": [
+    "pukaar"
+   ],
+   "img": "Ancient Makkah at sunrise seen from the hills Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "a single deep cinematic boom then silence",
+   "reuse_img": "seerat-ancient-makkah-at-sunrise-seen-from-9562b1.jpg",
+   "say": "تین سال کی خفیہ دعوت کے بعد، ایک صبح مکہ کی ایک پہاڑی سے ایک پکار اٹھی۔"
+  },
+  {
+   "text": "اللہ نے حکم دیا: اور اپنے قریب کے رشتہ داروں کو ڈر سنا دو۔ سورۃ الشعراء، آیت 214۔",
+   "roman": "Allah ne hukm diya: aur apne qareeb ke RISHTEDARON ko dar suna do. Surah Ash-Shu'ara, aayat 214.",
+   "hl": [
+    "rishtedaron"
+   ],
+   "img": "An old open book with plain pages on a wooden stand beside a lamp Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "soft page turn",
+   "reuse_img": "seerat-an-old-open-book-with-plain-c3e5b1.jpg",
+   "say": "اللہ نے حکم دیا: اور اپنے قریب کے رشتہ داروں کو ڈر سنا دو۔ سورۃ الشُّعَراء، آیت دو سو چودہ۔"
+  },
+  {
+   "text": "رسول اللہ ﷺ کوہِ صفا پر تشریف لے گئے، اور قریش کے قبیلوں کو نام لے لے کر پکارا: اے بنی فہر! اے بنی عدی!",
+   "roman": "Rasool Allah ﷺ Koh-e-SAFA par tashreef le gaye, aur Quraysh ke qabeelon ko naam le le kar pukara: Aye Bani Fihr! Aye Bani Adi!",
+   "hl": [
+    "safa"
+   ],
+   "img": "Ancient Makkah valley at dawn with low hills Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "right",
+   "fx": "dust",
+   "sfx": "distant wind over rocks",
+   "reuse_img": "seerat-ancient-makkah-valley-at-dawn-about-309722.jpg",
+   "say": "رسول اللہ صلی اللہ علیہ وسلم کوہِ صَفا پر تشریف لے گئے، اور قریش کے قبیلوں کو نام لے لے کر پکارا: اے بنی فِہر! اے بنی عَدی!"
+  },
+  {
+   "text": "لوگ جمع ہو گئے۔ جو خود نہ آ سکا، اس نے اپنا آدمی بھیجا کہ دیکھو کیا بات ہے۔ ابو لہب بھی آیا۔",
+   "roman": "Log jama ho gaye. Jo khud na aa saka, us ne apna aadmi bheja ke dekho kya baat hai. ABU LAHAB bhi aaya.",
+   "hl": [
+    "abu",
+    "lahab"
+   ],
+   "img": "An empty narrow street of old Makkah at dusk Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "in",
+   "fx": "none",
+   "sfx": "footsteps on dry earth",
+   "reuse_img": "seerat-an-empty-narrow-street-of-old-5ec674.jpg",
+   "say": "لوگ جمع ہو گئے۔ جو خود نہ آ سکا، اس نے اپنا آدمی بھیجا کہ دیکھو کیا بات ہے۔ ابو لہب بھی آیا۔"
+  },
+  {
+   "text": "آپ ﷺ نے پوچھا: اگر میں کہوں کہ اس وادی میں ایک لشکر تم پر حملہ کرنے والا ہے، تو کیا تم مان لو گے؟",
+   "roman": "Aap ﷺ ne poocha: agar main kahoon ke is wadi mein ek LASHKAR tum par hamla karne wala hai, to kya tum maan loge?",
+   "hl": [
+    "lashkar"
+   ],
+   "img": "A steep empty rocky mountain path with dust Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "up",
+   "fx": "dust",
+   "sfx": "distant galloping horses rumble",
+   "reuse_img": "seerat-a-steep-empty-rocky-mountain-path-241ec7.jpg",
+   "say": "آپ صلی اللہ علیہ وسلم نے پوچھا: اگر میں کہوں کہ اس وادی میں ایک لشکر تم پر حملہ کرنے والا ہے، تو کیا تم مان لو گے؟"
+  },
+  {
+   "text": "سب نے کہا: ہاں! ہم نے آپ کو کبھی جھوٹ بولتے نہیں دیکھا۔",
+   "roman": "Sab ne kaha: haan! Hum ne aap ko kabhi JHOOT bolte nahi dekha.",
+   "hl": [
+    "jhoot"
+   ],
+   "img": "The ancient Kaaba in Makkah in warm light Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "crowd murmur distant",
+   "reuse_img": "seerat-the-ancient-kaaba-in-makkah-about-7265aa.jpg",
+   "say": "سب نے کہا: ہاں! ہم نے آپ کو کبھی جھوٹ بولتے نہیں دیکھا۔"
+  },
+  {
+   "text": "آپ ﷺ نے فرمایا: تو میں تمہیں ایک سخت عذاب سے پہلے خبردار کرنے والا ہوں۔",
+   "roman": "Aap ﷺ ne farmaya: to main tumhein ek sakht AZAAB se pehle khabardar karne wala hoon.",
+   "hl": [
+    "azaab"
+   ],
+   "img": "A sudden strong wind blowing sand over dark rocks Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "strong desert wind gust",
+   "reuse_img": "seerat-a-sudden-strong-wind-blowing-sand-58876a.jpg",
+   "say": "آپ صلی اللہ علیہ وسلم نے فرمایا: تو میں تمہیں ایک سخت عذاب سے پہلے خبردار کرنے والا ہوں۔"
+  },
+  {
+   "text": "یہ سن کر ابو لہب، جو آپ ﷺ کا اپنا چچا تھا، غصے میں بولا: تم تباہ ہو! کیا اسی لیے ہمیں جمع کیا تھا؟",
+   "roman": "Yeh sun kar Abu Lahab, jo Aap ﷺ ka apna CHACHA tha, ghusse mein bola: tum tabah ho! Kya isi liye humein jama kiya tha?",
+   "hl": [
+    "chacha"
+   ],
+   "img": "Ancient Makkah at dusk under a red sky with a dark mountain Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "out",
+   "fx": "none",
+   "sfx": "low ominous drone",
+   "reuse_img": "seerat-the-rocky-slopes-of-mount-abu-aa91d1.jpg",
+   "say": "یہ سن کر ابو لہب، جو آپ صلی اللہ علیہ وسلم کا اپنا چچا تھا، غصے میں بولا: تم تباہ ہو! کیا اسی لیے ہمیں جمع کیا تھا؟"
+  },
+  {
+   "text": "تب اللہ نے سورۃ المسد نازل فرمائی: ابو لہب کے ہاتھ ٹوٹیں، اور وہ ہلاک ہو۔",
+   "roman": "Tab Allah ne Surah Al-MASAD nazil farmayi: Abu Lahab ke haath tooten, aur woh halaak ho.",
+   "hl": [
+    "masad"
+   ],
+   "img": "A tall steep bare rocky mountain under a starry night sky Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "in",
+   "fx": "stars",
+   "sfx": "deep cinematic boom",
+   "reuse_img": "seerat-a-tall-steep-bare-rocky-desert-e40556.jpg",
+   "say": "تب اللہ نے سورۃ المَسَد نازل فرمائی: ابو لہب کے ہاتھ ٹوٹیں، اور وہ ہلاک ہو۔"
+  },
+  {
+   "text": "نہ اس کا مال اس کے کام آیا، اور نہ وہ جو اس نے کمایا۔",
+   "roman": "Na us ka MAAL us ke kaam aaya, aur na woh jo us ne kamaya.",
+   "hl": [
+    "maal"
+   ],
+   "img": "Two leather purses spilling old silver coins on a carpet Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "coins spilling softly",
+   "reuse_img": "seerat-two-leather-purses-spilling-old-silver-1cac70.jpg",
+   "say": "نہ اس کا مال اس کے کام آیا، اور نہ وہ جو اس نے کمایا۔"
+  },
+  {
+   "text": "سوچیے: جن لوگوں نے خود گواہی دی کہ آپ ﷺ نے کبھی جھوٹ نہیں بولا، انہی میں سے کچھ نے آپ ﷺ کی بات نہ مانی۔",
+   "roman": "Sochiye: jin logon ne khud GAWAHI di ke Aap ﷺ ne kabhi jhoot nahi bola, unhi mein se kuch ne Aap ﷺ ki baat na maani.",
+   "hl": [
+    "gawahi"
+   ],
+   "img": "View from a bare mountain top over the valley at sunset Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "left",
+   "fx": "none",
+   "sfx": "soft wind",
+   "reuse_img": "seerat-view-from-a-bare-mountain-top-31ee80.jpg",
+   "say": "سوچیے: جن لوگوں نے خود گواہی دی کہ آپ صلی اللہ علیہ وسلم نے کبھی جھوٹ نہیں بولا، انہی میں سے کچھ نے آپ صلی اللہ علیہ وسلم کی بات نہ مانی۔"
+  },
+  {
+   "text": "سبق: سچ کو پہچان کر بھی منہ موڑ لینا، سب سے بڑا نقصان ہے۔ اور رشتہ داری، حق کے آگے کچھ کام نہیں آتی۔",
+   "roman": "Sabaq: sach ko pehchaan kar bhi munh mod lena, sab se bada NUQSAAN hai. Aur rishtedari, haq ke aage kuch kaam nahi aati.",
+   "hl": [
+    "nuqsaan"
+   ],
+   "img": "Ancient Makkah at sunrise seen from the hills Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft calm pad",
+   "reuse_img": "seerat-ancient-makkah-at-sunrise-seen-from-9562b1.jpg",
+   "say": "سبق: سچ کو پہچان کر بھی منہ موڑ لینا، سب سے بڑا نقصان ہے۔ اور رشتہ داری، حق کے آگے کچھ کام نہیں آتی۔"
+  }
+ ]
+}

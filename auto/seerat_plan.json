@@ -317,11 +317,19 @@
    "title": "Koh-e-Safa ki pukaar",
    "place": "MAKKAH · c. 613 CE",
    "sources": [
-    "Sahih Bukhari 4770",
-    "Quran 26:214, Surah Al-Masad"
+    "Sahih Bukhari 4770, 4971 (read EN+AR 2026-12-26)",
+    "Quran 26:214, 111:1-2 (read 2026-12-26)"
    ],
    "notes": "Crowd as tiny silhouettes at the foot of Safa; the hill top empty, light only.",
-   "status": "todo"
+   "status": "rendered",
+   "file": "seerat/S014-koh-e-safa.mp4",
+   "script": "auto/seerat/S014-koh-e-safa.json",
+   "story_image": "seerat/S014-story.jpg",
+   "duration": 85.8,
+   "rendered": "2026-12-26",
+   "yt_title": "Seerat-un-Nabi (SAW) Part 14 | Koh-e-Safa ki Pukaar",
+   "stt_checked": true,
+   "note_render": "FREE MODE: all 12 pictures reused from the saved Seerat library (no people/figures, checked); only paid item = Laksh voice. Talaffuz check: all lines ok."
   },
   {
    "id": "S015",
