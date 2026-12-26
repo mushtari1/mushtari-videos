@@ -229,6 +229,48 @@
    "ig_media_id": "17925453978545912",
    "story_file": "stories/promo/2026-12-26-cartoons-C017.mp4",
    "story_id": "18141176050735572"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "trader",
+   "reel": "trader/market/2026-12-26-market-update.mp4",
+   "ig_media_id": "18111914591338579",
+   "story_file": "stories/promo/2026-12-26-trader-market-update.mp4",
+   "story_id": "18119466541973642"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "cartoons",
+   "reel": "cartoons/family/F007-mobile-ka-nasha.mp4",
+   "ig_media_id": "17986403709139120",
+   "story_file": "stories/promo/2026-12-26-cartoons-F007.mp4",
+   "story_id": "18390880423239951",
+   "note": "timed out; identical retry returned the existing id"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "neki",
+   "reel": "islamic/016-salih-2.mp4",
+   "ig_media_id": "18201053044392683",
+   "story_file": "stories/promo/2026-12-26-neki-Q016.mp4",
+   "story_id": "18151248772601908",
+   "note": "timed out; identical retry returned the existing id"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "gems",
+   "reel": "gems/G009-heera.mp4",
+   "ig_media_id": "18138916315742225",
+   "story_file": "stories/promo/2026-12-26-gems-G009.mp4",
+   "story_id": "18148324474715319"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "perfume",
+   "reel": "perfume/P009-ppi.mp4",
+   "ig_media_id": "17974566552077289",
+   "story_file": "stories/promo/2026-12-26-perfume-P009.mp4",
+   "story_id": "17871656751680737"
   }
  ]
 }
