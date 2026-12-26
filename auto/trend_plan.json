@@ -1,0 +1,12 @@
+{
+ "approved": {
+  "youtube": false,
+  "instagram": false
+ },
+ "days": [
+  {
+   "date": "2026-12-27",
+   "note": "agent created; first renders go to the user"
+  }
+ ]
+}

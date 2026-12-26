@@ -116,3 +116,5 @@ Friday: 33 + 15 (Jumma) = 48 posts, and 23 + 10 (Jumma teasers: 7 IG + 3 FB) = 3
 **Change 2026-12-24 night (user: "ye paanchon pe jo post hoti hai, us ki story Afroz Merchant pe lagaya karo"):** the promo story task now runs at 12:21 PM, 6:21 PM and 11:21 PM PKT and puts ONE story on afrozmerchant for every new reel of Neki, Cartoons, Gems, Perfume and Trader (not the Market Cycle/PSX series, not Jumma greetings). Wafa and Fancy Lights are no longer promoted on Afroz. See PROMO_STORY.md.
 
 **One-time 2026-12-25 (user: "Haan 12 baje teeno jagah post kar do"):** Quaid-e-Azam Day video specials/QD2026-quaid-day-teen-lafz.mp4 at 12:00 PM PKT on Afroz Merchant (IG + YT), Mushtari Neki (IG + YT + FB) and Mushtari Cartoons (IG + FB + YT, made_for_kids false), with NAYI POST stories. No promo story of the same video on Afroz.
+
+**Change 2026-12-27 (user):** Trend Agent (TREND_AGENT.md): 10:43 AM one trend Short on Afroz YouTube 172109 only; 3:43 PM one trend reel on afrozmerchant Instagram only; different topics; first videos go to the user for approval.
