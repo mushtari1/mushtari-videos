@@ -1,0 +1,17 @@
+{
+ "scene": "plain",
+ "title": "PAANI ZAYA NA KARNA",
+ "sub": "Ali ke saath seekhein • Mushtari Cartoons",
+ "ref": "Sahih Bukhari 201",
+ "voice_speed": 1.0,
+ "note": "New 'tap' act (basin + tap, modes open/close/mug). Bukhari 201 (Anas): the Prophet made wudu with one mudd of water = a small amount.",
+ "lines": [
+  {"act": "walk_in", "text": "السلام علیکم بچو! آج علی سیکھے گا: پانی ضائع نہ کرنا۔", "cap": "Aaj: Paani zaya na karna"},
+  {"act": "tap", "mode": "open", "text": "علی ہاتھ دھو رہا تھا، مگر باتیں کرتے کرتے نل کھلا چھوڑ دیا۔ پانی بہتا رہا!", "cap": "Nal khula reh gaya!"},
+  {"act": "tap", "mode": "open", "who": "dada", "bubble": "ALI, NAL!", "text": "دادا ابو نے کہا: علی بیٹا، دیکھو، کتنا پانی بہہ گیا!", "cap": "Dada: Dekho, kitna paani beh gaya!"},
+  {"act": "tap", "mode": "close", "at": 0.3, "bubble": "BAND!", "text": "علی نے فوراً نل بند کر دیا۔", "cap": "Ali ne nal band kar diya"},
+  {"act": "tap", "mode": "mug", "at": 0.35, "who": "dada", "cards": [[0.55, "Thoda paani lo"], [0.8, "Kaam ke baad nal band"]], "text": "دادا ابو بولے: شاباش! ہاتھ دھونے اور وضو کے لیے تھوڑا پانی لو، اور کام کے بعد نل بند کرو۔", "cap": "Thoda paani, phir nal band"},
+  {"act": "dada_cards", "ref": "Sahih Bukhari 201", "cards": [[0.6, "Thode paani se wuzu"]], "text": "ہمارے نبی کریم، صَلَّی اللّٰہُ عَلَیْہِ وَسَلَّم، بہت تھوڑے پانی سے وضو فرماتے تھے۔", "cap": "Nabi Kareem (S.A.W) ka tareeqa"},
+  {"act": "wave_bye", "text": "بچو، آپ بھی پانی ضائع نہ کرنا، یہ اللہ کی نعمت ہے! اگلی ویڈیو میں: شکریہ کہنا۔", "cap": "Agli video: Shukriya kehna"}
+ ]
+}

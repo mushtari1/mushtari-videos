@@ -325,10 +325,18 @@
   },
   {
    "id": "C018",
-   "status": "todo",
+   "status": "rendered",
    "slug": "paani-bachana",
    "title": "Paani zaya na karna",
-   "note_style": "2026-12-26 user: back to the normal voice-over 2D cartoon (cartoon2d.py) like C001-C017. The 3D dialogue sample C018D is NOT posted."
+   "note_style": "2026-12-26 user: back to the normal voice-over 2D cartoon (cartoon2d.py) like C001-C017. The 3D dialogue sample C018D is NOT posted.",
+   "script": "auto/cartoons2d/C018-paani-bachana.json",
+   "topic": "Paani zaya na karna",
+   "ref": "Sahih Bukhari 201",
+   "file": "cartoons/C018-paani-bachana.mp4",
+   "duration": 38.9,
+   "rendered_date": "2026-12-26",
+   "credits_used": "~1100 (Laksh voice, incl. 4 durood re-voices on the first try)",
+   "note": "Laksh voice (ElevenLabs), everything else free; new tap/basin act; durood STT OK; talaffuz all lines ok 2026-12-26"
   },
   {
    "id": "C019",

@@ -543,7 +543,7 @@ def durood_heard(tr):
     t = re.sub(r"[\s\-'’.,،]", "", tr.lower())
     latin = re.search(r"sall?[ae]ll?[ae]h?(u|o)?", t) and re.search(r"w[ae]?sall?[ae]m", t)
     deva = ("सल्लल्लाहु" in t or "सल्लल्ला" in t) and "सल्लम" in t
-    urdu = re.search(r"[صس]ل+[یى]?ا?لل?[هہ]", t) and "وسلم" in t  # the free checker (whisper) often spells صلی as سلی
+    urdu = re.search(r"[صس]ل+[یىےح]?ا?لل?[هہ]", t) and re.search(r"و[سص]ل+م", t)  # the free checker (whisper) spells صلی as سلی/صلح/سلے and وسلم as وصلم
     return bool(latin or deva or urdu)
 
 def check_durood(text, mp3, speed, vname="Laksh"):
@@ -949,6 +949,62 @@ def build(ep_path, out):
             for n, c in enumerate(L.get("cards", [])):
                 p = pop(starts[k] + L["d"] * c[0], tt)
                 if p: over += card(760 + n * 190, p, c[1], None, c[2] if len(c) > 2 else None)
+        elif act == "tap":  # C018: wash basin with a tap between Ali and Dada. mode open (water runs), close (Ali turns it off), mug (fills a small lota, then off)
+            mode = L.get("mode", "open"); at = L["d"] * L.get("at", 0.4); bx = L.get("basin_x", 545)
+            if mode == "open": flow = 1.0
+            elif mode == "close": flow = max(0.0, 1 - max(0.0, lt - at) / 0.45)
+            else: flow = 1.0 if lt < at else max(0.0, 1 - (lt - at) / 0.4)
+            who = L.get("who", "ali")
+            if who == "dada": D["mouth"] = amp; D["la"] = 25 + 18 * math.sin(lt * 4); D["look"] = -0.9; A["look"] = 0.7
+            else: A["mouth"] = amp * 0.7; A["look"] = 0.7; D["look"] = -0.8
+            if mode == "open":  # Ali chats and swings his arms while the water keeps running
+                A["la"] = 12 + 20 * math.sin(lt * 3); A["ra"] = -12 - 20 * math.sin(lt * 3 + 1); A["bob"] = -4 * abs(math.sin(lt * 3))
+            elif lt < at + 0.5: A["la"] = 8 + 55 * min(1, lt / max(0.1, at))  # reach to the tap
+            else: A["la"] = 10; A["bob"] = -8 * abs(math.sin(lt * 5)); A["mouth"] = max(A.get("mouth", 0), 0.3)
+            cam = (1.05, bx - 40, 1350)
+            f = (f'<rect x="{bx-26}" y="1420" width="52" height="300" rx="14" fill="#e9eef2" stroke="#2b1d14" stroke-width="6"/>'
+                 f'<path d="M{bx-150},1380 Q{bx},1470 {bx+150},1380 Z" fill="#ffffff" stroke="#2b1d14" stroke-width="7"/>'
+                 f'<ellipse cx="{bx}" cy="1380" rx="150" ry="30" fill="#dff3fb" stroke="#2b1d14" stroke-width="7"/>'
+                 f'<rect x="{bx+60}" y="1180" width="26" height="200" rx="8" fill="#9aa7b2" stroke="#2b1d14" stroke-width="5"/>'
+                 f'<path d="M{bx+73},1200 Q{bx+73},1160 {bx+30},1160 L{bx-10},1160 L{bx-10},1196" fill="none" stroke="#2b1d14" stroke-width="30" stroke-linecap="round"/>'
+                 f'<path d="M{bx+73},1200 Q{bx+73},1160 {bx+30},1160 L{bx-10},1160 L{bx-10},1196" fill="none" stroke="#b9c4cc" stroke-width="18" stroke-linecap="round"/>')
+            ang = -90 * (1 - flow)
+            f += (f'<g transform="rotate({e(ang)} {bx+30} 1140)"><rect x="{bx+4}" y="1128" width="52" height="22" rx="10" fill="#e62117" stroke="#2b1d14" stroke-width="4"/></g>'
+                  f'<circle cx="{bx+30}" cy="1140" r="12" fill="#e62117" stroke="#2b1d14" stroke-width="4"/>')
+            if mode == "mug":  # small lota under the tap fills up
+                lvl = min(1.0, lt / max(0.1, at))
+                f += (f'<path d="M{bx-48},1290 L{bx+28},1290 L{bx+20},1372 L{bx-40},1372 Z" fill="#c9893a" stroke="#2b1d14" stroke-width="5"/>'
+                      f'<rect x="{bx-44}" y="{e(1366-70*lvl)}" width="68" height="{e(70*lvl)}" fill="#7fc8f0" opacity="0.85"/>')
+            if flow > 0.02:
+                wv = 22 * flow; ybot = 1290 if mode == "mug" else 1372
+                f += f'<rect x="{e(bx-10-wv/2)}" y="1200" width="{e(wv)}" height="{ybot-1200}" fill="#7fc8f0" stroke="#4a9ccc" stroke-width="2" opacity="0.9"/>'
+                for j in range(5):  # running water dashes
+                    yy = 1205 + ((lt * 420 + j * 36) % (ybot - 1210))
+                    f += f'<rect x="{e(bx-12)}" y="{e(yy)}" width="4" height="16" fill="#ffffff" opacity="0.8"/>'
+                for j in range(4):  # splash drops
+                    ph = (lt * 2.2 + j * 0.27) % 1
+                    f += f'<circle cx="{e(bx-10+(j-1.5)*45*ph)}" cy="{e(ybot-50*math.sin(ph*math.pi))}" r="7" fill="#7fc8f0" stroke="#2b1d14" stroke-width="2"/>'
+                if mode == "open":  # red warning drops count
+                    for j in range(3):
+                        p = pop(starts[k] + 0.6 + j * 0.6, tt)
+                        if p: over += f'<g transform="translate({bx-40+j*110},990) scale({e(p)})">' + text(0, 0, "!", 90, "#e62117", 800, sw=6) + "</g>"
+            elif mode in ("close", "mug"):
+                p = pop(starts[k] + at + 0.45, tt)
+                if p:
+                    over += f'<g transform="translate({bx},1000) scale({e(p)})"><circle r="70" fill="#2a9d4b" stroke="#2b1d14" stroke-width="7"/>' + text(0, 30, "✓", 90, "#fff", 800, sw=0) + "</g>"
+                    for j in range(6):
+                        a = j * 1.05 + tt * 2; r = 150 + 15 * math.sin(tt * 6 + j)
+                        over += f'<text x="{e(bx+r*math.cos(a))}" y="{e(1000+r*0.5*math.sin(a))}" font-size="50" text-anchor="middle" fill="#ffd23f" font-family="DejaVu Sans">✦</text>'
+            if L.get("bubble"):
+                p = pop(starts[k] + (at if mode != "open" else 0.3), tt)
+                if p:
+                    bt = L["bubble"]; fs = 60; bw = max(360, int(len(bt) * fs * 0.62) + 90)
+                    over += (f'<g transform="translate({bx},760) scale({e(p)})"><rect x="{-bw/2}" y="-80" width="{bw}" height="150" rx="75" fill="#ffffff" stroke="#2b1d14" stroke-width="8"/>'
+                             + text(0, 20, bt, fs, "#1d5fa8", 800, sw=0) + "</g>")
+            for n, c in enumerate(L.get("cards", [])):
+                p = pop(starts[k] + L["d"] * c[0], tt)
+                if p: over += card(430 + n * 150, p, c[1], str(n + 1))
+            L["_front"] = f
         elif act == "dada_cards":
             D["mouth"] = amp; D["la"] = 20 + 14 * math.sin(lt * 3); A["look"] = 0.9; A["bob"] = 6 * abs(math.sin(lt * 2.5))
             cam = (1.0 + 0.04 * min(1, lt / max(1, L["d"])), 540, 1400)
@@ -990,7 +1046,7 @@ def build(ep_path, out):
                      + (L.get("_glass", "") if act == "ali_serves" else "")
                      + G + (L.get("_plate", "") if act == "guest_serve" else "")
                      + share_layer(lines, k, lt, tt, starts, AX, GXe)
-                     + (L.get("_front", "") if act in ("kitten_in", "ali_bowl", "kitten_drinks", "tidy") else "") + "</g>")
+                     + (L.get("_front", "") if act in ("kitten_in", "ali_bowl", "kitten_drinks", "tidy", "tap") else "") + "</g>")
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">' + scene + over
                + header(ep) + caption(L.get("cap", "")) + "</svg>")
         ff.stdin.write(cairosvg.svg2png(bytestring=svg.encode("utf-8"), output_width=W, output_height=H))
