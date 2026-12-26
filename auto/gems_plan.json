@@ -191,7 +191,11 @@
    "id": "G011",
    "slug": "katela",
    "stone": "Katela / Jamuniya (Amethyst)",
-   "status": "todo"
+   "status": "rendered",
+   "file": "gems/G011-katela.mp4",
+   "duration": 85.9,
+   "credits": "voice only",
+   "note": "Aqeeq template; user asked 2026-12-27; posts after G010 (12-28 7:57 PM)"
   },
   {
    "id": "G012",

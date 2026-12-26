@@ -1,0 +1,181 @@
+{
+ "handle": "@mushtarigems",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "length": [
+  60,
+  88
+ ],
+ "series": "آج کا پتھر",
+ "subtitle": "",
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "G011",
+ "slug": "katela",
+ "stone": "Katela (Amethyst)",
+ "title": "کٹیلا",
+ "part": "پتھر نمبر ۱۱",
+ "yt_title": "Katela (Amethyst) Ka Sach | Kya Yeh Nashe Se Bachata Hai? | Aaj Ka Pathar #shorts",
+ "outro": {
+  "text": "ایسے ہی پتھر یا انگوٹھی کے لیے WhatsApp کریں، یا Mushtari Gem Jeweller dot com visit کریں۔ follow کریں، روز ایک نیا پتھر۔",
+  "roman": "Aise hi pathar ya angoothi ke liye WhatsApp karein, ya Mushtari Gem Jeweller dot com visit karein. Follow karein, roz ek naya pathar.",
+  "hl": [
+   "whatsapp",
+   "website",
+   "follow"
+  ],
+  "big1": "آج کا پتھر",
+  "big2": "کٹیلا",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 10
+ },
+ "note": "Aqeeq template. FREE pictures, Laksh voice only. No Quran or Sahih Bukhari/Muslim mention of amethyst (searched eng-bukhari, eng-muslim 2026-12-27).",
+ "sources": [
+  "Amethyst = purple quartz, Mohs 7; colour from trace iron plus natural irradiation; forms in geodes/cavities (GIA amethyst)",
+  "Main sources Brazil, Uruguay, Zambia (GIA amethyst)",
+  "Name from Greek amethystos 'not intoxicated'; ancient Greeks believed it guarded against drunkenness (GIA; Wikipedia 'Amethyst')",
+  "Heat turns amethyst yellow/orange and much commercial citrine is heated amethyst; colour can fade with prolonged strong light/heat (GIA)",
+  "Natural amethyst often shows colour zoning; glass imitations can have gas bubbles (GIA)",
+  "Sahih Muslim, Book of Drinks (no. 5218/5219 in the local eng-muslim copy, commonly cited as 2003): 'Every intoxicant is Khamr and every intoxicant is forbidden' (read 2026-12-27)"
+ ],
+ "scenes": [
+  {
+   "text": "کٹیلا… لوگ کہتے ہیں اسے پہننے والے کو نشہ نہیں چڑھتا۔ مگر سچ کیا ہے؟",
+   "roman": "Katela… log kehte hain ise pehnne wale ko NASHA nahi charhta. Magar sach kya hai?",
+   "hl": [
+    "nasha",
+    "sach"
+   ],
+   "move": "in",
+   "img": "Extreme macro of a single deep purple faceted amethyst sparkling on black velvet. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer",
+   "fx": "light"
+  },
+  {
+   "text": "کٹیلے کو English میں amethyst کہتے ہیں۔ یہ بھی quartz کے خاندان کا جامنی پتھر ہے۔ سختی سات۔",
+   "roman": "Katele ko English mein AMETHYST kehte hain. Yeh bhi quartz ke khandaan ka jamni pathar hai. Sakhti saat.",
+   "hl": [
+    "amethyst",
+    "jamni"
+   ],
+   "move": "out",
+   "img": "Several loose purple amethyst stones of different shades on dark grey silk. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft cinematic whoosh"
+  },
+  {
+   "text": "اس کا جامنی رنگ اندر کے ذرا سے لوہے اور زمین کی قدرتی شعاعوں سے بنتا ہے۔ یہ چٹانوں کے خالی خول میں اگتا ہے۔",
+   "roman": "Is ka jamni rang andar ke zara se LOHE aur zameen ki qudrati shuaon se banta hai. Yeh chattanon ke khaali khol mein ugta hai.",
+   "hl": [
+    "lohe",
+    "khol"
+   ],
+   "move": "in",
+   "img": "A large open amethyst geode, a rock shell lined with glittering purple crystals, on a dark stone floor. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "deep cave ambience, distant water drip",
+   "fx": "dust"
+  },
+  {
+   "text": "آج زیادہ تر کٹیلا برازیل، یوراگوئے اور زیمبیا سے آتا ہے۔",
+   "roman": "Aaj zyada tar katela BRAZIL, Uruguay aur Zambia se aata hai.",
+   "hl": [
+    "brazil"
+   ],
+   "move": "out",
+   "img": "Rough purple amethyst crystal clusters piled in a rustic wooden crate on dark earth, soft daylight. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft desert wind"
+  },
+  {
+   "text": "نام کی کہانی: یونانی لفظ amethystos کا مطلب ہے، نشے میں نہیں۔ پرانے یونانی سمجھتے تھے یہ نشے سے بچاتا ہے۔",
+   "roman": "Naam ki kahani: Yunani lafz amethystos ka matlab hai, nashe mein NAHI. Purane Yunani samajhte the yeh nashe se bachata hai.",
+   "hl": [
+    "nahi",
+    "yunani"
+   ],
+   "move": "in",
+   "img": "An ancient marble column ruin at dusk with a purple amethyst stone resting on a stone step. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft suspense hit"
+  },
+  {
+   "text": "سچ: یہ صرف ایک پرانا خیال تھا، اس کا کوئی ثبوت نہیں۔ اور اسلام میں تو نشہ ویسے ہی حرام ہے۔",
+   "roman": "Sach: yeh sirf ek purana KHAYAL tha, is ka koi saboot nahi. Aur Islam mein to nasha waise hi haraam hai.",
+   "hl": [
+    "khayal",
+    "haraam"
+   ],
+   "move": "out",
+   "img": "A purple amethyst on an open blank old book beside a softly glowing lantern on a dark wooden table. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft chime"
+  },
+  {
+   "text": "صحیح مسلم میں ہے: رسول اللہ ﷺ نے فرمایا، ہر نشہ آور چیز خمر ہے، اور ہر نشہ آور چیز حرام ہے۔",
+   "roman": "Sahih Muslim mein hai: Rasool Allah ﷺ ne farmaya, har nasha aawar cheez KHAMR hai, aur har nasha aawar cheez haraam hai.",
+   "hl": [
+    "khamr",
+    "haraam"
+   ],
+   "move": "in",
+   "img": "A calm mosque courtyard at dawn with soft light on marble, empty and peaceful. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft chime"
+  },
+  {
+   "text": "قرآن اور صحیح بخاری یا مسلم میں کٹیلے کا ذکر نہیں ملتا۔ اس لیے قسمت، صحت یا دولت کی کوئی بات اس سے نہ جوڑیں۔",
+   "roman": "Quran aur Sahih Bukhari ya Muslim mein katele ka ZIKR nahi milta. Is liye qismat, sehat ya daulat ki koi baat is se na jorein.",
+   "hl": [
+    "zikr",
+    "qismat"
+   ],
+   "move": "out",
+   "img": "A single amethyst lying on dark velvet beside a plain silver ring, quiet moody light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft cinematic whoosh"
+  },
+  {
+   "text": "لوگ کہتے ہیں کٹیلے کا رنگ کبھی نہیں اڑتا۔ سچ: تیز دھوپ اور گرمی میں ہلکا ہو سکتا ہے۔ اور گرم کرنے سے پیلا ہو جاتا ہے، جسے citrine بنا کر بیچا جاتا ہے۔",
+   "roman": "Log kehte hain katele ka rang kabhi nahi udta. Sach: tez DHOOP aur garmi mein halka ho sakta hai. Aur garam karne se peela ho jaata hai, jise citrine bana kar becha jaata hai.",
+   "hl": [
+    "dhoop",
+    "citrine"
+   ],
+   "move": "in",
+   "img": "Two quartz stones side by side on dark slate, one deep purple amethyst and one golden yellow citrine. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft suspense hit"
+  },
+  {
+   "text": "لوگ کہتے ہیں اصلی کٹیلا ایک جیسا رنگ رکھتا ہے۔ سچ: اصلی میں اکثر ہلکی اور گہری جامنی دھاریاں ہوتی ہیں۔ بالکل ایک رنگ اور بلبلے ہوں تو شیشہ ہو سکتا ہے۔",
+   "roman": "Log kehte hain asli katela ek jaisa rang rakhta hai. Sach: asli mein aksar halki aur gehri jamni DHAARIYAN hoti hain. Bilkul ek rang aur bulbule hon to sheesha ho sakta hai.",
+   "hl": [
+    "dhaariyan",
+    "sheesha"
+   ],
+   "move": "out",
+   "img": "Extreme macro inside a purple amethyst showing natural light and dark colour zones, backlit. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer",
+   "fx": "light"
+  },
+  {
+   "text": "اور یہ رہا آج کا ڈیزائن: چاندی کی سادہ مردانہ انگوٹھی، جامنی کٹیلے کے ساتھ۔",
+   "roman": "Aur yeh raha aaj ka design: chandi ki saada mardana angoothi, jamni katele ke saath.",
+   "hl": [
+    "design"
+   ],
+   "move": "in",
+   "img": "A handsome men's sterling silver ring set with a large oval purple amethyst, on black velvet, slow elegant light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer",
+   "fx": "light"
+  }
+ ]
+}
