@@ -1,0 +1,284 @@
+{
+ "private": true,
+ "voice": "cast_bilal",
+ "voice_speed": 1.0,
+ "music_volume": 0.2,
+ "duck_ratio": 3,
+ "sfx_volume": 0.3,
+ "length": [
+  85,
+  130
+ ],
+ "look": "saved 2D cartoon pictures (no new pictures)",
+ "note": "DIALOGUE FILM 2026-12-26 (user: 'voice over nahi… moving… kirdaar ek doosre se baat karein'): saved pictures + ffmpeg motion + Wav2Lip lip sync, ElevenLabs cast voices only.",
+ "id": "F007D",
+ "slug": "mobile-ka-nasha-dialogue",
+ "series": "فیملی منی مووی",
+ "part": "Mushtari Cartoons",
+ "title": "موبائل کا نشہ",
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "music": "nasheed",
+ "yt_title": "Mobile Ka Nasha | Family Mini Movie #shorts",
+ "ref": "Sahih Bukhari 6412",
+ "audience": "family (general audience, not made for kids)",
+ "moral": "Waqt aur sehat Allah ki do bari nematein hain",
+ "outro": {
+  "big1": "موبائل کا نشہ",
+  "big2": "وقت سب سے بڑی نعمت ہے",
+  "line": "صحیح بخاری 6412",
+  "dur": 5.0,
+  "img_from_scene": 24
+ },
+ "scenes": [
+  {
+   "voice": "cast_hamza",
+   "text": "بس ایک ویڈیو اور… پھر سو جاؤں گا!",
+   "img": "saved picture cache/kahani/F002/i8.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F002/i8.png",
+   "cx": 0.45,
+   "move_still": "in"
+  },
+  {
+   "dur": 2.8,
+   "img": "saved picture cache/kahani/F003/i8.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F003/i8.png",
+   "cx": 0.35,
+   "move_still": "in",
+   "sfx": "a clock ticking"
+  },
+  {
+   "voice": "cast_sara",
+   "text": "بھائی… رات کے دو بج گئے! روشنی بند کرو نا۔",
+   "img": "saved picture cache/kahani/F002/i0.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F002/i0.png",
+   "cx": 0.6,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_hamza",
+   "text": "جاؤ سارہ، سو جاؤ! تنگ مت کرو۔",
+   "img": "saved picture cache/kahani/F003/i5.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F003/i5.png",
+   "cx": 0.62,
+   "move_still": "in"
+  },
+  {
+   "dur": 2.8,
+   "img": "saved picture cache/kahani/F003/i18.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F003/i18.png",
+   "cx": 0.45,
+   "move_still": "out",
+   "sfx": "birds singing at dawn in a village"
+  },
+  {
+   "voice": "cast_f_ammi",
+   "text": "حمزہ بیٹا، آج پھر فجر کی نماز چھوٹ گئی؟",
+   "img": "saved picture cache/kahani/F001/i1.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F001/i1.png",
+   "cx": 0.6,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_hamza",
+   "text": "امی، بس آنکھ ہی نہیں کھلی۔",
+   "img": "saved picture cache/kahani/F001/i1.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F001/i1.png",
+   "cx": 0.4,
+   "move_still": "out"
+  },
+  {
+   "voice": "cast_dost",
+   "text": "حمزہ! سو رہے ہو کیا؟ سر تمہیں ہی دیکھ رہے ہیں!",
+   "img": "saved picture cache/kahani/F004/i1.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F004/i1.png",
+   "cx": 0.6,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_dada",
+   "text": "حمزہ بیٹا، ذرا یہ خبر تو پڑھ کر سناؤ۔",
+   "img": "saved picture cache/kahani/F005/i2.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F005/i2.png",
+   "cx": 0.35,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_hamza",
+   "text": "دادا ابو، ابھی نہیں… بس یہ گیم ختم ہو جائے۔",
+   "img": "saved picture cache/kahani/F005/i2.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F005/i2.png",
+   "cx": 0.65,
+   "move_still": "out"
+  },
+  {
+   "voice": "cast_sara",
+   "text": "بھائی، میرا ہوم ورک کروا دو نا… پلیز!",
+   "img": "saved picture cache/kahani/F003/i4.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F003/i4.png",
+   "cx": 0.4,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_hamza",
+   "text": "ابھی نہیں سارہ، کل!",
+   "img": "saved picture cache/kahani/F003/i4.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F003/i4.png",
+   "cx": 0.62,
+   "move_still": "out"
+  },
+  {
+   "dur": 2.6,
+   "img": "saved picture cache/kahani/F002/i3.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F002/i3.png",
+   "cx": 0.5,
+   "move_still": "in",
+   "sfx": "a slow heartbeat"
+  },
+  {
+   "voice": "cast_f_ammi",
+   "text": "جی ٹیچر صاحبہ… حمزہ کلاس میں سوتا ہے؟ اور ٹیسٹ میں بھی فیل؟",
+   "img": "saved picture cache/kahani/F004/i8.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F004/i8.png",
+   "cx": 0.62,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_f_ammi",
+   "text": "حمزہ، ادھر آؤ… میں ناراض نہیں ہوں بیٹا۔",
+   "img": "saved picture cache/kahani/F002/i17.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F002/i17.png",
+   "cx": 0.55,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_f_abbu",
+   "text": "بیٹا، موبائل برا نہیں… مگر جو وقت ہم سے نماز اور پڑھائی چھین لے، وہ نقصان ہے۔",
+   "img": "saved picture cache/kahani/F004/i11.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F004/i11.png",
+   "cx": 0.6,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_hamza",
+   "text": "ابو، مجھے پتا ہی نہیں چلتا کب ساری رات گزر جاتی ہے۔",
+   "img": "saved picture cache/kahani/F004/i11.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F004/i11.png",
+   "cx": 0.4,
+   "move_still": "out"
+  },
+  {
+   "voice": "cast_f_abbu",
+   "text": "ہمارے نبی کریم، صَلَّی اللّٰہُ عَلَیْہِ وَسَلَّم، نے فرمایا: دو نعمتیں ایسی ہیں کہ اکثر لوگ ان کی قدر نہیں کرتے، صحت اور فراغت۔",
+   "img": "saved picture cache/kahani/F003/i12.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F003/i12.png",
+   "cx": 0.62,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_hamza",
+   "text": "آج سے عشاء کے بعد موبائل بند… وعدہ، ابو۔",
+   "img": "saved picture cache/kahani/F003/i11.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F003/i11.png",
+   "cx": 0.5,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_hamza",
+   "text": "چلو سارہ، لاؤ اپنا ہوم ورک!",
+   "img": "saved picture cache/kahani/F001/i15.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F001/i15.png",
+   "cx": 0.62,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_sara",
+   "text": "سچ میں بھائی؟ یہ ہوئی نا بات!",
+   "img": "saved picture cache/kahani/F001/i15.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F001/i15.png",
+   "cx": 0.4,
+   "move_still": "out"
+  },
+  {
+   "voice": "cast_f_abbu",
+   "text": "شاباش میرے شیر!",
+   "img": "saved picture cache/kahani/F003/i13.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F003/i13.png",
+   "cx": 0.5,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_f_ammi",
+   "text": "اللہ تمہیں ہمیشہ نیک رکھے، بیٹا۔",
+   "img": "saved picture cache/kahani/F002/i16.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F002/i16.png",
+   "cx": 0.5,
+   "move_still": "in"
+  },
+  {
+   "dur": 2.6,
+   "img": "saved picture cache/kahani/F003/i18.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F003/i18.png",
+   "cx": 0.45,
+   "move_still": "in",
+   "sfx": "crickets at night"
+  },
+  {
+   "dur": 3.0,
+   "img": "saved picture cache/kahani/F002/i21.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/F002/i21.png",
+   "cx": 0.5,
+   "move_still": "out"
+  }
+ ]
+}
