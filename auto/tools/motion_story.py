@@ -8,17 +8,17 @@
 #   scene "src":   "AS001/i8" or "F003/i5"   -> cache/kahani/<id>/<i>.png (saved Sabaq / family pictures)
 #                  "NEW/N1"                  -> a new picture of this episode (ep "new_pictures"), kept in auto/clips/<id>/
 #                  "clips/AB001/N2.png" etc. -> any picture path under auto/
-#   scene "motion": true + "veo2d": "<what moves>"  -> paid clip (keep it to 8-11 scenes, about 40-55 s in all)
+#   scene "motion": true + "veo2d": "<what moves>"  -> paid clip (PLAN B: 3-4 scenes, at most 20 s in all; none for Mushtari Cartoons)
 #   ep "new_pictures": {"N1": {"prompt": "...", "refs": ["assets/chars/kahani/bilal.jpg", ...]}}  (~612 credits each)
 #   ep "art": "2d" (Afroz Sabaq look, default) or "3d" (family / Mushtari Cartoons look)
 import base64, json, os, shutil, subprocess, sys, time, urllib.request
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(HERE); sys.path.insert(0, HERE)
 os.environ["FREE_MODE"] = "0"; os.environ["XI_IMAGES"] = "1"; os.environ["VEO_GROUPS"] = "none"
-os.environ.setdefault("EL_DAILY_BUDGET", "400000")
+os.environ.setdefault("EL_DAILY_BUDGET", "80000")  # Plan B: about 35k a day in all
 from PIL import Image
 import cinema_engine as C
 
-MAX_MOTION_S = 60
+MAX_MOTION_S = 20  # PLAN B (user 2026-12-26): 3-4 moving shots, about 12,000 credits a video; ep "max_motion_s" can lower it
 NEG = "photorealistic, live action, text, letters, watermark, logo, extra people, distorted face, extra limbs, morphing, flicker"
 STY = {"2d": " Keep the exact hand-painted 2D illustrated cartoon art style of the start image, the same characters, faces and clothes."
              " Natural gentle character movement, smooth slow camera, cinematic. No new people, no text.",
@@ -63,13 +63,15 @@ def main(js, out):
         tail = (r.stdout + r.stderr).strip().splitlines()[-6:]; log("\n".join(tail))
         if r.returncode != 0 or "voice failed" in (r.stdout + r.stderr): raise SystemExit("render failed: " + " | ".join(tail))
     render()
+    if not any(s.get("motion") for s in ep["scenes"]): log("DONE (voice + stills only)", out); return
     # 4. paid clips for the motion scenes, length from the voice of that scene
     mot = [k for k, s in enumerate(ep["scenes"]) if s.get("motion")]
     secs = {}
     for k in mot:
         v = os.path.join(wd, f"v{k}.mp3"); d = C.dur(v) if os.path.exists(v) else 5
         secs[k] = 4 if d <= 4.3 else 6 if d <= 6.3 else 8
-    while sum(secs.values()) > MAX_MOTION_S:  # keep the budget: drop the longest-numbered extra clip
+    cap = min(MAX_MOTION_S, ep.get("max_motion_s", MAX_MOTION_S))
+    while sum(secs.values()) > cap:  # keep the budget: drop the longest-numbered extra clip
         drop = max(secs, key=lambda k: (secs[k], k)); log("budget: scene", drop, "stays a still"); secs.pop(drop)
     pend = {}
     for k, sec in secs.items():
