@@ -353,7 +353,7 @@
    "charts": "entry",
    "status": "scripted",
    "script": "auto/trader/016-ict-entry-model.json",
-   "note": "2026-12-26: script written; first render 69 s (too short), 2 lines added (example + 1:2) but ElevenLabs credits ran out (quota_exceeded). After the top-up: re-run trader_engine.py, only the 2 new lines get voiced."
+   "note": "2026-12-26: script written; first render 69 s (too short), 2 lines added (example + 1:2) but ElevenLabs credits ran out (quota_exceeded). After the top-up: re-run trader_engine.py, only the 2 new lines get voiced. | 2026-12-26 9:47 PM run: ElevenLabs returned 401 invalid_api_key; engine fell back to edge-tts Asad (voice lock) so the render was discarded and NOTHING was posted. Re-run when the Laksh key works."
   },
   {
    "id": "017",
