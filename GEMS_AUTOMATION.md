@@ -41,6 +41,15 @@ what is authentic), and at the end a ring design. NO prices. Post to Instagram *
 **17841415252777362**) ONLY. (YouTube/TikTok for Gems are not connected: the Windsor Basic plan is full. Never post this
 to Neki, Wafa, Trader, Cartoons or the personal accounts.)
 
+**🔎 "LOG KEHTE HAIN… MAGAR SACH KYA HAI?" IN EVERY STONE VIDEO (user 2026-12-26: "stone ke upar wo bolte hain na, par sach kya hai, ye aap 2 video mein nahi daal rahe, ye bhi daalna kal se"):**
+- Scene 1 (hook) MUST be in this form: "<stone>… log kehte hain <the most popular saying, e.g. qismat badalta hai / musibat taalta hai>. Magar sach kya hai?"
+- Then a clear "LOG KEHTE HAIN vs SACH" part of 2-3 scenes: each scene starts "Log kehte hain: …" and the next sentence starts "Sach: …"
+  (Islamic status from the Quran / Sahih Bukhari / Muslim or the grading source, or the science/lab fact). At least 3 popular sayings per stone
+  (powers, health, luck, "rang badle to musibat", "har kisi ko raas nahi aata", fake-test myths such as "asli pathar garam nahi hota").
+- Caption line 1 uses the same pattern: "<Stone> — log kehte hain <saying>… magar sach kya hai? 3 baatein jo log ghalat samajhte hain!", and the caption lists
+  "❌ Log kehte hain: … ✅ Sach: …" three times.
+- Never present a saying as true; no fate, health or money promises.
+
 ## Hard rules (truth first)
 - **Islamic part only from the Quran, Sahih Bukhari / Sahih Muslim and well-known commentaries (Nawawi, Ibn Hajar).**
   Download and READ every hadith you cite (`https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/eng-bukhari.min.json`,
