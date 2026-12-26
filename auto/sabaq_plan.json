@@ -1,5 +1,5 @@
 {
- "note": "Afroz Merchant SABAQ KAHANI (user 2026-12-22): emotional sabaq-amoz ORIGINAL kahani, 2D painted look (kahani_engine.py with \"look\":\"2d\"), posted daily 6 AM PKT on Afroz Merchant Instagram (and Afroz Merchant Facebook once that Page is connected in Windsor). See SABAQ_AUTOMATION.md. Neki series are NOT changed by this. | 2026-12-22 user: har Sabaq Kahani mein sirf yahi 2 kirdar: Bilal (lib:bilal) aur Abbu (lib:abbu); thodi badli hui cheezein (kapde, jagah, mausam) theek, naya kirdar nahi.",
+ "note": "Afroz Merchant SABAQ KAHANI (user 2026-12-22): emotional sabaq-amoz ORIGINAL kahani, 2D painted look (kahani_engine.py with \"look\":\"2d\"), posted daily 6 AM PKT on Afroz Merchant Instagram (and Afroz Merchant Facebook once that Page is connected in Windsor). See SABAQ_AUTOMATION.md. Neki series are NOT changed by this. | 2026-12-22 user: har Sabaq Kahani mein sirf yahi 2 kirdar: Bilal (lib:bilal) aur Abbu (lib:abbu); thodi badli hui cheezein (kapde, jagah, mausam) theek, naya kirdar nahi. | USER 2026-12-26 (after AS007): animated Sabaq videos like AS007 also go to Mushtari Cartoons; after Mitti Ka Wada ends, the NEXT drama series is made in the same animated style (needs paid ElevenLabs video credits, about 400-600 credits per second).",
  "stories": [
   {
    "id": "AS001",
@@ -102,14 +102,15 @@
    "id": "AS007",
    "slug": "padosi-ka-thaal",
    "idea": "Bilal dekhta hai Abbu roz raat chupke se padosi ke darwaze par khana rakh aate hain; padosi ka chulha kai din se thanda tha; sabaq: chupa hua sadqa",
-   "status": "review",
+   "status": "rendered",
    "file": "personal/AS007-padosi-ka-thaal.mp4",
    "script": "auto/sabaq/AS007-padosi-ka-thaal.json",
    "duration": 128.7,
    "rendered": "2026-12-26",
    "talaffuz": "checked 2026-12-26: all lines ok",
    "note_render": "ANIMATED test (user 2026-12-26): 16 paid moving clips (80 s, 48,480 credits) + 4 new pictures (2,448) + Laksh voice; total about 51,800 credits. Scenes 16-22 are still pictures: ElevenLabs monthly quota ran out mid-run. Clips kept in auto/clips/AS007/.",
-   "approval": "WAITING for user OK: do NOT post until he approves; on OK set status rendered (7:57 PM poster)."
+   "approval": "APPROVED by user 2026-12-26 (\"zabardast … ye kal upload kar dena\"): posts 2026-12-27 7:57 PM on Afroz; the Mushtari Cartoons copy cartoons/AS007C-padosi-ka-thaal.mp4 posts by a one-time task the same evening.",
+   "cartoons_file": "cartoons/AS007C-padosi-ka-thaal.mp4"
   },
   {
    "id": "AS008",
