@@ -546,18 +546,26 @@ def durood_heard(tr):
     urdu = re.search(r"[صس]ل+[یى]?ا?لل?[هہ]", t) and "وسلم" in t  # the free checker (whisper) often spells صلی as سلی
     return bool(latin or deva or urdu)
 
-def check_durood(text, mp3, speed):
+def check_durood(text, mp3, speed, vname="Laksh"):
     for attempt, stab in enumerate((None, 0.6, 0.75, 0.9)):
         if attempt:
-            for f in (mp3, mp3 + ".key"):
+            for f in (mp3, mp3 + ".key", mp3 + ".pitched"):
                 if os.path.exists(f): os.remove(f)
-            C.voice(text, mp3, "Laksh", speed=speed, stability=stab)
+            C.voice(text, mp3, vname, speed=speed, stability=stab)
         tr = stt(mp3); ok = durood_heard(tr)
         print(f"  durood STT try {attempt + 1}: {'OK' if ok else 'NOT CLEAR'} | {tr}", flush=True)
         if ok: return
     raise SystemExit("DUROOD PRONUNCIATION NOT CLEAR after 4 tries: do NOT post; rewrite the line (e.g. shorter sentence around the durood) and build again")
 
 # ---------------------------------------------------------------- main
+WHO_VOICE = {"ali": "cast_ali", "dada": "cast_dada", "guest": "cast_guest"}
+EATING = ("share_eat",)
+
+def talk(st, who, me, amp, act):
+    """Only the character whose line it is moves his mouth (eating keeps its own mouth)."""
+    if not who or (act in EATING and me != who) or "eat" in st: return
+    st["mouth"] = amp if me == who else 0
+
 def build(ep_path, out):
     ep = json.load(open(ep_path, encoding="utf-8"))
     work = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cache", "c2d-" + os.path.splitext(os.path.basename(ep_path))[0])
@@ -567,8 +575,13 @@ def build(ep_path, out):
         mp3 = os.path.join(work, f"v{i}.mp3")
         L = dict(L, text=add_durood(L["text"]))
         spoken = C.spoken({"text": L["text"], "say": L.get("say")})
-        C.voice(spoken, mp3, "Laksh", speed=ep.get("voice_speed", 1.0))
-        if needs_durood(L["text"]): check_durood(spoken, mp3, ep.get("voice_speed", 1.0))
+        # DIALOGUE (user 2026-12-26: "Ali aur Dada ka bhi… kirdaar ek doosre se baat karein, voice over nahi"): a line with
+        # "who": ali | dada | guest is said by that character in his own ElevenLabs voice (children pitched up, free);
+        # a line without "who" keeps Laksh.
+        vname = WHO_VOICE.get(L.get("who"), "Laksh")
+        C.voice(spoken, mp3, vname, speed=ep.get("voice_speed", 1.0))
+        if needs_durood(L["text"]): check_durood(spoken, mp3, ep.get("voice_speed", 1.0), vname)
+        C.pitch_voice(mp3, vname)
         env, d = envelope(mp3)
         lines.append(dict(L, mp3=mp3, env=env, d=d)); starts.append(t); t += d + 0.5
     total = t + 1.6
@@ -943,6 +956,7 @@ def build(ep_path, out):
             for n, c in enumerate(L.get("cards", [])):
                 p = pop(starts[k] + L["d"] * c[0], tt)
                 if p: over += card(390 + n * 150, p, c[1], str(n + 1))
+        talk(A, L.get("who"), "ali", amp, act); talk(D, L.get("who"), "dada", amp, act)
         G = ""
         gi = next((i for i, x in enumerate(lines) if x.get("act") == "guest_in"), None)
         if gi is not None and k >= gi:
@@ -962,6 +976,7 @@ def build(ep_path, out):
                 if lt > g_last: gs.update(ra=-150 - 12 * math.sin(lt * 7), mouth=0.4, bob=-6 * abs(math.sin(lt * 5)))
             elif act == "share_eat": gs.update(mouth=0.45 * (math.sin(lt * 3.5 + 1) + 1) / 2, bob=-5 * abs(math.sin(lt * 3)))
             elif act == "ali_salaam" and lt > L["d"] * L.get("at", 0.35) + 0.6: gs.update(ra=-130, mouth=0.35)
+            talk(gs, L.get("who"), "guest", amp, act)
             G = hamid(gx, gy, gs)
             L["_guest"] = G
         if tt >= starts[-1] + lines[-1]["d"] + 0.3:  # end hold

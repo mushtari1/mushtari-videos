@@ -1,0 +1,296 @@
+{
+ "private": true,
+ "voice": "cast_bilal",
+ "voice_speed": 1.0,
+ "music_volume": 0.2,
+ "duck_ratio": 3,
+ "sfx_volume": 0.3,
+ "length": [
+  90,
+  170
+ ],
+ "look": "saved 2D cartoon pictures (no new pictures)",
+ "note": "DIALOGUE FILM 2026-12-26 (user: 'voice over nahi… moving… kirdaar ek doosre se baat karein'): saved pictures + ffmpeg motion + Wav2Lip lip sync, ElevenLabs cast voices only.",
+ "id": "AS006D",
+ "slug": "abbu-ki-sakhti-dialogue",
+ "series": "سبق آموز کہانی",
+ "part": "بلال اور ابو",
+ "title": "ابو اتنے سخت کیوں تھے؟",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "music": "nasheed",
+ "yt_title": "Abbu Ki Sakhti | Sabaq Amoz Kahani | Afroz Merchant",
+ "ref": "Quran 17:24 (meaning only, same verified wording as AS002)",
+ "moral": "Baap ki sakhti ke peeche aksar mohabbat aur qurbani hoti hai",
+ "outro": {
+  "big1": "ابو کی سختی",
+  "big2": "سختی کے پیچھے محبت تھی",
+  "line": "ایسے اور سبق کے لیے افروز مرچنٹ کو فالو کریں",
+  "dur": 5.0,
+  "img_from_scene": 25
+ },
+ "scenes": [
+  {
+   "voice": "cast_bilal",
+   "text": "ابو، آپ نے میرا بچپن چھین لیا!",
+   "img": "saved picture cache/kahani/AS006/i10.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i10.png",
+   "cx": 0.6,
+   "move_still": "in"
+  },
+  {
+   "dur": 2.6,
+   "img": "saved picture cache/kahani/AS006/i10.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i10.png",
+   "cx": 0.42,
+   "move_still": "out",
+   "sfx": "a slow heartbeat"
+  },
+  {
+   "voice": "cast_abbu",
+   "text": "بلال! ٹیسٹ میں اتنے کم نمبر؟ آج سے نہ کرکٹ، نہ ٹی وی۔",
+   "img": "saved picture cache/kahani/AS006/i0.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i0.png",
+   "cx": 0.5,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_abbu",
+   "text": "فجر کے بعد بھی پڑھائی، اور مغرب کے بعد بھی۔ سمجھے؟",
+   "img": "saved picture cache/kahani/AS006/i0.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i0.png",
+   "cx": 0.45,
+   "move_still": "out"
+  },
+  {
+   "dur": 3.0,
+   "img": "saved picture cache/kahani/AS006/i1.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i1.png",
+   "cx": 0.5,
+   "move_still": "in",
+   "sfx": "a clock ticking"
+  },
+  {
+   "dur": 2.8,
+   "img": "saved picture cache/kahani/AS006/i4.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i4.png",
+   "cx": 0.5,
+   "move_still": "in",
+   "sfx": "wind blowing through an empty village street"
+  },
+  {
+   "voice": "cast_abbu",
+   "text": "چل میری پرانی ساتھی… آج بھی لمبا دن ہے۔",
+   "img": "saved picture cache/kahani/AS006/i6.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i6.png",
+   "cx": 0.65,
+   "move_still": "in",
+   "sfx": "birds singing at dawn in a village"
+  },
+  {
+   "dur": 2.8,
+   "img": "saved picture cache/kahani/AS006/i7.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i7.png",
+   "cx": 0.5,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_bilal",
+   "text": "آج بھی وہی بات یاد آتی ہے… ابو کبھی میرے ساتھ کھیلے ہی نہیں۔",
+   "img": "saved picture cache/kahani/AS006/i8.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i8.png",
+   "cx": 0.5,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_bilal",
+   "text": "نہ کوئی کھیل، نہ کوئی چھٹی… آپ کو تو مجھ سے پیار ہی نہیں تھا!",
+   "img": "saved picture cache/kahani/AS006/i10.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i10.png",
+   "cx": 0.65,
+   "move_still": "right"
+  },
+  {
+   "dur": 3.0,
+   "img": "saved picture cache/kahani/AS006/i10.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i10.png",
+   "cx": 0.38,
+   "move_still": "in",
+   "sfx": "a slow heartbeat"
+  },
+  {
+   "voice": "cast_bilal",
+   "text": "یہ… یہ تو ابو کی لکھائی ہے۔",
+   "img": "saved picture cache/kahani/AS006/i12.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i12.png",
+   "cx": 0.4,
+   "move_still": "in",
+   "sfx": "pages of an old book turning slowly"
+  },
+  {
+   "voice": "cast_bilal",
+   "text": "رات کا اوور ٹائم، دو گھنٹے، تین گھنٹے… اور ہر مہینے کے آخر میں… بلال کی ٹیوشن؟",
+   "img": "saved picture cache/kahani/AS006/i12.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i12.png",
+   "cx": 0.45,
+   "move_still": "out"
+  },
+  {
+   "voice": "cast_abbu",
+   "text": "بس ایک مہینہ اور… بلال کی فیس پوری ہو جائے، پھر آرام کر لوں گا۔",
+   "img": "saved picture cache/kahani/AS006/i15.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i15.png",
+   "cx": 0.55,
+   "move_still": "in",
+   "sfx": "crickets at night"
+  },
+  {
+   "voice": "cast_abbu",
+   "text": "تم کھا لو بیٹا۔ مجھے آج بھوک نہیں ہے۔",
+   "img": "saved picture cache/kahani/AS003/i17.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS003/i17.png",
+   "cx": 0.6,
+   "move_still": "in"
+  },
+  {
+   "dur": 2.6,
+   "img": "saved picture cache/kahani/AS006/i16.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i16.png",
+   "cx": 0.4,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_bilal",
+   "text": "ابو… میں آ رہا ہوں، ابو!",
+   "img": "saved picture cache/kahani/AS006/i17.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i17.png",
+   "cx": 0.5,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_abbu",
+   "text": "آ گیا بیٹا؟ آؤ، چائے پیو۔",
+   "img": "saved picture cache/kahani/AS006/i18.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i18.png",
+   "cx": 0.5,
+   "move_still": "in",
+   "sfx": "birds singing in a courtyard"
+  },
+  {
+   "voice": "cast_bilal",
+   "text": "ابو، یہ کاغذ… آپ ساری ساری رات میری فیس کے لیے جاگتے رہے؟",
+   "img": "saved picture cache/kahani/AS006/i19.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i19.png",
+   "cx": 0.55,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_abbu",
+   "text": "بیٹا، سختی میرے لہجے میں تھی… دل میں نہیں۔",
+   "img": "saved picture cache/kahani/AS006/i19.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i19.png",
+   "cx": 0.42,
+   "move_still": "out"
+  },
+  {
+   "voice": "cast_bilal",
+   "text": "مجھے معاف کر دیں ابو… میں کبھی سمجھ ہی نہیں پایا۔",
+   "img": "saved picture cache/kahani/AS006/i20.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i20.png",
+   "cx": 0.5,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_abbu",
+   "text": "پگلے… باپ کبھی بیٹے سے ناراض ہوتا ہے؟",
+   "img": "saved picture cache/kahani/AS006/i20.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i20.png",
+   "cx": 0.58,
+   "move_still": "out"
+  },
+  {
+   "voice": "cast_abbu",
+   "text": "بیٹا، اللہ نے قرآن میں ماں باپ کے لیے یہ دعا سکھائی ہے: اے میرے رب، ان پر رحم فرما، جیسے انہوں نے مجھے بچپن میں پالا۔",
+   "img": "saved picture cache/kahani/AS006/i22.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i22.png",
+   "cx": 0.55,
+   "move_still": "in"
+  },
+  {
+   "voice": "cast_bilal",
+   "text": "اب آپ کی باری ہے آرام کرنے کی، ابو۔ یہ لیں، اب روز میں خود فون کروں گا۔",
+   "img": "saved picture cache/kahani/AS006/i23.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i23.png",
+   "cx": 0.45,
+   "move_still": "in",
+   "sfx": "birds singing in a courtyard"
+  },
+  {
+   "voice": "cast_abbu",
+   "text": "جیتے رہو، میرے بچے۔",
+   "img": "saved picture cache/kahani/AS006/i23.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i23.png",
+   "cx": 0.6,
+   "move_still": "out"
+  },
+  {
+   "dur": 3.0,
+   "img": "saved picture cache/kahani/AS006/i22.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/kahani/AS006/i22.png",
+   "cx": 0.55,
+   "move_still": "out"
+  }
+ ]
+}

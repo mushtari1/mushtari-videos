@@ -327,7 +327,27 @@ CAST = {
     "cast_abbu": "loam69dWMuO02Rk0RG3L",     # Abbu - Qaiser Nadeem, deep mature
     "cast_chaudhry": "vamP8SB8evZBLrSqB3oW", # Chaudhry (fictional) - Rehan, authoritative
     "cast_rauf": "GnmcdQ5D9NktfEwK2h3j",     # Munshi Rauf (fictional villain) - Kamran M
+    # DIALOGUE FILMS (user 2026-12-26: Sabaq + Cartoons "voice over nahi… moving… kirdaar ek doosre se baat karein")
+    "cast_bilal": "X0Kc6dUd5Kws5uwEyOnL",    # Sabaq Bilal (young man) = Laksh
+    "cast_f_abbu": "k7nOSUCadIEwB6fdJmbw",   # Cartoons Abbu - Ahmed, clear deep natural
+    "cast_f_ammi": "qdco8xGXiMJZ4OMhnmh8",   # Cartoons Ammi - Hina, young Pakistani Urdu female
+    "cast_hamza": "2pg8v7TIQjDTP7apefCe",    # Cartoons Hamza (13) - Hassan, pitched up by tools/still_film.py
+    "cast_sara": "vS4crih74vZSDabYRsKh",     # Cartoons Sara (7) - Mahnoor, pitched up by tools/still_film.py
+    "cast_dost": "3T5Zbv3ekfwIvj6wyRNC",     # Cartoons school friend - Ahmad, pitched up
+    "cast_dada": "VJLzaEMetiY2qW89X7GM",     # Cartoons Dada - Naqi, deep mature
+    "cast_ali": "2pg8v7TIQjDTP7apefCe",      # Ali (Ali aur Dada 2D cartoon, about 7) - Hassan, pitched up
+    "cast_guest": "3T5Zbv3ekfwIvj6wyRNC",    # 2D cartoon guest child (Hamid / Usman) - Ahmad, pitched up
 }
+# child voices: the adult ElevenLabs voice sped up in pitch, tempo kept (ffmpeg, free). Applied once per file (marker .pitched).
+CAST_PITCH = {"cast_hamza": 1.13, "cast_sara": 1.22, "cast_dost": 1.1, "cast_ali": 1.22, "cast_guest": 1.18}
+
+def pitch_voice(mp3, vname):
+    r = CAST_PITCH.get(vname)
+    if not r or not os.path.exists(mp3) or os.path.exists(mp3 + ".pitched"): return
+    tmp = mp3[:-4] + ".pt.mp3"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", mp3, "-af", f"asetrate=44100*{r},aresample=44100,atempo={1 / r:.4f}",
+                    "-b:a", "128k", tmp], check=True)
+    os.replace(tmp, mp3); open(mp3 + ".pitched", "w").write(str(r))
 
 FREE_PY = os.environ.get("FREE_PY", "/tmp/claude-0/s/466858583335/scratchpad/ov-venv/bin/python")  # venv with OmniVoice + sd-turbo
 FREE_VOICES = {"cast_afroz": "narrator", "cast_ammi": "mkw_ammi", "cast_behen": "mkw_zoya", "cast_chaudhry": "mkw_chaudhry",
@@ -379,7 +399,7 @@ def voice(text, out, vname, speed=1.0, stability=0.45, style=0.35):
     if library.FREE_MODE and not library.PAID_VOICE: return free_voice(text, out, vname)
     key = f"{vid}|{speed}|{text}"; kf = out + ".key"  # a cached line is reused only for the same voice, speed and text
     if os.path.exists(out) and (not os.path.exists(kf) or open(kf, encoding="utf-8").read() == key): return
-    for old in (out, out[:-4] + ".fit.mp3"):
+    for old in (out, out[:-4] + ".fit.mp3", out + ".pitched"):
         if os.path.exists(old): os.remove(old)
     open(kf, "w", encoding="utf-8").write(key)
     s, b = xi("POST", f"/v1/text-to-speech/{vid}?output_format=mp3_44100_128", {"text": text, "model_id": "eleven_multilingual_v2",
