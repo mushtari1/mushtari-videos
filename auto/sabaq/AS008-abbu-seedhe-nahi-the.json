@@ -21,7 +21,7 @@
  "yt_title": "Abbu Seedhe Nahi The | Sabaq Amoz Kahani | Afroz Merchant",
  "moral": "Koi seedha nahi hota: jo izzat aur mohabbat karta hai woh sab jaan kar bhi bardasht karta hai; kisi ko seedha samajh kar dhoka na do",
  "ref": "Surah Al-Anfal 8:27",
- "note": "User idea 2026-12-26 (\"koi bhi banda seedha nahi hota… izzat karta hai to sab jaanta hai… dhoka nahi do\"). ANIMATED like AS007 (user: \"11 Lab ke wo le raha hoon, aise hi banana, baaki free\"): paid image-to-video clips from saved 2D Sabaq pictures (no new pictures needed), Laksh voice, everything else free. Quran 8:27 meaning only, no Arabic. Original story, fixed cast Bilal + Abbu.",
+ "note": "User idea 2026-12-26 (\"koi bhi banda seedha nahi hota… izzat karta hai to sab jaanta hai… dhoka nahi do\"). ANIMATED like AS007 (user: \"11 Lab ke wo le raha hoon, aise hi banana, baaki free\"): paid image-to-video clips from saved 2D Sabaq pictures (no new pictures needed), Laksh voice, everything else free. Quran 8:27 meaning only, no Arabic. Original story, fixed cast Bilal + Abbu. HALF MOTION (user 2026-12-26 \"adhi motion\"): 11 scenes marked \"motion\", the rest stills with free camera movement; render with tools/motion_story.py.",
  "characters": {
   "bilal": "lib:bilal",
   "abbu": "lib:abbu"
@@ -70,7 +70,8 @@
    "veo2d": "The young man quickly counts a few crumpled banknotes, glances at the door, then slips them into his shirt pocket, the bare bulb swings slightly.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS001/i8) The young man quickly counts a few crumpled banknotes, glances at the door, then slips them into his shirt pocket, the bare bulb swings slightly."
+   "img": "(saved/new 2D picture AS001/i8) The young man quickly counts a few crumpled banknotes, glances at the door, then slips them into his shirt pocket, the bare bulb swings slightly.",
+   "motion": true
   },
   {
    "text": "پھر گھر جا کر کہتا: ابو، کتابوں کے لیے پیسے چاہییں۔",
@@ -96,7 +97,8 @@
    "veo2d": "The old father smiles gently and hands the folded paper money to his son, the son takes it quickly and looks away.",
    "cx": 0.55,
    "fx": "none",
-   "img": "(saved/new 2D picture AS002/i9) The old father smiles gently and hands the folded paper money to his son, the son takes it quickly and looks away."
+   "img": "(saved/new 2D picture AS002/i9) The old father smiles gently and hands the folded paper money to his son, the son takes it quickly and looks away.",
+   "motion": true
   },
   {
    "text": "کبھی کالج کا ٹور، کبھی فیس، کبھی کوئی نیا بہانہ۔",
@@ -122,7 +124,8 @@
    "veo2d": "The young man walks fast and carelessly through the busy evening street, smiling, swinging his bag, people blur past.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS004/i0) The young man walks fast and carelessly through the busy evening street, smiling, swinging his bag, people blur past."
+   "img": "(saved/new 2D picture AS004/i0) The young man walks fast and carelessly through the busy evening street, smiling, swinging his bag, people blur past.",
+   "motion": true
   },
   {
    "text": "ادھر ابو سردیوں کی صبح، پتلی سی شال میں، اپنی پرانی سائیکل ٹھیک کرتے۔",
@@ -135,7 +138,8 @@
    "veo2d": "In the cold misty dawn the old father shivers slightly, pulls his thin shawl tighter and keeps oiling the bicycle chain.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS002/i16) In the cold misty dawn the old father shivers slightly, pulls his thin shawl tighter and keeps oiling the bicycle chain."
+   "img": "(saved/new 2D picture AS002/i16) In the cold misty dawn the old father shivers slightly, pulls his thin shawl tighter and keeps oiling the bicycle chain.",
+   "motion": true
   },
   {
    "text": "نئی سائیکل کے پیسے کبھی نہیں ہوتے تھے۔",
@@ -161,7 +165,8 @@
    "veo2d": "The young man peeks carefully around the corner of the wall, then steps forward slowly on tiptoe.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture NEW/N2) The young man peeks carefully around the corner of the wall, then steps forward slowly on tiptoe."
+   "img": "(saved/new 2D picture NEW/N2) The young man peeks carefully around the corner of the wall, then steps forward slowly on tiptoe.",
+   "motion": true
   },
   {
    "text": "وہاں ایک پرانا کاغذ ملا۔ اس پر ابو کی لکھائی تھی۔",
@@ -200,7 +205,8 @@
    "veo2d": "The young man stands frozen behind the wall, his eyes fill with tears and he slowly covers his mouth with his hand.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture NEW/N2) The young man stands frozen behind the wall, his eyes fill with tears and he slowly covers his mouth with his hand."
+   "img": "(saved/new 2D picture NEW/N2) The young man stands frozen behind the wall, his eyes fill with tears and he slowly covers his mouth with his hand.",
+   "motion": true
   },
   {
    "text": "میرے ہاتھ کانپنے لگے۔ ابو کو سب پتا تھا… سب کچھ۔",
@@ -213,7 +219,8 @@
    "veo2d": "The old father sits alone on the charpai under the lantern, holding his old phone, and slowly looks up toward the door with a quiet tired face.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS004/i18) The old father sits alone on the charpai under the lantern, holding his old phone, and slowly looks up toward the door with a quiet tired face."
+   "img": "(saved/new 2D picture AS004/i18) The old father sits alone on the charpai under the lantern, holding his old phone, and slowly looks up toward the door with a quiet tired face.",
+   "motion": true
   },
   {
    "text": "میں نے کانپتی آواز میں پوچھا: ابو، آپ کو سب پتا تھا، پھر بھی آپ چپ رہے؟",
@@ -239,7 +246,8 @@
    "veo2d": "The old father slowly raises his head and gives a small calm smile, the young man falls silent and lowers his hands.",
    "cx": 0.45,
    "fx": "none",
-   "img": "(saved/new 2D picture AS002/i7) The old father slowly raises his head and gives a small calm smile, the young man falls silent and lowers his hands."
+   "img": "(saved/new 2D picture AS002/i7) The old father slowly raises his head and gives a small calm smile, the young man falls silent and lowers his hands.",
+   "motion": true
   },
   {
    "text": "سوچ تو ہر کوئی سکتا ہے۔ مگر جو عزت کرتا ہے، وہ سب جان کر بھی برداشت کرتا ہے۔",
@@ -252,7 +260,8 @@
    "veo2d": "The old father places his hand gently on his son's shoulder and talks softly, the son listens with wet eyes, the lantern glows.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS002/i9) The old father places his hand gently on his son's shoulder and talks softly, the son listens with wet eyes, the lantern glows."
+   "img": "(saved/new 2D picture AS002/i9) The old father places his hand gently on his son's shoulder and talks softly, the son listens with wet eyes, the lantern glows.",
+   "motion": true
   },
   {
    "text": "میں ان کے قدموں میں بیٹھ کر بچوں کی طرح رو پڑا۔",
@@ -265,7 +274,8 @@
    "veo2d": "The young man hugs his father tightly and cries, the father slowly pats his back and smiles gently with wet eyes.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS002/i18) The young man hugs his father tightly and cries, the father slowly pats his back and smiles gently with wet eyes."
+   "img": "(saved/new 2D picture AS002/i18) The young man hugs his father tightly and cries, the father slowly pats his back and smiles gently with wet eyes.",
+   "motion": true
   },
   {
    "text": "قرآن میں اللہ فرماتا ہے: اے ایمان والو، جان بوجھ کر اپنی امانتوں میں خیانت نہ کرو۔",
@@ -304,7 +314,8 @@
    "veo2d": "The father and son walk together slowly down the lamp-lit lane toward the camera, both smiling softly.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture NEW/N4) The father and son walk together slowly down the lamp-lit lane toward the camera, both smiling softly."
+   "img": "(saved/new 2D picture NEW/N4) The father and son walk together slowly down the lamp-lit lane toward the camera, both smiling softly.",
+   "motion": true
   },
   {
    "text": "اس لیے کسی کو سیدھا سمجھ کر کبھی دھوکا نہ دیں۔",

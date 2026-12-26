@@ -1,0 +1,73 @@
+{
+ "series": "Do Bhai (دو بھائی)",
+ "account": "Afroz Merchant IG 17841402361889169 + YT 172109 (+ FB page if connected)",
+ "post_time": "7:57 AM PKT daily from 2026-12-28",
+ "rule": "User 2026-12-26: 'roz 2 sabaq wali video… ek mein Abbu aur bete ki kahani, aur ek mein dono bhai ki sabaq wali kahani', half motion. See MOTION_STORIES.md.",
+ "cast": {
+  "bilal": "assets/chars/kahani/bilal.jpg (younger brother, narrator)",
+  "kashif": "assets/chars/kahani/kashif.jpg (elder brother; made once by the first render task)",
+  "abbu": "assets/chars/kahani/abbu.jpg"
+ },
+ "episodes": [
+  {
+   "id": "DB001",
+   "slug": "zameen-ka-hissa",
+   "idea": "Abbu ke baad zameen ka batwara; Bilal zyada hissa chahta hai; Kashif chupke se apne hisse ke kaghaz Bilal ke naam kar deta hai kyunki Bilal ki beti ki shaadi hai; sabaq: rishta zameen se bara",
+   "status": "todo"
+  },
+  {
+   "id": "DB002",
+   "slug": "bhai-ki-fees",
+   "idea": "Bachpan mein Kashif ne parhai chhor kar mazdoori ki taake Bilal college ja sake; Bilal barsoon baad jaanta hai; sabaq: bare bhai ki khamosh qurbani",
+   "status": "todo"
+  },
+  {
+   "id": "DB003",
+   "slug": "ek-thappar",
+   "idea": "Bilal ne dost ke kehne par jhoot bola; Kashif ne sab ke saamne daanta; Bilal naraz; baad mein pata chala usi raat Kashif ne Bilal ka qarz chukaya; sabaq: daant bhi mohabbat hoti hai",
+   "status": "todo"
+  },
+  {
+   "id": "DB004",
+   "slug": "tuta-rishta",
+   "idea": "Chhoti si baat par do saal baat band; Abbu bimar; hospital mein dono milte hain; Abbu ki aakhri khwahish; sabaq: rishte todne mein lamha, jodne mein umar",
+   "status": "todo"
+  },
+  {
+   "id": "DB005",
+   "slug": "dukaan-ka-galla",
+   "idea": "Dono bhai ek dukaan chalate hain; Bilal ko shak hai Kashif paise nikaalta hai; pata chalta hai Kashif har mahine bewa padosan ka ration deta hai apne hisse se; sabaq: shak se pehle tehqeeq",
+   "status": "todo"
+  },
+  {
+   "id": "DB006",
+   "slug": "bhabhi-ki-izzat",
+   "idea": "Bilal ki biwi aur Kashif ki biwi mein takrar; dono bhai beech mein nahi aate balke dono ghar walon ko jodte hain; sabaq: ghar ko jodna mard ki zimmedari",
+   "status": "todo"
+  },
+  {
+   "id": "DB007",
+   "slug": "wapas-aaya-bhai",
+   "idea": "Bilal sheher ja kar kamyab, bhai ko bhool gaya; ek din karobar doobta hai, sirf Kashif aata hai; sabaq: bura waqt asli rishta dikhata hai",
+   "status": "todo"
+  },
+  {
+   "id": "DB008",
+   "slug": "purani-cycle",
+   "idea": "Eid par sirf ek nayi cycle aa sakti thi; Kashif ne Bilal ko de di; aaj Bilal apne bete ke saath wohi kahani doharata hai; sabaq: qurbani nasal dar nasal",
+   "status": "todo"
+  },
+  {
+   "id": "DB009",
+   "slug": "gawahi",
+   "idea": "Panchayat mein Bilal par jhoota ilzaam; Kashif apna nuqsan jaante hue sach ki gawahi deta hai; sabaq: bhai ka saath sach ke saath",
+   "status": "todo"
+  },
+  {
+   "id": "DB010",
+   "slug": "maa-ka-wada",
+   "idea": "Maa ne marte waqt dono se wada liya: kabhi juda na hona; jaidaad ka jhagda shuru hota hai, purani tasveer aur wada yaad aata hai; sabaq: maa ka wada",
+   "status": "todo"
+  }
+ ]
+}

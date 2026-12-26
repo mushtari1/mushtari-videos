@@ -1,0 +1,129 @@
+{
+ "series": "Ghar Ki Kahaniyan (Mushtari Cartoons sabaq)",
+ "account": "Mushtari Cartoons: YT 214801 (made_for_kids TRUE, cat 27), IG 17841467610315623, FB 1544190658774018",
+ "post_times": "8:07 AM and 8:27 PM PKT daily from 2026-12-28 (in ADDITION to the Ali-Dada cartoons and the Family Movie)",
+ "rule": "User 2026-12-26: 'Mushtari Cartoon pe maa baap ka hi daalo, aur bhai behen, rishtedar, bachche kaise salook karna chahiye… lekin sabaq hona chahiye', half motion, 'saath mein' (old cartoons continue). See MOTION_STORIES.md.",
+ "cast": "family 3D cast: f_abbu, f_ammi (hair covered), f_hamza (boy), f_sara (girl, hair covered), f_chacha, f_dost, dada/nani; saved pictures cache/kahani/F001-F007",
+ "episodes": [
+  {
+   "id": "CS001",
+   "slug": "ammi-ki-thakan",
+   "idea": "Hamza Ammi ki baat nahi sunta; ek din Ammi bimar, Hamza aur Sara ghar sambhalte hain aur samajhte hain Ammi kitna kaam karti hain; sabaq: maa ka kehna maano, madad karo",
+   "status": "todo"
+  },
+  {
+   "id": "CS002",
+   "slug": "abbu-ki-chappal",
+   "idea": "Hamza naye joote ki zid karta hai; dekhta hai Abbu ki chappal tooti hui; apne paise Abbu ke liye; sabaq: maa baap ki qurbani pehchano",
+   "status": "todo"
+  },
+  {
+   "id": "CS003",
+   "slug": "bhai-behen-ka-jhagda",
+   "idea": "Hamza aur Sara remote par larte hain; Dada ek lakdi ka gattha dikhate hain: akeli toot jaati hai, saath nahi; sabaq: ittefaq",
+   "status": "todo"
+  },
+  {
+   "id": "CS004",
+   "slug": "dada-ki-kahani",
+   "idea": "Bachche Dada ko purana samajh kar nazar andaz karte hain; Dada ki purani diary se pata chalta hai woh kitne bahadur the; sabaq: buzurgon ka adab",
+   "status": "todo"
+  },
+  {
+   "id": "CS005",
+   "slug": "chacha-ki-madad",
+   "idea": "Chacha ki dukaan mein aag; Hamza ki family apni bachat se madad karti hai; sabaq: rishtedaron se silah rehmi",
+   "status": "todo"
+  },
+  {
+   "id": "CS006",
+   "slug": "sara-ka-sach",
+   "idea": "Sara se Ammi ka glass toot gaya, Hamza par ilzaam aa raha hai; Sara sach bolti hai; sabaq: sach bolna, doosre ko bachana",
+   "status": "todo"
+  },
+  {
+   "id": "CS007",
+   "slug": "naya-bhai",
+   "idea": "Ghar mein chhota bhai aaya, Hamza ko jealousy; Ammi Hamza ko 'bada bhai' banne ki zimmedari deti hain; sabaq: chhoton se pyaar",
+   "status": "todo"
+  },
+  {
+   "id": "CS008",
+   "slug": "nani-ka-ghar",
+   "idea": "Bachche phone mein masroof, Nani akeli; Sara phone rakh kar Nani se baatein karti hai; sabaq: bado ko waqt do",
+   "status": "todo"
+  },
+  {
+   "id": "CS009",
+   "slug": "abbu-ka-ghussa",
+   "idea": "Abbu thake hue ghar aate hain aur ghussa karte hain; Hamza naraz; Ammi batati hain Abbu ki naukri ki pareshani; Hamza Abbu ke liye chai banata hai; sabaq: maa baap ki pareshani samjho",
+   "status": "todo"
+  },
+  {
+   "id": "CS010",
+   "slug": "khilone-baantna",
+   "idea": "Cousin aata hai, Hamza khilone chhupa leta hai; Sara apne khilone deti hai; sabaq: mehmaan aur rishtedar ke saath baantna",
+   "status": "todo"
+  },
+  {
+   "id": "CS011",
+   "slug": "ammi-ka-janamdin",
+   "idea": "Bachche Ammi ke liye apne haath se card aur khana banate hain; sabaq: maa baap ko khush karna ibadat",
+   "status": "todo"
+  },
+  {
+   "id": "CS012",
+   "slug": "bari-behen",
+   "idea": "Sara Hamza ki homework mein madad karti hai magar Hamza shukriya nahi kehta; phir Sara bimar, Hamza uski khidmat; sabaq: bari behen ki izzat",
+   "status": "todo"
+  },
+  {
+   "id": "CS013",
+   "slug": "chhota-jhooth",
+   "idea": "Hamza school se aa kar jhoot bolta hai; jhoot barhta jaata hai; Abbu pyaar se samjhate hain; sabaq: ek jhoot sau jhoot",
+   "status": "todo"
+  },
+  {
+   "id": "CS014",
+   "slug": "phupho-ki-naraazgi",
+   "idea": "Phupho naraz ho kar nahi aati; Ammi khud jaa kar manaati hain; sabaq: rishte jodne wala bara",
+   "status": "todo"
+  },
+  {
+   "id": "CS015",
+   "slug": "dada-ki-dawai",
+   "idea": "Hamza khel mein Dada ki dawai bhool jaata hai; Dada ki tabiyat bigarti hai; Hamza roz yaad rakhne ka chart banata hai; sabaq: bado ki khidmat zimmedari",
+   "status": "todo"
+  },
+  {
+   "id": "CS016",
+   "slug": "abbu-ki-tareef",
+   "idea": "Hamza dosto ke saamne Abbu ke purane scooter par sharminda; phir Abbu barish mein usay school se le jaate hain; sabaq: maa baap par fakhr",
+   "status": "todo"
+  },
+  {
+   "id": "CS017",
+   "slug": "sara-aur-ammi",
+   "idea": "Sara Ammi ke kehne par kapde samet-ti hai magar munh banati hai; Ammi ki kahani: woh bhi apni maa ki madad karti thin; sabaq: khushi se madad",
+   "status": "todo"
+  },
+  {
+   "id": "CS018",
+   "slug": "hamza-ki-ghalti",
+   "idea": "Hamza ne Chachu ki gaari par lakeer daal di, dar ke maare chhupa; phir maafi maangta hai, Chachu maaf karte hain; sabaq: ghalti maano, maafi maango",
+   "status": "todo"
+  },
+  {
+   "id": "CS019",
+   "slug": "eid-ka-tohfa",
+   "idea": "Eid par Hamza ko paise milte hain; ghareeb rishtedar bachche ke paas kuch nahi; Hamza apna tohfa deta hai; sabaq: khushi baantna",
+   "status": "todo"
+  },
+  {
+   "id": "CS020",
+   "slug": "abbu-ammi-ki-dua",
+   "idea": "Raat ko Hamza sunta hai Ammi Abbu uske liye dua kar rahe hain; subah woh unke liye dua karta hai; sabaq: maa baap ke liye dua (Rabbi irhamhuma, meaning only)",
+   "status": "todo"
+  }
+ ]
+}
