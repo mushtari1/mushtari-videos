@@ -8,6 +8,7 @@
 > (FREE_MODE in auto/library.py). A key check that fails no longer stops a render. If a needed picture cannot be
 > made free (e.g. a shadow scene), reuse a saved picture ("reuse_img") instead of paying.
 
+> **MUSIC + MOTION (user 2026-12-26):** "Wafa ki shayari mein bhi yahi Laksh ki awaaz aur peeche yahi background music, ye achha lagta hai" = the AS007 Sabaq track `nasheed` (auto/assets/music/nasheed.mp3) is now the Wafa default (set "music": "nasheed"). He also wants "thodi si moving image": a short paid image-to-video clip per picture (ElevenLabs flows veo, about 606 credits per second, ~2 x 4 s = ~4,900 credits a day) once ElevenLabs credits are topped up; until then free camera motion.
 
 > **BOOST ENGINE (2026-12-22):** on every Instagram post also apply BOOST_ENGINE.md parts 2 and 3 (user_tags cross-tags + a question as the first comment).
 

@@ -40,7 +40,7 @@ OLD_CHEAP = {"wafa_piano", "wafa_sitar", "wafa_strings"}  # retired 2026-12-21 (
 def wafa_music(ep, epf):
     import cinema_engine as C
     keys = list(WAFA_MUSIC)
-    name = ep.get("music") or "wafa_cello"
+    name = ep.get("music") or "nasheed"  # user 2026-12-26: Laksh + the AS007 nasheed background ("ye achha lagta hai")
     if name in OLD_CHEAP: name = "wafa_cello"
     d = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "music"); os.makedirs(d, exist_ok=True)
     f = os.path.join(d, f"{name}.mp3")
