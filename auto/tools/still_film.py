@@ -23,7 +23,12 @@ def clip(src, cx, move, out_png, out_mp4):
     im = im.crop((x0, y0, x0 + cw, y0 + ch)).resize((1440, 2560), Image.LANCZOS); im.save(out_png)
     n = FPS * SEC; z = {"in": f"1+0.07*on/{n}", "out": f"1.07-0.07*on/{n}"}.get(move, "1.07")
     x = {"left": f"(iw-iw/zoom)*(1-on/{n})", "right": f"(iw-iw/zoom)*on/{n}"}.get(move, "iw/2-(iw/zoom/2)")
-    vf = f"zoompan=z='{z}':x='{x}':y='ih/2-(ih/zoom/2)':d={n}:s=720x1280:fps={FPS},eq=saturation=1.04:contrast=1.03,format=yuv420p"
+    y = "ih/2-(ih/zoom/2)"
+    if move.startswith("close"):  # close@<face x>,<face y>: a close shot of one person (shot / reverse shot), slow push in
+        fx, fy = (float(v) for v in move.split("@")[1].split(","))
+        z = f"1.45+0.06*on/{n}"
+        x = f"max(0,min(iw-iw/zoom,{fx}*iw-iw/zoom/2))"; y = f"max(0,min(ih-ih/zoom,{fy}*ih-ih/zoom*0.4))"
+    vf = f"zoompan=z='{z}':x='{x}':y='{y}':d={n}:s=720x1280:fps={FPS},eq=saturation=1.04:contrast=1.03,format=yuv420p"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", out_png, "-vf", vf, "-frames:v", str(n), "-an",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out_mp4], check=True)
 
