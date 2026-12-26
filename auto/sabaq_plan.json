@@ -139,9 +139,12 @@
   },
   {
    "id": "AS010",
-   "slug": "masjid-ke-joote",
-   "idea": "Bilal lalach mein masjid ke bahar se joote uthane lagta hai; Abbu ka narm rawaiya usay badal deta hai; sabaq: narmi se islah",
-   "status": "todo"
+   "slug": "sajid-ki-khamoshi",
+   "idea": "User 2026-12-26: kisi malik ko haq nahi ke employee ki majboori se faida uthaye. Bilal helper Sajid ko der tak rokta, tankhwah taalta, paise kaat ta; Abbu batate hain Sajid ki maa beemar hai; pharmacy par Sajid aadhi dawa wapas rakhta hai; Bukhari 2227",
+   "status": "scripted",
+   "script": "auto/sabaq/AS010-sajid-ki-khamoshi.json",
+   "target": "2026-12-30",
+   "note": "PLAN B: 4 motion scenes + 4 new pictures; render with tools/motion_story.py. The older AS010 idea (masjid-ke-joote) moved to AS027."
   },
   {
    "id": "AS011",
@@ -224,6 +227,12 @@
    "id": "AS026",
    "slug": "abbu-ki-diary",
    "idea": "Bilal Abbu ko kanjoos samajhta hai; Abbu ki purani diary se pata chalta hai har paisa beton ke liye bachaya; sabaq: baap ki khamoshi",
+   "status": "todo"
+  },
+  {
+   "id": "AS027",
+   "slug": "masjid-ke-joote",
+   "idea": "Bilal lalach mein masjid ke bahar se joote uthane lagta hai; Abbu ka narm rawaiya usay badal deta hai; sabaq: narmi se islah",
    "status": "todo"
   }
  ]
