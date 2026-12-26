@@ -59,26 +59,20 @@ def front():
     gold_text(im, (cx, H * 0.83), "Natural Gemstones · Pakistan", F(SERIFL, mm(2.3)), "mm")
     return im
 def back():
-    im = black_bg(); d = ImageDraw.Draw(im); x0 = B + mm(5); x1 = W - B - mm(5)
-    diamond(im, x0 + mm(5), B + mm(7.5), mm(8))
-    f_lab = F(SERIF, mm(2.6)); f_txt = F(SERIFL, mm(2.25)); dot = (176, 140, 82)
-    gold_text(im, (x0 + mm(12), B + mm(8.6)), "No.", f_lab, "lm"); d.line((x0 + mm(18), B + mm(9.6), x0 + mm(48), B + mm(9.6)), fill=dot, width=mm(0.18))
-    q = qrcode.QRCode(border=1, box_size=10); q.add_data("https://mushtarigemjewller.com/"); q.make()
-    qi = q.make_image(fill_color=(226, 190, 120), back_color=(20, 19, 18)).convert("RGB").resize((mm(11), mm(11)), Image.NEAREST)
-    im.paste(qi, (x1 - mm(11), B + mm(3)))
-    lines = ["We certify that this gemstone has been examined by Mushtari Gemstone",
-             "and is sold as a natural stone, exactly as described below. Any lab",
-             "report given with it carries its own number and lab name."]
-    y = B + mm(17)
-    for t in lines: gold_text(im, (x0, y), t, f_txt, "lm"); y += mm(3.4)
-    y += mm(1.6); half = (x1 - x0) / 2
-    def field(x, y, lab, w):
+    """User 2026-12-26: no number, no web/e-mail address on the back, only a note (+ date and signature)."""
+    im = black_bg(); d = ImageDraw.Draw(im); x0 = B + mm(6); x1 = W - B - mm(6); cx = W / 2
+    diamond(im, cx, B + mm(8), mm(9))
+    gold_text(im, (cx, B + mm(16.5)), "CERTIFICATE OF AUTHENTICITY", F(SERIF, mm(2.9)), "mm")
+    d.line((cx - mm(12), B + mm(19.3), cx + mm(12), B + mm(19.3)), fill=(196, 152, 84), width=mm(0.2))
+    f_txt = F(SERIFL, mm(2.45)); y = B + mm(24)
+    for t in ["This is to certify that the gemstone sold with this card has",
+              "been personally examined by Mushtari Gemstone and is a natural",
+              "stone, exactly as described at the time of sale."]:
+        gold_text(im, (cx, y), t, f_txt, "mm"); y += mm(3.7)
+    f_lab = F(SERIF, mm(2.6)); dot = (176, 140, 82); y = H - B - mm(7); half = (x1 - x0) / 2
+    for x, lab in ((x0, "Date:"), (x0 + half + mm(2), "Signature:")):
         gold_text(im, (x, y), lab, f_lab, "lm"); lw = d.textlength(lab, font=f_lab)
-        d.line((x + lw + mm(1.5), y + mm(1), x + w - mm(3), y + mm(1)), fill=dot, width=mm(0.18))
-    field(x0, y, "Stone:", half); field(x0 + half, y, "Weight (ct):", half); y += mm(5.2)
-    field(x0, y, "Shape / Colour:", half); field(x0 + half, y, "Lab Report No.:", half); y += mm(5.2)
-    field(x0, y, "Date:", half); field(x0 + half, y, "Signature:", half)
-    gold_text(im, ((x0 + x1) / 2, H - B - mm(3)), "WhatsApp 0325-1556666  ·  mushtarigemjewller.com", F(SANS, mm(2.1)), "mm")
+        d.line((x + lw + mm(1.5), y + mm(1), x + half - mm(4), y + mm(1)), fill=dot, width=mm(0.18))
     return im
 def save(im, name):
     im.save(f"{O}/{name}.png", dpi=(DPI, DPI)); im.convert("RGB").save(f"{O}/{name}.pdf", resolution=DPI)
