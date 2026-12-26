@@ -118,10 +118,13 @@
    "id": "MKW03V",
    "episode": 3,
    "final": true,
-   "status": "scripted",
+   "status": "rendered",
    "script": "auto/dialogue/MKW03V-mitti-ka-wada-final.json",
    "file": "personal/MKW03V-mitti-ka-wada-final.mp4",
-   "note": "User 2026-12-26: finish the series tomorrow with ONE Laksh voice-over episode (outline 3-5), saved pictures only. Render needs ElevenLabs credits (~3,300) after the top-up; then posts 7:57 AM as the LAST episode."
+   "note": "User 2026-12-26: finish the series tomorrow with ONE Laksh voice-over episode (outline 3-5), saved pictures only. Render needs ElevenLabs credits (~3,300) after the top-up; then posts 7:57 AM as the LAST episode.",
+   "duration": 207.3,
+   "rendered_date": "2026-12-26",
+   "talaffuz": "all 41 lines ok"
   }
  ],
  "outline_old_family_version": [
