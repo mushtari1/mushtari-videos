@@ -291,8 +291,8 @@
     "Seerat Ibn Hisham",
     "Ar-Raheeq al-Makhtum"
    ],
-   "notes": "Sahaba never shown.",
-   "status": "rendered",
+   "notes": "Sahaba never shown. Posted Fajr 2026-12-26 (IG reel+comment+story, FB reel+story, YT short).",
+   "status": "posted",
    "file": "seerat/S013-khufiya-dawat.mp4",
    "script": "auto/seerat/S013-khufiya-dawat.json",
    "story_image": "seerat/S013-story.jpg",
@@ -300,7 +300,15 @@
    "rendered": "2026-12-25",
    "yt_title": "Seerat-un-Nabi (SAW) Part 13 | Teen Saal ki Khufiya Dawat aur Pehle Musalman",
    "stt_checked": true,
-   "note_render": "FREE MODE: all 13 pictures reused from the saved Seerat library (no people/figures, checked); only paid item = Laksh voice. Free whisper STT check clean."
+   "note_render": "FREE MODE: all 13 pictures reused from the saved Seerat library (no people/figures, checked); only paid item = Laksh voice. Free whisper STT check clean.",
+   "posted_date": "2026-12-26",
+   "youtube_url": "https://www.youtube.com/watch?v=bNYQkgNpnbg",
+   "fb_post_id": "1531020293434977_122110098657578572",
+   "ig_media_id": "17900117808432247",
+   "ig_comment_id": "18134680177850466",
+   "ig_story_id": "18169074262546144",
+   "fb_story_id": "2060089191342038",
+   "story_mp4": "stories/new/2026-12-26-neki-S013-khufiya-dawat.mp4"
   },
   {
    "id": "S014",
