@@ -1,0 +1,189 @@
+{
+ "handle": "@mushtarigems",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "GN001",
+ "slug": "perfume-se-kharab",
+ "length": [
+  55,
+  80
+ ],
+ "series": "پتھر کی نزاکت",
+ "subtitle": "",
+ "title": "چار نازک پتھر",
+ "part": "نزاکت نمبر ۱",
+ "yt_title": "4 Pathar Jo Perfume Se Kharab Ho Jaate Hain | Moti, Feroza, Marjan, Zamurrad | Pathar Ki Nazakat #shorts",
+ "note": "Care facts only. No protection, fate, health or money claims (the reel the user showed claims protection from nazar/jadoo: we never say that).",
+ "sources": [
+  "Pearl: Mohs 2.5-4.5, nacre of calcium carbonate; acids, perfume, hairspray and perspiration damage it; put on last, wipe with a soft damp cloth (GIA pearl care guide)",
+  "Turquoise: Mohs 5-6, porous; absorbs skin oils, perfume and cosmetics and can change colour toward green (GIA turquoise care)",
+  "Coral: calcium carbonate made by tiny marine animals (polyps), Mohs about 3-4; sensitive to acids, heat and chemicals (GIA coral)",
+  "Emerald: Mohs 7.5-8 but has many inclusions and fractures, usually filled with oil; avoid heat, steam and ultrasonic cleaners, can break from a hard knock (GIA emerald care)",
+  "Diamond: Mohs 10 but has cleavage and can chip from a hard blow (GIA diamond)",
+  "Store each piece separately so harder stones do not scratch softer ones (GIA jewellery care)"
+ ],
+ "scenes": [
+  {
+   "text": "یہ چار پتھر perfume لگتے ہی اپنی چمک کھو دیتے ہیں۔ کیا آپ کا پتھر بھی ان میں ہے؟",
+   "roman": "Yeh CHAAR pathar perfume lagte hi apni chamak kho dete hain. Kya aap ka pathar bhi in mein hai?",
+   "hl": [
+    "chaar",
+    "perfume"
+   ],
+   "move": "in",
+   "img": "A white pearl, a blue turquoise cabochon, a red coral bead and a green emerald lying in a row on black velvet, an elegant glass perfume bottle softly blurred behind them. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer"
+  },
+  {
+   "text": "ہر پتھر کی اپنی نزاکت ہوتی ہے۔ سختی کو ایک سے دس تک ناپتے ہیں، اور ہیرا پورا دس ہے۔",
+   "roman": "Har pathar ki apni NAZAKAT hoti hai. Sakhti ko ek se das tak naapte hain, aur heera poora das hai.",
+   "hl": [
+    "nazakat",
+    "das"
+   ],
+   "move": "out",
+   "img": "A row of ten different loose gemstones from soft to hard arranged neatly on dark slate, a brilliant diamond at the end catching light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft cinematic whoosh"
+  },
+  {
+   "text": "پہلا: موتی۔ اس کی سختی صرف ڈھائی سے ساڑھے چار۔ perfume، hair spray اور پسینے کا تیزاب اس کی چمک کھا جاتا ہے۔",
+   "roman": "Pehla: MOTI. Is ki sakhti sirf dhaai se saadhe chaar. Perfume, hair spray aur paseene ka tezaab is ki chamak kha jaata hai.",
+   "hl": [
+    "moti",
+    "perfume"
+   ],
+   "move": "in",
+   "img": "Extreme macro of a single lustrous white pearl on dark satin with soft reflections. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft chime"
+  },
+  {
+   "text": "اس لیے موتی سب سے آخر میں پہنیں، perfume کے بعد۔ اور اتارتے ہی نرم گیلے کپڑے سے صاف کریں۔",
+   "roman": "Is liye moti sab se AAKHIR mein pehnein, perfume ke baad. Aur utaarte hi narm geele kapde se saaf karein.",
+   "hl": [
+    "aakhir",
+    "saaf"
+   ],
+   "move": "out",
+   "img": "A pearl strand resting on a folded soft white cotton cloth beside a small bowl of clean water on a wooden table. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "gentle cloth rustle"
+  },
+  {
+   "text": "دوسرا: فیروزہ۔ لوگ کہتے ہیں فیروزے کا رنگ بدل جائے تو نظر لگ گئی۔ مگر سچ کیا ہے؟",
+   "roman": "Doosra: FEROZA. Log kehte hain Feroze ka rang badal jaaye to nazar lag gayi. Magar sach kya hai?",
+   "hl": [
+    "feroza",
+    "sach"
+   ],
+   "move": "in",
+   "img": "A sky blue turquoise cabochon in a simple silver ring on black stone, dramatic side light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft suspense hit"
+  },
+  {
+   "text": "سچ: فیروزے میں باریک سوراخ ہوتے ہیں۔ یہ پسینہ، تیل اور perfume چوس لیتا ہے، اسی سے نیلا رنگ ہرا سا ہو جاتا ہے۔",
+   "roman": "Sach: Feroze mein BAAREEK surakh hote hain. Yeh paseena, tel aur perfume choos leta hai, isi se neela rang hara sa ho jaata hai.",
+   "hl": [
+    "baareek",
+    "hara"
+   ],
+   "move": "out",
+   "img": "Two turquoise stones side by side on dark velvet, one bright sky blue and one faded greenish blue. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft chime"
+  },
+  {
+   "text": "تیسرا: مرجان۔ یہ سمندر کے ننھے جانداروں کا بنایا ہوا ہے، موتی کی طرح calcium سے۔ تیزاب، گرمی اور perfume سے دور رکھیں۔",
+   "roman": "Teesra: MARJAN. Yeh samandar ke nanhe jaandaaron ka banaya hua hai, moti ki tarah calcium se. Tezaab, garmi aur perfume se door rakhein.",
+   "hl": [
+    "marjan",
+    "calcium"
+   ],
+   "move": "in",
+   "img": "Polished red coral cabochons on wet dark sand by the sea shore at dusk, soft glow. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "gentle ocean waves"
+  },
+  {
+   "text": "چوتھا: زمرد۔ سختی ساڑھے سات، مگر اندر قدرتی دراڑیں ہوتی ہیں، اور اکثر انہیں تیل سے بھرا جاتا ہے۔",
+   "roman": "Chautha: ZAMURRAD. Sakhti saadhe saat, magar andar qudrati daraarein hoti hain, aur aksar inhein TEL se bhara jaata hai.",
+   "hl": [
+    "zamurrad",
+    "tel"
+   ],
+   "move": "in",
+   "img": "Extreme macro of a green emerald showing natural inner inclusions like a garden, backlit on black. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "deep cave ambience, distant water drip"
+  },
+  {
+   "text": "اس لیے گرم پانی، بھاپ اور مشین والی صفائی سے زمرد کمزور ہو سکتا ہے۔ ایک چوٹ سے بھی دراڑ بڑھ سکتی ہے۔",
+   "roman": "Is liye garam paani, bhaap aur machine wali safaai se zamurrad kamzor ho sakta hai. Ek chot se bhi daraar barh sakti hai.",
+   "hl": [
+    "bhaap",
+    "chot"
+   ],
+   "move": "out",
+   "img": "A green emerald ring placed safely on a soft velvet pad, a wisp of steam fading in the dark background. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft steam hiss"
+  },
+  {
+   "text": "اور لوگ کہتے ہیں ہیرا کبھی نہیں ٹوٹتا۔ سچ: یہ سب سے سخت ہے، مگر زور کی چوٹ سے اس کا کنارہ ٹوٹ سکتا ہے۔",
+   "roman": "Aur log kehte hain heera kabhi nahi tootta. Sach: yeh sab se sakht hai, magar zor ki chot se is ka KINAARA toot sakta hai.",
+   "hl": [
+    "heera",
+    "kinaara"
+   ],
+   "move": "in",
+   "img": "Extreme macro of a brilliant round diamond on black velvet, sharp rainbow fire. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft suspense hit"
+  },
+  {
+   "text": "یاد رکھیں: perfume پہلے، پتھر بعد میں۔ اور ہر پتھر کو الگ نرم تھیلی میں رکھیں، تاکہ سخت پتھر نرم کو خراب نہ کرے۔",
+   "roman": "Yaad rakhein: perfume PEHLE, pathar baad mein. Aur har pathar ko alag narm theli mein rakhein, taake sakht pathar narm ko kharab na kare.",
+   "hl": [
+    "pehle",
+    "alag"
+   ],
+   "move": "out",
+   "img": "Small soft velvet jewellery pouches in different colours, each holding one gemstone, neatly arranged on dark wood. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "gentle cloth rustle"
+  },
+  {
+   "text": "آپ کے پاس ان چار میں سے کون سا پتھر ہے؟ comment میں بتائیں۔",
+   "roman": "Aap ke paas in chaar mein se kaun sa pathar hai? Comment mein batayein.",
+   "hl": [
+    "comment"
+   ],
+   "move": "in",
+   "img": "A pearl, a turquoise, a red coral and an emerald set in simple silver rings, arranged in a circle on black velvet. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer"
+  }
+ ],
+ "outro": {
+  "text": "ایسے ہی پتھر یا انگوٹھی کے لیے WhatsApp کریں، یا Mushtari Gem Jeweller dot com visit کریں۔ follow کریں، روز صبح ایک نئی بات۔",
+  "roman": "Aise hi pathar ya angoothi ke liye WhatsApp karein, ya Mushtari Gem Jeweller dot com visit karein. Follow karein, roz subah ek nayi baat.",
+  "hl": [
+   "whatsapp",
+   "website",
+   "follow"
+  ],
+  "big1": "پتھر کی نزاکت",
+  "big2": "چار نازک پتھر",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 11
+ }
+}

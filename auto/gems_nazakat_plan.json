@@ -1,0 +1,52 @@
+{
+ "series": "Pathar Ki Nazakat (Gems, morning 8 AM; user 2026-12-27)",
+ "rules": "Care facts from GIA only; every video has at least one 'Log kehte hain… Magar sach kya hai?'; never claim protection from nazar/hasad/jadoo, luck, health or money; no prices; free pictures, Laksh voice only.",
+ "episodes": [
+  {
+   "id": "GN001",
+   "slug": "perfume-se-kharab",
+   "topic": "4 pathar jo perfume se kharab ho jaate hain (Moti, Feroza, Marjan, Zamurrad) + Heera myth",
+   "status": "rendered",
+   "file": "gems/nazakat/GN001-perfume-se-kharab.mp4",
+   "duration": 79.7,
+   "credits": "voice only",
+   "note": "sample sent to user 2026-12-27; post only after approval"
+  },
+  {
+   "id": "GN002",
+   "slug": "roz-pehnne-wale",
+   "topic": "Kaun se pathar roz pehnne ke laayak hain (sakhti 7+: Neelam, Yaqoot, Heera, Aqeeq) aur kaun se nahi",
+   "status": "todo"
+  },
+  {
+   "id": "GN003",
+   "slug": "dhoop-se-rang",
+   "topic": "Kaun se pathar tez dhoop mein rang kho sakte hain (Katela, Kunzite, kuch rangay hue pathar)",
+   "status": "todo"
+  },
+  {
+   "id": "GN004",
+   "slug": "bartan-aur-sabun",
+   "topic": "Wuzu, bartan, sabun, kreem: kab angoothi utaarein aur kyun",
+   "status": "todo"
+  },
+  {
+   "id": "GN005",
+   "slug": "heera-ki-safai",
+   "topic": "Heera dhundla kyun lagta hai (tel jama hota hai) aur ghar mein saaf karne ka sahi tareeqa",
+   "status": "todo"
+  },
+  {
+   "id": "GN006",
+   "slug": "ek-saath-na-rakhein",
+   "topic": "Sakht aur naram pathar ek dibbe mein kyun na rakhein (Heera/Neelam narm pathar ko khurach dete hain)",
+   "status": "todo"
+  },
+  {
+   "id": "GN007",
+   "slug": "garmi-se-darr",
+   "topic": "Garmi aur bhaap se darne wale pathar (Zamurrad, Moti, Feroza, Opal)",
+   "status": "todo"
+  }
+ ]
+}
