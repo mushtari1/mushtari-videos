@@ -298,7 +298,7 @@
   },
   {
    "id": "C017",
-   "status": "rendered",
+   "status": "posted",
    "slug": "padosi",
    "title": "Padosi ka khayal rakhna",
    "script": "auto/cartoons2d/C017-padosi.json",
@@ -311,7 +311,17 @@
    "credits_used": 0,
    "story": "cartoons/C017-story.jpg",
    "note": "Laksh voice (ElevenLabs), everything else free; talaffuz checked 2026-12-25",
-   "hold_note": "RELEASED 2026-12-26: user 'chhodo… jaise pehle bana rahe the waise hi bana ke laga do' — the rejected sample was the 2D DIALOGUE C017D; the normal voice-over 2D cartoon (this one) is the style. Posting this morning."
+   "hold_note": "RELEASED 2026-12-26: user 'chhodo… jaise pehle bana rahe the waise hi bana ke laga do' — the rejected sample was the 2D DIALOGUE C017D; the normal voice-over 2D cartoon (this one) is the style. Posting this morning.",
+   "date": "2026-12-26",
+   "slot": "morning (posted 8:50 AM, late: style switched back)",
+   "yt_video_id": "vD6uUwBstPE",
+   "fb_video_id": "1528861152532401",
+   "fb_post_id": "1544190658774018_122099718591599013",
+   "ig_media_id": "17925453978545912",
+   "ig_comment_id": "18166209097518250",
+   "ig_story_id": "18126169432948160",
+   "fb_story_id": "1830719511743194",
+   "story_video": "stories/new/2026-12-26-cartoons-C017-padosi.mp4"
   },
   {
    "id": "C018",
