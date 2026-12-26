@@ -87,7 +87,7 @@
    "ep": 2,
    "script": "auto/drama/MKW02F-mitti-ka-wada-2-free-film.json",
    "file": "personal/MKW02F-mitti-ka-wada-2-free-film.mp4",
-   "status": "remake",
+   "status": "replaced",
    "duration": 240.4,
    "rendered_date": "2026-12-26",
    "voice_lines": 46,
@@ -100,13 +100,19 @@
   },
   {
    "id": "MKW02N",
-   "status": "rendered",
+   "status": "posted",
    "episode": 2,
    "file": "personal/MKW02N-mitti-ka-wada-2.mp4",
    "script": "auto/dialogue/MKW02N-mitti-ka-wada-2.json",
    "duration": 240.4,
    "rendered_date": "2026-12-26",
-   "note": "Remake with the NEW pictures (cache/MKW02P p1-p13, user 2026-12-26: 'koi bhi purana shot nahi aana chahiye'); 44+1 lip-synced spoken shots, cast ElevenLabs voices; talaffuz all ok; replaces MKW02F"
+   "note": "Remake with the NEW pictures (cache/MKW02P p1-p13, user 2026-12-26: 'koi bhi purana shot nahi aana chahiye'); 44+1 lip-synced spoken shots, cast ElevenLabs voices; talaffuz all ok; replaces MKW02F",
+   "posted_date": "2026-12-26",
+   "ig_media_id": "18082784765771535",
+   "ig_first_comment_id": "18096942659242078",
+   "ig_story_id": "17939781042144000",
+   "yt_video_id": "syx1kKz5p_Y",
+   "posted_note": "posted 9:40 AM PKT (late: remake finished this morning)"
   }
  ],
  "outline_old_family_version": [
