@@ -38,6 +38,7 @@ Checks before marking `rendered`: 12-frame sheet (same faces, hair covered, no w
 TALAFFUZ CHECK `/tmp/claude-0/s/466858583335/scratchpad/ov-venv/bin/python -I tools/talaffuz_check.py <json> cache/<id>`.
 
 ## Posting
+User 2026-12-26 ("nai kardena"): no need to show the first Do Bhai / Ghar Ki Kahaniyan video first; post them directly once every check passes.
 - Do Bhai: ONLY Instagram afrozmerchant 17841402361889169 + YouTube 172109 (public, made_for_kids false, category 22, no #shorts if
   over 60 s) + FB only if an "Afroz Merchant" facebook_organic page is connected. Caption like the Sabaq post task, first comment
   question, NAYI POST story (post_story.py <file> afroz). Never reply to comments on Afroz.
