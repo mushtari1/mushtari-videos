@@ -1,0 +1,336 @@
+{
+ "id": "AS007",
+ "slug": "padosi-ka-thaal",
+ "look": "2d animated",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "title": "پڑوسی کا تھال",
+ "subtitle": "",
+ "series": "سبق آموز کہانی",
+ "part": "افروز مرچنٹ",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  95,
+  150
+ ],
+ "yt_title": "Padosi Ka Thaal | Sabaq Amoz Kahani | Afroz Merchant",
+ "moral": "Padosi ka haq: apni roti mein se us ka hissa",
+ "ref": "Surah Al-Insaan 76:8-9",
+ "note": "ANIMATED (user 2026-12-26: 'sem aisi hi banni chahiye… jitne second ki banti hai'): every shot is a paid image-to-video clip (ElevenLabs flows, veo-3.1-fast) from saved Sabaq pictures plus 4 new pictures; Laksh voice; Quran 76:8-9 meaning only, no Arabic. Original story, fixed cast Bilal + Abbu + neighbour widow.",
+ "characters": {
+  "bilal": "lib:bilal",
+  "abbu": "lib:abbu"
+ },
+ "outro": {
+  "text": "ایسے اور سبق کے لیے، افروز مرچنٹ کو فالو کریں۔",
+  "say": "ऐसे और सबक़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "roman": "Aise aur sabaq ke liye, Afroz Merchant ko follow karein.",
+  "img_from_scene": 20
+ },
+ "scenes": [
+  {
+   "text": "ہر رات جب سب سو جاتے، ابو چپکے سے اٹھتے، اور ایک ڈھکا ہوا تھال لے کر باہر چلے جاتے۔",
+   "roman": "Har raat jab sab so jaate, Abbu chupke se uthte, aur ek dhaka hua THAAL le kar bahar chale jaate.",
+   "say": "हर रात जब सब सो जाते, अब्बू चुपके से उठते, और एक ढका हुआ थाल ले कर बाहर चले जाते।",
+   "hl": [
+    "thaal"
+   ],
+   "src": "AS004/i18",
+   "veo2d": "The old father puts the phone aside, slowly stands up from the charpai, picks up a round steel plate covered with a cloth and walks quietly toward the door, the lantern flame flickering.",
+   "cx": 0.45,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS004/i18) The old father puts the phone aside, slowly stands up from the charpai, picks up a round steel plate covered with a cloth and walks quietly toward the door, the lantern flame flickering."
+  },
+  {
+   "text": "ان دنوں گھر میں بہت تنگی تھی۔ دکان سے مشکل سے گزارا ہوتا تھا۔",
+   "roman": "Un dinon ghar mein bohat TANGI thi. Dukaan se mushkil se guzara hota tha.",
+   "say": "उन दिनों घर में बहुत तंगी थी। दुकान से मुश्किल से गुज़ारा होता था।",
+   "hl": [
+    "tangi"
+   ],
+   "src": "AS001/i8",
+   "veo2d": "The young man slowly counts the few crumpled banknotes, sighs and rubs his forehead, the bare bulb swings slightly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i8) The young man slowly counts the few crumpled banknotes, sighs and rubs his forehead, the bare bulb swings slightly."
+  },
+  {
+   "text": "کئی دنوں سے ہم صرف دال روٹی کھا رہے تھے۔",
+   "roman": "Kai dinon se hum sirf DAAL roti kha rahe the.",
+   "say": "कई दिनों से हम सिर्फ़ दाल रोटी खा रहे थे।",
+   "hl": [
+    "daal"
+   ],
+   "src": "AS001/i2",
+   "veo2d": "The young man sits tired behind the shop counter and slowly looks around at the half-empty sacks and jars, a light breeze moves dust in the lane.",
+   "cx": 0.45,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i2) The young man sits tired behind the shop counter and slowly looks around at the half-empty sacks and jars, a light breeze moves dust in the lane."
+  },
+  {
+   "text": "ایک دن میں نے غصے میں کہا: ابو، گھر میں کھانا کم ہے، اور آپ رات کو تھال بھر کر کہاں لے جاتے ہیں؟",
+   "roman": "Ek din main ne GHUSSE mein kaha: Abbu, ghar mein khaana kam hai, aur aap raat ko thaal bhar kar kahan le jaate hain?",
+   "say": "एक दिन मैं ने ग़ुस्से में कहा: अब्बू, घर में खाना कम है, और आप रात को थाल भर कर कहाँ ले जाते हैं?",
+   "hl": [
+    "ghusse"
+   ],
+   "src": "AS002/i7",
+   "veo2d": "The young man gestures angrily with his hand while talking, the old father sits quietly on the charpai looking down.",
+   "cx": 0.55,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS002/i7) The young man gestures angrily with his hand while talking, the old father sits quietly on the charpai looking down."
+  },
+  {
+   "text": "ابو نے کچھ نہیں کہا۔ بس ہلکا سا مسکرا دیے۔",
+   "roman": "Abbu ne kuch nahi kaha. Bas halka sa MUSKURA diye.",
+   "say": "अब्बू ने कुछ नहीं कहा। बस हल्का सा मुस्कुरा दिए।",
+   "hl": [
+    "muskura"
+   ],
+   "src": "AS002/i7",
+   "veo2d": "The old father slowly raises his head and gives a small calm smile, the young man falls silent and lowers his hand.",
+   "cx": 0.4,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS002/i7) The old father slowly raises his head and gives a small calm smile, the young man falls silent and lowers his hand."
+  },
+  {
+   "text": "مجھے شک ہونے لگا۔ کہیں ابو کوئی بات تو نہیں چھپا رہے؟",
+   "roman": "Mujhe SHAK hone laga. Kahin Abbu koi baat to nahi chhupa rahe?",
+   "say": "मुझे शक होने लगा। कहीं अब्बू कोई बात तो नहीं छुपा रहे?",
+   "hl": [
+    "shak"
+   ],
+   "src": "AS001/i10",
+   "veo2d": "The young man turns his head and looks down the lane with narrowed suspicious eyes, a few pigeons fly over the rooftops.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i10) The young man turns his head and looks down the lane with narrowed suspicious eyes, a few pigeons fly over the rooftops."
+  },
+  {
+   "text": "اس رات میں جاگتا رہا، اور چپکے سے ابو کے پیچھے پیچھے چل پڑا۔",
+   "roman": "Us raat main jaagta raha, aur chupke se Abbu ke PEECHE peeche chal pada.",
+   "say": "उस रात मैं जागता रहा, और चुपके से अब्बू के पीछे पीछे चल पड़ा।",
+   "hl": [
+    "peeche"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "The young man peeks carefully around the corner of the wall, then steps forward slowly on tiptoe.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture NEW/N2) The young man peeks carefully around the corner of the wall, then steps forward slowly on tiptoe."
+  },
+  {
+   "text": "ابو گلی کے آخری گھر پر رکے: سلیمہ خالہ کا گھر۔",
+   "roman": "Abbu gali ke aakhri ghar par ruke: SALEEMA Khala ka ghar.",
+   "say": "अब्बू गली के आख़िरी घर पर रुके: सलीमा ख़ाला का घर।",
+   "hl": [
+    "saleema"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "The old father stops at the old wooden door holding the covered plate and looks carefully left and right.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture NEW/N1) The old father stops at the old wooden door holding the covered plate and looks carefully left and right."
+  },
+  {
+   "text": "انہوں نے تھال دروازے پر رکھا، ہلکی سی دستک دی، اور جلدی سے دیوار کے پیچھے چھپ گئے۔",
+   "roman": "Unhon ne thaal darwaze par rakha, halki si DASTAK di, aur jaldi se deewar ke peeche chhup gaye.",
+   "say": "उन्हों ने थाल दरवाज़े पर रखा, हल्की सी दस्तक दी, और जल्दी से दीवार के पीछे छुप गए।",
+   "hl": [
+    "dastak"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "The old father bends and gently places the covered steel plate on the doorstep, knocks softly on the door, and quickly steps away into the shadow.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture NEW/N1) The old father bends and gently places the covered steel plate on the doorstep, knocks softly on the door, and quickly steps away into the shadow."
+  },
+  {
+   "text": "دروازہ کھلا۔ سلیمہ خالہ نے تھال اٹھایا، اور آسمان کی طرف ہاتھ اٹھا دیے۔",
+   "roman": "Darwaza khula. Saleema Khala ne thaal uthaya, aur aasmaan ki taraf HAATH utha diye.",
+   "say": "दरवाज़ा खुला। सलीमा ख़ाला ने थाल उठाया, और आसमान की तरफ़ हाथ उठा दिए।",
+   "hl": [
+    "haath"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "The elderly woman holding the covered plate slowly raises her hand toward the sky in dua, tears in her eyes, the lamp light flickers.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture NEW/N3) The elderly woman holding the covered plate slowly raises her hand toward the sky in dua, tears in her eyes, the lamp light flickers."
+  },
+  {
+   "text": "میں نے اندر جھانکا: خالہ بیمار رہتی تھیں، اور ان کے ننھے پوتے کے سوا کوئی نہ تھا۔",
+   "roman": "Main ne andar jhaanka: Khala BIMAAR rehti thin, aur un ke nanhe pote ke siwa koi na tha.",
+   "say": "मैं ने अंदर झाँका: ख़ाला बीमार रहती थीं, और उन के नन्हे पोते के सिवा कोई न था।",
+   "hl": [
+    "bimaar"
+   ],
+   "src": "AS001/i12",
+   "veo2d": "The old woman lies weakly on the charpai, the small boy looks at her worriedly, the young man at the doorway watches silently, the lamp flame flickers.",
+   "cx": 0.45,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i12) The old woman lies weakly on the charpai, the small boy looks at her worriedly, the young man at the doorway watches silently, the lamp flame flickers."
+  },
+  {
+   "text": "میرے پاؤں وہیں جم گئے۔ جس کھانے کا میں حساب مانگ رہا تھا، وہ یہاں آ رہا تھا۔",
+   "roman": "Mere paon wahin jam gaye. Jis khaane ka main HISAAB maang raha tha, woh yahan aa raha tha.",
+   "say": "मेरे पाँव वहीं जम गए। जिस खाने का मैं हिसाब माँग रहा था, वो यहाँ आ रहा था।",
+   "hl": [
+    "hisaab"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "The young man stands frozen behind the wall, his eyes fill with tears and he slowly covers his mouth with his hand.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture NEW/N2) The young man stands frozen behind the wall, his eyes fill with tears and he slowly covers his mouth with his hand."
+  },
+  {
+   "text": "صبح دیکھا، ابو سردی میں وہی پرانی پتلی چادر اوڑھے بیٹھے تھے۔",
+   "roman": "Subah dekha, Abbu sardi mein wahi purani patli CHAADAR odhe baithe the.",
+   "say": "सुबह देखा, अब्बू सर्दी में वही पुरानी पतली चादर ओढ़े बैठे थे।",
+   "hl": [
+    "chaadar"
+   ],
+   "src": "AS002/i16",
+   "veo2d": "In the cold misty dawn the old father shivers slightly, pulls his thin shawl tighter and keeps oiling the bicycle chain, his breath visible in the cold air.",
+   "cx": 0.6,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS002/i16) In the cold misty dawn the old father shivers slightly, pulls his thin shawl tighter and keeps oiling the bicycle chain, his breath visible in the cold air."
+  },
+  {
+   "text": "شام کو میں نے ہمت کر کے ابو سے سب پوچھ لیا۔",
+   "roman": "Shaam ko main ne HIMMAT kar ke Abbu se sab pooch liya.",
+   "say": "शाम को मैं ने हिम्मत कर के अब्बू से सब पूछ लिया।",
+   "hl": [
+    "himmat"
+   ],
+   "src": "AS002/i9",
+   "veo2d": "The young man sitting on the steps looks up at his father and speaks, the father bends toward him with a gentle smile.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS002/i9) The young man sitting on the steps looks up at his father and speaks, the father bends toward him with a gentle smile."
+  },
+  {
+   "text": "ابو بولے: بیٹا، جب ہم بھوکے تھے، تب بھی اللہ نے ہمیں بھوکا نہیں سلایا۔ اب ہماری باری ہے۔",
+   "roman": "Abbu bole: beta, jab hum bhookay the, tab bhi Allah ne hamein bhooka nahi sulaaya. Ab hamari BAARI hai.",
+   "say": "अब्बू बोले: बेटा, जब हम भूखे थे, तब भी अल्लाह ने हमें भूखा नहीं सुलाया। अब हमारी बारी है।",
+   "hl": [
+    "baari"
+   ],
+   "src": "AS002/i9",
+   "veo2d": "The old father places his hand gently on his son's shoulder and talks softly, the son listens with wet eyes, the lantern glows.",
+   "cx": 0.45,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS002/i9) The old father places his hand gently on his son's shoulder and talks softly, the son listens with wet eyes, the lantern glows."
+  },
+  {
+   "text": "ہمارے پاس کم ہے، مگر سلیمہ خالہ کے پاس کچھ بھی نہیں۔",
+   "roman": "Hamare paas KAM hai, magar Saleema Khala ke paas kuch bhi nahi.",
+   "say": "हमारे पास कम है, मगर सलीमा ख़ाला के पास कुछ भी नहीं।",
+   "hl": [
+    "kam"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "The elderly woman slowly lowers her hand and holds the covered plate close to her chest, smiling with gratitude.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture NEW/N3) The elderly woman slowly lowers her hand and holds the covered plate close to her chest, smiling with gratitude."
+  },
+  {
+   "text": "پھر مجھے یاد آیا، خالہ کئی بار دکان پر ادھار مانگنے آئیں، اور میں ہر بار منع کر دیتا تھا۔",
+   "roman": "Phir mujhe yaad aaya, Khala kai baar dukaan par UDHAAR maangne aayin, aur main har baar mana kar deta tha.",
+   "say": "फिर मुझे याद आया, ख़ाला कई बार दुकान पर उधार माँगने आईं, और मैं हर बार मना कर देता था।",
+   "hl": [
+    "udhaar"
+   ],
+   "src": "AS001/i4",
+   "veo2d": "The old woman with the walking stick looks hopefully at the young man behind the counter, he shakes his head, she lowers her eyes sadly.",
+   "cx": 0.55,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i4) The old woman with the walking stick looks hopefully at the young man behind the counter, he shakes his head, she lowers her eyes sadly."
+  },
+  {
+   "text": "اگلے دن میں خالہ کے گھر گیا، اور سر جھکا کر معافی مانگی۔",
+   "roman": "Agle din main Khala ke ghar gaya, aur sar jhuka kar MAAFI maangi.",
+   "say": "अगले दिन मैं ख़ाला के घर गया, और सर झुका कर माफ़ी माँगी।",
+   "hl": [
+    "maafi"
+   ],
+   "src": "AS001/i15",
+   "veo2d": "The young man kneels with his head bowed, the old woman on the charpai slowly reaches out and places her hand gently on his head.",
+   "cx": 0.55,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i15) The young man kneels with his head bowed, the old woman on the charpai slowly reaches out and places her hand gently on his head."
+  },
+  {
+   "text": "گھر آ کر میں ابو کے گلے لگ کر رو پڑا۔",
+   "roman": "Ghar aa kar main Abbu ke GALE lag kar ro pada.",
+   "say": "घर आ कर मैं अब्बू के गले लग कर रो पड़ा।",
+   "hl": [
+    "gale"
+   ],
+   "src": "AS002/i18",
+   "veo2d": "The young man hugs his father tightly and cries, the father slowly pats his back and smiles gently with wet eyes.",
+   "cx": 0.55,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS002/i18) The young man hugs his father tightly and cries, the father slowly pats his back and smiles gently with wet eyes."
+  },
+  {
+   "text": "اللہ قرآن میں فرماتا ہے: اور وہ کھانے کی چاہت کے باوجود، مسکین، یتیم اور قیدی کو کھانا کھلاتے ہیں، اور کہتے ہیں: ہم تمہیں صرف اللہ کی رضا کے لیے کھلاتے ہیں، نہ تم سے کوئی بدلہ چاہتے ہیں، نہ شکریہ۔ سورۃ الانسان، آیت آٹھ اور نو۔",
+   "roman": "Allah Quran mein farmata hai: aur woh khaane ki chahat ke bawajood, miskeen, yateem aur qaidi ko khaana khilaate hain, aur kehte hain: hum tumhein sirf Allah ki RAZA ke liye khilaate hain, na tum se koi badla chahte hain, na shukriya. Surah Al-Insaan, aayat 8 aur 9.",
+   "say": "अल्लाह क़ुरआन में फ़रमाता है: और वो खाने की चाहत के बावजूद, मिस्कीन, यतीम और क़ैदी को खाना खिलाते हैं, और कहते हैं: हम तुम्हें सिर्फ़ अल्लाह की रज़ा के लिए खिलाते हैं, न तुम से कोई बदला चाहते हैं, न शुक्रिया। सूरह अल-इंसान, आयत आठ और नौ।",
+   "hl": [
+    "raza"
+   ],
+   "src": "AS001/i20",
+   "veo2d": "Soft dawn light slowly moves across the closed resting book on the wooden stand, tiny dust particles float gently in the sunbeam, nothing else moves.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i20) Soft dawn light slowly moves across the closed resting book on the wooden stand, tiny dust particles float gently in the sunbeam, nothing else moves."
+  },
+  {
+   "text": "اب ہر رات ابو اکیلے نہیں جاتے۔ تھال میں اٹھاتا ہوں، اور دستک ابو دیتے ہیں۔",
+   "roman": "Ab har raat Abbu AKELE nahi jaate. Thaal main uthata hoon, aur dastak Abbu dete hain.",
+   "say": "अब हर रात अब्बू अकेले नहीं जाते। थाल मैं उठाता हूँ, और दस्तक अब्बू देते हैं।",
+   "hl": [
+    "akele"
+   ],
+   "src": "NEW/N4",
+   "veo2d": "The father and son walk together slowly down the lamp-lit lane toward the camera, the son carrying the covered plate, both smiling.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture NEW/N4) The father and son walk together slowly down the lamp-lit lane toward the camera, the son carrying the covered plate, both smiling."
+  },
+  {
+   "text": "اور دکان پر خالہ کا حصہ اب پہلے سے الگ رکھا ہوتا ہے۔",
+   "roman": "Aur dukaan par Khala ka HISSA ab pehle se alag rakha hota hai.",
+   "say": "और दुकान पर ख़ाला का हिस्सा अब पहले से अलग रखा होता है।",
+   "hl": [
+    "hissa"
+   ],
+   "src": "AS001/i21",
+   "veo2d": "The young man smiles and places a bag of flour on the brass scale, the old woman and the small boy smile happily.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i21) The young man smiles and places a bag of flour on the brass scale, the old woman and the small boy smile happily."
+  },
+  {
+   "text": "سبق: پڑوسی کا حق صرف سلام نہیں، اپنی روٹی میں سے اس کا حصہ نکالنا بھی ہے۔",
+   "roman": "Sabaq: padosi ka HAQ sirf salaam nahi, apni roti mein se us ka hissa nikaalna bhi hai.",
+   "say": "सबक़: पड़ोसी का हक़ सिर्फ़ सलाम नहीं, अपनी रोटी में से उस का हिस्सा निकालना भी है।",
+   "hl": [
+    "haq"
+   ],
+   "src": "AS001/i18",
+   "veo2d": "The young man walks slowly out of the narrow brick lane at sunset, wipes a tear and then smiles softly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i18) The young man walks slowly out of the narrow brick lane at sunset, wipes a tear and then smiles softly."
+  }
+ ]
+}

@@ -100,9 +100,16 @@
   },
   {
    "id": "AS007",
-   "slug": "padosi-ka-thanda-chulha",
+   "slug": "padosi-ka-thaal",
    "idea": "Bilal dekhta hai Abbu roz raat chupke se padosi ke darwaze par khana rakh aate hain; padosi ka chulha kai din se thanda tha; sabaq: chupa hua sadqa",
-   "status": "todo"
+   "status": "review",
+   "file": "personal/AS007-padosi-ka-thaal.mp4",
+   "script": "auto/sabaq/AS007-padosi-ka-thaal.json",
+   "duration": 128.7,
+   "rendered": "2026-12-26",
+   "talaffuz": "checked 2026-12-26: all lines ok",
+   "note_render": "ANIMATED test (user 2026-12-26): 16 paid moving clips (80 s, 48,480 credits) + 4 new pictures (2,448) + Laksh voice; total about 51,800 credits. Scenes 16-22 are still pictures: ElevenLabs monthly quota ran out mid-run. Clips kept in auto/clips/AS007/.",
+   "approval": "WAITING for user OK: do NOT post until he approves; on OK set status rendered (7:57 PM poster)."
   },
   {
    "id": "AS008",
