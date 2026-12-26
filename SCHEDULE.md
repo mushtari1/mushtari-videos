@@ -117,4 +117,4 @@ Friday: 33 + 15 (Jumma) = 48 posts, and 23 + 10 (Jumma teasers: 7 IG + 3 FB) = 3
 
 **One-time 2026-12-25 (user: "Haan 12 baje teeno jagah post kar do"):** Quaid-e-Azam Day video specials/QD2026-quaid-day-teen-lafz.mp4 at 12:00 PM PKT on Afroz Merchant (IG + YT), Mushtari Neki (IG + YT + FB) and Mushtari Cartoons (IG + FB + YT, made_for_kids false), with NAYI POST stories. No promo story of the same video on Afroz.
 
-**Change 2026-12-27 (user):** Trend Agent (TREND_AGENT.md): 10:43 AM one trend Short on Afroz YouTube 172109 only; 3:43 PM one trend reel on afrozmerchant Instagram only; different topics; first videos go to the user for approval.
+**Change 2026-12-27 (user):** Trend Agent (TREND_AGENT.md): 10:43 AM one trend Short on Afroz YouTube 172109 only; 3:43 PM one trend reel on afrozmerchant Instagram only; different topics; first videos go to the user for approval. Tasks: YouTube trig_019xUbeYq1uPkNSmGUx2vboX, Instagram trig_01GXrVsehFaggF5td7jR4biR. The 11:37 PM growth agent now also reads the 4 Facebook pages and writes auto/trend_picks.json (Neki hook, Wafa theme, Cartoons topic) for the next day.
