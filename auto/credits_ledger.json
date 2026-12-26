@@ -137,7 +137,8 @@
  },
  "2026-12-26": {
   "calls": {
-   "/v1/flows/image": 7956,
+   "/v1/flows/image": 10404,
+   "/v1/flows/video": 48480,
    "/v1/text-to-speech/2pg8v7TIQjDTP7apefCe": 299,
    "/v1/text-to-speech/3T5Zbv3ekfwIvj6wyRNC": 78,
    "/v1/text-to-speech/6innPS5g5XsDV9RKarZV": 20,
@@ -146,7 +147,7 @@
    "/v1/text-to-speech/NbvR1eY6Q8ivACdEO8PV": 20,
    "/v1/text-to-speech/QqVgUvZa7Xy2xBsIUhxW": 20,
    "/v1/text-to-speech/VJLzaEMetiY2qW89X7GM": 310,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 2393,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 3233,
    "/v1/text-to-speech/k7nOSUCadIEwB6fdJmbw": 106,
    "/v1/text-to-speech/loam69dWMuO02Rk0RG3L": 263,
    "/v1/text-to-speech/m6ybhpNPDDgyT2aEYE04": 16,
@@ -155,6 +156,6 @@
    "/v1/text-to-speech/vS4crih74vZSDabYRsKh": 153,
    "/v1/text-to-speech/vamP8SB8evZBLrSqB3oW": 189
   },
-  "spent": 12212
+  "spent": 63980
  }
 }
