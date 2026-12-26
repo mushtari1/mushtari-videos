@@ -77,6 +77,20 @@
    "kse100": null,
    "kse_note": "PSX closed (Quaid-e-Azam Day); US markets closed (Christmas)",
    "liq_total": null
+  },
+  {
+   "date": "2026-12-26",
+   "file": "trader/market/2026-12-26-market-update.mp4",
+   "ig_media": "18111914591338579",
+   "ig_comment": "18175847839474081",
+   "ig_story": "18113639258574804",
+   "story_note": "story call timed out; get_data shows one new story 13:55Z, not retried",
+   "btc": 49407,
+   "gold": 3636.99,
+   "dxy": 106.06,
+   "kse100": null,
+   "kse_note": "Saturday: PSX closed",
+   "liq_total": null
   }
  ]
 }
