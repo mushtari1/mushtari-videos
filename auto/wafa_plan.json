@@ -290,13 +290,24 @@
   {
    "id": "017",
    "topic": "امید",
-   "status": "rendered",
+   "status": "posted",
    "script": "auto/wafa/017-umeed.json",
    "file": "wafa/017-umeed.mp4",
    "duration": 17.8,
    "rendered_date": "2026-12-26",
    "slug": "umeed",
-   "note": "Laksh voice; both pictures reused from saved wafa_bg (014, 015), music nasheed (user 2026-12-26: Laksh + the AS007 background music); original ashaar"
+   "note": "Laksh voice; both pictures reused from saved wafa_bg (014, 015), music nasheed (user 2026-12-26: Laksh + the AS007 background music); original ashaar; posted by the daily 10:42 PM task (IG+FB+YT, teaser stories IG+FB)",
+   "date": "2026-12-26",
+   "ig_media": "18008784321102276",
+   "ig_first_comment": "17888632179529141",
+   "ig_story": "17968085136249117",
+   "ig_user_tags": [
+    "afrozmerchant",
+    "mushtarieneki"
+   ],
+   "youtube": "https://www.youtube.com/watch?v=TZM1ix_ad_Y",
+   "fb_post": "107850922254910_1152908347752522",
+   "fb_story": "1193630286968420"
   }
  ]
 }
