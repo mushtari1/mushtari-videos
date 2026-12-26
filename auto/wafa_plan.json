@@ -286,6 +286,17 @@
    "youtube": "https://www.youtube.com/watch?v=ucZmnOyLv5c",
    "fb_post": "107850922254910_1151869741189716",
    "fb_story": "1878256349860743"
+  },
+  {
+   "id": "017",
+   "topic": "امید",
+   "status": "rendered",
+   "script": "auto/wafa/017-umeed.json",
+   "file": "wafa/017-umeed.mp4",
+   "duration": 17.2,
+   "rendered_date": "2026-12-26",
+   "slug": "umeed",
+   "note": "Laksh voice; both pictures reused from saved wafa_bg (014, 015), music wafa_cello; original ashaar"
   }
  ]
 }

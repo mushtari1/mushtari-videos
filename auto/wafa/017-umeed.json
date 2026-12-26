@@ -1,0 +1,27 @@
+{
+ "handle": "@mushtariewafa",
+ "topic": "امید",
+ "caption_title": "Aaj ki shayari: Umeed",
+ "short": true,
+ "music": "wafa_cello",
+ "ashaar": [
+  {
+   "m1": "اندھیری رات میں بھی دل کا دیا جلتا رہا",
+   "m2": "ہوا تھک کے گزر گئی، میں بس دعا کرتا رہا",
+   "img": "A single small clay oil lamp glowing warmly on an old stone windowsill at night, soft dark blue night outside, tender quiet hopeful mood, no people",
+   "fx": "stars",
+   "bg": "night",
+   "m1_say": "اندھیری رات میں بھی دل کا دیا جلتا رہا",
+   "m2_say": "ہوا تھک کے گزر گئی، میں بس دعا کرتا رہا"
+  },
+  {
+   "m1": "مایوس نہ ہو مشتری، ہر شب کی سحر ہوتی ہے",
+   "m2": "جو ہاتھ اٹھیں رب کی طرف، خالی نہیں لوٹتے",
+   "img": "An ordinary man seen only from behind on a hilltop at sunrise with both hands raised in dua, soft golden light, hopeful calm mood",
+   "fx": "light",
+   "bg": "night",
+   "m1_say": "مایوس نہ ہو مشتری، ہر شب کی سحر ہوتی ہے",
+   "m2_say": "جو ہاتھ اٹھیں رب کی طرف، خالی نہیں لوٹتے"
+  }
+ ]
+}
