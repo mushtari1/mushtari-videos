@@ -141,10 +141,16 @@
    "id": "AS010",
    "slug": "sajid-ki-khamoshi",
    "idea": "User 2026-12-26: kisi malik ko haq nahi ke employee ki majboori se faida uthaye. Bilal helper Sajid ko der tak rokta, tankhwah taalta, paise kaat ta; Abbu batate hain Sajid ki maa beemar hai; pharmacy par Sajid aadhi dawa wapas rakhta hai; Bukhari 2227",
-   "status": "scripted",
+   "status": "rendered",
    "script": "auto/sabaq/AS010-sajid-ki-khamoshi.json",
    "target": "2026-12-30",
-   "note": "PLAN B: 4 motion scenes + 4 new pictures; render with tools/motion_story.py. The older AS010 idea (masjid-ke-joote) moved to AS027."
+   "note": "PLAN B: 4 motion scenes + 4 new pictures; render with tools/motion_story.py. The older AS010 idea (masjid-ke-joote) moved to AS027.",
+   "file": "personal/AS010-sajid-ki-khamoshi.mp4",
+   "duration": 143.0,
+   "rendered_date": "2026-12-26",
+   "talaffuz": "all 28 lines ok",
+   "motion": "3 clips, 16 s (scene 24 still: 20 s cap)",
+   "note2": "User 2026-12-26: post now on Afroz Merchant; add @followers in the comment"
   },
   {
    "id": "AS011",

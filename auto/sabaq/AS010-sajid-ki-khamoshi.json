@@ -15,13 +15,13 @@
  "subs": true,
  "private": true,
  "length": [
-  95,
-  150
+  130,
+  160
  ],
  "yt_title": "Sajid Ki Khamoshi | Sabaq Amoz Kahani | Afroz Merchant",
- "moral": "Kisi malik ko haq nahi ke apne mulazim ki majboori se apna faida uthaye: waqt par poori tankhwah, insaaf ke ghante, aur izzat",
+ "moral": "Kisi ki imandari aur majboori ka itna faida mat uthao: malik ko haq nahi ke mulazim se apne faide ke liye zulm kare; waqt par poori tankhwah aur izzat do",
  "ref": "Sahih Bukhari 2227",
- "note": "User idea 2026-12-26 (\"Kisi malik ko koi haq nahi kisi employee ka faida uthaye apne faide ke liye\"). PLAN B: 4 motion scenes; 4 new pictures of the helper Sajid (N1-N4, ~2,450 credits), the rest saved 2D Sabaq pictures. Hadith Bukhari 2227 read in English + Arabic (hadith qudsi: Allah is the opponent of one who takes full work from a worker and does not pay his wages); meaning only, no Arabic recited. Original story, cast Bilal + Abbu + new helper Sajid.",
+ "note": "User idea 2026-12-26 (\"Kisi malik ko koi haq nahi kisi employee ka faida uthaye apne faide ke liye\"). PLAN B: 4 motion scenes; 5 new pictures (N1-N5, ~3,060 credits), the rest saved 2D Sabaq pictures. Hadith Bukhari 2227 read in English + Arabic (hadith qudsi: Allah is the opponent of one who takes full work from a worker and does not pay his wages); meaning only, no Arabic recited. Original story, cast Bilal + Abbu + new helper Sajid. User 2026-12-26: \"thori emotional, 2.4 min\", post now on Afroz Merchant.",
  "characters": {
   "bilal": "lib:bilal",
   "abbu": "lib:abbu"
@@ -30,7 +30,7 @@
   "text": "ایسے اور سبق کے لیے، افروز مرچنٹ کو فالو کریں۔",
   "say": "ऐसे और सबक़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
   "roman": "Aise aur sabaq ke liye, Afroz Merchant ko follow karein.",
-  "img_from_scene": 19
+  "img_from_scene": 26
  },
  "new_pictures": {
   "N1": {
@@ -60,6 +60,13 @@
     "assets/chars/kahani/bilal.jpg",
     "assets/chars/kahani/abbu.jpg"
    ]
+  },
+  "N5": {
+   "prompt": "Night in a tiny humble room with cracked walls lit by one small lamp, a frail elderly Pakistani mother with a white dupatta lying on a woven charpai under a thin blanket, Sajid, a thin quiet young Pakistani man of about 19 with short black hair, a light stubble and a worn faded brown shalwar kameez, sitting beside her and gently giving her a spoon of medicine, the young shopkeeper (same face, hair and clothes as the reference picture of the young man) standing quietly at the open doorway with wet eyes.",
+   "refs": [
+    "cache/kahani/AS001/i12.png",
+    "assets/chars/kahani/bilal.jpg"
+   ]
   }
  },
  "scenes": [
@@ -73,7 +80,8 @@
    "veo2d": "The young man sits behind the shop counter and looks around the busy shelves with a satisfied face.",
    "cx": 0.45,
    "fx": "none",
-   "img": "(saved/new 2D picture AS001/i2) The young man sits behind the shop counter and looks around the busy shelves with a satisfied face."
+   "img": "(saved/new 2D picture AS001/i2) The young man sits behind the shop counter and looks around the busy shelves with a satisfied face.",
+   "move": "in"
   },
   {
    "text": "انیس سال کا، چپ چاپ، محنتی لڑکا۔",
@@ -85,31 +93,34 @@
    "veo2d": "The young helper slowly lifts the heavy sack, the shopkeeper keeps looking at his phone.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture NEW/N1) The young helper slowly lifts the heavy sack, the shopkeeper keeps looking at his phone."
+   "img": "(saved/new 2D picture NEW/N1) The young helper slowly lifts the heavy sack, the shopkeeper keeps looking at his phone.",
+   "move": "out"
   },
   {
-   "text": "میں جانتا تھا کہ اسے نوکری کی سخت ضرورت ہے۔",
-   "roman": "Main jaanta tha ke use naukri ki sakht ZAROORAT hai.",
+   "text": "میں جانتا تھا کہ اسے نوکری کی سخت ضرورت ہے، اور وہ اتنا ایماندار تھا کہ ایک روپیہ بھی ادھر ادھر نہیں کرتا۔",
+   "roman": "Main jaanta tha ke use naukri ki sakht zaroorat hai, aur woh itna IMANDAR tha ke ek rupaya bhi idhar udhar nahi karta.",
    "hl": [
-    "zaroorat"
+    "imandar"
    ],
    "src": "AS001/i8",
    "veo2d": "The young man sits alone at the counter and thinks with a cold, calculating look.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS001/i8) The young man sits alone at the counter and thinks with a cold, calculating look."
+   "img": "(saved/new 2D picture AS001/i8) The young man sits alone at the counter and thinks with a cold, calculating look.",
+   "move": "left"
   },
   {
-   "text": "اور یہی بات میں نے اپنے فائدے کے لیے استعمال کی۔",
-   "roman": "Aur yahi baat main ne apne FAIDE ke liye istemal ki.",
+   "text": "اور میں نے اس کی ایمانداری اور مجبوری، دونوں کا فائدہ اٹھایا۔",
+   "roman": "Aur main ne us ki imandari aur majboori, DONO ka faida uthaya.",
    "hl": [
-    "faide"
+    "dono"
    ],
    "src": "AS001/i8",
    "veo2d": "The young man smirks slightly and taps the counter with his fingers.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS001/i8) The young man smirks slightly and taps the counter with his fingers."
+   "img": "(saved/new 2D picture AS001/i8) The young man smirks slightly and taps the counter with his fingers.",
+   "move": "right"
   },
   {
    "text": "وقت صبح نو سے شام چھ کا تھا، مگر میں اسے رات دس بجے تک روکتا۔",
@@ -134,7 +145,8 @@
    "veo2d": "The young man stands at the shop door and points down the lane as if sending someone on an errand.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS001/i10) The young man stands at the shop door and points down the lane as if sending someone on an errand."
+   "img": "(saved/new 2D picture AS001/i10) The young man stands at the shop door and points down the lane as if sending someone on an errand.",
+   "move": "out"
   },
   {
    "text": "تنخواہ مہینے کی پہلی کو دینی تھی، میں دس تاریخ تک ٹالتا۔",
@@ -146,7 +158,8 @@
    "veo2d": "The shopkeeper holds back the banknotes for a moment, the helper waits quietly.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture NEW/N2) The shopkeeper holds back the banknotes for a moment, the helper waits quietly."
+   "img": "(saved/new 2D picture NEW/N2) The shopkeeper holds back the banknotes for a moment, the helper waits quietly.",
+   "move": "left"
   },
   {
    "text": "اور ذرا سی غلطی پر پیسے کاٹ لیتا۔",
@@ -159,7 +172,7 @@
    "cx": 0.5,
    "fx": "none",
    "img": "(saved/new 2D picture NEW/N2) The shopkeeper pulls one banknote back from the small bundle and hands over the rest, the young helper looks at the few notes in his palm and slowly lowers his eyes without a word.",
-   "motion": true
+   "move": "right"
   },
   {
    "text": "ساجد کچھ نہیں کہتا تھا۔ بس سر جھکا لیتا۔",
@@ -171,7 +184,34 @@
    "veo2d": "The helper closes his hand around the notes and lowers his head.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture NEW/N2) The helper closes his hand around the notes and lowers his head."
+   "img": "(saved/new 2D picture NEW/N2) The helper closes his hand around the notes and lowers his head.",
+   "move": "in"
+  },
+  {
+   "text": "ایک دن اس نے ایک دن کی چھٹی مانگی۔ میں نے کہا: چھٹی کرو گے تو پیسے کٹیں گے۔",
+   "roman": "Ek din us ne ek din ki chhutti maangi. Main ne kaha: chhutti karoge to paise KATENGE.",
+   "hl": [
+    "katenge"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "The shopkeeper shakes his head firmly, the young helper lowers his eyes.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture NEW/N2) The shopkeeper shakes his head firmly, the young helper lowers his eyes.",
+   "move": "out"
+  },
+  {
+   "text": "وہ اگلی صبح وقت سے پہلے دکان پر کھڑا تھا۔",
+   "roman": "Woh agli subah waqt se PEHLE dukaan par khada tha.",
+   "hl": [
+    "pehle"
+   ],
+   "src": "AS001/i10",
+   "veo2d": "The shop door in the early morning light, the young man looks down the empty lane.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i10) The shop door in the early morning light, the young man looks down the empty lane.",
+   "move": "left"
   },
   {
    "text": "ابو سب دیکھ رہے تھے۔",
@@ -183,7 +223,8 @@
    "veo2d": "The old father sits quietly and watches with a serious face while the young man talks.",
    "cx": 0.55,
    "fx": "none",
-   "img": "(saved/new 2D picture AS002/i7) The old father sits quietly and watches with a serious face while the young man talks."
+   "img": "(saved/new 2D picture AS002/i7) The old father sits quietly and watches with a serious face while the young man talks.",
+   "move": "right"
   },
   {
    "text": "ایک رات بولے: بیٹا، ساجد کی خاموشی کو اس کی کمزوری مت سمجھو۔",
@@ -195,7 +236,8 @@
    "veo2d": "The father bends toward his son and speaks gently, the son looks up.",
    "cx": 0.45,
    "fx": "none",
-   "img": "(saved/new 2D picture AS002/i9) The father bends toward his son and speaks gently, the son looks up."
+   "img": "(saved/new 2D picture AS002/i9) The father bends toward his son and speaks gently, the son looks up.",
+   "move": "in"
   },
   {
    "text": "وہ چپ اس لیے ہے، کہ اس کی ماں بیمار ہے، اور اسے یہ نوکری چاہیے۔",
@@ -207,7 +249,8 @@
    "veo2d": "The father keeps talking softly, the son slowly lowers his eyes.",
    "cx": 0.45,
    "fx": "none",
-   "img": "(saved/new 2D picture AS002/i9) The father keeps talking softly, the son slowly lowers his eyes."
+   "img": "(saved/new 2D picture AS002/i9) The father keeps talking softly, the son slowly lowers his eyes.",
+   "move": "out"
   },
   {
    "text": "اگلے دن میں دوا لینے گیا، تو ساجد وہاں کھڑا تھا۔",
@@ -219,7 +262,8 @@
    "veo2d": "The young helper stands at the pharmacy counter looking at two medicine boxes.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture NEW/N3) The young helper stands at the pharmacy counter looking at two medicine boxes."
+   "img": "(saved/new 2D picture NEW/N3) The young helper stands at the pharmacy counter looking at two medicine boxes.",
+   "move": "left"
   },
   {
    "text": "سکے گن رہا تھا، اور آدھی دوا واپس رکھ رہا تھا۔",
@@ -244,7 +288,8 @@
    "veo2d": "The young man walks slowly out of the lane at sunset with tears in his eyes.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS001/i18) The young man walks slowly out of the lane at sunset with tears in his eyes."
+   "img": "(saved/new 2D picture AS001/i18) The young man walks slowly out of the lane at sunset with tears in his eyes.",
+   "move": "in"
   },
   {
    "text": "میں نے چپکے سے پوری دوا لے کر اس کے ہاتھ میں رکھ دی۔",
@@ -256,11 +301,64 @@
    "veo2d": "The pharmacy counter, the young helper looks up in surprise.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture NEW/N3) The pharmacy counter, the young helper looks up in surprise."
+   "img": "(saved/new 2D picture NEW/N3) The pharmacy counter, the young helper looks up in surprise.",
+   "move": "out"
   },
   {
-   "text": "ابو بولے: مالک کو یہ حق نہیں، کہ مجبور کی مجبوری سے اپنا فائدہ اٹھائے۔",
-   "roman": "Abbu bole: malik ko yeh HAQ nahi, ke majboor ki majboori se apna faida uthaye.",
+   "text": "اسی رات میں اس کے گھر گیا۔ ایک کمرہ، ایک چارپائی، اور ایک بیمار ماں۔",
+   "roman": "Usi raat main us ke ghar gaya. Ek kamra, ek charpai, aur ek beemar MAA.",
+   "hl": [
+    "maa"
+   ],
+   "src": "NEW/N5",
+   "veo2d": "The small lamp flame flickers in the tiny room, the young man at the door watches silently.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture NEW/N5) The small lamp flame flickers in the tiny room, the young man at the door watches silently.",
+   "move": "left"
+  },
+  {
+   "text": "ماں نے دھیرے سے کہا: بیٹا، ساجد روز کہتا ہے، اس کے مالک بہت اچھے ہیں۔",
+   "roman": "Maa ne dheere se kaha: beta, Sajid roz kehta hai, us ke MALIK bahut achhe hain.",
+   "hl": [
+    "malik"
+   ],
+   "src": "NEW/N5",
+   "veo2d": "The frail mother slowly turns her head toward the doorway and smiles weakly while speaking, the young helper beside her lowers the spoon and looks down shyly, the man at the door slowly covers his mouth with his hand as tears fill his eyes.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture NEW/N5) The frail mother slowly turns her head toward the doorway and smiles weakly while speaking, the young helper beside her lowers the spoon and looks down shyly, the man at the door slowly covers his mouth with his hand as tears fill his eyes.",
+   "motion": true
+  },
+  {
+   "text": "جس کا میں حق کھا رہا تھا، وہ ماں کے سامنے مجھے اچھا کہہ رہا تھا۔",
+   "roman": "Jis ka main HAQ kha raha tha, woh maa ke saamne mujhe achha keh raha tha.",
+   "hl": [
+    "haq"
+   ],
+   "src": "AS001/i15",
+   "veo2d": "The young man kneels with his head bowed beside the charpai, the old woman gently places her hand on his head.",
+   "cx": 0.55,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i15) The young man kneels with his head bowed beside the charpai, the old woman gently places her hand on his head.",
+   "move": "in"
+  },
+  {
+   "text": "میں نے ساجد سے معافی مانگی۔ وہ بس اتنا بولا: بھائی، آپ نے دوا دے دی، یہی بہت ہے۔",
+   "roman": "Main ne Sajid se maafi maangi. Woh bas itna bola: bhai, aap ne dawa de di, yahi BAHUT hai.",
+   "hl": [
+    "bahut"
+   ],
+   "src": "NEW/N5",
+   "veo2d": "The young helper looks up at the man at the door with a small kind smile.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture NEW/N5) The young helper looks up at the man at the door with a small kind smile.",
+   "move": "out"
+  },
+  {
+   "text": "ابو بولے: بیٹا، ایماندار آدمی کی ایمانداری کا اتنا فائدہ مت اٹھاؤ۔ مالک کو یہ حق نہیں، کہ مجبور کی مجبوری سے اپنا فائدہ اٹھائے۔",
+   "roman": "Abbu bole: beta, imandar aadmi ki imandari ka itna faida mat uthao. Malik ko yeh HAQ nahi, ke majboor ki majboori se apna faida uthaye.",
    "hl": [
     "haq"
    ],
@@ -268,7 +366,8 @@
    "veo2d": "The young man hugs his father, the father pats his back and speaks softly.",
    "cx": 0.55,
    "fx": "none",
-   "img": "(saved/new 2D picture AS002/i18) The young man hugs his father, the father pats his back and speaks softly."
+   "img": "(saved/new 2D picture AS002/i18) The young man hugs his father, the father pats his back and speaks softly.",
+   "move": "left"
   },
   {
    "text": "نبی کریم ﷺ نے فرمایا: اللہ فرماتا ہے، قیامت کے دن تین لوگوں کا میں خود مخالف ہوں گا۔ ان میں ایک وہ، جو مزدور سے پورا کام لے، اور اس کی مزدوری نہ دے۔ صحیح بخاری۔",
@@ -280,7 +379,8 @@
    "veo2d": "Soft dawn light slowly moves across the closed resting book on the wooden stand, dust particles float, nothing else moves.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS001/i20) Soft dawn light slowly moves across the closed resting book on the wooden stand, dust particles float, nothing else moves."
+   "img": "(saved/new 2D picture AS001/i20) Soft dawn light slowly moves across the closed resting book on the wooden stand, dust particles float, nothing else moves.",
+   "move": "right"
   },
   {
    "text": "اس دن سے ساجد کی چھٹی وقت پر، تنخواہ پہلی تاریخ کو، اور گھر کا کوئی کام نہیں۔",
@@ -296,16 +396,30 @@
    "motion": true
   },
   {
-   "text": "سبق: ملازم بھی انسان ہے۔ کسی کی مجبوری سے اپنا فائدہ اٹھانا، سب سے بڑا ظلم ہے۔",
-   "roman": "Sabaq: mulazim bhi insaan hai. Kisi ki majboori se apna faida uthana, sab se bada ZULM hai.",
+   "text": "آج ساجد کی ماں ٹھیک ہیں۔ اور جب بھی دکان آتی ہیں، میرے سر پر ہاتھ رکھ کر دعا دیتی ہیں۔",
+   "roman": "Aaj Sajid ki maa theek hain. Aur jab bhi dukaan aati hain, mere sar par haath rakh kar DUA deti hain.",
    "hl": [
-    "zulm"
+    "dua"
+   ],
+   "src": "NEW/N4",
+   "veo2d": "Morning light in the shop, everyone smiles warmly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture NEW/N4) Morning light in the shop, everyone smiles warmly.",
+   "move": "out"
+  },
+  {
+   "text": "سبق: کسی کی ایمانداری کا اتنا فائدہ مت اٹھاؤ۔ ملازم بھی انسان ہے، اور کسی کی مجبوری سے اپنا فائدہ اٹھانا، سب سے بڑا ظلم ہے۔",
+   "roman": "Sabaq: kisi ki IMANDARI ka itna faida mat uthao. Mulazim bhi insaan hai, aur kisi ki majboori se apna faida uthana, sab se bada zulm hai.",
+   "hl": [
+    "imandari"
    ],
    "src": "NEW/N4",
    "veo2d": "The shopkeeper, the helper and the old father smile together in the morning light.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture NEW/N4) The shopkeeper, the helper and the old father smile together in the morning light."
+   "img": "(saved/new 2D picture NEW/N4) The shopkeeper, the helper and the old father smile together in the morning light.",
+   "move": "left"
   }
  ]
 }
