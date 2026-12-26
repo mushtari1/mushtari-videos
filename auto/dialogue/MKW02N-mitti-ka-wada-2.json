@@ -581,12 +581,12 @@
   },
   {
    "dur": 3.5,
-   "img": "saved picture cache/MKW01/i7.png",
+   "img": "saved picture cache/MKW02P/p8.png",
    "chars": [],
    "veo": "saved still + free motion",
-   "src": "cache/MKW01/i7.png",
+   "src": "cache/MKW02P/p8.png",
    "cx": 0.5,
-   "move_still": "in",
+   "move_still": "close@0.47,0.55",
    "sfx": "a metal box opening and coins clinking softly"
   },
   {
@@ -602,12 +602,12 @@
   },
   {
    "dur": 3.0,
-   "img": "saved picture cache/MKW01/i7.png",
+   "img": "saved picture cache/MKW02P/p6.png",
    "chars": [],
    "veo": "saved still + free motion",
-   "src": "cache/MKW01/i7.png",
+   "src": "cache/MKW02P/p6.png",
    "cx": 0.5,
-   "move_still": "out",
+   "move_still": "close@0.5,0.3",
    "sfx": "a slow heartbeat"
   }
  ]

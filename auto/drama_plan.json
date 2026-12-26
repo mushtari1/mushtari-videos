@@ -97,6 +97,16 @@
    "talaffuz": "ok (46 lines, lowest 0.86)",
    "note": "standing post (user: episode bante hi upload kar dena)",
    "remake_note": "user 2026-12-26 6 AM: 'Episode 2 new tasveer ke saath banao… mazaa nahi aa raha' (free version reused Episode 1 clips). Not posted; new ElevenLabs pictures, voices kept."
+  },
+  {
+   "id": "MKW02N",
+   "status": "rendered",
+   "episode": 2,
+   "file": "personal/MKW02N-mitti-ka-wada-2.mp4",
+   "script": "auto/dialogue/MKW02N-mitti-ka-wada-2.json",
+   "duration": 240.4,
+   "rendered_date": "2026-12-26",
+   "note": "Remake with the NEW pictures (cache/MKW02P p1-p13, user 2026-12-26: 'koi bhi purana shot nahi aana chahiye'); 44+1 lip-synced spoken shots, cast ElevenLabs voices; talaffuz all ok; replaces MKW02F"
   }
  ],
  "outline_old_family_version": [
