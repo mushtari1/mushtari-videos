@@ -351,7 +351,9 @@
    "part": "ICT PART 16",
    "points": "Sweep -> displacement + CHoCH/MSS -> FVG/OB entry -> SL beyond swing -> TP at opposite liquidity",
    "charts": "entry",
-   "status": "todo"
+   "status": "scripted",
+   "script": "auto/trader/016-ict-entry-model.json",
+   "note": "2026-12-26: script written; first render 69 s (too short), 2 lines added (example + 1:2) but ElevenLabs credits ran out (quota_exceeded). After the top-up: re-run trader_engine.py, only the 2 new lines get voiced."
   },
   {
    "id": "017",

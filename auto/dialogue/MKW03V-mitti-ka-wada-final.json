@@ -1,0 +1,409 @@
+{
+ "private": true,
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music_volume": 0.24,
+ "duck_ratio": 3,
+ "sfx_volume": 0.3,
+ "length": [
+  200,
+  300
+ ],
+ "look": "saved 2D cartoon pictures (no new pictures)",
+ "note": "FINAL voice-over episode (user 2026-12-26: 'Mitti Ka Wada voice over bana ke kal khatam karo', Laksh voice, saved pictures only): outline episodes 3-5 told by the Laksh narrator over the 13 Episode 2 pictures (cache/MKW02P) with free still motion. No lip sync (narration).",
+ "series": "مٹی کا وعدہ",
+ "title": "مٹی کا وعدہ",
+ "part": "آخری ایپیسوڈ",
+ "handle": "@afrozmerchant",
+ "music": "suspense",
+ "yt_title": "Mitti Ka Wada | Last Episode | Pakistani Drama | Afroz Merchant",
+ "id": "MKW03V",
+ "slug": "mitti-ka-wada-final",
+ "outro": {
+  "big1": "مٹی کا وعدہ",
+  "big2": "سیریز ختم",
+  "line": "افروز مرچنٹ کو فالو کریں، نئی کہانی جلد",
+  "dur": 5.0,
+  "img_from_scene": 39
+ },
+ "scenes": [
+  {
+   "img": "saved picture cache/MKW02P/p1.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p1.png",
+   "cx": 0.5,
+   "move_still": "in",
+   "dur": 3.0,
+   "sfx": "birds singing at dawn in a village"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p1.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p1.png",
+   "cx": 0.5,
+   "move_still": "close@0.48,0.33",
+   "text": "پچھلے ایپیسوڈ میں: حویلی کی تجوری سے پیسہ غائب ہوتا رہا، اور حساب کے ہر صفحے پر رؤف کے دستخط تھے۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p8.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p8.png",
+   "cx": 0.5,
+   "move_still": "in",
+   "text": "اور اسی رات رؤف نے تجوری کے پیسے، افروز کی بند دکان کے پیچھے چھپا دیے۔",
+   "sfx": "a slow heartbeat"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p3.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p3.png",
+   "cx": 0.5,
+   "move_still": "in",
+   "text": "صبح حویلی میں شور مچ گیا۔ چوری ہو گئی تھی۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p8.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p8.png",
+   "cx": 0.5,
+   "move_still": "close@0.5,0.3",
+   "text": "رؤف سب کو لے کر سیدھا افروز کی دکان پہنچا… اور پیسے وہیں سے مل گئے۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p4.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p4.png",
+   "cx": 0.5,
+   "move_still": "close@0.5,0.32",
+   "text": "چودھری غصے سے کانپ رہا تھا: میں نے تم پر بھروسہ کیا، اور تم نے یہ کیا؟"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p3.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p3.png",
+   "cx": 0.5,
+   "move_still": "out",
+   "text": "افروز نے صرف اتنا کہا: چودھری صاحب، دکان آپ نے بند کی تھی، ایمان نہیں۔ میں چور نہیں ہوں۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p3.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p3.png",
+   "cx": 0.5,
+   "move_still": "close@0.6,0.35",
+   "text": "مگر کسی نے نہیں سنا۔ افروز کو حویلی سے نکال دیا گیا۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p10.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p10.png",
+   "cx": 0.5,
+   "move_still": "in",
+   "text": "گاؤں میں باتیں ہونے لگیں۔ جو کل تک سلام کرتے تھے، آج نظریں چرانے لگے۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p9.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p9.png",
+   "cx": 0.5,
+   "move_still": "in",
+   "text": "گھر میں امی بستر پر تھیں۔ ان کی آنکھوں میں آنسو تھے، مگر لہجے میں یقین۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p9.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p9.png",
+   "cx": 0.5,
+   "move_still": "close@0.4,0.4",
+   "text": "امی بولیں: لوگ جو بھی کہیں، میرا بیٹا چور نہیں ہو سکتا۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p12.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p12.png",
+   "cx": 0.5,
+   "move_still": "in",
+   "text": "ادھر حویلی میں زویا بے چین تھی۔ اسے وہ رات یاد آئی…"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p8.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p8.png",
+   "cx": 0.5,
+   "move_still": "out",
+   "text": "جب اس نے رؤف کو ہاتھ میں لالٹین لیے، تجوری والے کمرے سے نکلتے دیکھا تھا۔",
+   "sfx": "a slow heartbeat"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p12.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p12.png",
+   "cx": 0.5,
+   "move_still": "close@0.4,0.3",
+   "text": "زویا نے فیصلہ کیا: وہ ابا کے سامنے سچ بولے گی۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p8.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p8.png",
+   "cx": 0.5,
+   "move_still": "close@0.5,0.3",
+   "text": "مگر دروازے کے پیچھے کھڑا رؤف، سب سن چکا تھا۔",
+   "sfx": "a slow heartbeat"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p6.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p6.png",
+   "cx": 0.5,
+   "move_still": "in",
+   "dur": 3.0,
+   "sfx": "night crickets"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p9.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p9.png",
+   "cx": 0.5,
+   "move_still": "out",
+   "text": "اگلے دن امی کی طبیعت اور بگڑ گئی۔ ڈاکٹر نے کہا: فوراً آپریشن کرنا ہوگا۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p11.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p11.png",
+   "cx": 0.5,
+   "move_still": "in",
+   "text": "افروز کے پاس پیسے نہیں تھے۔ مگر گاؤں کے کچھ پرانے لوگ خود چل کر آئے۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p10.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p10.png",
+   "cx": 0.5,
+   "move_still": "close@0.55,0.35",
+   "text": "ایک بزرگ نے کپڑے میں بندھے پیسے رکھے: بیٹا، تیری ایمانداری ہم نے برسوں دیکھی ہے۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p5.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p5.png",
+   "cx": 0.5,
+   "move_still": "in",
+   "text": "اسی رات افروز پرانے کاغذ دیکھ رہا تھا، کہ اسے کرائے کی پرانی رسیدیں یاد آئیں۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p6.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p6.png",
+   "cx": 0.5,
+   "move_still": "close@0.5,0.3",
+   "text": "وہ رسیدیں، جو رؤف نے کبھی دی ہی نہیں تھیں… مگر حویلی کے کھاتوں میں لکھی تھیں۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p7.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p7.png",
+   "cx": 0.5,
+   "move_still": "in",
+   "text": "افروز نے کھاتے ملائے۔ ہر جھوٹی رقم، رؤف کی اپنی لکھائی میں تھی۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p4.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p4.png",
+   "cx": 0.5,
+   "move_still": "in",
+   "text": "زویا نے ابا کو سب بتا دیا۔ پہلی بار چودھری کے دل میں رؤف کے لیے شک جاگا۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p8.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p8.png",
+   "cx": 0.5,
+   "move_still": "in",
+   "text": "مگر رؤف ہار ماننے والا نہیں تھا۔ اس نے پیسے دے کر ایک جھوٹا گواہ تیار کر لیا۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p4.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p4.png",
+   "cx": 0.5,
+   "move_still": "out",
+   "text": "اور چودھری نے پنچایت بلا لی۔",
+   "sfx": "a deep dramatic drum hit"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p3.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p3.png",
+   "cx": 0.5,
+   "move_still": "in",
+   "dur": 3.0,
+   "sfx": "a village crowd murmuring"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p3.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p3.png",
+   "cx": 0.5,
+   "move_still": "close@0.4,0.35",
+   "text": "پنچایت میں پورا گاؤں جمع تھا۔ جھوٹا گواہ بولا: میں نے افروز کو رات دکان کے پاس دیکھا تھا۔",
+   "sfx": "a village crowd murmuring"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p10.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p10.png",
+   "cx": 0.5,
+   "move_still": "out",
+   "text": "سب کی نظریں افروز پر تھیں۔ افروز خاموش کھڑا رہا، اس کا یقین نہیں ٹوٹا۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p12.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p12.png",
+   "cx": 0.5,
+   "move_still": "out",
+   "text": "پھر زویا آگے آئی، اور سب کے سامنے گواہی دی: اس رات تجوری والے کمرے سے رؤف نکلا تھا۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p5.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p5.png",
+   "cx": 0.5,
+   "move_still": "close@0.5,0.4",
+   "text": "افروز نے رسیدیں اور کھاتے پنچایت کے سامنے رکھ دیے۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p7.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p7.png",
+   "cx": 0.5,
+   "move_still": "close@0.45,0.35",
+   "text": "ہر صفحہ ایک ہی کہانی سنا رہا تھا۔ رؤف کا جھوٹ سب کے سامنے کھل گیا۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p8.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p8.png",
+   "cx": 0.5,
+   "move_still": "close@0.5,0.32",
+   "text": "جھوٹے گواہ نے بھی مان لیا کہ اسے پیسے دیے گئے تھے۔ رؤف کا سر جھک گیا۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p4.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p4.png",
+   "cx": 0.5,
+   "move_still": "close@0.5,0.3",
+   "text": "چودھری اٹھا، اور پورے گاؤں کے سامنے بولا: افروز، مجھے معاف کر دو۔ میں غلط تھا۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p3.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p3.png",
+   "cx": 0.5,
+   "move_still": "out",
+   "text": "پھر چودھری نے خود جا کر، افروز کی دکان کا تالا کھولا۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p1.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p1.png",
+   "cx": 0.5,
+   "move_still": "out",
+   "dur": 3.0,
+   "sfx": "birds singing at dawn in a village"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p9.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p9.png",
+   "cx": 0.5,
+   "move_still": "in",
+   "text": "امی کا آپریشن کامیاب رہا۔ آنکھ کھولی تو پہلا لفظ تھا: میرا بیٹا۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p2.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p2.png",
+   "cx": 0.5,
+   "move_still": "in",
+   "text": "افروز نے امی سے کہا: امی، ابو کا مٹی کا وعدہ نبھا دیا۔ حرام کا ایک لقمہ بھی گھر نہیں آیا۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p13.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p13.png",
+   "cx": 0.5,
+   "move_still": "in",
+   "text": "کچھ دن بعد چودھری عزت کے ساتھ امی کے پاس آیا، اور زویا کا رشتہ مانگا۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p13.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p13.png",
+   "cx": 0.5,
+   "move_still": "close@0.5,0.35",
+   "text": "امی کی آنکھوں میں خوشی کے آنسو تھے۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p1.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p1.png",
+   "cx": 0.5,
+   "move_still": "close@0.48,0.33",
+   "text": "افروز نے آسمان کی طرف دیکھا: ایمانداری کا راستہ مشکل ضرور ہے، مگر آخر میں جیت اسی کی ہوتی ہے۔"
+  },
+  {
+   "img": "saved picture cache/MKW02P/p1.png",
+   "chars": [],
+   "veo": "saved still + free motion",
+   "src": "cache/MKW02P/p1.png",
+   "cx": 0.5,
+   "move_still": "out",
+   "text": "مٹی کا وعدہ… یہیں ختم ہوتا ہے۔"
+  }
+ ]
+}

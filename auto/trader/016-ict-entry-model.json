@@ -1,0 +1,104 @@
+{
+ "title": "ICT ENTRY MODEL",
+ "subtitle": "ICT Smart Money Concepts",
+ "part": "ICT PART 16",
+ "handle": "@mushtaritrader",
+ "ig_caption_title": "ICT Lesson 16: ICT Entry Model",
+ "hook": "POORA SETUP, 5 QADAM",
+ "hook_chart": "entry",
+ "yt_keep": [
+  0,
+  2,
+  3,
+  4,
+  5,
+  6,
+  10
+ ],
+ "scenes": [
+  {
+   "say": "اب تک کے سارے سبق، ایک ہی Setup میں۔ آج کا سبق ہے ICT Entry Model۔",
+   "sub": ""
+  },
+  {
+   "say": "پچھلے سبق میں سیکھا: Silver Bullet۔ آج پورا Entry Model، پانچ قدموں میں۔",
+   "sub": "Recap: SILVER BULLET. Aaj: poora ENTRY MODEL, 5 qadam.",
+   "chart": "text",
+   "label": "RECAP: SILVER BULLET"
+  },
+  {
+   "say": "قدم ایک: بڑے Chart سے Bias، اور Draw on Liquidity، یعنی قیمت کہاں جانا چاہتی ہے۔",
+   "sub": "STEP 1: BIAS + DRAW ON LIQUIDITY: price kahan jana chahti hai.",
+   "chart": "uptrend",
+   "label": "STEP 1: BIAS"
+  },
+  {
+   "say": "قدم دو: قیمت پہلے الٹی طرف کی Liquidity لیتی ہے، یعنی کسی High یا Low کا Sweep۔",
+   "sub": "STEP 2: pehle ulti taraf ki LIQUIDITY ka SWEEP.",
+   "chart": "sellside",
+   "label": "STEP 2: SWEEP"
+  },
+  {
+   "say": "قدم تین: پھر تیز Displacement آتا ہے، اور Structure ٹوٹتا ہے، یعنی Market Structure Shift۔",
+   "sub": "STEP 3: tez DISPLACEMENT + MARKET STRUCTURE SHIFT (MSS).",
+   "chart": "displacement",
+   "label": "STEP 3: MSS"
+  },
+  {
+   "say": "قدم چار: اس حرکت میں بنے Fair Value Gap یا Order Block پر واپسی کا انتظار، وہی Entry۔",
+   "sub": "STEP 4: FVG ya ORDER BLOCK par wapsi ka intezar: ENTRY.",
+   "chart": "fvg",
+   "label": "STEP 4: ENTRY"
+  },
+  {
+   "say": "قدم پانچ: Stop Loss اس Swing کے پیچھے، اور Target سامنے والی Liquidity۔",
+   "sub": "STEP 5: STOP LOSS swing ke peeche, TARGET saamne ki liquidity.",
+   "chart": "entry",
+   "label": "STEP 5: SL + TP"
+  },
+  {
+   "say": "مثال: قیمت نے پچھلے دن کا Low لیا، پھر تیزی سے اوپر گئی، اور ایک Gap چھوڑ گئی۔ واپسی پر وہی Gap ہماری Entry بنا۔",
+   "sub": "Misaal: pichhle din ka LOW liya, tez upar gayi, GAP chhoda: wapsi par ENTRY.",
+   "chart": "entry",
+   "label": "EXAMPLE"
+  },
+  {
+   "say": "Target ایسا رکھیں کہ Risk سے کم از کم دو گنا ہو، یعنی ایک کے بدلے دو۔",
+   "sub": "TARGET kam az kam 2 guna RISK: 1 ke badle 2 (1:2).",
+   "chart": "text",
+   "label": "RISK : REWARD 1:2"
+  },
+  {
+   "say": "یہ Setup Kill Zone کے وقت میں زیادہ صاف بنتا ہے۔",
+   "sub": "Setup KILL ZONE ke waqt zyada saaf banta hai.",
+   "chart": "killzone",
+   "label": "BEST TIME"
+  },
+  {
+   "say": "غلطی: Sweep اور Displacement کے بغیر، صرف Fair Value Gap دیکھ کر Entry کرنا۔",
+   "sub": "Ghalti: SWEEP + DISPLACEMENT ke baghair sirf FVG dekh kar entry.",
+   "chart": "text",
+   "label": "COMMON MISTAKE"
+  },
+  {
+   "say": "یاد رکھیں، کوئی بھی Setup گارنٹی نہیں۔ ایک Trade پر تھوڑا سا Risk، اور Stop Loss ضرور۔",
+   "sub": "Koi setup GUARANTEE nahi: thoda RISK, STOP LOSS zaroor.",
+   "chart": "text",
+   "label": "RISK FIRST"
+  },
+  {
+   "say": "آج کا ہوم ورک: پچھلے ہفتے کے Chart پر یہ پانچوں قدم ڈھونڈیں، اور ہر قدم پر نشان لگائیں۔",
+   "sub": "Homework: pichhle hafte ke chart par 5 qadam dhoondein aur mark karein.",
+   "chart": "text",
+   "label": "HOMEWORK"
+  }
+ ],
+ "outro": {
+  "say": "اگلے سبق میں سیکھیں گے Risk Management، جو Trader کو بچاتا ہے۔ فالو ضرور کریں۔",
+  "sub": "",
+  "big1": "NEXT: PART 17",
+  "big2": "RISK MANAGEMENT",
+  "line": "Follow karein @mushtaritrader"
+ },
+ "voice_speed": 1.0
+}
