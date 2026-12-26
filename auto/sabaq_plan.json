@@ -130,9 +130,12 @@
   },
   {
    "id": "AS009",
-   "slug": "abbu-ki-diary",
-   "idea": "Bilal Abbu ko kanjoos samajhta hai; Abbu ki purani diary se pata chalta hai har paisa beton ke liye bachaya; sabaq: baap ki khamoshi",
-   "status": "todo"
+   "slug": "do-nazariye",
+   "idea": "User 2026-12-26: har pehlu ke do nazariye. Bilal Noor Amma ko kanjoos samajhta hai; Abbu counter par 6/9 likh kar samjhate hain; Amma ke ghar ja kar sach pata chalta hai: bacha hua maangna un ki izzat thi",
+   "status": "scripted",
+   "script": "auto/sabaq/AS009-do-nazariye.json",
+   "target": "2026-12-29",
+   "note": "PLAN B: 4 motion scenes; render with tools/motion_story.py. The older AS009 idea (abbu-ki-diary) moved to AS026."
   },
   {
    "id": "AS010",
@@ -216,6 +219,12 @@
    "idea": "Bilal Eid par naye joote ki zid karta hai; Eid ki subah dekhta hai Abbu ne apne liye kuch nahi liya; sabaq: khushi baantna",
    "status": "todo",
    "note_moved": "2026-12-26: id AS008 given to the user's own idea (Abbu seedhe nahi the)"
+  },
+  {
+   "id": "AS026",
+   "slug": "abbu-ki-diary",
+   "idea": "Bilal Abbu ko kanjoos samajhta hai; Abbu ki purani diary se pata chalta hai har paisa beton ke liye bachaya; sabaq: baap ki khamoshi",
+   "status": "todo"
   }
  ]
 }

@@ -1,0 +1,293 @@
+{
+ "id": "AS009",
+ "slug": "do-nazariye",
+ "look": "2d animated",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "title": "دو نظریے",
+ "subtitle": "",
+ "series": "سبق آموز کہانی",
+ "part": "افروز مرچنٹ",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  95,
+  150
+ ],
+ "yt_title": "Do Nazariye | Sabaq Amoz Kahani | Afroz Merchant",
+ "moral": "Har pehlu ke do nazariye hote hain: faisla karne se pehle ek baar doosre ki jagah khade ho kar dekho",
+ "ref": "Surah Al-Hujurat 49:12",
+ "note": "User idea 2026-12-26 (\"sabaq mein ek kahani aisi likho: har pehlu ke do nazariye hote hain\"). PLAN B: 4 motion scenes, the rest saved 2D Sabaq pictures with free camera movement, Laksh voice. Quran 49:12 meaning only (avoid much suspicion), no Arabic. Original story, fixed cast Bilal + Abbu + an old neighbourhood widow (Noor Amma) and her grandson from the saved pictures.",
+ "characters": {
+  "bilal": "lib:bilal",
+  "abbu": "lib:abbu"
+ },
+ "outro": {
+  "text": "ایسے اور سبق کے لیے، افروز مرچنٹ کو فالو کریں۔",
+  "say": "ऐसे और सबक़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "roman": "Aise aur sabaq ke liye, Afroz Merchant ko follow karein.",
+  "img_from_scene": 19
+ },
+ "scenes": [
+  {
+   "text": "ابو کہتے تھے: بیٹا، ہر بات کے دو پہلو ہوتے ہیں۔ میں ہمیشہ ہنس دیتا تھا۔",
+   "roman": "Abbu kehte the: beta, har baat ke do PEHLU hote hain. Main hamesha hans deta tha.",
+   "hl": [
+    "pehlu"
+   ],
+   "src": "AS004/i12",
+   "veo2d": "The old father sips his tea on the charpai and smiles softly, morning light slowly brightens.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved 2D picture AS004/i12) The old father sips his tea on the charpai and smiles softly, morning light slowly brightens."
+  },
+  {
+   "text": "ہماری چھوٹی سی کریانے کی دکان تھی۔",
+   "roman": "Hamari chhoti si kiryane ki DUKAAN thi.",
+   "hl": [
+    "dukaan"
+   ],
+   "src": "AS001/i2",
+   "veo2d": "The young man sits behind the counter, slowly arranging jars, dust floats in the light.",
+   "cx": 0.45,
+   "fx": "none",
+   "img": "(saved 2D picture AS001/i2) The young man sits behind the counter, slowly arranging jars, dust floats in the light."
+  },
+  {
+   "text": "ہر شام دکان بند ہونے سے پہلے، ایک بوڑھی اماں آتیں: نور اماں۔",
+   "roman": "Har shaam dukaan band hone se pehle, ek boodhi Amma aatin: NOOR Amma.",
+   "hl": [
+    "noor"
+   ],
+   "src": "AS001/i4",
+   "veo2d": "The old woman with the walking stick slowly walks up to the shop counter and looks hopefully at the young man.",
+   "cx": 0.55,
+   "fx": "none",
+   "img": "(saved 2D picture AS001/i4) The old woman with the walking stick slowly walks up to the shop counter and looks hopefully at the young man.",
+   "motion": true
+  },
+  {
+   "text": "وہ پیسے نہیں دیتی تھیں۔ بس دھیرے سے پوچھتیں: بیٹا، آج کا بچا ہوا کچھ ہے؟",
+   "roman": "Woh paise nahi deti thin. Bas dheere se poochtin: beta, aaj ka BACHA hua kuch hai?",
+   "hl": [
+    "bacha"
+   ],
+   "src": "AS001/i4",
+   "veo2d": "The old woman speaks softly, the young man looks at her with an annoyed face.",
+   "cx": 0.55,
+   "fx": "none",
+   "img": "(saved 2D picture AS001/i4) The old woman speaks softly, the young man looks at her with an annoyed face."
+  },
+  {
+   "text": "محلے والے کہتے: ان کا بیٹا باہر ملک میں ہے، پیسہ بھیجتا ہے، پھر بھی مانگتی ہیں۔",
+   "roman": "Mohalle wale kehte: un ka beta bahar mulk mein hai, paisa bhejta hai, phir bhi MAANGTI hain.",
+   "hl": [
+    "maangti"
+   ],
+   "src": "AS001/i10",
+   "veo2d": "The young man stands at the shop door looking down the lane, frowning.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved 2D picture AS001/i10) The young man stands at the shop door looking down the lane, frowning."
+  },
+  {
+   "text": "مجھے غصہ آنے لگا۔ میں انہیں کنجوس سمجھتا تھا۔",
+   "roman": "Mujhe ghussa aane laga. Main unhein KANJOOS samajhta tha.",
+   "hl": [
+    "kanjoos"
+   ],
+   "src": "AS001/i8",
+   "veo2d": "The young man sits alone at the closed counter, shaking his head angrily.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved 2D picture AS001/i8) The young man sits alone at the closed counter, shaking his head angrily."
+  },
+  {
+   "text": "ایک دن میں نے سب کے سامنے کہہ دیا: اماں، یہ خیراتی دکان نہیں ہے!",
+   "roman": "Ek din main ne sab ke saamne keh diya: Amma, yeh KHAIRATI dukaan nahi hai!",
+   "hl": [
+    "khairati"
+   ],
+   "src": "AS002/i7",
+   "veo2d": "The young man gestures angrily while talking, the old father sits quietly looking down.",
+   "cx": 0.55,
+   "fx": "none",
+   "img": "(saved 2D picture AS002/i7) The young man gestures angrily while talking, the old father sits quietly looking down."
+  },
+  {
+   "text": "اماں نے کچھ نہیں کہا۔ سر جھکا کر چلی گئیں۔",
+   "roman": "Amma ne kuch nahi kaha. SAR jhuka kar chali gayin.",
+   "hl": [
+    "sar"
+   ],
+   "src": "AS002/i11",
+   "veo2d": "The elderly widow lowers her eyes and slowly turns away with her walking stick.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved 2D picture AS002/i11) The elderly widow lowers her eyes and slowly turns away with her walking stick."
+  },
+  {
+   "text": "رات کو ابو نے کاؤنٹر پر انگلی سے ایک ہندسہ لکھا، اور پوچھا: کیا دکھ رہا ہے؟ میں نے کہا: نو۔",
+   "roman": "Raat ko Abbu ne counter par ungli se ek HINDSA likha, aur poocha: kya dikh raha hai? Main ne kaha: nau.",
+   "hl": [
+    "hindsa"
+   ],
+   "src": "AS001/i1",
+   "veo2d": "A finger slowly draws in the thin flour dust on the wooden counter beside the brass scale, dim warm light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved 2D picture AS001/i1) A finger slowly draws in the thin flour dust on the wooden counter beside the brass scale, dim warm light."
+  },
+  {
+   "text": "ابو بولے: میری طرف سے یہ چھ ہے۔ ہم دونوں سچے ہیں، بس کھڑے الگ جگہ ہیں۔",
+   "roman": "Abbu bole: meri taraf se yeh CHHE hai. Hum dono sachche hain, bas khade alag jagah hain.",
+   "hl": [
+    "chhe"
+   ],
+   "src": "AS002/i9",
+   "veo2d": "The father bends toward his son with a gentle smile and speaks, the son listens thoughtfully.",
+   "cx": 0.45,
+   "fx": "none",
+   "img": "(saved 2D picture AS002/i9) The father bends toward his son with a gentle smile and speaks, the son listens thoughtfully."
+  },
+  {
+   "text": "اگلے دن اماں نہیں آئیں۔ پھر اگلے دن بھی نہیں۔",
+   "roman": "Agle din Amma NAHI aayin. Phir agle din bhi nahi.",
+   "hl": [
+    "nahi"
+   ],
+   "src": "AS001/i8",
+   "veo2d": "The young man sits alone at the closed counter and keeps glancing at the door.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved 2D picture AS001/i8) The young man sits alone at the closed counter and keeps glancing at the door."
+  },
+  {
+   "text": "تیسرے دن میں خود ان کے گھر چلا گیا۔",
+   "roman": "Teesre din main khud un ke GHAR chala gaya.",
+   "hl": [
+    "ghar"
+   ],
+   "src": "AS001/i18",
+   "veo2d": "The young man walks slowly through the narrow brick lane at sunset, thinking.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved 2D picture AS001/i18) The young man walks slowly through the narrow brick lane at sunset, thinking."
+  },
+  {
+   "text": "اندر ٹھنڈا چولہا تھا، اور ایک ننھا پوتا اماں کے پاس بیٹھا تھا۔",
+   "roman": "Andar thanda CHOOLHA tha, aur ek nanha pota Amma ke paas baitha tha.",
+   "hl": [
+    "choolha"
+   ],
+   "src": "AS001/i12",
+   "veo2d": "The old woman lies weakly on the charpai, the small boy looks at her worriedly, the lamp flame flickers.",
+   "cx": 0.45,
+   "fx": "none",
+   "img": "(saved 2D picture AS001/i12) The old woman lies weakly on the charpai, the small boy looks at her worriedly, the lamp flame flickers.",
+   "motion": true
+  },
+  {
+   "text": "پوتے نے معصومیت سے بتایا: ابو کو گئے سات سال ہو گئے۔ نہ پیسہ آیا، نہ خط۔",
+   "roman": "Pote ne masoomiyat se bataya: Abbu ko gaye saat saal ho gaye. Na paisa aaya, na KHAT.",
+   "hl": [
+    "khat"
+   ],
+   "src": "AS001/i14",
+   "veo2d": "The small boy looks up and talks innocently, the young man stands frozen in shock.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved 2D picture AS001/i14) The small boy looks up and talks innocently, the young man stands frozen in shock.",
+   "motion": true
+  },
+  {
+   "text": "دادی کہتی ہیں: بھیک نہیں مانگتے۔ بچا ہوا مانگ لو، تو دکان والے کا نقصان نہیں ہوتا۔",
+   "roman": "Dadi kehti hain: BHEEK nahi maangte. Bacha hua maang lo, to dukaan wale ka nuqsan nahi hota.",
+   "hl": [
+    "bheek"
+   ],
+   "src": "AS001/i14",
+   "veo2d": "The boy keeps talking softly, the young man slowly lowers his eyes.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved 2D picture AS001/i14) The boy keeps talking softly, the young man slowly lowers his eyes."
+  },
+  {
+   "text": "میرے پاؤں وہیں جم گئے۔ جسے میں کنجوسی سمجھتا تھا، وہ ان کی عزت تھی۔",
+   "roman": "Mere paon wahin jam gaye. Jise main kanjoosi samajhta tha, woh un ki IZZAT thi.",
+   "hl": [
+    "izzat"
+   ],
+   "src": "AS001/i15",
+   "veo2d": "The young man kneels with his head bowed, the old woman on the charpai slowly reaches out and places her hand gently on his head.",
+   "cx": 0.55,
+   "fx": "none",
+   "img": "(saved 2D picture AS001/i15) The young man kneels with his head bowed, the old woman on the charpai slowly reaches out and places her hand gently on his head.",
+   "motion": true
+  },
+  {
+   "text": "اماں نے سر پر ہاتھ رکھا: بیٹا، تم نے وہی دیکھا جو تمہاری طرف سے دکھتا تھا۔",
+   "roman": "Amma ne sar par haath rakha: beta, tum ne wohi dekha jo tumhari TARAF se dikhta tha.",
+   "hl": [
+    "taraf"
+   ],
+   "src": "AS001/i15",
+   "veo2d": "The old woman smiles kindly, the young man wipes his tears.",
+   "cx": 0.55,
+   "fx": "none",
+   "img": "(saved 2D picture AS001/i15) The old woman smiles kindly, the young man wipes his tears."
+  },
+  {
+   "text": "گھر آ کر میں ابو کے گلے لگ گیا۔ ابو بولے: اب تم نے دوسری طرف بھی دیکھ لی۔",
+   "roman": "Ghar aa kar main Abbu ke GALE lag gaya. Abbu bole: ab tum ne doosri taraf bhi dekh li.",
+   "hl": [
+    "gale"
+   ],
+   "src": "AS002/i18",
+   "veo2d": "The young man hugs his father tightly, the father pats his back and smiles with wet eyes.",
+   "cx": 0.55,
+   "fx": "none",
+   "img": "(saved 2D picture AS002/i18) The young man hugs his father tightly, the father pats his back and smiles with wet eyes."
+  },
+  {
+   "text": "اللہ قرآن میں فرماتا ہے: اے ایمان والو، بہت زیادہ گمان سے بچو، کیونکہ بعض گمان گناہ ہوتے ہیں۔ سورۃ الحجرات، آیت بارہ۔",
+   "roman": "Allah Quran mein farmata hai: Aye imaan walo, bahut zyada GUMAAN se bacho, kyunke baaz gumaan gunaah hote hain. Surah Al-Hujurat, aayat 12.",
+   "hl": [
+    "gumaan"
+   ],
+   "src": "AS001/i20",
+   "veo2d": "Soft dawn light slowly moves across the closed resting book on the wooden stand, dust particles float, nothing else moves.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved 2D picture AS001/i20) Soft dawn light slowly moves across the closed resting book on the wooden stand, dust particles float, nothing else moves."
+  },
+  {
+   "text": "اب ہر شام اماں کا تھیلا پہلے سے تیار ہوتا ہے، اور اس میں بچا ہوا نہیں، تازہ سامان ہوتا ہے۔",
+   "roman": "Ab har shaam Amma ka thaila pehle se tayyar hota hai, aur us mein bacha hua nahi, TAAZA saamaan hota hai.",
+   "hl": [
+    "taaza"
+   ],
+   "src": "AS001/i21",
+   "veo2d": "The young man smiles and places a bag of flour on the scale, the old woman and the small boy smile happily.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved 2D picture AS001/i21) The young man smiles and places a bag of flour on the scale, the old woman and the small boy smile happily."
+  },
+  {
+   "text": "سبق: ہر پہلو کے دو نظریے ہوتے ہیں۔ فیصلہ کرنے سے پہلے، ایک بار دوسرے کی جگہ کھڑے ہو کر دیکھو۔",
+   "roman": "Sabaq: har pehlu ke do NAZARIYE hote hain. Faisla karne se pehle, ek baar doosre ki jagah khade ho kar dekho.",
+   "hl": [
+    "nazariye"
+   ],
+   "src": "AS001/i18",
+   "veo2d": "The young man walks slowly out of the lane at sunset, then smiles softly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved 2D picture AS001/i18) The young man walks slowly out of the lane at sunset, then smiles softly."
+  }
+ ]
+}
