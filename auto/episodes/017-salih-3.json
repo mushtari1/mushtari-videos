@@ -1,0 +1,248 @@
+{
+ "id": "017",
+ "series": "قصص الانبیاء",
+ "title": "حضرت صالح",
+ "subtitle": "علیہ السلام",
+ "part": "پارٹ 3",
+ "source": "ماخذ: قرآن مجید، سورۃ الشعراء (26:155-156)، القمر (54:27-28)، الشمس (91:11، 91:13)، ہود (11:64)",
+ "handle": "@mushtarieneki",
+ "yt_title": "Hazrat Saleh Ka Waqia Part 3 | Allah Ki Oontni Aur Paani Ki Baari",
+ "refs": "Ash-Shu'ara 26:155-156; Al-Qamar 54:27-28; Ash-Shams 91:13; extra: Hud 11:64, Al-A'raf 7:73",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "subs": true,
+ "look": "Photoreal cinematic, ancient Arabian desert of rose-coloured sandstone cliffs and carved rock, warm golden light, vertical 9:16, one single upright full-frame image, never a collage.",
+ "note": "FREE MODE: shadow and crowd pictures reused from the saved Qasas library; new camel/well pictures by sd-turbo; Laksh voice only. Hamstringing and the punishment are kept for Part 4.",
+ "outro": {
+  "text": "آگے کیا ہوا؟ پارٹ 4 میں: اونٹنی کے ساتھ کیا ہوا، اور قوم کا انجام۔ مشتری نیکی کو follow کریں۔",
+  "roman": "Aage kya hua? Part 4 mein: oontni ke saath kya hua, aur qaum ka anjaam. Mushtari Neki ko follow karein.",
+  "hl": [
+   "part 4",
+   "anjaam"
+  ],
+  "big1": "اگلا پارٹ",
+  "big2": "قوم کا انجام",
+  "line": "پارٹ 4 جلد آ رہا ہے",
+  "img_from_scene": 4
+ },
+ "scenes": [
+  {
+   "text": "قوم نے نشانی مانگی… اور اللہ نے ایک اونٹنی بھیج دی! سنیے حضرت صالح علیہ السلام کا قصہ، پارٹ 3۔",
+   "roman": "Qaum ne nishani maangi… aur Allah ne ek oontni bhej di! Suniye Hazrat Saleh alaihissalam ka qissa, Part 3.",
+   "hl": [
+    "oontni",
+    "part 3"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "desert wind",
+   "img": "A single majestic tall pale she-camel standing alone on golden sand at dawn in front of huge rose-coloured sandstone cliffs, soft sun rays, cinematic wide shot. No people, no faces, no hands, no text, no logos anywhere.",
+   "sticker": "follow"
+  },
+  {
+   "text": "قومِ ثمود کے سرداروں نے کہا تھا: اگر تم سچے ہو، تو کوئی نشانی لے آؤ!",
+   "roman": "Qaum-e-Samood ke sardaron ne kaha tha: agar tum sachche ho, to koi nishani le aao!",
+   "hl": [
+    "nishani"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "crowd murmuring",
+   "img": "qasas-huge-ancient-stone-fortresses-and-tall-1d71bc.jpg",
+   "reuse_img": "qasas-huge-ancient-stone-fortresses-and-tall-1d71bc.jpg"
+  },
+  {
+   "text": "اللہ تعالیٰ نے فرمایا: ہم ان کی آزمائش کے لیے اونٹنی بھیجنے والے ہیں۔",
+   "roman": "Allah Ta'ala ne farmaya: hum un ki aazmaish ke liye oontni bhejne wale hain.",
+   "hl": [
+    "aazmaish"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind",
+   "img": "qasas-majestic-rays-of-golden-light-breaking-a723fe.jpg",
+   "reuse_img": "qasas-majestic-rays-of-golden-light-breaking-a723fe.jpg"
+  },
+  {
+   "text": "تو تم انہیں دیکھتے رہو، اور صبر کرو۔",
+   "roman": "To tum unhein dekhte raho, aur sabr karo.",
+   "hl": [
+    "sabr"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "lonely wind",
+   "img": "qasas-a-lone-man-standing-on-a-5d5fb0.jpg",
+   "reuse_img": "qasas-a-lone-man-standing-on-a-5d5fb0.jpg",
+   "shadow": true
+  },
+  {
+   "text": "اور وہ نشانی آ گئی: اللہ کی اونٹنی۔",
+   "roman": "Aur woh nishani aa gayi: Allah ki oontni.",
+   "hl": [
+    "allah ki oontni"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft magical shimmer",
+   "img": "A single majestic tall pale she-camel standing alone in a wide rocky desert valley between tall carved sandstone cliffs, golden afternoon light, dust in the air, awe-inspiring. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "یہ کوئی عام اونٹنی نہیں تھی۔ اللہ نے اسے ان کے لیے ایک کھلی نشانی بنایا تھا۔",
+   "roman": "Ye koi aam oontni nahi thi. Allah ne ise un ke liye ek khuli nishani banaya tha.",
+   "hl": [
+    "khuli nishani"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft wind",
+   "img": "qasas-close-up-of-the-calm-gentle-face-396859.jpg",
+   "reuse_img": "qasas-close-up-of-the-calm-gentle-face-396859.jpg"
+  },
+  {
+   "text": "حضرت صالح علیہ السلام نے فرمایا: اے میری قوم! یہ اللہ کی اونٹنی تمہارے لیے ایک نشانی ہے۔",
+   "roman": "Hazrat Saleh alaihissalam ne farmaya: aye meri qaum! Ye Allah ki oontni tumhare liye ek nishani hai.",
+   "hl": [
+    "nishani"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft wind",
+   "img": "qasas-a-lone-man-standing-on-a-d6e70c.jpg",
+   "reuse_img": "qasas-a-lone-man-standing-on-a-d6e70c.jpg",
+   "shadow": true
+  },
+  {
+   "text": "اسے چھوڑ دو، کہ اللہ کی زمین میں چرتی پھرے۔",
+   "roman": "Ise chhod do, ke Allah ki zameen mein charti phire.",
+   "hl": [
+    "zameen"
+   ],
+   "move": "right",
+   "fx": "dust",
+   "sfx": "desert wind",
+   "img": "A pale she-camel peacefully grazing on green desert shrubs near rose sandstone rocks, calm morning light, cinematic. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "اور اسے کوئی تکلیف نہ دینا۔",
+   "roman": "Aur ise koi takleef na dena.",
+   "hl": [
+    "takleef"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind",
+   "img": "Close-up of the calm gentle face and long eyelashes of a pale camel in warm golden light, desert blurred behind. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "ورنہ تمہیں ایک سخت دن کا عذاب آ پکڑے گا۔",
+   "roman": "Warna tumhein ek sakht din ka azaab aa pakdega.",
+   "hl": [
+    "azaab"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "deep tension hit",
+   "img": "qasas-ominous-dark-storm-clouds-gathering-over-f74122.jpg",
+   "reuse_img": "qasas-ominous-dark-storm-clouds-gathering-over-f74122.jpg"
+  },
+  {
+   "text": "پھر بستی کے کنویں پر پانی کی باری مقرر کر دی گئی۔",
+   "roman": "Phir basti ke kunwein par paani ki baari muqarrar kar di gayi.",
+   "hl": [
+    "paani ki baari"
+   ],
+   "move": "left",
+   "fx": "dust",
+   "sfx": "soft water",
+   "img": "An ancient round stone well in a desert village carved into sandstone cliffs, a wooden pulley and rope above it, golden light. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "ایک دن اونٹنی کے پانی پینے کا۔",
+   "roman": "Ek din oontni ke paani peene ka.",
+   "hl": [
+    "oontni"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "water drops",
+   "img": "A pale she-camel drinking water from a long stone trough beside an ancient desert well, sunlight sparkling on the water. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "اور ایک مقرر دن، قوم کی باری۔",
+   "roman": "Aur ek muqarrar din, qaum ki baari.",
+   "hl": [
+    "qaum ki baari"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "soft wind",
+   "img": "Rows of empty clay water jars waiting in the shade beside an ancient stone well in a sandstone desert village, early morning. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "اور اللہ نے حکم دیا: انہیں بتا دو کہ پانی ان کے درمیان بانٹ دیا گیا ہے۔",
+   "roman": "Aur Allah ne hukm diya: unhein bata do ke paani un ke darmiyan baant diya gaya hai.",
+   "hl": [
+    "baant"
+   ],
+   "move": "right",
+   "fx": "dust",
+   "sfx": "crowd murmuring",
+   "img": "qasas-ancient-desert-townspeople-in-wool-robes-9eb956.jpg",
+   "reuse_img": "qasas-ancient-desert-townspeople-in-wool-robes-9eb956.jpg"
+  },
+  {
+   "text": "حضرت صالح علیہ السلام نے پھر خبردار کیا: اللہ کی اونٹنی، اور اس کے پانی کی باری سے بچو۔",
+   "roman": "Hazrat Saleh alaihissalam ne phir khabardar kiya: Allah ki oontni, aur us ke paani ki baari se bacho.",
+   "hl": [
+    "khabardar",
+    "bacho"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "lonely wind",
+   "img": "qasas-a-lone-man-standing-on-a-f92c5c.jpg",
+   "reuse_img": "qasas-a-lone-man-standing-on-a-f92c5c.jpg",
+   "shadow": true
+  },
+  {
+   "text": "مگر قومِ ثمود اپنی سرکشی کی وجہ سے جھٹلاتی رہی۔",
+   "roman": "Magar Qaum-e-Samood apni sarkashi ki wajah se jhutlati rahi.",
+   "hl": [
+    "sarkashi"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "low drone",
+   "img": "qasas-an-ancient-desert-city-of-gigantic-8c7778.jpg",
+   "reuse_img": "qasas-an-ancient-desert-city-of-gigantic-8c7778.jpg"
+  },
+  {
+   "text": "اب دیکھنا یہ تھا: کیا وہ اس آزمائش میں اللہ کا حکم مانیں گے؟",
+   "roman": "Ab dekhna ye tha: kya woh is aazmaish mein Allah ka hukm maanenge?",
+   "hl": [
+    "aazmaish",
+    "hukm"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "lonely wind",
+   "img": "qasas-a-wide-golden-desert-plain-at-89d671.jpg",
+   "reuse_img": "qasas-a-wide-golden-desert-plain-at-89d671.jpg"
+  },
+  {
+   "text": "سبق یہ ہے: اللہ کی نشانی کا ادب کرو، اور کسی کا حق مت مارو۔",
+   "roman": "Sabaq ye hai: Allah ki nishani ka adab karo, aur kisi ka haq mat maaro.",
+   "hl": [
+    "adab",
+    "haq"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft piano note",
+   "img": "qasas-an-ordinary-modern-man-seen-only-2b144a.jpg",
+   "reuse_img": "qasas-an-ordinary-modern-man-seen-only-2b144a.jpg"
+  }
+ ]
+}

@@ -3098,6 +3098,20 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-a-pale-she-camel-drinking-water-from-c6bbf7.jpg": {
+  "chars": [],
+  "desc": "A pale she-camel drinking water from a long stone trough beside an ancient desert well, sunlight sparkling on the water. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "017/i10",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-a-pale-she-camel-peacefully-grazing-on-6f9f33.jpg": {
+  "chars": [],
+  "desc": "A pale she-camel peacefully grazing on green desert shrubs near rose sandstone rocks, calm morning light, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "017/i6",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-a-perfectly-calm-small-pool-of-15a390.jpg": {
   "chars": [],
   "desc": "A perfectly calm small pool of clear water among rocks reflecting a soft evening sky, peaceful and pure mood, gentle light. No people.",
@@ -3139,6 +3153,20 @@
   "chars": [],
   "desc": "A single bright beam of sunlight shining down from parting clouds onto a calm endless sea, majestic and solemn, no people.",
   "from": "010/i10",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-a-single-majestic-tall-pale-she-camel-358b9c.jpg": {
+  "chars": [],
+  "desc": "A single majestic tall pale she-camel standing alone on golden sand at dawn in front of huge rose-coloured sandstone cliffs, soft sun rays, cinematic wide shot. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "017/i0",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-a-single-majestic-tall-pale-she-camel-7f618b.jpg": {
+  "chars": [],
+  "desc": "A single majestic tall pale she-camel standing alone in a wide rocky desert valley between tall carved sandstone cliffs, golden afternoon light, dust in the air, awe-inspiring. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "017/i4",
   "group": "qasas",
   "shadow": false
  },
@@ -3265,6 +3293,13 @@
   "chars": [],
   "desc": "An ancient mud-brick town on a wide river plain seen from a hill at dusk, stone idols standing in the town square, smoke rising from houses, people only as tiny distant figures.",
   "from": "008/i1",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-an-ancient-round-stone-well-in-bdfd69.jpg": {
+  "chars": [],
+  "desc": "An ancient round stone well in a desert village carved into sandstone cliffs, a wooden pulley and rope above it, golden light. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "017/i9",
   "group": "qasas",
   "shadow": false
  },
@@ -3397,6 +3432,13 @@
   "chars": [],
   "desc": "Close-up of large dew drops slowly sliding down broad green leaves in a dim heavenly garden at dusk, quiet humble mood, deep green and gold tones, shallow depth of field. No people.",
   "from": "003/i2",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-close-up-of-the-calm-gentle-face-396859.jpg": {
+  "chars": [],
+  "desc": "Close-up of the calm gentle face and long eyelashes of a pale camel in warm golden light, desert blurred behind. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "017/i7",
   "group": "qasas",
   "shadow": false
  },
@@ -3625,6 +3667,13 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-one-tall-pale-she-camel-walking-slowly-9a7d86.jpg": {
+  "chars": [],
+  "desc": "One tall pale she-camel walking slowly across golden sand dunes at sunset, full body side view, rose sandstone cliffs far behind, warm cinematic light, realistic photo. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "017/i5",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-pairs-of-animals-two-camels-two-8a60bf.jpg": {
   "chars": [],
   "desc": "Pairs of animals, two camels, two lions, two deer, two goats and two birds, walking up a long wooden ramp into the side door of a huge ancient wooden ark in light rain, warm lantern light in the doorway, no people.",
@@ -3636,6 +3685,13 @@
   "chars": [],
   "desc": "Pairs of animals, two deer, two goats, two camels and birds, walking down a wooden ramp from a huge ark onto fresh green grass on a mountain slope in bright morning light, flowers, clear blue sky, no people.",
   "from": "010/i13",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-rows-of-empty-clay-water-jars-87554e.jpg": {
+  "chars": [],
+  "desc": "Rows of empty clay water jars waiting in the shade beside an ancient stone well in a sandstone desert village, early morning. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "017/i11",
   "group": "qasas",
   "shadow": false
  },
@@ -3664,6 +3720,13 @@
   "chars": [],
   "desc": "The ancient crowd at dawn standing frozen in shock on the walls, staring at a ring of cold grey ashes with thin smoke, mouths open in disbelief.",
   "from": "ibrahim-aag/i12",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-the-dark-silhouette-of-a-single-5e5392.jpg": {
+  "chars": [],
+  "desc": "The dark silhouette of a single tall she-camel standing on a sandstone ridge against a huge glowing orange sunset sky, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "017/i5",
   "group": "qasas",
   "shadow": false
  },
