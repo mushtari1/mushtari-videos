@@ -120,3 +120,24 @@ Friday: 33 + 15 (Jumma) = 48 posts, and 23 + 10 (Jumma teasers: 7 IG + 3 FB) = 3
 **Change 2026-12-27 (user):** Trend Agent (TREND_AGENT.md): 10:43 AM one trend Short on Afroz YouTube 172109 only; 3:43 PM one trend reel on afrozmerchant Instagram only; different topics; first videos go to the user for approval. Tasks: YouTube trig_019xUbeYq1uPkNSmGUx2vboX, Instagram trig_01GXrVsehFaggF5td7jR4biR. The 11:37 PM growth agent now also reads the 4 Facebook pages and writes auto/trend_picks.json (Neki hook, Wafa theme, Cartoons topic) for the next day.
 **Change 2026-12-27 (user: "Haan aise kar do"):** Gems morning 7:57 AM = Pathar Ki Nazakat (stone care, auto/gems_nazakat_plan.json, trig_011JDP3CX6JJ6gwXYw7hHsJi, IG + YT 222732). The Gems collection reel moved to 2:43 PM (trig_01TGLdZPTKY9Wke5uwHewnNh). Aaj ka Pathar stays 7:57 PM.
 **Change 2026-12-27 (user sent the 2027 US news calendar: "mushtari trader pe laga dena logo laga ke"):** posted trader/posts/2027-us-news-calendar.jpg on Trader IG (18141165925660921) and FB Trading Academy (1442612532274194_122110669713578932); mushtaritrader.com Calendar tab now has NFP and a 2027 full-year grid with the logo. New daily 5:13 PM task trig_0191t2J4iX3Yq78n8w5QYkwd: story on Trader IG + FB the day before every NFP/CPI/PPI/PCE/FOMC (auto/tools/news_reminder.py). Note: the user's picture differs from the official schedule we use for PPI 16 Sep (official 10 Sep), June PCE (missing in picture, official 25 Jun), FOMC 28 Apr and 28 Jul (missing in picture) and 26-27 Oct (in picture, not in the Fed list); we kept the official dates.
+
+**Change 2026-12-27 (user asked: "jis waqt zyada public active ho us waqt video upload karo" + "Haan sab shift kar do"):** BEST-TIME ENGINE (auto/tools/best_time.py → auto/best_times.json; 45 days of Instagram views per posting hour, each post divided by its page's median, 3-hour Pakistan-time slots, a slot needs 3+ posts). This replaces the 2026-12-24 "8 AM + 8 PM only" rule. New posting times (Karachi):
+| Page | Task | Old | New | Why (engine score; 1.0 = page average) |
+|---|---|---|---|---|
+| Afroz IG | Trend IG reel (trig_01GXrVsehFaggF5td7jR4biR; posts an unposted rendered TI first) | 3:43 PM | 12:13 AM | 3-6 PM worst 0.24; 12-3 AM 1.53 (16 posts) |
+| Afroz IG+YT | Do Bhai (trig_01WMrqkgou47hHz8UMvnwyPN) | 7:58 AM | 3:13 AM | 3-6 AM 8.82 (5 posts) |
+| Afroz IG+YT | Sabaq Kahani (trig_0128u3LEnj35oS8v6c36ZuDb) | 7:57 PM | 5:43 AM | 3-6 AM; 6 PM-9 PM only 0.58 |
+| Afroz IG+YT | Asal Kahani check (trig_01T2BDzHT88PGsCtTq9xUJGv) | 2:13 PM | 10:13 AM | 9-12 AM 1.04 vs 12-3 PM 0.96 |
+| Afroz YT | Trend YT Short | 10:43 AM | unchanged; uploads may use publish_at 9 PM | YouTube gives no hour data |
+| Gems | Pathar Ki Nazakat (trig_011JDP3CX6JJ6gwXYw7hHsJi) | 7:57 AM | 9:57 PM | 9 PM-12 AM 12.5; 9 AM-12 PM worst 0.2 |
+| Gems | Collection reel (trig_01TGLdZPTKY9Wke5uwHewnNh) | 2:43 PM | 11:13 PM | same |
+| Gems | Aaj ka Pathar | 7:57 PM | unchanged | 6-9 PM 2.2 |
+| Cartoons | 2D cartoon (trig_013ry3vxKYF45S5uAhrEHFuH) | 7:57 AM | 9:57 AM | 9-12 AM 0.93 (7 posts) |
+| Cartoons | Ghar Ki Kahaniyan (trig_01B5GW7rEEiNsbrud9PqnQdC) | 8:17 AM + 8:17 PM | 11:17 AM + 9:17 PM | spread out; 9 PM-12 AM 3.44 |
+| Cartoons | Family movie | 7:57 PM | unchanged | 6-9 PM 1.73 (best) |
+| Neki | Seerat (trig_015qZjzJD9KH9SvnaSaMNeYn) | 7:57 AM | 5:31 AM | 3-6 AM 1.23 (11 posts); 9 AM-3 PM worst |
+| Neki | Qasas (trig_01RtN4xfCjaXALMy5pCPwmY7) | 7:57 PM | 9:03 PM | 9 PM-12 AM 2.53 |
+| Trader | Market Cycle/PSX (trig_016QtqUx81hp37iH84Tpov3W) | 5:23 PM | 1:43 PM | 3-6 PM 0.65; 12-3 PM 1.15 |
+| Trader | Market update 6:52 PM, ICT 9:45 PM | | unchanged | 6-9 PM 1.05, 9 PM-12 AM 1.0 |
+| Wafa 10:42 PM, Perfume + Lights 9:27 PM | | | unchanged | already in the best slot (9 PM-12 AM) |
+Render tasks, stories, comment replies, reports: unchanged. Weak evidence: Perfume/Lights 14 posts each; content matters more than hour on Afroz. Re-run the engine weekly and suggest (not make) further moves.
