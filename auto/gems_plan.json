@@ -181,11 +181,17 @@
    "id": "G010",
    "slug": "durr-e-najaf",
    "stone": "Durr-e-Najaf (Clear Quartz)",
-   "status": "rendered",
+   "status": "posted",
    "file": "gems/G010-durr-e-najaf.mp4",
    "duration": 85.9,
    "credits": "voice only",
-   "note": "Aqeeq template; sent to user 2026-12-27; posts 7:57 PM"
+   "note": "Aqeeq template; sent to user 2026-12-27; posts 7:57 PM",
+   "posted_date": "2026-12-27",
+   "date": "2026-12-27",
+   "ig_media_id": "18093679760686917",
+   "ig_first_comment_id": "17919816507472995",
+   "ig_story_id": "18188963200426524",
+   "yt_video_id": "7D7uS4TRbsE"
   },
   {
    "id": "G011",

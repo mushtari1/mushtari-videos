@@ -143,14 +143,21 @@
    "slug": "imandar-dukandar",
    "title": "Zyada Paise Wapas",
    "idea": "Dukan par ghalti se zyada paise milte hain; Sara wapas karti hai",
-   "status": "rendered",
+   "status": "posted",
    "file": "cartoons/family/F008-imandar-dukandar.mp4",
    "script": "auto/family/F008-imandar-dukandar.json",
    "story_image": "cartoons/family/F008-story.jpg",
    "duration": 113.6,
    "rendered_date": "2026-12-27",
    "ref": "Quran, Surah An-Nisa 4:58",
-   "note": "Laksh voice, all pictures reused from F001-F004; talaffuz all ok 2026-12-27"
+   "note": "Laksh voice, all pictures reused from F001-F004; talaffuz all ok 2026-12-27",
+   "posted_date": "2026-12-27",
+   "yt_video_id": "4J_DMKAaztk",
+   "fb_post_id": "(succeeded 15:01:46Z, call timed out; id not returned)",
+   "ig_media_id": "18112645424566465",
+   "ig_first_comment_id": "18146099842628028",
+   "ig_story_id": "18130217033282535",
+   "fb_story_id": "3081066245588346"
   },
   {
    "id": "F009",
