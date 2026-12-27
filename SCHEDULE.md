@@ -141,3 +141,8 @@ Friday: 33 + 15 (Jumma) = 48 posts, and 23 + 10 (Jumma teasers: 7 IG + 3 FB) = 3
 | Trader | Market update 6:52 PM, ICT 9:45 PM | | unchanged | 6-9 PM 1.05, 9 PM-12 AM 1.0 |
 | Wafa 10:42 PM, Perfume + Lights 9:27 PM | | | unchanged | already in the best slot (9 PM-12 AM) |
 Render tasks, stories, comment replies, reports: unchanged. Weak evidence: Perfume/Lights 14 posts each; content matters more than hour on Afroz. Re-run the engine weekly and suggest (not make) further moves.
+
+**Change 2026-12-27 (user asked: "Perfume aur Light ki posting band kar do … bas Mushtari Cartoon, Afroz Merchant, Mushtari Neki, ye 3 channel pe focus karo, aur Mushtari Trader pe sirf market update … picture form mein"):**
+- Perfume + Fancy Lights daily post DISABLED (trig_01HaA9mfDYDC964RbwcdBY3W). Left unposted: Perfume 1 rendered, Lights 16 rendered. Jumma video no longer goes to Perfume/Lights.
+- Mushtari Trader: ICT course post (trig_018y3pd6UgF1gP19xhNT1PdQ) and its render (trig_01TAhWcMawVkHb9tmUr9pDvf) DISABLED. The daily 6:52 PM market update is now ONE picture post (instagram_create_image_post) + picture story, no reel. The Market Cycle/PSX series (1:43 PM, 8 videos left) finishes and then turns itself off. The 5:13 PM news-reminder story stays.
+- Focus pages: Mushtari Cartoons, Afroz Merchant, Mushtari Neki (no change to their tasks).

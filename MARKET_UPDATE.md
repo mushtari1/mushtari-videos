@@ -32,6 +32,9 @@ Bitcoin aur gold ki jo bhi liquidation hoti hai, news pattern mein, achha sa mus
 Reply/notify in **Roman Urdu**. Target: ONLY Mushtari Trader Instagram (Windsor instagram account `17841437644369584`).
 Never the personal accounts (afrozmerchant 17841402361889169, YouTube 172109), never Neki/Wafa/Cartoons/Gems/Perfume/Lights.
 
+> **PICTURE ONLY since 2026-12-27 (user: "Mushtari Trader pe sirf market update … daily ek chhoti si market update sirf picture form mein do; video form mein dete ho na, picture form mein laga do").**
+> Post `<date>-cover.jpg` with `instagram_create_image_post` (image_url = its raw URL, caption = `<date>-caption.txt`), and its story with `instagram_create_story` image_url. No reel, no mp4 commit. Steps 4-5 below that mention the mp4 / create_video_post are history. Mushtari Trader now gets only this daily picture (plus the Market Cycle/PSX videos until that series ends, and the news-reminder story); the ICT course is stopped.
+
 ## What it is
 **Since 2026-12-21 (user: "khali ek picture form mein", then "silver aur DXY", "SP500 aur Nasdaq"): ONE picture card**, shown as a ~12 s Reel
 (slow zoom, our own saved `trader_beat` music, no voice). The card has 7 markets: Bitcoin and Gold (price, 24h %, H/L, mini chart),
