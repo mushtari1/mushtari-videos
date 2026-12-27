@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Mushtari Gems</string>
+    <string name="asset_statements">[{\"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": {\"namespace\": \"web\", \"site\": \"https://mushtarigemjewller.com\"}}]</string>
+    <color name="bg">#040C07</color>
+</resources>
