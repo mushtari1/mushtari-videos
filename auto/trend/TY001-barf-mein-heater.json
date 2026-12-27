@@ -1,0 +1,48 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "emotional",
+ "music_volume": 0.16,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Cinematic winter photography in the hills of northern Pakistan, vertical 9:16, deep snow, pine trees, cold blue light with warm car lights, realistic, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "TY001",
+ "slug": "barf-mein-heater",
+ "length": [50, 75],
+ "series": "سبق",
+ "subtitle": "",
+ "title": "برف میں گاڑی کا ہیٹر",
+ "part": "مری کی برف",
+ "yt_title": "Barf Mein Gaadi Phans Gayi… Abbu Ne Heater Band Kyun Kiya? | Murree Snowfall Sabaq #shorts",
+ "note": "Trend: Murree/Galiyat snowfall (YouTube this week 54k views in 3 days; Google Trends PK snow in Kashmir/GB). Original story, safety facts only, no real people, no real tragedy named.",
+ "sources": [
+  "Carbon monoxide is colourless and odourless; first symptoms headache, dizziness, nausea, weakness (Wikipedia: Carbon monoxide poisoning)",
+  "Idling cars with the exhaust pipe blocked by snow have poisoned the people inside (Wikipedia: Carbon monoxide poisoning)",
+  "Heaters and vehicles burning fuel without ventilation produce carbon monoxide; winter use raises poisoning (Wikipedia: Carbon monoxide poisoning)"
+ ],
+ "scenes": [
+  {"text": "مری کی برف میں ہماری گاڑی پھنس گئی۔ سب کو سردی لگ رہی تھی، اور ابو نے ہیٹر بند کر دیا۔", "roman": "Murree ki barf mein hamari gaadi phans gayi. Sab ko sardi lag rahi thi, aur Abbu ne HEATER band kar diya.", "hl": ["barf", "heater"], "move": "in", "img": "A family car stuck in deep snow on a narrow mountain road at dusk, headlights on, snow falling, pine trees around. No people visible, no faces, no text, no logos, no number plate.", "reuse": false, "sfx": "cold wind"},
+  {"text": "میں غصے میں تھا۔ ابو، ہم جم جائیں گے۔ ہیٹر کیوں بند کیا؟", "roman": "Main ghusse mein tha. Abbu, hum jam jaayenge. Heater kyun band kiya?", "hl": ["kyun"], "move": "out", "img": "Inside view of a car dashboard at night, frost on the windscreen, heater vents, snow piling outside the glass. No people, no faces, no text, no logos.", "reuse": false, "sfx": "soft cinematic whoosh"},
+  {"text": "ابو خاموشی سے باہر نکلے، اور گاڑی کے پیچھے گئے۔", "roman": "Abbu khamoshi se bahar nikle, aur gaadi ke peeche gaye.", "hl": ["peeche"], "move": "in", "img": "The back of a car buried in snow at night, red tail lights glowing through falling snow, footprints in the snow beside it. No people, no faces, no text, no logos, no number plate.", "reuse": false, "sfx": "footsteps in snow"},
+  {"text": "سائلنسر کا پائپ پوری طرح برف میں دبا ہوا تھا۔", "roman": "Silencer ka PAIP poori tarah barf mein daba hua tha.", "hl": ["paip"], "move": "in", "img": "Close-up of a car exhaust pipe completely blocked and covered by thick snow, dim red light from the tail lamp. No people, no hands, no text, no logos.", "reuse": false, "sfx": "deep tension hit"},
+  {"text": "ابو بولے: بیٹا، پائپ بند ہو تو دھواں باہر نہیں جاتا، گاڑی کے اندر آتا ہے۔", "roman": "Abbu bole: beta, paip band ho to dhuan bahar nahi jaata, gaadi ke ANDAR aata hai.", "hl": ["andar"], "move": "out", "img": "Thin grey exhaust smoke drifting up around a snowed-in car at night, faint glow of the interior light through misted windows. No people, no faces, no text, no logos.", "reuse": false, "sfx": "soft wind"},
+  {"text": "اس دھوئیں میں کاربن مونو آکسائیڈ ہوتی ہے۔ نہ رنگ، نہ بو۔ پتا ہی نہیں چلتا۔", "roman": "Is dhuen mein carbon monoxide hoti hai. Na rang, na boo. Pata hi nahi chalta.", "hl": ["rang", "boo"], "move": "in", "img": "A dark car interior filled with a faint invisible-looking haze, foggy windows, cold blue moonlight. No people, no faces, no text, no logos.", "reuse": false, "sfx": "low drone"},
+  {"text": "پہلے سر درد، پھر چکر، پھر نیند۔ اور بند گاڑی میں سویا ہوا آدمی کبھی کبھی اٹھتا ہی نہیں۔", "roman": "Pehle sar dard, phir chakkar, phir NEEND. Aur band gaadi mein soya hua aadmi kabhi kabhi uthta hi nahi.", "hl": ["neend"], "move": "out", "img": "A car standing alone in a silent snowy night, all windows fogged and closed, snow piling on the roof. No people, no faces, no text, no logos.", "reuse": false, "sfx": "heartbeat"},
+  {"text": "ابو نے ہاتھوں سے برف ہٹائی، پائپ صاف کیا، اور ہر شیشہ ذرا سا کھول دیا۔", "roman": "Abbu ne haathon se barf hatayi, paip saaf kiya, aur har sheesha zara sa khol diya.", "hl": ["saaf", "sheesha"], "move": "in", "img": "A cleared car exhaust pipe with the snow dug away around it, and a car side window open just a small gap with cold air coming in. No people, no faces, no text, no logos.", "reuse": false, "sfx": "soft magical shimmer"},
+  {"text": "پھر ہیٹر تھوڑی تھوڑی دیر چلایا، اور ہم سب نے ایک دوسرے کے ساتھ لپٹ کر کمبل اوڑھ لیے۔", "roman": "Phir heater thodi thodi der chalaya, aur hum sab ne ek doosre ke saath lipat kar kambal odh liye.", "hl": ["kambal"], "move": "out", "img": "Warm woollen blankets, a thermos flask and a lit torch on the back seat of a car, snow outside the window. No people, no faces, no text, no logos.", "reuse": false, "sfx": "soft warm pad"},
+  {"text": "اس رات مجھے سمجھ آیا۔ ابو نے سردی نہیں، ہماری جان بچائی تھی۔", "roman": "Us raat mujhe samajh aaya. Abbu ne sardi nahi, hamari JAAN bachayi thi.", "hl": ["jaan"], "move": "in", "img": "Sunrise over snowy pine hills, the snowed-in car now in golden morning light, a clear road ahead. No people, no faces, no text, no logos.", "reuse": false, "sfx": "emotional rise"},
+  {"text": "برف دیکھنے جائیں تو یاد رکھیں: موسم کی خبر دیکھیں، ٹینکی بھری رکھیں، اور پائپ کبھی بند نہ ہونے دیں۔", "roman": "Barf dekhne jaayein to yaad rakhein: mausam ki khabar dekhein, tanki bhari rakhein, aur paip kabhi band na hone dein.", "hl": ["mausam", "paip"], "move": "out", "img": "A snowy mountain road with a car driving carefully with headlights on in the morning, pine trees covered in snow. No people visible, no faces, no text, no logos, no number plate.", "reuse": false, "sfx": "soft cinematic whoosh"},
+  {"text": "یہ بات اپنے گھر والوں تک ضرور پہنچائیں۔ کیا آپ کو یہ معلوم تھا؟", "roman": "Yeh baat apne ghar walon tak zaroor pahunchayein. Kya aap ko yeh maloom tha?", "hl": ["zaroor"], "move": "in", "img": "A cosy home window at night with snow outside and warm light inside, a cup of tea on the sill. No people, no faces, no text, no logos.", "reuse": false, "sfx": "soft piano note"}
+ ],
+ "outro": {
+  "text": "ایسی اور سبق والی کہانیوں کے لیے Afroz Merchant کو subscribe کریں۔",
+  "roman": "Aisi aur sabaq wali kahaniyon ke liye Afroz Merchant ko subscribe karein.",
+  "hl": ["subscribe"],
+  "big1": "سبق",
+  "big2": "برف میں گاڑی کا ہیٹر",
+  "line": "افروز مرچنٹ",
+  "img_from_scene": 11
+ }
+}

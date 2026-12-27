@@ -6,7 +6,23 @@
  "days": [
   {
    "date": "2026-12-27",
-   "note": "agent created; first renders go to the user"
+   "note": "agent created; first renders go to the user",
+   "youtube": {
+    "id": "TY001",
+    "file": "trend/TY001-barf-mein-heater.mp4",
+    "script": "auto/trend/TY001-barf-mein-heater.json",
+    "duration": 67.2,
+    "topic": "Murree barfbari: barf mein phansi gaadi, band silencer pipe aur heater se carbon monoxide (Abbu-beta sabaq)",
+    "research": {
+     "google_trends_pk": "cricket (AUS v NZ 10000+), PSL/ECB, Zardari: snow 7 ft in Kashmir/GB roads closed (500+), weather forecast, King box office, plane crash (sports, politics, celebrity and tragedy topics are not allowed)",
+     "youtube_this_week": "Murree snowfall: 54,126 views in 3 days, 42,556 in 10 days, 13,100 in 2 days, 10,953 in 21 h; gas heater video 19,398 in 7 days; baap-beta emotional stories under 500 views; underage driving: only bike-game cheat codes",
+     "own_youtube": "Windsor YouTube quota used up today; leaned on IG evidence (first-person Abbu sabaq 1,197-1,391 views)",
+     "choice": "Hot on YouTube (Murree snowfall) + our best format (Abbu ka sabaq), safety facts from Wikipedia Carbon monoxide poisoning"
+    },
+    "status": "sent for approval",
+    "talaffuz": "all ok",
+    "sheet": "checked, outro name fixed to Urdu"
+   }
   }
  ]
 }
