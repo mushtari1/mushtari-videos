@@ -1,0 +1,183 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "emotional",
+ "music_volume": 0.16,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Cinematic realistic photography of an old Pakistani family home and small town, warm emotional light, vertical 9:16, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "TI001",
+ "slug": "behen-ka-hissa",
+ "length": [
+  50,
+  75
+ ],
+ "series": "سبق",
+ "subtitle": "",
+ "title": "بہن کا حصہ",
+ "part": "وراثت",
+ "yt_title": "",
+ "note": "Instagram trend agent: first-person sabaq stories are the top format on afrozmerchant (1,199-1,542 views, 67-119 likes); worker's-rights story got 176 shares. Social-issue topic: sisters denied inheritance. Original story, fictional characters.",
+ "sources": [
+  "Quran, Surah An-Nisa 4:7: men and women both have a share of what parents and relatives leave, little or much, an obligatory share (translation read: Fateh Muhammad Jalandhari / Umm Muhammad)",
+  "Instagram afrozmerchant last 30 days (Windsor): first-person sabaq reels lead views, likes and shares"
+ ],
+ "scenes": [
+  {
+   "text": "ابو کے بعد میں نے بہن سے کہا: تم تو شادی شدہ ہو، تمہیں حصہ کیا کرنا؟",
+   "roman": "Abbu ke baad main ne behen se kaha: tum to shaadi shuda ho, tumhein hissa kya karna?",
+   "hl": [
+    "hissa"
+   ],
+   "move": "in",
+   "img": "An old wooden door of a modest Pakistani family house at dusk, a single bunch of old brass keys hanging in the lock, warm light. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft cinematic whoosh"
+  },
+  {
+   "text": "آپا نے بس اتنا کہا: ٹھیک ہے بھائی۔ اور چپ چاپ چلی گئیں۔",
+   "roman": "Aapa ne bas itna kaha: theek hai bhai. Aur chup chaap chali gayin.",
+   "hl": [
+    "theek hai bhai"
+   ],
+   "move": "out",
+   "img": "An empty narrow lane of an old Pakistani town in the evening, a single doorway with warm light, dust in the air. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft wind"
+  },
+  {
+   "text": "گھر بھی میرا، دکان بھی میری۔ میں سمجھتا تھا میں نے کچھ غلط نہیں کیا۔",
+   "roman": "Ghar bhi mera, dukaan bhi meri. Main samajhta tha main ne kuch ghalat nahi kiya.",
+   "hl": [
+    "ghalat"
+   ],
+   "move": "in",
+   "img": "A small old shop counter in a Pakistani bazaar with a brass weighing scale and a cash box, warm lamp light. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "low drone"
+  },
+  {
+   "text": "پانچ سال بعد آپا کے شوہر بیمار ہوئے۔ علاج کے پیسے نہیں تھے۔",
+   "roman": "Paanch saal baad Aapa ke shohar beemar huay. Ilaaj ke paise nahi the.",
+   "hl": [
+    "ilaaj"
+   ],
+   "move": "out",
+   "img": "An empty quiet hospital corridor at night with dim lights and an empty waiting bench. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "heartbeat"
+  },
+  {
+   "text": "مگر آپا نے مجھ سے ایک روپیہ بھی نہیں مانگا۔",
+   "roman": "Magar Aapa ne mujh se ek rupaya bhi nahi maanga.",
+   "hl": [
+    "ek rupaya"
+   ],
+   "move": "in",
+   "img": "A single old empty coin purse lying on a plain wooden table in soft window light. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft piano note"
+  },
+  {
+   "text": "پھر ایک دن سنار کی دکان پر میں نے امی کے کنگن دیکھے۔",
+   "roman": "Phir ek din sunaar ki dukaan par main ne Ammi ke kangan dekhe.",
+   "hl": [
+    "ammi ke kangan"
+   ],
+   "move": "in",
+   "img": "A pair of old gold bangles lying on red velvet on a jeweller's glass counter, warm light. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "deep tension hit"
+  },
+  {
+   "text": "وہی کنگن جو امی نے آپا کو جہیز میں دیے تھے۔ آپا انہیں بیچ گئی تھیں۔",
+   "roman": "Wohi kangan jo Ammi ne Aapa ko jahez mein diye the. Aapa unhein bech gayi thin.",
+   "hl": [
+    "bech"
+   ],
+   "move": "out",
+   "img": "Close-up of old gold bangles beside a small paper receipt on a jeweller's counter, shallow depth of field. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "low drone"
+  },
+  {
+   "text": "اس رات میں نے ابو کی پرانی ڈائری کھولی۔",
+   "roman": "Us raat main ne Abbu ki purani diary kholi.",
+   "hl": [
+    "diary"
+   ],
+   "move": "in",
+   "img": "An old open leather diary with faded handwritten pages on a wooden desk under a warm lamp at night. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "page turn"
+  },
+  {
+   "text": "آخری صفحے پر لکھا تھا: میری بیٹی کا حصہ، اس کے ہاتھ میں دینا۔",
+   "roman": "Aakhri safhe par likha tha: meri beti ka hissa, us ke haath mein dena.",
+   "hl": [
+    "beti ka hissa"
+   ],
+   "move": "in",
+   "img": "Close-up of an old yellowed diary lying open on a wooden desk, faded ink lines on the pages, a single dried rose petal on the page, warm lamp light, shallow depth of field. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "emotional rise"
+  },
+  {
+   "text": "قرآن میں اللہ فرماتا ہے: ماں باپ کے چھوڑے مال میں مردوں کا بھی حصہ ہے، اور عورتوں کا بھی۔",
+   "roman": "Quran mein Allah farmata hai: maa baap ke chhode maal mein mardon ka bhi hissa hai, aur auraton ka bhi.",
+   "hl": [
+    "auraton ka bhi"
+   ],
+   "move": "out",
+   "img": "A closed Quran on a wooden rehal stand beside a window with soft morning light, peaceful. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft warm pad"
+  },
+  {
+   "text": "تھوڑا ہو یا زیادہ، یہ اللہ کا مقرر کیا ہوا حصہ ہے۔",
+   "roman": "Thoda ho ya zyada, ye Allah ka muqarrar kiya hua hissa hai.",
+   "hl": [
+    "muqarrar"
+   ],
+   "move": "in",
+   "img": "Golden morning sunlight pouring through an old wooden window into a quiet room. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer"
+  },
+  {
+   "text": "اگلی صبح میں کاغذ اور کنگن لے کر آپا کے دروازے پر کھڑا تھا۔",
+   "roman": "Agli subah main kaghaz aur kangan le kar Aapa ke darwaze par khada tha.",
+   "hl": [
+    "darwaze"
+   ],
+   "move": "out",
+   "img": "A folded paper document and a pair of gold bangles in a small open box on a doorstep of an old house in morning light. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "footsteps"
+  },
+  {
+   "text": "سبق: بہن کا حصہ احسان نہیں، اس کا حق ہے۔ کیا آپ کے خاندان میں بہنوں کو ان کا حصہ ملتا ہے؟",
+   "roman": "Sabaq: behen ka hissa ehsaan nahi, us ka haq hai. Kya aap ke khandaan mein behnon ko un ka hissa milta hai?",
+   "hl": [
+    "haq"
+   ],
+   "move": "in",
+   "img": "An old family house courtyard with a tree and soft morning sunlight, peaceful and warm. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft piano note"
+  }
+ ],
+ "outro": {
+  "text": "ایسی اور سبق والی کہانیوں کے لیے Afroz Merchant کو follow کریں۔",
+  "roman": "Aisi aur sabaq wali kahaniyon ke liye Afroz Merchant ko follow karein.",
+  "hl": [
+   "follow"
+  ],
+  "big1": "سبق",
+  "big2": "بہن کا حصہ",
+  "line": "افروز مرچنٹ",
+  "img_from_scene": 12
+ }
+}

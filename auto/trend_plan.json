@@ -22,6 +22,24 @@
     "status": "sent for approval",
     "talaffuz": "all ok",
     "sheet": "checked, outro name fixed to Urdu"
+   },
+   "instagram": {
+    "id": "TI001",
+    "file": "trend/TI001-behen-ka-hissa.mp4",
+    "script": "auto/trend/TI001-behen-ka-hissa.json",
+    "duration": 62.4,
+    "topic": "Behen ka wirasat ka hissa (first-person bhai ka sabaq, Quran 4:7)",
+    "research": {
+     "afrozmerchant_last_30d": "First-person sabaq reels lead by far: 'Woh roz kehta tha mere malik…' 1,542 views 119 likes 176 shares; 'Sirf EK roti churayi thi…' 1,391/79; 'Bus mein paison wala bag mila…' 1,284/102/35 shares; 'Main ne Abbu se keh diya…' 1,239/113; 'Abbu ki purani kaali cycle…' 1,205/115; '50 gram kam tola…' 1,200/95. Kamyabi biographies, facts, Pakistan records, Mitti Ka Wada episodes and promo reels stay 20-420 views.",
+     "caption_line1": "Winning line 1 = a first-person confession or shock + twist, ending with 💔 ('Main ne…', 'Woh roz kehta tha…').",
+     "likes_vs_views": "Likes follow views; shares jump when the story is about someone's right being taken (worker's wages 176, amanat 35).",
+     "cross_brand": "Gems myth hooks and Cartoons child-asks-about-parent hooks win on their pages (weekly report 12-27).",
+     "google_trends_pk": "cricket (BBL), Katrina Kaif, Shah Rukh, GTA VI, WWE, Hezbollah: none fits our rules",
+     "choice": "Different from YouTube TY001 (Murree snow): a haq-taken first-person sabaq (the top share driver) on a common Pakistani family issue, sisters denied inheritance"
+    },
+    "status": "sent for approval",
+    "talaffuz": "all ok",
+    "sheet": "checked, diary picture redone"
    }
   }
  ]
