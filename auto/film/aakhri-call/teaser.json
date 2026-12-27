@@ -1,7 +1,7 @@
 {
  "id": "AC-T",
  "title": "Aakhri Call | Teaser",
- "note": "User 2026-12-27: teaser pehle dikhao, characters ke saath, itna suspense ke banda dekhne aaye; aakhir mein '2027 ki sab se suspenseful kahani, Mushtari ke saath jude rahiye'. Original story (SERIES.md). Faceless/silhouette pictures by free sd-turbo; Laksh voice. | User 2026-12-27 (2): 'Fahad' ka talaffuz (Faahad), 'adhoora paigham' theek, '1 January' (yakum nahi), shuru mein countdown.",
+ "note": "User 2026-12-27: teaser pehle dikhao, characters ke saath, itna suspense ke banda dekhne aaye; aakhir mein '2027 ki sab se suspenseful kahani, Mushtari ke saath jude rahiye'. Original story (SERIES.md). Faceless/silhouette pictures by free sd-turbo; Laksh voice. | User 2026-12-27 (2): 'Fahad' ka talaffuz (Faahad), 'adhoora paigham' theek, '1 January' (yakum nahi), shuru mein countdown. | User 2026-12-27 (3): 'dost' sahi bolo -> دوسْت.",
  "music": "suspense",
  "music_volume": 0.24,
  "segs": [
@@ -89,7 +89,7 @@
    "ov": "card",
    "name": "BILAL",
    "tag": "Dost · Har qadam saath",
-   "text": "ایک دوست، جو ہر قدم پر ساتھ ہے۔",
+   "text": "ایک دوسْت، جو ہر قدم پر ساتھ ہے۔",
    "roman": "Ek dost, jo har qadam par saath hai.",
    "sfx": [
     "fast cinematic whoosh"
@@ -100,7 +100,7 @@
    "ov": "card",
    "name": "KAMI",
    "tag": "Dost · Sab ko shak",
-   "text": "اور ایک دوست... جس پر سب کو شک ہے۔",
+   "text": "اور ایک دوسْت... جس پر سب کو شک ہے۔",
    "roman": "Aur ek dost… jis par sab ko shak hai.",
    "sfx": [
     "deep heartbeat drum"
