@@ -271,6 +271,30 @@
    "ig_media_id": "17974566552077289",
    "story_file": "stories/promo/2026-12-26-perfume-P009.mp4",
    "story_id": "17871656751680737"
+  },
+  {
+   "date": "2026-12-27",
+   "brand": "neki",
+   "reel": "seerat/S014-koh-e-safa.mp4",
+   "ig_media_id": "18137886355827501",
+   "story_file": "stories/promo/2026-12-27-neki-S014.mp4",
+   "story_id": "18182278348452216"
+  },
+  {
+   "date": "2026-12-27",
+   "brand": "cartoons",
+   "reel": "cartoons/C018-paani-bachana.mp4",
+   "ig_media_id": "18184949668439170",
+   "story_file": "stories/promo/2026-12-27-cartoons-C018.mp4",
+   "story_id": "18078981755487556"
+  },
+  {
+   "date": "2026-12-27",
+   "brand": "gems",
+   "reel": "gems/nazakat/GN001-perfume-se-kharab.mp4",
+   "ig_media_id": "18140818372669468",
+   "story_file": "stories/promo/2026-12-27-gems-GN001.mp4",
+   "story_id": "18106012388432704"
   }
  ]
 }
