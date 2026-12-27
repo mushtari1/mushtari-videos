@@ -312,13 +312,24 @@
   {
    "id": "018",
    "topic": "صبر",
-   "status": "rendered",
+   "status": "posted",
    "script": "auto/wafa/018-sabr.json",
    "file": "wafa/018-sabr.mp4",
    "duration": 18.2,
    "rendered_date": "2026-12-27",
    "slug": "sabr",
-   "note": "Laksh voice; both pictures reused from saved wafa_bg (011 bridge, 012 long road), music nasheed; original ashaar"
+   "note": "Laksh voice; both pictures reused from saved wafa_bg (011 bridge, 012 long road), music nasheed; original ashaar; posted by the daily 10:42 PM task (IG+FB+YT, teaser stories IG+FB), caption hook from trend pick",
+   "date": "2026-12-27",
+   "ig_media": "18119793809273108",
+   "ig_first_comment": "18131096545932907",
+   "ig_story": "18123353035806258",
+   "ig_user_tags": [
+    "afrozmerchant",
+    "mushtarieneki"
+   ],
+   "youtube": "https://www.youtube.com/watch?v=qcpp78nUwyw",
+   "fb_post": "107850922254910_1154065574303466",
+   "fb_story": "1158629517059781"
   }
  ]
 }
