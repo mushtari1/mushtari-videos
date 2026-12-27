@@ -320,8 +320,8 @@
     "Sahih Bukhari 4770, 4971 (read EN+AR 2026-12-26)",
     "Quran 26:214, 111:1-2 (read 2026-12-26)"
    ],
-   "notes": "Crowd as tiny silhouettes at the foot of Safa; the hill top empty, light only.",
-   "status": "rendered",
+   "notes": "Crowd as tiny silhouettes at the foot of Safa; the hill top empty, light only. Posted Fajr 2026-12-27 (IG reel+comment+story, FB reel+story, YT short).",
+   "status": "posted",
    "file": "seerat/S014-koh-e-safa.mp4",
    "script": "auto/seerat/S014-koh-e-safa.json",
    "story_image": "seerat/S014-story.jpg",
@@ -329,7 +329,15 @@
    "rendered": "2026-12-26",
    "yt_title": "Seerat-un-Nabi (SAW) Part 14 | Koh-e-Safa ki Pukaar",
    "stt_checked": true,
-   "note_render": "FREE MODE: all 12 pictures reused from the saved Seerat library (no people/figures, checked); only paid item = Laksh voice. Talaffuz check: all lines ok."
+   "note_render": "FREE MODE: all 12 pictures reused from the saved Seerat library (no people/figures, checked); only paid item = Laksh voice. Talaffuz check: all lines ok.",
+   "posted_date": "2026-12-27",
+   "youtube_url": "https://www.youtube.com/watch?v=p3z35H8sqUM",
+   "fb_post_id": "1531020293434977_122110452933578572",
+   "ig_media_id": "18137886355827501",
+   "ig_comment_id": "18393949780239537",
+   "ig_story_id": "18163512835518631",
+   "fb_story_id": "1782249666205953",
+   "story_mp4": "stories/new/2026-12-27-neki-S014-koh-e-safa.mp4"
   },
   {
    "id": "S015",
