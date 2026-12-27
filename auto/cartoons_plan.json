@@ -325,7 +325,7 @@
   },
   {
    "id": "C018",
-   "status": "rendered",
+   "status": "posted",
    "slug": "paani-bachana",
    "title": "Paani zaya na karna",
    "note_style": "2026-12-26 user: back to the normal voice-over 2D cartoon (cartoon2d.py) like C001-C017. The 3D dialogue sample C018D is NOT posted.",
@@ -336,7 +336,18 @@
    "duration": 38.9,
    "rendered_date": "2026-12-26",
    "credits_used": "~1100 (Laksh voice, incl. 4 durood re-voices on the first try)",
-   "note": "Laksh voice (ElevenLabs), everything else free; new tap/basin act; durood STT OK; talaffuz all lines ok 2026-12-26"
+   "note": "Laksh voice (ElevenLabs), everything else free; new tap/basin act; durood STT OK; talaffuz all lines ok 2026-12-26",
+   "date": "2026-12-27",
+   "slot": "morning",
+   "yt_video_id": "kvsBu0uHejE",
+   "fb_video_id": "1517581663644390",
+   "fb_post_id": "1544190658774018_122100635427599013",
+   "ig_media_id": "18184949668439170",
+   "ig_comment_id": "18112595041979569",
+   "ig_story_id": "18018798914763935",
+   "fb_story_id": "1100545759721891",
+   "story_video": "stories/new/2026-12-27-cartoons-C018-paani-bachana.mp4",
+   "render_issue": "Check-mark in the green circle of the 'tap' act renders as an empty box (missing glyph); fix in cartoon2d.py before reusing it."
   },
   {
    "id": "C019",
