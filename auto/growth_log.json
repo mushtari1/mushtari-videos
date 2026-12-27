@@ -510,6 +510,68 @@
     "Afroz: Sabaq kahani 825 vs drama episode 72: the drama ends tomorrow (MKW03V); Sabaq stays the main format",
     "Comments: no unanswered real comments on brand IG or Neki/Wafa/Trader YT in 48 h"
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "time": "18:50Z",
+   "run": "nightly growth agent",
+   "window": "IG last 7 days incl. today; YT last 28/90 days; FB last 7 days",
+   "instagram_views_7d": {
+    "mushtarigems": 20897,
+    "mushtaricartoon": 16307,
+    "afrozmerchant": 11234,
+    "mushtarieneki": 2199,
+    "mushtaritrader": 722,
+    "mushtariewafa": 438,
+    "mushtariperfume": 300,
+    "mushtarifancylights": 181
+   },
+   "instagram_7d_total": 52278,
+   "instagram_7d_avg_per_day": 7468,
+   "instagram_views_posts_last_24h": 6960,
+   "goal_per_day": 10000,
+   "youtube_views_28d": {
+    "neki_178188": 5712,
+    "afroz_172109": 4464,
+    "wafa_178209": 3491,
+    "gems_222732": 1359,
+    "cartoons_214801": 981,
+    "trader_178215": 72
+   },
+   "youtube_views_90d": {
+    "gems_222732": 6485,
+    "afroz_172109": 6309,
+    "neki_178188": 5712,
+    "wafa_178209": 3491,
+    "cartoons_214801": 981,
+    "trader_178215": 128
+   },
+   "youtube_subs_gained_28d": {
+    "neki_178188": 40,
+    "afroz_172109": 21,
+    "wafa_178209": 10,
+    "cartoons_214801": 5,
+    "gems_222732": 2,
+    "trader_178215": 1
+   },
+   "facebook_reach_7d_best": {
+    "neki": "Hood Part 4 2,521; Saleh Part 1 1,966; Seerat Khadija 1,162",
+    "wafa": "Tootay khwab 233",
+    "trader": "ICT Part 11 211",
+    "cartoons": "0-3 per post"
+   },
+   "best": {
+    "week": "Gems G007 Neelam 5,223 views, 79 shares",
+    "today": "Cartoons Padosi Ka Thaal (full motion) 1,969 in ~3 h; F008 Ghalti ke Paise 1,890; Gems G010 Durr-e-Najaf 1,174"
+   },
+   "worst": "Afroz Aakhri Call teasers 47 and 33; Production promo 7 (Afroz) and 44 (Cartoons); Trader market update 9",
+   "insights": [
+    "IG 7-day average up to 7,468 a day (yesterday 6,179); goal 10,000",
+    "Afroz guilt-confession Sabaq hook = 176 shares; title-style drama teasers stay under 50: drama captions now start with the story hook (GROWTH.md 20)",
+    "Cartoons: full motion + parent-secret question hook = best cartoon start this week",
+    "Cartoons FB page still reaches almost nobody (0-3 per post), while IG Cartoons does 1,900 per post",
+    "Comments: no unanswered genuine comments on brand IG or Neki/Wafa/Trader YT in 48 h (one empty-text comment on G010 left alone)"
+   ]
   }
  ],
  "experiments": [
