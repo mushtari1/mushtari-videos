@@ -9,6 +9,12 @@
  },
  "our_teaser": {
   "file": "film/aakhri-call/AC-teaser.mp4",
-  "plan": "Afroz IG reel + story + YT Short at 2026-12-27 17:40Z (10:40 PM PKT), after the user's CapCut teaser (user: 'pehle ye wala, phir baad mein aapka wala')"
+  "plan": "Afroz IG reel + story + YT Short at 2026-12-27 17:40Z (10:40 PM PKT), after the user's CapCut teaser (user: 'pehle ye wala, phir baad mein aapka wala')",
+  "ig_afroz": "18346929811278239",
+  "yt_afroz": "HkY1YXscB6s",
+  "ig_afroz_story": "18093878723282107",
+  "story_file": "stories/new/2026-12-27-afroz-AC-teaser-story.mp4",
+  "date": "2026-12-27",
+  "note": "IG post call timed out but succeeded at 17:41:50Z (not reposted); story needed a 58 s cut (IG stories max 60 s, teaser is 62 s)"
  }
 }
