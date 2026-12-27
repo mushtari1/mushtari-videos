@@ -12,6 +12,11 @@ characters maa, baap, beta, bhai and 2 dost, and a lesson about life's ups and d
 - **2 to 2.5 min per episode (user 2026-12-27: "2 se dhai minute sahi, log dekhte nahi hain")** (≈ 300-350 Urdu words), 9:16,
   every episode ends on a cliffhanger, opens with a 3 s "pichhle episode mein" (say "episode", never "qist").
 - No gore or violence on screen; threat is felt, not shown.
+- **Every episode ends on a strong suspense hook (user 2026-12-27: "har episode ke end mein aisa hi suspense rakhna, taake viewer
+  doosra dekhe")**: the last 2 lines leave an open question (who/how/why), e.g. ep 1 "Abbu ko kaise pata tha?", then
+  "Aakhri Call, episode N, jald".
+- **Motion like the Mushtari Cartoons "Padosi Ka Thaal" video (user 2026-12-27)**: free silhouette pictures as start frames, moving
+  clips through tools/motion_story.py ("art": "film"). Episode 1 = auto/film/aakhri-call/ep1/AC01.json.
 
 ## Characters (all invented)
 | Name | Role |

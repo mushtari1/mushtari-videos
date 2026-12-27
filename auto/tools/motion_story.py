@@ -23,9 +23,12 @@ NEG = "photorealistic, live action, text, letters, watermark, logo, extra people
 STY = {"2d": " Keep the exact hand-painted 2D illustrated cartoon art style of the start image, the same characters, faces and clothes."
              " Natural gentle character movement, smooth slow camera, cinematic. No new people, no text.",
        "3d": " Keep the exact 3D animated family-film art style of the start image, the same characters, faces, hair coverings and clothes."
-             " Natural gentle character movement, smooth slow camera, cinematic. No new people, no text."}
+             " Natural gentle character movement, smooth slow camera, cinematic. No new people, no text.",
+       "film": " Keep the exact dark cinematic live-action film look of the start image: night, moody light, people only as"
+               " silhouettes with faces hidden in shadow. Slow suspense camera, subtle natural movement. No new people, no text."}
 PIC_STY = {"2d": "Hand-painted 2D illustrated cartoon film still, warm soft light, the same art style as the reference pictures.",
-           "3d": "3D animated family film still (Pixar-like), warm cinematic light, the same art style as the reference pictures."}
+           "3d": "3D animated family film still (Pixar-like), warm cinematic light, the same art style as the reference pictures.",
+           "film": "Dark cinematic film still at night, moody light, people only as silhouettes with faces in shadow."}
 
 def log(*a): print(*a, flush=True)
 
@@ -64,6 +67,7 @@ def main(js, out):
         if r.returncode != 0 or "voice failed" in (r.stdout + r.stderr): raise SystemExit("render failed: " + " | ".join(tail))
     render()
     if not any(s.get("motion") for s in ep["scenes"]): log("DONE (voice + stills only)", out); return
+    if os.environ.get("MOTION_DRY") == "1": log("DRY RUN: voice + stills preview only, no paid clips", out); return
     # 4. paid clips for the motion scenes, length from the voice of that scene
     mot = [k for k, s in enumerate(ep["scenes"]) if s.get("motion")]
     secs = {}
