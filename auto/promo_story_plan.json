@@ -311,6 +311,47 @@
    "ig_media_id": "18360176449269546",
    "story_id": null,
    "note": "skipped: the same Mushtari Production reel was posted on the afrozmerchant feed itself (user 2026-12-27), a promo story would repeat it"
+  },
+  {
+   "date": "2026-12-27",
+   "brand": "trader",
+   "reel": "trader/market/2026-12-27-market-update.mp4",
+   "ig_media_id": "18453747388177966",
+   "story_file": "stories/promo/2026-12-27-trader-MKT.mp4",
+   "story_id": "18114933008262844"
+  },
+  {
+   "date": "2026-12-27",
+   "brand": "cartoons",
+   "reel": "cartoons/family/F008-imandar-dukandar.mp4",
+   "ig_media_id": "18112645424566465",
+   "story_file": "stories/promo/2026-12-27-cartoons-F008.mp4",
+   "story_id": "18138295705774241"
+  },
+  {
+   "date": "2026-12-27",
+   "brand": "gems",
+   "reel": "gems/G010-durr-e-najaf.mp4",
+   "ig_media_id": "18093679760686917",
+   "story_file": "stories/promo/2026-12-27-gems-G010.mp4",
+   "story_id": "18151160887599336"
+  },
+  {
+   "date": "2026-12-27",
+   "brand": "cartoons",
+   "reel": "cartoons/AS007C-padosi-ka-thaal.mp4",
+   "ig_media_id": "18226530397356232",
+   "story_file": "stories/promo/2026-12-27-cartoons-AS007C.mp4",
+   "story_id": null,
+   "note": "call timed out; history shows it published at 18:26:44Z (id not returned), not reposted"
+  },
+  {
+   "date": "2026-12-27",
+   "brand": "neki",
+   "reel": "islamic/017-salih-3.mp4",
+   "ig_media_id": "18110795144212467",
+   "story_file": "stories/promo/2026-12-27-neki-017.mp4",
+   "story_id": "18114237623631891"
   }
  ]
 }
