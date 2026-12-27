@@ -9,7 +9,8 @@ characters maa, baap, beta, bhai and 2 dost, and a lesson about life's ups and d
 - Pictures: mostly faceless or half-lit: shadows, hands, phone screens, doors, empty rooms, the old godown, rain, car headlights.
   Free pictures (places and objects) work; faces stay in shadow, so no face-consistency problem across episodes.
 - Earshot SFX (clock ticking, phone vibration, door creak, rain, heartbeat), saved suspense music, Roman Urdu subtitles.
-- ~4 min (≈ 550-600 Urdu words), 9:16, every episode ends on a cliffhanger, opens with a 5 s "pichhli qist mein".
+- **2 to 2.5 min per episode (user 2026-12-27: "2 se dhai minute sahi, log dekhte nahi hain")** (≈ 300-350 Urdu words), 9:16,
+  every episode ends on a cliffhanger, opens with a 3 s "pichhle episode mein" (say "episode", never "qist").
 - No gore or violence on screen; threat is felt, not shown.
 
 ## Characters (all invented)
@@ -23,7 +24,14 @@ characters maa, baap, beta, bhai and 2 dost, and a lesson about life's ups and d
 | **Kami (Kamran)** | Saad's other friend; rough, short-tempered, looks guilty in every scene |
 | **Khalid Sahab** | A moneylender from Abbu's past; heard more than seen (voice on the phone, a shadow in a car) |
 
-## Episodes
+## 10 short episodes (proposal 2026-12-27, waiting for the user's OK)
+The same story as the 6 parts below, cut into 10 shorter episodes so each fits 2-2.5 min with its own cliffhanger:
+1. Raat 2:13 (dinner, the 2:13 call) · 2. Godam (car found, unsent "K, sab tayyar hai") · 3. K Kaun Hai? (Saad suspects Kami,
+Bilal adds doubts) · 4. CCTV (Kami's bike at the godown) · 5. Dost Ya Dushman (Saad confronts Kami) · 6. Band Daraaz (the
+40-lakh cheque, the car outside) · 7. Abbu Ka Raaz (the old loan, Khalid Sahab) · 8. Nayi Call ("Bilal ko kuch mat batana")
+· 9. Bharosa (the twist: Bilal) · 10. Aakhri Call (finale and lesson).
+
+## Story in 6 parts (the outline)
 1. **Raat 2:13** — Quiet dinner, Fahad tense, keeps checking his phone. At 2:13 AM Saad's phone rings: Fahad, whispering:
    "Saad, mujhe dhoondna mat… aur Abbu ko kuch mat batana." The line cuts. Fahad's bed is empty, his car gone.
    *Cliffhanger:* at dawn the car is found outside the old godown; inside, Fahad's phone. Last message, unsent: "K, sab tayyar hai."
