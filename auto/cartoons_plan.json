@@ -351,9 +351,17 @@
   },
   {
    "id": "C019",
-   "status": "todo",
+   "status": "rendered",
    "slug": "shukriya",
-   "title": "Shukriya kehna aur Allah ka shukr"
+   "title": "Shukriya kehna aur Allah ka shukr",
+   "script": "auto/cartoons2d/C019-shukriya.json",
+   "topic": "Shukriya kehna aur Allah ka shukr",
+   "ref": "Quran, Surah Ibrahim 14:7",
+   "file": "cartoons/C019-shukriya.mp4",
+   "story": "cartoons/C019-story.jpg",
+   "duration": 51.1,
+   "rendered_date": "2026-12-27",
+   "note": "Laksh voice, existing acts (ali_serves, dada_reply, ali_salaam, dada_cards). Quran 14:7 text read (eng + urdu). No Prophet line, so no durood check needed. Talaffuz all lines ok after line 6 reword (Alhamdulillah mid-sentence). Trend pick of 12-27 (jhoot ki saza) not used: C018 promised Shukriya next."
   },
   {
    "id": "C020",

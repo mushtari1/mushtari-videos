@@ -1,0 +1,77 @@
+{
+ "scene": "plain",
+ "title": "SHUKRIYA AUR SHUKR",
+ "sub": "Ali ke saath seekhein • Mushtari Cartoons",
+ "ref": "Surah Ibrahim 14:7",
+ "voice_speed": 1.0,
+ "note": "Quran 14:7 (text read from fawazahmed0 quran-api, eng-ummmuhammad + urd-fatehmuhammadja): 'If you are grateful, I will surely increase you'. Only the first half is quoted, wording faithful. No hadith used.",
+ "lines": [
+  {
+   "act": "walk_in",
+   "text": "السلام علیکم بچو! آج علی سیکھے گا: شکریہ کہنا، اور اللہ کا شکر ادا کرنا۔",
+   "cap": "Aaj: Shukriya aur Allah ka shukr"
+  },
+  {
+   "act": "ali_serves",
+   "bubble": "PAANI, DADA ABBU!",
+   "text": "علی دادا ابو کے لیے پانی کا گلاس لے کر آیا۔",
+   "cap": "Ali paani laaya"
+  },
+  {
+   "act": "dada_reply",
+   "bubble": "SHUKRIYA, ALI!",
+   "text": "دادا ابو مسکرا کر بولے: شکریہ علی بیٹا! جیتے رہو!",
+   "cap": "Dada: Shukriya, Ali beta!"
+  },
+  {
+   "act": "dada_asks",
+   "text": "پھر دادا ابو نے پوچھا: علی، جب کوئی ہمارے لیے کچھ کرے، تو ہم کیا کہتے ہیں؟",
+   "cap": "Koi kaam kare to kya kehte hain?"
+  },
+  {
+   "act": "ali_salaam",
+   "bubble": "SHUKRIYA!",
+   "text": "علی خوش ہو کر بولا: شکریہ!",
+   "cap": "Ali: Shukriya!"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Shukr ki aadat",
+   "cards": [
+    [
+     0.4,
+     "Logon ko: Shukriya"
+    ],
+    [
+     0.72,
+     "Allah ko: Alhamdulillah"
+    ]
+   ],
+   "text": "دادا ابو بولے: شاباش! لوگوں کو شکریہ کہو، اور اللہ کی ہر نعمت پر کہو: Alhamdulillah!",
+   "cap": "Har nemat par: Alhamdulillah"
+  },
+  {
+   "act": "ali_salaam",
+   "bubble": "ALHAMDULILLAH!",
+   "text": "علی نے بھی مسکرا کر Alhamdulillah کہا، اور اللہ کا شکر ادا کیا!",
+   "cap": "Ali: Alhamdulillah!"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Surah Ibrahim 14:7",
+   "cards": [
+    [
+     0.6,
+     "Shukr karo, Allah aur dega"
+    ]
+   ],
+   "text": "اللہ تعالیٰ قرآن میں فرماتا ہے: اگر تم شکر کرو گے، تو میں تمہیں اور زیادہ دوں گا۔",
+   "cap": "Quran: Shukr karo, Allah aur dega"
+  },
+  {
+   "act": "wave_bye",
+   "text": "بچو، آپ بھی آج سے شکریہ اور Alhamdulillah کہنا! اگلی ویڈیو میں: غصہ آئے تو خود کو روکنا۔",
+   "cap": "Agli video: Ghussa rokna"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+# AAKHRI CALL — suspense film series (original story)
+
+User 2026-12-27 chose this story ("Akhri call wala acha hai"). Brief from the user: a film in ~4-minute episodes, voice-over only
+(no expensive cartoon motion), release 1 January with a teaser first, "bhayanak suspense", a twist that changes the story,
+characters maa, baap, beta, bhai and 2 dost, and a lesson about life's ups and downs. Our own story: nothing copied from any channel.
+
+## Format (cheap, cinematic)
+- Laksh narrates everything (VOICE LOCK), dialogue included, storyteller style.
+- Pictures: mostly faceless or half-lit: shadows, hands, phone screens, doors, empty rooms, the old godown, rain, car headlights.
+  Free pictures (places and objects) work; faces stay in shadow, so no face-consistency problem across episodes.
+- Earshot SFX (clock ticking, phone vibration, door creak, rain, heartbeat), saved suspense music, Roman Urdu subtitles.
+- ~4 min (≈ 550-600 Urdu words), 9:16, every episode ends on a cliffhanger, opens with a 5 s "pichhli qist mein".
+- No gore or violence on screen; threat is felt, not shown.
+
+## Characters (all invented)
+| Name | Role |
+|---|---|
+| **Javed Sahab** (Abbu) | Owns a cloth shop in the old bazaar; proud, quiet, carries an old secret |
+| **Nasreen** (Ammi) | Holds the house together; senses something is wrong from the first night |
+| **Fahad** | Elder son (28), works at the shop, disappears in episode 1 |
+| **Saad** | Younger son (22), our eyes in the story; impulsive, loves his brother |
+| **Bilal** | Saad's childhood friend; charming, always helpful, everyone trusts him |
+| **Kami (Kamran)** | Saad's other friend; rough, short-tempered, looks guilty in every scene |
+| **Khalid Sahab** | A moneylender from Abbu's past; heard more than seen (voice on the phone, a shadow in a car) |
+
+## Episodes
+1. **Raat 2:13** — Quiet dinner, Fahad tense, keeps checking his phone. At 2:13 AM Saad's phone rings: Fahad, whispering:
+   "Saad, mujhe dhoondna mat… aur Abbu ko kuch mat batana." The line cuts. Fahad's bed is empty, his car gone.
+   *Cliffhanger:* at dawn the car is found outside the old godown; inside, Fahad's phone. Last message, unsent: "K, sab tayyar hai."
+2. **K Kaun Hai?** — Saad is sure "K" means Kami. Bilal helps him search, and gently adds doubts: "Kami us raat kahan tha?"
+   Ammi falls ill with worry; Abbu will not talk. *Cliffhanger:* a shop's CCTV shows Kami's bike at the godown at 2 AM.
+3. **Dost Ya Dushman** — Saad confronts Kami; they fight. Kami only says: "Tu ghalat aadmi par shak kar raha hai." At home Saad
+   opens Abbu's locked drawer: an old 40-lakh cheque to "Khalid Traders". *Cliffhanger:* a car with its lights off has been parked
+   outside the house for three nights.
+4. **Abbu Ka Raaz** — Abbu breaks: years ago, to save the shop, he took a loan from Khalid Sahab; he paid it back, but Khalid now
+   demands double and threatened Fahad. Rise and fall of the shop told in flashback. *Cliffhanger:* Fahad calls again, from a new
+   number: "Saad, Bilal ko kuch mat batana."
+5. **Bharosa** — THE TWIST: Bilal is Khalid's nephew and has been passing the family's every move to him; he planted the clues
+   against Kami. "K" was Kami after all, but as Fahad's helper: the two hid to collect proof (recordings, the forged papers).
+   Every "helpful" thing Bilal did in episodes 1-4 now means the opposite. *Cliffhanger:* Bilal realises he is exposed and calls
+   Saad: "Godown aa jao, akele."
+6. **Aakhri Call** — Saad goes, but not alone: Kami and Fahad's proof reach the police in time. Khalid's racket is caught.
+   The family loses the shop but gets each other back; Abbu asks his sons for forgiveness; Saad apologises to Kami.
+   Closing line: "Zindagi mein dukaan bhi jaati hai, paisa bhi… lekin jo apne saath khade rahein, wohi asli daulat hain."
+
+**Lesson:** ups and downs come to every home; a shortcut (the loan) can return years later; a face can lie, a friend who looks
+rough can be the truest; telling the truth in time saves a family.
+
+## Teaser (30-40 s)
+Black screen, phone vibration, "2:13 AM". Whisper: "Mujhe dhoondna mat…". Quick cuts: empty bed, car at the godown, a locked
+drawer, a shadow at the gate. Narrator: "Ek phone call… jis ne ek ghar ki saari kahani badal di." Title AAKHRI CALL, "1 January".
+
+## Plan
+- 28 Dec: scripts of episodes 1-2 + teaser script, shown to the user.
+- 29 Dec: render episode 1 + teaser, talaffuz check, frames check, send to the user.
+- 30 Dec: teaser goes out (after the user approves).
+- 1 Jan: episode 1. Next episodes on the schedule the user picks.
