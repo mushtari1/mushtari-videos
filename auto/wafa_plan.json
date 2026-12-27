@@ -308,6 +308,17 @@
    "youtube": "https://www.youtube.com/watch?v=TZM1ix_ad_Y",
    "fb_post": "107850922254910_1152908347752522",
    "fb_story": "1193630286968420"
+  },
+  {
+   "id": "018",
+   "topic": "صبر",
+   "status": "rendered",
+   "script": "auto/wafa/018-sabr.json",
+   "file": "wafa/018-sabr.mp4",
+   "duration": 18.2,
+   "rendered_date": "2026-12-27",
+   "slug": "sabr",
+   "note": "Laksh voice; both pictures reused from saved wafa_bg (011 bridge, 012 long road), music nasheed; original ashaar"
   }
  ]
 }

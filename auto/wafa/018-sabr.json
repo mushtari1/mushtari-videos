@@ -1,0 +1,27 @@
+{
+ "handle": "@mushtariewafa",
+ "topic": "صبر",
+ "caption_title": "Aaj ki shayari: Sabr",
+ "short": true,
+ "music": "nasheed",
+ "ashaar": [
+  {
+   "m1": "ہر چوٹ پہ خاموش رہا، شکوہ نہ کیا میں نے",
+   "m2": "وقت نے جو زخم دیے، وقت سے ہی سیا میں نے",
+   "img": "A young man seen only from behind standing alone on an old stone bridge at night, looking up at a sky full of bright stars and the Milky Way, misty river below, lonely but calm mood",
+   "fx": "stars",
+   "bg": "night",
+   "m1_say": "ہر چوٹ پہ خاموش رہا، شکوہ نہ کیا میں نے",
+   "m2_say": "وقت نے جو زخم دیے، وقت سے ہی سیا میں نے"
+  },
+  {
+   "m1": "مشتری، صبر کی راہ میں کانٹے ہی سہی",
+   "m2": "اسی راہ کے آخر میں سویرا بھی ہے",
+   "img": "An elderly man seen only from behind standing at the start of a long open road at sunrise, holding a worn suitcase, hat on, golden light flooding the hills ahead, faithful hopeful mood",
+   "fx": "light",
+   "bg": "night",
+   "m1_say": "مشتری، صبر کی راہ میں کانٹے ہی سہی",
+   "m2_say": "اسی راہ کے آخر میں سویرا بھی ہے"
+  }
+ ]
+}
