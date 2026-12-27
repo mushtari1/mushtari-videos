@@ -18,7 +18,7 @@ os.environ.setdefault("EL_DAILY_BUDGET", "80000")  # Plan B: about 35k a day in 
 from PIL import Image
 import cinema_engine as C
 
-MAX_MOTION_S = 20  # PLAN B (user 2026-12-26): 3-4 moving shots, about 12,000 credits a video; ep "max_motion_s" can lower it
+MAX_MOTION_S = int(os.environ.get("MAX_MOTION_S", "20"))  # a full-motion video the user approves may raise it; PLAN B (user 2026-12-26): 3-4 moving shots, about 12,000 credits a video; ep "max_motion_s" can lower it
 NEG = "photorealistic, live action, text, letters, watermark, logo, extra people, distorted face, extra limbs, morphing, flicker"
 STY = {"2d": " Keep the exact hand-painted 2D illustrated cartoon art style of the start image, the same characters, faces and clothes."
              " Natural gentle character movement, smooth slow camera, cinematic. No new people, no text.",
