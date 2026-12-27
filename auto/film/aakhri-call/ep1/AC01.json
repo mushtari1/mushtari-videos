@@ -19,7 +19,7 @@
   120,
   150
  ],
- "note": "Aakhri Call episode 1 (user 2026-12-27: 'thaali wali jaisi motion wali ... pehla episode bana ke dikhao'). Original story; free sd-turbo pictures (faceless silhouettes); Laksh narrates; Urdu text with the user's talaffuz fixes (فاہد). Motion clips only after the user okays the cost. | FULL MOTION approved by the user 2026-12-27 ('har scene motion lagao, thaali wali jaisa'): 22/22 clips, 126 s, ~76,356 credits. Final: film/aakhri-call/AC01-aakhri-call-ep1.mp4 (127.9 s).",
+ "note": "Aakhri Call episode 1 (user 2026-12-27: 'thaali wali jaisi motion wali ... pehla episode bana ke dikhao'). Original story; free sd-turbo pictures (faceless silhouettes); Laksh narrates; Urdu text with the user's talaffuz fixes (فاہد). Motion clips only after the user okays the cost. | FULL MOTION approved by the user 2026-12-27 ('har scene motion lagao, thaali wali jaisa'): 22/22 clips, 126 s, ~76,356 credits. Final: film/aakhri-call/AC01-aakhri-call-ep1.mp4 (127.9 s). | 2026-12-28 user: name is FAHAD (فہد, not Faahid) and 'screen' must sound like screen: 'say' (Devanagari) added on the 10 lines; motion clips reused, only those voices redone.",
  "outro": {
   "text": "آخری کال، ایپیسوڈ دو، جلد۔ مشتری کے ساتھ جُڑے رہیے۔",
   "roman": "Aakhri Call, EPISODE 2, jald. Mushtari ke saath jude rahiye.",
@@ -55,7 +55,7 @@
    "img": "(saved picture film/aakhri-call/teaser/street.png) Rain falls on the old bazaar street, a man with an umbrella walks slowly away, street lights shimmer on the wet road."
   },
   {
-   "text": "اُس رات کھانے کی میز پر سب خاموش تھے۔ امی، ابو، اور دونوں بیٹے، فاہد اور سعد۔",
+   "text": "اُس رات کھانے کی میز پر سب خاموش تھے۔ امی، ابو، اور دونوں بیٹے، فہد اور سعد۔",
    "roman": "Us raat khaane ki mez par sab KHAMOSH the. Ammi, Abbu, aur dono bete, Fahad aur Saad.",
    "hl": [
     "khamosh"
@@ -64,10 +64,11 @@
    "motion": true,
    "veo2d": "The family eats slowly in silence under the swinging hanging bulb, the light sways gently, shadows move.",
    "fx": "none",
-   "img": "(saved picture film/aakhri-call/ep1/dinner_g.png) The family eats slowly in silence under the swinging hanging bulb, the light sways gently, shadows move."
+   "img": "(saved picture film/aakhri-call/ep1/dinner_g.png) The family eats slowly in silence under the swinging hanging bulb, the light sways gently, shadows move.",
+   "say": "उस रात खाने की मेज़ पर सब ख़ामोश थे। अम्मी, अब्बू, और दोनों बेटे, फ़हद और साद।"
   },
   {
-   "text": "فاہد بار بار اپنا فون دیکھ رہا تھا۔ ہر بار اسکرین جلتی، اور اُس کا چہرہ اُتر جاتا۔",
+   "text": "فہد بار بار اپنا فون دیکھ رہا تھا۔ ہر بار اسکرین جلتی، اور اُس کا چہرہ اُتر جاتا۔",
    "roman": "Fahad baar baar apna PHONE dekh raha tha. Har baar screen jalti, aur us ka chehra utar jaata.",
    "hl": [
     "phone"
@@ -76,10 +77,11 @@
    "motion": true,
    "veo2d": "Slow push in on the table, one young man looks down at a glowing phone in his hand, the others keep eating.",
    "fx": "none",
-   "img": "(saved picture film/aakhri-call/ep1/dinner_g.png) Slow push in on the table, one young man looks down at a glowing phone in his hand, the others keep eating."
+   "img": "(saved picture film/aakhri-call/ep1/dinner_g.png) Slow push in on the table, one young man looks down at a glowing phone in his hand, the others keep eating.",
+   "say": "फ़हद बार बार अपना फ़ोन देख रहा था। हर बार स्क्रीन जलती, और उस का चेहरा उतर जाता।"
   },
   {
-   "text": "امی نے پوچھا: بیٹا، سب ٹھیک ہے؟ فاہد نے بس اتنا کہا: جی امی، دکان کا کام ہے۔",
+   "text": "امی نے پوچھا: بیٹا، سب ٹھیک ہے؟ فہد نے بس اتنا کہا: جی امی، دکان کا کام ہے۔",
    "roman": "Ammi ne poocha: beta, sab THEEK hai? Fahad ne bas itna kaha: ji Ammi, dukaan ka kaam hai.",
    "hl": [
     "theek"
@@ -88,7 +90,8 @@
    "motion": true,
    "veo2d": "The woman in the dupatta slowly turns her head, her dupatta moves slightly, the lamp light flickers.",
    "fx": "none",
-   "img": "(saved picture film/aakhri-call/teaser/ammi.png) The woman in the dupatta slowly turns her head, her dupatta moves slightly, the lamp light flickers."
+   "img": "(saved picture film/aakhri-call/teaser/ammi.png) The woman in the dupatta slowly turns her head, her dupatta moves slightly, the lamp light flickers.",
+   "say": "अम्मी ने पूछा: बेटा, सब ठीक है? फ़हद ने बस इतना कहा: जी अम्मी, दुकान का काम है।"
   },
   {
    "text": "ابو نے ایک بار بھی سر نہیں اُٹھایا۔ جیسے وہ کچھ جانتے ہوں... جو باقی کوئی نہیں جانتا۔",
@@ -103,7 +106,7 @@
    "img": "(saved picture film/aakhri-call/teaser/abbu.png) The old man stands still at the window, slowly lowers his head, curtains move slightly in the wind."
   },
   {
-   "text": "کھانے کے بعد فاہد نے سعد کا کندھا دبایا: چھوٹے، امی کا خیال رکھنا۔ سعد ہنس پڑا۔ اُسے کیا پتا تھا، یہ اُس رات کی آخری بات ہوگی۔",
+   "text": "کھانے کے بعد فہد نے سعد کا کندھا دبایا: چھوٹے، امی کا خیال رکھنا۔ سعد ہنس پڑا۔ اُسے کیا پتا تھا، یہ اُس رات کی آخری بات ہوگی۔",
    "roman": "Khaane ke baad Fahad ne Saad ka kandha dabaya: chhote, Ammi ka KHAYAL rakhna. Saad hans pada. Use kya pata tha, yeh us raat ki AAKHRI BAAT hogi.",
    "hl": [
     "khayal",
@@ -114,7 +117,8 @@
    "motion": true,
    "veo2d": "The young man under the street lamp slowly turns and walks away into the rain, his shadow stretches on the wet road.",
    "fx": "none",
-   "img": "(saved picture film/aakhri-call/teaser/fahad.png) The young man under the street lamp slowly turns and walks away into the rain, his shadow stretches on the wet road."
+   "img": "(saved picture film/aakhri-call/teaser/fahad.png) The young man under the street lamp slowly turns and walks away into the rain, his shadow stretches on the wet road.",
+   "say": "खाने के बाद फ़हद ने साद का कंधा दबाया: छोटे, अम्मी का ख़याल रखना। साद हँस पड़ा। उसे क्या पता था, ये उस रात की आख़िरी बात होगी।"
   },
   {
    "text": "رات گہری ہوئی۔ گھر سو گیا۔ باہر بارش شروع ہو چکی تھی۔",
@@ -144,7 +148,7 @@
    "img": "(saved picture film/aakhri-call/ep1/clock.png) The second hand of the clock ticks forward, slow push in on the clock face, moonlight flickers."
   },
   {
-   "text": "سعد کا فون بجا۔ اسکرین پر نام تھا: فاہد بھائی۔",
+   "text": "سعد کا فون بجا۔ اسکرین پر نام تھا: فہد بھائی۔",
    "roman": "Saad ka phone baja. Screen par naam tha: FAHAD BHAI.",
    "hl": [
     "fahad",
@@ -154,10 +158,11 @@
    "motion": true,
    "veo2d": "The phone vibrates on the wooden table, the screen lights up brightly, a hand slowly reaches for it.",
    "fx": "none",
-   "img": "(saved picture film/aakhri-call/teaser/phone.png) The phone vibrates on the wooden table, the screen lights up brightly, a hand slowly reaches for it."
+   "img": "(saved picture film/aakhri-call/teaser/phone.png) The phone vibrates on the wooden table, the screen lights up brightly, a hand slowly reaches for it.",
+   "say": "साद का फ़ोन बजा। स्क्रीन पर नाम था: फ़हद भाई।"
   },
   {
-   "text": "سعد نے نیند میں فون اُٹھایا۔ دوسری طرف فاہد کی سرگوشی تھی۔ سانس پھولی ہوئی۔",
+   "text": "سعد نے نیند میں فون اُٹھایا۔ دوسری طرف فہد کی سرگوشی تھی۔ سانس پھولی ہوئی۔",
    "roman": "Saad ne neend mein phone uthaya. Doosri taraf Fahad ki SARGOSHI thi. Saans phooli hui.",
    "hl": [
     "sargoshi"
@@ -166,7 +171,8 @@
    "motion": true,
    "veo2d": "The young man on the bed lifts the phone to his ear, sits up slowly, tense, the lamp light flickers.",
    "fx": "none",
-   "img": "(saved picture film/aakhri-call/teaser/saad.png) The young man on the bed lifts the phone to his ear, sits up slowly, tense, the lamp light flickers."
+   "img": "(saved picture film/aakhri-call/teaser/saad.png) The young man on the bed lifts the phone to his ear, sits up slowly, tense, the lamp light flickers.",
+   "say": "साद ने नींद में फ़ोन उठाया। दूसरी तरफ़ फ़हद की सरगोशी थी। साँस फूली हुई।"
   },
   {
    "text": "سعد... مجھے ڈھونڈنا مت... اور ابو کو کچھ مت بتانا۔",
@@ -194,7 +200,7 @@
    "img": "(saved picture film/aakhri-call/teaser/saad.png) The young man lowers the phone and looks at the screen, then quickly stands up from the bed."
   },
   {
-   "text": "وہ ننگے پاؤں فاہد کے کمرے کی طرف بھاگا۔",
+   "text": "وہ ننگے پاؤں فہد کے کمرے کی طرف بھاگا۔",
    "roman": "Woh nange paon Fahad ke kamre ki taraf BHAAGA.",
    "hl": [
     "bhaaga"
@@ -203,7 +209,8 @@
    "motion": true,
    "veo2d": "Fast push in toward the old wooden door, rain drips, the door slowly creaks open by itself.",
    "fx": "none",
-   "img": "(saved picture film/aakhri-call/teaser/door.png) Fast push in toward the old wooden door, rain drips, the door slowly creaks open by itself."
+   "img": "(saved picture film/aakhri-call/teaser/door.png) Fast push in toward the old wooden door, rain drips, the door slowly creaks open by itself.",
+   "say": "वो नंगे पाँव फ़हद के कमरे की तरफ़ भागा।"
   },
   {
    "text": "دروازہ کھلا تھا۔ بستر خالی۔ کھڑکی کھلی، اور پردہ ہوا میں اُڑ رہا تھا۔",
@@ -218,7 +225,7 @@
    "img": "(saved picture film/aakhri-call/teaser/bed.png) The white curtain blows strongly in the wind from the open window, the bed sheets ruffle, moonlight."
   },
   {
-   "text": "نیچے پورچ میں فاہد کی گاڑی بھی نہیں تھی۔ گیٹ آدھا کھلا، اور گیلی زمین پر ٹائروں کے نشان۔",
+   "text": "نیچے پورچ میں فہد کی گاڑی بھی نہیں تھی۔ گیٹ آدھا کھلا، اور گیلی زمین پر ٹائروں کے نشان۔",
    "roman": "Neeche porch mein Fahad ki GAARI bhi nahi thi. Gate aadha khula, aur geeli zameen par tyre ke nishaan.",
    "hl": [
     "gaari"
@@ -227,7 +234,8 @@
    "motion": true,
    "veo2d": "Rain falls on the empty porch, the half open iron gate swings slowly in the wind, the bulb flickers.",
    "fx": "none",
-   "img": "(saved picture film/aakhri-call/ep1/porch.png) Rain falls on the empty porch, the half open iron gate swings slowly in the wind, the bulb flickers."
+   "img": "(saved picture film/aakhri-call/ep1/porch.png) Rain falls on the empty porch, the half open iron gate swings slowly in the wind, the bulb flickers.",
+   "say": "नीचे पोर्च में फ़हद की गाड़ी भी नहीं थी। गेट आधा खुला, और गीली ज़मीन पर टायरों के निशान।"
   },
   {
    "text": "سعد کے ذہن میں ایک ہی سوال تھا: بھائی، ابو سے کیا چھپا رہے ہیں؟",
@@ -278,7 +286,7 @@
    "img": "(saved picture film/aakhri-call/ep1/abbu_dark_g.png) The old man sits still, slowly turns the glowing phone over in his hands, the light changes on his fingers."
   },
   {
-   "text": "ابو نے آہستہ سے پوچھا: سعد... فاہد کا فون آیا تھا نا؟",
+   "text": "ابو نے آہستہ سے پوچھا: سعد... فہد کا فون آیا تھا نا؟",
    "roman": "Abbu ne aahista se poocha: Saad… Fahad ka phone AAYA THA na?",
    "hl": [
     "aaya",
@@ -288,10 +296,11 @@
    "motion": true,
    "veo2d": "The old man at the window slowly turns his head over his shoulder, curtain moves, eerie silence.",
    "fx": "none",
-   "img": "(saved picture film/aakhri-call/teaser/abbu.png) The old man at the window slowly turns his head over his shoulder, curtain moves, eerie silence."
+   "img": "(saved picture film/aakhri-call/teaser/abbu.png) The old man at the window slowly turns his head over his shoulder, curtain moves, eerie silence.",
+   "say": "अब्बू ने आहिस्ता से पूछा: साद... फ़हद का फ़ोन आया था ना?"
   },
   {
-   "text": "ابو کو کیسے پتا تھا؟ اور فاہد... اِس رات کہاں گیا؟",
+   "text": "ابو کو کیسے پتا تھا؟ اور فہد... اِس رات کہاں گیا؟",
    "roman": "Abbu ko KAISE PATA tha? Aur Fahad… is raat kahan gaya?",
    "hl": [
     "kaise",
@@ -301,7 +310,8 @@
    "motion": true,
    "veo2d": "Fog rolls past the iron gate, a dark figure walks slowly away into the mist, the street lamp flickers.",
    "fx": "none",
-   "img": "(saved picture film/aakhri-call/teaser/gate.png) Fog rolls past the iron gate, a dark figure walks slowly away into the mist, the street lamp flickers."
+   "img": "(saved picture film/aakhri-call/teaser/gate.png) Fog rolls past the iron gate, a dark figure walks slowly away into the mist, the street lamp flickers.",
+   "say": "अब्बू को कैसे पता था? और फ़हद... इस रात कहाँ गया?"
   }
  ],
  "status": "rendered"
