@@ -91,6 +91,20 @@
    "kse100": null,
    "kse_note": "Saturday: PSX closed",
    "liq_total": null
+  },
+  {
+   "date": "2026-12-27",
+   "file": "trader/market/2026-12-27-market-update.mp4",
+   "ig_media": "18453747388177966",
+   "ig_comment": "18131053343516209",
+   "ig_story": "18151860382583421",
+   "btc": 49565,
+   "gold": 3636.99,
+   "dxy": 106.12,
+   "kse100": null,
+   "kse_note": "Sunday: PSX closed",
+   "liq_total": null,
+   "style": "still picture reel + soft music (first day)"
   }
  ]
 }
