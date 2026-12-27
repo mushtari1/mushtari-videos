@@ -1,0 +1,55 @@
+{
+ "id": "P001",
+ "title": "Mushtari Production: hamari video kaise banti hai",
+ "note": "User 2026-12-27: pamphlet ke 1-2-3 qadam ek video mein, hamari recent kahani (F008 Ghalti ke Paise) ko sample bana kar. Render-only, user ko pehle dikhana.",
+ "sample": {
+  "script": "family/F008-imandar-dukandar.json",
+  "cache": "cache/kahani/F008",
+  "final": "../cartoons/family/F008-imandar-dukandar.mp4",
+  "pics": [
+   0,
+   1,
+   2,
+   5,
+   6,
+   7
+  ],
+  "clip_start": 30.0,
+  "clip_len": 7.0,
+  "script_lines": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "email": "mushtaricartoon@gmail.com",
+ "music": "story",
+ "scenes": [
+  {
+   "part": "intro",
+   "text": "مُشتَری پروڈکشن۔ آپ کی کہانی، ہماری video۔ آئیے دیکھیں، ہماری ایک video کیسے بنتی ہے۔",
+   "roman": "Mushtari Production. Aap ki kahani, hamari video. Aaiye dekhein, hamari ek video kaise banti hai."
+  },
+  {
+   "part": "script",
+   "text": "نمبر ایک: Script۔ سب سے پہلے ہم کہانی کی script لکھتے ہیں۔ یہ ہے ہماری کہانی، غلطی کے پیسے، کی script۔",
+   "roman": "Number ek: Script. Sab se pehle hum kahani ki script likhte hain. Yeh hai hamari kahani, Ghalti ke Paise, ki script."
+  },
+  {
+   "part": "animation",
+   "text": "نمبر دو: Animation۔ اب یہ دیکھیں، ہماری animation اس طریقے سے بنتی ہے۔ ہر scene کی الگ تصویر، اور ہر episode میں ایک جیسے کردار۔",
+   "roman": "Number do: Animation. Ab yeh dekhein, hamari animation is tareeqe se banti hai. Har scene ki alag tasveer, aur har episode mein ek jaise kirdaar."
+  },
+  {
+   "part": "final",
+   "text": "نمبر تین: Final video۔ آواز، music اور subtitles کے ساتھ، video تیار۔",
+   "roman": "Number teen: Final video. Awaaz, music aur subtitles ke saath, video tayyar."
+  },
+  {
+   "part": "outro",
+   "text": "تو سمجھ گئے؟ اپنی کہانی کی video بنوانے کے لیے ہمیں email کریں۔",
+   "roman": "To samajh gaye? Apni kahani ki video banwane ke liye hamein email karein."
+  }
+ ]
+}
