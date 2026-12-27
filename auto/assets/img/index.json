@@ -4127,6 +4127,13 @@
   "group": "seerat",
   "shadow": false
  },
+ "seerat-a-large-heavy-rough-rock-lying-219106.jpg": {
+  "chars": [],
+  "desc": "A large heavy rough rock lying alone on burning golden desert sand under a harsh white midday sun, heat haze, ancient Makkah mountains far behind Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+  "from": "S015/i0",
+  "group": "seerat",
+  "shadow": false
+ },
  "seerat-a-lonely-desert-road-between-dark-38d25e.jpg": {
   "chars": [],
   "desc": "A lonely desert road between dark rocky hills at dusk, a single small mound of stones beside the road, long shadows, orange and purple sky, ancient Arabia. Absolutely no people, no figure of the Prophet, his family or companions.",
@@ -4474,6 +4481,13 @@
   "chars": [],
   "desc": "Old curved swords in plain leather scabbards lying on a woven mat in flickering firelight, tense and dark. No blood. Absolutely no people, no hands, no figure of the Prophet, his family or companions.",
   "from": "S009/i10",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-old-rusty-iron-chain-mail-armour-and-f52e00.jpg": {
+  "chars": [],
+  "desc": "Old rusty iron chain-mail armour and heavy iron chains lying on burning desert sand under a blazing sun, ancient Makkah Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
+  "from": "S015/i2",
   "group": "seerat",
   "shadow": false
  },
