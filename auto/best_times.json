@@ -1,0 +1,314 @@
+{
+ "updated": "2026-12-27 11:53 UTC",
+ "method": [
+  "saved as JSON ({\"data\":[...]}) for the last 45 days. Output: auto/best_times.json.",
+  "Method: posts at least 2 days old; each post's views divided by its account's median (so a strong",
+  "story does not make its hour look good by itself); per 3-hour Pakistan-time slot take the median of"
+ ],
+ "accounts": {
+  "trader": {
+   "posts": 60,
+   "median_views": 10.0,
+   "slots_pkt": {
+    "00-03": {
+     "posts": 2,
+     "score": 1.15
+    },
+    "03-06": {
+     "posts": 4,
+     "score": 1.0
+    },
+    "06-09": {
+     "posts": 1,
+     "score": 1.8
+    },
+    "09-12": {
+     "posts": 4,
+     "score": 0.4
+    },
+    "12-15": {
+     "posts": 6,
+     "score": 1.15
+    },
+    "15-18": {
+     "posts": 8,
+     "score": 0.65
+    },
+    "18-21": {
+     "posts": 20,
+     "score": 1.05
+    },
+    "21-24": {
+     "posts": 15,
+     "score": 1.0
+    }
+   },
+   "best_pkt": [
+    "12-15",
+    "18-21"
+   ],
+   "worst_pkt": [
+    "09-12"
+   ]
+  },
+  "gems": {
+   "posts": 27,
+   "median_views": 181,
+   "slots_pkt": {
+    "00-03": {
+     "posts": 2,
+     "score": 0.32
+    },
+    "03-06": {
+     "posts": 1,
+     "score": 2.77
+    },
+    "06-09": {
+     "posts": 1,
+     "score": 6.65
+    },
+    "09-12": {
+     "posts": 6,
+     "score": 0.2
+    },
+    "12-15": {
+     "posts": 7,
+     "score": 1.04
+    },
+    "18-21": {
+     "posts": 6,
+     "score": 2.2
+    },
+    "21-24": {
+     "posts": 4,
+     "score": 12.52
+    }
+   },
+   "best_pkt": [
+    "21-24",
+    "18-21"
+   ],
+   "worst_pkt": [
+    "09-12"
+   ]
+  },
+  "afroz": {
+   "posts": 72,
+   "median_views": 136.0,
+   "slots_pkt": {
+    "00-03": {
+     "posts": 16,
+     "score": 1.53
+    },
+    "03-06": {
+     "posts": 5,
+     "score": 8.82
+    },
+    "06-09": {
+     "posts": 9,
+     "score": 0.89
+    },
+    "09-12": {
+     "posts": 7,
+     "score": 1.04
+    },
+    "12-15": {
+     "posts": 8,
+     "score": 0.96
+    },
+    "15-18": {
+     "posts": 8,
+     "score": 0.24
+    },
+    "18-21": {
+     "posts": 7,
+     "score": 0.58
+    },
+    "21-24": {
+     "posts": 12,
+     "score": 0.38
+    }
+   },
+   "best_pkt": [
+    "03-06",
+    "00-03"
+   ],
+   "worst_pkt": [
+    "15-18"
+   ]
+  },
+  "wafa": {
+   "posts": 27,
+   "median_views": 48,
+   "slots_pkt": {
+    "00-03": {
+     "posts": 1,
+     "score": 2.69
+    },
+    "03-06": {
+     "posts": 1,
+     "score": 3.25
+    },
+    "09-12": {
+     "posts": 5,
+     "score": 0.06
+    },
+    "12-15": {
+     "posts": 3,
+     "score": 0.15
+    },
+    "15-18": {
+     "posts": 7,
+     "score": 0.44
+    },
+    "18-21": {
+     "posts": 2,
+     "score": 2.68
+    },
+    "21-24": {
+     "posts": 8,
+     "score": 1.6
+    }
+   },
+   "best_pkt": [
+    "21-24",
+    "15-18"
+   ],
+   "worst_pkt": [
+    "09-12"
+   ]
+  },
+  "neki": {
+   "posts": 39,
+   "median_views": 133,
+   "slots_pkt": {
+    "00-03": {
+     "posts": 1,
+     "score": 1.19
+    },
+    "03-06": {
+     "posts": 11,
+     "score": 1.23
+    },
+    "06-09": {
+     "posts": 2,
+     "score": 4.08
+    },
+    "09-12": {
+     "posts": 3,
+     "score": 0.05
+    },
+    "12-15": {
+     "posts": 3,
+     "score": 0.21
+    },
+    "15-18": {
+     "posts": 8,
+     "score": 0.92
+    },
+    "18-21": {
+     "posts": 9,
+     "score": 1.14
+    },
+    "21-24": {
+     "posts": 2,
+     "score": 2.53
+    }
+   },
+   "best_pkt": [
+    "03-06",
+    "18-21"
+   ],
+   "worst_pkt": [
+    "09-12"
+   ]
+  },
+  "perfume": {
+   "posts": 14,
+   "median_views": 21.5,
+   "slots_pkt": {
+    "09-12": {
+     "posts": 3,
+     "score": 0.79
+    },
+    "12-15": {
+     "posts": 4,
+     "score": 0.79
+    },
+    "21-24": {
+     "posts": 7,
+     "score": 2.0
+    }
+   },
+   "best_pkt": [
+    "21-24",
+    "12-15"
+   ],
+   "worst_pkt": [
+    "09-12"
+   ]
+  },
+  "lights": {
+   "posts": 14,
+   "median_views": 14.0,
+   "slots_pkt": {
+    "09-12": {
+     "posts": 1,
+     "score": 0.0
+    },
+    "12-15": {
+     "posts": 2,
+     "score": 1.18
+    },
+    "15-18": {
+     "posts": 3,
+     "score": 0.57
+    },
+    "21-24": {
+     "posts": 8,
+     "score": 1.36
+    }
+   },
+   "best_pkt": [
+    "21-24",
+    "15-18"
+   ],
+   "worst_pkt": [
+    "15-18"
+   ]
+  },
+  "cartoons": {
+   "posts": 22,
+   "median_views": 255.5,
+   "slots_pkt": {
+    "06-09": {
+     "posts": 1,
+     "score": 0.83
+    },
+    "09-12": {
+     "posts": 7,
+     "score": 0.93
+    },
+    "12-15": {
+     "posts": 4,
+     "score": 0.78
+    },
+    "18-21": {
+     "posts": 9,
+     "score": 1.73
+    },
+    "21-24": {
+     "posts": 1,
+     "score": 3.44
+    }
+   },
+   "best_pkt": [
+    "18-21",
+    "09-12"
+   ],
+   "worst_pkt": [
+    "12-15"
+   ]
+  }
+ }
+}
