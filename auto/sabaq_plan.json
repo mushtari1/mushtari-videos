@@ -116,7 +116,15 @@
    "talaffuz": "checked 2026-12-26: all lines ok",
    "note_render": "ANIMATED test (user 2026-12-26): 16 paid moving clips (80 s, 48,480 credits) + 4 new pictures (2,448) + Laksh voice; total about 51,800 credits. Scenes 16-22 are still pictures: ElevenLabs monthly quota ran out mid-run. Clips kept in auto/clips/AS007/.",
    "approval": "APPROVED by user 2026-12-26 (\"zabardast … ye kal upload kar dena\"): posts 2026-12-27 7:57 PM on Afroz; the Mushtari Cartoons copy cartoons/AS007C-padosi-ka-thaal.mp4 posts by a one-time task the same evening.",
-   "cartoons_file": "cartoons/AS007C-padosi-ka-thaal.mp4"
+   "cartoons_file": "cartoons/AS007C-padosi-ka-thaal.mp4",
+   "cartoons_posted": {
+    "date": "2026-12-27",
+    "yt": "9nOh81UsmCg",
+    "ig_media": "18226530397356232",
+    "ig_first_comment": "18256344001311422",
+    "ig_story": "18129497036291814",
+    "fb": "(succeeded 15:27:36Z, call timed out; id not returned)"
+   }
   },
   {
    "id": "AS008",
