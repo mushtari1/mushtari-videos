@@ -1,0 +1,6 @@
+@page{size:A4;margin:0}*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:794px;height:1123px;background:#000;color:#fff;font-family:Poppins,'Noto Sans',sans-serif;overflow:hidden}
+.ttl{font-family:'Noto Serif Display';font-stretch:condensed;font-weight:900}
+.foot{position:absolute;left:0;right:0;bottom:0;height:96px;background:linear-gradient(0deg,#000 60%,transparent);display:flex;flex-direction:column;align-items:center;justify-content:center;border-top:2px solid #e01e1e}
+.foot .a{font-family:'Noto Serif Display';font-stretch:condensed;font-weight:900;font-size:30px;letter-spacing:.32em;color:#e8be5c}
+.foot .b{font-family:'Noto Nastaliq Urdu';font-size:20px;line-height:1.6;color:#ddd}

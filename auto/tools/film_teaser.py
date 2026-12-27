@@ -33,7 +33,7 @@ def overlay(s):
     cap = f"<div class='cap'>{html.escape(s['roman'])}</div>" if s.get("roman") else ""
     o = s.get("ov"); b = ""
     if o == "clock":
-        b = "<div style='position:absolute;top:760px;left:0;right:0;text-align:center'><div style='font-family:\"DejaVu Sans Mono\",monospace;font-size:210px;font-weight:700;color:#ff2d2d;text-shadow:0 0 40px #ff000099'>2:13</div><div style='font-size:52px;letter-spacing:.5em;color:#ff6b6b'>AM</div></div>"
+        b = "<div style='position:absolute;top:760px;left:0;right:0;text-align:center'><div style='font-family:\"DejaVu Sans Mono\",monospace;font-size:210px;font-weight:700;color:#ff2d2d;text-shadow:0 0 40px #ff000099'>2:13</div><div style='font-size:52px;letter-spacing:.5em;color:#d6d6d6'>AM</div></div>"
     elif o == "call":
         b = """<div style='position:absolute;top:300px;left:150px;right:150px;background:#0d1117e6;border:2px solid #ffffff33;border-radius:48px;padding:50px 30px;text-align:center;box-shadow:0 0 80px #3aa0ff55'>
 <div style='width:150px;height:150px;border-radius:50%;background:#2b3442;margin:0 auto;display:flex;align-items:center;justify-content:center;font-size:76px;font-weight:700'>F</div>
@@ -47,7 +47,7 @@ def overlay(s):
         b = f"""<div class='brand'>AAKHRI CALL</div><div style='position:absolute;left:80px;right:80px;bottom:330px'>
 <div style='width:110px;height:10px;background:#e01e1e;margin-bottom:26px'></div>
 <div class='ttl' style='font-size:190px;line-height:.9;letter-spacing:.04em;text-shadow:0 6px 30px #000'>{html.escape(s['name'])}</div>
-<div style='font-size:44px;font-weight:600;color:#ffb3b3;margin-top:22px;letter-spacing:.06em;text-shadow:0 2px 10px #000'>{html.escape(s['tag'])}</div></div>"""
+<div style='font-size:44px;font-weight:600;color:#d6d6d6;margin-top:22px;letter-spacing:.06em;text-shadow:0 2px 10px #000'>{html.escape(s['tag'])}</div></div>"""
     elif o == "title":
         b = """<div style='position:absolute;top:640px;left:0;right:0;text-align:center'>
 <div class='ttl' style='font-size:210px;line-height:.92;letter-spacing:.03em;text-shadow:0 0 50px #ff000088,0 8px 30px #000'>AAKHRI<br><span style='color:#ff2d2d'>CALL</span></div>
@@ -55,7 +55,7 @@ def overlay(s):
 <div style='width:420px;height:6px;background:#e01e1e;margin:10px auto 0'></div></div>"""
     elif o == "release":
         b = """<div class='brand'>AAKHRI CALL</div><div style='position:absolute;top:720px;left:0;right:0;text-align:center'>
-<div style='font-size:46px;letter-spacing:.4em;color:#ffb3b3;font-weight:600'>EPISODE 1</div>
+<div style='font-size:46px;letter-spacing:.4em;color:#d6d6d6;font-weight:600'>EPISODE 1</div>
 <div class='ttl' style='font-size:200px;line-height:1;margin-top:10px;text-shadow:0 8px 40px #000'>1 JANUARY</div>
 <div style='font-size:44px;color:#ddd;margin-top:26px'>Raat 2:13 se shuru hogi kahani…</div></div>"""
     elif o == "end":
@@ -90,11 +90,27 @@ for k, s in enumerate(segs):
     fc = bg + f";[1]format=rgba,fade=in:st={fin}:d=0.35:alpha=1[ov];[bg][ov]overlay=0:0,fade=in:d=0.12,fade=out:st={max(0, d - 0.12):.2f}:d=0.12,format=yuv420p"
     run(*src, "-loop", "1", "-t", f"{d:.2f}", "-i", ov, "-filter_complex", fc, "-t", f"{d:.2f}", "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", o)
     parts.append(o)
+CD = int(ep.get("countdown", 0)); cdp = []
+for i in range(CD, 0, -1):
+    h = os.path.join(wd, f"cd{i}.html"); png = os.path.join(wd, f"cd{i}.png")
+    open(h, "w", encoding="utf-8").write(page(f"""<div style='position:absolute;inset:0;background:#000'></div>
+<svg style='position:absolute;left:190px;top:610px' width='700' height='700'><circle cx='350' cy='350' r='330' fill='none' stroke='#ffffff22' stroke-width='6'/>
+<circle cx='350' cy='350' r='330' fill='none' stroke='#e01e1e' stroke-width='10' stroke-dasharray='{2073*i/CD:.0f} 2073' transform='rotate(-90 350 350)'/>
+<line x1='0' y1='350' x2='700' y2='350' stroke='#ffffff18' stroke-width='3'/><line x1='350' y1='0' x2='350' y2='700' stroke='#ffffff18' stroke-width='3'/></svg>
+<div class='ttl' style='position:absolute;top:610px;left:0;right:0;height:700px;display:flex;align-items:center;justify-content:center;font-size:420px;color:#fff;text-shadow:0 0 60px #ff000099'>{i}</div>
+<div class='brand' style='top:auto;bottom:330px'>AAKHRI CALL</div>"""))
+    cdp.append([h, png])
+if cdp:
+    json.dump(cdp, open(jf, "w")); subprocess.run(["node", os.path.join(wd, "shot.js"), jf], check=True)
+    for i, (h, png) in zip(range(CD, 0, -1), cdp):
+        o = os.path.join(wd, f"c{i}.mp4")
+        run("-loop", "1", "-t", "1", "-i", png, "-vf", "noise=alls=8:allf=t,fade=out:st=0.85:d=0.15,format=yuv420p,setsar=1", "-t", "1", "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", o)
+        parts.insert(CD - i, o)
 lst = os.path.join(wd, "list.txt"); open(lst, "w").write("".join(f"file '{p}'\n" for p in parts))
 vid = os.path.join(wd, "v.mp4"); run("-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", vid)
 
 # 4. sound: voice + sfx at segment starts, suspense music under all (ducked a little under the voice)
-st, t = [], 0.0
+st, t = [], float(CD)
 for s in segs: st.append(t); t += s["_d"]
 total = t; ins, fc, labels = [], [], []
 def add(f, at, vol, label):
@@ -106,6 +122,9 @@ for k, s in enumerate(segs):
         f = ce.sfx(name, s["_d"])
         if f: add(f, st[k], 0.55, f"x{k}_{j}")
         else: print("  no free sound for", name, flush=True)
+for i in range(CD):
+    f = ce.sfx("soft suspense hit", 1)
+    if f: add(f, i, 0.45, f"cd{i}")
 mus = os.path.join(AUTO, "assets", "music", ep["music"] + ".mp3"); i = len(ins) // 2; ins += ["-stream_loop", "-1", "-i", mus]
 fc.append(f"[{i}:a]volume={ep['music_volume']},atrim=0:{total:.2f},afade=t=in:d=1.5,afade=t=out:st={total - 2.5:.2f}:d=2.5,aformat=channel_layouts=stereo[mu]"); labels.append("[mu]")
 fc.append("".join(labels) + f"amix=inputs={len(labels)}:normalize=0:duration=longest,atrim=0:{total:.2f},alimiter=limit=0.95[mx]")
