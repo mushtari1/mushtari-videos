@@ -295,6 +295,22 @@
    "ig_media_id": "18140818372669468",
    "story_file": "stories/promo/2026-12-27-gems-GN001.mp4",
    "story_id": "18106012388432704"
+  },
+  {
+   "date": "2026-12-27",
+   "brand": "gems",
+   "reel": "gems/collection/GC08-firozi-neela-oval.mp4",
+   "ig_media_id": "18040144763853349",
+   "story_file": "stories/promo/2026-12-27-gems-GC08.mp4",
+   "story_id": "18100529858692376"
+  },
+  {
+   "date": "2026-12-27",
+   "brand": "cartoons",
+   "reel": "production/P001-kaise-banti-hai.mp4",
+   "ig_media_id": "18360176449269546",
+   "story_id": null,
+   "note": "skipped: the same Mushtari Production reel was posted on the afrozmerchant feed itself (user 2026-12-27), a promo story would repeat it"
   }
  ]
 }
