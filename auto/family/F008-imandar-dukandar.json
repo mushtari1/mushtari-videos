@@ -1,0 +1,310 @@
+{
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "follow": "Family movies • follow karein",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "nasheed",
+ "music_volume": 0.32,
+ "sfx_volume": 0.35,
+ "audience": "family (general audience, not made for kids)",
+ "max_len": 120,
+ "min_len": 90,
+ "id": "F008",
+ "ref": "Quran, Surah An-Nisa 4:58",
+ "title": [
+  "GHALTI ke PAISE",
+  "Sara ne kya kiya?"
+ ],
+ "yt_title": "Ghalti Ke Paise | Family Mini Movie | Imaandari Ka Tohfa | Mushtari Cartoons",
+ "note": "FREE MODE + PAID VOICE (Laksh): every picture reused from F001-F004 (cache/kahani), 0 picture credits. Original story. Quran 4:58 (render trusts to whom they are due); translation read (Jalandhari / Umm Muhammad); meaning only, no Arabic voiced.",
+ "characters": {
+  "f_abbu": "lib:f_abbu",
+  "f_ammi": "lib:f_ammi",
+  "f_hamza": "lib:f_hamza",
+  "f_sara": "lib:f_sara",
+  "f_dost": "lib:f_dost"
+ },
+ "scenes": [
+  {
+   "text": "حمزہ اور سارہ نے پورے مہینے پیسے جمع کیے، ابو کی نئی چپل کے لیے۔",
+   "roman": "Hamza aur Sara ne poore mahine PAISE jama kiye, Abbu ki nayi chappal ke liye.",
+   "hl": [
+    "paise"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F001 picture 16: The boy counting saved small banknotes from a clay piggy bank on Eid morning, a festive decorated Pakistani home in the background)",
+   "from": "F001/i16"
+  },
+  {
+   "text": "سارہ بولی: ابو کی پرانی چپل ٹوٹ گئی ہے، کل ہی لے آتے ہیں!",
+   "roman": "Sara boli: Abbu ki purani chappal toot gayi hai, kal hi le aate hain!",
+   "hl": [
+    "chappal"
+   ],
+   "chars": [
+    "f_sara",
+    "f_hamza"
+   ],
+   "img": "(reused F002 picture 7: The little girl whispering a plan to her older brother on the bed at night, the little girl's hair fully covered by a small pink dupatta, the boy shrugging conf)",
+   "from": "F002/i7"
+  },
+  {
+   "text": "بازار میں چاچا رشید کی دکان پر حمزہ نے پانچ سو کا نوٹ دیا۔",
+   "roman": "Bazaar mein Chacha Rasheed ki dukaan par Hamza ne PAANCH SAU ka note diya.",
+   "hl": [
+    "paanch sau"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F001 picture 17: The boy at a small market shoe shop happily paying for a pair of new brown leather sandals, a folded warm shawl in a bag in his other hand)",
+   "from": "F001/i17"
+  },
+  {
+   "text": "چاچا جلدی میں تھے۔ انہوں نے باقی پیسے گن کر حمزہ کے ہاتھ میں رکھ دیے۔",
+   "roman": "Chacha jaldi mein the. Unhon ne baaqi paise gin kar Hamza ke haath mein rakh diye.",
+   "hl": [
+    "baaqi"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "same": 2,
+   "img": "(same picture as scene 2)"
+  },
+  {
+   "text": "راستے میں حمزہ نے پیسے گنے… اور حیران رہ گیا۔",
+   "roman": "Raaste mein Hamza ne paise gine… aur HAIRAAN reh gaya.",
+   "hl": [
+    "hairaan"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "same": 0,
+   "img": "(same picture as scene 0)"
+  },
+  {
+   "text": "چاچا نے غلطی سے پانچ ہزار کا حساب کر دیا تھا! حمزہ ہنس کر بولا: آج تو مزے آ گئے!",
+   "roman": "Chacha ne ghalti se PAANCH HAZAAR ka hisaab kar diya tha! Hamza hans kar bola: aaj to maze aa gaye!",
+   "hl": [
+    "paanch hazaar"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F002 picture 8: The 13-year-old boy laughing confidently with his hands behind his head, lying on a bed, cheeky look)",
+   "from": "F002/i8"
+  },
+  {
+   "text": "سارہ نے آہستہ سے پوچھا: بھیا، یہ پیسے تو چاچا کے ہیں نا؟",
+   "roman": "Sara ne aahista se poocha: bhaiya, ye paise to CHACHA ke hain na?",
+   "hl": [
+    "chacha"
+   ],
+   "chars": [
+    "f_sara",
+    "f_hamza"
+   ],
+   "img": "(reused F003 picture 4: The 7-year-old girl in a pink frock, her hair fully covered by a small pink dupatta, peeking into the room and asking her nervous older brother a question with )",
+   "from": "F003/i4"
+  },
+  {
+   "text": "حمزہ نے ہاتھ ہلا دیا: ان کی غلطی ہے، ہماری نہیں۔ کسی کو کیا پتا چلے گا؟",
+   "roman": "Hamza ne haath hila diya: un ki GHALTI hai, hamari nahi. Kisi ko kya pata chalega?",
+   "hl": [
+    "ghalti"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "(reused F003 picture 5: The 13-year-old boy turning his face away and waving his hand dismissively at his little sister, her hair fully covered by a small pink dupatta, his eyes avoidi)",
+   "from": "F003/i5"
+  },
+  {
+   "text": "اس رات سارہ کو نیند نہیں آئی۔",
+   "roman": "Us raat Sara ko NEEND nahi aayi.",
+   "hl": [
+    "neend"
+   ],
+   "chars": [
+    "f_sara"
+   ],
+   "img": "(reused F002 picture 0: A 7-year-old girl in a pink frock sitting up sleepily in bed in a dark modest Pakistani bedroom at midnight, the little girl's hair fully covered by a small pin)",
+   "from": "F002/i0"
+  },
+  {
+   "text": "وہ سوچتی رہی: اگر چاچا کے پیسے کم ہوئے، تو وہ اپنے بچوں کے لیے کیا لے کر جائیں گے؟",
+   "roman": "Woh sochti rahi: agar Chacha ke paise kam huay, to woh apne BACHON ke liye kya le kar jayenge?",
+   "hl": [
+    "bachon"
+   ],
+   "chars": [
+    "f_sara"
+   ],
+   "img": "(reused F002 picture 3: Close-up of the little girl's thoughtful face, the little girl's hair fully covered by a small pink dupatta, a small question in her eyes, soft dawn light from )",
+   "from": "F002/i3"
+  },
+  {
+   "text": "دوسرے کمرے میں حمزہ بھی جاگ رہا تھا۔ دل پر ایک بوجھ سا تھا۔",
+   "roman": "Doosre kamre mein Hamza bhi jaag raha tha. Dil par ek BOJH sa tha.",
+   "hl": [
+    "bojh"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F003 picture 8: The 13-year-old boy lying awake in bed at night in a dark simple bedroom, eyes open, staring at the ceiling, worried, moonlight from the window)",
+   "from": "F003/i8"
+  },
+  {
+   "text": "صبح حمزہ سر جھکا کر ابو کے پاس گیا، اور سب سچ بتا دیا۔",
+   "roman": "Subah Hamza sar jhuka kar Abbu ke paas gaya, aur sab SACH bata diya.",
+   "hl": [
+    "sach"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_abbu"
+   ],
+   "img": "(reused F003 picture 12: The 13-year-old boy standing with his head bowed in front of his seated father in a simple Pakistani living room at night, confessing, the father listening sile)",
+   "from": "F003/i12"
+  },
+  {
+   "text": "ابو نے پیار سے کہا: بیٹا، جو چیز ہماری نہیں، وہ امانت ہے۔ اور امانت واپس کی جاتی ہے۔",
+   "roman": "Abbu ne pyaar se kaha: beta, jo cheez hamari nahi, woh AMANAT hai. Aur amanat wapas ki jaati hai.",
+   "hl": [
+    "amanat"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "(reused F004 picture 11: Night in a modest Pakistani home, the calm father sitting on a floor mat and gently placing his hand on the shoulder of the 13-year-old boy who sits with his he)",
+   "from": "F004/i11"
+  },
+  {
+   "text": "ابو حمزہ کو لے کر سیدھے بازار پہنچے۔",
+   "roman": "Abbu Hamza ko le kar seedhe BAZAAR pohanche.",
+   "hl": [
+    "bazaar"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "(reused F004 picture 16: The father and the 13-year-old boy walking side by side through a sunny old bazaar lane, the father smiling gently and explaining with one hand raised, the boy )",
+   "from": "F004/i16"
+  },
+  {
+   "text": "چاچا پریشان بیٹھے تھے۔ رات کو حساب میں ساڑھے چار ہزار کم نکلے تھے۔",
+   "roman": "Chacha pareshan baithe the. Raat ko hisaab mein saadhe chaar hazaar KAM nikle the.",
+   "hl": [
+    "kam"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "(reused F004 picture 12: Morning in an old Pakistani bazaar, a small perfume shop with shelves of colourful plain glass attar bottles, a kind elderly shopkeeper in a white cap (an inven)",
+   "from": "F004/i12"
+  },
+  {
+   "text": "حمزہ نے سارے پیسے چاچا کے ہاتھ میں رکھ دیے: چاچا، یہ آپ کے ہیں۔ غلطی سے ہمارے پاس آ گئے تھے۔",
+   "roman": "Hamza ne saare paise Chacha ke haath mein rakh diye: Chacha, ye AAP ke hain. Ghalti se hamare paas aa gaye the.",
+   "hl": [
+    "aap ke"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "same": 2,
+   "img": "(same picture as scene 2)"
+  },
+  {
+   "text": "چاچا نے حمزہ کے سر پر ہاتھ رکھا، اور ڈھیروں دعائیں دیں۔",
+   "roman": "Chacha ne Hamza ke sar par haath rakha, aur dheron DUAAYEIN dein.",
+   "hl": [
+    "duaayein"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_abbu"
+   ],
+   "img": "(reused F003 picture 17: The elderly neighbour smiling warmly and placing his hand on the head of the 13-year-old boy, blessing him, the father smiling behind, a newly fixed clean glass)",
+   "from": "F003/i17"
+  },
+  {
+   "text": "گھر آ کر امی نے سنا، تو ان کی آنکھوں میں خوشی کے آنسو آ گئے۔",
+   "roman": "Ghar aa kar Ammi ne suna, to un ki aankhon mein KHUSHI ke aansu aa gaye.",
+   "hl": [
+    "khushi"
+   ],
+   "chars": [
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 16: Close-up of the loving mother smiling with teary eyes, her hair fully covered by a maroon dupatta, warm lamp light)",
+   "from": "F002/i16"
+  },
+  {
+   "text": "امی نے سارہ کو گلے لگایا: میری بیٹی نے سب سے پہلے سچ پہچانا۔",
+   "roman": "Ammi ne Sara ko gale lagaya: meri beti ne sab se pehle SACH pehchana.",
+   "hl": [
+    "sach"
+   ],
+   "chars": [
+    "f_ammi",
+    "f_sara"
+   ],
+   "img": "(reused F002 picture 15: The little girl crying and hugging her mother on the sofa, the little girl's hair fully covered by a small pink dupatta, the mother stroking her head, her hair )",
+   "from": "F002/i15"
+  },
+  {
+   "text": "ابو بولے: نئی چپل سے زیادہ، آج تم دونوں نے مجھے ایمانداری کا تحفہ دیا ہے۔",
+   "roman": "Abbu bole: nayi chappal se zyada, aaj tum dono ne mujhe IMAANDARI ka tohfa diya hai.",
+   "hl": [
+    "imaandari"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza",
+    "f_ammi",
+    "f_sara"
+   ],
+   "img": "(reused F003 picture 13: The father hugging his son tightly, eyes wet with tears, the mother and little sister watching from the doorway, very emotional warm scene)",
+   "from": "F003/i13"
+  },
+  {
+   "text": "قرآن میں اللہ فرماتا ہے: امانت والوں کی امانتیں ان کے حوالے کر دیا کرو۔ سورۃ النساء، آیت اٹھاون۔",
+   "roman": "Quran mein Allah farmata hai: amanat walon ki AMANATEIN un ke hawale kar diya karo. Surah An-Nisa, aayat 58.",
+   "hl": [
+    "amanatein"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_ammi",
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "(reused F001 picture 19: A peaceful family scene at sunset on a simple rooftop, parents sitting together and their children beside them, soft golden light, calm and grateful mood)",
+   "from": "F001/i19"
+  },
+  {
+   "text": "سبق: دوسرے کا پیسہ، چاہے غلطی سے ملے، امانت ہے۔ ایمانداری سب سے بڑا تحفہ ہے۔",
+   "roman": "Sabaq: doosre ka paisa, chahe ghalti se mile, AMANAT hai. Imaandari sab se bada tohfa hai.",
+   "hl": [
+    "amanat"
+   ],
+   "chars": [],
+   "same": 20,
+   "img": "(same picture as scene 20)"
+  }
+ ],
+ "outro": {
+  "text": "کیا آپ نے کبھی غلطی سے ملے پیسے واپس کیے؟ ایسی اور فیملی موویز کے لیے مشتری کارٹونز کو فالو کریں۔",
+  "roman": "Kya aap ne kabhi ghalti se mile paise wapas kiye? Aisi aur family movies ke liye Mushtari Cartoons ko follow karein."
+ }
+}
