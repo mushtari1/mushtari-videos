@@ -32,8 +32,8 @@ Bitcoin aur gold ki jo bhi liquidation hoti hai, news pattern mein, achha sa mus
 Reply/notify in **Roman Urdu**. Target: ONLY Mushtari Trader Instagram (Windsor instagram account `17841437644369584`).
 Never the personal accounts (afrozmerchant 17841402361889169, YouTube 172109), never Neki/Wafa/Cartoons/Gems/Perfume/Lights.
 
-> **PICTURE ONLY since 2026-12-27 (user: "Mushtari Trader pe sirf market update … daily ek chhoti si market update sirf picture form mein do; video form mein dete ho na, picture form mein laga do").**
-> Post `<date>-cover.jpg` with `instagram_create_image_post` (image_url = its raw URL, caption = `<date>-caption.txt`), and its story with `instagram_create_story` image_url. No reel, no mp4 commit. Steps 4-5 below that mention the mp4 / create_video_post are history. Mushtari Trader now gets only this daily picture (plus the Market Cycle/PSX videos until that series ends, and the news-reminder story); the ICT course is stopped.
+> **PICTURE + SOFT MUSIC since 2026-12-27 (user: "Mushtari Trader pe sirf market update … daily ek chhoti si market update sirf picture form mein do", then "lekin picture post ki shakal mein peeche halka halka music hona chahiye").**
+> The card is posted as a STILL ~12 s reel: no zoom, no movement (market_update.py STILL mode, default; MARKET_STILL=0 brings back the zoom), our saved `trader_beat` music at volume 0.35. Instagram's API cannot put music on a photo post, so this still reel is the "picture post". Story = the cover.jpg as an image story. Mushtari Trader now gets only this daily update (plus the Market Cycle/PSX videos until that series ends, and the news-reminder story); the ICT course is stopped.
 
 ## What it is
 **Since 2026-12-21 (user: "khali ek picture form mein", then "silver aur DXY", "SP500 aur Nasdaq"): ONE picture card**, shown as a ~12 s Reel

@@ -375,6 +375,8 @@ def card_single(now, m, liq, events, news, weekend, gold_series, gold_hi, gold_l
     return img
 
 # ---------------- video ----------------
+STILL = os.environ.get("MARKET_STILL", "1") != "0"  # user 2026-12-27: picture form, no movement, soft music behind
+
 def build(cards, out, music):
     tmp = tempfile.mkdtemp()
     durs, ins = [], []
@@ -384,14 +386,17 @@ def build(cards, out, music):
     fc, X = [], 0.5
     for i, dur in enumerate(durs):
         n = int((dur + 0.5) * 30)
-        fc.append(f"[{i}:v]scale=1188:-1,zoompan=z='1+0.06*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s=1080x1920:fps=30,setsar=1[v{i}]")
+        if STILL:
+            fc.append(f"[{i}:v]scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,fps=30,setsar=1[v{i}]")
+        else:
+            fc.append(f"[{i}:v]scale=1188:-1,zoompan=z='1+0.06*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s=1080x1920:fps=30,setsar=1[v{i}]")
     last, off = "v0", durs[0]
     for i in range(1, len(durs)):
         fc.append(f"[{last}][v{i}]xfade=transition={'slideleft' if i % 2 else 'fade'}:duration={X}:offset={off - 0.0:.2f}[x{i}]")
         last = f"x{i}"; off += durs[i]
     total = sum(durs) + 0.5 - 0.0
     ai = len(cards)
-    fc.append(f"[{ai}:a]volume=0.8,afade=t=in:d=0.6,afade=t=out:st={total - 1.8:.2f}:d=1.8[a]")
+    fc.append(f"[{ai}:a]volume={0.35 if STILL else 0.8},afade=t=in:d=0.6,afade=t=out:st={total - 1.8:.2f}:d=1.8[a]")
     cmd = ["ffmpeg", "-loglevel", "error", "-y", *ins, "-stream_loop", "-1", "-i", music, "-filter_complex", ";".join(fc),
            "-map", f"[{last}]", "-map", "[a]", "-t", f"{total:.2f}", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20",
            "-preset", "medium", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out]
