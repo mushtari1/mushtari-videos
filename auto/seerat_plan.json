@@ -346,11 +346,19 @@
    "title": "Quraysh ka zulm aur sabr",
    "place": "MAKKAH",
    "sources": [
-    "Seerat Ibn Hisham",
-    "Sahih Bukhari 3852 (Khabbab's complaint)"
+    "Sahih Bukhari 240, 3852, 3856 (read EN+AR 2026-12-27)",
+    "Sunan Ibn Majah 150 (Hasan, read 2026-12-27)",
+    "Quran 40:28 (read)",
+    "Seerat Ibn Hisham / Ar-Raheeq al-Makhtum (Bilal's rock, Sumayyah first martyr)"
    ],
-   "notes": "No violence shown; hot sand, chains, rocks as symbols only.",
-   "status": "todo"
+   "notes": "No people at all; rock, chains, empty places only. Laksh voice, free pictures (saved + sd-turbo). Talaffuz checked 2026-12-27. 'Ahad' is subtitle only (Urdu meaning voiced).",
+   "status": "rendered",
+   "file": "seerat/S015-zulm-o-sitam.mp4",
+   "script": "auto/seerat/S015-zulm-o-sitam.json",
+   "story_image": "seerat/S015-story.jpg",
+   "duration": 85.4,
+   "rendered": "2026-12-27",
+   "yt_title": "Seerat-un-Nabi (SAW) Part 15 | Quraysh Ka Zulm Aur Sabr"
   },
   {
    "id": "S016",
