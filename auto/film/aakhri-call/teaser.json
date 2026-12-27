@@ -1,0 +1,24 @@
+{
+ "id": "AC-T",
+ "title": "Aakhri Call | Teaser",
+ "note": "User 2026-12-27: teaser pehle dikhao, characters ke saath, itna suspense ke banda dekhne aaye; aakhir mein '2027 ki sab se suspenseful kahani, Mushtari ke saath jude rahiye'. Original story (SERIES.md). Faceless/silhouette pictures by free sd-turbo; Laksh voice.",
+ "music": "suspense", "music_volume": 0.24,
+ "segs": [
+  {"img": null, "dur": 2.6, "ov": "clock", "sfx": ["phone vibrating on a wooden table"]},
+  {"img": "phone", "ov": "call", "text": "سعد... مجھے ڈھونڈنا مت۔ اور ابو کو کچھ مت بتانا۔", "roman": "\"Saad… mujhe dhoondna mat. Aur Abbu ko kuch mat batana.\"", "sfx": ["phone line disconnect beep"], "speed": 0.92},
+  {"img": "bed", "text": "اور اُسی رات... فہد غائب ہو گیا۔", "roman": "Aur usi raat… Fahad ghaib ho gaya.", "sfx": ["deep tension hit"]},
+  {"img": "godown", "ov": "msg", "text": "صبح اُس کی گاڑی پرانے گودام کے باہر ملی۔ فون میں ایک ادھورا پیغام تھا۔", "roman": "Subah us ki gaadi purane godam ke bahar mili. Phone mein ek adhoora paigham tha.", "sfx": ["car door"]},
+  {"img": "fahad", "ov": "card", "name": "FAHAD", "tag": "Bada Beta · Ghaib", "text": "ایک بیٹا، جو ایک رات میں غائب ہو گیا۔", "roman": "Ek beta, jo ek raat mein ghaib ho gaya.", "sfx": ["fast cinematic whoosh"]},
+  {"img": "saad", "ov": "card", "name": "SAAD", "tag": "Chhota Bhai · Sach ki talaash", "text": "ایک بھائی، جو سچ ڈھونڈ رہا ہے۔", "roman": "Ek bhai, jo sach dhoondh raha hai.", "sfx": ["fast cinematic whoosh"]},
+  {"img": "abbu", "ov": "card", "name": "ABBU", "tag": "Javed Sahab · Ek purana raaz", "text": "ایک باپ، جو کچھ چھپا رہا ہے۔", "roman": "Ek baap, jo kuch chhupa raha hai.", "sfx": ["fast cinematic whoosh"]},
+  {"img": "ammi", "ov": "card", "name": "AMMI", "tag": "Nasreen · Intezaar", "text": "ایک ماں، جس کی دعائیں ختم نہیں ہوتیں۔", "roman": "Ek maa, jis ki duaayein khatam nahi hotin.", "sfx": ["fast cinematic whoosh"]},
+  {"img": "bilal", "ov": "card", "name": "BILAL", "tag": "Dost · Har qadam saath", "text": "ایک دوست، جو ہر قدم پر ساتھ ہے۔", "roman": "Ek dost, jo har qadam par saath hai.", "sfx": ["fast cinematic whoosh"]},
+  {"img": "kami", "ov": "card", "name": "KAMI", "tag": "Dost · Sab ko shak", "text": "اور ایک دوست... جس پر سب کو شک ہے۔", "roman": "Aur ek dost… jis par sab ko shak hai.", "sfx": ["deep heartbeat drum"]},
+  {"img": "drawer", "text": "لیکن کبھی کبھی، جس پر شک ہوتا ہے، وہ مجرم نہیں ہوتا۔", "roman": "Lekin kabhi kabhi, jis par shak hota hai, woh mujrim nahi hota.", "sfx": ["clock ticking at night"]},
+  {"img": "gate", "text": "اور جس پر بھروسہ ہوتا ہے...", "roman": "Aur jis par bharosa hota hai…", "sfx": ["deep heartbeat drum"], "tail": 0.6},
+  {"img": null, "dur": 0.9, "ov": null, "sfx": []},
+  {"img": "fahad", "ov": "title", "text": "آخری کال۔", "roman": "", "sfx": ["deep cinematic boom impact hit"], "tail": 1.2},
+  {"img": "phone", "ov": "release", "text": "یکم جنوری سے۔", "roman": "", "sfx": ["soft suspense hit"], "tail": 1.0},
+  {"img": "gate", "ov": "end", "text": "دو ہزار ستائیس کی سب سے suspenseful کہانی۔ مشتری کے ساتھ جُڑے رہیے۔", "roman": "", "sfx": ["deep rolling thunder"], "tail": 2.2}
+ ]
+}
