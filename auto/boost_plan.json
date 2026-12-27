@@ -17,5 +17,127 @@
    "pick": "best eligible (>=5 days, allowed series): 225 views, 2 saves"
   }
  ],
- "weeks": []
+ "weeks": [
+  {
+   "week": "2026-12-20..2026-12-26 vs 2026-12-13..2026-12-19",
+   "made": "2026-12-27",
+   "instagram_daily_views": {
+    "afrozmerchant": [
+     26407,
+     27405
+    ],
+    "mushtarigems": [
+     4602,
+     20169
+    ],
+    "mushtaricartoon": [
+     1912,
+     12720
+    ],
+    "mushtarieneki": [
+     2076,
+     2492
+    ],
+    "mushtariewafa": [
+     627,
+     622
+    ],
+    "mushtaritrader": [
+     404,
+     852
+    ],
+    "mushtariperfume": [
+     201,
+     400
+    ],
+    "mushtarifancylights": [
+     109,
+     244
+    ]
+   },
+   "instagram_new_followers": {
+    "afrozmerchant": [
+     656,
+     221
+    ],
+    "mushtarigems": [
+     20,
+     135
+    ]
+   },
+   "instagram_followers_now": {
+    "afrozmerchant": 3559,
+    "mushtarigems": 440,
+    "mushtarieneki": 32,
+    "mushtaricartoon": 27,
+    "mushtariewafa": 10,
+    "mushtaritrader": 10,
+    "mushtariperfume": 9,
+    "mushtarifancylights": 1
+   },
+   "facebook_daily_reach_sum": {
+    "CHALO NEKI KE TARAF": [
+     2999,
+     9746
+    ],
+    "Mushtari Trading Academy": [
+     1914,
+     6453
+    ],
+    "Wafa-e-Mushtari": [
+     585,
+     940
+    ],
+    "Mushtaricartoon": [
+     3,
+     13
+    ]
+   },
+   "facebook_new_follows": {
+    "CHALO NEKI KE TARAF": [
+     6,
+     48
+    ],
+    "Mushtari Trading Academy": [
+     8,
+     17
+    ],
+    "Wafa-e-Mushtari": [
+     3,
+     0
+    ],
+    "Mushtaricartoon": [
+     0,
+     0
+    ]
+   },
+   "facebook_followers_now": {
+    "CHALO NEKI KE TARAF": 64,
+    "Mushtari Trading Academy": 32,
+    "Wafa-e-Mushtari": 11,
+    "Mushtaricartoon": 0
+   },
+   "youtube": "not read: Windsor YouTube API quota used up for the day (resets midnight Pacific)",
+   "top_posts": {
+    "mushtarigems": "Neelam 'khatarnak pathar… magar sach kya hai?' 5,089 views 78 shares 82 saves; Marjan Quran hook 3,960; Feroza myth 3,004",
+    "mushtaricartoon": "'Ammi aakhir soti kab hain? 🥹' 2,745; 'Abbu ka tiffin roz khaali kyun aata tha?' 2,031",
+    "afrozmerchant": "'Woh roz kehta tha mere malik bahut achhe hain… aur main us ki tankhwah taal raha tha 💔' 1,536 views 176 shares",
+    "mushtarieneki": "'Ye ghaar sirf chaar haath lamba tha… magar duniya yahin se badli' 351",
+    "mushtaritrader": "'Gold ki ek Daily Candle mein 3 raaz' 281",
+    "mushtariewafa": "'Hawa thak gayi… magar dil ka diya nahi bujha' 131",
+    "mushtariperfume": "'Silver lover ho? Aaj chaandi chamki?' 163",
+    "mushtarifancylights": "'Ye deewar pe lagao, phir dekho' 112"
+   },
+   "findings": [
+    "Gems: myth hook 'Log kehte hain… magar sach kya hai?' and Quran-name hooks keep winning (top 3 of all brands); followers +135 this week vs +20.",
+    "Cartoons: a child's question about a parent's hidden effort wins again (2,745 and 2,031).",
+    "Afroz: views flat, new followers down 656 -> 221; first-person employer/honesty sabaq gets the most shares (176).",
+    "Trial reels: V003 trial 270 views vs source 227 (slightly better), L002 trial 84 vs source 199 (worse): no clear gain yet.",
+    "Facebook Cartoons page reach about 0 for two weeks while the other 3 pages grew (Neki follows 6 -> 48).",
+    "Best hour and tagged vs untagged not measured this week (no post time field pulled; almost every post is tagged)."
+   ],
+   "brands_over_1000": [],
+   "suggestion": "Mushtaricartoon Facebook page: reach ~0 and 0 followers for 2 weeks; the user should check the page in Facebook (restriction or page setup)."
+  }
+ ]
 }
