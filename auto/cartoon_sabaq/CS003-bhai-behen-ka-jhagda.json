@@ -1,0 +1,329 @@
+{
+ "look": "3d animated",
+ "art": "3d",
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "subtitle": "",
+ "series": "گھر کی کہانیاں",
+ "part": "مشتری کارٹونز",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  80,
+  125
+ ],
+ "id": "CS003",
+ "slug": "bhai-behen-ka-jhagda",
+ "title": "بھائی بہن کا جھگڑا",
+ "yt_title": "Bhai Behen Ka Jhagda | Ghar Ki Kahaniyan | Mushtari Cartoons",
+ "moral": "Bhai behen ittefaq se rahein: akeli lakdi toot jaati hai, gattha nahi",
+ "ref": "Surah Aal-e-Imran 3:103",
+ "note": "Ghar Ki Kahaniyan (MOTION_STORIES.md): no motion, saved family pictures + 1 new. Quran 3:103 meaning only (read: urd-fatehmuhammadja, eng-muhammadasad). The bundle-of-sticks image is an old folk parable; story and dialogue our own. CS003 taken before CS001/CS002 because those repeat F002 and F001.",
+ "characters": {
+  "hamza": "lib:f_hamza",
+  "sara": "lib:f_sara",
+  "dada": "lib:dada"
+ },
+ "new_pictures": {
+  "N1": {
+   "prompt": "In a warm Pakistani living room, a kind grandfather with a short white beard, round glasses and a white prayer cap (from the reference) holds up a bundle of thin wooden sticks tied with a string; a 13-year-old boy in a white school shirt and a 7-year-old girl wearing a pink head scarf that fully covers her hair (from the references) stand beside him watching curiously. Exactly three people.",
+   "refs": [
+    "assets/chars/kahani/f_hamza.jpg",
+    "assets/chars/kahani/f_sara.jpg",
+    "assets/chars/kahani/dada.jpg"
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "حمزہ اور سارہ کی روز ایک ہی لڑائی ہوتی: ٹی وی کا ریموٹ!",
+   "roman": "Hamza aur Sara ki roz ek hi larai hoti: TV ka REMOTE!",
+   "say": "हमज़ा और सारा की रोज़ एक ही लड़ाई होती: टीवी का रिमोट!",
+   "hl": [
+    "remote"
+   ],
+   "src": "F007/i4",
+   "veo2d": "The boy and the girl stand facing each other in the bedroom, arguing.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F007/i4) The boy and the girl stand facing each other in the bedroom, arguing.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ کہتا: کارٹون میں دیکھوں گا! سارہ کہتی: نہیں، میری باری ہے!",
+   "roman": "Hamza kehta: cartoon main dekhoonga! Sara kehti: nahi, meri BAARI hai!",
+   "say": "हमज़ा कहता: कार्टून मैं देखूँगा! सारा कहती: नहीं, मेरी बारी है!",
+   "hl": [
+    "baari"
+   ],
+   "src": "F005/i4",
+   "veo2d": "The boy holds a broom and the little girl covers her mouth, teasing each other.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i4) The boy holds a broom and the little girl covers her mouth, teasing each other.",
+   "move": "out"
+  },
+  {
+   "text": "دونوں ناراض ہو کر الگ الگ کمروں میں چلے گئے۔",
+   "roman": "Dono NARAZ ho kar alag alag kamron mein chale gaye.",
+   "say": "दोनों नाराज़ हो कर अलग अलग कमरों में चले गए।",
+   "hl": [
+    "naraz"
+   ],
+   "src": "F008/i9",
+   "veo2d": "The little girl in a pink head scarf looks out of the window, sad.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F008/i9) The little girl in a pink head scarf looks out of the window, sad.",
+   "move": "left"
+  },
+  {
+   "text": "حمزہ بھی منہ پھلائے بیٹھا تھا۔",
+   "roman": "Hamza bhi MUNH phulaye baitha tha.",
+   "say": "हमज़ा भी मुँह फुलाए बैठा था।",
+   "hl": [
+    "munh"
+   ],
+   "src": "F007/i11",
+   "veo2d": "The boy sits with his hand on his chin, sulking.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F007/i11) The boy sits with his hand on his chin, sulking.",
+   "move": "right"
+  },
+  {
+   "text": "دادا جان سب دیکھ رہے تھے۔ انہوں نے دونوں کو بلایا۔",
+   "roman": "Dada Jaan sab dekh rahe the. Unhon ne dono ko BULAYA.",
+   "say": "दादा जान सब देख रहे थे। उन्हों ने दोनों को बुलाया।",
+   "hl": [
+    "bulaya"
+   ],
+   "src": "F005/i2",
+   "veo2d": "The grandfather lowers his newspaper and looks at the children.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i2) The grandfather lowers his newspaper and looks at the children.",
+   "move": "in"
+  },
+  {
+   "text": "دادا کے ہاتھ میں پتلی لکڑیوں کا ایک گٹھا تھا۔",
+   "roman": "Dada ke haath mein patli lakdiyon ka ek GATTHA tha.",
+   "say": "दादा के हाथ में पतली लकड़ियों का एक गट्ठा था।",
+   "hl": [
+    "gattha"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "The grandfather holds up a bundle of thin sticks tied with a string, the children watch curiously.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) The grandfather holds up a bundle of thin sticks tied with a string, the children watch curiously.",
+   "move": "out"
+  },
+  {
+   "text": "انہوں نے ایک لکڑی حمزہ کو دی: اسے توڑو۔ حمزہ نے فوراً توڑ دی۔",
+   "roman": "Unhon ne ek lakdi Hamza ko di: ise todo. Hamza ne FAURAN tod di.",
+   "say": "उन्हों ने एक लकड़ी हमज़ा को दी: इसे तोड़ो। हमज़ा ने फ़ौरन तोड़ दी।",
+   "hl": [
+    "fauran"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Slow push in on the boy and the bundle of sticks.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) Slow push in on the boy and the bundle of sticks.",
+   "move": "left"
+  },
+  {
+   "text": "پھر پورا گٹھا دیا: اب اسے توڑو!",
+   "roman": "Phir POORA gattha diya: ab ise todo!",
+   "say": "फिर पूरा गट्ठा दिया: अब इसे तोड़ो!",
+   "hl": [
+    "poora"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "The camera moves across the bundle of sticks.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) The camera moves across the bundle of sticks.",
+   "move": "right"
+  },
+  {
+   "text": "حمزہ نے پورا زور لگایا… مگر گٹھا نہیں ٹوٹا!",
+   "roman": "Hamza ne poora ZOR lagaya… magar gattha nahi toota!",
+   "say": "हमज़ा ने पूरा ज़ोर लगाया… मगर गट्ठा नहीं टूटा!",
+   "hl": [
+    "zor"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Slow zoom out from the bundle of sticks.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) Slow zoom out from the bundle of sticks.",
+   "move": "in"
+  },
+  {
+   "text": "دادا مسکرائے: اکیلی لکڑی کمزور ہوتی ہے، مل کر مضبوط۔",
+   "roman": "Dada muskuraye: akeli lakdi kamzor hoti hai, mil kar MAZBOOT.",
+   "say": "दादा मुस्कुराए: अकेली लकड़ी कमज़ोर होती है, मिल कर मज़बूत।",
+   "hl": [
+    "mazboot"
+   ],
+   "src": "F005/i5",
+   "veo2d": "The grandfather smiles in his armchair while the boy listens.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i5) The grandfather smiles in his armchair while the boy listens.",
+   "move": "out"
+  },
+  {
+   "text": "بھائی بہن بھی ایسے ہی ہیں۔ لڑیں گے تو ٹوٹ جائیں گے، ساتھ رہیں گے تو کوئی نہیں توڑ سکتا۔",
+   "roman": "Bhai behen bhi aise hi hain. Larenge to toot jayenge, SAATH rahenge to koi nahi tod sakta.",
+   "say": "भाई बहन भी ऐसे ही हैं। लड़ेंगे तो टूट जाएँगे, साथ रहेंगे तो कोई नहीं तोड़ सकता।",
+   "hl": [
+    "saath"
+   ],
+   "src": "F005/i17",
+   "veo2d": "The grandfather talks gently to both children in the living room.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i17) The grandfather talks gently to both children in the living room.",
+   "move": "left"
+  },
+  {
+   "text": "قرآن میں اللہ فرماتا ہے: سب مل کر اللہ کی رسی کو مضبوطی سے پکڑے رہو، اور آپس میں جدا نہ ہو۔",
+   "roman": "Quran mein Allah farmata hai: sab mil kar Allah ki RASSI ko mazbooti se pakde raho, aur aapas mein juda na ho.",
+   "say": "क़ुरआन में अल्लाह फ़रमाता है: सब मिल कर अल्लाह की रस्सी को मज़बूती से पकड़े रहो, और आपस में जुदा न हो।",
+   "hl": [
+    "rassi"
+   ],
+   "src": "F005/i3",
+   "veo2d": "The grandfather reads quietly in the warm living room.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i3) The grandfather reads quietly in the warm living room.",
+   "move": "right"
+  },
+  {
+   "text": "سارہ نے حمزہ کی طرف دیکھا۔ حمزہ نے سر جھکا لیا۔",
+   "roman": "Sara ne Hamza ki taraf dekha. Hamza ne SAR jhuka liya.",
+   "say": "सारा ने हमज़ा की तरफ़ देखा। हमज़ा ने सर झुका लिया।",
+   "hl": [
+    "sar"
+   ],
+   "src": "F002/i3",
+   "veo2d": "The little girl in a pink head scarf looks up with big eyes.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i3) The little girl in a pink head scarf looks up with big eyes.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ بولا: سارہ، آج تم اپنا کارٹون دیکھ لو۔",
+   "roman": "Hamza bola: Sara, aaj TUM apna cartoon dekh lo.",
+   "say": "हमज़ा बोला: सारा, आज तुम अपना कार्टून देख लो।",
+   "hl": [
+    "tum"
+   ],
+   "src": "F006/i7",
+   "veo2d": "The little girl whispers to her brother by the lamp, both smiling.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F006/i7) The little girl whispers to her brother by the lamp, both smiling.",
+   "move": "out"
+  },
+  {
+   "text": "سارہ مسکرائی: نہیں بھیا، آج ہم ساتھ مل کر دیکھیں گے!",
+   "roman": "Sara muskurayi: nahi bhaiya, aaj hum SAATH mil kar dekhenge!",
+   "say": "सारा मुस्कुराई: नहीं भैया, आज हम साथ मिल कर देखेंगे!",
+   "hl": [
+    "saath"
+   ],
+   "src": "F005/i0",
+   "veo2d": "The brother and sister sit together on the sofa, laughing.",
+   "cx": 0.6,
+   "fx": "none",
+   "img": "(saved picture F005/i0) The brother and sister sit together on the sofa, laughing.",
+   "move": "left"
+  },
+  {
+   "text": "اور دادا جان نے دونوں کو گلے لگا لیا۔",
+   "roman": "Aur Dada Jaan ne dono ko GALE laga liya.",
+   "say": "और दादा जान ने दोनों को गले लगा लिया।",
+   "hl": [
+    "gale"
+   ],
+   "src": "F005/i18",
+   "veo2d": "The grandfather hugs the boy warmly, the family smiles behind.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i18) The grandfather hugs the boy warmly, the family smiles behind.",
+   "move": "right"
+  },
+  {
+   "text": "اس دن کے بعد ریموٹ کی کوئی لڑائی نہیں ہوئی۔ دونوں باری باری دیکھتے، اور کبھی ساتھ مل کر۔",
+   "roman": "Us din ke baad remote ki koi LARAI nahi hui. Dono baari baari dekhte, aur kabhi saath mil kar.",
+   "say": "उस दिन के बाद रिमोट की कोई लड़ाई नहीं हुई। दोनों बारी बारी देखते, और कभी साथ मिल कर।",
+   "hl": [
+    "larai"
+   ],
+   "src": "F005/i1",
+   "veo2d": "The brother and sister sit together on the sofa, smiling.",
+   "cx": 0.6,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture F005/i1) The brother and sister sit together on the sofa, smiling."
+  },
+  {
+   "text": "دادا جان نے کہا: یاد رکھنا، جس گھر کے بھائی بہن ساتھ ہوں، وہ گھر سب سے مضبوط ہوتا ہے۔",
+   "roman": "Dada Jaan ne kaha: yaad rakhna, jis ghar ke bhai behen saath hon, woh ghar sab se MAZBOOT hota hai.",
+   "say": "दादा जान ने कहा: याद रखना, जिस घर के भाई बहन साथ हों, वो घर सब से मज़बूत होता है।",
+   "hl": [
+    "mazboot"
+   ],
+   "src": "F005/i16",
+   "veo2d": "The boy touches his grandfather's face lovingly, the grandfather laughs.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture F005/i16) The boy touches his grandfather's face lovingly, the grandfather laughs."
+  },
+  {
+   "text": "بھائی بہن کا رشتہ لکڑیوں کے گٹھے جیسا ہے: ساتھ رہو، مضبوط رہو۔",
+   "roman": "Bhai behen ka rishta lakdiyon ke gatthe jaisa hai: saath raho, MAZBOOT raho.",
+   "say": "भाई बहन का रिश्ता लकड़ियों के गट्ठे जैसा है: साथ रहो, मज़बूत रहो।",
+   "hl": [
+    "mazboot"
+   ],
+   "src": "F005/i19",
+   "veo2d": "The whole family sits together on the rooftop at sunset.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i19) The whole family sits together on the rooftop at sunset.",
+   "move": "in"
+  },
+  {
+   "text": "آج اپنے بھائی یا بہن سے پیار سے بات کریں، اور مل کر کھیلیں۔",
+   "roman": "Aaj apne bhai ya behen se PYAAR se baat karein, aur mil kar khelein.",
+   "say": "आज अपने भाई या बहन से प्यार से बात करें, और मिल कर खेलें।",
+   "hl": [
+    "pyaar"
+   ],
+   "src": "F005/i20",
+   "veo2d": "Warm sunset light over the family on the rooftop.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i20) Warm sunset light over the family on the rooftop.",
+   "move": "out"
+  }
+ ],
+ "outro": {
+  "text": "ایسی اور کہانیوں کے لیے، مشتری کارٹونز کو فالو کریں۔",
+  "say": "ऐसी और कहानियों के लिए, मुश्तरी कार्टून्स को फ़ॉलो करें।",
+  "roman": "Aisi aur kahaniyon ke liye, Mushtari Cartoons ko follow karein.",
+  "img_from_scene": 18
+ }
+}

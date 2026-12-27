@@ -1,0 +1,385 @@
+{
+ "id": "DB002",
+ "slug": "bhai-ki-fees",
+ "look": "2d animated",
+ "art": "2d",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "title": "بھائی کی فیس",
+ "subtitle": "",
+ "series": "دو بھائی",
+ "part": "افروز مرچنٹ",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  95,
+  150
+ ],
+ "yt_title": "Bhai Ki Fees | Do Bhai Sabaq Kahani | Afroz Merchant",
+ "moral": "Bare bhai ki khamosh qurbani pehchaniye: bhai hisaab nahi rakhte; rishtedaron ke saath ehsaan karein",
+ "ref": "Surah An-Nisa 4:36",
+ "note": "Do Bhai series (MOTION_STORIES.md, Plan B). Original story, cast Bilal (narrator) + Kashif (elder, kashif.jpg made in this render) + Abbu. 4 motion scenes (~20 s), 3 new pictures kept in auto/clips/DB002 for reuse. Quran 4:36 meaning only (read: urd-fatehmuhammadja, eng-muhammadasad), no Arabic voiced. DB002 rendered before DB001 because TI001 (sister's inheritance) posted on Afroz 2026-12-28 00:15 PKT; DB001 is also about inheritance.",
+ "characters": {
+  "bilal": "lib:bilal",
+  "kashif": "lib:kashif",
+  "abbu": "lib:abbu"
+ },
+ "new_pictures": {
+  "N1": {
+   "prompt": "Kashif (the bearded man in the grey shalwar kameez from the reference) working as a labourer on the flat roof of a simple Pakistani village house in warm afternoon light, lifting an iron pan of wet cement onto his shoulder, sweat and dust on his face and clothes, bricks and a ladder nearby. One person only.",
+   "refs": [
+    "assets/chars/kahani/kashif.jpg",
+    "assets/chars/kahani/bilal.jpg",
+    "assets/chars/kahani/abbu.jpg"
+   ]
+  },
+  "N2": {
+   "prompt": "Close view inside an old open tin trunk on a mud floor at night in lantern light: a small dusty brass school trophy cup without any writing and a faded old blue school bag, folded old clothes. No people.",
+   "refs": [
+    "assets/chars/kahani/abbu.jpg"
+   ]
+  },
+  "N3": {
+   "prompt": "On the flat roof of a simple Pakistani village house at sunset: Bilal (the slim young man in the olive-green shalwar kameez from the reference) hugs his elder brother Kashif (the bearded man in the grey shalwar kameez from the reference, dusty hands with cement), both emotional with wet eyes. Exactly two people.",
+   "refs": [
+    "assets/chars/kahani/kashif.jpg",
+    "assets/chars/kahani/bilal.jpg",
+    "assets/chars/kahani/abbu.jpg"
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "میں سمجھتا تھا میرے بڑے بھائی کاشف پڑھائی میں کمزور تھے… اسی لیے اسکول چھوڑ دیا۔",
+   "roman": "Main samajhta tha mere bare bhai Kashif parhai mein KAMZOR the… isi liye school chhor diya.",
+   "say": "मैं समझता था मेरे बड़े भाई काशिफ़ पढ़ाई में कमज़ोर थे… इसी लिए स्कूल छोड़ दिया।",
+   "hl": [
+    "kamzor"
+   ],
+   "src": "AS001/i18",
+   "veo2d": "The young man stands in the narrow brick lane at sunset, looks back over his shoulder thoughtfully.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS001/i18) The young man stands in the narrow brick lane at sunset, looks back over his shoulder thoughtfully.",
+   "move": "in"
+  },
+  {
+   "text": "میں کالج گیا، ڈگری لی، اور آج شہر میں میرا اپنا دفتر ہے۔",
+   "roman": "Main college gaya, degree li, aur aaj shehar mein mera apna DAFTAR hai.",
+   "say": "मैं कॉलेज गया, डिग्री ली, और आज शहर में मेरा अपना दफ़्तर है।",
+   "hl": [
+    "daftar"
+   ],
+   "src": "AS004/i2",
+   "veo2d": "The young man works at a laptop by a big city window at dusk.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS004/i2) The young man works at a laptop by a big city window at dusk.",
+   "move": "out"
+  },
+  {
+   "text": "اور کاشف بھائی؟ وہ آج بھی گاؤں میں مزدوری کرتے ہیں۔",
+   "roman": "Aur Kashif bhai? Woh aaj bhi gaon mein MAZDOORI karte hain.",
+   "say": "और काशिफ़ भाई? वो आज भी गाँव में मज़दूरी करते हैं।",
+   "hl": [
+    "mazdoori"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "The elder brother lifts a heavy pan of cement onto his shoulder on a village rooftop, wipes sweat from his forehead with his sleeve, dust floats in warm afternoon light.",
+   "cx": 0.5,
+   "fx": "none",
+   "motion": true,
+   "img": "(saved picture NEW/N1) The elder brother lifts a heavy pan of cement onto his shoulder on a village rooftop, wipes sweat from his forehead with his sleeve, dust floats in warm afternoon light."
+  },
+  {
+   "text": "جب بھی گھر جاتا، ان کے پھٹے ہاتھ دیکھ کر مجھے شرم سی آتی۔",
+   "roman": "Jab bhi ghar jaata, un ke PHATE HAATH dekh kar mujhe sharam si aati.",
+   "say": "जब भी घर जाता, उन के फटे हाथ देख कर मुझे शर्म सी आती।",
+   "hl": [
+    "phate haath"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Slow push in on the elder brother's rough dusty hands holding the cement pan.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) Slow push in on the elder brother's rough dusty hands holding the cement pan.",
+   "move": "right"
+  },
+  {
+   "text": "دل میں سوچتا: اگر پڑھ لیتے، تو آج یہ حال نہ ہوتا۔",
+   "roman": "Dil mein sochta: agar parh lete, to aaj ye HAAL na hota.",
+   "say": "दिल में सोचता: अगर पढ़ लेते, तो आज ये हाल न होता।",
+   "hl": [
+    "haal"
+   ],
+   "src": "AS004/i9",
+   "veo2d": "The young man stands by the city window with a phone, looking out at the night lights.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS004/i9) The young man stands by the city window with a phone, looking out at the night lights.",
+   "move": "in"
+  },
+  {
+   "text": "اس سال ابو نے بلایا۔ گھر کی چھت کی مرمت تھی۔",
+   "roman": "Is saal Abbu ne bulaya. Ghar ki CHHAT ki marammat thi.",
+   "say": "इस साल अब्बू ने बुलाया। घर की छत की मरम्मत थी।",
+   "hl": [
+    "chhat"
+   ],
+   "src": "AS004/i10",
+   "veo2d": "The young man sits by a bus window at night, the road lights pass by.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS004/i10) The young man sits by a bus window at night, the road lights pass by.",
+   "move": "out"
+  },
+  {
+   "text": "ابو چارپائی پر بیٹھے تھے، اور کاشف بھائی مزدوروں کے ساتھ چھت پر۔",
+   "roman": "Abbu charpai par baithe the, aur Kashif bhai mazdooron ke saath CHHAT par.",
+   "say": "अब्बू चारपाई पर बैठे थे, और काशिफ़ भाई मज़दूरों के साथ छत पर।",
+   "hl": [
+    "chhat"
+   ],
+   "src": "AS004/i12",
+   "veo2d": "The old father sits on the charpai as the young man arrives at the wooden door with a bag.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS004/i12) The old father sits on the charpai as the young man arrives at the wooden door with a bag.",
+   "move": "left"
+  },
+  {
+   "text": "میں نے ابو سے کہا: بھائی کو بھی پڑھایا ہوتا، تو آج میری طرح ہوتے۔",
+   "roman": "Main ne Abbu se kaha: bhai ko bhi PARHAYA hota, to aaj meri tarah hote.",
+   "say": "मैं ने अब्बू से कहा: भाई को भी पढ़ाया होता, तो आज मेरी तरह होते।",
+   "hl": [
+    "parhaya"
+   ],
+   "src": "AS005/i9",
+   "veo2d": "The young man stands and gestures while talking to the old father on the charpai.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS005/i9) The young man stands and gestures while talking to the old father on the charpai.",
+   "move": "right"
+  },
+  {
+   "text": "ابو خاموش ہو گئے… پھر اندر سے ایک پرانا صندوق لے آئے۔",
+   "roman": "Abbu khamosh ho gaye… phir andar se ek purana SANDOOQ le aaye.",
+   "say": "अब्बू ख़ामोश हो गए… फिर अंदर से एक पुराना संदूक़ ले आए।",
+   "hl": [
+    "sandooq"
+   ],
+   "src": "AS002/i7",
+   "veo2d": "The old father sits silent on the charpai, lowers his head.",
+   "cx": 0.35,
+   "fx": "none",
+   "img": "(saved picture AS002/i7) The old father sits silent on the charpai, lowers his head.",
+   "move": "in"
+  },
+  {
+   "text": "صندوق میں ایک چھوٹی سی ٹرافی تھی، اور ایک پرانا اسکول بیگ۔",
+   "roman": "Sandooq mein ek chhoti si TRAFI thi, aur ek purana school bag.",
+   "say": "संदूक़ में एक छोटी सी ट्रॉफ़ी थी, और एक पुराना स्कूल बैग।",
+   "hl": [
+    "trafi"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "The lid of the old tin trunk slowly opens, warm lantern light falls on a small dusty brass trophy cup and a faded school bag inside, dust sparkles in the light.",
+   "cx": 0.5,
+   "fx": "none",
+   "motion": true,
+   "img": "(saved picture NEW/N2) The lid of the old tin trunk slowly opens, warm lantern light falls on a small dusty brass trophy cup and a faded school bag inside, dust sparkles in the light."
+  },
+  {
+   "text": "ابو بولے: یہ کاشف کی ہے۔ ہر سال کلاس میں اوّل آتا تھا۔",
+   "roman": "Abbu bole: ye Kashif ki hai. Har saal class mein AWWAL aata tha.",
+   "say": "अब्बू बोले: ये काशिफ़ की है। हर साल क्लास में अव्वल आता था।",
+   "hl": [
+    "awwal"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "Slow push in on the small brass trophy in the trunk.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N2) Slow push in on the small brass trophy in the trunk.",
+   "move": "left"
+  },
+  {
+   "text": "میرے پاؤں تلے سے زمین نکل گئی۔",
+   "roman": "Mere paon tale se ZAMEEN nikal gayi.",
+   "say": "मेरे पाँव तले से ज़मीन निकल गई।",
+   "hl": [
+    "zameen"
+   ],
+   "src": "AS001/i19",
+   "veo2d": "The young man stands frozen in the lane, shocked face.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS001/i19) The young man stands frozen in the lane, shocked face.",
+   "move": "right"
+  },
+  {
+   "text": "جس سال میرا کالج شروع ہونا تھا، اسی سال فصل تباہ ہو گئی تھی۔",
+   "roman": "Jis saal mera college shuru hona tha, usi saal FASAL tabah ho gayi thi.",
+   "say": "जिस साल मेरा कॉलेज शुरू होना था, उसी साल फ़सल तबाह हो गई थी।",
+   "hl": [
+    "fasal"
+   ],
+   "src": "AS002/i8",
+   "veo2d": "The old father sits on the charpai with his head down, the young man stands beside him.",
+   "cx": 0.35,
+   "fx": "none",
+   "img": "(saved picture AS002/i8) The old father sits on the charpai with his head down, the young man stands beside him.",
+   "move": "in"
+  },
+  {
+   "text": "گھر میں صرف ایک بیٹے کی فیس کے پیسے تھے۔",
+   "roman": "Ghar mein sirf EK bete ki fees ke paise the.",
+   "say": "घर में सिर्फ़ एक बेटे की फ़ीस के पैसे थे।",
+   "hl": [
+    "ek"
+   ],
+   "src": "AS004/i18",
+   "veo2d": "The old father sits alone on the charpai by a lantern at night, looking down sadly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS004/i18) The old father sits alone on the charpai by a lantern at night, looking down sadly.",
+   "move": "out"
+  },
+  {
+   "text": "رات کو کاشف نے ابو سے کہا: ابو، بلال کو بھیج دیں… میں کام کر لوں گا۔",
+   "roman": "Raat ko Kashif ne Abbu se kaha: Abbu, Bilal ko bhej dein… main KAAM kar loonga.",
+   "say": "रात को काशिफ़ ने अब्बू से कहा: अब्बू, बिलाल को भेज दें… मैं काम कर लूँगा।",
+   "hl": [
+    "kaam"
+   ],
+   "src": "assets/chars/kahani/kashif.jpg",
+   "veo2d": "The elder brother stands in the courtyard, calm and serious.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture assets/chars/kahani/kashif.jpg) The elder brother stands in the courtyard, calm and serious.",
+   "move": "left"
+  },
+  {
+   "text": "اور مجھ سے کہہ دیا گیا: بھائی کا دل پڑھائی میں نہیں لگتا۔",
+   "roman": "Aur mujh se keh diya gaya: bhai ka dil parhai mein nahi LAGTA.",
+   "say": "और मुझ से कह दिया गया: भाई का दिल पढ़ाई में नहीं लगता।",
+   "hl": [
+    "lagta"
+   ],
+   "src": "AS004/i12",
+   "veo2d": "The young man stands at the door with his bag, the old father on the charpai looks away.",
+   "cx": 0.7,
+   "fx": "none",
+   "img": "(saved picture AS004/i12) The young man stands at the door with his bag, the old father on the charpai looks away.",
+   "move": "right"
+  },
+  {
+   "text": "میں سیڑھیاں چڑھ کر چھت پر گیا۔",
+   "roman": "Main seedhiyan charh kar CHHAT par gaya.",
+   "say": "मैं सीढ़ियाँ चढ़ कर छत पर गया।",
+   "hl": [
+    "chhat"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "The elder brother on the rooftop turns his head as if someone arrives.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) The elder brother on the rooftop turns his head as if someone arrives.",
+   "move": "in"
+  },
+  {
+   "text": "کاشف بھائی کے ہاتھوں پر سیمنٹ لگا تھا۔ میں نے وہ ہاتھ چوم لیے۔",
+   "roman": "Kashif bhai ke haathon par cement laga tha. Main ne woh HAATH choom liye.",
+   "say": "काशिफ़ भाई के हाथों पर सीमेंट लगा था। मैं ने वो हाथ चूम लिए।",
+   "hl": [
+    "haath"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "On the village rooftop at sunset the younger brother bends and kisses the dusty hands of the elder brother, the elder brother looks down surprised and moved.",
+   "cx": 0.5,
+   "fx": "none",
+   "motion": true,
+   "img": "(saved picture NEW/N3) On the village rooftop at sunset the younger brother bends and kisses the dusty hands of the elder brother, the elder brother looks down surprised and moved."
+  },
+  {
+   "text": "بھائی، آپ نے کبھی بتایا کیوں نہیں؟",
+   "roman": "Bhai, aap ne kabhi BATAYA kyun nahi?",
+   "say": "भाई, आप ने कभी बताया क्यों नहीं?",
+   "hl": [
+    "bataya"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "Slow push in on the two brothers on the rooftop at sunset.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N3) Slow push in on the two brothers on the rooftop at sunset.",
+   "move": "left"
+  },
+  {
+   "text": "وہ مسکرائے: چھوٹے، بھائی حساب نہیں رکھتے۔",
+   "roman": "Woh muskuraye: chhote, bhai HISAAB nahi rakhte.",
+   "say": "वो मुस्कुराए: छोटे, भाई हिसाब नहीं रखते।",
+   "hl": [
+    "hisaab"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "The elder brother smiles with wet eyes, pulls the younger brother into a tight hug, warm sunset light behind them.",
+   "cx": 0.5,
+   "fx": "none",
+   "motion": true,
+   "img": "(saved picture NEW/N3) The elder brother smiles with wet eyes, pulls the younger brother into a tight hug, warm sunset light behind them."
+  },
+  {
+   "text": "بڑے بھائی کی خاموش قربانیاں اکثر نظر نہیں آتیں۔",
+   "roman": "Bare bhai ki khamosh QURBANIYAN aksar nazar nahi aatin.",
+   "say": "बड़े भाई की ख़ामोश क़ुर्बानियाँ अक्सर नज़र नहीं आतीं।",
+   "hl": [
+    "qurbaniyan"
+   ],
+   "src": "AS001/i19",
+   "veo2d": "The young man walks slowly out of the lane at sunset.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS001/i19) The young man walks slowly out of the lane at sunset.",
+   "move": "in"
+  },
+  {
+   "text": "قرآن میں اللہ نے ماں باپ اور رشتہ داروں کے ساتھ احسان کا حکم دیا ہے۔",
+   "roman": "Quran mein Allah ne maa baap aur rishtedaron ke saath EHSAAN ka hukm diya hai.",
+   "say": "क़ुरआन में अल्लाह ने माँ बाप और रिश्तेदारों के साथ एहसान का हुक्म दिया है।",
+   "hl": [
+    "ehsaan"
+   ],
+   "src": "AS004/i19",
+   "veo2d": "Soft light moves over the open book on the wooden stand in the quiet room.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS004/i19) Soft light moves over the open book on the wooden stand in the quiet room.",
+   "move": "out"
+  },
+  {
+   "text": "آج اپنے بھائی کو ایک کال ضرور کریں… اور شکریہ کہیں۔",
+   "roman": "Aaj apne bhai ko ek CALL zaroor karein… aur shukriya kahein.",
+   "say": "आज अपने भाई को एक कॉल ज़रूर करें… और शुक्रिया कहें।",
+   "hl": [
+    "call"
+   ],
+   "src": "AS004/i9",
+   "veo2d": "The young man stands by the window and lifts the phone to his ear, a soft smile.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS004/i9) The young man stands by the window and lifts the phone to his ear, a soft smile.",
+   "move": "left"
+  }
+ ],
+ "outro": {
+  "text": "ایسے اور سبق کے لیے، افروز مرچنٹ کو فالو کریں۔",
+  "say": "ऐसे और सबक़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "roman": "Aise aur sabaq ke liye, Afroz Merchant ko follow karein.",
+  "img_from_scene": 19
+ }
+}

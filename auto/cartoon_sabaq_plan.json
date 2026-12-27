@@ -9,31 +9,46 @@
    "id": "CS001",
    "slug": "ammi-ki-thakan",
    "idea": "Hamza Ammi ki baat nahi sunta; ek din Ammi bimar, Hamza aur Sara ghar sambhalte hain aur samajhte hain Ammi kitna kaam karti hain; sabaq: maa ka kehna maano, madad karo",
-   "status": "todo"
+   "status": "todo",
+   "note_overlap": "repeats F002 (Ammi aakhir soti kab hain): rewrite with a new angle before rendering"
   },
   {
    "id": "CS002",
    "slug": "abbu-ki-chappal",
    "idea": "Hamza naye joote ki zid karta hai; dekhta hai Abbu ki chappal tooti hui; apne paise Abbu ke liye; sabaq: maa baap ki qurbani pehchano",
-   "status": "todo"
+   "status": "todo",
+   "note_overlap": "repeats F001 (Abbu ki purani chappal): rewrite with a new angle before rendering"
   },
   {
    "id": "CS003",
    "slug": "bhai-behen-ka-jhagda",
    "idea": "Hamza aur Sara remote par larte hain; Dada ek lakdi ka gattha dikhate hain: akeli toot jaati hai, saath nahi; sabaq: ittefaq",
-   "status": "todo"
+   "status": "rendered",
+   "file": "cartoons/sabaq/CS003-bhai-behen-ka-jhagda.mp4",
+   "script": "auto/cartoon_sabaq/CS003-bhai-behen-ka-jhagda.json",
+   "duration": 89.0,
+   "credits": "~2,000 (1 new picture 612 + voice)",
+   "rendered_utc": "2026-12-27T20:10Z",
+   "checks": "talaffuz all ok; sheet ok (Sara hair covered)"
   },
   {
    "id": "CS004",
    "slug": "dada-ki-kahani",
    "idea": "Bachche Dada ko purana samajh kar nazar andaz karte hain; Dada ki purani diary se pata chalta hai woh kitne bahadur the; sabaq: buzurgon ka adab",
-   "status": "todo"
+   "status": "todo",
+   "note_overlap": "Dada ki purani diary repeats F004 (Dada ki ainak, purana sandooq) and TI001 diary: rewrite before rendering"
   },
   {
    "id": "CS005",
    "slug": "chacha-ki-madad",
    "idea": "Chacha ki dukaan mein aag; Hamza ki family apni bachat se madad karti hai; sabaq: rishtedaron se silah rehmi",
-   "status": "todo"
+   "status": "rendered",
+   "file": "cartoons/sabaq/CS005-chacha-ki-madad.mp4",
+   "script": "auto/cartoon_sabaq/CS005-chacha-ki-madad.json",
+   "duration": 80.4,
+   "credits": "~1,800 (1 new picture 612 + voice)",
+   "rendered_utc": "2026-12-27T20:30Z",
+   "checks": "talaffuz all ok; sheet ok after swapping 4 mismatched pictures"
   },
   {
    "id": "CS006",

@@ -1,0 +1,328 @@
+{
+ "look": "3d animated",
+ "art": "3d",
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "subtitle": "",
+ "series": "گھر کی کہانیاں",
+ "part": "مشتری کارٹونز",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  80,
+  125
+ ],
+ "id": "CS005",
+ "slug": "chacha-ki-madad",
+ "title": "چاچا کی مدد",
+ "yt_title": "Chacha Ki Madad | Ghar Ki Kahaniyan | Mushtari Cartoons",
+ "moral": "Rishtedaron ka khayal (silah rehmi): rishte paison se bare hote hain",
+ "ref": "Sahih Bukhari 5986",
+ "note": "Ghar Ki Kahaniyan (MOTION_STORIES.md): no motion, saved family pictures + 1 new. Hadith Sahih Bukhari 5986 (read: eng-bukhari 5986, Anas bin Malik: 'Whoever loves that he be granted more wealth and that his lease of life be prolonged then he should keep good relations with his kith and kin'), meaning only, no Arabic voiced. Chacha Jaan = Abbu's elderly uncle (f_chacha picture). CS005 taken before CS004 because CS004 (Dada's old diary) repeats F004 and TI001.",
+ "characters": {
+  "hamza": "lib:f_hamza",
+  "abbu": "lib:f_abbu",
+  "chacha": "lib:f_chacha"
+ },
+ "new_pictures": {
+  "N1": {
+   "prompt": "Morning in a Pakistani bazaar: a small general store with burnt black shelves and thin grey smoke still rising, a kind elderly man with a neat white beard, round glasses, a white prayer cap, grey shalwar kameez and a dark brown waistcoat (from the reference) sits on a stool outside it with his head down, sad. One person only.",
+   "refs": [
+    "assets/chars/kahani/f_chacha.jpg",
+    "assets/chars/kahani/f_abbu.jpg"
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "ایک صبح خبر آئی: چاچا جان کی دکان میں آگ لگ گئی!",
+   "roman": "Ek subah khabar aayi: Chacha Jaan ki dukaan mein AAG lag gayi!",
+   "say": "एक सुबह ख़बर आई: चाचा जान की दुकान में आग लग गई!",
+   "hl": [
+    "aag"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Smoke rises from the burnt little shop, the old man sits outside sadly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) Smoke rises from the burnt little shop, the old man sits outside sadly.",
+   "move": "in"
+  },
+  {
+   "text": "شکر ہے چاچا جان بچ گئے، مگر سارا سامان جل گیا۔",
+   "roman": "Shukr hai Chacha Jaan bach gaye, magar saara SAAMAN jal gaya.",
+   "say": "शुक्र है चाचा जान बच गए, मगर सारा सामान जल गया।",
+   "hl": [
+    "saaman"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Slow push in on the burnt shelves and the sad old man.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) Slow push in on the burnt shelves and the sad old man.",
+   "move": "out"
+  },
+  {
+   "text": "یہ وہی دکان تھی جہاں سے حمزہ بچپن سے ٹافی لینے جاتا تھا۔",
+   "roman": "Ye wahi DUKAAN thi jahan se Hamza bachpan se toffee lene jaata tha.",
+   "say": "ये वही दुकान थी जहाँ से हमज़ा बचपन से टॉफ़ी लेने जाता था।",
+   "hl": [
+    "dukaan"
+   ],
+   "src": "F004/i12",
+   "veo2d": "The elderly shopkeeper smiles behind the counter of colourful bottles.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F004/i12) The elderly shopkeeper smiles behind the counter of colourful bottles.",
+   "move": "left"
+  },
+  {
+   "text": "ابو فوراً حمزہ کو لے کر وہاں پہنچے۔",
+   "roman": "Abbu FAURAN Hamza ko le kar wahan pahunche.",
+   "say": "अब्बू फ़ौरन हमज़ा को ले कर वहाँ पहुँचे।",
+   "hl": [
+    "fauran"
+   ],
+   "src": "F008/i13",
+   "veo2d": "The father and the boy walk quickly through the street.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F008/i13) The father and the boy walk quickly through the street.",
+   "move": "right"
+  },
+  {
+   "text": "چاچا جان خاموش بیٹھے تھے، آنکھوں میں آنسو تھے۔",
+   "roman": "Chacha Jaan khamosh baithe the, aankhon mein AANSU the.",
+   "say": "चाचा जान ख़ामोश बैठे थे, आँखों में आँसू थे।",
+   "hl": [
+    "aansu"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Slow zoom on the old man's sad face.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) Slow zoom on the old man's sad face.",
+   "move": "in"
+  },
+  {
+   "text": "گھر آ کر ابو نے امی سے بات کی۔",
+   "roman": "Ghar aa kar Abbu ne Ammi se BAAT ki.",
+   "say": "घर आ कर अब्बू ने अम्मी से बात की।",
+   "hl": [
+    "baat"
+   ],
+   "src": "F001/i3",
+   "veo2d": "The mother hands a glass of water to the tired father on the sofa.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F001/i3) The mother hands a glass of water to the tired father on the sofa.",
+   "move": "out"
+  },
+  {
+   "text": "ابو نے بچت کا ڈبہ نکالا۔",
+   "roman": "Abbu ne BACHAT ka dabba nikala.",
+   "say": "अब्बू ने बचत का डब्बा निकाला।",
+   "hl": [
+    "bachat"
+   ],
+   "src": "F005/i7",
+   "veo2d": "The father and the boy open an old tin box of saved money.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i7) The father and the boy open an old tin box of saved money.",
+   "move": "left"
+  },
+  {
+   "text": "امی بولیں: مصیبت میں اپنے کام نہ آئیں، تو کون آئے گا؟",
+   "roman": "Ammi bolin: musibat mein APNE kaam na aayein, to kaun aayega?",
+   "say": "अम्मी बोलीं: मुसीबत में अपने काम न आएँ, तो कौन आएगा?",
+   "hl": [
+    "apne"
+   ],
+   "src": "F006/i2",
+   "veo2d": "The mother in a maroon head scarf pours tea and speaks gently.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F006/i2) The mother in a maroon head scarf pours tea and speaks gently.",
+   "move": "right"
+  },
+  {
+   "text": "حمزہ نے دیکھا: یہی پیسے تو نئی سائیکل کے لیے جمع ہو رہے تھے۔",
+   "roman": "Hamza ne dekha: yahi paise to nayi CYCLE ke liye jama ho rahe the.",
+   "say": "हमज़ा ने देखा: यही पैसे तो नई साइकिल के लिए जमा हो रहे थे।",
+   "hl": [
+    "cycle"
+   ],
+   "src": "F005/i15",
+   "veo2d": "The boy rests his chin on his hand, thinking hard.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i15) The boy rests his chin on his hand, thinking hard.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ کا دل اداس ہوا… پھر اس نے اپنا گلّک بھی اٹھا لیا۔",
+   "roman": "Hamza ka dil udaas hua… phir us ne apna GULLAK bhi utha liya.",
+   "say": "हमज़ा का दिल उदास हुआ… फिर उस ने अपना गुल्लक भी उठा लिया।",
+   "hl": [
+    "gullak"
+   ],
+   "src": "F008/i0",
+   "veo2d": "The boy sits on the floor with his broken clay piggy bank, counting coins and notes.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F008/i0) The boy sits on the floor with his broken clay piggy bank, counting coins and notes.",
+   "move": "out"
+  },
+  {
+   "text": "ابو نے پوچھا: بیٹا، یہ کیوں؟",
+   "roman": "Abbu ne poocha: beta, ye KYUN?",
+   "say": "अब्बू ने पूछा: बेटा, ये क्यों?",
+   "hl": [
+    "kyun"
+   ],
+   "src": "F008/i12",
+   "veo2d": "The father sits with the boy by the lamp, looking at him gently.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F008/i12) The father sits with the boy by the lamp, looking at him gently.",
+   "move": "left"
+  },
+  {
+   "text": "حمزہ بولا: ابو، سائیکل پھر آ جائے گی۔ چاچا جان کی دکان پہلے۔",
+   "roman": "Hamza bola: Abbu, cycle phir aa jayegi. Chacha Jaan ki DUKAAN pehle.",
+   "say": "हमज़ा बोला: अब्बू, साइकिल फिर आ जाएगी। चाचा जान की दुकान पहले।",
+   "hl": [
+    "dukaan"
+   ],
+   "src": "F008/i4",
+   "veo2d": "The boy smiles holding his saved money.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F008/i4) The boy smiles holding his saved money.",
+   "move": "right"
+  },
+  {
+   "text": "ابو کی آنکھیں بھر آئیں، اور انہوں نے حمزہ کو گلے لگا لیا۔",
+   "roman": "Abbu ki aankhen bhar aayin, aur unhon ne Hamza ko GALE laga liya.",
+   "say": "अब्बू की आँखें भर आईं, और उन्हों ने हमज़ा को गले लगा लिया।",
+   "hl": [
+    "gale"
+   ],
+   "src": "F006/i16",
+   "veo2d": "The father hugs the boy tightly, the mother and sister watch.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F006/i16) The father hugs the boy tightly, the mother and sister watch.",
+   "move": "in"
+  },
+  {
+   "text": "اگلے دن سب مل کر چاچا جان کے پاس گئے۔",
+   "roman": "Agle din sab mil kar Chacha Jaan ke PAAS gaye.",
+   "say": "अगले दिन सब मिल कर चाचा जान के पास गए।",
+   "hl": [
+    "paas"
+   ],
+   "src": "F003/i15",
+   "veo2d": "The father and the boy stand at the door of the elderly man.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i15) The father and the boy stand at the door of the elderly man.",
+   "move": "out"
+  },
+  {
+   "text": "چاچا جان نے حمزہ کے سر پر ہاتھ رکھا اور دعا دی۔",
+   "roman": "Chacha Jaan ne Hamza ke sar par haath rakha aur DUA di.",
+   "say": "चाचा जान ने हमज़ा के सर पर हाथ रखा और दुआ दी।",
+   "hl": [
+    "dua"
+   ],
+   "src": "F008/i16",
+   "veo2d": "The elderly man puts his hand on the boy's head with a warm smile.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F008/i16) The elderly man puts his hand on the boy's head with a warm smile.",
+   "move": "left"
+  },
+  {
+   "text": "کچھ ہفتوں میں دکان پھر سے کھل گئی۔",
+   "roman": "Kuch hafton mein dukaan phir se KHUL gayi.",
+   "say": "कुछ हफ़्तों में दुकान फिर से खुल गई।",
+   "hl": [
+    "khul"
+   ],
+   "src": "F004/i13",
+   "veo2d": "The elderly shopkeeper smiles behind the counter of colourful bottles, the father and the boy in front.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F004/i13) The elderly shopkeeper smiles behind the counter of colourful bottles, the father and the boy in front.",
+   "move": "right"
+  },
+  {
+   "text": "چاچا جان نے پہلے دن کی پہلی ٹافی مسکرا کر حمزہ کو دی۔",
+   "roman": "Chacha Jaan ne pehle din ki pehli TOFFEE muskura kar Hamza ko di.",
+   "say": "चाचा जान ने पहले दिन की पहली टॉफ़ी मुस्कुरा कर हमज़ा को दी।",
+   "hl": [
+    "toffee"
+   ],
+   "src": "F004/i13",
+   "veo2d": "The elderly shopkeeper smiles at the boy across the counter of colourful bottles.",
+   "cx": 0.3,
+   "fx": "none",
+   "img": "(saved picture F004/i13) The elderly shopkeeper smiles at the boy across the counter of colourful bottles.",
+   "move": "in"
+  },
+  {
+   "text": "نبی کریم ﷺ نے فرمایا: جو چاہے کہ اس کا رزق بڑھے اور عمر لمبی ہو، وہ رشتہ داروں سے اچھا سلوک کرے۔",
+   "roman": "Nabi Kareem sallallahu alaihi wasallam ne farmaya: jo chahe ke us ka rizq barhe aur umar lambi ho, woh RISHTEDARON se achha sulook kare.",
+   "say": "नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: जो चाहे कि उस का रिज़्क़ बढ़े और उम्र लंबी हो, वो रिश्तेदारों से अच्छा सुलूक करे।",
+   "hl": [
+    "rishtedaron"
+   ],
+   "src": "F005/i19",
+   "veo2d": "The whole family sits together on the rooftop at sunset.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i19) The whole family sits together on the rooftop at sunset.",
+   "move": "out"
+  },
+  {
+   "text": "سب سے خوش حمزہ تھا۔ اس نے سیکھا: رشتے پیسوں سے بڑے ہوتے ہیں۔",
+   "roman": "Sab se khush Hamza tha. Us ne seekha: RISHTE paison se bare hote hain.",
+   "say": "सब से ख़ुश हमज़ा था। उस ने सीखा: रिश्ते पैसों से बड़े होते हैं।",
+   "hl": [
+    "rishte"
+   ],
+   "src": "F008/i19",
+   "veo2d": "The father hugs the boy, the mother and the little sister smile.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F008/i19) The father hugs the boy, the mother and the little sister smile.",
+   "move": "left"
+  },
+  {
+   "text": "آج اپنے رشتہ داروں کا حال ضرور پوچھیں۔",
+   "roman": "Aaj apne rishtedaron ka HAAL zaroor poochhein.",
+   "say": "आज अपने रिश्तेदारों का हाल ज़रूर पूछें।",
+   "hl": [
+    "haal"
+   ],
+   "src": "F008/i20",
+   "veo2d": "Warm sunset light over the family on the rooftop.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F008/i20) Warm sunset light over the family on the rooftop.",
+   "move": "right"
+  }
+ ],
+ "outro": {
+  "text": "ایسی اور کہانیوں کے لیے، مشتری کارٹونز کو فالو کریں۔",
+  "say": "ऐसी और कहानियों के लिए, मुश्तरी कार्टून्स को फ़ॉलो करें।",
+  "roman": "Aisi aur kahaniyon ke liye, Mushtari Cartoons ko follow karein.",
+  "img_from_scene": 18
+ }
+}

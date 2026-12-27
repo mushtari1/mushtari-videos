@@ -124,5 +124,11 @@
   "img": "dada_jawan.jpg",
   "first_story": "F005",
   "setting": "South Asian (Pakistani) setting and clothes"
+ },
+ "kashif": {
+  "desc": "Kashif, Bilal's elder brother, a 30-year-old Pakistani man, short neat black beard, short black hair, plain grey shalwar kameez with sleeves rolled up, brown sandals, calm kind serious eyes",
+  "img": "kashif.jpg",
+  "first_story": "DB002",
+  "setting": "South Asian (Pakistani) setting and clothes"
  }
 }
