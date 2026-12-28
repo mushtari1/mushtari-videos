@@ -1,6 +1,6 @@
 {
  "series": "Islamic sabaq kahani (Mushtari Neki)",
- "rules": "STORY_REELS_STYLE.md; original story, ordinary people only, one Sahih hadith or Quran ayah read first and labelled 'sahih hadith se mutasir'; FREE pictures (saved 3D + sd-turbo scenery), only Laksh voice paid; talaffuz_run + upload_gate before posting; accounts: Mushtari Neki IG 17841442568883333, FB 1531020293434977, YT 178188 only (user 2026-12-29 'Mushtari Neki par lagao'). Cadence not decided yet.",
+ "rules": "ISLAMIC_STORY.md (user 2026-12-29: 'Roz ek kahani lagao'). One story a day on Mushtari Neki IG+FB+YT only.",
  "episodes": [
   {
    "id": "IS001",
@@ -20,6 +20,78 @@
    "fb_post_id": "1531020293434977_122111078445578572",
    "fb_story_id": "2303592326882699",
    "yt_video_id": "jTquGNogaWc"
+  },
+  {
+   "id": "IS002",
+   "slug": "padosi-ka-haq",
+   "title": "Padosi Ka Haq",
+   "ref": "Sahih Bukhari 6018",
+   "lesson": "neighbour: do not harm your neighbour, honour the guest",
+   "status": "todo"
+  },
+  {
+   "id": "IS003",
+   "slug": "ghussa-pi-jana",
+   "title": "Ghussa Pi Jana",
+   "ref": "Sahih Bukhari 6114",
+   "lesson": "the strong one controls himself in anger",
+   "status": "todo"
+  },
+  {
+   "id": "IS004",
+   "slug": "pyaase-ko-paani",
+   "title": "Pyaase Ko Paani",
+   "ref": "Sahih Bukhari 2363",
+   "lesson": "a man gave water to a thirsty dog and Allah forgave him: mercy to animals",
+   "status": "todo"
+  },
+  {
+   "id": "IS005",
+   "slug": "haath-ki-kamai",
+   "title": "Haath Ki Kamai",
+   "ref": "Sahih Bukhari 2072",
+   "lesson": "no food is better than what one earns with his own hands",
+   "status": "todo"
+  },
+  {
+   "id": "IS006",
+   "slug": "maa-ka-haq",
+   "title": "Maa Ka Haq",
+   "ref": "Sahih Bukhari 5971",
+   "lesson": "who deserves my best companionship: your mother (3 times), then your father",
+   "status": "todo"
+  },
+  {
+   "id": "IS007",
+   "slug": "bhai-ke-liye-pasand",
+   "title": "Bhai Ke Liye Wohi Pasand",
+   "ref": "Sahih Bukhari 13",
+   "lesson": "none of you believes until he wishes for his brother what he likes for himself",
+   "status": "todo"
+  },
+  {
+   "id": "IS008",
+   "slug": "mushkil-aasan",
+   "title": "Kisi Ki Mushkil Aasan Karo",
+   "ref": "Sahih Bukhari 2442",
+   "lesson": "whoever fulfils his brother's need, Allah fulfils his need",
+   "status": "todo"
+  },
+  {
+   "id": "IS009",
+   "slug": "achhi-baat-ya-khamoshi",
+   "title": "Achhi Baat Ya Khamoshi",
+   "ref": "Sahih Bukhari 6475",
+   "lesson": "speak good or keep quiet",
+   "status": "todo"
+  },
+  {
+   "id": "IS010",
+   "slug": "ek-jism",
+   "title": "Ek Jism Ki Tarah",
+   "ref": "Sahih Bukhari 6011",
+   "lesson": "believers are like one body in mercy and love",
+   "status": "todo"
   }
  ]
 }
