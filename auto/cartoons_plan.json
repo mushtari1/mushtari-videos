@@ -351,7 +351,7 @@
   },
   {
    "id": "C019",
-   "status": "rendered",
+   "status": "posted",
    "slug": "shukriya",
    "title": "Shukriya kehna aur Allah ka shukr",
    "script": "auto/cartoons2d/C019-shukriya.json",
@@ -361,7 +361,18 @@
    "story": "cartoons/C019-story.jpg",
    "duration": 51.1,
    "rendered_date": "2026-12-27",
-   "note": "Laksh voice, existing acts (ali_serves, dada_reply, ali_salaam, dada_cards). Quran 14:7 text read (eng + urdu). No Prophet line, so no durood check needed. Talaffuz all lines ok after line 6 reword (Alhamdulillah mid-sentence). Trend pick of 12-27 (jhoot ki saza) not used: C018 promised Shukriya next."
+   "note": "Laksh voice, existing acts (ali_serves, dada_reply, ali_salaam, dada_cards). Quran 14:7 text read (eng + urdu). No Prophet line, so no durood check needed. Talaffuz all lines ok after line 6 reword (Alhamdulillah mid-sentence). Trend pick of 12-27 (jhoot ki saza) not used: C018 promised Shukriya next.",
+   "date": "2026-12-28",
+   "slot": "morning",
+   "yt_video_id": "GN2a0MHuO7k",
+   "fb_video_id": "1654396800038014",
+   "fb_post_id": "1544190658774018_122101614507599013",
+   "ig_media_id": "18159300313531055",
+   "ig_comment_id": "17964631473015331",
+   "ig_story_id": "17920302393483956",
+   "fb_story_id": "1524771333189959",
+   "story_video": "stories/new/2026-12-28-cartoons-C019-shukriya.mp4",
+   "recheck": "GATE: OK, 96% (2026-12-28)"
   },
   {
    "id": "C020",
