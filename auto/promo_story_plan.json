@@ -352,6 +352,31 @@
    "ig_media_id": "18110795144212467",
    "story_file": "stories/promo/2026-12-27-neki-017.mp4",
    "story_id": "18114237623631891"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "neki",
+   "reel": "seerat/S015-zulm-o-sitam.mp4",
+   "ig_media_id": "17893437099623998",
+   "story_file": "stories/promo/2026-12-28-neki-S015.mp4",
+   "story_id": "18618927535066773"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "cartoons",
+   "reel": "cartoons/C019-shukriya.mp4",
+   "ig_media_id": "18159300313531055",
+   "story_file": "stories/promo/2026-12-28-cartoons-C019.mp4",
+   "story_id": null,
+   "note": "call timed out; history shows it published at 07:24:47Z (id not returned), not reposted"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "cartoons",
+   "reel": "cartoons/sabaq/CS003-bhai-behen-ka-jhagda.mp4",
+   "ig_media_id": "18098122136291593",
+   "story_file": "stories/promo/2026-12-28-cartoons-CS003.mp4",
+   "story_id": "18113466146644067"
   }
  ]
 }
