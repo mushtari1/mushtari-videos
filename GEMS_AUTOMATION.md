@@ -97,3 +97,9 @@ facts, the Islamic point with its reference (e.g. "Sahih Muslim 2094"), "Asli pa
 (#gemstones #<stone> #aqeeq-style tag #mushtarigems #pakistan #jewellery #rings #islamicknowledge). Then a first comment
 (a question: "Aap kaun sa pathar pehnte hain?"). Story with the story JPEG (`create_story`).
 Set the episode `posted` (date, ig_media_id), commit, push. Notify the user (Roman Urdu, 2-3 lines).
+
+**TALAFFUZ ENGINE for Pathar Ki Nazakat (user 2026-12-28, "talaffuz ka engine lagao"):** every scene and the outro get a Devanagari
+"say" (Urdu sounds with nukta ख़ ज़ फ़ क़; text stays Urdu for subtitles and the gate). Before rendering run
+`cd auto && python3 talaffuz_run.py gems_nazakat/<id>-<slug>.json`: it makes each line in Laksh's voice, listens to it and remakes
+wrong lines (max 3 takes); then render with cinema_engine (it reuses the checked takes). Keep the voice at natural speed:
+if the engine says "voice fitted ... (x1.1+)", shorten the lines instead of letting it speed up.
