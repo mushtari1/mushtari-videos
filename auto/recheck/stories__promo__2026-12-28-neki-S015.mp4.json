@@ -1,0 +1,20 @@
+{
+ "video": "stories/promo/2026-12-28-neki-S015.mp4",
+ "sha256": "529787468532cbbedbe1468c2f0e9c3ce0bde9ee013bf61ea6e70a801345528f",
+ "checked_at": "2026-12-28T07:22:02Z",
+ "script": null,
+ "problems": [],
+ "tech": {
+  "duration": 15.0,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 4.1,
+  "problems": [],
+  "mean_db": -16.4,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 0
+}

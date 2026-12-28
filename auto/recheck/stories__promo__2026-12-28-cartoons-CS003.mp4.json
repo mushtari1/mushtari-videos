@@ -1,0 +1,20 @@
+{
+ "video": "stories/promo/2026-12-28-cartoons-CS003.mp4",
+ "sha256": "740a1822fb75fa34c29637842898c32562f3cd9ce3e9ffadde2e1f28e61c6e10",
+ "checked_at": "2026-12-28T07:22:17Z",
+ "script": null,
+ "problems": [],
+ "tech": {
+  "duration": 15.0,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 4.6,
+  "problems": [],
+  "mean_db": -18.7,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 0
+}

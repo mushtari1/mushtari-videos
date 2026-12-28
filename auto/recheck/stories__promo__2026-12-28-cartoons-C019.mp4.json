@@ -1,0 +1,20 @@
+{
+ "video": "stories/promo/2026-12-28-cartoons-C019.mp4",
+ "sha256": "52414c7ea57d1e7b2c2813696f757a980873a8038a7ac43f7026d6c72326ebfd",
+ "checked_at": "2026-12-28T07:22:07Z",
+ "script": null,
+ "problems": [],
+ "tech": {
+  "duration": 15.0,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 1.2,
+  "problems": [],
+  "mean_db": -19.8,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 0
+}
