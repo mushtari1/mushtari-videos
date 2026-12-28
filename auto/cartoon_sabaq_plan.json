@@ -71,13 +71,25 @@
    "id": "CS006",
    "slug": "sara-ka-sach",
    "idea": "Sara se Ammi ka glass toot gaya, Hamza par ilzaam aa raha hai; Sara sach bolti hai; sabaq: sach bolna, doosre ko bachana",
-   "status": "todo"
+   "status": "rendered",
+   "file": "cartoons/sabaq/CS006-sara-ka-sach.mp4",
+   "script": "auto/cartoon_sabaq/CS006-sara-ka-sach.json",
+   "duration": 86.4,
+   "credits": "~1,900 (1 new picture 612 + voice)",
+   "rendered_utc": "2026-12-28T20:55Z",
+   "checks": "talaffuz all ok (jhoot line reworded); sheet ok (Sara hair covered; odd F005/i0 swapped); GATE OK 97%"
   },
   {
    "id": "CS007",
    "slug": "naya-bhai",
    "idea": "Ghar mein chhota bhai aaya, Hamza ko jealousy; Ammi Hamza ko 'bada bhai' banne ki zimmedari deti hain; sabaq: chhoton se pyaar",
-   "status": "todo"
+   "status": "rendered",
+   "file": "cartoons/sabaq/CS007-naya-bhai.mp4",
+   "script": "auto/cartoon_sabaq/CS007-naya-bhai.json",
+   "duration": 84.4,
+   "credits": "~1,800 (1 new picture 612 + voice)",
+   "rendered_utc": "2026-12-28T21:00Z",
+   "checks": "talaffuz all ok; sheet ok (Ammi and Sara hair covered); GATE OK 98%"
   },
   {
    "id": "CS008",

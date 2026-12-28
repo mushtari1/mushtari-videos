@@ -1,0 +1,286 @@
+{
+ "look": "3d animated",
+ "art": "3d",
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "subtitle": "",
+ "series": "گھر کی کہانیاں",
+ "part": "مشتری کارٹونز",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  80,
+  125
+ ],
+ "id": "CS006",
+ "slug": "sara-ka-sach",
+ "title": "سارہ کا سچ",
+ "yt_title": "Sara Ka Sach | Ghar Ki Kahaniyan | Mushtari Cartoons",
+ "moral": "Sach bolo chahe dar lage; apni ghalti ki saza kisi aur ko na milne do",
+ "ref": "Sahih Bukhari 6094",
+ "note": "Ghar Ki Kahaniyan (MOTION_STORIES.md): no motion, saved family pictures + 1 new (broken glass, Sara). Sahih Bukhari 6094 read from fawazahmed0/hadith-api eng+urd (saved auto/hadith/bukhari/6094.json), meaning only, no Arabic voiced. Taken before CS001/CS002/CS004 (they repeat F001/F002/F004 and need a rewrite).",
+ "characters": {
+  "sara": "lib:f_sara",
+  "hamza": "lib:f_hamza",
+  "ammi": "lib:f_ammi"
+ },
+ "new_pictures": {
+  "N1": {
+   "prompt": "Afternoon in a small simple Pakistani kitchen: the little girl in a pink frock, her hair fully covered by a small pink dupatta (from the reference), stands surprised with both hands on her cheeks, a broken drinking glass in pieces on the floor near her feet. One person only.",
+   "refs": [
+    "assets/chars/kahani/f_sara.jpg",
+    "assets/chars/kahani/f_ammi.jpg"
+   ]
+  }
+ },
+ "outro": {
+  "text": "ایسی اور کہانیوں کے لیے، مشتری کارٹونز کو فالو کریں۔",
+  "say": "ऐसी और कहानियों के लिए, मुश्तरी कार्टून्स को फ़ॉलो करें।",
+  "roman": "Aisi aur kahaniyon ke liye, Mushtari Cartoons ko follow karein.",
+  "img_from_scene": 15
+ },
+ "scenes": [
+  {
+   "text": "ایک دوپہر سارہ پانی لینے کچن میں گئی… اور چھن! امی کا پسندیدہ گلاس ٹوٹ گیا۔",
+   "roman": "Ek dopahar Sara paani lene kitchen mein gayi… aur chhan! Ammi ka pasandeeda GLASS toot gaya.",
+   "say": "एक दोपहर सारा पानी लेने किचन में गई… और छन! अम्मी का पसंदीदा गिलास टूट गया।",
+   "hl": [
+    "glass"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "The little girl stands in the kitchen beside the broken glass on the floor, hands on her cheeks.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) The little girl stands in the kitchen beside the broken glass on the floor, hands on her cheeks.",
+   "move": "in"
+  },
+  {
+   "text": "یہ وہی گلاس تھا جو نانی نے امی کو تحفے میں دیا تھا۔",
+   "roman": "Ye wahi glass tha jo Nani ne Ammi ko TOHFE mein diya tha.",
+   "say": "ये वही गिलास था जो नानी ने अम्मी को तोहफ़े में दिया था।",
+   "hl": [
+    "tohfe"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Slow push in on the broken glass pieces on the kitchen floor.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) Slow push in on the broken glass pieces on the kitchen floor.",
+   "move": "out"
+  },
+  {
+   "text": "سارہ ڈر گئی، اور بھاگ کر اپنے کمرے میں چھپ گئی۔",
+   "roman": "Sara DAR gayi, aur bhaag kar apne kamre mein chhup gayi.",
+   "say": "सारा डर गई, और भाग कर अपने कमरे में छुप गई।",
+   "hl": [
+    "dar"
+   ],
+   "src": "F008/i9",
+   "veo2d": "The little girl in a pink head scarf looks out of the window, sad and scared.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F008/i9) The little girl in a pink head scarf looks out of the window, sad and scared.",
+   "move": "left"
+  },
+  {
+   "text": "تھوڑی دیر بعد امی کچن میں آئیں، اور ٹوٹا گلاس دیکھا۔",
+   "roman": "Thori der baad Ammi kitchen mein aayin, aur toota GLASS dekha.",
+   "say": "थोड़ी देर बाद अम्मी किचन में आईं, और टूटा गिलास देखा।",
+   "hl": [
+    "glass"
+   ],
+   "src": "F002/i1",
+   "veo2d": "The tired mother stands at the small kitchen sink, her hair covered by a maroon dupatta.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i1) The tired mother stands at the small kitchen sink, her hair covered by a maroon dupatta.",
+   "move": "right"
+  },
+  {
+   "text": "حمزہ وہیں قریب کھیل رہا تھا۔ امی نے پوچھا: حمزہ، یہ گلاس تم نے توڑا؟",
+   "roman": "Hamza wahin qareeb khel raha tha. Ammi ne poocha: Hamza, ye glass TUM ne tora?",
+   "say": "हमज़ा वहीं क़रीब खेल रहा था। अम्मी ने पूछा: हमज़ा, ये गिलास तुम ने तोड़ा?",
+   "hl": [
+    "tum"
+   ],
+   "src": "F001/i1",
+   "veo2d": "The mother gently touches the shoulder of her upset son in the living room.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F001/i1) The mother gently touches the shoulder of her upset son in the living room.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ حیران ہو گیا: نہیں امی، میں نے نہیں توڑا!",
+   "roman": "Hamza hairan ho gaya: nahi Ammi, main ne NAHI tora!",
+   "say": "हमज़ा हैरान हो गया: नहीं अम्मी, मैं ने नहीं तोड़ा!",
+   "hl": [
+    "nahi"
+   ],
+   "src": "F007/i11",
+   "veo2d": "The boy sits with his hand on his chin, upset.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F007/i11) The boy sits with his hand on his chin, upset.",
+   "move": "out"
+  },
+  {
+   "text": "امی اداس ہو گئیں: بیٹا، ہمیشہ سچ بولنا چاہیے۔",
+   "roman": "Ammi udaas ho gayin: beta, hamesha SACH bolna chahiye.",
+   "say": "अम्मी उदास हो गईं: बेटा, हमेशा सच बोलना चाहिए।",
+   "hl": [
+    "sach"
+   ],
+   "src": "F002/i17",
+   "veo2d": "The boy stands with his head bowed in front of his mother.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i17) The boy stands with his head bowed in front of his mother.",
+   "move": "left"
+  },
+  {
+   "text": "سارہ دروازے کے پیچھے سے سب سن رہی تھی۔ اس کا دل زور زور سے دھڑک رہا تھا۔",
+   "roman": "Sara darwaze ke peeche se sab sun rahi thi. Us ka DIL zor zor se dhadak raha tha.",
+   "say": "सारा दरवाज़े के पीछे से सब सुन रही थी। उस का दिल ज़ोर ज़ोर से धड़क रहा था।",
+   "hl": [
+    "dil"
+   ],
+   "src": "F003/i4",
+   "veo2d": "The little girl in a pink dupatta peeks into the room from behind the door.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i4) The little girl in a pink dupatta peeks into the room from behind the door.",
+   "move": "right"
+  },
+  {
+   "text": "اسے دادا جان کی بات یاد آئی: سچ بولنے والا ہی اصل بہادر ہوتا ہے۔",
+   "roman": "Use Dada Jaan ki baat yaad aayi: sach bolne wala hi asal BAHADUR hota hai.",
+   "say": "उसे दादा जान की बात याद आई: सच बोलने वाला ही असल बहादुर होता है।",
+   "hl": [
+    "bahadur"
+   ],
+   "src": "F005/i17",
+   "veo2d": "The grandfather talks gently to both children in the living room.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i17) The grandfather talks gently to both children in the living room.",
+   "move": "in"
+  },
+  {
+   "text": "سارہ نے ہمت کی، اور امی کے سامنے آ گئی۔",
+   "roman": "Sara ne HIMMAT ki, aur Ammi ke saamne aa gayi.",
+   "say": "सारा ने हिम्मत की, और अम्मी के सामने आ गई।",
+   "hl": [
+    "himmat"
+   ],
+   "src": "F002/i3",
+   "veo2d": "The little girl in a pink head scarf looks up with big brave eyes.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i3) The little girl in a pink head scarf looks up with big brave eyes.",
+   "move": "out"
+  },
+  {
+   "text": "امی، گلاس میں نے توڑا ہے۔ بھائی کا کوئی قصور نہیں۔",
+   "roman": "Ammi, glass MAIN ne tora hai. Bhai ka koi qusoor nahi.",
+   "say": "अम्मी, गिलास मैं ने तोड़ा है। भाई का कोई क़ुसूर नहीं।",
+   "hl": [
+    "main"
+   ],
+   "src": "F002/i15",
+   "veo2d": "The little girl hugs her mother on the sofa, crying.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i15) The little girl hugs her mother on the sofa, crying.",
+   "move": "left"
+  },
+  {
+   "text": "امی نے سارہ کو گلے لگا لیا: گلاس تو پھر آ جائے گا، مگر سچ کی عادت انمول ہے۔",
+   "roman": "Ammi ne Sara ko gale laga liya: glass to phir aa jayega, magar sach ki aadat ANMOL hai.",
+   "say": "अम्मी ने सारा को गले लगा लिया: गिलास तो फिर आ जाएगा, मगर सच की आदत अनमोल है।",
+   "hl": [
+    "anmol"
+   ],
+   "src": "F002/i16",
+   "veo2d": "Close-up of the loving mother smiling with teary eyes.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i16) Close-up of the loving mother smiling with teary eyes.",
+   "move": "right"
+  },
+  {
+   "text": "پھر امی نے حمزہ سے کہا: بیٹا، مجھے معاف کرنا، میں نے تم پر شک کیا۔",
+   "roman": "Phir Ammi ne Hamza se kaha: beta, mujhe MAAF karna, main ne tum par shak kiya.",
+   "say": "फिर अम्मी ने हमज़ा से कहा: बेटा, मुझे माफ़ करना, मैं ने तुम पर शक किया।",
+   "hl": [
+    "maaf"
+   ],
+   "src": "F001/i1",
+   "veo2d": "The mother gently touches her son's shoulder and smiles kindly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F001/i1) The mother gently touches her son's shoulder and smiles kindly.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ مسکرایا، اور سارہ سے بولا: شکریہ، میری بہادر بہن!",
+   "roman": "Hamza muskuraya, aur Sara se bola: shukriya, meri BAHADUR behen!",
+   "say": "हमज़ा मुस्कुराया, और सारा से बोला: शुक्रिया, मेरी बहादुर बहन!",
+   "hl": [
+    "bahadur"
+   ],
+   "src": "F006/i7",
+   "veo2d": "The little girl whispers to her brother by the lamp, both smiling.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F006/i7) The little girl whispers to her brother by the lamp, both smiling.",
+   "move": "out"
+  },
+  {
+   "text": "رات کو دادا جان نے بتایا: نبی کریم ﷺ نے فرمایا، سچ نیکی کی طرف لے جاتا ہے، اور نیکی جنت کی طرف۔",
+   "roman": "Raat ko Dada Jaan ne bataya: Nabi Kareem (SAW) ne farmaya, sach NEKI ki taraf le jaata hai, aur neki Jannat ki taraf. (Sahih Bukhari 6094)",
+   "say": "रात को दादा जान ने बताया: नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया, सच नेकी की तरफ़ ले जाता है, और नेकी जन्नत की तरफ़।",
+   "hl": [
+    "neki"
+   ],
+   "src": "F005/i3",
+   "veo2d": "The grandfather reads quietly in the warm living room.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i3) The grandfather reads quietly in the warm living room.",
+   "move": "left"
+  },
+  {
+   "text": "سبق: سچ بولو، چاہے ڈر لگے۔ اور اپنی غلطی کی سزا کسی اور کو نہ ملنے دو۔",
+   "roman": "Sabaq: sach bolo, chahe dar lage. Aur apni ghalti ki SAZA kisi aur ko na milne do.",
+   "say": "सबक़: सच बोलो, चाहे डर लगे। और अपनी ग़लती की सज़ा किसी और को न मिलने दो।",
+   "hl": [
+    "saza"
+   ],
+   "src": "F008/i19",
+   "veo2d": "The father hugs the boy, the mother and the little sister smile.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F008/i19) The father hugs the boy, the mother and the little sister smile.",
+   "move": "right"
+  },
+  {
+   "text": "سچ بولنے والے بچے سب کے پیارے ہوتے ہیں۔",
+   "roman": "Sach bolne wale bachche sab ke PYAARE hote hain.",
+   "say": "सच बोलने वाले बच्चे सब के प्यारे होते हैं।",
+   "hl": [
+    "pyaare"
+   ],
+   "src": "F005/i19",
+   "veo2d": "The whole family sits together on the rooftop at sunset.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i19) The whole family sits together on the rooftop at sunset.",
+   "move": "in"
+  }
+ ]
+}

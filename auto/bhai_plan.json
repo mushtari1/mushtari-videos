@@ -44,7 +44,14 @@
    "id": "DB004",
    "slug": "tuta-rishta",
    "idea": "Chhoti si baat par do saal baat band; Abbu bimar; hospital mein dono milte hain; Abbu ki aakhri khwahish; sabaq: rishte todne mein lamha, jodne mein umar",
-   "status": "todo"
+   "status": "rendered",
+   "file": "personal/DB004-tuta-rishta.mp4",
+   "script": "auto/bhai/DB004-tuta-rishta.json",
+   "duration": 99.9,
+   "credits": "~12,800 (3 new pictures 1,836 + 4 clips 16 s ~9,700 + voice ~1,300)",
+   "rendered_utc": "2026-12-28T20:35Z",
+   "checks": "talaffuz all ok; 12-frame sheet ok (same faces, no writing); GATE OK 97%",
+   "note_order": "rendered before DB001 (inheritance, close to TI001) and DB003 (paid-off loan, close to TI002 Dost Ka Qarz posted 2026-12-29 00:4x PKT)"
   },
   {
    "id": "DB005",

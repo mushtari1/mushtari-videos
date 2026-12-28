@@ -1,0 +1,313 @@
+{
+ "look": "3d animated",
+ "art": "3d",
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "subtitle": "",
+ "series": "گھر کی کہانیاں",
+ "part": "مشتری کارٹونز",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  80,
+  125
+ ],
+ "id": "CS007",
+ "slug": "naya-bhai",
+ "title": "نیا بھائی",
+ "yt_title": "Naya Bhai | Ghar Ki Kahaniyan | Mushtari Cartoons",
+ "moral": "Chhoton se pyaar karo; naye behen bhai se jalo mat, un ke muhafiz bano",
+ "ref": "Sahih Bukhari 6013",
+ "note": "Ghar Ki Kahaniyan (MOTION_STORIES.md): no motion, saved family pictures + 1 new (Hamza holding baby Ahmed, Ammi beside). Sahih Bukhari 6013 read from fawazahmed0/hadith-api eng+urd (saved auto/hadith/bukhari/6013.json), meaning only, no Arabic voiced.",
+ "characters": {
+  "hamza": "lib:f_hamza",
+  "ammi": "lib:f_ammi"
+ },
+ "new_pictures": {
+  "N1": {
+   "prompt": "Morning in a simple Pakistani living room: the 13-year-old boy (from the reference) sits on a sofa gently holding a tiny newborn baby wrapped in a soft white blanket, smiling down at the baby; the mother (from the reference, her hair fully covered by a maroon dupatta) stands beside the sofa smiling warmly. Exactly two people and one baby.",
+   "refs": [
+    "assets/chars/kahani/f_hamza.jpg",
+    "assets/chars/kahani/f_ammi.jpg"
+   ]
+  }
+ },
+ "outro": {
+  "text": "ایسی اور کہانیوں کے لیے، مشتری کارٹونز کو فالو کریں۔",
+  "say": "ऐसी और कहानियों के लिए, मुश्तरी कार्टून्स को फ़ॉलो करें।",
+  "roman": "Aisi aur kahaniyon ke liye, Mushtari Cartoons ko follow karein.",
+  "img_from_scene": 18
+ },
+ "scenes": [
+  {
+   "text": "حمزہ کے گھر ایک ننھا مہمان آیا: چھوٹا بھائی احمد!",
+   "roman": "Hamza ke ghar ek nanha mehmaan aaya: chhota bhai AHMED!",
+   "say": "हमज़ा के घर एक नन्हा मेहमान आया: छोटा भाई अहमद!",
+   "hl": [
+    "ahmed"
+   ],
+   "src": "F002/i16",
+   "veo2d": "Close-up of the loving mother smiling with happy teary eyes.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i16) Close-up of the loving mother smiling with happy teary eyes.",
+   "move": "in"
+  },
+  {
+   "text": "دادا جان، ابو، سارہ… سب احمد کے آس پاس رہتے۔",
+   "roman": "Dada Jaan, Abbu, Sara… sab Ahmed ke AAS PAAS rehte.",
+   "say": "दादा जान, अब्बू, सारा… सब अहमद के आस पास रहते।",
+   "hl": [
+    "aas paas"
+   ],
+   "src": "F005/i19",
+   "veo2d": "The whole family sits together on the rooftop at sunset.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i19) The whole family sits together on the rooftop at sunset.",
+   "move": "out"
+  },
+  {
+   "text": "مگر حمزہ خاموش تھا۔",
+   "roman": "Magar Hamza KHAMOSH tha.",
+   "say": "मगर हमज़ा ख़ामोश था।",
+   "hl": [
+    "khamosh"
+   ],
+   "src": "F007/i11",
+   "veo2d": "The boy sits with his hand on his chin, sulking.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F007/i11) The boy sits with his hand on his chin, sulking.",
+   "move": "left"
+  },
+  {
+   "text": "اب امی سارا دن احمد کو سنبھالتیں۔ حمزہ کی بات سننے کا وقت ہی نہیں ملتا۔",
+   "roman": "Ab Ammi saara din Ahmed ko sambhaltin. Hamza ki baat sunne ka WAQT hi nahi milta.",
+   "say": "अब अम्मी सारा दिन अहमद को सँभालतीं। हमज़ा की बात सुनने का वक़्त ही नहीं मिलता।",
+   "hl": [
+    "waqt"
+   ],
+   "src": "F002/i1",
+   "veo2d": "The tired mother washes dishes alone late at night, her hair covered by a maroon dupatta.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i1) The tired mother washes dishes alone late at night, her hair covered by a maroon dupatta.",
+   "move": "right"
+  },
+  {
+   "text": "ایک رات حمزہ نے سارہ سے کہا: اب مجھ سے کوئی پیار نہیں کرتا۔",
+   "roman": "Ek raat Hamza ne Sara se kaha: ab mujh se koi PYAAR nahi karta.",
+   "say": "एक रात हमज़ा ने सारा से कहा: अब मुझ से कोई प्यार नहीं करता।",
+   "hl": [
+    "pyaar"
+   ],
+   "src": "F002/i7",
+   "veo2d": "The little girl and her older brother talk quietly on the bed at night.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i7) The little girl and her older brother talk quietly on the bed at night.",
+   "move": "in"
+  },
+  {
+   "text": "سارہ بولی: بھائی، ایسا نہیں ہے!",
+   "roman": "Sara boli: bhai, AISA nahi hai!",
+   "say": "सारा बोली: भाई, ऐसा नहीं है!",
+   "hl": [
+    "aisa"
+   ],
+   "src": "F002/i3",
+   "veo2d": "The little girl in a pink head scarf looks up with big eyes.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i3) The little girl in a pink head scarf looks up with big eyes.",
+   "move": "out"
+  },
+  {
+   "text": "اگلی صبح احمد زور زور سے رونے لگا، اور امی کچن میں تھیں۔",
+   "roman": "Agli subah Ahmed zor zor se RONE laga, aur Ammi kitchen mein thin.",
+   "say": "अगली सुबह अहमद ज़ोर ज़ोर से रोने लगा, और अम्मी किचन में थीं।",
+   "hl": [
+    "rone"
+   ],
+   "src": "F002/i2",
+   "veo2d": "Early morning, the mother makes parathas in the small kitchen.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i2) Early morning, the mother makes parathas in the small kitchen.",
+   "move": "left"
+  },
+  {
+   "text": "حمزہ نے آہستہ سے احمد کو اٹھایا، اور پیار سے تھپکی دی… احمد چپ ہو گیا!",
+   "roman": "Hamza ne aahista se Ahmed ko uthaya, aur pyaar se thapki di… Ahmed CHUP ho gaya!",
+   "say": "हमज़ा ने आहिस्ता से अहमद को उठाया, और प्यार से थपकी दी… अहमद चुप हो गया!",
+   "hl": [
+    "chup"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "The boy gently holds his baby brother on the sofa, the mother watches from the side and smiles.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) The boy gently holds his baby brother on the sofa, the mother watches from the side and smiles.",
+   "move": "right"
+  },
+  {
+   "text": "امی نے یہ دیکھا، اور مسکرا دیں۔",
+   "roman": "Ammi ne ye dekha, aur MUSKURA dein.",
+   "say": "अम्मी ने ये देखा, और मुस्कुरा दीं।",
+   "hl": [
+    "muskura"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Slow push in on the mother smiling at the boy and the baby.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) Slow push in on the mother smiling at the boy and the baby.",
+   "move": "in"
+  },
+  {
+   "text": "بولیں: حمزہ، احمد کو سب سے زیادہ تمہاری ضرورت ہے۔ تم اس کے بڑے بھائی ہو۔",
+   "roman": "Bolin: Hamza, Ahmed ko sab se zyada tumhari zaroorat hai. Tum us ke BARE BHAI ho.",
+   "say": "बोलीं: हमज़ा, अहमद को सब से ज़्यादा तुम्हारी ज़रूरत है। तुम उस के बड़े भाई हो।",
+   "hl": [
+    "bare bhai"
+   ],
+   "src": "F001/i1",
+   "veo2d": "The mother gently touches the shoulder of her son and speaks lovingly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F001/i1) The mother gently touches the shoulder of her son and speaks lovingly.",
+   "move": "out"
+  },
+  {
+   "text": "جیسے ابو نے تمہیں چلنا سکھایا، ویسے تم احمد کو سکھاؤ گے۔",
+   "roman": "Jaise Abbu ne tumhein chalna sikhaya, waise tum Ahmed ko SIKHAOGE.",
+   "say": "जैसे अब्बू ने तुम्हें चलना सिखाया, वैसे तुम अहमद को सिखाओगे।",
+   "hl": [
+    "sikhaoge"
+   ],
+   "src": "F005/i8",
+   "veo2d": "Warm golden flashback: a young father carries a small boy happily.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i8) Warm golden flashback: a young father carries a small boy happily.",
+   "move": "left"
+  },
+  {
+   "text": "حمزہ کے چہرے پر مسکراہٹ آ گئی۔",
+   "roman": "Hamza ke chehre par MUSKURAHAT aa gayi.",
+   "say": "हमज़ा के चेहरे पर मुस्कुराहट आ गई।",
+   "hl": [
+    "muskurahat"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "The boy looks down at the baby in his arms and smiles proudly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) The boy looks down at the baby in his arms and smiles proudly.",
+   "move": "right"
+  },
+  {
+   "text": "اس دن سے حمزہ اسکول سے آ کر سب سے پہلے احمد کو دیکھتا۔",
+   "roman": "Us din se Hamza school se aa kar sab se pehle AHMED ko dekhta.",
+   "say": "उस दिन से हमज़ा स्कूल से आ कर सब से पहले अहमद को देखता।",
+   "hl": [
+    "ahmed"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "The boy sits on the sofa holding his baby brother, the mother smiles beside him.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) The boy sits on the sofa holding his baby brother, the mother smiles beside him.",
+   "move": "in"
+  },
+  {
+   "text": "کبھی وہ احمد کو کہانی سناتا، کبھی اس کی ننھی انگلی پکڑ کر ہنستا۔",
+   "roman": "Kabhi woh Ahmed ko kahani sunata, kabhi us ki nanhi UNGLI pakad kar hansta.",
+   "say": "कभी वो अहमद को कहानी सुनाता, कभी उस की नन्ही उँगली पकड़ कर हँसता।",
+   "hl": [
+    "ungli"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "The boy smiles at the baby in his arms, the baby holds his finger.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) The boy smiles at the baby in his arms, the baby holds his finger.",
+   "move": "right"
+  },
+  {
+   "text": "اور سارہ بھی خوش تھی، کیونکہ اب اس کا بھائی پھر سے ہنسنے لگا تھا۔",
+   "roman": "Aur Sara bhi khush thi, kyunki ab us ka bhai phir se HANSNE laga tha.",
+   "say": "और सारा भी ख़ुश थी, क्योंकि अब उस का भाई फिर से हँसने लगा था।",
+   "hl": [
+    "hansne"
+   ],
+   "src": "F006/i7",
+   "veo2d": "The little girl whispers to her brother by the lamp, both smiling.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F006/i7) The little girl whispers to her brother by the lamp, both smiling.",
+   "move": "left"
+  },
+  {
+   "text": "دادا جان کہتے: گھر کا بڑا بیٹا، گھر کی چھت کی طرح ہوتا ہے۔",
+   "roman": "Dada Jaan kehte: ghar ka bara beta, ghar ki CHHAT ki tarah hota hai.",
+   "say": "दादा जान कहते: घर का बड़ा बेटा, घर की छत की तरह होता है।",
+   "hl": [
+    "chhat"
+   ],
+   "src": "F005/i17",
+   "veo2d": "The grandfather talks gently to both children in the living room.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i17) The grandfather talks gently to both children in the living room.",
+   "move": "out"
+  },
+  {
+   "text": "نبی کریم ﷺ نے فرمایا: جو رحم نہیں کرتا، اس پر رحم نہیں کیا جاتا۔",
+   "roman": "Nabi Kareem (SAW) ne farmaya: jo REHM nahi karta, us par rehm nahi kiya jaata. (Sahih Bukhari 6013)",
+   "say": "नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: जो रहम नहीं करता, उस पर रहम नहीं किया जाता।",
+   "hl": [
+    "rehm"
+   ],
+   "src": "F005/i3",
+   "veo2d": "The grandfather reads quietly in the warm living room.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i3) The grandfather reads quietly in the warm living room.",
+   "move": "left"
+  },
+  {
+   "text": "سبق: چھوٹوں سے پیار کرو۔ نئے بہن بھائی سے جلو مت، ان کے محافظ بنو۔",
+   "roman": "Sabaq: chhoton se pyaar karo. Naye behen bhai se jalo mat, un ke MUHAFIZ bano.",
+   "say": "सबक़: छोटों से प्यार करो। नए बहन भाई से जलो मत, उन के मुहाफ़िज़ बनो।",
+   "hl": [
+    "muhafiz"
+   ],
+   "src": "F005/i16",
+   "veo2d": "The boy touches his grandfather's face lovingly, the grandfather laughs.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i16) The boy touches his grandfather's face lovingly, the grandfather laughs.",
+   "move": "right"
+  },
+  {
+   "text": "بڑا بھائی بننا، اللہ کا دیا ہوا ایک پیارا تحفہ ہے۔",
+   "roman": "Bara bhai banna, Allah ka diya hua ek pyaara TOHFA hai.",
+   "say": "बड़ा भाई बनना, अल्लाह का दिया हुआ एक प्यारा तोहफ़ा है।",
+   "hl": [
+    "tohfa"
+   ],
+   "src": "F005/i19",
+   "veo2d": "Warm sunset light over the family on the rooftop.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i19) Warm sunset light over the family on the rooftop.",
+   "move": "in"
+  }
+ ]
+}
