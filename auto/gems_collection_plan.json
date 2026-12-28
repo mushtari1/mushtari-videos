@@ -140,10 +140,16 @@
    "name": "Gulabi + Peela Do Rang Pathar",
    "hook": "Ek taraf gulabi, ek taraf peela!",
    "clip": "gems/raw/1000470599.mp4",
-   "status": "rendered",
+   "status": "posted",
    "file": "gems/collection/GC09-gulabi-peela-do-rang.mp4",
    "story_image": "gems/collection/GC09-story.jpg",
-   "duration": 13.3
+   "duration": 13.3,
+   "posted_date": "2026-12-28",
+   "ig_media_id": "17981940773935638",
+   "ig_first_comment_id": "18130811824920531",
+   "ig_story_id": "18040968494665710",
+   "ig_story_file": "stories/new/2026-12-28-gems-GC09-gulabi-peela-do-rang.mp4",
+   "yt_video_id": "FmExd-UOKIQ"
   },
   {
    "id": "GC10",
