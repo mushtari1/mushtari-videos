@@ -164,7 +164,14 @@
    "slug": "ammi-bimar",
    "title": "Jab Ammi Bimar Huin",
    "idea": "Ammi bimar; bachche ghar sambhalte hain aur samajhte hain Ammi kitna karti hain",
-   "status": "todo"
+   "status": "rendered",
+   "file": "cartoons/family/F009-ammi-bimar.mp4",
+   "script": "auto/family/F009-ammi-bimar.json",
+   "duration": 113.9,
+   "rendered_date": "2026-12-28",
+   "story_image": "cartoons/family/F009-story.jpg",
+   "ref": "Sahih Bukhari 5971",
+   "note": "Laksh voice, all pictures reused from F001/F002 (0 picture credits); talaffuz all lines ok; RECHECK GATE OK 100%"
   },
   {
    "id": "F010",

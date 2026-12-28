@@ -1,0 +1,304 @@
+{
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "follow": "Family movies • follow karein",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "nasheed",
+ "music_volume": 0.32,
+ "sfx_volume": 0.35,
+ "audience": "family (general audience, not made for kids)",
+ "max_len": 118,
+ "min_len": 90,
+ "id": "F009",
+ "ref": "Sahih Bukhari 5971",
+ "title": [
+  "AMMI ko BUKHAR",
+  "aur ghar bachchon ke hawale"
+ ],
+ "yt_title": "Jab Ammi Bimar Huin | Family Mini Movie | Maa Ki Mehnat | Mushtari Cartoons",
+ "note": "FREE MODE + PAID VOICE (Laksh): every picture reused from F001-F002 (cache/kahani), 0 picture credits. Original story. Sahih Bukhari 5971 read (fawazahmed0 hadith-api eng-bukhari and urd-bukhari): mother three times, then father; meaning only, no Arabic voiced. Different lesson from F002 (Quran 31:14).",
+ "characters": {
+  "f_abbu": "lib:f_abbu",
+  "f_ammi": "lib:f_ammi",
+  "f_hamza": "lib:f_hamza",
+  "f_sara": "lib:f_sara",
+  "f_dost": "lib:f_dost"
+ },
+ "outro": {
+  "text": "آپ نے آخری بار امی کا ہاتھ کب بٹایا تھا؟ ایسی اور فیملی موویز کے لیے مشتری کارٹونز کو فالو کریں۔",
+  "roman": "Aap ne aakhri baar Ammi ka haath kab bataaya tha? Aisi aur family movies ke liye Mushtari Cartoons ko follow karein."
+ },
+ "scenes": [
+  {
+   "text": "فجر سے پہلے کا وقت تھا۔ امی کو تیز بخار تھا، پھر بھی وہ کچن میں پراٹھے بنا رہی تھیں۔",
+   "roman": "Fajr se pehle ka waqt tha. Ammi ko tez BUKHAR tha, phir bhi woh kitchen mein parathe bana rahi thin.",
+   "hl": [
+    "bukhar"
+   ],
+   "chars": [
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 2: Early dark morning before dawn, the mother making parathas on a griddle in a small Pakistani kitchen, steam from a tea pot, her hair fully covered by a maroon dupatta, th)",
+   "from": "F002/i2"
+  },
+  {
+   "text": "کھانسی کی آواز سے سارہ کی آنکھ کھل گئی۔",
+   "roman": "Khaansi ki awaaz se Sara ki AANKH khul gayi.",
+   "hl": [
+    "aankh"
+   ],
+   "chars": [
+    "f_sara"
+   ],
+   "img": "(reused F002 picture 0: A 7-year-old girl in a pink frock sitting up sleepily in bed in a dark modest Pakistani bedroom at midnight, the little girl's hair fully covered by a small pink dupatta,)",
+   "from": "F002/i0"
+  },
+  {
+   "text": "اس نے امی کا ہاتھ چھوا تو ڈر گئی: امی، آپ کا ہاتھ تو جل رہا ہے!",
+   "roman": "Us ne Ammi ka haath chhua to dar gayi: Ammi, aap ka haath to JAL raha hai!",
+   "hl": [
+    "jal"
+   ],
+   "chars": [
+    "f_sara"
+   ],
+   "img": "(reused F002 picture 3: Close-up of the little girl's thoughtful face, the little girl's hair fully covered by a small pink dupatta, a small question in her eyes, soft dawn light from a window)",
+   "from": "F002/i3"
+  },
+  {
+   "text": "امی مسکرا دیں: کچھ نہیں بیٹا، بس تھوڑی سی تھکن ہے۔",
+   "roman": "Ammi muskura dein: kuch nahi beta, bas thodi si THAKAN hai.",
+   "hl": [
+    "thakan"
+   ],
+   "chars": [
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 6: The mother with a small quiet smile pouring tea, her hair fully covered by a maroon dupatta, her eyes a little tired, soft morning light)",
+   "from": "F002/i6"
+  },
+  {
+   "text": "ابو کام کے لیے دوسرے شہر گئے ہوئے تھے۔ سارہ نے بھائی کے کان میں کچھ کہا۔",
+   "roman": "Abbu kaam ke liye doosre shehar gaye hue the. Sara ne bhai ke KAAN mein kuch kaha.",
+   "hl": [
+    "kaan"
+   ],
+   "chars": [
+    "f_sara",
+    "f_hamza"
+   ],
+   "img": "(reused F002 picture 7: The little girl whispering a plan to her older brother on the bed at night, the little girl's hair fully covered by a small pink dupatta, the boy shrugging confidently as)",
+   "from": "F002/i7"
+  },
+  {
+   "text": "حمزہ بولا: امی، آج آپ صرف آرام کریں گی۔ گھر ہم سنبھالیں گے!",
+   "roman": "Hamza bola: Ammi, aaj aap sirf AARAM karengi. Ghar hum sambhalenge!",
+   "hl": [
+    "aaram"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_sara",
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 9: The boy and the little girl gently pushing their surprised smiling mother to sit on a sofa in the morning, her hair fully covered by a maroon dupatta, the little girl's h)",
+   "from": "F002/i9"
+  },
+  {
+   "text": "حمزہ نے سوچا: گھر کا کام؟ یہ کون سا مشکل ہے!",
+   "roman": "Hamza ne socha: ghar ka kaam? Ye kaun sa MUSHKIL hai!",
+   "hl": [
+    "mushkil"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F002 picture 8: The 13-year-old boy laughing confidently with his hands behind his head, lying on a bed, cheeky look)",
+   "from": "F002/i8"
+  },
+  {
+   "text": "پہلا پراٹھا… کوئلہ بن گیا۔ کچن دھوئیں سے بھر گیا۔",
+   "roman": "Pehla paratha… KOYLA ban gaya. Kitchen dhuein se bhar gaya.",
+   "hl": [
+    "koyla"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "(reused F002 picture 10: Funny scene: the boy coughing in a small kitchen full of grey smoke, holding a burnt black paratha with tongs, the little girl waving a towel at the smoke, the little gir)",
+   "from": "F002/i10"
+  },
+  {
+   "text": "کپڑے دھونے بیٹھے، تو سارا غسل خانہ جھاگ سے بھر گیا۔",
+   "roman": "Kapde dhone baithe, to saara ghusl-khana JHAAG se bhar gaya.",
+   "hl": [
+    "jhaag"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "(reused F002 picture 11: Funny scene: soap foam overflowing from a bucket all over a small bathroom floor, the boy slipping and the little girl laughing covered in bubbles, the little girl's hair)",
+   "from": "F002/i11"
+  },
+  {
+   "text": "سارہ نے جھاڑو لگایا، تو ساری مٹی واپس اس کے منہ پر آ گئی۔",
+   "roman": "Sara ne jhaadu lagaya, to saari MITTI wapas us ke munh par aa gayi.",
+   "hl": [
+    "mitti"
+   ],
+   "chars": [
+    "f_sara",
+    "f_hamza"
+   ],
+   "img": "(reused F002 picture 12: The little girl sweeping a courtyard with a long broom, a cloud of dust blowing back into her face, the little girl's hair fully covered by a small pink dupatta, the boy )",
+   "from": "F002/i12"
+  },
+  {
+   "text": "دوپہر تک دونوں تھک کر فرش پر گر پڑے۔",
+   "roman": "Dopahar tak dono THAK kar farsh par gir pade.",
+   "hl": [
+    "thak"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "(reused F002 picture 14: The boy and the little girl lying exhausted on the floor of a living room in the evening, a broom and a bucket beside them, the little girl's hair fully covered by a smal)",
+   "from": "F002/i14"
+  },
+  {
+   "text": "تب حمزہ نے دیکھا: بخار میں بھی امی چپکے سے سلائی مشین پر بیٹھی تھیں۔ محلے کے کپڑے آج ہی واپس کرنے تھے۔",
+   "roman": "Tab Hamza ne dekha: bukhar mein bhi Ammi chupke se SILAI machine par baithi thin. Mohalle ke kapde aaj hi wapas karne the.",
+   "hl": [
+    "silai"
+   ],
+   "chars": [
+    "f_ammi"
+   ],
+   "img": "(reused F001 picture 11: The mother sitting at an old hand sewing machine in a small room at dusk, piles of other people's clothes around her, tired but working)",
+   "from": "F001/i11"
+  },
+  {
+   "text": "حمزہ کی آنکھیں بھر آئیں: امی، یہ سب آپ روز اکیلی کرتی ہیں… اور ہم نے کبھی شکریہ بھی نہیں کہا۔",
+   "roman": "Hamza ki aankhein bhar aayin: Ammi, ye sab aap roz AKELI karti hain… aur hum ne kabhi shukriya bhi nahi kaha.",
+   "hl": [
+    "akeli",
+    "shukriya"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 17: The 13-year-old boy standing ashamed with his head bowed in front of his mother, the mother reaching out her arms, her hair fully covered by a maroon dupatta)",
+   "from": "F002/i17"
+  },
+  {
+   "text": "سارہ امی سے لپٹ گئی: امی، آپ جلدی ٹھیک ہو جائیں، پھر ہم آپ کا ہاتھ بٹائیں گے۔",
+   "roman": "Sara Ammi se lipat gayi: Ammi, aap jaldi theek ho jaayein, phir hum aap ka HAATH bataayenge.",
+   "hl": [
+    "haath"
+   ],
+   "chars": [
+    "f_sara",
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 15: The little girl crying and hugging her mother on the sofa, the little girl's hair fully covered by a small pink dupatta, the mother stroking her head, her hair fully cove)",
+   "from": "F002/i15"
+  },
+  {
+   "text": "رات کو ابو گھر لوٹے۔ تھکے ہوئے، اور امی کی فکر میں پریشان۔",
+   "roman": "Raat ko Abbu ghar laute. Thake hue, aur Ammi ki FIKR mein pareshan.",
+   "hl": [
+    "fikr"
+   ],
+   "chars": [
+    "f_abbu"
+   ],
+   "img": "(reused F001 picture 2: A tired father coming home at night, sweaty, taking off very worn and broken old leather sandals at the doorstep of a modest Pakistani house, a dim yellow bulb above the )",
+   "from": "F001/i2"
+  },
+  {
+   "text": "مگر کچن میں دونوں بچے خود برتن دھو رہے تھے۔",
+   "roman": "Magar kitchen mein dono bachche khud BARTAN dho rahe the.",
+   "hl": [
+    "bartan"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_sara",
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 18: Night: the boy washing dishes and the little girl drying them with a towel in the small kitchen, the little girl's hair fully covered by a small pink dupatta, through the)",
+   "from": "F002/i18"
+  },
+  {
+   "text": "ابو دروازے پر کھڑے رہ گئے۔ آنکھوں میں فخر کے آنسو تھے۔",
+   "roman": "Abbu darwaze par khade reh gaye. Aankhon mein FAKHR ke aansu the.",
+   "hl": [
+    "fakhr"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "(reused F002 picture 19: The father standing in the kitchen doorway at night with tears of pride in his eyes, watching his two children washing dishes)",
+   "from": "F002/i19"
+  },
+  {
+   "text": "امی کی آنکھوں میں بھی آنسو تھے، مگر یہ بخار کے نہیں، خوشی کے آنسو تھے۔",
+   "roman": "Ammi ki aankhon mein bhi aansu the, magar ye bukhar ke nahi, KHUSHI ke aansu the.",
+   "hl": [
+    "khushi"
+   ],
+   "chars": [
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 16: Close-up of the loving mother smiling with teary eyes, her hair fully covered by a maroon dupatta, warm lamp light)",
+   "from": "F002/i16"
+  },
+  {
+   "text": "دو دن میں امی ٹھیک ہو گئیں۔ اب گھر کا کام سب مل کر کرتے ہیں۔",
+   "roman": "Do din mein Ammi theek ho gayin. Ab ghar ka kaam sab MIL kar karte hain.",
+   "hl": [
+    "mil kar"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza",
+    "f_sara",
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 20: A happy Pakistani family working together in a bright morning home: the father fixing a shelf, the boy sweeping, the little girl carrying a tea tray carefully, her hair f)",
+   "from": "F002/i20"
+  },
+  {
+   "text": "رسول اللہ صلی اللہ علیہ وسلم سے پوچھا گیا: میرے اچھے سلوک کا سب سے زیادہ حقدار کون ہے؟ فرمایا: تمہاری ماں۔ تین بار یہی فرمایا، پھر فرمایا: تمہارا باپ۔",
+   "roman": "Rasool Allah sallallahu alaihi wasallam se poocha gaya: mere achhe sulook ka sab se zyada HAQDAR kaun hai? Farmaya: tumhari MAA. Teen baar yahi farmaya, phir farmaya: tumhara baap.",
+   "hl": [
+    "haqdar",
+    "maa"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_ammi",
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "(reused F001 picture 19: A peaceful family scene at sunset on a simple rooftop, parents sitting together and their children beside them, soft golden light, calm and grateful mood)",
+   "from": "F001/i19"
+  },
+  {
+   "text": "سبق: ماں کی محنت تب نظر آتی ہے جب وہ تھک جائے۔ ان کے تھکنے سے پہلے ان کا ہاتھ بٹاؤ۔",
+   "roman": "Sabaq: maa ki MEHNAT tab nazar aati hai jab woh thak jaaye. Un ke thakne se pehle un ka haath bataao.",
+   "hl": [
+    "mehnat"
+   ],
+   "chars": [],
+   "same": 19,
+   "img": "(same picture as scene 19)"
+  }
+ ]
+}
