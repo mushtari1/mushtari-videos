@@ -177,8 +177,8 @@
   "calls": {
    "/v1/flows/image": 4896,
    "/v1/flows/video": 9696,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 3265
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 3893
   },
-  "spent": 17857
+  "spent": 18485
  }
 }
