@@ -18,6 +18,7 @@ Scheduled task "Pathar Class" every day 10:47 PM PKT (it decides itself which da
   (#HeeraClass #MushtariGems #diamond + 2 that fit). First comment = the class question only. Story: post_story.py <mp4> gems.
   YouTube: title "Heera Class <n>: <topic> | Diamond Urdu #shorts" (<= 100 chars), description = caption, public, made_for_kids false,
   category 26. Mark posted (posted_date, ig_media_id, ig_first_comment_id, ig_story_id, yt_video_id).
+- HOLD: a class with "hold": true waits for the user's OK (shown to him first); never post it, skip to nothing (no other class jumps ahead).
 - OFF DAY (a class was posted yesterday): if no class is `rendered`, write + render the next `todo` class (research GIA/IGI + 2 sources,
   answer the previous question first, Devanagari bol, talaffuz engine, gate OK), mark it `rendered`, commit + push. Never post on an off day.
 - After HC10: Yaqoot (Ruby) class series, then Feroza, Pukhraj, Zamurrad (add 3D variants first).

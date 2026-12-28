@@ -23,10 +23,31 @@ def norm(w):
     w = "".join(MAP.get(ch, ch) for ch in w)
     return "".join(DEVA.findall(w))
 
+# Whisper often writes numbers as digits and English words in Latin letters ("100 points"): read them back as Devanagari
+NUM = {"0": "ज़ीरो", "1": "एक", "2": "दो", "3": "तीन", "4": "चार", "5": "पाँच", "6": "छे", "7": "सात", "8": "आठ", "9": "नौ", "10": "दस",
+       "11": "ग्यारह", "12": "बारह", "13": "तेरह", "14": "चौदह", "15": "पंद्रह", "16": "सोलह", "17": "सत्रह", "18": "अठारह", "19": "उन्नीस",
+       "20": "बीस", "25": "पच्चीस", "30": "तीस", "40": "चालीस", "50": "पचास", "60": "साठ", "70": "सत्तर", "75": "पचहत्तर", "80": "अस्सी",
+       "90": "नब्बे", "100": "सौ", "200": "दो सौ", "300": "तीन सौ", "500": "पाँच सौ", "1000": "हज़ार", "6.5": "साढ़े छे", "0.2": "ज़ीरो पॉइंट दो"}
+EN = {"points": "पॉइंट्स", "point": "पॉइंट", "carat": "कैरेट", "carats": "कैरेट", "carrot": "कैरेट", "karat": "कैरेट", "decimal": "डेसिमल",
+      "decimals": "डेसिमल", "class": "क्लास", "clarity": "क्लेरिटी", "colour": "कलर", "color": "कलर", "cut": "कट", "lab": "लैब",
+      "report": "रिपोर्ट", "comment": "कमेंट", "series": "सीरीज़", "whatsapp": "व्हाट्सऐप", "milligram": "मिलीग्राम", "millimeter": "मिलीमीटर",
+      "millimetre": "मिलीमीटर", "mm": "मिलीमीटर", "gram": "ग्राम", "diamond": "डायमंड", "gems": "जेम्स", "jeweller": "ज्वेलर",
+      "dot": "डॉट", "com": "कॉम", "visit": "विज़िट", "of": "ऑफ़", "one": "वन", "excellent": "एक्सीलेंट", "loupe": "लूप"}
+try:
+    _d = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "talaffuz_dict.json"), encoding="utf-8"))
+    EN.update({k.lower(): v for k, v in _d.get("heard_latin", {}).items()})
+except Exception:
+    pass
+
 def words_of(text):
     out = []
-    for tok in re.split(r"[\s,،.।?!:;\"'()\-–—…]+", text):
+    for tok in re.split(r"[\s,،।?!:;\"'()\-–—…]+", text):
+        tok = tok.strip(".")
         if not tok: continue
+        if tok in NUM:
+            out += [norm(x) for x in NUM[tok].split()]; continue
+        if tok.lower() in EN:
+            out += [norm(x) for x in EN[tok.lower()].split()]; continue
         if re.fullmatch(r"[A-Z]{2,5}", tok):  # GIA -> जी आई ए
             out += [norm(LETTERS[c]) for c in tok]; continue
         n = norm(tok)

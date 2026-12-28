@@ -1,0 +1,113 @@
+{
+ "id": "HC02",
+ "series": "heera",
+ "class": 2,
+ "tag": "HEERA CLASS  •  DIAMOND",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "calm",
+ "music_volume": 0.13,
+ "length": [
+  35,
+  80
+ ],
+ "note": "Class 2 (Carat). Show the user before posting (user 2026-12-29: \"HC02 ka sample bhi mujhe pehle dikhana\").",
+ "sources": [
+  "GIA 4Cs: carat is weight, not size; 1 metric carat = 200 mg, divided into 100 points; weights recorded to the hundredth (4cs.gia.edu/en-us/diamond-carat-weight)",
+  "GIA: diamonds of the same carat weight can look different in size face-up depending on cut proportions; deep cuts hide weight in the pavilion, shallow cuts look larger but leak light (gia.edu diamond cut)",
+  "GIA / IGI: a well-cut 1.00 ct round brilliant measures about 6.4-6.5 mm across",
+  "GIA: the word carat comes from the carob seed (Greek keration), used as a weight standard in early gem trade"
+ ],
+ "scenes": [
+  {
+   "layout": "hero",
+   "num": "CLASS 02",
+   "title": "ہیرا کلاس: {Carat}",
+   "cap": "ایک Carat کے دو ہیرے، {برابر بڑے}؟",
+   "say": "پچھلی کلاس کا سوال تھا: کیا ایک ایک Carat کے دو ہیرے، دیکھنے میں برابر بڑے ہوں گے؟ جواب ہے: ضروری نہیں!",
+   "bol": "पिछली क्लास का सवाल था: क्या एक एक कैरेट के दो हीरे, देखने में बराबर बड़े होंगे? जवाब है: ज़रूरी नहीं!"
+  },
+  {
+   "layout": "compare",
+   "sizes": [
+    400,
+    320
+   ],
+   "labels": [
+    "1.00 ct",
+    "1.00 ct"
+   ],
+   "title": "{Carat} وزن ہے، سائز نہیں",
+   "cap": "ایک وزن، {الگ الگ} سائز",
+   "say": "کیونکہ Carat وزن ہے، سائز نہیں۔ ایک ہی وزن کے دو ہیرے، اوپر سے الگ الگ بڑے دکھ سکتے ہیں۔",
+   "bol": "क्योंकि कैरेट वज़न है, साइज़ नहीं। एक ही वज़न के दो हीरे, ऊपर से अलग अलग बड़े दिख सकते हैं।"
+  },
+  {
+   "layout": "profile",
+   "depth": 1.3,
+   "title": "بہت {گہرا} ہیرا",
+   "cap": "وزن نیچے {چھپ} جاتا ہے",
+   "say": "اگر ہیرا بہت گہرا تراشا جائے، تو اس کا وزن نیچے چھپ جاتا ہے، اور اوپر سے وہ چھوٹا دکھتا ہے۔",
+   "bol": "अगर हीरा बहुत गहरा तराशा जाए, तो उस का वज़न नीचे छुप जाता है, और ऊपर से वो छोटा दिखता है।"
+  },
+  {
+   "layout": "profile",
+   "depth": 0.8,
+   "title": "بہت {اتھلا} ہیرا",
+   "cap": "بڑا دکھتا ہے، مگر {چمک کم}",
+   "say": "اور بہت اتھلا ہیرا بڑا تو دکھتا ہے، مگر روشنی نیچے سے نکل جاتی ہے، اور چمک کم ہو جاتی ہے۔",
+   "bol": "और बहुत उथला हीरा बड़ा तो दिखता है, मगर रौशनी नीचे से निकल जाती है, और चमक कम हो जाती है।"
+  },
+  {
+   "layout": "profile",
+   "depth": 1.0,
+   "title": "{اچھی تراش}",
+   "cap": "ایک Carat گول ہیرا، تقریباً {6.5 mm}",
+   "say": "اچھی تراش والا ایک Carat کا گول ہیرا، اوپر سے تقریباً ساڑھے چھ ملی میٹر کا ہوتا ہے۔",
+   "bol": "अच्छी तराश वाला एक कैरेट का गोल हीरा, ऊपर से तक़रीबन साढ़े छे मिलीमीटर का होता है।"
+  },
+  {
+   "layout": "scale",
+   "note": "1 ct = 100 points",
+   "title": "ایک Carat = {100 points}",
+   "cap": "آدھا Carat = {50 points}",
+   "say": "ایک Carat کے سو points ہوتے ہیں۔ آدھا Carat یعنی پچاس points۔ اسی لیے وزن ہمیشہ دو decimal تک لکھا جاتا ہے۔",
+   "bol": "एक कैरेट के सौ पॉइंट्स होते हैं। आधा कैरेट यानी पचास पॉइंट्स। इसी लिए वज़न हमेशा दो डेसिमल तक लिखा जाता है।"
+  },
+  {
+   "layout": "hero",
+   "tint": 0,
+   "seed": 3,
+   "title": "لفظ {Carat} کہاں سے آیا؟",
+   "cap": "خرنوب کے {بیج}، پرانے زمانے کے باٹ",
+   "say": "دلچسپ بات: لفظ Carat خرنوب کے بیج سے آیا ہے۔ پرانے زمانے میں یہی بیج ترازو کے باٹ تھے۔",
+   "bol": "दिलचस्प बात: लफ़्ज़ कैरेट ख़र्नूब के बीज से आया है। पुराने ज़माने में यही बीज तराज़ू के बाट थे।"
+  },
+  {
+   "layout": "compare",
+   "sizes": [
+    330,
+    330
+   ],
+   "labels": [
+    "Ratti",
+    "Carat"
+   ],
+   "mark": "?",
+   "title": "{آج کا سوال}",
+   "cap": "کیا {رتی} اور {Carat} ایک ہیں؟",
+   "say": "اب آج کا سوال: ہمارے ہاں پتھر رتی میں تولے جاتے ہیں۔ کیا رتی اور Carat ایک ہی چیز ہیں؟ اپنا جواب comment میں لکھیں۔",
+   "bol": "अब आज का सवाल: हमारे हाँ पत्थर रत्ती में तोले जाते हैं। क्या रत्ती और कैरेट एक ही चीज़ हैं? अपना जवाब कमेंट में लिखें।"
+  },
+  {
+   "layout": "outro",
+   "lines": [
+    "WhatsApp 0325-1556666",
+    "mushtarigemjewller.com"
+   ],
+   "title": "جواب {اگلی کلاس} میں",
+   "cap": "follow کریں {@mushtarigems}",
+   "say": "جواب اگلی کلاس میں۔ ہیرے یا انگوٹھی کے لیے WhatsApp کریں، یا Mushtari Gem Jeweller dot com visit کریں۔",
+   "bol": "जवाब अगली क्लास में। हीरे या अँगूठी के लिए व्हाट्सऐप करें, या मुश्तरी जेम ज्वेलर डॉट कॉम विज़िट करें।"
+  }
+ ]
+}

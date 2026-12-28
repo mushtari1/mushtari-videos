@@ -20,7 +20,13 @@
    "id": "HC02",
    "stone": "heera",
    "topic": "Carat = wazan, size nahi: 1 ct = 0.2 g, 100 points; deep cut chhota dikhta hai (jawab HC01). Q: ratti aur carat ek hain?",
-   "status": "todo"
+   "status": "rendered",
+   "file": "gems/class/HC02-heera-class-2.mp4",
+   "script": "auto/gem_class/HC02-heera-class-2.json",
+   "duration": 64.7,
+   "rendered_date": "2026-12-29",
+   "hold": true,
+   "hold_note": "User 2026-12-29: 'HC02 ka sample bhi mujhe pehle dikhana' - do NOT post until the user OKs it (then remove hold)."
   },
   {
    "id": "HC03",
