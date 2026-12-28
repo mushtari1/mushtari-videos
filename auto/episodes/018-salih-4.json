@@ -1,0 +1,252 @@
+{
+ "id": "018",
+ "series": "قصص الانبیاء",
+ "title": "حضرت صالح",
+ "subtitle": "علیہ السلام",
+ "part": "پارٹ 4",
+ "source": "ماخذ: قرآن مجید، سورۃ ہود (11:64-68)، الشمس (91:14-15)، الاعراف (7:77-79)، الشعراء (26:157-158)، القمر (54:29)",
+ "handle": "@mushtarieneki",
+ "yt_title": "Hazrat Saleh Ka Waqia Part 4 | Oontni, Teen Din Aur Qaum-e-Samood Ka Anjaam",
+ "refs": "Hud 11:64-68; Ash-Shams 91:14-15; extra: Al-A'raf 7:77-79, Ash-Shu'ara 26:157-158, Al-Qamar 54:29",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "subs": true,
+ "look": "Photoreal cinematic, ancient Arabian desert of rose-coloured sandstone cliffs and carved rock houses, dramatic light, vertical 9:16, one single upright full-frame image, never a collage.",
+ "note": "FREE MODE: shadow, crowd and city pictures reused from the saved Qasas library; new well/trough/storm/ruin pictures by sd-turbo; Laksh voice only. The hamstringing is not shown, only the empty trough and footprints. The man who did it is not named (only the Quran's words: 'their companion').",
+ "outro": {
+  "text": "اگلا قصہ: حضرت ابراہیم علیہ السلام، پارٹ 1۔ ستارہ، چاند اور سورج۔ مشتری نیکی کو follow کریں۔",
+  "roman": "Agla qissa: Hazrat Ibrahim alaihissalam, Part 1. Sitara, chaand aur sooraj. Mushtari Neki ko follow karein.",
+  "hl": [
+   "ibrahim",
+   "part 1"
+  ],
+  "big1": "اگلا قصہ",
+  "big2": "حضرت ابراہیم",
+  "line": "پارٹ 1 جلد آ رہا ہے",
+  "img_from_scene": 9
+ },
+ "scenes": [
+  {
+   "text": "تین دن کی مہلت… پھر ایک چیخ نے سب ختم کر دیا! سنیے حضرت صالح علیہ السلام کا قصہ، پارٹ 4۔",
+   "roman": "Teen din ki mohlat… phir ek cheekh ne sab khatam kar diya! Suniye Hazrat Saleh alaihissalam ka qissa, Part 4.",
+   "hl": [
+    "teen din",
+    "part 4"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "desert wind",
+   "img": "qasas-a-single-majestic-tall-pale-she-camel-358b9c.jpg",
+   "reuse_img": "qasas-a-single-majestic-tall-pale-she-camel-358b9c.jpg",
+   "sticker": "follow"
+  },
+  {
+   "text": "حضرت صالح علیہ السلام نے خبردار کیا تھا: اونٹنی کو تکلیف نہ دینا، ورنہ عذاب آ پکڑے گا۔",
+   "roman": "Hazrat Saleh alaihissalam ne khabardar kiya tha: oontni ko takleef na dena, warna azaab aa pakdega.",
+   "hl": [
+    "takleef",
+    "azaab"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "lonely wind",
+   "img": "qasas-a-lone-man-standing-on-a-5d5fb0.jpg",
+   "reuse_img": "qasas-a-lone-man-standing-on-a-5d5fb0.jpg",
+   "shadow": true
+  },
+  {
+   "text": "مگر قوم نے آپ کو جھٹلا دیا۔",
+   "roman": "Magar qaum ne aap ko jhutla diya.",
+   "hl": [
+    "jhutla"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "crowd murmuring",
+   "img": "qasas-a-group-of-proud-ancient-arabian-5c08ea.jpg",
+   "reuse_img": "qasas-a-group-of-proud-ancient-arabian-5c08ea.jpg"
+  },
+  {
+   "text": "انہوں نے اپنے ایک ساتھی کو پکارا، اور وہ ہمت کر کے بڑھا۔",
+   "roman": "Unhon ne apne ek saathi ko pukaara, aur woh himmat kar ke barha.",
+   "hl": [
+    "saathi"
+   ],
+   "move": "right",
+   "fx": "dust",
+   "sfx": "footsteps on sand",
+   "img": "A single dark black silhouette of a man seen only from far behind, walking alone toward an ancient stone desert well at blood-red dusk, long shadow on the sand, carved sandstone cliffs, ominous cinematic mood. No face, no text, no logos anywhere."
+  },
+  {
+   "text": "اور انہوں نے اللہ کی اونٹنی کی کونچیں کاٹ ڈالیں۔",
+   "roman": "Aur unhon ne Allah ki oontni ki koonchein kaat daalein.",
+   "hl": [
+    "oontni"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "deep tension hit",
+   "img": "An empty long stone water trough beside an ancient desert well at blood-red dusk, spilled water darkening the sand, large camel footprints leading away, a dropped rope, ominous and silent, cinematic. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "پھر سرکشی سے بولے: اے صالح! جس کا تم وعدہ کرتے ہو، وہ لے آؤ!",
+   "roman": "Phir sarkashi se bole: aye Saleh! Jis ka tum waada karte ho, woh le aao!",
+   "hl": [
+    "sarkashi",
+    "le aao"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "crowd murmuring",
+   "img": "qasas-a-crowd-of-ancient-townspeople-in-789595.jpg",
+   "reuse_img": "qasas-a-crowd-of-ancient-townspeople-in-789595.jpg"
+  },
+  {
+   "text": "حضرت صالح علیہ السلام نے فرمایا: اپنے گھروں میں تین دن اور فائدہ اٹھا لو۔",
+   "roman": "Hazrat Saleh alaihissalam ne farmaya: apne gharon mein teen din aur faida utha lo.",
+   "hl": [
+    "teen din"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "lonely wind",
+   "img": "qasas-a-lone-man-standing-on-a-d6e70c.jpg",
+   "reuse_img": "qasas-a-lone-man-standing-on-a-d6e70c.jpg",
+   "shadow": true
+  },
+  {
+   "text": "یہ ایسا وعدہ ہے جو جھوٹا نہیں ہو سکتا۔",
+   "roman": "Ye aisa waada hai jo jhoota nahi ho sakta.",
+   "hl": [
+    "waada"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "low drone",
+   "img": "qasas-a-blood-red-sun-sinking-behind-a-1c8b4a.jpg",
+   "reuse_img": "qasas-a-blood-red-sun-sinking-behind-a-1c8b4a.jpg"
+  },
+  {
+   "text": "تین دن گزرے… اور پھر اللہ کا حکم آ پہنچا۔",
+   "roman": "Teen din guzre… aur phir Allah ka hukm aa pahuncha.",
+   "hl": [
+    "hukm"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "distant thunder",
+   "img": "qasas-a-vast-dark-stormy-sky-over-701dea.jpg",
+   "reuse_img": "qasas-a-vast-dark-stormy-sky-over-701dea.jpg"
+  },
+  {
+   "text": "اللہ نے اپنی رحمت سے حضرت صالح علیہ السلام اور ایمان والوں کو بچا لیا۔",
+   "roman": "Allah ne apni rehmat se Hazrat Saleh alaihissalam aur imaan walon ko bacha liya.",
+   "hl": [
+    "rehmat",
+    "bacha liya"
+   ],
+   "move": "right",
+   "fx": "light",
+   "sfx": "soft wind",
+   "img": "A narrow sandy path leading out of a rocky sandstone canyon toward a bright golden dawn horizon, many footprints in the sand going toward the light, hopeful and peaceful, cinematic. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "اور جن لوگوں نے ظلم کیا تھا، انہیں ایک زوردار چیخ نے آ پکڑا۔",
+   "roman": "Aur jin logon ne zulm kiya tha, unhein ek zordaar cheekh ne aa pakda.",
+   "hl": [
+    "cheekh"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "thunder crack",
+   "img": "An ancient city of houses carved into tall rose-coloured sandstone cliffs under a pitch-black storm sky split by a blinding flash of light, dust exploding into the air, terrifying, cinematic wide shot. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "زمین لرز اٹھی، اور وہ اپنے گھروں میں اوندھے منہ پڑے رہ گئے۔",
+   "roman": "Zameen laraz uthi, aur woh apne gharon mein aundhe munh pade reh gaye.",
+   "hl": [
+    "laraz"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "low rumble",
+   "img": "Dark empty doorways of ancient houses carved into sandstone cliffs, thick dust slowly settling in the air after an earthquake, cracked ground, broken clay jars, total silence, grey light. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "ایسے، جیسے وہ وہاں کبھی بسے ہی نہ تھے۔",
+   "roman": "Aise, jaise woh wahan kabhi base hi na the.",
+   "hl": [
+    "kabhi base hi na the"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "lonely wind",
+   "img": "qasas-an-ancient-desert-city-of-gigantic-8c7778.jpg",
+   "reuse_img": "qasas-an-ancient-desert-city-of-gigantic-8c7778.jpg"
+  },
+  {
+   "text": "ان کے گناہ کی وجہ سے، رب نے سب پر تباہی نازل کر دی۔",
+   "roman": "Un ke gunaah ki wajah se, Rabb ne sab par tabahi naazil kar di.",
+   "hl": [
+    "tabahi"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "desert wind",
+   "img": "qasas-a-colossal-wall-of-a-sandstorm-2fe41c.jpg",
+   "reuse_img": "qasas-a-colossal-wall-of-a-sandstorm-2fe41c.jpg"
+  },
+  {
+   "text": "اور وہ پچھتانے والوں میں سے ہو گئے۔",
+   "roman": "Aur woh pachhtane walon mein se ho gaye.",
+   "hl": [
+    "pachhtane"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "lonely wind",
+   "img": "qasas-barren-black-volcanic-mountains-under-a-aa35aa.jpg",
+   "reuse_img": "qasas-barren-black-volcanic-mountains-under-a-aa35aa.jpg"
+  },
+  {
+   "text": "حضرت صالح علیہ السلام نے منہ پھیر لیا اور فرمایا: اے میری قوم! میں نے پیغام پہنچا دیا تھا، مگر تم خیرخواہوں کو پسند نہیں کرتے۔",
+   "roman": "Hazrat Saleh alaihissalam ne munh pher liya aur farmaya: aye meri qaum! Main ne paighaam pahuncha diya tha, magar tum khair-khwahon ko pasand nahi karte.",
+   "hl": [
+    "paighaam",
+    "khair-khwahon"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "lonely wind",
+   "img": "qasas-a-lone-man-standing-on-a-f92c5c.jpg",
+   "reuse_img": "qasas-a-lone-man-standing-on-a-f92c5c.jpg",
+   "shadow": true
+  },
+  {
+   "text": "بے شک اس میں ایک نشانی ہے۔",
+   "roman": "Be shak is mein ek nishani hai.",
+   "hl": [
+    "nishani"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind",
+   "img": "qasas-majestic-golden-light-beams-breaking-thr-cea296.jpg",
+   "reuse_img": "qasas-majestic-golden-light-beams-breaking-thr-cea296.jpg"
+  },
+  {
+   "text": "سبق یہ ہے: اللہ کی مہلت کو غنیمت سمجھو، اور خیرخواہ کی بات مت ٹھکراؤ۔",
+   "roman": "Sabaq ye hai: Allah ki mohlat ko ghaneemat samjho, aur khair-khwah ki baat mat thukrao.",
+   "hl": [
+    "mohlat",
+    "khair-khwah"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft piano note",
+   "img": "qasas-an-ordinary-modern-man-seen-only-2b144a.jpg",
+   "reuse_img": "qasas-an-ordinary-modern-man-seen-only-2b144a.jpg"
+  }
+ ]
+}
