@@ -1,0 +1,20 @@
+{
+ "video": "gems/collection/GC09-gulabi-peela-do-rang.mp4",
+ "sha256": "af42a5a075415e305da3325c275002bc892096f13b9f82e9fd407777e7c6ef24",
+ "checked_at": "2026-12-28T18:17:54Z",
+ "script": null,
+ "problems": [],
+ "tech": {
+  "duration": 13.3,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 7.9,
+  "problems": [],
+  "mean_db": -23.9,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 1
+}
