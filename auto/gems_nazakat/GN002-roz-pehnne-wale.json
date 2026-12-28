@@ -1,0 +1,203 @@
+{
+ "handle": "@mushtarigems",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "GN002",
+ "slug": "roz-pehnne-wale",
+ "length": [
+  55,
+  82
+ ],
+ "series": "پتھر کی نزاکت",
+ "subtitle": "",
+ "title": "روز کا پتھر",
+ "part": "نزاکت نمبر ۲",
+ "yt_title": "Roz Pehnne Ke Liye Kaun Sa Pathar? | Heera, Yaqoot, Neelam, Aqeeq | Pathar Ki Nazakat #shorts",
+ "note": "Care facts only. No protection, fate, health or money claims. Voice reads the Devanagari 'say' (talaffuz engine, user 2026-12-28).",
+ "sources": [
+  "Mohs hardness scale 1-10; diamond 10 (GIA gem hardness)",
+  "Household dust contains quartz (Mohs 7); gems softer than 7 slowly get scratched and dull, so 7+ suits daily-wear rings (GIA wearability / hardness)",
+  "Ruby and sapphire (corundum) Mohs 9 (GIA ruby, sapphire)",
+  "Agate (chalcedony) Mohs 6.5-7 (GIA agate)",
+  "Pearl Mohs 2.5-4.5, coral about 3-4, turquoise 5-6 (GIA pearl, coral, turquoise care)",
+  "Hardness is not toughness: emerald Mohs 7.5-8 but has fractures and can break from a hard knock (GIA emerald care)",
+  "Rings take the most knocks; remove jewellery for sports, gardening and heavy work (GIA jewellery care)"
+ ],
+ "scenes": [
+  {
+   "text": "روز پہننے کے لیے کون سا پتھر ٹھیک ہے؟ غلط پتھر چنا، تو چمک چلی جائے گی۔",
+   "say": "रोज़ पहनने के लिए कौन सा पत्थर ठीक है? ग़लत पत्थर चुना, तो चमक चली जाएगी।",
+   "roman": "Roz pehnne ke liye kaun sa pathar THEEK hai? Ghalat pathar chuna, to chamak chali jaayegi.",
+   "hl": [
+    "theek",
+    "chamak"
+   ],
+   "move": "in",
+   "img": "A gold ring with a brilliant gemstone resting on a dark marble dressing table beside a small dish of rings, soft morning light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer"
+  },
+  {
+   "text": "راز ہے سختی۔ پتھر کی سختی ایک سے دس تک ناپی جاتی ہے، اسے Mohs scale کہتے ہیں۔",
+   "say": "राज़ है सख़्ती। पत्थर की सख़्ती एक से दस तक नापी जाती है, इसे मोह्स स्केल कहते हैं।",
+   "roman": "Raaz hai SAKHTI. Pathar ki sakhti ek se das tak naapi jaati hai, ise Mohs scale kehte hain.",
+   "hl": [
+    "sakhti",
+    "Mohs"
+   ],
+   "move": "out",
+   "img": "A row of ten different loose gemstones arranged from soft to hard on dark slate, a brilliant diamond at the end catching light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft cinematic whoosh"
+  },
+  {
+   "text": "لوگ کہتے ہیں، اصلی پتھر پر کبھی خراش نہیں آتی۔ مگر سچ کیا ہے؟",
+   "say": "लोग कहते हैं, असली पत्थर पर कभी ख़राश नहीं आती। मगर सच क्या है?",
+   "roman": "Log kehte hain, asli pathar par kabhi KHARAASH nahi aati. Magar sach kya hai?",
+   "hl": [
+    "kharaash",
+    "sach"
+   ],
+   "move": "in",
+   "img": "Extreme macro of a polished gemstone surface with very fine surface scratches catching the light, dramatic dark background. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft suspense hit"
+  },
+  {
+   "text": "سچ: گھر کی دھول میں quartz ہوتا ہے، جس کی سختی سات ہے۔ اس سے نرم پتھر دھیرے دھیرے دھندلا ہو جاتا ہے۔",
+   "say": "सच: घर की धूल में क्वार्ट्ज़ होता है, जिसकी सख़्ती सात है। उससे नर्म पत्थर, धीरे धीरे धुँधला हो जाता है।",
+   "roman": "Sach: ghar ki DHOOL mein quartz hota hai, jis ki sakhti saat hai. Us se narm pathar dheere dheere dhundla ho jaata hai.",
+   "hl": [
+    "dhool",
+    "saat"
+   ],
+   "move": "out",
+   "img": "Fine dust particles floating in a beam of light above a dark wooden table where a dull cloudy gemstone lies. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "gentle wind"
+  },
+  {
+   "text": "اس لیے روز کے لیے، سات یا زیادہ سختی والا پتھر بہتر ہے۔",
+   "say": "इसलिए रोज़ के लिए, सात या ज़्यादा सख़्ती वाला पत्थर बेहतर है।",
+   "roman": "Is liye roz ke liye, SAAT ya zyada sakhti wala pathar behtar hai.",
+   "hl": [
+    "saat",
+    "behtar"
+   ],
+   "move": "in",
+   "img": "A simple elegant everyday gold ring with a hard sparkling gemstone on dark velvet, crisp clean light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft chime"
+  },
+  {
+   "text": "سب سے اوپر ہیرا، سختی دس۔ پھر یاقوت اور نیلم، سختی نو۔ روز کی انگوٹھی کے لیے بہترین۔",
+   "say": "सबसे ऊपर हीरा, सख़्ती दस। फिर याक़ूत और नीलम, सख़्ती नौ। रोज़ की अँगूठी के लिए बेहतरीन।",
+   "roman": "Sab se upar HEERA, sakhti das. Phir YAQOOT aur Neelam, sakhti nau. Roz ki angoothi ke liye behtareen.",
+   "hl": [
+    "heera",
+    "yaqoot"
+   ],
+   "move": "out",
+   "img": "A brilliant white diamond, a deep red ruby and a royal blue sapphire side by side on black velvet, sharp sparkle. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer"
+  },
+  {
+   "text": "عقیق کی سختی تقریباً سات ہے، یہ بھی روز پہنا جا سکتا ہے۔",
+   "say": "अक़ीक़ की सख़्ती तक़रीबन सात है, ये भी रोज़ पहना जा सकता है।",
+   "roman": "AQEEQ ki sakhti taqreeban saat hai, yeh bhi roz pehna ja sakta hai.",
+   "hl": [
+    "aqeeq",
+    "roz"
+   ],
+   "move": "in",
+   "img": "A polished deep red agate cabochon set in a silver ring on dark stone, warm side light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft chime"
+  },
+  {
+   "text": "مگر موتی، مرجان اور فیروزہ نرم ہیں، سختی ڈھائی سے چھ۔",
+   "say": "मगर मोती, मरजान और फ़ीरोज़ा नर्म हैं, सख़्ती ढाई से छे।",
+   "roman": "Magar MOTI, Marjan aur Feroza NARM hain, sakhti dhaai se chhe.",
+   "hl": [
+    "moti",
+    "narm"
+   ],
+   "move": "out",
+   "img": "A white pearl, a red coral bead and a sky blue turquoise cabochon resting on soft dark satin. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft cinematic whoosh"
+  },
+  {
+   "text": "انہیں خاص موقعوں پر پہنیں، یا لاکٹ اور بالیوں میں، کیونکہ انگوٹھی کو سب سے زیادہ چوٹ لگتی ہے۔",
+   "say": "इन्हें ख़ास मौक़ों पर पहनें, या लॉकेट और बालियों में, क्योंकि अँगूठी को सबसे ज़्यादा चोट लगती है।",
+   "roman": "Inhein KHAAS mauqon par pehnein, ya locket aur baaliyon mein, kyunke angoothi ko sab se zyada chot lagti hai.",
+   "hl": [
+    "khaas",
+    "locket"
+   ],
+   "move": "in",
+   "img": "An elegant pearl pendant and a pair of turquoise earrings displayed on a dark velvet jewellery stand. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "gentle cloth rustle"
+  },
+  {
+   "text": "اور سختی، مضبوطی نہیں۔ زمرد کی سختی ساڑھے سات ہے، مگر اندر کی دراڑوں سے ایک چوٹ میں ٹوٹ سکتا ہے۔",
+   "say": "और सख़्ती, मज़बूती नहीं। ज़मुर्रद की सख़्ती साढ़े सात है, मगर अंदर की दराड़ों से, एक चोट में टूट सकता है।",
+   "roman": "Aur sakhti, MAZBOOTI nahi. Zamurrad ki sakhti saadhe saat hai, magar andar ki daraadon se ek chot mein toot sakta hai.",
+   "hl": [
+    "mazbooti",
+    "zamurrad"
+   ],
+   "move": "out",
+   "img": "Extreme macro of a green emerald showing natural inner fractures and inclusions, backlit on black. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "deep cave ambience, distant water drip"
+  },
+  {
+   "text": "روز والا پتھر بھی ورزش یا بھاری کام سے پہلے اتار دیں۔",
+   "say": "रोज़ वाला पत्थर भी, वरज़िश या भारी काम से पहले उतार दें।",
+   "roman": "Roz wala pathar bhi warzish ya bhaari kaam se pehle UTAAR dein.",
+   "hl": [
+    "utaar",
+    "warzish"
+   ],
+   "move": "in",
+   "img": "A gemstone ring placed safely in a small open velvet ring box on a wooden shelf, garden tools softly blurred in the background. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft click"
+  },
+  {
+   "text": "آپ کون سا پتھر روز پہنتے ہیں؟ comment میں بتائیں۔",
+   "say": "आप कौन सा पत्थर रोज़ पहनते हैं? कमेंट में बताएँ।",
+   "roman": "Aap kaun sa pathar roz pehnte hain? Comment mein batayein.",
+   "hl": [
+    "comment"
+   ],
+   "move": "out",
+   "img": "A diamond, a ruby, a sapphire, an agate and a pearl set in simple rings, arranged in a circle on black velvet. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer"
+  }
+ ],
+ "outro": {
+  "text": "پتھر یا انگوٹھی کے لیے WhatsApp کریں، یا Mushtari Gem Jeweller dot com۔ follow کریں، روز ایک نئی بات۔",
+  "say": "पत्थर या अँगूठी के लिए व्हाट्सऐप करें, या मुश्तरी जेम ज्वेलर डॉट कॉम। फ़ॉलो करें, रोज़ एक नई बात।",
+  "roman": "Pathar ya angoothi ke liye WhatsApp karein, ya Mushtari Gem Jeweller dot com. Follow karein, roz ek nayi baat.",
+  "hl": [
+   "whatsapp",
+   "website",
+   "follow"
+  ],
+  "big1": "پتھر کی نزاکت",
+  "big2": "روز کا پتھر",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 11
+ }
+}
