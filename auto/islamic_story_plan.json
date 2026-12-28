@@ -1,0 +1,25 @@
+{
+ "series": "Islamic sabaq kahani (Mushtari Neki)",
+ "rules": "STORY_REELS_STYLE.md; original story, ordinary people only, one Sahih hadith or Quran ayah read first and labelled 'sahih hadith se mutasir'; FREE pictures (saved 3D + sd-turbo scenery), only Laksh voice paid; talaffuz_run + upload_gate before posting; accounts: Mushtari Neki IG 17841442568883333, FB 1531020293434977, YT 178188 only (user 2026-12-29 'Mushtari Neki par lagao'). Cadence not decided yet.",
+ "episodes": [
+  {
+   "id": "IS001",
+   "slug": "ek-khajoor-ka-sadqa",
+   "title": "Ek Khajoor Ka Sadqa",
+   "ref": "Sahih Bukhari 1410",
+   "status": "posted",
+   "file": "islamic/story/IS001-ek-khajoor-ka-sadqa.mp4",
+   "script": "auto/islamic_story/IS001-ek-khajoor-ka-sadqa.json",
+   "duration": 87.7,
+   "credits": "~700 (voice only)",
+   "posted_date": "2026-12-29",
+   "ig_media_id": "17988883526901469",
+   "ig_shortcode": "DhgjZmkBjXk",
+   "ig_first_comment_id": "17894939406468964",
+   "ig_story_id": "17998218567066174",
+   "fb_post_id": "1531020293434977_122111078445578572",
+   "fb_story_id": "2303592326882699",
+   "yt_video_id": "jTquGNogaWc"
+  }
+ ]
+}
