@@ -334,13 +334,24 @@
   {
    "id": "019",
    "topic": "رب پر بھروسہ",
-   "status": "rendered",
+   "status": "posted",
    "script": "auto/wafa/019-rab-par-bharosa.json",
    "file": "wafa/019-rab-par-bharosa.mp4",
    "duration": 15.3,
    "rendered_date": "2026-12-28",
    "slug": "rab-par-bharosa",
-   "note": "Laksh voice; 2 free sd-turbo pictures (diya in the rain, lane of closed doors with one open), music nasheed; original ashaar; trend pick hook '… magar dil ka diya nahi bujha' used as 'magar … diya ab bhi jalta hai'; RECHECK GATE OK 100%; 'aandhi' swapped to 'toofan' (font broke the word)"
+   "note": "Laksh voice; 2 free sd-turbo pictures (diya in the rain, lane of closed doors with one open), music nasheed; original ashaar; trend pick hook '… magar dil ka diya nahi bujha' used as 'magar … diya ab bhi jalta hai'; RECHECK GATE OK 100%; 'aandhi' swapped to 'toofan' (font broke the word); posted by the daily 10:42 PM task (IG+FB+YT, teaser stories IG+FB), upload gate OK; FB comment reply refused (pages_manage_engagement missing)",
+   "date": "2026-12-28",
+   "ig_media": "18292368790288279",
+   "ig_first_comment": "18126362777045510",
+   "ig_story": "18123662243603650",
+   "ig_user_tags": [
+    "afrozmerchant",
+    "mushtarieneki"
+   ],
+   "youtube": "https://www.youtube.com/watch?v=A0q_vDrOhms",
+   "fb_post": "107850922254910_1155096960866994",
+   "fb_story": "4650790501845872"
   }
  ]
 }
