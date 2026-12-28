@@ -57,9 +57,25 @@
   {
    "date": "2026-12-28",
    "youtube": {
-    "status": "skipped",
-    "reason": "TREND_AGENT.md budget rule: library.py budget said 31,941 of 16,000 ElevenLabs credits already spent today, so no render; user told",
-    "checked_utc": "2026-12-28 06:5x"
+    "id": "TY002",
+    "file": "trend/TY002-jahez-ki-list.mp4",
+    "script": "auto/trend/TY002-jahez-ki-list.json",
+    "duration": 62.8,
+    "topic": "Jahez ki list: Abbu ghar girvi rakhne lage, dulha khud list phaad kar aaya (Quran 4:4 mehr)",
+    "research": {
+     "google_trends_pk": "gold rate in pakistan today per tola 5000+ (#1), cricket (BBL, Bavuma, Stokes), Shehryar Munawar, Umar Gul (sports/celebrity not allowed)",
+     "youtube_this_week": "jahez kahani: 125,938 views in 1 day, 3,039 in 8 days; behen ki shadi emotional vlogs 228,944-9M; shadi fazool kharch under 3k",
+     "own_youtube": "Qasas Adam 2,162 and Jumma 541 lead; Sabaq stories 15-74 views",
+     "choice": "Hot jahez story topic + gold price trend + our Abbu sabaq format; original story"
+    },
+    "status": "scheduled",
+    "over_budget_ok": "user 2026-12-28: 'Ha banado' (asked about making it over the credit limit)",
+    "recheck": "GATE OK 98% (recheck engine now maps Latin English words to Urdu spelling: latin_urdu)",
+    "sheet": "checked; Quran scene swapped to saved closed-Quran picture (sd-turbo gave a book with fake Latin text)",
+    "yt_video_id": "Nw-PquBzlGg",
+    "uploaded_utc": "2026-12-28 11:1x",
+    "publish_at_utc": "2026-12-28T16:00:00Z",
+    "publish_pkt": "9:00 PM"
    }
   }
  ],
