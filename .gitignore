@@ -4,3 +4,16 @@ status/
 
 # Family photos / character sheets of the user and his family: private, never in this public repo (user 2026-12-24)
 auto/assets/chars/drama/
+
+# security audit 2026-12-28: never commit secrets or signing keys
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+PASSWORDS.txt
+PASSWORD.txt
+credentials.json
+key.properties
