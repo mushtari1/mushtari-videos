@@ -1,5 +1,7 @@
 # Trend Agent: Afroz Merchant (user 2026-12-27)
 
+**🔒 RECHECK GATE BEFORE EVERY UPLOAD (user 2026-12-28: "video banne ke baad recheck ho, saare talaffuz check ho, saare word check ho, phir upload ho"):** after a video is rendered, and again right before ANY upload of it (Instagram reel/post, YouTube, Facebook, and the NAYI POST / promo story of it), run `python3 auto/tools/upload_gate.py <video.mp4>` (it finds the script json itself; pass it as a 2nd argument if it cannot). It runs the RECHECK ENGINE `auto/tools/recheck.py` on the FINAL mp4: video/audio streams, length, loudness, long silences, banned words, and EVERY spoken word lined up with the script (two listeners: Whisper small, then medium when in doubt). Its record goes in auto/recheck/ (commit it). Last line `GATE: OK` → upload. `GATE: BLOCKED …` → upload NOTHING: fix the flagged lines (Devanagari `say` or reword), re-render, run the gate again; if it still fails, tell the user what failed. A video without `GATE: OK` is never uploaded. Names Whisper always mishears go into auto/recheck_rules.json "heard_ok", never lower the limits.**
+
 User: "YouTube pe daily search karo algorithm mein kaun sa video sab se zyada viral aur search ho raha hai, usi topic par video bana ke daily ek sirf YouTube pe daalo. Afroz Merchant pe bhi. Kis post pe zyada views, kis pe zyada likes, analyze karo, topic chuno, phir video banao." And: "Insta ka bhi aise hi … Insta ke program ke hisaab se chalega, zaroori nahi jo Insta pe chal raha ho wahi YouTube pe chale."
 
 Two separate daily videos, two separate topics:

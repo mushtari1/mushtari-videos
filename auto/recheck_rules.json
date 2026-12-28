@@ -1,0 +1,13 @@
+{
+ "about": "Rules for auto/tools/recheck.py (RECHECK ENGINE). Add names Whisper always mishears to heard_ok, never lower the limits to make a bad video pass.",
+ "stt_models": ["small", "medium"],
+ "language": "ur",
+ "line_min": 0.75,
+ "total_min": 0.85,
+ "word_near": 0.6,
+ "max_silence": 6,
+ "heard_ok": ["مشتری", "مستری", "مجھتری", "مشتاری", "مشتری", "ایپیسوڈ", "ایپی", "سوٹ", "سوڈ"],
+ "banned": {
+  "قسط": "drama mein hamesha 'episode' bolna hai, 'qist' nahi"
+ }
+}

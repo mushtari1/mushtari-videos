@@ -1,5 +1,7 @@
 # ASAL KAHANI (اصل کہانی): explainer series on Afroz Merchant
 
+**🔒 RECHECK GATE BEFORE EVERY UPLOAD (user 2026-12-28: "video banne ke baad recheck ho, saare talaffuz check ho, saare word check ho, phir upload ho"):** after a video is rendered, and again right before ANY upload of it (Instagram reel/post, YouTube, Facebook, and the NAYI POST / promo story of it), run `python3 auto/tools/upload_gate.py <video.mp4>` (it finds the script json itself; pass it as a 2nd argument if it cannot). It runs the RECHECK ENGINE `auto/tools/recheck.py` on the FINAL mp4: video/audio streams, length, loudness, long silences, banned words, and EVERY spoken word lined up with the script (two listeners: Whisper small, then medium when in doubt). Its record goes in auto/recheck/ (commit it). Last line `GATE: OK` → upload. `GATE: BLOCKED …` → upload NOTHING: fix the flagged lines (Devanagari `say` or reword), re-render, run the gate again; if it still fails, tell the user what failed. A video without `GATE: OK` is never uploaded. Names Whisper always mishears go into auto/recheck_rules.json "heard_ok", never lower the limits.**
+
 User 2026-12-25: "har 3 din baad ek video Afroz Merchant pe aur YouTube pe lagana, aur music yahi wala lagana"
 and "4-5 minute ki banao". He approved Episode 1 (X001 Karakoram Highway) with "Ok" on 2026-12-25;
 since then each new episode is a standing post (no new OK needed), as long as every check below passes.

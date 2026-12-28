@@ -1,5 +1,7 @@
 # BOOST ENGINE (user asked 2026-12-22: "aisa koi engine lagao sab ke saath jo video boost ho… sab har jagah Mushtari ho"; approved all 4 parts: "Ha sab mein lagao boost engine")
 
+**🔒 RECHECK GATE BEFORE EVERY UPLOAD (user 2026-12-28: "video banne ke baad recheck ho, saare talaffuz check ho, saare word check ho, phir upload ho"):** after a video is rendered, and again right before ANY upload of it (Instagram reel/post, YouTube, Facebook, and the NAYI POST / promo story of it), run `python3 auto/tools/upload_gate.py <video.mp4>` (it finds the script json itself; pass it as a 2nd argument if it cannot). It runs the RECHECK ENGINE `auto/tools/recheck.py` on the FINAL mp4: video/audio streams, length, loudness, long silences, banned words, and EVERY spoken word lined up with the script (two listeners: Whisper small, then medium when in doubt). Its record goes in auto/recheck/ (commit it). Last line `GATE: OK` → upload. `GATE: BLOCKED …` → upload NOTHING: fix the flagged lines (Devanagari `say` or reword), re-render, run the gate again; if it still fails, tell the user what failed. A video without `GATE: OK` is never uploaded. Names Whisper always mishears go into auto/recheck_rules.json "heard_ok", never lower the limits.**
+
 Every POSTING task reads this file and applies parts 2 and 3 to every Instagram post it makes.
 Legit growth only: never buy views, followers, likes or comments; no follow/unfollow tricks; no comment spam on other people's posts.
 
