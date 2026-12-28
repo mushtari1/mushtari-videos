@@ -108,7 +108,7 @@
    "id": "AS007",
    "slug": "padosi-ka-thaal",
    "idea": "Bilal dekhta hai Abbu roz raat chupke se padosi ke darwaze par khana rakh aate hain; padosi ka chulha kai din se thanda tha; sabaq: chupa hua sadqa",
-   "status": "rendered",
+   "status": "posted",
    "file": "personal/AS007-padosi-ka-thaal.mp4",
    "script": "auto/sabaq/AS007-padosi-ka-thaal.json",
    "duration": 128.7,
@@ -124,7 +124,13 @@
     "ig_first_comment": "18256344001311422",
     "ig_story": "18129497036291814",
     "fb": "(succeeded 15:27:36Z, call timed out; id not returned)"
-   }
+   },
+   "posted_date": "2026-12-28",
+   "ig_media_id": "18022621697976942",
+   "ig_first_comment_id": "18434719777156085",
+   "ig_story_id": "18112509938197138",
+   "yt_video_id": "ocJp3qVIo0A",
+   "posted_note": "IG create call timed out; verified via get_data (00:47 UTC), not reposted. user_tags without x/y (Instagram refuses x/y on video). No Afroz Facebook page connected, FB skipped."
   },
   {
    "id": "AS008",
