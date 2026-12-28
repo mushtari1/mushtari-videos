@@ -51,13 +51,21 @@
    "id": "CS005",
    "slug": "chacha-ki-madad",
    "idea": "Chacha ki dukaan mein aag; Hamza ki family apni bachat se madad karti hai; sabaq: rishtedaron se silah rehmi",
-   "status": "rendered",
+   "status": "posted",
    "file": "cartoons/sabaq/CS005-chacha-ki-madad.mp4",
    "script": "auto/cartoon_sabaq/CS005-chacha-ki-madad.json",
    "duration": 80.4,
    "credits": "~1,800 (1 new picture 612 + voice)",
    "rendered_utc": "2026-12-27T20:30Z",
-   "checks": "talaffuz all ok; sheet ok after swapping 4 mismatched pictures"
+   "checks": "talaffuz all ok; sheet ok after swapping 4 mismatched pictures",
+   "posted_date": "2026-12-28",
+   "slot": "evening",
+   "yt_video_id": "ERpGSZw7F0M",
+   "ig_media_id": "17886454371632211",
+   "ig_first_comment_id": "18459189649122854",
+   "ig_story_id": "18463238896193418",
+   "fb_post_id": "1544190658774018_122102150499599013",
+   "fb_video_id": "1963262465054012"
   },
   {
    "id": "CS006",
