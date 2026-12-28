@@ -376,9 +376,16 @@
   },
   {
    "id": "C020",
-   "status": "todo",
+   "status": "rendered",
    "slug": "ghussa",
-   "title": "Ghussa aaye to khud ko rokna"
+   "title": "Ghussa aaye to khud ko rokna",
+   "file": "cartoons/C020-ghussa.mp4",
+   "script": "auto/cartoons2d/C020-ghussa.json",
+   "duration": 51.9,
+   "rendered_date": "2026-12-28",
+   "story_image": "cartoons/C020-story.jpg",
+   "ref": "Sahih Bukhari 6114 (+6115)",
+   "note": "2D cut-out; new acts ali_angry (block tower falls, red face, steam) and ali_calm (deep breaths, blocks rebuilt); Laksh voice; durood STT OK; RECHECK GATE OK"
   },
   {
    "id": "C021",

@@ -1,0 +1,77 @@
+{
+ "scene": "plain",
+ "title": "GHUSSA AAYE TO?",
+ "sub": "Ali ke saath seekhein • Mushtari Cartoons",
+ "ref": "Sahih Bukhari 6114",
+ "voice_speed": 1.0,
+ "note": "Sahih Bukhari 6114 (strong is the one who controls himself in anger) and 6115 (seeking refuge with Allah from Shaitan removes anger), English + Urdu text read from fawazahmed0 hadith-api. Durood added by the engine. 'A'oozu billah' is voiced in Latin letters only (short phrase); the full Arabic is not voiced. Deep breath and staying calm are general good advice, not attributed to a hadith.",
+ "lines": [
+  {
+   "act": "walk_in",
+   "text": "السلام علیکم بچو! آج علی سیکھے گا: غصہ آئے تو کیا کرنا ہے۔",
+   "cap": "Aaj: Ghussa aaye to kya karein?"
+  },
+  {
+   "act": "ali_angry",
+   "at": 0.25,
+   "bubble": "UFF! MERA GHAR GIR GAYA!",
+   "text": "علی نے بلاکس کا اونچا گھر بنایا تھا۔ اچانک سارا گھر گر گیا، اور علی کو بہت غصہ آ گیا!",
+   "cap": "Ali ko bahut ghussa aaya!"
+  },
+  {
+   "act": "dada_asks",
+   "text": "دادا ابو نے پیار سے کہا: علی بیٹا، رکو! غصہ آئے تو ہم کیا کرتے ہیں؟",
+   "cap": "Dada: Ruko beta!"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "3 TAREEQE",
+   "cards": [
+    [
+     0.3,
+     "A'oozu billah parho"
+    ],
+    [
+     0.55,
+     "Chup ho jao"
+    ],
+    [
+     0.78,
+     "Gehri saans lo"
+    ]
+   ],
+   "text": "دادا ابو بولے: پہلے کہو A'oozu billah، پھر چپ ہو جاؤ، اور گہری سانس لو۔",
+   "cap": "A'oozu billah • Chup • Gehri saans"
+  },
+  {
+   "act": "ali_calm",
+   "bubble": "A'OOZU BILLAH!",
+   "rebuild": true,
+   "text": "علی نے آنکھیں بند کیں، گہری سانس لی، اور کہا: A'oozu billah! اب غصہ چلا گیا!",
+   "cap": "Ali: A'oozu billah!"
+  },
+  {
+   "act": "ali_salaam",
+   "bubble": "MAIN PHIR BANAUNGA!",
+   "text": "علی مسکرا کر بولا: کوئی بات نہیں، میں پھر سے بناؤں گا!",
+   "cap": "Ali: Main phir banaunga!"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Sahih Bukhari 6114",
+   "cards": [
+    [
+     0.6,
+     "Ghussa roko = asli taqat"
+    ]
+   ],
+   "text": "نبی کریم نے فرمایا: پہلوان وہ نہیں جو کشتی میں جیت جائے، اصل پہلوان وہ ہے جو غصے میں خود کو قابو میں رکھے۔",
+   "cap": "Asli pehlwan: jo ghussa roke"
+  },
+  {
+   "act": "wave_bye",
+   "text": "بچو، آپ بھی غصہ آئے تو A'oozu billah کہنا! اگلی ویڈیو میں: اچھی بات کہنا اور مسکرا کر ملنا۔",
+   "cap": "Agli video: Muskura kar milna"
+  }
+ ]
+}

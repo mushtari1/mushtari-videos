@@ -86,7 +86,16 @@ def ali(x, y, st):
     g += eyes(tx, hc - 6, 38, 22, 27, st.get("blink", 0), st.get("look", 0))
     g += f'<path d="M{e(tx-6)},{hc+22} Q{e(tx)},{hc+32} {e(tx+6)},{hc+22}" stroke="{SKIN_D}" stroke-width="5" fill="none"/>'
     g += f'<circle cx="{e(tx-62)}" cy="{hc+34}" r="17" fill="#f59a9a" opacity="0.55"/><circle cx="{e(tx+62)}" cy="{hc+34}" r="17" fill="#f59a9a" opacity="0.55"/>'
-    g += mouth(tx, hc + 52, 46, st.get("mouth", 0))
+    ang = st.get("angry", 0)  # C020: 0..1 red cheeks, angry brows, frown; "steam" puffs from the cap
+    if ang > 0:
+        g += f'<ellipse cx="0" cy="{hc+6}" rx="100" ry="106" fill="#e8553f" opacity="{e(0.38*ang)}"/>'
+        g += (f'<path d="M-70,{hc-60} L-18,{e(hc-38+6*ang)}" stroke="{OUT}" stroke-width="9" stroke-linecap="round"/>'
+              f'<path d="M18,{e(hc-38+6*ang)} L70,{hc-60}" stroke="{OUT}" stroke-width="9" stroke-linecap="round"/>')
+    g += mouth(tx, hc + 52, 46, st.get("mouth", 0), 1.0 - 2.0 * ang if st.get("mouth", 0) < 0.12 else 1.0)
+    if st.get("steam", 0) > 0:
+        for j, sx in enumerate((-70, 0, 70)):
+            ph = (st.get("steam_t", 0) * 1.6 + j * 0.33) % 1.0; r = 22 + 26 * ph
+            g += f'<circle cx="{e(sx + 18*math.sin(ph*6 + j))}" cy="{e(hc - 170 - 150*ph)}" r="{e(r)}" fill="#ffffff" opacity="{e(st["steam"]*0.85*(1-ph))}" stroke="#cfcfcf" stroke-width="3"/>'
     if "eat" in st:  # Ali's RIGHT hand (screen-left) goes from the plate to his mouth
         u = st["eat"]
         g += arm2(-88, top + 18, 20 + 42 * u, 30 + 148 * u, 95, 105 + 10 * (1 - u), 44, kurta, 24)
@@ -1005,6 +1014,47 @@ def build(ep_path, out):
                 p = pop(starts[k] + L["d"] * c[0], tt)
                 if p: over += card(430 + n * 150, p, c[1], str(n + 1))
             L["_front"] = f
+        elif act in ("ali_angry", "ali_calm"):  # C020: block tower falls, Ali gets angry (red face, steam, shaking) / Ali calms down (deep breaths, eyes closed, smile)
+            at = L["d"] * L.get("at", 0.3)
+            fall = 0.0 if act == "ali_calm" else min(1, max(0, (lt - at) / 0.7))
+            if act == "ali_angry":
+                ang = min(1, max(0, (lt - at - 0.2) / 0.8))
+                A.update(angry=ang, steam=ang, steam_t=tt, look=0.6 if lt < at else 0.2, la=8 + 30 * ang * abs(math.sin(lt * 9)), ra=-8 - 30 * ang * abs(math.sin(lt * 9 + 1)))
+                A["bob"] = 6 * ang * math.sin(lt * 34); D["look"] = -0.9; cam = (1.0 + 0.08 * ang, AX + 80, 1300)
+                if ang > 0: A["mouth"] = max(amp * 0.5, 0) if L.get("who") == "ali" else 0
+                p = pop(starts[k] + at + 0.5, tt)
+                if p and L.get("bubble"):
+                    bt = L["bubble"]; fs = 60; bw = max(420, int(len(bt) * fs * 0.62) + 90); bx = min(max(AX + 60, bw / 2 + 20), W - bw / 2 - 20)
+                    over += (f'<g transform="translate({e(bx)},700) scale({e(p)}) rotate({e(4*math.sin(tt*20))})"><rect x="{-bw/2}" y="-80" width="{bw}" height="150" rx="75" fill="#ffffff" stroke="#2b1d14" stroke-width="8"/>'
+                             + text(0, 20, bt, fs, "#e62117", 800, sw=0) + "</g>")
+            else:
+                br = (math.sin(lt * 2.4) + 1) / 2  # slow breathing
+                ang = max(0, 0.8 * (1 - lt / max(0.1, L["d"] * 0.7)))
+                closed = lt < L["d"] * 0.6
+                A.update(angry=ang, steam=max(0, ang - 0.4), steam_t=tt, blink=1.0 if closed else A["blink"], look=0, bob=-14 * br,
+                         la=8 + 22 * br, ra=-8 - 22 * br, mouth=0 if closed else A.get("mouth", 0))
+                D["look"] = -0.9; D["la"] = 18 + 8 * math.sin(lt * 2); cam = (1.07, AX + 60, 1300)
+                if closed:
+                    over += text(AX + 80, 760, "saans andar..." if br > 0.5 else "...saans bahar", 56, "#ffffff", 800, sw=8)
+                p = pop(starts[k] + L["d"] * 0.6, tt)
+                if p and L.get("bubble"):
+                    bt = L["bubble"]; fs = 60; bw = max(420, int(len(bt) * fs * 0.62) + 90); bx = min(max(AX + 60, bw / 2 + 20), W - bw / 2 - 20)
+                    over += (f'<g transform="translate({e(bx)},700) scale({e(p)})"><rect x="{-bw/2}" y="-80" width="{bw}" height="150" rx="75" fill="#ffffff" stroke="#2b1d14" stroke-width="8"/>'
+                             + text(0, 20, bt, fs, "#2a9d4b", 800, sw=0) + "</g>")
+                    for j in range(6):
+                        a = j * 1.05 + tt * 2; r = 330 + 20 * math.sin(tt * 6 + j)
+                        over += f'<text x="{e(bx+r*math.cos(a))}" y="{e(700+r*0.45*math.sin(a))}" font-size="50" text-anchor="middle" fill="#ffd23f" font-family="DejaVu Sans">✦</text>'
+            blocks = ""; cols = ("#e63946", "#f4a261", "#2a9d8f", "#457b9d", "#ffd23f")
+            for j, col in enumerate(cols):
+                if act == "ali_calm" and L.get("rebuild"):
+                    u = min(1, max(0, (lt - L["d"] * (0.62 + 0.07 * j)) / 0.3)); x0, y0, r0 = 470 + j * 34 - 60, 1655, 30 * (j - 2)
+                    x, y, r = x0 + (545 - x0) * u, y0 + (1650 - j * 72 - y0) * u, r0 * (1 - u)
+                elif act == "ali_calm":
+                    x, y, r = 470 + j * 34 - 60, 1655, 30 * (j - 2)
+                else:
+                    x = 545 + fall * (j - 2) * 55 + fall * 40 * j * 0.2; y = 1650 - j * 72 * (1 - fall) + fall * 5; r = fall * 35 * (j - 2)
+                blocks += f'<g transform="translate({e(x)},{e(y)}) rotate({e(r)})"><rect x="-34" y="-68" width="68" height="68" rx="10" fill="{col}" stroke="#2b1d14" stroke-width="5"/><circle cx="0" cy="-34" r="10" fill="#ffffff" opacity="0.6"/></g>'
+            L["_front"] = blocks
         elif act == "dada_cards":
             D["mouth"] = amp; D["la"] = 20 + 14 * math.sin(lt * 3); A["look"] = 0.9; A["bob"] = 6 * abs(math.sin(lt * 2.5))
             cam = (1.0 + 0.04 * min(1, lt / max(1, L["d"])), 540, 1400)
@@ -1046,7 +1096,7 @@ def build(ep_path, out):
                      + (L.get("_glass", "") if act == "ali_serves" else "")
                      + G + (L.get("_plate", "") if act == "guest_serve" else "")
                      + share_layer(lines, k, lt, tt, starts, AX, GXe)
-                     + (L.get("_front", "") if act in ("kitten_in", "ali_bowl", "kitten_drinks", "tidy", "tap") else "") + "</g>")
+                     + (L.get("_front", "") if act in ("kitten_in", "ali_bowl", "kitten_drinks", "tidy", "tap", "ali_angry", "ali_calm") else "") + "</g>")
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">' + scene + over
                + header(ep) + caption(L.get("cap", "")) + "</svg>")
         ff.stdin.write(cairosvg.svg2png(bytestring=svg.encode("utf-8"), output_width=W, output_height=H))
@@ -1067,6 +1117,8 @@ def build(ep_path, out):
         if L.get("act") == "hadith": pops += [starts[i] + L["d"] * a for a in (0.40, 0.62, 0.80)]
         if L.get("act") == "wave_bye": pops.append(starts[i] + L["d"] * 0.45)
         if L.get("act") == "oops": pops.append(starts[i] + L["d"] * L.get("at", 0.35))
+        if L.get("act") == "ali_angry": pops.append(starts[i] + L["d"] * L.get("at", 0.3))
+        if L.get("act") == "ali_calm" and L.get("bubble"): pops.append(starts[i] + L["d"] * 0.6)
         if L.get("act") in ("ali_salaam", "dada_reply"): pops.append(starts[i] + L["d"] * L.get("at", 0.35))
         if L.get("act") == "ali_serves": pops.append(starts[i] + L["d"] * L.get("walk_to", 0.45))
         if L.get("act") == "kitten_in": pops.append(starts[i] + L["d"] * 0.5)
