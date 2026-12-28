@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "checked_at": "2026-12-28T12:31:55Z",
+ "checked_at": "2026-12-28T21:38:46Z",
  "repos": {
   "mushtari-videos": [],
   "mushtaritrader": [],
@@ -62,5 +62,28 @@
   "MEDIUM": 0,
   "LOW": 1,
   "INFO": 6
+ },
+ "windsor_24h": {
+  "checked_utc": "2026-12-28T21:40Z",
+  "actions": 89,
+  "member": "single (account owner)",
+  "client": "Claude-User only",
+  "deletes": 0,
+  "duplicates": 0,
+  "personal_accounts": "IG/YT Afroz: Do Bhai DB002, Sabaq AS007, Asal Kahani X002, trend TY002 (YT) + TI002 (IG), new-post stories, 10 promo stories of brand reels (no Market Cycle/PSX), own first comments only; no comment replies",
+  "failed": [
+   "2026-12-28T00:46 IG Afroz create_video_post AS007 refused (bad user_tag); retried once OK at 00:47 -> one post, not a duplicate",
+   "2026-12-28T17:49 FB Wafa reply_to_comment refused by Facebook (page permission); nothing posted"
+  ],
+  "verdict": "clean"
+ },
+ "scheduled_tasks": {
+  "enabled": 34,
+  "last_run_failed": 0,
+  "not_named_by_id_in_SCHEDULE_md": [
+   "trig_01YRZmnqnjATKPZVrMmJuUrB RENDER Do Bhai + 2 Ghar Ki Kahaniyan 12:43 AM (user 2026-12-26 Plan B, render only)",
+   "trig_01N8jkxPdfET3EkZFCiXHY1j WhatsApp status pack Qasas + Viral 9:31 PM (user 2026-12-19, sends files to the user only)"
+  ],
+  "note": "both are known user-requested tasks, never post to accounts; documentation gap only, SCHEDULE.md left unchanged (only the user changes it)"
  }
 }
