@@ -53,6 +53,14 @@
     "posted_pkt": "2026-12-28 00:15",
     "note_post": "posted by the 12:13 AM PKT trend IG task (step 0); the create call timed out, verified via get_data, not reposted"
    }
+  },
+  {
+   "date": "2026-12-28",
+   "youtube": {
+    "status": "skipped",
+    "reason": "TREND_AGENT.md budget rule: library.py budget said 31,941 of 16,000 ElevenLabs credits already spent today, so no render; user told",
+    "checked_utc": "2026-12-28 06:5x"
+   }
   }
  ],
  "best_time_engine": {
