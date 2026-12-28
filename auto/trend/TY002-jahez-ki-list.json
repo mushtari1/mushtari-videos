@@ -1,0 +1,176 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "emotional",
+ "music_volume": 0.16,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Cinematic realistic photography of a modest Pakistani home, warm lamp light and soft morning sun, vertical 9:16, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "TY002",
+ "slug": "jahez-ki-list",
+ "length": [
+  50,
+  75
+ ],
+ "series": "سبق",
+ "subtitle": "",
+ "title": "جہیز کی لسٹ",
+ "part": "ایک باپ کا فیصلہ",
+ "yt_title": "Jahez Ki List Ke Liye Abbu Ghar Girvi Rakhne Lage… Phir Dulha Khud Aaya | Sabaq #shorts",
+ "note": "Trend: jahez stories hot on YouTube this week (125,938 views in 1 day), wedding season, Google Trends PK #1 'gold rate in pakistan today per tola'. Original story, no real people, no copy of any channel's title, characters or plot. Quran 4:4 read from fawazahmed0 quran-api (eng-ummmuhammad, urd-fatehmuhammadja).",
+ "sources": [
+  "Quran 4:4: 'And give the women [upon marriage] their [bridal] gifts graciously' (Urdu: اور عورتوں کو ان کے مہر خوشی سے دے دیا کرو)",
+  "Google Trends PK 2026-12-28: gold rate in pakistan today per tola 5000+"
+ ],
+ "outro": {
+  "text": "ایسی اور سبق والی کہانیوں کے لیے Afroz Merchant کو subscribe کریں۔",
+  "roman": "Aisi aur sabaq wali kahaniyon ke liye Afroz Merchant ko subscribe karein.",
+  "hl": [
+   "subscribe"
+  ],
+  "big1": "سبق",
+  "big2": "جہیز کی لسٹ",
+  "line": "افروز مرچنٹ",
+  "img_from_scene": 9
+ },
+ "scenes": [
+  {
+   "text": "بیٹی کی شادی سے ایک ہفتہ پہلے، میں نے اپنا گھر گروی رکھنے کا فیصلہ کر لیا تھا۔",
+   "roman": "Beti ki shaadi se ek hafta pehle, main ne apna ghar girvi rakhne ka faisla kar liya tha.",
+   "hl": [
+    "ghar girvi"
+   ],
+   "move": "in",
+   "img": "An old small Pakistani house door at night with a single warm bulb, a folded paper on the step, quiet narrow street, emotional cinematic mood. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft cinematic whoosh",
+   "sticker": "follow"
+  },
+  {
+   "text": "وجہ تھی ایک لمبی سی لسٹ، جو لڑکے والوں کی طرف سے آئی تھی۔",
+   "roman": "Wajah thi ek lambi si LIST, jo larke walon ki taraf se aayi thi.",
+   "hl": [
+    "list"
+   ],
+   "move": "out",
+   "img": "A long handwritten list on lined paper lying on a wooden table under a dim lamp, a pen beside it, shallow depth of field. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "paper rustle"
+  },
+  {
+   "text": "فریج، صوفہ، بیڈ، اور سونے کا پورا سیٹ۔",
+   "roman": "Fridge, sofa, bed, aur sone ka poora set.",
+   "hl": [
+    "sone ka poora set"
+   ],
+   "move": "in",
+   "img": "A shining traditional Pakistani bridal gold jewellery set in an open red velvet box on a table, warm light, cinematic close-up. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft piano note"
+  },
+  {
+   "text": "آج کل سونا اتنا مہنگا ہے، کہ میری ساری عمر کی بچت بھی کم پڑ گئی۔",
+   "roman": "Aaj kal sona itna mehnga hai, ke meri saari umr ki bachat bhi kam pad gayi.",
+   "hl": [
+    "bachat"
+   ],
+   "move": "out",
+   "img": "An old tin money box opened on a bed showing only a few folded banknotes and coins, dim evening light, sad mood. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "coins clink"
+  },
+  {
+   "text": "رات کو بیٹی نے میری الماری میں بینک کے کاغذ دیکھ لیے۔",
+   "roman": "Raat ko beti ne meri almari mein BANK ke kaghaz dekh liye.",
+   "hl": [
+    "bank ke kaghaz"
+   ],
+   "move": "in",
+   "img": "An open wooden wardrobe drawer at night with official bank loan papers and a house deed sticking out, a dim torch light on them. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "deep tension hit"
+  },
+  {
+   "text": "وہ رونے لگی: ابو، مجھے ایسا جہیز نہیں چاہیے جس کے لیے ہمارا گھر چلا جائے۔",
+   "roman": "Woh rone lagi: Abbu, mujhe aisa jahez nahi chahiye jis ke liye hamara ghar chala jaaye.",
+   "hl": [
+    "jahez nahi chahiye"
+   ],
+   "move": "out",
+   "img": "A red bridal dupatta with gold embroidery lying crumpled on a bed next to the bank papers, soft tear-like light reflections, emotional cinematic mood. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft piano note"
+  },
+  {
+   "text": "اگلی صبح دروازے پر دستک ہوئی۔ سامنے لڑکا خود کھڑا تھا، ہاتھ میں وہی لسٹ۔",
+   "roman": "Agli subah darwaze par dastak hui. Saamne larka khud khada tha, haath mein wohi LIST.",
+   "hl": [
+    "dastak",
+    "wohi list"
+   ],
+   "move": "in",
+   "img": "An old wooden front door of a Pakistani house slightly open in soft morning light, a folded paper list lying on the doorstep, dust in the sunbeam. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "door knock"
+  },
+  {
+   "text": "اس نے لسٹ پھاڑ دی اور کہا: انکل، یہ لسٹ میں نے نہیں بھیجی تھی۔",
+   "roman": "Us ne LIST phaad di aur kaha: Uncle, ye list main ne nahi bheji thi.",
+   "hl": [
+    "phaad di"
+   ],
+   "move": "out",
+   "img": "Torn pieces of a handwritten list falling onto a courtyard floor in morning light, slow motion feel, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "paper tear"
+  },
+  {
+   "text": "مجھے آپ کی بیٹی چاہیے، آپ کا گھر نہیں۔ اور مہر میں دوں گا، خوشی سے۔",
+   "roman": "Mujhe aap ki beti chahiye, aap ka ghar nahi. Aur mehr main doonga, khushi se.",
+   "hl": [
+    "beti chahiye",
+    "mehr"
+   ],
+   "move": "in",
+   "img": "A simple small velvet ring box and a sealed envelope on a white cloth in bright morning light, hopeful mood. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer"
+  },
+  {
+   "text": "میں نے اسے گلے لگا لیا۔ اس دن میری آنکھوں میں خوشی کے آنسو تھے۔",
+   "roman": "Main ne use gale laga liya. Us din meri aankhon mein khushi ke aansu the.",
+   "hl": [
+    "khushi ke aansu"
+   ],
+   "move": "out",
+   "img": "A bright Pakistani house courtyard in morning sunlight with flowers and string lights for a wedding, warm golden glow. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft piano note"
+  },
+  {
+   "text": "قرآن میں اللہ فرماتا ہے: اور عورتوں کو ان کے مہر خوشی سے دے دیا کرو۔",
+   "roman": "Quran mein Allah farmata hai: aur auraton ko un ke mehr khushi se de diya karo.",
+   "hl": [
+    "mehr"
+   ],
+   "move": "in",
+   "img": "neki-a-closed-quran-on-a-wooden-b37e0f.jpg",
+   "sfx": "soft wind",
+   "reuse_img": "neki-a-closed-quran-on-a-wooden-b37e0f.jpg"
+  },
+  {
+   "text": "سبق: بیٹی بوجھ نہیں، اور نکاح سودا نہیں۔ جہیز مانگ کر کسی باپ کا گھر مت چھینو۔",
+   "roman": "Sabaq: beti bojh nahi, aur nikah sauda nahi. Jahez maang kar kisi baap ka ghar mat chheeno.",
+   "hl": [
+    "beti bojh nahi",
+    "sauda nahi"
+   ],
+   "move": "out",
+   "img": "A father's old worn hand-held prayer beads and spectacles resting on a folded wedding card, warm lamp light, emotional still life. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft piano note"
+  }
+ ]
+}

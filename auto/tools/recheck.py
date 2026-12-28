@@ -102,8 +102,9 @@ def listen(mp4, stt_model):
 def words_check(texts, heard_raw):
     ok_heard = {norm(w) for w in RULES.get("heard_ok", [])}
     sw, owner = [], []  # script words and the line each belongs to
+    latin = {k.lower(): norm(v) for k, v in RULES.get("latin_urdu", {}).items()}  # English words written in Latin letters in the script: Whisper writes them in Urdu letters
     for i, t in enumerate(texts):
-        for w in norm(t).split(): sw.append(w); owner.append(i)
+        for w in norm(t).split(): sw.append(latin.get(w.lower(), w)); owner.append(i)
     hw = norm(heard_raw).split()
     good = [0] * len(sw); issues = []
     for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, sw, hw, autojunk=False).get_opcodes():
