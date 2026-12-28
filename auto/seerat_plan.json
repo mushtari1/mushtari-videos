@@ -351,14 +351,22 @@
     "Quran 40:28 (read)",
     "Seerat Ibn Hisham / Ar-Raheeq al-Makhtum (Bilal's rock, Sumayyah first martyr)"
    ],
-   "notes": "No people at all; rock, chains, empty places only. Laksh voice, free pictures (saved + sd-turbo). Talaffuz checked 2026-12-27. 'Ahad' is subtitle only (Urdu meaning voiced).",
-   "status": "rendered",
+   "notes": "No people at all; rock, chains, empty places only. Laksh voice, free pictures (saved + sd-turbo). Talaffuz checked 2026-12-27. 'Ahad' is subtitle only (Urdu meaning voiced). Posted Fajr 2026-12-28 (IG reel+comment+story, FB reel+story, YT short). Pictures re-checked before posting.",
+   "status": "posted",
    "file": "seerat/S015-zulm-o-sitam.mp4",
    "script": "auto/seerat/S015-zulm-o-sitam.json",
    "story_image": "seerat/S015-story.jpg",
    "duration": 85.4,
    "rendered": "2026-12-27",
-   "yt_title": "Seerat-un-Nabi (SAW) Part 15 | Quraysh Ka Zulm Aur Sabr"
+   "yt_title": "Seerat-un-Nabi (SAW) Part 15 | Quraysh Ka Zulm Aur Sabr",
+   "posted_date": "2026-12-28",
+   "youtube_url": "https://www.youtube.com/watch?v=yHc9aS1-YpE",
+   "fb_post_id": "1531020293434977_122110736889578572",
+   "ig_media_id": "17893437099623998",
+   "ig_comment_id": "17956971765051368",
+   "ig_story_id": "17869392507696833",
+   "fb_story_id": "1958474545121093",
+   "story_mp4": "stories/new/2026-12-28-neki-S015-zulm-o-sitam.mp4"
   },
   {
    "id": "S016",
