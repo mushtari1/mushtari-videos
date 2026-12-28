@@ -135,12 +135,18 @@
   {
    "id": "AS008",
    "slug": "abbu-seedhe-nahi-the",
-   "status": "scripted",
+   "status": "rendered",
    "script": "auto/sabaq/AS008-abbu-seedhe-nahi-the.json",
    "idea": "User's idea 2026-12-26: koi bhi seedha nahi hota; jo izzat karta hai woh sab jaanta hai aur bardasht karta hai; kisi ko seedha samajh kar dhoka na do",
    "style": "animated like AS007 (paid clips + Laksh), user is buying ElevenLabs credits",
    "target_date": "2026-12-28",
-   "note": "Render ONLY after the ElevenLabs top-up (about 70,000-80,000 credits for clips + ~1,700 voice). Status 'scripted' so the 10:47 PM free render task does not take it."
+   "note": "Render ONLY after the ElevenLabs top-up (about 70,000-80,000 credits for clips + ~1,700 voice). Status 'scripted' so the 10:47 PM free render task does not take it.",
+   "file": "personal/AS008-abbu-seedhe-nahi-the.mp4",
+   "duration": 108.5,
+   "motion_seconds": 16,
+   "rendered_date": "2026-12-28",
+   "credits": "~9700 motion + voice",
+   "talaffuz": "talaffuz engine: all 23 lines ok on take 1; gate 98%"
   },
   {
    "id": "AS009",

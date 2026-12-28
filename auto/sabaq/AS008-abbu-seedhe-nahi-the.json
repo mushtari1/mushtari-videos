@@ -44,7 +44,8 @@
    "veo2d": "The young man walks slowly out of the narrow brick lane at sunset, stops, looks back over his shoulder with a thoughtful sad face.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS001/i18) The young man walks slowly out of the narrow brick lane at sunset, stops, looks back over his shoulder with a thoughtful sad face."
+   "img": "(saved/new 2D picture AS001/i18) The young man walks slowly out of the narrow brick lane at sunset, stops, looks back over his shoulder with a thoughtful sad face.",
+   "move": "in"
   },
   {
    "text": "ابو کی چھوٹی سی دکان تھی، اور شام کو گلّے پر میں بیٹھتا تھا۔",
@@ -57,7 +58,8 @@
    "veo2d": "The young man sits behind the shop counter, looks left and right at the empty lane, a light breeze moves dust.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS001/i2) The young man sits behind the shop counter, looks left and right at the empty lane, a light breeze moves dust."
+   "img": "(saved/new 2D picture AS001/i2) The young man sits behind the shop counter, looks left and right at the empty lane, a light breeze moves dust.",
+   "move": "out"
   },
   {
    "text": "روز گلّے سے کچھ نوٹ چپکے سے اپنی جیب میں ڈال لیتا۔",
@@ -70,7 +72,8 @@
    "veo2d": "The young man quickly counts a few crumpled banknotes, glances at the door, then slips them into his shirt pocket, the bare bulb swings slightly.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS001/i8) The young man quickly counts a few crumpled banknotes, glances at the door, then slips them into his shirt pocket, the bare bulb swings slightly."
+   "img": "(saved/new 2D picture AS001/i8) The young man quickly counts a few crumpled banknotes, glances at the door, then slips them into his shirt pocket, the bare bulb swings slightly.",
+   "move": "left"
   },
   {
    "text": "پھر گھر جا کر کہتا: ابو، کتابوں کے لیے پیسے چاہییں۔",
@@ -83,7 +86,8 @@
    "veo2d": "The young man sitting on the steps looks up at his father and speaks, the father listens with a calm face.",
    "cx": 0.45,
    "fx": "none",
-   "img": "(saved/new 2D picture AS002/i9) The young man sitting on the steps looks up at his father and speaks, the father listens with a calm face."
+   "img": "(saved/new 2D picture AS002/i9) The young man sitting on the steps looks up at his father and speaks, the father listens with a calm face.",
+   "move": "right"
   },
   {
    "text": "ابو بغیر کوئی سوال کیے، جیب سے پیسے نکال کر دے دیتے۔",
@@ -96,7 +100,8 @@
    "veo2d": "The old father smiles gently and hands the folded paper money to his son, the son takes it quickly and looks away.",
    "cx": 0.55,
    "fx": "none",
-   "img": "(saved/new 2D picture AS002/i9) The old father smiles gently and hands the folded paper money to his son, the son takes it quickly and looks away."
+   "img": "(saved/new 2D picture AS002/i9) The old father smiles gently and hands the folded paper money to his son, the son takes it quickly and looks away.",
+   "move": "in"
   },
   {
    "text": "کبھی کالج کا ٹور، کبھی فیس، کبھی کوئی نیا بہانہ۔",
@@ -109,7 +114,8 @@
    "veo2d": "The young man stands at the shop door, smiles to himself and pats his shirt pocket, then looks down the lane, pigeons fly over the rooftops.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS001/i10) The young man stands at the shop door, smiles to himself and pats his shirt pocket, then looks down the lane, pigeons fly over the rooftops."
+   "img": "(saved/new 2D picture AS001/i10) The young man stands at the shop door, smiles to himself and pats his shirt pocket, then looks down the lane, pigeons fly over the rooftops.",
+   "move": "out"
   },
   {
    "text": "اور وہ پیسے میں دوستوں کے ساتھ اڑا دیتا۔ دل میں سوچتا: ابو کو کیا پتا۔",
@@ -122,7 +128,8 @@
    "veo2d": "The young man walks fast and carelessly through the busy evening street, smiling, swinging his bag, people blur past.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS004/i0) The young man walks fast and carelessly through the busy evening street, smiling, swinging his bag, people blur past."
+   "img": "(saved/new 2D picture AS004/i0) The young man walks fast and carelessly through the busy evening street, smiling, swinging his bag, people blur past.",
+   "move": "left"
   },
   {
    "text": "ادھر ابو سردیوں کی صبح، پتلی سی شال میں، اپنی پرانی سائیکل ٹھیک کرتے۔",
@@ -149,7 +156,8 @@
    "veo2d": "The old father slowly pedals the old black bicycle away down the dusty street, his shoulders low, morning light.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS002/i5) The old father slowly pedals the old black bicycle away down the dusty street, his shoulders low, morning light."
+   "img": "(saved/new 2D picture AS002/i5) The old father slowly pedals the old black bicycle away down the dusty street, his shoulders low, morning light.",
+   "move": "in"
   },
   {
    "text": "ایک رات مجھے اور پیسے چاہیے تھے۔ میں ابو کی الماری میں ڈھونڈنے لگا۔",
@@ -162,7 +170,8 @@
    "veo2d": "The young man peeks carefully around the corner of the wall, then steps forward slowly on tiptoe.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture NEW/N2) The young man peeks carefully around the corner of the wall, then steps forward slowly on tiptoe."
+   "img": "(saved/new 2D picture NEW/N2) The young man peeks carefully around the corner of the wall, then steps forward slowly on tiptoe.",
+   "move": "out"
   },
   {
    "text": "وہاں ایک پرانا کاغذ ملا۔ اس پر ابو کی لکھائی تھی۔",
@@ -175,7 +184,8 @@
    "veo2d": "Slow push-in on the old sheet of paper covered in tiny pencil scribbles, the paper corner flutters slightly in a breeze.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS001/i13) Slow push-in on the old sheet of paper covered in tiny pencil scribbles, the paper corner flutters slightly in a breeze."
+   "img": "(saved/new 2D picture AS001/i13) Slow push-in on the old sheet of paper covered in tiny pencil scribbles, the paper corner flutters slightly in a breeze.",
+   "move": "left"
   },
   {
    "text": "ہر تاریخ، ہر رقم، جو میں نے لی تھی… اور ساتھ میں میرا ہر بہانہ۔",
@@ -188,7 +198,8 @@
    "veo2d": "Very slow camera movement down the rows of tiny pencil scribbles on the old paper, soft lamp light flickers.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS001/i13) Very slow camera movement down the rows of tiny pencil scribbles on the old paper, soft lamp light flickers."
+   "img": "(saved/new 2D picture AS001/i13) Very slow camera movement down the rows of tiny pencil scribbles on the old paper, soft lamp light flickers.",
+   "move": "right"
   },
   {
    "text": "اور سب سے نیچے لکھا تھا: یا اللہ، میرے بیٹے کو ہدایت دے، اس کی عزت کبھی لوگوں کے سامنے نہ جائے۔",
@@ -215,7 +226,8 @@
    "veo2d": "The old father sits alone on the charpai under the lantern, holding his old phone, and slowly looks up toward the door with a quiet tired face.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS004/i18) The old father sits alone on the charpai under the lantern, holding his old phone, and slowly looks up toward the door with a quiet tired face."
+   "img": "(saved/new 2D picture AS004/i18) The old father sits alone on the charpai under the lantern, holding his old phone, and slowly looks up toward the door with a quiet tired face.",
+   "move": "out"
   },
   {
    "text": "میں نے کانپتی آواز میں پوچھا: ابو، آپ کو سب پتا تھا، پھر بھی آپ چپ رہے؟",
@@ -228,7 +240,8 @@
    "veo2d": "The young man stands with trembling hands and speaks, the old father sits quietly on the charpai looking down.",
    "cx": 0.55,
    "fx": "none",
-   "img": "(saved/new 2D picture AS002/i7) The young man stands with trembling hands and speaks, the old father sits quietly on the charpai looking down."
+   "img": "(saved/new 2D picture AS002/i7) The young man stands with trembling hands and speaks, the old father sits quietly on the charpai looking down.",
+   "move": "left"
   },
   {
    "text": "ابو نے سر اٹھایا اور مسکرائے: بیٹا، میں سیدھا نہیں ہوں۔ میں تجھ سے محبت کرتا ہوں۔",
@@ -241,7 +254,8 @@
    "veo2d": "The old father slowly raises his head and gives a small calm smile, the young man falls silent and lowers his hands.",
    "cx": 0.45,
    "fx": "none",
-   "img": "(saved/new 2D picture AS002/i7) The old father slowly raises his head and gives a small calm smile, the young man falls silent and lowers his hands."
+   "img": "(saved/new 2D picture AS002/i7) The old father slowly raises his head and gives a small calm smile, the young man falls silent and lowers his hands.",
+   "move": "right"
   },
   {
    "text": "سوچ تو ہر کوئی سکتا ہے۔ مگر جو عزت کرتا ہے، وہ سب جان کر بھی برداشت کرتا ہے۔",
@@ -282,7 +296,8 @@
    "veo2d": "Soft dawn light slowly moves across the closed resting book on the wooden stand, tiny dust particles float gently in the light.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS001/i20) Soft dawn light slowly moves across the closed resting book on the wooden stand, tiny dust particles float gently in the light."
+   "img": "(saved/new 2D picture AS001/i20) Soft dawn light slowly moves across the closed resting book on the wooden stand, tiny dust particles float gently in the light.",
+   "move": "left"
   },
   {
    "text": "یاد رکھیں: کوئی بھی سیدھا نہیں ہوتا۔ جو آپ کی عزت کرتا ہے، وہ سب جانتا ہے۔",
@@ -295,7 +310,8 @@
    "veo2d": "The young man hugs his father in the dawn courtyard, the father smiles and pats his back, steam rises from the cup of tea.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS004/i15) The young man hugs his father in the dawn courtyard, the father smiles and pats his back, steam rises from the cup of tea."
+   "img": "(saved/new 2D picture AS004/i15) The young man hugs his father in the dawn courtyard, the father smiles and pats his back, steam rises from the cup of tea.",
+   "move": "right"
   },
   {
    "text": "آپ کوئی بھی کھیل کھیل لیں، وہ صرف محبت کی وجہ سے آپ کے ساتھ ہے۔",
@@ -308,7 +324,8 @@
    "veo2d": "The father and son walk together slowly down the lamp-lit lane toward the camera, both smiling softly.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture NEW/N4) The father and son walk together slowly down the lamp-lit lane toward the camera, both smiling softly."
+   "img": "(saved/new 2D picture NEW/N4) The father and son walk together slowly down the lamp-lit lane toward the camera, both smiling softly.",
+   "move": "in"
   },
   {
    "text": "اس لیے کسی کو سیدھا سمجھ کر کبھی دھوکا نہ دیں۔",
@@ -321,7 +338,8 @@
    "veo2d": "The young man walks slowly out of the narrow brick lane at sunset, wipes a tear and then smiles softly.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved/new 2D picture AS001/i18) The young man walks slowly out of the narrow brick lane at sunset, wipes a tear and then smiles softly."
+   "img": "(saved/new 2D picture AS001/i18) The young man walks slowly out of the narrow brick lane at sunset, wipes a tear and then smiles softly.",
+   "move": "out"
   }
  ]
 }
