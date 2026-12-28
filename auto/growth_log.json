@@ -572,6 +572,68 @@
     "Cartoons FB page still reaches almost nobody (0-3 per post), while IG Cartoons does 1,900 per post",
     "Comments: no unanswered genuine comments on brand IG or Neki/Wafa/Trader YT in 48 h (one empty-text comment on G010 left alone)"
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "time": "19:05Z",
+   "run": "nightly growth agent",
+   "window": "IG last 7 days incl. today; YT last 28/90 days; FB last 7 days (Windsor cache ~47 h old)",
+   "instagram_views_7d": {
+    "mushtarigems": 20699,
+    "mushtaricartoon": 16274,
+    "afrozmerchant": 13545,
+    "mushtarieneki": 2025,
+    "mushtariewafa": 581,
+    "mushtaritrader": 439,
+    "mushtariperfume": 300,
+    "mushtarifancylights": 158
+   },
+   "instagram_7d_total": 54021,
+   "instagram_7d_avg_per_day": 7717,
+   "goal_per_day": 10000,
+   "instagram_views_posts_last_24h": 6000,
+   "youtube_views_28d": {
+    "neki_178188": 5873,
+    "afroz_172109": 4484,
+    "wafa_178209": 3563,
+    "gems_222732": 1377,
+    "cartoons_214801": 1088,
+    "trader_178215": 77
+   },
+   "youtube_views_90d": {
+    "gems_222732": 6503,
+    "afroz_172109": 6330,
+    "neki_178188": 5873,
+    "wafa_178209": 3563,
+    "cartoons_214801": 1088,
+    "trader_178215": 133
+   },
+   "youtube_subs_gained_28d": {
+    "neki_178188": 42,
+    "afroz_172109": 21,
+    "wafa_178209": 10,
+    "cartoons_214801": 5,
+    "gems_222732": 2,
+    "trader_178215": 1
+   },
+   "facebook_reach_7d_best": {
+    "neki": "Hood Part 4 2,525; Saleh Part 1 1,970; Seerat Khadija 1,162",
+    "wafa": "'Ye sher sirf wahi samjhega jo chup reh kar saha ho' 235",
+    "trader": "ICT Part 11 211",
+    "cartoons": "0-3 per post"
+   },
+   "best": {
+    "week": "Gems G007 Neelam 5,425 views, 79 shares",
+    "today": "Cartoons F009 Ammi ko bukhar 1,334 in ~4 h; CS005 Chacha ki madad 1,177 in ~2.5 h; Afroz Sabaq 'bara bhai' 1,391"
+   },
+   "worst": "Trader HBL cycle 2 and market update 9; Afroz Tarbela trend 17; Gems Katela 215 (mild myth hook)",
+   "insights": [
+    "IG 7-day average 7,717 a day (yesterday 7,468); goal 10,000",
+    "Cartoons evening family/sabaq stories keep doing 1,100-2,100 each; morning Ali-Dada cartoons ~210",
+    "Gems: fear-myth hooks (Neelam khatarnak 5,425, Marjan Quran 4,685) beat mild ones (Katela 215): GEMS_AUTOMATION.md hook note added",
+    "Wafa: '… magar ek diya ab bhi jalta hai' 127 views + 15 likes (best Wafa likes this week); FB best 'Ye sher sirf wahi samjhega jo…' 235",
+    "Comments: no unanswered genuine comments on brand IG or Neki/Wafa/Trader YT in 48 h"
+   ]
   }
  ],
  "experiments": [
