@@ -1,0 +1,197 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "emotional",
+ "music_volume": 0.16,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Cinematic realistic photography of an old Pakistani family home and small town, warm emotional light, vertical 9:16, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "TI002",
+ "slug": "dost-ka-qarz",
+ "length": [
+  50,
+  75
+ ],
+ "series": "سبق",
+ "subtitle": "",
+ "title": "دوست کا قرض",
+ "part": "امانت",
+ "yt_title": "",
+ "note": "Instagram trend agent 2026-12-29: first-person sabaq stories still lead afrozmerchant (1,203-1,574 views, 66-121 likes); the worker's unpaid wages story got 176 shares (someone's right held back). Topic: a friend's unpaid loan (debt = amanat). Different from today's YouTube (TY002 jahez). Original story, fictional characters.",
+ "sources": [
+  "Sahih Bukhari 2387 (read from github.com/fawazahmed0/hadith-api eng-bukhari + urd-bukhari, saved auto/hadith/bukhari/2387.json): whoever takes people's money intending to repay it, Allah repays on his behalf; whoever takes it to waste it, Allah ruins him",
+  "Instagram afrozmerchant last 30 days (Windsor, 2026-12-29): first-person sabaq reels lead views, likes and shares"
+ ],
+ "outro": {
+  "text": "ایسی اور سبق والی کہانیوں کے لیے Afroz Merchant کو follow کریں۔",
+  "roman": "Aisi aur sabaq wali kahaniyon ke liye Afroz Merchant ko follow karein.",
+  "hl": [
+   "follow"
+  ],
+  "big1": "سبق",
+  "big2": "دوست کا قرض",
+  "line": "افروز مرچنٹ",
+  "img_from_scene": 12,
+  "say": "ऐसी और सबक़ वाली कहानियों के लिए अफ़रोज़ मर्चेंट को फ़ॉलो करें।"
+ },
+ "scenes": [
+  {
+   "text": "میں نے دوست سے پچاس ہزار اُدھار لیے… اور تین سال اس کا فون نہیں اٹھایا۔",
+   "roman": "Main ne dost se pachaas hazaar udhaar liye… aur teen saal us ka phone nahi uthaya.",
+   "hl": [
+    "teen saal"
+   ],
+   "move": "in",
+   "img": "A mobile phone lying face down on an old wooden table at night, screen glowing with an incoming call, warm lamp light. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "phone vibrating",
+   "say": "मैं ने दोस्त से पचास हज़ार उधार लिए… और तीन साल उस का फ़ोन नहीं उठाया।"
+  },
+  {
+   "text": "پہلے کہا: اگلے مہینے۔ پھر کہا: تنخواہ لیٹ ہے۔ پھر اس کا نمبر ہی خاموش کر دیا۔",
+   "roman": "Pehle kaha: agle mahine. Phir kaha: tankhwah late hai. Phir us ka number hi khamosh kar diya.",
+   "hl": [
+    "khamosh"
+   ],
+   "move": "out",
+   "img": "A wall calendar in a modest Pakistani room with many months torn off, pages scattered on the floor, evening light. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "paper rustle",
+   "say": "पहले कहा: अगले महीने। फिर कहा: तनख़्वाह लेट है। फिर उस का नंबर ही ख़ामोश कर दिया।"
+  },
+  {
+   "text": "پیسے تھے۔ نئی بائیک لی، شادیوں میں نئے کپڑے بنے۔ بس کامران کا حصہ یاد نہیں آتا تھا۔",
+   "roman": "Paise the. Nayi bike li, shaadiyon mein naye kapre bane. Bas Kamran ka hissa yaad nahi aata tha.",
+   "hl": [
+    "naye kapre"
+   ],
+   "move": "in",
+   "img": "A shiny new motorcycle key with a red keychain lying on a wooden table next to a folded new shirt in a gift bag, warm afternoon light, close up. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "engine start",
+   "say": "पैसे थे। नई बाइक ली, शादियों में नए कपड़े बने। बस कामरान का हिस्सा याद नहीं आता था।"
+  },
+  {
+   "text": "پھر ایک دن دروازے پر ایک کارڈ آیا۔ کامران کی بیٹی کی شادی۔",
+   "roman": "Phir ek din darwaze par ek card aaya. Kamran ki beti ki shaadi.",
+   "hl": [
+    "beti ki shaadi"
+   ],
+   "move": "in",
+   "img": "A red and gold wedding invitation card lying on the doorstep of an old wooden door, morning light. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft knock",
+   "say": "फिर एक दिन दरवाज़े पर एक कार्ड आया। कामरान की बेटी की शादी।"
+  },
+  {
+   "text": "کارڈ کے اندر ایک چھوٹی سی پرچی تھی۔",
+   "roman": "Card ke andar ek chhoti si parchi thi.",
+   "hl": [
+    "parchi"
+   ],
+   "move": "in",
+   "img": "A single red wedding invitation card with a golden border lying on a wooden table, a small folded white note beside it, soft warm light, close up. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "paper unfold",
+   "say": "कार्ड के अंदर एक छोटी सी पर्ची थी।"
+  },
+  {
+   "text": "یار، پیسوں کی فکر مت کرنا۔ بس شادی میں ضرور آنا۔",
+   "roman": "Yaar, paison ki fikr mat karna. Bas shaadi mein zaroor aana.",
+   "hl": [
+    "zaroor aana"
+   ],
+   "move": "out",
+   "img": "A small folded paper note resting on an old wooden table beside a cup of tea, gentle lamp light, emotional mood. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft piano note",
+   "say": "यार, पैसों की फ़िक्र मत करना। बस शादी में ज़रूर आना।"
+  },
+  {
+   "text": "بعد میں پتا چلا: شادی کے خرچ کے لیے کامران نے اپنی موٹر سائیکل بیچ دی تھی۔",
+   "roman": "Baad mein pata chala: shaadi ke kharch ke liye Kamran ne apni motorcycle bech di thi.",
+   "hl": [
+    "bech di"
+   ],
+   "move": "in",
+   "img": "An empty dusty spot in front of a small old house door in the evening, no vehicles at all, only faint tyre marks in the dust, lonely mood. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "low drone",
+   "say": "बाद में पता चला: शादी के ख़र्च के लिए कामरान ने अपनी मोटर साइकिल बेच दी थी।"
+  },
+  {
+   "text": "وہی پچاس ہزار… جو تین سال سے میری جیب میں تھے۔",
+   "roman": "Wohi pachaas hazaar… jo teen saal se meri jeb mein the.",
+   "hl": [
+    "meri jeb"
+   ],
+   "move": "in",
+   "img": "One closed old brown leather wallet lying on a dark wooden table, a single dramatic beam of light, no money visible. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "heartbeat",
+   "say": "वही पचास हज़ार… जो तीन साल से मेरी जेब में थे।"
+  },
+  {
+   "text": "اس رات نیند نہیں آئی۔ فجر کے بعد میں نے اپنی نئی بائیک بیچ دی۔",
+   "roman": "Us raat neend nahi aayi. Fajr ke baad main ne apni nayi bike bech di.",
+   "hl": [
+    "bike bech di"
+   ],
+   "move": "out",
+   "img": "A quiet street of an old Pakistani town at dawn after Fajr, a mosque minaret in soft blue light, empty road. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "birds dawn",
+   "say": "उस रात नींद नहीं आई। फ़ज्र के बाद मैं ने अपनी नई बाइक बेच दी।"
+  },
+  {
+   "text": "شادی والے دن میں نے لفافہ نہیں دیا۔ پورے پچاس ہزار اس کے ہاتھ میں رکھے، اور معافی مانگی۔",
+   "roman": "Shaadi wale din main ne lifafa nahi diya. Poore pachaas hazaar us ke haath mein rakhe, aur maafi maangi.",
+   "hl": [
+    "maafi"
+   ],
+   "move": "in",
+   "img": "A decorated wedding house gate at night with warm fairy lights and marigold flowers, festive and emotional. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "wedding crowd distant",
+   "say": "शादी वाले दिन मैं ने लिफ़ाफ़ा नहीं दिया। पूरे पचास हज़ार उस के हाथ में रखे, और माफ़ी माँगी।"
+  },
+  {
+   "text": "کامران نے گلے لگایا: یار، مجھے پیسوں سے زیادہ تیرا انتظار تھا۔",
+   "roman": "Kamran ne gale lagaya: yaar, mujhe paison se zyada tera intezaar tha.",
+   "hl": [
+    "intezaar"
+   ],
+   "move": "out",
+   "img": "Strings of warm wedding lights glowing over an old courtyard at night, soft bokeh, emotional warm tones. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft piano note",
+   "say": "कामरान ने गले लगाया: यार, मुझे पैसों से ज़्यादा तेरा इंतज़ार था।"
+  },
+  {
+   "text": "نبی کریم ﷺ نے فرمایا: جو لوگوں کا مال ادا کرنے کی نیت سے لیتا ہے، اللہ اس کی طرف سے ادا کر دیتا ہے۔ اور جو نہ دینے کے لیے لیتا ہے، اللہ اسے تباہ کر دیتا ہے۔ صحیح بخاری۔",
+   "roman": "Nabi Kareem (SAW) ne farmaya: jo logon ka maal ada karne ki niyat se leta hai, Allah us ki taraf se ada kar deta hai. Aur jo na dene ke liye leta hai, Allah use tabah kar deta hai. (Sahih Bukhari 2387)",
+   "hl": [
+    "niyat"
+   ],
+   "move": "in",
+   "img": "An open old book on a wooden stand beside a small oil lamp, calm night, soft golden light. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft drone",
+   "say": "नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: जो लोगों का माल अदा करने की नीयत से लेता है, अल्लाह उस की तरफ़ से अदा कर देता है। और जो न देने के लिए लेता है, अल्लाह उसे तबाह कर देता है। सहीह बुख़ारी।"
+  },
+  {
+   "text": "سبق: قرض احسان کا بدلہ نہیں، امانت ہے۔ کیا آپ پر کسی کا قرض باقی ہے؟ آج ہی رابطہ کریں۔",
+   "roman": "Sabaq: qarz ehsaan ka badla nahi, amanat hai. Kya aap par kisi ka qarz baaqi hai? Aaj hi rabta karein.",
+   "hl": [
+    "amanat"
+   ],
+   "move": "in",
+   "img": "An old family house courtyard with a tree and soft morning sunlight, peaceful and warm. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft piano note",
+   "say": "सबक़: क़र्ज़ एहसान का बदला नहीं, अमानत है। क्या आप पर किसी का क़र्ज़ बाक़ी है? आज ही राब्ता करें।"
+  }
+ ]
+}
