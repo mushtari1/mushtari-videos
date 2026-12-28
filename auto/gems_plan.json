@@ -197,11 +197,19 @@
    "id": "G011",
    "slug": "katela",
    "stone": "Katela / Jamuniya (Amethyst)",
-   "status": "rendered",
+   "status": "posted",
    "file": "gems/G011-katela.mp4",
    "duration": 85.9,
    "credits": "voice only",
-   "note": "Aqeeq template; user asked 2026-12-27; posts after G010 (12-28 7:57 PM)"
+   "note": "Aqeeq template; user asked 2026-12-27; posts after G010 (12-28 7:57 PM)",
+   "posted_date": "2026-12-28",
+   "date": "2026-12-28",
+   "ig_media_id": "17896777335454446",
+   "ig_first_comment_id": "18133682003314398",
+   "ig_story_id": "18085010822410963",
+   "yt_video_id": "JKxM3csVzAc",
+   "story_file": "stories/new/2026-12-28-gems-G011-katela.mp4",
+   "post_note": "IG call timed out; verified via get_data, not reposted. RECHECK GATE OK 97%"
   },
   {
    "id": "G012",
