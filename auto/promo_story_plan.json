@@ -377,6 +377,71 @@
    "ig_media_id": "18098122136291593",
    "story_file": "stories/promo/2026-12-28-cartoons-CS003.mp4",
    "story_id": "18113466146644067"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "trader",
+   "reel": "trader/market/2026-12-28-market-update.mp4",
+   "ig_media_id": "18122233610021934",
+   "story_file": "stories/promo/2026-12-28-trader-MKT.mp4",
+   "story_id": "18352630201187493"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "cartoons",
+   "reel": "cartoons/family/F009-ammi-bimar.mp4",
+   "ig_media_id": "18123127051817786",
+   "story_file": "stories/promo/2026-12-28-cartoons-F009.mp4",
+   "story_id": null,
+   "note": "call timed out; history shows it published at 18:45:23Z (id not returned), not reposted"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "gems",
+   "reel": "gems/G011-katela.mp4",
+   "ig_media_id": "17896777335454446",
+   "story_file": "stories/promo/2026-12-28-gems-G011.mp4",
+   "story_id": "18131641381913972"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "neki",
+   "reel": "islamic/018-salih-4.mp4",
+   "ig_media_id": "18069703490550210",
+   "story_file": "stories/promo/2026-12-28-neki-018.mp4",
+   "story_id": "18087294032364534"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "cartoons",
+   "reel": "cartoons/sabaq/CS005-chacha-ki-madad.mp4",
+   "ig_media_id": "17886454371632211",
+   "story_file": "stories/promo/2026-12-28-cartoons-CS005.mp4",
+   "story_id": "18050648975830519"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "gems",
+   "reel": "gems/nazakat/GN002-roz-pehnne-wale.mp4",
+   "ig_media_id": "18116274068343220",
+   "story_file": "stories/promo/2026-12-28-gems-GN002.mp4",
+   "story_id": "18152937922601722"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "gems",
+   "reel": "gems/collection/GC09-gulabi-peela-do-rang.mp4",
+   "ig_media_id": "17981940773935638",
+   "story_file": "stories/promo/2026-12-28-gems-GC09.mp4",
+   "story_id": "18227047426343450"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "trader",
+   "reel": "HBL market cycle",
+   "ig_media_id": "18390003190301274",
+   "story_id": null,
+   "note": "skipped: Market Cycle / PSX explainer series never goes on Afroz"
   }
  ]
 }
