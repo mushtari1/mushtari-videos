@@ -1,0 +1,246 @@
+{
+ "look": "3d animated",
+ "art": "3d",
+ "handle": "",
+ "brand": "",
+ "subtitle": "",
+ "series": "سبق آموز کہانی",
+ "part": "صحیح حدیث سے متاثر",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  65,
+  95
+ ],
+ "id": "IS001",
+ "slug": "ek-khajoor-ka-sadqa",
+ "title": "ایک کھجور کا صدقہ",
+ "yt_title": "Ek Khajoor Ka Sadqa | Sabaq Amoz Kahani",
+ "moral": "Tangi mein diya hua thoda sa sadqa bhi Allah ke haan bahut bada hai",
+ "ref": "Sahih Bukhari 1410",
+ "note": "SAMPLE for the user (2026-12-29: 'Free wali tasveeron se sample banao', 'sirf awaz eleven lab se'). Style study STORY_REELS_STYLE.md; original story. FREE pictures only: saved 3D village pictures cache/kahani/F005 i8-i12 + sd-turbo scenery in clips/IS001 (no people). Only paid part = Laksh voice. Bukhari 1410 read (auto/hadith/bukhari/1410.json), meaning only, Arabic not voiced. Account not chosen yet: no handle.",
+ "characters": {},
+ "new_pictures": {},
+ "outro": {
+  "text": "ایسی اور کہانیوں کے لیے، فالو کریں۔",
+  "say": "ऐसी और कहानियों के लिए, फ़ॉलो करें।",
+  "roman": "Aisi aur kahaniyon ke liye, follow karein.",
+  "img_from_scene": 14
+ },
+ "scenes": [
+  {
+   "text": "گاؤں کی ایک ٹھنڈی رات تھی۔ کریم کے کچے گھر میں صرف ایک لالٹین جل رہی تھی۔",
+   "roman": "Gaon ki ek thandi raat thi. Karim ke kachche ghar mein sirf ek LALTEN jal rahi thi.",
+   "say": "गाँव की एक ठंडी रात थी। करीम के कच्चे घर में सिर्फ़ एक लालटेन जल रही थी।",
+   "hl": [
+    "lalten"
+   ],
+   "src": "clips/IS001/A.png",
+   "veo2d": "Night village with crescent moon and lantern windows.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS001/A.png) Night village with crescent moon and lantern windows.",
+   "move": "in"
+  },
+  {
+   "text": "کریم دن بھر اینٹیں اٹھاتا، اور شام کو تھوڑی سی مزدوری لے کر گھر آتا۔",
+   "roman": "Karim din bhar eentein uthata, aur shaam ko thodi si MAZDOORI le kar ghar aata.",
+   "say": "करीम दिन भर ईंटें उठाता, और शाम को थोड़ी सी मज़दूरी ले कर घर आता।",
+   "hl": [
+    "mazdoori"
+   ],
+   "src": "F005/i9",
+   "veo2d": "The village father carries bricks on his head.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i9) The village father carries bricks on his head.",
+   "move": "out"
+  },
+  {
+   "text": "اس کی ساری دنیا، اس کا بیٹا حامد تھا۔",
+   "roman": "Us ki saari duniya, us ka beta HAMID tha.",
+   "say": "उस की सारी दुनिया, उस का बेटा हामिद था।",
+   "hl": [
+    "hamid"
+   ],
+   "src": "F005/i8",
+   "veo2d": "The father carries his small son on his shoulders at sunset.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i8) The father carries his small son on his shoulders at sunset.",
+   "move": "left"
+  },
+  {
+   "text": "ایک رات حامد کو تیز بخار ہو گیا۔ اور گھر میں دوا کے پیسے نہیں تھے۔",
+   "roman": "Ek raat Hamid ko tez BUKHAAR ho gaya. Aur ghar mein dawa ke paise nahi the.",
+   "say": "एक रात हामिद को तेज़ बुख़ार हो गया। और घर में दवा के पैसे नहीं थे।",
+   "hl": [
+    "bukhaar"
+   ],
+   "src": "F005/i10",
+   "veo2d": "The father sits beside his sick son by the lantern.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i10) The father sits beside his sick son by the lantern.",
+   "move": "right"
+  },
+  {
+   "text": "صبح کریم نے اپنی پرانی سائیکل، چاچا نور کی دکان پر بیچ دی۔",
+   "roman": "Subah Karim ne apni purani CYCLE, Chacha Noor ki dukaan par bech di.",
+   "say": "सुबह करीम ने अपनी पुरानी साइकिल, चाचा नूर की दुकान पर बेच दी।",
+   "hl": [
+    "cycle"
+   ],
+   "src": "F005/i11",
+   "veo2d": "The father hands his old bicycle to the village shopkeeper.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i11) The father hands his old bicycle to the village shopkeeper.",
+   "move": "in"
+  },
+  {
+   "text": "دوا آ گئی، اور جیب میں صرف تھوڑے سے سکے بچے۔",
+   "roman": "Dawa aa gayi, aur jeb mein sirf thode se SIKKE bache.",
+   "say": "दवा आ गई, और जेब में सिर्फ़ थोड़े से सिक्के बचे।",
+   "hl": [
+    "sikke"
+   ],
+   "src": "clips/IS001/B.png",
+   "veo2d": "Medicine packet and bottle beside the lantern.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS001/B.png) Medicine packet and bottle beside the lantern.",
+   "move": "out"
+  },
+  {
+   "text": "واپسی پر اس نے پڑوسن رشیدہ خالہ کا دروازہ دیکھا۔ چولہا ٹھنڈا تھا۔ دو دن سے کچھ نہیں پکا تھا۔",
+   "roman": "Wapsi par us ne padosan Rasheeda Khala ka darwaza dekha. CHULHA thanda tha. Do din se kuch nahi paka tha.",
+   "say": "वापसी पर उस ने पड़ोसन रशीदा ख़ाला का दरवाज़ा देखा। चूल्हा ठंडा था। दो दिन से कुछ नहीं पका था।",
+   "hl": [
+    "chulha"
+   ],
+   "src": "clips/IS001/C.png",
+   "veo2d": "A poor mud doorway with an empty pot and a cold stove.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS001/C.png) A poor mud doorway with an empty pot and a cold stove.",
+   "move": "left"
+  },
+  {
+   "text": "کریم نے اپنے سکے دیکھے۔ کل کی روٹی بھی انہی سے آنی تھی۔",
+   "roman": "Karim ne apne sikke dekhe. Kal ki ROTI bhi inhi se aani thi.",
+   "say": "करीम ने अपने सिक्के देखे। कल की रोटी भी इन्ही से आनी थी।",
+   "hl": [
+    "roti"
+   ],
+   "src": "clips/IS001/D.png",
+   "veo2d": "A few old coins on a worn cloth.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS001/D.png) A few old coins on a worn cloth.",
+   "move": "right"
+  },
+  {
+   "text": "پھر بھی اس نے آدھے سکے خاموشی سے خالہ کو دے دیے، اور کہا: خالہ، آج کا کھانا میرے ذمے۔",
+   "roman": "Phir bhi us ne AADHE sikke khamoshi se Khala ko de diye, aur kaha: Khala, aaj ka khana mere zimme.",
+   "say": "फिर भी उस ने आधे सिक्के ख़ामोशी से ख़ाला को दे दिए, और कहा: ख़ाला, आज का खाना मेरे ज़िम्मे।",
+   "hl": [
+    "aadhe"
+   ],
+   "src": "clips/IS001/C.png",
+   "veo2d": "Slow push in on the poor doorway.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS001/C.png) Slow push in on the poor doorway.",
+   "move": "in"
+  },
+  {
+   "text": "اس رات حامد کا بخار اتر گیا۔ وہ لالٹین کے پاس بیٹھ کر پھر سے پڑھنے لگا۔",
+   "roman": "Us raat Hamid ka bukhaar UTAR gaya. Woh lalten ke paas baith kar phir se padhne laga.",
+   "say": "उस रात हामिद का बुख़ार उतर गया। वो लालटेन के पास बैठ कर फिर से पढ़ने लगा।",
+   "hl": [
+    "utar"
+   ],
+   "src": "F005/i12",
+   "veo2d": "The father sits with his son on a mat by the lantern.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i12) The father sits with his son on a mat by the lantern.",
+   "move": "out"
+  },
+  {
+   "text": "اگلے دن چاچا نور نے کریم کو بلایا: مجھے دکان کے لیے ایک ایماندار آدمی چاہیے۔ کل سے کام پر آ جاؤ۔",
+   "roman": "Agle din Chacha Noor ne Karim ko bulaya: mujhe dukaan ke liye ek IMAANDAAR aadmi chahiye. Kal se kaam par aa jao.",
+   "say": "अगले दिन चाचा नूर ने करीम को बुलाया: मुझे दुकान के लिए एक ईमानदार आदमी चाहिए। कल से काम पर आ जाओ।",
+   "hl": [
+    "imaandaar"
+   ],
+   "src": "clips/IS001/F.png",
+   "veo2d": "A small village store in morning light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS001/F.png) A small village store in morning light.",
+   "move": "left"
+  },
+  {
+   "text": "کریم کی آنکھیں بھر آئیں۔ اس نے آدھا دیا تھا، اور اللہ نے روزی کا دروازہ کھول دیا۔",
+   "roman": "Karim ki aankhein bhar aayin. Us ne aadha diya tha, aur Allah ne ROZI ka darwaza khol diya.",
+   "say": "करीम की आँखें भर आईं। उस ने आधा दिया था, और अल्लाह ने रोज़ी का दरवाज़ा खोल दिया।",
+   "hl": [
+    "rozi"
+   ],
+   "src": "clips/IS001/E.png",
+   "veo2d": "Golden sunrise over wheat fields and the village.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS001/E.png) Golden sunrise over wheat fields and the village.",
+   "move": "right"
+  },
+  {
+   "text": "نبی کریم ﷺ نے فرمایا: جو حلال کمائی سے ایک کھجور کے برابر بھی صدقہ کرے، اللہ اسے قبول کر کے بڑھاتا ہے، یہاں تک کہ وہ پہاڑ کے برابر ہو جاتا ہے۔",
+   "roman": "Nabi Kareem (SAW) ne farmaya: jo halal kamai se ek khajoor ke barabar bhi SADQA kare, Allah use qubool kar ke badhata hai, yahan tak ke woh pahaad ke barabar ho jata hai. (Sahih Bukhari 1410)",
+   "say": "नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: जो हलाल कमाई से एक खजूर के बराबर भी सदक़ा करे, अल्लाह उसे क़ुबूल कर के बढ़ाता है, यहाँ तक कि वो पहाड़ के बराबर हो जाता है।",
+   "hl": [
+    "sadqa"
+   ],
+   "src": "clips/IS001/A2.png",
+   "veo2d": "Night village under the crescent moon.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS001/A2.png) Night village under the crescent moon.",
+   "move": "in"
+  },
+  {
+   "text": "سبق: تنگی میں دیا ہوا تھوڑا سا صدقہ بھی، اللہ کے ہاں بہت بڑا ہے۔",
+   "roman": "Sabaq: tangi mein diya hua thoda sa sadqa bhi, Allah ke haan bahut BARA hai.",
+   "say": "सबक़: तंगी में दिया हुआ थोड़ा सा सदक़ा भी, अल्लाह के हाँ बहुत बड़ा है।",
+   "hl": [
+    "bara"
+   ],
+   "src": "F005/i8",
+   "veo2d": "The father and son walk home happily at sunset.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i8) The father and son walk home happily at sunset.",
+   "move": "out"
+  },
+  {
+   "text": "یہ کہانی ایک صحیح حدیث سے متاثر ہو کر لکھی گئی ہے۔",
+   "roman": "Ye kahani ek sahih hadith se MUTASIR ho kar likhi gayi hai.",
+   "say": "ये कहानी एक सहीह हदीस से मुतास्सिर हो कर लिखी गई है।",
+   "hl": [
+    "mutasir"
+   ],
+   "src": "clips/IS001/E2.png",
+   "veo2d": "Warm morning light over the fields.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS001/E2.png) Warm morning light over the fields.",
+   "move": "left"
+  }
+ ]
+}
