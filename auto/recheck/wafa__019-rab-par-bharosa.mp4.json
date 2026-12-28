@@ -1,0 +1,49 @@
+{
+ "video": "wafa/019-rab-par-bharosa.mp4",
+ "sha256": "673ece7bab1d375a870cd23ffacd2dbee65391f3631f5fadf2f00793dfa78bd5",
+ "checked_at": "2026-12-28T11:57:22Z",
+ "script": "auto/wafa/019-rab-par-bharosa.json",
+ "problems": [],
+ "tech": {
+  "duration": 15.3,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 4.1,
+  "problems": [],
+  "mean_db": -17.6,
+  "silent_gaps": []
+ },
+ "heard": {
+  "small": "توفان نے سب چراغ بجاہ دالے مگر رب پہ بروسے قدیہ اب بھی جلتا ہے مشتری جب سارے دربند ہو جائیں ایک در رب کا کلا رہتا ہے"
+ },
+ "word_score": 1.0,
+ "lines": [
+  {
+   "line": 0,
+   "score": 1.0,
+   "text": "طوفان نے سب چراغ بجھا ڈالے، مگر",
+   "words": []
+  },
+  {
+   "line": 1,
+   "score": 1.0,
+   "text": "رب پہ بھروسے کا دیا اب بھی جلتا ہے",
+   "words": []
+  },
+  {
+   "line": 2,
+   "score": 1.0,
+   "text": "مشتری، جب سارے در بند ہو جائیں",
+   "words": []
+  },
+  {
+   "line": 3,
+   "score": 1.0,
+   "text": "ایک در رب کا کھلا رہتا ہے",
+   "words": []
+  }
+ ],
+ "pass": true,
+ "seconds": 5
+}

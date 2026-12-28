@@ -330,6 +330,17 @@
    "youtube": "https://www.youtube.com/watch?v=qcpp78nUwyw",
    "fb_post": "107850922254910_1154065574303466",
    "fb_story": "1158629517059781"
+  },
+  {
+   "id": "019",
+   "topic": "رب پر بھروسہ",
+   "status": "rendered",
+   "script": "auto/wafa/019-rab-par-bharosa.json",
+   "file": "wafa/019-rab-par-bharosa.mp4",
+   "duration": 15.3,
+   "rendered_date": "2026-12-28",
+   "slug": "rab-par-bharosa",
+   "note": "Laksh voice; 2 free sd-turbo pictures (diya in the rain, lane of closed doors with one open), music nasheed; original ashaar; trend pick hook '… magar dil ka diya nahi bujha' used as 'magar … diya ab bhi jalta hai'; RECHECK GATE OK 100%; 'aandhi' swapped to 'toofan' (font broke the word)"
   }
  ]
 }
