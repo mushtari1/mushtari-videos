@@ -105,6 +105,22 @@
    "kse_note": "Sunday: PSX closed",
    "liq_total": null,
    "style": "still picture reel + soft music (first day)"
+  },
+  {
+   "date": "2026-12-28",
+   "file": "trader/market/2026-12-28-market-update.mp4",
+   "ig_media": "18122233610021934",
+   "ig_comment": "18157174267550405",
+   "ig_story": "18103752686672333",
+   "btc": 48671,
+   "gold": 3586.28,
+   "dxy": 106.39,
+   "kse100": 166739.28,
+   "kse_pct": -0.29,
+   "kse_sources": "Business Recorder, APP",
+   "liq_total": null,
+   "style": "still picture reel + soft music",
+   "recheck": "GATE OK (tech only)"
   }
  ]
 }
