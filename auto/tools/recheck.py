@@ -70,7 +70,25 @@ def tech(mp4):
     if long_gaps: r["problems"].append("lambi khamoshi: " + ", ".join(long_gaps))
     return r
 
-DIGITS = {"0": "صفر", "1": "ایک", "2": "دو", "3": "تین", "4": "چار", "5": "پانچ", "6": "چھ", "7": "سات", "8": "آٹھ", "9": "نو", "10": "دس", "12": "بارہ", "13": "تیرہ"}
+U99 = ("صفر ایک دو تین چار پانچ چھ سات آٹھ نو دس گیارہ بارہ تیرہ چودہ پندرہ سولہ سترہ اٹھارہ انیس بیس اکیس بائیس تئیس چوبیس پچیس "
+       "چھبیس ستائیس اٹھائیس انتیس تیس اکتیس بتیس تینتیس چونتیس پینتیس چھتیس سینتیس اڑتیس انتالیس چالیس اکتالیس بیالیس تینتالیس چوالیس "
+       "پینتالیس چھیالیس سینتالیس اڑتالیس انچاس پچاس اکیاون باون ترپن چون پچپن چھپن ستاون اٹھاون انسٹھ ساٹھ اکسٹھ باسٹھ تریسٹھ چونسٹھ "
+       "پینسٹھ چھیاسٹھ سڑسٹھ اڑسٹھ انہتر ستر اکہتر بہتر تہتر چوہتر پچھتر چھہتر ستتر اٹھہتر اناسی اسی اکیاسی بیاسی تراسی چوراسی پچاسی "
+       "چھیاسی ستاسی اٹھاسی نواسی نوے اکیانوے بانوے ترانوے چورانوے پچانوے چھیانوے ستانوے اٹھانوے ننانوے").split()
+def num_words(n):
+    """Urdu words for a number as a speaker says it (years 1100-1999 as 'انیس سو چوہتر')."""
+    if n < 100: return U99[n]
+    if 1100 <= n <= 1999 and n % 100: return f"{U99[n // 100]} سو {U99[n % 100]}"
+    out = []
+    for size, word in ((10**9, "ارب"), (10**7, "کروڑ"), (10**5, "لاکھ"), (1000, "ہزار"), (100, "سو")):
+        if n >= size: out.append(f"{num_words(n // size)} {word}"); n %= size
+    if n: out.append(U99[n])
+    return " ".join(out)
+def words_for_digits(text):
+    text = re.sub(r"(?<=\d)[,،٬](?=\d{3})", "", text)
+    text = text.translate(str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩", "01234567890123456789"))
+    return re.sub(r"\d+", lambda d: num_words(int(d.group(0))) if len(d.group(0)) < 13 else d.group(0), text)
+
 def listen(mp4, stt_model):
     from faster_whisper import WhisperModel
     import librosa
@@ -79,7 +97,7 @@ def listen(mp4, stt_model):
     m = WhisperModel(stt_model, device="cpu", compute_type="int8")
     segs, _ = m.transcribe(librosa.load(wav, sr=16000, mono=True)[0], language=RULES.get("language", "ur"), beam_size=3, vad_filter=False)
     heard = " ".join(x.text.strip() for x in segs); os.remove(wav)
-    return re.sub(r"\b\d+\b", lambda d: DIGITS.get(d.group(0), d.group(0)), heard)
+    return words_for_digits(heard)
 
 def words_check(texts, heard_raw):
     ok_heard = {norm(w) for w in RULES.get("heard_ok", [])}

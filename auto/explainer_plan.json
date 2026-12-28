@@ -27,7 +27,12 @@
    "id": "X002",
    "slug": "tarbela-dam",
    "topic": "Tarbela Dam: mitti ka sab se bara dam",
-   "status": "idea"
+   "status": "rendered",
+   "script": "auto/explainer/X002-tarbela-dam.json",
+   "file": "explainer/X002-tarbela-dam.mp4",
+   "duration_s": 242.3,
+   "talaffuz": "RECHECK GATE OK, 97% words heard right (line 21 gaon -> dehaat after the gate flagged it)",
+   "rendered_date": "2026-12-28"
   },
   {
    "id": "X003",
@@ -39,6 +44,12 @@
    "id": "X004",
    "slug": "titanic-ki-raat",
    "topic": "Titanic doobne ki raat kya hua",
+   "status": "idea"
+  },
+  {
+   "id": "X005",
+   "slug": "mohenjo-daro",
+   "topic": "Mohenjo-daro: 4,500 saal purana shehar kaise ujda",
    "status": "idea"
   }
  ],

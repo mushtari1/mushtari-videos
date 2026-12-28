@@ -1,0 +1,569 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "suspense",
+ "music_volume": 0.2,
+ "sfx_volume": 0.28,
+ "series": "اصل کہانی",
+ "subtitle": "",
+ "subs": true,
+ "engine": "cinema_engine",
+ "length": [
+  240,
+  320
+ ],
+ "id": "X002",
+ "slug": "tarbela-dam",
+ "person": "",
+ "title": "تربیلا ڈیم",
+ "part": "دوسری کہانی",
+ "yt_title": "Tarbela Dam Ki Asal Kahani | Duniya Ka Sab Se Bara Mitti Ka Dam | 1974 Ki Woh Raat | Asal Kahani",
+ "style_note": "Zem TV style only (user 2026-12-25): cold-open scene, 3 questions, history, cost, twist, today, lesson. Our own research and words; never copy another channel's script or music.",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tarbela_Dam",
+  "https://www.dawn.com/news/1858636/tarbela-dam-marks-50th-anniversary",
+  "https://dawn.com/news/1854150/from-the-past-pages-of-dawn-1974-fifty-years-ago-damage-to-tarbela",
+  "https://dawn.com/news/1854605/from-the-past-pages-of-dawn-1974-fifty-years-ago-dam-is-safe",
+  "https://www.dawn.com/news/1727296/mountain-of-silt-cuts-tarbelas-capacity-by-40pc",
+  "https://www.worldbank.org/en/news/factsheet/2020/02/25/tarbela-fourth-hydropower-extension-project-t4hp",
+  "https://structurae.net/structures/tarbela-dam"
+ ],
+ "fact_notes": "Indus Waters Treaty 1960; Ravi, Sutlej, Beas to India (Wikipedia). Site near Tarbela village, Swabi, about 105 km NW of Islamabad. Work began 1968 (Dawn), Italian contractor (Wikipedia), three construction stages, river diverted through a channel then tunnels. Height 143 m above riverbed (148 m thalweg), length 2,743 m. World Bank: largest earth-filled dam in the world. Reservoir about 80 km long. 135 villages submerged, about 96,000 people displaced; some still not resettled in 2011 (Wikipedia). 1974 first filling: tunnel 2 gate/intake failed, others damaged; PM visited; consultants said main dam safe; reservoir emptied; lower irrigation, wheat imports (Dawn 1974 archive, Wikipedia). Completed 1976 (Wikipedia; Dawn says civil works 1974, dates differ). 17 generators, 4,888 MW after T4 (Wikipedia, World Bank). Silt about 200 million tons a year; live storage down about 40% (Dawn 'mountain of silt cuts capacity by 40pc'); life estimate 50 years, now to about 2060 (Wikipedia); Diamer-Bhasha would cut sediment. No real person shown; PM not named. T4 completed February 2018, three 470 MW units (Wikipedia). Fifth extension: 6,418 MW (Wikipedia). Over 70% of water passes over spillways (Wikipedia). Reservoir surface about 250 sq km (Wikipedia).",
+ "characters": {},
+ "outro": {
+  "text": "comment میں بتائیں، کیا آپ نے تربیلا ڈیم دیکھا ہے؟ اگلی اصل کہانی تین دن بعد۔ اللہ حافظ۔",
+  "roman": "Comment mein batayein, kya aap ne Tarbela Dam dekha hai? Agli Asal Kahani teen din baad. Allah Hafiz.",
+  "hl": [
+   "comment"
+  ],
+  "big1": "اگلی اصل کہانی",
+  "big2": "تین دن بعد",
+  "line": "ہر تین دن، ایک اصل کہانی",
+  "img_from_scene": 3
+ },
+ "scenes": [
+  {
+   "text": "ہائے Merchant Family! اُنیس سو چوہتر کی ایک رات، ایک ڈیم کے اندر سے ایسی آواز آئی، جس نے پورے ملک کو ہلا دیا۔",
+   "roman": "Hi Merchant Family! Unees sau chauhattar ki ek raat, ek dam ke andar se aisi awaaz aayi, jis ne poore mulk ko hila diya.",
+   "hl": [
+    "1974",
+    "poore mulk"
+   ],
+   "img": "A gigantic dam at night seen from below, floodlights on the concrete, dark storm clouds, mist rising from roaring water, ominous cinematic wide shot No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "deep cinematic boom",
+   "say": "हाय Merchant Family! उन्नीस सौ चौहत्तर की एक रात, एक डैम के अंदर से ऐसी आवाज़ आई, जिस ने पूरे मुल्क को हिला दिया।"
+  },
+  {
+   "text": "سرنگ کا ایک دروازہ ٹوٹ چکا تھا، اور دریائے سندھ کا پانی بے قابو ہو کر اندر سے بہہ رہا تھا۔",
+   "roman": "Surang ka ek darwaza toot chuka tha, aur Darya-e-Sindh ka paani be-qaabu ho kar andar se beh raha tha.",
+   "hl": [
+    "be-qaabu",
+    "darya-e-sindh"
+   ],
+   "img": "A huge dark concrete tunnel inside a dam with violent white water rushing through it, spray and mist, dim emergency lights, dramatic No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "raging river"
+  },
+  {
+   "text": "سوال ایک ہی تھا: پانی بچائیں، یا ڈیم بچائیں؟",
+   "roman": "Sawal ek hi tha: paani bachayein, ya dam bachayein?",
+   "hl": [
+    "paani",
+    "dam"
+   ],
+   "img": "A vast reservoir lake at dusk behind an enormous earth embankment dam, heavy clouds, tense atmosphere, cinematic No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "low suspense drone"
+  },
+  {
+   "text": "یہ کہانی ہے دنیا کے سب سے بڑے مٹی کے ڈیم کی۔ تربیلا ڈیم۔",
+   "roman": "Yeh kahani hai duniya ke sab se baray mitti ke dam ki. Tarbela Dam.",
+   "hl": [
+    "sab se baray",
+    "tarbela dam"
+   ],
+   "img": "An epic aerial view of a colossal earth and rock fill dam across a wide river valley between brown hills, a long blue lake behind it, golden sunrise No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "cinematic rise"
+  },
+  {
+   "text": "آج ہم تین سوال کا جواب ڈھونڈیں گے۔ پہلا: یہ ڈیم بنا ہی کیوں؟",
+   "roman": "Aaj hum teen sawal ka jawab dhoondenge. Pehla: yeh dam bana hi kyun?",
+   "hl": [
+    "teen sawal",
+    "kyun"
+   ],
+   "img": "An old wooden desk with rolled engineering blueprints, a brass compass and a desk lamp, warm light, close up, papers without any writing No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "paper rustle, clock ticking"
+  },
+  {
+   "text": "دوسرا: اسے بنانے کی قیمت کس نے چکائی؟ اور تیسرا: کیا یہ ڈیم ایک دن خود مٹی میں دب جائے گا؟",
+   "roman": "Doosra: ise banane ki qeemat kis ne chukaayi? Aur teesra: kya yeh dam ek din khud mitti mein dab jayega?",
+   "hl": [
+    "qeemat",
+    "mitti mein"
+   ],
+   "img": "Thick brown muddy water swirling with sand and silt in a river, close up texture, moody light No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "slow low drone"
+  },
+  {
+   "text": "کہانی شروع ہوتی ہے اُنیس سو ساٹھ سے۔ پاکستان اور بھارت کے درمیان دریاؤں کا ایک معاہدہ ہوا: سندھ طاس معاہدہ۔",
+   "roman": "Kahani shuru hoti hai unees sau saath se. Pakistan aur Bharat ke darmiyan daryaon ka ek muahida hua: Sindh Taas Muahida.",
+   "hl": [
+    "1960",
+    "sindh taas"
+   ],
+   "img": "Two great rivers meeting in a wide plain seen from high above, soft morning haze, cinematic aerial landscape No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "river flowing, wind",
+   "say": "कहानी शुरू होती है उन्नीस सौ साठ से। पाकिस्तान और भारत के दरमियान दरियाओं का एक मुआहिदा हुआ: सिंध तास मुआहिदा।"
+  },
+  {
+   "text": "اس معاہدے میں راوی، ستلج اور بیاس، تینوں مشرقی دریا بھارت کے حصے میں چلے گئے۔",
+   "roman": "Is muahide mein Ravi, Sutlej aur Beas, teenon mashriqi darya Bharat ke hisse mein chale gaye.",
+   "hl": [
+    "ravi, sutlej",
+    "beas"
+   ],
+   "img": "A wide dry riverbed with cracked earth and a thin stream of water under a hazy sun, empty and quiet No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "soft wind, silence"
+  },
+  {
+   "text": "پاکستان کو اپنے کھیتوں کے لیے پانی چاہیے تھا۔ اور اس کا ایک ہی راستہ تھا: سندھ کا پانی روک کر جمع کرنا۔",
+   "roman": "Pakistan ko apne kheton ke liye paani chahiye tha. Aur is ka ek hi rasta tha: Sindh ka paani rok kar jama karna.",
+   "hl": [
+    "kheton",
+    "jama karna"
+   ],
+   "img": "Endless green wheat fields with irrigation canals shining in the sun, a farmer's tractor tiny in the distance seen from behind No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "birds, light breeze"
+  },
+  {
+   "text": "جگہ چنی گئی صوابی کے پاس تربیلا گاؤں کی، جہاں دریائے سندھ پہاڑوں سے نکل کر میدان میں داخل ہوتا ہے۔",
+   "roman": "Jagah chuni gayi Swabi ke paas Tarbela gaon ki, jahan Darya-e-Sindh pahaaron se nikal kar maidan mein daakhil hota hai.",
+   "hl": [
+    "swabi",
+    "tarbela gaon"
+   ],
+   "img": "The wide Indus river emerging from a narrow gorge between brown Himalayan foothills into an open plain, aerial view, late afternoon No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "roaring river far below"
+  },
+  {
+   "text": "یہ جگہ اسلام آباد سے تقریباً ایک سو پانچ کلومیٹر دور ہے۔",
+   "roman": "Yeh jagah Islamabad se taqreeban ek sau paanch kilometer door hai.",
+   "hl": [
+    "105 kilometer"
+   ],
+   "img": "A highway winding through green hills towards distant mountains and a river valley, soft clouds, cinematic aerial No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "distant truck horn",
+   "say": "यह जगह इस्लामाबाद से तक़रीबन एक सौ पाँच किलोमीटर दूर है।"
+  },
+  {
+   "text": "اُنیس سو اڑسٹھ میں کام شروع ہوا۔ ایک اطالوی کمپنی آئی، ساتھ ہزاروں پاکستانی مزدور اور انجینئر۔",
+   "roman": "Unees sau arsath mein kaam shuru hua. Ek Italvi company aayi, saath hazaaron Pakistani mazdoor aur engineer.",
+   "hl": [
+    "1968",
+    "hazaaron"
+   ],
+   "img": "A massive construction site in a river valley in the 1960s, hundreds of old yellow dump trucks and cranes, dust in the air, workers seen tiny from far away No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "old diesel engines, rocks",
+   "say": "उन्नीस सौ अड़सठ में काम शुरू हुआ। एक इतालवी कंपनी आई, साथ हज़ारों पाकिस्तानी मज़दूर और इंजीनियर।"
+  },
+  {
+   "text": "مسئلہ یہ تھا کہ دریا کو روکے بغیر ڈیم کیسے بنے؟ تو پہلے دریا کا راستہ موڑا گیا۔",
+   "roman": "Masla yeh tha ke darya ko roke baghair dam kaise bane? To pehle darya ka rasta mora gaya.",
+   "hl": [
+    "rasta mora"
+   ],
+   "img": "A huge excavated diversion channel beside a river with water being guided into it, earth walls and machines, aerial view No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "raging river"
+  },
+  {
+   "text": "پہلے دریا کے کنارے ایک بڑی نہر کھودی گئی۔ پھر دریا کے بیچ میں مٹی اور پتھر کی دیوار اٹھنے لگی۔",
+   "roman": "Pehle darya ke kinare ek bari nehar khodi gayi. Phir darya ke beech mein mitti aur pathar ki deewar uthne lagi.",
+   "hl": [
+    "nehar",
+    "mitti aur pathar"
+   ],
+   "img": "Bulldozers pushing earth and rocks to build a giant embankment across a river, long lines of trucks, dust clouds, wide shot No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "rumble, dust"
+  },
+  {
+   "text": "آخر میں دریا کو چار بڑی سرنگوں سے گزارا گیا، اور نہر بند کر کے ڈیم پورا کیا گیا۔",
+   "roman": "Aakhir mein darya ko chaar bari surangon se guzara gaya, aur nehar band kar ke dam poora kiya gaya.",
+   "hl": [
+    "chaar surangon"
+   ],
+   "img": "Four enormous round concrete tunnel openings in a mountainside at a river, water flowing in, workers' lights, cinematic No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "drilling, echo"
+  },
+  {
+   "text": "اور جب یہ دیوار کھڑی ہوئی، تو دنیا حیران رہ گئی۔",
+   "roman": "Aur jab yeh deewar khari hui, to duniya hairan reh gayi.",
+   "hl": [
+    "hairan"
+   ],
+   "img": "A breathtaking view along the top of an enormous earth dam wall stretching into the distance, lake on one side, valley on the other, dramatic sky No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "cinematic whoosh"
+  },
+  {
+   "text": "دریا کی تہہ سے اس کی اونچائی تقریباً ایک سو تینتالیس میٹر ہے، یعنی تقریباً چالیس منزلہ عمارت جتنی۔",
+   "roman": "Darya ki teh se is ki oonchai taqreeban ek sau taintalees meter hai, yaani taqreeban chaalees manzila imarat jitni.",
+   "hl": [
+    "143 meter",
+    "chaalees manzila"
+   ],
+   "img": "A towering earth dam slope seen from the river bed far below, the top lost in morning mist, sense of huge scale No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "deep wind",
+   "say": "दरिया की तह से इस की ऊँचाई तक़रीबन एक सौ तैंतालीस मीटर है, यानी तक़रीबन चालीस मंज़िला इमारत जितनी।"
+  },
+  {
+   "text": "اور لمبائی تقریباً دو ہزار سات سو تینتالیس میٹر۔ پونے تین کلومیٹر لمبی دیوار، صرف مٹی اور پتھر سے۔",
+   "roman": "Aur lambai taqreeban do hazaar saat sau taintalees meter. Paune teen kilometer lambi deewar, sirf mitti aur pathar se.",
+   "hl": [
+    "2,743 meter",
+    "mitti aur pathar"
+   ],
+   "img": "A very long earth dam curving across a valley seen from a high aerial angle, tiny road on top, blue lake behind, clear day No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "soft wind",
+   "say": "और लंबाई तक़रीबन दो हज़ार सात सौ तैंतालीस मीटर। पौने तीन किलोमीटर लंबी दीवार, सिर्फ़ मिट्टी और पत्थर से।"
+  },
+  {
+   "text": "ورلڈ بینک کے مطابق، یہ دنیا کا سب سے بڑا مٹی سے بھرا ڈیم ہے۔",
+   "roman": "World Bank ke mutabiq, yeh duniya ka sab se bara mitti se bhara dam hai.",
+   "hl": [
+    "world bank",
+    "sab se bara"
+   ],
+   "img": "Golden sunset light over a gigantic earth-filled dam and its calm reservoir, birds flying, majestic No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "birds, soft wind",
+   "say": "वर्ल्ड बैंक के मुताबिक़, यह दुनिया का सब से बड़ा मिट्टी से भरा डैम है।"
+  },
+  {
+   "text": "اس دیوار کے پیچھے بننے والی جھیل کی سطح تقریباً دو سو پچاس مربع کلومیٹر ہے۔",
+   "roman": "Is deewar ke peeche banne wali jheel ki satah taqreeban do sau pachaas murabba kilometer hai.",
+   "hl": [
+    "250 murabba kilometer"
+   ],
+   "img": "A huge blue reservoir stretching between mountains seen from very high above, clouds casting shadows on the water No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "calm water, birds",
+   "say": "इस दीवार के पीछे बनने वाली झील की सतह तक़रीबन दो सौ पचास मुरब्बा किलोमीटर है।"
+  },
+  {
+   "text": "پیچھے بنی جھیل تقریباً اسّی کلومیٹر لمبی ہے۔ مگر اس جھیل کے نیچے ایک دکھ چھپا ہے۔",
+   "roman": "Peeche bani jheel taqreeban assi kilometer lambi hai. Magar is jheel ke neeche ek dukh chhupa hai.",
+   "hl": [
+    "80 kilometer",
+    "dukh"
+   ],
+   "img": "A long calm blue lake winding between brown hills, a small boat far away, quiet melancholic evening light No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "calm water, birds",
+   "say": "पीछे बनी झील तक़रीबन अस्सी किलोमीटर लंबी है। मगर इस झील के नीचे एक दुख छुपा है।"
+  },
+  {
+   "text": "اس پانی کے نیچے ایک سو پینتیس دیہات ڈوب گئے۔",
+   "roman": "Is paani ke neeche ek sau paintees dehaat doob gaye.",
+   "hl": [
+    "135 dehaat"
+   ],
+   "img": "The ruins of old mud houses and a stone mosque minaret half submerged in a still lake, eerie calm, soft fog No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "calm water",
+   "say": "इस पानी के नीचे एक सौ पैंतीस देहात डूब गए।"
+  },
+  {
+   "text": "تقریباً چھیانوے ہزار لوگوں کو اپنے گھر، کھیت اور قبرستان چھوڑنے پڑے۔",
+   "roman": "Taqreeban chhiyanwe hazaar logon ko apne ghar, khet aur qabristan chhorne pare.",
+   "hl": [
+    "96,000",
+    "ghar"
+   ],
+   "img": "A dusty road with bullock carts loaded with household things moving away from a village, seen from behind, no faces, sad golden light No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "camel bells, wind",
+   "say": "तक़रीबन छियानवे हज़ार लोगों को अपने घर, खेत और क़ब्रिस्तान छोड़ने पड़े।"
+  },
+  {
+   "text": "بہت سے خاندان جھیل کے ارد گرد نئی بستیوں میں جا بسے، اور کچھ کا انتظار برسوں تک ختم نہ ہوا۔",
+   "roman": "Bohat se khandan jheel ke ird gird nayi bastiyon mein ja base, aur kuch ka intezar barson tak khatam na hua.",
+   "hl": [
+    "nayi bastiyon",
+    "intezar"
+   ],
+   "img": "A small new village of simple brick houses on a hill above a lake, washing lines and a lone tree, evening, quiet No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "birds, light breeze"
+  },
+  {
+   "text": "ملک کا یہ ڈیم ان ہزاروں لوگوں کی قربانی پر کھڑا ہے۔ آج جو پانی ہمارے کھیتوں تک پہنچتا ہے، اس میں ان کے گھروں کا بھی حصہ ہے۔",
+   "roman": "Mulk ka yeh dam in hazaaron logon ki qurbani par khara hai. Aaj jo paani hamare kheton tak pohnchta hai, us mein in ke gharon ka bhi hissa hai.",
+   "hl": [
+    "qurbani",
+    "gharon ka hissa"
+   ],
+   "img": "An old empty wooden door standing alone on the shore of a lake at dusk, symbolic, cinematic No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "soft wind, silence"
+  },
+  {
+   "text": "اب واپس اسی رات کی طرف۔ اُنیس سو چوہتر میں پہلی بار جھیل بھرنی شروع ہوئی۔",
+   "roman": "Ab wapas usi raat ki taraf. Unees sau chauhattar mein pehli baar jheel bharni shuru hui.",
+   "hl": [
+    "1974",
+    "pehli baar"
+   ],
+   "img": "Water level rising against the upstream face of a huge earth dam, moonlight, dark clouds, tension No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "low suspense drone",
+   "say": "अब वापस उसी रात की तरफ़। उन्नीस सौ चौहत्तर में पहली बार झील भरनी शुरू हुई।"
+  },
+  {
+   "text": "پانی کے بھاری دباؤ سے ایک سرنگ کا حصہ ٹوٹ گیا، اور دوسری سرنگوں کو بھی نقصان پہنچا۔",
+   "roman": "Paani ke bhaari dabao se ek surang ka hissa toot gaya, aur doosri surangon ko bhi nuqsan pohncha.",
+   "hl": [
+    "toot gaya",
+    "nuqsan"
+   ],
+   "img": "Cracked broken concrete inside a dark tunnel, rubble and rushing water, emergency light beams cutting through spray No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "rocks sliding, rumble"
+  },
+  {
+   "text": "وزیرِ اعظم خود موقع پر پہنچے۔ ماہرین نے کہا: مرکزی ڈیم محفوظ ہے، مگر جھیل خالی کرنی ہوگی۔",
+   "roman": "Wazir-e-Azam khud mauqe par pohnche. Maahireen ne kaha: markazi dam mehfooz hai, magar jheel khaali karni hogi.",
+   "hl": [
+    "mehfooz",
+    "khaali"
+   ],
+   "img": "A dam control room in the 1970s with old dials, switches and blueprints on a table, lamps glowing, nobody visible, tense No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "paper rustle, clock ticking"
+  },
+  {
+   "text": "ملک کو پانی کی سخت ضرورت تھی، مگر فیصلہ ہوا: پانی چھوڑو، ڈیم بچاؤ۔",
+   "roman": "Mulk ko paani ki sakht zaroorat thi, magar faisla hua: paani chhoro, dam bachao.",
+   "hl": [
+    "paani chhoro",
+    "dam bachao"
+   ],
+   "img": "Giant spillway gates releasing a thundering white waterfall from a dam, spray rainbows, overwhelming power No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "huge rumble, avalanche"
+  },
+  {
+   "text": "اس فیصلے کی قیمت بھی چکانی پڑی: آب پاشی کا پانی کم ہوا، فصلیں کم ہوئیں، اور گندم باہر سے منگوانی پڑی۔",
+   "roman": "Is faisle ki qeemat bhi chukaani pari: aab-paashi ka paani kam hua, faslein kam huin, aur gandum bahar se mangwaani pari.",
+   "hl": [
+    "faslein",
+    "gandum"
+   ],
+   "img": "A dry wheat field with thin weak crops under a harsh sun, cracked soil, a single empty water channel No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "soft wind, silence"
+  },
+  {
+   "text": "سرنگوں کی مرمت ہوئی، اور اُنیس سو چھہتر میں تربیلا ڈیم مکمل ہو گیا۔",
+   "roman": "Surangon ki marammat hui, aur unees sau chhihattar mein Tarbela Dam mukammal ho gaya.",
+   "hl": [
+    "1976",
+    "mukammal"
+   ],
+   "img": "A completed huge earth dam on a bright clear morning, calm full reservoir, green hills, hopeful mood No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "cinematic rise",
+   "say": "सुरंगों की मरम्मत हुई, और उन्नीस सौ छिहत्तर में तरबेला डैम मुकम्मल हो गया।"
+  },
+  {
+   "text": "پھر آیا وہ کام جس کا ہم سب کو روز فائدہ ہوتا ہے: بجلی۔",
+   "roman": "Phir aaya woh kaam jis ka hum sab ko roz faida hota hai: bijli.",
+   "hl": [
+    "bijli"
+   ],
+   "img": "A city at night glowing with electric lights under a dark blue sky, high voltage power lines leading to it, cinematic No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "cinematic whoosh"
+  },
+  {
+   "text": "ڈیم کے بجلی گھر میں آج سترہ بڑے جنریٹر لگے ہیں۔",
+   "roman": "Dam ke bijli ghar mein aaj satrah baray generator lage hain.",
+   "hl": [
+    "17 generator"
+   ],
+   "img": "A vast clean hydroelectric power station hall with a row of giant round turbine generators, bright industrial lights, empty of people No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "old diesel engines, rocks",
+   "say": "डैम के बिजली घर में आज सत्रह बड़े जनरेटर लगे हैं।"
+  },
+  {
+   "text": "ان کی کل طاقت ہے چار ہزار آٹھ سو اٹھاسی میگا واٹ۔",
+   "roman": "In ki kul taaqat hai chaar hazaar aath sau athaasi megawatt.",
+   "hl": [
+    "4,888 megawatt"
+   ],
+   "img": "Giant water turbines spinning inside a power house, powerful blue light, energy, close cinematic shot No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "deep cinematic boom",
+   "say": "इन की कुल ताक़त है चार हज़ार आठ सौ अठासी मेगावाट।"
+  },
+  {
+   "text": "دو ہزار اٹھارہ میں چوتھی توسیع مکمل ہوئی، جس میں چار سو ستر میگا واٹ کے تین نئے جنریٹر لگے۔",
+   "roman": "Do hazaar athaarah mein chauthi tauseeh mukammal hui, jis mein chaar sau sattar megawatt ke teen naye generator lage.",
+   "hl": [
+    "2018",
+    "teen naye generator"
+   ],
+   "img": "Workers' cranes lowering a giant new turbine rotor into a power house pit, seen from high above, people tiny and faceless, bright lights No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "drilling, echo",
+   "say": "दो हज़ार अठारह में चौथी तौसीअ मुकम्मल हुई, जिस में चार सौ सत्तर मेगावाट के तीन नए जनरेटर लगे।"
+  },
+  {
+   "text": "اور پانچویں توسیع کے بعد یہ طاقت تقریباً چھ ہزار چار سو اٹھارہ میگا واٹ ہو جائے گی۔",
+   "roman": "Aur paanchwin tauseeh ke baad yeh taaqat taqreeban chhe hazaar chaar sau athaarah megawatt ho jayegi.",
+   "hl": [
+    "6,418 megawatt"
+   ],
+   "img": "High voltage transmission towers marching over hills at dusk carrying power lines towards the horizon, glowing sky No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "cinematic whoosh",
+   "say": "और पाँचवीं तौसीअ के बाद यह ताक़त तक़रीबन छह हज़ार चार सौ अठारह मेगावाट हो जाएगी।"
+  },
+  {
+   "text": "حیرت کی بات یہ ہے کہ سال بھر کا ستر فیصد سے زیادہ پانی، بجلی بنائے بغیر، سپل وے سے گزر جاتا ہے۔",
+   "roman": "Hairat ki baat yeh hai ke saal bhar ka sattar feesad se zyada paani, bijli banaye baghair, spillway se guzar jaata hai.",
+   "hl": [
+    "70 feesad",
+    "spillway"
+   ],
+   "img": "A colossal dam spillway with a white torrent of water racing down a long concrete chute, mist and rainbows, aerial view No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "raging river",
+   "say": "हैरत की बात यह है कि साल भर का सत्तर फ़ीसद से ज़्यादा पानी, बिजली बनाए बग़ैर, स्पिल-वे से गुज़र जाता है।"
+  },
+  {
+   "text": "لیکن اب آتا ہے تیسرا سوال۔ اور اس کا جواب ڈرا دینے والا ہے۔",
+   "roman": "Lekin ab aata hai teesra sawal. Aur is ka jawab dara dene wala hai.",
+   "hl": [
+    "teesra sawal"
+   ],
+   "img": "A dark lake surface with swirling muddy patterns seen from above, ominous storm light No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "low suspense drone"
+  },
+  {
+   "text": "دریائے سندھ پہاڑوں اور گلیشیئرز سے آتا ہے، اور ساتھ لاتا ہے بے شمار مٹی اور ریت۔",
+   "roman": "Darya-e-Sindh pahaaron aur glaciers se aata hai, aur saath laata hai be-shumaar mitti aur ret.",
+   "hl": [
+    "glaciers",
+    "mitti aur ret"
+   ],
+   "img": "A glacier in the Himalayas melting into a fast grey river full of sediment, high mountains, cold light No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "river flowing, wind"
+  },
+  {
+   "text": "اندازہ ہے کہ ہر سال تقریباً بیس کروڑ ٹن مٹی پانی کے ساتھ بہہ کر آتی ہے۔",
+   "roman": "Andaza hai ke har saal taqreeban bees crore ton mitti paani ke saath beh kar aati hai.",
+   "hl": [
+    "20 crore ton"
+   ],
+   "img": "Massive brown muddy river water carrying sand and stones, powerful flow, close dramatic shot No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "raging river",
+   "say": "अंदाज़ा है कि हर साल तक़रीबन बीस करोड़ टन मिट्टी पानी के साथ बह कर आती है।"
+  },
+  {
+   "text": "یہ مٹی جھیل کی تہہ میں جمتی جا رہی ہے، اور ڈیم کی جگہ آہستہ آہستہ کم ہو رہی ہے۔",
+   "roman": "Yeh mitti jheel ki teh mein jamti ja rahi hai, aur dam ki jagah aahista aahista kam ho rahi hai.",
+   "hl": [
+    "jamti",
+    "kam"
+   ],
+   "img": "An underwater view of thick layers of silt settling on a lake bottom, dim green light, particles floating No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "slow low drone"
+  },
+  {
+   "text": "ذرائع کے مطابق، پانی جمع کرنے کی گنجائش تقریباً چالیس فیصد کم ہو چکی ہے۔",
+   "roman": "Zaraye ke mutabiq, paani jama karne ki gunjaish taqreeban chaalees feesad kam ho chuki hai.",
+   "hl": [
+    "40 feesad"
+   ],
+   "img": "A reservoir at low water showing wide exposed banks of grey silt and mud, a boat stuck on dry mud, overcast No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "soft wind",
+   "say": "ज़राए के मुताबिक़, पानी जमा करने की गुंजाइश तक़रीबन चालीस फ़ीसद कम हो चुकी है।"
+  },
+  {
+   "text": "شروع میں اندازہ تھا کہ یہ ڈیم صرف پچاس سال چلے گا۔",
+   "roman": "Shuru mein andaza tha ke yeh dam sirf pachaas saal chalega.",
+   "hl": [
+    "50 saal"
+   ],
+   "img": "An old hourglass with sand running down placed on a stone ledge with a blurred dam in the background, symbolic No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "paper rustle, clock ticking",
+   "say": "शुरू में अंदाज़ा था कि यह डैम सिर्फ़ पचास साल चलेगा।"
+  },
+  {
+   "text": "مگر مٹی اندازے سے کم آئی، اور اب کہا جاتا ہے کہ یہ تقریباً دو ہزار ساٹھ تک کام کرے گا۔",
+   "roman": "Magar mitti andaze se kam aayi, aur ab kaha jata hai ke yeh taqreeban do hazaar saath tak kaam karega.",
+   "hl": [
+    "2060"
+   ],
+   "img": "A peaceful dam and lake at sunrise with fresh green hills, calm water reflecting the sky, hopeful light No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "birds, soft wind",
+   "say": "मगर मिट्टी अंदाज़े से कम आई, और अब कहा जाता है कि यह तक़रीबन दो हज़ार साठ तक काम करेगा।"
+  },
+  {
+   "text": "اسی لیے اوپر کی طرف دیامر بھاشا جیسے ڈیم بنائے جا رہے ہیں، تاکہ مٹی پہلے ہی رک جائے۔",
+   "roman": "Isi liye oopar ki taraf Diamer Bhasha jaise dam banaye ja rahe hain, taake mitti pehle hi ruk jaye.",
+   "hl": [
+    "diamer bhasha"
+   ],
+   "img": "A new dam construction site deep in a rocky mountain gorge, cranes and concrete, river below, dramatic mountains No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "hammer on rock, wind"
+  },
+  {
+   "text": "تربیلا آج بھی ہمارے کھیتوں کو پانی، اور گھروں کو بجلی دے رہا ہے۔",
+   "roman": "Tarbela aaj bhi hamare kheton ko paani, aur gharon ko bijli de raha hai.",
+   "hl": [
+    "paani",
+    "bijli"
+   ],
+   "img": "Green fields with canals full of water and power lines crossing them towards a village at golden hour No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "birds, light breeze"
+  },
+  {
+   "text": "سبق: کوئی بھی بڑی چیز بنانا مشکل ہے، مگر اس کی حفاظت کرنا اس سے بھی بڑا کام ہے۔",
+   "roman": "Sabaq: koi bhi bari cheez banana mushkil hai, magar us ki hifazat karna us se bhi bara kaam hai.",
+   "hl": [
+    "sabaq",
+    "hifazat"
+   ],
+   "img": "A majestic wide view of a huge dam and its lake under a dramatic sunset sky, calm and powerful No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "cinematic rise"
+  }
+ ]
+}
