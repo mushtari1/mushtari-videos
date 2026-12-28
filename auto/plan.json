@@ -342,14 +342,21 @@
    "part": "پارٹ 4",
    "topic": "They hamstring the camel; three days; the blast; Salih and believers saved",
    "refs": "Hud 11:64-68; Ash-Shams 91:14-15",
-   "status": "rendered",
+   "status": "posted",
    "file": "islamic/018-salih-4.mp4",
    "script": "auto/episodes/018-salih-4.json",
    "duration": 85.4,
    "rendered_date": "2026-12-28",
    "story_image": "islamic/018-story.jpg",
    "note": "Laksh voice (ElevenLabs), everything else free (saved Qasas pictures + sd-turbo well/trough/storm/ruin pictures); hamstringing not shown; RECHECK GATE OK 98%",
-   "stt_checked": true
+   "stt_checked": true,
+   "date": "2026-12-28",
+   "youtube": "https://www.youtube.com/watch?v=2ggcw22hyHg",
+   "ig_media_id": "18069703490550210",
+   "ig_first_comment": "17909709000611464",
+   "fb_post_id": "1531020293434977_122110999965578572",
+   "story_teaser": "stories/new/2026-12-28-neki-018-salih-4.mp4",
+   "posted_note": "posted ~9:15 PM PKT (task fired late)"
   },
   {
    "id": "019",
