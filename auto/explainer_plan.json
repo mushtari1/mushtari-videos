@@ -27,12 +27,20 @@
    "id": "X002",
    "slug": "tarbela-dam",
    "topic": "Tarbela Dam: mitti ka sab se bara dam",
-   "status": "rendered",
+   "status": "posted",
    "script": "auto/explainer/X002-tarbela-dam.json",
    "file": "explainer/X002-tarbela-dam.mp4",
    "duration_s": 242.3,
    "talaffuz": "RECHECK GATE OK, 97% words heard right (line 21 gaon -> dehaat after the gate flagged it)",
-   "rendered_date": "2026-12-28"
+   "rendered_date": "2026-12-28",
+   "posted_date": "2026-12-28",
+   "ig_media": "18125467565069453",
+   "ig_permalink": "https://www.instagram.com/reel/Dhe2pmXB_WX/",
+   "ig_comment": "18086849804373778",
+   "ig_story": "17964728037275159",
+   "story_file": "stories/new/2026-12-28-afroz-X002-tarbela-dam.mp4",
+   "yt": "qp-7t7GHZNA",
+   "posted_note": "IG create timed out; history showed one success at 06:27 UTC, media id from get_data, not reposted."
   },
   {
    "id": "X003",
