@@ -77,6 +77,29 @@
     "publish_at_utc": "2026-12-28T16:00:00Z",
     "publish_pkt": "9:00 PM"
    }
+  },
+  {
+   "date": "2026-12-29",
+   "instagram": {
+    "id": "TI002",
+    "file": "trend/TI002-dost-ka-qarz.mp4",
+    "script": "auto/trend/TI002-dost-ka-qarz.json",
+    "duration": 72.3,
+    "topic": "Dost ka qarz (first-person, 3 saal phone nahi uthaya; Sahih Bukhari 2387)",
+    "research": {
+     "afrozmerchant_last_30d": "First-person sabaq reels still lead: 'Woh roz kehta tha mere malik…' 1,574 views 121 likes 176 shares; 'Sirf EK roti…' 1,395/79; 'Do Bhai: bhai ki fees' 1,392/66; 'Bus mein paison wala bag' 1,291/102/35 shares; 'Main ne Abbu se keh diya' 1,256/114; behen ka hissa (TI001) 700/36 in 1 day. Kamyabi biographies, facts, PSX, drama teasers 14-430 views.",
+     "caption_line1": "First-person confession + twist + 💔 ('Main ne…').",
+     "likes_vs_views": "Shares jump when someone's right is held back (wages 176, amanat 35).",
+     "choice": "Someone's right held back = a friend's unpaid loan; different from today's YouTube TY002 (jahez)."
+    },
+    "status": "posted",
+    "talaffuz": "all ok (line 12 retake)",
+    "gate": "GATE OK 99%",
+    "sheet": "checked; 4 pictures redone (doubled bike, banknotes with portraits, empty-spot contradiction)",
+    "ig_media": "18185818357476705",
+    "ig_first_comment": "18113530850576615",
+    "posted_utc": "2026-12-28 19:4x"
+   }
   }
  ],
  "best_time_engine": {
