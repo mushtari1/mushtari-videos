@@ -1,0 +1,188 @@
+{
+ "id": "S016",
+ "series": "سیرت النبی ﷺ",
+ "title": "حبشہ کی ہجرت",
+ "subtitle": "",
+ "part": "پارٹ 16",
+ "source": "ماخذ: صحیح بخاری 3877، قرآن 4:171، سیرت ابن ہشام",
+ "handle": "@mushtarieneki",
+ "yt_title": "Seerat-un-Nabi (SAW) Part 16 | Habsha Ki Hijrat Aur Najashi Ka Darbar",
+ "sources": [
+  "Sahih Bukhari 3877 (Jabir, read EN+UR 2026-12-28): when the Negus died the Prophet said: today a pious man has died, get up and offer the funeral prayer for your brother Ashama",
+  "Sahih Bukhari 4230-4231 (Abu Musa / Asma bint Umais, read EN+UR 2026-12-28): Jafar and companions with the Negus in Ethiopia; the people of the boat have two hijrahs",
+  "Sahih Bukhari 3136 (read): Jafar: Allah's Messenger sent us here",
+  "Quran 4:171: Isa (AS) is the messenger of Allah and His word cast to Maryam and a spirit from Him (Jafar's answer matches it)",
+  "Seerat Ibn Hisham / Ar-Raheeq al-Makhtum / Musnad Ahmad 1740 (Umm Salama): a king under whom none is wronged; first group in Rajab of the 5th year (11-12 men, 4 women, numbers differ); second group with Jafar (80+); two Quraysh envoys with gifts; Jafar's speech; Surah Maryam; the Negus wept; 'same lamp'; the straw; gifts returned. Introduced as seerat ki riwayat; envoys not named or shown; no people in any picture."
+ ],
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.05,
+ "music": "suspense",
+ "subs": true,
+ "characters": {},
+ "length": [
+  70,
+  88
+ ],
+ "scenes": [
+  {
+   "text": "رات، سرخ سمندر، اور ایک چھوٹی سی کشتی۔ مکہ کے ظلم سے بچ کر، کچھ مسلمان ایک انجان ملک چل پڑے۔",
+   "roman": "Raat, surkh samandar, aur ek chhoti si KASHTI. Makkah ke zulm se bach kar, kuch Musalman ek anjaan mulk chal pade.",
+   "hl": [
+    "kashti"
+   ],
+   "img": "One small empty wooden sailing boat far away on dark rolling sea waves at night, a single thin crescent moon low in a starry sky, realistic cinematic photo, dark blue tones. Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "none",
+   "sfx": "night sea waves and creaking wood",
+   "say": "रात, सुर्ख़ समुंदर, और एक छोटी सी कश्ती। मक्का के ज़ुल्म से बच कर, कुछ मुसलमान एक अनजान मुल्क चल पड़े।"
+  },
+  {
+   "text": "سیرت کی روایت ہے: رسول اللہ ﷺ نے فرمایا، حبشہ میں ایک بادشاہ ہے، جس کے ہاں کسی پر ظلم نہیں ہوتا۔",
+   "roman": "Seerat ki riwayat hai: Rasool Allah (SAW) ne farmaya, Habsha mein ek BADSHAH hai, jis ke haan kisi par zulm nahi hota.",
+   "hl": [
+    "badshah"
+   ],
+   "img": "(saved picture) a calm starry night sky over Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "right",
+   "fx": "none",
+   "sfx": "soft night wind",
+   "say": "सीरत की रिवायत है: रसूल अल्लाह सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया, हब्शा में एक बादशाह है, जिस के हाँ किसी पर ज़ुल्म नहीं होता।",
+   "reuse_img": "seerat-a-calm-starry-night-sky-over-12d56e.jpg"
+  },
+  {
+   "text": "نبوت کے پانچویں سال پہلا قافلہ نکلا، پھر جعفر بن ابی طالب رضی اللہ عنہ کے ساتھ اسّی سے زیادہ مسلمان۔",
+   "roman": "Nabuwwat ke paanchwein saal pehla QAAFILA nikla, phir Jafar bin Abi Talib (RA) ke saath assi se zyada Musalman.",
+   "hl": [
+    "qaafila"
+   ],
+   "img": "(saved picture) a small caravan of three camels Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "left",
+   "fx": "dust",
+   "sfx": "camel bells and desert wind",
+   "say": "नुबुव्वत के पाँचवें साल पहला क़ाफ़िला निकला, फिर जाफ़र बिन अबी तालिब रज़ियल्लाहु अन्हु के साथ अस्सी से ज़्यादा मुसलमान।",
+   "reuse_img": "seerat-a-small-caravan-of-three-camels-dbe2ac.jpg"
+  },
+  {
+   "text": "قریش نے دو سفیر، قیمتی تحفوں کے ساتھ، بادشاہ نجاشی کے پاس بھیجے: انہیں ہمارے حوالے کر دیجیے۔",
+   "roman": "Quraysh ne do safeer, qeemti TOHFON ke saath, badshah Najashi ke paas bheje: inhein hamare hawale kar dijiye.",
+   "hl": [
+    "tohfon"
+   ],
+   "img": "A pile of fine tanned leather hides, wrapped bundles and small wooden chests as royal gifts on a stone floor in warm lamplight, cinematic, photoreal Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "none",
+   "sfx": "low drone",
+   "say": "क़ुरैश ने दो सफ़ीर, क़ीमती तोहफ़ों के साथ, बादशाह नज्जाशी के पास भेजे: इन्हें हमारे हवाले कर दीजिए।"
+  },
+  {
+   "text": "نجاشی نے کہا: دوسری طرف کی بات سنے بغیر، کوئی فیصلہ نہیں ہو گا۔",
+   "roman": "Najashi ne kaha: doosri taraf ki baat sune baghair, koi FAISLA nahi hoga.",
+   "hl": [
+    "faisla"
+   ],
+   "img": "An empty carved wooden royal throne with a simple cloth canopy in an ancient Aksum stone hall, shafts of morning light, cinematic, photoreal Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "quiet hall, distant birds",
+   "say": "नज्जाशी ने कहा: दूसरी तरफ़ की बात सुने बग़ैर, कोई फ़ैसला नहीं होगा।"
+  },
+  {
+   "text": "جعفر رضی اللہ عنہ بولے: ہم بت پوجتے اور رشتے توڑتے تھے۔ پھر اللہ نے رسول بھیجا، جس نے سچ اور امانت سکھائی۔",
+   "roman": "Jafar (RA) bole: hum but poojte aur rishte todte the. Phir Allah ne Rasool bheja, jis ne SACH aur amanat sikhayi.",
+   "hl": [
+    "sach"
+   ],
+   "img": "Shattered plain clay pots and broken grey stone shards scattered on dry cracked desert ground under a dark stormy sky, realistic cinematic photo. Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "left",
+   "fx": "dust",
+   "sfx": "dry wind",
+   "say": "जाफ़र रज़ियल्लाहु अन्हु बोले: हम बुत पूजते और रिश्ते तोड़ते थे। फिर अल्लाह ने रसूल भेजा, जिस ने सच और अमानत सिखाई।"
+  },
+  {
+   "text": "پھر سورۂ مریم کی آیات سنائیں۔",
+   "roman": "Phir SURAH MARYAM ki aayaat sunayin.",
+   "hl": [
+    "surah",
+    "maryam"
+   ],
+   "img": "A closed old leather-bound book resting on a carved wooden stand beside a single glowing oil lamp in a dim stone hall, cinematic, photoreal Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "silence and a soft breath of wind",
+   "say": "फिर सूरा मरयम की आयात सुनाईं।"
+  },
+  {
+   "text": "نجاشی روئے، داڑھی تر ہو گئی۔ کہا: یہ اور جو عیسیٰ علیہ السلام لائے، ایک ہی چراغ کی روشنی ہے۔",
+   "roman": "Najashi roye, daarhi tar ho gayi. Kaha: ye aur jo Isa (AS) laaye, ek hi CHIRAGH ki roshni hai.",
+   "hl": [
+    "chiragh"
+   ],
+   "img": "A single ancient clay oil lamp burning with a steady warm flame in a dark stone niche, gentle smoke, cinematic close-up, photoreal Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft emotional strings",
+   "say": "नज्जाशी रोए, दाढ़ी तर हो गई। कहा: ये और जो ईसा अलैहिस्सलाम लाए, एक ही चिराग़ की रौशनी है।"
+  },
+  {
+   "text": "اگلے دن عیسیٰ علیہ السلام کا سوال اٹھا۔ جعفر رضی اللہ عنہ نے کہا: وہ اللہ کے بندے، رسول، اور اس کا کلمہ ہیں۔",
+   "roman": "Agle din Isa (AS) ka sawal utha. Jafar (RA) ne kaha: woh Allah ke bande, Rasool, aur us ka KALIMA hain.",
+   "hl": [
+    "kalima"
+   ],
+   "img": "(saved picture) a breathtaking deep night sky full Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "none",
+   "sfx": "soft wind",
+   "say": "अगले दिन ईसा अलैहिस्सलाम का सवाल उठा। जाफ़र रज़ियल्लाहु अन्हु ने कहा: वो अल्लाह के बंदे, रसूल, और उस का कलिमा हैं।",
+   "reuse_img": "seerat-a-breathtaking-deep-night-sky-full-8b32bb.jpg"
+  },
+  {
+   "text": "نجاشی نے ایک تنکا اٹھایا: عیسیٰ اس سے تنکے برابر بھی زیادہ نہیں۔ اور تحفے واپس کر دیے۔",
+   "roman": "Najashi ne ek TINKA uthaya: Isa is se tinke barabar bhi zyada nahi. Aur tohfe wapas kar diye.",
+   "hl": [
+    "tinka"
+   ],
+   "img": "A single dry golden straw lying on a polished stone palace floor in a beam of light, cinematic close-up, photoreal Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "a soft chime",
+   "say": "नज्जाशी ने एक तिनका उठाया: ईसा इस से तिनके बराबर भी ज़्यादा नहीं। और तोहफ़े वापस कर दिए।"
+  },
+  {
+   "text": "صحیح بخاری: نجاشی کی وفات پر رسول اللہ ﷺ نے فرمایا: آج ایک نیک آدمی گیا، اپنے بھائی اَصحمہ کا جنازہ پڑھو۔",
+   "roman": "Sahih Bukhari: Najashi ki wafaat par Rasool Allah (SAW) ne farmaya: aaj ek NEK aadmi gaya, apne bhai Ashama ka janaza parho.",
+   "hl": [
+    "nek"
+   ],
+   "img": "A calm golden dawn over a quiet sea and distant green African hills, soft clouds, cinematic, photoreal Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "gentle sea and soft pad",
+   "say": "सहीह बुख़ारी: नज्जाशी की वफ़ात पर रसूल अल्लाह सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: आज एक नेक आदमी गया, अपने भाई अस्हमा का जनाज़ा पढ़ो।"
+  },
+  {
+   "text": "سبق: سچ صاف بولو۔ جو اللہ کے لیے گھر چھوڑے، اللہ اسے پناہ دیتا ہے۔",
+   "roman": "Sabaq: sach saaf bolo. Jo Allah ke liye ghar chhode, Allah use PANAH deta hai.",
+   "hl": [
+    "panah"
+   ],
+   "img": "An empty wooden sailing boat on calm shining sea water at sunrise heading toward a green shore, cinematic, photoreal Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "left",
+   "fx": "light",
+   "sfx": "calm sea and hopeful pad",
+   "say": "सबक़: सच साफ़ बोलो। जो अल्लाह के लिए घर छोड़े, अल्लाह उसे पनाह देता है।"
+  }
+ ],
+ "outro": {
+  "text": "آگے کیا ہوا؟ کل فجر میں، پارٹ 17۔ مشتری نیکی کو فالو کریں۔",
+  "say": "आगे क्या हुआ? कल फ़ज्र में, पार्ट सत्रह। मुश्तरी नेकी को फ़ॉलो करें।",
+  "roman": "Aage kya hua? Kal Fajr mein, Part 17. Mushtari Neki ko follow karein.",
+  "hl": [
+   "fajr"
+  ],
+  "big1": "سیرت النبی ﷺ",
+  "big2": "مشتری نیکی",
+  "line": "کل فجر میں پارٹ 17",
+  "img_from_scene": 0
+ }
+}

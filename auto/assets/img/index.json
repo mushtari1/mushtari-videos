@@ -4596,6 +4596,13 @@
   "group": "seerat",
   "shadow": false
  },
+ "seerat-a-calm-golden-dawn-over-a-d55189.jpg": {
+  "chars": [],
+  "desc": "A calm golden dawn over a quiet sea and distant green African hills, soft clouds, cinematic, photoreal Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+  "from": "S016/i10",
+  "group": "seerat",
+  "shadow": false
+ },
  "seerat-a-calm-night-sky-over-the-34518e.jpg": {
   "chars": [],
   "desc": "A calm night sky over the desert mountains of Makkah, a thin crescent moon and countless stars, the Milky Way glowing softly, peaceful and hopeful. No people, no figure of anyone.",
@@ -4607,6 +4614,13 @@
   "chars": [],
   "desc": "A calm starry night sky over the dark mountains and quiet flat-roofed houses of ancient Makkah, a crescent moon, faint lamp lights below. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
   "from": "S008/i7",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-a-closed-old-leather-bound-book-resting-d69347.jpg": {
+  "chars": [],
+  "desc": "A closed old leather-bound book resting on a carved wooden stand beside a single glowing oil lamp in a dim stone hall, cinematic, photoreal Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+  "from": "S016/i6",
   "group": "seerat",
   "shadow": false
  },
@@ -4722,6 +4736,13 @@
   "group": "seerat",
   "shadow": false
  },
+ "seerat-a-pile-of-fine-tanned-leather-00d4d3.jpg": {
+  "chars": [],
+  "desc": "A pile of fine tanned leather hides, wrapped bundles and small wooden chests as royal gifts on a stone floor in warm lamplight, cinematic, photoreal Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+  "from": "S016/i3",
+  "group": "seerat",
+  "shadow": false
+ },
  "seerat-a-plain-folded-soft-woolen-blanket-bb086b.jpg": {
   "chars": [],
   "desc": "A plain folded soft woolen blanket resting on a woven mat beside a small clay oil lamp in a quiet room of an ancient Arabian stone house at night, warm calm light, peaceful. Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels.",
@@ -4764,6 +4785,20 @@
   "group": "seerat",
   "shadow": false
  },
+ "seerat-a-single-ancient-clay-oil-lamp-8ab827.jpg": {
+  "chars": [],
+  "desc": "A single ancient clay oil lamp burning with a steady warm flame in a dark stone niche, gentle smoke, cinematic close-up, photoreal Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+  "from": "S016/i7",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-a-single-dry-golden-straw-lying-fed93e.jpg": {
+  "chars": [],
+  "desc": "A single dry golden straw lying on a polished stone palace floor in a beam of light, cinematic close-up, photoreal Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+  "from": "S016/i9",
+  "group": "seerat",
+  "shadow": false
+ },
  "seerat-a-single-oil-lamp-burning-steadily-8613c9.jpg": {
   "chars": [],
   "desc": "A single oil lamp burning steadily on a stone windowsill at sunrise, ancient Makkah houses and mountains softly lit beyond. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
@@ -4789,6 +4824,13 @@
   "chars": [],
   "desc": "A small caravan of three camels with luggage and no riders walking on a desert road toward a distant green oasis of date palms, morning light, ancient Arabia. No people visible, no figure of the Prophet, his family or companions.",
   "from": "S004/i2",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-a-small-empty-wooden-sailing-boat-98a341.jpg": {
+  "chars": [],
+  "desc": "A small empty wooden sailing boat on dark Red Sea waves at night under a crescent moon and stars, cinematic, photoreal Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+  "from": "S016/i0",
   "group": "seerat",
   "shadow": false
  },
@@ -4855,6 +4897,13 @@
   "group": "seerat",
   "shadow": false
  },
+ "seerat-an-empty-carved-wooden-royal-throne-e2a390.jpg": {
+  "chars": [],
+  "desc": "An empty carved wooden royal throne with a simple cloth canopy in an ancient Aksum stone hall, shafts of morning light, cinematic, photoreal Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+  "from": "S016/i4",
+  "group": "seerat",
+  "shadow": false
+ },
  "seerat-an-empty-grand-royal-palace-hall-143802.jpg": {
   "chars": [],
   "desc": "An empty grand royal palace hall of the 7th century with plain cream marble walls and simple stone columns, a plain golden throne on marble steps, a long red carpet, hanging bronze oil lamps, beams of light from high windows, solemn mood. Plain walls only: no mosaics, no paintings, no icons, no statues, no crosses, no religious symbols. Absolutely no people and no figures of any kind, no faces, no figure of the Prophet, his family or companions.",
@@ -4873,6 +4922,13 @@
   "chars": [],
   "desc": "An empty richly woven carpet and cushion spread on the sand in the cool shade of an ancient stone wall in Makkah, warm light at the edge of the shade, peaceful. Absolutely no people, no figure of the Prophet, his family or companions.",
   "from": "S004/i9",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-an-empty-wooden-sailing-boat-on-735d2c.jpg": {
+  "chars": [],
+  "desc": "An empty wooden sailing boat on calm shining sea water at sunrise heading toward a green shore, cinematic, photoreal Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+  "from": "S016/i11",
   "group": "seerat",
   "shadow": false
  },
@@ -4943,6 +4999,13 @@
   "chars": [],
   "desc": "Bales of Yemeni cloth and sacks of spices loaded on a kneeling camel outside the open wooden door of an old Makkan stone house at bright sunrise, justice restored, hopeful golden light. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
   "from": "S006/i9",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-broken-old-clay-idols-lying-in-6ec5bb.jpg": {
+  "chars": [],
+  "desc": "Broken old clay idols lying in desert dust under a dark stormy sky, cinematic, photoreal Absolutely no people and no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+  "from": "S016/i5",
   "group": "seerat",
   "shadow": false
  },
@@ -5023,6 +5086,13 @@
   "group": "seerat",
   "shadow": false
  },
+ "seerat-one-small-empty-wooden-sailing-boat-f15580.jpg": {
+  "chars": [],
+  "desc": "One small empty wooden sailing boat far away on dark rolling sea waves at night, a single thin crescent moon low in a starry sky, realistic cinematic photo, dark blue tones. Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+  "from": "S016/i0",
+  "group": "seerat",
+  "shadow": false
+ },
  "seerat-peaceful-courtyard-of-an-old-arabian-6c5415.jpg": {
   "chars": [],
   "desc": "Peaceful courtyard of an old Arabian stone house at night, warm oil lamps in wall niches, a small date palm, woven mats and cushions, all empty and calm. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
@@ -5048,6 +5118,13 @@
   "chars": [],
   "desc": "Several small wooden chests and cloth bundles tied with cord, neatly kept on a shelf in a dim old Makkan stone room at night, a single oil lamp glowing, safe and trusted mood. Absolutely no people and no figures of any kind, no figure of the Prophet, his family or companions.",
   "from": "S007/i12",
+  "group": "seerat",
+  "shadow": false
+ },
+ "seerat-shattered-plain-clay-pots-and-broken-7904b9.jpg": {
+  "chars": [],
+  "desc": "Shattered plain clay pots and broken grey stone shards scattered on dry cracked desert ground under a dark stormy sky, realistic cinematic photo. Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+  "from": "S016/i5",
   "group": "seerat",
   "shadow": false
  },

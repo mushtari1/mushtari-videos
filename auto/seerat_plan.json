@@ -375,11 +375,20 @@
    "title": "Habsha ki hijrat aur Najashi ka darbar",
    "place": "AKSUM, ABYSSINIA · c. 615 CE",
    "sources": [
-    "Seerat Ibn Hisham (Jafar's speech, Musnad Ahmad 1740)",
-    "Sahih Bukhari 3877 (Najashi)"
+    "Sahih Bukhari 3877 (Jabir, read EN+UR 2026-12-28): when the Negus died the Prophet said: today a pious man has died, get up and offer the funeral prayer for your brother Ashama",
+    "Sahih Bukhari 4230-4231 (Abu Musa / Asma bint Umais, read EN+UR 2026-12-28): Jafar and companions with the Negus in Ethiopia; the people of the boat have two hijrahs",
+    "Sahih Bukhari 3136 (read): Jafar: Allah's Messenger sent us here",
+    "Quran 4:171: Isa (AS) is the messenger of Allah and His word cast to Maryam and a spirit from Him (Jafar's answer matches it)",
+    "Seerat Ibn Hisham / Ar-Raheeq al-Makhtum / Musnad Ahmad 1740 (Umm Salama): a king under whom none is wronged; first group in Rajab of the 5th year (11-12 men, 4 women, numbers differ); second group with Jafar (80+); two Quraysh envoys with gifts; Jafar's speech; Surah Maryam; the Negus wept; 'same lamp'; the straw; gifts returned. Introduced as seerat ki riwayat; envoys not named or shown; no people in any picture."
    ],
-   "notes": "Najashi's court as architecture and tiny anonymous silhouettes.",
-   "status": "todo"
+   "notes": "No people at all (sea, boats, gifts, empty throne, lamp, straw, sky). Laksh voice, free pictures (saved + sd-turbo). Talaffuz engine: all 13 lines ok on take 1; gate 97%. Pictures 0 and 5 redone (extra moons; faces in sand). Envoys not named; Najashi/Jafar never shown, words reported by the narrator.",
+   "status": "rendered",
+   "file": "seerat/S016-habsha.mp4",
+   "script": "auto/seerat/S016-habsha.json",
+   "story_image": "seerat/S016-story.jpg",
+   "duration": 85.6,
+   "rendered": "2026-12-28",
+   "yt_title": "Seerat-un-Nabi (SAW) Part 16 | Habsha Ki Hijrat Aur Najashi Ka Darbar"
   },
   {
    "id": "S017",
