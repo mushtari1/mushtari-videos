@@ -5,7 +5,7 @@ Every picture is DRAWN here (diamond top view, side profile, scale, loupe, lab r
 
 usage: cd auto && python3 gem_class.py gem_class/<file>.json ../gems/class/<file>.mp4
 """
-import json, math, os, random, re, subprocess, sys
+import shutil, json, math, os, random, re, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 import cinema_engine as ce
@@ -201,7 +201,7 @@ def background():
 
 def header(ep):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    icon = diamond_top(86, 0.2, 0, 3); im.alpha_composite(icon, (150, 112))
+    icon = DIA.get(86, 0.2, 0, 3); im.alpha_composite(icon, (150, 112))
     d.text((252, 118), "MUSHTARI GEMS", font=LF(58, "black"), fill=GOLD + (255,))
     d.text((256, 186), ep.get("tag", "PATHAR CLASS"), font=LF(28, "semi"), fill=MUTED + (255,))
     d.line([(150, 236), (930, 236)], fill=GOLD + (120,), width=2)
@@ -213,12 +213,95 @@ def footer(ep):
     d.text(((W - b[2]) / 2, 1540), s, font=f, fill=MUTED + (255,))
     return im
 
-class Dia:  # cached twinkling diamonds
-    def __init__(self): self.c = {}
-    def get(self, size, t, tint=0.0, seed=1, inc=0):
-        ph = round((t * 0.35) % 1 * 12) / 12; k = (size, ph, round(tint, 2), seed, inc)
-        if k not in self.c: self.c[k] = diamond_top(size, ph, tint, seed, inc)
+D3 = os.path.join(os.path.dirname(AUTO), "gems", "class", "assets", "diamond3d")  # real 3D renders (tools/diamond3d.py, Blender)
+D3N, D3FPS = 48, 16  # 48 frames = 45 degrees of turn = one seamless loop of the 8-fold cut; 3 s per loop
+
+def _d3(name):
+    for ext in (".webp", ".png"):
+        f = os.path.join(D3, name + ext)
+        if os.path.exists(f): return f
+    return None
+
+def icy(im):
+    """white balance the render so a D colour stone reads icy white (fire colours stay)."""
+    a = np.asarray(im).astype(np.float32); rgb = a[..., :3]
+    g = np.array([0.93, 0.97, 1.12], np.float32)  # measured cast of the render was warm/olive
+    a[..., :3] = np.clip(rgb * g, 0, 255); return Image.fromarray(a.astype(np.uint8), "RGBA")
+
+def yellow(im, t):
+    """colour grade a white 3D render toward a light-yellow (about M) stone; t 0..1. Bright facets keep some white sparkle."""
+    a = np.asarray(im).astype(np.float32); rgb = a[..., :3] / 255
+    lum = rgb.mean(-1, keepdims=True); k = np.array([1.0, 0.84, 0.40], np.float32)
+    w = (t * (0.7 + 0.3 * (1 - lum ** 3)))  # highlights stay a little whiter, body takes the colour
+    rgb = rgb * (1 - w + w * k) + w * 0.06 * np.array([1.0, 0.8, 0.2], np.float32) * (lum > 0.05)
+    a[..., :3] = np.clip(rgb, 0, 1) * 255
+    return Image.fromarray(a.astype(np.uint8), "RGBA")
+
+class Dia:  # cached diamonds: real 3D render frames when present, else the old vector drawing
+    def __init__(self): self.c = {}; self.box = None
+    def raw(self, variant, i):
+        k = ("raw", variant, i)
+        if k not in self.c:
+            f = _d3(f"{variant}_{i:03d}"); self.c[k] = Image.open(f).convert("RGBA") if f else None
         return self.c[k]
+    def get(self, size, t, tint=0.0, seed=1, inc=0):
+        if _d3("top_000") is None:
+            ph = round((t * 0.35) % 1 * 12) / 12; k = (size, ph, round(tint, 2), seed, inc)
+            if k not in self.c: self.c[k] = diamond_top(size, ph, tint, seed, inc)
+            return self.c[k]
+        i = int(t * D3FPS + seed * 13) % D3N; tq = round(min(1.0, max(0.0, tint)), 1)
+        k = (size, i, tq, bool(inc))
+        if k in self.c: return self.c[k]
+        im = icy(self.raw("top_inc" if inc else "top", i))
+        if tq > 0: im = yellow(im, tq)
+        if self.box is None: self.box = self.raw("top", 0).getchannel("A").getbbox()
+        bw = self.box[2] - self.box[0]; S = int(round(size * 0.92 * im.size[0] / bw))  # stone fills 92% of size, like before
+        im = im.resize((S, S), Image.LANCZOS)
+        c = Image.new("RGBA", (size, size), (0, 0, 0, 0)); c.alpha_composite(im, ((size - S) // 2, (size - S) // 2 + int(size * 0.02)))
+        glow = Image.new("RGBA", (size, size), (0, 0, 0, 0)); g = size * 0.46
+        ImageDraw.Draw(glow).ellipse([size / 2 - g, size / 2 - g * 0.8, size / 2 + g, size / 2 + g * 0.8], fill=(255, 255, 255, 38))
+        out = Image.alpha_composite(glow.filter(ImageFilter.GaussianBlur(size * 0.06)), c)
+        self.c[k] = sparkle(out, (i / D3N) % 1, seed, n=1)
+        return self.c[k]
+
+def zoom_inc(size, t):
+    """10x loupe view: the middle of the 3D stone, magnified, with its tiny inclusions (dark crystals + a small feather)."""
+    if _d3("top_000") is None: return DIA.get(size, t, 0, 5, inc=7)
+    i = int(t * D3FPS + 65) % D3N; v = "top_inc" if _d3(f"top_inc_{i:03d}") else "top"
+    im = icy(DIA.raw(v, i)); b = DIA.raw("top", 0).getchannel("A").getbbox(); cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2; r = (b[2] - b[0]) * 0.27
+    z = im.crop((int(cx - r), int(cy - r), int(cx + r), int(cy + r))).resize((size, size), Image.LANCZOS)
+    sp = Image.new("RGBA", (size, size), (0, 0, 0, 0)); d = ImageDraw.Draw(sp); rnd = random.Random(5)
+    drift = (i / D3N) * size * 0.06  # inclusions turn with the stone
+    for k, (x, y, s_) in enumerate(((0.34, 0.40, 1.0), (0.62, 0.30, 0.7), (0.55, 0.66, 1.2), (0.30, 0.68, 0.6), (0.70, 0.55, 0.8))):
+        X, Y, R = x * size + drift, y * size, size * 0.022 * s_
+        pts = [(X + R * (0.7 + 0.6 * rnd.random()) * math.cos(a), Y + R * (0.5 + 0.5 * rnd.random()) * math.sin(a)) for a in [j * 0.9 for j in range(7)]]
+        d.polygon(pts, fill=(18, 16, 20, 225)); d.ellipse([X - R * 0.25, Y - R * 0.45, X + R * 0.05, Y - R * 0.2], fill=(255, 255, 255, 150))
+    fx, fy = 0.44 * size + drift, 0.52 * size  # small white feather
+    for j in range(5): d.line([(fx, fy), (fx + size * (0.05 + 0.012 * j), fy - size * (0.03 - 0.014 * j))], fill=(235, 240, 248, 120), width=2)
+    z.alpha_composite(sp.filter(ImageFilter.GaussianBlur(1.2))); return z
+
+def side3d(width, rays=0.0, variant="side"):
+    """3D profile render with the light path drawn over it; falls back to the vector profile."""
+    f = _d3(f"{variant}_000")
+    if f is None: return diamond_side(width, {"side_deep": 1.25, "side_shallow": 0.75}.get(variant, 1.0), rays)
+    im = Image.open(f).convert("RGBA"); a = np.array(im.getchannel("A")) > 40
+    ys, xs = np.nonzero(a); y0, y1, x0, x1 = ys.min(), ys.max(), xs.min(), xs.max()
+    widths = a.sum(1); gy = int(np.argmax(widths)); c = (x0 + x1) / 2; R = (x1 - x0) / 2
+    tw = a[y0 + 3].sum() / 2  # half table width
+    im = im.crop((int(x0 - R * 0.15), int(y0 - R * 0.7), int(x1 + R * 0.15), int(y1 + R * 0.12)))
+    ox, oy = x0 - R * 0.15, y0 - R * 0.7; d = ImageDraw.Draw(im)
+    if rays > 0:  # light enters the table, bounces off both pavilion walls and comes back up to the eye
+        top = y0 - oy; G = gy - oy; ap = y1 - oy; cx = c - ox
+        hit = lambda side: (cx + side * R * 0.42, G + (ap - G) * 0.42)
+        pts = [(cx - tw * 0.5, top - R * 0.6), (cx - tw * 0.5, top), hit(-1), hit(1), (cx + tw * 0.5, top), (cx + tw * 0.5, top - R * 0.6)]
+        segs = list(zip(pts[:-1], pts[1:])); n = len(segs) * rays; lw = max(4, int(R / 40))
+        for i, (p, q) in enumerate(segs):
+            fr = min(1.0, max(0.0, n - i))
+            if fr <= 0: break
+            e = (p[0] + (q[0] - p[0]) * fr, p[1] + (q[1] - p[1]) * fr)
+            d.line([p, e], fill=(255, 214, 110, 90), width=lw * 3); d.line([p, e], fill=(255, 236, 160, 255), width=lw)
+    return im.resize((width, int(im.size[1] * width / im.size[0])), Image.LANCZOS)
+
 DIA = Dia()
 
 GRADES = "DEFGHIJKLMNOPQRSTUVWXYZ"
@@ -254,7 +337,7 @@ def visual(img, sc, t, d):
             dd.line([(xa - 20, by + 104), (xb + 20, by + 104)], fill=GREEN + (255,), width=4)
     elif L == "loupe":
         paste_c(img, DIA.get(300, t, 0, 5), 330, cy + 120, 1, p)
-        z = DIA.get(440, t, 0, 5, inc=7); m = Image.new("L", z.size, 0); ImageDraw.Draw(m).ellipse([0, 0, z.size[0], z.size[1]], fill=255)
+        z = zoom_inc(440, t); m = Image.new("L", z.size, 0); ImageDraw.Draw(m).ellipse([0, 0, z.size[0], z.size[1]], fill=255)
         lens = Image.new("RGBA", z.size, (8, 22, 18, 255)); lens.alpha_composite(z); lens.putalpha(m)
         lx, ly = 680, cy - 90; q = ease((t - 0.3) / 0.6); paste_c(img, lens, lx, ly, 0.6 + 0.4 * q, q)
         dd = ImageDraw.Draw(img, "RGBA"); r = 220 * (0.6 + 0.4 * q)
@@ -262,7 +345,7 @@ def visual(img, sc, t, d):
         dd.line([(lx - r * 0.72, ly + r * 0.72), (lx - r * 1.25, ly + r * 1.25)], fill=GOLD + (int(255 * q),), width=30)
         chip(img, lx + 130, ly + 250, "10x", 40, a=q)
     elif L == "profile":
-        dep = sc.get("depth", 1.0); paste_c(img, diamond_side(620, dep, ease((t - 0.5) / 1.6)), W / 2, cy, 1, p)
+        var = {1.0: "side"}.get(sc.get("depth", 1.0), "side_deep" if sc.get("depth", 1.0) > 1 else "side_shallow"); paste_c(img, side3d(700, ease((t - 0.5) / 1.6), var), W / 2, cy, 1, p)
     elif L == "scale":
         dd = ImageDraw.Draw(img, "RGBA"); a = int(255 * p)
         rrect(dd, [250, cy + 40, 830, cy + 300], 40, fill=(22, 30, 34, a), outline=GOLD + (a,), width=5)
@@ -318,13 +401,72 @@ def frame(bg, hdr, ftr, ep, sc, t, d, gt):
         if pc > 0: draw_text(img, sc["cap"], W / 2, 1290, 52, 820, WHITE, GOLD2, lh=1.65, alpha=int(255 * pc))
     return img
 
+# ------------------------------------------------------------------ TALAFFUZ ENGINE (user 2026-12-28)
+TDICT = json.load(open(os.path.join(AUTO, "talaffuz_dict.json"), encoding="utf-8"))
+WPY = os.environ.get("TALAFFUZ_PY", "/tmp/claude-0/s/466858583335/scratchpad/ov-venv/bin/python")
+
+def lint_bol(sc):
+    """every voiced line needs a Devanagari 'bol' (Urdu sounds); dictionary words of the Urdu line must be in it."""
+    bol = sc.get("bol", "")
+    if not bol: raise SystemExit(f"TALAFFUZ: scene without 'bol' (Devanagari): {sc['say'][:40]}")
+    if re.search(r"[\u0600-\u06FFA-Za-z]", bol): raise SystemExit(f"TALAFFUZ: 'bol' must be only Devanagari: {bol[:50]}")
+    miss = [d for u, d in TDICT["bol"].items() if re.search(rf"(?<![\w\u0600-\u06FF]){re.escape(u)}(?![\w\u0600-\u06FF])", sc["say"]) and d.split(",")[0] not in bol]
+    if miss: raise SystemExit(f"TALAFFUZ: 'bol' is missing {miss} for: {sc['say'][:50]}")
+
+def make_voices(ep, name, cache, tries=3):
+    """voice every line from its Devanagari bol, LISTEN to it, remake wrong lines (max 3 takes), keep the best take."""
+    vname = ep.get("voice", ce.LOCKED_VOICE); n = len(ep["scenes"])
+    for sc in ep["scenes"]: lint_bol(sc)
+    files = [os.path.join(cache, f"v{i}.mp3") for i in range(n)]
+    done = {}; takes = {i: [] for i in range(n)}; memo_f = os.path.join(cache, "talaffuz.json")
+    memo = json.load(open(memo_f, encoding="utf-8")) if os.path.exists(memo_f) else {}
+    for rnd in range(tries):
+        todo = [i for i in range(n) if i not in done]
+        if not todo: break
+        jobs = []
+        for i in todo:
+            ce.voice(ep["scenes"][i]["bol"], files[i], vname)
+            sig = f"{os.path.getsize(files[i])}|{ep['scenes'][i]['bol']}"
+            if memo.get(files[i], {}).get("sig") == sig: continue
+            key = [k for k in TDICT["key"] if k in ep["scenes"][i]["bol"]]
+            jobs.append({"mp3": files[i], "bol": ep["scenes"][i]["bol"], "key": key, "sig": sig})
+        if jobs:
+            jf, rf = os.path.join(cache, "tjobs.json"), os.path.join(cache, "tres.json")
+            json.dump(jobs, open(jf, "w", encoding="utf-8"), ensure_ascii=False)
+            r = subprocess.run([WPY, "-I", os.path.join(AUTO, "tools", "talaffuz.py"), jf, rf])
+            if r.returncode != 0: raise SystemExit("TALAFFUZ: listening engine failed")
+            for j, res in zip(jobs, json.load(open(rf, encoding="utf-8"))):
+                res["sig"] = j["sig"]; memo[j["mp3"]] = res
+            json.dump(memo, open(memo_f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        for i in todo:
+            res = memo[files[i]]
+            if res["ok"]: done[i] = res; continue
+            keep = files[i][:-4] + f".t{rnd}.mp3"; shutil.copy(files[i], keep); takes[i].append((res["score"], keep, res))
+            ce.log(f"  talaffuz: line {i + 1} take {rnd + 1} wrong {[b['word'] for b in res['bad']]} -> naya take")
+            if rnd < tries - 1:
+                for x in (files[i], files[i] + ".key"):
+                    if os.path.exists(x): os.remove(x)
+                memo.pop(files[i], None)
+    bad = []
+    for i in range(n):
+        if i in done: continue
+        sc_, keep, res = max(takes[i], key=lambda t: t[0])
+        shutil.copy(keep, files[i]); memo[files[i]] = dict(res, sig=f"{os.path.getsize(files[i])}|{ep['scenes'][i]['bol']}"); bad.append((i + 1, res))
+    json.dump(memo, open(memo_f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    rep = {"lines": [{"n": i + 1, "bol": ep["scenes"][i]["bol"], "score": memo[files[i]]["score"], "ok": memo[files[i]]["ok"],
+                      "bad": memo[files[i]]["bad"]} for i in range(n)]}
+    os.makedirs(os.path.join(AUTO, "talaffuz"), exist_ok=True)
+    json.dump(rep, open(os.path.join(AUTO, "talaffuz", f"{name}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if bad and os.environ.get("TALAFFUZ_ALLOW") != "1":
+        raise SystemExit("TALAFFUZ: BLOCKED " + "; ".join(f"line {k}: {[b['word'] for b in r['bad']]}" for k, r in bad))
+    ce.log("TALAFFUZ: OK, har line sun kar check ho gayi")
+    return files
+
 # ------------------------------------------------------------------ main
 def main(epf, outf):
     ep = json.load(open(epf, encoding="utf-8")); ce.ensure_fonts()
     name = os.path.splitext(os.path.basename(epf))[0]; cache = os.path.join(AUTO, "cache", f"class-{name}"); os.makedirs(cache, exist_ok=True)
-    files = []
-    for i, sc in enumerate(ep["scenes"]):
-        f = os.path.join(cache, f"v{i}.mp3"); ce.voice(ce.spoken({"text": sc["say"]}), f, ep.get("voice", ce.LOCKED_VOICE)); files.append(f)
+    files = make_voices(ep, name, cache)
     files = ce.fit_voices(files, ep.get("length", [30, 75])[1] - 0.4 * len(files) - 0.6)
     durs = [ce.dur(f) + 0.45 for f in files]; durs[-1] += 0.6; total = sum(durs)
     lo, hi = ep.get("length", [30, 75]); ce.log(f"voice {total:.1f}s", "LENGTH OK" if lo <= total <= hi else f"LENGTH OUT {lo}-{hi}")

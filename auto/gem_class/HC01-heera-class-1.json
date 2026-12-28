@@ -1,45 +1,132 @@
 {
- "id": "HC01", "series": "heera", "class": 1, "tag": "HEERA CLASS  •  DIAMOND",
- "voice": "X0Kc6dUd5Kws5uwEyOnL", "music": "calm", "music_volume": 0.13, "length": [35, 70],
+ "id": "HC01",
+ "series": "heera",
+ "class": 1,
+ "tag": "HEERA CLASS  •  DIAMOND",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "calm",
+ "music_volume": 0.13,
+ "length": [
+  35,
+  80
+ ],
  "note": "SAMPLE for the user (2026-12-28). Original Mushtari look; every picture drawn by gem_class.py (0 picture credits); Laksh voice. No prices.",
- "sources": ["GIA: the 4Cs (colour, clarity, cut, carat weight) and the International Diamond Grading System were developed by GIA in the 1940s-50s (gia.edu/diamond-quality-factor)",
-             "GIA: 1 metric carat = 200 milligrams (0.2 g), divided into 100 points (4cs.gia.edu)",
-             "GIA: a diamond with a smaller diameter for its weight (deep cut) can look smaller face-up than a well-cut diamond of the same weight (4cs.gia.edu) - answer for class 2"],
+ "sources": [
+  "GIA: the 4Cs (colour, clarity, cut, carat weight) and the International Diamond Grading System were developed by GIA in the 1940s-50s (gia.edu/diamond-quality-factor)",
+  "GIA: 1 metric carat = 200 milligrams (0.2 g), divided into 100 points (4cs.gia.edu)",
+  "GIA: a diamond with a smaller diameter for its weight (deep cut) can look smaller face-up than a well-cut diamond of the same weight (4cs.gia.edu) - answer for class 2"
+ ],
  "scenes": [
-  {"layout": "hero", "num": "CLASS 01", "title": "ہیرا کلاس میں {خوش آمدید}",
+  {
+   "layout": "hero",
+   "num": "CLASS 01",
+   "title": "ہیرا کلاس میں {خوش آمدید}",
    "cap": "ہیرا خریدنے سے پہلے {کیا دیکھیں}؟",
-   "say": "Mushtari Gems کی ہیرا کلاس میں خوش آمدید! اس series میں ہم سیکھیں گے کہ ہیرا خریدنے سے پہلے کیا دیکھنا ضروری ہے۔"},
-  {"layout": "chips", "items": ["Colour", "Clarity", "Cut", "Carat"], "center": "4C",
+   "say": "Mushtari Gems کی ہیرا کلاس میں خوش آمدید! اس series میں ہم سیکھیں گے کہ ہیرا خریدنے سے پہلے کیا دیکھنا ضروری ہے۔",
+   "bol": "मुश्तरी जेम्स की हीरा क्लास में ख़ुश-आमदीद! इस सीरीज़ में हम सीखेंगे, कि हीरा ख़रीदने से पहले क्या देखना ज़रूरी है।"
+  },
+  {
+   "layout": "chips",
+   "items": [
+    "Colour",
+    "Clarity",
+    "Cut",
+    "Carat"
+   ],
+   "center": "4C",
    "title": "ہیرے کی پرکھ: {4C}",
    "cap": "دنیا بھر میں ہیرا {چار C} سے پرکھا جاتا ہے",
-   "say": "دنیا بھر میں ہیرے کو چار C سے پرکھا جاتا ہے۔ یہ پیمانہ G-I-A نے بنایا تھا۔"},
-  {"layout": "colour", "range": "D-M", "max_tint": 1.0, "num": "1 / 4",
+   "say": "دنیا بھر میں ہیرے کو چار C سے پرکھا جاتا ہے۔ یہ پیمانہ G-I-A نے بنایا تھا۔",
+   "bol": "दुनिया भर में हीरे को चार सी से परखा जाता है। ये पैमाना जी, आई, ए, ने बनाया था।"
+  },
+  {
+   "layout": "colour",
+   "range": "D-M",
+   "max_tint": 1.0,
+   "num": "1 / 4",
    "title": "{Colour} یعنی رنگ",
    "cap": "جتنا {بے رنگ}، اتنا اعلیٰ درجہ",
-   "say": "پہلا، Colour، یعنی رنگ۔ سب سے اعلیٰ ہیرا بالکل بے رنگ ہوتا ہے۔ جتنا پیلا پن بڑھے، درجہ اتنا نیچے۔"},
-  {"layout": "loupe", "num": "2 / 4",
+   "say": "پہلا، Colour، یعنی رنگ۔ سب سے اعلیٰ ہیرا بالکل بے رنگ ہوتا ہے۔ جتنا پیلا پن بڑھے، درجہ اتنا نیچے۔",
+   "bol": "पहला, कलर, यानी रंग। सब से आला हीरा बिल्कुल बे-रंग होता है। जितना पीलापन बढ़े, दर्जा इतना नीचे।"
+  },
+  {
+   "layout": "loupe",
+   "num": "2 / 4",
    "title": "{Clarity} یعنی صفائی",
    "cap": "جتنے {کم نشان}، اتنا صاف ہیرا",
-   "say": "دوسرا، Clarity، یعنی ہیرے کے اندر کے ننھے ننھے نشان۔ جتنے کم نشان، اتنا صاف ہیرا۔"},
-  {"layout": "profile", "depth": 1.0, "num": "3 / 4",
+   "say": "دوسرا، Clarity، یعنی ہیرے کے اندر کے ننھے ننھے نشان۔ جتنے کم نشان، اتنا صاف ہیرا۔",
+   "bol": "दूसरा, क्लेरिटी, यानी हीरे के अंदर के नन्हे नन्हे निशान। जितने कम निशान, इतना साफ़ हीरा।"
+  },
+  {
+   "layout": "profile",
+   "depth": 1.0,
+   "num": "3 / 4",
    "title": "{Cut} یعنی تراش",
    "cap": "اچھی تراش روشنی کو {واپس} لاتی ہے",
-   "say": "تیسرا، Cut، یعنی تراش۔ اچھی تراش روشنی کو واپس آنکھ تک لاتی ہے، اور یہی ہیرے کی چمک ہے۔"},
-  {"layout": "scale", "num": "4 / 4", "note": "1 ct = 0.2 g = 200 mg",
+   "say": "تیسرا، Cut، یعنی تراش۔ اچھی تراش روشنی کو واپس آنکھ تک لاتی ہے، اور یہی ہیرے کی چمک ہے۔",
+   "bol": "तीसरा, कट, यानी तराश। अच्छी तराश रौशनी को वापस आँख तक लाती है, और यही हीरे की चमक है।"
+  },
+  {
+   "layout": "scale",
+   "num": "4 / 4",
+   "note": "1 ct = 0.2 g = 200 mg",
    "title": "{Carat} یعنی وزن",
    "cap": "ایک {Carat} = دو سو ملی گرام",
-   "say": "چوتھا، Carat، یعنی وزن۔ ایک Carat برابر ہے دو سو milligram کے، یعنی ایک گرام کا پانچواں حصہ۔"},
-  {"layout": "report", "rows": [["Carat", "1.00 ct"], ["Colour", "E"], ["Clarity", "VS1"], ["Cut", "Excellent"]], "note": "sirf misaal",
+   "say": "چوتھا، Carat، یعنی وزن۔ ایک Carat برابر ہے دو سو milligram کے، یعنی ایک گرام کا پانچواں حصہ۔",
+   "bol": "चौथा, कैरेट, यानी वज़न। एक कैरेट बराबर है दो सौ मिलीग्राम के, यानी एक ग्राम का पाँचवाँ हिस्सा।"
+  },
+  {
+   "layout": "report",
+   "rows": [
+    [
+     "Carat",
+     "1.00 ct"
+    ],
+    [
+     "Colour",
+     "E"
+    ],
+    [
+     "Clarity",
+     "VS1"
+    ],
+    [
+     "Cut",
+     "Excellent"
+    ]
+   ],
+   "note": "sirf misaal",
    "title": "ثبوت؟ {لیب رپورٹ}",
    "cap": "زبانی بات نہیں، {رپورٹ} دیکھیں",
-   "say": "اور ان چاروں کا ثبوت ہے lab report، جیسے G-I-A یا I-G-I کی۔ صرف زبانی بات پر بھروسہ نہ کریں۔"},
-  {"layout": "compare", "sizes": [400, 320], "labels": ["1.00 ct", "1.00 ct"], "mark": "?",
+   "say": "اور ان چاروں کا ثبوت ہے lab report، جیسے G-I-A یا I-G-I کی۔ صرف زبانی بات پر بھروسہ نہ کریں۔",
+   "bol": "और इन चारों का सुबूत है लैब रिपोर्ट, जैसे जी, आई, ए, या आई, जी, आई, की। सिर्फ़ ज़बानी बात पर भरोसा न करें।"
+  },
+  {
+   "layout": "compare",
+   "sizes": [
+    400,
+    320
+   ],
+   "labels": [
+    "1.00 ct",
+    "1.00 ct"
+   ],
+   "mark": "?",
    "title": "{آج کا سوال}",
    "cap": "دونوں {ایک Carat} کے، کیا سائز برابر ہوگا؟",
-   "say": "اب آج کا سوال: دو ہیرے ہیں، دونوں ایک ایک Carat کے۔ کیا دونوں دیکھنے میں برابر بڑے ہوں گے؟ اپنا جواب comment میں لکھیں۔"},
-  {"layout": "outro", "lines": ["WhatsApp 0325-1556666", "mushtarigemjewller.com"],
+   "say": "اب آج کا سوال: دو ہیرے ہیں، دونوں ایک ایک Carat کے۔ کیا دونوں دیکھنے میں برابر بڑے ہوں گے؟ اپنا جواب comment میں لکھیں۔",
+   "bol": "अब आज का सवाल: दो हीरे हैं, दोनों एक एक कैरेट के। क्या दोनों देखने में बराबर बड़े होंगे? अपना जवाब कमेंट में लिखें।"
+  },
+  {
+   "layout": "outro",
+   "lines": [
+    "WhatsApp 0325-1556666",
+    "mushtarigemjewller.com"
+   ],
    "title": "جواب {اگلی کلاس} میں",
    "cap": "follow کریں {@mushtarigems}",
-   "say": "جواب اگلی کلاس میں۔ ہیرے یا انگوٹھی کے لیے WhatsApp کریں، یا Mushtari Gem Jeweller dot com visit کریں۔"}
+   "say": "جواب اگلی کلاس میں۔ ہیرے یا انگوٹھی کے لیے WhatsApp کریں، یا Mushtari Gem Jeweller dot com visit کریں۔",
+   "bol": "जवाब अगली क्लास में। हीरे या अँगूठी के लिए व्हाट्सऐप करें, या मुश्तरी जेम ज्वेलर डॉट कॉम विज़िट करें।"
+  }
  ]
 }
