@@ -1,0 +1,20 @@
+{
+ "video": "trader/videos/psx-hbl.mp4",
+ "sha256": "87d259e8a8671997a01e4414e984d2208283acd8ca5fdee13c2eee1acdf4bfaf",
+ "checked_at": "2026-12-28T08:43:41Z",
+ "script": null,
+ "problems": [],
+ "tech": {
+  "duration": 59.4,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 2.6,
+  "problems": [],
+  "mean_db": -24.3,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 1
+}

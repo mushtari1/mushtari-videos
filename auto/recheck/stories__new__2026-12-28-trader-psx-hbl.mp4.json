@@ -1,0 +1,20 @@
+{
+ "video": "stories/new/2026-12-28-trader-psx-hbl.mp4",
+ "sha256": "ac52117cc0057c9ee25007f476f2b6c8592505fb895be98e2091fe1f24deccd1",
+ "checked_at": "2026-12-28T08:46:56Z",
+ "script": null,
+ "problems": [],
+ "tech": {
+  "duration": 10.0,
+  "video": true,
+  "audio": true,
+  "size": "720x1280",
+  "mb": 0.2,
+  "problems": [],
+  "mean_db": -25.1,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 0
+}
