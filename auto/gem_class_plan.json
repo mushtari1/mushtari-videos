@@ -1,18 +1,81 @@
 {
  "rule": "User 2026-12-28: 'Pathar Class' teaching series on Mushtari Gems, ONE class every 2 days, separate from the daily 'Aaj ka Pathar' (which keeps running). Order: Heera (Diamond) 10 classes, then Yaqoot (Ruby), Feroza, Pukhraj (Yellow Sapphire), Zamurrad (Emerald). Urdu, Laksh voice, net research (GIA etc.), each class ends with a question answered in the next class. START ONLY after the user OKs the HC01 sample.",
- "approved": false,
- "accounts": {"instagram": "17841415252777362", "youtube": "222732"},
+ "approved": true,
+ "accounts": {
+  "instagram": "17841415252777362",
+  "youtube": "222732"
+ },
  "series": [
-  {"id": "HC01", "stone": "heera", "topic": "Taaruf: 4C (Colour, Clarity, Cut, Carat) + lab report. Q: do 1 ct heere, size barabar?", "status": "rendered", "file": "gems/class/HC01-heera-class-1.mp4", "script": "auto/gem_class/HC01-heera-class-1.json", "duration": 67.4, "recheck": "GATE OK 97%"},
-  {"id": "HC02", "stone": "heera", "topic": "Carat = wazan, size nahi: 1 ct = 0.2 g, 100 points; deep cut chhota dikhta hai (jawab HC01). Q: ratti aur carat ek hain?", "status": "todo"},
-  {"id": "HC03", "stone": "heera", "topic": "Ratti vs carat (research the Pakistani ratti values carefully, 2+ sources). Q: D aur J rang mein farq?", "status": "todo"},
-  {"id": "HC04", "stone": "heera", "topic": "Colour D-Z: D-F colourless, G-J near colourless, K-M faint. Q: D aur E pehchaan payenge?", "status": "todo"},
-  {"id": "HC05", "stone": "heera", "topic": "Colour ka farq kaise dekhein: 1-2 grade aankh se mushkil, safed kaghaz par ulta rakh kar (face-down) dekhna. Q: heere ke andar ke nishan?", "status": "todo"},
-  {"id": "HC06", "stone": "heera", "topic": "Clarity grades FL, IF, VVS1-2, VS1-2, SI1-2, I1-3; 10x loupe. Q: VVS aur VS mein farq aankh se?", "status": "todo"},
-  {"id": "HC07", "stone": "heera", "topic": "Cut grade Excellent se Poor; bohat gehra / bohat uthla cut roshni zaya karta hai. Q: kaun sa shape bara dikhta hai?", "status": "todo"},
-  {"id": "HC08", "stone": "heera", "topic": "Shapes: round, oval, princess, emerald, pear, marquise; same carat oval/marquise bara dikhta hai. Q: fluorescence kya hai?", "status": "todo"},
-  {"id": "HC09", "stone": "heera", "topic": "Fluorescence: UV mein neela chamakna; aksar farq nahi, kabhi strong mein dhundla. Q: asli aur nakli kaise pehchanein?", "status": "todo"},
-  {"id": "HC10", "stone": "heera", "topic": "Farq kaise maloom karein: asli vs CZ vs moissanite vs lab-grown; tester ki had (moissanite thermal tester pass karta hai), lab report + laser inscription. Agli series: Yaqoot Class.", "status": "todo"}
+  {
+   "id": "HC01",
+   "stone": "heera",
+   "topic": "Taaruf: 4C (Colour, Clarity, Cut, Carat) + lab report. Q: do 1 ct heere, size barabar?",
+   "status": "rendered",
+   "file": "gems/class/HC01-heera-class-1.mp4",
+   "script": "auto/gem_class/HC01-heera-class-1.json",
+   "duration": 67.4,
+   "recheck": "GATE OK 97%"
+  },
+  {
+   "id": "HC02",
+   "stone": "heera",
+   "topic": "Carat = wazan, size nahi: 1 ct = 0.2 g, 100 points; deep cut chhota dikhta hai (jawab HC01). Q: ratti aur carat ek hain?",
+   "status": "todo"
+  },
+  {
+   "id": "HC03",
+   "stone": "heera",
+   "topic": "Ratti vs carat (research the Pakistani ratti values carefully, 2+ sources). Q: D aur J rang mein farq?",
+   "status": "todo"
+  },
+  {
+   "id": "HC04",
+   "stone": "heera",
+   "topic": "Colour D-Z: D-F colourless, G-J near colourless, K-M faint. Q: D aur E pehchaan payenge?",
+   "status": "todo"
+  },
+  {
+   "id": "HC05",
+   "stone": "heera",
+   "topic": "Colour ka farq kaise dekhein: 1-2 grade aankh se mushkil, safed kaghaz par ulta rakh kar (face-down) dekhna. Q: heere ke andar ke nishan?",
+   "status": "todo"
+  },
+  {
+   "id": "HC06",
+   "stone": "heera",
+   "topic": "Clarity grades FL, IF, VVS1-2, VS1-2, SI1-2, I1-3; 10x loupe. Q: VVS aur VS mein farq aankh se?",
+   "status": "todo"
+  },
+  {
+   "id": "HC07",
+   "stone": "heera",
+   "topic": "Cut grade Excellent se Poor; bohat gehra / bohat uthla cut roshni zaya karta hai. Q: kaun sa shape bara dikhta hai?",
+   "status": "todo"
+  },
+  {
+   "id": "HC08",
+   "stone": "heera",
+   "topic": "Shapes: round, oval, princess, emerald, pear, marquise; same carat oval/marquise bara dikhta hai. Q: fluorescence kya hai?",
+   "status": "todo"
+  },
+  {
+   "id": "HC09",
+   "stone": "heera",
+   "topic": "Fluorescence: UV mein neela chamakna; aksar farq nahi, kabhi strong mein dhundla. Q: asli aur nakli kaise pehchanein?",
+   "status": "todo"
+  },
+  {
+   "id": "HC10",
+   "stone": "heera",
+   "topic": "Farq kaise maloom karein: asli vs CZ vs moissanite vs lab-grown; tester ki had (moissanite thermal tester pass karta hai), lab report + laser inscription. Agli series: Yaqoot Class.",
+   "status": "todo"
+  }
  ],
- "next_series": ["yaqoot (Ruby) 10 classes", "feroza (Turquoise) 10 classes", "pukhraj (Yellow Sapphire) 10 classes", "zamurrad (Emerald) 10 classes"]
+ "next_series": [
+  "yaqoot (Ruby) 10 classes",
+  "feroza (Turquoise) 10 classes",
+  "pukhraj (Yellow Sapphire) 10 classes",
+  "zamurrad (Emerald) 10 classes"
+ ],
+ "approved_note": "User 2026-12-29 (PKT): 'Ha theek hai, har 2 din baad lagao' after seeing the 3D HC01. Posting 10:47 PM PKT every 2nd day, first post HC01 on 2026-12-29."
 }

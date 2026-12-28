@@ -9,6 +9,19 @@ User: "aisi diamond ki class start karo, 10 kiston tak le jao, farq kis tarike s
 - RECHECK: `python3 auto/tools/upload_gate.py gems/class/<id>.mp4 auto/gem_class/<id>.json` must say GATE: OK.
 - Posting (only after the user approves the sample, auto/gem_class_plan.json "approved": true): every 2nd day on Gems Instagram 17841415252777362 + Gems YouTube 222732 (made_for_kids false, category 26). It does not count for the daily "Aaj ka Pathar" guard.
 
+## POSTING (APPROVED by the user 2026-12-29 PKT: "Ha theek hai, har 2 din baad lagao")
+Scheduled task "Pathar Class" every day 10:47 PM PKT (it decides itself which day is a posting day):
+- POSTING DAY = no class posted yesterday or today (PKT). Take the first `rendered` class: upload_gate GATE: OK, raw URL 200,
+  get_action_history (IG 17841415252777362 + YT 222732, never twice), Instagram reel (share_to_feed true, user_tags afrozmerchant +
+  mushtariperfume), caption: line 1 = the class hook/question (<= 10 words), "Heera Class <n>" + 3-4 short points of the class,
+  the class question ("Jawab agli class mein, follow karein"), WhatsApp 0325-1556666, mushtarigemjewller.com, no prices, 5 hashtags
+  (#HeeraClass #MushtariGems #diamond + 2 that fit). First comment = the class question only. Story: post_story.py <mp4> gems.
+  YouTube: title "Heera Class <n>: <topic> | Diamond Urdu #shorts" (<= 100 chars), description = caption, public, made_for_kids false,
+  category 26. Mark posted (posted_date, ig_media_id, ig_first_comment_id, ig_story_id, yt_video_id).
+- OFF DAY (a class was posted yesterday): if no class is `rendered`, write + render the next `todo` class (research GIA/IGI + 2 sources,
+  answer the previous question first, Devanagari bol, talaffuz engine, gate OK), mark it `rendered`, commit + push. Never post on an off day.
+- After HC10: Yaqoot (Ruby) class series, then Feroza, Pukhraj, Zamurrad (add 3D variants first).
+
 ## 3D heera + TALAFFUZ ENGINE (user 2026-12-28: "heere ki picture 3D look, realistic" + "talaffuz ka engine lagao")
 - Diamond pictures are REAL 3D renders (original, our own): `auto/tools/diamond3d.py` (Blender bpy, Cycles CPU, free) makes a
   57-facet round brilliant (IOR 2.417, real dispersion/fire, studio lights). Frames in gems/class/assets/diamond3d/*.webp:
