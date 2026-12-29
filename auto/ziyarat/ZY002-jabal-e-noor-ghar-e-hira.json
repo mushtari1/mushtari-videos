@@ -38,7 +38,7 @@
     "pahar",
     "ghaar"
    ],
-   "src": "S010/i13",
+   "src": "cache/S010/i13.png",
    "cx": 0.5,
    "fx": "none",
    "img": "(real photo S010/i13)",
@@ -52,11 +52,12 @@
     "jabal-e-noor",
     "ghar-e-hira"
    ],
-   "src": "clips/ZY002/jn1.jpg",
+   "src": "cache/S010/i5.png",
    "cx": 0.5,
    "fx": "none",
-   "img": "(real photo clips/ZY002/jn1.jpg)",
-   "move": "out"
+   "img": "(saved no-people picture cache/S010/i5; real photo slot)",
+   "move": "out",
+   "real_photo_slot": "clips/ZY002/jn1.jpg"
   },
   {
    "text": "اس پہاڑ کو جبلِ نور، یعنی روشنی کا پہاڑ کہتے ہیں، اور یہ مسجد الحرام سے کچھ کلومیٹر دور ہے۔",
@@ -65,11 +66,12 @@
    "hl": [
     "roshni ka pahar"
    ],
-   "src": "clips/ZY002/jn2.jpg",
+   "src": "cache/S010/i1.png",
    "cx": 0.5,
    "fx": "none",
-   "img": "(real photo clips/ZY002/jn2.jpg)",
-   "move": "in"
+   "img": "(saved no-people picture cache/S010/i1; real photo slot)",
+   "move": "in",
+   "real_photo_slot": "clips/ZY002/jn2.jpg"
   },
   {
    "text": "حضرت عائشہ رضی اللہ عنہا بیان کرتی ہیں: وحی سے پہلے رسول اللہ ﷺ کو تنہائی پسند ہو گئی۔",
@@ -78,7 +80,7 @@
    "hl": [
     "tanhai"
    ],
-   "src": "S010/i0",
+   "src": "cache/S010/i0.png",
    "cx": 0.5,
    "fx": "none",
    "img": "(real photo S010/i0)",
@@ -91,7 +93,7 @@
    "hl": [
     "kai kai raatein"
    ],
-   "src": "S010/i8",
+   "src": "cache/S010/i8.png",
    "cx": 0.5,
    "fx": "none",
    "img": "(real photo S010/i8)",
@@ -104,7 +106,7 @@
    "hl": [
     "samaan"
    ],
-   "src": "S010/i6",
+   "src": "cache/S010/i6.png",
    "cx": 0.5,
    "fx": "none",
    "img": "(real photo S010/i6)",
@@ -118,7 +120,7 @@
     "haq",
     "parho"
    ],
-   "src": "S011/i2",
+   "src": "cache/S011/i2.png",
    "cx": 0.5,
    "fx": "none",
    "img": "(real photo S011/i2)",
@@ -131,7 +133,7 @@
    "hl": [
     "parhna"
    ],
-   "src": "S010/i14",
+   "src": "cache/S010/i14.png",
    "cx": 0.5,
    "fx": "none",
    "img": "(real photo S010/i14)",
@@ -144,7 +146,7 @@
    "hl": [
     "rabb"
    ],
-   "src": "S011/i9",
+   "src": "cache/S011/i9.png",
    "cx": 0.5,
    "fx": "none",
    "img": "(real photo S011/i9)",
@@ -157,7 +159,7 @@
    "hl": [
     "qalam"
    ],
-   "src": "S011/i8",
+   "src": "cache/S011/i8.png",
    "cx": 0.5,
    "fx": "none",
    "img": "(real photo S011/i8)",
@@ -170,11 +172,12 @@
    "hl": [
     "zaireen"
    ],
-   "src": "clips/ZY002/jn3.jpg",
+   "src": "cache/S011/i11.png",
    "cx": 0.5,
    "fx": "none",
-   "img": "(real photo clips/ZY002/jn3.jpg)",
-   "move": "in"
+   "img": "(saved no-people picture cache/S011/i11; real photo slot)",
+   "move": "in",
+   "real_photo_slot": "clips/ZY002/jn3.jpg"
   },
   {
    "text": "چڑھائی مشکل ہے: پانی ساتھ رکھیں، دھوپ سے بچیں، اور بزرگ احتیاط کریں۔",
@@ -183,7 +186,7 @@
    "hl": [
     "mushkil"
    ],
-   "src": "S010/i7",
+   "src": "cache/S010/i7.png",
    "cx": 0.5,
    "fx": "none",
    "img": "(real photo S010/i7)",
@@ -196,11 +199,12 @@
    "hl": [
     "hajj ya umrah"
    ],
-   "src": "clips/ZY002/jn4.jpg",
+   "src": "cache/S011/i4.png",
    "cx": 0.5,
    "fx": "none",
-   "img": "(real photo clips/ZY002/jn4.jpg)",
-   "move": "in"
+   "img": "(saved no-people picture cache/S011/i4; real photo slot)",
+   "move": "in",
+   "real_photo_slot": "clips/ZY002/jn4.jpg"
   },
   {
    "text": "سبق: پہلا حکم تھا، پڑھو۔ علم حاصل کریں۔",
@@ -209,7 +213,7 @@
    "hl": [
     "parho"
    ],
-   "src": "S011/i10",
+   "src": "cache/S011/i10.png",
    "cx": 0.5,
    "fx": "none",
    "img": "(real photo S011/i10)",
@@ -223,7 +227,7 @@
     "jabal-e-thawr",
     "hijrat"
    ],
-   "src": "S010/i13",
+   "src": "cache/S010/i13.png",
    "cx": 0.5,
    "fx": "none",
    "img": "(real photo S010/i13)",
