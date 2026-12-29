@@ -9,6 +9,7 @@ wording: research the case ourselves and write an ORIGINAL Urdu script.
 ONLY Mushtari Trader: IG 17841437644369584 (reel + first comment + NAYI POST story), YT 178215
 (public, made_for_kids false, category 27, "#shorts" only if 60 s or shorter), FB Mushtari Trading Academy
 1442612532274194 (create_reel if 90 s or shorter, else create_video_post). Never Afroz, never any other brand.
+AFROZ STORY (user 2026-12-29: "jab Mushtari Trader pe post ho to Afroz Merchant pe story bhi dale, daily ki ek"): after each Trader post, ONE promo story on Afroz IG 17841402361889169 made with `python3 auto/tools/promo_story.py <mp4> trader stories/promo/<date>-trader-<id>.mp4` (tag @mushtaritrader). Story only, never a feed post or YouTube on Afroz.
 One episode a day, 8:13 PM PKT (trig in SCHEDULE.md). Plan: auto/money_files_plan.json.
 
 ## Truth rules

@@ -49,7 +49,7 @@ All times are Pakistan time (Asia/Karachi).
 | 6:52 PM | Trader: daily Market Update (ONE picture: BTC, Gold, ETH, Silver, DXY, S&P 500, Nasdaq + liquidations + US events; ~12 s with our own music, before NY session) | Trader IG only | trig_016omXTuejdtnFtY7qTK8DE7 |
 | 6:56 PM | Mushtari Cartoons: Family Mini Movie (1.5–2 min, 3D, ~7 PM) | Cartoons YT + FB + IG | trig_01Sp7MNXZrNc4sg5BspxybB5 |
 | ~~8:07 PM~~ | ~~render Viral Reel~~ OFF since 2026-12-24 | — | trig_01DKd7yW6yuMA392NxXq3P9f (disabled) |
-| 8:13 PM | Trader: Mushtari Money Files (one true money/scam story a day, original script; MONEY_FILES.md) — user approved 2026-12-29 | Trader IG + YT + FB | trig_01LCCxJN3mqAjJT77DpoFUhY |
+| 8:13 PM | Trader: Mushtari Money Files (one true money/scam story a day, original script; MONEY_FILES.md) — user approved 2026-12-29 | Trader IG + YT + FB + 1 promo story on afrozmerchant | trig_01LCCxJN3mqAjJT77DpoFUhY |
 | 8:21 PM | Promo STORY: best brand reel of the last 48 h with "follow @brand" (PROMO_STORY.md) | afrozmerchant IG story only | trig_01AyMRp5xViMe6bWeWubSYvg |
 | 8:40 PM | Neki: Qasas ul Anbiya part | Neki IG + YT + FB | trig_01RtN4xfCjaXALMy5pCPwmY7 |
 | ~~9:13 PM~~ | ~~Viral Reel~~ OFF since 2026-12-24 | — | trig_014X42wsPE4tmc6wKxcojXcg (disabled) |
