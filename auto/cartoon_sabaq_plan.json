@@ -80,14 +80,13 @@
    "checks": "talaffuz all ok (jhoot line reworded); sheet ok (Sara hair covered; odd F005/i0 swapped); GATE OK 97%",
    "posted_date": "2026-12-29",
    "slot": "morning",
-   "yt_video_id": null,
+   "yt_video_id": "5NhJ6ggkxeg",
    "ig_media_id": "18159595606530335",
    "ig_first_comment_id": "17928511281528917",
    "ig_story_id": "17959778691315875",
    "fb_post_id": "1544190658774018_122102828943599013",
    "fb_video_id": "1513310074201814",
-   "posted_note": "IG create timed out; identical retry within 10 min returned already completed (posted once). YouTube refused: Windsor daily YouTube upload capacity used up; retry after 08:00 UTC (task trig_01MYnXAcjTuy16hWdeG2VqEs). yt_pending=true.",
-   "yt_pending": true
+   "posted_note": "IG create timed out; identical retry returned already completed (posted once). YouTube refused at 06:25 UTC (capacity), uploaded on retry 08:2x UTC."
   },
   {
    "id": "CS007",

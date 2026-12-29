@@ -388,8 +388,7 @@
    "note": "2D cut-out; new acts ali_angry (block tower falls, red face, steam) and ali_calm (deep breaths, blocks rebuilt); Laksh voice; durood STT OK; RECHECK GATE OK",
    "date": "2026-12-29",
    "slot": "morning",
-   "yt_video_id": null,
-   "yt_pending": "NOT on YouTube yet: Windsor's daily YouTube upload capacity was used up at 10:02 AM PKT; resets midnight Pacific (1 PM PKT). Upload to 214801 later (title/description are in Windsor action history 2026-12-29T05:02:39Z), then set yt_video_id.",
+   "yt_video_id": "YYLc9OVlSmE",
    "fb_video_id": "1011780698357808",
    "fb_post_id": "1544190658774018_122102761191599013",
    "ig_media_id": "18099217283181212",
@@ -397,7 +396,8 @@
    "ig_story_id": "18447020584180182",
    "fb_story_id": "1863193801280265",
    "story_video": "stories/new/2026-12-29-cartoons-C020-ghussa.mp4",
-   "recheck": "GATE: OK, 93% (2026-12-29)"
+   "recheck": "GATE: OK, 93% (2026-12-29)",
+   "yt_note": "Refused 05:02 UTC (capacity); uploaded on retry 08:2x UTC 2026-12-29."
   },
   {
    "id": "C021",
