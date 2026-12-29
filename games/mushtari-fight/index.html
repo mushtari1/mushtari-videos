@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Mushtari Fight</title>
-<meta name="claude:search" content="Mushtari Fight is a 3D fighter jet game in the browser. The player flies a jet low through a winding mountain canyon above a river, shoots down red enemy jets that fly at it and fire back, passes through gold rings, steers with a round on-screen joystick and avoids hitting the cliffs or the water. It looks like a sunlit hazy valley with snowy peaks, a speed and altitude readout, and touch buttons for fire and boost. It is an endless arcade flight shooter.">
+<meta name="claude:search" content="Mushtari Fight is a 3D fighter jet game in the browser. The player flies a jet low through a winding mountain canyon above a river, shoots down red enemy jets that fly at it and fire back, plays its own action music, passes through gold rings, steers with a round on-screen joystick and avoids hitting the cliffs or the water. It looks like a sunlit hazy valley with snowy peaks, a speed and altitude readout, and touch buttons for fire and boost. It is an endless arcade flight shooter.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -29,8 +29,8 @@ body.flying #hud{opacity:1}
 .btn{width:78px;height:78px;border-radius:50%;border:2px solid #ffffff70;background:#0007;color:#fff;font:700 17px Rajdhani,sans-serif;touch-action:none;cursor:pointer}
 .btn.fire{border-color:#ff6a45;background:#ff5a3c40}
 .btn.on{background:#ffffff40;transform:scale(.95)}
-.btn:focus-visible,.play:focus-visible,#mute:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-#mute{position:absolute;top:50px;right:14px;pointer-events:auto;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid #fff5;background:#0006;color:#fff;font:700 14px Rajdhani,sans-serif;cursor:pointer}
+.btn:focus-visible,.play:focus-visible,#mute:focus-visible,#music:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+#mute,#music{position:absolute;top:50px;right:14px;pointer-events:auto;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid #fff5;background:#0006;color:#fff;font:700 14px Rajdhani,sans-serif;cursor:pointer}
 #stick{position:fixed;left:22px;bottom:22px;width:150px;height:150px;border-radius:50%;pointer-events:none;opacity:0;transition:opacity .3s;
  background:radial-gradient(circle,#0b3d2e99 0 52%,#0b3d2ecc 53% 64%,#00000066 65%);border:4px solid var(--gold);box-shadow:0 0 18px #e7b84a66,inset 0 0 22px #0008}
 #stick::before,#stick::after{content:'';position:absolute;left:50%;top:50%;background:#e7b84a55}
@@ -56,8 +56,11 @@ h2{font:clamp(32px,7vw,48px)/1.05 'Russo One',sans-serif;margin:0;color:#fff}
 .stats{display:flex;gap:22px;justify-content:center;margin:14px 0 4px;font-weight:700}
 .stats b{display:block;font:34px/1 'Russo One',sans-serif;color:var(--gold)}
 .best{font-weight:700;opacity:.9;margin-top:12px}
+.dl{display:inline-block;margin-top:14px;padding:10px 18px;min-height:44px;border-radius:999px;border:1px solid #e7b84a;color:#ffe2a0;font-weight:700;text-decoration:none;background:#0008}
+.dl:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 #load{position:fixed;inset:0;display:grid;place-items:center;font:700 20px Rajdhani,sans-serif;background:#151a20}
 .hide{display:none!important}
+#music{top:100px}
 @media (max-width:520px){.gauge .row{font-size:24px;gap:12px}.btn{width:72px;height:72px}.bar{width:110px}#stick{width:136px;height:136px;left:16px;bottom:18px}}
 .bar.hp i{background:linear-gradient(90deg,#e0442f,#f2c14e 50%,#5bd16a)}
 @media (prefers-reduced-motion:reduce){#hud,#flash{transition:none}}
@@ -74,6 +77,7 @@ h2{font:clamp(32px,7vw,48px)/1.05 'Russo One',sans-serif;margin:0;color:#fff}
     <div class="brand">MUSHTARI FIGHT</div>
   </div>
   <button id="mute" type="button">Awaaz: On</button>
+  <button id="music" type="button">Music: On</button>
   <div id="flash"></div><div id="warn">Dushman aa rahe hain!</div><div id="mks"></div>
   <div class="gauge">
     <div class="row"><div><span id="kts">0</span><small>KTS</small></div><div><span id="ft">0</span><small>FT</small></div></div>
@@ -93,6 +97,7 @@ h2{font:clamp(32px,7vw,48px)/1.05 'Russo One',sans-serif;margin:0;color:#fff}
     <div class="keys"><div>Mobile: neeche baayein joystick se jet ghumao</div><div>FIRE: goli</div><div>BOOST: tez raftaar</div><div>Computer: Arrows/WASD, Space, Shift</div></div>
     <button class="play" id="go" type="button">Uraan shuru karo</button>
     <div class="best" id="best1"></div>
+    <a class="dl" id="dl" href="https://github.com/mushtari1/mushtari-videos/raw/main/games/mushtari-fight/Mushtari-Fight.apk">Android app download karein (APK)</a>
   </div>
 </div>
 <div class="panel hide" id="over">
@@ -378,6 +383,49 @@ function audioInit() {
     src.connect(engF).connect(engG).connect(AC.destination); src.start();
   } catch (e) { AC = null; }
 }
+/* ---------- background music: an original action loop made in the page (A minor, 128 BPM) ---------- */
+let musicOn = true, mGain = null, mDelay = null, white = null, mTimer = null, mStep = 0, mNext = 0;
+try { musicOn = localStorage.getItem('mushtariFightMusic') !== 'off'; } catch (e) {}
+const BPM = 128, S16 = 60 / BPM / 4;
+const PROG = [{ r: 45, c: [0, 3, 7, 12] }, { r: 41, c: [0, 4, 7, 12] }, { r: 48, c: [0, 4, 7, 12] }, { r: 43, c: [0, 4, 7, 12] }];
+const ARP = [0, 1, 2, 3, 2, 1, 0, 2, 0, 1, 2, 3, 3, 2, 1, 2], BASS = [1, 0, 1, 1, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 1, 0];
+const mf = m => 440 * Math.pow(2, (m - 69) / 12);
+function env(g, t, a, d, v) { g.gain.setValueAtTime(.0001, t); g.gain.linearRampToValueAtTime(v, t + a); g.gain.exponentialRampToValueAtTime(.0001, t + a + d); }
+function mOsc(type, f, t, a, d, v, cut, out) {
+  const o = AC.createOscillator(), g = AC.createGain(); o.type = type; o.frequency.setValueAtTime(f, t);
+  let n = o; if (cut) { const fl = AC.createBiquadFilter(); fl.type = 'lowpass'; fl.frequency.value = cut; o.connect(fl); n = fl; }
+  n.connect(g).connect(out || mGain); env(g, t, a, d, v); o.start(t); o.stop(t + a + d + .05); return o;
+}
+function mNoise(t, d, v, type, f) {
+  const s = AC.createBufferSource(), fl = AC.createBiquadFilter(), g = AC.createGain();
+  s.buffer = white; fl.type = type; fl.frequency.value = f; s.connect(fl).connect(g).connect(mGain);
+  env(g, t, .002, d, v); s.start(t, Math.random() * 1.5); s.stop(t + d + .05);
+}
+function mNote(step, t) {
+  const bar = Math.floor(step / 16) % 4, i = step % 16, ch = PROG[bar], intense = state === 'play';
+  if (i % 4 === 0) { const o = AC.createOscillator(), g = AC.createGain(); o.frequency.setValueAtTime(150, t); o.frequency.exponentialRampToValueAtTime(42, t + .14); o.connect(g).connect(mGain); env(g, t, .002, .22, .9); o.start(t); o.stop(t + .3); }
+  if (i === 4 || i === 12) { mNoise(t, .16, .35, 'bandpass', 1900); mOsc('triangle', 190, t, .002, .09, .25); }
+  if (i % 2 === 0) mNoise(t, i % 4 === 2 ? .06 : .025, i % 4 === 2 ? .14 : .06, 'highpass', 7500);
+  if (BASS[i]) mOsc('sawtooth', mf(ch.r), t, .005, S16 * 1.6, .22, 520);
+  if (i === 0) for (const k of [12, ch.c[1] + 12, 19]) { mOsc('sawtooth', mf(ch.r + k) * 1.003, t, .35, S16 * 15, .028, 900); mOsc('sawtooth', mf(ch.r + k) * .997, t, .35, S16 * 15, .028, 900); }
+  if (intense || i % 2 === 0) mOsc('square', mf(ch.r + 24 + ch.c[ARP[i]]), t, .004, S16 * .9, intense ? .05 : .03, 2600, mDelay);
+}
+function musicTick() {
+  if (!AC) return;
+  while (mNext < AC.currentTime + .12) { mNote(mStep, mNext); mNext += S16; mStep++; }
+}
+function musicStart() {
+  if (!AC || mTimer || !musicOn) return;
+  if (!mGain) {
+    mGain = AC.createGain(); mGain.gain.value = .32; mGain.connect(AC.destination);
+    const len = AC.sampleRate * 2; white = AC.createBuffer(1, len, AC.sampleRate); const d = white.getChannelData(0); for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+    const dl = AC.createDelay(), fb = AC.createGain(), wet = AC.createGain(); dl.delayTime.value = S16 * 3; fb.gain.value = .32; wet.gain.value = .5;
+    mDelay = AC.createGain(); mDelay.connect(mGain); mDelay.connect(dl); dl.connect(fb).connect(dl); dl.connect(wet).connect(mGain);
+  }
+  mNext = AC.currentTime + .08; mTimer = setInterval(musicTick, 25);
+}
+function musicStop() { clearInterval(mTimer); mTimer = null; }
+document.addEventListener('visibilitychange', () => { if (!AC) return; if (document.hidden) AC.suspend(); else AC.resume(); });
 function tone(f1, f2, dur, type, vol) {
   if (!AC || muted) return;
   const o = AC.createOscillator(), g = AC.createGain(), t = AC.currentTime;
@@ -425,6 +473,12 @@ function holdBtn(el, set) {
   el.addEventListener('contextmenu', e => e.preventDefault());
 }
 holdBtn($('bFire'), v => bFire = v); holdBtn($('bBoost'), v => bBoost = v);
+$('music').textContent = musicOn ? 'Music: On' : 'Music: Off';
+$('music').addEventListener('click', () => {
+  musicOn = !musicOn; $('music').textContent = musicOn ? 'Music: On' : 'Music: Off';
+  try { localStorage.setItem('mushtariFightMusic', musicOn ? 'on' : 'off'); } catch (e) {}
+  if (musicOn) musicStart(); else musicStop();
+});
 $('mute').addEventListener('click', () => { muted = !muted; $('mute').textContent = muted ? 'Awaaz: Off' : 'Awaaz: On'; });
 
 /* ---------- game state ---------- */
@@ -438,7 +492,7 @@ function flash(txt) { const f = $('flash'); f.textContent = txt; f.style.opacity
 function bestText() { return best ? 'Aap ka best: ' + best : ''; }
 
 function begin() {
-  audioInit(); if (AC && AC.state === 'suspended') AC.resume();
+  audioInit(); if (AC && AC.state === 'suspended') AC.resume(); musicStart();
   rings = removeAll(rings); drones = removeAll(drones); bullets = removeAll(bullets); enemies = removeAll(enemies); eBullets = removeAll(eBullets);
   hp = 100; nEnemy = 0; enemyT = 1.2;
   P.set(pathX(P.z), Math.max(45, H(pathX(P.z), P.z) + 30), P.z);
@@ -659,6 +713,7 @@ addEventListener('resize', resize);
 function start(data) {
   best = Math.max(best, +(data && data.best) || 0);
   $('best1').textContent = bestText();
+  if (location.protocol === 'file:') $('dl').classList.add('hide');  // inside the Android app
   window.claude?.hot?.snapshot?.(() => ({ best }));
   resize();
   terrain(P.z, 0);
