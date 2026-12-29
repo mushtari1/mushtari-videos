@@ -121,6 +121,22 @@
    "liq_total": null,
    "style": "still picture reel + soft music",
    "recheck": "GATE OK (tech only)"
+  },
+  {
+   "date": "2026-12-29",
+   "file": "trader/market/2026-12-29-market-update.mp4",
+   "ig_media": "18141923947641493",
+   "ig_comment": "18424724077091230",
+   "ig_story": "18113832995126478",
+   "btc": 48307,
+   "gold": 3592.31,
+   "dxy": 106.45,
+   "kse100": 167051.29,
+   "kse_pct": 0.19,
+   "kse_sources": "APP, ARY News, Business Recorder",
+   "liq_total": null,
+   "style": "still picture reel + soft music",
+   "recheck": "GATE OK (tech only)"
   }
  ]
 }
