@@ -401,7 +401,7 @@
   {
    "id": "S017",
    "part": "17",
-   "slug": "hamza-umar",
+   "slug": "hamza-umar-ka-islam",
    "title": "Hazrat Hamza (RA) aur Hazrat Umar (RA) ka Islam",
    "place": "MAKKAH · c. 616 CE",
    "sources": [
@@ -409,7 +409,12 @@
     "Sahih Bukhari 3863-3865"
    ],
    "notes": "Companions never shown.",
-   "status": "todo"
+   "status": "rendered",
+   "file": "seerat/S017-hamza-umar-ka-islam.mp4",
+   "script": "auto/seerat/S017-hamza-umar-ka-islam.json",
+   "story": "seerat/S017-story.jpg",
+   "duration": 72.4,
+   "rendered": "2026-12-29"
   },
   {
    "id": "S018",
