@@ -20,6 +20,9 @@ Graphics: gradient sky with sun and haze matched to the fog, drifting clouds, wa
 sun glitter, shore foam), PBR materials with an environment map made from the sky, procedural asphalt/plaster/paver
 textures with normal maps, rounded cars with turning wheels and glowing head/tail lights, sun shadows that follow the
 player, and a self-written post-processing pass (bloom, ACES filmic tone mapping, warm grade, vignette, speed blur).
+People are friendly 3D cartoon characters (round shapes, big heads and eyes that blink, soft toon shading with a rim
+light); women's dupatta covers the hair on all sides. Visible people are packed into shared instanced meshes every frame,
+so people out of sight cost nothing.
 HIGH/LOW switch on the menu and in the game (saved): LOW has no post-processing, no shadows and fewer clouds; weak phones
 start on LOW automatically.
 
