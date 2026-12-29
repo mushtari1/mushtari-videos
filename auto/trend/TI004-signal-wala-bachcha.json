@@ -1,0 +1,197 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "emotional",
+ "music_volume": 0.16,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Cinematic realistic photography of a Pakistani city (Karachi) at evening and night, warm emotional light, vertical 9:16, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "length": [
+  50,
+  75
+ ],
+ "series": "سبق",
+ "subtitle": "",
+ "id": "TI004",
+ "slug": "signal-wala-bachcha",
+ "title": "سگنل والا بچہ",
+ "part": "شکر",
+ "yt_title": "Signal Wala Bachcha | Har Haal Mein Shukr #shorts",
+ "note": "User 2026-12-30 sent a reel on gratitude (rich man in car vs. poor outside, blessings as a test). Topic only: our own original first-person story and words, fictional. User asked: Afroz IG + YT and Mushtari Neki, ending line 'Har haal mein Allah ka shukr ada karna chahiye, jis haal mein Allah Pak rakhta hai.'",
+ "sources": [
+  "Quran 93:10 (read 2026-12-30 from github.com/fawazahmed0/quran-api urd-fatehmuhammadja + eng-ummmuhammad): and the one who asks, do not repel him",
+  "Quran 14:7 (read): if you are grateful I will surely increase you"
+ ],
+ "outro": {
+  "text": "ہر حال میں اللہ کا شکر ادا کرنا چاہیے، جس حال میں اللہ پاک رکھتا ہے۔",
+  "roman": "Har haal mein Allah ka SHUKR ada karna chahiye, jis haal mein Allah Pak rakhta hai.",
+  "hl": [
+   "shukr"
+  ],
+  "big1": "ہر حال میں",
+  "big2": "الحمدللہ",
+  "line": "افروز مرچنٹ",
+  "img_from_scene": 10,
+  "say": "हर हाल में अल्लाह का शुक्र अदा करना चाहिए, जिस हाल में अल्लाह पाक रखता है।"
+ },
+ "scenes": [
+  {
+   "text": "سگنل پر میری گاڑی رکی۔ اندر AC چل رہا تھا، اور شیشے کے باہر ایک بچہ کھڑا تھا۔",
+   "roman": "Signal par meri gaadi ruki. Andar AC chal raha tha, aur sheeshe ke bahar ek BACHCHA khada tha.",
+   "hl": [
+    "bachcha"
+   ],
+   "move": "in",
+   "img": "The inside of a car at a red traffic signal at dusk, the closed side window glass with soft raindrops, blurred city lights and a red signal outside, warm dashboard glow. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "traffic hum",
+   "say": "सिग्नल पर मेरी गाड़ी रुकी। अंदर ए सी चल रहा था, और शीशे के बाहर एक बच्चा खड़ा था।"
+  },
+  {
+   "text": "اس کے پاس موتیے کے گجرے تھے۔ میں نے شیشہ اوپر کر دیا۔",
+   "roman": "Us ke paas motiye ke GAJRE the. Main ne sheesha upar kar diya.",
+   "hl": [
+    "gajre"
+   ],
+   "move": "out",
+   "img": "Strings of white jasmine flower garlands hanging from a thin wooden stick, pressed against a closed car window from outside, street lights blurred behind. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "window closing",
+   "say": "उस के पास मोतिए के गजरे थे। मैं ने शीशा ऊपर कर दिया।"
+  },
+  {
+   "text": "سگنل ہرا ہوا، گاڑی چل پڑی… مگر وہ آنکھیں ساتھ چلتی رہیں۔",
+   "roman": "Signal hara hua, gaadi chal padi… magar woh AANKHEIN saath chalti rahin.",
+   "hl": [
+    "aankhein"
+   ],
+   "move": "left",
+   "img": "A green traffic light glowing over a wet city road at night, car tail lights streaking away, lonely mood. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "car driving away",
+   "say": "सिग्नल हरा हुआ, गाड़ी चल पड़ी… मगर वो आँखें साथ चलती रहीं।"
+  },
+  {
+   "text": "گھر پہنچا، فریج کھولا۔ اتنا کھانا تھا کہ آدھا خراب ہو رہا تھا۔",
+   "roman": "Ghar pahuncha, fridge khola. Itna KHANA tha ke aadha kharab ho raha tha.",
+   "hl": [
+    "khana"
+   ],
+   "move": "in",
+   "img": "An open home refrigerator packed full with food boxes, fruit and bottles, cold white light spilling into a dark kitchen at night. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "fridge hum",
+   "say": "घर पहुँचा, फ़्रिज खोला। इतना खाना था कि आधा ख़राब हो रहा था।"
+  },
+  {
+   "text": "تب دل میں ایک سوال اترا: میرے اور اس بچے میں فرق کیا ہے؟",
+   "roman": "Tab dil mein ek sawal utra: mere aur us bachche mein FARQ kya hai?",
+   "hl": [
+    "farq"
+   ],
+   "move": "out",
+   "img": "A quiet dining room at night, one full plate of food on a large empty table, a single warm lamp. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "quiet room tone",
+   "say": "तब दिल में एक सवाल उतरा: मेरे और उस बच्चे में फ़र्क़ क्या है?"
+  },
+  {
+   "text": "نہ میں نے اپنے ماں باپ چنے، نہ اس نے۔ نہ میں نے اپنا گھر چنا، نہ اس نے۔",
+   "roman": "Na main ne apne maa baap chune, na us ne. Na main ne apna GHAR chuna, na us ne.",
+   "hl": [
+    "ghar"
+   ],
+   "move": "in",
+   "img": "Two pairs of footwear side by side on a pavement: shiny new leather shoes and torn worn rubber slippers, soft evening light. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft wind",
+   "say": "न मैं ने अपने माँ बाप चुने, न उस ने। न मैं ने अपना घर चुना, न उस ने।"
+  },
+  {
+   "text": "یہ صرف اللہ کا فیصلہ ہے۔ میں گاڑی میں ہوں، اور وہ فٹ پاتھ پر۔",
+   "roman": "Yeh sirf ALLAH ka faisla hai. Main gaadi mein hoon, aur woh footpath par.",
+   "hl": [
+    "allah"
+   ],
+   "move": "right",
+   "img": "An empty city footpath at night under a yellow street light, a folded old blanket and a small cloth bundle against a wall. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "distant traffic",
+   "say": "ये सिर्फ़ अल्लाह का फ़ैसला है। मैं गाड़ी में हूँ, और वो फ़ुटपाथ पर।"
+  },
+  {
+   "text": "پھر خیال آیا: شاید یہ نعمتیں انعام نہیں، امتحان ہیں۔",
+   "roman": "Phir khayal aaya: shayad yeh ne'matein inaam nahi, IMTIHAAN hain.",
+   "hl": [
+    "imtihaan"
+   ],
+   "move": "in",
+   "img": "Car keys, a leather wallet and a smartphone lying on a dark wooden table under a single warm light, cinematic. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "clock ticking",
+   "say": "फिर ख़याल आया: शायद ये नेमतें इनाम नहीं, इम्तिहान हैं।"
+  },
+  {
+   "text": "کہ اللہ دیکھے، میں اس کی مخلوق کے ساتھ کیا کرتا ہوں۔",
+   "roman": "Ke Allah dekhe, main us ki MAKHLOOQ ke saath kya karta hoon.",
+   "hl": [
+    "makhlooq"
+   ],
+   "move": "out",
+   "img": "A busy old city street at dawn seen from above, rows of small houses and rooftops, soft golden light. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "morning birds",
+   "say": "कि अल्लाह देखे, मैं उस की मख़लूक़ के साथ क्या करता हूँ।"
+  },
+  {
+   "text": "قرآن میں اللہ فرماتا ہے: اور مانگنے والے کو جھڑکی نہ دینا۔ (سورۃ الضحیٰ)",
+   "roman": "Quran mein Allah farmata hai: aur maangne wale ko JHIDKI na dena. (Surah Ad-Duha 93:10)",
+   "hl": [
+    "jhidki"
+   ],
+   "move": "in",
+   "img": "A closed Quran with a green cloth cover resting on a carved wooden rehal stand, soft morning light from a window. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft wind",
+   "say": "क़ुरआन में अल्लाह फ़रमाता है: और माँगने वाले को झिड़की न देना।"
+  },
+  {
+   "text": "اور فرمایا: اگر شکر کرو گے، تو میں تمہیں اور زیادہ دوں گا۔ (سورۃ ابراہیم)",
+   "roman": "Aur farmaya: agar SHUKR karoge, to main tumhein aur zyada doon ga. (Surah Ibrahim 14:7)",
+   "hl": [
+    "shukr"
+   ],
+   "move": "left",
+   "img": "Sunrise over the rooftops of a Pakistani city, golden rays through light clouds, peaceful and hopeful. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "morning birds",
+   "say": "और फ़रमाया: अगर शुक्र करोगे, तो मैं तुम्हें और ज़्यादा दूँ गा।"
+  },
+  {
+   "text": "اگلی شام میں اسی سگنل پر رکا۔ اس بار میں نے شیشہ نیچے کیا۔",
+   "roman": "Agli shaam main usi signal par ruka. Is baar main ne sheesha NEECHE kiya.",
+   "hl": [
+    "neeche"
+   ],
+   "move": "in",
+   "img": "A car side window rolled fully down at a red traffic signal at golden evening, warm light flowing into the car. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "window opening",
+   "say": "अगली शाम मैं उसी सिग्नल पर रुका। इस बार मैं ने शीशा नीचे किया।"
+  },
+  {
+   "text": "سارے گجرے خرید لیے۔ اس کی مسکراہٹ… میری ساری دولت سے قیمتی تھی۔",
+   "roman": "Saare gajre khareed liye. Us ki MUSKURAHAT… meri saari daulat se qeemti thi.",
+   "hl": [
+    "muskurahat"
+   ],
+   "move": "out",
+   "img": "Many white jasmine garlands lying on the passenger seat of a car in warm golden evening light, a few petals scattered. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft wind",
+   "say": "सारे गजरे ख़रीद लिए। उस की मुस्कुराहट… मेरी सारी दौलत से क़ीमती थी।"
+  }
+ ]
+}
