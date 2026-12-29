@@ -1,0 +1,43 @@
+{
+ "series": "Ziyarat-e-Makkah (Season 1)",
+ "channel": "Makkah Madinah YouTube (NOT connected in Windsor yet, 2026-12-29)",
+ "episodes": [
+  {
+   "id": "ZY001",
+   "slug": "masjid-al-haram",
+   "title": "Masjid al-Haram",
+   "status": "posted_manually",
+   "file": "ziyarat/ZY001-masjid-al-haram.mp4",
+   "script": "auto/ziyarat/ZY001-masjid-al-haram.json",
+   "youtube_text": "auto/ziyarat/ZY001-youtube.txt",
+   "posted_note": "User uploaded it himself to the Makkah Madinah YouTube channel (2026-12-29). No video id known."
+  },
+  {
+   "id": "ZY002",
+   "slug": "jabal-e-noor-ghar-e-hira",
+   "title": "Jabal-e-Noor aur Ghar-e-Hira",
+   "status": "posted_manually",
+   "file": "ziyarat/ZY002-jabal-e-noor-ghar-e-hira.mp4",
+   "script": "auto/ziyarat/ZY002-jabal-e-noor-ghar-e-hira.json",
+   "youtube_text": "auto/ziyarat/ZY002-youtube.txt",
+   "posted_note": "User uploaded it himself (2026-12-29). User kept the saved pictures ('Nai sai hai'), no real-photo redo."
+  },
+  {
+   "id": "ZY003",
+   "slug": "jabal-e-thawr-ghar-e-thawr",
+   "title": "Jabal-e-Thawr aur Ghar-e-Thawr",
+   "status": "rendered",
+   "file": "ziyarat/ZY003-jabal-e-thawr-ghar-e-thawr.mp4",
+   "script": "auto/ziyarat/ZY003-jabal-e-thawr-ghar-e-thawr.json",
+   "youtube_text": "auto/ziyarat/ZY003-youtube.txt",
+   "gate": "GATE: OK 98% (2026-12-29)",
+   "upload_rule": "User 2026-12-29: 'part 3 phir kal se aap upload karna jab channel jud jaye'. Upload ONLY after get_connectors shows the Makkah Madinah YouTube channel; run upload_gate first; YouTube only (title/description from youtube_text)."
+  },
+  {
+   "id": "ZY004",
+   "slug": "jannat-ul-mualla",
+   "title": "Jannat-ul-Mualla",
+   "status": "todo"
+  }
+ ]
+}

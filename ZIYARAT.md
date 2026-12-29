@@ -12,3 +12,8 @@ Rules: history only from the Quran, Sahih Bukhari/Muslim and well-known seerah b
 no people shown (no Prophet ﷺ, Sahaba, family, angels); no invented virtues or "dua yahan zaroor qubool" claims unless Sahih;
 pictures: real photos with free licences (Wikimedia Commons, credit in the description) or saved scenery, never a wrong-looking AI Kaaba/Masjid;
 Laksh voice only, Arabic not voiced; talaffuz_run + upload gate before posting. Not on Afroz/Trader/Wafa.
+
+## Status 2026-12-29
+- ZY001 Masjid al-Haram and ZY002 Jabal-e-Noor: made as samples, the user uploaded both himself.
+- ZY003 Jabal-e-Thawr: rendered, gate OK. The user: upload it from tomorrow once the channel is connected in Windsor (check get_connectors first). Plan: auto/ziyarat_plan.json.
+- No daily task yet: ask the user before creating one. Today's other schedules run unchanged.
