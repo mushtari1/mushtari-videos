@@ -1,0 +1,198 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "emotional",
+ "music_volume": 0.16,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Cinematic realistic photography of an old Pakistani family home and small town, warm emotional light, vertical 9:16, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "length": [
+  50,
+  75
+ ],
+ "series": "سبق",
+ "subtitle": "",
+ "id": "TI003",
+ "slug": "yateem-ka-hissa",
+ "title": "یتیم کا حصہ",
+ "part": "امانت",
+ "yt_title": "",
+ "note": "Instagram trend agent 2026-12-30: first-person 'Main ne...' stories where the narrator held back someone's right lead afrozmerchant (dost ka qarz 1,621 views/34 shares/11 saves; mulazim ki tankhwah 1,590/121 likes/176 shares). Topic: an orphan nephew's share of his late father's shop. Different from YouTube topics. Original story, fictional characters. Google Trends PK today: cricket, phones, weather (not usable).",
+ "sources": [
+  "Quran 4:10 (read 2026-12-30 from github.com/fawazahmed0/quran-api eng-ummmuhammad + urd-fatehmuhammadja): those who devour the property of orphans unjustly are only consuming fire into their bellies",
+  "Quran 4:2 (read): give the orphans their property; do not consume it into your own",
+  "Instagram afrozmerchant last 30 days (Windsor, 2026-12-30)"
+ ],
+ "outro": {
+  "text": "ایسی اور سبق والی کہانیوں کے لیے Afroz Merchant کو follow کریں۔",
+  "roman": "Aisi aur sabaq wali kahaniyon ke liye Afroz Merchant ko follow karein.",
+  "hl": [
+   "follow"
+  ],
+  "big1": "سبق",
+  "big2": "یتیم کا حصہ",
+  "line": "افروز مرچنٹ",
+  "img_from_scene": 12,
+  "say": "ऐसी और सबक़ वाली कहानियों के लिए अफ़रोज़ मर्चेंट को फ़ॉलो करें।"
+ },
+ "scenes": [
+  {
+   "text": "بھائی کے جنازے کے تیسرے دن، میں نے اس کی دکان کی چابی اپنی جیب میں ڈال لی۔",
+   "roman": "Bhai ke janaze ke teesre din, main ne us ki dukaan ki CHAABI apni jeb mein daal li.",
+   "hl": [
+    "chaabi"
+   ],
+   "move": "in",
+   "img": "An old brass shop key on a long iron ring lying on a dusty wooden shop counter, a closed metal shutter behind, dim evening light No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "keys jingling",
+   "say": "भाई के जनाज़े के तीसरे दिन, मैं ने उस की दुकान की चाबी अपनी जेब में डाल ली।"
+  },
+  {
+   "text": "بھابھی نے کہا: یہ عثمان کا حصہ ہے۔ میں نے کہا: بچہ ہے، میں سنبھال لوں گا۔",
+   "roman": "Bhabhi ne kaha: yeh Usman ka hissa hai. Main ne kaha: bachcha hai, main SAMBHAL loon ga.",
+   "hl": [
+    "sambhal"
+   ],
+   "move": "out",
+   "img": "A small worn child's school bag and a pair of tiny sandals beside the open wooden door of a modest Pakistani house, soft grey morning light No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "quiet room tone",
+   "say": "भाभी ने कहा: ये उस्मान का हिस्सा है। मैं ने कहा: बच्चा है, मैं संभाल लूँ गा।"
+  },
+  {
+   "text": "پھر دکان کا بورڈ بدلا۔ بھائی کا نام اترا، اور میرا نام لگ گیا۔",
+   "roman": "Phir dukaan ka board badla. Bhai ka naam utra, aur MERA naam lag gaya.",
+   "hl": [
+    "mera"
+   ],
+   "move": "in",
+   "img": "A small old bazaar shop with its metal shutter half open, a wooden ladder leaning on the plain wall above it, afternoon light. No people, no faces, no hands, no text, no letters, no signboards with writing, no logos anywhere.",
+   "reuse": false,
+   "sfx": "hammer knocks",
+   "say": "फिर दुकान का बोर्ड बदला। भाई का नाम उतरा, और मेरा नाम लग गया।"
+  },
+  {
+   "text": "بھابھی سلائی کر کے عثمان کو پڑھاتی رہیں۔ میں نے کبھی حساب نہیں دیا۔",
+   "roman": "Bhabhi silai kar ke Usman ko padhati rahin. Main ne kabhi HISAAB nahi diya.",
+   "hl": [
+    "hisaab"
+   ],
+   "move": "left",
+   "img": "An old hand sewing machine with half-stitched cloth on a small table at night, a lantern and a child's school books beside it No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "sewing machine rattle",
+   "say": "भाभी सिलाई कर के उस्मान को पढ़ाती रहीं। मैं ने कभी हिसाब नहीं दिया।"
+  },
+  {
+   "text": "ہر عید پر عثمان آتا، سلام کرتا… اور میں نظریں چرا لیتا۔",
+   "roman": "Har Eid par Usman aata, salaam karta… aur main NAZREIN chura leta.",
+   "hl": [
+    "nazrein"
+   ],
+   "move": "in",
+   "img": "A plate of Eid sweets and a glass of sheer khurma untouched on a table near an open door, festive lights outside, a little lonely No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "distant Eid greetings",
+   "say": "हर ईद पर उस्मान आता, सलाम करता… और मैं नज़रें चुरा लेता।"
+  },
+  {
+   "text": "پندرہ سال بعد مجھے دل کا دورہ پڑا۔ بیٹے باہر ملک میں تھے، کوئی نہیں آیا۔",
+   "roman": "Pandrah saal baad mujhe DIL ka daura pada. Bete bahar mulk mein the, koi nahi aaya.",
+   "hl": [
+    "dil"
+   ],
+   "move": "out",
+   "img": "An empty hospital corridor at night with one empty plastic chair under a cold white light No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "hospital heart monitor beeping",
+   "say": "पंद्रह साल बाद मुझे दिल का दौरा पड़ा। बेटे बाहर मुल्क में थे, कोई नहीं आया।"
+  },
+  {
+   "text": "تیسری رات ایک نوجوان ڈاکٹر نے میری فائل اٹھائی… وہ عثمان تھا۔",
+   "roman": "Teesri raat ek naujawan doctor ne meri file uthayi… woh USMAN tha.",
+   "hl": [
+    "usman"
+   ],
+   "move": "in",
+   "img": "A hospital patient file folder and a stethoscope resting on a white bed sheet under soft night light No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "paper rustle",
+   "say": "तीसरी रात एक नौजवान डॉक्टर ने मेरी फ़ाइल उठाई… वो उस्मान था।"
+  },
+  {
+   "text": "اس نے میرا ہاتھ تھاما: چچا، ابو کہتے تھے، آپ میرے دوسرے باپ ہیں۔",
+   "roman": "Us ne mera haath thaama: Chacha, Abbu kehte the, aap mere DOOSRE BAAP hain.",
+   "hl": [
+    "doosre baap"
+   ],
+   "move": "left",
+   "img": "A hospital room window at dawn, soft pink light falling on a small vase of fresh flowers on the bedside table No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft morning birds",
+   "say": "उस ने मेरा हाथ थामा: चचा, अब्बू कहते थे, आप मेरे दूसरे बाप हैं।"
+  },
+  {
+   "text": "جس کا حق کھایا تھا، وہی میری جان بچا رہا تھا۔",
+   "roman": "Jis ka HAQ khaya tha, wohi meri jaan bacha raha tha.",
+   "hl": [
+    "haq"
+   ],
+   "move": "in",
+   "img": "A heart monitor glowing green beside an empty hospital bed at night, calm steady line No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "heart monitor beeping slowly",
+   "say": "जिस का हक़ खाया था, वही मेरी जान बचा रहा था।"
+  },
+  {
+   "text": "اللہ قرآن میں فرماتا ہے: جو لوگ یتیموں کا مال ناحق کھاتے ہیں، وہ اپنے پیٹ میں آگ بھرتے ہیں۔",
+   "roman": "Allah Quran mein farmata hai: jo log yateemon ka maal nahaq khate hain, woh apne pet mein AAG bharte hain. (Surah An-Nisa 4:10)",
+   "hl": [
+    "aag"
+   ],
+   "move": "out",
+   "img": "neki-a-closed-quran-on-a-wooden-b37e0f.jpg",
+   "sfx": "soft wind",
+   "say": "अल्लाह क़ुरआन में फ़रमाता है: जो लोग यतीमों का माल नाहक़ खाते हैं, वो अपने पेट में आग भरते हैं।",
+   "reuse_img": "neki-a-closed-quran-on-a-wooden-b37e0f.jpg"
+  },
+  {
+   "text": "گھر آتے ہی دکان کے کاغذ عثمان کے نام کروائے، پندرہ سال کے حساب کے ساتھ۔",
+   "roman": "Ghar aate hi dukaan ke kaghaz Usman ke naam karwaye, pandrah saal ke HISAAB ke saath.",
+   "hl": [
+    "hisaab"
+   ],
+   "move": "in",
+   "img": "A neat stack of property papers tied with a red ribbon, an old ledger and a fountain pen on a wooden desk, warm lamp light No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "pen writing",
+   "say": "घर आते ही दुकान के काग़ज़ उस्मान के नाम करवाए, पंद्रह साल के हिसाब के साथ।"
+  },
+  {
+   "text": "بورڈ پر پھر بھائی کا نام لگا… اور برسوں بعد مجھے سکون کی نیند آئی۔",
+   "roman": "Board par phir bhai ka naam laga… aur barson baad mujhe SUKOON ki neend aayi.",
+   "hl": [
+    "sukoon"
+   ],
+   "move": "up",
+   "img": "A small old bazaar shop at sunrise with its metal shutter rolled up, warm golden light on the empty clean counter No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "morning bazaar ambience",
+   "say": "बोर्ड पर फिर भाई का नाम लगा… और बरसों बाद मुझे सुकून की नींद आई।"
+  },
+  {
+   "text": "سبق: یتیم کا مال امانت ہے۔ کسی کا حق دبایا ہے، تو آج ہی لوٹا دیں۔",
+   "roman": "Sabaq: yateem ka maal AMANAT hai. Kisi ka haq dabaya hai, to aaj hi lauta dein.",
+   "hl": [
+    "amanat"
+   ],
+   "move": "in",
+   "img": "A calm sunrise over the rooftops of an old Pakistani town, birds in the sky No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "calm morning wind",
+   "say": "सबक़: यतीम का माल अमानत है। किसी का हक़ दबाया है, तो आज ही लौटा दें।"
+  }
+ ]
+}
