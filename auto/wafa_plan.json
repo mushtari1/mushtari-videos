@@ -356,12 +356,24 @@
   {
    "id": "020",
    "topic": "ماں",
-   "status": "rendered",
+   "status": "posted",
    "file": "wafa/020-maa-ki-raatein.mp4",
    "script": "auto/wafa/020-maa-ki-raatein.json",
    "duration": 14.1,
    "rendered_date": "2026-12-29",
-   "note": "Original 2 ashaar; Laksh voice; pictures free (sd-turbo roti plate + reused 019 diya picture), Gemini $0; RECHECK GATE OK 100%"
+   "note": "Original 2 ashaar; Laksh voice; pictures free (sd-turbo roti plate + reused 019 diya picture), Gemini $0; RECHECK GATE OK 100%; posted by the daily 10:42 PM task (IG+FB+YT, teaser stories IG+FB), upload gate OK; no new comments to reply",
+   "date": "2026-12-29",
+   "slug": "maa-ki-raatein",
+   "ig_media": "17975024264970113",
+   "ig_first_comment": "17934741933180788",
+   "ig_story": "18129042310928618",
+   "ig_user_tags": [
+    "afrozmerchant",
+    "mushtarieneki"
+   ],
+   "youtube": "https://www.youtube.com/watch?v=PTPoSawZc9w",
+   "fb_post": "107850922254910_1156128294097194",
+   "fb_story": "5592063827685672"
   }
  ]
 }
