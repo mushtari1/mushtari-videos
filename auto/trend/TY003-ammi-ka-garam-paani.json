@@ -1,0 +1,191 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "emotional",
+ "music_volume": 0.16,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Cinematic realistic photography of a modest Pakistani home, warm lamp light and soft morning sun, vertical 9:16, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "length": [
+  55,
+  82
+ ],
+ "series": "سبق",
+ "subtitle": "",
+ "id": "TY003",
+ "slug": "ammi-ka-garam-paani",
+ "title": "امی کا گرم پانی",
+ "part": "ایک ماں کی سردی",
+ "yt_title": "Har Sardi Ammi Hamare Liye Paani Garam Karti… Aur Khud Thande Paani Se Wuzu | Sabaq #shorts",
+ "note": "Trend 2026-12-29: winter (sardi) emotional stories hot on YouTube this week (689,918 in 3 weeks, 303,083 in 8 days, 223,046 in 5 days, 114,033 in 6 days). Original first-person story, no real people, no copy of any channel's title, characters or plot. Hadith Sahih Bukhari 5971 read from auto/hadith/bukhari/5971.json. All pictures without people.",
+ "sources": [
+  "auto/hadith/bukhari/5971.json (Sahih Bukhari 5971, Abu Huraira: teri maa, teri maa, teri maa, phir tera baap)",
+  "YouTube search 2026-12-29 (titles and view counts only)"
+ ],
+ "scenes": [
+  {
+   "text": "بیس سال، ہر سردی، امی ہمارے لیے پانی گرم کرتی رہیں… اور خود ٹھنڈے پانی سے وضو کرتی تھیں۔",
+   "roman": "Bees saal, har sardi, Ammi hamare liye paani GARAM karti rahin… aur khud THANDE paani se wuzu karti thin.",
+   "say": "बीस साल, हर सर्दी, अम्मी हमारे लिए पानी गरम करती रहीं… और ख़ुद ठंडे पानी से वुज़ू करती थीं।",
+   "hl": [
+    "garam",
+    "thande"
+   ],
+   "move": "in",
+   "sfx": "soft cinematic whoosh",
+   "img": "A steaming steel water pot on a small gas stove in a modest Pakistani kitchen before dawn, blue flame, foggy window, warm bulb, emotional cinematic mood. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sticker": "follow"
+  },
+  {
+   "text": "ہمارے گھر گیزر نہیں تھا۔ فجر سے پہلے چولہے پر بڑا سا پتیلا چڑھ جاتا۔",
+   "roman": "Hamare ghar GEYSER nahi tha. Fajr se pehle choolhe par bara sa PATEELA charh jaata.",
+   "say": "हमारे घर गीज़र नहीं था। फ़ज्र से पहले चूल्हे पर बड़ा सा पतीला चढ़ जाता।",
+   "hl": [
+    "geyser",
+    "pateela"
+   ],
+   "move": "out",
+   "sfx": "soft piano note",
+   "img": "A big dented aluminium cooking pot heating on an old gas stove in a dark kitchen, wall clock showing early morning, cold blue light from the window, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "میں، ابو اور چھوٹی بہن، سب گرم پانی سے نہاتے، گرم پانی سے وضو کرتے۔",
+   "roman": "Main, Abbu aur chhoti behen, sab garam paani se nahaate, garam paani se WUZU karte.",
+   "say": "मैं, अब्बू और छोटी बहन, सब गरम पानी से नहाते, गरम पानी से वुज़ू करते।",
+   "hl": [
+    "wuzu"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "A plastic bucket of steaming hot water with a mug in a simple tiled Pakistani bathroom, steam rising, warm light, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "ایک صبح گیس کا پریشر بہت کم تھا۔ پانی مشکل سے ایک بالٹی گرم ہوا۔",
+   "roman": "Ek subah GAS ka pressure bohat kam tha. Paani mushkil se EK BAALTI garam hua.",
+   "say": "एक सुबह गैस का प्रेशर बहुत कम था। पानी मुश्किल से एक बाल्टी गरम हुआ।",
+   "hl": [
+    "gas",
+    "ek baalti"
+   ],
+   "move": "out",
+   "sfx": "soft piano note",
+   "img": "A very weak small blue gas flame under a pot on a stove, frosty dark kitchen window, cold winter dawn, tense cinematic mood. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "میں نے دیکھا، امی نے وہ بالٹی چپکے سے میرے غسل خانے میں رکھ دی۔",
+   "roman": "Main ne dekha, Ammi ne woh baalti CHUPKE se mere ghusl khane mein rakh di.",
+   "say": "मैं ने देखा, अम्मी ने वो बाल्टी चुपके से मेरे ग़ुस्ल ख़ाने में रख दी।",
+   "hl": [
+    "chupke"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "A single steaming bucket placed outside a bathroom door in a narrow corridor of a Pakistani house, dim bulb, early morning, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "اور خود صحن کے نلکے کے برف جیسے پانی سے وضو کرنے لگیں۔ ان کے ہاتھ کانپ رہے تھے۔",
+   "roman": "Aur khud sehan ke nalke ke BARF jaise paani se wuzu karne lagin. Un ke haath KAANP rahe the.",
+   "say": "और ख़ुद सेहन के नलके के बर्फ़ जैसे पानी से वुज़ू करने लगीं। उन के हाथ काँप रहे थे।",
+   "hl": [
+    "barf",
+    "kaanp"
+   ],
+   "move": "out",
+   "sfx": "soft piano note",
+   "img": "An old metal water tap in a cold courtyard at dawn with icy water dripping, frost on the floor, fog, a folded prayer mat on a wooden stool nearby, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "میں نے پوچھا: امی، آپ نے اپنے لیے کیوں نہیں رکھا؟",
+   "roman": "Main ne poocha: Ammi, aap ne apne liye KYUN nahi rakha?",
+   "say": "मैं ने पूछा: अम्मी, आप ने अपने लिए क्यों नहीं रखा?",
+   "hl": [
+    "kyun"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "A prayer mat laid on a cold floor in a dim room at dawn, a small window with fog, soft lamp light, quiet emotional cinematic mood. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "وہ مسکرائیں: بیٹا، ماں کو سردی کم لگتی ہے۔",
+   "roman": "Woh muskurain: Beta, MAA ko sardi kam lagti hai.",
+   "say": "वो मुस्कुराईं: बेटा, माँ को सर्दी कम लगती है।",
+   "hl": [
+    "maa"
+   ],
+   "move": "out",
+   "sfx": "soft piano note",
+   "img": "A thin old shawl hanging on a wooden peg near a cold window at dawn, soft warm light, emotional cinematic mood. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "اس دن سمجھ آیا: ماں کو سردی کم نہیں لگتی… ماں اپنی سردی چھپا لیتی ہے۔",
+   "roman": "Us din samajh aaya: maa ko sardi kam nahi lagti… maa apni sardi CHHUPA leti hai.",
+   "say": "उस दिन समझ आया: माँ को सर्दी कम नहीं लगती… माँ अपनी सर्दी छुपा लेती है।",
+   "hl": [
+    "chhupa"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "A cup of hot tea left untouched beside a folded shawl on a charpai in a winter courtyard, morning mist, soft golden light, emotional cinematic mood. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "نبی کریم ﷺ سے پوچھا گیا: سب سے زیادہ اچھے سلوک کا حق دار کون؟ فرمایا: تیری ماں، تیری ماں، تیری ماں، پھر تیرا باپ۔",
+   "roman": "Nabi Kareem (SAW) se poocha gaya: sab se zyada achhe sulook ka haqdaar kaun? Farmaya: TERI MAA, teri maa, teri maa, phir tera baap. (Sahih Bukhari 5971)",
+   "say": "नबी करीम सल्लल्लाहु अलैहि वसल्लम से पूछा गया: सब से ज़्यादा अच्छे सुलूक का हक़दार कौन? फ़रमाया: तेरी माँ, तेरी माँ, तेरी माँ, फिर तेरा बाप।",
+   "hl": [
+    "teri maa"
+   ],
+   "move": "out",
+   "sfx": "soft piano note",
+   "reuse_img": "neki-a-closed-quran-on-a-wooden-b37e0f.jpg",
+   "img": "A closed Quran on a wooden stand. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "اگلی صبح میں امی سے پہلے اٹھا، اور پہلا گرم پانی ان کے لیے رکھا۔",
+   "roman": "Agli subah main Ammi se PEHLE utha, aur pehla garam paani un ke liye rakha.",
+   "say": "अगली सुबह मैं अम्मी से पहले उठा, और पहला गरम पानी उन के लिए रखा।",
+   "hl": [
+    "pehle"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "A steaming steel mug and a bucket of hot water placed next to a prayer mat in a dim room before dawn, a small table lamp on, warm hopeful cinematic mood. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "اس سردی، اپنی ماں کے ہاتھ چھو کر دیکھیے۔ ان کی خاموش قربانی کا شکریہ آج ہی کیجیے۔",
+   "roman": "Is sardi, apni maa ke haath chhoo kar dekhiye. Un ki KHAMOSH QURBANI ka shukriya aaj hi kijiye.",
+   "say": "इस सर्दी, अपनी माँ के हाथ छू कर देखिए। उन की ख़ामोश क़ुर्बानी का शुक्रिया आज ही कीजिए।",
+   "hl": [
+    "khamosh qurbani"
+   ],
+   "move": "out",
+   "sfx": "soft piano note",
+   "img": "Winter sunrise over a quiet Pakistani mohalla rooftop, steam rising from a cup of tea on the wall, warm golden light, hopeful cinematic mood. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false
+  }
+ ],
+ "outro": {
+  "text": "ایسی اور سبق والی کہانیوں کے لیے Afroz Merchant کو subscribe کریں۔",
+  "roman": "Aisi aur sabaq wali kahaniyon ke liye Afroz Merchant ko subscribe karein.",
+  "say": "ऐसी और सबक़ वाली कहानियों के लिए अफ़रोज़ मर्चेंट को सब्सक्राइब करें।",
+  "hl": [
+   "subscribe"
+  ],
+  "big1": "سبق",
+  "big2": "امی کا گرم پانی",
+  "line": "افروز مرچنٹ",
+  "img_from_scene": 11
+ }
+}
