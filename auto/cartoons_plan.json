@@ -417,6 +417,24 @@
    "status": "todo",
    "slug": "raasta-saaf",
    "title": "Raaste se takleef dene wali cheez hatana"
+  },
+  {
+   "id": "C023",
+   "status": "todo",
+   "slug": "bado-ka-adab",
+   "title": "Bado ka adab aur chhoton se pyaar"
+  },
+  {
+   "id": "C024",
+   "status": "todo",
+   "slug": "maaf-karna",
+   "title": "Ghalti par maafi maangna aur maaf karna"
+  },
+  {
+   "id": "C025",
+   "status": "todo",
+   "slug": "bimaar-ka-haal",
+   "title": "Bimaar ka haal poochna"
   }
  ],
  "compilations": [
