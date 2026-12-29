@@ -145,6 +145,19 @@
     "ig_media": "18142868560736413",
     "ig_first_comment": "18138400774806708",
     "posted_utc": "2026-12-29 19:5x"
+   },
+   "user_request": {
+    "id": "TI004",
+    "file": "trend/TI004-signal-wala-bachcha.mp4",
+    "script": "auto/trend/TI004-signal-wala-bachcha.json",
+    "note": "user asked 2026-12-30: own style on Afroz IG+YT and Mushtari Neki; topic from a reel he sent, original words",
+    "posted": {
+     "afroz_ig_media": "17923982223495818",
+     "afroz_ig_comment": "18665298748008977",
+     "neki_ig_media": "18154746406604572",
+     "neki_ig_comment": "18136134085824450",
+     "youtube": "pending: Windsor daily YouTube capacity used up; reminder set for 2026-12-30 08:10 UTC (Afroz 172109 + Neki 178188)"
+    }
    }
   }
  ],
