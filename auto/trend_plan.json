@@ -99,6 +99,24 @@
     "ig_media": "18185818357476705",
     "ig_first_comment": "18113530850576615",
     "posted_utc": "2026-12-28 19:4x"
+   },
+   "youtube": {
+    "id": "TY003",
+    "file": "trend/TY003-ammi-ka-garam-paani.mp4",
+    "script": "auto/trend/TY003-ammi-ka-garam-paani.json",
+    "duration": 74.7,
+    "topic": "Ammi ka garam paani: har sardi Ammi sab ke liye paani garam karti, khud thande paani se wuzu (Sahih Bukhari 5971)",
+    "research": {
+     "google_trends_pk": "australia vs new zealand 10000+, petroleum (prices kept same) 1000+, Mashrafe Mortaza 1000+, Steve Smith, GTA VI (sports/celebrity/news not used)",
+     "youtube_this_week": "sardi emotional stories: 689,918 (3 weeks), 303,083 (8 days), 223,046 (5 days), 114,033 (6 days), 730,922 (2 weeks); saas-bahu 1.9M (3 weeks); maa ki dua only 2-26 views; naya saal kahani 12 views",
+     "own_youtube": "Qasas and Jumma lead; sabaq stories low (last checked 2026-12-28)",
+     "choice": "Winter (sardi) is the hottest emotional theme this week; maa sacrifice fits our first-person sabaq audience; original story, no people shown"
+    },
+    "status": "rendered",
+    "recheck": "GATE OK 98%",
+    "sheet": "checked, no people, no text",
+    "budget_note": "ElevenLabs day already over 16,000 before this render (20,432); voice made anyway per NO VIDEO STOPS rule; pictures free sd-turbo, music reused calm.mp3",
+    "upload_error": "2026-12-29 06:1x UTC: Windsor daily YouTube upload capacity used up (resets midnight Pacific = 08:00 UTC = 1 PM PKT). Retry after that, check history first."
    }
   }
  ],
