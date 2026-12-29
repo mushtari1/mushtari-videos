@@ -1,5 +1,5 @@
 {
- "note": "TALAFFUZ ENGINE word list (user 2026-12-28). 'bol' = how Laksh must read it (Devanagari, Urdu sounds with nukta). 'key' words are checked strictly (80%) after every take. | 'free' = फ्री WITHOUT nukta in EVERY video (user 2026-12-29: 'Free ka talaffuz sahi karo', 'sab mein ye talaffuz sahi rakhna'); with the nukta Laksh says 'phari'. cinema_engine.voice() fixes it automatically.",
+ "note": "TALAFFUZ ENGINE word list (user 2026-12-28). 'bol' = how Laksh must read it (Devanagari, Urdu sounds with nukta). 'key' words are checked strictly (80%) after every take. | 'free' = फ्री WITHOUT nukta in EVERY video (user 2026-12-29: 'Free ka talaffuz sahi karo', 'sab mein ye talaffuz sahi rakhna'); with the nukta Laksh says 'phari'. cinema_engine.voice() fixes it automatically. | 'Gems' is written in ENGLISH letters (Gems) inside the Devanagari line, never जेम्स (user 2026-12-30 chose sample 5 of 5: with जेम्स Laksh drags the word).",
  "bol": {
   "ہیرا": "हीरा",
   "ہیرے": "हीरे",
@@ -27,7 +27,7 @@
   "درجہ": "दर्जा",
   "پیلا پن": "पीलापन",
   "Mushtari": "मुश्तरी",
-  "Gems": "जेम्स",
+  "Gems": "Gems",
   "Gem": "जेम",
   "Jeweller": "ज्वेलर",
   "Colour": "कलर",
@@ -78,5 +78,8 @@
   "nab": "नैब",
   "dubai": "दुबई",
   "crypto": "क्रिप्टो"
- }
+ },
+ "latin_ok": [
+  "Gems"
+ ]
 }

@@ -409,7 +409,9 @@ def lint_bol(sc):
     """every voiced line needs a Devanagari 'bol' (Urdu sounds); dictionary words of the Urdu line must be in it."""
     bol = sc.get("bol", "")
     if not bol: raise SystemExit(f"TALAFFUZ: scene without 'bol' (Devanagari): {sc['say'][:40]}")
-    if re.search(r"[\u0600-\u06FFA-Za-z]", bol): raise SystemExit(f"TALAFFUZ: 'bol' must be only Devanagari: {bol[:50]}")
+    bare = bol
+    for w in TDICT.get("latin_ok", []): bare = re.sub(rf"\b{re.escape(w)}\b", "", bare)   # e.g. "Gems" stays English (user 2026-12-30)
+    if re.search(r"[\u0600-\u06FFA-Za-z]", bare): raise SystemExit(f"TALAFFUZ: 'bol' must be only Devanagari: {bol[:50]}")
     miss = [d for u, d in TDICT["bol"].items() if re.search(rf"(?<![\w\u0600-\u06FF]){re.escape(u)}(?![\w\u0600-\u06FF])", sc["say"]) and d.split(",")[0] not in bol]
     if miss: raise SystemExit(f"TALAFFUZ: 'bol' is missing {miss} for: {sc['say'][:50]}")
 
