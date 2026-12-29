@@ -1,0 +1,20 @@
+{
+ "video": "trader/videos/cycle-dxy.mp4",
+ "sha256": "9d7f508d79187a78d39c7908d256f55ca57281653ce5ff13901af20b0ce90479",
+ "checked_at": "2026-12-29T08:43:36Z",
+ "script": null,
+ "problems": [],
+ "tech": {
+  "duration": 52.6,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 2.5,
+  "problems": [],
+  "mean_db": -24.6,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 1
+}
