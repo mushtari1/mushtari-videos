@@ -1,0 +1,180 @@
+{
+ "handle": "@mushtarigems",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "length": [
+  60,
+  88
+ ],
+ "series": "آج کا پتھر",
+ "subtitle": "",
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "G012",
+ "slug": "blue-topaz",
+ "stone": "Blue Topaz",
+ "title": "بلیو ٹوپاز",
+ "part": "پتھر نمبر ۱۲",
+ "yt_title": "Blue Topaz Ka Sach | Kya Is Mein Radiation Hai? | Aaj Ka Pathar #shorts",
+ "outro": {
+  "text": "ایسے ہی پتھر یا انگوٹھی کے لیے WhatsApp کریں، یا Mushtari Gem Jeweller dot com visit کریں۔ follow کریں، روز ایک نیا پتھر۔",
+  "roman": "Aise hi pathar ya angoothi ke liye WhatsApp karein, ya Mushtari Gem Jeweller dot com visit karein. Follow karein, roz ek naya pathar.",
+  "hl": [
+   "whatsapp",
+   "website",
+   "follow"
+  ],
+  "big1": "آج کا پتھر",
+  "big2": "بلیو ٹوپاز",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 9,
+  "say": "ऐसे ही पत्थर या अंगूठी के लिए व्हाट्सऐप करें, या मुश्तरी जेम ज्वेलर डॉट कॉम विज़िट करें। फ़ॉलो करें, रोज़ एक नया पत्थर।"
+ },
+ "note": "Aqeeq template, FREE pictures, Laksh voice only, Devanagari say lines (talaffuz). No Quran or Sahih Bukhari/Muslim mention of topaz (searched eng-bukhari, eng-muslim for topaz/chrysolite 2026-12-29).",
+ "sources": [
+  "Topaz = aluminosilicate Al2SiO4(F,OH)2, Mohs 8, perfect cleavage, breaks if struck hard; forms in granitic pegmatites and vapour cavities in rhyolite; Brazil and Russia main sources, Pakistan listed as a locality; natural blue topaz quite rare, colourless/pale topaz is heat-treated and irradiated to blue; SG 3.49-3.57 (heavier than glass), takes a slippery fine polish; avoid ultrasonic and steam, warm soapy water (Wikipedia 'Topaz', read 2026-12-29)",
+  "Blue from irradiation followed by heat treatment is stable to light (GIA Gems & Gemology, Spring 1985, Nassau, 'The effects of irradiation and heat on topaz colour')",
+  "US NRC backgrounder on irradiated gemstones: distributors need a licence, stones are held to let radioactivity decay and surveyed before sale; NRC says no reason to stop wearing blue topaz (nrc.gov fact sheet)",
+  "Sapphire (neelam) is corundum, Mohs 9 (Wikipedia 'Sapphire')",
+  "Sahih Muslim 2094 (local eng-muslim 5486): the Prophet's ring was silver with an Abyssinian stone; Sahih Bukhari 5863: gold rings forbidden (read 2026-12-29)"
+ ],
+ "scenes": [
+  {
+   "text": "بلیو ٹوپاز… لوگ کہتے ہیں اس میں radiation ہے، پہننا خطرناک ہے۔ مگر سچ کیا ہے؟",
+   "say": "ब्लू टोपाज़… लोग कहते हैं इस में रेडिएशन है, पहनना ख़तरनाक है। मगर सच क्या है?",
+   "roman": "Blue topaz… log kehte hain is mein RADIATION hai, pehnna khatarnak hai. Magar sach kya hai?",
+   "hl": [
+    "radiation",
+    "sach"
+   ],
+   "move": "in",
+   "img": "Extreme macro of a single bright swiss-blue faceted topaz sparkling on black velvet. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer",
+   "fx": "light"
+  },
+  {
+   "text": "یہ topaz ہے، ایلومینیم اور سلیکا کا پتھر۔ سختی آٹھ، بہت سخت پتھر۔",
+   "say": "ये टोपाज़ है, एल्युमिनियम और सिलिका का पत्थर। सख़्ती आठ, बहुत सख़्त पत्थर।",
+   "roman": "Yeh TOPAZ hai, aluminium aur silica ka pathar. Sakhti aath, bohat sakht pathar.",
+   "hl": [
+    "topaz",
+    "aath"
+   ],
+   "move": "out",
+   "img": "Several loose blue topaz stones in sky blue, swiss blue and deep london blue shades on dark grey silk. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft cinematic whoosh"
+  },
+  {
+   "text": "یہ گرینائٹ کی چٹانوں اور پرانے لاوے کے خالی خانوں میں بنتا ہے۔",
+   "say": "ये ग्रेनाइट की चट्टानों और पुराने लावे के ख़ाली ख़ानों में बनता है।",
+   "roman": "Yeh GRANITE ki chattanon aur purane laave ke khaali khaanon mein banta hai.",
+   "hl": [
+    "granite",
+    "laave"
+   ],
+   "move": "in",
+   "img": "A rough clear topaz crystal growing out of a granite rock cavity, dramatic side light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "deep cave ambience, distant water drip",
+   "fx": "dust"
+  },
+  {
+   "text": "سب سے زیادہ برازیل اور روس سے آتا ہے، اور پاکستان میں بھی ٹوپاز ملتا ہے۔",
+   "say": "सब से ज़्यादा ब्राज़ील और रूस से आता है, और पाकिस्तान में भी टोपाज़ मिलता है।",
+   "roman": "Sab se zyada BRAZIL aur Russia se aata hai, aur PAKISTAN mein bhi topaz milta hai.",
+   "hl": [
+    "brazil",
+    "pakistan"
+   ],
+   "move": "out",
+   "img": "Rough pale topaz crystals piled in a rustic wooden crate on dark earth near a mountain mine entrance, soft daylight. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft desert wind"
+  },
+  {
+   "text": "لوگ کہتے ہیں یہ قدرتی نیلا ہوتا ہے۔ سچ: زیادہ تر سفید ٹوپاز کو شعاعوں اور گرمی سے نیلا کیا جاتا ہے۔",
+   "say": "लोग कहते हैं ये क़ुदरती नीला होता है। सच: ज़्यादा तर सफ़ेद टोपाज़ को शुआओं और गर्मी से नीला किया जाता है।",
+   "roman": "Log kehte hain yeh qudrati neela hota hai. Sach: zyada tar SAFED topaz ko shuaon aur GARMI se neela kiya jaata hai.",
+   "hl": [
+    "safed",
+    "garmi"
+   ],
+   "move": "in",
+   "img": "Two faceted topaz stones side by side on dark slate, one colourless and one vivid blue, glowing softly. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft suspense hit"
+  },
+  {
+   "text": "لوگ کہتے ہیں radiation سے نقصان ہوتا ہے۔ سچ: بیچنے سے پہلے پتھر رکھ کر جانچے جاتے ہیں، اور پہننے میں کوئی خطرہ نہیں۔",
+   "say": "लोग कहते हैं रेडिएशन से नुक़सान होता है। सच: बेचने से पहले पत्थर रख कर जांचे जाते हैं, और पहनने में कोई ख़तरा नहीं।",
+   "roman": "Log kehte hain radiation se nuqsan hota hai. Sach: bechne se pehle pathar rakh kar JAANCHE jaate hain, aur pehnne mein koi KHATRA nahi.",
+   "hl": [
+    "jaanche",
+    "khatra"
+   ],
+   "move": "out",
+   "img": "A clean laboratory bench with a blue topaz under a lamp next to a measuring instrument, cool moody light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft chime"
+  },
+  {
+   "text": "قرآن اور صحیح بخاری یا مسلم میں ٹوپاز کا ذکر نہیں ملتا، اس لیے قسمت یا صحت کی بات اس سے نہ جوڑیں۔",
+   "say": "क़ुरआन और सहीह बुख़ारी या मुस्लिम में टोपाज़ का ज़िक्र नहीं मिलता, इस लिए क़िस्मत या सेहत की बात इस से न जोड़ें।",
+   "roman": "Quran aur Sahih Bukhari ya Muslim mein topaz ka ZIKR nahi milta, is liye qismat ya sehat ki baat is se na jorein.",
+   "hl": [
+    "zikr",
+    "qismat"
+   ],
+   "move": "in",
+   "img": "A blue topaz on an open blank old book beside a softly glowing lantern on a dark wooden table. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft chime"
+  },
+  {
+   "text": "صحیح مسلم میں ہے: رسول اللہ ﷺ کی انگوٹھی چاندی کی تھی اور اس میں حبشی پتھر تھا۔ اور مردوں کے لیے سونے کی انگوٹھی منع ہے۔",
+   "say": "सहीह मुस्लिम में है: रसूलुल्लाह सल्लल्लाहु अलैहि वसल्लम की अंगूठी चांदी की थी और उस में हब्शी पत्थर था। और मर्दों के लिए सोने की अंगूठी मना है।",
+   "roman": "Sahih Muslim mein hai: Rasool Allah ﷺ ki angoothi CHANDI ki thi aur us mein Habshi pathar tha. Aur mardon ke liye SONE ki angoothi mana hai.",
+   "hl": [
+    "chandi",
+    "sone"
+   ],
+   "move": "out",
+   "img": "A calm mosque courtyard at dawn with soft light on white marble, empty and peaceful. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft cinematic whoosh"
+  },
+  {
+   "text": "لوگ کہتے ہیں یہ سستا نیلم ہے۔ سچ: نیلم الگ پتھر ہے۔ ٹوپاز شیشے سے بھاری ہوتا ہے، پکی بات lab report سے۔",
+   "say": "लोग कहते हैं ये सस्ता नीलम है। सच: नीलम अलग पत्थर है। टोपाज़ शीशे से भारी होता है, पक्की बात लैब रिपोर्ट से।",
+   "roman": "Log kehte hain yeh sasta NEELAM hai. Sach: neelam alag pathar hai. Topaz sheeshe se BHAARI hota hai, pakki baat lab report se.",
+   "hl": [
+    "neelam",
+    "bhaari"
+   ],
+   "move": "in",
+   "img": "A blue topaz and a deep blue sapphire side by side on a small jeweller's scale on dark wood, macro. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer",
+   "fx": "light"
+  },
+  {
+   "text": "اور یہ رہا آج کا ڈیزائن: چاندی کی مردانہ انگوٹھی، Swiss blue ٹوپاز کے ساتھ۔",
+   "say": "और ये रहा आज का डिज़ाइन: चांदी की मर्दाना अंगूठी, स्विस ब्लू टोपाज़ के साथ।",
+   "roman": "Aur yeh raha aaj ka DESIGN: chandi ki mardana angoothi, Swiss blue topaz ke saath.",
+   "hl": [
+    "design"
+   ],
+   "move": "in",
+   "img": "A handsome men's sterling silver ring with a large cushion-cut swiss blue topaz and fine engraved shoulders, on black velvet, slow elegant light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer",
+   "fx": "light"
+  }
+ ]
+}

@@ -1,8 +1,36 @@
 {
+ "gems-a-blue-topaz-and-a-deep-73f78a.jpg": {
+  "chars": [],
+  "desc": "A blue topaz and a deep blue sapphire side by side on a small jeweller's scale on dark wood, macro. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G012/i8",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-a-blue-topaz-on-an-open-b304c0.jpg": {
+  "chars": [],
+  "desc": "A blue topaz on an open blank old book beside a softly glowing lantern on a dark wooden table. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G012/i6",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-a-blue-topaz-ring-resting-in-9a4624.jpg": {
+  "chars": [],
+  "desc": "A blue topaz ring resting in a small glass bowl of warm soapy water with a soft brush beside it, calm light. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G012/i9",
+  "group": "gems",
+  "shadow": false
+ },
  "gems-a-calm-mosque-courtyard-at-dawn-5510a5.jpg": {
   "chars": [],
   "desc": "A calm mosque courtyard at dawn with soft light on marble, empty and peaceful. No hands, no people, no faces, no text, no logos anywhere.",
   "from": "G011/i6",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-a-calm-mosque-courtyard-at-dawn-90b74f.jpg": {
+  "chars": [],
+  "desc": "A calm mosque courtyard at dawn with soft light on white marble, empty and peaceful. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G012/i7",
   "group": "gems",
   "shadow": false
  },
@@ -17,6 +45,13 @@
   "chars": [],
   "desc": "A calm turquoise tropical lagoon at sunrise with long rows of floating buoys and lines of a pearl farm stretching across the water, green hills in the distance, soft golden haze. No boats with names, no signs. No hands, no people, no faces, no text, no logos anywhere.",
   "from": "G003/i3",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-a-clean-laboratory-bench-with-a-311df3.jpg": {
+  "chars": [],
+  "desc": "A clean laboratory bench with a blue topaz under a lamp next to a measuring instrument, cool moody light. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G012/i5",
   "group": "gems",
   "shadow": false
  },
@@ -66,6 +101,13 @@
   "chars": [],
   "desc": "A few loose round white and cream pearls of different sizes scattered on dark blue silk, soft side light, gentle reflections. No hands, no people, no faces, no text, no logos anywhere.",
   "from": "G003/i1",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-a-handsome-men-s-sterling-silver-ring-5513c7.jpg": {
+  "chars": [],
+  "desc": "A handsome men's sterling silver ring with a large cushion-cut swiss blue topaz and fine engraved shoulders, on black velvet, slow elegant light. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G012/i10",
   "group": "gems",
   "shadow": false
  },
@@ -213,6 +255,13 @@
   "chars": [],
   "desc": "A raw transparent natural quartz crystal point standing on dark stone, soft studio light. No hands, no people, no faces, no text, no logos anywhere.",
   "from": "G010/i1",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-a-rough-clear-topaz-crystal-growing-66c895.jpg": {
+  "chars": [],
+  "desc": "A rough clear topaz crystal growing out of a granite rock cavity, dramatic side light. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G012/i2",
   "group": "gems",
   "shadow": false
  },
@@ -391,6 +440,13 @@
   "group": "gems",
   "shadow": false
  },
+ "gems-extreme-macro-of-a-single-bright-369497.jpg": {
+  "chars": [],
+  "desc": "Extreme macro of a single bright swiss-blue faceted topaz sparkling on black velvet. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G012/i0",
+  "group": "gems",
+  "shadow": false
+ },
  "gems-extreme-macro-of-a-single-brilliant-469bf9.jpg": {
   "chars": [],
   "desc": "Extreme macro of a single brilliant round cut diamond sparkling with rainbow fire on black velvet. No hands, no people, no faces, no text, no logos anywhere.",
@@ -482,10 +538,24 @@
   "group": "gems",
   "shadow": false
  },
+ "gems-rough-pale-topaz-crystals-piled-in-1b5edd.jpg": {
+  "chars": [],
+  "desc": "Rough pale topaz crystals piled in a rustic wooden crate on dark earth near a mountain mine entrance, soft daylight. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G012/i3",
+  "group": "gems",
+  "shadow": false
+ },
  "gems-rough-purple-amethyst-crystal-clusters-p-bdd476.jpg": {
   "chars": [],
   "desc": "Rough purple amethyst crystal clusters piled in a rustic wooden crate on dark earth, soft daylight. No hands, no people, no faces, no text, no logos anywhere.",
   "from": "G011/i3",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-several-loose-blue-topaz-stones-in-ba948a.jpg": {
+  "chars": [],
+  "desc": "Several loose blue topaz stones in sky blue, swiss blue and deep london blue shades on dark grey silk. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G012/i1",
   "group": "gems",
   "shadow": false
  },
@@ -549,6 +619,13 @@
   "chars": [],
   "desc": "Two clear stones side by side on dark slate, one a natural rock crystal with tiny inner threads, one a flawless glass imitation. No hands, no people, no faces, no text, no logos anywhere.",
   "from": "G010/i4",
+  "group": "gems",
+  "shadow": false
+ },
+ "gems-two-faceted-topaz-stones-side-by-291edd.jpg": {
+  "chars": [],
+  "desc": "Two faceted topaz stones side by side on dark slate, one colourless and one vivid blue, glowing softly. No hands, no people, no faces, no text, no logos anywhere.",
+  "from": "G012/i4",
   "group": "gems",
   "shadow": false
  },
