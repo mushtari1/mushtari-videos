@@ -1,0 +1,100 @@
+{
+ "series": "Mushtari Money Files (مشتری منی فائلز)",
+ "approved": true,
+ "approved_note": "User 2026-12-29: \"Ha sai hai karo post\" after the MF001 sample; the 3 reference Instagram links (thedarkmoneyfiles, the_kissax, reel DhhmuP3RHb5) are for Mushtari Trader: same KIND of money/scam stories, but our own original scripts, never their transcripts, clips or audio.",
+ "accounts": {
+  "ig": "17841437644369584",
+  "yt": "178215",
+  "fb": "1442612532274194"
+ },
+ "time": "8:13 PM PKT daily",
+ "episodes": [
+  {
+   "id": "MF001",
+   "slug": "double-shah",
+   "topic": "Double Shah (Wazirabad Ponzi, 2005-2007)",
+   "status": "posted",
+   "file": "trader/money_files/MF001-double-shah.mp4",
+   "duration": 107.5,
+   "posted_date": "2026-12-29",
+   "ig_media_id": "17920773693587580",
+   "ig_first_comment_id": "18152381671577368",
+   "ig_story_id": "18460586539126664",
+   "yt_video_id": "LbmyDGLU_tA",
+   "fb_post_id": "1442612532274194_122111491725578932",
+   "post_note": "User approved sample 2026-12-29 (\"Ha sai hai karo post\"). IG call timed out; identical retry returned the first result, not reposted. GATE OK 96%"
+  },
+  {
+   "id": "MF002",
+   "slug": "charles-ponzi",
+   "topic": "Charles Ponzi: jis ke naam par scheme ka naam pada (Boston 1920)",
+   "status": "todo"
+  },
+  {
+   "id": "MF003",
+   "slug": "bernie-madoff",
+   "topic": "Bernie Madoff: 65 arab dollar ka sab se bara Ponzi (2008)",
+   "status": "todo"
+  },
+  {
+   "id": "MF004",
+   "slug": "harshad-mehta",
+   "topic": "Harshad Mehta: Bombay share bazaar ka 1992 ka ghotala",
+   "status": "todo"
+  },
+  {
+   "id": "MF005",
+   "slug": "barings-bank",
+   "topic": "Nick Leeson: ek trader ne 233 saal purana Barings Bank kaise dooba diya (1995)",
+   "status": "todo"
+  },
+  {
+   "id": "MF006",
+   "slug": "bcci-bank",
+   "topic": "BCCI: Pakistani bankar ka duniya bhar ka bank kaise band hua (1991)",
+   "status": "todo"
+  },
+  {
+   "id": "MF007",
+   "slug": "enron",
+   "topic": "Enron: America ki 7th bari company ka jhooth (2001)",
+   "status": "todo"
+  },
+  {
+   "id": "MF008",
+   "slug": "tulip-mania",
+   "topic": "Tulip Mania: jab ek phool ki qeemat ghar jitni ho gayi (1637)",
+   "status": "todo"
+  },
+  {
+   "id": "MF009",
+   "slug": "ftx",
+   "topic": "FTX: crypto exchange jo 10 din mein gir gaya (2022)",
+   "status": "todo"
+  },
+  {
+   "id": "MF010",
+   "slug": "onecoin",
+   "topic": "OneCoin: woh crypto jis ka blockchain tha hi nahi",
+   "status": "todo"
+  },
+  {
+   "id": "MF011",
+   "slug": "satyam",
+   "topic": "Satyam: Hindustan ki IT company ka 7,000 crore ka jhooth (2009)",
+   "status": "todo"
+  },
+  {
+   "id": "MF012",
+   "slug": "lehman-brothers",
+   "topic": "Lehman Brothers: 2008 ka maali bohran",
+   "status": "todo"
+  },
+  {
+   "id": "MF013",
+   "slug": "wirecard",
+   "topic": "Wirecard: 1.9 arab euro jo kabhi the hi nahi (2020)",
+   "status": "todo"
+  }
+ ]
+}
