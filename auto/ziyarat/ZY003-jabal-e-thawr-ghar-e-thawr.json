@@ -1,0 +1,263 @@
+{
+ "look": "real photos",
+ "art": "3d",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "handle": "",
+ "brand": "",
+ "subtitle": "",
+ "series": "زیاراتِ مکہ",
+ "characters": {},
+ "new_pictures": {},
+ "part": "پارٹ 3",
+ "length": [
+  70,
+  120
+ ],
+ "id": "ZY003",
+ "slug": "jabal-e-thawr-ghar-e-thawr",
+ "title": "جبلِ ثور اور غارِ ثور",
+ "yt_title": "Jabal-e-Thawr Aur Ghar-e-Thawr Ki Ziyarat | Ziyarat-e-Makkah Part 3 #shorts",
+ "note": "SAMPLE for the user (2026-12-29: 'Part 3 Ghar-e-Thawr bhi bana do'). Saved no-people pictures from Seerat caches only (no Kaaba-like pictures). Sources read: Quran 9:40 (auto/quran/ziyarat-ayat-urdu.txt); Sahih Bukhari 3905 (hijrat, 3 nights, Asma's belt, Abdullah bin Abi Bakr, Aamir bin Fuhaira, guide), 3653/4663 ('two, the third of whom is Allah'). Spider/pigeon story NOT used (not in Bukhari/Muslim). Never depicts the Prophet (SAW) or Sahaba.",
+ "outro": {
+  "text": "ایسی اور زیارات کے لیے، چینل کو فالو کریں۔",
+  "say": "ऐसी और ज़ियारात के लिए, चैनल को फ़ॉलो करें।",
+  "roman": "Aisi aur ziyarat ke liye, channel ko follow karein.",
+  "img_from_scene": 15
+ },
+ "scenes": [
+  {
+   "text": "مکہ کے پاس ایک پہاڑ، جس کے غار کا ذکر قرآن میں آیا ہے۔",
+   "roman": "Makkah ke paas ek pahar, jis ke GHAAR ka zikr QURAN mein aaya hai.",
+   "say": "मक्का के पास एक पहाड़, जिस के ग़ार का ज़िक्र क़ुरआन में आया है।",
+   "hl": [
+    "ghaar",
+    "quran"
+   ],
+   "src": "cache/S014/i8.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved no-people picture cache/S014/i8.png)",
+   "move": "in"
+  },
+  {
+   "text": "زیاراتِ مکہ، پارٹ تھری: جبلِ ثور اور غارِ ثور۔",
+   "roman": "Ziyarat-e-Makkah, Part 3: JABAL-E-THAWR aur GHAR-E-THAWR.",
+   "say": "ज़ियारात-ए-मक्का, पार्ट थ्री: जबल-ए-सौर और ग़ार-ए-सौर।",
+   "hl": [
+    "jabal-e-thawr",
+    "ghar-e-thawr"
+   ],
+   "src": "cache/S014/i7.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved no-people picture cache/S014/i7.png)",
+   "move": "out"
+  },
+  {
+   "text": "یہ پہاڑ مکہ کے جنوب میں ہے، اور یہیں ہجرت کے سفر کی پہلی راتیں گزریں۔",
+   "roman": "Ye pahar Makkah ke JUNOOB mein hai, aur yahin HIJRAT ke safar ki pehli raatein guzrin.",
+   "say": "ये पहाड़ मक्का के जुनूब में है, और यहीं हिजरत के सफ़र की पहली रातें गुज़रीं।",
+   "hl": [
+    "junoob",
+    "hijrat"
+   ],
+   "src": "cache/S012/i11.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved no-people picture cache/S012/i11.png)",
+   "move": "in"
+  },
+  {
+   "text": "جب اللہ نے ہجرت کی اجازت دی، تو رسول اللہ ﷺ حضرت ابو بکر رضی اللہ عنہ کے ساتھ نکلے۔",
+   "roman": "Jab Allah ne hijrat ki IJAZAT di, to Rasool Allah (SAW) Hazrat Abu Bakr (RA) ke saath nikle.",
+   "say": "जब अल्लाह ने हिजरत की इजाज़त दी, तो रसूलुल्लाह सल्लल्लाहु अलैहि वसल्लम हज़रत अबू बक्र रज़ियल्लाहु अन्हु के साथ निकले।",
+   "hl": [
+    "ijazat"
+   ],
+   "src": "cache/S013/i10.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved no-people picture cache/S013/i10.png)",
+   "move": "out"
+  },
+  {
+   "text": "حضرت اسماء رضی اللہ عنہا نے کھانے کی تھیلی اپنے کمربند کے ٹکڑے سے باندھی، اسی لیے انہیں ذات النطاقین کہا گیا۔",
+   "roman": "Hazrat Asma (RA) ne khane ki theli apne KAMARBAND ke tukre se baandhi, isi liye unhein ZAAT-UN-NITAQAIN kaha gaya.",
+   "say": "हज़रत अस्मा रज़ियल्लाहु अन्हा ने खाने की थैली अपने कमरबंद के टुकड़े से बाँधी, इसी लिए उन्हें ज़ातुन-निताक़ैन कहा गया।",
+   "hl": [
+    "kamarband",
+    "zaat-un-nitaqain"
+   ],
+   "src": "cache/S012/i0.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved no-people picture cache/S012/i0.png)",
+   "move": "in"
+  },
+  {
+   "text": "پھر دونوں جبلِ ثور کے غار میں پہنچے، اور تین راتیں وہاں ٹھہرے۔",
+   "roman": "Phir dono Jabal-e-Thawr ke ghaar mein pahunche, aur TEEN RAATEIN wahan thehre. (Sahih Bukhari 3905)",
+   "say": "फिर दोनों जबल-ए-सौर के ग़ार में पहुँचे, और तीन रातें वहाँ ठहरे।",
+   "hl": [
+    "teen raatein"
+   ],
+   "src": "cache/S015/i7.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved no-people picture cache/S015/i7.png)",
+   "move": "out"
+  },
+  {
+   "text": "حضرت عبداللہ بن ابی بکر رضی اللہ عنہ رات کو آتے، مکہ کی خبریں لاتے، اور صبح سے پہلے لوٹ جاتے۔",
+   "roman": "Hazrat Abdullah bin Abi Bakr (RA) raat ko aate, Makkah ki KHABREIN laate, aur subah se pehle laut jaate.",
+   "say": "हज़रत अब्दुल्लाह बिन अबी बक्र रज़ियल्लाहु अन्हु रात को आते, मक्का की ख़बरें लाते, और सुबह से पहले लौट जाते।",
+   "hl": [
+    "khabrein"
+   ],
+   "src": "cache/S013/i0.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved no-people picture cache/S013/i0.png, night alley)",
+   "move": "in"
+  },
+  {
+   "text": "اور حضرت عامر بن فہیرہ رضی اللہ عنہ رات کو بکریاں لاتے، تاکہ تازہ دودھ مل سکے۔",
+   "roman": "Aur Hazrat Aamir bin Fuhaira (RA) raat ko BAKRIYAN laate, taake taaza DOODH mil sake.",
+   "say": "और हज़रत आमिर बिन फ़ुहैरा रज़ियल्लाहु अन्हु रात को बकरियाँ लाते, ताकि ताज़ा दूध मिल सके।",
+   "hl": [
+    "bakriyan",
+    "doodh"
+   ],
+   "src": "cache/S015/i6.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved no-people picture cache/S015/i6.png)",
+   "move": "out"
+  },
+  {
+   "text": "پھر تلاش کرنے والے غار کے پاس آ پہنچے۔",
+   "roman": "Phir TALAASH karne wale ghaar ke paas aa pahunche.",
+   "say": "फिर तलाश करने वाले ग़ार के पास आ पहुँचे।",
+   "hl": [
+    "talaash"
+   ],
+   "src": "cache/S014/i6.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved no-people picture cache/S014/i6.png)",
+   "move": "in"
+  },
+  {
+   "text": "حضرت ابو بکر رضی اللہ عنہ نے عرض کیا: اگر ان میں سے کسی نے اپنے قدموں کی طرف دیکھا، تو ہمیں دیکھ لے گا۔",
+   "roman": "Hazrat Abu Bakr (RA) ne arz kiya: agar in mein se kisi ne apne QADMON ki taraf dekha, to hamein dekh lega.",
+   "say": "हज़रत अबू बक्र रज़ियल्लाहु अन्हु ने अर्ज़ किया: अगर इन में से किसी ने अपने क़दमों की तरफ़ देखा, तो हमें देख लेगा।",
+   "hl": [
+    "qadmon"
+   ],
+   "src": "cache/S014/i4.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved no-people picture cache/S014/i4.png)",
+   "move": "out"
+  },
+  {
+   "text": "رسول اللہ ﷺ نے فرمایا: اے ابو بکر! ان دو کا کوئی کیا بگاڑ سکتا ہے، جن کے ساتھ تیسرا اللہ ہے۔",
+   "roman": "Rasool Allah (SAW) ne farmaya: Aye Abu Bakr! Un do ka koi kya bigaad sakta hai, jin ke saath TEESRA ALLAH hai. (Sahih Bukhari 3653)",
+   "say": "रसूलुल्लाह सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: ऐ अबू बक्र! उन दो का कोई क्या बिगाड़ सकता है, जिन के साथ तीसरा अल्लाह है।",
+   "hl": [
+    "teesra allah"
+   ],
+   "src": "cache/S012/i10.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved no-people picture cache/S012/i10.png)",
+   "move": "in"
+  },
+  {
+   "text": "قرآن نے بھی یہ لمحہ بیان کیا: غم نہ کرو، اللہ ہمارے ساتھ ہے۔ پھر اللہ نے ان پر سکون اتارا۔",
+   "roman": "Quran ne bhi ye lamha bayan kiya: GHAM NA KARO, Allah hamare saath hai. Phir Allah ne un par SAKOON utara. (Surah At-Tawbah 9:40)",
+   "say": "क़ुरआन ने भी ये लम्हा बयान किया: ग़म न करो, अल्लाह हमारे साथ है। फिर अल्लाह ने उन पर सुकून उतारा।",
+   "hl": [
+    "gham na karo",
+    "sakoon"
+   ],
+   "src": "cache/S013/i9.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved no-people picture cache/S013/i9.png)",
+   "move": "out"
+  },
+  {
+   "text": "تین راتوں کے بعد رہبر اونٹنیاں لے کر آیا، اور مدینہ کی طرف سفر شروع ہوا۔",
+   "roman": "Teen raaton ke baad rehbar OONTNIYAN le kar aaya, aur MADINAH ki taraf safar shuru hua.",
+   "say": "तीन रातों के बाद रहबर ऊँटनियाँ ले कर आया, और मदीना की तरफ़ सफ़र शुरू हुआ।",
+   "hl": [
+    "oontniyan",
+    "madinah"
+   ],
+   "src": "cache/S012/i12.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved no-people picture cache/S012/i12.png)",
+   "move": "in"
+  },
+  {
+   "text": "آج بھی زائرین یہ پہاڑ دیکھنے جاتے ہیں۔ چڑھائی لمبی اور مشکل ہے: صبح یا شام جائیں، اور پانی ساتھ رکھیں۔",
+   "roman": "Aaj bhi zaireen ye pahar dekhne jaate hain. Charhai LAMBI AUR MUSHKIL hai: subah ya shaam jaayein, aur paani saath rakhein.",
+   "say": "आज भी ज़ाइरीन ये पहाड़ देखने जाते हैं। चढ़ाई लम्बी और मुश्किल है: सुबह या शाम जाएँ, और पानी साथ रखें।",
+   "hl": [
+    "lambi aur mushkil"
+   ],
+   "src": "cache/S015/i0.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved no-people picture cache/S015/i0.png)",
+   "move": "out"
+  },
+  {
+   "text": "یاد رہے: غارِ ثور جانا بھی حج یا عمرہ کا حصہ نہیں، اور وہاں کی کوئی خاص عبادت سنت سے ثابت نہیں۔",
+   "roman": "Yaad rahe: Ghar-e-Thawr jaana bhi HAJJ YA UMRAH ka hissa nahi, aur wahan ki koi khaas ibadat Sunnat se saabit nahi.",
+   "say": "याद रहे: ग़ार-ए-सौर जाना भी हज या उमरा का हिस्सा नहीं, और वहाँ की कोई ख़ास इबादत सुन्नत से साबित नहीं।",
+   "hl": [
+    "hajj ya umrah"
+   ],
+   "src": "cache/S015/i3.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved no-people picture cache/S015/i3.png)",
+   "move": "in"
+  },
+  {
+   "text": "سبق: مشکل وقت میں بھی یقین رکھو، اللہ ساتھ ہے۔",
+   "roman": "Sabaq: mushkil waqt mein bhi YAQEEN rakho, ALLAH SAATH HAI.",
+   "say": "सबक़: मुश्किल वक़्त में भी यक़ीन रखो, अल्लाह साथ है।",
+   "hl": [
+    "yaqeen",
+    "allah saath hai"
+   ],
+   "src": "cache/S014/i0.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved no-people picture cache/S014/i0.png)",
+   "move": "out"
+  },
+  {
+   "text": "اگلے پارٹ میں: جنت المعلیٰ، مکہ کا تاریخی قبرستان۔",
+   "roman": "Agle part mein: JANNAT-UL-MUALLA, Makkah ka tareekhi qabristan.",
+   "say": "अगले पार्ट में: जन्नतुल-मुअल्ला, मक्का का तारीख़ी क़ब्रिस्तान।",
+   "hl": [
+    "jannat-ul-mualla"
+   ],
+   "src": "cache/S013/i1.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved no-people picture cache/S013/i1.png)",
+   "move": "in"
+  }
+ ]
+}
