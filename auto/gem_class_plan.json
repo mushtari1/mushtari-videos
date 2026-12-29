@@ -10,11 +10,16 @@
    "id": "HC01",
    "stone": "heera",
    "topic": "Taaruf: 4C (Colour, Clarity, Cut, Carat) + lab report. Q: do 1 ct heere, size barabar?",
-   "status": "rendered",
+   "status": "posted",
    "file": "gems/class/HC01-heera-class-1.mp4",
    "script": "auto/gem_class/HC01-heera-class-1.json",
    "duration": 67.4,
-   "recheck": "GATE OK 97%"
+   "recheck": "GATE OK 97%",
+   "posted_date": "2026-12-29",
+   "ig_media_id": "18139924946305170",
+   "ig_first_comment_id": "17999801943025835",
+   "ig_story_id": "18121693058135101",
+   "yt_video_id": "5Du0K6UNSZE"
   },
   {
    "id": "HC02",
