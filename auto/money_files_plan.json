@@ -25,76 +25,131 @@
    "post_note": "User approved sample 2026-12-29 (\"Ha sai hai karo post\"). IG call timed out; identical retry returned the first result, not reposted. GATE OK 96%"
   },
   {
-   "id": "MF002",
-   "slug": "charles-ponzi",
-   "topic": "Charles Ponzi: jis ke naam par scheme ka naam pada (Boston 1920)",
-   "status": "todo"
+   "slug": "crypto-wallet-trap",
+   "topic": "Crypto wallet ka jaal: 'mufat USDT' wala wallet jis se aap ka paisa chala jaata hai",
+   "status": "todo",
+   "kind": "trick",
+   "id": "MF002"
   },
   {
    "id": "MF003",
-   "slug": "bernie-madoff",
-   "topic": "Bernie Madoff: 65 arab dollar ka sab se bara Ponzi (2008)",
-   "status": "todo"
+   "slug": "charles-ponzi",
+   "topic": "Charles Ponzi: jis ke naam par scheme ka naam pada (Boston 1920)",
+   "status": "todo",
+   "kind": "case"
   },
   {
-   "id": "MF004",
-   "slug": "harshad-mehta",
-   "topic": "Harshad Mehta: Bombay share bazaar ka 1992 ka ghotala",
-   "status": "todo"
+   "slug": "whatsapp-otp",
+   "topic": "WhatsApp OTP scam: ek code aur poora account gaya",
+   "status": "todo",
+   "kind": "trick",
+   "id": "MF004"
   },
   {
    "id": "MF005",
-   "slug": "barings-bank",
-   "topic": "Nick Leeson: ek trader ne 233 saal purana Barings Bank kaise dooba diya (1995)",
-   "status": "todo"
+   "slug": "bernie-madoff",
+   "topic": "Bernie Madoff: 65 arab dollar ka sab se bara Ponzi (2008)",
+   "status": "todo",
+   "kind": "case"
   },
   {
-   "id": "MF006",
-   "slug": "bcci-bank",
-   "topic": "BCCI: Pakistani bankar ka duniya bhar ka bank kaise band hua (1991)",
-   "status": "todo"
+   "slug": "task-job-scam",
+   "topic": "'Ghar baithe like karo, paisa kamao' wali job ka jaal",
+   "status": "todo",
+   "kind": "trick",
+   "id": "MF006"
   },
   {
    "id": "MF007",
-   "slug": "enron",
-   "topic": "Enron: America ki 7th bari company ka jhooth (2001)",
-   "status": "todo"
+   "slug": "harshad-mehta",
+   "topic": "Harshad Mehta: Bombay share bazaar ka 1992 ka ghotala",
+   "status": "todo",
+   "kind": "case"
   },
   {
-   "id": "MF008",
-   "slug": "tulip-mania",
-   "topic": "Tulip Mania: jab ek phool ki qeemat ghar jitni ho gayi (1637)",
-   "status": "todo"
+   "slug": "fake-sms-wallet",
+   "topic": "Jaali 'aap ke account mein paise aa gaye' SMS ka khel",
+   "status": "todo",
+   "kind": "trick",
+   "id": "MF008"
   },
   {
    "id": "MF009",
-   "slug": "ftx",
-   "topic": "FTX: crypto exchange jo 10 din mein gir gaya (2022)",
-   "status": "todo"
+   "slug": "barings-bank",
+   "topic": "Nick Leeson: ek trader ne 233 saal purana Barings Bank kaise dooba diya (1995)",
+   "status": "todo",
+   "kind": "case"
   },
   {
-   "id": "MF010",
-   "slug": "onecoin",
-   "topic": "OneCoin: woh crypto jis ka blockchain tha hi nahi",
-   "status": "todo"
+   "slug": "pig-butchering",
+   "topic": "Dosti, phir 'investment app': pig butchering scam",
+   "status": "todo",
+   "kind": "trick",
+   "id": "MF010"
   },
   {
    "id": "MF011",
-   "slug": "satyam",
-   "topic": "Satyam: Hindustan ki IT company ka 7,000 crore ka jhooth (2009)",
-   "status": "todo"
+   "slug": "bcci-bank",
+   "topic": "BCCI: Pakistani bankar ka duniya bhar ka bank kaise band hua (1991)",
+   "status": "todo",
+   "kind": "case"
   },
   {
-   "id": "MF012",
-   "slug": "lehman-brothers",
-   "topic": "Lehman Brothers: 2008 ka maali bohran",
-   "status": "todo"
+   "slug": "fake-trading-app",
+   "topic": "Jaali trading app: screen par munafa, nikalne par kuch nahi",
+   "status": "todo",
+   "kind": "trick",
+   "id": "MF012"
   },
   {
    "id": "MF013",
+   "slug": "enron",
+   "topic": "Enron: America ki 7th bari company ka jhooth (2001)",
+   "status": "todo",
+   "kind": "case"
+  },
+  {
+   "id": "MF014",
+   "slug": "tulip-mania",
+   "topic": "Tulip Mania: jab ek phool ki qeemat ghar jitni ho gayi (1637)",
+   "status": "todo",
+   "kind": "case"
+  },
+  {
+   "id": "MF015",
+   "slug": "ftx",
+   "topic": "FTX: crypto exchange jo 10 din mein gir gaya (2022)",
+   "status": "todo",
+   "kind": "case"
+  },
+  {
+   "id": "MF016",
+   "slug": "onecoin",
+   "topic": "OneCoin: woh crypto jis ka blockchain tha hi nahi",
+   "status": "todo",
+   "kind": "case"
+  },
+  {
+   "id": "MF017",
+   "slug": "satyam",
+   "topic": "Satyam: Hindustan ki IT company ka 7,000 crore ka jhooth (2009)",
+   "status": "todo",
+   "kind": "case"
+  },
+  {
+   "id": "MF018",
+   "slug": "lehman-brothers",
+   "topic": "Lehman Brothers: 2008 ka maali bohran",
+   "status": "todo",
+   "kind": "case"
+  },
+  {
+   "id": "MF019",
    "slug": "wirecard",
    "topic": "Wirecard: 1.9 arab euro jo kabhi the hi nahi (2020)",
-   "status": "todo"
+   "status": "todo",
+   "kind": "case"
   }
- ]
+ ],
+ "style_note": "User 2026-12-29: 'teenon reels isi style ki banana'. Reference reel DhhmuP3RHb5 (@thedarkmoneyfiles): short illustrative scam story (found crypto wallet with USDT behind two locks), mixed Roman Urdu/English, cites security reports, ends with a yes/no question, #ScamAlert. So alternate: kind 'trick' (today's scam trick as a clearly labelled illustrative story + how to stay safe) and kind 'case' (real documented case)."
 }

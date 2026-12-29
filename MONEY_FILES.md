@@ -35,3 +35,14 @@ Line 1 = the shock hook. "Mushtari Money Files · File No. <n>: <CASE>", 5-6 bul
 the question, "Follow @mushtaritrader — har file ek naya sabaq", sources line + "Taleemi video, financial
 advice nahi", 6-8 hashtags (#MoneyFiles #Scam #<case> #FinancialAwareness #MushtariTrader …).
 user_tags afrozmerchant + mushtarigems. First comment: "Agli Money File kis scam par ho?" style question.
+
+## STYLE of the 3 reference reels (user 2026-12-29: "teenon reels isi style ki banana")
+The reference reel (@thedarkmoneyfiles DhhmuP3RHb5) is a SHORT illustrative scam story (a found crypto wallet
+with a big USDT balance behind two locks), in mixed Roman Urdu + English, that cites security reports and ends
+with a yes/no question (#ScamAlert). So the plan alternates two kinds:
+- kind "trick": one of today's scam tricks told as a short story about an ordinary person ("misaal ki kahani",
+  say so once on screen/caption), every step of the trick, then "aise bachein" (3 points) and a yes/no question.
+  Facts about the trick from 2+ security sources (FIA/PTA/SBP advisories, Kaspersky, ESET, Chainalysis, FTC).
+  45-75 s, fast cuts, suspense music, one big hook word on screen in the first second.
+- kind "case": a real documented case (rules above), 70-110 s.
+Never copy their wording, pictures, voice or audio.
