@@ -1,0 +1,233 @@
+{
+ "look": "real photos",
+ "art": "3d",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "handle": "",
+ "brand": "",
+ "subtitle": "",
+ "series": "زیاراتِ مکہ",
+ "part": "پارٹ 2",
+ "length": [
+  70,
+  108
+ ],
+ "id": "ZY002",
+ "slug": "jabal-e-noor-ghar-e-hira",
+ "title": "جبلِ نور اور غارِ حرا",
+ "yt_title": "Jabal-e-Noor Aur Ghar-e-Hira | Pehli Wahi Ki Jagah | Ziyarat-e-Makkah Part 2",
+ "note": "SAMPLE for the user (2026-12-29). Real free-licence photos of Jabal al-Nour (clips/ZY002, credits in auto/ziyarat/credits.json) + saved no-people pictures from Seerat S010/S011 caches (mountain, cave, dates, sky). Sources read: Sahih Bukhari 3; Quran 96:1-5. Never depicts the Prophet (SAW), the angel or Khadija (RA). Hira visit noted as not part of Hajj/Umrah.",
+ "characters": {},
+ "new_pictures": {},
+ "outro": {
+  "text": "ایسی اور زیارات کے لیے، چینل کو فالو کریں۔",
+  "say": "ऐसी और ज़ियारात के लिए, चैनल को फ़ॉलो करें।",
+  "roman": "Aisi aur ziyarat ke liye, channel ko follow karein.",
+  "img_from_scene": 14
+ },
+ "scenes": [
+  {
+   "text": "مکہ کے قریب ایک پہاڑ، جس کی چوٹی کے پاس ایک چھوٹا سا غار ہے۔",
+   "roman": "Makkah ke qareeb ek PAHAR, jis ki choti ke paas ek chhota sa GHAAR hai.",
+   "say": "मक्का के क़रीब एक पहाड़, जिस की चोटी के पास एक छोटा सा ग़ार है।",
+   "hl": [
+    "pahar",
+    "ghaar"
+   ],
+   "src": "S010/i13",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(real photo S010/i13)",
+   "move": "in"
+  },
+  {
+   "text": "زیاراتِ مکہ، پارٹ ٹو: جبلِ نور اور غارِ حرا۔",
+   "roman": "Ziyarat-e-Makkah, Part 2: JABAL-E-NOOR aur GHAR-E-HIRA.",
+   "say": "ज़ियारात-ए-मक्का, पार्ट टू: जबल-ए-नूर और ग़ार-ए-हिरा।",
+   "hl": [
+    "jabal-e-noor",
+    "ghar-e-hira"
+   ],
+   "src": "clips/ZY002/jn1.jpg",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(real photo clips/ZY002/jn1.jpg)",
+   "move": "out"
+  },
+  {
+   "text": "اس پہاڑ کو جبلِ نور، یعنی روشنی کا پہاڑ کہتے ہیں، اور یہ مسجد الحرام سے کچھ کلومیٹر دور ہے۔",
+   "roman": "Is pahar ko Jabal-e-Noor, yaani ROSHNI KA PAHAR kehte hain, aur ye Masjid al-Haram se kuch kilometer door hai.",
+   "say": "इस पहाड़ को जबल-ए-नूर, यानी रौशनी का पहाड़ कहते हैं, और ये मस्जिद अल-हराम से कुछ किलोमीटर दूर है।",
+   "hl": [
+    "roshni ka pahar"
+   ],
+   "src": "clips/ZY002/jn2.jpg",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(real photo clips/ZY002/jn2.jpg)",
+   "move": "in"
+  },
+  {
+   "text": "حضرت عائشہ رضی اللہ عنہا بیان کرتی ہیں: وحی سے پہلے رسول اللہ ﷺ کو تنہائی پسند ہو گئی۔",
+   "roman": "Hazrat Aisha (RA) bayan karti hain: wahi se pehle Rasool Allah (SAW) ko TANHAI pasand ho gayi.",
+   "say": "हज़रत आयशा रज़ियल्लाहु अन्हा बयान करती हैं: वही से पहले रसूलुल्लाह सल्लल्लाहु अलैहि वसल्लम को तन्हाई पसंद हो गई।",
+   "hl": [
+    "tanhai"
+   ],
+   "src": "S010/i0",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(real photo S010/i0)",
+   "move": "in"
+  },
+  {
+   "text": "آپ غارِ حرا میں کئی کئی راتیں اللہ کی عبادت کرتے۔",
+   "roman": "Aap Ghar-e-Hira mein KAI KAI RAATEIN Allah ki ibadat karte.",
+   "say": "आप ग़ार-ए-हिरा में कई कई रातें अल्लाह की इबादत करते।",
+   "hl": [
+    "kai kai raatein"
+   ],
+   "src": "S010/i8",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(real photo S010/i8)",
+   "move": "out"
+  },
+  {
+   "text": "کھانے کا سامان ساتھ لے جاتے، پھر حضرت خدیجہ رضی اللہ عنہا کے پاس لوٹ آتے۔",
+   "roman": "Khane ka SAMAAN saath le jaate, phir Hazrat Khadija (RA) ke paas laut aate.",
+   "say": "खाने का सामान साथ ले जाते, फिर हज़रत ख़दीजा रज़ियल्लाहु अन्हा के पास लौट आते।",
+   "hl": [
+    "samaan"
+   ],
+   "src": "S010/i6",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(real photo S010/i6)",
+   "move": "in"
+  },
+  {
+   "text": "پھر ایک دن اسی غار میں حق آ پہنچا۔ فرشتے نے کہا: پڑھو!",
+   "roman": "Phir ek din isi ghaar mein HAQ aa pahuncha. Farishte ne kaha: PARHO!",
+   "say": "फिर एक दिन इसी ग़ार में हक़ आ पहुँचा। फ़रिश्ते ने कहा: पढ़ो!",
+   "hl": [
+    "haq",
+    "parho"
+   ],
+   "src": "S011/i2",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(real photo S011/i2)",
+   "move": "in"
+  },
+  {
+   "text": "آپ ﷺ نے فرمایا: میں پڑھنا نہیں جانتا۔",
+   "roman": "Aap (SAW) ne farmaya: main PARHNA nahi jaanta. (Sahih Bukhari 3)",
+   "say": "आप सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: मैं पढ़ना नहीं जानता।",
+   "hl": [
+    "parhna"
+   ],
+   "src": "S010/i14",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(real photo S010/i14)",
+   "move": "out"
+  },
+  {
+   "text": "پھر سورۃ العلق کی پہلی آیتیں اتریں: اپنے رب کے نام سے پڑھو، جس نے پیدا کیا۔",
+   "roman": "Phir Surah Al-Alaq ki pehli aayatein utrin: apne RABB ke naam se parho, jis ne paida kiya. (96:1)",
+   "say": "फिर सूरह अलक़ की पहली आयतें उतरीं: अपने रब के नाम से पढ़ो, जिस ने पैदा किया।",
+   "hl": [
+    "rabb"
+   ],
+   "src": "S011/i9",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(real photo S011/i9)",
+   "move": "in"
+  },
+  {
+   "text": "جس نے قلم کے ذریعے علم سکھایا، اور انسان کو وہ سکھایا جو وہ نہیں جانتا تھا۔",
+   "roman": "Jis ne QALAM ke zariye ilm sikhaya, aur insaan ko wo sikhaya jo wo nahi jaanta tha. (96:4-5)",
+   "say": "जिस ने क़लम के ज़रिए इल्म सिखाया, और इंसान को वो सिखाया जो वो नहीं जानता था।",
+   "hl": [
+    "qalam"
+   ],
+   "src": "S011/i8",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(real photo S011/i8)",
+   "move": "out"
+  },
+  {
+   "text": "آج بھی زائرین پہاڑ پر چڑھ کر یہ غار دیکھنے جاتے ہیں۔",
+   "roman": "Aaj bhi ZAIREEN pahar par charh kar ye ghaar dekhne jaate hain.",
+   "say": "आज भी ज़ाइरीन पहाड़ पर चढ़ कर ये ग़ार देखने जाते हैं।",
+   "hl": [
+    "zaireen"
+   ],
+   "src": "clips/ZY002/jn3.jpg",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(real photo clips/ZY002/jn3.jpg)",
+   "move": "in"
+  },
+  {
+   "text": "چڑھائی مشکل ہے: پانی ساتھ رکھیں، دھوپ سے بچیں، اور بزرگ احتیاط کریں۔",
+   "roman": "Charhai MUSHKIL hai: paani saath rakhein, dhoop se bachein, aur buzurg ehtiyat karein.",
+   "say": "चढ़ाई मुश्किल है: पानी साथ रखें, धूप से बचें, और बुज़ुर्ग एहतियात करें।",
+   "hl": [
+    "mushkil"
+   ],
+   "src": "S010/i7",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(real photo S010/i7)",
+   "move": "out"
+  },
+  {
+   "text": "یاد رہے: غارِ حرا تک جانا حج یا عمرہ کا حصہ نہیں، اور وہاں کی کوئی خاص نماز سنت سے ثابت نہیں۔",
+   "roman": "Yaad rahe: Ghar-e-Hira tak jaana HAJJ YA UMRAH ka hissa nahi, aur wahan ki koi khaas namaz Sunnat se saabit nahi.",
+   "say": "याद रहे: ग़ार-ए-हिरा तक जाना हज या उमरा का हिस्सा नहीं, और वहाँ की कोई ख़ास नमाज़ सुन्नत से साबित नहीं।",
+   "hl": [
+    "hajj ya umrah"
+   ],
+   "src": "clips/ZY002/jn4.jpg",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(real photo clips/ZY002/jn4.jpg)",
+   "move": "in"
+  },
+  {
+   "text": "سبق: پہلا حکم تھا، پڑھو۔ علم حاصل کریں۔",
+   "roman": "Sabaq: pehla hukm tha, PARHO. Ilm hasil karein.",
+   "say": "सबक़: पहला हुक्म था, पढ़ो। इल्म हासिल करें।",
+   "hl": [
+    "parho"
+   ],
+   "src": "S011/i10",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(real photo S011/i10)",
+   "move": "out"
+  },
+  {
+   "text": "اگلے پارٹ میں: جبلِ ثور اور غارِ ثور، ہجرت کا غار۔",
+   "roman": "Agle part mein: JABAL-E-THAWR aur Ghar-e-Thawr, HIJRAT ka ghaar.",
+   "say": "अगले पार्ट में: जबल-ए-सौर और ग़ार-ए-सौर, हिजरत का ग़ार।",
+   "hl": [
+    "jabal-e-thawr",
+    "hijrat"
+   ],
+   "src": "S010/i13",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(real photo S010/i13)",
+   "move": "in"
+  }
+ ]
+}

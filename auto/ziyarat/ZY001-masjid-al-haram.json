@@ -1,0 +1,222 @@
+{
+ "look": "real photos",
+ "art": "3d",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "handle": "",
+ "brand": "",
+ "subtitle": "",
+ "series": "زیاراتِ مکہ",
+ "part": "پارٹ 1",
+ "length": [
+  70,
+  108
+ ],
+ "id": "ZY001",
+ "slug": "masjid-al-haram",
+ "title": "مسجد الحرام",
+ "yt_title": "Masjid al-Haram Ki Ziyarat | Pehla Ghar, Maqam-e-Ibrahim, Hajar-e-Aswad | Ziyarat-e-Makkah Part 1",
+ "note": "SAMPLE for the user (2026-12-29: 'pehle episode bana ke dikhao ziyarat wala… abhi 2 bana ke'). Real free-licence photos (Wikimedia Commons, credits in auto/ziyarat/credits.json, must go in the description). Sources read: Quran 3:96-97, 2:125, 2:127 (auto/quran/ziyarat-ayat-urdu.txt); Sahih Bukhari 3366, 1597, 1189 (auto/hadith/bukhari). No people depicted beyond distant pilgrims; Arabic not voiced; Laksh voice only.",
+ "characters": {},
+ "new_pictures": {},
+ "outro": {
+  "text": "ایسی اور زیارات کے لیے، چینل کو فالو کریں۔",
+  "say": "ऐसी और ज़ियारात के लिए, चैनल को फ़ॉलो करें।",
+  "roman": "Aisi aur ziyarat ke liye, channel ko follow karein.",
+  "img_from_scene": 13
+ },
+ "scenes": [
+  {
+   "text": "زمین پر اللہ کی عبادت کے لیے سب سے پہلا گھر کون سا بنا؟",
+   "roman": "Zameen par Allah ki ibadat ke liye sab se PEHLA GHAR kaun sa bana?",
+   "say": "ज़मीन पर अल्लाह की इबादत के लिए सब से पहला घर कौन सा बना?",
+   "hl": [
+    "pehla ghar"
+   ],
+   "src": "clips/ZY001/kaaba4.jpg",
+   "cx": 0.45,
+   "fx": "none",
+   "img": "(real photo clips/ZY001/kaaba4.jpg)",
+   "move": "in"
+  },
+  {
+   "text": "زیاراتِ مکہ، پارٹ ون: مسجد الحرام۔",
+   "roman": "Ziyarat-e-Makkah, Part 1: MASJID AL-HARAM.",
+   "say": "ज़ियारात-ए-मक्का, पार्ट वन: मस्जिद अल-हराम।",
+   "hl": [
+    "masjid al-haram"
+   ],
+   "src": "clips/ZY001/haram_aj.jpg",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(real photo clips/ZY001/haram_aj.jpg)",
+   "move": "out"
+  },
+  {
+   "text": "قرآن کہتا ہے: پہلا گھر جو لوگوں کے لیے مقرر کیا گیا، وہی ہے جو مکہ میں ہے، برکت والا اور سارے جہان کے لیے ہدایت۔",
+   "roman": "Quran kehta hai: pehla ghar jo logon ke liye muqarrar kiya gaya, wohi hai jo MAKKAH mein hai, barakat wala aur saare jahan ke liye HIDAYAT. (Surah Aal-e-Imran 3:96)",
+   "say": "क़ुरआन कहता है: पहला घर जो लोगों के लिए मुक़र्रर किया गया, वही है जो मक्का में है, बरकत वाला और सारे जहान के लिए हिदायत।",
+   "hl": [
+    "makkah",
+    "hidayat"
+   ],
+   "src": "clips/ZY001/kaaba4.jpg",
+   "cx": 0.25,
+   "fx": "none",
+   "img": "(real photo clips/ZY001/kaaba4.jpg)",
+   "move": "in"
+  },
+  {
+   "text": "حضرت ابو ذر رضی اللہ عنہ نے پوچھا: زمین پر سب سے پہلی مسجد کون سی بنی؟",
+   "roman": "Hazrat Abu Zar (RA) ne poocha: zameen par sab se pehli MASJID kaun si bani?",
+   "say": "हज़रत अबू ज़र रज़ियल्लाहु अन्हु ने पूछा: ज़मीन पर सब से पहली मस्जिद कौन सी बनी?",
+   "hl": [
+    "masjid"
+   ],
+   "src": "clips/ZY001/haram_aj.jpg",
+   "cx": 0.78,
+   "fx": "none",
+   "img": "(real photo clips/ZY001/haram_aj.jpg)",
+   "move": "in"
+  },
+  {
+   "text": "رسول اللہ ﷺ نے فرمایا: مسجد الحرام۔ پھر مسجد اقصیٰ، اور دونوں کے درمیان چالیس سال۔",
+   "roman": "Rasool Allah (SAW) ne farmaya: Masjid al-Haram. Phir Masjid-e-Aqsa, aur dono ke darmiyan CHALEES SAAL. (Sahih Bukhari 3366)",
+   "say": "रसूलुल्लाह सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: मस्जिद अल-हराम। फिर मस्जिद-ए-अक़्सा, और दोनों के दरमियान चालीस साल।",
+   "hl": [
+    "chalees saal"
+   ],
+   "src": "clips/ZY001/kaaba4.jpg",
+   "cx": 0.62,
+   "fx": "none",
+   "img": "(real photo clips/ZY001/kaaba4.jpg)",
+   "move": "out"
+  },
+  {
+   "text": "اسی گھر کی بنیادیں حضرت ابراہیم اور حضرت اسماعیل علیہما السلام نے اٹھائیں، اور دعا کی: اے ہمارے رب، ہم سے قبول فرما۔",
+   "roman": "Isi ghar ki BUNIYADEIN Hazrat Ibrahim aur Hazrat Ismail (AS) ne uthaain, aur dua ki: Aye hamare Rabb, hum se QUBOOL farma. (Surah Al-Baqarah 2:127)",
+   "say": "इसी घर की बुनियादें हज़रत इब्राहीम और हज़रत इस्माईल अलैहिमुस्सलाम ने उठाईं, और दुआ की: ऐ हमारे रब, हम से क़ुबूल फ़रमा।",
+   "hl": [
+    "buniyadein",
+    "qubool"
+   ],
+   "src": "clips/ZY001/meezab.jpg",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(real photo clips/ZY001/meezab.jpg)",
+   "move": "in"
+  },
+  {
+   "text": "کعبہ کے سامنے مقامِ ابراہیم ہے۔ اللہ نے فرمایا: مقامِ ابراہیم کو نماز کی جگہ بنا لو۔",
+   "roman": "Kaaba ke saamne MAQAM-E-IBRAHIM hai. Allah ne farmaya: Maqam-e-Ibrahim ko NAMAZ ki jagah bana lo. (Surah Al-Baqarah 2:125)",
+   "say": "काबा के सामने मक़ाम-ए-इब्राहीम है। अल्लाह ने फ़रमाया: मक़ाम-ए-इब्राहीम को नमाज़ की जगह बना लो।",
+   "hl": [
+    "maqam-e-ibrahim",
+    "namaz"
+   ],
+   "src": "clips/ZY001/kaaba4.jpg",
+   "cx": 0.63,
+   "fx": "none",
+   "img": "(real photo clips/ZY001/kaaba4.jpg, Maqam-e-Ibrahim golden cover in front of the Kaaba)",
+   "move": "in"
+  },
+  {
+   "text": "اور حکم دیا: میرے گھر کو طواف کرنے والوں، اعتکاف کرنے والوں اور رکوع و سجدہ کرنے والوں کے لیے پاک رکھو۔",
+   "roman": "Aur hukm diya: mere ghar ko TAWAF karne walon, aitikaf karne walon aur ruku o sajda karne walon ke liye PAAK rakho.",
+   "say": "और हुक्म दिया: मेरे घर को तवाफ़ करने वालों, ऐतिकाफ़ करने वालों और रुकू व सजदा करने वालों के लिए पाक रखो।",
+   "hl": [
+    "tawaf",
+    "paak"
+   ],
+   "src": "clips/ZY001/kaaba4.jpg",
+   "cx": 0.82,
+   "fx": "none",
+   "img": "(real photo clips/ZY001/kaaba4.jpg)",
+   "move": "out"
+  },
+  {
+   "text": "کعبہ کے ایک کونے میں حجرِ اسود ہے۔ حضرت عمر رضی اللہ عنہ نے اسے چوما اور فرمایا:",
+   "roman": "Kaaba ke ek kone mein HAJAR-E-ASWAD hai. Hazrat Umar (RA) ne use chooma aur farmaya:",
+   "say": "काबा के एक कोने में हजर-ए-असवद है। हज़रत उमर रज़ियल्लाहु अन्हु ने उसे चूमा और फ़रमाया:",
+   "hl": [
+    "hajar-e-aswad"
+   ],
+   "src": "clips/ZY001/kaaba4.jpg",
+   "cx": 0.35,
+   "fx": "none",
+   "img": "(real photo clips/ZY001/kaaba4.jpg)",
+   "move": "in"
+  },
+  {
+   "text": "میں جانتا ہوں تو ایک پتھر ہے، نہ نفع دے سکتا ہے نہ نقصان۔ اگر میں نے رسول اللہ ﷺ کو تجھے چومتے نہ دیکھا ہوتا، تو میں تجھے نہ چومتا۔",
+   "roman": "Main jaanta hoon tu ek PATHAR hai, na nafa de sakta hai na nuqsan. Agar main ne Rasool Allah (SAW) ko tujhe choomte na dekha hota, to main tujhe na choomta. (Sahih Bukhari 1597)",
+   "say": "मैं जानता हूँ तू एक पत्थर है, न नफ़ा दे सकता है न नुक़सान। अगर मैं ने रसूलुल्लाह सल्लल्लाहु अलैहि वसल्लम को तुझे चूमते न देखा होता, तो मैं तुझे न चूमता।",
+   "hl": [
+    "pathar"
+   ],
+   "src": "clips/ZY001/kiswa.jpg",
+   "cx": 0.4,
+   "fx": "none",
+   "img": "(real photo clips/ZY001/kiswa.jpg)",
+   "move": "in"
+  },
+  {
+   "text": "یعنی عبادت صرف اللہ کی، اور طریقہ صرف سنت کا۔",
+   "roman": "Yaani IBADAT sirf Allah ki, aur tareeqa sirf SUNNAT ka.",
+   "say": "यानी इबादत सिर्फ़ अल्लाह की, और तरीक़ा सिर्फ़ सुन्नत का।",
+   "hl": [
+    "ibadat",
+    "sunnat"
+   ],
+   "src": "clips/ZY001/kiswa.jpg",
+   "cx": 0.75,
+   "fx": "none",
+   "img": "(real photo clips/ZY001/kiswa.jpg)",
+   "move": "out"
+  },
+  {
+   "text": "رسول اللہ ﷺ نے فرمایا: تین مسجدوں کے سوا کسی کی طرف خاص سفر نہ کیا جائے: مسجد الحرام، مسجد نبوی اور مسجد اقصیٰ۔",
+   "roman": "Rasool Allah (SAW) ne farmaya: TEEN MASJIDON ke siwa kisi ki taraf khaas safar na kiya jaye: Masjid al-Haram, Masjid-e-Nabawi aur Masjid-e-Aqsa. (Sahih Bukhari 1189)",
+   "say": "रसूलुल्लाह सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: तीन मस्जिदों के सिवा किसी की तरफ़ ख़ास सफ़र न किया जाए: मस्जिद अल-हराम, मस्जिद-ए-नबवी और मस्जिद-ए-अक़्सा।",
+   "hl": [
+    "teen masjidon"
+   ],
+   "src": "clips/ZY001/gate.jpg",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(real photo clips/ZY001/gate.jpg)",
+   "move": "in"
+  },
+  {
+   "text": "اور جو اس گھر میں داخل ہوا، اس نے امن پا لیا۔",
+   "roman": "Aur jo is ghar mein daakhil hua, us ne AMAN paa liya. (Surah Aal-e-Imran 3:97)",
+   "say": "और जो इस घर में दाख़िल हुआ, उस ने अमन पा लिया।",
+   "hl": [
+    "aman"
+   ],
+   "src": "clips/ZY001/haram_aj.jpg",
+   "cx": 0.3,
+   "fx": "none",
+   "img": "(real photo clips/ZY001/haram_aj.jpg)",
+   "move": "out"
+  },
+  {
+   "text": "اگلے پارٹ میں: جبلِ نور اور غارِ حرا، جہاں پہلی وحی اتری۔",
+   "roman": "Agle part mein: JABAL-E-NOOR aur Ghar-e-Hira, jahan pehli WAHI utri.",
+   "say": "अगले पार्ट में: जबल-ए-नूर और ग़ार-ए-हिरा, जहाँ पहली वही उतरी।",
+   "hl": [
+    "jabal-e-noor",
+    "wahi"
+   ],
+   "src": "clips/ZY001/kaaba4.jpg",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(real photo clips/ZY001/kaaba4.jpg)",
+   "move": "in"
+  }
+ ]
+}

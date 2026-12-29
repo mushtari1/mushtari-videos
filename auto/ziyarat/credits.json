@@ -1,0 +1,39 @@
+{
+ "ZY001": [
+  {
+   "key": "kaaba4",
+   "file": "The Ka'ba, Great Mosque of Mecca, Saudi Arabia (4).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Richard Mortel",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Ka%27ba,_Great_Mosque_of_Mecca,_Saudi_Arabia_(4).jpg"
+  },
+  {
+   "key": "haram_aj",
+   "file": "Al-Haram mosque - Flickr - Al Jazeera English.jpg",
+   "license": "CC BY-SA 2.0",
+   "artist": "Al Jazeera English",
+   "page": "https://commons.wikimedia.org/wiki/File:Al-Haram_mosque_-_Flickr_-_Al_Jazeera_English.jpg"
+  },
+  {
+   "key": "meezab",
+   "file": "Meezab -e- rehmat.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Md iet",
+   "page": "https://commons.wikimedia.org/wiki/File:Meezab_-e-_rehmat.jpg"
+  },
+  {
+   "key": "kiswa",
+   "file": "Calligraphy on Cover of Kaba.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "King Eliot",
+   "page": "https://commons.wikimedia.org/wiki/File:Calligraphy_on_Cover_of_Kaba.jpg"
+  },
+  {
+   "key": "gate",
+   "file": "Gate of Ka-bah.JPG",
+   "license": "CC BY-SA 3.0",
+   "artist": "Md iet at en.wikipedia",
+   "page": "https://commons.wikimedia.org/wiki/File:Gate_of_Ka-bah.JPG"
+  }
+ ]
+}
