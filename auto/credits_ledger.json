@@ -176,9 +176,9 @@
  "2026-12-29": {
   "calls": {
    "/v1/flows/image": 4896,
-   "/v1/flows/video": 9696,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 12822
+   "/v1/flows/video": 21816,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 13684
   },
-  "spent": 27414
+  "spent": 40396
  }
 }

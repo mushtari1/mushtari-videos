@@ -43,7 +43,8 @@
    "veo2d": "The old father sips his tea on the charpai and smiles softly, morning light slowly brightens.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved 2D picture AS004/i12) The old father sips his tea on the charpai and smiles softly, morning light slowly brightens."
+   "img": "(saved 2D picture AS004/i12) The old father sips his tea on the charpai and smiles softly, morning light slowly brightens.",
+   "move": "in"
   },
   {
    "text": "ہماری چھوٹی سی کریانے کی دکان تھی۔",
@@ -55,7 +56,8 @@
    "veo2d": "The young man sits behind the counter, slowly arranging jars, dust floats in the light.",
    "cx": 0.45,
    "fx": "none",
-   "img": "(saved 2D picture AS001/i2) The young man sits behind the counter, slowly arranging jars, dust floats in the light."
+   "img": "(saved 2D picture AS001/i2) The young man sits behind the counter, slowly arranging jars, dust floats in the light.",
+   "move": "out"
   },
   {
    "text": "ہر شام دکان بند ہونے سے پہلے، ایک بوڑھی اماں آتیں: نور اماں۔",
@@ -80,7 +82,8 @@
    "veo2d": "The old woman speaks softly, the young man looks at her with an annoyed face.",
    "cx": 0.55,
    "fx": "none",
-   "img": "(saved 2D picture AS001/i4) The old woman speaks softly, the young man looks at her with an annoyed face."
+   "img": "(saved 2D picture AS001/i4) The old woman speaks softly, the young man looks at her with an annoyed face.",
+   "move": "right"
   },
   {
    "text": "محلے والے کہتے: ان کا بیٹا باہر ملک میں ہے، پیسہ بھیجتا ہے، پھر بھی مانگتی ہیں۔",
@@ -92,7 +95,8 @@
    "veo2d": "The young man stands at the shop door looking down the lane, frowning.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved 2D picture AS001/i10) The young man stands at the shop door looking down the lane, frowning."
+   "img": "(saved 2D picture AS001/i10) The young man stands at the shop door looking down the lane, frowning.",
+   "move": "in"
   },
   {
    "text": "مجھے غصہ آنے لگا۔ میں انہیں کنجوس سمجھتا تھا۔",
@@ -104,7 +108,8 @@
    "veo2d": "The young man sits alone at the closed counter, shaking his head angrily.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved 2D picture AS001/i8) The young man sits alone at the closed counter, shaking his head angrily."
+   "img": "(saved 2D picture AS001/i8) The young man sits alone at the closed counter, shaking his head angrily.",
+   "move": "out"
   },
   {
    "text": "ایک دن میں نے سب کے سامنے کہہ دیا: اماں، یہ خیراتی دکان نہیں ہے!",
@@ -116,7 +121,8 @@
    "veo2d": "The young man gestures angrily while talking, the old father sits quietly looking down.",
    "cx": 0.55,
    "fx": "none",
-   "img": "(saved 2D picture AS002/i7) The young man gestures angrily while talking, the old father sits quietly looking down."
+   "img": "(saved 2D picture AS002/i7) The young man gestures angrily while talking, the old father sits quietly looking down.",
+   "move": "left"
   },
   {
    "text": "اماں نے کچھ نہیں کہا۔ سر جھکا کر چلی گئیں۔",
@@ -128,7 +134,8 @@
    "veo2d": "The elderly widow lowers her eyes and slowly turns away with her walking stick.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved 2D picture AS002/i11) The elderly widow lowers her eyes and slowly turns away with her walking stick."
+   "img": "(saved 2D picture AS002/i11) The elderly widow lowers her eyes and slowly turns away with her walking stick.",
+   "move": "right"
   },
   {
    "text": "رات کو ابو نے کاؤنٹر پر انگلی سے ایک ہندسہ لکھا، اور پوچھا: کیا دکھ رہا ہے؟ میں نے کہا: نو۔",
@@ -140,7 +147,8 @@
    "veo2d": "A finger slowly draws in the thin flour dust on the wooden counter beside the brass scale, dim warm light.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved 2D picture AS001/i1) A finger slowly draws in the thin flour dust on the wooden counter beside the brass scale, dim warm light."
+   "img": "(saved 2D picture AS001/i1) A finger slowly draws in the thin flour dust on the wooden counter beside the brass scale, dim warm light.",
+   "move": "in"
   },
   {
    "text": "ابو بولے: میری طرف سے یہ چھ ہے۔ ہم دونوں سچے ہیں، بس کھڑے الگ جگہ ہیں۔",
@@ -152,7 +160,8 @@
    "veo2d": "The father bends toward his son with a gentle smile and speaks, the son listens thoughtfully.",
    "cx": 0.45,
    "fx": "none",
-   "img": "(saved 2D picture AS002/i9) The father bends toward his son with a gentle smile and speaks, the son listens thoughtfully."
+   "img": "(saved 2D picture AS002/i9) The father bends toward his son with a gentle smile and speaks, the son listens thoughtfully.",
+   "move": "out"
   },
   {
    "text": "اگلے دن اماں نہیں آئیں۔ پھر اگلے دن بھی نہیں۔",
@@ -164,7 +173,8 @@
    "veo2d": "The young man sits alone at the closed counter and keeps glancing at the door.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved 2D picture AS001/i8) The young man sits alone at the closed counter and keeps glancing at the door."
+   "img": "(saved 2D picture AS001/i8) The young man sits alone at the closed counter and keeps glancing at the door.",
+   "move": "left"
   },
   {
    "text": "تیسرے دن میں خود ان کے گھر چلا گیا۔",
@@ -176,7 +186,8 @@
    "veo2d": "The young man walks slowly through the narrow brick lane at sunset, thinking.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved 2D picture AS001/i18) The young man walks slowly through the narrow brick lane at sunset, thinking."
+   "img": "(saved 2D picture AS001/i18) The young man walks slowly through the narrow brick lane at sunset, thinking.",
+   "move": "right"
   },
   {
    "text": "اندر ٹھنڈا چولہا تھا، اور ایک ننھا پوتا اماں کے پاس بیٹھا تھا۔",
@@ -214,7 +225,8 @@
    "veo2d": "The boy keeps talking softly, the young man slowly lowers his eyes.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved 2D picture AS001/i14) The boy keeps talking softly, the young man slowly lowers his eyes."
+   "img": "(saved 2D picture AS001/i14) The boy keeps talking softly, the young man slowly lowers his eyes.",
+   "move": "left"
   },
   {
    "text": "میرے پاؤں وہیں جم گئے۔ جسے میں کنجوسی سمجھتا تھا، وہ ان کی عزت تھی۔",
@@ -239,7 +251,8 @@
    "veo2d": "The old woman smiles kindly, the young man wipes his tears.",
    "cx": 0.55,
    "fx": "none",
-   "img": "(saved 2D picture AS001/i15) The old woman smiles kindly, the young man wipes his tears."
+   "img": "(saved 2D picture AS001/i15) The old woman smiles kindly, the young man wipes his tears.",
+   "move": "in"
   },
   {
    "text": "گھر آ کر میں ابو کے گلے لگ گیا۔ ابو بولے: اب تم نے دوسری طرف بھی دیکھ لی۔",
@@ -251,7 +264,8 @@
    "veo2d": "The young man hugs his father tightly, the father pats his back and smiles with wet eyes.",
    "cx": 0.55,
    "fx": "none",
-   "img": "(saved 2D picture AS002/i18) The young man hugs his father tightly, the father pats his back and smiles with wet eyes."
+   "img": "(saved 2D picture AS002/i18) The young man hugs his father tightly, the father pats his back and smiles with wet eyes.",
+   "move": "out"
   },
   {
    "text": "اللہ قرآن میں فرماتا ہے: اے ایمان والو، بہت زیادہ گمان سے بچو، کیونکہ بعض گمان گناہ ہوتے ہیں۔ سورۃ الحجرات، آیت بارہ۔",
@@ -263,7 +277,8 @@
    "veo2d": "Soft dawn light slowly moves across the closed resting book on the wooden stand, dust particles float, nothing else moves.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved 2D picture AS001/i20) Soft dawn light slowly moves across the closed resting book on the wooden stand, dust particles float, nothing else moves."
+   "img": "(saved 2D picture AS001/i20) Soft dawn light slowly moves across the closed resting book on the wooden stand, dust particles float, nothing else moves.",
+   "move": "left"
   },
   {
    "text": "اب ہر شام اماں کا تھیلا پہلے سے تیار ہوتا ہے، اور اس میں بچا ہوا نہیں، تازہ سامان ہوتا ہے۔",
@@ -275,7 +290,8 @@
    "veo2d": "The young man smiles and places a bag of flour on the scale, the old woman and the small boy smile happily.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved 2D picture AS001/i21) The young man smiles and places a bag of flour on the scale, the old woman and the small boy smile happily."
+   "img": "(saved 2D picture AS001/i21) The young man smiles and places a bag of flour on the scale, the old woman and the small boy smile happily.",
+   "move": "right"
   },
   {
    "text": "سبق: ہر پہلو کے دو نظریے ہوتے ہیں۔ فیصلہ کرنے سے پہلے، ایک بار دوسرے کی جگہ کھڑے ہو کر دیکھو۔",
@@ -287,7 +303,8 @@
    "veo2d": "The young man walks slowly out of the lane at sunset, then smiles softly.",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved 2D picture AS001/i18) The young man walks slowly out of the lane at sunset, then smiles softly."
+   "img": "(saved 2D picture AS001/i18) The young man walks slowly out of the lane at sunset, then smiles softly.",
+   "move": "in"
   }
  ]
 }
