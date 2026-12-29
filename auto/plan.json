@@ -366,14 +366,21 @@
    "part": "پارٹ 1",
    "topic": "Star, moon and sun: 'I do not love those that set'; turning to the Creator",
    "refs": "Al-An'am 6:74-79",
-   "status": "rendered",
+   "status": "posted",
    "file": "islamic/019-ibrahim-1.mp4",
    "script": "auto/episodes/019-ibrahim-1.json",
    "duration": 82.2,
    "rendered_date": "2026-12-29",
    "story_image": "islamic/019-story.jpg",
    "note": "Laksh voice (ElevenLabs), everything else free (saved Qasas shadow/town pictures + sd-turbo star/moon/sun pictures); father Aazar not shown; ayah text read from quran-api 6:74-80, 6:83; lines shortened so the voice is NOT sped up; TALAFFUZ OK; RECHECK GATE OK 98%",
-   "stt_checked": true
+   "stt_checked": true,
+   "date": "2026-12-29",
+   "youtube": "https://www.youtube.com/watch?v=Jk734T8O-Qs",
+   "ig_media_id": "18423338068088851",
+   "ig_first_comment": "17908698996368692",
+   "fb_post_id": "1531020293434977_122111313849578572",
+   "story_teaser": "stories/new/2026-12-29-neki-019-ibrahim-1.mp4",
+   "posted_note": "posted ~9:10 PM PKT (task fired late); GATE OK 98%"
   },
   {
    "id": "020",
