@@ -119,7 +119,13 @@
    "id": "CS009",
    "slug": "abbu-ka-ghussa",
    "idea": "Abbu thake hue ghar aate hain aur ghussa karte hain; Hamza naraz; Ammi batati hain Abbu ki naukri ki pareshani; Hamza Abbu ke liye chai banata hai; sabaq: maa baap ki pareshani samjho",
-   "status": "todo"
+   "status": "rendered",
+   "file": "cartoons/sabaq/CS009-abbu-ka-ghussa.mp4",
+   "script": "auto/cartoon_sabaq/CS009-abbu-ka-ghussa.json",
+   "duration": 95.1,
+   "credits": "voice only (~1,500); no new picture (free mode, saved F001-F008 pictures, one cropped to leave out the uncovered sister)",
+   "rendered_utc": "2026-12-29T17:10Z",
+   "checks": "talaffuz all ok; sheet ok (Sara and Ammi hair covered; F001/i13 cropped, rooftop swapped to F005/i19-20); voice not sped up; GATE OK 95%; Sahih Bukhari 5970 read (local eng-bukhari)"
   },
   {
    "id": "CS010",

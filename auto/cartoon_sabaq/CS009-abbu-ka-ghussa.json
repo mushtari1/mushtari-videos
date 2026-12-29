@@ -1,0 +1,300 @@
+{
+ "look": "3d animated",
+ "art": "3d",
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "subtitle": "",
+ "series": "گھر کی کہانیاں",
+ "part": "مشتری کارٹونز",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  80,
+  125
+ ],
+ "id": "CS009",
+ "slug": "abbu-ka-ghussa",
+ "title": "ابو کا غصہ",
+ "yt_title": "Abbu Ka Ghussa | Ghar Ki Kahaniyan | Mushtari Cartoons",
+ "moral": "Maa baap ki pareshani samjho; un ka ghussa aksar un ki thakan hota hai",
+ "ref": "Sahih Bukhari 5970",
+ "outro": {
+  "text": "ایسی اور کہانیوں کے لیے، مشتری کارٹونز کو فالو کریں۔",
+  "say": "ऐसी और कहानियों के लिए, मुश्तरी कार्टून्स को फ़ॉलो करें।",
+  "roman": "Aisi aur kahaniyon ke liye, Mushtari Cartoons ko follow karein.",
+  "img_from_scene": 18
+ },
+ "note": "Ghar Ki Kahaniyan (MOTION_STORIES.md): no motion, ONLY saved family pictures (free mode, no new picture). Sahih Bukhari 5970 read from local fawazahmed0 eng-bukhari copy (saved auto/hadith/bukhari/5970.json), meaning only, no Arabic voiced; honorific voiced in Devanagari.",
+ "scenes": [
+  {
+   "text": "رات کو ابو بہت دیر سے گھر آئے، بہت تھکے ہوئے۔",
+   "roman": "Raat ko Abbu bohat der se ghar aaye, bohat THAKE hue.",
+   "say": "रात को अब्बू बहुत देर से घर आए, बहुत थके हुए।",
+   "hl": [
+    "thake"
+   ],
+   "src": "F001/i2",
+   "veo2d": "A tired father coming home at night, taking off worn sandals at the doorstep.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F001/i2) A tired father coming home at night, taking off worn sandals at the doorstep.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ دوڑ کر آیا: ابو! مجھے نیا بیٹ چاہیے، ابھی!",
+   "roman": "Hamza daud kar aaya: Abbu! Mujhe naya BAT chahiye, abhi!",
+   "say": "हमज़ा दौड़ कर आया: अब्बू! मुझे नया बैट चाहिए, अभी!",
+   "hl": [
+    "bat"
+   ],
+   "src": "F003/i0",
+   "veo2d": "Two boys happily playing street cricket in a narrow lane at golden evening light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i0) Two boys happily playing street cricket in a narrow lane at golden evening light.",
+   "move": "right"
+  },
+  {
+   "text": "ابو نے سخت لہجے میں کہا: حمزہ! ابھی نہیں، جاؤ یہاں سے!",
+   "roman": "Abbu ne sakht lehje mein kaha: Hamza! Abhi NAHI, jao yahan se!",
+   "say": "अब्बू ने सख़्त लहजे में कहा: हमज़ा! अभी नहीं, जाओ यहाँ से!",
+   "hl": [
+    "nahi"
+   ],
+   "src": "F003/i12",
+   "veo2d": "The boy stands with his head bowed in front of his seated father at night.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i12) The boy stands with his head bowed in front of his seated father at night.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ کا دل ٹوٹ گیا۔ وہ کمرے میں جا کر چپ بیٹھ گیا۔",
+   "roman": "Hamza ka dil TOOT gaya. Woh kamre mein ja kar chup baith gaya.",
+   "say": "हमज़ा का दिल टूट गया। वो कमरे में जा कर चुप बैठ गया।",
+   "hl": [
+    "toot"
+   ],
+   "src": "F007/i11",
+   "veo2d": "The boy sits with his hand on his chin, sulking.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F007/i11) The boy sits with his hand on his chin, sulking.",
+   "move": "left"
+  },
+  {
+   "text": "سارہ نے بات کرنی چاہی، مگر حمزہ نے منہ پھیر لیا۔",
+   "roman": "Sara ne baat karni chahi, magar Hamza ne munh PHER liya.",
+   "say": "सारा ने बात करनी चाही, मगर हमज़ा ने मुँह फेर लिया।",
+   "hl": [
+    "pher"
+   ],
+   "src": "F003/i5",
+   "veo2d": "The boy turns his face away from his little sister, waving his hand.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i5) The boy turns his face away from his little sister, waving his hand.",
+   "move": "right"
+  },
+  {
+   "text": "پھر امی آئیں، اور پیار سے حمزہ کے کندھے پر ہاتھ رکھا۔",
+   "roman": "Phir Ammi aayin, aur pyaar se Hamza ke kandhe par HAATH rakha.",
+   "say": "फिर अम्मी आईं, और प्यार से हमज़ा के कंधे पर हाथ रखा।",
+   "hl": [
+    "haath"
+   ],
+   "src": "F001/i1",
+   "veo2d": "The mother gently touches the shoulder of her upset son.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F001/i1) The mother gently touches the shoulder of her upset son.",
+   "move": "in"
+  },
+  {
+   "text": "امی بولیں: بیٹا، تمہیں پتا ہے ابو آج کل کتنی مشکل میں ہیں؟",
+   "roman": "Ammi bolin: beta, tumhein pata hai Abbu aaj kal kitni MUSHKIL mein hain?",
+   "say": "अम्मी बोलीं: बेटा, तुम्हें पता है अब्बू आज कल कितनी मुश्किल में हैं?",
+   "hl": [
+    "mushkil"
+   ],
+   "src": "F006/i2",
+   "veo2d": "The mother in a maroon head scarf pours tea and speaks gently.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F006/i2) The mother in a maroon head scarf pours tea and speaks gently.",
+   "move": "out"
+  },
+  {
+   "text": "بازار میں کام کم ہو گیا ہے۔ ابو سارا دن بھاری بوریاں اٹھاتے ہیں۔",
+   "roman": "Bazaar mein kaam kam ho gaya hai. Abbu saara din bhaari BORIYAN uthate hain.",
+   "say": "बाज़ार में काम कम हो गया है। अब्बू सारा दिन भारी बोरियाँ उठाते हैं।",
+   "hl": [
+    "boriyan"
+   ],
+   "src": "F001/i6",
+   "veo2d": "Close view of the father's tired feet in broken sandals on a dusty market road, a heavy sack on his shoulder.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F001/i6) Close view of the father's tired feet in broken sandals on a dusty market road, a heavy sack on his shoulder.",
+   "move": "left"
+  },
+  {
+   "text": "دوپہر کو وہ صرف پانی پیتے ہیں، تاکہ تمہاری فیس پوری ہو جائے۔",
+   "roman": "Dopahar ko woh sirf PAANI peete hain, taake tumhari fees poori ho jaye.",
+   "say": "दोपहर को वो सिर्फ़ पानी पीते हैं, ताकि तुम्हारी फ़ीस पूरी हो जाए।",
+   "hl": [
+    "paani"
+   ],
+   "src": "F001/i7",
+   "veo2d": "The father sits alone in a corner of the market drinking only water from a steel glass.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F001/i7) The father sits alone in a corner of the market drinking only water from a steel glass.",
+   "move": "in"
+  },
+  {
+   "text": "آج انہیں کم پیسے ملے، اسی لیے وہ پریشان تھے، تم سے ناراض نہیں۔",
+   "roman": "Aaj unhein kam paise mile, isi liye woh PARESHAN the, tum se naraz nahi.",
+   "say": "आज उन्हें कम पैसे मिले, इसी लिए वो परेशान थे, तुम से नाराज़ नहीं।",
+   "hl": [
+    "pareshan"
+   ],
+   "src": "F001/i8",
+   "veo2d": "The father smiling softly while counting a few small banknotes in his rough hands.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F001/i8) The father smiling softly while counting a few small banknotes in his rough hands.",
+   "move": "right"
+  },
+  {
+   "text": "حمزہ کی آنکھیں بھر آئیں۔",
+   "roman": "Hamza ki AANKHEIN bhar aayin.",
+   "say": "हमज़ा की आँखें भर आईं।",
+   "hl": [
+    "aankhein"
+   ],
+   "src": "F003/i11",
+   "veo2d": "Emotional close-up of the boy, eyes wet, biting his lip.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i11) Emotional close-up of the boy, eyes wet, biting his lip.",
+   "move": "in"
+  },
+  {
+   "text": "اس نے سوچا: میں تو صرف اپنا بیٹ مانگ رہا تھا، ابو کا حال تو پوچھا ہی نہیں۔",
+   "roman": "Us ne socha: main to sirf apna bat maang raha tha, Abbu ka HAAL to poochha hi nahi.",
+   "say": "उस ने सोचा: मैं तो सिर्फ़ अपना बैट माँग रहा था, अब्बू का हाल तो पूछा ही नहीं।",
+   "hl": [
+    "haal"
+   ],
+   "src": "F005/i15",
+   "veo2d": "The boy rests his chin on his hand, thinking hard.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i15) The boy rests his chin on his hand, thinking hard.",
+   "move": "left"
+  },
+  {
+   "text": "حمزہ پانی کا گلاس لایا، اور ابو کے تھکے پاؤں دبانے لگا۔",
+   "roman": "Hamza paani ka glass laya, aur Abbu ke thake PAON dabane laga.",
+   "say": "हमज़ा पानी का गिलास लाया, और अब्बू के थके पाँव दबाने लगा।",
+   "hl": [
+    "paon"
+   ],
+   "src": "clips/CS009/hamza-paon.png",
+   "veo2d": "The boy gently presses his tired father's feet beside a charpai (cropped from F001/i13, sister left out).",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS009/hamza-paon.png) The boy gently presses his tired father's feet beside a charpai (cropped from F001/i13, sister left out).",
+   "move": "in"
+  },
+  {
+   "text": "ابو حیران ہو گئے۔ پھر انہوں نے حمزہ کو گلے لگا لیا۔",
+   "roman": "Abbu hairan ho gaye. Phir unhon ne Hamza ko GALE laga liya.",
+   "say": "अब्बू हैरान हो गए। फिर उन्हों ने हमज़ा को गले लगा लिया।",
+   "hl": [
+    "gale"
+   ],
+   "src": "F001/i14",
+   "veo2d": "The father hugs his son tightly, eyes wet, the mother and little sister watching.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F001/i14) The father hugs his son tightly, eyes wet, the mother and little sister watching.",
+   "move": "out"
+  },
+  {
+   "text": "ابو بولے: بیٹا، مجھے معاف کرنا۔ میں تھکا ہوا تھا، مجھے تم پر غصہ نہیں کرنا چاہیے تھا۔",
+   "roman": "Abbu bole: beta, mujhe MAAF karna. Main thaka hua tha, mujhe tum par ghussa nahi karna chahiye tha.",
+   "say": "अब्बू बोले: बेटा, मुझे माफ़ करना। मैं थका हुआ था, मुझे तुम पर ग़ुस्सा नहीं करना चाहिए था।",
+   "hl": [
+    "maaf"
+   ],
+   "src": "F008/i12",
+   "veo2d": "The father sits with the boy by the lamp, looking at him gently.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F008/i12) The father sits with the boy by the lamp, looking at him gently.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ مسکرایا: ابو، بیٹ بعد میں۔ پہلے آپ آرام کریں۔",
+   "roman": "Hamza muskuraya: Abbu, bat BAAD mein. Pehle aap aaraam karein.",
+   "say": "हमज़ा मुस्कुराया: अब्बू, बैट बाद में। पहले आप आराम करें।",
+   "hl": [
+    "baad"
+   ],
+   "src": "F008/i19",
+   "veo2d": "The father hugs the boy, the mother and the little sister smile.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F008/i19) The father hugs the boy, the mother and the little sister smile.",
+   "move": "right"
+  },
+  {
+   "text": "نبی کریم ﷺ سے پوچھا گیا: اللہ کو کون سا عمل سب سے پیارا ہے؟",
+   "roman": "Nabi Kareem (SAW) se poochha gaya: Allah ko kaun sa amal sab se PYAARA hai?",
+   "say": "नबी करीम सल्लल्लाहु अलैहि वसल्लम से पूछा गया: अल्लाह को कौन सा अमल सब से प्यारा है?",
+   "hl": [
+    "pyaara"
+   ],
+   "src": "F005/i19",
+   "veo2d": "The whole family sits together on the rooftop at sunset.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i19) The whole family sits together on the rooftop at sunset.",
+   "move": "in"
+  },
+  {
+   "text": "فرمایا: وقت پر نماز، پھر ماں باپ کے ساتھ اچھا سلوک۔ (صحیح بخاری 5970)",
+   "roman": "Farmaya: waqt par namaz, phir MAA BAAP ke saath achha sulook. (Sahih Bukhari 5970)",
+   "say": "फ़रमाया: वक़्त पर नमाज़, फिर माँ बाप के साथ अच्छा सुलूक। सहीह बुख़ारी, पाँच हज़ार नौ सौ सत्तर।",
+   "hl": [
+    "maa baap"
+   ],
+   "src": "F002/i21",
+   "veo2d": "The father and mother sit together on the rooftop in the evening, the children beside them.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i21) The father and mother sit together on the rooftop in the evening, the children beside them.",
+   "move": "out"
+  },
+  {
+   "text": "سبق: ماں باپ کی پریشانی سمجھو۔ ان کا غصہ اکثر ان کی تھکن ہوتا ہے۔",
+   "roman": "Sabaq: maa baap ki PARESHANI samjho. Un ka ghussa aksar un ki thakan hota hai.",
+   "say": "सबक़: माँ बाप की परेशानी समझो। उन का ग़ुस्सा अक्सर उन की थकन होता है।",
+   "hl": [
+    "pareshani"
+   ],
+   "src": "F005/i20",
+   "veo2d": "Warm sunset light over the family on the rooftop.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F005/i20) Warm sunset light over the family on the rooftop.",
+   "move": "in"
+  }
+ ]
+}
