@@ -1055,6 +1055,42 @@ def build(ep_path, out):
                     x = 545 + fall * (j - 2) * 55 + fall * 40 * j * 0.2; y = 1650 - j * 72 * (1 - fall) + fall * 5; r = fall * 35 * (j - 2)
                 blocks += f'<g transform="translate({e(x)},{e(y)}) rotate({e(r)})"><rect x="-34" y="-68" width="68" height="68" rx="10" fill="{col}" stroke="#2b1d14" stroke-width="5"/><circle cx="0" cy="-34" r="10" fill="#ffffff" opacity="0.6"/></g>'
             L["_front"] = blocks
+        elif act in ("smile_pop", "kind_words"):  # C021: Ali smiles at Hamid (big smiley + "+1 NEKI" stars) / kind words fly from Ali to Hamid as hearts
+            at = L["d"] * L.get("at", 0.25); on = lt > at
+            A["look"] = 0.9; A["mouth"] = amp * 0.6 if on else 0; D["look"] = -0.4; D["mouth"] = 0
+            if act == "smile_pop":
+                A["ra"] = -150 - 12 * math.sin(lt * 8) if on else -8; A["bob"] = -10 * abs(math.sin(lt * 5)) if on else A["bob"]
+                cam = (1.05 + 0.03 * min(1, lt / max(1, L["d"])), 470, 1320)
+                p = pop(starts[k] + at, tt)
+                if p:
+                    sx, sy, rr = AX + 40, 820 + 12 * math.sin(tt * 3), 120
+                    rays = "".join(f'<line x1="{e(sx + (rr + 18) * math.cos(a))}" y1="{e(sy + (rr + 18) * math.sin(a))}" x2="{e(sx + (rr + 58) * math.cos(a))}" y2="{e(sy + (rr + 58) * math.sin(a))}" stroke="#ffd23f" stroke-width="12" stroke-linecap="round"/>'
+                                   for a in [j * math.pi / 6 + tt * 0.8 for j in range(12)])
+                    over += (f'<g transform="translate({e(sx)},{e(sy)}) scale({e(p)}) rotate({e(6 * math.sin(tt * 3))}) translate({e(-sx)},{e(-sy)})">' + rays
+                             + f'<circle cx="{e(sx)}" cy="{e(sy)}" r="{rr}" fill="#ffd23f" stroke="{OUT}" stroke-width="8"/>'
+                             + f'<ellipse cx="{e(sx - 40)}" cy="{e(sy - 30)}" rx="13" ry="20" fill="{OUT}"/><ellipse cx="{e(sx + 40)}" cy="{e(sy - 30)}" rx="13" ry="20" fill="{OUT}"/>'
+                             + f'<path d="M{e(sx - 62)},{e(sy + 18)} Q{e(sx)},{e(sy + 92)} {e(sx + 62)},{e(sy + 18)}" fill="none" stroke="{OUT}" stroke-width="11" stroke-linecap="round"/>'
+                             + f'<circle cx="{e(sx - 75)}" cy="{e(sy + 18)}" r="16" fill="#f28c8c" opacity="0.8"/><circle cx="{e(sx + 75)}" cy="{e(sy + 18)}" r="16" fill="#f28c8c" opacity="0.8"/></g>')
+                p2 = pop(starts[k] + at + 0.6, tt)
+                if p2:
+                    over += f'<g transform="translate({e(AX + 300)},{e(700 - 10 * math.sin(tt * 4))}) scale({e(p2)})"><rect x="-150" y="-60" width="300" height="110" rx="55" fill="#2a9d4b" stroke="{OUT}" stroke-width="7"/>' + text(0, 18, L.get("badge", "+1 NEKI"), 54, "#fff", 800, sw=0) + "</g>"
+                    for j in range(8):
+                        a = j * 0.79 + tt * 2; r = 250 + 20 * math.sin(tt * 6 + j)
+                        over += f'<text x="{e(AX + 40 + r * math.cos(a))}" y="{e(820 + r * 0.5 * math.sin(a))}" font-size="48" text-anchor="middle" fill="#ffd23f" font-family="DejaVu Sans">✦</text>'
+            else:
+                A["la"] = 8 + 40 * min(1, lt / max(0.1, at)) + 8 * math.sin(lt * 6) * on; A["bob"] = 4 * abs(math.sin(lt * 3))
+                cam = (1.04, 470, 1350)
+                words = L.get("words", ["Shukriya!", "MashaAllah!", "Bahut achha!"])
+                for j, w_ in enumerate(words):
+                    t0 = at + j * (L["d"] - at) / (len(words) + 0.5); u = (lt - t0) / 1.6
+                    if 0 < u:
+                        u = min(1, u); x = AX + 120 + (GXe - 40 - AX - 120) * u; y = 1150 - 260 * math.sin(u * math.pi) - j * 90 * u
+                        fs = 46 + 8 * math.sin(tt * 5 + j); bw = int(len(w_) * fs * 0.6) + 70
+                        over += (f'<g transform="translate({e(x)},{e(y)}) scale({e(min(1, u * 3))})"><rect x="{-bw/2}" y="-50" width="{bw}" height="92" rx="46" fill="#fff" stroke="#e63950" stroke-width="6"/>'
+                                 + text(0, 14, w_, fs, "#e63950", 800, sw=0) + "</g>")
+                        if u >= 1:
+                            ph = ((lt - t0 - 1.6) * 0.8) % 1
+                            over += f'<text x="{e(GXe + 40 * math.sin(j * 2 + ph * 3))}" y="{e(1180 - ph * 300)}" font-size="{e(50 + 30 * ph)}" opacity="{e(1 - ph)}" text-anchor="middle" fill="#e63950" stroke="#2b1d14" stroke-width="2" font-family="DejaVu Sans">♥</text>'
         elif act == "dada_cards":
             D["mouth"] = amp; D["la"] = 20 + 14 * math.sin(lt * 3); A["look"] = 0.9; A["bob"] = 6 * abs(math.sin(lt * 2.5))
             cam = (1.0 + 0.04 * min(1, lt / max(1, L["d"])), 540, 1400)
@@ -1082,6 +1118,8 @@ def build(ep_path, out):
                 if lt > g_last: gs.update(ra=-150 - 12 * math.sin(lt * 7), mouth=0.4, bob=-6 * abs(math.sin(lt * 5)))
             elif act == "share_eat": gs.update(mouth=0.45 * (math.sin(lt * 3.5 + 1) + 1) / 2, bob=-5 * abs(math.sin(lt * 3)))
             elif act == "ali_salaam" and lt > L["d"] * L.get("at", 0.35) + 0.6: gs.update(ra=-130, mouth=0.35)
+            elif act == "smile_pop" and lt > L["d"] * L.get("at", 0.25) + 0.5: gs.update(ra=-140 - 10 * math.sin(lt * 7), mouth=0.35, bob=-5 * abs(math.sin(lt * 5)))
+            elif act == "kind_words": gs.update(look=-0.9, mouth=0.3 + 0.1 * math.sin(lt * 4), bob=-6 * abs(math.sin(lt * 4)))
             talk(gs, L.get("who"), "guest", amp, act)
             G = hamid(gx, gy, gs)
             L["_guest"] = G

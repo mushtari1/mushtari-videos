@@ -1,0 +1,66 @@
+{
+ "scene": "plain",
+ "title": "MUSKURA KAR MILO",
+ "sub": "Ali ke saath seekhein • Mushtari Cartoons",
+ "ref": "Sahih Muslim 2626",
+ "voice_speed": 1.0,
+ "dada_x": 880,
+ "guest_x": 590,
+ "note": "Original story. Sahih Muslim 2626 (hadith-api urd/eng-muslim 6690: do not belittle any good deed, even meeting your brother with a cheerful face) and Sahih Bukhari 2989 (a good word is sadaqa), English + Urdu text read and saved in auto/hadith. Meaning only, no Arabic voiced. Durood added by the engine. New acts smile_pop and kind_words.",
+ "lines": [
+  {
+   "act": "walk_in",
+   "text": "السلام علیکم بچو! آج علی سیکھے گا: مسکرا کر ملنا، اور اچھی بات کہنا۔",
+   "cap": "Aaj: Muskura kar milna"
+  },
+  {
+   "act": "guest_in",
+   "bubble": "DING DONG!",
+   "text": "ڈِنگ ڈانگ! دروازے پر علی کا کزن حامد آیا۔",
+   "say": "ڈِنگ ڈانگ! دروازے پر علی کا cousin حامِد آیا۔",
+   "cap": "Hamid aaya!"
+  },
+  {
+   "act": "smile_pop",
+   "at": 0.2,
+   "text": "علی نے حامد کو دیکھ کر پیاری سی مسکراہٹ دی، اور سلام کیا۔",
+   "say": "علی نے حامِد کو دیکھ کر پیاری سی مسکراہٹ دی، اور سلام کیا۔",
+   "cap": "Ali muskuraya!",
+   "badge": "+1 NEKI"
+  },
+  {
+   "act": "kind_words",
+   "at": 0.2,
+   "words": ["MashaAllah!", "Bahut achhi!", "Shukriya!"],
+   "text": "پھر علی نے کہا: حامد، تمہاری ڈرائنگ تو بہت اچھی ہے! ماشاءاللہ!",
+   "say": "پھر علی نے کہا: حامِد، تمہاری drawing تو بہت اچھی ہے! MashaAllah!",
+   "cap": "Ali ne achhi baat kahi"
+  },
+  {
+   "act": "dada_reply",
+   "at": 0.2,
+   "bubble": "SHABASH ALI!",
+   "text": "دادا ابو بہت خوش ہوئے: شاباش علی! مسکراہٹ اور اچھی بات، دونوں نیکی ہیں۔",
+   "cap": "Shabash Ali!"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Sahih Muslim 2626",
+   "cards": [[0.6, "Muskura kar milna = neki"]],
+   "text": "نبی کریم نے فرمایا: نیکی کو چھوٹا نہ سمجھو، چاہے اپنے بھائی سے کھلے چہرے سے ملنا ہی ہو۔",
+   "cap": "Nabi Kareem (S.A.W) ne farmaya"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Sahih Bukhari 2989",
+   "cards": [[0.5, "Achhi baat = sadqa"]],
+   "text": "اور فرمایا: اچھی بات کہنا بھی صدقہ ہے۔",
+   "cap": "Achhi baat bhi sadqa hai"
+  },
+  {
+   "act": "wave_bye",
+   "text": "بچو، آپ بھی سب سے مسکرا کر ملنا، اور اچھی بات کہنا! اگلی ویڈیو میں: راستے سے تکلیف والی چیز ہٹانا۔ subscribe کریں!",
+   "cap": "Agli video: Raaste ki safai"
+  }
+ ]
+}

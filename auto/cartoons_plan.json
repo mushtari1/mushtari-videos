@@ -401,9 +401,16 @@
   },
   {
    "id": "C021",
-   "status": "todo",
+   "status": "rendered",
    "slug": "muskurana",
-   "title": "Achhi baat kehna aur muskura kar milna"
+   "title": "Achhi baat kehna aur muskura kar milna",
+   "file": "cartoons/C021-muskurana.mp4",
+   "script": "auto/cartoons2d/C021-muskurana.json",
+   "duration": 49.9,
+   "rendered_date": "2026-12-29",
+   "story_image": "cartoons/C021-story.jpg",
+   "ref": "Sahih Muslim 2626 (+ Sahih Bukhari 2989)",
+   "note": "2D cut-out; new acts smile_pop (big smiley + +1 NEKI) and kind_words (kind words fly to Hamid as hearts); Laksh voice; durood STT OK (try 4); RECHECK GATE OK 98%"
   },
   {
    "id": "C022",
