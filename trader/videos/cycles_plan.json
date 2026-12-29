@@ -220,7 +220,7 @@
    "day": 7,
    "key": "dxy",
    "file": "trader/videos/cycle-dxy.mp4",
-   "status": "rendered",
+   "status": "posted",
    "hook": "Dollar ki taaqat ka 40 saala cycle 💵",
    "caption": "Dollar ki taaqat ka 40 saala cycle 💵\n\nDXY: 1992 mein 79, 2002 mein 120, 2008 mein 72, 2022 mein 112… aur US-Iran jung ke baad aaj 106.\nJab dollar mazboot, aksar sona dabaav mein.\n\nDXY dekh kar trade karte hain? 👇\n\n📊 Trading seekhiye: mushtaritrader.com\n👉 Follow @mushtaritrader · @afrozmerchant\n⚠️ Sirf taleem ke liye, financial advice nahi.\n\n#trading #gold #bitcoin #crudeoil #dxy #marketcycle #mushtaritrader #tradingurdu",
    "yt_title": "Dollar Index DXY Ka 40 Saala Cycle | Urdu #shorts",
@@ -239,7 +239,16 @@
     "oil price war"
    ],
    "duration": 52.6,
-   "checked": "STT clean + frames checked 2026-12-22"
+   "checked": "STT clean + frames checked 2026-12-22",
+   "posted_date": "2026-12-29",
+   "ig_media_id": "18123971648003737",
+   "ig_first_comment_id": "17967381878999576",
+   "ig_story_id": "18119536445612482",
+   "yt_video_id": "fM-XthHarXw",
+   "fb_post_id": "1442612532274194_122111392821578932",
+   "fb_video_id": "3442892275905200",
+   "fb_story_id": "1220181973772804",
+   "recheck": "GATE OK (tech only: script is in Python)"
   },
   {
    "key": "ffc",
