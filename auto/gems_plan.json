@@ -215,7 +215,18 @@
    "id": "G012",
    "slug": "blue-topaz",
    "stone": "Blue Topaz",
-   "status": "todo"
+   "status": "posted",
+   "file": "gems/G012-blue-topaz.mp4",
+   "duration": 81.0,
+   "credits": "voice only",
+   "posted_date": "2026-12-29",
+   "date": "2026-12-29",
+   "ig_media_id": "18008422272103505",
+   "ig_first_comment_id": "18213571906333040",
+   "ig_story_id": "18125548943107644",
+   "yt_video_id": "V1v4gZUSZZU",
+   "story_file": "stories/new/2026-12-29-gems-G012-blue-topaz.mp4",
+   "post_note": "IG call timed out; identical retry returned the first result (deduped), not reposted. RECHECK GATE OK 96%"
   },
   {
    "id": "G013",
