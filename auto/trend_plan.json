@@ -116,7 +116,9 @@
     "recheck": "GATE OK 98%",
     "sheet": "checked, no people, no text",
     "budget_note": "ElevenLabs day already over 16,000 before this render (20,432); voice made anyway per NO VIDEO STOPS rule; pictures free sd-turbo, music reused calm.mp3",
-    "upload_error": "2026-12-29 06:1x UTC: Windsor daily YouTube upload capacity used up (resets midnight Pacific = 08:00 UTC = 1 PM PKT). Retry after that, check history first."
+    "upload_error": "2026-12-29 06:1x UTC: Windsor daily YouTube upload capacity used up (resets midnight Pacific = 08:00 UTC = 1 PM PKT). Retry after that, check history first.",
+    "youtube_text": "auto/trend/TY003-youtube.txt",
+    "retry_task": "trig_01MYnXAcjTuy16hWdeG2VqEs at 08:20 UTC"
    }
   }
  ],
