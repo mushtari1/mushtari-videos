@@ -13,7 +13,8 @@
    "id": "DB001",
    "slug": "zameen-ka-hissa",
    "idea": "Abbu ke baad zameen ka batwara; Bilal zyada hissa chahta hai; Kashif chupke se apne hisse ke kaghaz Bilal ke naam kar deta hai kyunki Bilal ki beti ki shaadi hai; sabaq: rishta zameen se bara",
-   "status": "todo"
+   "status": "todo",
+   "note_order": "skipped again 2026-12-30: inheritance overlaps TI001/TI003; rewrite with a new angle before rendering"
   },
   {
    "id": "DB002",
@@ -38,7 +39,14 @@
    "id": "DB003",
    "slug": "ek-thappar",
    "idea": "Bilal ne dost ke kehne par jhoot bola; Kashif ne sab ke saamne daanta; Bilal naraz; baad mein pata chala usi raat Kashif ne Bilal ka qarz chukaya; sabaq: daant bhi mohabbat hoti hai",
-   "status": "todo"
+   "status": "rendered",
+   "file": "personal/DB003-ek-thappar.mp4",
+   "script": "auto/bhai/DB003-ek-thappar.json",
+   "duration": 129.2,
+   "credits": "~10,900 (3 new pictures 1,836 + 3 clips 14 s ~8,500; 4th clip dropped by the 20 s cap + voice ~1,500 with retakes)",
+   "rendered_utc": "2026-12-29T21:40Z",
+   "checks": "talaffuz all ok (3 jhoot lines reworded, Laksh says joot); 12-frame sheet ok (same faces; tin/jar/sack labels painted out); GATE OK 98%",
+   "note_story": "Ending changed from paying a qarz (too close to TI002) to returning a bat taken on credit by a lie; no slap shown"
   },
   {
    "id": "DB004",

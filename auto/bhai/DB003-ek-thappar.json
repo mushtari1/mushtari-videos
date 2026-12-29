@@ -1,0 +1,397 @@
+{
+ "id": "DB003",
+ "slug": "ek-thappar",
+ "look": "2d animated",
+ "art": "2d",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "title": "ایک تھپڑ",
+ "subtitle": "",
+ "series": "دو بھائی",
+ "part": "افروز مرچنٹ",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  95,
+  150
+ ],
+ "yt_title": "Ek Thappar | Do Bhai Sabaq Kahani | Afroz Merchant",
+ "moral": "Bare bhai ki daant bhi mohabbat hai: asli madad ghalat raaste par haath pakadna hai",
+ "ref": "Sahih Bukhari 2444",
+ "note": "Do Bhai series (MOTION_STORIES.md, Plan B). Original story; cast Bilal (narrator) + Kashif + Abbu + an invented shopkeeper (Chacha Ghafoor). The plan's 'qarz' ending was changed to returning a bat taken on credit by a lie, so it does not repeat TI002 (Dost Ka Qarz). No slap is shown: the 'thappar' is the scolding. 4 motion scenes (N1 bat, N2 scolding, N3 returning, DB002/N3 hug), 3 new pictures kept in auto/clips/DB003. Sahih Bukhari 2444 read (auto/hadith/bukhari/2444.json, eng+urd), meaning only, no Arabic voiced. DB001 skipped (inheritance, overlaps TI001/TI003).",
+ "characters": {
+  "bilal": "lib:bilal",
+  "kashif": "lib:kashif",
+  "abbu": "lib:abbu"
+ },
+ "new_pictures": {
+  "N1": {
+   "prompt": "Evening inside a small old Pakistani neighbourhood general store lit by one bare bulb: an invented elderly kind shopkeeper with a short white beard, round glasses and a white knitted prayer cap, grey kurta, behind a wooden counter, handing a new plain wooden cricket bat (no writing, no logo, no stickers) across the counter to Bilal (the slim young man in the olive-green shalwar kameez from the reference), who takes it with a nervous guilty look. Sacks of rice and flour, plain glass jars without labels. Exactly two people.",
+   "refs": [
+    "assets/chars/kahani/bilal.jpg"
+   ]
+  },
+  "N2": {
+   "prompt": "Evening on a dusty open cricket ground at the edge of a Pakistani village, golden light: Kashif (the bearded man in the grey shalwar kameez from the reference, a little cement dust on his clothes) holding a new plain wooden cricket bat (no writing, no logo) in one hand and pointing angrily with the other at Bilal (the slim young man in the olive-green shalwar kameez from the reference), who stands in front of him with his head bowed in shame. Exactly two people.",
+   "refs": [
+    "assets/chars/kahani/kashif.jpg",
+    "assets/chars/kahani/bilal.jpg"
+   ]
+  },
+  "N3": {
+   "prompt": "Night at the same small old Pakistani general store under one bare bulb: Kashif (the bearded man in the grey shalwar kameez from the reference) standing at the wooden counter, laying a new plain wooden cricket bat (no writing, no logo) on it and holding his right hand on his chest apologetically, the same shopkeeper (an invented elderly kind shopkeeper with a short white beard, round glasses and a white knitted prayer cap, grey kurta, from the reference picture of the shop) behind the counter listening gently. Exactly two people.",
+   "refs": [
+    "assets/chars/kahani/kashif.jpg",
+    "clips/DB003/N1.png"
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "سترہ سال کی عمر میں، مجھے زندگی کا سب سے بھاری تھپڑ لگا۔ ہاتھ کا نہیں، الفاظ کا۔",
+   "roman": "Satrah saal ki umar mein, mujhe zindagi ka sab se bhaari THAPPAR laga. Haath ka nahi, alfaaz ka.",
+   "say": "सत्रह साल की उम्र में, मुझे ज़िंदगी का सबसे भारी थप्पड़ लगा। हाथ का नहीं, अल्फ़ाज़ का।",
+   "hl": [
+    "thappar"
+   ],
+   "src": "AS001/i18",
+   "veo2d": "The young man stands in the narrow brick lane at sunset, looks back over his shoulder thoughtfully.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS001/i18) The young man stands in the narrow brick lane at sunset, looks back over his shoulder thoughtfully.",
+   "move": "in"
+  },
+  {
+   "text": "محلے میں کرکٹ میچ تھا، اور میرے دوستوں کے پاس بیٹ نہیں تھا۔",
+   "roman": "Mohalle mein cricket match tha, aur mere doston ke paas BAT nahi tha.",
+   "say": "मोहल्ले में क्रिकेट मैच था, और मेरे दोस्तों के पास बैट नहीं था।",
+   "hl": [
+    "bat"
+   ],
+   "src": "AS001/i10",
+   "veo2d": "The young man stands at the door of a small shop in a narrow lane, looking down the street.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS001/i10) The young man stands at the door of a small shop in a narrow lane, looking down the street.",
+   "move": "right"
+  },
+  {
+   "text": "ایک دوست بولا: بلال، چاچا غفور کی دکان سے بیٹ لے آ، کہہ دینا ابو نے بھیجا ہے۔",
+   "roman": "Ek dost bola: Bilal, chacha Ghafoor ki dukaan se bat le aa, keh dena ABBU ne bheja hai.",
+   "say": "एक दोस्त बोला: बिलाल, चाचा ग़फ़ूर की दुकान से बैट ले आ, कह देना अब्बू ने भेजा है।",
+   "hl": [
+    "abbu"
+   ],
+   "src": "AS001/i10",
+   "veo2d": "Slow pull back on the young man at the shop door in the lane.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS001/i10) Slow pull back on the young man at the shop door in the lane.",
+   "move": "out"
+  },
+  {
+   "text": "میں دکان پر گیا، اور وہ بات کہہ دی جو سچ نہیں تھی: چاچا، ابو نے کہا ہے، کھاتے میں لکھ لیں۔",
+   "roman": "Main dukaan par gaya, aur woh baat keh di jo SACH NAHI thi: chacha, Abbu ne kaha hai, khaate mein likh lein.",
+   "say": "मैं दुकान पर गया, और वो बात कह दी जो सच नहीं थी: चाचा, अब्बू ने कहा है, खाते में लिख लें।",
+   "hl": [
+    "sach nahi"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "At the small shop counter, the old shopkeeper smiles and hands a new plain wooden cricket bat over the counter, the young man takes it with a nervous glance to the side.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) At the small shop counter, the old shopkeeper smiles and hands a new plain wooden cricket bat over the counter, the young man takes it with a nervous glance to the side.",
+   "motion": true
+  },
+  {
+   "text": "چاچا غفور نے ابو کے نام پر بھروسا کیا، اور نیا بیٹ میرے ہاتھ میں دے دیا۔",
+   "roman": "Chacha Ghafoor ne Abbu ke naam par BHAROSA kiya, aur naya bat mere haath mein de diya.",
+   "say": "चाचा ग़फ़ूर ने अब्बू के नाम पर भरोसा किया, और नया बैट मेरे हाथ में दे दिया।",
+   "hl": [
+    "bharosa"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Slow push in on the young man holding the new bat at the shop counter.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) Slow push in on the young man holding the new bat at the shop counter.",
+   "move": "in"
+  },
+  {
+   "text": "اسی وقت، کاشف بھائی چھتوں پر مزدوری کر کے گھر لوٹ رہے تھے۔",
+   "roman": "Usi waqt, KASHIF bhai chhaton par mazdoori kar ke ghar laut rahe the.",
+   "say": "उसी वक़्त, काशिफ़ भाई छतों पर मज़दूरी कर के घर लौट रहे थे।",
+   "hl": [
+    "kashif"
+   ],
+   "src": "clips/DB002/N1.png",
+   "veo2d": "The elder brother carries an iron pan of cement on a village rooftop in afternoon light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/DB002/N1.png) The elder brother carries an iron pan of cement on a village rooftop in afternoon light.",
+   "move": "left"
+  },
+  {
+   "text": "میدان میں سب خوش تھے، تبھی بھائی وہاں سے گزرے اور نیا بیٹ دیکھ لیا۔",
+   "roman": "Maidan mein sab khush the, tabhi bhai wahan se guzre aur NAYA BAT dekh liya.",
+   "say": "मैदान में सब ख़ुश थे, तभी भाई वहाँ से गुज़रे और नया बैट देख लिया।",
+   "hl": [
+    "naya bat"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "Slow pull back on the elder brother holding the bat on the dusty ground.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N2) Slow pull back on the elder brother holding the bat on the dusty ground.",
+   "move": "out"
+  },
+  {
+   "text": "سب دوستوں کے سامنے زور سے بولے: بلال! یہ بیٹ کہاں سے آیا؟",
+   "roman": "Sab doston ke saamne zor se bole: Bilal! Yeh bat KAHAN se aaya?",
+   "say": "सब दोस्तों के सामने ज़ोर से बोले: बिलाल! ये बैट कहाँ से आया?",
+   "hl": [
+    "kahan"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "On the dusty open ground at evening, the elder brother raises the new bat and points angrily, the younger brother lowers his head further in shame.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N2) On the dusty open ground at evening, the elder brother raises the new bat and points angrily, the younger brother lowers his head further in shame.",
+   "motion": true
+  },
+  {
+   "text": "میں چپ رہا۔ انہوں نے بیٹ لیا اور کہا: ابو کا نام لے کر دھوکا؟ چلو گھر!",
+   "roman": "Main chup raha. Unhon ne bat liya aur kaha: Abbu ka naam le kar DHOKA? Chalo ghar!",
+   "say": "मैं चुप रहा। उन्होंने बैट लिया और कहा: अब्बू का नाम ले कर धोखा? चलो घर!",
+   "hl": [
+    "dhoka"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "Slow push in on the younger brother with his head bowed.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N2) Slow push in on the younger brother with his head bowed.",
+   "move": "in"
+  },
+  {
+   "text": "دوست ہنس رہے تھے۔ مجھے لگا، میری عزت مٹی میں مل گئی۔",
+   "roman": "Dost hans rahe the. Mujhe laga, meri IZZAT mitti mein mil gayi.",
+   "say": "दोस्त हँस रहे थे। मुझे लगा, मेरी इज़्ज़त मिट्टी में मिल गई।",
+   "hl": [
+    "izzat"
+   ],
+   "src": "AS001/i18",
+   "veo2d": "Evening, the young man walks out of the narrow brick lane, sad face, orange sunset sky.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS001/i18) Evening, the young man walks out of the narrow brick lane, sad face, orange sunset sky.",
+   "move": "left"
+  },
+  {
+   "text": "گھر آ کر میں نے ابو سے شکایت کی: بھائی نے سب کے سامنے مجھے ذلیل کیا۔",
+   "roman": "Ghar aa kar main ne Abbu se SHIKAYAT ki: bhai ne sab ke saamne mujhe zaleel kiya.",
+   "say": "घर आ कर मैं ने अब्बू से शिकायत की: भाई ने सबके सामने मुझे ज़लील किया।",
+   "hl": [
+    "shikayat"
+   ],
+   "src": "AS002/i7",
+   "veo2d": "Evening at home, the young man complains angrily, the father sits quietly on the charpai.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS002/i7) Evening at home, the young man complains angrily, the father sits quietly on the charpai.",
+   "move": "in"
+  },
+  {
+   "text": "ابو خاموش رہے، بس اتنا کہا: کاشف بلا وجہ نہیں ڈانٹتا۔",
+   "roman": "Abbu khamosh rahe, bas itna kaha: Kashif BILA WAJAH nahi daant-ta.",
+   "say": "अब्बू ख़ामोश रहे, बस इतना कहा: काशिफ़ बिला वजह नहीं डाँटता।",
+   "hl": [
+    "bila wajah"
+   ],
+   "src": "AS002/i7",
+   "veo2d": "Slow pull back on the quiet father on the charpai.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS002/i7) Slow pull back on the quiet father on the charpai.",
+   "move": "out"
+  },
+  {
+   "text": "میں غصے میں دیر تک گلیوں میں گھومتا رہا۔",
+   "roman": "Main GHUSSE mein der tak galiyon mein ghoomta raha.",
+   "say": "मैं ग़ुस्से में देर तक गलियों में घूमता रहा।",
+   "hl": [
+    "ghusse"
+   ],
+   "src": "AS001/i10",
+   "veo2d": "The young man stands alone in the narrow lane, upset.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS001/i10) The young man stands alone in the narrow lane, upset.",
+   "move": "left"
+  },
+  {
+   "text": "واپسی پر دیکھا، چاچا غفور کی دکان پر کاشف بھائی کھڑے تھے، بیٹ واپس کرتے ہوئے۔",
+   "roman": "Wapsi par dekha, chacha Ghafoor ki dukaan par Kashif bhai khade the, bat WAPAS karte hue.",
+   "say": "वापसी पर देखा, चाचा ग़फ़ूर की दुकान पर काशिफ़ भाई खड़े थे, बैट वापस करते हुए।",
+   "hl": [
+    "wapas"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "At night under one bulb at the small shop counter, the elder brother lays the new bat on the counter and puts his hand on his chest apologetically, the old shopkeeper nods slowly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N3) At night under one bulb at the small shop counter, the elder brother lays the new bat on the counter and puts his hand on his chest apologetically, the old shopkeeper nods slowly.",
+   "motion": true
+  },
+  {
+   "text": "بھائی کہہ رہے تھے: چاچا، غلطی میرے چھوٹے بھائی کی ہے، کھاتے سے یہ کاٹ دیں۔",
+   "roman": "Bhai keh rahe the: chacha, GHALTI mere chhote bhai ki hai, khaate se yeh kaat dein.",
+   "say": "भाई कह रहे थे: चाचा, ग़लती मेरे छोटे भाई की है, खाते से ये काट दें।",
+   "hl": [
+    "ghalti"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "Slow push in on the elder brother at the shop counter at night.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N3) Slow push in on the elder brother at the shop counter at night.",
+   "move": "in"
+  },
+  {
+   "text": "اور ابو کو مت بتائیے گا۔ ان کا دل ٹوٹ جائے گا۔",
+   "roman": "Aur Abbu ko mat bataiyega. Un ka DIL toot jaayega.",
+   "say": "और अब्बू को मत बताइएगा। उनका दिल टूट जाएगा।",
+   "hl": [
+    "dil"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "Slow pull back on the shop at night.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N3) Slow pull back on the shop at night.",
+   "move": "out"
+  },
+  {
+   "text": "چاچا غفور بولے: کاشف، تم نے آج اپنے بھائی کو غلط راستے سے بچا لیا۔",
+   "roman": "Chacha Ghafoor bole: Kashif, tum ne aaj apne bhai ko ghalat raaste se BACHA liya.",
+   "say": "चाचा ग़फ़ूर बोले: काशिफ़, तुम ने आज अपने भाई को ग़लत रास्ते से बचा लिया।",
+   "hl": [
+    "bacha"
+   ],
+   "src": "assets/chars/kahani/kashif.jpg",
+   "veo2d": "The elder brother stands calm and serious.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture assets/chars/kahani/kashif.jpg) The elder brother stands calm and serious.",
+   "move": "in"
+  },
+  {
+   "text": "میں اندھیرے میں کھڑا رہا۔ جسے میں ذلت سمجھ رہا تھا، وہ محبت تھی۔",
+   "roman": "Main andhere mein khada raha. Jise main zillat samajh raha tha, woh MOHABBAT thi.",
+   "say": "मैं अंधेरे में खड़ा रहा। जिसे मैं ज़िल्लत समझ रहा था, वो मोहब्बत थी।",
+   "hl": [
+    "mohabbat"
+   ],
+   "src": "clips/DB003/bilal-face.png",
+   "veo2d": "Close-up of the young man's face, eyes wet.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/DB003/bilal-face.png) Close-up of the young man's face, eyes wet.",
+   "move": "in"
+  },
+  {
+   "text": "اگلے دن میں نے بھائی کو گلے لگایا اور معافی مانگی۔",
+   "roman": "Agle din main ne bhai ko gale lagaya aur MAAFI maangi.",
+   "say": "अगले दिन मैं ने भाई को गले लगाया और माफ़ी माँगी।",
+   "hl": [
+    "maafi"
+   ],
+   "src": "clips/DB002/N3.png",
+   "veo2d": "On the village rooftop at sunset the younger brother hugs his elder brother tightly, the elder brother pats his back and smiles with wet eyes.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/DB002/N3.png) On the village rooftop at sunset the younger brother hugs his elder brother tightly, the elder brother pats his back and smiles with wet eyes.",
+   "motion": true
+  },
+  {
+   "text": "بھائی نے اپنا پرانا بیٹ دیا، ٹیپ سے جڑا ہوا۔ بولے: دھوکے کا نیا نہیں، سچ کا پرانا۔",
+   "roman": "Bhai ne apna purana bat diya, tape se juda hua. Bole: dhoke ka naya nahi, SACH ka purana.",
+   "say": "भाई ने अपना पुराना बैट दिया, टेप से जुड़ा हुआ। बोले: धोखे का नया नहीं, सच का पुराना।",
+   "hl": [
+    "sach"
+   ],
+   "src": "clips/DB002/N3.png",
+   "veo2d": "The two brothers stand together on the rooftop at sunset.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/DB002/N3.png) The two brothers stand together on the rooftop at sunset.",
+   "move": "left"
+  },
+  {
+   "text": "نبی کریم ﷺ نے فرمایا: اپنے بھائی کی مدد کرو، چاہے وہ ظالم ہو یا مظلوم۔",
+   "roman": "Nabi Kareem (SAW) ne farmaya: apne bhai ki MADAD karo, chahe woh zalim ho ya mazloom.",
+   "say": "नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: अपने भाई की मदद करो, चाहे वो ज़ालिम हो या मज़लूम।",
+   "hl": [
+    "madad"
+   ],
+   "src": "AS004/i19",
+   "veo2d": "Soft light moves over the open book on the wooden stand in the quiet room.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS004/i19) Soft light moves over the open book on the wooden stand in the quiet room.",
+   "move": "out"
+  },
+  {
+   "text": "پوچھا گیا: ظالم کی مدد کیسے؟ فرمایا: ظلم سے اس کا ہاتھ پکڑ لو۔ صحیح بخاری۔",
+   "roman": "Poocha gaya: zalim ki madad kaise? Farmaya: zulm se us ka HAATH pakad lo. (Sahih Bukhari 2444)",
+   "say": "पूछा गया: ज़ालिम की मदद कैसे? फ़रमाया: ज़ुल्म से उसका हाथ पकड़ लो। सहीह बुख़ारी।",
+   "hl": [
+    "haath"
+   ],
+   "src": "AS004/i19",
+   "veo2d": "Slow push in on the open book in soft light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS004/i19) Slow push in on the open book in soft light.",
+   "move": "in"
+  },
+  {
+   "text": "بڑے بھائی کی ڈانٹ بھی محبت ہوتی ہے، جو غلط راستے پر ہاتھ پکڑ لے۔",
+   "roman": "Bare bhai ki DAANT bhi mohabbat hoti hai, jo ghalat raaste par haath pakad le.",
+   "say": "बड़े भाई की डाँट भी मोहब्बत होती है, जो ग़लत रास्ते पर हाथ पकड़ ले।",
+   "hl": [
+    "daant"
+   ],
+   "src": "assets/chars/kahani/kashif.jpg",
+   "veo2d": "The elder brother stands calm, a soft smile.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture assets/chars/kahani/kashif.jpg) The elder brother stands calm, a soft smile.",
+   "move": "out"
+  },
+  {
+   "text": "وہ پرانا بیٹ آج بھی میرے کمرے میں ہے، اس تھپڑ کی یاد کے ساتھ جس نے مجھے سچا بنایا۔",
+   "roman": "Woh purana bat aaj bhi mere kamre mein hai, us thappar ki yaad ke saath jis ne mujhe SACHCHA banaya.",
+   "say": "वो पुराना बैट आज भी मेरे कमरे में है, उस थप्पड़ की याद के साथ जिस ने मुझे सच्चा बनाया।",
+   "hl": [
+    "sachcha"
+   ],
+   "src": "clips/DB002/N3.png",
+   "veo2d": "On the village rooftop at sunset the two brothers stand together, warm light behind them.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/DB002/N3.png) On the village rooftop at sunset the two brothers stand together, warm light behind them.",
+   "move": "right"
+  }
+ ],
+ "outro": {
+  "text": "ایسے اور سبق کے لیے، افروز مرچنٹ کو فالو کریں۔",
+  "say": "ऐसे और सबक़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "roman": "Aise aur sabaq ke liye, Afroz Merchant ko follow karein.",
+  "img_from_scene": 23
+ }
+}

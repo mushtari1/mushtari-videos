@@ -113,7 +113,14 @@
    "id": "CS008",
    "slug": "nani-ka-ghar",
    "idea": "Bachche phone mein masroof, Nani akeli; Sara phone rakh kar Nani se baatein karti hai; sabaq: bado ko waqt do",
-   "status": "todo"
+   "status": "rendered",
+   "file": "cartoons/sabaq/CS008-nani-ka-ghar.mp4",
+   "script": "auto/cartoon_sabaq/CS008-nani-ka-ghar.json",
+   "duration": 91.7,
+   "title": "Nani Ka Waqt",
+   "credits": "~1,800 (1 new picture 612 + voice) + 4 free sd-turbo pictures",
+   "rendered_utc": "2026-12-29T21:45Z",
+   "checks": "talaffuz all ok; sheet ok (Nani, Ammi, Sara hair covered; framed photos and radio dial painted out); GATE OK 95%"
   },
   {
    "id": "CS009",

@@ -1,0 +1,309 @@
+{
+ "look": "3d animated",
+ "art": "3d",
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "subtitle": "",
+ "series": "گھر کی کہانیاں",
+ "part": "مشتری کارٹونز",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  80,
+  125
+ ],
+ "id": "CS008",
+ "slug": "nani-ka-ghar",
+ "title": "نانی کا وقت",
+ "yt_title": "Nani Ka Waqt | Ghar Ki Kahaniyan | Mushtari Cartoons",
+ "moral": "Bado ko waqt do: un ke liye phone rakh kar baat karna sab se bara tohfa hai",
+ "ref": "Sahih Bukhari 5988",
+ "outro": {
+  "text": "ایسی اور کہانیوں کے لیے، مشتری کارٹونز کو فالو کریں۔",
+  "say": "ऐसी और कहानियों के लिए, मुश्तरी कार्टून्स को फ़ॉलो करें।",
+  "roman": "Aisi aur kahaniyon ke liye, Mushtari Cartoons ko follow karein.",
+  "img_from_scene": 14
+ },
+ "note": "Ghar Ki Kahaniyan (MOTION_STORIES.md): no motion. Saved F002 family pictures + 1 new picture (N1: Nani with Hamza and Sara, hair covered) + 4 free sd-turbo pictures with no people (auto/clips/CS008/B,C,D,E). Angle: Nani's loneliness when the children are busy; not F005 (respect for Dada) or F007 (phone addiction). Sahih Bukhari 5988 read from fawazahmed0 hadith-api (eng+urd, saved auto/hadith/bukhari/5988.json), meaning only, no Arabic voiced; honorific voiced in Devanagari.",
+ "new_pictures": {
+  "N1": {
+   "prompt": "Evening in a warm cozy Pakistani living room: a kind elderly grandmother (Nani) with a gentle wrinkled smiling face and round glasses, her hair fully covered by a white cotton dupatta, a white shawl, sitting on a sofa and telling a funny story with one hand raised; the 13-year-old boy (from the reference) sitting on the carpet at her feet laughing happily, and the 7-year-old girl in a pink frock, her hair fully covered by a small pink dupatta (from the reference, hair NOT visible), sitting close beside Nani and smiling up at her. No phones. Exactly three people.",
+   "refs": [
+    "assets/chars/kahani/f_hamza.jpg",
+    "assets/chars/kahani/f_sara.jpg"
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "سردیوں کی چھٹیوں میں نانی، گاؤں سے حمزہ اور سارہ کے گھر رہنے آئیں۔",
+   "roman": "Sardiyon ki chhuttiyon mein NANI, gaon se Hamza aur Sara ke ghar rehne aayin.",
+   "say": "सर्दियों की छुट्टियों में नानी, गाँव से हमज़ा और सारा के घर रहने आईं।",
+   "hl": [
+    "nani"
+   ],
+   "src": "F002/i6",
+   "veo2d": "The mother pours tea in a warm kitchen, smiling.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i6) The mother pours tea in a warm kitchen, smiling.",
+   "move": "in"
+  },
+  {
+   "text": "امی بہت خوش تھیں۔ نانی اپنے ساتھ تل والی میٹھی ریوڑیاں بھی لائی تھیں۔",
+   "roman": "Ammi bohat khush thin. Nani apne saath til wali meethi REVDIYAN bhi laayi thin.",
+   "say": "अम्मी बहुत ख़ुश थीं। नानी अपने साथ तिल वाली मीठी रेवड़ियाँ भी लाई थीं।",
+   "hl": [
+    "revdiyan"
+   ],
+   "src": "clips/CS008/B.png",
+   "veo2d": "A plate of sesame sweets and a cup of tea on a wooden table.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS008/B.png) A plate of sesame sweets and a cup of tea on a wooden table.",
+   "move": "right"
+  },
+  {
+   "text": "مگر حمزہ دن بھر بستر پر لیٹ کر فون پر ویڈیو دیکھتا رہتا۔",
+   "roman": "Magar Hamza din bhar bistar par let kar PHONE par video dekhta rehta.",
+   "say": "मगर हमज़ा दिन भर बिस्तर पर लेट कर फ़ोन पर वीडियो देखता रहता।",
+   "hl": [
+    "phone"
+   ],
+   "src": "F002/i8",
+   "veo2d": "The boy lies on his bed, laughing, hands behind his head.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i8) The boy lies on his bed, laughing, hands behind his head.",
+   "move": "right"
+  },
+  {
+   "text": "نانی نے اپنی کرسی سے آواز دی: حمزہ بیٹا، آؤ، ایک کہانی سناؤں۔",
+   "roman": "Nani ne apni kursi se aawaz di: Hamza beta, aao, ek KAHANI sunaaun.",
+   "say": "नानी ने अपनी कुर्सी से आवाज़ दी: हमज़ा बेटा, आओ, एक कहानी सुनाऊँ।",
+   "hl": [
+    "kahani"
+   ],
+   "src": "clips/CS008/C.png",
+   "veo2d": "Nani's wooden armchair with a white shawl by the window.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS008/C.png) Nani's wooden armchair with a white shawl by the window.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ بولا: ابھی نہیں نانی، بعد میں۔",
+   "roman": "Hamza bola: abhi nahi Nani, BAAD MEIN.",
+   "say": "हमज़ा बोला: अभी नहीं नानी, बाद में।",
+   "hl": [
+    "baad mein"
+   ],
+   "src": "F002/i8",
+   "veo2d": "Slow pull back on the boy on his bed.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i8) Slow pull back on the boy on his bed.",
+   "move": "out"
+  },
+  {
+   "text": "شام کو نانی چپ چاپ تسبیح لے کر کھڑکی کے پاس بیٹھ جاتیں۔",
+   "roman": "Shaam ko Nani CHUPCHAAP tasbeeh le kar khidki ke paas baith jaatin.",
+   "say": "शाम को नानी चुपचाप तस्बीह ले कर खिड़की के पास बैठ जातीं।",
+   "hl": [
+    "chupchaap"
+   ],
+   "src": "clips/CS008/C.png",
+   "veo2d": "Slow pan across the empty armchair by the window at dusk.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS008/C.png) Slow pan across the empty armchair by the window at dusk.",
+   "move": "left"
+  },
+  {
+   "text": "ایک رات سارہ کی آنکھ کھلی۔ نانی کے کمرے سے دھیمی آواز آ رہی تھی۔",
+   "roman": "Ek raat Sara ki aankh khuli. Nani ke kamre se DHEEMI aawaz aa rahi thi.",
+   "say": "एक रात सारा की आँख खुली। नानी के कमरे से धीमी आवाज़ आ रही थी।",
+   "hl": [
+    "dheemi"
+   ],
+   "src": "F002/i0",
+   "veo2d": "The little girl sits up in bed at night, listening.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i0) The little girl sits up in bed at night, listening.",
+   "move": "in"
+  },
+  {
+   "text": "نانی دعا کر رہی تھیں: اے اللہ، میرے بچوں کو خوش رکھ۔",
+   "roman": "Nani DUA kar rahi thin: Ae Allah, mere bachon ko khush rakh.",
+   "say": "नानी दुआ कर रही थीं: ऐ अल्लाह, मेरे बच्चों को ख़ुश रख।",
+   "hl": [
+    "dua"
+   ],
+   "src": "clips/CS008/E.png",
+   "veo2d": "A half open bedroom door at night with warm lamp light inside.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS008/E.png) A half open bedroom door at night with warm lamp light inside.",
+   "move": "in"
+  },
+  {
+   "text": "بس اتنی سی خواہش ہے، کوئی تھوڑی دیر مجھ سے بھی بات کر لے۔",
+   "roman": "Bas itni si khwahish hai, koi thodi der mujh se bhi BAAT kar le.",
+   "say": "बस इतनी सी ख़्वाहिश है, कोई थोड़ी देर मुझ से भी बात कर ले।",
+   "hl": [
+    "baat"
+   ],
+   "src": "clips/CS008/E.png",
+   "veo2d": "Slow push towards the half open door with warm light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS008/E.png) Slow push towards the half open door with warm light.",
+   "move": "right"
+  },
+  {
+   "text": "سارہ کا دل بھر آیا۔ نانی ہمارے لیے آئیں، اور ہم فون میں گم۔",
+   "roman": "Sara ka DIL bhar aaya. Nani hamare liye aayin, aur hum phone mein gum.",
+   "say": "सारा का दिल भर आया। नानी हमारे लिए आईं, और हम फ़ोन में गुम।",
+   "hl": [
+    "dil"
+   ],
+   "src": "F002/i3",
+   "veo2d": "Close-up of the little girl's thoughtful face.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i3) Close-up of the little girl's thoughtful face.",
+   "move": "in"
+  },
+  {
+   "text": "صبح سارہ نے امی کو سب بتایا، اور امی سے لپٹ گئی۔",
+   "roman": "Subah Sara ne Ammi ko sab bataya, aur Ammi se LIPAT gayi.",
+   "say": "सुबह सारा ने अम्मी को सब बताया, और अम्मी से लिपट गई।",
+   "hl": [
+    "lipat"
+   ],
+   "src": "F002/i15",
+   "veo2d": "The little girl hugs her mother on the sofa.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i15) The little girl hugs her mother on the sofa.",
+   "move": "out"
+  },
+  {
+   "text": "امی کی آنکھیں نم تھیں: بیٹا، بڑوں کو تحفے نہیں، تھوڑا وقت چاہیے ہوتا ہے۔",
+   "roman": "Ammi ki aankhen nam thin: beta, baron ko tohfe nahi, thoda WAQT chahiye hota hai.",
+   "say": "अम्मी की आँखें नम थीं: बेटा, बड़ों को तोहफ़े नहीं, थोड़ा वक़्त चाहिए होता है।",
+   "hl": [
+    "waqt"
+   ],
+   "src": "F002/i16",
+   "veo2d": "Close-up of the mother smiling with teary eyes.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i16) Close-up of the mother smiling with teary eyes.",
+   "move": "in"
+  },
+  {
+   "text": "سارہ نے حمزہ کے کان میں ایک پلان بتایا۔",
+   "roman": "Sara ne Hamza ke kaan mein ek PLAN bataya.",
+   "say": "सारा ने हमज़ा के कान में एक प्लान बताया।",
+   "hl": [
+    "plan"
+   ],
+   "src": "F002/i7",
+   "veo2d": "The little girl whispers a plan to her brother.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i7) The little girl whispers a plan to her brother.",
+   "move": "right"
+  },
+  {
+   "text": "اس شام دونوں نے اپنے فون ایک ٹوکری میں رکھ دیے۔",
+   "roman": "Us shaam dono ne apne phone ek TOKRI mein rakh diye.",
+   "say": "उस शाम दोनों ने अपने फ़ोन एक टोकरी में रख दिए।",
+   "hl": [
+    "tokri"
+   ],
+   "src": "clips/CS008/D.png",
+   "veo2d": "Two phones lying face down in a small basket on a shelf.",
+   "cx": 0.6,
+   "fx": "none",
+   "img": "(saved picture clips/CS008/D.png) Two phones lying face down in a small basket on a shelf.",
+   "move": "in"
+  },
+  {
+   "text": "اور نانی کے پاس جا بیٹھے: نانی، آج وہ والی کہانی سنائیے!",
+   "roman": "Aur Nani ke paas ja baithe: Nani, aaj woh wali KAHANI sunaiye!",
+   "say": "और नानी के पास जा बैठे: नानी, आज वो वाली कहानी सुनाइए!",
+   "hl": [
+    "kahani"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Nani tells a story on the sofa, the children listen happily.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) Nani tells a story on the sofa, the children listen happily.",
+   "move": "in"
+  },
+  {
+   "text": "نانی کا چہرہ کھل اٹھا۔ انہوں نے امی کے بچپن کے مزیدار قصے سنائے۔",
+   "roman": "Nani ka chehra KHIL utha. Unhon ne Ammi ke bachpan ke mazedaar qisse sunaaye.",
+   "say": "नानी का चेहरा खिल उठा। उन्होंने अम्मी के बचपन के मज़ेदार क़िस्से सुनाए।",
+   "hl": [
+    "khil"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Slow pan across Nani and the laughing children.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) Slow pan across Nani and the laughing children.",
+   "move": "left"
+  },
+  {
+   "text": "حمزہ ہنستے ہنستے لوٹ پوٹ ہو گیا۔ فون کسی کو یاد ہی نہیں آیا۔",
+   "roman": "Hamza hanste hanste lot pot ho gaya. Phone kisi ko YAAD hi nahi aaya.",
+   "say": "हमज़ा हँसते हँसते लोट पोट हो गया। फ़ोन किसी को याद ही नहीं आया।",
+   "hl": [
+    "yaad"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Slow pull back on Nani and the children.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) Slow pull back on Nani and the children.",
+   "move": "out"
+  },
+  {
+   "text": "نبی کریم ﷺ نے فرمایا: اللہ فرماتا ہے، جو رشتے داری کو جوڑتا ہے، میں بھی اسے اپنے سے جوڑ لیتا ہوں۔",
+   "roman": "Nabi Kareem (SAW) ne farmaya: Allah farmata hai, jo rishtedari ko JODTA hai, main bhi use apne se jod leta hoon. (Sahih Bukhari 5988)",
+   "say": "नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: अल्लाह फ़रमाता है, जो रिश्तेदारी को जोड़ता है, मैं भी उसे अपने से जोड़ लेता हूँ। सहीह बुख़ारी।",
+   "hl": [
+    "jodta"
+   ],
+   "src": "F002/i20",
+   "veo2d": "The family works together happily in a bright home.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i20) The family works together happily in a bright home.",
+   "move": "in"
+  },
+  {
+   "text": "سبق: بڑوں کو وقت دو۔ ان کی مسکراہٹ، سب سے بڑا تحفہ ہے۔",
+   "roman": "Sabaq: baron ko WAQT do. Un ki muskurahat, sab se bara tohfa hai.",
+   "say": "सबक़: बड़ों को वक़्त दो। उनकी मुस्कुराहट, सबसे बड़ा तोहफ़ा है।",
+   "hl": [
+    "waqt"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Nani and the children together, warm light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) Nani and the children together, warm light.",
+   "move": "right"
+  }
+ ]
+}
