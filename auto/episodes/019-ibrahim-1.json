@@ -1,0 +1,246 @@
+{
+ "id": "019",
+ "series": "قصص الانبیاء",
+ "title": "حضرت ابراہیم",
+ "subtitle": "علیہ السلام",
+ "part": "پارٹ 1",
+ "source": "ماخذ: قرآن مجید، سورۃ الانعام (6:74-79، 6:83)",
+ "handle": "@mushtarieneki",
+ "yt_title": "Hazrat Ibrahim Ka Waqia Part 1 | Sitara, Chaand Aur Sooraj | Qasas ul Anbiya Urdu",
+ "refs": "Al-An'am 6:74-79; extra: 6:83",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "subs": true,
+ "length": [
+  80,
+  90
+ ],
+ "look": "Photoreal cinematic, ancient Mesopotamian river plain with mud-brick towns, palm trees and wide night skies, dramatic light, vertical 9:16, one single upright full-frame image, never a collage.",
+ "note": "FREE MODE: shadow and town pictures reused from the saved Qasas library; new sky pictures (star, moon, sun) by sd-turbo; Laksh voice only. Ayah text read from fawazahmed0 quran-api (urd-fatehmuhammadja, eng-ummmuhammad) 6:74-80, 6:83. The father Aazar is never shown (prophet's family); the prophet only as a black shadow; his words only narrated.",
+ "outro": {
+  "text": "اگلا قصہ، پارٹ 2۔ مشتری نیکی کو follow کریں۔",
+  "roman": "Agla qissa, Part 2. Mushtari Neki ko follow karein.",
+  "say": "अगला क़िस्सा, पार्ट टू। मुश्तरी नेकी को फ़ॉलो करें।",
+  "hl": [
+   "ibrahim",
+   "part 2"
+  ],
+  "big1": "اگلا قصہ",
+  "big2": "حضرت ابراہیم",
+  "line": "پارٹ 2 جلد آ رہا ہے",
+  "img_from_scene": 8
+ },
+ "scenes": [
+  {
+   "text": "ستارہ، چاند اور سورج… پھر ایک سوال! حضرت ابراہیم علیہ السلام، پارٹ 1۔",
+   "roman": "Sitara, chaand aur sooraj… phir ek SAWAAL! Hazrat Ibrahim alaihissalam, PART 1.",
+   "say": "सितारा, चाँद और सूरज… फिर एक सवाल! हज़रत इब्राहीम अलैहिस्सलाम, पार्ट वन।",
+   "hl": [
+    "sawaal",
+    "part 1"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft cinematic whoosh",
+   "img": "qasas-a-breathtaking-deep-night-sky-full-6dcda1.jpg",
+   "reuse_img": "qasas-a-breathtaking-deep-night-sky-full-6dcda1.jpg",
+   "sticker": "follow"
+  },
+  {
+   "text": "حضرت ابراہیم علیہ السلام کی قوم پتھر کے بتوں کی پوجا کرتی تھی۔",
+   "roman": "Hazrat Ibrahim alaihissalam ki qaum patthar ke BUTON ki pooja karti thi.",
+   "say": "हज़रत इब्राहीम अलैहिस्सलाम की क़ौम पत्थर के बुतों की पूजा करती थी।",
+   "hl": [
+    "buton"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "crowd murmuring",
+   "img": "qasas-a-crowded-ancient-mesopotamian-town-on-90366e.jpg",
+   "reuse_img": "qasas-a-crowded-ancient-mesopotamian-town-on-90366e.jpg"
+  },
+  {
+   "text": "آپ نے اپنے باپ آزر سے کہا: کیا آپ بتوں کو معبود بناتے ہیں؟",
+   "roman": "Aap ne apne baap Aazar se kaha: kya aap buton ko MAABOOD banate hain?",
+   "say": "आप ने अपने बाप आज़र से कहा: क्या आप बुतों को माबूद बनाते हैं?",
+   "hl": [
+    "maabood"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "low drone",
+   "img": "qasas-inside-a-vast-torch-lit-ancient-mesopota-0e632b.jpg",
+   "reuse_img": "qasas-inside-a-vast-torch-lit-ancient-mesopota-0e632b.jpg",
+   "shadow": true
+  },
+  {
+   "text": "میں آپ کو اور آپ کی قوم کو کھلی گمراہی میں دیکھتا ہوں۔",
+   "roman": "Main aap ko aur aap ki qaum ko khuli GUMRAAHI mein dekhta hoon.",
+   "say": "मैं आप को और आप की क़ौम को खुली गुमराही में देखता हूँ।",
+   "hl": [
+    "gumraahi"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "lonely wind",
+   "img": "qasas-an-ancient-mud-brick-town-on-a-6b6883.jpg",
+   "reuse_img": "qasas-an-ancient-mud-brick-town-on-a-6b6883.jpg"
+  },
+  {
+   "text": "اللہ نے ابراہیم کو آسمانوں اور زمین کے عجائبات دکھائے، تاکہ وہ یقین والوں میں ہوں۔",
+   "roman": "Allah ne Ibrahim ko aasmanon aur zameen ke AJAAIBAAT dikhaye, taake woh YAQEEN walon mein hon.",
+   "say": "अल्लाह ने इब्राहीम को आसमानों और ज़मीन के अजाइबात दिखाए, ताकि वो यक़ीन वालों में हों।",
+   "hl": [
+    "ajaaibaat",
+    "yaqeen"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind",
+   "img": "A vast ancient river plain at night seen from a low hill, a wide dark river reflecting countless stars, the glowing Milky Way arching across the whole sky, tiny distant mud-brick rooftops, majestic and silent, cinematic. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "جب رات نے انہیں ڈھانپ لیا، تو آسمان پر ایک چمکتا ستارہ نظر آیا۔",
+   "roman": "Jab raat ne unhein dhaanp liya, to aasmaan par ek chamakta SITARA nazar aaya.",
+   "say": "जब रात ने उन्हें ढाँप लिया, तो आसमान पर एक चमकता सितारा नज़र आया।",
+   "hl": [
+    "sitara"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "night crickets",
+   "img": "One single very bright star shining alone low in a deep blue night sky above a dark ancient Mesopotamian river plain, palm tree silhouettes, quiet night, cinematic. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "آپ نے کہا: یہ میرا رب ہے۔",
+   "roman": "Aap ne kaha: yeh mera RABB hai.",
+   "say": "आप ने कहा: ये मेरा रब है।",
+   "hl": [
+    "rabb"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "lonely wind",
+   "img": "qasas-a-lone-man-standing-at-the-3c81eb.jpg",
+   "reuse_img": "qasas-a-lone-man-standing-at-the-3c81eb.jpg",
+   "shadow": true
+  },
+  {
+   "text": "مگر جب وہ ڈوب گیا، تو فرمایا: مجھے ڈوبنے والے پسند نہیں۔",
+   "roman": "Magar jab woh doob gaya, to farmaya: mujhe DOOBNE WALE pasand nahi.",
+   "say": "मगर जब वो डूब गया, तो फ़रमाया: मुझे डूबने वाले पसंद नहीं।",
+   "hl": [
+    "doobne wale"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "low drone",
+   "img": "A faint fading star sinking into a dark horizon above an empty ancient river plain just before dawn, the sky turning deep grey-blue, silent and lonely, cinematic. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "پھر چمکتا ہوا چاند نکلا۔ آپ نے کہا: یہ میرا رب ہے۔",
+   "roman": "Phir chamakta hua CHAAND nikla. Aap ne kaha: yeh mera Rabb hai.",
+   "say": "फिर चमकता हुआ चाँद निकला। आप ने कहा: ये मेरा रब है।",
+   "hl": [
+    "chaand"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "night crickets",
+   "img": "A huge bright full moon rising over the flat mud-brick rooftops of an ancient Mesopotamian river town at night, silver light on the river, palm trees, majestic, cinematic. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "جب وہ بھی چھپ گیا، تو فرمایا: اگر میرا رب ہدایت نہ دے، تو میں بھی بھٹک جاؤں۔",
+   "roman": "Jab woh bhi chhup gaya, to farmaya: agar mera Rabb HIDAYAT na de, to main bhi BHATAK jaoon.",
+   "say": "जब वो भी छुप गया, तो फ़रमाया: अगर मेरा रब हिदायत न दे, तो मैं भी भटक जाऊँ।",
+   "hl": [
+    "hidayat",
+    "bhatak"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "low drone",
+   "img": "The moon disappearing behind dark heavy clouds over a sleeping ancient river town, the last silver glow fading, deep shadows, solemn mood, cinematic. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "پھر جگمگاتا سورج نکلا۔ آپ نے کہا: یہ میرا رب ہے، یہ سب سے بڑا ہے۔",
+   "roman": "Phir jagmagata SOORAJ nikla. Aap ne kaha: yeh mera Rabb hai, yeh sab se BARA hai.",
+   "say": "फिर जगमगाता सूरज निकला। आप ने कहा: ये मेरा रब है, ये सब से बड़ा है।",
+   "hl": [
+    "sooraj",
+    "bara"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft wind",
+   "img": "A blazing golden sun rising over a wide ancient river plain, warm light flooding the mud-brick town and the river, palm trees, glowing morning haze, majestic, cinematic. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "مگر شام ہوئی، اور وہ بھی غروب ہو گیا۔",
+   "roman": "Magar shaam hui, aur woh bhi GHUROOB ho gaya.",
+   "say": "मगर शाम हुई, और वो भी ग़ुरूब हो गया।",
+   "hl": [
+    "ghuroob"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "lonely wind",
+   "img": "A deep red sun setting behind the flat horizon of an ancient river plain, the river glowing red, long dark shadows of palm trees, sorrowful silence, cinematic. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "تب فرمایا: اے میری قوم! جنہیں تم شریک بناتے ہو، میں ان سے بیزار ہوں۔",
+   "roman": "Tab farmaya: aye meri qaum! Jinhein tum SHAREEK banate ho, main un se BEZAAR hoon.",
+   "say": "तब फ़रमाया: ऐ मेरी क़ौम! जिन्हें तुम शरीक बनाते हो, मैं उन से बेज़ार हूँ।",
+   "hl": [
+    "shareek",
+    "bezaar"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "deep tension hit",
+   "img": "qasas-a-lone-man-standing-on-a-016355.jpg",
+   "reuse_img": "qasas-a-lone-man-standing-on-a-016355.jpg",
+   "shadow": true
+  },
+  {
+   "text": "میں نے یکسو ہو کر اپنا رخ اسی کی طرف کر لیا، جس نے آسمان اور زمین بنائے۔ میں مشرکوں میں سے نہیں۔",
+   "roman": "Main ne YAKSOO ho kar apna rukh usi ki taraf kar liya, jis ne aasmaan aur zameen banaye. Main mushrikon mein se nahi.",
+   "say": "मैं ने यकसू हो कर अपना रुख़ उसी की तरफ़ कर लिया, जिस ने आसमान और ज़मीन बनाए। मैं मुशरिकों में से नहीं।",
+   "hl": [
+    "yaksoo"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind",
+   "img": "qasas-majestic-golden-light-beams-breaking-thr-cea296.jpg",
+   "reuse_img": "qasas-majestic-golden-light-beams-breaking-thr-cea296.jpg"
+  },
+  {
+   "text": "یہ ہماری دلیل تھی، جو ہم نے ابراہیم کو قوم کے مقابلے میں دی۔",
+   "roman": "Yeh hamari DALEEL thi, jo hum ne Ibrahim ko qaum ke muqable mein di.",
+   "say": "ये हमारी दलील थी, जो हम ने इब्राहीम को क़ौम के मुक़ाबले में दी।",
+   "hl": [
+    "daleel"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "low drone",
+   "img": "The morning sun, a pale crescent moon and a few last stars together in one wide dawn sky above a calm ancient river plain, soft gold and blue light, majestic and peaceful, cinematic. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "سبق: جو ڈوب جائے، وہ رب نہیں ہو سکتا۔ عبادت صرف اسی کی، جس نے سب کو بنایا۔",
+   "roman": "SABAQ: jo doob jaye, woh Rabb nahi ho sakta. IBADAT sirf usi ki, jis ne sab ko banaya.",
+   "say": "सबक़: जो डूब जाए, वो रब नहीं हो सकता। इबादत सिर्फ़ उसी की, जिस ने सब को बनाया।",
+   "hl": [
+    "sabaq",
+    "ibadat"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft piano note",
+   "img": "qasas-an-ordinary-modern-man-seen-only-2b144a.jpg",
+   "reuse_img": "qasas-an-ordinary-modern-man-seen-only-2b144a.jpg"
+  }
+ ]
+}

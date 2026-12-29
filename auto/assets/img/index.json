@@ -3609,6 +3609,13 @@
   "group": "perfume",
   "shadow": false
  },
+ "qasas-a-blazing-golden-sun-rising-over-ca47fc.jpg": {
+  "chars": [],
+  "desc": "A blazing golden sun rising over a wide ancient river plain, warm light flooding the mud-brick town and the river, palm trees, glowing morning haze, majestic, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "019/i10",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-a-blood-red-sun-sinking-behind-a-1c8b4a.jpg": {
   "chars": [],
   "desc": "A blood-red sun sinking behind a jagged rocky ridge, long dark shadows creeping across an empty valley, heavy sorrowful silence. No people.",
@@ -3675,10 +3682,24 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-a-deep-red-sun-setting-behind-d8d5dd.jpg": {
+  "chars": [],
+  "desc": "A deep red sun setting behind the flat horizon of an ancient river plain, the river glowing red, long dark shadows of palm trees, sorrowful silence, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "019/i11",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-a-dry-cracked-brown-field-under-a30f5b.jpg": {
   "chars": [],
   "desc": "A dry cracked brown field under a pale sky in which soft grey rain clouds are just beginning to gather, a single thin green sprout in the cracked earth, hopeful light. No people.",
   "from": "006/i10",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-a-faint-fading-star-sinking-into-0093c3.jpg": {
+  "chars": [],
+  "desc": "A faint fading star sinking into a dark horizon above an empty ancient river plain just before dawn, the sky turning deep grey-blue, silent and lonely, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "019/i7",
   "group": "qasas",
   "shadow": false
  },
@@ -3751,6 +3772,13 @@
   "chars": [],
   "desc": "A huge ancient wooden ark riding enormous dark mountain-like waves under a black storm sky, torrential rain pouring down, lightning splitting the clouds, epic wide cinematic shot, no people visible.",
   "from": "009/i0",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-a-huge-bright-full-moon-rising-4f61a7.jpg": {
+  "chars": [],
+  "desc": "A huge bright full moon rising over the flat mud-brick rooftops of an ancient Mesopotamian river town at night, silver light on the river, palm trees, majestic, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "019/i8",
   "group": "qasas",
   "shadow": false
  },
@@ -3993,6 +4021,13 @@
   "chars": [],
   "desc": "A towering wall of fire filling a huge mud-brick enclosure at night, flames rising far above the walls, sparks in an orange glowing sky, epic wide shot. Absolutely no people or figures anywhere in the image.",
   "from": "ibrahim-aag/i10",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-a-vast-ancient-river-plain-at-4ea01c.jpg": {
+  "chars": [],
+  "desc": "A vast ancient river plain at night seen from a low hill, a wide dark river reflecting countless stars, the glowing Milky Way arching across the whole sky, tiny distant mud-brick rooftops, majestic and silent, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "019/i4",
   "group": "qasas",
   "shadow": false
  },
@@ -4465,6 +4500,13 @@
   "group": "qasas",
   "shadow": true
  },
+ "qasas-one-single-very-bright-star-shining-eeaac5.jpg": {
+  "chars": [],
+  "desc": "One single very bright star shining alone low in a deep blue night sky above a dark ancient Mesopotamian river plain, palm tree silhouettes, quiet night, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "019/i5",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-one-straight-ancient-stone-road-running-1e9609.jpg": {
   "chars": [],
   "desc": "One straight ancient stone road running perfectly straight across a vast empty desert toward a bright rising sun on the horizon, calm and clear sky. No people.",
@@ -4548,6 +4590,20 @@
   "chars": [],
   "desc": "The huge wooden ark seen from a low angle sailing between giant towering waves as tall as mountains, white foam, grey storm light, rain sweeping across, no people visible.",
   "from": "009/i9",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-the-moon-disappearing-behind-dark-heavy-516f2b.jpg": {
+  "chars": [],
+  "desc": "The moon disappearing behind dark heavy clouds over a sleeping ancient river town, the last silver glow fading, deep shadows, solemn mood, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "019/i9",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-the-morning-sun-a-pale-crescent-98c804.jpg": {
+  "chars": [],
+  "desc": "The morning sun, a pale crescent moon and a few last stars together in one wide dawn sky above a calm ancient river plain, soft gold and blue light, majestic and peaceful, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "019/i14",
   "group": "qasas",
   "shadow": false
  },
