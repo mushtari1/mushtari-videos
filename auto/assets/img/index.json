@@ -1887,6 +1887,20 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-a-dark-pyramid-built-from-stacked-d27abb.jpg": {
+  "chars": [],
+  "desc": "A dark pyramid built from stacked plain paper money bundles on a black floor, the bottom layer much wider than the top, a single cold spotlight from above, cracks starting at the base, ominous cinematic mood. No people. No logos, no readable text or numbers anywhere.",
+  "from": "MF001/i6",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-a-dark-wooden-table-at-night-8f4d89.jpg": {
+  "chars": [],
+  "desc": "A dark wooden table at night under one hanging bulb, two neat stacks of plain paper money bundles side by side, the right stack exactly twice as tall as the left, dust in the light beam, ominous cinematic mood. No people. No logos, no readable text or numbers anywhere.",
+  "from": "MF001/i0",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-a-decorated-wedding-house-gate-at-862f28.jpg": {
   "chars": [],
   "desc": "A decorated wedding house gate at night with warm fairy lights and marigold flowers, festive and emotional. No people, no faces, no hands, no text, no logos anywhere.",
@@ -2041,6 +2055,13 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-a-heavy-iron-chain-snapping-in-97df31.jpg": {
+  "chars": [],
+  "desc": "A heavy iron chain snapping in the middle in slow motion, sparks flying, dark background, the pyramid of money bundles collapsing behind it, dramatic cinematic shot. No people. No readable text anywhere.",
+  "from": "MF001/i9",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-a-high-mountain-road-completely-buried-c95d1a.jpg": {
   "chars": [],
   "desc": "A high mountain road completely buried under deep snow, a snowplough far away, blizzard, blue cold light, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
@@ -2139,6 +2160,13 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-a-long-line-of-people-seen-260771.jpg": {
+  "chars": [],
+  "desc": "A long line of people seen from behind waiting at night outside a small house gate in a Pakistani town, men in shalwar kameez carrying cloth bags and envelopes, a single street light, tense cinematic mood. Only backs visible, no faces. No readable text anywhere.",
+  "from": "MF001/i5",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-a-long-lonely-mountain-highway-stretchin-782579.jpg": {
   "chars": [],
   "desc": "A long lonely mountain highway stretching into the distance under a dark dramatic sky with a single beam of sunlight on the road, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
@@ -2202,6 +2230,13 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-a-narrow-old-street-of-a-777660.jpg": {
+  "chars": [],
+  "desc": "A narrow old street of a small Punjab town at evening, brick houses with green wooden doors, one door half open with warm light inside, a steel trunk and a cloth bundle of savings on a charpai in the courtyard, cinematic. No faces. No readable text anywhere.",
+  "from": "MF001/i3",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-a-new-dam-construction-site-deep-adf3d8.jpg": {
   "chars": [],
   "desc": "A new dam construction site deep in a rocky mountain gorge, cranes and concrete, river below, dramatic mountains No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
@@ -2248,6 +2283,13 @@
   "chars": [],
   "desc": "A plastic bucket of steaming hot water with a mug in a simple tiled Pakistani bathroom, steam rising, warm light, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
   "from": "TY003/i2",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-a-police-pickup-with-flashing-red-402bc8.jpg": {
+  "chars": [],
+  "desc": "A police pickup with flashing red and blue lights parked at night on a narrow Pakistani town street, a folded newspaper lying on the wet ground in front, cinematic. No faces. No logos, no readable text anywhere.",
+  "from": "MF001/i8",
   "group": "neki",
   "shadow": false
  },
@@ -2447,6 +2489,13 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-a-smartphone-lying-on-a-dark-af4301.jpg": {
+  "chars": [],
+  "desc": "A smartphone lying on a dark table with its screen glowing, showing only abstract green rising arrows and coin icons without any text, a fishing hook and line hanging just above the phone, ominous cinematic mood. No people. No logos, no readable text or numbers anywhere.",
+  "from": "MF001/i13",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-a-snow-leopard-resting-on-a-96009a.jpg": {
   "chars": [],
   "desc": "A snow leopard resting on a rocky snowy ledge in the high mountains, soft winter light, wildlife photography, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
@@ -2615,6 +2664,13 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-an-empty-old-government-school-science-77521a.jpg": {
+  "chars": [],
+  "desc": "An empty old government school science classroom in a small Pakistani town, wooden benches, a blackboard wiped clean, glass beakers on the teacher's desk, afternoon dusty light through barred windows, nostalgic cinematic mood. No people. No readable text anywhere.",
+  "from": "MF001/i1",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-an-empty-parking-spot-in-front-003b06.jpg": {
   "chars": [],
   "desc": "An empty parking spot in front of a small old house where a motorcycle used to stand, only tyre marks in the dust, evening. No people, no faces, no hands, no text, no logos anywhere.",
@@ -2622,10 +2678,24 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-an-empty-prison-corridor-at-night-4adf23.jpg": {
+  "chars": [],
+  "desc": "An empty prison corridor at night with iron bars, one cell door open, a thin blanket folded on a bare cot, cold moonlight through a small high window, somber cinematic mood. No people. No readable text anywhere.",
+  "from": "MF001/i12",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-an-empty-quiet-hospital-corridor-at-c6f206.jpg": {
   "chars": [],
   "desc": "An empty quiet hospital corridor at night with dim lights and an empty waiting bench. No people, no faces, no hands, no text, no logos anywhere.",
   "from": "TI001/i3",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-an-empty-wood-panelled-courtroom-in-paki-82d1cb.jpg": {
+  "chars": [],
+  "desc": "An empty wood-panelled courtroom in Pakistan, a wooden judge's bench with a gavel resting on a closed file, slanting light through high windows, solemn cinematic mood. No people. No readable text anywhere.",
+  "from": "MF001/i10",
   "group": "neki",
   "shadow": false
  },
@@ -2689,6 +2759,13 @@
   "chars": [],
   "desc": "An old pair of worn leather work gloves and a dusty yellow hard hat resting on a rock ledge beside a mountain road carved into the cliff, warm sunset light, shallow depth of field, cinematic still life. No people. No logos, no brand names, no flags, no readable text anywhere.",
   "from": "X001/i42",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-an-old-paper-wall-calendar-in-9707df.jpg": {
+  "chars": [],
+  "desc": "An old paper wall calendar in a dim room with many days crossed out in red ink, a wall clock beside it, cold blue night light from a window, tense cinematic mood. No people. No readable words, only crosses.",
+  "from": "MF001/i7",
   "group": "neki",
   "shadow": false
  },
@@ -2840,6 +2917,13 @@
   ],
   "desc": "Close-up of the salesman's surprised face with wide eyes and raised eyebrows, holding up a black car key toward the camera, showroom lights blurred behind him. No logos, no text anywhere.",
   "from": "afroz-showroom-skit/i7",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-close-up-of-two-hands-seen-only-6cb600.jpg": {
+  "chars": [],
+  "desc": "Close-up of two hands seen only from the wrists, one hand passing a thick bundle of plain paper money to another across a marble shop counter, warm lamp light, shallow depth of field, cinematic. No faces. No logos, no readable text or numbers anywhere.",
+  "from": "MF001/i4",
   "group": "neki",
   "shadow": false
  },
@@ -3169,6 +3253,13 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-rows-of-old-brown-paper-files-f7ac39.jpg": {
+  "chars": [],
+  "desc": "Rows of old brown paper files tied with string stacked high in a dim government record room, one file open with plain blank forms, a desk lamp, sad quiet cinematic mood. No people. No readable text anywhere.",
+  "from": "MF001/i11",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-rows-of-old-weathered-hard-hats-00beb9.jpg": {
   "chars": [],
   "desc": "Rows of old weathered hard hats and work boots laid on a stone wall in front of misty mountains, solemn, muted colours, cinematic still life. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
@@ -3401,6 +3492,13 @@
   "chars": [],
   "desc": "Two turquoise stones side by side on dark velvet, one bright sky blue and one faded greenish blue. No hands, no people, no faces, no text, no logos anywhere.",
   "from": "GN001/i5",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-view-through-an-airplane-window-at-871382.jpg": {
+  "chars": [],
+  "desc": "View through an airplane window at dusk over a glittering desert city skyline with tall towers, the wing visible, warm orange sky, cinematic. No people. No logos, no readable text anywhere.",
+  "from": "MF001/i2",
   "group": "neki",
   "shadow": false
  },
