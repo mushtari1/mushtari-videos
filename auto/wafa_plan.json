@@ -352,6 +352,16 @@
    "youtube": "https://www.youtube.com/watch?v=A0q_vDrOhms",
    "fb_post": "107850922254910_1155096960866994",
    "fb_story": "4650790501845872"
+  },
+  {
+   "id": "020",
+   "topic": "ماں",
+   "status": "rendered",
+   "file": "wafa/020-maa-ki-raatein.mp4",
+   "script": "auto/wafa/020-maa-ki-raatein.json",
+   "duration": 14.1,
+   "rendered_date": "2026-12-29",
+   "note": "Original 2 ashaar; Laksh voice; pictures free (sd-turbo roti plate + reused 019 diya picture), Gemini $0; RECHECK GATE OK 100%"
   }
  ]
 }

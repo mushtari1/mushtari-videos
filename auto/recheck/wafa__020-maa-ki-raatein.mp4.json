@@ -1,0 +1,49 @@
+{
+ "video": "wafa/020-maa-ki-raatein.mp4",
+ "sha256": "2bb6f985fab0dd3935a3163f40f0b63b1231b0544e46dbfea26855c03a942909",
+ "checked_at": "2026-12-29T11:56:37Z",
+ "script": "auto/wafa/020-maa-ki-raatein.json",
+ "problems": [],
+ "tech": {
+  "duration": 14.1,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 3.7,
+  "problems": [],
+  "mean_db": -17.4,
+  "silent_gaps": []
+ },
+ "heard": {
+  "small": "لوگ کہتے ہیں کسمت اچھی ہے مگر یہ ماں کی جاگی راتے ہیں خود بھوکی رہ کر بھی ہستی تھی مشتری ماں کہتی تھی میں نے کھالیا"
+ },
+ "word_score": 1.0,
+ "lines": [
+  {
+   "line": 0,
+   "score": 1.0,
+   "text": "لوگ کہتے ہیں قسمت اچھی ہے",
+   "words": []
+  },
+  {
+   "line": 1,
+   "score": 1.0,
+   "text": "مگر یہ ماں کی جاگی راتیں ہیں",
+   "words": []
+  },
+  {
+   "line": 2,
+   "score": 1.0,
+   "text": "خود بھوکی رہ کر بھی ہنستی تھی",
+   "words": []
+  },
+  {
+   "line": 3,
+   "score": 1.0,
+   "text": "مشتری، ماں کہتی تھی: میں نے کھا لیا",
+   "words": []
+  }
+ ],
+ "pass": true,
+ "seconds": 6
+}

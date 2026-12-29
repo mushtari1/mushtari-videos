@@ -1,0 +1,27 @@
+{
+ "handle": "@mushtariewafa",
+ "topic": "ماں",
+ "caption_title": "Aaj ki shayari: Maa Ki Jaagi Raatein",
+ "short": true,
+ "music": "nasheed",
+ "ashaar": [
+  {
+   "m1": "لوگ کہتے ہیں قسمت اچھی ہے",
+   "m2": "مگر یہ ماں کی جاگی راتیں ہیں",
+   "img": "A small traditional round clay diya oil lamp with one warm flame, sitting on a wooden windowsill at night, heavy rain streaking the window glass behind it, cosy warm glow against dark blue storm, calm hopeful mood. No people, no faces, no text, no logos.",
+   "fx": "light",
+   "bg": "night",
+   "m1_say": "لوگ کہتے ہیں قسمت اچھی ہے",
+   "m2_say": "مگر یہ ماں کی جاگی راتیں ہیں"
+  },
+  {
+   "m1": "خود بھوکی رہ کر بھی ہنستی تھی",
+   "m2": "مشتری، ماں کہتی تھی: میں نے کھا لیا",
+   "img": "A simple steel plate with one warm roti and a small bowl of daal on a plain cloth on the floor of a modest kitchen, warm yellow bulb light, an empty second plate beside it, tender humble mood. No people, no faces, no text, no logos.",
+   "fx": "light",
+   "bg": "light",
+   "m1_say": "خود بھوکی رہ کر بھی ہنستی تھی",
+   "m2_say": "مشتری، ماں کہتی تھی: میں نے کھا لیا"
+  }
+ ]
+}
