@@ -1,0 +1,291 @@
+{
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "follow": "Family movies • follow karein",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "nasheed",
+ "music_volume": 0.32,
+ "sfx_volume": 0.35,
+ "audience": "family (general audience, not made for kids)",
+ "max_len": 118,
+ "min_len": 90,
+ "id": "F010",
+ "ref": "Sahih Bukhari 6077",
+ "title": [
+  "Ek COPY ka jhagra",
+  "aur teen din ki khamoshi"
+ ],
+ "yt_title": "Bhai Behan Ka Jhagra | Family Mini Movie | Salaam Mein Pehal | Mushtari Cartoons",
+ "note": "FREE MODE + PAID VOICE (Laksh): every picture reused from F001-F004 (cache/kahani), 0 picture credits. Original story (a spoiled homework copy and three days of silence), different from CS003 (remote + bundle of sticks). Sahih Bukhari 6077 read (fawazahmed0 hadith-api eng-bukhari, urd-bukhari; saved in auto/hadith/bukhari/6077.json): not lawful to desert a brother for more than three days; the better one greets first. Meaning only, no Arabic voiced.",
+ "characters": {
+  "f_abbu": "lib:f_abbu",
+  "f_ammi": "lib:f_ammi",
+  "f_hamza": "lib:f_hamza",
+  "f_sara": "lib:f_sara",
+  "f_dost": "lib:f_dost"
+ },
+ "outro": {
+  "text": "آپ نے آخری بار کس سے صلح کی تھی؟ ایسی اور فیملی موویز کے لیے مشتری کارٹونز کو فالو کریں۔",
+  "roman": "Aap ne aakhri baar kis se sulah ki thi? Aisi aur family movies ke liye Mushtari Cartoons ko follow karein."
+ },
+ "scenes": [
+  {
+   "text": "ناشتے پر سارہ کا ہاتھ لگا، اور چائے سیدھی حمزہ کی ہوم ورک کاپی پر گر گئی۔",
+   "roman": "Nashte par Sara ka haath laga, aur chai seedhi Hamza ki HOMEWORK copy par gir gayi.",
+   "hl": [
+    "homework"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_ammi",
+    "f_sara"
+   ],
+   "img": "(reused F002 picture 5: Breakfast at a simple floor mat in a Pakistani home, the 13-year-old boy in school uniform talking carelessly with his mouth full, the mother serving tea and quietly listening, her hair full)",
+   "from": "F002/i5"
+  },
+  {
+   "text": "حمزہ غصے سے چلایا: تم نے میری ساری محنت خراب کر دی!",
+   "roman": "Hamza ghusse se chillaya: tum ne meri saari MEHNAT kharab kar di!",
+   "hl": [
+    "mehnat"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_ammi"
+   ],
+   "img": "(reused F001 picture 0: A 13-year-old boy in school uniform throwing his school bag on the floor of a modest Pakistani home living room, angry face, his mother in the kitchen doorway looking worried, her hair fully)",
+   "from": "F001/i0"
+  },
+  {
+   "text": "سارہ نے کہا: بھائی، سوری… مگر حمزہ نے منہ پھیر لیا۔",
+   "roman": "Sara ne kaha: bhai, sorry… magar Hamza ne MUNH PHER liya.",
+   "hl": [
+    "munh pher"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "(reused F003 picture 5: The 13-year-old boy turning his face away and waving his hand dismissively at his little sister, her hair fully covered by a small pink dupatta, his eyes avoiding hers, guilt on his face, ev)",
+   "from": "F003/i5"
+  },
+  {
+   "text": "سارہ رو کر امی سے لپٹ گئی۔",
+   "roman": "Sara ro kar Ammi se LIPAT gayi.",
+   "hl": [
+    "lipat"
+   ],
+   "chars": [
+    "f_sara",
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 15: The little girl crying and hugging her mother on the sofa, the little girl's hair fully covered by a small pink dupatta, the mother stroking her head, her hair fully covered by a maroon dupa)",
+   "from": "F002/i15"
+  },
+  {
+   "text": "حمزہ اپنے کمرے میں جا کر دروازہ بند کر کے بیٹھ گیا۔",
+   "roman": "Hamza apne kamre mein ja kar DARWAZA band kar ke baith gaya.",
+   "hl": [
+    "darwaza"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F003 picture 3: The 13-year-old boy hiding behind the door of his small simple bedroom in a modest Pakistani home at dusk, breathing fast, scared and guilty face)",
+   "from": "F003/i3"
+  },
+  {
+   "text": "اس نے سوچا: غلطی اس کی ہے، میں کیوں بولوں؟ اب اس سے بات ہی نہیں کروں گا۔",
+   "roman": "Us ne socha: ghalti us ki hai, main kyun bolun? Ab us se BAAT hi nahi karunga.",
+   "hl": [
+    "baat"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F002 picture 8: The 13-year-old boy laughing confidently with his hands behind his head, lying on a bed, cheeky look)",
+   "from": "F002/i8"
+  },
+  {
+   "text": "اگلے دن سارہ نے پھر ہمت کی۔",
+   "roman": "Agle din Sara ne phir HIMMAT ki.",
+   "hl": [
+    "himmat"
+   ],
+   "chars": [
+    "f_sara"
+   ],
+   "img": "(reused F002 picture 3: Close-up of the little girl's thoughtful face, the little girl's hair fully covered by a small pink dupatta, a small question in her eyes, soft dawn light from a window)",
+   "from": "F002/i3"
+  },
+  {
+   "text": "بھائی، کرکٹ کھیلو گے؟ میں بولنگ کروں گی۔",
+   "roman": "Bhai, CRICKET kheloge? Main bowling karungi.",
+   "hl": [
+    "cricket"
+   ],
+   "chars": [
+    "f_sara",
+    "f_hamza"
+   ],
+   "img": "(reused F003 picture 4: The 7-year-old girl in a pink frock, her hair fully covered by a small pink dupatta, peeking into the room and asking her nervous older brother a question with a curious innocent face, simpl)",
+   "from": "F003/i4"
+  },
+  {
+   "text": "حمزہ نے جواب تک نہ دیا۔",
+   "roman": "Hamza ne JAWAB tak na diya.",
+   "hl": [
+    "jawab"
+   ],
+   "same": 2,
+   "img": "(same as scene 2)"
+  },
+  {
+   "text": "تیسرے دن بھی وہ دوست کے ساتھ کھیلتا رہا، اور سارہ کھڑکی سے دیکھتی رہی۔",
+   "roman": "Teesre din bhi woh dost ke saath khelta raha, aur Sara KHIDKI se dekhti rahi.",
+   "hl": [
+    "khidki"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(reused F003 picture 0: Two 13-year-old Pakistani boys happily playing street cricket in a narrow residential lane at golden evening light, one batting with a plain wooden bat, the other bowling a tennis ball, simp)",
+   "from": "F003/i0"
+  },
+  {
+   "text": "رات کو حمزہ کو نیند نہیں آئی۔ گھر جیسے بالکل خاموش ہو گیا تھا۔",
+   "roman": "Raat ko Hamza ko NEEND nahi aayi. Ghar jaise bilkul khamosh ho gaya tha.",
+   "hl": [
+    "neend"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F003 picture 8: The 13-year-old boy lying awake in bed at night in a dark simple bedroom, eyes open, staring at the ceiling, worried, moonlight from the window)",
+   "from": "F003/i8"
+  },
+  {
+   "text": "ابو پاس آ کر بیٹھے: بیٹا، تین دن ہو گئے، بہن سے بات کیوں نہیں کی؟",
+   "roman": "Abbu paas aa kar baithe: beta, TEEN DIN ho gaye, behen se baat kyun nahi ki?",
+   "hl": [
+    "teen din"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "(reused F004 picture 11: Night in a modest Pakistani home, the calm father sitting on a floor mat and gently placing his hand on the shoulder of the 13-year-old boy who sits with his head bowed, a soft yellow lamp, )",
+   "from": "F004/i11"
+  },
+  {
+   "text": "حمزہ نے سر جھکا لیا: ابو، اس نے میری کاپی خراب کی تھی۔",
+   "roman": "Hamza ne sar jhuka liya: Abbu, us ne meri COPY kharab ki thi.",
+   "hl": [
+    "copy"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_abbu"
+   ],
+   "img": "(reused F003 picture 12: The 13-year-old boy standing with his head bowed in front of his seated father in a simple Pakistani living room at night, confessing, the father listening silently, warm lamp light)",
+   "from": "F003/i12"
+  },
+  {
+   "text": "ابو مسکرائے: کاپی تو دوبارہ لکھی جا سکتی ہے، مگر دل ٹوٹ جائے تو؟",
+   "roman": "Abbu muskuraye: copy to dobara likhi ja sakti hai, magar DIL toot jaye to?",
+   "hl": [
+    "dil"
+   ],
+   "same": 11,
+   "img": "(same as scene 11)"
+  },
+  {
+   "text": "نبی کریم ﷺ نے فرمایا: کسی کے لیے جائز نہیں کہ اپنے بھائی سے تین دن سے زیادہ ملنا چھوڑے۔",
+   "roman": "Nabi Kareem ﷺ ne farmaya: kisi ke liye jaiz nahi ke apne bhai se TEEN DIN se zyada milna chhode.",
+   "hl": [
+    "teen din"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_ammi",
+    "f_sara"
+   ],
+   "img": "(reused F002 picture 21: A peaceful family scene in the evening on a simple rooftop, the mother's hair fully covered by a maroon dupatta, the little girl's hair fully covered)",
+   "from": "F002/i21"
+  },
+  {
+   "text": "اور ان دونوں میں بہتر وہ ہے جو سلام میں پہل کرے۔ صحیح بخاری 6077۔",
+   "roman": "Aur in dono mein behtar woh hai jo SALAAM mein pehal kare. (Sahih Bukhari 6077)",
+   "hl": [
+    "salaam"
+   ],
+   "same": 14,
+   "img": "(same as scene 14)"
+  },
+  {
+   "text": "حمزہ سیدھا سارہ کے پاس گیا: السلام علیکم سارہ… مجھے معاف کر دو۔",
+   "roman": "Hamza seedha Sara ke paas gaya: Assalamu alaikum Sara… mujhe MAAF kar do.",
+   "hl": [
+    "maaf"
+   ],
+   "chars": [
+    "f_sara",
+    "f_hamza"
+   ],
+   "img": "(reused F002 picture 7: The little girl whispering a plan to her older brother on the bed at night, the little girl's hair fully covered by a small pink dupatta, the boy shrugging confidently as if it is easy, a sm)",
+   "from": "F002/i7"
+  },
+  {
+   "text": "سارہ کی آنکھوں میں آنسو آ گئے، مگر چہرے پر مسکراہٹ تھی۔",
+   "roman": "Sara ki aankhon mein aansu aa gaye, magar chehre par MUSKURAHAT thi.",
+   "hl": [
+    "muskurahat"
+   ],
+   "same": 6,
+   "img": "(same as scene 6)"
+  },
+  {
+   "text": "اس رات دونوں نے مل کر نئی کاپی بھی لکھی، اور امی کے برتن بھی دھوئے۔",
+   "roman": "Us raat dono ne mil kar nayi copy bhi likhi, aur Ammi ke BARTAN bhi dhoye.",
+   "hl": [
+    "bartan"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_sara",
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 18: Night: the boy washing dishes and the little girl drying them with a towel in the small kitchen, the little girl's hair fully covered by a small pink dupatta)",
+   "from": "F002/i18"
+  },
+  {
+   "text": "امی دروازے پر کھڑی دیکھ رہی تھیں، آنکھیں خوشی سے بھیگ گئیں۔",
+   "roman": "Ammi darwaze par khadi dekh rahi thin, aankhein KHUSHI se bheeg gayin.",
+   "hl": [
+    "khushi"
+   ],
+   "chars": [
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 16: Close-up of the loving mother smiling with teary eyes, her hair fully covered by a maroon dupatta, warm lamp light)",
+   "from": "F002/i16"
+  },
+  {
+   "text": "سبق: جھگڑا ہو جائے تو ناراضی لمبی نہ کرو۔ سلام میں پہل کرو، یہی بڑا پن ہے۔",
+   "roman": "Sabaq: jhagra ho jaye to narazi lambi na karo. SALAAM mein pehal karo, yahi bara-pan hai.",
+   "hl": [
+    "salaam",
+    "pehal"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza",
+    "f_sara",
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 20: A happy Pakistani family working together in a bright morning home, the little girl's hair fully covered by a small pink dupatta, the mother's hair covered)",
+   "from": "F002/i20"
+  }
+ ]
+}

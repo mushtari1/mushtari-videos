@@ -187,7 +187,13 @@
    "slug": "bhai-behan",
    "title": "Bhai Behan Ka Jhagra",
    "idea": "Hamza aur Sara ka jhagra; Abbu ki seekh; maafi aur mohabbat",
-   "status": "todo"
+   "status": "rendered",
+   "file": "cartoons/family/F010-bhai-behan-ka-jhagra.mp4",
+   "script": "auto/family/F010-bhai-behan-ka-jhagra.json",
+   "duration": 99.4,
+   "rendered_date": "2026-12-29",
+   "story_image": "cartoons/family/F010-story.jpg",
+   "note": "Laksh voice; all pictures reused from F001-F004 (0 picture credits); 3 pictures swapped after frame check because the girl's hair was not covered; Sahih Bukhari 6077; TALAFFUZ OK; RECHECK GATE OK 96%"
   },
   {
    "id": "F011",
