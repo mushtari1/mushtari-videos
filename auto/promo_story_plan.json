@@ -482,6 +482,78 @@
    "ig_media_id": "18123971648003737",
    "story_id": null,
    "note": "skipped: Market Cycle / PSX explainer series never goes on Afroz"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "trader",
+   "reel": "trader/market/2026-12-29-market-update.mp4",
+   "ig_media_id": "18141923947641493",
+   "story_file": "stories/promo/2026-12-29-trader-MKT.mp4",
+   "story_id": "18129969607915264"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "cartoons",
+   "reel": "cartoons/family/F010-bhai-behan-ka-jhagra.mp4",
+   "ig_media_id": "18201525097393518",
+   "story_file": "stories/promo/2026-12-29-cartoons-F010.mp4",
+   "story_id": "18153264436567965"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "gems",
+   "reel": "gems/G012-blue-topaz.mp4",
+   "ig_media_id": "18008422272103505",
+   "story_file": "stories/promo/2026-12-29-gems-G012.mp4",
+   "story_id": "18033625652696643"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "neki",
+   "reel": "islamic/019-ibrahim-1.mp4",
+   "ig_media_id": "18423338068088851",
+   "story_file": "stories/promo/2026-12-29-neki-019.mp4",
+   "story_id": "18089088398397136"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "cartoons",
+   "reel": "cartoons/sabaq/CS007-naya-bhai.mp4",
+   "ig_media_id": "18439307590151149",
+   "story_file": "stories/promo/2026-12-29-cartoons-CS007.mp4",
+   "story_id": "18349693378273685"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "gems",
+   "reel": "gems/nazakat/GN003-dhoop-se-rang.mp4",
+   "ig_media_id": "18216145075366096",
+   "story_file": "stories/promo/2026-12-29-gems-GN003.mp4",
+   "story_id": "18126537742959823"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "gems",
+   "reel": "gems/class/HC01-heera-class-1.mp4",
+   "ig_media_id": "18139924946305170",
+   "story_file": "stories/promo/2026-12-29-gems-HC01.mp4",
+   "story_id": "18022779500744760"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "gems",
+   "reel": "gems/collection/GC10-halka-hara-oval.mp4",
+   "ig_media_id": "18124333954999320",
+   "story_file": "stories/promo/2026-12-29-gems-GC10.mp4",
+   "story_id": "17923015506265509"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "trader",
+   "reel": "trader/money_files/MF001-double-shah.mp4",
+   "ig_media_id": "17920773693587580",
+   "story_id": null,
+   "note": "skipped: promo story already posted on Afroz at 16:14 UTC by the Money Files task"
   }
  ]
 }
