@@ -123,6 +123,29 @@
     "posted_at": "2026-12-29T08:2xZ",
     "upload_note": "Refused 06:05 UTC (capacity); uploaded on retry 08:2x UTC."
    }
+  },
+  {
+   "date": "2026-12-30",
+   "instagram": {
+    "id": "TI003",
+    "file": "trend/TI003-yateem-ka-hissa.mp4",
+    "script": "auto/trend/TI003-yateem-ka-hissa.json",
+    "duration": 71.6,
+    "topic": "Yateem ka hissa (first-person chacha ne bhai ki dukaan daba li; 15 saal baad yateem bhatija doctor ban kar jaan bachata hai; Quran 4:10)",
+    "research": {
+     "afrozmerchant_last_30d": "First-person 'Main ne…' stories where the narrator holds back someone's right lead: dost ka qarz 1,621 views/70 likes/34 shares/11 saves; mulazim ki tankhwah 1,590/121/176 shares; Abbu stories 1,207-1,395; Do Bhai 1,405-1,408. Biographies, facts, PSX, teasers 17-433.",
+     "caption_line1": "First-person confession + time jump twist + 💔",
+     "google_trends_pk": "cricket (SA v IND), Samsung S27 Ultra, cyber crime, weather: not usable for a sabaq story",
+     "choice": "Someone's right held back = an orphan nephew's inheritance; new topic (not jahez/garam paani/qarz/tankhwah)."
+    },
+    "status": "posted",
+    "talaffuz": "all ok (3 lines shortened so the voice is never sped up)",
+    "gate": "GATE OK 98%",
+    "sheet": "checked; shop-board picture redone (small sign with writing)",
+    "ig_media": "18142868560736413",
+    "ig_first_comment": "18138400774806708",
+    "posted_utc": "2026-12-29 19:5x"
+   }
   }
  ],
  "best_time_engine": {
