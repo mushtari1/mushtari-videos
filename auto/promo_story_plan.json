@@ -442,6 +442,38 @@
    "ig_media_id": "18390003190301274",
    "story_id": null,
    "note": "skipped: Market Cycle / PSX explainer series never goes on Afroz"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "neki",
+   "reel": "islamic/story/IS001-ek-khajoor-ka-sadqa.mp4",
+   "ig_media_id": "17988883526901469",
+   "story_file": "stories/promo/2026-12-29-neki-IS001.mp4",
+   "story_id": "17971458225246777"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "neki",
+   "reel": "seerat/S016-habsha.mp4",
+   "ig_media_id": "18077567057497158",
+   "story_file": "stories/promo/2026-12-29-neki-S016.mp4",
+   "story_id": "18086419724721282"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "cartoons",
+   "reel": "cartoons/C020-ghussa.mp4",
+   "ig_media_id": "18099217283181212",
+   "story_file": "stories/promo/2026-12-29-cartoons-C020.mp4",
+   "story_id": "18113886947260061"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "cartoons",
+   "reel": "cartoons/sabaq/CS006-sara-ka-sach.mp4",
+   "ig_media_id": "18159595606530335",
+   "story_file": "stories/promo/2026-12-29-cartoons-CS006.mp4",
+   "story_id": "18043517480853282"
   }
  ]
 }
