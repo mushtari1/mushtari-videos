@@ -157,7 +157,7 @@ def main(js, out):
     nw = nv + len(files) + 1
     afc += "".join(f"[{nw}:a]adelay={int((starts[k] - 0.15) * 1000)}|{int((starts[k] - 0.15) * 1000)}[w{k}];" for k in range(1, len(starts)))
     afc += "".join(f"[w{k}]" for k in range(1, len(starts))) + f"amix=inputs={len(starts) - 1}:normalize=0[wh];"
-    afc += f"[{nv + len(files)}:a]volume=0.16,afade=t=in:d=0.6,afade=t=out:st={total - 1.5:.2f}:d=1.5[mu];[vo][mu][wh]amix=inputs=3:normalize=0,alimiter=limit=0.95[au]"
+    afc += f"[{nv + len(files)}:a]volume={ep.get('music_volume', 0.16)},afade=t=in:d=0.6,afade=t=out:st={total - 1.5:.2f}:d=1.5[mu];[vo][mu][wh]amix=inputs=3:normalize=0,alimiter=limit=0.95[au]"
     subprocess.run(["ffmpeg", "-v", "error", "-y"] + inp + vin + ["-stream_loop", "-1", "-i", mus, "-i", wf, "-filter_complex", fc + afc, "-map", f"[{last}]", "-map", "[au]",
                     "-t", f"{total:.3f}", "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
                     "-movflags", "+faststart", out], check=True)

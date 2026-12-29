@@ -395,6 +395,9 @@ def voice(text, out, vname, speed=1.0, stability=0.45, style=0.35):
     # ki sab videos mein, baar baar nahi bolunga" = Laksh X0Kc6dUd5Kws5uwEyOnL. Every engine (cinema, kahani, trader, wafa,
     # seerat) goes through here, so any other voice in a script (Amjid, Kamran, Saira, character voices ...) is replaced.
     # Change ONLY if the user himself asks.
+    # TALAFFUZ FIXES for EVERY video (user 2026-12-29: "Free ka talaffuz sahi karo ... sab mein ye talaffuz sahi rakhna"):
+    # with the nukta (फ़्री / फ़्रि) Laksh says "phari"; without it (फ्री) he says a clean "free".
+    text = text.replace("फ़्री", "फ्री").replace("फ़्रि", "फ्रि").replace("फ़्री", "फ्री")
     vid = CAST.get(vname, LOCKED_VOICE)
     if library.FREE_MODE and not library.PAID_VOICE: return free_voice(text, out, vname)
     key = f"{vid}|{speed}|{text}"; kf = out + ".key"  # a cached line is reused only for the same voice, speed and text
