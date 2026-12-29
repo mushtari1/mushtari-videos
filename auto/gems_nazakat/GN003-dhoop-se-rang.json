@@ -1,0 +1,202 @@
+{
+ "handle": "@mushtarigems",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "GN003",
+ "slug": "dhoop-se-rang",
+ "length": [
+  55,
+  82
+ ],
+ "series": "پتھر کی نزاکت",
+ "subtitle": "",
+ "title": "دھوپ اور رنگ",
+ "part": "نزاکت نمبر ۳",
+ "yt_title": "Dhoop Mein Pathar Ka Rang Kyun Udta Hai? | Katela, Kunzite, Pukhraj | Pathar Ki Nazakat #shorts",
+ "note": "Care facts only. No protection, fate, health or money claims. Voice reads the Devanagari 'say' (talaffuz engine, user 2026-12-28).",
+ "sources": [
+  "Kunzite colour can fade with prolonged exposure to strong light and heat (GIA kunzite care)",
+  "Amethyst colour may fade with prolonged exposure to strong light or heat (GIA amethyst care)",
+  "Some yellow to brown topaz can fade with prolonged sunlight (GIA topaz care)",
+  "Dyed gems (dyed chalcedony/agate, coral, jade) can fade with light and react to chemicals/solvents; ask about treatments (GIA gem treatments)",
+  "Diamond, ruby and sapphire are stable to light (GIA diamond, ruby, sapphire care)",
+  "Store jewellery separately in a fabric-lined box away from light and heat (GIA jewellery care)"
+ ],
+ "outro": {
+  "text": "پتھر یا انگوٹھی کے لیے WhatsApp کریں، یا Mushtari Gem Jeweller dot com۔ follow کریں، روز ایک نئی بات۔",
+  "say": "पत्थर या अँगूठी के लिए व्हाट्सऐप करें, या मुश्तरी जेम ज्वेलर डॉट कॉम। फ़ॉलो करें, रोज़ एक नई बात।",
+  "roman": "Pathar ya angoothi ke liye WhatsApp karein, ya Mushtari Gem Jeweller dot com. Follow karein, roz ek nayi baat.",
+  "hl": [
+   "whatsapp",
+   "website",
+   "follow"
+  ],
+  "big1": "پتھر کی نزاکت",
+  "big2": "دھوپ اور رنگ",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 11
+ },
+ "scenes": [
+  {
+   "text": "کیا آپ کا پتھر دھوپ میں رنگ کھو رہا ہے؟ کچھ پتھر واقعی پھیکے پڑ جاتے ہیں۔",
+   "say": "क्या आपका पत्थर धूप में रंग खो रहा है? कुछ पत्थर वाक़ई फीके पड़ जाते हैं।",
+   "roman": "Kya aap ka pathar DHOOP mein rang kho raha hai? Kuch pathar waqai pheeke pad jaate hain.",
+   "hl": [
+    "dhoop",
+    "pheeke"
+   ],
+   "move": "in",
+   "img": "A purple gemstone ring lying on a sunny window sill, harsh bright sunlight streaming over it, dark room behind. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft suspense hit"
+  },
+  {
+   "text": "لوگ کہتے ہیں، پتھر کو دھوپ میں رکھو تو صاف اور چمکدار ہو جاتا ہے۔ مگر سچ کیا ہے؟",
+   "say": "लोग कहते हैं, पत्थर को धूप में रखो तो साफ़ और चमकदार हो जाता है। मगर सच क्या है?",
+   "roman": "Log kehte hain, pathar ko dhoop mein rakho to SAAF aur chamakdaar ho jaata hai. Magar sach kya hai?",
+   "hl": [
+    "saaf",
+    "sach"
+   ],
+   "move": "out",
+   "img": "Several loose gemstones laid out on a white cloth in an outdoor courtyard under strong midday sun. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft cinematic whoosh"
+  },
+  {
+   "text": "سچ: دھوپ صاف نہیں کرتی۔ کچھ پتھروں کا رنگ، تیز روشنی اور گرمی سے ہلکا ہو سکتا ہے۔",
+   "say": "सच: धूप साफ़ नहीं करती। कुछ पत्थरों का रंग, तेज़ रौशनी और गर्मी से हल्का हो सकता है।",
+   "roman": "Sach: dhoop saaf nahi karti. Kuch pattharon ka rang, tez roshni aur GARMI se halka ho sakta hai.",
+   "hl": [
+    "garmi",
+    "halka"
+   ],
+   "move": "in",
+   "img": "Two purple gemstones side by side on dark slate, one deep rich purple, the other noticeably pale and washed out. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "deep cinematic hit"
+  },
+  {
+   "text": "سب سے پہلے کنزائیٹ۔ یہ گلابی پتھر، لمبی دھوپ میں اپنا رنگ کھو سکتا ہے۔",
+   "say": "सबसे पहले कुन्ज़ाइट। ये गुलाबी पत्थर, लंबी धूप में अपना रंग खो सकता है।",
+   "roman": "Sab se pehle KUNZITE. Yeh gulaabi pathar, lambi dhoop mein apna rang kho sakta hai.",
+   "hl": [
+    "kunzite",
+    "gulaabi"
+   ],
+   "move": "out",
+   "img": "A large pale pink kunzite gemstone on black velvet, soft studio light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft chime"
+  },
+  {
+   "text": "کٹیلا یعنی Amethyst بھی، بہت دیر تیز روشنی یا گرمی میں رہے تو ہلکا ہو سکتا ہے۔",
+   "say": "कटेला यानी ऐमेथिस्ट भी, बहुत देर तेज़ रौशनी या गर्मी में रहे तो हल्का हो सकता है।",
+   "roman": "KATELA yaani Amethyst bhi, bohat der tez roshni ya garmi mein rahe to halka ho sakta hai.",
+   "hl": [
+    "katela",
+    "amethyst"
+   ],
+   "move": "in",
+   "img": "A deep purple amethyst cabochon in a silver ring on dark stone, purple glow. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer"
+  },
+  {
+   "text": "کچھ پیلے اور بھورے پکھراج بھی، لمبی دھوپ میں پھیکے پڑ سکتے ہیں۔",
+   "say": "कुछ पीले और भूरे पुखराज भी, लंबी धूप में फीके पड़ सकते हैं।",
+   "roman": "Kuch peele aur bhoore PUKHRAJ bhi, lambi dhoop mein pheeke pad sakte hain.",
+   "hl": [
+    "pukhraj",
+    "peele"
+   ],
+   "move": "out",
+   "img": "A golden yellow and a warm brown topaz gemstone on dark wood, warm side light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft chime"
+  },
+  {
+   "text": "اور رنگے ہوئے پتھر، جیسے رنگا ہوا عقیق یا مرجان، دھوپ اور کیمیکل سے رنگ چھوڑ سکتے ہیں۔",
+   "say": "और रंगे हुए पत्थर, जैसे रंगा हुआ अक़ीक़ या मरजान, धूप और केमिकल से रंग छोड़ सकते हैं।",
+   "roman": "Aur RANGE HUE pathar, jaise ranga hua aqeeq ya marjan, dhoop aur chemical se rang chhod sakte hain.",
+   "hl": [
+    "range hue",
+    "chemical"
+   ],
+   "move": "in",
+   "img": "Brightly coloured dyed agate beads in vivid blue and green lying on a pale cloth in sunlight. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft cinematic whoosh"
+  },
+  {
+   "text": "اچھی خبر: ہیرا، یاقوت اور نیلم کا رنگ، روشنی سے نہیں بدلتا۔",
+   "say": "अच्छी ख़बर: हीरा, याक़ूत और नीलम का रंग, रौशनी से नहीं बदलता।",
+   "roman": "Achhi khabar: HEERA, Yaqoot aur Neelam ka rang, roshni se nahi badalta.",
+   "hl": [
+    "heera",
+    "achhi khabar"
+   ],
+   "move": "out",
+   "img": "A brilliant white diamond, a deep red ruby and a royal blue sapphire on black velvet, sharp sparkle. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer"
+  },
+  {
+   "text": "تو کیا کریں؟ گاڑی کے ڈیش بورڈ یا کھڑکی پر انگوٹھی کبھی نہ چھوڑیں۔",
+   "say": "तो क्या करें? गाड़ी के डैशबोर्ड या खिड़की पर अँगूठी कभी न छोड़ें।",
+   "roman": "To kya karein? Gaari ke DASHBOARD ya khidki par angoothi kabhi na chhorein.",
+   "hl": [
+    "dashboard",
+    "khidki"
+   ],
+   "move": "in",
+   "img": "A gemstone ring left on a car dashboard in harsh sunlight, blurred street through the windshield. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft suspense hit"
+  },
+  {
+   "text": "زیور ہمیشہ اندھیرے، بند ڈبے میں رکھیں، اور ہر پتھر الگ تھیلی میں۔",
+   "say": "ज़ेवर हमेशा अँधेरे, बंद डिब्बे में रखें, और हर पत्थर अलग थैली में।",
+   "roman": "Zewar hamesha ANDHERE, band dabbe mein rakhein, aur har pathar alag thaili mein.",
+   "hl": [
+    "andhere",
+    "alag"
+   ],
+   "move": "out",
+   "img": "An open dark velvet jewellery box with separate compartments, each holding one gemstone ring, soft dim light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft click"
+  },
+  {
+   "text": "خریدتے وقت پوچھیں: کیا یہ پتھر رنگا ہوا یا ٹریٹ کیا ہوا ہے؟ ایمانداری سے بتانا ہمارا اصول ہے۔",
+   "say": "ख़रीदते वक़्त पूछें: क्या ये पत्थर रंगा हुआ या ट्रीट किया हुआ है? ईमानदारी से बताना हमारा उसूल है।",
+   "roman": "Khareedte waqt poochein: kya yeh pathar ranga hua ya TREAT kiya hua hai? Imaandari se batana hamara usool hai.",
+   "hl": [
+    "treat",
+    "imaandari"
+   ],
+   "move": "in",
+   "img": "A jeweller's loupe resting beside a single colourful gemstone on a dark display tray, focused light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "gentle cloth rustle"
+  },
+  {
+   "text": "آپ کا کون سا پتھر دھوپ میں پھیکا پڑا؟ comment میں بتائیں۔",
+   "say": "आपका कौन सा पत्थर धूप में फीका पड़ा? कमेंट में बताएँ।",
+   "roman": "Aap ka kaun sa pathar dhoop mein pheeka pada? COMMENT mein batayein.",
+   "hl": [
+    "comment"
+   ],
+   "move": "out",
+   "img": "A purple amethyst, a pink kunzite and a yellow topaz arranged in a circle on black velvet, soft glow. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer"
+  }
+ ]
+}
