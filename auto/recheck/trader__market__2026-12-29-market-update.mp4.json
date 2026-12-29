@@ -1,0 +1,20 @@
+{
+ "video": "trader/market/2026-12-29-market-update.mp4",
+ "sha256": "a8441524d5a574426cb679b45eaa759727b96496669840c90b817ba90f7b5ecd",
+ "checked_at": "2026-12-29T13:54:11Z",
+ "script": null,
+ "problems": [],
+ "tech": {
+  "duration": 12.0,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 0.6,
+  "problems": [],
+  "mean_db": -30.6,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 0
+}
