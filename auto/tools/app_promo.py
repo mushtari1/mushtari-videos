@@ -151,7 +151,7 @@ def main(js, out):
         off += durs[k - 1] - XF; starts.append(off); tr = "slideleft" if k % 2 else "slideup"
         fc += f"[{last}][{k}:v]xfade=transition={tr}:duration={XF}:offset={off:.3f}[x{k}];"; last = f"x{k}"
     total = off + durs[-1]
-    wf = whoosh(wd); vin = sum([["-i", f] for f in files], []); mus = os.path.join(AUTO, "assets", "music", ep.get("music", "rise") + ".mp3"); nv = len(parts)
+    wf = whoosh(wd); vin = sum([["-i", f] for f in files], []); mus = music_for(ep, wd, starts, total); nv = len(parts)
     afc = "".join(f"[{nv + k}:a]adelay={int((starts[k] + (0.35 if k else 0.25)) * 1000)}|{int((starts[k] + (0.35 if k else 0.25)) * 1000)},volume=1.0[a{k}];" for k in range(len(files)))
     afc += "".join(f"[a{k}]" for k in range(len(files))) + f"amix=inputs={len(files)}:normalize=0[vo];"
     nw = nv + len(files) + 1
@@ -163,4 +163,35 @@ def main(js, out):
                     "-movflags", "+faststart", out], check=True)
     print("OK", out, round(total, 1), "s")
 
-if __name__ == "__main__": main(sys.argv[1], sys.argv[2])
+def music_for(ep, wd, starts, total):
+    """music "action_hits" = original track made for THIS cut, with an impact on every app change (tools/action_music.py)."""
+    if ep.get("music") == "action_hits":
+        f = os.path.join(wd, "action_hits.wav")
+        subprocess.run([sys.executable, os.path.join(AUTO, "tools", "action_music.py"), f, f"{total:.3f}", ",".join(f"{t:.3f}" for t in starts[1:])], check=True)
+        return f
+    return os.path.join(AUTO, "assets", "music", ep.get("music", "rise") + ".mp3")
+
+def audio_only(js, out):
+    """Rebuild only the sound of an already rendered promo (same voice files, same cut times): new music, voice ducking."""
+    ep = json.load(open(js, encoding="utf-8")); L = ep["lines"]; wd = os.path.join(AUTO, "cache", ep["id"])
+    files = [os.path.join(wd, f"v{k}.mp3") for k in range(len(L))]
+    durs = [max(dur(files[k]) + (1.6 if s.get("kind") == "outro" else 0.75), 3.6) for k, s in enumerate(L)]
+    starts, off = [0.0], 0.0
+    for k in range(1, len(L)): off += durs[k - 1] - XF; starts.append(off)
+    total = off + durs[-1]; mus = music_for(ep, wd, starts, total); wf = whoosh(wd); nf = len(files)
+    vin = sum([["-i", f] for f in files], [])
+    afc = "".join(f"[{1 + k}:a]adelay={int((starts[k] + (0.35 if k else 0.25)) * 1000)}|{int((starts[k] + (0.35 if k else 0.25)) * 1000)}[a{k}];" for k in range(nf))
+    afc += "".join(f"[a{k}]" for k in range(nf)) + f"amix=inputs={nf}:normalize=0,asplit=2[vo][vk];"
+    nw = 2 + nf
+    afc += "".join(f"[{nw}:a]adelay={int((starts[k] - 0.15) * 1000)}|{int((starts[k] - 0.15) * 1000)}[w{k}];" for k in range(1, len(starts)))
+    afc += "".join(f"[w{k}]" for k in range(1, len(starts))) + f"amix=inputs={len(starts) - 1}:normalize=0[wh];"
+    afc += (f"[{1 + nf}:a]volume={ep.get('music_volume', 0.16)},afade=t=in:d=0.4,afade=t=out:st={total - 1.5:.2f}:d=1.5[m0];"
+            f"[m0][vk]sidechaincompress=threshold=0.02:ratio=5:attack=15:release=350[mu];[vo][mu][wh]amix=inputs=3:normalize=0,alimiter=limit=0.95[au]")
+    tmp = out + ".tmp.mp4"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out] + vin + ["-i", mus, "-i", wf, "-filter_complex", afc, "-map", "0:v", "-map", "[au]",
+                    "-t", f"{total:.3f}", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", tmp], check=True)
+    os.replace(tmp, out); print("OK audio", out, round(total, 1), "s")
+
+if __name__ == "__main__":
+    if len(sys.argv) > 3 and sys.argv[3] == "--audio-only": audio_only(sys.argv[1], sys.argv[2])
+    else: main(sys.argv[1], sys.argv[2])

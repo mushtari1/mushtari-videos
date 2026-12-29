@@ -1,0 +1,288 @@
+{
+ "look": "3d animated",
+ "art": "3d",
+ "handle": "@mushtarieneki",
+ "brand": "Mushtari Neki",
+ "subtitle": "",
+ "series": "سبق آموز کہانی",
+ "part": "مشتری نیکی",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  65,
+  95
+ ],
+ "id": "IS002",
+ "slug": "padosi-ka-haq",
+ "title": "پڑوسی کا حق",
+ "yt_title": "Padosi Ka Haq | Toota Sheesha Aur Sachi Maafi | Islamic Kahani",
+ "moral": "Hamare kisi kaam se padosi ko takleef na ho, aur ghalti par foran maafi",
+ "ref": "Sahih Bukhari 6018",
+ "note": "Original story. FREE pictures only: saved 3D pictures cache/kahani/F003 + F004/i11, sd-turbo places in clips/IS002 (no people). Only paid part = Laksh voice. Bukhari 6018 read (auto/hadith/bukhari/6018.json, EN + UR): only the neighbour part is used, meaning only, Arabic not voiced.",
+ "characters": {},
+ "new_pictures": {},
+ "outro": {
+  "text": "ایسی اور کہانیوں کے لیے، مشتری نیکی کو فالو کریں۔",
+  "say": "ऐसी और कहानियों के लिए, मुश्तरी नेकी को फ़ॉलो करें।",
+  "roman": "Aisi aur kahaniyon ke liye, Mushtari Neki ko follow karein.",
+  "img_from_scene": 16
+ },
+ "scenes": [
+  {
+   "text": "ہمارے محلے کی تنگ گلی میں، سب کے گھر ایک دوسرے سے جڑے ہوئے تھے۔",
+   "roman": "Hamare mohalle ki tang gali mein, sab ke GHAR ek doosre se jude hue the.",
+   "say": "हमारे मोहल्ले की तंग गली में, सब के घर एक दूसरे से जुड़े हुए थे।",
+   "hl": [
+    "ghar"
+   ],
+   "src": "clips/IS002/A.png",
+   "veo2d": "A narrow old city lane at golden evening.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS002/A.png) A narrow old city lane at golden evening.",
+   "move": "in"
+  },
+  {
+   "text": "ہر شام حمزہ اور اس کا دوست بلال، رفیق چچا کے گھر کے سامنے کرکٹ کھیلتے۔",
+   "roman": "Har shaam Hamza aur us ka dost Bilal, Rafiq Chacha ke ghar ke saamne CRICKET khelte.",
+   "say": "हर शाम हमज़ा और उस का दोस्त बिलाल, रफ़ीक़ चचा के घर के सामने क्रिकेट खेलते।",
+   "hl": [
+    "cricket"
+   ],
+   "src": "F003/i0",
+   "veo2d": "Two boys play street cricket in the lane.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i0) Two boys play street cricket in the lane.",
+   "move": "right"
+  },
+  {
+   "text": "ایک دن حمزہ نے زور سے شاٹ مارا، اور گیند سیدھی چچا کی کھڑکی سے جا ٹکرائی۔",
+   "roman": "Ek din Hamza ne zor se shot maara, aur gend seedhi Chacha ki KHIDKI se ja takrai.",
+   "say": "एक दिन हमज़ा ने ज़ोर से शॉट मारा, और गेंद सीधी चचा की खिड़की से जा टकराई।",
+   "hl": [
+    "khidki"
+   ],
+   "src": "F003/i1",
+   "veo2d": "A ball smashes a window.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i1) A ball smashes a window.",
+   "move": "in"
+  },
+  {
+   "text": "چھن! شیشہ ٹوٹ گیا۔ بلال نے ہاتھ پکڑا: بھاگو حمزہ، کسی نے نہیں دیکھا!",
+   "roman": "Chhan! Sheesha toot gaya. Bilal ne haath pakda: BHAAGO Hamza, kisi ne nahi dekha!",
+   "say": "छन! शीशा टूट गया। बिलाल ने हाथ पकड़ा: भागो हमज़ा, किसी ने नहीं देखा!",
+   "hl": [
+    "bhaago"
+   ],
+   "src": "F003/i2",
+   "veo2d": "The friend pulls the boy to run away.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i2) The friend pulls the boy to run away.",
+   "move": "left"
+  },
+  {
+   "text": "رفیق چچا اکیلے رہتے تھے۔ وہ خاموشی سے جھک کر شیشے کے ٹکڑے اٹھانے لگے۔",
+   "roman": "Rafiq Chacha akele rehte the. Woh khamoshi se jhuk kar sheeshe ke TUKDE uthane lage.",
+   "say": "रफ़ीक़ चचा अकेले रहते थे। वो ख़ामोशी से झुक कर शीशे के टुकड़े उठाने लगे।",
+   "hl": [
+    "tukde"
+   ],
+   "src": "F003/i6",
+   "veo2d": "The elderly neighbour picks up broken glass.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i6) The elderly neighbour picks up broken glass.",
+   "move": "in"
+  },
+  {
+   "text": "سردی کی رات تھی، اور ٹوٹی کھڑکی سے ٹھنڈی ہوا اندر آ رہی تھی۔",
+   "roman": "Sardi ki raat thi, aur tooti khidki se THANDI hawa andar aa rahi thi.",
+   "say": "सर्दी की रात थी, और टूटी खिड़की से ठंडी हवा अंदर आ रही थी।",
+   "hl": [
+    "thandi"
+   ],
+   "src": "clips/IS002/B.png",
+   "veo2d": "A broken window at dusk.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS002/B.png) A broken window at dusk.",
+   "move": "out"
+  },
+  {
+   "text": "حمزہ گھر آ کر دروازے کے پیچھے چھپ گیا۔ دل زور زور سے دھڑک رہا تھا۔",
+   "roman": "Hamza ghar aa kar darwaze ke peeche chhup gaya. DIL zor zor se dhadak raha tha.",
+   "say": "हमज़ा घर आ कर दरवाज़े के पीछे छुप गया। दिल ज़ोर ज़ोर से धड़क रहा था।",
+   "hl": [
+    "dil"
+   ],
+   "src": "F003/i3",
+   "veo2d": "The boy hides behind his bedroom door.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i3) The boy hides behind his bedroom door.",
+   "move": "in"
+  },
+  {
+   "text": "رات کو نیند نہیں آئی۔ بار بار چچا کا جھکا ہوا چہرہ یاد آتا۔",
+   "roman": "Raat ko NEEND nahi aayi. Baar baar Chacha ka jhuka hua chehra yaad aata.",
+   "say": "रात को नींद नहीं आई। बार बार चचा का झुका हुआ चेहरा याद आता।",
+   "hl": [
+    "neend"
+   ],
+   "src": "F003/i8",
+   "veo2d": "The boy lies awake at night.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i8) The boy lies awake at night.",
+   "move": "right"
+  },
+  {
+   "text": "اگلی شام کھانے پر حمزہ کی آنکھیں بھر آئیں۔",
+   "roman": "Agli shaam khane par Hamza ki AANKHEIN bhar aayin.",
+   "say": "अगली शाम खाने पर हमज़ा की आँखें भर आईं।",
+   "hl": [
+    "aankhein"
+   ],
+   "src": "F003/i11",
+   "veo2d": "The boy at dinner with wet eyes.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i11) The boy at dinner with wet eyes.",
+   "move": "in"
+  },
+  {
+   "text": "اس نے سر جھکا کر ابو کو سب سچ بتا دیا۔",
+   "roman": "Us ne sar jhuka kar Abbu ko sab SACH bata diya.",
+   "say": "उस ने सर झुका कर अब्बू को सब सच बता दिया।",
+   "hl": [
+    "sach"
+   ],
+   "src": "F003/i12",
+   "veo2d": "The boy stands with bowed head before his father.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i12) The boy stands with bowed head before his father.",
+   "move": "left"
+  },
+  {
+   "text": "ابو نے غصہ نہیں کیا۔ کندھے پر ہاتھ رکھ کر کہا: بیٹا، پڑوسی کا بہت بڑا حق ہے۔",
+   "roman": "Abbu ne ghussa nahi kiya. Kandhe par haath rakh kar kaha: beta, PADOSI ka bahut bada haq hai.",
+   "say": "अब्बू ने ग़ुस्सा नहीं किया। कंधे पर हाथ रख कर कहा: बेटा, पड़ोसी का बहुत बड़ा हक़ है।",
+   "hl": [
+    "padosi"
+   ],
+   "src": "F004/i11",
+   "veo2d": "The father gently puts his hand on the boy's shoulder.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F004/i11) The father gently puts his hand on the boy's shoulder.",
+   "move": "in"
+  },
+  {
+   "text": "نبی کریم ﷺ نے فرمایا: جو اللہ اور آخرت کے دن پر ایمان رکھتا ہو، وہ اپنے پڑوسی کو تکلیف نہ پہنچائے۔",
+   "roman": "Nabi Kareem (SAW) ne farmaya: jo Allah aur aakhirat ke din par imaan rakhta ho, woh apne padosi ko TAKLEEF na pahunchaye. (Sahih Bukhari 6018)",
+   "say": "नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: जो अल्लाह और आख़िरत के दिन पर ईमान रखता हो, वो अपने पड़ोसी को तकलीफ़ न पहुँचाए।",
+   "hl": [
+    "takleef"
+   ],
+   "src": "clips/IS002/C.png",
+   "veo2d": "A quiet lane at night with a warm lamp.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS002/C.png) A quiet lane at night with a warm lamp.",
+   "move": "out"
+  },
+  {
+   "text": "حمزہ نے اپنی گلک توڑی، اور سارے جمع کیے ہوئے پیسے نکال لیے۔",
+   "roman": "Hamza ne apni GULLAK todi, aur saare jama kiye hue paise nikaal liye.",
+   "say": "हमज़ा ने अपनी गुल्लक तोड़ी, और सारे जमा किए हुए पैसे निकाल लिए।",
+   "hl": [
+    "gullak"
+   ],
+   "src": "F003/i16",
+   "veo2d": "The boy counts saved money from a piggy bank.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i16) The boy counts saved money from a piggy bank.",
+   "move": "in"
+  },
+  {
+   "text": "صبح وہ ابو کے ساتھ رفیق چچا کے دروازے پر کھڑا تھا۔",
+   "roman": "Subah woh Abbu ke saath Rafiq Chacha ke DARWAZE par khada tha.",
+   "say": "सुबह वो अब्बू के साथ रफ़ीक़ चचा के दरवाज़े पर खड़ा था।",
+   "hl": [
+    "darwaze"
+   ],
+   "src": "F003/i14",
+   "veo2d": "Father and son at the neighbour's door.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i14) Father and son at the neighbour's door.",
+   "move": "right"
+  },
+  {
+   "text": "ہاتھ جوڑ کر بولا: چچا، شیشہ میں نے توڑا تھا۔ مجھے معاف کر دیں، یہ پیسے رکھ لیں۔",
+   "roman": "Haath jod kar bola: Chacha, sheesha main ne toda tha. Mujhe MAAF kar dein, ye paise rakh lein.",
+   "say": "हाथ जोड़ कर बोला: चचा, शीशा मैं ने तोड़ा था। मुझे माफ़ कर दें, ये पैसे रख लें।",
+   "hl": [
+    "maaf"
+   ],
+   "src": "F003/i15",
+   "veo2d": "The boy apologises to the elderly neighbour.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i15) The boy apologises to the elderly neighbour.",
+   "move": "in"
+  },
+  {
+   "text": "چچا مسکرائے، اس کے سر پر ہاتھ رکھا: سچ بولنے والا بچہ، میرا اپنا بیٹا ہے۔",
+   "roman": "Chacha muskuraye, us ke sar par haath rakha: sach bolne wala bachcha, mera apna BETA hai.",
+   "say": "चचा मुस्कुराए, उस के सर पर हाथ रखा: सच बोलने वाला बच्चा, मेरा अपना बेटा है।",
+   "hl": [
+    "beta"
+   ],
+   "src": "F003/i17",
+   "veo2d": "The neighbour blesses the boy.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i17) The neighbour blesses the boy.",
+   "move": "left"
+  },
+  {
+   "text": "سبق: ہمارے کسی کام سے پڑوسی کو تکلیف نہ ہو۔ غلطی ہو جائے تو فوراً معافی مانگیں۔",
+   "roman": "Sabaq: hamare kisi kaam se padosi ko takleef na ho. Ghalti ho jaye to foran MAAFI maangein.",
+   "say": "सबक़: हमारे किसी काम से पड़ोसी को तकलीफ़ न हो। ग़लती हो जाए तो फ़ौरन माफ़ी माँगें।",
+   "hl": [
+    "maafi"
+   ],
+   "src": "F004/i16",
+   "veo2d": "Father and son walk together through a sunny bazaar lane.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F004/i16) Father and son walk together through a sunny bazaar lane.",
+   "move": "out"
+  },
+  {
+   "text": "یہ کہانی ایک صحیح حدیث سے متاثر ہو کر لکھی گئی ہے۔",
+   "roman": "Ye kahani ek sahih hadith se MUTASIR ho kar likhi gayi hai.",
+   "say": "ये कहानी एक सहीह हदीस से मुतास्सिर हो कर लिखी गई है।",
+   "hl": [
+    "mutasir"
+   ],
+   "src": "clips/IS002/A.png",
+   "veo2d": "A narrow old city lane at golden evening.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS002/A.png) A narrow old city lane at golden evening.",
+   "move": "left"
+  }
+ ]
+}

@@ -27,7 +27,12 @@
    "title": "Padosi Ka Haq",
    "ref": "Sahih Bukhari 6018",
    "lesson": "neighbour: do not harm your neighbour, honour the guest",
-   "status": "todo"
+   "status": "rendered",
+   "file": "islamic/story/IS002-padosi-ka-haq.mp4",
+   "script": "auto/islamic_story/IS002-padosi-ka-haq.json",
+   "duration": 92.5,
+   "credits": "~800 (voice only)",
+   "checks": "talaffuz OK; 24-frame sheet viewed (rooftop picture with uncovered girl hair replaced by F004/i16); gate OK; Bukhari 6018 read EN+UR"
   },
   {
    "id": "IS003",
