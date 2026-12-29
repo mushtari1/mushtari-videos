@@ -135,7 +135,7 @@
   {
    "id": "AS008",
    "slug": "abbu-seedhe-nahi-the",
-   "status": "rendered",
+   "status": "posted",
    "script": "auto/sabaq/AS008-abbu-seedhe-nahi-the.json",
    "idea": "User's idea 2026-12-26: koi bhi seedha nahi hota; jo izzat karta hai woh sab jaanta hai aur bardasht karta hai; kisi ko seedha samajh kar dhoka na do",
    "style": "animated like AS007 (paid clips + Laksh), user is buying ElevenLabs credits",
@@ -146,7 +146,14 @@
    "motion_seconds": 16,
    "rendered_date": "2026-12-28",
    "credits": "~9700 motion + voice",
-   "talaffuz": "talaffuz engine: all 23 lines ok on take 1; gate 98%"
+   "talaffuz": "talaffuz engine: all 23 lines ok on take 1; gate 98%",
+   "posted_date": "2026-12-29",
+   "ig_media_id": "18092300498710458",
+   "ig_shortcode": "Dhg28EGII0A",
+   "ig_first_comment_id": "18071593871716597",
+   "ig_story_id": "17923072944496748",
+   "yt_video_id": "CbXHn6RVzEQ",
+   "posted_note": "IG create call timed out; verified via get_data (posted once at 01:07 UTC), not reposted. No Afroz Facebook page connected, FB skipped."
   },
   {
    "id": "AS009",
