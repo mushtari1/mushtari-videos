@@ -1,0 +1,20 @@
+{
+ "video": "gems/collection/GC11-neela-emerald-cut.mp4",
+ "sha256": "1bf81faefeeb389cfd6a0f065f854c6ef34f763fcb6209b5661121e123c39d26",
+ "checked_at": "2026-12-30T18:38:45Z",
+ "script": null,
+ "problems": [],
+ "tech": {
+  "duration": 21.3,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 13.6,
+  "problems": [],
+  "mean_db": -22.2,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 1
+}
