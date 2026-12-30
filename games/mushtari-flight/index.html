@@ -2658,7 +2658,7 @@ function finish(stars, score, stats, msg) {
 const AP = { on: false, ph: '', end: null, cruise: 0, ias: 0, i: 0, leg: 'faf', low: false };
 let TCX = 1;
 const TCS = [1, 4, 16, 64];
-function tcAllowed() { return state === 'fly' && !S.onGround && alt() > 10000 && (S.agl || 0) > 1200 && !(AP.on && apDistF() < 70000); }
+function tcAllowed() { return state === 'fly' && !S.onGround && alt() > 10000 && (S.agl || 0) > 1200 && !(AP.on && apDistF() < 25000); }
 function apDistF() { const e = AP.end; if (!e) return 1e9; return AP.leg === 'if' ? Math.hypot(e.ix - S.pos.x, e.iz - S.pos.z) + 14000 : Math.hypot(e.fx - S.pos.x, e.fz - S.pos.z); }
 function apStart() {
   if (AP.on) { apStop('Autopilot band'); return; }
