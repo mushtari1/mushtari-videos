@@ -640,6 +640,63 @@
    "time": "08:30Z",
    "run": "midday comment replies",
    "comments": "IG brand (7 accounts): no new genuine comment; only our own question comments (syyed_talib__ali_razvi and sydh58650 on Gems already answered 27-28 Dec). YT brand (Neki, Wafa, Trader, Gems): 3 comments in 14 days, all already replied. FB brand pages: 1 Wafa comment from 26 Dec with empty text (sticker), not replied, same as earlier runs. No spam, 0 replies sent."
+  },
+  {
+   "date": "2026-12-30",
+   "time": "19:30Z",
+   "run": "nightly growth agent",
+   "window": "IG last 7 days incl. today (Windsor cache, newest posts partly missing); YT last 28/90 days; FB last 30 days",
+   "instagram_views_7d": {
+    "afrozmerchant": 18577,
+    "mushtarigems": 15987,
+    "mushtarieneki": 1659,
+    "mushtariewafa": 597,
+    "mushtaritrader": 368
+   },
+   "instagram_views_posts_last_24h": {
+    "afrozmerchant": 4326,
+    "mushtarigems": 368,
+    "mushtarieneki": 72,
+    "mushtariewafa": 77,
+    "mushtaritrader": 5
+   },
+   "youtube_views_90d": {
+    "gems_222732": 6558,
+    "afroz_172109": 6379,
+    "neki_178188": 6007,
+    "wafa_178209": 3824,
+    "cartoons_214801": 1396,
+    "trader_178215": 144
+   },
+   "youtube_subs_gained_90d": {
+    "neki_178188": 44,
+    "afroz_172109": 23,
+    "wafa_178209": 12,
+    "cartoons_214801": 7,
+    "gems_222732": 5,
+    "trader_178215": 1
+   },
+   "facebook_reach_30d": {
+    "neki": 17810,
+    "trader": 9559,
+    "wafa": 3513,
+    "cartoons": 58
+   },
+   "best": {
+    "afroz": "DB 'Bhai ke janaze ke teesre din…' 1,637 and AS 'Main ne dost se pachaas hazaar udhaar liye…' 1,635 (first-person emotional confession hooks)",
+    "gems": "G004 Marjan 'Quran Majeed mein do baar aaya… magar' 5,278 (week)",
+    "neki": "Qasas Hood 'Pahaad taraash kar ghar banaye… magar Allah ko bhool gaye' 167 IG; FB 'Qaum khush thi ke baadal aa raha hai… magar' 2,525",
+    "wafa": "'Toofan ne sab chiragh bujha diye… magar ek diya ab bhi jalta hai' 136",
+    "trader": "Market Update 26 Dec 122"
+   },
+   "worst": "Jumma greeting posts on Wafa/Neki 2-4 IG views; Trader MF002 1 view in ~2 h; Gems GC11 0 (posted minutes before)",
+   "insights": [
+    "Afroz is now the biggest IG page (18.6k/7d) on first-person family confessions; brand pages depend on Gems",
+    "Gems 7d down from 20.7k to 16k: no new 5k hit since Marjan; 'Quran mein zikr… magar' hook still the best",
+    "Trader: only Market Update reaches 50+; GROWTH.md rule 6 added",
+    "Cartoons FB reach stays ~0 per post (58 in 30 days)",
+    "YouTube monetization still far: best channel Gems 6.6k views/90d vs 10M Shorts views needed; subscribers gained 90d: Neki 44, Afroz 23"
+   ]
   }
  ],
  "experiments": [

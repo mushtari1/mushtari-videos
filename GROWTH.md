@@ -13,6 +13,7 @@ Starting point: about 580 views a day (Instagram, 30-day average). Followers on 
 3. **Trial Reels:** still impossible for the brand accounts (Instagram refused them on 2026-12-18; they need many more followers). Do not send `trial_params` to brand accounts.
 4. **Comments twice a day:** the 1:23 PM comment task (morning posts) plus the 11:37 PM growth agent (evening posts). Brand accounts only, never the personal accounts.
 5. **The growth agent tracks the goal:** in its nightly report it gives the total views of the day and the 7-day average against 10,000, and the one change that helped most.
+6. **Trader Instagram (data 2026-12-30, IG 7 days):** the daily Market Update is the only Trader post type over 50 views (26 Dec 122, 28 Dec 57); ICT lessons and Money Files get 1-10. Keep the Market Update first line as the biggest number move (e.g. "Bitcoin -0.8%, Gold $3,592"), and give every Money File a numbers hook in line 1 ("5 crore dollar, ek copy-paste") instead of a story opening.
 
 
 **🔒 VOICE LOCK (user 2026-12-17, final, chosen after hearing samples — "baar baar nahi bolunga"): EVERY video on EVERY channel uses ONLY the Perfume P002 voice = **Laksh** (ElevenLabs `X0Kc6dUd5Kws5uwEyOnL`), with the P002 pronunciation (English words in English letters: Loss, Profit, WhatsApp, Laptop …). No Amjid, Kamran, Saira, character or dialogue voices anywhere (dialogue lines are narrated by Laksh too). `cinema_engine.voice()` enforces this for all engines (LOCKED_VOICE). Older lines in this guide that name another voice are VOID.**
