@@ -1,5 +1,36 @@
 # Mushtari Flight Simulator (Mushtari Games)
 
+## v1.4: fly anywhere in Pakistan
+
+- **The whole country** around Karachi, from Gwadar to K2 (lon 60.4 to 78.2, lat 23.2 to 37.4):
+  - Heights come from the same open SRTM-derived terrain tiles (Mapzen / Tilezen "terrarium", AWS Open Data) on a 1.2 km grid.
+    Low-poly quadtree terrain tiles with skirts stream around the plane, with finer levels and ridge detail in the mountains and
+    fog with the distance. The Karachi data stays as it was and blends into the country data at its edge.
+  - The coast, rivers (Indus, Jhelum, Chenab, Ravi, Sutlej, Kabul, Swat, Gilgit, Hunza), lakes and dams (Tarbela, Mangla,
+    Manchar, Keenjhar, Hamal, Chashma), borders, provinces and towns come from Natural Earth (public domain).
+  - Colours are painted in code from height, slope and simple regions: Kirthar, Sulaiman, Salt Range, Murree hills, Hindu Kush,
+    Karakoram and Himalaya with a snowline; Thar, Cholistan, Thal and Kharan sand; the green Indus belt and Punjab farmland.
+    Towns are simple instanced blocks with lit windows at night, plus Minar-e-Pakistan and the Faisal Mosque (simple original
+    models). Everything is in `kdata/pk.js` (about 4 MB). No Google data is used.
+- **Airports** at their real places, with believable runway headings and lengths, markings, edge, approach and taxiway lights and
+  PAPI: Hyderabad, Sukkur, Multan, Faisalabad, Lahore, Islamabad, Peshawar, Quetta, Gwadar, Skardu, Gilgit. Murree has a
+  helipad. Skardu, Gilgit and Quetta runways follow their valleys. Every runway can be landed on.
+- **Thin air**: air density falls with height, so take-off runs are longer at Quetta and Skardu, and the HUD shows indicated
+  speed.
+- **Naqsha** zooms out to the whole of Pakistan with the border, provinces, city dots, airports, the Murree helipad and peaks.
+  Tap a city or an airport, or pick one from the list, to set the destination.
+- **Manzil autopilot** (AUTO button or Z): pick an airport on the map, take off and press AUTO. It climbs to a cruise height that
+  clears the terrain on the route, flies there, comes down onto a 3 degree path behind the runway and gives the plane back about
+  9 km (small planes) or 16 km (airliners) out, with flaps set. Moving the stick turns it off.
+- **Fast time** (x1 / x4 / x16 / x64, button or T): only above 10,000 ft and away from the destination. It returns to x1 by
+  itself.
+- **New missions**, each with a reward in rupees ("Kamai", saved on the phone) that scales with the stars:
+  6. Karachi se Lahore: take off from Jinnah, use the autopilot and fast time, then land at Lahore yourself.
+  7. Islamabad landing: from over the Margalla hills, through rings onto the Islamabad runway.
+  8. Skardu approach (hard): down the valley between high mountains in thin air.
+  9. Gwadar coast: rings along the Makran coast and the hammerhead, then land at Gwadar.
+- Map credits: © OpenStreetMap contributors (ODbL), Natural Earth, SRTM.
+
 ## v1.3: Karachi map and five planes
 
 - **Karachi**: the world is now the real city, built from OpenStreetMap data (© OpenStreetMap contributors, ODbL). It includes
