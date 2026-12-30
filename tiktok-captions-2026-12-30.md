@@ -93,3 +93,12 @@ Roz pehnne ke liye kaun sa pathar theek hai? 💎
 DM ya WhatsApp: 0325-1556666
 #mushtarigems #gemstone #karachi #pakistan #fyp #foryou
 
+
+## Mushtari Gemstone TikTok (shaam)
+1. Zabarjad (Peridot) — G013
+
+```
+Zabarjad (Peridot) — log kehte hain yeh Jannat ka pathar hai, pehnne se barkat aati hai… magar sach kya hai? 3 baatein jo log ghalat samajhte hain! 💚
+DM ya WhatsApp: 0325-1556666
+#mushtarigems #gemstone #zabarjad #peridot #karachi #pakistan #fyp #foryou
+```
