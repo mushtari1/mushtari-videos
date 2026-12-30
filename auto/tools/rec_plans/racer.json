@@ -1,0 +1,10 @@
+{
+ "note": "Mushtari Racer, same drive as the first racer clip: weave left/right through traffic, nitro (Space) in the middle. Copy games/mushtari-racer first if another agent is editing it. node auto/tools/rec_game.js <copy>/index.html clips/app_promo/racer2.mp4 330 auto/tools/rec_plans/racer.json",
+ "viewport": [540, 1100], "dpr": 1,
+ "routes": [{"match": "cdnjs\\.cloudflare\\.com.*three\\.min\\.js", "file": "/home/user/mushtari-videos/games/mushtari-flight/android/three.min.js"}],
+ "boot_steps": 20,
+ "start": [{"click": "#start"}],
+ "warmup": 60,
+ "hold": [{"key": "ArrowLeft", "from": 41, "to": 70}, {"key": "ArrowRight", "from": 121, "to": 150},
+          {"key": "ArrowLeft", "from": 201, "to": 225}, {"key": "ArrowRight", "from": 261, "to": 285}, {"key": "Space", "from": 160, "to": 240}]
+}

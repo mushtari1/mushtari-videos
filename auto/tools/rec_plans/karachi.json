@@ -1,0 +1,22 @@
+{
+ "note": "Mushtari Karachi (v5 build, HIGH quality): a car on the widest street near Saddar, an autopilot keeps it in the left lane through traffic for 8 s, it stops, the player gets out (F) and walks 2 s. node auto/tools/rec_game.js <copy of build>/index.html clips/app_promo/karachi5.mp4 330 auto/tools/rec_plans/karachi.json  (change AREA in the first start eval for another street: e.g. 'Tariq Road', 'I.I. Chundrigar Road', 'Clifton')",
+ "viewport": [540, 1100], "dpr": 1.5,
+ "storage": {"mushtariKarachiOpts": "{\"q\":\"high\"}"},
+ "boot_steps": 10, "wait_ms": 3000,
+ "css": ".pad,.togs,#stick{display:none!important}",
+ "start": [
+  {"eval": "__test.begin()"},
+  {"eval": "__test.eval(`(() => { const AREA = 'Saddar'; const a = AREAS.find(a => a.n === AREA); let best = null; for (const id of edgesNear(a.x, a.z, 450, [])) { const e = EDGES[id]; if (e.fly || e.len < 90) continue; if (!best || e.hw > best.hw) best = e; } const from = canGo(best, best.a) ? best.a : best.b, s = from === best.a ? 1 : -1, p = lanePos(best, from, 15, best.lane); const v = VEH.filter(v => v.P.kind === 'car' && !v.story && v !== RIVAL).sort((u, w) => Math.hypot(u.x - PL.x, u.z - PL.z) - Math.hypot(w.x - PL.x, w.z - PL.z))[0]; enterVehicle(v); __test.teleport(p[0], p[1], Math.atan2(best.ux * s, best.uz * s)); return [AREA, best.hw, best.len, v.P.kind]; })()`)"},
+  {"wait_ms": 6000},
+  {"eval": "__test.eval(`window.__pilot = (() => { let P = null; const wrap = a => Math.atan2(Math.sin(a), Math.cos(a)); const nxt = (eId, from) => { const e = EDGES[eId], t = other(e, from), n = NODES[t], s = from === e.a ? 1 : -1, fx = e.ux * s, fz = e.uz * s; let best = null, bd = -9; for (const id of n.edges) { if (id === eId) continue; const o = EDGES[id]; if (!canGo(o, t)) continue; const so = t === o.a ? 1 : -1, dot = o.ux * so * fx + o.uz * so * fz, dead = NODES[other(o, t)].edges.length < 2, sc = dot - (dead ? 3 : 0) - (o.fly ? .5 : 0); if (sc > bd) { bd = sc; best = id; } } return best === null ? { e: eId, from: t } : { e: best, from: t }; }; return spd => { const v = PL.veh; if (!v) return; if (!P) { const q = nearestEdge(v.x, v.z), e = q.e; P = { e: e.id, from: e.ux * Math.sin(v.h) + e.uz * Math.cos(v.h) >= 0 ? e.a : e.b }; P.n = nxt(P.e, P.from); } let e = EDGES[P.e]; const A = NODES[P.from], s = P.from === e.a ? 1 : -1, d = (v.x - A.x) * e.ux * s + (v.z - A.z) * e.uz * s; if (d > e.len - 2) { P = { e: P.n.e, from: P.n.from }; P.n = nxt(P.e, P.from); return; } let td = d + 7 + Math.abs(v.spd) * .5, te = e, tf = P.from; if (td > e.len) { td -= e.len; te = EDGES[P.n.e]; tf = P.n.from; } const p = lanePos(te, tf, Math.min(td, te.len), te.lane), err = wrap(Math.atan2(p[0] - v.x, p[1] - v.z) - v.h); jx = Math.max(-1, Math.min(1, -err * 3)); keys.KeyW = spd > 0 && Math.abs(v.spd) < spd; keys.KeyS = spd <= 0 && Math.abs(v.spd) > .5; if (spd <= 0 && Math.abs(v.spd) <= .5) { keys.KeyS = false; jx = 0; } }; })(); true`)"}
+ ],
+ "warmup": 90,
+ "every_frame": "window.__spd !== undefined && window.__pilot && __test.eval(`__pilot(${window.__spd})`)",
+ "events": [
+  {"f": -90, "eval": "window.__spd = 13"},
+  {"f": 235, "eval": "window.__spd = 0"},
+  {"f": 268, "eval": "window.__spd = undefined; __test.eval('jx = 0; keys.KeyW = keys.KeyS = false')"},
+  {"f": 270, "press": "KeyF"},
+  {"f": 280, "down": "KeyW"}
+ ]
+}
