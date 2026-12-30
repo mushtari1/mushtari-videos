@@ -1,0 +1,373 @@
+{
+ "id": "AS037",
+ "slug": "saanvla-rang",
+ "look": "2d animated",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "title": "سانولا رنگ",
+ "subtitle": "",
+ "series": "سبق آموز کہانی",
+ "part": "افروز مرچنٹ",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  95,
+  150
+ ],
+ "yt_title": "Saanvla Rang | Rang Par Taana Kyun? | Sabaq Amoz Kahani | Afroz Merchant",
+ "moral": "Kisi ke rang par taana na dein; Allah dil aur amal dekhta hai",
+ "ref": "Surah Ar-Rum 30:22; Sahih Muslim 2564 (hadith-api muslim 6543)",
+ "note": "User 2026-12-31 PKT sent another creator's reel on saanvla rang/colorism and asked for the same kind of video on Afroz. Their video was NOT downloaded or copied: same theme only, an original story, original cast (Hina, Ammi, Daadi), our own pictures, Laksh voice. Quran 30:22 read (urd-fatehmuhammadja, eng-muhammadasad); hadith read from fawazahmed0 hadith-api eng/urd-muslim 6543 (saved auto/hadith/muslim/6543.json). No Arabic voiced except the everyday word MashaAllah. All women and girls with hair covered. 7 new pictures, 3 motion scenes.",
+ "characters": {
+  "hina": "new",
+  "ammi": "new",
+  "daadi": "lib:nani"
+ },
+ "outro": {
+  "text": "ایسے اور سبق کے لیے، افروز مرچنٹ کو فالو کریں۔",
+  "say": "ऐसे और सबक़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "roman": "Aise aur sabaq ke liye, Afroz Merchant ko follow karein.",
+  "img_from_scene": 19
+ },
+ "new_pictures": {
+  "N2": {
+   "prompt": "Evening in a simple Pakistani bedroom, Hina, a young Pakistani woman about 24 years old with warm dark-brown (saanvla) skin, big kind dark eyes, a plain dark-green dupatta fully covering her hair, a simple cream shalwar kameez, sitting on the edge of the bed holding a phone, looking sadly at the phone screen which shows only a soft blurry glow (no readable text), a warm bedside lamp. Same 2D hand-painted illustrated style as the reference pictures. Every woman and girl has her hair fully covered by a dupatta or hijab. Invented characters, not resembling any real person. No writing, no logos, no brand names.",
+   "refs": [
+    "cache/kahani/AS002/i5.png"
+   ]
+  },
+  "N1": {
+   "prompt": "A busy colourful Pakistani family wedding gathering in a drawing room, a little girl about 8 years old with the same warm dark-brown skin and kind dark eyes as the young woman in the reference, wearing a small white scarf covering her hair and a pink frock, standing alone and looking down hurt, while two aunties in dupattas behind her whisper to each other and look at her. Same 2D hand-painted illustrated style as the reference pictures. Every woman and girl has her hair fully covered by a dupatta or hijab. Invented characters, not resembling any real person. No writing, no logos, no brand names.",
+   "refs": [
+    "clips/AS037/N2.png",
+    "cache/kahani/AS002/i5.png"
+   ]
+  },
+  "N3": {
+   "prompt": "The same bedroom, her mother, a gentle Pakistani woman about 50 with a plain maroon dupatta fully covering her hair and a simple cream shalwar kameez, quietly placing a small plain white unlabelled cream jar on the young woman's dressing table, looking worried; the same young woman from the reference picture sits reading a book in the background. Same 2D hand-painted illustrated style as the reference pictures. Every woman and girl has her hair fully covered by a dupatta or hijab. Invented characters, not resembling any real person. No writing, no logos, no brand names.",
+   "refs": [
+    "clips/AS037/N2.png",
+    "cache/kahani/AS002/i5.png"
+   ]
+  },
+  "N4": {
+   "prompt": "A clean bright hospital maternity ward, the same young woman from the reference picture (same face, same warm dark-brown skin) now a doctor: a white doctor's coat over her shalwar kameez, a dark-green hijab fully covering her hair, a stethoscope round her neck, walking calmly between baby cots, confident gentle smile. Same 2D hand-painted illustrated style as the reference pictures. Every woman and girl has her hair fully covered by a dupatta or hijab. Invented characters, not resembling any real person. No writing, no logos, no brand names.",
+   "refs": [
+    "clips/AS037/N2.png",
+    "cache/kahani/AS002/i5.png"
+   ]
+  },
+  "N5": {
+   "prompt": "A hospital maternity ward bed: a tired young Pakistani mother with dark-brown skin, a pale-blue dupatta fully covering her hair, holding a newborn baby wrapped in a white cloth, tears in her eyes; beside the bed an elderly grandmother with a white dupatta covering her head and small round glasses frowns and points at the baby. Same 2D hand-painted illustrated style as the reference pictures. Every woman and girl has her hair fully covered by a dupatta or hijab. Invented characters, not resembling any real person. No writing, no logos, no brand names.",
+   "refs": [
+    "assets/chars/kahani/nani.jpg",
+    "cache/kahani/AS002/i5.png"
+   ]
+  },
+  "N6": {
+   "prompt": "The same hospital ward: the young doctor from the first reference picture (white coat, dark-green hijab, warm dark-brown skin) gently holding the newborn baby wrapped in white in her arms and smiling warmly at it; the young mother in the bed and the elderly grandmother with the white dupatta and round glasses (second reference) watch her quietly. Same 2D hand-painted illustrated style as the reference pictures. Every woman and girl has her hair fully covered by a dupatta or hijab. Invented characters, not resembling any real person. No writing, no logos, no brand names.",
+   "refs": [
+    "clips/AS037/N4.png",
+    "clips/AS037/N5.png",
+    "cache/kahani/AS002/i5.png"
+   ]
+  },
+  "N7": {
+   "prompt": "Night in the same simple bedroom: the young woman from the first reference picture (same face, dark-green dupatta covering her hair) stands in front of a plain wooden mirror and smiles at her reflection for the first time, and her mother from the second reference (maroon dupatta) hugs her warmly from the side, both smiling, warm lamp light. Same 2D hand-painted illustrated style as the reference pictures. Every woman and girl has her hair fully covered by a dupatta or hijab. Invented characters, not resembling any real person. No writing, no logos, no brand names.",
+   "refs": [
+    "clips/AS037/N2.png",
+    "clips/AS037/N3.png",
+    "cache/kahani/AS002/i5.png"
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "حنا اپنی ہر تصویر پر فلٹر لگاتی تھی۔ کیونکہ بچپن سے اس نے ایک ہی بات سنی تھی۔",
+   "roman": "Hina apni har tasveer par FILTER lagati thi. Kyunke bachpan se us ne ek hi baat suni thi.",
+   "say": "हिना अपनी हर तस्वीर पर फ़िल्टर लगाती थी। क्योंकि बचपन से उस ने एक ही बात सुनी थी।",
+   "hl": [
+    "filter"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "The young woman looks sadly at her own photo on the phone screen.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture NEW/N2) The young woman looks sadly at her own photo on the phone screen."
+  },
+  {
+   "text": "حنا پیاری ہے، بس رنگ تھوڑا دبا ہوا ہے۔ ہر شادی، ہر دعوت میں یہی جملہ۔",
+   "roman": "\"Hina pyaari hai, bas RANG thoda daba hua hai.\" Har shaadi, har daawat mein yahi jumla.",
+   "say": "\"हिना प्यारी है, बस रंग थोड़ा दबा हुआ है।\" हर शादी, हर दावत में यही जुमला।",
+   "hl": [
+    "rang"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Two aunties whisper while looking at the little girl, she looks down.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture NEW/N1) Two aunties whisper while looking at the little girl, she looks down."
+  },
+  {
+   "text": "وہ چھوٹی تھی۔ اسے سمجھ نہیں آتا تھا کہ اس کا قصور کیا ہے۔",
+   "roman": "Woh chhoti thi. Use samajh nahi aata tha ke us ka QASOOR kya hai.",
+   "say": "वो छोटी थी। उसे समझ नहीं आता था कि उस का क़सूर क्या है।",
+   "hl": [
+    "qasoor"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "The little girl looks down at her hands.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "out",
+   "img": "(saved picture NEW/N1) The little girl looks down at her hands."
+  },
+  {
+   "text": "بڑی ہوئی تو رشتے والے آتے، چائے پیتے، اور جاتے جاتے کہتے: لڑکی اچھی ہے، مگر…",
+   "roman": "Badi hui to rishte wale aate, chai peete, aur jaate jaate kehte: larki achhi hai, MAGAR…",
+   "say": "बड़ी हुई तो रिश्ते वाले आते, चाय पीते, और जाते जाते कहते: लड़की अच्छी है, मगर…",
+   "hl": [
+    "magar"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "The young woman sits quietly, lost in thought.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "left",
+   "img": "(saved picture NEW/N2) The young woman sits quietly, lost in thought."
+  },
+  {
+   "text": "پھر امی چپکے سے اس کی میز پر ایک کریم کا ڈبہ رکھ دیتیں۔",
+   "roman": "Phir Ammi chupke se us ki mez par ek CREAM ka dabba rakh detin.",
+   "say": "फिर अम्मी चुपके से उस की मेज़ पर एक क्रीम का डब्बा रख देतीं।",
+   "hl": [
+    "cream"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "The mother quietly puts the small white jar on the table.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture NEW/N3) The mother quietly puts the small white jar on the table."
+  },
+  {
+   "text": "امی برا نہیں چاہتی تھیں۔ وہ بس لوگوں کے طعنوں سے ڈرتی تھیں۔",
+   "roman": "Ammi bura nahi chahti theen. Woh bas logon ke TAANON se darti theen.",
+   "say": "अम्मी बुरा नहीं चाहती थीं। वो बस लोगों के तानों से डरती थीं।",
+   "hl": [
+    "taanon"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "The mother looks worried.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "right",
+   "img": "(saved picture NEW/N3) The mother looks worried."
+  },
+  {
+   "text": "حنا نے آئینہ دیکھنا چھوڑ دیا، اور کتابوں سے دوستی کر لی۔",
+   "roman": "Hina ne aaina dekhna chhod diya, aur KITAABON se dosti kar li.",
+   "say": "हिना ने आईना देखना छोड़ दिया, और किताबों से दोस्ती कर ली।",
+   "hl": [
+    "kitaabon"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "The young woman puts the phone down.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "out",
+   "img": "(saved picture NEW/N2) The young woman puts the phone down."
+  },
+  {
+   "text": "سال گزرے۔ آج حنا ڈاکٹر ہے، بچوں کے وارڈ میں۔",
+   "roman": "Saal guzre. Aaj Hina DOCTOR hai, bachchon ke ward mein.",
+   "say": "साल गुज़रे। आज हिना डॉक्टर है, बच्चों के वार्ड में।",
+   "hl": [
+    "doctor"
+   ],
+   "src": "NEW/N4",
+   "veo2d": "The young doctor walks calmly through the hospital ward.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture NEW/N4) The young doctor walks calmly through the hospital ward."
+  },
+  {
+   "text": "ایک دن وارڈ میں ایک بچی پیدا ہوئی۔ دادی نے دیکھا، اور منہ بنا لیا۔",
+   "roman": "Ek din ward mein ek BACHCHI paida hui. Daadi ne dekha, aur munh bana liya.",
+   "say": "एक दिन वार्ड में एक बच्ची पैदा हुई। दादी ने देखा, और मुँह बना लिया।",
+   "hl": [
+    "bachchi"
+   ],
+   "src": "NEW/N5",
+   "veo2d": "The old grandmother frowns and turns her face away from the baby, the young mother in the bed holds the baby close.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "motion": true,
+   "img": "(saved picture NEW/N5) The old grandmother frowns and turns her face away from the baby, the young mother in the bed holds the baby close."
+  },
+  {
+   "text": "ہائے، رنگ تو ماں پر گیا ہے۔ اس کا رشتہ کون لے گا؟",
+   "roman": "\"Haaye, rang to MAA par gaya hai. Is ka rishta kaun lega?\"",
+   "say": "\"हाए, रंग तो माँ पर गया है। इस का रिश्ता कौन लेगा?\"",
+   "hl": [
+    "maa"
+   ],
+   "src": "NEW/N5",
+   "veo2d": "The grandmother points at the baby.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "left",
+   "img": "(saved picture NEW/N5) The grandmother points at the baby."
+  },
+  {
+   "text": "ماں کی آنکھوں میں آنسو آ گئے۔ بچی کو دنیا میں آئے ایک گھنٹہ بھی نہیں ہوا تھا۔",
+   "roman": "Maa ki aankhon mein AANSU aa gaye. Bachchi ko duniya mein aaye ek ghanta bhi nahi hua tha.",
+   "say": "माँ की आँखों में आँसू आ गए। बच्ची को दुनिया में आए एक घंटा भी नहीं हुआ था।",
+   "hl": [
+    "aansu"
+   ],
+   "src": "NEW/N5",
+   "veo2d": "The young mother cries softly holding the baby.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture NEW/N5) The young mother cries softly holding the baby."
+  },
+  {
+   "text": "حنا کو اپنا بچپن یاد آ گیا۔ وہی جملہ، وہی درد۔",
+   "roman": "Hina ko apna BACHPAN yaad aa gaya. Wahi jumla, wahi dard.",
+   "say": "हिना को अपना बचपन याद आ गया। वही जुमला, वही दर्द।",
+   "hl": [
+    "bachpan"
+   ],
+   "src": "NEW/N4",
+   "veo2d": "The young doctor stops and remembers.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "right",
+   "img": "(saved picture NEW/N4) The young doctor stops and remembers."
+  },
+  {
+   "text": "اس نے بچی کو گود میں لیا اور کہا: ماشاءاللہ! کتنی پیاری ہے۔",
+   "roman": "Us ne bachchi ko god mein liya aur kaha: MASHAALLAH! Kitni pyaari hai.",
+   "say": "उस ने बच्ची को गोद में लिया और कहा: माशाअल्लाह! कितनी प्यारी है।",
+   "hl": [
+    "mashaallah"
+   ],
+   "src": "NEW/N6",
+   "veo2d": "The young doctor gently rocks the newborn baby in her arms and smiles warmly at it.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "motion": true,
+   "img": "(saved picture NEW/N6) The young doctor gently rocks the newborn baby in her arms and smiles warmly at it."
+  },
+  {
+   "text": "اماں جی، اللہ نے قرآن میں فرمایا: تمہارے رنگوں کا الگ الگ ہونا اس کی نشانیوں میں سے ہے۔ سورۃ الروم، بائیس۔",
+   "roman": "\"Amma ji, Allah ne Quran mein farmaya: tumhare RANGON ka alag alag hona us ki nishaniyon mein se hai.\" Surah Ar-Rum, 22.",
+   "say": "\"अम्माँ जी, अल्लाह ने क़ुरआन में फ़रमाया: तुम्हारे रंगों का अलग अलग होना उस की निशानियों में से है।\" सूरह अर-रूम, बाईस।",
+   "hl": [
+    "rangon"
+   ],
+   "src": "NEW/N6",
+   "veo2d": "The doctor speaks softly to the grandmother.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture NEW/N6) The doctor speaks softly to the grandmother."
+  },
+  {
+   "text": "اور پیارے نبی ﷺ نے فرمایا: اللہ تمہاری صورتوں اور مال کو نہیں، تمہارے دلوں اور عمل کو دیکھتا ہے۔ صحیح مسلم۔",
+   "roman": "\"Aur pyare Nabi (SAW) ne farmaya: Allah tumhari SURATON aur maal ko nahi, tumhare dilon aur amal ko dekhta hai.\" Sahih Muslim.",
+   "say": "\"और प्यारे नबी ने फ़रमाया: अल्लाह तुम्हारी सूरतों और माल को नहीं, तुम्हारे दिलों और अमल को देखता है।\" सहीह मुस्लिम।",
+   "hl": [
+    "suraton"
+   ],
+   "src": "NEW/N6",
+   "veo2d": "The grandmother listens.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "out",
+   "img": "(saved picture NEW/N6) The grandmother listens."
+  },
+  {
+   "text": "دادی خاموش ہو گئیں۔ پھر آہستہ سے بولیں: ماشاءاللہ۔",
+   "roman": "Daadi KHAMOSH ho gayin. Phir aahista se boleen: MashaAllah.",
+   "say": "दादी ख़ामोश हो गईं। फिर आहिस्ता से बोलीं: माशाअल्लाह।",
+   "hl": [
+    "khamosh"
+   ],
+   "src": "NEW/N6",
+   "veo2d": "The grandmother softens.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "right",
+   "img": "(saved picture NEW/N6) The grandmother softens."
+  },
+  {
+   "text": "اس رات حنا نے برسوں بعد آئینہ دیکھا، اور مسکرا دی۔",
+   "roman": "Us raat Hina ne barson baad aaina dekha, aur MUSKURA di.",
+   "say": "उस रात हिना ने बरसों बाद आईना देखा, और मुस्कुरा दी।",
+   "hl": [
+    "muskura"
+   ],
+   "src": "NEW/N7",
+   "veo2d": "The young woman looks at the mirror and smiles.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture NEW/N7) The young woman looks at the mirror and smiles."
+  },
+  {
+   "text": "امی، اب کریم مت لانا۔ امی نے اسے گلے لگا لیا۔",
+   "roman": "\"Ammi, ab cream mat laana.\" Ammi ne use GALE laga liya.",
+   "say": "\"अम्मी, अब क्रीम मत लाना।\" अम्मी ने उसे गले लगा लिया।",
+   "hl": [
+    "gale"
+   ],
+   "src": "NEW/N7",
+   "veo2d": "The mother hugs her daughter warmly from the side, both smile, gentle movement.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "motion": true,
+   "img": "(saved picture NEW/N7) The mother hugs her daughter warmly from the side, both smile, gentle movement."
+  },
+  {
+   "text": "سبق: کسی کے رنگ پر کبھی طعنہ نہ دیں۔ ہر چہرہ اللہ کا بنایا ہوا ہے۔",
+   "roman": "Sabaq: kisi ke RANG par kabhi taana na dein. Har chehra Allah ka banaya hua hai.",
+   "say": "सबक़: किसी के रंग पर कभी ताना न दें। हर चेहरा अल्लाह का बनाया हुआ है।",
+   "hl": [
+    "rang"
+   ],
+   "src": "NEW/N7",
+   "veo2d": "Mother and daughter smile at the mirror.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "out",
+   "img": "(saved picture NEW/N7) Mother and daughter smile at the mirror."
+  },
+  {
+   "text": "اور کسی بچے کو دیکھیں تو پہلا لفظ رنگ نہیں، ماشاءاللہ ہو۔",
+   "roman": "Aur kisi bachche ko dekhein to pehla lafz rang nahi, MASHAALLAH ho.",
+   "say": "और किसी बच्चे को देखें तो पहला लफ़्ज़ रंग नहीं, माशाअल्लाह हो।",
+   "hl": [
+    "mashaallah"
+   ],
+   "src": "NEW/N6",
+   "veo2d": "The baby sleeps peacefully in the doctor's arms.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture NEW/N6) The baby sleeps peacefully in the doctor's arms."
+  }
+ ]
+}
