@@ -1,55 +1,59 @@
-# Mushtari Karachi (Mushtari Games)
+# Mushtari Karachi (Mushtari Games), version 5
 
-Original 3D open-world city game set on Karachi's real road map: walk around, take any car, rickshaw, bike or bus (the driver
-gets out, shouts "Arre meri gaari!" and runs away), drive with arcade physics, and have cartoon fist fights (no blood, no
-weapons, nobody is badly hurt: people fall, get up dizzy and run). The main roads follow the real city (Shahrah-e-Faisal,
-M.A. Jinnah Road, Tariq Road, Saddar, Lyari, Clifton, DHA, Gulshan, Korangi, towards the airport) with Sea View beach (waves,
-camels, food stalls), Teen Talwar and Gol Chakkar roundabouts, a flyover, the Bandargah port, a mosque, a stadium ground, a
-park and a slow train. AI traffic keeps left, follows the real roads and stops at traffic lights. Day and evening light (street lights and windows glow at evening).
-Mini-map (tap it for the full-screen map of the whole city: drag / pinch or +/- to zoom, the game pauses while it is
-open), money counter, 10 gold Mushtari coins to collect, a bike parcel delivery with a timer, and a rickshaw race.
-Original sound and music made in the page with Web Audio (no songs or recordings of anyone else).
+An original 3D open-world city game set on Karachi's real map. The streets, buildings, coast, parks, railway, flyovers
+and place names come from OpenStreetMap. The map is streamed in 1 km tiles around the player.
 
-Story mode ("Kahani mode", 6 missions, all original): Faraz arrives at the Bandargah port to work for his uncle Chacha
-Rafiq's small company "Rafiq Transport" in Saddar. His friend Bilal drives a rickshaw; the rival is Ghaffar Seth's
-"Neela gang" and his strongman Zorawar Pehlwan. Missions: 1 pick up Chacha at the port and drive him to the office,
-2 timed delivery to Tariq Road (cargo breaks if you crash too much), 3 bike chase after a bag thief, 4 rickshaw race against
-Kaloo, 5 escape three gang cars, 6 fist fight with Zorawar on Sea View beach (fists only). Cutscenes have letterbox bars,
-camera shots between the characters and Roman Urdu subtitles (tap = next line, Skip button). Pink beam + pink map line =
-story target; the MISSION button opens the mission list. Story progress is saved with the money.
+What you can do:
+- Walk, run and jump. Take any car, rickshaw, bike or bus (the driver gets out and runs away). Fist fights use PUNCH
+  and KICK; people fall, get up dizzy and run, and nobody is killed.
+- Fly the plane from Jinnah Airport (the "Airport jao" button on the full map). Fly the helicopters.
+- Drive the wooden launch from Keamari Jetty to Manora and back.
+- Eat at every food place from OpenStreetMap (KHANA button, each dish has its own price and eating line). This includes
+  Burns Road, the Boat Basin food street, the Bolton Market kachori stalls, chai dhabas and juice stalls.
+- Do odd jobs (KAAM), collect coins, deliver parcels and race rickshaws.
+- The police chase you if you hit people with a vehicle (they never shoot). Hide in the marked places.
 
-Graphics: gradient sky with sun and haze matched to the fog, drifting clouds, wave-shader sea (fresnel sky reflection,
-sun glitter, shore foam), PBR materials with an environment map made from the sky, procedural asphalt/plaster/paver
-textures with normal maps, sun shadows that follow the player, and a self-written post-processing pass (bloom, ACES filmic tone mapping, warm grade, vignette, speed blur).
-Cars look realistic (people stay cartoon): generic body shapes lofted from cross-sections (sloped bonnet and windscreen,
-wheel arches, bumpers, tinted glass, side mirrors, head/tail lights, chrome or black trim), glossy clear-coat paint with
-sky reflections, wheels with tyres and alloy rims. 12 vehicle types, no brands, logos or badges: Sedan, Lambi Sedan (long
-luxury sedan), Peeli Taxi, Hatchback, Chhoti Gaari, Jeep (SUV), Pickup Dala, Sports Gaari, Van, Rickshaw, two buses and the
-motorcycle; each drives a little differently. Traffic uses the same models in many colours; visible vehicles are packed
-into shared instanced meshes every frame.
-People are friendly 3D cartoon characters (big heads and eyes that blink, soft toon shading with a rim light) with fuller
-bodies: shaped torso, sleeves with elbows, mitten hands with fingers, shalwar with folds, shoes; women's dupatta covers the
-hair on all sides. Visible people are packed into shared instanced meshes every frame,
-so people out of sight cost nothing.
-HIGH/LOW switch on the menu and in the game (saved): LOW has no post-processing, no shadows, fewer clouds, simpler car
-paint, fewer segments on people and fewer back-row buildings; weak phones
-start on LOW automatically.
+Story and missions (all original): the 6-mission story "Kahani mode" (Faraz, Chacha Rafiq, Bilal), then:
+- "Godown ke Daku": a mission-only toy pistol; the daku are knocked out ("behosh"), there is no blood.
+- The plane rings and the helicopter rescue, which takes the patient to Civil Hospital Karachi. Real hospital names only
+  ever appear in a positive role.
+- "Samandar ki Sair": by boat to Manora and back.
+- "Bank ka Daka": a generic invented bank with a plain "BANK" sign. It is placed away from all real banks in the OSM
+  data. You knock out the guards with fists or the mission pistol, take the bag, escape the police and reach the garage.
+  If you are caught you pay a fine and the mission fails.
+The pistol exists only inside these missions and is taken back afterwards. Free roam is fists only.
 
-- `index.html` = the game, one file (three.js r128 from cdnjs, everything else is drawn in code: no images, no other libraries).
-- Controls: phone = joystick left, PUNCH / KICK / JUMP / GAARI right, in a vehicle GAS / BRAKE / HAND brake / HORN,
-  drag the right side to turn the camera (portrait and landscape). Computer = WASD or arrows, Space jump, J punch, K kick,
-  F get in or out, Shift run or handbrake, H horn, mouse drag for the camera.
-- Map: the roads, coastline and place names come from OpenStreetMap, © OpenStreetMap contributors, licensed under the
-  ODbL (https://www.openstreetmap.org/copyright). The credit is shown on the start menu and on the full-screen map.
-  Motorway/trunk/primary/secondary roads around Karachi were downloaded once from the Overpass API, then converted offline:
-  rotated so the coast runs east-west, scaled down (about 1 : 6) to a playable size, twin carriageways and dense streets
-  merged, lines simplified, crossings joined into junctions, and a smooth coast road added along the Clifton / Sea View
-  shore. The result is the `CITY` object near the top of the script (`roads`, `roundabouts`, `areas`, `zones`, `special`,
-  `water`); buildings, trees, traffic and people are generated from it in the page. Building shapes are not from OSM.
-- Android app: built separately as `Mushtari-Karachi.apk` (the menu's "Android app" link
-  points to https://github.com/mushtari1/mushtari-videos/raw/main/games/mushtari-karachi/Mushtari-Karachi.apk, and the
-  link is hidden inside the app).
-- Test hooks for automated checks: `window.__frames`, `window.__state()` (includes `story` and `q`), `window.__test`
-  (enterNearest, teleport, punch, ..., `startMission(n)`, `skipCutscene()`, `tapCutscene()`, `quality(high)`, `mapOpen()`, `mapClose()`, `mapZoom(f, x, y)`,
-  `info()`).
-- Source is edited as one file; there is no build step.
+## Map and names
+- Map data: © OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright). The credit is shown on the
+  start menu and on the full map. This covers roads, road names, building footprints and levels, coast, parks, rail,
+  bridges, place names, and the names and positions of food places.
+- Building heights use the OSM levels or height. Where there is none, the height comes from the area type (Saddar, old
+  city and Lyari dense; Clifton taller; DHA and PECHS houses with boundary walls and gates; Korangi and SITE sheds;
+  Gulshan and North Nazimabad flats). Looks are per type: glass towers, colonial stone fronts, hospitals in white with
+  a red cross board and an ambulance bay, balconies with grills, water tanks and AC units.
+- Real names are used only for public places: hospitals, schools, colleges, mosques (outside only), government
+  offices, police stations (map label only), parks, markets, stadiums, stations, named towers and plazas, landmarks.
+  They appear as map labels and as plain-text boards with no logos.
+- Food places: independent local restaurants carry their real OSM name in plain text. Chains, franchises, brands, banks
+  and petrol brands are filtered out and get invented generic names; other shops stay generic. Food places only ever
+  appear positively.
+- Three spots were named by the owner: Siddiqui Boss Biryani (Shah Faisal, position approximate), Jiddah Halwa Puri
+  (Boat Basin) and Charming Snack (Khaliquzzaman Road).
+- No Google Earth or Google Maps data is used. No brand logos, real car model names or real people.
+
+## People and vehicles
+- People are made from the MakeHuman base mesh (CC0), with our own clothes and GPU skinning. Women and girls always wear
+  a dupatta or chadar that covers the hair at the front, sides and back.
+- Vehicles are generic shapes with no brands or badges: cars, a jeep, a pickup, vans, rickshaws, decorated buses, bikes,
+  the plane, the helicopters and boats. The two moored cargo ships are generic too.
+
+## Files
+- `index.html` = the game: three.js r128 plus everything drawn in code.
+- `kdata/g.js` = road network and coast.
+- `kdata/people.js` = body meshes.
+- `kdata/t/*.js` = 1945 tiles of 1 km.
+- The Android build must copy `kdata/` (with `t/`) next to `index.html` in the assets.
+- Sound and music are made in the page with Web Audio.
+- No code or assets from other repositories are used.
+- Test hooks: `window.__frames`, `window.__test` (begin, eval, teleport, quality, startMission, skipCutscene,
+  quitMission, enterNearest, exit).
