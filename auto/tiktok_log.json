@@ -1,0 +1,77 @@
+{
+ "note": "see TIKTOK.md",
+ "sent": [
+  {
+   "account": "afroz",
+   "file": "personal/AS009-do-nazariye.mp4",
+   "publish_id": "v_inbox_file~v2.7724903244829378612",
+   "status": "SEND_TO_USER_INBOX",
+   "date": "2026-12-30",
+   "captions": "tiktok-captions-2026-12-30.md"
+  },
+  {
+   "account": "afroz",
+   "file": "trend/TI003-yateem-ka-hissa.mp4",
+   "publish_id": "v_inbox_file~v2.7724903552174524424",
+   "status": "SEND_TO_USER_INBOX",
+   "date": "2026-12-30",
+   "captions": "tiktok-captions-2026-12-30.md"
+  },
+  {
+   "account": "afroz",
+   "file": "promo/APP8-mushtari-apps.mp4",
+   "publish_id": "v_inbox_file~v2.7724903505554819078",
+   "status": "SEND_TO_USER_INBOX",
+   "date": "2026-12-30",
+   "captions": "tiktok-captions-2026-12-30.md"
+  },
+  {
+   "account": "afroz",
+   "file": "personal/DB003-ek-thappar.mp4",
+   "publish_id": "v_inbox_file~v2.7724903695686846470",
+   "status": "SEND_TO_USER_INBOX",
+   "date": "2026-12-30",
+   "captions": "tiktok-captions-2026-12-30.md"
+  },
+  {
+   "account": "afroz",
+   "file": "trend/TI004-signal-wala-bachcha.mp4",
+   "publish_id": "v_inbox_file~v2.7724903949492537364",
+   "status": "SEND_TO_USER_INBOX",
+   "date": "2026-12-30",
+   "captions": "tiktok-captions-2026-12-30.md"
+  },
+  {
+   "account": "gems",
+   "file": "gems/G012-blue-topaz.mp4",
+   "publish_id": "v_inbox_file~v2.7724904101531846676",
+   "status": "SEND_TO_USER_INBOX",
+   "date": "2026-12-30",
+   "captions": "tiktok-captions-2026-12-30.md"
+  },
+  {
+   "account": "gems",
+   "file": "gems/nazakat/GN003-dhoop-se-rang.mp4",
+   "publish_id": "v_inbox_file~v2.7724904722355750933",
+   "status": "SEND_TO_USER_INBOX",
+   "date": "2026-12-30",
+   "captions": "tiktok-captions-2026-12-30.md"
+  },
+  {
+   "account": "gems",
+   "file": "gems/class/HC01-heera-class-1.mp4",
+   "publish_id": "v_inbox_file~v2.7724904730253789202",
+   "status": "SEND_TO_USER_INBOX",
+   "date": "2026-12-30",
+   "captions": "tiktok-captions-2026-12-30.md"
+  },
+  {
+   "account": "gems",
+   "file": "gems/collection/GC10-halka-hara-oval.mp4",
+   "publish_id": "v_inbox_file~v2.7724904755722373172",
+   "status": "SEND_TO_USER_INBOX",
+   "date": "2026-12-30",
+   "captions": "tiktok-captions-2026-12-30.md"
+  }
+ ]
+}

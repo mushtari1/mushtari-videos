@@ -27,6 +27,7 @@ All times are Pakistan time (Asia/Karachi).
 
 | Time | What | Where it goes | Scheduled task |
 |---|---|---|---|
+| every 3 h (:38) | TikTok mirror: new Afroz + Gems Instagram reels sent to their TikTok INBOX (user taps Post; TIKTOK.md) | Afroz TikTok + Gemstone TikTok (inbox) | trig_01Jj8QC3L8FEPmRNdQDuhBU3 |
 | 2:37 AM | SECURITY AUDIT: repos + websites + Windsor history + scheduled tasks (read-only, SECURITY_AUDIT.md) | none (report to user) | trig_01LFiRwBqBrL66JyyDqC8aax |
 | 5:31 AM | Neki: Seerat-un-Nabi (S.A.W) part | Neki IG + YT + FB | trig_015qZjzJD9KH9SvnaSaMNeYn |
 | 5:57 AM | Afroz Merchant: Sabaq Kahani (emotional, original, 2D; SABAQ_AUTOMATION.md) | afrozmerchant IG (+ Afroz FB once connected) | trig_0128u3LEnj35oS8v6c36ZuDb |
