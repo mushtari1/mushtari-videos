@@ -12544,8 +12544,11 @@ window.__test = {
   mapImg() { return MMC.cv.toDataURL(); },
   tris() { const out = []; scene.traverse(o => { if (!o.isMesh || !o.visible) return; let v = o; while (v) { if (!v.visible) return; v = v.parent; } const g = o.geometry, t = (g.index ? g.index.count : g.attributes.position.count) / 3 * (o.isInstancedMesh ? o.count : 1); out.push([o.name || g.type + ':' + (o.material.type || ''), Math.round(t), o.isInstancedMesh ? o.count : 1]); }); return out.sort((a, b) => b[1] - a[1]).slice(0, 18); }
 };
+const WELCOME_RS = 10000; // user 2026-12-30: every new player gets starting money
 function start(data) {
-  try { const s = JSON.parse(localStorage.getItem('mushtariKarachi') || 'null') || data || {}; money = +s.money || 0; STORY.done = clamp(+s.story || 0, 0, MISSIONS.length); if (s.energy != null) LIFE.energy = clamp(+s.energy, 10, 100); if (s.coins) s.coins.forEach((g, i) => { if (COINS[i]) COINS[i].got = !!g; }); } catch (e) {}
+  let fresh = false; try { fresh = !localStorage.getItem('mushtariKarachi') && !(data && data.money != null); } catch (e) {}
+  if (fresh) setTimeout(() => { flash('+Rs ' + WELCOME_RS.toLocaleString('en-US'), 'Khush aamdeed! Mushtari Karachi ka tohfa', 4000); coinSnd(); save(); }, 2500);
+  try { const s = JSON.parse(localStorage.getItem('mushtariKarachi') || 'null') || data || {}; money = fresh ? WELCOME_RS : (+s.money || 0); STORY.done = clamp(+s.story || 0, 0, MISSIONS.length); if (s.energy != null) LIFE.energy = clamp(+s.energy, 10, 100); if (s.coins) s.coins.forEach((g, i) => { if (COINS[i]) COINS[i].got = !!g; }); } catch (e) {}
   if (location.protocol === 'file:' && /android_asset/.test(location.href)) $('dl').classList.add('hide');  // inside the Android app
   setupShadows(); hazeAll(); cloudGeo.setDrawRange(0, (QHIGH ? NCL : NCL_LOW) * 6); blobMat.opacity = QHIGH ? .55 : 1;
   syncToggles(); resize();
