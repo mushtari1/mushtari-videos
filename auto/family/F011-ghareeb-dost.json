@@ -1,0 +1,302 @@
+{
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "follow": "Family movies • follow karein",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "nasheed",
+ "music_volume": 0.32,
+ "sfx_volume": 0.35,
+ "audience": "family (general audience, not made for kids)",
+ "max_len": 118,
+ "min_len": 90,
+ "characters": {
+  "f_abbu": "lib:f_abbu",
+  "f_ammi": "lib:f_ammi",
+  "f_hamza": "lib:f_hamza",
+  "f_sara": "lib:f_sara",
+  "f_dost": "lib:f_dost"
+ },
+ "id": "F011",
+ "ref": "Quran, Aal-e-Imran 3:92",
+ "title": [
+  "Gullak ke saare paise",
+  "aur naye joote… kis ke liye?"
+ ],
+ "yt_title": "Naye Jootay Kis Ke Liye? | Family Mini Movie | Apni Pyaari Cheez Dena | Mushtari Cartoons",
+ "note": "FREE MODE + PAID VOICE (Laksh): every picture reused from F001-F004 (cache/kahani), 0 picture credits. Original story: Hamza gives his six-month shoe savings to his poor friend Bilal, quietly, keeping his friend's dignity. Lesson Quran Aal-e-Imran 3:92 (text read from fawazahmed0 quran-api urd-fatehmuhammadja + eng-ummmuhammad). Meaning only, no Arabic voiced. Sara appears only in pictures where her hair is covered (F001/i14, i15, i19 dropped: uncovered hair).",
+ "outro": {
+  "text": "آپ نے آخری بار اپنی پیاری چیز کس کو دی تھی؟ ایسی اور فیملی موویز کے لیے مشتری کارٹونز کو فالو کریں۔",
+  "roman": "Aap ne aakhri baar apni pyaari cheez kis ko di thi? Aisi aur family movies ke liye Mushtari Cartoons ko follow karein."
+ },
+ "scenes": [
+  {
+   "text": "حمزہ کا ایک ہی خواب تھا: نئے جوتے۔",
+   "roman": "Hamza ka ek hi KHWAAB tha: naye joote.",
+   "hl": [
+    "khwaab"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(reused F003 picture 0: Two 13-year-old Pakistani boys happily playing street cricket in a narrow residential lane at golden evening light, one batting with a plain wooden bat, the other bowling a tennis ball, simple brick h)",
+   "from": "F003/i0"
+  },
+  {
+   "text": "چھ مہینے سے وہ اپنی جیب خرچ کا ہر سکہ گلک میں ڈال رہا تھا۔",
+   "roman": "Chhe mahine se woh apni jeb kharch ka har sikka GULLAK mein daal raha tha.",
+   "hl": [
+    "gullak"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F001 picture 16: The boy counting saved small banknotes from a clay piggy bank on Eid morning, a festive decorated Pakistani home in the background)",
+   "from": "F001/i16"
+  },
+  {
+   "text": "اسکول میں اس کا دوست بلال روز ایک ہی ٹوٹی چپل میں آتا تھا۔",
+   "roman": "School mein us ka dost Bilal roz ek hi TOOTI CHAPPAL mein aata tha.",
+   "hl": [
+    "tooti chappal"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(reused F004 picture 0: Morning at a simple Pakistani school gate, the 13-year-old boy in a white school shirt and grey trousers with a school bag, the mischievous schoolboy friend with his arm around his shoulder grinning, )",
+   "from": "F004/i0"
+  },
+  {
+   "text": "ایک دن بلال نے آہستہ سے کہا: یار، شاید کل سے میں اسکول نہ آؤں۔",
+   "roman": "Ek din Bilal ne aahista se kaha: yaar, shayad kal se main SCHOOL na aaun.",
+   "hl": [
+    "school"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(reused F004 picture 1: Inside a simple Pakistani classroom with wooden desks, the mischievous schoolboy friend sitting next to the 13-year-old boy, leaning over and whispering a joke, both laughing, a plain green chalkboard)",
+   "from": "F004/i1"
+  },
+  {
+   "text": "ابو کی مزدوری کم ہو گئی ہے، اب میں بھی کام کروں گا۔",
+   "roman": "Abbu ki MAZDOORI kam ho gayi hai, ab main bhi kaam karunga.",
+   "hl": [
+    "mazdoori"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(reused F004 picture 1: Inside a simple Pakistani classroom with wooden desks, the mischievous schoolboy friend sitting next to the 13-year-old boy, leaning over and whispering a joke, both laughing, a plain green chalkboard)",
+   "from": "F004/i1"
+  },
+  {
+   "text": "شام کو حمزہ نے بازار میں بلال کے ابو کو بھاری بوری اٹھاتے دیکھا۔",
+   "roman": "Shaam ko Hamza ne bazaar mein Bilal ke Abbu ko bhaari BORI uthate dekha.",
+   "hl": [
+    "bori"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F001 picture 5: In a hot sunny wholesale market a labourer carrying a heavy sack on his shoulder, seen from behind, while a schoolboy in the foreground stops in shock)",
+   "from": "F001/i5"
+  },
+  {
+   "text": "حمزہ کی آنکھیں بھر آئیں۔",
+   "roman": "Hamza ki aankhein BHAR aayin.",
+   "hl": [
+    "bhar"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F001 picture 9: Emotional close-up of the schoolboy hiding behind a market stall, tears in his eyes, watching his father from a distance)",
+   "from": "F001/i9"
+  },
+  {
+   "text": "رات کو کھانے پر وہ چپ چاپ بیٹھا رہا، ایک نوالہ بھی نہ کھایا۔",
+   "roman": "Raat ko khaane par woh CHUP CHAAP baitha raha, ek niwala bhi na khaya.",
+   "hl": [
+    "chup chaap"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F003 picture 11: Emotional close-up of the 13-year-old boy at a simple dinner floor mat, eyes wet, biting his lip, struggling inside, warm lamp light)",
+   "from": "F003/i11"
+  },
+  {
+   "text": "بستر پر بھی نیند نہ آئی۔ ایک طرف نئے جوتے، دوسری طرف بلال کی ٹوٹی چپل۔",
+   "roman": "Bistar par bhi neend na aayi. Ek taraf NAYE JOOTE, doosri taraf Bilal ki tooti chappal.",
+   "hl": [
+    "naye joote"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F003 picture 8: The 13-year-old boy lying awake in bed at night in a dark simple bedroom, eyes open, staring at the ceiling, worried, moonlight from the window)",
+   "from": "F003/i8"
+  },
+  {
+   "text": "صبح حمزہ ابو کے پاس گیا: ابو، کیا میں اپنی بچت بلال کو دے دوں؟",
+   "roman": "Subah Hamza Abbu ke paas gaya: Abbu, kya main apni BACHAT Bilal ko de doon?",
+   "hl": [
+    "bachat"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_abbu"
+   ],
+   "img": "(reused F003 picture 12: The 13-year-old boy standing with his head bowed in front of his seated father in a simple Pakistani living room at night, confessing, the father listening silently, warm lamp light)",
+   "from": "F003/i12"
+  },
+  {
+   "text": "ابو نے پیار سے کندھے پر ہاتھ رکھا: بیٹا، اپنی پیاری چیز دینا ہی اصل نیکی ہے۔",
+   "roman": "Abbu ne pyaar se kandhe par haath rakha: beta, apni PYAARI cheez dena hi asal neki hai.",
+   "hl": [
+    "pyaari"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "(reused F004 picture 11: Night in a modest Pakistani home, the calm father sitting on a floor mat and gently placing his hand on the shoulder of the 13-year-old boy who sits with his head bowed, a soft yellow lamp, peaceful s)",
+   "from": "F004/i11"
+  },
+  {
+   "text": "مگر یاد رکھو، کسی کی عزت کا خیال رکھنا، تاکہ وہ شرمندہ نہ ہو۔",
+   "roman": "Magar yaad rakho, kisi ki IZZAT ka khayal rakhna, taake woh sharminda na ho.",
+   "hl": [
+    "izzat"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "(reused F004 picture 16: The father and the 13-year-old boy walking side by side through a sunny old bazaar lane, the father smiling gently and explaining with one hand raised, the boy looking up at him thoughtfully, a small )",
+   "from": "F004/i16"
+  },
+  {
+   "text": "حمزہ بازار گیا، اور گلک کے سارے پیسوں سے نئے جوتے خریدے… مگر اپنے لیے نہیں۔",
+   "roman": "Hamza bazaar gaya, aur gullak ke saare paison se naye joote khareede… magar APNE LIYE NAHI.",
+   "hl": [
+    "apne liye nahi"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(reused F001 picture 17: The boy at a small market shoe shop happily paying for a pair of new brown leather sandals, a folded warm shawl in a bag in his other hand)",
+   "from": "F001/i17"
+  },
+  {
+   "text": "پھر ابو کے ساتھ بلال کے گھر پہنچا، اور دروازے پر دستک دی۔",
+   "roman": "Phir Abbu ke saath Bilal ke ghar pahuncha, aur darwaze par DASTAK di.",
+   "hl": [
+    "dastak"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "(reused F003 picture 14: Morning: the father and his 13-year-old son standing at the old wooden door of a neighbour's simple house in a narrow lane, the boy nervously knocking, soft morning light)",
+   "from": "F003/i14"
+  },
+  {
+   "text": "حمزہ نے کہا: یہ دوستی کا تحفہ ہے، بس کسی کو بتانا نہیں۔",
+   "roman": "Hamza ne kaha: yeh DOSTI ka tohfa hai, bas kisi ko batana nahi.",
+   "hl": [
+    "dosti"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_abbu"
+   ],
+   "img": "(reused F003 picture 14: Morning: the father and his 13-year-old son standing at the old wooden door of a neighbour's simple house in a narrow lane, the boy nervously knocking, soft morning light)",
+   "from": "F003/i14"
+  },
+  {
+   "text": "بلال کے دادا نے حمزہ کے سر پر ہاتھ رکھ کر دعا دی۔",
+   "roman": "Bilal ke Dada ne Hamza ke sar par haath rakh kar DUA di.",
+   "hl": [
+    "dua"
+   ],
+   "chars": [
+    "f_chacha",
+    "f_hamza",
+    "f_abbu"
+   ],
+   "img": "(reused F003 picture 17: The elderly neighbour smiling warmly and placing his hand on the head of the 13-year-old boy, blessing him, the father smiling behind, a newly fixed clean glass window in the background, bright mornin)",
+   "from": "F003/i17"
+  },
+  {
+   "text": "اگلی صبح بلال نئے جوتوں میں اسکول آیا، اور دونوں دوست ساتھ کلاس میں گئے۔",
+   "roman": "Agli subah Bilal naye jooton mein school aaya, aur dono dost SAATH class mein gaye.",
+   "hl": [
+    "saath"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(reused F004 picture 19: the 13-year-old boy smiling and leading the mischievous schoolboy friend by the arm into a simple school corridor toward an open classroom door, both carrying school bags, the friend smiling a little )",
+   "from": "F004/i19"
+  },
+  {
+   "text": "گھر آ کر سارہ نے پوچھا: بھائی، آپ کے نئے جوتے کہاں ہیں؟",
+   "roman": "Ghar aa kar Sara ne poochha: bhai, aap ke naye joote KAHAN hain?",
+   "hl": [
+    "kahan"
+   ],
+   "chars": [
+    "f_sara",
+    "f_hamza"
+   ],
+   "img": "(reused F002 picture 7: The little girl whispering a plan to her older brother on the bed at night, the little girl's hair fully covered by a small pink dupatta, the boy shrugging confidently as if it is easy, a small lamp)",
+   "from": "F002/i7"
+  },
+  {
+   "text": "حمزہ مسکرایا: اگلی عید پر، ان شاء اللہ۔ آج میرا دل بہت خوش ہے۔",
+   "roman": "Hamza muskuraya: agli Eid par, InshaAllah. Aaj mera DIL bahut khush hai.",
+   "hl": [
+    "dil"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "(reused F002 picture 7: The little girl whispering a plan to her older brother on the bed at night, the little girl's hair fully covered by a small pink dupatta, the boy shrugging confidently as if it is easy, a small lamp)",
+   "from": "F002/i7"
+  },
+  {
+   "text": "امی کی آنکھیں خوشی سے بھیگ گئیں، اور ابو نے حمزہ کو گلے لگا لیا۔",
+   "roman": "Ammi ki aankhein KHUSHI se bheeg gayin, aur Abbu ne Hamza ko gale laga liya.",
+   "hl": [
+    "khushi"
+   ],
+   "chars": [
+    "f_ammi"
+   ],
+   "img": "(reused F002 picture 16: Close-up of the loving mother smiling with teary eyes, her hair fully covered by a maroon dupatta, warm lamp light)",
+   "from": "F002/i16"
+  },
+  {
+   "text": "سبق: اللہ فرماتا ہے، جب تک اپنی پیاری چیز میں سے خرچ نہ کرو گے، نیکی کو نہیں پہنچ سکو گے۔ سورۃ آل عمران، آیت 92۔",
+   "roman": "Sabaq: Allah farmata hai, jab tak apni PYAARI cheez mein se kharch na karoge, NEKI ko nahi pahunch sakoge. Surah Aal-e-Imran, ayat 92.",
+   "hl": [
+    "pyaari",
+    "neki"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_ammi",
+    "f_sara"
+   ],
+   "img": "(reused F002 picture 21: A peaceful family scene in the evening on a simple rooftop, the father and the mother sitting together, her hair fully covered by a maroon dupatta, the boy and the little girl serving them tea, the li)",
+   "from": "F002/i21"
+  }
+ ]
+}

@@ -209,7 +209,14 @@
    "slug": "ghareeb-dost",
    "title": "Naye Jootay Kis Ke Liye",
    "idea": "Hamza apne ghareeb dost ke liye apni bachat deta hai",
-   "status": "todo"
+   "status": "rendered",
+   "file": "cartoons/family/F011-ghareeb-dost.mp4",
+   "script": "auto/family/F011-ghareeb-dost.json",
+   "duration": 105.5,
+   "story_image": "cartoons/family/F011-story.jpg",
+   "rendered_date": "2026-12-30",
+   "ref": "Quran, Aal-e-Imran 3:92",
+   "note": "Laksh voice; all pictures reused (0 picture credits); Sara only in pictures with covered hair; TALAFFUZ OK; GATE OK 99%"
   },
   {
    "id": "F012",
