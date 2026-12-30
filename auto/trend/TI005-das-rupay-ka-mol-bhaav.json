@@ -1,0 +1,173 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "emotional",
+ "music_volume": 0.16,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Cinematic realistic photography of an old Pakistani family home and small town, warm emotional light, vertical 9:16, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "length": [
+  50,
+  75
+ ],
+ "series": "سبق",
+ "subtitle": "",
+ "id": "TI005",
+ "slug": "das-rupay-ka-mol-bhaav",
+ "title": "دس روپے کا مول بھاؤ",
+ "part": "نرمی",
+ "yt_title": "",
+ "note": "Instagram trend agent 2026-12-31: first-person 'Main ne...' stories where the narrator holds back someone's right still lead afrozmerchant (yateem ka hissa 1,645 views/92 likes; dost ka qarz 1,640/34 shares; mulazim ki tankhwah 1,596/176 shares). Topic: haggling 10 rupees with a poor vegetable seller who secretly fed the family after Abbu died. New topic. Original story, fictional characters. Google Trends PK today: football, New Year's Eve (not usable).",
+ "sources": [
+  "Sahih Bukhari 2076 (read 2026-12-31 from fawazahmed0/hadith-api eng-bukhari + urd-bukhari): May Allah's mercy be on him who is lenient in his buying, selling, and in demanding back his money",
+  "Instagram afrozmerchant last 14 days (Windsor, 2026-12-31)"
+ ],
+ "outro": {
+  "text": "ایسی اور سبق والی کہانیوں کے لیے Afroz Merchant کو follow کریں۔",
+  "roman": "Aisi aur sabaq wali kahaniyon ke liye Afroz Merchant ko follow karein.",
+  "hl": [
+   "follow"
+  ],
+  "big1": "سبق",
+  "big2": "دس روپے کا مول بھاؤ",
+  "line": "افروز مرچنٹ",
+  "img_from_scene": 10,
+  "say": "ऐसी और सबक़ वाली कहानियों के लिए अफ़रोज़ मर्चेंट को फ़ॉलो करें।"
+ },
+ "scenes": [
+  {
+   "text": "میں نے کریم بابا سے صرف دس روپے کے لیے پورے بازار کے سامنے مول بھاؤ کیا۔",
+   "roman": "Main ne Kareem Baba se sirf DAS rupay ke liye poore bazaar ke saamne mol bhaav kiya.",
+   "hl": [
+    "das"
+   ],
+   "move": "in",
+   "img": "An old wooden vegetable cart full of red tomatoes and green coriander in a busy Pakistani street bazaar, warm evening light No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "busy bazaar ambience",
+   "say": "मैं ने करीम बाबा से सिर्फ़ दस रुपये के लिए पूरे बाज़ार के सामने मोल भाव किया।"
+  },
+  {
+   "text": "ٹماٹر چالیس کے تھے۔ میں نے کہا: تیس دو، ورنہ کہیں اور سے لوں گا۔",
+   "roman": "Tamatar chalees ke the. Main ne kaha: TEES do, warna kahin aur se loon ga.",
+   "hl": [
+    "tees"
+   ],
+   "move": "in",
+   "img": "A brass weighing scale with ripe tomatoes on one pan and an iron weight on the other, close up, warm light No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "scale clinks",
+   "say": "टमाटर चालीस के थे। मैं ने कहा: तीस दो, वरना कहीं और से लूँ गा।"
+  },
+  {
+   "text": "بابا چپ رہے۔ تیس لے لیے، اور تھیلا میری طرف بڑھا دیا۔",
+   "roman": "Baba CHUP rahe. Tees le liye, aur thaila meri taraf barha diya.",
+   "hl": [
+    "chup"
+   ],
+   "move": "out",
+   "img": "A cloth shopping bag full of tomatoes and coriander resting on the edge of a wooden vegetable cart, soft evening light No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "quiet street",
+   "say": "बाबा चुप रहे। तीस ले लिए, और थैला मेरी तरफ़ बढ़ा दिया।"
+  },
+  {
+   "text": "گھر پہنچا تو امی نے تھیلا کھولا۔ اندر ایک مٹھی دھنیا اور دو لیموں زیادہ تھے۔",
+   "roman": "Ghar pohancha to Ammi ne thaila khola. Andar ek mutthi dhaniya aur do LEMON zyada the.",
+   "hl": [
+    "lemon"
+   ],
+   "move": "in",
+   "img": "An open cloth bag on a simple kitchen counter with tomatoes, a bunch of fresh coriander and two yellow lemons spilling out, warm kitchen light No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "bag rustle",
+   "say": "घर पहुँचा तो अम्मी ने थैला खोला। अंदर एक मुट्ठी धनिया और दो लेमन ज़्यादा थे।"
+  },
+  {
+   "text": "امی نے پوچھا: کریم بابا سے؟ میں نے فخر سے کہا: ہاں، دس کم کروا کے۔",
+   "roman": "Ammi ne poocha: Kareem Baba se? Main ne FAKHR se kaha: haan, das kam karwa ke.",
+   "hl": [
+    "fakhr"
+   ],
+   "move": "out",
+   "img": "A quiet simple Pakistani kitchen at night, a steel tea pot on a small stove, one bulb glowing No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "kettle simmer",
+   "say": "अम्मी ने पूछा: करीम बाबा से? मैं ने फ़ख़्र से कहा: हाँ, दस कम करवा के।"
+  },
+  {
+   "text": "امی دیر تک خاموش رہیں۔ پھر بولیں: بیٹا، تمہارے ابو کے جانے کے بعد...",
+   "roman": "Ammi der tak KHAMOSH rahin. Phir boli: beta, tumhare Abbu ke jaane ke baad...",
+   "hl": [
+    "khamosh"
+   ],
+   "move": "in",
+   "img": "An old framed family photo frame turned face-down on a wooden shelf beside a prayer cap, dim warm lamp light No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "clock ticking",
+   "say": "अम्मी देर तक ख़ामोश रहीं। फिर बोलीं: बेटा, तुम्हारे अब्बू के जाने के बाद..."
+  },
+  {
+   "text": "دو سال تک ہر جمعرات کوئی دروازے پر سبزی رکھ جاتا تھا۔ وہ کریم بابا تھے۔",
+   "roman": "Do saal tak har jumeraat koi darwaze par sabzi rakh jaata tha. Woh KAREEM BABA the.",
+   "hl": [
+    "kareem baba"
+   ],
+   "move": "left",
+   "img": "A cloth bag of vegetables left on the doorstep of an old green wooden house door in a narrow lane, early dawn light No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft dawn birds",
+   "say": "दो साल तक हर जुमेरात कोई दरवाज़े पर सब्ज़ी रख जाता था। वो करीम बाबा थे।"
+  },
+  {
+   "text": "کبھی ایک روپیہ نہیں لیا۔ کہتے تھے: تمہارے ابو نے مجھے یہ ریڑھی لگوا کر دی تھی۔",
+   "roman": "Kabhi ek rupaya nahi liya. Kehte the: tumhare Abbu ne mujhe ye REHRI lagwa kar di thi.",
+   "hl": [
+    "rehri"
+   ],
+   "move": "in",
+   "img": "An old wooden vegetable cart parked alone in an empty lane at sunrise, long soft shadows No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "gentle wind",
+   "say": "कभी एक रुपया नहीं लिया। कहते थे: तुम्हारे अब्बू ने मुझे ये रेढ़ी लगवा कर दी थी।"
+  },
+  {
+   "text": "اگلی صبح میں پورے پیسے لے گیا۔ بابا بولے: تمہارے ابو نے بھی کبھی مول بھاؤ نہیں کیا۔",
+   "roman": "Agli subah main poore paise le gaya. Baba bole: tumhare Abbu ne bhi kabhi mol bhaav NAHI kiya.",
+   "hl": [
+    "nahi"
+   ],
+   "move": "out",
+   "img": "Morning sunlight on a vegetable cart in a quiet Pakistani street, a few folded rupee notes resting on the wooden edge, plain notes with no portraits No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "morning bazaar ambience",
+   "say": "अगली सुबह मैं पूरे पैसे ले गया। बाबा बोले: तुम्हारे अब्बू ने भी कभी मोल भाव नहीं किया।"
+  },
+  {
+   "text": "نبی کریم ﷺ نے فرمایا: اللہ اس شخص پر رحم کرے جو بیچتے، خریدتے اور تقاضا کرتے وقت نرمی کرے۔ صحیح بخاری۔",
+   "roman": "Nabi Kareem (SAW) ne farmaya: Allah us shakhs par rehm kare jo bechte, khareedte aur taqaza karte waqt NARMI kare. (Sahih Bukhari 2076)",
+   "hl": [
+    "narmi"
+   ],
+   "move": "in",
+   "img": "An open old book on a wooden stand beside a small oil lamp, calm night, soft golden light No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft drone",
+   "say": "नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: अल्लाह उस शख़्स पर रहम करे जो बेचते, ख़रीदते और तक़ाज़ा करते वक़्त नरमी करे। सहीह बुख़ारी।"
+  },
+  {
+   "text": "سبق: غریب کے دس روپے ہمارے لیے کچھ نہیں، اس کے لیے پورا دن ہیں۔",
+   "roman": "Sabaq: gareeb ke das rupay hamare liye kuch nahi, us ke liye POORA DIN hain.",
+   "hl": [
+    "poora din"
+   ],
+   "move": "in",
+   "img": "A calm sunrise over the rooftops of an old Pakistani town, birds in the sky No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse": false,
+   "sfx": "calm morning wind",
+   "say": "सबक़: ग़रीब के दस रुपये हमारे लिए कुछ नहीं, उस के लिए पूरा दिन हैं।"
+  }
+ ]
+}
