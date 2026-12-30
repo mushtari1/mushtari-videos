@@ -7767,6 +7767,49 @@ function lmRoadAng(x, z) { const q = nearestEdge(x, z, ['main']); return Math.at
     g.add(CYL8, M4(px, 20, pz, .6, 40, .6), L3('#9aa0a6'), PW); g.add(BOX, M4(px, 40.5, pz, 6, 3, .6, a), L3('#e8eaec'), PW); addColl(rectFP(px - .8, pz - .8, px + .8, pz + .8), 40, 'pole'); }
   staticMesh(g, matB, true);
 }
+/* --- Sindh High Court: long Indo-Saracenic stone court with arcaded verandahs, a central dome and corner turrets (generic model) --- */
+{
+  const c = [-856, 387], F = lmFrame(c[0], c[1], lmRoadAng(c[0], c[1])), g = new GB(), st = L3('#d8b48a'), st2 = L3('#c89a6e'), cr = L3('#efe2c8'), dk = L3('#4a3a2c'), L = 92, W = 36;
+  addExcl(F.rect(-L / 2 - 12, -W / 2 - 14, L / 2 + 12, W / 2 + 14));
+  F.box(g, 0, 0, .6, L + 2, 1.2, W + 2, cr); F.box(g, 0, 0, 1.2 + 6, L, 12, W, st); F.box(g, 0, 0, 13.4, L + .8, .8, W + .8, cr);
+  for (const b of [-W / 2 - 2.6, W / 2 + 2.6]) {   // verandah arcades on both long sides, two storeys
+    F.box(g, 0, b, 6.4, L, .4, 5.2, cr);
+    for (let a = -L / 2 + 2; a <= L / 2 - 2; a += 4.2) for (const y of [1.2, 7.4]) { F.box(g, a, b + Math.sign(b) * 2.4, y + 2.6, .9, 5.2, .9, st2); }
+    F.box(g, 0, b + Math.sign(b) * 2.4, 13, L, .8, 1, cr);
+    for (let a = -L / 2 + 4.1; a <= L / 2 - 4; a += 4.2) for (const y of [1.2, 7.4]) { F.box(g, a, b - Math.sign(b) * 2.3, y + 2.2, 2.4, 3.6, .2, dk); F.box(g, a, b - Math.sign(b) * 2.3, y + 4.0, 1.7, 1.7, .2, dk, 0, Math.PI / 4); }
+  }
+  for (const [a, b] of [[-L / 2, -W / 2], [L / 2, -W / 2], [-L / 2, W / 2], [L / 2, W / 2]]) { F.cyl(g, CYL8, a, b, 9, 3, 18, 3, st2); F.cyl(g, DOME, a, b, 18, 3.1, 3.4, 3.1, cr); }
+  F.box(g, 0, -W / 2 - 4, 9, 18, 18, 8, st2); F.cyl(g, CYL16, 0, 0, 16.5, 8, 5, 8, st2); F.cyl(g, DOME, 0, 0, 19, 8.2, 9, 8.2, cr); F.cyl(g, CONE8, 0, 0, 28.5, .4, 2, .4, L3('#c8a048'));
+  for (let a = -L / 2 + 2; a <= L / 2 - 2; a += 2) for (const b of [-W / 2, W / 2]) F.box(g, a, b, 14.3, .9, 1, .9, cr);
+  staticMesh(g, matB, true); addColl(F.rect(-L / 2 - 1, -W / 2 - 5.5, L / 2 + 1, W / 2 + 5.5), 14, 'court');
+}
+/* --- Quaid-e-Azam House (Flagstaff House): two-storey cream colonial house with verandahs, a hipped roof and a lawn (museum, outside only) --- */
+{
+  const c = [287, 977], F = lmFrame(c[0], c[1], lmRoadAng(c[0], c[1])), g = new GB(), cr = L3('#ead9b8'), wh = L3('#f4efe2'), rf = L3('#8a5a3c'), dk = L3('#4a3a2c'), L = 30, W = 20;
+  addExcl(F.rect(-L / 2 - 16, -W / 2 - 18, L / 2 + 16, W / 2 + 18));
+  F.box(g, 0, 0, .04, L + 30, .08, W + 34, L3('#5f8f3c')); F.box(g, 0, -W / 2 - 10, .09, 4, .06, 18, L3('#d8d0c0'));
+  F.box(g, 0, 0, .4, L + 1, .8, W + 1, wh); F.box(g, 0, 0, .8 + 3.6, L, 7.2, W, cr); F.box(g, 0, 0, 8.3, L + 1.2, .5, W + 1.2, wh);
+  for (let a = -L / 2 + 2; a <= L / 2 - 2; a += 3.6) for (const y of [.8, 4.4]) { F.box(g, a, -W / 2 - 2.4, y + 1.6, .5, 3.2, .5, wh); F.box(g, a + 1.8, -W / 2 - .05, y + 1.5, 1.4, 2.4, .15, dk); }
+  F.box(g, 0, -W / 2 - 1.2, 4.4, L, .3, 2.8, wh); F.box(g, 0, -W / 2 - 1.2, 8, L, .3, 2.8, wh);
+  lmRoof(F, g, 0, 0, L + 2, W + 2, 8.4, rf, .42); F.box(g, -L / 2 + 4, 0, 11, 1.2, 3, 1.2, L3('#c8b8a0'));
+  for (const sd of [-1, 1]) for (let k = 0; k < 6; k++) { const a = sd * (L / 2 + 8), b = -W / 2 - 14 + k * 7, p = F.P(a, b); g.add(CYL6, M4(p[0], 1.4, p[1], .25, 2.8, .25), L3('#6a4a2a'), PW); g.add(SPH, M4(p[0], 3.8, p[1], 2, 1.8, 2), L3('#3f7a2c'), PW); }
+  staticMesh(g, matB, true); addColl(F.rect(-L / 2, -W / 2 - 2.8, L / 2, W / 2), 9, 'house');
+}
+/* --- National Stadium: big oval ground with tiered stands, a roofed pavilion stand and four floodlight towers --- */
+{
+  const [cx, cz] = [5300, -3746], g = new GB(), R = 78, k = .86, gr = L3('#4f8a32'), gr2 = L3('#5f9a3c'), stc = L3('#d8d4cc'), seat = [L3('#2e8a4a'), L3('#f2f2ee'), L3('#2e8a4a')];
+  addExcl(rectFP(cx - R - 40, cz - R - 40, cx + R + 40, cz + R + 40));
+  g.add(CYL16, M4(cx, .1, cz, R, .04, R * k), gr, PW); for (let i = 0; i < 7; i++) g.add(CYL16, M4(cx, .11 + i * .001, cz, R * (.92 - i * .12), .02, R * k * (.92 - i * .12)), i % 2 ? gr : gr2, PW);
+  g.add(BOX, M4(cx, .13, cz, 3.2, .03, 20.1), L3('#c8b080'), PW); g.add(CYL24o, M4(cx, .35, cz, R * .94, .25, R * k * .94), L3('#f4f4f0'), UVW);
+  for (let s = 0; s < 32; s++) { const a = s / 32 * Math.PI * 2, a2 = (s + 1) / 32 * Math.PI * 2, am = (a + a2) / 2, len = R * (a2 - a) * 1.12;
+    for (let t = 0; t < 8; t++) { const rr = R + 3 + t * 2.4, px = cx + Math.sin(am) * rr, pz = cz + Math.cos(am) * rr * k; g.add(BOX, M4(px, .6 + t * 1.25, pz, len + t * .3, 1.2 + t * 2.5, 2.4, am), t === 7 ? stc : seat[(s + t) % 3], PW); }
+    const px = cx + Math.sin(am) * (R + 14), pz = cz + Math.cos(am) * (R + 14) * k; g.add(BOX, M4(px, 6, pz, len + 2, 12, 3, am), stc, PW);
+    if (s >= 6 && s <= 10) g.add(BOX, M4(cx + Math.sin(am) * (R + 10), 15, cz + Math.cos(am) * (R + 10) * k, len + 3, .6, 20, am, -.12), L3('#e8eaec'), PW);   // pavilion roof
+    addColl([[px - 6, pz - 6], [px + 6, pz - 6], [px + 6, pz + 6], [px - 6, pz + 6]], 12, 'stand'); }
+  for (const a of [.78, 2.36, 3.93, 5.5]) { const px = cx + Math.sin(a) * (R + 26), pz = cz + Math.cos(a) * (R + 26) * k;
+    g.add(CYL8, M4(px, 30, pz, 1, 60, 1), L3('#9aa0a6'), PW); g.add(BOX, M4(px, 61, pz, 10, 5, 1, a), L3('#e8eaec'), PW); addColl(rectFP(px - 1.2, pz - 1.2, px + 1.2, pz + 1.2), 60, 'pole'); }
+  staticMesh(g, matB, true);
+}
 /* --- Mohatta Palace (Clifton): a pink-stone palace with domed corner towers, a central dome and rooftop chhatris, arched windows, garden --- */
 {
   const c = [269.2, 5065], F = lmFrame(c[0], c[1], Math.atan2(5047 - 5053, 274 - 255)), g = new GB(), pk = L3('#d9a07c'), pk2 = L3('#c98c6a'), cr = L3('#ead2b8'), dk = L3('#5a3a2a'), L = 36, W = 28;
@@ -8125,6 +8168,100 @@ const GLASST = (() => {
   }
   staticMesh(g, matB, true);
 }
+
+/* --- the port (generic, no names or logos): container quay with blue gantry cranes and stacked containers, two moored ships,
+   the fishing harbour packed with blue and white wooden boats, and the old steel truss Native Jetty bridge beside the
+   Napier Mole causeway with the lit food promenade on it. Placed from the real coastline and OSM road data at start. --- */
+function coastSeg(x, z, maxR = 600) {   // nearest coastline segment: {x,z,d,ux,uz,nx,nz} with n pointing to the water
+  let best = null; const R = Math.ceil(maxR / SEAGC), gx = Math.floor(x / SEAGC), gz = Math.floor(z / SEAGC);
+  for (let i = -R; i <= R; i++) for (let j = -R; j <= R; j++) { const a = SEAG.get((gx + i) * 65536 + gz + j); if (!a) continue; for (const s of a) { const q = closestOnSeg(x, z, s[0], s[1], s[2], s[3]); if (!best || q.d < best.d) best = { d: q.d, x: q.x, z: q.z, s }; } }
+  if (!best) return null; const s = best.s, L = Math.hypot(s[2] - s[0], s[3] - s[1]) || 1; const ux = (s[2] - s[0]) / L, uz = (s[3] - s[1]) / L; let nx = uz, nz = -ux;
+  if (!isSea(best.x + nx * 8, best.z + nz * 8)) { nx = -nx; nz = -nz; } best.ux = ux; best.uz = uz; best.nx = nx; best.nz = nz; return best;
+}
+const PORTX = (() => {
+  const out = { cranes: 0, boxes: 0 }, g = new GB(), blue = L3('#1f5aa8'), dk = L3('#2a2e34'), wh = L3('#e8eaec');
+  const CCOL = ['#c8302a', '#1f5aa8', '#2e8a4a', '#e8a020', '#8a8e94', '#d8d4cc', '#7a2a6a', '#e86a20', '#2a7a8a'].map(L3);
+  const c = coastSeg(...GEO(66.9775, 24.8335), 700);
+  if (c && c.d < 400) {
+    for (let k = 0; k < 7; k++) {   // gantry cranes every 48 m along the real quay edge
+      const cc = coastSeg(c.x + c.ux * k * 48, c.z + c.uz * k * 48, 80); if (!cc || cc.d > 40) continue;
+      const x = cc.x - cc.nx * 6, z = cc.z - cc.nz * 6, ang = Math.atan2(cc.ux, cc.uz), P = (a, b) => [x + cc.ux * a + cc.nx * b, z + cc.uz * a + cc.nz * b];
+      for (const a of [-7, 7]) for (const b of [-14, 4]) { const p = P(a, b); g.add(BOX, M4(p[0], 17, p[1], 1.4, 34, 1.4, ang), blue, PW); }
+      for (const a of [-7, 7]) { const p = P(a, 2); g.add(BOX, M4(p[0], 34, p[1], 1.6, 2.2, 66, ang), blue, PW); }   // boom girders out over the water
+      let p = P(0, -14); g.add(BOX, M4(p[0], 30, p[1], 16, 1.6, 1.6, ang + Math.PI / 2), blue, PW); p = P(0, 4); g.add(BOX, M4(p[0], 30, p[1], 16, 1.6, 1.6, ang + Math.PI / 2), blue, PW);
+      p = P(0, -5); g.add(BOX, M4(p[0], 36.5, p[1], 7, 3, 9, ang), wh, PW); p = P(0, 12 + (k % 3) * 6); g.add(BOX, M4(p[0], 31.5, p[1], 4, 2.5, 3.6, ang), dk, PW);
+      addColl([P(-8, -15), P(8, -15), P(8, -13), P(-8, -13)], 30, 'crane'); addColl([P(-8, 3), P(8, 3), P(8, 5), P(-8, 5)], 30, 'crane'); out.cranes++;
+    }
+    for (const a0 of [-20, 150]) for (let r = 0; r < 6; r++) for (let q = 0; q < 13; q++) {   // container yard behind the quay
+      const a = a0 + q * 12.8, pp = coastSeg(c.x + c.ux * a, c.z + c.uz * a, 100); if (!pp || pp.d > 60) continue;
+      const b = 30 + r * 3.2, x = pp.x - pp.nx * b, z = pp.z - pp.nz * b; if (isSea(x, z) || solidAt(x, z, 1.5)) continue;
+      const h = 1 + Math.floor(hsh(r * 31 + q, a0) * 4), ang = Math.atan2(pp.ux, pp.uz);
+      for (let y = 0; y < h; y++) g.add(BOX, M4(x, y * 2.6 + 1.3, z, 2.44, 2.55, 12.1, ang + Math.PI / 2), CCOL[Math.floor(hsh(r + y * 7, q * 3 + a0) * CCOL.length)], PW);
+      addColl([[x - 6.2, z - 6.2], [x + 6.2, z - 6.2], [x + 6.2, z + 6.2], [x - 6.2, z + 6.2]], h * 2.6, 'box'); out.boxes += h;
+    }
+    for (const [a, len] of [[40, 150], [235, 120]]) {   // two moored ships
+      const pp = coastSeg(c.x + c.ux * a, c.z + c.uz * a, 100); if (!pp || pp.d > 60) continue;
+      const x = pp.x + pp.nx * 20, z = pp.z + pp.nz * 20, ang = Math.atan2(pp.ux, pp.uz), hc = L3(a < 100 ? '#2a3a5a' : '#6a2a22');
+      g.add(BOX, M4(x, 3, z, 24, 10, len, ang), hc, PW); g.add(BOX, M4(x, 8.2, z, 24.2, .6, len + .2, ang), L3('#c8c4bc'), PW);
+      g.add(CYL8, M4(x + pp.ux * len / 2, 3, z + pp.uz * len / 2, 12, 10, 12), hc, PW);
+      const bx = x - pp.ux * (len / 2 - 12), bz = z - pp.uz * (len / 2 - 12); g.add(BOX, M4(bx, 15, bz, 20, 14, 12, ang), wh, PW); g.add(CYL8, M4(bx - pp.ux * 6, 24, bz - pp.uz * 6, 1.6, 6, 1.6), L3('#c8302a'), PW);
+      for (let q = 0; q < Math.floor((len - 40) / 13); q++) for (let s = -3; s <= 3; s++) { const h = 1 + Math.floor(hsh(q, s + a) * 3), px = x + pp.ux * (-len / 2 + 30 + q * 13) + pp.nx * s * 2.6, pz = z + pp.uz * (-len / 2 + 30 + q * 13) + pp.nz * s * 2.6;
+        for (let y = 0; y < h; y++) g.add(BOX, M4(px, 9.8 + y * 2.6, pz, 2.44, 2.55, 12.1, ang), CCOL[Math.floor(hsh(q * 9 + y, s + a) * CCOL.length)], PW); }
+      addColl([[x - 12, z - 12], [x + 12, z - 12], [x + 12, z + 12], [x - 12, z + 12]], 10, 'ship');
+    }
+  }
+  if (g.vc) staticMesh(g, matP, true);
+  return out;
+})();
+// fishing harbour: hundreds of blue / white wooden boats moored in packed rows off the quay (one instanced mesh)
+const FISHB = (() => {
+  const c = coastSeg(...GEO(66.9812, 24.8462), 600); if (!c) return { n: 0 };
+  const gb = new GB();
+  gb.add(BOX, M4(0, .6, 0, 3.2, 1.4, 11), WHITE, PW); gb.add(CYL8, M4(0, .6, 5.5, 1.6, 1.4, 1.6), WHITE, PW);
+  gb.add(BOX, M4(0, 1.36, 0, 3.3, .14, 11.1), L3('#f2f2ee'), PW); gb.add(BOX, M4(0, 2.4, -2.6, 2.4, 2, 2.8), L3('#e8e4dc'), PW);
+  gb.add(CYL6, M4(0, 4.5, 1.6, .1, 6, .1), L3('#6a4a2a'), PW); gb.add(BOX, M4(0, 3.0, 1.6, 2.6, .08, .08), L3('#6a4a2a'), PW);
+  const geo = gb.build(), list = [];
+  for (let k = -9; k <= 9; k++) for (let r = 0; r < 7; r++) {
+    const a = k * 14 + (r % 2) * 4, pp = coastSeg(c.x + c.ux * a, c.z + c.uz * a, 120); if (!pp || pp.d > 30) continue;
+    for (let s = 0; s < 5; s++) { const o = 10 + r * 13 + s * 3.5, x = pp.x + pp.nx * o + pp.ux * s * 1.1, z = pp.z + pp.nz * o + pp.uz * s * 1.1; if (!isSea(x, z)) continue; list.push([x, z, Math.atan2(pp.nx, pp.nz) + (hsh(k, r * 7 + s) - .5) * .3, hsh(k * 13 + s, r)]); }
+  }
+  if (!list.length) return { n: 0 };
+  const im = new T.InstancedMesh(geo, new T.MeshLambertMaterial({ vertexColors: true }), list.length), o = new T.Object3D(), col = new T.Color();
+  list.forEach((b, i) => { o.position.set(b[0], .05, b[1]); o.rotation.set(0, b[2], 0); o.updateMatrix(); im.setMatrixAt(i, o.matrix); col.set(b[3] < .55 ? '#2a6ac8' : b[3] < .8 ? '#f2f2ee' : b[3] < .9 ? '#2aa0b0' : '#c8302a'); im.setColorAt(i, col); });
+  im.castShadow = QHIGH; scene.add(im); LANDM.push(im); return { n: list.length, x: c.x, z: c.z };
+})();
+// the old Native Jetty steel truss bridge beside the Napier Mole road causeway, carrying the lit food promenade
+const WETP = GD.mapp.filter(p => p.c === 3 || p.c === 13);
+function isWet(x, z) { for (const p of WETP) { let c = false; for (const r of p.rings) if (inRingF(x, z, r)) c = !c; if (c) return true; } return false; }
+const NJB = (() => {
+  if (typeof EDGES === 'undefined') return null; const segs = [];
+  for (const nm of ['Jinnah Bridge', 'Napier Mole Bridge']) { if (segs.length) break; for (const e of EDGES) if (e.r && roadName(e.r) === nm) { const A = NODES[e.a], B = NODES[e.b]; segs.push([A.x, A.z, B.x, B.z]); } }
+  let sx = 0, sz = 0, ux = 0, uz = 0, n = 0;
+  for (const s of segs) { const L = Math.hypot(s[2] - s[0], s[3] - s[1]); if (L < 1) continue; let dx = (s[2] - s[0]) / L, dz = (s[3] - s[1]) / L; if (n && dx * ux + dz * uz < 0) { dx = -dx; dz = -dz; } ux += dx * L; uz += dz * L; sx += (s[0] + s[2]) / 2 * L; sz += (s[1] + s[3]) / 2 * L; n += L; }
+  if (!n) return null; sx /= n; sz /= n; const L0 = Math.hypot(ux, uz); ux /= L0; uz /= L0; const nx = uz, nz = -ux;
+  // the old bridge runs beside the road bridge for its whole length (the creek under it is often not in the water data)
+  let a0 = 1e9, a1 = -1e9; for (const g of segs) for (const [x, z] of [[g[0], g[1]], [g[2], g[3]]]) { const t = (x - sx) * ux + (z - sz) * uz; a0 = Math.min(a0, t); a1 = Math.max(a1, t); }
+  a0 += 25; a1 -= 25; if (a1 - a0 < 60) return null;
+  let off = 0; for (const o of [34, -34, 46, -46]) { let ok = true; for (let t = a0; t <= a1; t += 20) { const x = sx + nx * o + ux * t, z = sz + nz * o + uz * t; if (solidAt(x, z, 8)) { ok = false; break; } const e = nearestEdge(x, z); if (e && e.d < e.e.hw + 9) { ok = false; break; } } if (ok) { off = o; break; } }
+  if (!off) return null;
+  const cx = sx + nx * off, cz = sz + nz * off, W = 14, ang = Math.atan2(ux, uz), g = new GB(), st = L3('#4a5560'), st2 = L3('#3a444e'), deck = L3('#b8b0a0'), P = (a, b) => [cx + ux * a + nx * b, cz + uz * a + nz * b];
+  const len = a1 - a0, mid = (a0 + a1) / 2; let p = P(mid, 0); g.add(BOX, M4(p[0], 4.6, p[1], W, .5, len, ang), deck, PW);
+  for (let a = a0; a <= a1; a += 18) { p = P(a, 0); g.add(BOX, M4(p[0], 2.2, p[1], W - 2, 4.4, 2, ang), L3('#8a8478'), PW); }
+  for (const sd of [-1, 1]) {
+    p = P(mid, sd * W / 2); g.add(BOX, M4(p[0], 5.2, p[1], .5, .6, len, ang), st, PW); g.add(BOX, M4(p[0], 10.6, p[1], .5, .6, len, ang), st, PW);
+    for (let a = a0; a < a1; a += 9) { let q = P(a, sd * W / 2); g.add(BOX, M4(q[0], 7.9, q[1], .35, 5.4, .35, ang), st2, PW); q = P(a + 4.5, sd * W / 2); g.add(BOX, M4(q[0], 7.9, q[1], .25, 7.6, .25, ang, Math.round(a / 9) % 2 ? .69 : -.69), st2, PW); }
+  }
+  for (let a = a0; a < a1; a += 9) { p = P(a, 0); g.add(BOX, M4(p[0], 10.6, p[1], W, .3, .3, ang + Math.PI / 2), st, PW); }
+  for (let a = a0 + 8; a < a1 - 8; a += 12) {   // promenade: food stalls, table sets, lamps, string lights
+    const k = Math.floor((a - a0) / 12) & 3; let q = P(a, -W / 2 + 2); g.add(BOX, M4(q[0], 6.0, q[1], 3, 2.4, 4, ang), L3(['#c8302a', '#e8a020', '#2e7d4f', '#1f5aa8'][k]), PW); g.add(BOX, M4(q[0], 7.3, q[1], 3.6, .15, 4.8, ang), L3('#fff2c8'), ptileUV(12));
+    q = P(a + 6, 1.5); g.add(CYL12, M4(q[0], 5.6, q[1], .5, .05, .5), L3('#f2f2ee'), PW); for (let c = 0; c < 4; c++) { const r = P(a + 6 + Math.sin(c * 1.57) * .8, 1.5 + Math.cos(c * 1.57) * .8); g.add(BOX, M4(r[0], 5.3, r[1], .45, .06, .45, ang), L3('#c8302a'), PW); }
+    q = P(a, W / 2 - .8); g.add(CYL6, M4(q[0], 7, q[1], .08, 4.4, .08), L3('#2a2d30'), PW); g.add(SPH, M4(q[0], 9.3, q[1], .35, .35, .35), L3('#fff2c8'), ptileUV(12));
+    q = P(a + 6, 0); g.add(BOX, M4(q[0], 9.6, q[1], W - 1, .05, .05, ang + Math.PI / 2), WHITE, ptileUV(12));
+  }
+  staticMesh(g, matP, true);
+  addColl([P(a0, -W / 2 - .3), P(a1, -W / 2 - .3), P(a1, -W / 2 + .3), P(a0, -W / 2 + .3)], 11, 'truss'); addColl([P(a0, W / 2 - .3), P(a1, W / 2 - .3), P(a1, W / 2 + .3), P(a0, W / 2 + .3)], 11, 'truss');
+  return { x: cx, z: cz, len };
+})();
 
 /* =================== people: MakeHuman (CC0) base mesh bodies, our own clothes, GPU skinning per instance ===================
    One geometry per sex and LOD holds every clothing layer; a per-instance flag word shows/hides layers
