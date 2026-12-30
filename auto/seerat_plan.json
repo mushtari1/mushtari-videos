@@ -408,7 +408,7 @@
     "Seerat Ibn Hisham",
     "Sahih Bukhari 3863-3865"
    ],
-   "notes": "Companions never shown. 2026-12-30 Fajr run: NOT posted. Upload gate BLOCKED: huggingface.co refused by this scheduled session's network settings, so Whisper could not download (recheck could not run). Hadith 3863-3865 re-read EN+UR and saved; they match the script. Status kept rendered; post after GATE: OK. Recovered later the same day from the main session: gate GATE: OK 97% there; posted 2026-12-30 ~03:20 UTC (IG reel+comment+story, FB reel+story). YouTube waiting for the 08:00 UTC capacity reset.",
+   "notes": "Companions never shown. 2026-12-30 Fajr run: NOT posted. Upload gate BLOCKED: huggingface.co refused by this scheduled session's network settings, so Whisper could not download (recheck could not run). Hadith 3863-3865 re-read EN+UR and saved; they match the script. Status kept rendered; post after GATE: OK. Recovered later the same day from the main session: gate GATE: OK 97% there; posted 2026-12-30 ~03:20 UTC (IG reel+comment+story, FB reel+story). YouTube waiting for the 08:00 UTC capacity reset. YouTube Neki uploaded 2026-12-30 08:0x UTC after the capacity reset.",
    "status": "posted",
    "file": "seerat/S017-hamza-umar-ka-islam.mp4",
    "script": "auto/seerat/S017-hamza-umar-ka-islam.json",
@@ -423,7 +423,8 @@
    "fb_post_id": "1531020293434977_122111486127578572",
    "fb_story_id": "1152143034526307",
    "story_mp4": "stories/new/2026-12-30-neki-S017-hamza-umar-ka-islam.mp4",
-   "youtube_url": "pending (08:00 UTC reset)"
+   "youtube_url": "https://www.youtube.com/watch?v=qj1px3xWnL8",
+   "yt_video_id": "qj1px3xWnL8"
   },
   {
    "id": "S018",
