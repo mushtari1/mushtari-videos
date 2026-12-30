@@ -63,3 +63,13 @@ Planar wet-road reflections with roughness streaks, HDR bloom, ACES tone mapping
 
 - three.js r128, MIT licence (https://threejs.org).
 - Everything else is original and procedural: the bike, rider and car designs, city, signs, textures, shaders, music and sound effects (made live with WebAudio). There are no third-party assets, brands or real vehicle designs. No pedestrians, no weapons and no police.
+
+## Next version plan (user reference 2026-12-31: a motorway race concept picture)
+Ideas to build, all with our own names only (no real car brands, model names, badges or logos):
+- Track: "Motorway Grand Prix" on an M-2 style motorway through the Salt Range hills: 3 lanes each way, concrete median,
+  guard rails, tall double street lights, green overhead gantry signs ("M-2 MOTORWAY", "ISLAMABAD / LAHORE" in Urdu + English),
+  Pakistan flags on the gantry, dry hills with trees, golden-hour light. 3 laps.
+- Grid of 8: Sitara, Raftaar, Shaheen, Badshah, Pahalwan, Bulbul Hatch, Chhotu, Dala (feel as in vehicle_feel spec of Mushtari Karachi).
+- HUD: position list top-left (1st..8th, player highlighted), race name + lap 2/3 + lap timer top-centre,
+  round minimap bottom-left with coloured dots, speedometer + gear + boost bar + HP bar bottom-right, name tags over rivals with HP.
+- Damage: HP drops on hard hits (no fire/blood), smoke when low.
