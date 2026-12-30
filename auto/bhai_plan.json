@@ -77,7 +77,7 @@
    "id": "DB005",
    "slug": "dukaan-ka-galla",
    "idea": "Dono bhai ek dukaan chalate hain; Bilal ko shak hai Kashif paise nikaalta hai; pata chalta hai Kashif har mahine bewa padosan ka ration deta hai apne hisse se; sabaq: shak se pehle tehqeeq",
-   "status": "rendered",
+   "status": "posted",
    "file": "personal/DB005-dukaan-ka-galla.mp4",
    "script": "auto/bhai/DB005-dukaan-ka-galla.json",
    "duration": 130.1,
@@ -88,7 +88,13 @@
    "talaffuz": "TALAFFUZ: OK, all 27 lines (auto/talaffuz/DB005-dukaan-ka-galla.json)",
    "checks": "12-frame sheet ok (same faces, no writing; lane shop-door tags painted out in clips/DB005/lane.png; AS001/i2 not used because of jar labels); voice not sped up (no .fit files)",
    "ref": "Surah Al-Hujurat 49:6 (read eng-muhammadasad + urd-fatehmuhammadja)",
-   "note_story": "Widow's ration changed to paying her house rent from Kashif's own share (avoids TI005 vegetable-seller food help and AS007 hidden food); Bilal asks Kashif instead of spying"
+   "note_story": "Widow's ration changed to paying her house rent from Kashif's own share (avoids TI005 vegetable-seller food help and AS007 hidden food); Bilal asks Kashif instead of spying",
+   "posted_date": "2026-12-31",
+   "ig_media_id": "18452132668181720",
+   "ig_first_comment_id": "18180323788456433",
+   "ig_story_id": "18161968171537357",
+   "yt_video_id": "pending: Windsor daily YouTube capacity used up; reminder trig_019A9f9KcRqySYF16TM6wYUR at 2026-12-31 08:15 UTC",
+   "fb": "skipped: no Afroz Merchant facebook_organic page"
   },
   {
    "id": "DB006",
