@@ -595,6 +595,71 @@
    "ig_media_id": "18154746406604572",
    "story_id": null,
    "note": "skipped: the same TI004 video is already a reel on afrozmerchant (2026-12-29 23:29)"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "trader",
+   "reel": "trader/money_files/MF002-crypto-wallet-trap.mp4",
+   "ig_media_id": "18177864625480298",
+   "story_file": "stories/promo/2026-12-30-trader-MF002.mp4",
+   "story_id": "18107709920555655",
+   "note": "posted by the Money Files task 16:32Z"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "trader",
+   "reel": "trader/market/2026-12-30-market-update.mp4",
+   "ig_media_id": "18134431603853452",
+   "story_file": "stories/promo/2026-12-30-trader-MKT.mp4",
+   "story_id": "18442217515147998"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "gems",
+   "reel": "gems/G013-zabarjad.mp4",
+   "ig_media_id": "18594624853072861",
+   "story_file": "stories/promo/2026-12-30-gems-G013.mp4",
+   "story_id": "18093327023687224"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "cartoons",
+   "reel": "cartoons/family/F011-ghareeb-dost.mp4",
+   "ig_media_id": "17917045455597960",
+   "story_file": "stories/promo/2026-12-30-cartoons-F011.mp4",
+   "story_id": "18023221862986720"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "cartoons",
+   "reel": "cartoons/sabaq/CS009-abbu-ka-ghussa.mp4",
+   "ig_media_id": "17934334245183636",
+   "story_file": "stories/promo/2026-12-30-cartoons-CS009.mp4",
+   "story_id": "18389272600245077"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "neki",
+   "reel": "islamic/020-ibrahim-2.mp4",
+   "ig_media_id": "17998050939079819",
+   "story_file": "stories/promo/2026-12-30-neki-Q020.mp4",
+   "story_id": "17922078876508352"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "gems",
+   "reel": "gems/nazakat/GN004-bartan-aur-sabun.mp4",
+   "ig_media_id": "18050235881837762",
+   "story_file": "stories/promo/2026-12-30-gems-GN004.mp4",
+   "story_id": "17882524605586630"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "gems",
+   "reel": "gems/collection/GC11-neela-emerald-cut.mp4",
+   "ig_media_id": "17984289057148981",
+   "story_file": "stories/promo/2026-12-30-gems-GC11.mp4",
+   "story_id": "17971843389232204"
   }
  ]
 }
