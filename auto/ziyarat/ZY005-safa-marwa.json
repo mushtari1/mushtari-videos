@@ -1,0 +1,226 @@
+{
+ "look": "real photos",
+ "art": "3d",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "handle": "",
+ "brand": "",
+ "subtitle": "",
+ "series": "زیاراتِ مکہ",
+ "characters": {},
+ "new_pictures": {},
+ "part": "پارٹ 5",
+ "length": [
+  70,
+  120
+ ],
+ "id": "ZY005",
+ "slug": "safa-marwa",
+ "title": "صفا اور مروہ",
+ "yt_title": "Safa Aur Marwa Ki Kahani | Ziyarat-e-Makkah Part 5",
+ "note": "SAMPLE for the user (2026-12-30). Sources read: Quran 2:158 (urd-fatehmuhammadja); Sahih Bukhari 3364 (Hajra and Ismail left in the valley, dates and water skin, 'Has Allah ordered you?' 'Then He will not neglect us', running between Safa and Marwa seven times, the Prophet's words that this is the origin of the walking between them, the voice and the water at Zamzam), 1643 (Safa-Marwa Tawaf part of Hajj/Umrah). No people shown (only empty places), no Kaaba picture, the angel is only mentioned as a voice/Allah's command, never shown.",
+ "outro": {
+  "text": "ایسی اور زیارات کے لیے، چینل کو فالو کریں۔",
+  "say": "ऐसी और ज़ियारात के लिए, चैनल को फ़ॉलो करें।",
+  "roman": "Aisi aur ziyarat ke liye, channel ko follow karein.",
+  "img_from_scene": 12
+ },
+ "scenes": [
+  {
+   "text": "دو چھوٹی پہاڑیاں، جن کے درمیان آج بھی لاکھوں لوگ چلتے ہیں۔",
+   "roman": "Do chhoti PAHARIYAN, jin ke darmiyan aaj bhi LAAKHON log chalte hain.",
+   "say": "दो छोटी पहाड़ियाँ, जिन के दरमियान आज भी लाखों लोग चलते हैं।",
+   "hl": [
+    "pahariyan",
+    "laakhon"
+   ],
+   "src": "assets/img/seerat-first-golden-sunrise-light-touching-the-32bef1.jpg",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved seerat-first-golden-sunrise-light-touching-the-32bef1.jpg, no people)",
+   "move": "in"
+  },
+  {
+   "text": "زیاراتِ مکہ، پارٹ فائیو: صفا اور مروہ۔",
+   "roman": "Ziyarat-e-Makkah, Part 5: SAFA aur MARWA.",
+   "say": "ज़ियारात-ए-मक्का, पार्ट फ़ाइव: सफ़ा और मरवा।",
+   "hl": [
+    "safa",
+    "marwa"
+   ],
+   "src": "assets/img/seerat-a-breathtaking-deep-night-sky-full-8b32bb.jpg",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved seerat-a-breathtaking-deep-night-sky-full-8b32bb.jpg, no people)",
+   "move": "out"
+  },
+  {
+   "text": "قرآن میں ہے: بے شک صفا اور مروہ اللہ کی نشانیوں میں سے ہیں۔",
+   "roman": "Quran mein hai: be-shak Safa aur Marwa ALLAH KI NISHANIYON mein se hain.",
+   "say": "क़ुरआन में है: बे-शक सफ़ा और मरवा अल्लाह की निशानियों में से हैं।",
+   "hl": [
+    "allah ki nishaniyon"
+   ],
+   "src": "assets/img/gems-a-calm-mosque-courtyard-at-dawn-90b74f.jpg",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved gems-a-calm-mosque-courtyard-at-dawn-90b74f.jpg, no people)",
+   "move": "in"
+  },
+  {
+   "text": "صحیح بخاری کے مطابق، حضرت ابراہیم علیہ السلام، حضرت ہاجرہ اور ننھے اسماعیل کو اس خالی وادی میں چھوڑ گئے۔",
+   "roman": "Sahih Bukhari ke mutabiq, Hazrat Ibrahim (AS), Hazrat HAJRA aur nanhe ISMAIL ko is khaali waadi mein chhod gaye.",
+   "say": "सहीह बुख़ारी के मुताबिक़, हज़रत इब्राहीम अलैहिस्सलाम, हज़रत हाजरा और नन्हे इस्माईल को इस ख़ाली वादी में छोड़ गए।",
+   "hl": [
+    "hajra",
+    "ismail"
+   ],
+   "src": "assets/img/gems-wide-view-of-dry-brown-desert-c57881.jpg",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved gems-wide-view-of-dry-brown-desert-c57881.jpg, no people)",
+   "move": "out"
+  },
+  {
+   "text": "ساتھ میں کچھ کھجوریں تھیں، اور پانی کا ایک چھوٹا مشکیزہ۔",
+   "roman": "Saath mein kuch KHAJOOREIN thin, aur paani ka ek chhota MASHKEEZA.",
+   "say": "साथ में कुछ खजूरें थीं, और पानी का एक छोटा मश्कीज़ा।",
+   "hl": [
+    "khajoorein",
+    "mashkeeza"
+   ],
+   "src": "assets/img/seerat-a-few-dates-on-a-plain-2f537b.jpg",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved seerat-a-few-dates-on-a-plain-2f537b.jpg, no people)",
+   "move": "in"
+  },
+  {
+   "text": "حضرت ہاجرہ نے پوچھا: کیا اللہ نے یہ حکم دیا ہے؟ جواب ملا: ہاں۔ تو بولیں: پھر اللہ ہمیں ضائع نہیں کرے گا۔",
+   "roman": "Hazrat Hajra ne poochha: kya ALLAH ne yeh hukm diya hai? Jawab mila: haan. To bolin: phir Allah hamein ZAAYA nahi karega.",
+   "say": "हज़रत हाजरा ने पूछा: क्या अल्लाह ने ये हुक्म दिया है? जवाब मिला: हाँ। तो बोलीं: फिर अल्लाह हमें ज़ाया नहीं करेगा।",
+   "hl": [
+    "allah",
+    "zaaya"
+   ],
+   "src": "assets/img/seerat-a-calm-night-sky-over-the-34518e.jpg",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved seerat-a-calm-night-sky-over-the-34518e.jpg, no people)",
+   "move": "out"
+  },
+  {
+   "text": "پھر پانی ختم ہو گیا، اور ننھا بچہ پیاس سے بے چین ہونے لگا۔",
+   "roman": "Phir PAANI khatam ho gaya, aur nanha bachcha PYAAS se be-chain hone laga.",
+   "say": "फिर पानी ख़त्म हो गया, और नन्हा बच्चा प्यास से बे-चैन होने लगा।",
+   "hl": [
+    "paani",
+    "pyaas"
+   ],
+   "src": "/tmp/claude-0/s/466858583335/scratchpad/zynew/n5.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(free sd-turbo n5, no people)",
+   "move": "in"
+  },
+  {
+   "text": "وہ قریب کی پہاڑی صفا پر چڑھیں، کہ شاید کوئی نظر آ جائے، مگر کوئی نہ تھا۔",
+   "roman": "Woh qareeb ki pahari SAFA par chadhin, ke shayad koi nazar aa jaye, magar koi na tha.",
+   "say": "वो क़रीब की पहाड़ी सफ़ा पर चढ़ीं, कि शायद कोई नज़र आ जाए, मगर कोई न था।",
+   "hl": [
+    "safa"
+   ],
+   "src": "/tmp/claude-0/s/466858583335/scratchpad/zynew/n2.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(free sd-turbo n2, no people)",
+   "move": "out"
+  },
+  {
+   "text": "پھر وادی میں دوڑیں، اور مروہ پر جا کر دیکھا۔ انہوں نے سات بار ایسا کیا۔",
+   "roman": "Phir waadi mein DAUDIN, aur Marwa par ja kar dekha. Unhon ne SAAT BAAR aisa kiya.",
+   "say": "फिर वादी में दौड़ीं, और मरवा पर जा कर देखा। उन्हों ने सात बार ऐसा किया।",
+   "hl": [
+    "daudin",
+    "saat baar"
+   ],
+   "src": "assets/img/qasas-a-narrow-sandy-path-leading-out-0f82ad.jpg",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved qasas-a-narrow-sandy-path-leading-out-0f82ad.jpg, no people)",
+   "move": "in"
+  },
+  {
+   "text": "رسول اللہ ﷺ نے فرمایا: لوگوں کا صفا اور مروہ کے درمیان چلنا، اسی سے ہے۔",
+   "roman": "Rasoolullah (SAW) ne farmaya: logon ka Safa aur Marwa ke darmiyan CHALNA, isi se hai.",
+   "say": "रसूलुल्लाह सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: लोगों का सफ़ा और मरवा के दरमियान चलना, इसी से है।",
+   "hl": [
+    "chalna"
+   ],
+   "src": "assets/img/qasas-an-ancient-bronze-and-wood-hourglass-f7ba67.jpg",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved qasas-an-ancient-bronze-and-wood-hourglass-f7ba67.jpg, no people)",
+   "move": "out"
+  },
+  {
+   "text": "آخری بار ایک آواز آئی، اور اللہ کے حکم سے زمزم کی جگہ پانی پھوٹ پڑا۔",
+   "roman": "Aakhri baar ek AAWAZ aayi, aur Allah ke hukm se ZAMZAM ki jagah paani phoot pada.",
+   "say": "आख़िरी बार एक आवाज़ आई, और अल्लाह के हुक्म से ज़मज़म की जगह पानी फूट पड़ा।",
+   "hl": [
+    "aawaz",
+    "zamzam"
+   ],
+   "src": "/tmp/claude-0/s/466858583335/scratchpad/zynew/n4.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(free sd-turbo n4, no people)",
+   "move": "in"
+  },
+  {
+   "text": "آج حج اور عمرہ میں صفا اور مروہ کے درمیان سات چکر لگائے جاتے ہیں، اسے سعی کہتے ہیں۔",
+   "roman": "Aaj Hajj aur Umrah mein Safa aur Marwa ke darmiyan SAAT CHAKKAR lagaye jaate hain, ise SAEE kehte hain.",
+   "say": "आज हज और उमरा में सफ़ा और मरवा के दरमियान सात चक्कर लगाए जाते हैं, इसे सई कहते हैं।",
+   "hl": [
+    "saat chakkar",
+    "saee"
+   ],
+   "src": "assets/img/qasas-rows-of-empty-clay-water-jars-87554e.jpg",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved qasas-rows-of-empty-clay-water-jars-87554e.jpg, no people)",
+   "move": "out"
+  },
+  {
+   "text": "سبق: اللہ پر بھروسہ رکھو، اور کوشش بھی جاری رکھو۔",
+   "roman": "Sabaq: Allah par BHAROSA rakho, aur KOSHISH bhi jaari rakho.",
+   "say": "सबक़: अल्लाह पर भरोसा रखो, और कोशिश भी जारी रखो।",
+   "hl": [
+    "bharosa",
+    "koshish"
+   ],
+   "src": "assets/img/qasas-an-ordinary-modern-man-seen-only-4e6750.jpg",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved qasas-an-ordinary-modern-man-seen-only-4e6750.jpg, no people)",
+   "move": "in"
+  },
+  {
+   "text": "اگلے پارٹ میں: زمزم کا پانی، اور اس کی کہانی۔",
+   "roman": "Agle part mein: ZAMZAM ka paani, aur us ki kahani.",
+   "say": "अगले पार्ट में: ज़मज़म का पानी, और उस की कहानी।",
+   "hl": [
+    "zamzam"
+   ],
+   "src": "/tmp/claude-0/s/466858583335/scratchpad/zynew/n4.png",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(free sd-turbo n4, no people)",
+   "move": "out"
+  }
+ ]
+}

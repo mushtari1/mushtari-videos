@@ -37,6 +37,28 @@
    "id": "ZY004",
    "slug": "jannat-ul-mualla",
    "title": "Jannat-ul-Mualla",
+   "status": "rendered",
+   "file": "ziyarat/ZY004-jannat-ul-mualla.mp4",
+   "script": "auto/ziyarat/ZY004-jannat-ul-mualla.json",
+   "duration": 80.1,
+   "gate": "GATE: OK 96% (2026-12-30)",
+   "note": "Sample for the user; upload only after the channel is connected in Windsor and the user says so."
+  },
+  {
+   "id": "ZY005",
+   "slug": "safa-marwa",
+   "title": "Safa aur Marwa",
+   "status": "rendered",
+   "file": "ziyarat/ZY005-safa-marwa.mp4",
+   "script": "auto/ziyarat/ZY005-safa-marwa.json",
+   "duration": 81.0,
+   "gate": "GATE: OK (2026-12-30)",
+   "note": "Sample for the user; same upload rule as ZY004."
+  },
+  {
+   "id": "ZY006",
+   "slug": "zamzam",
+   "title": "Zamzam",
    "status": "todo"
   }
  ]

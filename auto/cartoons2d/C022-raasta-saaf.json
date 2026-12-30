@@ -1,0 +1,64 @@
+{
+ "scene": "street",
+ "title": "RAASTA SAAF KARO",
+ "sub": "Ali ke saath seekhein • Mushtari Cartoons",
+ "ref": "Sahih Bukhari 2989, 652",
+ "voice_speed": 1.0,
+ "scraps": [[330, 1720, 2, -10], [560, 1760, 3, 8], [790, 1715, 1, -25], [450, 1800, 2, 20]],
+ "note": "Original story. Sahih Bukhari 2989 (removing a harmful thing from the way is sadaqa) and 652 / 2472 (a man removed a thorny branch from the way, Allah was pleased and forgave him), English text read from hadith-api. Meaning only, no Arabic voiced. New 'street' scene (lane, houses, bench) and new scrap kinds: stone (2) and thorny branch (3). Durood added by the engine.",
+ "lines": [
+  {
+   "act": "walk_in",
+   "text": "السلام علیکم بچو! آج علی اور دادا ابو باہر سیر کرنے آئے ہیں۔",
+   "cap": "Aaj: Raasta saaf karna"
+  },
+  {
+   "act": "tidy",
+   "mode": "messy",
+   "at": 0.55,
+   "bubble": "DEKHO ALI!",
+   "text": "ارے! راستے میں پتھر، کانٹے والی ٹہنی، اور کیلے کا چھلکا پڑا ہے۔ کوئی گر سکتا ہے!",
+   "cap": "Raaste mein takleef wali cheezein"
+  },
+  {
+   "act": "ali_salaam",
+   "at": 0.3,
+   "bubble": "MAIN HATAUNGA!",
+   "text": "علی بولا: دادا ابو، میں انہیں ہٹا دیتا ہوں، تاکہ کسی کو چوٹ نہ لگے!",
+   "cap": "Ali madad karega!"
+  },
+  {
+   "act": "tidy",
+   "mode": "clean",
+   "text": "بسم اللہ! علی نے ایک ایک کر کے سب چیزیں اٹھائیں، اور کوڑے دان میں ڈال دیں۔",
+   "say": "Bismillah! علی نے ایک ایک کر کے سب چیزیں اٹھائیں، اور کوڑے دان میں ڈال دیں۔",
+   "cap": "Bismillah! Raasta saaf"
+  },
+  {
+   "act": "dada_reply",
+   "at": 0.2,
+   "bubble": "SHABASH ALI!",
+   "text": "دادا ابو بہت خوش ہوئے: شاباش علی! یہ تو بہت بڑی نیکی ہے۔",
+   "cap": "Shabash Ali!"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Sahih Bukhari 2989",
+   "cards": [[0.55, "Raasta saaf karna = sadqa"]],
+   "text": "نبی کریم نے فرمایا: راستے سے تکلیف دینے والی چیز ہٹانا بھی صدقہ ہے۔",
+   "cap": "Nabi Kareem (S.A.W) ne farmaya"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Sahih Bukhari 652",
+   "cards": [[0.5, "Allah khush hua, maaf kar diya"]],
+   "text": "اور بتایا: ایک آدمی نے راستے سے کانٹے والی ٹہنی ہٹائی، تو اللہ اس سے خوش ہوا، اور اسے معاف کر دیا۔",
+   "cap": "Allah khush hota hai"
+  },
+  {
+   "act": "wave_bye",
+   "text": "بچو، آپ بھی راستہ صاف رکھنا! اگلی ویڈیو میں: بڑوں کا ادب، اور چھوٹوں سے پیار۔ subscribe کریں، اور share کریں!",
+   "cap": "Agli video: Bado ka adab"
+  }
+ ]
+}

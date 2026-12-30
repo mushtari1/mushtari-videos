@@ -426,9 +426,16 @@
   },
   {
    "id": "C022",
-   "status": "todo",
+   "status": "rendered",
    "slug": "raasta-saaf",
-   "title": "Raaste se takleef dene wali cheez hatana"
+   "title": "Raaste se takleef dene wali cheez hatana",
+   "file": "cartoons/C022-raasta-saaf.mp4",
+   "script": "auto/cartoons2d/C022-raasta-saaf.json",
+   "story": "cartoons/C022-story.jpg",
+   "duration": 54.1,
+   "rendered_date": "2026-12-30",
+   "ref": "Sahih Bukhari 2989, 652",
+   "note": "2D cut-out, Laksh voice; new street scene + stone/thorny-branch items; durood STT OK (try 2); GATE OK 99%"
   },
   {
    "id": "C023",

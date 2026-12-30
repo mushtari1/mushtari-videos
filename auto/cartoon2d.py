@@ -258,6 +258,29 @@ def room():
           '<path d="M995,1080 q-60,-90 -30,-170 q30,60 30,170 q20,-120 60,-150 q0,90 -60,150" fill="#3f9b52" stroke="#2b1d14" stroke-width="4"/>')
     return s
 
+def street():  # C022: outdoor lane beside a small park: sky, clouds, houses, a tree, a long bench, a grey footpath (no text, no people)
+    s = ('<defs><linearGradient id="stsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6ec6ff"/><stop offset="1" stop-color="#cfefff"/></linearGradient></defs>'
+         '<rect width="1080" height="1300" fill="url(#stsky)"/><circle cx="880" cy="230" r="80" fill="#ffd95a" stroke="#ff9f1c" stroke-width="6"/>')
+    for cx, cy, sc in ((200, 220, 1.0), (620, 150, 0.8)):
+        s += (f'<g transform="translate({cx},{cy}) scale({sc})"><ellipse rx="110" ry="46" fill="#fff"/><ellipse cx="-70" cy="12" rx="70" ry="36" fill="#fff"/>'
+              f'<ellipse cx="72" cy="10" rx="80" ry="38" fill="#fff"/></g>')
+    for x, w, h, col, rf in ((-20, 300, 520, "#f2c4a0", "#c96f4a"), (280, 260, 600, "#cfe3c2", "#5f8f5a"), (540, 280, 480, "#f5e1a4", "#d18b2c"), (820, 290, 560, "#c9d8ef", "#4f6fa8")):
+        y = 1260 - h
+        s += f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{col}" stroke="{OUT}" stroke-width="6"/><rect x="{x-10}" y="{y-26}" width="{w+20}" height="30" fill="{rf}" stroke="{OUT}" stroke-width="6"/>'
+        for r in range(2):
+            for c in range(2):
+                s += f'<rect x="{x+40+c*(w//2)}" y="{y+70+r*170}" width="{w//2-80}" height="110" rx="10" fill="#8fd3ff" stroke="{OUT}" stroke-width="5"/>'
+        s += f'<rect x="{x+w//2-45}" y="1110" width="90" height="150" rx="10" fill="#9a5b34" stroke="{OUT}" stroke-width="5"/>'
+    s += ('<rect x="0" y="1260" width="1080" height="660" fill="#bdbdbd"/>'
+          + "".join(f'<path d="M{x},1260 L{x-60},1920" stroke="#a6a6a6" stroke-width="5"/>' for x in range(60, 1200, 150))
+          + '<rect x="0" y="1250" width="1080" height="22" fill="#8f8f8f"/>'
+          '<rect x="985" y="900" width="36" height="360" fill="#7a4a22" stroke="#2b1d14" stroke-width="5"/>'
+          '<circle cx="1003" cy="860" r="120" fill="#3f9b52" stroke="#2b1d14" stroke-width="6"/><circle cx="930" cy="920" r="80" fill="#4fb062" stroke="#2b1d14" stroke-width="5"/>'
+          # long wooden park bench Ali and Dada sit on
+          '<rect x="150" y="1530" width="840" height="34" rx="10" fill="#c27a3e" stroke="#2b1d14" stroke-width="6"/>'
+          '<rect x="190" y="1560" width="26" height="90" fill="#7a4a22" stroke="#2b1d14" stroke-width="5"/><rect x="924" y="1560" width="26" height="90" fill="#7a4a22" stroke="#2b1d14" stroke-width="5"/>')
+    return s
+
 NIGHT_WIN = ('<rect x="112" y="382" width="296" height="356" fill="#1b2a52"/><circle cx="330" cy="470" r="40" fill="#fff4c2"/>'
              '<circle cx="348" cy="458" r="36" fill="#1b2a52"/>' + "".join(f'<circle cx="{x}" cy="{y}" r="5" fill="#fff4c2"/>'
              for x, y in ((150, 420), (210, 470), (170, 640), (240, 600), (380, 600), (300, 690), (390, 410)))
@@ -452,6 +475,15 @@ def scrap(x, y, kind, rot, sc=1.0):
     if kind == 0:  # crumpled paper ball
         return (f'<g transform="translate({e(x)},{e(y)}) rotate({e(rot)}) scale({e(sc)})"><path d="M-30,-4 Q-26,-30 2,-30 Q30,-28 30,-2 Q32,26 4,28 Q-28,30 -30,-4 Z" fill="#fbfbf4" stroke="{OUT}" stroke-width="5"/>'
                 f'<path d="M-16,-12 L4,-4 L-6,10 M8,-18 L14,4 L-2,18" fill="none" stroke="#9a9a8a" stroke-width="3"/></g>')
+    if kind == 2:  # C022: a stone lying on the path
+        return (f'<g transform="translate({e(x)},{e(y)}) rotate({e(rot)}) scale({e(sc)})"><path d="M-34,10 Q-38,-18 -10,-26 Q22,-32 34,-8 Q42,14 18,22 Q-20,28 -34,10 Z" fill="#9a9a9a" stroke="{OUT}" stroke-width="5"/>'
+                f'<path d="M-14,-14 Q0,-20 12,-14" fill="none" stroke="#d6d6d6" stroke-width="5" stroke-linecap="round"/></g>')
+    if kind == 3:  # C022: a thorny branch
+        th = "".join(f'<path d="M{x0},{y0} L{x0+dx},{y0+dy}" stroke="{OUT}" stroke-width="4" stroke-linecap="round"/>' for x0, y0, dx, dy in
+                     ((-30, -2, -6, -14), (-12, -6, 4, -16), (6, -4, -4, -16), (22, -2, 6, -14), (-20, 4, -4, 14), (12, 4, 6, 14)))
+        return (f'<g transform="translate({e(x)},{e(y)}) rotate({e(rot)}) scale({e(sc)})">' + th
+                + f'<path d="M-46,4 Q-10,-8 46,0" fill="none" stroke="#7a4a22" stroke-width="10" stroke-linecap="round"/>'
+                + f'<path d="M10,-2 Q22,-22 34,-26" fill="none" stroke="#7a4a22" stroke-width="7" stroke-linecap="round"/></g>')
     return (f'<g transform="translate({e(x)},{e(y)}) rotate({e(rot)}) scale({e(sc)})"><path d="M0,-6 Q-40,-36 -46,4 Q-26,-8 -6,8 Z" fill="#ffd23f" stroke="{OUT}" stroke-width="5"/>'
             f'<path d="M0,-6 Q40,-36 46,4 Q26,-8 6,8 Z" fill="#f4c22b" stroke="{OUT}" stroke-width="5"/><path d="M-10,4 Q0,-12 10,4 Q0,14 -10,4 Z" fill="#fff3b0" stroke="{OUT}" stroke-width="4"/>'
             f'<rect x="-5" y="-22" width="10" height="16" rx="3" fill="#7a5a2a" stroke="{OUT}" stroke-width="3"/></g>')
@@ -597,8 +629,8 @@ def build(ep_path, out):
     N = int(total * FPS)
     AX, DX, SEATY = 330, 760, 1520
     DX = ep.get("dada_x", DX); GXe = ep.get("guest_x", GX)  # C015: Dada moves right when a guest sits between
-    prayer = ep.get("scene") == "prayer"; night = ep.get("scene") == "night"; plain = ep.get("scene") == "plain"  # plain (C013): bare floor, no food
-    bg = room() + (NIGHT_WIN if night else ""); dk = "" if plain else prayer_mat() if prayer else bistar() if night else dastarkhwan()
+    prayer = ep.get("scene") == "prayer"; night = ep.get("scene") == "night"; plain = ep.get("scene") in ("plain", "street")  # plain (C013): bare floor, no food; street (C022): outdoor lane
+    bg = (street() if ep.get("scene") == "street" else room()) + (NIGHT_WIN if night else ""); dk = "" if plain else prayer_mat() if prayer else bistar() if night else dastarkhwan()
     fd = "" if (prayer or night or plain) else food(AX, DX)
     ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "image2pipe", "-framerate", str(FPS), "-i", "-",
                            "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", os.path.join(work, "video.mp4")],
@@ -728,9 +760,9 @@ def build(ep_path, out):
                     over += f'<text x="{e(110 + 60 * math.sin(j * 2.3 + ph * 2))}" y="{e(1600 - ph * 330)}" font-size="{e(46 + 26 * ph)}" opacity="{e(1 - ph)}" text-anchor="middle" fill="#e63950" stroke="#2b1d14" stroke-width="2" font-family="DejaVu Sans">♥</text>'
             L["_front"] = front
         elif act == "tidy":  # C014: mode messy (scraps pop onto the floor, Dada asks to clean) / clean (Ali throws them in the bin) / wash (soap bubbles)
-            mode = L.get("mode", "messy"); front = ""
+            mode = L.get("mode", "messy"); front = ""; SC = [tuple(x) for x in ep.get("scraps", SCRAPS)]
             if mode == "messy":
-                for j, (sx, sy, kd, rt) in enumerate(SCRAPS):
+                for j, (sx, sy, kd, rt) in enumerate(SC):
                     p = pop(starts[k] + L["d"] * (0.08 + 0.09 * j), tt)
                     if p: front += scrap(sx, sy + 4 * math.sin(tt * 4 + j), kd, rt + 6 * math.sin(tt * 3 + j), p)
                 A["look"] = -0.5; A["mouth"] = 0; A["bob"] = 3 * math.sin(tt * 5)
@@ -743,13 +775,13 @@ def build(ep_path, out):
                     if p: over += (f'<g transform="translate({e(bx)},700) scale({e(p)})"><rect x="{-bw/2}" y="-80" width="{bw}" height="150" rx="75" fill="#ffffff" stroke="#2b1d14" stroke-width="8"/>'
                                    + text(0, 20, bt, fs, "#1d5fa8", 800, sw=0) + "</g>")
                 else:
-                    for j, (sx, sy, kd, rt) in enumerate(SCRAPS[:3]):
+                    for j, (sx, sy, kd, rt) in enumerate(SC[:3]):
                         p = pop(starts[k] + L["d"] * (0.1 + 0.09 * j), tt)
                         if p: over += f'<g transform="translate({e(sx)},{e(sy - 90)}) scale({e(p)})">' + text(0, 0, "!", 70, "#e62117", 800, sw=6) + "</g>"
             elif mode == "clean":
-                t0, t1 = L["d"] * 0.12, L["d"] * 0.85; n = len(SCRAPS); seg = (t1 - t0) / n
+                t0, t1 = L["d"] * 0.12, L["d"] * 0.85; n = len(SC); seg = (t1 - t0) / n
                 pb = pop(starts[k], tt); lid = 0.0
-                for j, (sx, sy, kd, rt) in enumerate(SCRAPS):
+                for j, (sx, sy, kd, rt) in enumerate(SC):
                     u = (lt - t0 - j * seg) / (seg * 0.9)
                     if u <= 0: front += scrap(sx, sy, kd, rt)
                     elif u < 1:
