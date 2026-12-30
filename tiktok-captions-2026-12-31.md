@@ -1,0 +1,29 @@
+# TikTok captions 2026-12-31
+
+## Afroz Merchant TikTok inbox
+1. Saanvla Rang (AS037)
+
+```
+"Hina pyaari hai, bas rang thoda daba hua hai…" Yeh ek jumla, aur saari zindagi ka dard 💔
+
+#afrozmerchant #urdu #pakistan #karachi #fyp #foryou #sabaq #saanvlarang
+```
+
+## Mushtari Gemstone TikTok inbox
+1. Neela Emerald-Cut (GC11)
+
+```
+Neela rang, saaf cut 💙 Mushtari Gems: Neela Emerald-Cut Pathar
+DM ya WhatsApp: 0325-1556666
+
+#mushtarigems #gemstone #karachi #pakistan #fyp #foryou #bluegemstone
+```
+
+2. Bartan aur Sabun (GN004)
+
+```
+Bartan dhote waqt angoothi pehni rehti hai? 🍽️💍 Kuch pattharon ke liye yeh nuqsaan deh ho sakta hai!
+DM ya WhatsApp: 0325-1556666
+
+#mushtarigems #gemstone #karachi #pakistan #fyp #foryou #jewellerycare
+```
