@@ -2696,7 +2696,7 @@ function manzilAP(dt) {
   axes();
   const e = AP.end, V = S.vel.length(), Vi = V * Math.sqrt(sigma(S.pos.y)), vs = S.vel.y, pitch = pitchA(), bank = bankA(), hdg = headA();
   let tx = e.fx, tz = e.fz, extra = 0;
-  if (AP.leg === 'if') { tx = e.ix; tz = e.iz; extra = 14000; if (Math.hypot(tx - S.pos.x, tz - S.pos.z) < 2500) AP.leg = 'faf'; }
+  if (AP.leg === 'if') { tx = e.ix; tz = e.iz; extra = 14000; if (Math.hypot(tx - S.pos.x, tz - S.pos.z) < 2500) { AP.leg = 'faf'; tx = e.fx; tz = e.fz; extra = 0; } }
   const dR = Math.hypot(tx - S.pos.x, tz - S.pos.z), dF = dR + extra;
   if (AP.leg === 'faf' && (dR < 1800 || (tx - S.pos.x) * e.dx + (tz - S.pos.z) * e.dz < 0)) { apDone(); return { pitch: 0, roll: 0, yaw: 0 }; }
   let ahead = 0; { const vx = S.vel.x / (V || 1), vz = S.vel.z / (V || 1); for (const d of [800, 2000, 4000, 7000]) ahead = Math.max(ahead, meshH(S.pos.x + vx * d, S.pos.z + vz * d)); }
@@ -3044,7 +3044,7 @@ function previewTick(dt) {
   document.querySelectorAll('#planes button').forEach(b => { const st = PV.strips[b.dataset.p]; if (!st) return; const c = b.firstChild.getContext('2d'), f = b.dataset.p === planeKind ? PV.f : 0; if (b._f === f) return; b._f = f; c.clearRect(0, 0, PV.w, PV.h); c.drawImage(st, f * PV.w, 0, PV.w, PV.h, 0, 0, PV.w, PV.h); });
 }
 // test hook: all five planes side by side on the apron
-window.__pk = { land: (n, d) => { const a = AIRP.find(q => q.n === n), e = rwyEnd(a, a.x - a.dx * 1e5, a.z - a.dz * 1e5); d = d || 250; placeAir(e.tx + e.dx * d, e.y + K.gearH + 2, e.tz + e.dz * d, e.psi, K.vapp, -1.2 * DEG, 2, true); S.thr = 0; syncThr(); camInit = true; }, mis: () => ({ ...MS, apt: MS.apt && MS.apt.n, prevPos: 0, cash: CASH, ap: AP.on, ph: AP.ph }), LL: (lo, la) => LL(lo, la), hdg0: HDG0 / DEG, force: () => { pkUpdate(true); pkUpdate(true); townUpdate(0, true); }, stat: () => ({ ...pkStat, far: cam.far, near: cam.near, fog: scene.fog.density, towns: TOWNS.size, calls: R.info.render.calls, tris: R.info.render.triangles }), h: (lo, la) => pkHgt((lo - LON0) * GKX, (LAT0 - la) * GKZ), apt: APT.map(a => [a.n, Math.round(a.e0), Math.round(a.y)]) };
+window.__pk = { land: (n, d) => { const a = AIRP.find(q => q.n === n), e = rwyEnd(a, a.x - a.dx * 1e5, a.z - a.dz * 1e5); d = d || 250; placeAir(e.tx + e.dx * d, e.y + K.gearH + 2, e.tz + e.dz * d, e.psi, K.vapp, -1.2 * DEG, 2, true); S.thr = 0; syncThr(); camInit = true; }, mis: () => ({ ...MS, apt: MS.apt && MS.apt.n, prevPos: 0, cash: CASH, ap: AP.on, ph: AP.ph, leg: AP.leg, end: AP.end && [AP.end.tx, AP.end.tz, AP.end.fx, AP.end.fz, AP.end.ix, AP.end.iz, AP.end.dx, AP.end.dz].map(Math.round), pos: [S.pos.x, S.pos.z].map(Math.round) }), LL: (lo, la) => LL(lo, la), hdg0: HDG0 / DEG, force: () => { pkUpdate(true); pkUpdate(true); townUpdate(0, true); }, stat: () => ({ ...pkStat, far: cam.far, near: cam.near, fog: scene.fog.density, towns: TOWNS.size, calls: R.info.render.calls, tris: R.info.render.triangles }), h: (lo, la) => pkHgt((lo - LON0) * GKX, (LAT0 - la) * GKZ), apt: APT.map(a => [a.n, Math.round(a.e0), Math.round(a.y)]) };
 window.__lmk = () => Object.fromEntries(LMK.map(l => [l.n, [Math.round(l.x), Math.round(l.z)]]));
 window.__models = () => Object.fromEntries(Object.entries(MODELS).map(([k, m]) => [k, m.tris]));
 window.__lineup = () => {

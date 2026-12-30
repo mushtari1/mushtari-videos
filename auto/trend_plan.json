@@ -174,12 +174,14 @@
      "own_youtube": "not re-read today (no Windsor in this run); last notes: Qasas and Jumma lead, sabaq stories low",
      "choice": "Poor parent / rich child shame is hot this week and fits our first-person Abbu sabaq format; new topic (not heater, jahez, garam paani, behen ka hissa, dost ka qarz, yateem ka hissa, signal wala bachcha, tankhwah); original story, no people shown"
     },
-    "status": "rendered",
+    "status": "posted",
     "talaffuz": "all 12 lines ok (line 7 took 3 takes); 3 lines shortened so the voice is never sped up (no 'voice fitted')",
     "gate": "GATE OK 95% (Whisper small skipped half of the Quran line under music; Whisper medium heard the full line in the final mix)",
     "sheet": "checked 12 frames, no people, hands or faces; bus picture redone (sd-turbo put fake writing on the bus) as a night highway; Quran picture swapped to the plain closed Quran on rehal",
     "youtube_text": "auto/trend/TY004-youtube.txt",
-    "budget_note": "ElevenLabs 14,200 of 16,000 used before this render; voice only (Laksh), pictures free sd-turbo, music reused calm.mp3"
+    "budget_note": "ElevenLabs 14,200 of 16,000 used before this render; voice only (Laksh), pictures free sd-turbo, music reused calm.mp3",
+    "yt_video_id": "P1JKgMuKJ9g",
+    "youtube_url": "https://www.youtube.com/watch?v=P1JKgMuKJ9g"
    }
   }
  ],
