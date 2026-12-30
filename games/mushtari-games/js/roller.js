@@ -152,7 +152,7 @@
     // gem counter
     c.fillStyle = 'rgba(0,0,0,.28)'; rr(c, 12, MG.top + 4, 86, 32, 16); c.fill(); c.fillStyle = '#19e6c8'; c.beginPath(); c.moveTo(30, MG.top + 10); c.lineTo(38, MG.top + 20); c.lineTo(30, MG.top + 30); c.lineTo(22, MG.top + 20); c.fill(); txt(c, String(gems), 62, MG.top + 20, 16, '#fff', 'center', 900);
     UI.btn(c, 'tilt', W - 112, MG.top + 2, 100, 36, tiltOn ? 'Tilt: ON' : 'Tilt: OFF', { ghost: !tiltOn, px: 13, r: 18 });
-    if (tStart < 4 && !dead) { c.globalAlpha = Math.min(1, (4 - tStart)); txt(c, tiltOn ? 'Phone jhukao: left / right' : 'Ungli ghasito: left / right', W / 2, H * .3, 18, '#fff', 'center', 900); txt(c, 'Tap karo: JUMP', W / 2, H * .3 + 28, 16, '#ffe14d', 'center', 900); c.globalAlpha = 1; }
+    if (tStart < 4 && !dead) { c.globalAlpha = Math.min(1, (4 - tStart)); c.fillStyle = 'rgba(10,20,50,.55)'; rr(c, W / 2 - 150, H * .3 - 22, 300, 66, 18); c.fill(); txt(c, tiltOn ? 'Phone jhukao: left / right' : 'Ungli ghasito: left / right', W / 2, H * .3, 18, '#fff', 'center', 900); txt(c, 'Tap karo: JUMP', W / 2, H * .3 + 28, 16, '#ffe14d', 'center', 900); c.globalAlpha = 1; }
   }
   function onTilt(e) { if (e.gamma !== null) tilt = e.gamma; }
   window.addEventListener('deviceorientation', onTilt);

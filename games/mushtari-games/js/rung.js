@@ -63,7 +63,6 @@
   function endHand(winT, court) {
     const gain = court ? 3 : 1; pts[winT] += gain; handWin = winT; handOver = true; phase = 'handEnd';
     if (winT === 0) { MG.add(court ? 400 : 100); MG.add(tricks[0] * 10); if (court) { courtT = 2.5; SFX.win(); MG.parts.confetti(120); } else SFX.good(); } else SFX.bad();
-    MG.pop(court ? 'COURT!!' : (winT === 0 ? 'Haath jeet liya!' : 'Haath haar gaye'), winT === 0 ? '#7dff8a' : '#ff8a7a', 32);
     info();
     if (pts[0] >= target || pts[1] >= target) { const win = pts[0] >= target; if (win) MG.add(500); MG.over({ win, title: win ? 'Match jeet liya!' : 'Match haar gaye', sub: 'Mushtari Rung', lines: [['Hum (Aap + Saathi)', pts[0]], ['Woh (Computer 1 + 2)', pts[1]], ['Haath khele', handNo]], delay: 1800 }); }
   }
@@ -126,7 +125,7 @@
     for (let p = 1; p < 4; p++) { const h = hands[p], s = seatPos(p); const n = h.length; h.forEach((cd, i) => { if (cd.delay > 0) return; const off = (i - (n - 1) / 2) * 6; c.save(); if (p === 2) { c.translate(cd.x + off - bw / 2 + 50, cd.y - bh / 2); } else { c.translate(cd.x - bw / 2 + (p === 1 ? 26 : -26), cd.y + off * .9 - bh / 2 + 4); } CARDS.draw(c, cd, 0, 0, bw, bh, false); c.restore(); }); }
     for (let p = 1; p < 4; p++) avatar(c, p, t);
     // pile / trick in the middle
-    if (variant === 'sar' && pile > 0) { for (let i = 0; i < Math.min(pile, 6); i++) CARDS.draw(c, { r: 1, s: 0 }, W / 2 - 15 + i * 2, H * .44 - 21 - i * 2, 30, 42, false); txt(c, 'Sar pile: ' + pile, W / 2, H * .44 + 36, 11, '#ffd75a', 'center', 900); }
+    if (variant === 'sar' && pile > 0) { const px = W - 112, py = MG.top + 150; c.fillStyle = 'rgba(0,0,0,.4)'; rr(c, px, py, 102, 40, 12); c.fill(); for (let i = 0; i < Math.min(pile, 5); i++) CARDS.draw(c, { r: 1, s: 0 }, px + 8 + i * 2, py + 6 - i, 20, 28, false); txt(c, 'Sar pile ' + pile, px + 64, py + 20, 12, '#ffd75a', 'center', 900); }
     trick.forEach(tk => CARDS.draw(c, tk.c, tk.c.x, tk.c.y, cw, ch, true));
     flying.forEach(cd => { const d = Math.hypot(cd.x + cw / 2 - cd.tx, cd.y + ch / 2 - cd.ty); if (d > 40) CARDS.draw(c, cd, cd.x, cd.y, cw * .8, ch * .8, true); });
     // your hand
