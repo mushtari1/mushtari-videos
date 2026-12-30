@@ -174,10 +174,16 @@
    "name": "Neela Emerald-Cut Pathar",
    "hook": "Neela rang, saaf cut",
    "clip": "gems/raw/1000470651.mp4",
-   "status": "rendered",
+   "status": "posted",
    "file": "gems/collection/GC11-neela-emerald-cut.mp4",
    "story_image": "gems/collection/GC11-story.jpg",
-   "duration": 21.3
+   "duration": 21.3,
+   "posted_date": "2026-12-30",
+   "ig_media_id": "17984289057148981",
+   "ig_first_comment_id": "18079963253786289",
+   "ig_story_id": "18676554898016407",
+   "ig_story_file": "stories/new/2026-12-30-gems-GC11-neela-emerald-cut.mp4",
+   "yt_video_id": "VLpw3GB7v-o"
   },
   {
    "id": "GC12",
