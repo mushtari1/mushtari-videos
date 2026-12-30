@@ -107,6 +107,7 @@
     combo++; comboT = .28; info();
   }
   function gameOver() { if (dead) return; dead = true; MG.over({ title: 'Khel Khatam', sub: 'Phal Kaato', lines: [['Kaate gaye phal', slicedCount], ['Wave', wave]], delay: 1100 }); }
+  if (/test=1/.test(location.search)) window.__fruits = () => fruits.filter(f => !(f.delay > 0)).map(f => ({ x: f.x, y: f.y, vy: f.vy, k: f.k }));
   function update(dt) {
     tut += dt;
     if (!dead) { waveT -= dt; if (waveT <= 0 && fruits.filter(f => !f.dead).length < 3) nextWave(); }

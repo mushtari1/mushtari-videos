@@ -10,7 +10,7 @@
   const val = c => c.r === 1 ? 14 : c.r;
   const nextP = i => (i + 3) % 4; // play goes to the right (counter-clockwise): S -> E -> N -> W
   const team = p => p % 2;
-  let phase, variant, target, dealer, chooser, trump, hands, trick, leader, turn, tricks, pile, lastWin, streakW, pts, played, actT, actFn, msg, msgT, handOver, cw, ch, flying, handNo, courtT, allSoFar, trickCards, sel;
+  let handWin = -1, phase, variant, target, dealer, chooser, trump, hands, trick, leader, turn, tricks, pile, lastWin, streakW, pts, played, actT, actFn, msg, msgT, handOver, cw, ch, flying, handNo, courtT, allSoFar, trickCards, sel;
   function start() { phase = 'setup'; variant = store.get('rung_var', 'seedha'); target = store.get('rung_target', 5); pts = [0, 0]; handNo = 0; dealer = rint(0, 3); MG.setInfo('Mushtari Rung: Court Piece'); layout(); msgT = 0; flying = []; }
   function layout() { cw = Math.min(62, Math.floor((W - 20) / 6.6)); ch = Math.round(cw * 1.42); }
   function info() { if (phase === 'setup') return; MG.setInfo(`Haath ${handNo}  ·  Points: Hum ${pts[0]} / Woh ${pts[1]}  ·  Target ${target}`); }
@@ -61,7 +61,7 @@
     if (allSoFar >= 0 && tricks[allSoFar] >= 7 && variant === 'seedha') say((allSoFar === 0 ? 'Hum' : 'Woh') + ' 7 jeet gaye: COURT ki koshish!');
   }
   function endHand(winT, court) {
-    const gain = court ? 3 : 1; pts[winT] += gain; handOver = true; phase = 'handEnd';
+    const gain = court ? 3 : 1; pts[winT] += gain; handWin = winT; handOver = true; phase = 'handEnd';
     if (winT === 0) { MG.add(court ? 400 : 100); MG.add(tricks[0] * 10); if (court) { courtT = 2.5; SFX.win(); MG.parts.confetti(120); } else SFX.good(); } else SFX.bad();
     MG.pop(court ? 'COURT!!' : (winT === 0 ? 'Haath jeet liya!' : 'Haath haar gaye'), winT === 0 ? '#7dff8a' : '#ff8a7a', 32);
     info();
@@ -140,14 +140,14 @@
     txt(c, 'Hum ' + tricks[0], W - 86, MG.top + 125, 13, '#7dff8a', 'center', 900); txt(c, 'Woh ' + tricks[1], W - 36, MG.top + 125, 13, '#ff8a7a', 'center', 900);
     // trump choice
     if (phase === 'trump' && chooser === 0) {
-      c.fillStyle = 'rgba(0,0,0,.6)'; rr(c, 16, H * .3, W - 32, 150, 18); c.fill(); txt(c, 'Rung chuno (apne 5 patte dekh kar)', W / 2, H * .3 + 22, 14, '#ffe14d', 'center', 900);
-      const bw2 = (W - 72) / 4; for (let s = 0; s < 4; s++) { const x = 28 + s * (bw2 + 5.3), y = H * .3 + 44; UI.btn(c, 't:' + s, x, y, bw2, 86, '', { ghost: true, r: 14 }); c.fillStyle = '#fff'; c.beginPath(); c.arc(x + bw2 / 2, y + 34, 22, 0, TAU); c.fill(); CARDS.suit(c, s, x + bw2 / 2, y + 34, 14); txt(c, CARDS.SUITNAME[s], x + bw2 / 2, y + 70, 12, '#fff', 'center', 900); txt(c, hands[0].filter(k => k.s === s).length + ' patte', x + bw2 / 2, y + 96, 10, 'rgba(255,255,255,.7)', 'center', 700); }
+      c.fillStyle = 'rgba(0,0,0,.6)'; rr(c, 16, H * .21, W - 32, 150, 18); c.fill(); txt(c, 'Rung chuno (apne 5 patte dekh kar)', W / 2, H * .21 + 22, 14, '#ffe14d', 'center', 900);
+      const bw2 = (W - 72) / 4; for (let s = 0; s < 4; s++) { const x = 28 + s * (bw2 + 5.3), y = H * .21 + 44; UI.btn(c, 't:' + s, x, y, bw2, 86, '', { ghost: true, r: 14 }); c.fillStyle = '#fff'; c.beginPath(); c.arc(x + bw2 / 2, y + 34, 22, 0, TAU); c.fill(); CARDS.suit(c, s, x + bw2 / 2, y + 34, 14); txt(c, CARDS.SUITNAME[s], x + bw2 / 2, y + 70, 12, '#fff', 'center', 900); txt(c, hands[0].filter(k => k.s === s).length + ' patte', x + bw2 / 2, y + 96, 10, 'rgba(255,255,255,.7)', 'center', 700); }
     } else if (phase === 'trump') txt(c, NAMES[chooser] + ' rung chun raha hai...', W / 2, H * .44, 15, '#fff', 'center', 900);
     if (phase === 'play' && turn === 0 && !trick.length && hands[0].length === 13) txt(c, 'Aap ki baari: patta tap karo', W / 2, H * .44 + ch, 13, '#ffe14d', 'center', 900);
     else if (phase === 'play' && turn === 0) txt(c, 'Aap ki baari', W / 2, H - MG.bottom - ch - 46, 13, '#ffe14d', 'center', 900);
     if (msgT > 0 && msg) { c.globalAlpha = Math.min(1, msgT * 3); c.fillStyle = 'rgba(0,0,0,.6)'; rr(c, W / 2 - 140, H * .44 + ch * .95 + 18, 280, 30, 15); c.fill(); txt(c, msg, W / 2, H * .44 + ch * .95 + 33, 12, '#fff'); c.globalAlpha = 1; }
     if (phase === 'handEnd' && state === 'game') {
-      c.fillStyle = 'rgba(0,0,0,.7)'; rr(c, 30, H * .3, W - 60, 190, 20); c.fill(); const won = tricks[0] > tricks[1] || tricks[0] >= 7;
+      c.fillStyle = 'rgba(0,0,0,.7)'; rr(c, 30, H * .3, W - 60, 190, 20); c.fill(); const won = handWin === 0;
       txt(c, courtT > 0 ? 'COURT!' : (won ? 'Haath jeet liya!' : 'Haath haar gaye'), W / 2, H * .3 + 34, 24, won ? '#7dff8a' : '#ff8a7a', 'center', 900);
       txt(c, `Tricks: Hum ${tricks[0]}  ·  Woh ${tricks[1]}`, W / 2, H * .3 + 70, 14, '#fff', 'center', 800);
       txt(c, `Match points: Hum ${pts[0]}  ·  Woh ${pts[1]}  (target ${target})`, W / 2, H * .3 + 96, 12, 'rgba(255,255,255,.8)', 'center', 700);
@@ -190,7 +190,7 @@
       const cx = w / 2, cy = h / 2 + 6, cw2 = 34, ch2 = 48;
       [[0, 1], [1, 13], [2, 12], [3, 11]].forEach(([p, r], i) => { const k = clamp((t * 1.2 - i * .3) % 3, 0, 1); const sx = [cx, 0, cx, w][p], sy = [h + 20, cy, -20, cy][p], tx = [cx, cx - 26, cx, cx + 26][p], ty = [cy + 16, cy, cy - 16, cy][p];
         const x = lerp(sx, tx, Math.min(1, k * 1.5)), y = lerp(sy, ty, Math.min(1, k * 1.5)); c.save(); c.translate(x, y); c.rotate((p - 1.5) * .15); CARDS.draw(c, { r, s: [1, 1, 1, 0][p] }, -cw2 / 2, -ch2 / 2, cw2, ch2, true); c.restore(); });
-      c.fillStyle = 'rgba(0,0,0,.35)'; rr(c, 8, 8, 52, 22, 11); c.fill(); CARDS.suit(c, 0, 22, 19, 7, '#fff'); txt(c, 'RUNG', 42, 19.5, 9, '#ffd75a', 'center', 900);
+      c.fillStyle = 'rgba(0,0,0,.35)'; rr(c, w - 62, 8, 54, 22, 11); c.fill(); CARDS.suit(c, 0, w - 48, 19, 7, '#fff'); txt(c, 'RUNG', w - 28, 19.5, 9, '#ffd75a', 'center', 900);
     }
   });
 })();

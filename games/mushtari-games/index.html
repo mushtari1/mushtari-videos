@@ -386,10 +386,9 @@ function drawMenu(t) {
   mctx.setTransform(DPR, 0, 0, DPR, 0, 0); mctx.clearRect(0, 0, W, H);
   for (const s of stars) { mctx.globalAlpha = .25 + .6 * Math.abs(Math.sin(t * s.s + s.x * 9)); mctx.fillStyle = '#fff'; mctx.beginPath(); mctx.arc(s.x * W, s.y * H, s.r, 0, TAU); mctx.fill(); }
   mctx.globalAlpha = 1;
-  const sc = $('menu').scrollTop;
   for (const p of previews) {
     if (!p.w) { const r = p.cv.getBoundingClientRect(); if (!r.width) continue; p.w = r.width; p.h = r.height; p.cv.width = Math.round(r.width * DPR); p.cv.height = Math.round(r.height * DPR); }
-    const top = p.cv.parentNode.offsetTop + $('grid').offsetTop - sc; if (top > H || top + 210 < 0) continue;
+    const top = p.cv.getBoundingClientRect().top; if (top > H || top + p.h < 0) continue;
     const c = p.cv.getContext('2d'); c.setTransform(DPR, 0, 0, DPR, 0, 0); c.clearRect(0, 0, p.w, p.h);
     c.save(); try { p.g.preview(c, p.w, p.h, t); } catch (e) { console.error(e); } c.restore();
   }

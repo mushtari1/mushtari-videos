@@ -60,6 +60,7 @@
     if (!tray.some(t => t && anyFit(t))) { dead = true; MG.over({ title: 'Jagah khatam!', sub: 'Koi tukra fit nahi hota', lines: [['Lines saaf', clears], ['Tukre rakhe', placedN]], delay: 1000 }); }
   }
   function trayRect(i) { const w = W / 3; return { x: i * w, y: trayY - 10, w, h: cs * 3.2 }; }
+  if (/test=1/.test(location.search)) window.__blocks = () => ({ tray: tray.map(p => !!p), placed: placedN, clears, dead, trayY, cs, gx, gy });
   function update(dt) { tut += dt; for (const a of anim) a.t += dt; anim = anim.filter(a => a.t < .45); if (tray) tray.forEach(p => { if (p && p.pop > 0) p.pop = Math.max(0, p.pop - dt * 3); }); }
   function ghostPos() { if (!drag) return null; const p = tray[drag.i]; const px = drag.x - p.w * cs / 2, py = drag.y - drag.lift - p.h * cs / 2; const cx = Math.round((px - gx) / cs), cy = Math.round((py - gy) / cs); return { cx, cy, ok: fits(p, cx, cy), px, py }; }
   function draw(c, t) {
