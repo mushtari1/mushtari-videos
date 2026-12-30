@@ -1,0 +1,51 @@
+{
+ "video": "wafa/021-yaad-musafir.mp4",
+ "sha256": "76faf929a7ee40ebb30b2c397522c946533208229352ab47a4c8931111dda46b",
+ "checked_at": "2026-12-30T11:54:32Z",
+ "script": "auto/wafa/021-yaad-musafir.json",
+ "problems": [],
+ "tech": {
+  "duration": 13.7,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 5.3,
+  "problems": [],
+  "mean_db": -17.8,
+  "silent_gaps": []
+ },
+ "heard": {
+  "small": "تیری یاد بھی اجب مسافر ہے، بن پوچھے ہر شام آجاتی ہے، میں نے سارے چراک پجاہ بھی دیئے، مشتری دل کا دیا جلتا رہا۔"
+ },
+ "word_score": 0.962,
+ "lines": [
+  {
+   "line": 0,
+   "score": 1.0,
+   "text": "تیری یاد بھی عجب مسافر ہے",
+   "words": []
+  },
+  {
+   "line": 1,
+   "score": 1.0,
+   "text": "بن پوچھے ہر شام آ جاتی ہے",
+   "words": []
+  },
+  {
+   "line": 2,
+   "score": 0.86,
+   "text": "میں نے سارے چراغ بجھا بھی دیے",
+   "words": [
+    "بجا -> پجاہ"
+   ]
+  },
+  {
+   "line": 3,
+   "score": 1.0,
+   "text": "مشتری، دل کا دیا جلتا رہا",
+   "words": []
+  }
+ ],
+ "pass": true,
+ "seconds": 6
+}

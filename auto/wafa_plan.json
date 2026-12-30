@@ -374,6 +374,17 @@
    "youtube": "https://www.youtube.com/watch?v=PTPoSawZc9w",
    "fb_post": "107850922254910_1156128294097194",
    "fb_story": "5592063827685672"
+  },
+  {
+   "id": "021",
+   "topic": "یاد",
+   "status": "rendered",
+   "file": "wafa/021-yaad-musafir.mp4",
+   "script": "auto/wafa/021-yaad-musafir.json",
+   "duration": 13.7,
+   "rendered_date": "2026-12-30",
+   "slug": "yaad-musafir",
+   "note": "Original 2 ashaar (yaad, with the diya-of-hope image from the trend pick); Laksh voice; pictures free (sd-turbo rain window + reused diya picture), Gemini $0; RECHECK GATE OK 96%"
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "handle": "@mushtariewafa",
+ "topic": "یاد",
+ "caption_title": "Aaj ki shayari: Yaad Ek Musafir",
+ "short": true,
+ "music": "nasheed",
+ "ashaar": [
+  {
+   "m1": "تیری یاد بھی عجب مسافر ہے",
+   "m2": "بن پوچھے ہر شام آ جاتی ہے",
+   "img": "Rain drops streaking down a window glass at dusk, the blurred warm lights of a quiet street outside, an empty wooden chair beside the window, soft blue and amber light, gentle nostalgic mood. No people, no faces, no text, no logos.",
+   "fx": "rain",
+   "bg": "rain",
+   "m1_say": "تیری یاد بھی عجب مسافر ہے",
+   "m2_say": "بن پوچھے ہر شام آ جاتی ہے"
+  },
+  {
+   "m1": "میں نے سارے چراغ بجھا بھی دیے",
+   "m2": "مشتری، دل کا دیا جلتا رہا",
+   "img": "A small traditional round clay diya oil lamp with one warm flame, sitting on a wooden windowsill at night, heavy rain streaking the window glass behind it, cosy warm glow against dark blue storm, calm hopeful mood. No people, no faces, no text, no logos.",
+   "fx": "light",
+   "bg": "night",
+   "m1_say": "میں نے سارے چراغ بجھا بھی دیے",
+   "m2_say": "مشتری، دل کا دیا جلتا رہا"
+  }
+ ]
+}
