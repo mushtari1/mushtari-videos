@@ -408,7 +408,7 @@
     "Seerat Ibn Hisham",
     "Sahih Bukhari 3863-3865"
    ],
-   "notes": "Companions never shown.",
+   "notes": "Companions never shown. 2026-12-30 Fajr run: NOT posted. Upload gate BLOCKED: huggingface.co refused by this scheduled session's network settings, so Whisper could not download (recheck could not run). Hadith 3863-3865 re-read EN+UR and saved; they match the script. Status kept rendered; post after GATE: OK.",
    "status": "rendered",
    "file": "seerat/S017-hamza-umar-ka-islam.mp4",
    "script": "auto/seerat/S017-hamza-umar-ka-islam.json",
