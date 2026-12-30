@@ -9703,16 +9703,16 @@ const BLADEG = (() => {
     for (let i = 0; i < 6; i++) { const j = (i + 1) % 6; if (k === 1) tri(r0[i], r0[j], [0, 1, 0]); else { tri(r0[i], r0[j], r1[j]); tri(r0[i], r1[j], r1[i]); } } }
   const g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(P, 3)); g.computeVertexNormals(); return g;
 })();
-const CYL3 = new T.CylinderGeometry(1, 1, 1, 3, 1), CYL24 = new T.CylinderGeometry(1, 1, 1, 24, 1);
+const CYL3 = new T.CylinderGeometry(1, 1, 1, 3, 1), CYL24 = new T.CylinderGeometry(1, 1, 1, 24, 1), HALFD = new T.CircleGeometry(1, 16, 0, Math.PI);
 // one sword standing point up: pommel, wrapped grip, curved crossguard with knobbed ends, ricasso, long blade. M = world placement of the pommel foot
 function addSword(g, M, col, o) {
   const k = o.w / 1.4, gh = o.gh || 1.6 * k, gy = .55 * k + gh, put = (geo, m) => g.add(geo, M.clone().multiply(m), col, UVW), dk = tint(col, .9);
-  put(SPH, M4(0, .3 * k, 0, .42 * k, .34 * k, .42 * k));
+  put(SPH, M4(0, .3 * k, 0, .34 * k, .3 * k, .34 * k));
   put(CYL8, M4(0, .55 * k + gh / 2, 0, .2 * k, gh, .2 * k));
   for (let r = 1; r <= 3; r++) g.add(CYL8, M.clone().multiply(M4(0, .55 * k + gh * r / 4, 0, .25 * k, .09 * k, .25 * k)), dk, UVW);
   for (const sd of [-1, 1]) {
-    put(BOX, M4(sd * o.gw / 4, gy + .1 * k - .06 * k, 0, o.gw / 2, .32 * k, .5 * k, 0, 0, sd * -.1));
-    put(SPH, M4(sd * o.gw / 2, gy - .05 * k, 0, .3 * k, .3 * k, .3 * k));
+    put(BOX, M4(sd * o.gw / 4, gy + .04 * k, 0, o.gw / 2, .46 * k, .56 * k, 0, 0, sd * -.08));
+    put(SPH, M4(sd * o.gw / 2, gy - .08 * k, 0, .24 * k, .3 * k, .3 * k));
   }
   put(BOX, M4(0, gy + .25 * k, 0, .62 * k, .5 * k, .62 * k));
   put(BOX, M4(0, gy + .7 * k, 0, o.w * .92, .5 * k, o.t * 1.15));
@@ -9731,7 +9731,7 @@ function plaqueTex(t) { return textTex([t], 512, 128, '#123d2a', '#e8d38a', 'bol
   for (let k = 0; k < 3; k++) {
     const a = k / 3 * Math.PI * 2 + .3, x = cx + Math.sin(a) * 1.9, z = cz + Math.cos(a) * 1.9;
     const M = M4(x, 1.5, z, 1, 1, 1, a + Math.PI / 2, 0, 0).multiply(M4(0, 0, 0, 1, 1, 1, 0, 0, 0)).multiply(new T.Matrix4().makeRotationX(-.035));
-    addSword(g, M, wh, { w: 1.45, t: .42, gw: 3.7, L: 15.2, gh: 2.0 });
+    addSword(g, M, wh, { w: 1.65, t: .48, gw: 3.4, L: 15.2, gh: 1.7 });
     addColl(rectFP(x - 1, z - 1, x + 1, z + 1), 19, 'monument');
     const pq = new T.Mesh(new T.PlaneGeometry(2.2, .55), new T.MeshStandardMaterial({ map: plaqueTex(words[k]), roughness: .4 }));
     const px = cx + Math.sin(a + Math.PI / 3) * 4.03, pz = cz + Math.cos(a + Math.PI / 3) * 4.03; pq.position.set(px, 1.15, pz); pq.rotation.y = a + Math.PI / 3; pq.userData.k = 1; scene.add(pq); LANDM.push(pq);
@@ -13948,7 +13948,10 @@ const HELIPADS = [];
 {
   const g = new GB(), asph = L3('#3d3f43'), conc = L3('#b8b4aa'), white = L3('#f2f2ee'), yel = L3('#e8c020');
   const slab = (a0, a1, b0, b1, y, col) => { const p = [APT.P(a0, b0), APT.P(a1, b0), APT.P(a1, b1), APT.P(a0, b1)]; g.quadUp([p[0][0], y, p[0][1]], [p[1][0], y, p[1][1]], [p[2][0], y, p[2][1]], [p[3][0], y, p[3][1]], () => [(PW[0] + PW[2]) / 2, (PW[1] + PW[3]) / 2], col); };
+  { const gc = [L3('#8e8a58'), L3('#98935f'), L3('#84874f')];   // dry grass verges, mown in bands, instead of bare sand
+    for (let a = -APT.L - 240, k = 0; a < APT.L + 240; a += 80, k++) { slab(a, a + 80, -420, -327, .035, gc[k % 3]); slab(a, a + 80, -283, 140, .035, gc[(k + 1) % 3]); } }
   slab(-APT.L, APT.L, -APT.W, APT.W, .06, asph);
+  for (const s of [-1, 1]) slab(-APT.L, APT.L, s * APT.W, s * (APT.W + 7), .05, L3('#6e6c64'));   // paved shoulders
   slab(-1580, 1620, -327, -283, .06, asph); for (let a = -1500; a < 1540; a += 50) slab(a, a + 28, -305.5, -304.5, .075, white);   // the second, parallel runway (OSM way 105577132)
   for (const a of [-1200, 0, 1200]) slab(a - 10, a + 10, -283, -APT.W, .05, asph);
   for (let a = -APT.L + 90; a < APT.L - 90; a += 50) slab(a, a + 28, -.5, .5, .075, white);                         // centreline
@@ -13976,19 +13979,33 @@ const HELIPADS = [];
     // in this frame +b points towards the apron's opposite side; apron side is b < 0 (APT.n points away from the runway, so flip)
     const ab = F.P(0, 1), sgn = ((ab[0] - F.x) * APT.n[0] + (ab[1] - F.z) * APT.n[1]) > 0 ? 1 : -1;   // +1: F's +b points away from the runway
     const B = b => b * sgn;   // b measured away from the runway
-    F.box(t, 0, B(0), 9, 380, 18, 60, wh);                                       // main hall
-    for (const s of [-1, 1]) { F.box(t, 0, B(s * 30.2), 8, 372, 11, .4, gl); for (let a = -186; a <= 186; a += 6) F.box(t, a, B(s * 30.4), 8, .3, 11, .3, gr); }   // glass fronts with mullions
-    F.box(t, 0, B(0), 18.6, 392, 1.2, 74, gr); F.box(t, 0, B(-34), 15, 392, .5, 10, wh);   // roof and apron-side canopy
-    for (let a = -150; a <= 150; a += 50) F.box(t, a, B(5), 21, 14, 4, 12, dk);           // roof plant
+    // long white hall under a row of barrel vaults (the real terminal's repeated arched roof), glass below and in every arch
+    const roofW = L3('#f6f6f3'), NM = 15, MW = 380 / NM;
+    F.box(t, 0, B(0), 5, 380, 10, 58, wh);                                       // hall body up to the springing line
+    for (const s of [-1, 1]) { F.box(t, 0, B(s * 29.6), 5.2, 376, 9.4, .4, gl); for (let a = -188; a <= 188; a += 4.2) F.box(t, a, B(s * 29.8), 5.2, .22, 9.4, .25, gr); }   // glass fronts with mullions
+    for (let m = 0; m < NM; m++) {
+      const a0 = -190 + (m + .5) * MW, NS = 10;
+      for (let k = 0; k < NS; k++) { const t0 = k / NS * Math.PI, t1 = (k + 1) / NS * Math.PI, x0 = Math.cos(t0) * MW / 2, y0 = Math.sin(t0) * 7, x1 = Math.cos(t1) * MW / 2, y1 = Math.sin(t1) * 7;
+        F.box(t, a0 + (x0 + x1) / 2, B(0), 10.2 + (y0 + y1) / 2, Math.hypot(x1 - x0, y1 - y0) + .25, .55, 64, roofW, 0, Math.atan2(y1 - y0, x1 - x0)); }
+      for (const s of [-1, 1]) { const p = F.P(a0, B(s * 31.6)); t.add(HALFD, M4(p[0], 10.1, p[1], MW / 2 - .5, 6.6, 1, F.RY + (B(s) > 0 ? 0 : Math.PI)), gl, UVW);
+        for (let q = -2; q <= 2; q++) F.box(t, a0 + q * MW / 6, B(s * 31.7), 10.1 + 3.2 * Math.sqrt(1 - (q / 3) ** 2), .25, 6.4 * Math.sqrt(1 - (q / 3) ** 2), .2, gr);   // arch mullions
+        F.box(t, a0 - MW / 2, B(s * 31.9), 8.6, 1.3, 17.2, 1.6, wh); if (m === NM - 1) F.box(t, a0 + MW / 2, B(s * 31.9), 8.6, 1.3, 17.2, 1.6, wh); }   // piers between the vaults
+    }
+    F.box(t, 0, B(-36), 9.6, 384, .5, 9, wh);                                    // apron-side canopy
+    // landside: drop-off canopy on slender columns, raised kerb, forecourt lanes
+    F.box(t, 0, B(39), 7.6, 360, .6, 14, wh); for (let a = -176; a <= 176; a += 16) F.box(t, a, B(45), 3.8, .45, 7.6, .45, gr);
+    F.box(t, 0, B(38.5), .14, 370, .28, 13, L3('#c8c4ba')); F.box(t, 0, B(45.2), .16, 370, .32, .4, L3('#e8e4da'));
+    F.box(t, 0, B(53), .065, 380, .05, 15, L3('#3d3f43')); for (let a = -186; a <= 186; a += 9) F.box(t, a, B(53), .095, 4.5, .02, .25, L3('#f2f2ee'));
+    for (let a = -180; a <= 180; a += 4) F.box(t, a, B(45.6), .5, .2, .9, .2, L3('#5a5e62'));   // bollards
     for (const a of APT_GATES) { const la = a - 780; F.box(t, la, B(-30 - 26), 5.2, 3.2, 3.4, 52, L3('#c9ccd0')); F.box(t, la, B(-30 - 50), 2.6, .6, 5.2, .6, gr); F.box(t, la, B(-30 - 52), 5.2, 4, 3.8, 3, L3('#b8bcc0')); }
     // control tower at the east end
     F.cyl(t, CYL12, 215, B(-10), 24, 3.2, 48, 3.2, wh); F.cyl(t, CYL12, 215, B(-10), 50, 7.5, 6, 7.5, gl); F.cyl(t, CYL12, 215, B(-10), 53.6, 8.4, 1.2, 8.4, wh); F.cyl(t, CYL8, 215, B(-10), 57, .2, 6, .2, dk);
     staticMesh(t, matB, true);
-    addColl(F.rect(-190, sgn > 0 ? -30 : -30, 190, 30), 18, 'terminal'); addColl(F.rect(211, B(-10) - 4, 219, B(-10) + 4), 55, 'tower');
+    addColl(F.rect(-190, sgn > 0 ? -30 : -30, 190, 30), 17, 'terminal'); addColl(F.rect(211, B(-10) - 4, 219, B(-10) + 4), 55, 'tower');
     // big signs: on the roof edge facing the apron and on the landside front, plus a gate sign at the approach road
-    const signM = new T.MeshLambertMaterial({ map: textTex(['JINNAH AIRPORT'], 1024, 128, '#123b6e', '#ffffff', 'bold 96px sans-serif'), emissive: new T.Color('#ffffff'), emissiveIntensity: .25 });
+    const signM = new T.MeshLambertMaterial({ map: textTex(['JINNAH INTERNATIONAL AIRPORT'], 2048, 160, '#123b6e', '#ffffff', 'bold 104px sans-serif'), emissive: new T.Color('#ffffff'), emissiveIntensity: .25 });
     APT.signM = signM;
-    for (const s of [-1, 1]) { const m = new T.Mesh(new T.PlaneGeometry(64, 8), signM), p = F.P(0, B(s * 31)); m.position.set(p[0], 23.4, p[1]); m.rotation.y = F.RY + (B(s) > 0 ? 0 : Math.PI); scene.add(m); LANDM.push(m); }
+    for (const s of [-1, 1]) { const m = new T.Mesh(new T.PlaneGeometry(90, 6.5), signM), p = F.P(0, B(s * 32.9)); m.position.set(p[0], 13.6, p[1]); m.rotation.y = F.RY + (B(s) > 0 ? 0 : Math.PI); scene.add(m); LANDM.push(m); }
     { const gs = new GB(), p0 = F.P(0, B(120)); for (const s of [-1, 1]) F.box(gs, s * 22, B(120), 6, 1.2, 12, 1.2, gr); F.box(gs, 0, B(120), 12.6, 47, 1.2, 1.6, dk); staticMesh(gs, matB, true);
       for (const s of [-1, 1]) { const m = new T.Mesh(new T.PlaneGeometry(44, 5.5), signM); const p = F.P(0, B(120 + s * .85)); m.position.set(p[0], 9.4, p[1]); m.rotation.y = F.RY + (B(s) > 0 ? 0 : Math.PI); scene.add(m); LANDM.push(m); }
       for (const s of [-1, 1]) addColl(F.rect(s * 22 - .6, B(120) - .6, s * 22 + .6, B(120) + .6), 12, 'sign'); }
@@ -14016,6 +14033,11 @@ const HELIPADS = [];
     addColl([APT.P(a - 15, b - 1 * nose), APT.P(a + 15, b - 1 * nose), APT.P(a + 15, b - 5 * nose), APT.P(a - 15, b - 5 * nose)], 3, 'wing');
   };
   for (const a of APT_GATES) liner(a, 428, 1);
+  { const sv = new GB(), ry = Math.atan2(APT.d[0], APT.d[1]), yl = L3('#e8b820'), gyc = L3('#8a9096'), wt = L3('#f0f0ec'), dkc = L3('#2a2c30');
+    APT_GATES.forEach((a, i) => { const tug = APT.P(a - 24, 452 - i * 3); sv.add(BOX, M4(tug[0], .8, tug[1], 1.6, 1.2, 2.8, ry), yl, PW); sv.add(BOX, M4(tug[0], 1.7, tug[1], 1.4, .6, 1.2, ry), dkc, PW);
+      for (let c = 1; c <= 3; c++) { const q = APT.P(a - 24 - c * 3.4 * APT.d[0] * 0, 452 - i * 3 + 0), p = [q[0] - APT.d[0] * c * 3.4, q[1] - APT.d[1] * c * 3.4]; sv.add(BOX, M4(p[0], .75, p[1], 1.5, 1.1, 2.6, ry + Math.PI / 2), gyc, PW); }
+      if (i % 2 === 0) { const f = APT.P(a + 26, 445); sv.add(BOX, M4(f[0], 1.3, f[1], 2.4, 2.2, 2.4, ry), wt, PW); const tk = APT.P(a + 26, 450.5); sv.add(CYL12, M4(tk[0], 1.5, tk[1], 1.1, 7, 1.1, ry, Math.PI / 2), wt, PW); } });
+    staticMesh(sv, matP, true); }
   liner(-200, 260, -1); liner(-30, 260, -1);
 }
 // helipad (a painted H on a concrete square) + optional small building next to it
