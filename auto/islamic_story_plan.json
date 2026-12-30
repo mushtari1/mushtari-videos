@@ -47,9 +47,15 @@
       "slug": "amanat-ka-martaban",
       "title": "Amanat Ka Martaban",
       "ref": "Sahih Bukhari 33",
-      "status": "todo",
+      "status": "rendered",
       "idea": "A man going abroad for work leaves a pickle jar with his daughter's gold bangles hidden under the pickle with an old friend; years later the friend returns it, the gold is gone; a mohalla elder tastes the pickle: it is this season's fresh pickle, not years old, so the truth comes out. Lesson: returning a trust (amanat) is faith; betraying it is a sign of a munafiq. (Plot device from the old public-domain folk tale of the olive jar; our own modern telling.)",
-      "topic_from": "theme of reel DhflcbAoEUY (zaitoon ka martaban). user 2026-12-30 sent @dimagh_lagao reels as theme references only (Neki, never Afroz). Write our OWN story about people of today; never copy their script, names or plot details beyond the general theme."
+      "topic_from": "theme of reel DhflcbAoEUY (zaitoon ka martaban). user 2026-12-30 sent @dimagh_lagao reels as theme references only (Neki, never Afroz). Write our OWN story about people of today; never copy their script, names or plot details beyond the general theme.",
+      "file": "islamic/story/IS011-amanat-ka-martaban.mp4",
+      "script": "auto/islamic_story/IS011-amanat-ka-martaban.json",
+      "duration": 92.7,
+      "credits": "~700 (voice only)",
+      "checks": "talaffuz OK, frame sheet OK, GATE OK 98%",
+      "note_user": "SAMPLE sent to user 2026-12-30 (new themes from @dimagh_lagao). Posts in the daily Neki slot after IS002/IS003 unless the user says otherwise."
     },
     {
       "id": "IS012",

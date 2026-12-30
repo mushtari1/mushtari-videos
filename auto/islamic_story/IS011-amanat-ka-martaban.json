@@ -1,0 +1,288 @@
+{
+ "look": "3d animated",
+ "art": "3d",
+ "handle": "@mushtarieneki",
+ "brand": "Mushtari Neki",
+ "subtitle": "",
+ "series": "سبق آموز کہانی",
+ "part": "مشتری نیکی",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  65,
+  95
+ ],
+ "id": "IS011",
+ "slug": "amanat-ka-martaban",
+ "title": "امانت کا مرتبان",
+ "yt_title": "Amanat Ka Martaban | Paanch Saal Baad Sona Gaayab | Islamic Kahani",
+ "moral": "Amanat wapas karna imaan hai, khayanat munafiq ki nishani",
+ "ref": "Sahih Bukhari 33",
+ "note": "Original modern story (the fresh-pickle clue is a device from the old public-domain olive-jar folk tale; theme reference: @dimagh_lagao reel DhflcbAoEUY, nothing copied). FREE pictures only: saved 3D pictures cache/kahani AS001/AS002/AS003/AS004/AS005, sd-turbo objects in clips/IS011 (no people). Only paid part = Laksh voice. Bukhari 33 read (fawazahmed0 eng-bukhari/33): meaning only, Arabic not voiced.",
+ "characters": {},
+ "new_pictures": {},
+ "outro": {
+  "text": "ایسی اور کہانیوں کے لیے، مشتری نیکی کو فالو کریں۔",
+  "say": "ऐसी और कहानियों के लिए, मुश्तरी नेकी को फ़ॉलो करें।",
+  "roman": "Aisi aur kahaniyon ke liye, Mushtari Neki ko follow karein.",
+  "img_from_scene": 16
+ },
+ "scenes": [
+  {
+   "text": "پانچ سال بعد دوست نے امانت لوٹائی… مگر مرتبان میں سے سونا غائب تھا۔",
+   "roman": "Paanch saal baad dost ne amanat lautayi… magar martaban mein se SONA gaayab tha.",
+   "say": "पाँच साल बाद दोस्त ने अमानत लौटाई… मगर मर्तबान में से सोना ग़ायब था।",
+   "hl": [
+    "sona"
+   ],
+   "src": "clips/IS011/H.png",
+   "veo2d": "An empty clay jar lying open on a dusty table.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS011/H.png) An empty clay jar lying open on a dusty table.",
+   "move": "in"
+  },
+  {
+   "text": "مشتری نیکی کی کہانی: امانت کا مرتبان۔",
+   "roman": "Mushtari Neki ki kahani: AMANAT ka martaban.",
+   "say": "मुश्तरी नेकी की कहानी: अमानत का मर्तबान।",
+   "hl": [
+    "amanat"
+   ],
+   "src": "clips/IS011/E.png",
+   "veo2d": "A glazed ceramic pickle jar on a wooden shelf.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS011/E.png) A glazed ceramic pickle jar on a wooden shelf.",
+   "move": "out"
+  },
+  {
+   "text": "راشد بھائی کو دبئی میں نوکری ملی۔ گھر کے حالات بدلنے کا یہی موقع تھا۔",
+   "roman": "Rashid bhai ko DUBAI mein naukri mili. Ghar ke haalaat badalne ka yahi mauqa tha.",
+   "say": "राशिद भाई को दुबई में नौकरी मिली। घर के हालात बदलने का यही मौक़ा था।",
+   "hl": [
+    "dubai"
+   ],
+   "src": "clips/IS011/D.png",
+   "veo2d": "An airplane taking off at dusk over a seaside city.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS011/D.png) An airplane taking off at dusk over a seaside city.",
+   "move": "left"
+  },
+  {
+   "text": "بیٹی کی شادی کے لیے برسوں میں جو سونے کے سکے جمع کیے تھے، وہ ساتھ نہیں لے جا سکتے تھے۔",
+   "roman": "Beti ki shaadi ke liye barson mein jo SONE ke sikke jama kiye the, woh saath nahi le ja sakte the.",
+   "say": "बेटी की शादी के लिए बरसों में जो सोने के सिक्के जमा किए थे, वो साथ नहीं ले जा सकते थे।",
+   "hl": [
+    "sone"
+   ],
+   "src": "clips/IS011/G.png",
+   "veo2d": "Gold coins under olives in a jar, candle light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS011/G.png) Gold coins under olives in a jar, candle light.",
+   "move": "right"
+  },
+  {
+   "text": "انہوں نے سکے ایک مرتبان کی تہہ میں رکھے، اور اوپر سے آم کا اچار بھر دیا۔",
+   "roman": "Unhon ne sikke ek martaban ki teh mein rakhe, aur upar se AAM ka achaar bhar diya.",
+   "say": "उन्होंने सिक्के एक मर्तबान की तह में रखे, और ऊपर से आम का अचार भर दिया।",
+   "hl": [
+    "aam"
+   ],
+   "src": "clips/IS011/A.png",
+   "veo2d": "Glass jars of red mango pickle on a wooden table.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS011/A.png) Glass jars of red mango pickle on a wooden table.",
+   "move": "in"
+  },
+  {
+   "text": "مرتبان اپنے پرانے دوست سلیم کو دیا، جس کی محلے میں کریانے کی دکان تھی۔",
+   "roman": "Martaban apne purane dost SALEEM ko diya, jis ki mohalle mein kiryane ki dukaan thi.",
+   "say": "मर्तबान अपने पुराने दोस्त सलीम को दिया, जिस की मोहल्ले में किरयाने की दुकान थी।",
+   "hl": [
+    "saleem"
+   ],
+   "src": "AS001/i2",
+   "veo2d": "A young shopkeeper at his small grocery shop.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS001/i2) A young shopkeeper at his small grocery shop.",
+   "move": "out"
+  },
+  {
+   "text": "یہ میری امانت ہے، سلیم۔ واپس آ کر لے لوں گا۔",
+   "roman": "Yeh meri AMANAT hai, Saleem. Wapas aa kar le loonga.",
+   "say": "ये मेरी अमानत है, सलीम। वापस आ कर ले लूँगा।",
+   "hl": [
+    "amanat"
+   ],
+   "src": "clips/IS011/E.png",
+   "veo2d": "A glazed ceramic pickle jar on a wooden shelf.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS011/E.png) A glazed ceramic pickle jar on a wooden shelf.",
+   "move": "left"
+  },
+  {
+   "text": "پانچ سال گزر گئے۔ راشد بھائی پردیس میں دن رات محنت کرتے رہے۔",
+   "roman": "Paanch saal guzar gaye. Rashid bhai pardes mein din raat MEHNAT karte rahe.",
+   "say": "पाँच साल गुज़र गए। राशिद भाई परदेस में दिन रात मेहनत करते रहे।",
+   "hl": [
+    "mehnat"
+   ],
+   "src": "AS005/i0",
+   "veo2d": "A man in a night bus by the window.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS005/i0) A man in a night bus by the window.",
+   "move": "right"
+  },
+  {
+   "text": "ایک دن سلیم کے گھر اچار ختم ہو گیا۔ اس نے مرتبان کھولا… چمچ تہہ میں لگا تو کچھ کھنکا۔",
+   "roman": "Ek din Saleem ke ghar achaar khatam ho gaya. Us ne martaban khola… chamach teh mein laga to kuch KHANKA.",
+   "say": "एक दिन सलीम के घर अचार ख़त्म हो गया। उस ने मर्तबान खोला… चमच तह में लगा तो कुछ खनका।",
+   "hl": [
+    "khanka"
+   ],
+   "src": "clips/IS011/G.png",
+   "veo2d": "Gold coins under olives in a jar, candle light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS011/G.png) Gold coins under olives in a jar, candle light.",
+   "move": "in"
+  },
+  {
+   "text": "سونا دیکھ کر دل میں لالچ آ گیا۔ سکے نکال لیے، اور مرتبان میں نیا اچار بھر دیا۔",
+   "roman": "Sona dekh kar dil mein LAALACH aa gaya. Sikke nikaal liye, aur martaban mein naya achaar bhar diya.",
+   "say": "सोना देख कर दिल में लालच आ गया। सिक्के निकाल लिए, और मर्तबान में नया अचार भर दिया।",
+   "hl": [
+    "laalach"
+   ],
+   "src": "AS001/i8",
+   "veo2d": "A young man counting money alone at night in his shop.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS001/i8) A young man counting money alone at night in his shop.",
+   "move": "out"
+  },
+  {
+   "text": "راشد بھائی واپس آئے۔ سلیم نے مسکرا کر مرتبان لوٹا دیا۔ گھر جا کر کھولا… سکے غائب۔",
+   "roman": "Rashid bhai wapas aaye. Saleem ne muskura kar martaban lauta diya. Ghar ja kar khola… sikke GAAYAB.",
+   "say": "राशिद भाई वापस आए। सलीम ने मुस्कुरा कर मर्तबान लौटा दिया। घर जा कर खोला… सिक्के ग़ायब।",
+   "hl": [
+    "gaayab"
+   ],
+   "src": "clips/IS011/H.png",
+   "veo2d": "An empty clay jar lying open on a dusty table.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS011/H.png) An empty clay jar lying open on a dusty table.",
+   "move": "left"
+  },
+  {
+   "text": "سلیم نے قسم کھا لی: میں نے تو ڈھکن تک نہیں کھولا۔",
+   "roman": "Saleem ne QASAM kha li: main ne to dhakkan tak nahi khola.",
+   "say": "सलीम ने क़सम खा ली: मैं ने तो ढक्कन तक नहीं खोला।",
+   "hl": [
+    "qasam"
+   ],
+   "src": "AS002/i7",
+   "veo2d": "A young man arguing with an older man in a simple home.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS002/i7) A young man arguing with an older man in a simple home.",
+   "move": "right"
+  },
+  {
+   "text": "بات محلے کے بزرگ حاجی صاحب تک پہنچی۔ انہوں نے اچار چکھا، اور بولے:",
+   "roman": "Baat mohalle ke buzurg HAJI SAHAB tak pahunchi. Unhon ne achaar chakha, aur bole:",
+   "say": "बात मोहल्ले के बुज़ुर्ग हाजी साहब तक पहुँची। उन्होंने अचार चखा, और बोले:",
+   "hl": [
+    "haji sahab"
+   ],
+   "src": "AS004/i12",
+   "veo2d": "An elderly man on a charpai in a courtyard, a younger man at the door.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS004/i12) An elderly man on a charpai in a courtyard, a younger man at the door.",
+   "move": "in"
+  },
+  {
+   "text": "پانچ سال پرانا اچار گہرا اور کھٹا ہو جاتا ہے۔ یہ تو اسی موسم کا تازہ اچار ہے۔",
+   "roman": "Paanch saal purana achaar gehra aur khatta ho jata hai. Yeh to isi mausam ka TAAZA achaar hai.",
+   "say": "पाँच साल पुराना अचार गहरा और खट्टा हो जाता है। ये तो इसी मौसम का ताज़ा अचार है।",
+   "hl": [
+    "taaza"
+   ],
+   "src": "clips/IS011/A.png",
+   "veo2d": "Glass jars of red mango pickle on a wooden table.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS011/A.png) Glass jars of red mango pickle on a wooden table.",
+   "move": "out"
+  },
+  {
+   "text": "سلیم شرمندہ ہو گیا۔ سکے تو لوٹ آئے، مگر دوستی اور عزت ہمیشہ کے لیے چلی گئی۔",
+   "roman": "Saleem SHARMINDA ho gaya. Sikke to laut aaye, magar dosti aur izzat hamesha ke liye chali gayi.",
+   "say": "सलीम शर्मिंदा हो गया। सिक्के तो लौट आए, मगर दोस्ती और इज़्ज़त हमेशा के लिए चली गई।",
+   "hl": [
+    "sharminda"
+   ],
+   "src": "AS001/i18",
+   "veo2d": "A young man walking out of a brick lane with tears, sunset.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS001/i18) A young man walking out of a brick lane with tears, sunset.",
+   "move": "left"
+  },
+  {
+   "text": "نبی کریم ﷺ نے فرمایا: منافق کی تین نشانیاں ہیں: جب بات کرے تو جھوٹ بولے، جب وعدہ کرے تو توڑ دے، اور جب اس کے پاس امانت رکھی جائے تو خیانت کرے۔ (صحیح بخاری 33)",
+   "roman": "Nabi Kareem (SAW) ne farmaya: munafiq ki teen nishaniyan hain: jab baat kare to jhoot bole, jab waada kare to tod de, aur jab us ke paas amanat rakhi jaye to KHAYANAT kare. (Sahih Bukhari 33)",
+   "say": "नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: मुनाफ़िक़ की तीन निशानियाँ हैं: जब बात करे तो झूठ बोले, जब वादा करे तो तोड़ दे, और जब उस के पास अमानत रखी जाए तो ख़यानत करे।",
+   "hl": [
+    "khayanat"
+   ],
+   "src": "AS003/i19",
+   "veo2d": "An open Quran on a carved wooden stand, soft dawn light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS003/i19) An open Quran on a carved wooden stand, soft dawn light.",
+   "move": "right"
+  },
+  {
+   "text": "سبق: امانت لوٹانا ایمان کی نشانی ہے۔ چھوٹی سی چیز بھی ہو، پوری لوٹائیں۔",
+   "roman": "Sabaq: amanat lautana IMAAN ki nishani hai. Chhoti si cheez bhi ho, poori lautayein.",
+   "say": "सबक़: अमानत लौटाना ईमान की निशानी है। छोटी सी चीज़ भी हो, पूरी लौटाएँ।",
+   "hl": [
+    "imaan"
+   ],
+   "src": "clips/IS011/E.png",
+   "veo2d": "A glazed ceramic pickle jar on a wooden shelf.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS011/E.png) A glazed ceramic pickle jar on a wooden shelf.",
+   "move": "in"
+  },
+  {
+   "text": "یہ کہانی ایک صحیح حدیث سے متاثر ہو کر لکھی گئی ہے۔",
+   "roman": "Ye kahani ek sahih hadith se MUTASIR ho kar likhi gayi hai.",
+   "say": "ये कहानी एक सहीह हदीस से मुतास्सिर हो कर लिखी गई है।",
+   "hl": [
+    "mutasir"
+   ],
+   "src": "clips/IS011/D.png",
+   "veo2d": "An airplane taking off at dusk over a seaside city.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS011/D.png) An airplane taking off at dusk over a seaside city.",
+   "move": "out"
+  }
+ ]
+}
