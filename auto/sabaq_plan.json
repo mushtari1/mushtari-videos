@@ -203,8 +203,15 @@
   },
   {
    "id": "AS011",
-   "status": "todo",
-   "idea": "Bilal pehli tankhwah par apne liye phone leta hai; Abbu ki ghisi hui chappal dekh kar wapas jaata hai; sabaq: pehla haq walidain ka"
+   "status": "rendered",
+   "idea": "Bilal pehli tankhwah par apne liye phone leta hai; Abbu ki ghisi hui chappal dekh kar wapas jaata hai; sabaq: pehla haq walidain ka",
+   "file": "personal/AS011-pehli-tankhwah.mp4",
+   "script": "auto/sabaq/AS011-pehli-tankhwah.json",
+   "duration": 122.7,
+   "motion_seconds": 20,
+   "credits": "~12,120 clips + ~612 picture + voice",
+   "talaffuz": "all lines ok",
+   "yt_title": "Pehli Tankhwah | Abbu Ki Chappal | Sabaq Amoz Kahani | Afroz Merchant"
   },
   {
    "id": "AS012",

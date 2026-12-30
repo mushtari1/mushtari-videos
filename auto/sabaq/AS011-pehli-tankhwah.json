@@ -1,0 +1,333 @@
+{
+ "id": "AS011",
+ "slug": "pehli-tankhwah",
+ "look": "2d animated",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "title": "پہلی تنخواہ",
+ "subtitle": "",
+ "series": "سبق آموز کہانی",
+ "part": "افروز مرچنٹ",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  95,
+  150
+ ],
+ "yt_title": "Pehli Tankhwah | Abbu Ki Chappal | Sabaq Amoz Kahani | Afroz Merchant",
+ "moral": "Pehli kamai ka pehla haq walidain ka hai",
+ "ref": "Surah Al-Baqarah 2:215",
+ "note": "Plan idea AS011. PLAN B: 4 motion scenes (chappal reveal, stopping at the shop door, kneeling, hug), 1 new picture (N1: father's worn slippers on the bicycle pedal), the rest saved 2D Sabaq pictures. Quran 2:215 meaning only (spend on parents, relatives, orphans, the needy, the traveller), no Arabic. Original story, cast Bilal + Abbu.",
+ "characters": {
+  "bilal": "lib:bilal",
+  "abbu": "lib:abbu"
+ },
+ "outro": {
+  "text": "ایسے اور سبق کے لیے، افروز مرچنٹ کو فالو کریں۔",
+  "say": "ऐसे और सबक़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "roman": "Aise aur sabaq ke liye, Afroz Merchant ko follow karein.",
+  "img_from_scene": 21
+ },
+ "new_pictures": {
+  "N1": {
+   "prompt": "Morning on a dusty narrow Pakistani street, close-up low view of an old Pakistani father's feet (same skin and simple grey shalwar as the reference picture of the old man) pressing the pedal of an old black bicycle, wearing very worn old brown rubber slippers: one strap broken and tied together with white thread, the heel worn thin with a small hole, cracked dusty heels. No writing, no logos.",
+   "refs": [
+    "cache/kahani/AS002/i5.png",
+    "assets/chars/kahani/abbu.jpg"
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "میری پہلی تنخواہ کا دن تھا۔ وہ دن میں کبھی نہیں بھولوں گا۔",
+   "roman": "Meri pehli TANKHWAH ka din tha. Woh din main kabhi nahi bhoolunga.",
+   "hl": [
+    "tankhwah"
+   ],
+   "src": "AS004/i2",
+   "veo2d": "The tired young man at the office desk looks at his phone screen and slowly smiles.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS004/i2) The tired young man at the office desk looks at his phone screen and slowly smiles.",
+   "move": "in"
+  },
+  {
+   "text": "فون پر میسج آیا: تنخواہ آ گئی۔ پہلی بار، اپنی محنت کے پیسے۔",
+   "roman": "Phone par message aaya: tankhwah aa gayi. Pehli baar, apni MEHNAT ke paise.",
+   "hl": [
+    "mehnat"
+   ],
+   "src": "AS004/i2",
+   "veo2d": "The young man picks up the phone from the desk and reads the message with a growing smile.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS004/i2) The young man picks up the phone from the desk and reads the message with a growing smile.",
+   "move": "right"
+  },
+  {
+   "text": "کب سے ایک نئے فون کا خواب تھا۔ میرا پرانا فون ٹوٹ چکا تھا۔",
+   "roman": "Kab se ek naye PHONE ka khwab tha. Mera purana phone toot chuka tha.",
+   "hl": [
+    "phone"
+   ],
+   "src": "AS004/i7",
+   "veo2d": "The phone screen on the desk glows softly, the clock ticks.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS004/i7) The phone screen on the desk glows softly, the clock ticks.",
+   "move": "in"
+  },
+  {
+   "text": "رات کو میں نے نوٹ گنے، اور سوچا: کل صبح سب سے پہلے فون لوں گا۔",
+   "roman": "Raat ko main ne note gine, aur socha: kal subah sab se PEHLE phone loonga.",
+   "hl": [
+    "pehle"
+   ],
+   "src": "AS001/i8",
+   "veo2d": "The young man counts the banknotes slowly under the single bulb and smiles to himself.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i8) The young man counts the banknotes slowly under the single bulb and smiles to himself.",
+   "move": "left"
+  },
+  {
+   "text": "پھر سوچا، پہلے ابو کو خوشخبری سنا دوں۔ میں رات کی بس میں گھر روانہ ہوا۔",
+   "roman": "Phir socha, pehle Abbu ko KHUSHKHABRI suna doon. Main raat ki bus mein ghar rawana hua.",
+   "hl": [
+    "khushkhabri"
+   ],
+   "src": "AS004/i10",
+   "veo2d": "Lights of the night highway pass by the bus window, the young man sits quietly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS004/i10) Lights of the night highway pass by the bus window, the young man sits quietly.",
+   "move": "out"
+  },
+  {
+   "text": "صبح گھر پہنچا تو ابو چارپائی پر بیٹھے چائے پی رہے تھے۔",
+   "roman": "Subah ghar pahuncha to Abbu CHARPAI par baithe chai pee rahe the.",
+   "hl": [
+    "charpai"
+   ],
+   "src": "AS004/i12",
+   "veo2d": "Soft dawn, the father on the charpai sips his tea, steam rises from the cup.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS004/i12) Soft dawn, the father on the charpai sips his tea, steam rises from the cup.",
+   "move": "in"
+  },
+  {
+   "text": "میں نے کہا: ابو، تنخواہ مل گئی! ابو کی آنکھوں میں چمک آ گئی۔",
+   "roman": "Main ne kaha: Abbu, tankhwah mil gayi! Abbu ki aankhon mein CHAMAK aa gayi.",
+   "hl": [
+    "chamak"
+   ],
+   "src": "AS004/i12",
+   "veo2d": "The father looks up at his son and smiles warmly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS004/i12) The father looks up at his son and smiles warmly.",
+   "move": "right"
+  },
+  {
+   "text": "پھر ابو اپنی پرانی سائیکل لے کر کام پر نکل گئے۔",
+   "roman": "Phir Abbu apni purani CYCLE le kar kaam par nikal gaye.",
+   "hl": [
+    "cycle"
+   ],
+   "src": "AS002/i5",
+   "veo2d": "The father slowly pedals the old bicycle away down the dusty street.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS002/i5) The father slowly pedals the old bicycle away down the dusty street.",
+   "move": "out"
+  },
+  {
+   "text": "میری نظر پیڈل پر پڑی، ابو کے پیروں پر، اور ان کی چپل پر۔",
+   "roman": "Meri nazar pedal par padi, Abbu ke pairon par, aur un ki CHAPPAL par.",
+   "hl": [
+    "chappal"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Slow push in on the old father's feet pressing the bicycle pedal in the worn, repaired rubber slippers, the pedal turns slowly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture NEW/N1) Slow push in on the old father's feet pressing the bicycle pedal in the worn, repaired rubber slippers, the pedal turns slowly.",
+   "motion": true
+  },
+  {
+   "text": "گھسی ہوئی چپل۔ ٹوٹا تسمہ دھاگے سے بندھا ہوا۔ ایڑی کے پاس سوراخ۔",
+   "roman": "Ghisi hui chappal. Toota tasma DHAAGE se bandha hua. Aedi ke paas surakh.",
+   "hl": [
+    "dhaage"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Close on the thread-tied strap and the worn heel of the old slipper.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture NEW/N1) Close on the thread-tied strap and the worn heel of the old slipper.",
+   "move": "in"
+  },
+  {
+   "text": "مجھے یاد آیا، یہی چپل میں نے پانچ سال پہلے بھی دیکھی تھی۔",
+   "roman": "Mujhe yaad aaya, yehi chappal main ne PAANCH saal pehle bhi dekhi thi.",
+   "hl": [
+    "paanch"
+   ],
+   "src": "AS002/i13",
+   "veo2d": "The dusty grey cloth in the empty courtyard corner, a light breeze moves the dust.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS002/i13) The dusty grey cloth in the empty courtyard corner, a light breeze moves the dust.",
+   "move": "left"
+  },
+  {
+   "text": "بچپن میں ابو اپنے حصے کی روٹی بھی مجھے دے دیتے تھے۔",
+   "roman": "Bachpan mein Abbu apne HISSE ki roti bhi mujhe de dete the.",
+   "hl": [
+    "hisse"
+   ],
+   "src": "AS003/i17",
+   "veo2d": "The father gently hands his own bread to the boy, the lamp flickers.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS003/i17) The father gently hands his own bread to the boy, the lamp flickers.",
+   "move": "right"
+  },
+  {
+   "text": "میری فیس، میری کتابیں، میرے جوتے، سب وقت پر آئے۔ مگر ابو نے کبھی اپنے لیے نئے جوتے نہیں لیے۔",
+   "roman": "Meri fees, meri kitaabein, mere joote, sab waqt par aaye. Magar Abbu ne kabhi apne liye naye JOOTE nahi liye.",
+   "hl": [
+    "joote"
+   ],
+   "src": "AS003/i11",
+   "veo2d": "The father counts a few coins onto the tandoor counter, the boy looks up at him.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS003/i11) The father counts a few coins onto the tandoor counter, the boy looks up at him.",
+   "move": "in"
+  },
+  {
+   "text": "دوپہر کو میں بازار گیا۔ فون کی دکان سامنے تھی، پیسے جیب میں۔",
+   "roman": "Dopehar ko main BAZAAR gaya. Phone ki dukaan saamne thi, paise jeb mein.",
+   "hl": [
+    "bazaar"
+   ],
+   "src": "AS004/i0",
+   "veo2d": "The young man walks fast through the busy street, traffic blurs past.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS004/i0) The young man walks fast through the busy street, traffic blurs past.",
+   "move": "left"
+  },
+  {
+   "text": "میں دکان کے دروازے پر رک گیا۔ آنکھوں کے سامنے بس ابو کی چپل تھی۔",
+   "roman": "Main dukaan ke darwaze par RUK gaya. Aankhon ke saamne bas Abbu ki chappal thi.",
+   "hl": [
+    "ruk"
+   ],
+   "src": "AS001/i10",
+   "veo2d": "The young man stands still at the shop door, slowly lowers his eyes, then turns and looks down the empty lane with a decision on his face.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i10) The young man stands still at the shop door, slowly lowers his eyes, then turns and looks down the empty lane with a decision on his face.",
+   "motion": true
+  },
+  {
+   "text": "اس شام میں فون کے بجائے، ابو کے لیے نئے جوتے لے کر گھر لوٹا۔",
+   "roman": "Us shaam main phone ke bajaye, Abbu ke liye NAYE JOOTE le kar ghar lauta.",
+   "hl": [
+    "naye",
+    "joote"
+   ],
+   "src": "AS004/i18",
+   "veo2d": "The lantern glows, the father sits alone on the charpai in the evening.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS004/i18) The lantern glows, the father sits alone on the charpai in the evening.",
+   "move": "in"
+  },
+  {
+   "text": "ابو تھکے ہوئے بیٹھے تھے۔ میں ان کے قدموں کے پاس بیٹھ گیا۔",
+   "roman": "Abbu thake hue baithe the. Main un ke QADMON ke paas baith gaya.",
+   "hl": [
+    "qadmon"
+   ],
+   "src": "AS002/i18",
+   "veo2d": "The young man kneels at his seated father's feet and slowly hugs him, the father places his hand gently on his son's head.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS002/i18) The young man kneels at his seated father's feet and slowly hugs him, the father places his hand gently on his son's head.",
+   "motion": true
+  },
+  {
+   "text": "ابو نے پوچھا: بیٹا، تیرا فون؟ میں نے کہا: ابو، فون اگلی تنخواہ سے۔ پہلے آپ۔",
+   "roman": "Abbu ne poocha: beta, tera phone? Main ne kaha: Abbu, phone agli tankhwah se. PEHLE aap.",
+   "hl": [
+    "pehle"
+   ],
+   "src": "AS002/i18",
+   "veo2d": "Dawn light, the father keeps his hand on his son's head.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS002/i18) Dawn light, the father keeps his hand on his son's head.",
+   "move": "out"
+  },
+  {
+   "text": "ابو کچھ نہیں بولے۔ بس مجھے سینے سے لگا لیا، اور ان کی آنکھیں بھیگ گئیں۔",
+   "roman": "Abbu kuch nahi bole. Bas mujhe seene se laga liya, aur un ki aankhein BHEEG gayin.",
+   "hl": [
+    "bheeg"
+   ],
+   "src": "AS004/i15",
+   "veo2d": "The father hugs his crying son tightly, tears run down his smiling face, he pats his son's back slowly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS004/i15) The father hugs his crying son tightly, tears run down his smiling face, he pats his son's back slowly.",
+   "motion": true
+  },
+  {
+   "text": "پھر بولے: بیٹا، آج تو نے مجھے سب سے قیمتی تحفہ دیا ہے۔ یہ جوتے نہیں، تیری قدر ہے۔",
+   "roman": "Phir bole: beta, aaj tu ne mujhe sab se QEEMTI tohfa diya hai. Yeh joote nahi, teri qadar hai.",
+   "hl": [
+    "qeemti"
+   ],
+   "src": "AS004/i15",
+   "veo2d": "The father and son hold each other in the dawn light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS004/i15) The father and son hold each other in the dawn light.",
+   "move": "in"
+  },
+  {
+   "text": "اللہ تعالیٰ قرآن میں فرماتا ہے: جو مال بھی تم خرچ کرو، وہ والدین، رشتہ داروں، یتیموں، مسکینوں اور مسافروں کے لیے ہے۔ سورۃ البقرہ، آیت دو سو پندرہ۔",
+   "roman": "Allah Ta'ala Quran mein farmata hai: jo maal bhi tum kharch karo, woh WALIDAIN, rishtedaron, yateemon, miskeenon aur musafiron ke liye hai. Surah Al-Baqarah, ayat do sau pandrah.",
+   "hl": [
+    "walidain"
+   ],
+   "src": "AS001/i20",
+   "veo2d": "Soft dawn light falls slowly across the open pages.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS001/i20) Soft dawn light falls slowly across the open pages.",
+   "move": "in"
+  },
+  {
+   "text": "سبق: پہلی کمائی کا پہلا حق والدین کا ہے۔ فون پھر آ جاتا ہے، مگر ابو کے ساتھ گزرا وقت واپس نہیں آتا۔",
+   "roman": "Sabaq: pehli kamai ka pehla HAQ walidain ka hai. Phone phir aa jaata hai, magar Abbu ke saath guzra waqt wapas nahi aata.",
+   "hl": [
+    "haq"
+   ],
+   "src": "AS004/i12",
+   "veo2d": "Morning light, the father on the charpai smiles at his son.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved/new 2D picture AS004/i12) Morning light, the father on the charpai smiles at his son.",
+   "move": "out"
+  }
+ ]
+}
