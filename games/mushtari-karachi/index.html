@@ -6134,7 +6134,7 @@ vec3 objectNormal = normalize(vec3(-rzDz, 0.0, 1.0));`)
     C.tAO.value = P.aoOn ? P.rtO1.texture : P.white; C.aoK.value = P.aoOn ? (st.night ? .55 : .85) : 0;
     C.tScene.value = P.rtScene.texture; C.tBloom.value = bloomOn ? P.rtA.texture : P.black; C.tBloom2.value = k2 ? P.rtC.texture : P.black;
     C.bloomK.value = bloomOn ? (st.night ? 1.0 : 0.55) : 0; C.bloomK2.value = k2;
-    C.tRays.value = raysK > 0 ? P.rtR.texture : P.black; C.raysK.value = raysK * 0.55; C.raysCol.value.copy(U.rzSunCol.value);
+    C.tRays.value = raysK > 0 ? P.rtR.texture : P.black; C.raysK.value = raysK * 0.3; C.raysCol.value.copy(U.rzSunCol.value);
     C.vig.value = FX.flags.vignette ? 0.38 : 0; C.grade.value = FX.postGrade === false ? 0 : 1;
     C.fxaa.value = (Q.fxaa || P.aoOn) && FX.flags.fxaa && !P.rtOut ? 1 : 0;
     // motion (speed) blur on HIGH only: radial with speed + horizontal smear from camera yaw rate
@@ -12322,7 +12322,7 @@ const cloudMat = new T.ShaderMaterial({
 void main(){vec3 c=aC;c.x+=t*3.5;c.z+=t*1.2;c.xz=mod(c.xz-camP.xz+1100.,2200.)-1100.+camP.xz;
 vec4 mv=viewMatrix*vec4(c,1.);mv.xy+=position.xy*aP.xy;
 float col=mod(aP.z,2.),row=floor(aP.z/2.);vUv=vec2(col*.5,(1.-row)*.5)+(position.xy*.5+.5)*.5;
-vec3 w=c-camP;float d=length(w.xz);vA=aP.w*(1.-smoothstep(800.,1100.,d))*smoothstep(.03,.16,w.y/max(d,1.));
+vec3 w=c-camP;float d=length(w.xz);vA=aP.w*(1.-smoothstep(800.,1100.,d))*smoothstep(.03,.16,w.y/max(d,1.))*smoothstep(aP.x*.9,aP.x*2.2,length(w));
 vDir=normalize(w);gl_Position=projectionMatrix*mv;}`,
   fragmentShader: `uniform sampler2D map;uniform vec3 sun,sunc,hor,zen;uniform float night;varying vec2 vUv;varying float vA;varying vec3 vDir;
 void main(){vec4 tx=texture2D(map,vUv);float a=smoothstep(.05,.45,tx.r)*vA*(1.-night*.5);if(a<.01)discard;
@@ -14152,10 +14152,10 @@ MUPD.push(dt => {
 const MAN_LOOK = ACTORS.chacha.look;
 function airMissionRender() {
   const m8 = STORY.cur && STORY.n === 8 && STORY.stage === 'rings', m9 = STORY.cur && STORY.n === 9;
-  RINGS.list.forEach((r, i) => { r.visible = m8 && i >= RINGS.i && i < RINGS.i + 3; r.material = i === RINGS.i ? RINGS.on : RINGS.off; if (i === RINGS.i) r.rotation.z += .02; });
+  RINGS.list.forEach((r, i) => { r.visible = !!(m8 && i >= RINGS.i && i < RINGS.i + 3); r.material = i === RINGS.i ? RINGS.on : RINGS.off; if (i === RINGS.i) r.rotation.z += .02; });
   { const r = RINGS.list[RINGS.i], g = RINGS.glow; g.visible = !!(m8 && r); if (g.visible) { const dx = r.position.x - cam.position.x, dy = r.position.y - cam.position.y, dz = r.position.z - cam.position.z, D = Math.hypot(dx, dy, dz), f = Math.min(1, 900 / D); g.position.set(cam.position.x + dx * f, cam.position.y + dy * f, cam.position.z + dz * f); const k = Math.min(D, 900) * .1 * (1 + .1 * Math.sin(time * 5)); g.scale.set(k, k, 1); g.material.opacity = clamp((D - 60) / 200, 0, .95); } }
   { const show = m9 && (STORY.stage === 'fly' || STORY.stage === 'getin'), mk = ROOFB.mk; mk.visible = show; if (show) { const [x, z] = ROOFB.man, d = Math.hypot(x - cam.position.x, z - cam.position.z), k = clamp(d / 12, 1.2, 24); mk.position.set(x, ROOFB.H + 2.6 + k * .55 + Math.abs(Math.sin(time * 3)) * k * .25, z); mk.scale.set(k * 3.2, k * 1.6, 1); } }
-  ROOFB.ring.visible = m9 && STORY.stage === 'fly';
+  ROOFB.ring.visible = !!(m9 && STORY.stage === 'fly');
   if (m9 && (STORY.stage === 'fly' || STORY.stage === 'getin') && KPD) {   // he waves from the roof
     const [x, z] = ROOFB.man; poseLoco(_ppose, 0, 0); _ppose[PPOSE.uaRX] = -2.6 + Math.sin(time * 7) * .35; _ppose[PPOSE.uaLX] = -2.4 - Math.sin(time * 7) * .3; _ppose[PPOSE.faR] = _ppose[PPOSE.faL] = -.3;
     _ae.set(0, Math.atan2(PL.x - x, PL.z - z), 0); _aq.setFromEuler(_ae); _am.compose(_av.set(x, ROOFB.H, z), _aq, _as); pplPut(MAN_LOOK, _am, _ppose, Math.hypot(x - cam.position.x, z - cam.position.z));
