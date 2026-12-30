@@ -1,0 +1,232 @@
+{
+ "id": "020",
+ "series": "قصص الانبیاء",
+ "title": "حضرت ابراہیم",
+ "subtitle": "علیہ السلام",
+ "part": "پارٹ 2",
+ "source": "ماخذ: قرآن مجید، سورۃ مریم (19:41-48)",
+ "handle": "@mushtarieneki",
+ "yt_title": "Hazrat Ibrahim Ka Waqia Part 2 | Abba Jaan Ko Narmi Se Dawat | Qasas ul Anbiya Urdu",
+ "refs": "Maryam 19:41-48",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "subs": true,
+ "length": [
+  80,
+  90
+ ],
+ "look": "Photoreal cinematic, ancient Mesopotamian river plain with mud-brick towns, stone idol temples and palm trees, dramatic light, vertical 9:16, one single upright full-frame image, never a collage.",
+ "note": "FREE MODE + PAID VOICE: Laksh voice only; shadow, town and temple pictures reused from the saved Qasas library; new idol/road/stones pictures with no people. Ayah text read from fawazahmed0 quran-api (urd-fatehmuhammadja, eng-ummmuhammad) 19:41-48. The father is never shown (prophet's family) and his words are only narrated; the prophet only as a black shadow; his words only narrated; 'salamun alaika' voiced in Urdu only (no Arabic TTS).",
+ "outro": {
+  "text": "اگلا قصہ، پارٹ 3۔ مشتری نیکی کو follow کریں۔",
+  "roman": "Agla qissa, Part 3. Mushtari Neki ko follow karein.",
+  "say": "अगला क़िस्सा, पार्ट थ्री। मुश्तरी नेकी को फ़ॉलो करें।",
+  "hl": [
+   "ibrahim",
+   "part 3"
+  ],
+  "big1": "اگلا قصہ",
+  "big2": "حضرت ابراہیم",
+  "line": "پارٹ 3 جلد آ رہا ہے",
+  "img_from_scene": 12
+ },
+ "scenes": [
+  {
+   "text": "ایک بیٹا، ایک باپ، اور نرمی بھری دعوت… حضرت ابراہیم علیہ السلام، پارٹ 2۔",
+   "roman": "Ek beta, ek baap, aur NARMI bhari dawat… Hazrat Ibrahim alaihissalam, PART 2.",
+   "say": "एक बेटा, एक बाप, और नरमी भरी दावत… हज़रत इब्राहीम अलैहिस्सलाम, पार्ट टू।",
+   "hl": [
+    "narmi",
+    "part 2"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft cinematic whoosh",
+   "img": "qasas-a-lone-man-standing-at-the-f274a3.jpg",
+   "reuse_img": "qasas-a-lone-man-standing-at-the-f274a3.jpg",
+   "shadow": true,
+   "sticker": "follow"
+  },
+  {
+   "text": "اللہ نے فرمایا: کتاب میں ابراہیم کو یاد کرو، بے شک وہ بہت سچے نبی تھے۔",
+   "roman": "Allah ne farmaya: kitaab mein Ibrahim ko yaad karo, beshak woh bahut SACHCHE nabi the.",
+   "say": "अल्लाह ने फ़रमाया: किताब में इब्राहीम को याद करो, बेशक वो बहुत सच्चे नबी थे।",
+   "hl": [
+    "sachche"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft wind",
+   "img": "qasas-majestic-golden-light-beams-breaking-thr-cea296.jpg",
+   "reuse_img": "qasas-majestic-golden-light-beams-breaking-thr-cea296.jpg"
+  },
+  {
+   "text": "آپ نے بڑے پیار سے اپنے باپ سے کہا: ابا جان!",
+   "roman": "Aap ne bade PYAAR se apne baap se kaha: Abba jaan!",
+   "say": "आप ने बड़े प्यार से अपने बाप से कहा: अब्बा जान!",
+   "hl": [
+    "pyaar"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "low drone",
+   "img": "qasas-a-lone-man-standing-on-a-f92c5c.jpg",
+   "reuse_img": "qasas-a-lone-man-standing-on-a-f92c5c.jpg",
+   "shadow": true
+  },
+  {
+   "text": "آپ ان کی پوجا کیوں کرتے ہیں، جو نہ سنتے ہیں، نہ دیکھتے ہیں، نہ آپ کے کچھ کام آ سکتے ہیں؟",
+   "roman": "Aap un ki pooja kyun karte hain, jo na SUNTE hain, na DEKHTE hain, na aap ke kuch kaam aa sakte hain?",
+   "say": "आप उन की पूजा क्यों करते हैं, जो न सुनते हैं, न देखते हैं, न आप के कुछ काम आ सकते हैं?",
+   "hl": [
+    "sunte",
+    "dekhte"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "low drone",
+   "img": "A row of tall silent carved stone idols with blank stone eyes inside a dim ancient Mesopotamian temple, flickering torchlight and dust in the air, cold and lifeless, cinematic. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "ابا جان! مجھے وہ علم ملا ہے جو آپ کو نہیں ملا۔ میری بات مانیے، میں آپ کو سیدھی راہ دکھاؤں گا۔",
+   "roman": "Abba jaan! Mujhe woh ILM mila hai jo aap ko nahi mila. Meri baat maaniye, main aap ko SEEDHI RAAH dikhaunga.",
+   "say": "अब्बा जान! मुझे वो इल्म मिला है जो आप को नहीं मिला। मेरी बात मानिए, मैं आप को सीधी राह दिखाऊँगा।",
+   "hl": [
+    "ilm",
+    "seedhi raah"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind",
+   "img": "A straight ancient dirt road running across a wide quiet river plain toward a glowing golden sunrise, palm trees on both sides, hopeful and calm, cinematic. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "ابا جان! شیطان کی عبادت نہ کیجیے، شیطان تو رحمٰن کا نافرمان ہے۔",
+   "roman": "Abba jaan! Shaitan ki ibadat na kijiye, Shaitan to Rehman ka NAAFARMAAN hai.",
+   "say": "अब्बा जान! शैतान की इबादत न कीजिए, शैतान तो रहमान का नाफ़रमान है।",
+   "hl": [
+    "naafarmaan"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "deep tension hit",
+   "img": "qasas-black-storm-clouds-rolling-over-the-564c76.jpg",
+   "reuse_img": "qasas-black-storm-clouds-rolling-over-the-564c76.jpg"
+  },
+  {
+   "text": "ابا جان! مجھے ڈر ہے کہ کہیں رحمٰن کا عذاب آپ کو نہ آ پکڑے۔",
+   "roman": "Abba jaan! Mujhe DAR hai ke kahin Rehman ka AZAAB aap ko na aa pakde.",
+   "say": "अब्बा जान! मुझे डर है कि कहीं रहमान का अज़ाब आप को न आ पकड़े।",
+   "hl": [
+    "dar",
+    "azaab"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "lonely wind",
+   "img": "qasas-an-ancient-mud-brick-town-on-a-6b6883.jpg",
+   "reuse_img": "qasas-an-ancient-mud-brick-town-on-a-6b6883.jpg"
+  },
+  {
+   "text": "مگر باپ غصے سے بولا: ابراہیم! کیا تم میرے معبودوں سے پھر گئے ہو؟",
+   "roman": "Magar baap GHUSSE se bola: Ibrahim! Kya tum mere maaboodon se PHIR gaye ho?",
+   "say": "मगर बाप ग़ुस्से से बोला: इब्राहीम! क्या तुम मेरे माबूदों से फिर गए हो?",
+   "hl": [
+    "ghusse",
+    "phir"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "deep tension hit",
+   "img": "Huge dark stone idols lit by harsh red firelight inside an ancient temple, deep black shadows, smoke rising from torches, tense and threatening mood, cinematic. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "اگر باز نہ آئے، تو میں تمہیں پتھر مار مار کر سنگسار کر دوں گا۔ جاؤ، مدت تک مجھ سے دور ہو جاؤ!",
+   "roman": "Agar baaz na aaye, to main tumhein PATTHAR maar maar kar sangsaar kar doonga. Jao, muddat tak mujh se DOOR ho jao!",
+   "say": "अगर बाज़ न आए, तो मैं तुम्हें पत्थर मार मार कर संगसार कर दूँगा। जाओ, मुद्दत तक मुझ से दूर हो जाओ!",
+   "hl": [
+    "patthar",
+    "door"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "low drone",
+   "img": "A heap of rough grey stones lying on dusty ground in an empty ancient mud-brick street at dusk, long shadows, cold and harsh, cinematic. No people, no faces, no hands, no text, no logos anywhere."
+  },
+  {
+   "text": "اب دیکھیے بیٹے کا جواب! آپ نے فرمایا: آپ پر سلام ہو۔",
+   "roman": "Ab dekhiye bete ka JAWAB! Aap ne farmaya: aap par SALAAM ho.",
+   "say": "अब देखिए बेटे का जवाब! आप ने फ़रमाया: आप पर सलाम हो।",
+   "hl": [
+    "jawab",
+    "salaam"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft piano note",
+   "img": "qasas-a-lone-man-standing-on-a-5d5fb0.jpg",
+   "reuse_img": "qasas-a-lone-man-standing-on-a-5d5fb0.jpg",
+   "shadow": true
+  },
+  {
+   "text": "میں اپنے رب سے آپ کے لیے بخشش مانگوں گا، بے شک وہ مجھ پر بہت مہربان ہے۔",
+   "roman": "Main apne Rabb se aap ke liye BAKHSHISH maangunga, beshak woh mujh par bahut MEHRBAAN hai.",
+   "say": "मैं अपने रब से आप के लिए बख़्शिश माँगूँगा, बेशक वो मुझ पर बहुत मेहरबान है।",
+   "hl": [
+    "bakhshish",
+    "mehrbaan"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind",
+   "img": "qasas-a-lone-man-in-sajdah-prostration-fc0ca5.jpg",
+   "reuse_img": "qasas-a-lone-man-in-sajdah-prostration-fc0ca5.jpg",
+   "shadow": true
+  },
+  {
+   "text": "میں آپ لوگوں سے، اور جنہیں آپ اللہ کے سوا پکارتے ہیں، ان سے کنارہ کرتا ہوں۔",
+   "roman": "Main aap logon se, aur jinhein aap Allah ke siwa pukarte hain, un se KINAARA karta hoon.",
+   "say": "मैं आप लोगों से, और जिन्हें आप अल्लाह के सिवा पुकारते हैं, उन से किनारा करता हूँ।",
+   "hl": [
+    "kinaara"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "lonely wind",
+   "img": "qasas-a-lone-man-standing-on-a-016355.jpg",
+   "reuse_img": "qasas-a-lone-man-standing-on-a-016355.jpg",
+   "shadow": true
+  },
+  {
+   "text": "میں صرف اپنے رب کو پکاروں گا۔ امید ہے، میں اپنے رب کو پکار کر محروم نہیں رہوں گا۔",
+   "roman": "Main sirf apne RABB ko pukaroonga. Umeed hai, main apne Rabb ko pukaar kar MEHROOM nahi rahunga.",
+   "say": "मैं सिर्फ़ अपने रब को पुकारूँगा। उम्मीद है, मैं अपने रब को पुकार कर महरूम नहीं रहूँगा।",
+   "hl": [
+    "rabb",
+    "mehroom"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind",
+   "img": "qasas-a-lone-man-standing-on-a-865ea0.jpg",
+   "reuse_img": "qasas-a-lone-man-standing-on-a-865ea0.jpg",
+   "shadow": true
+  },
+  {
+   "text": "سبق: حق بات بھی ادب اور نرمی سے کہو۔ کوئی سختی کرے، تو جواب میں سلام اور دعا دو۔",
+   "roman": "SABAQ: haq baat bhi ADAB aur narmi se kaho. Koi sakhti kare, to jawab mein SALAAM aur DUA do.",
+   "say": "सबक़: हक़ बात भी अदब और नरमी से कहो। कोई सख़्ती करे, तो जवाब में सलाम और दुआ दो।",
+   "hl": [
+    "sabaq",
+    "adab",
+    "dua"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft piano note",
+   "img": "qasas-an-ordinary-modern-man-seen-only-2b144a.jpg",
+   "reuse_img": "qasas-an-ordinary-modern-man-seen-only-2b144a.jpg"
+  }
+ ]
+}
