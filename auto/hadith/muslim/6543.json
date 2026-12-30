@@ -1,0 +1,23 @@
+{
+ "source": "fawazahmed0 hadith-api eng-muslim / urd-muslim 6543 (book 45 hadith 42; common numbering 2564b)",
+ "eng": {
+  "hadithnumber": 6543,
+  "arabicnumber": "2564.03",
+  "text": "Abu Huraira reported Allah's Messenger (ﷺ) as saying:Verily Allah does not look to your faces and your wealth but He looks to your heart and to your deeds",
+  "grades": [],
+  "reference": {
+   "book": 45,
+   "hadith": 42
+  }
+ },
+ "urd": {
+  "hadithnumber": 6543,
+  "arabicnumber": "2564.03",
+  "text": "یزید بن اصم نے حضرت ابوہریرہ رضی اللہ عنہ سے روایت کی ، کہا : رسول اللہ صلی اللہ علیہ وسلم نے فرمایا : \" اللہ تعالیٰ تمہاری صورتوں اور تمہارے اموال کی طرف نہیں دیکھتا ، لیکن وہ تمہارے دلوں اور اعمال کی طرف دیکھتا ہے ۔",
+  "grades": [],
+  "reference": {
+   "book": 45,
+   "hadith": 42
+  }
+ }
+}

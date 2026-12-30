@@ -183,10 +183,17 @@
  },
  "2026-12-30": {
   "calls": {
-   "/v1/flows/image": 2448,
-   "/v1/flows/video": 8484,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 10794
+   "/v1/flows/image": 3060,
+   "/v1/flows/video": 20604,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 12121
   },
-  "spent": 21726
+  "spent": 35785
+ },
+ "2026-12-31": {
+  "calls": {
+   "/v1/flows/image": 1224,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 1014
+  },
+  "spent": 2238
  }
 }

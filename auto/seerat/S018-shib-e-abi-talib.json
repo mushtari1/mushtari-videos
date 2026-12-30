@@ -1,0 +1,206 @@
+{
+ "id": "S018",
+ "series": "سیرت النبی ﷺ",
+ "title": "شعبِ ابی طالب: تین سال کا بائیکاٹ",
+ "subtitle": "",
+ "part": "پارٹ 18",
+ "source": "ماخذ: صحیح بخاری 1590، سیرت ابن ہشام، الرحیق المختوم",
+ "handle": "@mushtarieneki",
+ "yt_title": "Seerat-un-Nabi (SAW) Part 18 | Shib-e-Abi Talib: Teen Saal Ka Boycott",
+ "sources": [
+  "Sahih Bukhari 1590 (Abu Huraira; read EN + UR 2026-12-30 from fawazahmed0/hadith-api, saved auto/hadith/bukhari/1590.json): at Khaif Bani Kinana (al-Muhassab) Quraysh and Kinana swore against Banu Hashim and Banu al-Muttalib not to intermarry or trade with them until they handed over the Prophet (SAW). Bukhari 1589 read too (same event).",
+  "Seerat Ibn Hisham / Ar-Raheeq al-Makhtum: the pact was written and hung inside the Kaaba; Abu Talib took Banu Hashim and Banu al-Muttalib, Muslims and non-Muslims, into the Shib; Abu Lahab sided with Quraysh; hunger so severe they ate leaves; children's cries heard outside; some (e.g. Hisham bin Amr, Hakim bin Hizam) secretly sent food; it lasted about three years (some reports shorter: said in the video); men of Quraysh (Hisham bin Amr, Zuhair bin Abi Umayyah, Mut'im bin Adi and others) ended it; the document was found eaten by termites except the name of Allah ('Bismika Allahumma') - told as 'seerat ki riwayat'.",
+  "Quran 94:6 meaning only, no Arabic voiced.",
+  "No people in any picture; nobody's words voiced except the narrator's report."
+ ],
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.05,
+ "music": "suspense",
+ "subs": true,
+ "characters": {},
+ "length": [
+  70,
+  88
+ ],
+ "outro": {
+  "text": "آگے کیا ہوا؟ کل فجر میں، پارٹ 19۔ مشتری نیکی کو فالو کریں۔",
+  "say": "आगे क्या हुआ? कल फ़ज्र में, पार्ट उन्नीस। मुश्तरी नेकी को फ़ॉलो करें।",
+  "roman": "Aage kya hua? Kal Fajr mein, Part 19. Mushtari Neki ko follow karein.",
+  "hl": [
+   "fajr"
+  ],
+  "big1": "سیرت النبی ﷺ",
+  "big2": "مشتری نیکی",
+  "line": "کل فجر میں پارٹ 19",
+  "img_from_scene": 0
+ },
+ "scenes": [
+  {
+   "text": "نبوت کا ساتواں سال۔ مکہ میں اسلام پھیل رہا تھا، اور قریش کا غصہ بھی۔",
+   "roman": "Nabuwwat ka saatwan saal. Makkah mein Islam phail raha tha, aur Quraysh ka GHUSSA bhi.",
+   "hl": [
+    "ghussa"
+   ],
+   "img": "(saved picture) Ancient Makkah valley at dawn Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "evening wind",
+   "say": "नुबुव्वत का सातवाँ साल। मक्का में इस्लाम फैल रहा था, और क़ुरैश का ग़ुस्सा भी।",
+   "reuse_img": "seerat-ancient-makkah-valley-at-dawn-about-309722.jpg"
+  },
+  {
+   "text": "قریش اور بنو کنانہ، خیفِ بنی کنانہ میں جمع ہوئے، اور ایک قسم کھائی۔",
+   "roman": "Quraysh aur Banu Kinana, Khaif Bani Kinana mein jama hue, aur ek QASAM khaayi.",
+   "hl": [
+    "qasam"
+   ],
+   "img": "(saved picture) A quiet open desert valley near rocky hills Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "right",
+   "fx": "none",
+   "sfx": "low murmuring wind",
+   "say": "क़ुरैश और बनू किनाना, ख़ैफ़-ए-बनी किनाना में जमा हुए, और एक क़सम खाई।",
+   "reuse_img": "seerat-a-quiet-open-desert-valley-near-48549e.jpg"
+  },
+  {
+   "text": "بنو ہاشم اور بنو مطلب سے نہ شادی، نہ خرید و فروخت، جب تک وہ رسول اللہ ﷺ کو حوالے نہ کریں۔ صحیح بخاری، پندرہ سو نوّے۔",
+   "roman": "Banu Hashim aur Banu Muttalib se na shaadi, na KHAREED-O-FAROKHT, jab tak woh Rasool Allah (SAW) ko hawale na karein. Sahih Bukhari, 1590.",
+   "hl": [
+    "khareed-o-farokht"
+   ],
+   "img": "(saved picture) An open blank parchment and a reed pen Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "left",
+   "fx": "none",
+   "sfx": "quill scratching",
+   "say": "बनू हाशिम और बनू मुत्तलिब से न शादी, न ख़रीद ओ फ़रोख़्त, जब तक वो रसूल अल्लाह सल्लल्लाहु अलैहि वसल्लम को हवाले न करें। सहीह बुख़ारी, पंद्रह सौ नव्वे।",
+   "reuse_img": "seerat-an-open-blank-parchment-a-reed-69a44d.jpg"
+  },
+  {
+   "text": "سیرت ابنِ ہشام کے مطابق، یہ عہد نامہ لکھ کر کعبہ کے اندر لٹکا دیا گیا۔",
+   "roman": "Seerat Ibn Hisham ke mutabiq, yeh EHADNAMA likh kar Kaaba ke andar latka diya gaya.",
+   "hl": [
+    "ehadnama"
+   ],
+   "img": "(saved picture) The ancient Kaaba as a simple stone building Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "up",
+   "fx": "none",
+   "sfx": "distant wind",
+   "say": "सीरत इब्न हिशाम के मुताबिक़, ये अहदनामा लिख कर काबा के अंदर लटका दिया गया।",
+   "reuse_img": "seerat-the-ancient-kaaba-as-a-simple-06d1b6.jpg"
+  },
+  {
+   "text": "ابو طالب اپنے خاندان کو لے کر ایک گھاٹی میں چلے گئے: شعبِ ابی طالب۔",
+   "roman": "Abu Talib apne khandan ko le kar ek GHAATI mein chale gaye: Shib-e-Abi Talib.",
+   "hl": [
+    "ghaati"
+   ],
+   "img": "(saved picture) A tall steep bare rocky desert valley Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "echoing wind in rocks",
+   "say": "अबू तालिब अपने ख़ानदान को ले कर एक घाटी में चले गए: शिअब-ए-अबी तालिब।",
+   "reuse_img": "seerat-a-tall-steep-bare-rocky-desert-e40556.jpg"
+  },
+  {
+   "text": "مسلمان بھی، اور وہ رشتہ دار بھی جو ابھی مسلمان نہیں تھے۔ صرف ابو لہب قریش کے ساتھ رہا۔",
+   "roman": "Musalman bhi, aur woh rishtedaar bhi jo abhi Musalman nahi the. Sirf ABU LAHAB Quraysh ke saath raha.",
+   "hl": [
+    "abu lahab"
+   ],
+   "img": "A few small black goat-hair tents in a narrow rocky valley at dusk, empty cooking pots outside, cinematic realistic photo Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "left",
+   "fx": "dust",
+   "sfx": "wind flapping tent cloth",
+   "say": "मुसलमान भी, और वो रिश्तेदार भी जो अभी मुसलमान नहीं थे। सिर्फ़ अबू लहब क़ुरैश के साथ रहा।"
+  },
+  {
+   "text": "کھانا ختم ہو گیا۔ سیرت کی کتابوں میں ہے: لوگ پتے تک کھانے پر مجبور ہوئے۔",
+   "roman": "Khaana khatam ho gaya. Seerat ki kitabon mein hai: log PATTE tak khaane par majboor hue.",
+   "hl": [
+    "patte"
+   ],
+   "img": "Close-up of a few dry thorny desert acacia branches with sparse withered leaves over cracked dry earth, an empty wooden bowl lying beside them, harsh light, cinematic realistic photo Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "dry wind through branches",
+   "say": "खाना ख़त्म हो गया। सीरत की किताबों में है: लोग पत्ते तक खाने पर मजबूर हुए।"
+  },
+  {
+   "text": "بھوکے بچوں کے رونے کی آوازیں گھاٹی کے باہر تک سنائی دیتی تھیں۔",
+   "roman": "Bhooke bachchon ke rone ki AWAAZEIN ghaati ke bahar tak sunai deti theen.",
+   "hl": [
+    "awaazein"
+   ],
+   "img": "(saved picture) A dark quiet night in an old desert town Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "right",
+   "fx": "none",
+   "sfx": "night wind, distant faint sounds",
+   "say": "भूखे बच्चों के रोने की आवाज़ें घाटी के बाहर तक सुनाई देती थीं।",
+   "reuse_img": "seerat-a-dark-quiet-night-in-an-84039e.jpg"
+  },
+  {
+   "text": "کچھ رحم دل لوگ رات کے اندھیرے میں چھپ کر غلہ پہنچاتے۔",
+   "roman": "Kuch rehmdil log raat ke andhere mein CHHUP kar ghalla pahunchate.",
+   "hl": [
+    "chhup"
+   ],
+   "img": "(saved picture) Several food parcels wrapped in clean cloth Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "none",
+   "sfx": "soft night crickets",
+   "say": "कुछ रहमदिल लोग रात के अंधेरे में छुप कर ग़ल्ला पहुँचाते।",
+   "reuse_img": "seerat-several-food-parcels-wrapped-in-clean-d1e281.jpg"
+  },
+  {
+   "text": "تقریباً تین سال یہی حال رہا۔ کچھ روایات میں مدت کم ہے۔",
+   "roman": "Taqreeban TEEN SAAL yahi haal raha. Kuch riwayaat mein muddat kam hai.",
+   "hl": [
+    "teen saal"
+   ],
+   "img": "(saved picture) A thin crescent moon low over the desert Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "up",
+   "fx": "none",
+   "sfx": "lonely wind",
+   "say": "तक़रीबन तीन साल यही हाल रहा। कुछ रिवायात में मुद्दत कम है।",
+   "reuse_img": "seerat-a-thin-crescent-moon-low-over-300f13.jpg"
+  },
+  {
+   "text": "آخر قریش کے کچھ لوگوں نے ہی یہ ظلم ختم کروایا۔ سیرت کی روایت ہے: عہد نامہ دیمک کھا چکی تھی، صرف اللہ کا نام باقی تھا۔",
+   "roman": "Aakhir Quraysh ke kuch logon ne hi yeh zulm khatam karwaya. Seerat ki riwayat hai: ehadnama DEEMAK kha chuki thi, sirf Allah ka naam baqi tha.",
+   "hl": [
+    "deemak"
+   ],
+   "img": "(saved picture) A rolled old parchment tied with a cord Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "glow",
+   "sfx": "paper rustle",
+   "say": "आख़िर क़ुरैश के कुछ लोगों ने ही ये ज़ुल्म ख़त्म करवाया। सीरत की रिवायत है: अहदनामा दीमक खा चुकी थी, सिर्फ़ अल्लाह का नाम बाक़ी था।",
+   "reuse_img": "seerat-a-rolled-parchment-message-tied-with-d3ec54.jpg"
+  },
+  {
+   "text": "قرآن کہتا ہے: بے شک مشکل کے ساتھ آسانی ہے۔ سورۃ الشرح، آیت چھ۔",
+   "roman": "Quran kehta hai: beshak mushkil ke saath AASAANI hai. Surah Ash-Sharh, ayat chhe.",
+   "hl": [
+    "aasaani"
+   ],
+   "img": "(saved picture) Sunrise over a desert valley Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "up",
+   "fx": "glow",
+   "sfx": "calm morning wind",
+   "say": "क़ुरआन कहता है: बेशक मुश्किल के साथ आसानी है। सूरह अश-शरह, आयत छह।",
+   "reuse_img": "seerat-sunrise-over-a-desert-valley-where-72007f.jpg"
+  },
+  {
+   "text": "سبق: حق پر ڈٹے رہو۔ بھوک بھی سچے ایمان کو نہیں توڑ سکتی۔",
+   "roman": "Sabaq: haq par DATE raho. Bhook bhi sachche imaan ko nahi tod sakti.",
+   "hl": [
+    "date"
+   ],
+   "img": "(saved picture) A calm golden dawn over a desert Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "glow",
+   "sfx": "calm morning wind",
+   "say": "सबक़: हक़ पर डटे रहो। भूख भी सच्चे ईमान को नहीं तोड़ सकती।",
+   "reuse_img": "seerat-a-calm-golden-dawn-over-a-d55189.jpg"
+  }
+ ]
+}

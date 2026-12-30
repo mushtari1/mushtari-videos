@@ -436,8 +436,13 @@
     "Seerat Ibn Hisham",
     "Sahih Bukhari 1590 (the pact of boycott)"
    ],
-   "notes": "",
-   "status": "todo"
+   "notes": "Rendered 2026-12-30 (Seerat task). Quran 94:6; Bukhari 1589/1590 read EN+UR (saved hadith/bukhari/1590.json). Duration ikhtilaf stated. No people in any picture (sheet checked). Voice NOT sped up (lines shortened twice; no 'voice fitted'). TALAFFUZ OK. Scene 10 uses the saved rolled-parchment picture (the new termite picture had fake writing). Upload gate to run before posting.",
+   "status": "rendered",
+   "file": "seerat/S018-shib-e-abi-talib.mp4",
+   "script": "auto/seerat/S018-shib-e-abi-talib.json",
+   "story_image": "seerat/S018-story.jpg",
+   "duration": 85.8,
+   "rendered_date": "2026-12-30"
   },
   {
    "id": "S019",
