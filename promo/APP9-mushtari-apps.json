@@ -1,0 +1,95 @@
+{
+ "id": "APP9",
+ "title": "Mushtari Applications: 9 Apps, Bilkul Free",
+ "music": "action_hits",
+ "lines": [
+  {
+   "kind": "intro",
+   "name": "9 APPS",
+   "tag": "Bilkul FREE",
+   "say": "मुश्तरी ट्रेडर की तरफ़ से, नौ ज़बरदस्त ऐप्स। और सब बिल्कुल फ्री!",
+   "text": "مشتری ٹریڈر کی طرف سے، نو زبردست ایپس۔ اور سب بالکل فری!"
+  },
+  {
+   "clip": "trader",
+   "icon": "trader",
+   "name": "Mushtari Trader",
+   "tag": "Live charts · PSX · Trading ki taleem",
+   "say": "नंबर एक: मुश्तरी ट्रेडर ऐप। लाइव चार्ट्स, पी एस एक्स, और ट्रेडिंग की तालीम, एक ही जगह।",
+   "text": "نمبر ایک: مشتری ٹریڈر ایپ۔ لائیو چارٹس، پی ایس ایکس، اور ٹریڈنگ کی تعلیم، ایک ہی جگہ۔"
+  },
+  {
+   "clip": "demo",
+   "icon": "simulator",
+   "name": "Demo Trading",
+   "tag": "Naqli paise · Asli seekh · Koi nuqsan nahi",
+   "say": "नंबर दो: डेमो ट्रेडिंग। नक़ली पैसों से ट्रेडिंग सीखें, बिना किसी नुक़सान के।",
+   "text": "نمبر دو: ڈیمو ٹریڈنگ۔ نقلی پیسوں سے ٹریڈنگ سیکھیں، بنا کسی نقصان کے۔"
+  },
+  {
+   "clip": "accounts",
+   "icon": "accounts",
+   "name": "Mushtari Accounts",
+   "tag": "Rozana hisaab kitaab · Bina internet",
+   "say": "नंबर तीन: मुश्तरी अकाउंट्स। अपना रोज़ाना हिसाब किताब, फ़ोन में, बिना इंटरनेट के।",
+   "text": "نمبر تین: مشتری اکاؤنٹس۔ اپنا روزانہ حساب کتاب، فون میں، بنا انٹرنیٹ کے۔"
+  },
+  {
+   "clip": "tv",
+   "icon": "tv",
+   "name": "Mushtari TV",
+   "tag": "Live news · Drame · Islami channels",
+   "say": "नंबर चार: मुश्तरी टी वी। लाइव न्यूज़, ड्रामे और इस्लामी चैनल्स।",
+   "text": "نمبر چار: مشتری ٹی وی۔ لائیو نیوز، ڈرامے اور اسلامی چینلز۔"
+  },
+  {
+   "clip": "fight",
+   "icon": "fight",
+   "name": "Mushtari Fighter Jet",
+   "tag": "Ghaati mein jet · Dushman ko maar girao",
+   "say": "नंबर पाँच: मुश्तरी फ़ाइटर जेट। पहाड़ों की घाटी में जेट उड़ाओ, और दुश्मन को मार गिराओ!",
+   "text": "نمبر پانچ: مشتری فائٹر جیٹ۔ پہاڑوں کی گھاٹی میں جیٹ اڑاؤ، اور دشمن کو مار گراؤ!"
+  },
+  {
+   "clip": "dangal",
+   "icon": "dangal",
+   "name": "Mushtari Dangal",
+   "tag": "Ring mein utro · 5 pehalwan",
+   "say": "नंबर छह: मुश्तरी दंगल। रिंग में उतरो, और पहलवानों को पछाड़ो!",
+   "text": "نمبر چھ: مشتری دنگل۔ رنگ میں اترو، اور پہلوانوں کو پچھاڑو!"
+  },
+  {
+   "clip": "flight",
+   "icon": "flight",
+   "name": "Flight Simulator",
+   "tag": "Takeoff · Shehar ki sair · Landing",
+   "say": "नंबर सात: फ़्लाइट सिम्युलेटर। असली जैसा जहाज़, शहर की सैर, और रनवे पर लैंडिंग।",
+   "text": "نمبر سات: فلائٹ سمیولیٹر۔ اصلی جیسا جہاز، شہر کی سیر، اور رن وے پر لینڈنگ۔"
+  },
+  {
+   "clip": "karachi",
+   "icon": "karachi",
+   "name": "Mushtari Karachi",
+   "tag": "Sea View · Gaari, rickshaw, bike · Shehar ki sair",
+   "say": "नंबर आठ: मुश्तरी कराची। कराची जैसा शहर, सी व्यू का समंदर, और गाड़ी, रिक्शा, बाइक चलाओ!",
+   "text": "نمبر آٹھ: مشتری کراچی۔ کراچی جیسا شہر، سی ویو کا سمندر، اور گاڑی، رکشہ، بائیک چلاؤ!"
+  },
+  {
+   "clip": "racer",
+   "icon": "racer",
+   "name": "Mushtari Racer",
+   "tag": "Baarish ki raat · Neon sadak · Nitro",
+   "say": "नंबर नौ: मुश्तरी रेसर। बारिश की रात, चमकती सड़क, ट्रैफ़िक के बीच से निकलो, और नाइट्रो दबाओ!",
+   "text": "نمبر نو: مشتری ریسر۔ بارش کی رات، چمکتی سڑک، ٹریفک کے بیچ سے نکلو، اور نائٹرو دباؤ!"
+  },
+  {
+   "kind": "outro",
+   "name": "mushtaritrader.com",
+   "tag": "Abhi download karein",
+   "say": "सारे ऐप्स बिल्कुल फ्री। अभी जाएँ मुश्तरी ट्रेडर की वेबसाइट पर, और डाउनलोड करें!",
+   "text": "سارے ایپس بالکل فری۔ ابھی جائیں مشتری ٹریڈر کی ویب سائٹ پر، اور ڈاؤن لوڈ کریں!"
+  }
+ ],
+ "music_volume": 0.42,
+ "note": "User 2026-12-30: 8 app wali promo mein Racer add kardo, total 9 app. Same as APP8 + Mushtari Racer (recorded from the work-in-progress build)."
+}
