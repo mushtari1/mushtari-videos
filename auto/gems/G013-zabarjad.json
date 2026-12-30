@@ -1,0 +1,180 @@
+{
+ "handle": "@mushtarigems",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "length": [
+  60,
+  88
+ ],
+ "series": "آج کا پتھر",
+ "subtitle": "",
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "G013",
+ "slug": "zabarjad",
+ "stone": "Zabarjad (Peridot)",
+ "title": "زبرجد",
+ "part": "پتھر نمبر ۱۳",
+ "yt_title": "Zabarjad Ka Sach | Kya Yeh Jannat Ka Pathar Hai? | Aaj Ka Pathar #shorts",
+ "outro": {
+  "text": "ایسے ہی پتھر یا انگوٹھی کے لیے WhatsApp کریں، یا Mushtari Gem Jeweller dot com visit کریں۔ follow کریں، روز ایک نیا پتھر۔",
+  "roman": "Aise hi pathar ya angoothi ke liye WhatsApp karein, ya Mushtari Gem Jeweller dot com visit karein. Follow karein, roz ek naya pathar.",
+  "hl": [
+   "whatsapp",
+   "website",
+   "follow"
+  ],
+  "big1": "آج کا پتھر",
+  "big2": "زبرجد",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 9,
+  "say": "ऐसे ही पत्थर या अंगूठी के लिए व्हाट्सऐप करें, या मुश्तरी जेम ज्वेलर डॉट कॉम विज़िट करें। फ़ॉलो करें, रोज़ एक नया पत्थर।"
+ },
+ "note": "Aqeeq template, FREE pictures (Segmind Vega), Laksh voice only, Devanagari say lines (talaffuz). Zabarjad appears once in Sahih Bukhari 7517 (Sharik's Isra narration: a palace of lu'lu' and zabarjad on the river al-Kawthar; the English edition translates zabarjad as 'emerald'); 0 hits in Sahih Muslim (Arabic, diacritics stripped) and no Quran mention. Nothing about wearing it or any power (searched 2026-12-30).",
+ "sources": [
+  "Peridot = gem variety of olivine (forsterite), (Mg,Fe)2SiO4, yellow-green, tint depends on iron; Mohs 6.5-7; forms in mantle peridotite carried up by lava, gem crystals in basalt, also in pallasite meteorites; Zabargad (St John's) Island in the Red Sea mined from about 300 BCE; San Carlos, Arizona today's main source; also China, Egypt, Myanmar, Pakistan (Pakistani stones often with silky rod-like inclusions); high birefringence so doubling of facet junctions is seen under magnification; avoid thermal shock; slowly attacked by hydrochloric acid (Wikipedia 'Peridot', read 2026-12-30)",
+  "International Gem Society 'Peridot jewelry and gemstone information' (gemsociety.org, read 2026-12-30): green colour from iron (idiochromatic), olivines form in Earth's mantle, pallasite meteorites yield facetable peridot, St. John's (Zabargad) Island Egypt since ancient Egypt, very strong double refraction causes doubling (identification), hardness 6.5-7 so scratches from dust, sensitive to acids (even perspiration); Pakistan listed as a source",
+  "Emerald (zamurrad) is the mineral beryl, a different stone (Wikipedia 'Emerald'; our G008 episode sources)",
+  "Sahih Bukhari 7517 (ara-bukhari / eng-bukhari, fawazahmed0 hadith-api, read 2026-12-30): 'a river with a palace of pearls and zabarjad ... this is al-Kawthar'",
+  "Sahih Muslim 2094 (local eng-muslim 5486): the Prophet's ring was silver with an Abyssinian stone; Sahih Bukhari 5863: gold rings forbidden for men"
+ ],
+ "scenes": [
+  {
+   "text": "زبرجد… لوگ کہتے ہیں یہ جنت کا پتھر ہے، پہننے سے برکت آتی ہے۔ مگر سچ کیا ہے؟",
+   "say": "ज़बरजद… लोग कहते हैं ये जन्नत का पत्थर है, पहनने से बरकत आती है। मगर सच क्या है?",
+   "roman": "Zabarjad… log kehte hain yeh JANNAT ka pathar hai, pehnne se barkat aati hai. Magar sach kya hai?",
+   "hl": [
+    "jannat",
+    "sach"
+   ],
+   "move": "in",
+   "img": "Extreme macro of a single bright lime green faceted peridot gemstone sparkling on black velvet. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer",
+   "fx": "light"
+  },
+  {
+   "text": "انگریزی میں اسے Peridot کہتے ہیں۔ یہ olivine پتھر ہے، اور اس کا ہرا رنگ لوہے سے آتا ہے۔",
+   "say": "अंग्रेज़ी में इसे पेरिडॉट कहते हैं। ये ऑलिवीन पत्थर है, और इस का हरा रंग लोहे से आता है।",
+   "roman": "English mein ise PERIDOT kehte hain. Yeh olivine pathar hai, aur is ka hara rang LOHE se aata hai.",
+   "hl": [
+    "peridot",
+    "lohe"
+   ],
+   "move": "out",
+   "img": "Several loose faceted peridot stones in olive green and bright yellow green shades on dark grey silk. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft cinematic whoosh"
+  },
+  {
+   "text": "یہ زمین کی بہت گہری تہہ میں بنتا ہے، اور لاوا اسے اوپر لے آتا ہے۔ یہ آسمان سے گرے کچھ پتھروں میں بھی ملا ہے۔",
+   "say": "ये ज़मीन की बहुत गहरी तह में बनता है, और लावा इसे ऊपर ले आता है। ये आसमान से गिरे कुछ पत्थरों में भी मिला है।",
+   "roman": "Yeh zameen ki bohat GEHRI teh mein banta hai, aur LAAVA ise upar le aata hai. Yeh aasman se gire kuch pattharon mein bhi mila hai.",
+   "hl": [
+    "gehri",
+    "laava"
+   ],
+   "move": "in",
+   "img": "A dark volcanic basalt rock broken open showing glassy green olivine crystals inside, dramatic warm side light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "deep rumble, soft lava crackle",
+   "fx": "dust"
+  },
+  {
+   "text": "ہزاروں سال پہلے یہ مصر کے ایک چھوٹے جزیرے سے نکلتا تھا۔ آج امریکہ، چین، میانمار اور پاکستان سے آتا ہے۔",
+   "say": "हज़ारों साल पहले ये मिस्र के एक छोटे जज़ीरे से निकलता था। आज अमरीका, चीन, म्यांमार और पाकिस्तान से आता है।",
+   "roman": "Hazaron saal pehle yeh MISR ke ek chhote jazeere se nikalta tha. Aaj America, China, Myanmar aur PAKISTAN se aata hai.",
+   "hl": [
+    "misr",
+    "pakistan"
+   ],
+   "move": "out",
+   "img": "A small rocky desert island in a calm turquoise sea under golden evening light, seen from a distance. No people, no boats, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft sea waves and wind"
+  },
+  {
+   "text": "سچ: صحیح بخاری کی معراج والی روایت میں کوثر کے کنارے موتی اور زبرجد کے محل کا ذکر ہے۔",
+   "say": "सच: सहीह बुख़ारी की मेराज वाली रिवायत में कौसर के किनारे मोती और ज़बरजद के महल का ज़िक्र है।",
+   "roman": "Sach: Sahih Bukhari ki MERAJ wali riwayat mein Kausar ke kinare moti aur zabarjad ke MAHAL ka zikr hai.",
+   "hl": [
+    "meraj",
+    "mahal"
+   ],
+   "move": "in",
+   "img": "A closed old leather-bound book on a dark wooden table beside a softly glowing brass lantern, a small green peridot resting nearby. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft chime"
+  },
+  {
+   "text": "مگر کسی صحیح حدیث میں اسے پہننے کی فضیلت، برکت یا جنت ملنے کی بات نہیں ہے۔",
+   "say": "मगर किसी सहीह हदीस में इसे पहनने की फ़ज़ीलत, बरकत या जन्नत मिलने की बात नहीं है।",
+   "roman": "Magar kisi sahih hadith mein ise pehnne ki FAZEELAT, barkat ya Jannat milne ki baat NAHI hai.",
+   "hl": [
+    "fazeelat",
+    "nahi"
+   ],
+   "move": "out",
+   "img": "A calm empty mosque courtyard at dawn with soft light on white marble and a quiet fountain. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft cinematic whoosh"
+  },
+  {
+   "text": "لوگ کہتے ہیں یہ نظر اور جادو سے بچاتا ہے۔ سچ: اس کی کوئی صحیح دلیل نہیں، کوئی پتھر قسمت یا حفاظت کا ضامن نہیں۔",
+   "say": "लोग कहते हैं ये नज़र और जादू से बचाता है। सच: इस की कोई सहीह दलील नहीं, कोई पत्थर क़िस्मत या हिफ़ाज़त का ज़ामिन नहीं।",
+   "roman": "Log kehte hain yeh nazar aur jadoo se bachata hai. Sach: is ki koi sahih DALEEL nahi, koi pathar qismat ya hifazat ka ZAMIN nahi.",
+   "hl": [
+    "daleel",
+    "zamin"
+   ],
+   "move": "in",
+   "img": "A single peridot on dark slate under a soft spotlight, calm and simple, deep shadows around. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft suspense hit"
+  },
+  {
+   "text": "لوگ کہتے ہیں یہ سستا زمرد ہے۔ سچ: زمرد الگ پتھر ہے، اور زبرجد تھوڑا نرم ہے، اس لیے سنبھال کر پہنیں۔",
+   "say": "लोग कहते हैं ये सस्ता ज़मुर्रद है। सच: ज़मुर्रद अलग पत्थर है, और ज़बरजद थोड़ा नर्म है, इस लिए संभाल कर पहनें।",
+   "roman": "Log kehte hain yeh sasta ZAMURRAD hai. Sach: zamurrad alag pathar hai, aur zabarjad thoda NARM hai, is liye sambhal kar pehnein.",
+   "hl": [
+    "zamurrad",
+    "narm"
+   ],
+   "move": "out",
+   "img": "A lime green peridot and a deep green emerald side by side on dark velvet, macro, showing the different shades of green. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer"
+  },
+  {
+   "text": "پہچان: lens سے دیکھیں تو اس کے کنارے دو دو نظر آتے ہیں۔ پکی بات lab report سے۔",
+   "say": "पहचान: लेंस से देखें तो इस के किनारे दो दो नज़र आते हैं। पक्की बात लैब रिपोर्ट से।",
+   "roman": "Pehchaan: lens se dekhein to is ke kinare DO DO nazar aate hain. Pakki baat LAB REPORT se.",
+   "hl": [
+    "do do",
+    "lab report"
+   ],
+   "move": "in",
+   "img": "A jeweller's loupe resting beside a faceted green peridot on a dark wooden workbench with fine tools, warm lamp light, macro. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft chime",
+   "fx": "light"
+  },
+  {
+   "text": "اور یہ رہا آج کا ڈیزائن: چاندی کی مردانہ انگوٹھی، بیضوی زبرجد کے ساتھ۔",
+   "say": "और ये रहा आज का डिज़ाइन: चांदी की मर्दाना अंगूठी, बैज़वी ज़बरजद के साथ।",
+   "roman": "Aur yeh raha aaj ka DESIGN: chandi ki mardana angoothi, baizawi zabarjad ke saath.",
+   "hl": [
+    "design"
+   ],
+   "move": "in",
+   "img": "A handsome men's sterling silver ring with a large oval lime green peridot and fine engraved shoulders, on black velvet, slow elegant light. No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer",
+   "fx": "light"
+  }
+ ]
+}

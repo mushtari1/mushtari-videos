@@ -232,7 +232,10 @@
    "id": "G013",
    "slug": "zabarjad",
    "stone": "Zabarjad (Peridot)",
-   "status": "todo"
+   "status": "rendered",
+   "file": "gems/G013-zabarjad.mp4",
+   "duration": 78.5,
+   "credits": "voice only"
   },
   {
    "id": "G014",
