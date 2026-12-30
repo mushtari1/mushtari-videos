@@ -1,0 +1,198 @@
+{
+ "id": "MF002",
+ "slug": "crypto-wallet-trap",
+ "kind": "trick",
+ "handle": "@mushtaritrader",
+ "voice": "laksh",
+ "music": "suspense",
+ "music_volume": 0.2,
+ "sfx_volume": 0.3,
+ "voice_speed": 1.0,
+ "series": "مشتری منی فائلز",
+ "title": "مفت والٹ کا جال",
+ "subtitle": "",
+ "part": "فائل نمبر 2",
+ "subs": true,
+ "engine": "cinema_engine",
+ "length": [
+  60,
+  95
+ ],
+ "yt_title": "Mufat Wallet Ka Jaal: Comment Mein Seed Phrase | Mushtari Money Files #2",
+ "sources": [
+  "Kaspersky Daily blog, 'You found a seed phrase from someone else's cryptowallet: what could go wrong?' (kaspersky.com/blog/cryptowallet-free-seed-phrase-scam/52810, Dec 2024): seed phrases posted in YouTube comments from new accounts; bait wallet holds about USD 8,000 in USDT on Tron; to move it you must first send TRX for fees; the wallet is multisig, the scammer holds the other signature and moves the TRX away",
+  "SANS Internet Storm Center diary 31646 'Crypto Wallet Scam' (isc.sans.edu, Feb 2025): same pattern; the wallet app named in the comment does not show the multisig setup, so it goes unnoticed",
+  "Coverage of the Kaspersky report: Cointelegraph, Cryptonews/Benzinga (Dec 2024)"
+ ],
+ "fact_notes": "kind trick: an illustrative story ('misaal ki kahani', said on screen and in the caption) about an ordinary invented person (Kamran), built only on the documented trick. No real person, no app or exchange name, no logos. The amount is said as 'taqreeban aath hazaar dollar' (Kaspersky's example). Educational only.",
+ "characters": {},
+ "outro": {
+  "text": "comment میں بتائیں: کیا آپ نے کبھی ایسا مفت والٹ والا comment دیکھا؟ ہاں یا نہیں؟ مشتری ٹریڈر کو follow کریں۔",
+  "roman": "Comment mein batayein: kya aap ne kabhi aisa mufat wallet wala comment dekha? Haan ya nahi? Mushtari Trader ko follow karein.",
+  "say": "कमेंट में बताएँ: क्या आप ने कभी ऐसा मुफ़्त वॉलेट वाला कमेंट देखा? हाँ या नहीं? मुश्तरी ट्रेडर को फ़ॉलो करें।",
+  "hl": [
+   "haan ya nahi"
+  ],
+  "big1": "مشتری منی فائلز",
+  "big2": "مفت والٹ کا جال",
+  "line": "اگلی فائل جلد",
+  "img_from_scene": 5
+ },
+ "scenes": [
+  {
+   "text": "کسی نے comment میں اپنے wallet کے بارہ خفیہ لفظ لکھ دیے… اور اندر تقریباً آٹھ ہزار ڈالر! مفت کا پیسہ؟ رکیے۔",
+   "roman": "Kisi ne comment mein apne WALLET ke baarah khufia lafz likh diye… aur andar taqreeban aath hazaar DOLLAR! Mufat ka paisa? Rukiye.",
+   "say": "किसी ने कमेंट में अपने वॉलेट के बारह ख़ुफ़िया लफ़्ज़ लिख दिए… और अंदर तक़रीबन आठ हज़ार डॉलर! मुफ़्त का पैसा? रुकिए।",
+   "hl": [
+    "wallet",
+    "dollar"
+   ],
+   "img": "A smartphone glowing on a dark desk at night, its screen showing a blurred column of abstract comment bubbles with no readable words, a golden digital coin glowing above the screen, tense cinematic mood. No people. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "low ominous drone, phone notification ping"
+  },
+  {
+   "text": "یہ مثال کی کہانی ہے۔ کامران crypto کی video دیکھ رہا تھا، کہ نیچے یہ comment نظر آیا۔",
+   "roman": "Yeh MISAAL ki kahani hai. Kamran crypto ki video dekh raha tha, ke neeche yeh COMMENT nazar aaya.",
+   "say": "ये मिसाल की कहानी है। कामरान क्रिप्टो की वीडियो देख रहा था, कि नीचे ये कमेंट नज़र आया।",
+   "hl": [
+    "misaal",
+    "comment"
+   ],
+   "img": "A dim bedroom at night lit only by a phone screen glow on a pillow and a blanket, a cup of tea on the side table, quiet late night mood. No people, no faces. No logos, no readable text anywhere.",
+   "move": "right",
+   "fx": "dust",
+   "sfx": "night crickets, soft room tone"
+  },
+  {
+   "text": "کامران نے وہ بارہ لفظ، یعنی seed phrase، اپنی wallet app میں ڈالے۔ wallet کھل گیا، اور اندر ہزاروں ڈالر کا USDT!",
+   "roman": "Kamran ne woh baarah lafz, yaani SEED PHRASE, apni wallet app mein daale. Wallet khul gaya, aur andar hazaron dollar ka USDT!",
+   "say": "कामरान ने वो बारह लफ़्ज़, यानी सीड फ़्रेज़, अपनी वॉलेट ऐप में डाले। वॉलेट खुल गया, और अंदर हज़ारों डॉलर का यू एस डी टी!",
+   "hl": [
+    "seed phrase",
+    "USDT"
+   ],
+   "img": "Close-up of a phone screen showing an abstract wallet interface with a big glowing green coin icon and soft light rays, no words and no numbers, on a dark wooden desk. No people, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "magical shimmer, heartbeat"
+  },
+  {
+   "text": "دل کی دھڑکن تیز۔ مگر پیسہ نکالنے کے لیے پہلے fees چاہیے تھی: تھوڑا سا TRX coin۔",
+   "roman": "Dil ki dhadkan tez. Magar paisa nikaalne ke liye pehle FEES chahiye thi: thoda sa TRX coin.",
+   "say": "दिल की धड़कन तेज़। मगर पैसा निकालने के लिए पहले फ़ीस चाहिए थी: थोड़ा सा टी आर एक्स कॉइन।",
+   "hl": [
+    "fees",
+    "TRX"
+   ],
+   "img": "A single small red digital coin hovering above an open empty wallet on a dark table, a narrow spotlight, suspenseful mood. No people. No logos, no readable text or numbers anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "heartbeat, soft tension rise"
+  },
+  {
+   "text": "کامران نے اپنی جیب سے TRX بھیجا، پھر send دبایا… کچھ نہیں ہوا۔",
+   "roman": "Kamran ne apni jeb se TRX bheja, phir SEND dabaya… KUCH NAHI hua.",
+   "say": "कामरान ने अपनी जेब से टी आर एक्स भेजा, फिर सेंड दबाया… कुछ नहीं हुआ।",
+   "hl": [
+    "send",
+    "kuch nahi"
+   ],
+   "img": "A phone on a dark desk showing a spinning loading circle on a plain dark screen, a cold blue light, empty and silent mood. No people, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "none",
+   "sfx": "error buzz, silence"
+  },
+  {
+   "text": "اصل راز: یہ multisig wallet تھا۔ پیسہ نکالنے کے لیے دوسری چابی چاہیے تھی، جو scammer کے پاس تھی۔",
+   "roman": "Asal raaz: yeh MULTISIG wallet tha. Paisa nikaalne ke liye doosri CHAABI chahiye thi, jo scammer ke paas thi.",
+   "say": "असल राज़: ये मल्टी सिग वॉलेट था। पैसा निकालने के लिए दूसरी चाबी चाहिए थी, जो स्कैमर के पास थी।",
+   "hl": [
+    "multisig",
+    "chaabi"
+   ],
+   "img": "A heavy steel vault door with two separate keyholes side by side, one keyhole glowing red, dramatic dark lighting. No people. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "metal lock clank, deep hit"
+  },
+  {
+   "text": "TRX پہنچتے ہی scammer نے اسے کھینچ لیا۔ USDT وہیں رہا، کامران کا TRX گیا۔",
+   "roman": "TRX pahunchte hi scammer ne use KHENCH liya. USDT wahin raha, Kamran ka TRX GAYA.",
+   "say": "टी आर एक्स पहुँचते ही स्कैमर ने उसे खींच लिया। यू एस डी टी वहीं रहा, कामरान का टी आर एक्स गया।",
+   "hl": [
+    "khench",
+    "gaya"
+   ],
+   "img": "A fishing hook pulling a small glowing red coin up and away into darkness above a dark desk, cinematic suspense lighting. No people. No logos, no readable text or numbers anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "whoosh, low drone"
+  },
+  {
+   "text": "Kaspersky نے December دو ہزار چوبیس میں یہی جال پکڑا۔ ایسے comment نئے accounts سے ڈالے جاتے ہیں۔",
+   "roman": "Kaspersky ne December 2024 mein yahi JAAL pakra. Aise comment naye ACCOUNTS se daale jaate hain.",
+   "say": "कैस्परस्की ने दिसंबर दो हज़ार चौबीस में यही जाल पकड़ा। ऐसे कमेंट नए अकाउंट्स से डाले जाते हैं।",
+   "hl": [
+    "jaal",
+    "accounts"
+   ],
+   "img": "A dark security operations room with several glowing monitors showing abstract red network graphs and warning shapes, no words, cool blue light. No people. No logos, no readable text or numbers anywhere.",
+   "move": "right",
+   "fx": "dust",
+   "sfx": "computer hum, soft alarm beep"
+  },
+  {
+   "text": "جو کسی اور کا پیسہ اٹھانے چلا تھا، خود شکار بن گیا۔",
+   "roman": "Jo kisi aur ka paisa uthane chala tha, khud SHIKAAR ban gaya.",
+   "say": "जो किसी और का पैसा उठाने चला था, ख़ुद शिकार बन गया।",
+   "hl": [
+    "shikaar"
+   ],
+   "img": "An empty mouse trap on a dark wooden floor with a single gold coin as bait, harsh top light, cinematic mood. No people. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "trap snap, low drone"
+  },
+  {
+   "text": "ایسے بچیں: ایک، comment میں ملا seed phrase کبھی استعمال نہ کریں، یہ جال ہوتا ہے۔",
+   "roman": "Aise bachein: EK, comment mein mila seed phrase kabhi istemaal na karein, yeh JAAL hota hai.",
+   "say": "ऐसे बचें: एक, कमेंट में मिला सीड फ़्रेज़ कभी इस्तेमाल न करें, ये जाल होता है।",
+   "hl": [
+    "ek",
+    "jaal"
+   ],
+   "img": "A phone on a dark desk with a large red warning triangle shape glowing on its plain screen, no words, dramatic light. No people, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "warning chime"
+  },
+  {
+   "text": "دو، مفت پیسے سے پہلے کچھ بھیجنا پڑے، تو scam ہے۔ تین، اپنا seed phrase کسی کو نہ دیں۔",
+   "roman": "DO, mufat paise se pehle kuch bhejna pade, to SCAM hai. TEEN, apna seed phrase kisi ko na dein.",
+   "say": "दो, मुफ़्त पैसे से पहले कुछ भेजना पड़े, तो स्कैम है। तीन, अपना सीड फ़्रेज़ किसी को न दें।",
+   "hl": [
+    "scam",
+    "teen"
+   ],
+   "img": "A small steel padlock resting on a closed leather notebook on a dark desk under a warm lamp, calm and safe mood. No people. No logos, no readable text or numbers anywhere.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "lock click, soft chime"
+  },
+  {
+   "text": "یہ تعلیمی video ہے، financial advice نہیں۔ مفت کا لالچ سب سے مہنگا پڑتا ہے۔",
+   "roman": "Yeh taleemi video hai, financial advice nahi. Mufat ka LALACH sab se MEHENGA padta hai.",
+   "say": "ये तालीमी वीडियो है, फ़ाइनेंशियल एडवाइस नहीं। मुफ़्त का लालच सब से महंगा पड़ता है।",
+   "hl": [
+    "lalach",
+    "mehenga"
+   ],
+   "img": "A single gold coin balanced on the edge of a dark table above a deep shadowy drop, dramatic side light, cinematic. No people. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "low drone, final hit"
+  }
+ ]
+}

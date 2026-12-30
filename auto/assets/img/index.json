@@ -2083,6 +2083,13 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-a-dark-security-operations-room-with-19f12b.jpg": {
+  "chars": [],
+  "desc": "A dark security operations room with several glowing monitors showing abstract red network graphs and warning shapes, no words, cool blue light. No people. No logos, no readable text or numbers anywhere.",
+  "from": "MF002/i7",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-a-dark-wooden-table-at-night-8f4d89.jpg": {
   "chars": [],
   "desc": "A dark wooden table at night under one hanging bulb, two neat stacks of plain paper money bundles side by side, the right stack exactly twice as tall as the left, dust in the light beam, ominous cinematic mood. No people. No logos, no readable text or numbers anywhere.",
@@ -2143,6 +2150,13 @@
   "chars": [],
   "desc": "A father's old worn hand-held prayer beads and spectacles resting on a folded wedding card, warm lamp light, emotional still life. No people, no faces, no hands, no text, no logos anywhere.",
   "from": "TY002/i11",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-a-fishing-hook-pulling-a-small-aaca66.jpg": {
+  "chars": [],
+  "desc": "A fishing hook pulling a small glowing red coin up and away into darkness above a dark desk, cinematic suspense lighting. No people. No logos, no readable text or numbers anywhere.",
+  "from": "MF002/i6",
   "group": "neki",
   "shadow": false
  },
@@ -2283,6 +2297,13 @@
   "chars": [],
   "desc": "A heavy iron chain snapping in the middle in slow motion, sparks flying, dark background, the pyramid of money bundles collapsing behind it, dramatic cinematic shot. No people. No readable text anywhere.",
   "from": "MF001/i9",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-a-heavy-steel-vault-door-with-6d7c09.jpg": {
+  "chars": [],
+  "desc": "A heavy steel vault door with two separate keyholes side by side, one keyhole glowing red, dramatic dark lighting. No people. No logos, no readable text or numbers anywhere.",
+  "from": "MF002/i5",
   "group": "neki",
   "shadow": false
  },
@@ -2559,6 +2580,20 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-a-phone-on-a-dark-desk-c1eb7e.jpg": {
+  "chars": [],
+  "desc": "A phone on a dark desk showing a spinning loading circle on a plain dark screen, a cold blue light, empty and silent mood. No people, no hands. No logos, no readable text or numbers anywhere.",
+  "from": "MF002/i4",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-a-phone-on-a-dark-desk-e13cbf.jpg": {
+  "chars": [],
+  "desc": "A phone on a dark desk with a large red warning triangle shape glowing on its plain screen, no words, dramatic light. No people, no hands. No logos, no readable text or numbers anywhere.",
+  "from": "MF002/i9",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-a-plastic-bucket-of-steaming-hot-1a1042.jpg": {
   "chars": [],
   "desc": "A plastic bucket of steaming hot water with a mug in a simple tiled Pakistani bathroom, steam rising, warm light, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
@@ -2727,6 +2762,13 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-a-single-gold-coin-balanced-on-ff6a25.jpg": {
+  "chars": [],
+  "desc": "A single gold coin balanced on the edge of a dark table above a deep shadowy drop, dramatic side light, cinematic. No people. No logos, no readable text or numbers anywhere.",
+  "from": "MF002/i11",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-a-single-old-empty-coin-purse-b04d0f.jpg": {
   "chars": [],
   "desc": "A single old empty coin purse lying on a plain wooden table in soft window light. No people, no faces, no hands, no text, no logos anywhere.",
@@ -2738,6 +2780,13 @@
   "chars": [],
   "desc": "A single red wedding invitation card with a golden border lying on a wooden table, a small folded white note beside it, soft warm light, close up. No people, no faces, no hands, no text, no logos anywhere.",
   "from": "TI002/i4",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-a-single-small-red-digital-coin-96b334.jpg": {
+  "chars": [],
+  "desc": "A single small red digital coin hovering above an open empty wallet on a dark table, a narrow spotlight, suspenseful mood. No people. No logos, no readable text or numbers anywhere.",
+  "from": "MF002/i3",
   "group": "neki",
   "shadow": false
  },
@@ -2818,10 +2867,24 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-a-small-steel-padlock-resting-on-170628.jpg": {
+  "chars": [],
+  "desc": "A small steel padlock resting on a closed leather notebook on a dark desk under a warm lamp, calm and safe mood. No people. No logos, no readable text or numbers anywhere.",
+  "from": "MF002/i10",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-a-small-worn-child-s-school-bag-4559e5.jpg": {
   "chars": [],
   "desc": "A small worn child's school bag and a pair of tiny sandals beside the open wooden door of a modest Pakistani house, soft grey morning light No people, no faces, no hands, no text, no letters, no logos anywhere.",
   "from": "TI003/i1",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-a-smartphone-glowing-on-a-dark-7ffb16.jpg": {
+  "chars": [],
+  "desc": "A smartphone glowing on a dark desk at night, its screen showing a blurred column of abstract comment bubbles with no readable words, a golden digital coin glowing above the screen, tense cinematic mood. No people. No logos, no readable text or numbers anywhere.",
+  "from": "MF002/i0",
   "group": "neki",
   "shadow": false
  },
