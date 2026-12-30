@@ -40,11 +40,19 @@ def git(repo, *a):
 def mask(s):
     return s[:4] + "…" if len(s) > 4 else "…"
 
+B64 = re.compile(r"[A-Za-z0-9+/=_-]")
+
 def scan_text(text, where, findings, line0=1):
     for i, line in enumerate(text.splitlines(), line0):
         if len(line) > 4000: line = line[:4000]
         for name, rx, sev in RULES:
             for m in re.finditer(rx, line):
+                # 2026-12-31: a key is at most a few hundred characters. A match inside a much longer unbroken base64 run
+                # (data:image/...;base64, packed game map data in games/*/kdata) is a chance pattern, not a key.
+                a, b = m.start(), m.end()
+                while a > 0 and B64.match(line[a - 1]): a -= 1
+                while b < len(line) and B64.match(line[b]): b += 1
+                if b - a > 400 and (b - a) - len(m.group(0)) > 200: continue
                 findings.append({"severity": sev, "rule": name, "where": f"{where}:{i}", "match": mask(m.group(0))})
 
 def audit_repo(name):

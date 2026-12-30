@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-30",
+ "checked_at": "2026-12-30T22:59:49Z",
+ "repos": {
+  "mushtari-videos": [],
+  "mushtaritrader": [],
+  "Mushtari-gemstone": [],
+  "mushtarifancylight": []
+ },
+ "sites": {
+  "https://mushtaritrader.com": [
+   {
+    "severity": "INFO",
+    "rule": "missing security headers (GitHub Pages cannot set most of them)",
+    "where": "mushtaritrader.com",
+    "match": "strict-transport-security, x-content-type-options, content-security-policy, x-frame-options, referrer-policy"
+   },
+   {
+    "severity": "INFO",
+    "rule": "outside script hosts",
+    "where": "mushtaritrader.com",
+    "match": "s3.tradingview.com, www.googletagmanager.com"
+   }
+  ],
+  "https://mushtarigemjewller.com": [
+   {
+    "severity": "INFO",
+    "rule": "missing security headers (GitHub Pages cannot set most of them)",
+    "where": "mushtarigemjewller.com",
+    "match": "strict-transport-security, x-content-type-options, content-security-policy, x-frame-options, referrer-policy"
+   },
+   {
+    "severity": "INFO",
+    "rule": "outside script hosts",
+    "where": "mushtarigemjewller.com",
+    "match": "www.googletagmanager.com"
+   },
+   {
+    "severity": "LOW",
+    "rule": "http:// does not redirect to https:// on the server (page script redirects browsers; turn on GitHub Settings > Pages > Enforce HTTPS)",
+    "where": "mushtarigemjewller.com",
+    "match": ""
+   }
+  ],
+  "https://mushtarifancylight.com": [
+   {
+    "severity": "INFO",
+    "rule": "missing security headers (GitHub Pages cannot set most of them)",
+    "where": "mushtarifancylight.com",
+    "match": "strict-transport-security, x-content-type-options, content-security-policy, x-frame-options, referrer-policy"
+   },
+   {
+    "severity": "INFO",
+    "rule": "outside script hosts",
+    "where": "mushtarifancylight.com",
+    "match": "www.googletagmanager.com"
+   }
+  ]
+ },
+ "count": {
+  "HIGH": 0,
+  "MEDIUM": 0,
+  "LOW": 1,
+  "INFO": 6
+ },
+ "windsor": {
+  "checked_utc": "2026-12-30T23:0x",
+  "actions_seen": 100,
+  "window": "2026-12-30 03:19-22:57 UTC (newest 100)",
+  "members": [
+   "owner account only"
+  ],
+  "clients": [
+   "Claude-User"
+  ],
+  "unknown_accounts": 0,
+  "deletes": 0,
+  "comment_replies_on_personal": 0,
+  "duplicates": 0,
+  "failed": [
+   "all IG 'failed' rows are identical-retry dedupes that report the first (successful) post",
+   "Cartoons YT 05:03 and Neki YT 03:21: daily YouTube capacity, uploaded on retry",
+   "Wafa FB create_reel 17:47 network error: still UNCONFIRMED (Windsor data cached 5 h), not retried to avoid a double post"
+  ],
+  "afroz": "only allowed kinds: Sabaq AS037 + story, trend TI005, promo stories of brand reels, YouTube Sabaq/trend"
+ },
+ "triggers": {
+  "enabled_checked": "pages 1-2 (all created since 2026-12-19; older ones were checked in earlier audits)",
+  "last_run_failed": 0,
+  "not_listed_by_id": [
+   "trig_01YRZmnqnjATKPZVrMmJuUrB (Plan B render)",
+   "trig_01N8jkxPdfET3EkZFCiXHY1j (status pack Qasas+Viral)"
+  ],
+  "fix": "ids added to SCHEDULE.md"
+ },
+ "fixes": [
+  "security_audit.py: a match inside a long unbroken base64 run (data:image/jpeg;base64, games/*/kdata map data) is no longer reported as a key; 5 such false HIGH matches today (tested: a real-looking key is still found)"
+ ]
+}
