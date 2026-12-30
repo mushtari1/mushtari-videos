@@ -16,5 +16,10 @@
   "story_file": "stories/new/2026-12-27-afroz-AC-teaser-story.mp4",
   "date": "2026-12-27",
   "note": "IG post call timed out but succeeded at 17:41:50Z (not reposted); story needed a 58 s cut (IG stories max 60 s, teaser is 62 s)"
+ },
+ "ep1_graded": {
+  "file": "film/aakhri-call/AC01-aakhri-call-ep1-hd.mp4",
+  "date": "2026-12-30",
+  "note": "User asked for better graphics: film grade (contrast, teal-orange balance, sharpen, vignette) and the dark Abbu scene (100.5-113.3 s) lifted so Abbu and subtitles are readable. Sent to the user; not posted. Release planned 1 Jan."
  }
 }
