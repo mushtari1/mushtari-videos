@@ -1,102 +1,156 @@
 {
- "series": "Islamic sabaq kahani (Mushtari Neki)",
- "rules": "ISLAMIC_STORY.md (user 2026-12-29: 'Roz ek kahani lagao'). One story a day on Mushtari Neki IG+FB+YT only.",
- "episodes": [
-  {
-   "id": "IS001",
-   "slug": "ek-khajoor-ka-sadqa",
-   "title": "Ek Khajoor Ka Sadqa",
-   "ref": "Sahih Bukhari 1410",
-   "status": "posted",
-   "file": "islamic/story/IS001-ek-khajoor-ka-sadqa.mp4",
-   "script": "auto/islamic_story/IS001-ek-khajoor-ka-sadqa.json",
-   "duration": 87.7,
-   "credits": "~700 (voice only)",
-   "posted_date": "2026-12-29",
-   "ig_media_id": "17988883526901469",
-   "ig_shortcode": "DhgjZmkBjXk",
-   "ig_first_comment_id": "17894939406468964",
-   "ig_story_id": "17998218567066174",
-   "fb_post_id": "1531020293434977_122111078445578572",
-   "fb_story_id": "2303592326882699",
-   "yt_video_id": "jTquGNogaWc"
-  },
-  {
-   "id": "IS002",
-   "slug": "padosi-ka-haq",
-   "title": "Padosi Ka Haq",
-   "ref": "Sahih Bukhari 6018",
-   "lesson": "neighbour: do not harm your neighbour, honour the guest",
-   "status": "rendered",
-   "file": "islamic/story/IS002-padosi-ka-haq.mp4",
-   "script": "auto/islamic_story/IS002-padosi-ka-haq.json",
-   "duration": 92.5,
-   "credits": "~800 (voice only)",
-   "checks": "talaffuz OK; 24-frame sheet viewed (rooftop picture with uncovered girl hair replaced by F004/i16); gate OK; Bukhari 6018 read EN+UR"
-  },
-  {
-   "id": "IS003",
-   "slug": "ghussa-pi-jana",
-   "title": "Ghussa Pi Jana",
-   "ref": "Sahih Bukhari 6114",
-   "lesson": "the strong one controls himself in anger",
-   "status": "todo"
-  },
-  {
-   "id": "IS004",
-   "slug": "pyaase-ko-paani",
-   "title": "Pyaase Ko Paani",
-   "ref": "Sahih Bukhari 2363",
-   "lesson": "a man gave water to a thirsty dog and Allah forgave him: mercy to animals",
-   "status": "todo"
-  },
-  {
-   "id": "IS005",
-   "slug": "haath-ki-kamai",
-   "title": "Haath Ki Kamai",
-   "ref": "Sahih Bukhari 2072",
-   "lesson": "no food is better than what one earns with his own hands",
-   "status": "todo"
-  },
-  {
-   "id": "IS006",
-   "slug": "maa-ka-haq",
-   "title": "Maa Ka Haq",
-   "ref": "Sahih Bukhari 5971",
-   "lesson": "who deserves my best companionship: your mother (3 times), then your father",
-   "status": "todo"
-  },
-  {
-   "id": "IS007",
-   "slug": "bhai-ke-liye-pasand",
-   "title": "Bhai Ke Liye Wohi Pasand",
-   "ref": "Sahih Bukhari 13",
-   "lesson": "none of you believes until he wishes for his brother what he likes for himself",
-   "status": "todo"
-  },
-  {
-   "id": "IS008",
-   "slug": "mushkil-aasan",
-   "title": "Kisi Ki Mushkil Aasan Karo",
-   "ref": "Sahih Bukhari 2442",
-   "lesson": "whoever fulfils his brother's need, Allah fulfils his need",
-   "status": "todo"
-  },
-  {
-   "id": "IS009",
-   "slug": "achhi-baat-ya-khamoshi",
-   "title": "Achhi Baat Ya Khamoshi",
-   "ref": "Sahih Bukhari 6475",
-   "lesson": "speak good or keep quiet",
-   "status": "todo"
-  },
-  {
-   "id": "IS010",
-   "slug": "ek-jism",
-   "title": "Ek Jism Ki Tarah",
-   "ref": "Sahih Bukhari 6011",
-   "lesson": "believers are like one body in mercy and love",
-   "status": "todo"
-  }
- ]
+  "series": "Islamic sabaq kahani (Mushtari Neki)",
+  "rules": "ISLAMIC_STORY.md (user 2026-12-29: 'Roz ek kahani lagao'). One story a day on Mushtari Neki IG+FB+YT only.",
+  "episodes": [
+    {
+      "id": "IS001",
+      "slug": "ek-khajoor-ka-sadqa",
+      "title": "Ek Khajoor Ka Sadqa",
+      "ref": "Sahih Bukhari 1410",
+      "status": "posted",
+      "file": "islamic/story/IS001-ek-khajoor-ka-sadqa.mp4",
+      "script": "auto/islamic_story/IS001-ek-khajoor-ka-sadqa.json",
+      "duration": 87.7,
+      "credits": "~700 (voice only)",
+      "posted_date": "2026-12-29",
+      "ig_media_id": "17988883526901469",
+      "ig_shortcode": "DhgjZmkBjXk",
+      "ig_first_comment_id": "17894939406468964",
+      "ig_story_id": "17998218567066174",
+      "fb_post_id": "1531020293434977_122111078445578572",
+      "fb_story_id": "2303592326882699",
+      "yt_video_id": "jTquGNogaWc"
+    },
+    {
+      "id": "IS002",
+      "slug": "padosi-ka-haq",
+      "title": "Padosi Ka Haq",
+      "ref": "Sahih Bukhari 6018",
+      "lesson": "neighbour: do not harm your neighbour, honour the guest",
+      "status": "rendered",
+      "file": "islamic/story/IS002-padosi-ka-haq.mp4",
+      "script": "auto/islamic_story/IS002-padosi-ka-haq.json",
+      "duration": 92.5,
+      "credits": "~800 (voice only)",
+      "checks": "talaffuz OK; 24-frame sheet viewed (rooftop picture with uncovered girl hair replaced by F004/i16); gate OK; Bukhari 6018 read EN+UR"
+    },
+    {
+      "id": "IS003",
+      "slug": "ghussa-pi-jana",
+      "title": "Ghussa Pi Jana",
+      "ref": "Sahih Bukhari 6114",
+      "lesson": "the strong one controls himself in anger",
+      "status": "todo"
+    },
+    {
+      "id": "IS011",
+      "slug": "amanat-ka-martaban",
+      "title": "Amanat Ka Martaban",
+      "ref": "Sahih Bukhari 33",
+      "status": "todo",
+      "idea": "A man going abroad for work leaves a pickle jar with his daughter's gold bangles hidden under the pickle with an old friend; years later the friend returns it, the gold is gone; a mohalla elder tastes the pickle: it is this season's fresh pickle, not years old, so the truth comes out. Lesson: returning a trust (amanat) is faith; betraying it is a sign of a munafiq. (Plot device from the old public-domain folk tale of the olive jar; our own modern telling.)",
+      "topic_from": "theme of reel DhflcbAoEUY (zaitoon ka martaban). user 2026-12-30 sent @dimagh_lagao reels as theme references only (Neki, never Afroz). Write our OWN story about people of today; never copy their script, names or plot details beyond the general theme."
+    },
+    {
+      "id": "IS012",
+      "slug": "shayad",
+      "title": "Shayad",
+      "ref": "Sahih Bukhari 6064",
+      "status": "todo",
+      "idea": "On a crowded bus a girl does not give her seat to an old man; passengers judge her and one films her; at her stop she stands up limping, her leg is in a plaster under her chador. Lesson: before judging, add one word: shayad. Beware of suspicion.",
+      "topic_from": "theme of reel DhjoLFQAupg (bus ki seat). user 2026-12-30 sent @dimagh_lagao reels as theme references only (Neki, never Afroz). Write our OWN story about people of today; never copy their script, names or plot details beyond the general theme."
+    },
+    {
+      "id": "IS013",
+      "slug": "roz-thoda-sa",
+      "title": "Roz Thoda Sa",
+      "ref": "Sahih Bukhari 6464",
+      "status": "todo",
+      "idea": "A labourer who cannot afford a house saves and lays a few bricks every Friday; people laugh; years later his small house is finished. His son learns: Quran ka ek safha roz. Lesson: the deed Allah loves most is the regular one, even if small.",
+      "topic_from": "theme of reel DhefhRUz_Or (pyaasa kauwa, thoda thoda). user 2026-12-30 sent @dimagh_lagao reels as theme references only (Neki, never Afroz). Write our OWN story about people of today; never copy their script, names or plot details beyond the general theme."
+    },
+    {
+      "id": "IS014",
+      "slug": "station-ki-roti",
+      "title": "Station Ki Roti",
+      "ref": "Sahih Bukhari 12",
+      "status": "todo",
+      "idea": "A tea-stall boy at a railway station gets one roti for his lunch and runs to give half to an old porter who has not eaten; the stall owner sees and from that day feeds both. Lesson: feeding people is among the best deeds.",
+      "topic_from": "theme of reel DhcIbM-NN5g (station par roti). user 2026-12-30 sent @dimagh_lagao reels as theme references only (Neki, never Afroz). Write our OWN story about people of today; never copy their script, names or plot details beyond the general theme."
+    },
+    {
+      "id": "IS015",
+      "slug": "neeche-dekho",
+      "title": "Neeche Dekho",
+      "ref": "Sahih Bukhari 6490",
+      "status": "todo",
+      "idea": "A fisherman's son complains that their boat is old while others have engines; the father takes him past the men who mend nets on the shore with no boat at all. Lesson: look at those who have less than you, and say Alhamdulillah.",
+      "topic_from": "theme of reel DhapHbLBbWs (boodha machhuara, shukr). user 2026-12-30 sent @dimagh_lagao reels as theme references only (Neki, never Afroz). Write our OWN story about people of today; never copy their script, names or plot details beyond the general theme."
+    },
+    {
+      "id": "IS016",
+      "slug": "pasandeeda-kangan",
+      "title": "Pasandeeda Kangan",
+      "ref": "Quran 3:92",
+      "status": "todo",
+      "idea": "A schoolgirl (hair covered) gets new gold-coloured bangles as an Eid gift and loves them; she learns her poor classmate's elder sister's wedding has no jewellery at all; after a night of thinking she gives her favourite bangles, not old ones. Her mother says the ayah. Lesson: you will not reach true goodness until you spend from what you love (Quran 3:92, Urdu meaning only, Arabic not voiced).",
+      "topic_from": "theme only of reel DhK7xpUSPbS (@thestorygate_7, simplicity and giving away a loved gift). Their story shows the Prophet (SAW) and Ahl-e-Bait and uses a weak (za'if) narration, so it is NEVER retold here (our rules: no depiction of the Prophet, Sahaba or his family; sahih sources only). Only the general theme, set among people of today."
+    },
+    {
+      "id": "IS004",
+      "slug": "pyaase-ko-paani",
+      "title": "Pyaase Ko Paani",
+      "ref": "Sahih Bukhari 2363",
+      "lesson": "a man gave water to a thirsty dog and Allah forgave him: mercy to animals",
+      "status": "todo"
+    },
+    {
+      "id": "IS005",
+      "slug": "haath-ki-kamai",
+      "title": "Haath Ki Kamai",
+      "ref": "Sahih Bukhari 2072",
+      "lesson": "no food is better than what one earns with his own hands",
+      "status": "todo"
+    },
+    {
+      "id": "IS006",
+      "slug": "maa-ka-haq",
+      "title": "Maa Ka Haq",
+      "ref": "Sahih Bukhari 5971",
+      "lesson": "who deserves my best companionship: your mother (3 times), then your father",
+      "status": "todo"
+    },
+    {
+      "id": "IS007",
+      "slug": "bhai-ke-liye-pasand",
+      "title": "Bhai Ke Liye Wohi Pasand",
+      "ref": "Sahih Bukhari 13",
+      "lesson": "none of you believes until he wishes for his brother what he likes for himself",
+      "status": "todo"
+    },
+    {
+      "id": "IS008",
+      "slug": "mushkil-aasan",
+      "title": "Kisi Ki Mushkil Aasan Karo",
+      "ref": "Sahih Bukhari 2442",
+      "lesson": "whoever fulfils his brother's need, Allah fulfils his need",
+      "status": "todo"
+    },
+    {
+      "id": "IS009",
+      "slug": "achhi-baat-ya-khamoshi",
+      "title": "Achhi Baat Ya Khamoshi",
+      "ref": "Sahih Bukhari 6475",
+      "lesson": "speak good or keep quiet",
+      "status": "todo"
+    },
+    {
+      "id": "IS010",
+      "slug": "ek-jism",
+      "title": "Ek Jism Ki Tarah",
+      "ref": "Sahih Bukhari 6011",
+      "lesson": "believers are like one body in mercy and love",
+      "status": "todo"
+    }
+  ]
 }

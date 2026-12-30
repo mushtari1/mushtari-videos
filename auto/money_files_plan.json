@@ -1,166 +1,175 @@
 {
- "series": "Mushtari Money Files (مشتری منی فائلز)",
- "approved": true,
- "approved_note": "User 2026-12-29: \"Ha sai hai karo post\" after the MF001 sample; the 3 reference Instagram links (thedarkmoneyfiles, the_kissax, reel DhhmuP3RHb5) are for Mushtari Trader: same KIND of money/scam stories, but our own original scripts, never their transcripts, clips or audio.",
- "accounts": {
-  "ig": "17841437644369584",
-  "yt": "178215",
-  "fb": "1442612532274194"
- },
- "time": "8:13 PM PKT daily",
- "episodes": [
-  {
-   "id": "MF001",
-   "slug": "double-shah",
-   "topic": "Double Shah (Wazirabad Ponzi, 2005-2007)",
-   "status": "posted",
-   "file": "trader/money_files/MF001-double-shah.mp4",
-   "duration": 107.5,
-   "posted_date": "2026-12-29",
-   "ig_media_id": "17920773693587580",
-   "ig_first_comment_id": "18152381671577368",
-   "ig_story_id": "18460586539126664",
-   "yt_video_id": "LbmyDGLU_tA",
-   "fb_post_id": "1442612532274194_122111491725578932",
-   "post_note": "User approved sample 2026-12-29 (\"Ha sai hai karo post\"). IG call timed out; identical retry returned the first result, not reposted. GATE OK 96%",
-   "afroz_story_id": "18122849119795356",
-   "afroz_story_file": "stories/promo/2026-12-29-trader-MF001.mp4"
+  "series": "Mushtari Money Files (مشتری منی فائلز)",
+  "approved": true,
+  "approved_note": "User 2026-12-29: \"Ha sai hai karo post\" after the MF001 sample; the 3 reference Instagram links (thedarkmoneyfiles, the_kissax, reel DhhmuP3RHb5) are for Mushtari Trader: same KIND of money/scam stories, but our own original scripts, never their transcripts, clips or audio.",
+  "accounts": {
+    "ig": "17841437644369584",
+    "yt": "178215",
+    "fb": "1442612532274194"
   },
-  {
-   "slug": "crypto-wallet-trap",
-   "topic": "Crypto wallet ka jaal: 'mufat USDT' wala wallet jis se aap ka paisa chala jaata hai",
-   "status": "todo",
-   "kind": "trick",
-   "id": "MF002"
-  },
-  {
-   "id": "MF020",
-   "status": "todo",
-   "kind": "case",
-   "title": "Copy-paste ka jaal: wallet address ke aakhri 4 harf dekh kar 5 crore dollar gaye (address poisoning, Dec 2025)",
-   "idea": "Real documented case: a crypto holder sent about 50 million USDT to a look-alike address that a scammer had planted in his history with a tiny 'test' payment (address poisoning). Explain the trick simply: same first and last characters, copied from history. Sabaq: always check the WHOLE address, use a saved address book, send a small test, never copy from transaction history. Question: 'Aap address kaise check karte ho: poora ya aakhri 4?'",
-   "research": "Write ONLY from our own research with 2+ reliable sources (e.g. The Block, CoinDesk, on-chain reports, Dec 2025); amounts as 'taqreeban'. Never use the reference reel's transcript, wording, clips or audio.",
-   "topic_from": "user 2026-12-30 sent reel DhcPMo7BziW (@thedarkmoneyfiles) as a topic/style reference only"
-  },
-  {
-   "id": "MF003",
-   "slug": "charles-ponzi",
-   "topic": "Charles Ponzi: jis ke naam par scheme ka naam pada (Boston 1920)",
-   "status": "todo",
-   "kind": "case"
-  },
-  {
-   "slug": "whatsapp-otp",
-   "topic": "WhatsApp OTP scam: ek code aur poora account gaya",
-   "status": "todo",
-   "kind": "trick",
-   "id": "MF004"
-  },
-  {
-   "id": "MF005",
-   "slug": "bernie-madoff",
-   "topic": "Bernie Madoff: 65 arab dollar ka sab se bara Ponzi (2008)",
-   "status": "todo",
-   "kind": "case"
-  },
-  {
-   "slug": "task-job-scam",
-   "topic": "'Ghar baithe like karo, paisa kamao' wali job ka jaal",
-   "status": "todo",
-   "kind": "trick",
-   "id": "MF006"
-  },
-  {
-   "id": "MF007",
-   "slug": "harshad-mehta",
-   "topic": "Harshad Mehta: Bombay share bazaar ka 1992 ka ghotala",
-   "status": "todo",
-   "kind": "case"
-  },
-  {
-   "slug": "fake-sms-wallet",
-   "topic": "Jaali 'aap ke account mein paise aa gaye' SMS ka khel",
-   "status": "todo",
-   "kind": "trick",
-   "id": "MF008"
-  },
-  {
-   "id": "MF009",
-   "slug": "barings-bank",
-   "topic": "Nick Leeson: ek trader ne 233 saal purana Barings Bank kaise dooba diya (1995)",
-   "status": "todo",
-   "kind": "case"
-  },
-  {
-   "slug": "pig-butchering",
-   "topic": "Dosti, phir 'investment app': pig butchering scam",
-   "status": "todo",
-   "kind": "trick",
-   "id": "MF010"
-  },
-  {
-   "id": "MF011",
-   "slug": "bcci-bank",
-   "topic": "BCCI: Pakistani bankar ka duniya bhar ka bank kaise band hua (1991)",
-   "status": "todo",
-   "kind": "case"
-  },
-  {
-   "slug": "fake-trading-app",
-   "topic": "Jaali trading app: screen par munafa, nikalne par kuch nahi",
-   "status": "todo",
-   "kind": "trick",
-   "id": "MF012"
-  },
-  {
-   "id": "MF013",
-   "slug": "enron",
-   "topic": "Enron: America ki 7th bari company ka jhooth (2001)",
-   "status": "todo",
-   "kind": "case"
-  },
-  {
-   "id": "MF014",
-   "slug": "tulip-mania",
-   "topic": "Tulip Mania: jab ek phool ki qeemat ghar jitni ho gayi (1637)",
-   "status": "todo",
-   "kind": "case"
-  },
-  {
-   "id": "MF015",
-   "slug": "ftx",
-   "topic": "FTX: crypto exchange jo 10 din mein gir gaya (2022)",
-   "status": "todo",
-   "kind": "case"
-  },
-  {
-   "id": "MF016",
-   "slug": "onecoin",
-   "topic": "OneCoin: woh crypto jis ka blockchain tha hi nahi",
-   "status": "todo",
-   "kind": "case"
-  },
-  {
-   "id": "MF017",
-   "slug": "satyam",
-   "topic": "Satyam: Hindustan ki IT company ka 7,000 crore ka jhooth (2009)",
-   "status": "todo",
-   "kind": "case"
-  },
-  {
-   "id": "MF018",
-   "slug": "lehman-brothers",
-   "topic": "Lehman Brothers: 2008 ka maali bohran",
-   "status": "todo",
-   "kind": "case"
-  },
-  {
-   "id": "MF019",
-   "slug": "wirecard",
-   "topic": "Wirecard: 1.9 arab euro jo kabhi the hi nahi (2020)",
-   "status": "todo",
-   "kind": "case"
-  }
- ],
- "style_note": "User 2026-12-29: 'teenon reels isi style ki banana'. Reference reel DhhmuP3RHb5 (@thedarkmoneyfiles): short illustrative scam story (found crypto wallet with USDT behind two locks), mixed Roman Urdu/English, cites security reports, ends with a yes/no question, #ScamAlert. So alternate: kind 'trick' (today's scam trick as a clearly labelled illustrative story + how to stay safe) and kind 'case' (real documented case)."
+  "time": "8:13 PM PKT daily",
+  "episodes": [
+    {
+      "id": "MF001",
+      "slug": "double-shah",
+      "topic": "Double Shah (Wazirabad Ponzi, 2005-2007)",
+      "status": "posted",
+      "file": "trader/money_files/MF001-double-shah.mp4",
+      "duration": 107.5,
+      "posted_date": "2026-12-29",
+      "ig_media_id": "17920773693587580",
+      "ig_first_comment_id": "18152381671577368",
+      "ig_story_id": "18460586539126664",
+      "yt_video_id": "LbmyDGLU_tA",
+      "fb_post_id": "1442612532274194_122111491725578932",
+      "post_note": "User approved sample 2026-12-29 (\"Ha sai hai karo post\"). IG call timed out; identical retry returned the first result, not reposted. GATE OK 96%",
+      "afroz_story_id": "18122849119795356",
+      "afroz_story_file": "stories/promo/2026-12-29-trader-MF001.mp4"
+    },
+    {
+      "slug": "crypto-wallet-trap",
+      "topic": "Crypto wallet ka jaal: 'mufat USDT' wala wallet jis se aap ka paisa chala jaata hai",
+      "status": "todo",
+      "kind": "trick",
+      "id": "MF002"
+    },
+    {
+      "id": "MF020",
+      "status": "todo",
+      "kind": "case",
+      "title": "Copy-paste ka jaal: wallet address ke aakhri 4 harf dekh kar 5 crore dollar gaye (address poisoning, Dec 2025)",
+      "idea": "Real documented case: a crypto holder sent about 50 million USDT to a look-alike address that a scammer had planted in his history with a tiny 'test' payment (address poisoning). Explain the trick simply: same first and last characters, copied from history. Sabaq: always check the WHOLE address, use a saved address book, send a small test, never copy from transaction history. Question: 'Aap address kaise check karte ho: poora ya aakhri 4?'",
+      "research": "Write ONLY from our own research with 2+ reliable sources (e.g. The Block, CoinDesk, on-chain reports, Dec 2025); amounts as 'taqreeban'. Never use the reference reel's transcript, wording, clips or audio.",
+      "topic_from": "user 2026-12-30 sent reel DhcPMo7BziW (@thedarkmoneyfiles) as a topic/style reference only"
+    },
+    {
+      "id": "MF021",
+      "status": "todo",
+      "kind": "trick",
+      "title": "Forex ka sapna: 'Ghar baithe dollar kamao' wali app, aur paisa wapas nahi aaya",
+      "idea": "Clearly labelled illustrative story (not a real person): a young man sees an ad 'Forex se roz 5,000 kamao', joins a WhatsApp group, deposits in an app that shows fake profit, then cannot withdraw. Inside the story explain simply what the Forex market is: currencies are traded in pairs (EUR/USD, USD/PKR), the price is how much of one currency buys the other, the rate moves with news, interest rates and trade, and with leverage a small move can wipe out the whole deposit. Sabaq: check the broker's licence with the regulator (SECP list / warnings in Pakistan), never trust screenshots of profit or 'guaranteed' income, practise first on a demo account (Mushtari Demo Trading). Question: 'Kya aap ko bhi kisi ne forex group mein add kiya?'",
+      "research": "Write ONLY from our own research with 2+ reliable sources (SECP public warnings about unauthorised online trading/forex platforms, BIS/central bank explainers on what the FX market is); amounts as 'taqreeban'. Never use the reference reel's transcript, wording, clips or audio. Educational only, not financial advice.",
+      "topic_from": "user 2026-12-30 sent reel DhczxmnCDNY (@tradexprabhat, 'What is Forex Market', Day 01/30) as a topic reference only"
+    },
+    {
+      "id": "MF003",
+      "slug": "charles-ponzi",
+      "topic": "Charles Ponzi: jis ke naam par scheme ka naam pada (Boston 1920)",
+      "status": "todo",
+      "kind": "case"
+    },
+    {
+      "slug": "whatsapp-otp",
+      "topic": "WhatsApp OTP scam: ek code aur poora account gaya",
+      "status": "todo",
+      "kind": "trick",
+      "id": "MF004"
+    },
+    {
+      "id": "MF005",
+      "slug": "bernie-madoff",
+      "topic": "Bernie Madoff: 65 arab dollar ka sab se bara Ponzi (2008)",
+      "status": "todo",
+      "kind": "case"
+    },
+    {
+      "slug": "task-job-scam",
+      "topic": "'Ghar baithe like karo, paisa kamao' wali job ka jaal",
+      "status": "todo",
+      "kind": "trick",
+      "id": "MF006"
+    },
+    {
+      "id": "MF007",
+      "slug": "harshad-mehta",
+      "topic": "Harshad Mehta: Bombay share bazaar ka 1992 ka ghotala",
+      "status": "todo",
+      "kind": "case"
+    },
+    {
+      "slug": "fake-sms-wallet",
+      "topic": "Jaali 'aap ke account mein paise aa gaye' SMS ka khel",
+      "status": "todo",
+      "kind": "trick",
+      "id": "MF008"
+    },
+    {
+      "id": "MF009",
+      "slug": "barings-bank",
+      "topic": "Nick Leeson: ek trader ne 233 saal purana Barings Bank kaise dooba diya (1995)",
+      "status": "todo",
+      "kind": "case"
+    },
+    {
+      "slug": "pig-butchering",
+      "topic": "Dosti, phir 'investment app': pig butchering scam",
+      "status": "todo",
+      "kind": "trick",
+      "id": "MF010"
+    },
+    {
+      "id": "MF011",
+      "slug": "bcci-bank",
+      "topic": "BCCI: Pakistani bankar ka duniya bhar ka bank kaise band hua (1991)",
+      "status": "todo",
+      "kind": "case"
+    },
+    {
+      "slug": "fake-trading-app",
+      "topic": "Jaali trading app: screen par munafa, nikalne par kuch nahi",
+      "status": "todo",
+      "kind": "trick",
+      "id": "MF012"
+    },
+    {
+      "id": "MF013",
+      "slug": "enron",
+      "topic": "Enron: America ki 7th bari company ka jhooth (2001)",
+      "status": "todo",
+      "kind": "case"
+    },
+    {
+      "id": "MF014",
+      "slug": "tulip-mania",
+      "topic": "Tulip Mania: jab ek phool ki qeemat ghar jitni ho gayi (1637)",
+      "status": "todo",
+      "kind": "case"
+    },
+    {
+      "id": "MF015",
+      "slug": "ftx",
+      "topic": "FTX: crypto exchange jo 10 din mein gir gaya (2022)",
+      "status": "todo",
+      "kind": "case"
+    },
+    {
+      "id": "MF016",
+      "slug": "onecoin",
+      "topic": "OneCoin: woh crypto jis ka blockchain tha hi nahi",
+      "status": "todo",
+      "kind": "case"
+    },
+    {
+      "id": "MF017",
+      "slug": "satyam",
+      "topic": "Satyam: Hindustan ki IT company ka 7,000 crore ka jhooth (2009)",
+      "status": "todo",
+      "kind": "case"
+    },
+    {
+      "id": "MF018",
+      "slug": "lehman-brothers",
+      "topic": "Lehman Brothers: 2008 ka maali bohran",
+      "status": "todo",
+      "kind": "case"
+    },
+    {
+      "id": "MF019",
+      "slug": "wirecard",
+      "topic": "Wirecard: 1.9 arab euro jo kabhi the hi nahi (2020)",
+      "status": "todo",
+      "kind": "case"
+    }
+  ],
+  "style_note": "User 2026-12-29: 'teenon reels isi style ki banana'. Reference reel DhhmuP3RHb5 (@thedarkmoneyfiles): short illustrative scam story (found crypto wallet with USDT behind two locks), mixed Roman Urdu/English, cites security reports, ends with a yes/no question, #ScamAlert. So alternate: kind 'trick' (today's scam trick as a clearly labelled illustrative story + how to stay safe) and kind 'case' (real documented case)."
 }
