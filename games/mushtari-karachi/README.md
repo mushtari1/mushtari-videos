@@ -27,6 +27,14 @@ The pistol exists only inside these missions and is taken back afterwards. Free 
 - Map data: © OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright). The credit is shown on the
   start menu and on the full map. This covers roads, road names, building footprints and levels, coast, parks, rail,
   bridges, place names, and the names and positions of food places.
+- Extra building footprints: Google Open Buildings v3 (https://sites.research.google/open-buildings/), CC BY 4.0 (and ODbL),
+  credited as "Google Open Buildings (CC BY 4.0)" next to the OSM credit on the start menu and on the full map.
+- Landmarks are our own simple models (no copied 3D files): Mazar-e-Quaid, Frere Hall, Empress Market, Mohatta Palace,
+  Merewether Clock Tower, Teen Talwar, Do Talwar, Sindh High Court, Quaid-e-Azam House, Masjid-e-Tooba (outside only),
+  the Clifton cricket ground, the Clifton and II Chundrigar towers (generic, no names), the port cranes, the fish harbour
+  boats and the old Native Jetty truss bridge. Real names appear only for public places and independent food places.
+- Chain food places keep their real OSM positions with our own invented names (Murghi Masti, Burger Bhai, Pizza Pyala,
+  Chai Khana, Shake Shahi); no brand names, colours or logos.
 - Building heights use the OSM levels or height. Where there is none, the height comes from the area type (Saddar, old
   city and Lyari dense; Clifton taller; DHA and PECHS houses with boundary walls and gates; Korangi and SITE sheds;
   Gulshan and North Nazimabad flats). Looks are per type: glass towers, colonial stone fronts, hospitals in white with
@@ -68,10 +76,11 @@ The pistol exists only inside these missions and is taken back afterwards. Free 
 - `kdata/g.js` = road network and coast.
 - `kdata/people.js` = body meshes.
 - `kdata/t/*.js` = 1945 tiles of 1 km.
+- `kdata/b/*.js` = 1617 tiles of building footprints from Google Open Buildings v3 (confidence 0.70 and up), only where OpenStreetMap has no building: exact outlines at 0.25 m, rectangles as oriented boxes (about 20 MB). Heights are estimated from footprint size and area type (the dataset has no heights). Near the player every footprint is extruded from its real outline; far away they are drawn as instanced boxes.
 - `kdata/rz/*.js` = realism pack data, loaded after the game starts: `v_*.js` vehicle models (glTF), `t_low_*.js` and
   `t_hi_*.js` photo textures, `h_*_512.js` sky light (HDRI). They are plain scripts with data URLs, so they also work
   from file:// in the Android app.
-- The Android build must copy `kdata/` (with `t/` and `rz/`) next to `index.html` in the assets.
+- The Android build must copy `kdata/` (with `t/`, `b/` and `rz/`) next to `index.html` in the assets.
 - Sound and music are made in the page with Web Audio.
 - Third-party code and assets: three.js r128 with its GLTFLoader and RGBELoader (MIT licence, © 2010-2021 three.js
   authors, included in `index.html`). Textures and sky light (HDRI) are from Poly Haven (https://polyhaven.com), CC0 1.0
