@@ -27,3 +27,14 @@ DM ya WhatsApp: 0325-1556666
 
 #mushtarigems #gemstone #karachi #pakistan #fyp #foryou #jewellerycare
 ```
+
+
+## Update (raat): Afroz TikTok inbox
+
+4. trend/TI005-das-rupay-ka-mol-bhaav.mp4
+
+```
+Main ne sabzi wale Baba se sirf DAS rupay ke liye poore bazaar ke saamne mol bhaav kiya… phir Ammi ne ek raaz bataya 💔
+
+#afrozmerchant #urdu #pakistan #karachi #fyp #foryou #sabaq #urdukahani
+```
