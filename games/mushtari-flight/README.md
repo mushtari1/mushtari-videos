@@ -14,8 +14,11 @@ lights. Around it: a city skyline (windows light up at night), the sea, hills, r
 - Flight model: lift grows with speed², stall with nose drop and STALL horn, flaps (3 steps, lower stall speed), gear
   (drag; landing with gear up = crash), brakes, nose-wheel steering, ground effect. Hard landing, wing or building hit = crash.
 - Cameras: chase, cockpit (round instruments: airspeed, attitude, altimeter, V/S, heading, throttle/flaps/gear lights), tower.
-- Controls: Mobile: round joystick bottom-left (pitch/roll, steers on the ground), throttle slider on the right,
-  GEAR, FLAPS, BRAKE (hold), CAM buttons; Tilt steering and "Pitch: Ulta" (pilot style) in the pause menu.
+- Controls: Mobile: round joystick bottom-left (pitch/roll, steers on the ground; small dead zone and a gentle curve), a big
+  throttle lever on the right (v1.2: drag it from wherever the thumb lands, no jump; a short tap glides it there; MAX = 100%;
+  raising it on the ground lets go of the brake), GEAR, FLAPS, BRAKE (hold), CAM buttons. Takeoff (v1.2): a coach at the
+  bottom says what to do next (throttle pulses, an arrow on the stick at rotation speed); any clear pull near Vr lifts the nose
+  at a steady rate, the tail can no longer strike the runway just after lift-off, and the nose-up attitude is softly limited; Tilt steering and "Pitch: Ulta" (pilot style) in the pause menu.
   Computer: W/S pitch, A/D roll, Q/E rudder, Shift/Ctrl or +/- throttle, G gear, F flaps (Shift+F or R = flaps up),
   B brake, C camera, P pause.
 - Music and sounds are made in the page with Web Audio (engine, wind, gear, stall horn, tyre screech, crash,
@@ -25,6 +28,11 @@ lights. Around it: a city skyline (windows light up at night), the sea, hills, r
   noise-shaped cumulus clouds; terrain with world-space detail noise, slope rock, dry patches and bump detail; sea with planar
   reflections, fine ripples, Fresnel and sun glitter (no moire far away); HDR runway, approach and city lights that glow at dusk/night;
   clear-coat aircraft paint with panel lines and a reflective canopy; soft (PCF) shadows.
+- City (v1.2): about 9,500 buildings on HIGH (4,200 on LOW) on avenues, streets, pavements and zebra crossings: plaster and
+  brick homes with shops (invented generic signs only), concrete offices with ribbon windows, glass towers with setbacks, round
+  and octagonal towers and four original landmark towers; parapets, stair rooms, water tanks, AC units, roof gardens, helipads
+  and masts with red lights; parks and boulevard trees; building shadows on the streets (HIGH). Facades are canvas textures made
+  in code, merged into one mesh per material; night windows are lit per window in the shader and fade smoothly far away.
 - **Graphics: HIGH / LOW** toggle (menu and pause). HIGH = MSAA, water reflections, 2048 soft shadows, 5 bloom levels, two-layer clouds.
   LOW = 0.8 render scale, no reflections, 1024 shadows, 3 bloom levels (for mid-range phones). The first choice is made from the
   screen size and CPU cores; if the frame rate stays below about 22 fps on HIGH, the game switches to LOW by itself. `?gfx=low|high`.

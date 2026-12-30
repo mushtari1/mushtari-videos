@@ -55,13 +55,29 @@ body.flying.cockpit .gauge{display:none}
 #bGear{border-color:#5be38a}#bFlap{border-color:#4fd1ff}#bBrk{border-color:#ff6a45}#bCam{border-color:#ffd56a}
 .btn.on{transform:scale(.93);background:#ffffff40}
 .btn.lit{background:#ff5a3c66}
-#thr{width:58px;height:208px;display:flex;flex-direction:column;align-items:center;touch-action:none;cursor:ns-resize}
-#thr .tl{font-size:12px;font-weight:700;opacity:.9}
-#thr .tt{position:relative;flex:1;width:42px;margin:3px 0;border-radius:12px;background:#000b;border:2px solid #d4af37aa;overflow:hidden}
-#thr .tt::before{content:'';position:absolute;left:50%;top:6px;bottom:6px;width:2px;margin-left:-1px;background:#ffffff30}
+#thr{width:72px;height:258px;display:flex;flex-direction:column;align-items:center;touch-action:none;cursor:ns-resize}
+#thrMax{width:66px;height:34px;flex:none;border-radius:12px;border:2px solid #d4af37;background:#000b;color:#ffe2a0;font:700 15px/1 Rajdhani,sans-serif;touch-action:none;cursor:pointer;padding:0}
+#thrMax.on{background:#d4af37;color:#1d1606}
+#thr .tt{position:relative;flex:1;width:58px;margin:5px 0 4px;border-radius:16px;background:#000b;border:2px solid #d4af37aa;overflow:hidden}
+#thr .tt::before{content:'';position:absolute;left:50%;top:8px;bottom:8px;width:2px;margin-left:-1px;background:#ffffff30}
+#thr .tt i.tk{position:absolute;left:0;width:12px;height:2px;background:#ffffff70}
+#thr .tt i.tk.r{left:auto;right:0}
 #thrF{position:absolute;left:0;right:0;bottom:0;height:0;background:linear-gradient(#e7b84acc,#0b3d2ecc)}
-#thrK{position:absolute;left:3px;right:3px;height:16px;bottom:0;margin-bottom:-8px;background:linear-gradient(#fff,#cfd3d8);border-radius:5px;box-shadow:0 2px 6px #000a}
-#thr .tv{font-size:14px;font-weight:700}
+#thrK{position:absolute;left:4px;right:4px;height:34px;bottom:0;margin-bottom:-17px;border-radius:9px;background:repeating-linear-gradient(#0000 0 6px,#0003 6px 8px),linear-gradient(#fff,#c9ced4);box-shadow:0 2px 8px #000b}
+#thr.act #thrK{background:repeating-linear-gradient(#0000 0 6px,#0003 6px 8px),linear-gradient(#fff3c4,#e7b84a)}
+#thr .tv{font:700 18px/1 Rajdhani,sans-serif;min-height:18px}
+#thr.pulse .tt{animation:pulse 1s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 #e7b84a00}50%{box-shadow:0 0 0 5px #e7b84acc}}
+#hint{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:min(92vw,470px);width:max-content;padding:8px 14px;border-radius:14px;background:#000c;border:2px solid #e7b84a;color:#fff;font:700 16px/1.25 Rajdhani,sans-serif;text-align:center;text-shadow:0 1px 2px #000;pointer-events:none;opacity:0;transition:opacity .25s}
+#hint.on{opacity:1}
+#hint b{color:#ffe2a0}
+#cue{position:absolute;left:50%;top:50%;width:0;height:0;pointer-events:none;opacity:0}
+#cue::before{content:'';position:absolute;left:-16px;top:-96px;border:16px solid transparent;border-bottom:22px solid #ffe2a0;filter:drop-shadow(0 0 6px #e7b84a)}
+#stick.cueDn #cue::before{top:60px;border-bottom-color:transparent;border-top:22px solid #ffe2a0}
+#stick.cueUp #cue,#stick.cueDn #cue{opacity:1;animation:cue .9s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+#stick.cueDn #cue{animation-name:cueD}
+@keyframes cueD{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
 #stick{position:fixed;left:calc(18px + env(safe-area-inset-left));bottom:calc(20px + env(safe-area-inset-bottom));width:146px;height:146px;border-radius:50%;pointer-events:none;opacity:0;transition:opacity .3s;
  background:radial-gradient(circle,#0b3d2e99 0 52%,#0b3d2ecc 53% 64%,#00000066 65%);border:4px solid var(--gold);box-shadow:0 0 18px #d4af3766,inset 0 0 22px #0008}
 #stick::before,#stick::after{content:'';position:absolute;left:50%;top:50%;background:#d4af3755}
@@ -109,9 +125,10 @@ h2{font:clamp(30px,7vw,48px)/1.05 'Russo One',sans-serif;margin:0;color:#fff}
  #warn{top:34%}
  .brand{display:none}
 }
-@media (max-width:420px){.gauge .row{font-size:24px;gap:10px}.bgrid{grid-template-columns:repeat(2,60px);gap:8px}.btn{width:60px;height:60px;font-size:13px}#stick{width:136px;height:136px;left:12px}#thr{width:52px;height:196px}#thr .tt{width:38px}}
-@media (max-height:460px){.gauge{padding:5px 10px}.gauge .row{font-size:22px}.row2{font-size:13px}.row2 b{font-size:14px}#thr{height:176px}.bgrid{grid-template-columns:repeat(2,58px);gap:7px}.btn{width:58px;height:58px}#stick{width:128px;height:128px;bottom:12px}#map{width:92px;height:92px;top:60px}#mX{font-size:15px}.mis button{min-height:60px}h1{font-size:30px}.card p{font-size:15px;margin:6px auto}.sec{margin:9px 0 6px}}
+@media (max-width:420px){.gauge .row{font-size:24px;gap:10px}.bgrid{grid-template-columns:repeat(2,60px);gap:8px}.btn{width:60px;height:60px;font-size:13px}#stick{width:136px;height:136px;left:12px}#thr{width:66px;height:250px}#thr .tt{width:54px}#thrMax{width:62px}}
+@media (max-height:460px){.gauge{padding:5px 10px}.gauge .row{font-size:22px}.row2{font-size:13px}.row2 b{font-size:14px}#thr{height:214px}#thrMax{height:30px}#thr .tv{font-size:16px}.bgrid{grid-template-columns:repeat(2,58px);gap:7px}.btn{width:58px;height:58px}#stick{width:128px;height:128px;bottom:12px}#map{width:92px;height:92px;top:60px}#mX{font-size:15px}.mis button{min-height:60px}h1{font-size:30px}.card p{font-size:15px;margin:6px auto}.sec{margin:9px 0 6px}}
 @media (pointer:coarse){.keys .kb{display:none}}
+@media (orientation:landscape){#hint{max-width:min(470px,calc(100vw - 470px))}}
 @media (prefers-reduced-motion:reduce){#hud,#flash{transition:none}#warn.on{animation:none;opacity:1}}
 </style>
 </head>
@@ -119,7 +136,8 @@ h2{font:clamp(30px,7vw,48px)/1.05 'Russo One',sans-serif;margin:0;color:#fff}
 <div id="load">Mushtari Flight Simulator load ho raha hai…</div>
 <canvas id="c"></canvas>
 <canvas id="ck"></canvas>
-<div id="stick"><div id="knob"></div></div>
+<div id="stick"><div id="cue"></div><div id="knob"></div></div>
+<div id="hint" aria-live="polite"></div>
 <div id="hud">
   <div class="gauge" id="gg">
     <div class="row"><div><span id="hSpd">0</span><small>KTS</small></div><div><span id="hAlt">0</span><small>FT</small></div></div>
@@ -139,7 +157,7 @@ h2{font:clamp(30px,7vw,48px)/1.05 'Russo One',sans-serif;margin:0;color:#fff}
       <button class="btn" id="bBrk" type="button">BRAKE<small>daba kar</small></button>
       <button class="btn" id="bCam" type="button">CAM<small id="sCam">CHASE</small></button>
     </div>
-    <div id="thr" role="slider" aria-label="Throttle" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="tl">THR</div><div class="tt"><i id="thrF"></i><b id="thrK"></b></div><div class="tv" id="thrV">0%</div></div>
+    <div id="thr" role="slider" aria-label="Throttle" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><button id="thrMax" type="button" aria-label="Poori taaqat (throttle 100%)">MAX</button><div class="tt"><i id="thrF"></i><i class="tk" style="bottom:calc(17px + (100% - 34px) * .25)"></i><i class="tk r" style="bottom:calc(17px + (100% - 34px) * .25)"></i><i class="tk" style="bottom:calc(17px + (100% - 34px) * .50)"></i><i class="tk r" style="bottom:calc(17px + (100% - 34px) * .50)"></i><i class="tk" style="bottom:calc(17px + (100% - 34px) * .75)"></i><i class="tk r" style="bottom:calc(17px + (100% - 34px) * .75)"></i><b id="thrK"></b></div><div class="tv" id="thrV">0%</div></div>
   </div>
 </div>
 <div class="panel" id="start">
@@ -370,7 +388,7 @@ const QS = { high: { scale: 1, msaa: true, levels: 5, bloomDiv: 2, refl: .42, sh
 let GFX = (() => { const q = new URLSearchParams(location.search).get('gfx'); if (q === 'low' || q === 'high') return q; try { const g = (JSON.parse(localStorage.getItem('mushtariFlightSettings')) || {}).gfx; if (g === 'low' || g === 'high') return g; } catch (e) {} return (Math.min(screen.width, screen.height) * (devicePixelRatio || 1) < 900 || (navigator.hardwareConcurrency || 8) <= 4) ? 'low' : 'high'; })();
 const DET = makeDetailTex(T, QS[GFX].det, 7);
 const scene = new T.Scene();
-const cam = new T.PerspectiveCamera(60, 1, 1, 42000);
+const cam = new T.PerspectiveCamera(60, 1, 1, 42000); cam.layers.enable(1);   // layer 1: city detail the water reflection skips
 scene.add(cam);
 const MAXANI = Math.min(8, R.capabilities.getMaxAnisotropy());
 const HOR = col('#b9d3ea'), ZEN = col('#2f6fc4'), SUNC = col('#fff1d6'), SUN = new V3(-.35, .75, .45).normalize();
@@ -610,6 +628,8 @@ addDecal(quadsGeo([RWYR], GROUND, 30), MAT.asph, -4);
 const ROADS = [[640, 660, -20, 20].concat([]), [650, 820, -8, 8], [804, 820, -2700, 1200], [804, 1700, -2708, -2692]];
 for (let gx = -900; gx <= 2500; gx += 400) ROADS.push([gx - 7, gx + 7, -7600, -2700]);
 for (let gz = -2700; gz >= -7600; gz -= 400) ROADS.push([-950, 2560, gz - 7, gz + 7]);
+for (let gx = -700; gx < 2500; gx += 400) ROADS.push([gx - 5, gx + 5, -7500, -2707]);           // streets between the avenues
+for (let gz = -2900; gz > -7500; gz -= 400) ROADS.push([-950, 2500, gz - 5, gz + 5]);
 addDecal(quadsGeo(ROADS.map(r => r.slice(0, 4)), FLAT + .6, 30), MAT.road, -5);
 
 /* ---------- lights (points that glow at dusk / night) ---------- */
@@ -621,7 +641,7 @@ for (let z = RZ + 30; z <= RZ + 900; z += 30) for (let x = -6; x <= 6; x += 3) a
 for (let x = -16; x <= 16; x += 2) addL(x, GROUND + 2.2, RZ + 300, '#fff3d0');
 for (let z = -1440; z <= 1440; z += 60) { addL(166, GROUND + .3, z, '#4d7dff'); addL(194, GROUND + .3, z, '#4d7dff'); }
 for (let z = -600; z <= 500; z += 110) addL(205, GROUND + 14, z, '#ffd9a0');
-for (const r of ROADS) { const lx = r[1] - r[0] > r[3] - r[2]; const L = lx ? r[1] - r[0] : r[3] - r[2]; for (let t = 20; t < L; t += 55) addL(lx ? r[0] + t : r[1] + 2, FLAT + 9, lx ? r[3] + 2 : r[2] + t, '#ffb35a'); }
+for (const r of ROADS) { const lx = r[1] - r[0] > r[3] - r[2]; const L = lx ? r[1] - r[0] : r[3] - r[2]; for (let t = 20; t < L; t += (lx ? r[3] - r[2] : r[1] - r[0]) < 12 ? 130 : 55) addL(lx ? r[0] + t : r[1] + 2, FLAT + 9, lx ? r[3] + 2 : r[2] + t, '#ffb35a'); }
 const lightGeo = new T.BufferGeometry();
 lightGeo.setAttribute('position', new T.Float32BufferAttribute(LP, 3)); lightGeo.setAttribute('color', new T.Float32BufferAttribute(LC, 3));
 const lightMat = new T.PointsMaterial({ size: 7, sizeAttenuation: false, map: dotTex, vertexColors: true, transparent: true, blending: T.AdditiveBlending, depthWrite: false, fog: false });
@@ -656,67 +676,423 @@ const M = {
   pglass: new T.MeshPhysicalMaterial({ color: col('#0b1218'), metalness: .3, roughness: .04, clearcoat: 1, clearcoatRoughness: .02, envMapIntensity: 1.6 }),
 };
 
-/* ---------- city: merged buildings with tiled window texture ---------- */
-const winTex = canvasTex(256, 256, (x) => {
-  x.fillStyle = '#ededea'; x.fillRect(0, 0, 256, 256);
-  for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) { const g = x.createLinearGradient(0, j * 64 + 12, 0, j * 64 + 50); g.addColorStop(0, '#7f93a6'); g.addColorStop(1, '#3a4756'); x.fillStyle = g; x.fillRect(i * 64 + 10, j * 64 + 12, 44, 38); }
-});
-winTex.wrapS = winTex.wrapT = T.RepeatWrapping;
-const glowTex = canvasTex(256, 256, (x) => {
-  x.fillStyle = '#000'; x.fillRect(0, 0, 256, 256);
-  for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) { const r = Math.random(); if (r < .45) { x.fillStyle = r < .1 ? '#cfe3ff' : r < .3 ? '#ffd28a' : '#ffb35a'; x.fillRect(i * 64 + 10, j * 64 + 12, 44, 38); } }
-});
-glowTex.wrapS = glowTex.wrapT = T.RepeatWrapping;
-const cityMat = new T.MeshLambertMaterial({ map: winTex, vertexColors: true, emissive: col('#ffffff'), emissiveMap: glowTex, emissiveIntensity: 0 });
-cityMat.onBeforeCompile = sh => {
-  sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying float vWY;').replace('#include <fog_vertex>', '#include <fog_vertex>\nvWY=(modelMatrix*vec4(transformed,1.)).y;');
-  sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nvarying float vWY;').replace('#include <map_fragment>', '#include <map_fragment>\n  diffuseColor.rgb*=.55+.45*smoothstep(' + (FLAT - 2).toFixed(1) + ',' + (FLAT + 9).toFixed(1) + ',vWY);');
-};
-const city = (() => {
-  const pos = [], nor = [], uv = [], cl = [];
-  const pal = ['#d9d2c3', '#c8c2b6', '#b7bcc2', '#e4dfd3', '#a9b4bd', '#cfc6b0', '#9fb3c4'].map(col), glass = [col('#7fa0bd'), col('#90a9b8'), col('#6f8ea8')];
-  const quad = (p, n, u, c) => { for (const i of [0, 1, 2, 0, 2, 3]) { pos.push(...p[i]); nor.push(...n); uv.push(...u[i]); cl.push(c.r, c.g, c.b); } };
-  function bld(x, z, w, d, h, c) {
-    const y0 = FLAT - 2, y1 = FLAT + h, x0 = x - w / 2, x1 = x + w / 2, z0 = z - d / 2, z1 = z + d / 2;
-    const ou = Math.floor(sr(0, 4)) / 4, ov = Math.floor(sr(0, 4)) / 4, vv = (y1 - y0) / 14 + ov, uw = w / 16, ud = d / 16;
-    quad([[x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1]], [0, 0, 1], [[ou, ov], [ou + uw, ov], [ou + uw, vv], [ou, vv]], c);
-    quad([[x1, y0, z0], [x0, y0, z0], [x0, y1, z0], [x1, y1, z0]], [0, 0, -1], [[ou, ov], [ou + uw, ov], [ou + uw, vv], [ou, vv]], c);
-    quad([[x1, y0, z1], [x1, y0, z0], [x1, y1, z0], [x1, y1, z1]], [1, 0, 0], [[ou, ov], [ou + ud, ov], [ou + ud, vv], [ou, vv]], c);
-    quad([[x0, y0, z0], [x0, y0, z1], [x0, y1, z1], [x0, y1, z0]], [-1, 0, 0], [[ou, ov], [ou + ud, ov], [ou + ud, vv], [ou, vv]], c);
-    const rc = c.clone().multiplyScalar(.55), ru = [[.01, .99], [.01, .99], [.01, .99], [.01, .99]];
-    quad([[x0, y1, z1], [x1, y1, z1], [x1, y1, z0], [x0, y1, z0]], [0, 1, 0], ru, rc);
-    obst.push({ x0, x1, z0, z1, top: y1 });
+/* ---------- city (v1.2): procedural facades (canvas textures), merged geometry per material, per-window night lights ---------- */
+// window rectangle inside one facade cell [u0,u1,v0,v1] (v up); the shader lights windows from a per-cell hash
+const FAC_RECT = { pl: [.24, .76, .28, .78], br: [.24, .76, .28, .78], co: [0, 1, .32, .8], gl: [0, 1, .17, 1], sh: [.07, .93, .08, .6] };
+const R_ = (a, b) => a + Math.random() * (b - a), pick = a => a[Math.floor(Math.random() * a.length)];
+const shade = (h, b) => { const c = new T.Color(h); return '#' + c.setRGB(Math.min(1, c.r * b), Math.min(1, c.g * b), Math.min(1, c.b * b)).getHexString(); };
+function grain(x, w, h, amp) { const im = x.getImageData(0, 0, w, h), d = im.data; for (let i = 0; i < d.length; i += 4) { const n = (Math.random() - .5) * amp; d[i] += n; d[i + 1] += n; d[i + 2] += n; } x.putImageData(im, 0, 0); }
+// 4 x 4 facade cells of 128 px (one cell = one window bay x one floor)
+function cellTex(draw, amp) {
+  const t = canvasTex(512, 512, x => { for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++) { x.save(); x.translate(c * 128, r * 128); x.beginPath(); x.rect(0, 0, 128, 128); x.clip(); draw(x, c, r); x.restore(); } if (amp) grain(x, 512, 512, amp); });
+  t.wrapS = t.wrapT = T.RepeatWrapping; return t;
+}
+const cellPx = r => [r[0] * 128, (1 - r[3]) * 128, r[1] * 128, (1 - r[2]) * 128];
+function glassFill(x, X0, Y0, X1, Y1, c0, c1, c2) { const b = R_(.84, 1.14), g = x.createLinearGradient(0, Y0, 0, Y1); g.addColorStop(0, shade(c0, b)); g.addColorStop(.45, shade(c1, b)); g.addColorStop(1, shade(c2, b)); x.fillStyle = g; x.fillRect(X0, Y0, X1 - X0, Y1 - Y0); }
+// punched window: reveal shadow, frame, glass with sky reflection, curtains, sill and rain streaks
+function punched(x, rect, frame) {
+  const [X0, Y0, X1, Y1] = cellPx(rect);
+  x.fillStyle = '#00000030'; x.fillRect(X0 - 3, Y0 - 3, X1 - X0 + 6, Y1 - Y0 + 7);
+  x.fillStyle = frame; x.fillRect(X0 - 2, Y0 - 2, X1 - X0 + 4, Y1 - Y0 + 4);
+  glassFill(x, X0, Y0, X1, Y1, '#a7b9c9', '#5f7283', '#2a343f');
+  if (Math.random() < .5) { x.fillStyle = pick(['#d9c8a5d0', '#c8b79ad0', '#e8e2d4d0', '#a98f6cd0', '#b7c4c9d0', '#c99b8ad0']); const cw = (X1 - X0) * R_(.2, .5); x.fillRect(X0, Y0, cw, Y1 - Y0); if (Math.random() < .5) x.fillRect(X1 - cw, Y0, cw, Y1 - Y0); }
+  x.fillStyle = frame; x.fillRect((X0 + X1) / 2 - 1.5, Y0, 3, Y1 - Y0); x.fillRect(X0, Y0 + (Y1 - Y0) * .32, X1 - X0, 2.5);
+  x.fillStyle = '#dcd8cf'; x.fillRect(X0 - 5, Y1 + 1, X1 - X0 + 10, 4); x.fillStyle = '#00000030'; x.fillRect(X0 - 5, Y1 + 5, X1 - X0 + 10, 2);
+  const sg = x.createLinearGradient(0, Y1 + 6, 0, 128); sg.addColorStop(0, '#0000001c'); sg.addColorStop(1, '#0000'); x.fillStyle = sg; x.fillRect(X0 - 3, Y1 + 6, 6, 122 - Y1); x.fillRect(X1 - 3, Y1 + 6, 6, 122 - Y1);
+}
+const plTex = cellTex(x => {               // plaster / paint, low and mid-rise homes and flats
+  x.fillStyle = shade('#f1ede4', R_(.95, 1.03)); x.fillRect(0, 0, 128, 128);
+  x.fillStyle = '#00000012'; x.fillRect(0, 123, 128, 5);
+  punched(x, FAC_RECT.pl, '#f8f8f5');
+  const Y1 = cellPx(FAC_RECT.pl)[3];
+  if (Math.random() < .32) {                // balcony slab and railing
+    x.fillStyle = '#e6e2da'; x.fillRect(12, Y1 + 2, 104, 6); x.fillStyle = '#00000038'; x.fillRect(12, Y1 + 8, 104, 4);
+    x.strokeStyle = '#4a4f55'; x.lineWidth = 2; x.beginPath(); x.moveTo(12, Y1 - 22); x.lineTo(116, Y1 - 22); for (let i = 12; i <= 116; i += 8) { x.moveTo(i, Y1 - 22); x.lineTo(i, Y1 + 2); } x.stroke();
+  } else if (Math.random() < .25) { x.fillStyle = '#d6d8d6'; x.fillRect(101, 50, 22, 16); x.fillStyle = '#9da1a3'; for (let i = 0; i < 4; i++) x.fillRect(103, 52 + i * 3.5, 18, 1.5); }
+}, 10);
+const brTex = cellTex(x => {               // brick with white frames and concrete lintels
+  x.fillStyle = '#cbbca9'; x.fillRect(0, 0, 128, 128);
+  for (let y = 0; y < 128; y += 6) for (let i = -1; i < 9; i++) { x.fillStyle = shade(pick(['#9a5640', '#a8624a', '#8c4b37', '#b06d52', '#965a45', '#a35b40']), R_(.9, 1.08)); x.fillRect(i * 16 + (y / 6 % 2) * 8 + 1, y + 1, 14.5, 4.6); }
+  const [X0, Y0, X1] = cellPx(FAC_RECT.br);
+  x.fillStyle = '#d8d1c4'; x.fillRect(X0 - 6, Y0 - 10, X1 - X0 + 12, 6);
+  punched(x, FAC_RECT.br, '#efefea');
+}, 12);
+const coTex = cellTex(x => {               // concrete offices with ribbon windows
+  x.fillStyle = shade('#cfccc5', R_(.95, 1.04)); x.fillRect(0, 0, 128, 128);
+  x.fillStyle = '#0000001e'; x.fillRect(0, 0, 1.5, 128); x.fillRect(0, 126, 128, 2);
+  const [, Y0, , Y1] = cellPx(FAC_RECT.co);
+  x.fillStyle = '#00000034'; x.fillRect(0, Y0 - 2, 128, Y1 - Y0 + 5);
+  glassFill(x, 0, Y0, 128, Y1, '#93a7b5', '#4d6070', '#26313b');
+  if (Math.random() < .4) { x.fillStyle = '#e9e5dacc'; x.fillRect(R_(0, 70), Y0, R_(20, 58), (Y1 - Y0) * R_(.35, 1)); }
+  x.fillStyle = '#a7adb1'; for (let i = 0; i < 4; i++) x.fillRect(i * 32 - 1.5, Y0, 3, Y1 - Y0); x.fillRect(0, Y0, 128, 2);
+  x.fillStyle = '#e4e0d7'; x.fillRect(0, Y1, 128, 3);
+}, 9);
+const glTex = cellTex(x => {               // curtain wall: glass panel, dark spandrel band, mullions
+  glassFill(x, 0, 0, 128, 128, '#c6d3dd', '#8095a6', '#53667a');
+  if (Math.random() < .35) { x.fillStyle = '#ffffff14'; x.beginPath(); const a = R_(-40, 90); x.moveTo(a, 0); x.lineTo(a + 40, 0); x.lineTo(a - 20, 128); x.lineTo(a - 60, 128); x.fill(); }
+  if (Math.random() < .3) { x.fillStyle = '#e8e4d8a0'; x.fillRect(3, R_(0, 30), 125, R_(15, 50)); }
+  const Ys = (1 - FAC_RECT.gl[2]) * 128;
+  x.fillStyle = shade('#39434f', R_(.9, 1.1)); x.fillRect(0, Ys, 128, 128 - Ys);
+  x.fillStyle = '#d0d7dc'; x.fillRect(0, 0, 3, 128); x.fillRect(0, 125, 128, 3); x.fillRect(0, Ys - 1.5, 128, 3);
+}, 5);
+const SHOPW = ['CHAI', 'BAKERY', 'MOBILE', 'TAILOR', 'MEDICAL', 'SWEETS', 'CAFE', 'BOOKS', 'KIRANA', 'HARDWARE', 'FRUITS', 'SHOES', 'OPTICAL', 'TOYS', 'PHOTO', 'BIRYANI'];
+const shTex = cellTex((x, c, r) => {       // ground-floor shops: sign board, striped awning, shop window or shutter (invented generic words only)
+  x.fillStyle = shade('#e9e4d9', R_(.9, 1.05)); x.fillRect(0, 0, 128, 128);
+  const sc = pick(['#c0392b', '#1f6f8b', '#2e7d32', '#d68910', '#6c3483', '#1b4f72', '#b9770e', '#922b21', '#117864', '#34495e']);
+  const sY0 = .08 * 128, sY1 = .34 * 128;
+  x.fillStyle = sc; x.fillRect(6, sY0, 116, sY1 - sY0);
+  x.fillStyle = '#fff'; x.font = 'bold 21px Arial,sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle';
+  const w = SHOPW[(r * 4 + c) % SHOPW.length], mw = x.measureText(w).width; x.save(); x.translate(64, (sY0 + sY1) / 2 + 1); x.scale(Math.min(1, 104 / mw), 1); x.fillText(w, 0, 0); x.restore();
+  for (let i = 0; i < 8; i++) { x.fillStyle = i % 2 ? '#f4f1ea' : sc; x.fillRect(6 + i * 14.5, sY1, 14.5, 7); }
+  x.fillStyle = '#00000030'; x.fillRect(6, sY1 + 7, 116, 3);
+  const [X0, Y0, X1, Y1] = cellPx(FAC_RECT.sh);
+  if (Math.random() < .25) { x.fillStyle = '#9a9ea2'; x.fillRect(X0, Y0, X1 - X0, Y1 - Y0); x.fillStyle = '#7d8185'; for (let y = Y0; y < Y1; y += 4) x.fillRect(X0, y, X1 - X0, 1.5); }
+  else {
+    glassFill(x, X0, Y0, X1, Y1, '#7a6852', '#4a3c2e', '#2a221a');
+    for (let i = 0; i < 16; i++) { x.fillStyle = `hsl(${R_(0, 360)},${R_(30, 70)}%,${R_(35, 70)}%)`; x.fillRect(R_(X0, X1 - 10), R_(Y0 + 10, Y1 - 12), R_(5, 12), R_(4, 10)); }
+    x.fillStyle = '#d0d3d5'; x.fillRect(X0, Y0, X1 - X0, 2); x.fillRect(63, Y0, 2, Y1 - Y0);
   }
-  for (let gx = -900; gx < 2500; gx += 100) for (let gz = -2800; gz > -7600; gz -= 100) {
-    for (let q = 0; q < 1; q++) {
-      const cx = gx + 50, cz = gz - 50;
-      if (cx - 60 < coastX(cz) + 140) continue;
-      if (srand() < .12) continue;
-      if (Math.abs(((cx + 900) % 400 + 400) % 400) < 25 || Math.abs(((cz + 2700) % 400 + 400) % 400) < 25) continue;
-      const dd = Math.hypot(cx - 700, (cz + 5000) * .9), t = clamp(1 - dd / 2300, 0, 1);
-      const w = sr(28, 62), d = sr(28, 62);
-      let h = 10 + sr(0, 22) + t * t * sr(30, 190);
-      if (t > .7 && srand() < .25) h += sr(40, 90);
-      const tall = h > 90;
-      bld(cx + sr(-8, 8), cz + sr(-8, 8), tall ? w * .8 : w, tall ? d * .8 : d, h, tall ? glass[Math.floor(srand() * 3)] : pal[Math.floor(srand() * pal.length)]);
+  x.fillStyle = '#00000026'; x.fillRect(0, 121, 128, 7);
+}, 8);
+const rfTex = canvasTex(256, 256, x => {   // roof: tar / concrete with stains and joints (tiles seamlessly)
+  x.fillStyle = '#b9b4aa'; x.fillRect(0, 0, 256, 256);
+  for (let i = 0; i < 70; i++) { x.fillStyle = Math.random() < .55 ? '#00000012' : '#ffffff0e'; const cx = R_(0, 256), cy = R_(0, 256), r = R_(6, 40); for (const ox of [-256, 0, 256]) for (const oy of [-256, 0, 256]) { x.beginPath(); x.arc(cx + ox, cy + oy, r, 0, 7); x.fill(); } }
+  x.fillStyle = '#0000001c'; for (let i = 0; i < 256; i += 64) { x.fillRect(i, 0, 1.5, 256); x.fillRect(0, i, 256, 1.5); }
+  grain(x, 256, 256, 24);
+});
+rfTex.wrapS = rfTex.wrapT = T.RepeatWrapping;
+const SIGNW = ['HOTEL', 'PLAZA', 'TOWERS', 'HOSPITAL', 'MARKET', 'CINEMA', 'TRADE CENTRE', 'SEA VIEW'];
+const signTex = canvasTex(512, 256, x => {
+  x.fillStyle = '#111'; x.fillRect(0, 0, 512, 256);
+  SIGNW.forEach((w, i) => {
+    const X = (i % 2) * 256, Y = Math.floor(i / 2) * 64, c = ['#c0392b', '#1f6f8b', '#2e7d32', '#d68910', '#f4f1ea', '#6c3483', '#1b4f72', '#b9770e'][i];
+    x.fillStyle = c; x.fillRect(X + 4, Y + 4, 248, 56); x.fillStyle = c === '#f4f1ea' ? '#1b4f72' : '#fff';
+    x.font = 'bold 38px Arial,sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; const mw = x.measureText(w).width; x.save(); x.translate(X + 128, Y + 34); x.scale(Math.min(1, 228 / mw), 1); x.fillText(w, 0, 0); x.restore();
+  });
+});
+const FMAT = {};
+function facadeMat(key, map, lit, cool, glass) {
+  const U = { uR: { value: new T.Vector4(...FAC_RECT[key]) }, uLit: { value: lit }, uWinI: { value: 0 }, uCool: { value: cool }, uVar: { value: glass ? .1 : .3 } };
+  const m = glass ? new T.MeshStandardMaterial({ map, vertexColors: true, metalness: .62, roughness: .14, envMapIntensity: 1.3 }) : new T.MeshLambertMaterial({ map, vertexColors: true });
+  m.extensions = { derivatives: true };
+  m.onBeforeCompile = sh => {
+    Object.assign(sh.uniforms, U);
+    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying float vWY;').replace('#include <fog_vertex>', '#include <fog_vertex>\nvWY=(modelMatrix*vec4(transformed,1.)).y;');
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nuniform vec4 uR;uniform float uLit,uWinI,uCool,uVar;varying float vWY;float gWin,gH1,gH2,gFw;')
+      .replace('#include <map_fragment>', `#include <map_fragment>
+  { vec2 cu=vUv*4.; vec2 ci=floor(cu),cf=fract(cu);
+    gH1=fract(sin(dot(ci,vec2(12.9898,78.233)))*43758.5453); gH2=fract(gH1*31.71+.17);
+    gWin=step(uR.x,cf.x)*step(cf.x,uR.y)*step(uR.z,cf.y)*step(cf.y,uR.w);
+    vec2 fw2=fwidth(cu); gFw=clamp((max(fw2.x,fw2.y)-.7)*.8,0.,1.);              // fade per-window detail once a cell is about a pixel
+    diffuseColor.rgb*=mix(1.+(gH2-.5)*uVar*gWin,1.,gFw);
+    diffuseColor.rgb*=.6+.4*smoothstep(${FLAT.toFixed(1)},${(FLAT + 9).toFixed(1)},vWY); }`)
+      .replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
+  { float on=step(gH1,uLit)*gWin, avg=uLit*(uR.y-uR.x)*(uR.w-uR.z);
+    vec3 wc=gH2<uCool?vec3(.72,.85,1.):gH2<.72?vec3(1.,.8,.5):vec3(1.,.63,.3);
+    totalEmissiveRadiance+=uWinI*mix(on*wc*(.3+.7*fract(gH2*7.3)),avg*.18*vec3(1.,.8,.55),gFw); }`);
+  };
+  m.userData.U = U; FMAT[key] = m; return m;
+}
+facadeMat('pl', plTex, .36, .2); facadeMat('br', brTex, .34, .15); facadeMat('co', coTex, .5, .45); facadeMat('gl', glTex, .5, .5, true); facadeMat('sh', shTex, .7, .1);
+const roofMat = new T.MeshLambertMaterial({ map: rfTex, vertexColors: true });
+const detMat = new T.MeshLambertMaterial({ vertexColors: true });
+const signMat = new T.MeshLambertMaterial({ map: signTex, emissive: col('#ffffff'), emissiveMap: signTex, emissiveIntensity: 0 });
+const cityShadowMat = new T.MeshBasicMaterial({ color: '#0a0d14', transparent: true, opacity: .3, depthWrite: false, side: T.DoubleSide, polygonOffset: true, polygonOffsetFactor: -3, polygonOffsetUnits: -6 });
+// city collision boxes in a 200 m grid (fast lookup in hitObstacles)
+const OG = new Map(), OGS = 200, ogK = (i, j) => i * 1000 + j, cityBoxes = [];
+function addCityObst(o) {
+  cityBoxes.push(o);
+  for (let i = Math.floor((o.x0 - 30) / OGS); i <= Math.floor((o.x1 + 30) / OGS); i++) for (let j = Math.floor((o.z0 - 30) / OGS); j <= Math.floor((o.z1 + 30) / OGS); j++) { const k = ogK(i, j); if (!OG.has(k)) OG.set(k, []); OG.get(k).push(o); }
+}
+const CITY_DET = [], OBL = [];   // OBL: red obstruction lights on tall roofs (dusk / night only)
+let cityShadow = null, cityShadowFn = null;
+{
+  const GB = () => ({ p: [], n: [], u: [], c: [], i: [] }), UP = [0, 1, 0];
+  const W = { pl: GB(), br: GB(), co: GB(), gl: GB(), sh: GB() }, RF = GB(), SG = GB(), DC = new Map();
+  const det = (x, z) => { const k = Math.floor((x + 900) / 400) + Math.floor((-2700 - z) / 400) * 10; if (!DC.has(k)) DC.set(k, GB()); return DC.get(k); };
+  // one convex polygon (fan), per-vertex or shared normal, optional uvs
+  function poly(g, V, N, U, k) {
+    const o = g.p.length / 3, shared = typeof N[0] === 'number';
+    for (let j = 0; j < V.length; j++) { g.p.push(V[j][0], V[j][1], V[j][2]); const n = shared ? N : N[j]; g.n.push(n[0], n[1], n[2]); g.u.push(U ? U[j][0] : 0, U ? U[j][1] : 0); g.c.push(k.r, k.g, k.b); }
+    for (let j = 1; j < V.length - 1; j++) g.i.push(o, o + j, o + j + 1);
+  }
+  // facade walls around an outline (outward normal = (-dz, dx)); u in window bays, v in floors from ybase; optional top outline (taper), smooth centre
+  function ring(g, P, y0, y1, F, uo, vo, ybase, k, o = {}) {
+    const n = P.length, PT = o.top || P; let u = uo;
+    for (let i = 0; i < n; i++) {
+      const a = P[i], b = P[(i + 1) % n], at = PT[i], bt = PT[(i + 1) % n], dx = b[0] - a[0], dz = b[1] - a[1], L = Math.hypot(dx, dz) || 1, du = L / F.bay;
+      const v0 = o.v ? o.v[0] : vo + (y0 - ybase) / F.fl, v1 = o.v ? o.v[1] : vo + (y1 - ybase) / F.fl;
+      let N = [-dz / L, 0, dx / L];
+      if (o.c) { const na = [a[0] - o.c[0], 0, a[1] - o.c[1]], nb = [b[0] - o.c[0], 0, b[1] - o.c[1]], la = Math.hypot(na[0], na[2]), lb = Math.hypot(nb[0], nb[2]); N = [[na[0] / la, 0, na[2] / la], [nb[0] / lb, 0, nb[2] / lb], [nb[0] / lb, 0, nb[2] / lb], [na[0] / la, 0, na[2] / la]]; }
+      poly(g, [[a[0], y0, a[1]], [b[0], y0, b[1]], [bt[0], y1, bt[1]], [at[0], y1, at[1]]], N, [[u / 4, v0 / 4], [(u + du) / 4, v0 / 4], [(u + du) / 4, v1 / 4], [u / 4, v1 / 4]], k);
+      u += du;
     }
   }
-  const g = new T.BufferGeometry();
-  g.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); g.setAttribute('normal', new T.Float32BufferAttribute(nor, 3));
-  g.setAttribute('uv', new T.Float32BufferAttribute(uv, 2)); g.setAttribute('color', new T.Float32BufferAttribute(cl, 3));
-  g.computeBoundingSphere();
-  const m = new T.Mesh(g, cityMat); scene.add(m); return m;
-})();
+  const sides = (g, P, y0, y1, k) => { for (let i = 0; i < P.length; i++) { const a = P[i], b = P[(i + 1) % P.length], dx = b[0] - a[0], dz = b[1] - a[1], L = Math.hypot(dx, dz) || 1; poly(g, [[a[0], y0, a[1]], [b[0], y0, b[1]], [b[0], y1, b[1]], [a[0], y1, a[1]]], [-dz / L, 0, dx / L], null, k); } };
+  const rect = (x0, z0, x1, z1) => [[x0, z1], [x1, z1], [x1, z0], [x0, z0]];
+  const circ = (cx, cz, r, seg, a0 = 0) => { const P = []; for (let i = 0; i < seg; i++) { const a = a0 - i * Math.PI * 2 / seg; P.push([cx + Math.cos(a) * r, cz + Math.sin(a) * r]); } return P; };
+  const boxD = (g, x0, y0, z0, x1, y1, z1, k, kt) => { const P = rect(x0, z0, x1, z1); sides(g, P, y0, y1, k); poly(g, P.map(p => [p[0], y1, p[1]]), UP, null, kt || k); };
+  const cylD = (g, cx, y0, cz, r, h, seg, k) => { const P = circ(cx, cz, r, seg); sides(g, P, y0, y0 + h, k); poly(g, P.map(p => [p[0], y0 + h, p[1]]), UP, null, k); };
+  const capRoof = (P, y, k) => poly(RF, P.map(p => [p[0], y, p[1]]), UP, P.map(p => [p[0] / 14, p[1] / 14]), k);
+  const FAC = { pl: { bay: 3.4, fl: 3.1, sv: [.84, .97] }, br: { bay: 3.4, fl: 3.1, sv: [.84, .97] }, co: { bay: 3, fl: 3.6, sv: [.84, .97] }, gl: { bay: 1.6, fl: 4, sv: [.03, .15] }, sh: { bay: 4.2, fl: 4.4, sv: [.94, .99] } };
+  const TINT = {
+    pl: ['#f3ead8', '#ebe2cf', '#f4e4c8', '#e9d9c9', '#f1dcd0', '#e4e6e0', '#dfe6ea', '#f0e6b8', '#e6d2b0', '#d9cbb9', '#f6f2ea', '#e8d7c3', '#d8e2d6'].map(col),
+    br: ['#ffffff', '#efe6de', '#f6e9dc', '#e3d6cc'].map(col), co: ['#f2f0ea', '#e2e0da', '#d6d3cc', '#ebe4d6', '#cfd3d6', '#e0d6c6'].map(col),
+    gl: ['#8fb3d6', '#7fa7b5', '#9fb7c4', '#7c96b8', '#b09e86', '#8fa39a', '#b9c3cc', '#6f87a3', '#8aa6c9'].map(col), sh: [col('#ffffff')]
+  };
+  const ROOFC = ['#d8d4cc', '#c9c4ba', '#e6e3dc', '#b8b2a6', '#c7a991', '#a9a59c', '#d9cdb8'].map(col);
+  const tint = f => pick(TINT[f]).clone().multiplyScalar(R_(.9, 1.04));
+  const KT = { tankB: col('#262829'), tankW: col('#d9d9d2'), tankBl: col('#3b5f8a'), ac: col('#c9ccca'), steel: col('#b5babd'), green: col('#62804a'), dark: col('#3a3f45'), yel: col('#e8b923'), pad: col('#55595e') };
+  const LOW = GFX === 'low', R_ = sr, pick = a => a[Math.floor(srand() * a.length)];   // seeded: the same city every time
+  let nB = 0;
+  // one box tier: facade walls, roof, parapet (outer face in the facade's plain strip, inner face + rim in the roof mesh)
+  function tier(f, x0, z0, x1, z1, yb, nf, k, o = {}) {
+    const F = FAC[f], y1 = yb + nf * F.fl, P = rect(x0, z0, x1, z1), uo = o.uo ?? Math.floor(R_(0, 200)), vo = o.vo ?? Math.floor(R_(0, 40));
+    ring(W[f], P, yb - (yb < FLAT + 1 ? .6 : 0), y1, F, uo, vo, yb, k);
+    if (o.roof === false) return y1;
+    const kr = o.kr || k.clone().multiplyScalar(f === 'gl' ? .5 : .88);
+    capRoof(P, y1, kr);
+    const ph = o.ph ?? (f === 'gl' ? 1.6 : R_(.8, 1.3)), t = .35, vt = vo + nf;
+    if (ph > 0) {
+      ring(W[f], P, y1, y1 + ph, F, uo, 0, 0, k, { v: [vt + F.sv[0], vt + F.sv[1]] });
+      sides(RF, rect(x0 + t, z0 + t, x1 - t, z1 - t).reverse(), y1, y1 + ph, kr);
+      const Q = rect(x0 + t, z0 + t, x1 - t, z1 - t), kt = k.clone().multiplyScalar(.95);
+      for (let i = 0; i < 4; i++) { const a = P[i], b = P[(i + 1) % 4], c = Q[(i + 1) % 4], d = Q[i]; poly(RF, [[a[0], y1 + ph, a[1]], [b[0], y1 + ph, b[1]], [c[0], y1 + ph, c[1]], [d[0], y1 + ph, d[1]]], UP, [[a[0] / 14, a[1] / 14], [b[0] / 14, b[1] / 14], [c[0] / 14, c[1] / 14], [d[0] / 14, d[1] / 14]], kt); }
+    }
+    return y1;
+  }
+  const fitB = (a, b, bay, min = 2) => { const n = Math.max(min, Math.floor((b - a) / bay)), w = n * bay, m = (a + b) / 2; return [m - w / 2, m + w / 2]; };
+  const tank = (g, x, y, z) => { const r = R_(.6, 1); cylD(g, x, y, z, r, R_(1.1, 1.6), 7, pick([KT.tankB, KT.tankB, KT.tankW, KT.tankBl])); };
+  // rooftop clutter for homes / flats: stair room (often with a water tank on it), tanks, AC units, a few roof gardens
+  function roofHome(x0, z0, x1, z1, y, k) {
+    const g = det((x0 + x1) / 2, (z0 + z1) / 2), w = x1 - x0, d = z1 - z0;
+    if (w > 8 && d > 8 && srand() < .8) {
+      const sx = R_(2.8, 3.8), sz = R_(3.2, 4.5), ex = srand() < .5, ez = srand() < .5, ax = ex ? x0 + 1 : x1 - 1 - sx, az = ez ? z0 + 1 : z1 - 1 - sz;
+      boxD(g, ax, y, az, ax + sx, y + 2.7, az + sz, k.clone().multiplyScalar(.93), k.clone().multiplyScalar(.7));
+      if (srand() < .6) tank(g, ax + sx / 2, y + 2.7, az + sz / 2);
+    }
+    for (let i = 0, n = Math.floor(R_(0, 1.8)); i < n; i++) tank(g, R_(x0 + 2, x1 - 2), y, R_(z0 + 2, z1 - 2));
+    for (let i = 0, n = Math.floor(R_(0, 2.2)); i < n; i++) { const ax = R_(x0 + 1.5, x1 - 2.5), az = R_(z0 + 1.5, z1 - 2.5); boxD(g, ax, y, az, ax + .9, y + .65, az + .6, KT.ac); }
+    if (srand() < .08 && w > 12 && d > 12) boxD(g, x0 + 2, y, z0 + 2, x0 + w * .5, y + .3, z1 - 2, KT.green);
+  }
+  // rooftop plant for offices / towers: penthouse, chillers, masts with red lights, helipad
+  function roofTech(x0, z0, x1, z1, y, k, tall) {
+    const g = det((x0 + x1) / 2, (z0 + z1) / 2), w = x1 - x0, d = z1 - z0, cx = (x0 + x1) / 2, cz = (z0 + z1) / 2;
+    if (tall && w > 22 && d > 22 && srand() < .3) {
+      const s = Math.min(w, d) * .36; boxD(g, cx - s, y, cz - s, cx + s, y + .5, cz + s, KT.pad);
+      boxD(g, cx - s * .5, y + .5, cz - s * .45, cx - s * .32, y + .56, cz + s * .45, KT.yel); boxD(g, cx + s * .32, y + .5, cz - s * .45, cx + s * .5, y + .56, cz + s * .45, KT.yel); boxD(g, cx - s * .32, y + .5, cz - s * .08, cx + s * .32, y + .56, cz + s * .08, KT.yel);
+      return;
+    }
+    const pw = w * R_(.3, .5), pd = d * R_(.3, .5), px0 = R_(x0 + 2, x1 - 2 - pw), pz0 = R_(z0 + 2, z1 - 2 - pd), ph = R_(3.2, 5);
+    boxD(g, px0, y, pz0, px0 + pw, y + ph, pz0 + pd, k.clone().multiplyScalar(.85), k.clone().multiplyScalar(.6));
+    for (let i = 0, n = 1 + Math.floor(R_(0, 3)); i < n; i++) { const ax = R_(x0 + 2, x1 - 5), az = R_(z0 + 2, z1 - 4); if (ax + 3 > px0 && ax < px0 + pw && az + 2 > pz0 && az < pz0 + pd) continue; boxD(g, ax, y, az, ax + 2.6, y + 1.9, az + 1.8, KT.steel); }
+    if (tall) for (let i = 0, n = 1 + Math.floor(R_(0, 2)); i < n; i++) { const h = R_(8, 26), ax = px0 + R_(.5, pw - 1), az = pz0 + R_(.5, pd - 1); boxD(g, ax, y + ph, az, ax + .45, y + ph + h, az + .45, KT.steel); if (!i) OBL.push(ax + .2, y + ph + h + .5, az + .2); }
+    else if (srand() < .5) tank(g, R_(x0 + 2, x1 - 2), y, R_(z0 + 2, z1 - 2));
+  }
+  const signs = [];
+  function sign(x0, z0, x1, z1, y) {
+    if (signs.length > 14 || x1 - x0 < 20) return;
+    const i = Math.floor(R_(0, SIGNW.length)), u0 = (i % 2) * .5, v1 = 1 - Math.floor(i / 2) * .25, w = Math.min(22, (x1 - x0) * .7), h = w * 64 / 256, cx = (x0 + x1) / 2, side = srand() < .5 ? 1 : -1, z = side > 0 ? z1 - 1.5 : z0 + 1.5;
+    const xa = side > 0 ? cx - w / 2 : cx + w / 2, xb = side > 0 ? cx + w / 2 : cx - w / 2;
+    poly(SG, [[xa, y + 1.5, z], [xb, y + 1.5, z], [xb, y + 1.5 + h, z], [xa, y + 1.5 + h, z]], [0, 0, side], [[u0 + .008, v1 - .235], [u0 + .492, v1 - .235], [u0 + .492, v1 - .015], [u0 + .008, v1 - .015]], col('#ffffff'));
+    const g = det(cx, z); boxD(g, cx - w * .4, y, z - side * .5, cx - w * .4 + .3, y + 1.5, z - side * .2, KT.steel); boxD(g, cx + w * .4 - .3, y, z - side * .5, cx + w * .4, y + 1.5, z - side * .2, KT.steel);
+    signs.push(1);
+  }
+  const box2 = (x0, z0, x1, z1, top) => addCityObst({ x0, x1, z0, z1, top });
+  // building recipes
+  function lowRise(x0, z0, x1, z1, t) {
+    const f = srand() < .7 ? 'pl' : 'br', F = FAC[f], [a0, a1] = fitB(x0, x1, F.bay), [b0, b1] = fitB(z0, z1, F.bay), k = tint(f);
+    let nf = 2 + Math.floor(R_(0, 2.2 + t * 7)); if (srand() < .04) nf = 1;
+    let yb = FLAT;
+    if (nf >= 2 && srand() < .6) { tier('sh', a0, b0, a1, b1, FLAT, 1, TINT.sh[0], { roof: false, vo: Math.floor(R_(0, 4)) }); yb = FLAT + FAC.sh.fl; nf--; }
+    const y = tier(f, a0, b0, a1, b1, yb, nf, k, { ph: 0, kr: pick(ROOFC).clone().multiplyScalar(R_(.9, 1.05)) });   // low-rise: the plain strip above the top windows is the parapet
+    roofHome(a0, b0, a1, b1, y, k); box2(a0, b0, a1, b1, y + 1.5); nB++;
+  }
+  function midRise(x0, z0, x1, z1, t) {
+    const r = srand(), f = r < .34 ? 'co' : r < .7 ? 'pl' : r < .86 ? 'gl' : 'br', F = FAC[f], k = tint(f);
+    let nf = f === 'co' ? 6 + Math.floor(R_(0, 11)) : f === 'pl' ? 5 + Math.floor(R_(0, 6 + t * 8)) : f === 'gl' ? 10 + Math.floor(R_(0, 14)) : 4 + Math.floor(R_(0, 5));
+    if (f === 'gl') nf = Math.round(nf * 3.4 / 4);
+    let [a0, a1] = fitB(x0, x1, F.bay), [b0, b1] = fitB(z0, z1, F.bay);
+    // L-shape: a lower wing along one side
+    if (srand() < .25 && a1 - a0 > 30 && b1 - b0 > 30) {
+      const wx = srand() < .5, cut = (wx ? a1 - a0 : b1 - b0) * R_(.4, .55), nw = Math.max(2, nf - 2 - Math.floor(R_(0, 4)));
+      const [c0, c1] = wx ? [a0, a0 + Math.round(cut / F.bay) * F.bay] : [b0, b0 + Math.round(cut / F.bay) * F.bay];
+      const yw = wx ? tier(f, a0, b0 + (b1 - b0) * .45, c1, b1, FLAT, nw, k) : tier(f, a0 + (a1 - a0) * .45, b0, a1, c1, FLAT, nw, k);
+      if (wx) { box2(a0, b0 + (b1 - b0) * .45, c1, b1, yw + 1.5); a0 = c1; } else { box2(a0 + (a1 - a0) * .45, b0, a1, c1, yw + 1.5); b0 = c1; }
+    }
+    let yb = FLAT;
+    if ((f === 'pl' || f === 'br') && srand() < .7) { tier('sh', a0, b0, a1, b1, FLAT, 1, TINT.sh[0], { roof: false, vo: Math.floor(R_(0, 4)) }); yb = FLAT + FAC.sh.fl; nf--; }
+    let y;
+    if (f === 'co' && nf > 8 && srand() < .35) {   // setback top floors
+      const top = 2 + Math.floor(R_(0, 2)), uo = Math.floor(R_(0, 200)), vo = Math.floor(R_(0, 40));
+      y = tier(f, a0, b0, a1, b1, yb, nf - top, k, { uo, vo });
+      const [c0, c1] = fitB(a0 + 3, a1 - 3, F.bay), [d0, d1] = fitB(b0 + 3, b1 - 3, F.bay);
+      y = tier(f, c0, d0, c1, d1, y, top, k, { uo, vo: vo + nf - top }); a0 = c0; a1 = c1; b0 = d0; b1 = d1;
+    } else y = tier(f, a0, b0, a1, b1, yb, nf, k);
+    if (f === 'pl' || f === 'br') roofHome(a0, b0, a1, b1, y, k); else roofTech(a0, b0, a1, b1, y, k, false);
+    if (srand() < .05) sign(a0, b0, a1, b1, y);
+    box2(a0, b0, a1, b1, y + 3); nB++;
+    if (y > 90) OBL.push((a0 + a1) / 2, y + 2, (b0 + b1) / 2);
+  }
+  // glass / concrete tower on a podium, with setbacks; some octagonal or round
+  function tower(x0, z0, x1, z1, t, Hmax) {
+    const fp = srand() < .3 ? 'co' : 'gl', kp = tint(fp), [p0, p1] = fitB(x0 + 2, x1 - 2, FAC[fp].bay), [q0, q1] = fitB(z0 + 2, z1 - 2, FAC[fp].bay);
+    const pod = 2 + Math.floor(R_(0, 3)), yp = tier(fp, p0, q0, p1, q1, FLAT, pod, kp, { ph: .9 });
+    box2(p0, q0, p1, q1, yp + 1);
+    const f = srand() < .72 ? 'gl' : 'co', F = FAC[f], k = tint(f), cx = (x0 + x1) / 2 + R_(-4, 4), cz = (z0 + z1) / 2 + R_(-4, 4);
+    const sz = Math.min(x1 - x0, z1 - z0) - 22, wx = Math.min(46, Math.max(22, sz * R_(.6, .95))), wz = Math.min(46, Math.max(22, sz * R_(.6, .95)));
+    const H = Math.min(Hmax || 240, 70 + t * t * R_(50, 180)), nf = Math.round((H - yp + FLAT) / F.fl), shape = srand();
+    let ytop;
+    if (shape < .14 && f === 'gl') {     // round
+      const r = Math.min(wx, wz) / 2, P = circ(cx, cz, r, 20);
+      ytop = yp + nf * F.fl; ring(W.gl, P, yp, ytop, F, 0, Math.floor(R_(0, 40)), yp, k, { c: [cx, cz] });
+      const P2 = circ(cx, cz, r * 1.04, 20); ring(W.gl, P2, ytop, ytop + 5, F, 0, 0, 0, k, { c: [cx, cz], v: [.03, .15] }); capRoof(P2, ytop + 5, k.clone().multiplyScalar(.5));
+      roofTech(cx - r * .6, cz - r * .6, cx + r * .6, cz + r * .6, ytop + 5, k, true); ytop += 5;
+    } else if (shape < .26) {             // octagon, slightly tapered
+      const r = Math.min(wx, wz) / 2 + 2, P = circ(cx, cz, r, 8, Math.PI / 8), PT = circ(cx, cz, r * .82, 8, Math.PI / 8);
+      ytop = yp + nf * F.fl; ring(W[f], P, yp, ytop, F, 0, Math.floor(R_(0, 40)), yp, k, { top: PT });
+      capRoof(PT, ytop, k.clone().multiplyScalar(.55)); roofTech(cx - r * .5, cz - r * .5, cx + r * .5, cz + r * .5, ytop, k, true);
+    } else {                              // box with up to two setbacks
+      let [a0, a1] = fitB(cx - wx / 2, cx + wx / 2, F.bay), [b0, b1] = fitB(cz - wz / 2, cz + wz / 2, F.bay);
+      const uo = Math.floor(R_(0, 200)), vo = Math.floor(R_(0, 40)), steps = H > 150 ? 3 : H > 105 ? 2 : 1;
+      let y = yp, done = 0;
+      for (let s = 0; s < steps; s++) {
+        const n = s === steps - 1 ? nf - done : Math.round(nf * (steps === 3 ? [.58, .26][s] : .7));
+        y = tier(f, a0, b0, a1, b1, y, n, k, { uo, vo: vo + done, ph: s === steps - 1 ? 2.2 : 1 }); done += n;
+        if (s < steps - 1) { const ix = (a1 - a0) * R_(.1, .18), iz = (b1 - b0) * R_(.1, .18); [a0, a1] = fitB(a0 + ix, a1 - ix, F.bay); [b0, b1] = fitB(b0 + iz, b1 - iz, F.bay); }
+      }
+      ytop = y; roofTech(a0, b0, a1, b1, y, k, true);
+      if (srand() < .2) sign(a0, b0, a1, b1, y);
+    }
+    box2(cx - wx / 2 - 2, cz - wz / 2 - 2, cx + wx / 2 + 2, cz + wz / 2 + 2, ytop + 4);
+    nB++;
+  }
+  // landmarks (original designs), each alone on its block with a plaza
+  function landmark(kind, cx, cz) {
+    const F = FAC.gl;
+    if (kind === 'stepped') {
+      const k = col('#7d9cc4'), uo = 0, vo = 3;
+      let y = tier('co', cx - 44, cz - 44, cx + 44, cz + 44, FLAT, 5, col('#e6e1d6'), { ph: 1 }); box2(cx - 44, cz - 44, cx + 44, cz + 44, y + 1);
+      let s = 27, done = 0;
+      for (const [n, sh] of [[28, 21], [14, 15.2], [9, 10.4], [5, 6.4]]) { y = tier('gl', cx - s, cz - s, cx + s, cz + s, y, n, k, { uo, vo: vo + done, ph: 1.8 }); done += n; s = sh; }
+      const g = det(cx, cz); boxD(g, cx - .8, y, cz - .8, cx + .8, y + 46, cz + .8, KT.steel); OBL.push(cx, y + 47, cz);
+      box2(cx - 28, cz - 28, cx + 28, cz + 28, y + 48);
+    } else if (kind === 'round') {
+      const k = col('#7fb0b0'), r = 23;
+      let y = tier('co', cx - 40, cz - 40, cx + 40, cz + 40, FLAT, 3, col('#ddd8cc'), { ph: 1 }); box2(cx - 40, cz - 40, cx + 40, cz + 40, y + 1);
+      const P = circ(cx, cz, r, 24), y1 = y + 42 * F.fl; ring(W.gl, P, y, y1, F, 0, 7, y, k, { c: [cx, cz] });
+      const P2 = circ(cx, cz, r * .78, 24), y2 = y1 + 6 * F.fl; ring(W.gl, P2, y1, y2, F, 0, 7 + 42, y1, k, { c: [cx, cz] }); capRoof(P, y1, k.clone().multiplyScalar(.5));
+      const P3 = circ(cx, cz, r * .86, 24); ring(W.gl, P3, y2, y2 + 4, F, 0, 0, 0, k, { c: [cx, cz], v: [.03, .15] }); capRoof(P3, y2 + 4, k.clone().multiplyScalar(.5));
+      roofTech(cx - 10, cz - 10, cx + 10, cz + 10, y2 + 4, k, true);
+      box2(cx - r, cz - r, cx + r, cz + r, y2 + 30);
+    } else if (kind === 'oct') {
+      const k = col('#b39a78'), r = 26, P = circ(cx, cz, r, 8, Math.PI / 8);
+      let y = tier('gl', cx - 38, cz - 38, cx + 38, cz + 38, FLAT, 3, col('#8d7c66'), { ph: 1 }); box2(cx - 38, cz - 38, cx + 38, cz + 38, y + 1);
+      const y1 = y + 44 * F.fl, PT = circ(cx, cz, r * .62, 8, Math.PI / 8); ring(W.gl, P, y, y1, F, 0, 11, y, k, { top: PT });
+      const PS = circ(cx, cz, r * .62, 8, Math.PI / 8), PK = circ(cx, cz, 2, 8, Math.PI / 8); ring(W.gl, PS, y1, y1 + 26, F, 0, 0, 0, k.clone().multiplyScalar(.8), { top: PK, v: [.2, .9] });
+      OBL.push(cx, y1 + 27, cz); box2(cx - r, cz - r, cx + r, cz + r, y1 + 28);
+    } else {                                    // twin slabs with a sky bridge
+      const k = col('#a9b8c6');
+      let y = tier('co', cx - 44, cz - 44, cx + 44, cz + 44, FLAT, 4, col('#e3ded3'), { ph: 1 }); box2(cx - 44, cz - 44, cx + 44, cz + 44, y + 1);
+      for (const [s, n] of [[-1, 38], [1, 34]]) {
+        const z0 = cz + s * 24 - 10, z1 = cz + s * 24 + 10, yt = tier('gl', cx - 19.2, z0, cx + 19.2, z1, y, n, k, { ph: 2.4 });
+        roofTech(cx - 18, z0, cx + 18, z1, yt, k, true); box2(cx - 20, z0, cx + 20, z1, yt + 30);
+      }
+      const yb = y + 26 * F.fl; tier('gl', cx - 8, cz - 14, cx + 8, cz + 14, yb, 2, col('#c4ccd4'), { ph: 0 }); poly(RF, rect(cx - 8, cz - 14, cx + 8, cz + 14).reverse().map(p => [p[0], yb, p[1]]), [0, -1, 0], null, col('#555a60'));
+    }
+    nB++;
+  }
+  // street layout: avenues every 400 m (14 m), streets in between (10 m), blocks of about 180 m with 3 m pavements
+  const LM = [['stepped', 599, -4999], ['round', 1201, -4801], ['oct', 401, -5399], ['twin', 1201, -5399], ['tv', 999, -5201]];
+  const pave = [], parks = [], trees = [];
+  for (let gx = -900; gx < 2500; gx += 400) for (let gz = -2700; gz > -7500; gz -= 400) for (const [sx0, sx1] of [[gx + 7, gx + 195], [gx + 205, gx + 393]]) for (const [sz1, sz0] of [[gz - 7, gz - 195], [gz - 205, gz - 393]]) {
+    if (sx0 - 40 < coastX(sz0) + 140 || sx0 - 40 < coastX(sz1) + 140) continue;
+    pave.push([sx0, sx1, sz0, sz1]);
+    const cx = (sx0 + sx1) / 2, cz = (sz0 + sz1) / 2, x0 = sx0 + 3, x1 = sx1 - 3, z0 = sz0 + 3, z1 = sz1 - 3;
+    const dd = Math.hypot(cx - 700, (cz + 5000) * .9), t = clamp(1 - dd / 2300, 0, 1);
+    const lm = LM.find(l => Math.abs(l[1] - cx) < 20 && Math.abs(l[2] - cz) < 20);
+    if (lm) { if (lm[0] !== 'tv') landmark(lm[0], cx, cz); for (let i = 0; i < 14; i++) { const a = i / 14 * 6.283; trees.push([cx + Math.cos(a) * 80, cz + Math.sin(a) * 80, 1]); } continue; }
+    if (t < .62 && srand() < .055) {          // park with trees and paths
+      parks.push([x0 + 2, x1 - 2, z0 + 2, z1 - 2]);
+      for (let i = 0; i < (LOW ? 18 : 34); i++) trees.push([sr(x0 + 8, x1 - 8), sr(z0 + 8, z1 - 8), sr(.8, 1.3)]);
+      continue;
+    }
+    const zone = t >= .66 ? 2 : t >= .32 ? 1 : 0;
+    const nx = zone === 2 ? 1 + (srand() < .55 ? 1 : 0) : zone === 1 ? 2 + (!LOW && srand() < .4 ? 1 : 0) : 2 + (srand() < .5 ? 1 : 0);
+    const nz = zone === 2 ? 1 + (srand() < .55 ? 1 : 0) : zone === 1 ? 2 + (!LOW && srand() < .4 ? 1 : 0) : 2 + (srand() < .5 ? 1 : 0);
+    const gap = zone === 2 ? sr(16, 26) : zone === 1 ? sr(7, 12) : sr(5, 8);
+    const cut = (a, b, n) => { const w = [], tot = []; let s = 0; for (let i = 0; i < n; i++) { const v = sr(.75, 1.3); w.push(v); s += v; } let p = a; for (let i = 0; i < n; i++) { const L = (b - a - gap * (n - 1)) * w[i] / s; tot.push([p, p + L]); p += L + gap; } return tot; };
+    for (const [lx0, lx1] of cut(x0, x1, nx)) for (const [lz0, lz1] of cut(z0, z1, nz)) {
+      if (zone === 2) { if (srand() < .1 && nx * nz > 1) continue; tower(lx0, lz0, lx1, lz1, t); continue; }
+      if (srand() < (zone ? .06 : .09)) continue;              // open lot / parking
+      const m = zone === 1 ? sr(2, 5) : sr(.5, 2.5);
+      if (zone === 1) { midRise(lx0 + m, lz0 + m, lx1 - m, lz1 - m, t); continue; }
+      // split the lot into neighbouring houses / small blocks of about 15-30 m
+      const sx = LOW ? 1 + (lx1 - lx0 > 44 ? 1 : 0) : Math.max(1, Math.round((lx1 - lx0) / sr(20, 30))), sz = LOW ? 1 + (lz1 - lz0 > 60 ? 1 : 0) : Math.max(1, Math.round((lz1 - lz0) / sr(20, 32)));
+      for (let i = 0; i < sx; i++) for (let j = 0; j < sz; j++) {
+        if (srand() < .05) continue;
+        const ax = lerp(lx0, lx1, i / sx) + (i ? .5 : m), bx = lerp(lx0, lx1, (i + 1) / sx) - (i < sx - 1 ? .5 : m), az = lerp(lz0, lz1, j / sz) + (j ? sr(.5, 3) : m), bz = lerp(lz0, lz1, (j + 1) / sz) - (j < sz - 1 ? sr(.5, 3) : m);
+        lowRise(ax, az, bx, bz, t);
+      }
+    }
+  }
+  // avenue trees along the two main boulevards
+  for (let z = -2720; z > -7580; z -= 22) for (const x of [700 - 8.5, 700 + 8.5]) { const r = ((-2700 - z) % 400 + 400) % 400; if (r > 14 && r < 386 && Math.abs(r - 200) > 12) trees.push([x, z, sr(.7, 1)]); }
+  for (let x = -880; x < 2480; x += 22) for (const z of [-5100 - 8.5, -5100 + 8.5]) { const r = ((x + 900) % 400 + 400) % 400; if (r > 14 && r < 386 && Math.abs(r - 200) > 12) trees.push([x, z, sr(.7, 1)]); }
+  const toMesh = (g, mat) => {
+    const bg = new T.BufferGeometry();
+    bg.setAttribute('position', new T.Float32BufferAttribute(g.p, 3)); bg.setAttribute('normal', new T.Float32BufferAttribute(g.n, 3));
+    bg.setAttribute('uv', new T.Float32BufferAttribute(g.u, 2)); bg.setAttribute('color', new T.Float32BufferAttribute(g.c, 3)); bg.setIndex(g.i);
+    bg.computeBoundingSphere(); const m = new T.Mesh(bg, mat); m.matrixAutoUpdate = false; if (mat !== FMAT.gl && mat !== FMAT.co) m.layers.set(1); scene.add(m); return m;
+  };
+  for (const f in W) if (W[f].p.length) toMesh(W[f], FMAT[f]);
+  toMesh(RF, roofMat); if (SG.p.length) toMesh(SG, signMat);
+  for (const g of DC.values()) { const m = toMesh(g, detMat); m.userData.c = m.geometry.boundingSphere.center.clone(); CITY_DET.push(m); }
+  // pavements, parks, zebra crossings at the avenue crossings
+  addDecal(quadsGeo(pave, FLAT + .6, 24), decalMat({ color: col('#8e8c86'), map: concTex }), -5).layers.set(1);
+  if (parks.length) addDecal(quadsGeo(parks, FLAT + .62, 30), decalMat({ color: col('#5f8a3c'), map: grassTex }), -4).layers.set(1);
+  const zeb = [];
+  for (let gx = -900; gx <= 2500; gx += 400) for (let gz = -2700; gz >= -7500; gz -= 400) {
+    for (let i = -6; i < 6; i += 2) { const a = i + .5; zeb.push([gx + a, gx + a + 1.1, gz + 8, gz + 13], [gx + a, gx + a + 1.1, gz - 13, gz - 8], [gx + 8, gx + 13, gz + a, gz + a + 1.1], [gx - 13, gx - 8, gz + a, gz + a + 1.1]); }
+  }
+  addDecal(quadsGeo(zeb, FLAT + .64, 10), decalMat({ color: col('#e9e7e0') }), -3).layers.set(1);
+  // trees in parks / plazas / boulevards (instanced)
+  { const geo = new T.IcosahedronGeometry(3.6, 0); geo.translate(0, 5.4, 0); const trunk = new T.CylinderGeometry(.35, .45, 3, 5); trunk.translate(0, 1.5, 0);
+    const im = new T.InstancedMesh(geo, new T.MeshLambertMaterial({ color: '#ffffff' }), trees.length), it = new T.InstancedMesh(trunk, new T.MeshLambertMaterial({ color: col('#5a4632') }), trees.length), m4 = new T.Matrix4(), q = new T.Quaternion(), s = new V3(), p = new V3(), c = new T.Color();
+    trees.forEach(([x, z, sc], i) => { p.set(x, FLAT, z); s.set(sc, sc * sr(.85, 1.15), sc); q.setFromAxisAngle(new V3(0, 1, 0), sr(0, 6.3)); m4.compose(p, q, s); im.setMatrixAt(i, m4); it.setMatrixAt(i, m4); c.copy(col('#4f7d34')).multiplyScalar(sr(.7, 1.15)); im.setColorAt(i, c); });
+    im.layers.set(1); it.layers.set(1); scene.add(im, it); }
+  // soft sun shadows of the buildings on the streets (rebuilt for the sun of each time of day)
+  const hull = pts => { pts.sort((a, b) => a[0] - b[0] || a[1] - b[1]); const cr = (o, a, b) => (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0]); const lo = [], up = []; for (const p of pts) { while (lo.length >= 2 && cr(lo[lo.length - 2], lo[lo.length - 1], p) <= 0) lo.pop(); lo.push(p); } for (let i = pts.length - 1; i >= 0; i--) { const p = pts[i]; while (up.length >= 2 && cr(up[up.length - 2], up[up.length - 1], p) <= 0) up.pop(); up.push(p); } return lo.slice(0, -1).concat(up.slice(0, -1)); };
+  cityShadowFn = sun => {
+    if (cityShadow) { scene.remove(cityShadow); cityShadow.geometry.dispose(); cityShadow = null; }
+    if (sun.y < .05) return;
+    const pos = [], y = FLAT + .66, ox = -sun.x / sun.y, oz = -sun.z / sun.y;
+    for (const o of cityBoxes) {
+      const h = Math.min(o.top - FLAT, 260 / Math.max(1, Math.hypot(ox, oz))), dx = ox * h, dz = oz * h;
+      const H = hull([[o.x0, o.z0], [o.x1, o.z0], [o.x1, o.z1], [o.x0, o.z1], [o.x0 + dx, o.z0 + dz], [o.x1 + dx, o.z0 + dz], [o.x1 + dx, o.z1 + dz], [o.x0 + dx, o.z1 + dz]]);
+      for (let i = 1; i < H.length - 1; i++) pos.push(H[0][0], y, H[0][1], H[i][0], y, H[i][1], H[i + 1][0], y, H[i + 1][1]);
+    }
+    const g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); g.computeBoundingSphere();
+    cityShadow = new T.Mesh(g, cityShadowMat); cityShadow.renderOrder = -2; cityShadow.matrixAutoUpdate = false; cityShadow.layers.set(1); scene.add(cityShadow);
+  };
+  window.__cityCount = nB; window.__cityTris = [...Object.values(W), RF].reduce((s, g) => s + g.i.length / 3, 0); window.__cityDetTris = [...DC.values()].reduce((s, g) => s + g.i.length / 3, 0);
+}
 // a tall original landmark tower with a red top light
 {
   const p = new T.Group();
-  cyl(p, 7, 11, 260, 12, M.tower, 900, FLAT - 2, -5100);
-  cyl(p, 15, 15, 14, 16, M.glass, 900, FLAT + 200, -5100);
-  cyl(p, 1, 2.5, 60, 6, M.strut, 900, FLAT + 258, -5100);
+  const tx = 999, tz = -5201;
+  cyl(p, 30, 34, 8, 24, M.tower, tx, FLAT - 2, tz);
+  cyl(p, 7, 11, 260, 12, M.tower, tx, FLAT - 2, tz);
+  cyl(p, 15, 15, 14, 16, M.glass, tx, FLAT + 200, tz);
+  cyl(p, 17, 17, 1.2, 16, M.tower, tx, FLAT + 199, tz); cyl(p, 17, 15, 1.2, 16, M.tower, tx, FLAT + 214, tz);
+  cyl(p, 1, 2.5, 60, 6, M.strut, tx, FLAT + 258, tz);
   scene.add(bake(p));
-  obst.push({ x0: 885, x1: 915, z0: -5115, z1: -5085, top: FLAT + 318 });
-  addL(900, FLAT + 320, -5100, '#ff2a20');
+  addCityObst({ x0: tx - 15, x1: tx + 15, z0: tz - 15, z1: tz + 15, top: FLAT + 318 });
+  OBL.push(tx, FLAT + 320, tz, tx, FLAT + 216, tz + 15, tx, FLAT + 216, tz - 15);
 }
+const obLights = (() => { const g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(OBL, 3)); const m = new T.Points(g, new T.PointsMaterial({ size: 5, sizeAttenuation: false, map: dotTex, color: col('#ff2a20'), transparent: true, blending: T.AdditiveBlending, depthWrite: false, fog: false })); m.frustumCulled = false; scene.add(m); return m; })();
+// city lights were added after the light points were made: rebuild them once
+lightGeo.setAttribute('position', new T.Float32BufferAttribute(LP, 3)); lightGeo.setAttribute('color', new T.Float32BufferAttribute(LC, 3));
 
 /* ---------- the planes (original models, MUSHTARI green + gold livery, no text, no logos) ---------- */
 function liveryTex(liv, windows, trainer) {
@@ -834,8 +1210,8 @@ function makeTrainer(liv, hq) {
 }
 const LIV = { body: '#f4f5f2', belly: '#0b3d2e', stripe: '#d4af37', tail: '#0b3d2e', wing: '#d6dade', engine: '#0b3d2e' };
 const PLANES = {
-  air: { name: 'Bada Jahaz', vs: 64, tw: .32, tfall: 1 / 380, cd0: .02, k: .055, gdrag: .018, qMax: .2, pMax: .75, rMax: .1, resp: 3, gLim: 2.5, gearH: 4.2, belly: 3.3, mainZ: 1.6, tail: 11, vsCrash: 4.3, brake: .38, steer: .5, vr: 72, vapp: 71, span: 34, len: 43, chase: [62, 15], eye: [-.55, .95, -16.9], retract: true, spool: .55, nose: -19.6, tailZ: 23, tipZ: 6 },
-  trn: { name: 'Chhota Jahaz', vs: 27, tw: .4, tfall: 1 / 85, cd0: .03, k: .07, gdrag: 0, qMax: .45, pMax: 1.5, rMax: .3, resp: 5, gLim: 4, gearH: 1.5, belly: 1.5, mainZ: .15, tail: 14, vsCrash: 4.8, brake: .4, steer: .9, vr: 31, vapp: 33, span: 10.8, len: 9.6, chase: [19, 5], eye: [-.27, .62, -.45], retract: false, spool: 2.2, nose: -4, tailZ: 5.6, tipZ: 0 },
+  air: { rot: 3.6, pLim: 18, name: 'Bada Jahaz', vs: 64, tw: .32, tfall: 1 / 380, cd0: .02, k: .055, gdrag: .018, qMax: .2, pMax: .75, rMax: .1, resp: 3, gLim: 2.5, gearH: 4.2, belly: 3.3, mainZ: 1.6, tail: 11, vsCrash: 4.3, brake: .38, steer: .5, vr: 72, vapp: 71, span: 34, len: 43, chase: [62, 15], eye: [-.55, .95, -16.9], retract: true, spool: .55, nose: -19.6, tailZ: 23, tipZ: 6 },
+  trn: { rot: 7, pLim: 16, name: 'Chhota Jahaz', vs: 27, tw: .4, tfall: 1 / 85, cd0: .03, k: .07, gdrag: 0, qMax: .45, pMax: 1.5, rMax: .3, resp: 5, gLim: 4, gearH: 1.5, belly: 1.5, mainZ: .15, tail: 14, vsCrash: 4.8, brake: .4, steer: .9, vr: 31, vapp: 33, span: 10.8, len: 9.6, chase: [19, 5], eye: [-.27, .62, -.45], retract: false, spool: 2.2, nose: -4, tailZ: 5.6, tipZ: 0 },
 };
 function navSprite(c, s) { return new T.Sprite(new T.SpriteMaterial({ map: dotTex, color: new T.Color(c).multiplyScalar(POST.enabled ? 1.5 : 1), blending: T.AdditiveBlending, depthWrite: false, fog: false, transparent: true })); }
 function buildPlayer(kind) {
@@ -1142,7 +1518,7 @@ function setGroundPose() {
   S.pos.y = g.y + K.gearH * Math.cos(S.th) + K.mainZ * Math.sin(S.th);
 }
 // inputs (merged each frame)
-const IN = { pitch: 0, roll: 0, yaw: 0 };
+const IN = { pitch: 0, roll: 0, yaw: 0, praw: 0 };
 let crashPose = null, crashReason = '', crashT = 0, shake = 0, touch = null, lastTouchT = -9;
 
 function physStep(h) {
@@ -1162,11 +1538,13 @@ function groundStep(h) {
   if (V < .05 && acc <= 0) S.gs = 0;
   const steer = clamp(IN.roll + IN.yaw, -1, 1);
   S.psi += steer * K.steer * Math.min(1, V / 3) / (1 + V / 22) * h;
-  const eff = Math.min(1.2, q2);
-  let thR = (IN.pitch > .05 && eff > .3) ? IN.pitch * K.qMax * eff : -(.1 + (IN.pitch < -.05 ? .1 : 0));
-  if (V < K.vs * .45) thR = -.15;
-  S.th = clamp(S.th + thR * h, 0, K.tail * DEG);
-  S.tailWarn = S.th >= K.tail * DEG - .002;
+  // rotation: near Vr the stick sets a nose-up attitude (full stick = just short of a tail strike), reached at a steady rate
+  // (any clear pull lifts the nose at a steady rate; more pull = a bit faster; let go = the nose comes back down)
+  const rotOK = sstep(K.vr * .8, K.vr * .97, V), pull = IN.praw, want = pull > .15 ? (K.tail - 1.5) * DEG * rotOK : 0;
+  const thOld = S.th, rate = (want > S.th ? K.rot * (.55 + .45 * clamp(pull, 0, 1)) : 4) * DEG;
+  S.th = clamp(S.th + clamp(want - S.th, -rate * h, rate * h), 0, (K.tail - .5) * DEG);
+  S.rotQ = (S.th - thOld) / h;
+  S.tailWarn = false;
   S.pos.x += Math.sin(S.psi) * S.gs * h; S.pos.z -= Math.cos(S.psi) * S.gs * h;
   setGroundPose();
   S.alpha = S.th / DEG; S.stall = false; S.p = S.q = S.r = 0;
@@ -1174,7 +1552,7 @@ function groundStep(h) {
   if (g.type === 'water') return crash('water');
   if (g.type === 'grass' && V > 25 && K === PLANES.air && Math.random() < h * .02 * V / 25) shake = Math.max(shake, .15);
   if (aL + aT * Math.sin(S.th) > G * 1.01 && V > K.vs * .7) {   // lift-off
-    S.onGround = false; S.vel.y = .6; S.pos.y += .05;
+    S.onGround = false; S.vel.y = .6; S.pos.y += .05; S.q = S.rotQ || 0; S.liftT = time;
     if (window.__dbg) console.log('liftoff', V * KT);
   }
   hitObstacles();
@@ -1201,6 +1579,8 @@ function airStep(h) {
   rT += beta * 1.8 * eff;
   if (S.stall) { qT -= (aDeg - stallA()) * DEG * 2.5 + .06; pT += Math.sin(time * 1.7) * .18; }
   if (aDeg < -8) qT += (-8 - aDeg) * DEG * 2;
+  { const th = pitchA(), lim = K.pLim * DEG; if (th > lim - 5 * DEG && qT > 0) qT = Math.min(qT, Math.max(0, (lim - th) * 1.2)); }   // soft nose-up limit (casual friendly)
+  if (S.agl < 40) { const thMax = Math.asin(clamp((Math.max(0, S.agl) + K.gearH) / K.tailZ, 0, 1)) - 1.2 * DEG, th = pitchA(); if (th > thMax - 3 * DEG) qT = Math.min(qT, (thMax - th) * 2.5); }
   const kr = Math.min(1, h * K.resp);
   S.p += (pT - S.p) * kr; S.q += (qT - S.q) * kr; S.r += (rT - S.r) * kr;
   tmp.set(S.q, -S.r, -S.p); const ang = tmp.length();
@@ -1234,7 +1614,8 @@ function airStep(h) {
 function hitObstacles() {
   const r = K.span * .32, P = S.pos;
   if (P.y > 340) return;
-  for (const o of obst) if (P.x > o.x0 - r && P.x < o.x1 + r && P.z > o.z0 - r && P.z < o.z1 + r && P.y - K.gearH * .6 < o.top) {
+  const cell = OG.get(ogK(Math.floor(P.x / OGS), Math.floor(P.z / OGS)));
+  for (const L of cell ? [obst, cell] : [obst]) for (const o of L) if (P.x > o.x0 - r && P.x < o.x1 + r && P.z > o.z0 - r && P.z < o.z1 + r && P.y - K.gearH * .6 < o.top) {
     if (P.x > o.x0 - 2 && P.x < o.x1 + 2 && P.z > o.z0 - 2 && P.z < o.z1 + 2) return crash('building');
     // wing clip: check tips
     for (const s of [1, -1]) { tmp.set(s * K.span / 2, 0, K.tipZ).applyQuaternion(S.quat).add(P); if (tmp.x > o.x0 && tmp.x < o.x1 && tmp.z > o.z0 && tmp.z < o.z1 && tmp.y < o.top) return crash('building'); }
@@ -1307,7 +1688,7 @@ function startMission(id) {
   mission = id; K = PLANES[planeKind]; MD = MODELS[planeKind];
   for (const k in MODELS) MODELS[k].root.visible = k === planeKind;
   clearMarkers(); applyTod();
-  S.crashed = false; crashReason = ''; crashPose = null; S.p = S.q = S.r = 0; S.brake = false; S.stall = false; touch = null; lastTouchT = -9; shake = 0;
+  thrGoal = null; brakeBtn = false; $('bBrk').classList.remove('on'); S.crashed = false; crashReason = ''; crashPose = null; S.p = S.q = S.r = 0; S.brake = false; S.stall = false; touch = null; lastTouchT = -9; shake = 0;
   for (const P of [smoke, fire]) { P.life.fill(0); P.pos.fill(-1e5); }
   MS = { t: 0, step: 0, stalls: 0, maxDev: 0, done: false, rings: [], next: 0, wasStall: false, gearUpAlt: null };
   apI = 0;
@@ -1455,7 +1836,9 @@ function applyTod() {
   skyMat.uniforms.uClC.value.copy(col(TD.cloud)).multiplyScalar(tod === 'night' ? .35 : 1.05); skyMat.uniforms.uCl.value = tod === 'day' ? .45 : .6; skyMat.uniforms.uGnd.value.copy(col(TD.hg)).multiplyScalar(.5);
   waterMat.uniforms.uSpark.value = tod === 'night' ? .15 : 1;
   lightMat.opacity = clamp(TD.lights, 0, 1); lightMat.size = 4 + TD.lights * 3; lightMat.color.setScalar(POST.enabled ? 1 + TD.lights * 4 : 1);
-  cityMat.emissiveIntensity = TD.win * (POST.enabled ? 2.4 : 1); M.glass.emissiveIntensity = TD.win * (POST.enabled ? 1.3 : .55);
+  for (const k in FMAT) FMAT[k].userData.U.uWinI.value = TD.win * (POST.enabled ? 1 : .7) * (k === 'sh' ? 1.25 : k === 'gl' ? .9 : 1);
+  signMat.emissiveIntensity = TD.win * (POST.enabled ? 1.1 : .7);
+  if (cityShadowFn) cityShadowFn(SUN); cityShadowMat.opacity = tod === 'day' ? .3 : tod === 'dusk' ? .2 : 0; obLights.visible = tod !== 'day'; obLights.material.color.copy(col('#ff2a20')).multiplyScalar(POST.enabled ? 3 : 1); if (cityShadow) cityShadow.visible = tod !== 'night' && GFX === 'high'; M.glass.emissiveIntensity = TD.win * (POST.enabled ? 1.3 : .55);
   stars.material.opacity = TD.stars;
   for (const c of clouds) c.material.color.copy(col(TD.cloud));
   try { const pm = new T.PMREMGenerator(R), es = new T.Scene(); es.add(new T.Mesh(new T.SphereGeometry(50, 32, 16), skyMat)); { const gd = new T.Mesh(new T.CircleGeometry(48, 32), new T.MeshBasicMaterial({ color: col(TD.hg).multiplyScalar(tod === 'night' ? .3 : .9) })); gd.rotation.x = -Math.PI / 2; gd.position.y = -6; es.add(gd); } const old = scene.environment; scene.environment = pm.fromScene(es, .02).texture; if (old) old.dispose(); pm.dispose(); } catch (e) {}
@@ -1481,13 +1864,15 @@ addEventListener('keyup', e => { keys[e.code] = false; });
 addEventListener('blur', () => { for (const k in keys) keys[k] = false; });
 // joystick (left part of the screen), several fingers at once
 let stickId = null, sx = 0, sy = 0, tx = 0, ty = 0;
-const stick = $('stick'), knob = $('knob');
+const stick = $('stick'), knob = $('knob'), hintEl = $('hint');
 const stickMove = (x, y) => {
-  const rad = stick.clientWidth * .38;
+  const rad = stick.clientWidth * .42;
   tx = clamp((x - sx) / rad, -1, 1); ty = clamp((y - sy) / rad, -1, 1);
   const l = Math.hypot(tx, ty); if (l > 1) { tx /= l; ty /= l; }
   knob.style.transform = `translate(${(tx * rad).toFixed(1)}px,${(ty * rad).toFixed(1)}px)`;
 };
+// small dead zone, then a gentle curve: fine control near the centre, full rate at the edge
+const stickCurve = v => { const a = Math.max(0, Math.abs(v) - .08) / .92; return Math.sign(v) * a * (.45 + .55 * a * a); };
 function stickReset() { stickId = null; tx = ty = 0; stick.classList.remove('act'); knob.style.transform = ''; }
 cv.addEventListener('pointerdown', e => {
   if (stickId !== null || state !== 'fly' || e.clientX > innerWidth * .62) return;
@@ -1500,22 +1885,46 @@ cv.addEventListener('pointerdown', e => {
 cv.addEventListener('pointermove', e => { if (e.pointerId === stickId) stickMove(e.clientX, e.clientY); });
 const endStick = e => { if (e.pointerId === stickId) stickReset(); };
 cv.addEventListener('pointerup', endStick); cv.addEventListener('pointercancel', endStick);
-// throttle slider
-const thrEl = $('thr'), thrTT = thrEl.querySelector('.tt');
-let thrId = null;
-const thrSet = y => { const b = thrTT.getBoundingClientRect(); S.thr = clamp(1 - (y - b.top - 6) / (b.height - 12), 0, 1); if (S.thr > .97) S.thr = 1; if (S.thr < .03) S.thr = 0; syncThr(); };
-thrEl.addEventListener('pointerdown', e => { e.preventDefault(); if (state !== 'fly') return; thrId = e.pointerId; try { thrEl.setPointerCapture(e.pointerId); } catch (_) {} thrSet(e.clientY); });
-thrEl.addEventListener('pointermove', e => { if (e.pointerId === thrId) thrSet(e.clientY); });
-const thrEnd = e => { if (e.pointerId === thrId) thrId = null; };
+// throttle (v1.2): the thumb drags the lever from wherever it lands (no jump to the finger), 1:1 with the knob;
+// a short tap glides the lever to that spot; MAX glides to 100%. Raising the throttle on the ground lets go of the brake.
+const thrEl = $('thr'), thrTT = thrEl.querySelector('.tt'), thrMax = $('thrMax');
+let thrId = null, thrY0 = 0, thrV0 = 0, thrMoved = false, thrT0 = 0, thrGoal = null;
+const thrSpan = () => Math.max(40, thrTT.getBoundingClientRect().height - 34);
+function setThr(v) {
+  v = clamp(v, 0, 1); if (v > .965) v = 1; if (v < .025) v = 0;
+  if (v > S.thr + .001 && v > .3 && S.onGround && brakeBtn) { brakeBtn = false; $('bBrk').classList.remove('on'); flash('Brake chhoot gaya'); }
+  S.thr = v; syncThr();
+}
+thrMax.addEventListener('pointerdown', e => { e.preventDefault(); e.stopPropagation(); if (state !== 'fly') return; thrGoal = 1; thrMax.classList.add('on'); });
+thrEl.addEventListener('pointerdown', e => {
+  e.preventDefault(); if (state !== 'fly' || e.target === thrMax) return;
+  thrId = e.pointerId; thrY0 = e.clientY; thrV0 = S.thr; thrMoved = false; thrT0 = performance.now(); thrGoal = null;
+  try { thrEl.setPointerCapture(e.pointerId); } catch (_) {}
+  thrEl.classList.add('act');
+});
+thrEl.addEventListener('pointermove', e => {
+  if (e.pointerId !== thrId) return;
+  if (!thrMoved && Math.abs(e.clientY - thrY0) > 5) { thrMoved = true; thrY0 = e.clientY; thrV0 = S.thr; }
+  if (thrMoved) setThr(thrV0 + (thrY0 - e.clientY) / thrSpan());
+});
+const thrEnd = e => {
+  if (e.pointerId !== thrId) return; thrId = null; thrEl.classList.remove('act');
+  if (!thrMoved && e.type === 'pointerup' && performance.now() - thrT0 < 450) {          // tap: glide there
+    const b = thrTT.getBoundingClientRect(), v = clamp(1 - (e.clientY - b.top - 17) / thrSpan(), 0, 1);
+    if (Math.abs(v - S.thr) * thrSpan() > 20) thrGoal = v > .9 ? 1 : v < .08 ? 0 : v;
+  }
+};
 thrEl.addEventListener('pointerup', thrEnd); thrEl.addEventListener('pointercancel', thrEnd);
 let lastThrTxt = -1;
 function syncThr() {
   const p = Math.round(S.thr * 100); if (p === lastThrTxt) return; lastThrTxt = p;
-  $('thrF').style.height = p + '%'; $('thrK').style.bottom = `calc(${p}% * .92 + 4%)`; $('thrV').textContent = p + '%'; thrEl.setAttribute('aria-valuenow', p);
+  const pos = `calc(17px + (100% - 34px) * ${(p / 100).toFixed(2)})`;
+  $('thrF').style.height = p ? pos : '0'; $('thrK').style.bottom = pos; $('thrV').textContent = p + '%'; thrEl.setAttribute('aria-valuenow', p);
+  thrMax.classList.toggle('on', p === 100);
 }
 function tapBtn(el, fn) { el.addEventListener('pointerdown', e => { e.preventDefault(); el.classList.add('on'); fn(); }); const off = () => el.classList.remove('on'); el.addEventListener('pointerup', off); el.addEventListener('pointercancel', off); el.addEventListener('pointerleave', off); el.addEventListener('contextmenu', e => e.preventDefault()); }
 let brakeBtn = false;
-{ const b = $('bBrk'); b.addEventListener('pointerdown', e => { e.preventDefault(); brakeBtn = true; b.classList.add('on'); }); const off = () => { brakeBtn = false; b.classList.remove('on'); }; b.addEventListener('pointerup', off); b.addEventListener('pointercancel', off); b.addEventListener('pointerleave', off); b.addEventListener('contextmenu', e => e.preventDefault()); }
+{ const b = $('bBrk'); b.addEventListener('pointerdown', e => { e.preventDefault(); brakeBtn = true; b.classList.add('on'); if (thrGoal !== null && thrGoal > S.thr) thrGoal = null; }); const off = () => { brakeBtn = false; b.classList.remove('on'); }; b.addEventListener('pointerup', off); b.addEventListener('pointercancel', off); b.addEventListener('pointerleave', off); b.addEventListener('contextmenu', e => e.preventDefault()); }
 tapBtn($('bGear'), () => doGear()); tapBtn($('bFlap'), () => doFlaps(0)); tapBtn($('bCam'), () => doCam());
 $('pb').addEventListener('pointerdown', e => { e.preventDefault(); if (state === 'fly') pause(true); });
 function doGear() {
@@ -1798,7 +2207,25 @@ function drawPanel() {
   c.fillStyle = S.brake ? '#e74c3c' : '#333a42'; c.fillRect(x + r * .06, y + r * .44, r * .56, r * .18); c.fillStyle = '#fff'; c.font = `700 ${Math.max(7, r * .14)}px Rajdhani,sans-serif`; c.fillText('BRAKE', x + r * .34, y + r * .54);
   c.fillStyle = S.stall ? (time % .5 < .25 ? '#e74c3c' : '#5a1a1a') : '#333a42'; c.fillRect(x + r * .06, y + r * .68, r * .56, r * .18); c.fillStyle = '#fff'; c.fillText('STALL', x + r * .34, y + r * .78);
 }
-let hudT = 0, panelT = 0;
+let hudT = 0, panelT = 0, hintTxt = null;
+// big takeoff coach at the bottom: what to do next, with a pulsing throttle and an arrow on the stick
+function updateHint() {
+  let t = '', cue = '', pulse = false;
+  if (state === 'fly' && (mission === 1 || (mission === 2 && MS.step === 0))) {
+    const vr = Math.round(K.vr * KT), V = Math.round(kts()), up = invertPitch ? 'joystick peeche (neeche) kheencho' : 'joystick upar karo';
+    if (S.onGround) {
+      if (S.thr < .9) { t = `Throttle poora karo (<b>MAX</b>) → <b>${vr} kts</b> par ${up}`; pulse = true; }
+      else if (V < vr * .95) t = `Raftaar <b>${V}</b> / ${vr} kts · joystick abhi chhod do`;
+      else { t = `<b>${V} kts</b> · Ab ${up}! Nose upar`; cue = invertPitch ? 'cueDn' : 'cueUp'; }
+    } else if (alt() < 400 && time - (S.liftT || 0) < 14) t = `Shabash! Chadhte raho (nose 10-15° upar)` + (K.retract && S.gearDown && alt() > 40 ? ' · <b>GEAR</b> upar' : '');
+  }
+  if (t !== hintTxt) { hintTxt = t; if (t) hintEl.innerHTML = t; hintEl.classList.toggle('on', !!t); }
+  stick.classList.toggle('cueUp', cue === 'cueUp'); stick.classList.toggle('cueDn', cue === 'cueDn'); thrEl.classList.toggle('pulse', pulse);
+  if (t) {
+    const H = innerHeight, sT = stick.getBoundingClientRect().top, rT = $('rpad').getBoundingClientRect().top;
+    hintEl.style.bottom = (camMode === 1 && PL ? H - PL.top + 8 : H > innerWidth ? H - Math.min(sT, rT) + 10 : 16) + 'px';
+  }
+}
 function setTag(el, txt, cls) { if (el._t !== txt) { el.textContent = txt; el._t = txt; } const c2 = 'tag' + (cls ? ' ' + cls : ''); if (el.className !== c2) el.className = c2; }
 function updateHud(dt) {
   hudT -= dt; panelT -= dt;
@@ -1821,7 +2248,7 @@ function updateHud(dt) {
   setTag($('hFlap'), 'FLAPS ' + S.flaps, S.flaps ? 'a' : ''); setTag($('hThr'), 'THR ' + Math.round(S.thr * 100) + '%', '');
   $('hBrk').classList.toggle('hide', !S.brake);
   $('bBrk').classList.toggle('lit', S.brake);
-  syncThr(); updBtns();
+  syncThr(); updBtns(); updateHint();
   // PAPI
   const showP = state === 'fly' && (mission === 3 || mission === 0 || (mission === 2 && MS.step === 2)) && !S.onGround && S.pos.z > AIMZ && S.pos.z < AIMZ + 12000 && Math.abs(S.pos.x) < 1500 && Math.abs(wrapA(headA())) < 50 * DEG && alt() < 3500;
   $('papi').classList.toggle('on', showP);
@@ -1873,14 +2300,16 @@ function step(dt) {
   const kr = (keys.KeyD || keys.ArrowRight ? 1 : 0) - (keys.KeyA || keys.ArrowLeft ? 1 : 0);
   const ky = (keys.KeyE ? 1 : 0) - (keys.KeyQ ? 1 : 0);
   const inv = invertPitch ? -1 : 1;
-  IN.pitch = clamp(kp * inv - ty * inv + (tiltOn ? tiltY : 0), -1, 1);
-  IN.roll = clamp(kr + tx + (tiltOn ? tiltX : 0), -1, 1); IN.yaw = ky;
-  if (keys.ShiftLeft || keys.ShiftRight || keys.Equal || keys.NumpadAdd || keys.PageUp) S.thr = clamp(S.thr + dt * .5, 0, 1);
+  IN.pitch = clamp(kp * inv - stickCurve(ty) * inv + (tiltOn ? tiltY : 0), -1, 1);
+  IN.praw = clamp(kp * inv - ty * inv + (tiltOn ? tiltY : 0), -1, 1);
+  IN.roll = clamp(kr + stickCurve(tx) + (tiltOn ? tiltX : 0), -1, 1); IN.yaw = ky;
+  if (thrGoal !== null) { if (kp || keys.ShiftLeft || keys.ControlLeft) thrGoal = null; else { const d = thrGoal - S.thr; setThr(Math.abs(d) < .02 ? thrGoal : S.thr + clamp(d, -dt * 1.6, dt * 1.6)); if (S.thr === thrGoal) thrGoal = null; } }
+  if (keys.ShiftLeft || keys.ShiftRight || keys.Equal || keys.NumpadAdd || keys.PageUp) { thrGoal = null; S.thr = clamp(S.thr + dt * .5, 0, 1); }
   if (keys.ControlLeft || keys.ControlRight || keys.Minus || keys.NumpadSubtract || keys.PageDown) S.thr = clamp(S.thr - dt * .5, 0, 1);
   S.brake = !!(keys.KeyB || brakeBtn);
   if (state === 'fly') {
     acc += dt; const h = 1 / 120;
-    while (acc >= h) { if (window.__autopilot) { const o = autopilot(h); IN.pitch = o.pitch; IN.roll = o.roll; IN.yaw = o.yaw; if (mission === 3 && S.onGround) S.brake = true; } physStep(h); acc -= h; if (state !== 'fly') break; }
+    while (acc >= h) { if (window.__autopilot) { const o = autopilot(h); IN.pitch = IN.praw = o.pitch; IN.roll = o.roll; IN.yaw = o.yaw; if (mission === 3 && S.onGround) S.brake = true; } physStep(h); acc -= h; if (state !== 'fly') break; }
     if (state === 'fly') missionUpdate(dt);
   } else acc = 0;
   if (state === 'crash') {
@@ -1912,6 +2341,7 @@ function step(dt) {
   sunL.target.position.copy(S.pos); sunL.position.copy(S.pos).addScaledVector(SUN, 1500);
   updateCamera(dt);
   sky.position.copy(cam.position); stars.position.copy(cam.position);
+  { const dmax = GFX === 'high' ? 1100 : 700; for (const d of CITY_DET) d.visible = cam.position.distanceTo(d.userData.c) < dmax; }
   water.position.set(Math.round(cam.position.x / 100) * 100, 0, Math.round(cam.position.z / 100) * 100);
   updateHud(dt);
   audioUpdate();
@@ -1935,6 +2365,7 @@ function setupGfx() {
   waterMat.uniforms.uRes.value.set(POST.enabled ? POST.w : b.x, POST.enabled ? POST.h : b.y);
   const sm = q.shadow; if (sunL.shadow.mapSize.x !== sm) { sunL.shadow.mapSize.set(sm, sm); if (sunL.shadow.map) { sunL.shadow.map.dispose(); sunL.shadow.map = null; } }
   for (const s of document.querySelectorAll('.gfxT')) s.textContent = 'Graphics: ' + (GFX === 'high' ? 'HIGH' : 'LOW');
+  if (cityShadow) cityShadow.visible = tod !== 'night' && GFX === 'high';   // street shadows of the buildings: HIGH only
 }
 function setGfx(q, auto) { GFX = q; setupGfx(); try { saveSet(); } catch (e) {} if (auto) flash('Graphics: LOW (tez chalne ke liye)'); }
 function renderFrame() {
