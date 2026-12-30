@@ -2675,7 +2675,7 @@ function apStart() {
   AP.leg = (bx * e.dx + bz * e.dz) / bl > .75 ? 'faf' : 'if';
   const dist = Math.hypot(e.ix - S.pos.x, e.iz - S.pos.z); let top = 0;
   for (let t = 0; t <= 1.0001; t += .01) { const x = lerp(S.pos.x, e.ix, t), z = lerp(S.pos.z, e.iz, t); top = Math.max(top, meshH(x, z)); }
-  const want = dist > 300000 ? (K.jet ? 35000 : K.turbo ? 22000 : 11500) : dist > 120000 ? (K.jet ? 25000 : K.turbo ? 17000 : 10500) : Math.min(9500, K.ceil - 2000);
+  const want = dist > 300000 ? (K.jet ? 35000 : K.turbo ? 22000 : 11500) : dist > 120000 ? (K.jet ? 25000 : K.turbo ? 17000 : 10500) : dist > 50000 ? Math.min(9500, K.ceil - 2000) : Math.max(S.pos.y * FT, 3000);
   AP.cruise = Math.min(K.ceil - 1500, Math.max(want, (top + 900) * FT)) / FT;
   AP.low = (top + 600) * FT > K.ceil - 1500;
   AP.ias = Math.min(K.maxK * .78, K.jet ? 290 : K.turbo ? 230 : 105) / KT;
@@ -2711,7 +2711,6 @@ function manzilAP(dt) {
   let pT = clamp(AP.i + (vsT - vs) * 1.2 * DEG + 2 * DEG, -10 * DEG, 13 * DEG);
   if (Vi < vsFlap() * 1.25) pT = Math.min(pT, pitch - 2 * DEG);
   out.pitch = clamp((pT - pitch) * 5 - S.q * 1.2, -1, 1);
-  AP.dbg = [vsT, vs, pT / DEG, pitch / DEG, AP.i / DEG, S.thr, altT, S.pos.y, ahead].map(v => Math.round(v * 10) / 10);
   const iasT = dF < 40000 ? lerp(K.vapp * 1.45, AP.ias, clamp((dF - 8000) / 32000, 0, 1)) : AP.ias;
   S.thr = clamp(.45 + (iasT - Vi) * .06 + vsT * .02, .02, 1);
   return out;
@@ -3045,7 +3044,7 @@ function previewTick(dt) {
   document.querySelectorAll('#planes button').forEach(b => { const st = PV.strips[b.dataset.p]; if (!st) return; const c = b.firstChild.getContext('2d'), f = b.dataset.p === planeKind ? PV.f : 0; if (b._f === f) return; b._f = f; c.clearRect(0, 0, PV.w, PV.h); c.drawImage(st, f * PV.w, 0, PV.w, PV.h, 0, 0, PV.w, PV.h); });
 }
 // test hook: all five planes side by side on the apron
-window.__pk = { land: (n, d) => { const a = AIRP.find(q => q.n === n), e = rwyEnd(a, a.x - a.dx * 1e5, a.z - a.dz * 1e5); d = d || 250; placeAir(e.tx + e.dx * d, e.y + K.gearH + 2, e.tz + e.dz * d, e.psi, K.vapp, -1.2 * DEG, 2, true); S.thr = 0; syncThr(); camInit = true; }, apdbg: () => AP.dbg, mis: () => ({ ...MS, apt: MS.apt && MS.apt.n, prevPos: 0, cash: CASH, ap: AP.on, ph: AP.ph }), LL: (lo, la) => LL(lo, la), hdg0: HDG0 / DEG, force: () => { pkUpdate(true); pkUpdate(true); townUpdate(0, true); }, stat: () => ({ ...pkStat, far: cam.far, near: cam.near, fog: scene.fog.density, towns: TOWNS.size, calls: R.info.render.calls, tris: R.info.render.triangles }), h: (lo, la) => pkHgt((lo - LON0) * GKX, (LAT0 - la) * GKZ), apt: APT.map(a => [a.n, Math.round(a.e0), Math.round(a.y)]) };
+window.__pk = { land: (n, d) => { const a = AIRP.find(q => q.n === n), e = rwyEnd(a, a.x - a.dx * 1e5, a.z - a.dz * 1e5); d = d || 250; placeAir(e.tx + e.dx * d, e.y + K.gearH + 2, e.tz + e.dz * d, e.psi, K.vapp, -1.2 * DEG, 2, true); S.thr = 0; syncThr(); camInit = true; }, mis: () => ({ ...MS, apt: MS.apt && MS.apt.n, prevPos: 0, cash: CASH, ap: AP.on, ph: AP.ph }), LL: (lo, la) => LL(lo, la), hdg0: HDG0 / DEG, force: () => { pkUpdate(true); pkUpdate(true); townUpdate(0, true); }, stat: () => ({ ...pkStat, far: cam.far, near: cam.near, fog: scene.fog.density, towns: TOWNS.size, calls: R.info.render.calls, tris: R.info.render.triangles }), h: (lo, la) => pkHgt((lo - LON0) * GKX, (LAT0 - la) * GKZ), apt: APT.map(a => [a.n, Math.round(a.e0), Math.round(a.y)]) };
 window.__lmk = () => Object.fromEntries(LMK.map(l => [l.n, [Math.round(l.x), Math.round(l.z)]]));
 window.__models = () => Object.fromEntries(Object.entries(MODELS).map(([k, m]) => [k, m.tris]));
 window.__lineup = () => {

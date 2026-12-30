@@ -171,11 +171,12 @@
    "ig_media_id": "17932421334444678",
    "ig_first_comment_id": "17927749635525998",
    "ig_story_id": "18109026272163102",
-   "yt_video_id": null,
+   "yt_video_id": "eWz4X_pw1rg",
    "yt": "pending: Windsor daily YouTube limit used up; queued for 08:10 UTC",
    "fb": "skipped (no Afroz FB page)",
    "story_clip": "stories/new/2026-12-30-afroz-AS009-do-nazariye.mp4",
-   "note_post": "IG create timed out; identical retry returned the existing id."
+   "note_post": "IG create timed out; identical retry returned the existing id.",
+   "yt_note": "uploaded 2026-12-30 08:1x UTC after the capacity reset"
   },
   {
    "id": "AS010",
