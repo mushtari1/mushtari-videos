@@ -29,13 +29,24 @@
   {
    "slug": "crypto-wallet-trap",
    "topic": "Crypto wallet ka jaal: 'mufat USDT' wala wallet jis se aap ka paisa chala jaata hai",
-   "status": "rendered",
+   "status": "posted",
    "kind": "trick",
    "id": "MF002",
    "file": "trader/money_files/MF002-crypto-wallet-trap.mp4",
    "duration": 89.7,
    "sources_checked": "Kaspersky Daily (Dec 2024) + SANS ISC diary 31646 (Feb 2025)",
-   "gate": "GATE OK 88%"
+   "gate": "GATE OK 88%",
+   "posted_date": "2026-12-30",
+   "ig_media_id": "18177864625480298",
+   "ig_first_comment_id": "17878751274640291",
+   "ig_story_id": "18084527207416742",
+   "yt_video_id": "NqTwE1DdJio",
+   "fb_post_id": "1442612532274194_122111878869578932",
+   "fb_story_id": "1175488078450798",
+   "afroz_story_id": "18107709920555655",
+   "afroz_story_file": "stories/promo/2026-12-30-trader-MF002.mp4",
+   "story_file": "stories/new/2026-12-30-trader-MF002-crypto-wallet-trap.mp4",
+   "post_note": "IG call timed out; identical retry returned the first result, not reposted. GATE OK 88%. Voice kept at natural speed (script shortened)."
   },
   {
    "id": "MF020",
