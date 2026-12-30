@@ -4265,6 +4265,13 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-a-heap-of-rough-grey-stones-608f01.jpg": {
+  "chars": [],
+  "desc": "A heap of rough grey stones lying on dusty ground in an empty ancient mud-brick street at dusk, long shadows, cold and harsh, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "020/i8",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-a-heavenly-garden-at-early-dawn-e8df23.jpg": {
   "chars": [],
   "desc": "A heavenly garden at early dawn: lush ancient trees heavy with fruit, a calm clear stream, soft golden mist, beams of light through the canopy, serene and silent. No people.",
@@ -4451,6 +4458,13 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-a-row-of-tall-silent-carved-6a5ef9.jpg": {
+  "chars": [],
+  "desc": "A row of tall silent carved stone idols with blank stone eyes inside a dim ancient Mesopotamian temple, flickering torchlight and dust in the air, cold and lifeless, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "020/i3",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-a-single-beam-of-soft-golden-1634de.jpg": {
   "chars": [],
   "desc": "A single beam of soft golden light breaking through black storm clouds onto the wooden ark floating on rising flood water, dramatic and hopeful, no people.",
@@ -4518,6 +4532,13 @@
   "chars": [],
   "desc": "A small mound of freshly turned earth under a lone bare tree at twilight, a black crow sitting quietly on a nearby rock, mournful mood. No people.",
   "from": "004/i11",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-a-straight-ancient-dirt-road-running-35e085.jpg": {
+  "chars": [],
+  "desc": "A straight ancient dirt road running across a wide quiet river plain toward a glowing golden sunrise, palm trees on both sides, hopeful and calm, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "020/i4",
   "group": "qasas",
   "shadow": false
  },
@@ -4924,6 +4945,13 @@
   "chars": [],
   "desc": "Huge ancient stone fortresses and tall monuments standing on every hilltop of a desert landscape at sunset, long shadows, grand and lonely, no people.",
   "from": "011/i9",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-huge-dark-stone-idols-lit-by-4529df.jpg": {
+  "chars": [],
+  "desc": "Huge dark stone idols lit by harsh red firelight inside an ancient temple, deep black shadows, smoke rising from torches, tense and threatening mood, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
+  "from": "020/i7",
   "group": "qasas",
   "shadow": false
  },
