@@ -359,6 +359,26 @@
    "idea": "Pehle ghar mein shaam ko sab chai par baithte the, ab sab apne phone mein; Abbu roz akele chai banate rahe; ek din light jaati hai aur Bilal ko woh mehfil yaad aati hai; sabaq: waqt badla hai, rishton ka waqt na badlo",
    "status": "todo",
    "topic_from": "theme only from @anokhasoch.in reel De7DFEOznPz (topic/keywords only, no script, no transcript copied); our own original story, only Bilal + Abbu"
+  },
+  {
+   "id": "AS037",
+   "slug": "saanvla-rang",
+   "idea": "User 2026-12-31 PKT sent another creator's reel (colorism, saanvla rang) and asked for the same kind of video on Afroz now. Original story only: Hina, taane, doctor, newborn, Quran 30:22 + Sahih Muslim (hadith-api 6543).",
+   "status": "posted",
+   "script": "auto/sabaq/AS037-saanvla-rang.json",
+   "file": "personal/AS037-saanvla-rang.mp4",
+   "duration": 103.6,
+   "rendered_date": "2026-12-30",
+   "talaffuz": "all 20 lines ok",
+   "gate": "GATE OK 98%",
+   "motion": "3 clips, 16 s (~9,696 credits) + 7 new pictures",
+   "posted_date": "2026-12-30",
+   "ig_media_id": "18103879346115545",
+   "ig_first_comment_id": "18102351947128199",
+   "ig_story_id": "18140606158588086",
+   "yt_video_id": "KFizZWph6XY",
+   "story_clip": "stories/new/2026-12-31-afroz-AS037-saanvla-rang.mp4",
+   "note_post": "IG create timed out; identical retry returned the existing id (no double post)."
   }
  ]
 }
