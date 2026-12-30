@@ -183,6 +183,28 @@
     "yt_video_id": "P1JKgMuKJ9g",
     "youtube_url": "https://www.youtube.com/watch?v=P1JKgMuKJ9g"
    }
+  },
+  {
+   "date": "2026-12-31",
+   "instagram": {
+    "id": "TI005",
+    "file": "trend/TI005-das-rupay-ka-mol-bhaav.mp4",
+    "script": "auto/trend/TI005-das-rupay-ka-mol-bhaav.json",
+    "duration": 71.3,
+    "topic": "Das rupay ka mol bhaav (first-person: narrator haggled 10 rupees with Kareem Baba, the sabzi wala who secretly left vegetables at the door for 2 years after Abbu died; Sahih Bukhari 2076)",
+    "research": {
+     "afrozmerchant_last_14d": "First-person 'Main ne…' haq stories lead: yateem ka hissa 1,645 views/92 likes; dost ka qarz 1,640/70/34 shares/11 saves; mulazim ki tankhwah 1,596/120/176 shares; Do Bhai 1,433-1,437. TI003 kanjoos 625/36; AS037 saanvla 529/20.",
+     "google_trends_pk": "football (Man Utd v Sunderland 5000+), New Year's Eve: not usable for a sabaq story",
+     "choice": "Narrator holds back a poor man's due (haggling) + hidden kindness twist; new topic."
+    },
+    "status": "posted",
+    "talaffuz": "all ok (2 scenes cut and 4 lines shortened so the voice is never sped up)",
+    "gate": "GATE OK 96%",
+    "sheet": "checked; pictures remade with scene-first prompts; 2 saved pictures reused (book, sunrise) + saved prayer mat; people cropped out of i0",
+    "ig_media": "18404749873205976",
+    "ig_first_comment": "17956273275055005",
+    "posted_utc": "2026-12-30 22:5x"
+   }
   }
  ],
  "best_time_engine": {
