@@ -5064,6 +5064,21 @@ if(typeof module==="object"&&module.exports)module.exports=POSTPROCESSING;
 	THREE.RGBELoader = RGBELoader;
 
 } )();
+/* Film-style tone curve (our own, "AgX-like"): log encoding + smooth sigmoid per channel, a saturation inset before
+   the curve so bright colours fade towards white instead of turning neon, and a light outset after it. Replaces ACES. */
+THREE.ShaderChunk.tonemapping_pars_fragment = THREE.ShaderChunk.tonemapping_pars_fragment.replace(
+  'vec3 CustomToneMapping( vec3 color ) { return color; }',
+  `vec3 CustomToneMapping( vec3 color ) {
+    color *= toneMappingExposure * 1.5;
+    float l0 = dot( color, vec3( 0.2126, 0.7152, 0.0722 ) );
+    color = max( mix( vec3( l0 ), color, 0.86 ), 0.0 );
+    vec3 x = clamp( ( log2( max( color, vec3( 1e-6 ) ) ) + 10.0 ) / 16.5, 0.0, 1.0 );
+    vec3 y = 1.0 / ( 1.0 + exp( -8.2 * ( x - 0.466 ) ) );
+    y = ( y - 0.012 ) / 0.976;
+    float l1 = dot( y, vec3( 0.2126, 0.7152, 0.0722 ) );
+    y = mix( vec3( l1 ), y, 1.1 );
+    return pow( clamp( y, 0.0, 1.0 ), vec3( 2.2 ) );
+  }`);
 /* Mushtari realism pack loader - three.js r128 (global THREE), WebGL1/2.
  * Needs: three.min.js r128, vendor/GLTFLoader.js, vendor/RGBELoader.js (bundled, MIT).
  * All textures / HDRIs are CC0 (see CREDITS.md). Vehicles are original procedural models.
@@ -5564,7 +5579,7 @@ vec3 outgoingLight =`);
     level = (level || 'HIGH').toUpperCase();
     Q = QUALITY[level] || QUALITY.HIGH; FX.level = level;
     renderer.outputEncoding = THREE.sRGBEncoding;
-    renderer.toneMapping = FX.flags.tonemap ? THREE.ACESFilmicToneMapping : THREE.NoToneMapping;
+    renderer.toneMapping = FX.flags.tonemap ? THREE.CustomToneMapping : THREE.NoToneMapping;
     renderer.shadowMap.enabled = FX.flags.shadows;
     renderer.shadowMap.type = Q.soft ? THREE.PCFSoftShadowMap : THREE.PCFShadowMap;
     if (sun) {
@@ -6099,7 +6114,7 @@ vec3 objectNormal = normalize(vec3(-rzDz, 0.0, 1.0));`)
     const P = post, st = FX.state;
     const bloomOn = FX.flags.bloom && Q.bloom > 0;
     if (bloomOn || (FX.flags.rays && Q.rays)) {
-      P.bright.uniforms.tex.value = P.rtScene.texture; P.bright.uniforms.th.value = st.bloomTh; pass(P.bright, P.rtA);
+      P.bright.uniforms.tex.value = P.rtScene.texture; P.bright.uniforms.th.value = st.night ? st.bloomTh : Math.max(st.bloomTh, 0.9); pass(P.bright, P.rtA);
     }
     // god rays: radial blur of the bright pass toward the sun's screen position (sunset / sunrise)
     let raysK = 0;
@@ -6121,7 +6136,7 @@ vec3 objectNormal = normalize(vec3(-rzDz, 0.0, 1.0));`)
         P.copy.uniforms.tex.value = P.rtA.texture; pass(P.copy, P.rtC);
         P.blur.uniforms.tex.value = P.rtC.texture; P.blur.uniforms.dir.value.set(1.5 / P.q8[0], 0); pass(P.blur, P.rtD);
         P.blur.uniforms.tex.value = P.rtD.texture; P.blur.uniforms.dir.value.set(0, 1.5 / P.q8[1]); pass(P.blur, P.rtC);
-        k2 = st.night ? 0.9 : 0.45;
+        k2 = st.night ? 0.9 : 0.3;
       }
     }
     if (P.aoOn) {   // AO at half resolution, then a small blur
@@ -6397,7 +6412,7 @@ const DYN = { k: 1, t: 0, on: !navigator.webdriver };
 const pixRatio = () => Math.max(.6, Math.min(devicePixelRatio || 1, QLVL === 'HIGH' ? 1.5 : 1) * DYN.k);
 R.setPixelRatio(pixRatio());
 R.outputEncoding = T.sRGBEncoding;
-R.toneMapping = T.ACESFilmicToneMapping;
+R.toneMapping = T.CustomToneMapping;
 R.toneMappingExposure = 1.05;
 R.shadowMap.enabled = QHIGH; R.shadowMap.type = T.PCFSoftShadowMap; R.shadowMap.autoUpdate = true;
 R.info.autoReset = false;
@@ -7032,6 +7047,7 @@ matF.onBeforeCompile = sh => {
       }`);
 };
 matF.customProgramCacheKey = () => 'facadeF';
+const GTU = { value: 0 };   // shared time for the ground shader (beach swash)
 const matGT = new T.MeshLambertMaterial({ color: '#ffffff' });   // template for per-tile ground (own texture each)
 const detC = mkCanvas(256, 256); { const x = detC.getContext('2d'); noiseFill(x, 0, 0, 256, 256, '#bdbdbd', .22, 9000, 2.5); for (let i = 0; i < 160; i++) { x.fillStyle = `rgba(${srnd() < .5 ? '80,70,60' : '250,245,235'},${.05 + srnd() * .08})`; x.beginPath(); x.arc(srnd() * 256, srnd() * 256, 3 + srnd() * 14, 0, 7); x.fill(); } }
 const detTex = tex(detC, false, true);
@@ -7039,9 +7055,25 @@ function groundMat(map) {
   const m = new T.MeshLambertMaterial({ map });
   m.onBeforeCompile = (sh, r) => {
     sh.uniforms.detMap = { value: detTex }; sh.uniforms.fogSun = FOGU.fogSun; sh.uniforms.fogSunCol = FOGU.fogSunCol;
-    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec2 vWxz;').replace('#include <project_vertex>', '#include <project_vertex>\nvWxz = (modelMatrix * vec4(transformed, 1.)).xz;');
-    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nuniform sampler2D detMap; varying vec2 vWxz;')
-      .replace('#include <map_fragment>', '#include <map_fragment>\n float dt_ = texture2D(detMap, vWxz / 9.).r * .6 + texture2D(detMap, vWxz / 53.).r * .4; diffuseColor.rgb *= .45 + dt_ * .75;');
+    sh.uniforms.gT = GTU;
+    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec2 vWxz; varying vec3 vWp3;').replace('#include <project_vertex>', '#include <project_vertex>\nvWp3 = (modelMatrix * vec4(transformed, 1.)).xyz; vWxz = vWp3.xz;');
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nuniform sampler2D detMap; uniform float gT; varying vec2 vWxz; varying vec3 vWp3; float gWet = 0.;')
+      .replace('#include <map_fragment>', `#include <map_fragment>
+        vec3 bc_ = diffuseColor.rgb; float sandy = smoothstep(.15, .3, bc_.r - bc_.b) * smoothstep(.38, .55, bc_.r);
+        float dt_ = texture2D(detMap, vWxz / 9.).r * .6 + texture2D(detMap, vWxz / 53.).r * .4; diffuseColor.rgb *= .45 + dt_ * .75;
+        if (sandy > .01) {   // beach: wind ripples, wet sand near the water line, a moving swash line of foam
+          float rp = sin(vWxz.x * 2.3 + vWxz.y * .9 + texture2D(detMap, vWxz / 6.).r * 7.);
+          diffuseColor.rgb *= 1. + rp * .05 * sandy;
+          float h = vWp3.y + .55, sw = .05 + .18 * (.5 + .5 * sin(gT * .5 + vWxz.x * .013 + vWxz.y * .009));
+          gWet = (1. - smoothstep(sw, sw + .25, h)) * sandy;
+          diffuseColor.rgb *= 1. - gWet * .45; diffuseColor.rgb *= mix(vec3(1.), vec3(.9, .95, 1.02), gWet);
+          float fl = smoothstep(.045, 0., abs(h - sw)) * smoothstep(.35, .7, texture2D(detMap, vWxz / 2.5 + vec2(gT * .03, 0.)).r + .25);
+          diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.92, .93, .9), fl * sandy * .8);
+        }`)
+      .replace('#include <fog_fragment>', `#ifdef USE_FOG
+        if (gWet > .01) { vec3 V_ = normalize(cameraPosition - vWp3); float fr_ = .04 + .96 * pow(1. - max(V_.y, 0.), 5.); gl_FragColor.rgb = mix(gl_FragColor.rgb, fogColor * 1.08, clamp(fr_ * gWet * .85, 0., .8)); }
+        #endif
+        #include <fog_fragment>`);
   };
   m.customProgramCacheKey = () => 'groundT'; m._hz = true;
   return m;
@@ -9590,17 +9622,25 @@ function frameFrom(ox, oz, nx, nz) { const ux = nz, uz = -nx; return { x: ox, z:
   g.add(DOME, M4(cx, Y0 + H + 7.2, cz, 13, 16.5, 13), white, UVW);                                                                         // the high dome
   g.add(CYL8, M4(cx, Y0 + H + 24.5, cz, .55, 2.4, .55), L3('#d8d2c6'), UVW); g.add(SPH, M4(cx, Y0 + H + 26, cz, .6, .6, .6), L3('#d8d2c6'), UVW);
   // the park: four long walkways with a water channel and fountain jets down the middle, lamps and tree rows
-  const mzTrees = [];
+  const mzTrees = [], mzCh = [];
   for (let i = 0; i < 4; i++) {
     const a = i * Math.PI / 2, nx = Math.sin(a), nz = Math.cos(a), tx = nz, tz = -nx, L0 = PS / 2 + 8, L1 = i === 0 ? 300 : 210, Lm = (L0 + L1) / 2, Ll = L1 - L0;
     const P = (u, n) => [cx + nx * n + tx * u, cz + nz * n + tz * u];
     let q = P(0, Lm); g.add(BOX, M4(q[0], .05, q[1], 22, .1, Ll, a), L3('#e8e2d4'), UVW);
-    g.add(BOX, M4(q[0], .13, q[1], 4.4, .14, Ll - 6, a), stone, UVW); g.add(BOX, M4(q[0], .2, q[1], 3.6, .04, Ll - 6.4, a), water, UVW);
+    g.add(BOX, M4(q[0], .13, q[1], 4.4, .14, Ll - 6, a), stone, UVW); g.add(BOX, M4(q[0], .2, q[1], 3.6, .04, Ll - 6.4, a), water, UVW); mzCh.push([q[0], q[1], a, Ll - 6.4]);
     for (let d = L0 + 8; d < L1 - 4; d += 9) { q = P(0, d); g.add(CONE8, M4(q[0], .75, q[1], .09, 1.1, .09), L3('#e8f4fa'), UVW); }
     for (const s of [-1, 1]) for (let d = L0 + 6; d < L1; d += 12) { q = P(s * 12.5, d); g.add(CYL6, M4(q[0], 2, q[1], .08, 4, .08), L3('#3a3d40'), UVW); g.add(SPH, M4(q[0], 4.1, q[1], .32, .32, .32), L3('#fff4d8'), UVW);
       q = P(s * 17, d + 6); mzTrees.push([q[0], q[1], 1.15]); }
   }
   ezPlant(mzTrees, EZSP.tree, .78);
+  { // the channels get the real water shader (sky reflections, ripples), laid just over the blue base
+    const pos = [], sd = [], idx = [];
+    for (const [x, z, a, L] of mzCh) { const ca = Math.cos(a), sa = Math.sin(a), b = pos.length / 3;
+      for (const [lx, lz] of [[-1.8, -L / 2], [1.8, -L / 2], [1.8, L / 2], [-1.8, L / 2]]) { pos.push(x + lx * ca + lz * sa, .225, z - lx * sa + lz * ca); sd.push(40); }
+      idx.push(b, b + 2, b + 1, b, b + 3, b + 2); }
+    const wg = new T.BufferGeometry(); wg.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); wg.setAttribute('sd', new T.Float32BufferAttribute(sd, 1)); wg.setIndex(idx); wg.computeBoundingSphere();
+    const wm = new T.Mesh(wg, waterMat); wm.renderOrder = 0; scene.add(wm);
+  }
   staticMesh(g, matB, true);
   addColl(rectFP(cx - PS / 2, cz - PS / 2, cx + PS / 2, cz + PS / 2), PH, 'terrace'); addColl(rectFP(cx - W / 2 - .5, cz - W / 2 - .5, cx + W / 2 + .5, cz + W / 2 + .5), 60, 'mazar');
   addExcl(rectFP(cx - 60, cz - 60, cx + 60, cz + 60));
@@ -10778,7 +10818,8 @@ const RZMAP = { sedan: ['sedan_compact'], taxi: ['hatch_800'], lsedan: ['sedan_f
   pickup: ['pickup_dc'], dala: ['dala'], sports: ['sedan_fast'], van: ['hatch_tall'], rick: ['rickshaw'], mini: ['minibus'], bike: ['motorbike'], pbike: ['motorbike'], police: ['police_pickup'] };
 for (const t in RZMAP) { const d = RZDIM[RZMAP[t][RZMAP[t].length - 1]]; VT[t] = Object.assign({}, VT[t], { wid: d[0], len: d[1], seat: d[2].slice() }); }
 // names shown when you get in (generic, no brands)
-const VNAME = { police: 'Police', pbike: 'Police bike', sedan: 'Safar Sedan', taxi: 'Peeli Taxi', lsedan: 'Shahi Saloon', hatch: 'Bulbul Hatch', hatch2: 'Nanha', suv: 'Sheher SUV', pickup: 'Pahalwan Pickup', sports: 'Toofan Coupe', van: 'City Van', rick: 'Shaheen Auto', busA: 'Shan-e-Karachi', busB: 'Rangeela Bus', bike: 'Shaheen 125', mini: 'Coaster Mini', dala: 'Mazdoor Dala', qing: 'Chingchi 6-Seater', truck: 'Pahalwan Truck', dcart: 'Gadha Gaari' };
+const VNAME = { police: 'POLICE', pbike: 'POLICE Bike', sedan: 'Sitara', taxi: 'Peeli Taxi', lsedan: 'Raftaar', hatch: 'Bulbul Hatch', hatch2: 'Chhotu', suv: 'Shaheen', pickup: 'Pahalwan', sports: 'Raftaar Sport', van: 'City Van', rick: 'Rickshaw', busA: 'Shan-e-Karachi', busB: 'Rangeela Bus', bike: 'Bike 70', mini: 'Minibus', dala: 'Dala', qing: 'Chingchi 6-Seater', truck: 'Pahalwan Truck', dcart: 'Gadha Gaari' };
+const vName = v => (v.gm === 'suv_large' ? 'Badshah' : VNAME[v.type]) || 'Gaari';
 const CARCOL = ['#f4f4f2', '#ecebe6', '#c9ccd0', '#a4a8ae', '#6e7378', '#1c1d20', '#0f1012', '#8e1c1c', '#f4f4f2', '#1d3f78', '#c9ccd0', '#cfc3a4', '#f4f4f2', '#5a1f2e', '#f4f4f2', '#d9dadc', '#a4a8ae', '#1c1d20', '#ecebe6', '#6e7378'];   // mostly white, silver, grey and black
 const SPORTCOL = ['#c8141a', '#e8b010', '#1c1d20', '#f4f4f2', '#1d4fb8', '#e05a10'];
 const RICKCOL = ['#2f9a4a', '#e8c020', '#2a6ad0', '#1f8a5a', '#d83a2a'];
@@ -11285,8 +11326,8 @@ function enterVehicle(v) {
   setDriverColor(v, PLC.kameez, PLC.skin);
   camDistT = v.P.cam; camManualT = 0; camYaw = v.h;
   document.body.classList.remove('foot'); document.body.classList.add('drive');
-  doorSnd(); engineType(v.P.kind); showVName(VNAME[v.type] || 'Gaari');
-  if (!wasAI) flash(v.P.kind === 'bike' ? 'Bike chalao!' : v.P.kind === 'rickshaw' ? 'Rickshaw chalao!' : v.P.kind === 'bus' ? 'Bus chalao!' : (VNAME[v.type] || 'Gaari') + ' chalao!', 'GAS dabao, joystick se mor', 1100);
+  doorSnd(); engineType(v.P.kind); showVName(vName(v));
+  if (!wasAI) flash(v.P.kind === 'bike' ? 'Bike chalao!' : v.P.kind === 'rickshaw' ? 'Rickshaw chalao!' : v.P.kind === 'bus' ? 'Bus chalao!' : vName(v) + ' chalao!', 'GAS dabao, joystick se mor', 1100);
 }
 function exitVehicle() {
   const v = PL.veh; if (!v) return;
@@ -14625,7 +14666,7 @@ async function rzEnvLoad() {
 }
 
 /* ---------- glTF traffic: one set of instanced meshes per model, LOD0 near the camera, LOD1 (one draw call) further away ---------- */
-const RZV = { on: false, M: {}, U: { rzHead: { value: 0 }, rzTail: { value: 0 }, rzSirR: { value: 0 }, rzSirB: { value: 0 } }, lod0: 38, far: 330, park: [], cf: new T.Vector3() };
+const RZV = { on: false, M: {}, U: { pDay: { value: 1 }, rzHead: { value: 0 }, rzTail: { value: 0 }, rzSirR: { value: 0 }, rzSirB: { value: 0 } }, lod0: 38, far: 330, park: [], cf: new T.Vector3() };
 const RZPARK = { hatch2: ['hatch_800'], hatch: ['hatch_tall'], sedan: ['sedan_compact'], suv: ['suv_cross', 'suv_large'] };
 const RZEK = { HeadLight: 1, TailLight: 2, SirenRed: 3, SirenBlue: 4 };
 // one shader for every textured / plain vehicle part: per-vertex flags say paint (instance colour), textured (atlas), roughness, metalness, lamp kind
@@ -14645,11 +14686,21 @@ function rzVehMat(src, em, ic) {   // ic: used with per-instance colour (r128 ke
   return hazeMat(m);
 }
 const rzPaintMat = low => {
-  const m = low ? new T.MeshStandardMaterial({ color: '#ffffff', roughness: .3, metalness: .4, envMapIntensity: 1.2 })
-    : new T.MeshPhysicalMaterial({ color: '#ffffff', roughness: .3, metalness: .42, clearcoat: 1, clearcoatRoughness: .04, envMapIntensity: 1.3 });
+  const m = low ? new T.MeshStandardMaterial({ color: '#ffffff', roughness: .3, metalness: .4, envMapIntensity: 1.2, vertexColors: true })
+    : new T.MeshPhysicalMaterial({ color: '#ffffff', roughness: .36, metalness: .22, clearcoat: 1, clearcoatRoughness: .025, envMapIntensity: 1.6, vertexColors: true });
   m.onBeforeCompile = sh => {   // road dust on the lower body
-    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying float vRzH;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvRzH = position.y;');
-    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nvarying float vRzH;').replace('#include <color_fragment>', '#include <color_fragment>\n diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.42, .37, .3), (1. - smoothstep(.12, .55, vRzH)) * .32);');
+    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying float vRzH; varying float vAo;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvRzH = position.y; vAo = color.r;');
+    sh.uniforms.pDay = RZV.U.pDay;
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nvarying float vRzH; varying float vAo; uniform float pDay;').replace('#include <color_fragment>', '#include <color_fragment>\n diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.42, .37, .3) * vAo, (1. - smoothstep(.1, .42, vRzH)) * .2);')
+      .replace('#include <aomap_fragment>', `#include <aomap_fragment>
+        reflectedLight.indirectSpecular *= vAo * vAo;
+        { // studio-style horizon in the clear coat: bright sky above, dark street below, a crisp line between (car paint look)
+          vec3 Vv = normalize(vViewPosition), Rv = reflect(-Vv, normal), Rw = (vec4(Rv, 0.) * viewMatrix).xyz;
+          float hz = smoothstep(-.02, .05, Rw.y), line = exp(-abs(Rw.y - .015) * 60.);
+          vec3 e2 = mix(vec3(.05, .05, .055), vec3(.62, .7, .8) * (.75 + .35 * Rw.y), hz) + vec3(.5) * line;
+          float F = .04 + .96 * pow(1. - clamp(dot(normal, Vv), 0., 1.), 5.);
+          reflectedLight.indirectSpecular += e2 * F * pDay * vAo * vAo * 1.1;
+        }`);   // baked AO also hides sky reflections in the wheel arches and under the body
   };
   m.customProgramCacheKey = () => 'rzPaint' + (low ? 'L' : 'H');
   return hazeMat(m);
@@ -14662,11 +14713,12 @@ function rzMerge(parts, root) {
   const v = new T.Vector3(), nm = new T.Matrix3(); let o = 0, io = 0;
   for (const p of parts) {
     const g = p.g, pa = g.attributes.position, na = g.attributes.normal, ua = g.attributes.uv, n = pa.count; nm.getNormalMatrix(p.m);
+    const ca = g.attributes.color, cs = !ca ? 0 : !ca.normalized ? 1 : ca.array instanceof Uint8Array ? 1 / 255 : ca.array instanceof Uint16Array ? 1 / 65535 : 1;   // baked AO from the model
     for (let i = 0; i < n; i++) {
       v.fromBufferAttribute(pa, i).applyMatrix4(p.m); P[(o + i) * 3] = v.x; P[(o + i) * 3 + 1] = v.y; P[(o + i) * 3 + 2] = v.z;
       if (na) { v.fromBufferAttribute(na, i).applyMatrix3(nm).normalize(); N[(o + i) * 3] = v.x; N[(o + i) * 3 + 1] = v.y; N[(o + i) * 3 + 2] = v.z; }
       if (ua) { UV[(o + i) * 2] = ua.getX(i); UV[(o + i) * 2 + 1] = ua.getY(i); }
-      C[(o + i) * 3] = p.c[0]; C[(o + i) * 3 + 1] = p.c[1]; C[(o + i) * 3 + 2] = p.c[2];
+      const ao = ca ? ca.getX(i) * cs : 1; C[(o + i) * 3] = p.c[0] * ao; C[(o + i) * 3 + 1] = p.c[1] * ao; C[(o + i) * 3 + 2] = p.c[2] * ao;
       K[(o + i) * 4] = p.k[0]; K[(o + i) * 4 + 1] = p.k[1]; K[(o + i) * 4 + 2] = p.k[2]; K[(o + i) * 4 + 3] = p.k[3]; E[o + i] = p.e;
     }
     if (g.index) for (let i = 0; i < g.index.count; i++) IX[io++] = g.index.getX(i) + o; else for (let i = 0; i < n; i++) IX[io++] = o + i;
@@ -14716,9 +14768,15 @@ function rzvBuild(name, gltf, cap) {
   }
   for (const wh of wheels) { const b = new T.Box3().setFromObject(wh.node); wh.r = Math.max(.12, (b.max.y - b.min.y) / 2); }
   const M = { name, cap, n0: 0, n1: 0, nw: 0, wheels, low: false };
+  { const bb = new T.Box3(); for (const p of body0.paint.concat(body0.lit)) { p.g.computeBoundingBox(); bb.union(p.g.boundingBox.clone().applyMatrix4(p.m)); } const sz = bb.getSize(new T.Vector3()), c = bb.getCenter(new T.Vector3()); M.shS = [Math.max(.5, sz.x) * 1.18, Math.max(.8, sz.z) * 1.1, c.x, c.z]; }
   if (body0.paint.length) M.paint = rzInst(rzMerge(body0.paint), QLVL === 'LOW' ? RZPAINT.L : RZPAINT.H, cap, true, false);
   if (body0.lit.length) M.lit = rzInst(rzMerge(body0.lit), vmat, cap, false, true);
-  if (body0.glass.length) { const gm = new T.MeshStandardMaterial({ color: glassM ? glassM.color : new T.Color(.01, .012, .015), roughness: .04, metalness: 0, transparent: true, opacity: .62, depthWrite: false, envMapIntensity: 1.1 }); M.glass = rzInst(rzMerge(body0.glass), hazeMat(gm), cap, false, false); M.glass.castShadow = false; M.glass.renderOrder = 2; }
+  if (body0.glass.length) { const gm = new T.MeshStandardMaterial({ color: glassM ? glassM.color : new T.Color(.01, .012, .015), roughness: .015, metalness: .05, transparent: true, opacity: .78, depthWrite: false, envMapIntensity: 2.4 });
+    gm.onBeforeCompile = sh => { sh.uniforms.pDay = RZV.U.pDay; sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nuniform float pDay;').replace('#include <aomap_fragment>', `#include <aomap_fragment>
+      { vec3 Vv = normalize(vViewPosition), Rv = reflect(-Vv, normal), Rw = (vec4(Rv, 0.) * viewMatrix).xyz; float hz = smoothstep(-.03, .08, Rw.y);
+        vec3 e2 = mix(vec3(.04), vec3(.6, .68, .78) * (.7 + .4 * Rw.y), hz); float F = .06 + .94 * pow(1. - clamp(dot(normal, Vv), 0., 1.), 4.);
+        reflectedLight.indirectSpecular += e2 * F * pDay * 1.3; }`); };
+    gm.customProgramCacheKey = () => 'rzGlass'; M.glass = rzInst(rzMerge(body0.glass), hazeMat(gm), cap, false, false); M.glass.castShadow = false; M.glass.renderOrder = 2; }
   if (body0.art.length && art) { const am = new T.MeshStandardMaterial({ map: art.map, roughness: .4, metalness: .1 }); M.art = rzInst(rzMerge(body0.art.map(p => Object.assign({}, p, { c: [1, 1, 1], k: [0, 1, .4, .1] }))), hazeMat(am), cap, false, false); }
   if (wgeo && wheels.length) { const g = rzMerge([{ g: wgeo, m: wmat4, c: [1, 1, 1], k: [0, 1, 1, 1], e: 0 }]); M.wheel = rzInst(g, vmat, cap * wheels.length, false, false); }
   if (L[1].length) M.lod1 = rzInst(rzMerge(L[1]), vmatC, cap, true, true);
@@ -14726,8 +14784,25 @@ function rzvBuild(name, gltf, cap) {
 }
 const _rzm = new T.Matrix4(), _rzw = new T.Matrix4(), _rzq = new T.Quaternion(), _rze = new T.Euler(0, 0, 0, 'YXZ'), _rzv = new T.Vector3(), _rzs = new T.Vector3(1, 1, 1), _rzc = new T.Color();
 const _rzRy = new T.Matrix4().makeRotationY(Math.PI);
-function rzvBegin() { for (const k in RZV.M) { const M = RZV.M[k]; M.n0 = M.n1 = M.nw = 0; } cam.getWorldDirection(RZV.cf); }
+const RZSH = (() => {   // soft contact shadow under each car (ambient occlusion on the road), one instanced quad for all
+  const N = 128, c = mkCanvas(N, N), x = c.getContext('2d'), id = x.createImageData(N, N);
+  for (let j = 0; j < N; j++) for (let i = 0; i < N; i++) { const u = Math.abs(i / (N - 1) * 2 - 1), v = Math.abs(j / (N - 1) * 2 - 1);
+    const qx = Math.max(u - .62, 0), qy = Math.max(v - .72, 0), d = Math.hypot(qx, qy) + Math.min(Math.max(u - .62, v - .72), 0), a = 1 - Math.min(1, Math.max(0, (d + .1) / .38));
+    id.data[(j * N + i) * 4 + 3] = Math.round(255 * a * a * (3 - 2 * a)); }
+  x.putImageData(id, 0, 0);
+  const g = new T.PlaneGeometry(1, 1); g.rotateX(-Math.PI / 2);
+  const m = new T.MeshBasicMaterial({ color: '#000000', map: new T.CanvasTexture(c), transparent: true, opacity: .62, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4, fog: false });
+  m.alphaMap = m.map; m.map = null;
+  const im = new T.InstancedMesh(g, m, 420); im.frustumCulled = false; im.count = 0; im.renderOrder = 1; im.instanceMatrix.setUsage(T.DynamicDrawUsage); scene.add(im);
+  return { im, n: 0, m4: new T.Matrix4(), s4: new T.Matrix4() };
+})();
+function rzShadow(M, mv) {
+  if (!M.shS || RZSH.n >= 420) return;
+  RZSH.s4.makeScale(M.shS[0], 1, M.shS[1]).setPosition(M.shS[2], .035, M.shS[3]); RZSH.m4.multiplyMatrices(mv, RZSH.s4); RZSH.im.setMatrixAt(RZSH.n++, RZSH.m4);
+}
+function rzvBegin() { for (const k in RZV.M) { const M = RZV.M[k]; M.n0 = M.n1 = M.nw = 0; } RZSH.n = 0; cam.getWorldDirection(RZV.cf); }
 function rzvPut(M, mv, col, spin, st, near, lights) {
+  rzShadow(M, mv);
   if (near && M.paint && M.n0 < M.cap) {
     const i = M.n0++;
     M.paint.setMatrixAt(i, mv); M.paint.setColorAt(i, col);
@@ -14770,6 +14845,7 @@ function rzvEnd() {
     if (d2 > 900 && dx * RZV.cf.x + dz * RZV.cf.z < -14) continue;
     rzvPut(M, p.m, p.col, 0, 0, d2 < lr2, 0);
   }
+  RZSH.im.count = RZSH.n; RZSH.im.visible = RZSH.n > 0; RZSH.im.instanceMatrix.needsUpdate = true;
   for (const k in RZV.M) {
     const M = RZV.M[k];
     for (const [im, n] of [[M.paint, M.n0], [M.lit, M.n0], [M.glass, M.n0], [M.art, M.n0], [M.wheel, M.nw], [M.lod1, M.n1]]) {
@@ -14872,7 +14948,7 @@ function rzDay(t, ev, nt, nf) {
   }
   ROADWET.value = nt * (QHIGH ? .85 : .5) * (1 - r);
   RZU.rzSunCol.value.copy(SUNC); RZU.rzFogCol.value.copy(HOR); RZU.rzFog.value.x = 1.4 / Math.max(200, scene.fog.far);
-  RZV.U.rzHead.value = Math.max(nf, r * .7) * 1.5; RZV.U.rzTail.value = Math.max(nf, r * .7) * 1.4;
+  RZV.U.pDay.value = (1 - nf * .88) * (1 - r * .5); RZV.U.rzHead.value = Math.max(nf, r * .7) * 1.5; RZV.U.rzTail.value = Math.max(nf, r * .7) * 1.4;
   if (RZE_READY) {   // photo sky light by day and at dusk; at night (and in heavy rain) reflections come from our own sky
     const want = t >= .86 || r > .3 ? 'own' : t < .62 ? 'day' : 'dusk';
     if (RZE.cur !== want) { RZE.cur = want; if (want === 'own') { envT = -1; makeEnv(); envT = t; } else scene.environment = RZE.tex[want] || RZE.tex.day; }
@@ -14905,7 +14981,7 @@ const _cf = new T.Vector3();
 function step(dt) {
   time += dt; frameNo++;
   dayClock += dt; applyDayAuto();
-  waterMat.uniforms.t.value = time;
+  waterMat.uniforms.t.value = time; GTU.value = time;
   const wash = Math.sin(time * .7);
   { const t0 = performance.now(); streamStep(PL.x + (PL.mode === 'air' ? AIR.ahead[0] : 0), PL.z + (PL.mode === 'air' ? AIR.ahead[1] : 0), state === 'play' ? (PL.mode === 'air' ? 8 : 5) : 9); msStream = msStream * .95 + (performance.now() - t0) * .05; }
   if (state === 'play') {
