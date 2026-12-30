@@ -1,0 +1,135 @@
+{
+ "rule": "Hazrat Sulaiman (AS) series on Mushtari Gems IG 17841415252777362 + YT 222732 (user 2026-12-31 PKT: 'Mushtari Gemstone pe Hazrat Sulaiman alaihissalam ki series start karo... 1.5 minute ki video daalo daily'). ~90 s each. Sources: Quran (ayah text read before use) and Sahih Bukhari/Muslim only, nothing from Israiliyat except to say they are not proven. The prophet is NEVER shown (no figure, no shadow) on the Gems channel: palaces, thrones, birds, ants, wind, sea, copper, empty rooms only; Malika-e-Saba never shown. No ring/stone power, fate, health or money claims. Arabic never voiced. Part 1 goes to the user first; the daily task is set up only after his OK.",
+ "approved": false,
+ "accounts": {
+  "instagram": "17841415252777362",
+  "youtube": "222732"
+ },
+ "episodes": [
+  {
+   "id": "SL01",
+   "slug": "angoothi-ka-sach",
+   "topic": "Nabi bhi, Badshah bhi: aur 'Sulaimani angoothi' ka sach",
+   "refs": "An-Naml 27:15-16, Sad 38:35-38, Saba 34:12",
+   "status": "rendered",
+   "file": "gems/sulaiman/SL01-angoothi-ka-sach.mp4",
+   "script": "auto/gems_sulaiman/SL01-angoothi-ka-sach.json",
+   "duration": 88.3,
+   "rendered_date": "2026-12-30",
+   "gate": "GATE OK 98%",
+   "note": "Sent to the user first; waiting for his OK before posting and before the daily task."
+  },
+  {
+   "id": "SL02",
+   "slug": "khet-ka-faisla",
+   "topic": "Bakriyon aur khet ka muqaddama: Dawud (AS) aur Sulaiman (AS) ka faisla",
+   "refs": "Al-Anbiya 21:78-79",
+   "status": "todo"
+  },
+  {
+   "id": "SL03",
+   "slug": "do-maaon-ka-faisla",
+   "topic": "Do maaen, ek bachcha: chhuri wala faisla",
+   "refs": "Sahih Bukhari 3427, Sahih Muslim 1720",
+   "status": "todo"
+  },
+  {
+   "id": "SL04",
+   "slug": "badshahat-ki-dua",
+   "topic": "Aisi badshahat jo kisi ko na mile: dua aur shukr",
+   "refs": "Sad 38:35, An-Naml 27:19",
+   "status": "todo"
+  },
+  {
+   "id": "SL05",
+   "slug": "hawa-ki-sawari",
+   "topic": "Hawa un ke hukm se: subah ek mahina, shaam ek mahina",
+   "refs": "Al-Anbiya 21:81, Saba 34:12, Sad 38:36",
+   "status": "todo"
+  },
+  {
+   "id": "SL06",
+   "slug": "jinnaat-aur-taamba",
+   "topic": "Taambe ka chashma aur jinnaat ki mehnat",
+   "refs": "Saba 34:12-13, Sad 38:37-38",
+   "status": "todo"
+  },
+  {
+   "id": "SL07",
+   "slug": "parindon-ki-boli",
+   "topic": "Parindon ki boli aur Sulaiman (AS) ka lashkar",
+   "refs": "An-Naml 27:16-17",
+   "status": "todo"
+  },
+  {
+   "id": "SL08",
+   "slug": "cheenti-ki-wadi",
+   "topic": "Cheentiyon ki wadi: ek cheenti ki baat par muskurahat",
+   "refs": "An-Naml 27:18-19",
+   "status": "todo"
+  },
+  {
+   "id": "SL09",
+   "slug": "hudhud-ki-khabar",
+   "topic": "Hudhud ghaib kyun tha? Saba ki khabar",
+   "refs": "An-Naml 27:20-26",
+   "status": "todo"
+  },
+  {
+   "id": "SL10",
+   "slug": "malika-ko-khat",
+   "topic": "Malika-e-Saba ko khat: Bismillah se shuru",
+   "refs": "An-Naml 27:27-35",
+   "status": "todo"
+  },
+  {
+   "id": "SL11",
+   "slug": "tohfa-wapas",
+   "topic": "Qeemti tohfe wapas: 'jo Allah ne mujhe diya woh behtar hai'",
+   "refs": "An-Naml 27:36-37",
+   "status": "todo"
+  },
+  {
+   "id": "SL12",
+   "slug": "takht-pal-bhar-mein",
+   "topic": "Palak jhapakne se pehle takht haazir",
+   "refs": "An-Naml 27:38-40",
+   "status": "todo"
+  },
+  {
+   "id": "SL13",
+   "slug": "sheeshe-ka-mahal",
+   "topic": "Sheeshe ka farsh aur Malika ka Islam",
+   "refs": "An-Naml 27:41-44",
+   "status": "todo"
+  },
+  {
+   "id": "SL14",
+   "slug": "ghodon-ka-waqia",
+   "topic": "Asr ka waqt aur ghode (mufassireen ki do raayein)",
+   "refs": "Sad 38:30-33",
+   "status": "todo"
+  },
+  {
+   "id": "SL15",
+   "slug": "insha-allah",
+   "topic": "Jab 'InshaAllah' kehna reh gaya",
+   "refs": "Sahih Bukhari 3424, Sahih Muslim 1654",
+   "status": "todo"
+  },
+  {
+   "id": "SL16",
+   "slug": "asa-aur-deemak",
+   "topic": "Asa par tek aur deemak: wafat ka raaz",
+   "refs": "Saba 34:14",
+   "status": "todo"
+  },
+  {
+   "id": "SL17",
+   "slug": "jadoo-ka-ilzaam",
+   "topic": "Sulaiman (AS) ne kufr nahi kiya: jadoo ka ilzaam aur sach",
+   "refs": "Al-Baqarah 2:102",
+   "status": "todo"
+  }
+ ]
+}

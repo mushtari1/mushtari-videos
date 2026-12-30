@@ -1,0 +1,189 @@
+{
+ "id": "SL01",
+ "series": "حضرت سلیمانؑ",
+ "title": "انگوٹھی کا سچ",
+ "subtitle": "علیہ السلام",
+ "part": "پارٹ 1",
+ "source": "ماخذ: قرآن مجید، النمل 27:15-16، ص 38:35-38، سبا 34:12",
+ "handle": "@mushtarigems",
+ "yt_title": "Hazrat Sulaiman (AS) Part 1 | Sulaimani Angoothi Ka Sach | Nabi Bhi, Badshah Bhi #shorts",
+ "refs": "An-Naml 27:15-16, Sad 38:35-38, Saba 34:12",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "subs": true,
+ "length": [
+  80,
+  95
+ ],
+ "look": "Photoreal cinematic, ancient royal Middle-Eastern palaces of stone and cedar, gold and gemstones, dramatic light, vertical 9:16, one single upright full-frame image, never a collage.",
+ "note": "Gems channel Sulaiman series Part 1 (user 2026-12-31 PKT). Ayat read 2026-12-30 (fawazahmed0 quran-api eng-muhammadasad 27:15-16, 34:12, 38:35-38). The prophet is never shown, not even as a shadow; no people. The ring stories (lost ring, someone else on the throne) are called Israiliyat (not in Quran or Sahih Bukhari/Muslim); no power/fate claims for any stone. Arabic not voiced.",
+ "outro": {
+  "text": "ہر روز ایک نیا قصہ۔ مشتری جیمز کو فالو کریں۔",
+  "say": "हर रोज़ एक नया क़िस्सा। मुश्तरी जेम्स को फ़ॉलो करें।",
+  "roman": "Har roz ek naya qissa. Mushtari Gems ko follow karein.",
+  "hl": [
+   "mushtari gems"
+  ],
+  "big1": "حضرت سلیمانؑ",
+  "big2": "مشتری جیمز",
+  "line": "کل پارٹ 2",
+  "img_from_scene": 0
+ },
+ "scenes": [
+  {
+   "text": "کہتے ہیں حضرت سلیمان علیہ السلام کی ایک انگوٹھی تھی، جس سے جنات قابو میں تھے۔ مگر سچ کیا ہے؟",
+   "roman": "Kehte hain Hazrat Sulaiman (AS) ki ek ANGOOTHI thi, jis se jinnaat qaboo mein the. Magar SACH kya hai?",
+   "hl": [
+    "angoothi",
+    "sach"
+   ],
+   "say": "कहते हैं हज़रत सुलैमान अलैहिस्सलाम की एक अंगूठी थी, जिस से जिन्नात क़ाबू में थे। मगर सच क्या है?",
+   "img": "Close-up of an ancient heavy gold ring with a plain smooth dark polished stone, resting on an old carved stone table in a dim ancient palace, warm candle light, dramatic cinematic realistic photo Absolutely no people, no faces, no figures of any kind, no hands, no glow or light-being, no figure of any prophet. No text, no letters, no symbols, no engravings.",
+   "move": "in",
+   "fx": "glow",
+   "sfx": "mysterious low drone"
+  },
+  {
+   "text": "حضرت سلیمان علیہ السلام، حضرت داؤد علیہ السلام کے بیٹے تھے۔ اللہ نے انہیں نبوت بھی دی، اور بادشاہت بھی۔",
+   "roman": "Hazrat Sulaiman (AS), Hazrat Dawud (AS) ke bete the. Allah ne unhein NABUWWAT bhi di, aur BADSHAHAT bhi.",
+   "hl": [
+    "nabuwwat",
+    "badshahat"
+   ],
+   "say": "हज़रत सुलैमान अलैहिस्सलाम, हज़रत दाऊद अलैहिस्सलाम के बेटे थे। अल्लाह ने उन्हें नुबुव्वत भी दी, और बादशाहत भी।",
+   "img": "seerat-an-empty-grand-royal-palace-hall-143802.jpg",
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft royal strings",
+   "reuse_img": "seerat-an-empty-grand-royal-palace-hall-143802.jpg"
+  },
+  {
+   "text": "قرآن کہتا ہے: ہم نے داؤد اور سلیمان کو علم دیا، اور دونوں نے اللہ کا شکر ادا کیا۔ سورۃ النمل، پندرہ۔",
+   "roman": "Quran kehta hai: hum ne Dawud aur Sulaiman ko ILM diya, aur dono ne Allah ka shukr ada kiya. Surah An-Naml, 15.",
+   "hl": [
+    "ilm"
+   ],
+   "say": "क़ुरआन कहता है: हम ने दाऊद और सुलैमान को इल्म दिया, और दोनों ने अल्लाह का शुक्र अदा किया। सूरह अन-नम्ल, पंद्रह।",
+   "img": "qasas-majestic-golden-light-beams-breaking-thr-cea296.jpg",
+   "move": "in",
+   "fx": "light",
+   "sfx": "calm wind",
+   "reuse_img": "qasas-majestic-golden-light-beams-breaking-thr-cea296.jpg"
+  },
+  {
+   "text": "سلیمان نے کہا: ہمیں پرندوں کی بولی سکھائی گئی۔",
+   "roman": "Sulaiman ne kaha: humein PARINDON ki boli sikhayi gayi.",
+   "hl": [
+    "parindon"
+   ],
+   "say": "सुलैमान ने कहा: हमें परिंदों की बोली सिखाई गई।",
+   "img": "A huge flock of birds flying in formation over an ancient golden stone city at sunrise, cinematic realistic photo Absolutely no people, no faces, no figures of any kind, no hands, no glow or light-being, no figure of any prophet. No text, no letters, no symbols, no engravings.",
+   "move": "up",
+   "fx": "none",
+   "sfx": "birds chirping and wings"
+  },
+  {
+   "text": "انہوں نے دعا کی: رب، مجھے معاف کر، اور ایسی بادشاہت دے جو میرے بعد کسی کو نہ ملے۔ سورۃ ص، پینتیس۔",
+   "roman": "Unhon ne dua ki: Rabb, mujhe maaf kar, aur aisi BADSHAHAT de jo mere baad kisi ko na mile. Surah Saad, 35.",
+   "hl": [
+    "badshahat"
+   ],
+   "say": "उन्हों ने दुआ की: रब, मुझे माफ़ कर, और ऐसी बादशाहत दे जो मेरे बाद किसी को न मिले। सूरह साद, पैंतीस।",
+   "img": "seerat-an-empty-carved-wooden-royal-throne-e2a390.jpg",
+   "move": "in",
+   "fx": "glow",
+   "sfx": "soft choir pad",
+   "reuse_img": "seerat-an-empty-carved-wooden-royal-throne-e2a390.jpg"
+  },
+  {
+   "text": "ہوا ان کے حکم سے چلتی: صبح ایک مہینے کی منزل، شام ایک مہینے کی۔",
+   "roman": "HAWA un ke hukm se chalti: subah ek mahine ki manzil, shaam ek mahine ki.",
+   "hl": [
+    "hawa"
+   ],
+   "say": "हवा उन के हुक्म से चलती: सुबह एक महीने की मंज़िल, शाम एक महीने की।",
+   "img": "seerat-a-sudden-strong-wind-blowing-sand-58876a.jpg",
+   "move": "right",
+   "fx": "dust",
+   "sfx": "strong rushing wind",
+   "reuse_img": "seerat-a-sudden-strong-wind-blowing-sand-58876a.jpg"
+  },
+  {
+   "text": "تانبے کا چشمہ بہا، اور جنات عمارتیں بناتے تھے۔ سورۃ سبا، بارہ۔",
+   "roman": "TAAMBE ka chashma baha, aur jinnaat imaratein banate the. Surah Saba, 12.",
+   "hl": [
+    "taambe"
+   ],
+   "say": "तांबे का चश्मा बहा, और जिन्नात इमारतें बनाते थे। सूरह सबा, बारह।",
+   "img": "A glowing stream of molten copper flowing slowly between dark rocks in an ancient desert valley at dusk, sparks and heat haze, cinematic realistic photo Absolutely no people, no faces, no figures of any kind, no hands, no glow or light-being, no figure of any prophet. No text, no letters, no symbols, no engravings.",
+   "move": "in",
+   "fx": "glow",
+   "sfx": "bubbling molten metal"
+  },
+  {
+   "text": "اب انگوٹھی: قرآن میں، اور صحیح بخاری اور مسلم میں، حضرت سلیمان کی کسی انگوٹھی یا پتھر کا ذکر نہیں ملتا۔",
+   "roman": "Ab angoothi: Quran mein, aur Sahih Bukhari aur Muslim mein, Hazrat Sulaiman ki kisi angoothi ya PATHAR ka zikr nahi milta.",
+   "hl": [
+    "pathar"
+   ],
+   "say": "अब अंगूठी: क़ुरआन में, और सहीह बुख़ारी और मुस्लिम में, हज़रत सुलैमान की किसी अंगूठी या पत्थर का ज़िक्र नहीं मिलता।",
+   "img": "seerat-a-closed-old-leather-bound-book-resting-d69347.jpg",
+   "move": "out",
+   "fx": "none",
+   "sfx": "page turn",
+   "reuse_img": "seerat-a-closed-old-leather-bound-book-resting-d69347.jpg"
+  },
+  {
+   "text": "انگوٹھی گم ہونے والی کہانیاں بنی اسرائیل کی روایات ہیں، جنہیں اسرائیلیات کہا جاتا ہے۔",
+   "roman": "Angoothi gum hone wali kahaniyan Bani Israil ki riwayaat hain, jinhein ISRAILIYAT kaha jaata hai.",
+   "hl": [
+    "israiliyat"
+   ],
+   "say": "अंगूठी गुम होने वाली कहानियाँ बनी इस्राईल की रिवायात हैं, जिन्हें इस्राईलियात कहा जाता है।",
+   "img": "An ancient gold ring lying alone in the sand near the shore of a calm sea at dusk, small waves, cinematic realistic photo Absolutely no people, no faces, no figures of any kind, no hands, no glow or light-being, no figure of any prophet. No text, no letters, no symbols, no engravings.",
+   "move": "left",
+   "fx": "none",
+   "sfx": "soft waves"
+  },
+  {
+   "text": "ہوا اور جنات پر اختیار کسی انگوٹھی کی طاقت نہیں تھی۔ یہ صرف اللہ کی عطا تھی۔",
+   "roman": "Hawa aur jinnaat par ikhtiyar kisi angoothi ki taaqat nahi tha. Yeh sirf ALLAH ki ata thi.",
+   "hl": [
+    "allah"
+   ],
+   "say": "हवा और जिन्नात पर इख़्तियार किसी अंगूठी की ताक़त नहीं था। ये सिर्फ़ अल्लाह की अता थी।",
+   "img": "qasas-majestic-rays-of-golden-light-breaking-a723fe.jpg",
+   "move": "up",
+   "fx": "glow",
+   "sfx": "rising strings",
+   "reuse_img": "qasas-majestic-rays-of-golden-light-breaking-a723fe.jpg"
+  },
+  {
+   "text": "اس لیے کوئی پتھر سلیمانی کہہ کر طاقت یا قسمت کا دعویٰ کرے، تو اس سے بچیں۔ پتھر خوبصورتی کے لیے ہے۔",
+   "roman": "Is liye koi pathar SULAIMANI keh kar taaqat ya qismat ka daawa kare, to us se bachein. Pathar khoobsurati ke liye hai.",
+   "hl": [
+    "sulaimani"
+   ],
+   "say": "इस लिए कोई पत्थर सुलैमानी कह कर ताक़त या क़िस्मत का दावा करे, तो उस से बचें। पत्थर ख़ूबसूरती के लिए है।",
+   "img": "neki-a-green-emerald-ring-placed-safely-81678e.jpg",
+   "move": "in",
+   "fx": "none",
+   "sfx": "soft chime",
+   "reuse_img": "neki-a-green-emerald-ring-placed-safely-81678e.jpg"
+  },
+  {
+   "text": "کل پارٹ دو: وہ مقدمہ، جس میں حضرت داؤد علیہ السلام نے بیٹے کا فیصلہ پسند کیا۔",
+   "roman": "Kal Part 2: woh MUQADDAMA, jis mein Hazrat Dawud (AS) ne bete ka faisla pasand kiya.",
+   "hl": [
+    "muqaddama"
+   ],
+   "say": "कल पार्ट टू: वो मुक़दमा, जिस में हज़रत दाऊद अलैहिस्सलाम ने बेटे का फ़ैसला पसंद किया।",
+   "img": "qasas-a-vast-ancient-river-plain-at-4ea01c.jpg",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft whoosh",
+   "reuse_img": "qasas-a-vast-ancient-river-plain-at-4ea01c.jpg"
+  }
+ ]
+}
