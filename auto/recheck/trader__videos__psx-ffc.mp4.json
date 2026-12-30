@@ -1,0 +1,191 @@
+{
+ "video": "trader/videos/psx-ffc.mp4",
+ "sha256": "993a9472474b6028c72498943cc5286df2bcee564e33123544eb0a6d5e440e93",
+ "checked_at": "2026-12-30T08:45:37Z",
+ "script": "auto/scripts_recheck/psx-ffc.json",
+ "problems": [
+  "8 line(s) ka talaffuz ghalat ya lafz ghaib: 0, 1, 2, 3, 4, 5, 6, 7",
+  "sirf 10% alfaaz sahi sune gaye"
+ ],
+ "tech": {
+  "duration": 57.7,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 2.3,
+  "problems": [],
+  "mean_db": -24.6,
+  "silent_gaps": []
+ },
+ "heard": {
+  "small": "ہائی مرچنٹ فیملی، فوزی فرٹیلائزر یعنی FFC کا شیر دو ہزار آٹھ سے آج تک دیکھئے یہ سائیکل، مارچ دو ہزار آٹھ میں FFC چپن رپائے پڑھ تھا اور آٹھ مہینے میں انہتر% گرکر تیس رپائے، قیمتیں بونس شیرز کے حصاب سے اجسترد ہیں پھر چھ سال تیزی اور مید دو ہزار پندرہ میں ایک سو انیس رپائے پھر دو سال میں ترپن% گراورت جلائے دو ہزار سترہ میں اکہتر رپائے پھر آٹھ سال کی لمبی تیزی، سات سو چونتیس% اوپر اور نویمبر دو ہزار پچیس میں پانچ سو اکتیس رپائے آج شیر پانچ سو ستتر رپائے پر ہے، ریکوٹ سے صرف دو% نیچے سب اکہ، مزبوط کمپنی کا شیر بھی گڑتا ہے مگر لمبی مدد میں سائیکل اوپر کی طرف رہی فولو کریں مشتری ٹریڈر، یہ صرف تالیم ہے فنانشل اڑوائیز نہیں",
+  "medium": "ہائی مرچنٹ فیملی فوزی فرٹیلائزر یعنی FFC کا شیر دو ہزار آٹھ سے آج تک دیکھئے یہ سائکل مارچ دو ہزار آٹھ میں FFC چھپن روپے پر تھا اور آٹھ مہینے میں انہتر% گر کر تئیس روپے قیمتیں bonus shares کے حساب سے adjusted ہیں پھر چھ سال تیزی اور می دو ہزار پندرہ میں ایک سو انچاس روپے پھر دو سال میں ترپن% گراوت جلائے دو ہزار سترہ میں اور میں اکہتر روپے پھر آٹھ سال کی لمبی تیزی سات سو چونتیس% اوپر اور نویمبر دو ہزار پچیس میں پانچ سو اکیانوے روپے آج share پانچ سو ستتر روپے پر ہے ریکارڈ سے صرف دو% نیچے سبکا مزبوط کمپنی کا share بھی گڑتا ہے مگر لمبی مدت میں سائکل اوپر کی طرف رہی follow کریں مشتری traider یہ صرف تعلیم ہے financial advice نہیں"
+ },
+ "word_score": 0.103,
+ "lines": [
+  {
+   "line": 0,
+   "score": 0.12,
+   "text": "Hi Merchant Family! Fauji Fertilizer, yani FFC ka share, 2008 se aaj tak. Dekhiye ye cycle.",
+   "words": [
+    "Hi -> ہایی",
+    "Family -> فیملی",
+    "Fauji -> فوزی",
+    "Fertilizer -> فرتیلایزر",
+    "yani -> یانی",
+    "ka -> کا",
+    "share -> شیر",
+    "2008 -> دو",
+    "se -> ہزار",
+    "aaj -> ات",
+    "tak -> سی",
+    "Dekhiye -> اج",
+    "ye -> تک",
+    "cycle -> دیکیی"
+   ]
+  },
+  {
+   "line": 1,
+   "score": 0.16,
+   "text": "March 2008 mein FFC 56 rupay par tha, aur 8 mahine mein 59% gir kar 23 rupay. Qeematein bonus shares ke hisaab se adjusted hain.",
+   "words": [
+    "March -> یہ",
+    "2008 -> سایکل",
+    "mein -> مارچ",
+    "(script mein nahi) -> دو ہزار ات مین",
+    "56 -> چپن",
+    "rupay -> روپی",
+    "par -> پر",
+    "tha -> تا",
+    "aur -> اور",
+    "8 -> ات",
+    "mahine -> مہینی",
+    "mein -> مین",
+    "59 -> انہتر",
+    "gir -> گر",
+    "kar -> کر",
+    "23 -> تییس",
+    "rupay -> روپی",
+    "Qeematein -> کیمتین",
+    "ke -> کی",
+    "hisaab -> ہساب",
+    "se -> سی",
+    "hain -> ہین"
+   ]
+  },
+  {
+   "line": 2,
+   "score": 0.0,
+   "text": "Phir 6 saal teizi, aur May 2015 mein 149 rupay.",
+   "words": [
+    "Phir -> چ",
+    "6 -> سال",
+    "saal -> تیزی",
+    "teizi -> اور",
+    "aur -> مید",
+    "May -> دو",
+    "2015 -> ہزار",
+    "mein -> پندرہ",
+    "149 -> مین",
+    "rupay -> ایک"
+   ]
+  },
+  {
+   "line": 3,
+   "score": 0.0,
+   "text": "Phir 2 saal mein 53% girawat, July 2017 mein 71 rupay.",
+   "words": [
+    "Phir -> سو",
+    "2 -> انیس",
+    "saal -> رپایی",
+    "mein -> پر",
+    "53 -> دو",
+    "girawat -> سال",
+    "July -> مین",
+    "2017 -> ترپن",
+    "mein -> گراورت",
+    "71 -> جلایی",
+    "rupay -> دو"
+   ]
+  },
+  {
+   "line": 4,
+   "score": 0.0,
+   "text": "Phir 8 saal ki lambi teizi. 734% upar, aur November 2025 mein 591 rupay.",
+   "words": [
+    "Phir -> ہزار",
+    "8 -> سترہ",
+    "saal -> مین",
+    "ki -> اکہتر",
+    "lambi -> رپایی",
+    "teizi -> پر",
+    "734 -> ات",
+    "upar -> سال",
+    "aur -> کی",
+    "November -> لمبی",
+    "2025 -> تیزی",
+    "mein -> سات",
+    "591 -> سو",
+    "rupay -> چونتیس"
+   ]
+  },
+  {
+   "line": 5,
+   "score": 0.09,
+   "text": "Aaj share 577 rupay par hai, record se sirf 2% neeche.",
+   "words": [
+    "Aaj -> سات",
+    "(script mein nahi) -> سو چونتیس اوپر اور نویمبر دو ہزار پچیس مین پانچ سو اکیانوی روپی اج",
+    "577 -> پانچ",
+    "rupay -> سو",
+    "par -> ستتر",
+    "hai -> روپی",
+    "record -> پر",
+    "se -> ہی",
+    "sirf -> ریکارد",
+    "2 -> سی",
+    "neeche -> سرف"
+   ]
+  },
+  {
+   "line": 6,
+   "score": 0.06,
+   "text": "Sabaq: mazboot company ka share bhi girta hai, magar lambi muddat mein cycle upar ki taraf rahi.",
+   "words": [
+    "Sabaq -> دو",
+    "mazboot -> نیچی",
+    "company -> سبکا",
+    "ka -> مزبوت",
+    "(script mein nahi) -> کمپنی کا",
+    "bhi -> بی",
+    "girta -> گرتا",
+    "hai -> ہی",
+    "magar -> مگر",
+    "lambi -> لمبی",
+    "muddat -> مدت",
+    "mein -> مین",
+    "cycle -> سایکل",
+    "upar -> اوپر",
+    "ki -> کی",
+    "taraf -> ترف",
+    "rahi -> رہی"
+   ]
+  },
+  {
+   "line": 7,
+   "score": 0.36,
+   "text": "Follow karein Mushtari Trader. Ye sirf taleem hai, financial advice nahi.",
+   "words": [
+    "فالو -> follow",
+    "karein -> کرین",
+    "Ye -> یہ",
+    "sirf -> سرف",
+    "taleem -> تالیم",
+    "hai -> ہی",
+    "nahi -> نہین"
+   ]
+  }
+ ],
+ "pass": false,
+ "seconds": 56
+}

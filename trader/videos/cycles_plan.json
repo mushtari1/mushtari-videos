@@ -270,7 +270,8 @@
    ],
    "day": 8,
    "duration": 57.7,
-   "checked": "STT clean + frames checked 2026-12-22"
+   "checked": "STT clean + frames checked 2026-12-22",
+   "gate_note": "2026-12-30 08:5x UTC: NOT posted. Word gate BLOCKED. Whisper small and medium both hear '69%' where the script says '59%' (56 -> 23 rupay is -59%). All other numbers are heard right; the low 10% score is mostly the gate failing to line up Roman-digit lines. Waiting for the user: re-render the line or post as is."
   },
   {
    "day": 9,
