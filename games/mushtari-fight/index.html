@@ -598,7 +598,7 @@ let exLI = 0, flashV = 0, shakeA = 0, hazeT = 0; const hazeP = new V3();
 function spawnFx(pool, p, o) {
   const f = pool.a[pool.n]; pool.n = (pool.n + 1) % pool.a.length;
   f.pos.copy(p); f.vel.copy(o.v || f.vel.set(0, 0, 0)); f.age = -(o.delay || 0); f.life = o.life; f.s0 = o.s0; f.s1 = o.s1;
-  f.drag = o.drag ?? 2; f.buoy = o.buoy ?? 0; f.rot = rnd(0, 6.28); f.spin = rnd(-.8, .8); f.a = o.a ?? 1; f.hot = o.hot || 1; if (o.c) f.c.copy(o.c);
+  f.drag = o.drag ?? 2; f.buoy = o.buoy ?? 0; f.rot = rnd(0, 6.28); f.spin = rnd(-.8, .8); f.a = o.a ?? 1; f.fin = o.fin ?? .1; f.hot = o.hot || 1; if (o.c) f.c.copy(o.c);
   f.s.visible = false; return f;
 }
 const SMK_D = new T.Color(.045, .04, .036), SMK_G = new T.Color(.2, .19, .18), SPRAY = new T.Color(.78, .8, .82), dirR = () => new V3(rnd(-1, 1), rnd(-.6, 1), rnd(-1, 1)).normalize();
@@ -623,7 +623,7 @@ function stepFx(dt) {
     if (pool === FIRE) {   // white-hot -> orange -> dull red, HDR for bloom; fades with distance (no fog on additive sprites)
       const e = Math.pow(1 - k, 1.8) * f.hot * (POST.enabled ? 2 : 1) * clamp(1.6 - cam.position.distanceTo(f.pos) / 900, .15, 1), kk = Math.min(1, k * 3.5);
       m.color.setRGB(e, e * (.62 - .4 * kk), e * (.32 - .3 * kk)); m.opacity = 1;
-    } else { m.color.copy(f.c); m.opacity = f.a * sstep(0, .1, k) * Math.pow(1 - k, 1.4); }
+    } else { m.color.copy(f.c); m.opacity = f.a * sstep(0, f.fin, k) * Math.pow(1 - k, 1.4); }
   }
   if (exL) { exLI *= Math.exp(-dt * 7); exL.intensity = exLI; }
   flashV *= Math.exp(-dt * 9); POST.uniforms.uFlash.value = flashV; shakeA *= Math.exp(-dt * 5); hazeT -= dt;
@@ -960,8 +960,8 @@ function step(dt) {
   stepWrecks(dt);
   if (trailT <= 0) {
     trailT = .045;
-    for (const e of enemies) if (e.userData.dmg) spawnFx(SMOKE, e.position, { s0: 1.6, s1: 9, life: 1.8, drag: 1.2, buoy: 1.5, c: SMK_G, a: .55 });
-    if (state === 'play' && hp < 50) spawnFx(SMOKE, jet.localToWorld(vtmp2.set(0, 0, 8.5)), { s0: 1.4, s1: 8, life: 1.6, drag: 1, buoy: 1.2, c: hp < 25 ? SMK_D : SMK_G, a: .5 });
+    for (const e of enemies) if (e.userData.dmg) spawnFx(SMOKE, e.position, { s0: 1.6, s1: 9, life: 1.8, drag: 1.2, buoy: 1.5, c: SMK_G, a: .55, fin: .02 });
+    if (state === 'play' && hp < 50) spawnFx(SMOKE, jet.localToWorld(vtmp2.set(0, 0, 9)), { v: new V3(vx * .8, vy * .8 + 2, -curSpd * .9), s0: 1.8, s1: 10, life: 1.4, drag: 1.5, buoy: 1.2, c: hp < 25 ? SMK_D : SMK_G, a: .8, fin: .01 });
   }
   stepFx(dt);
   { const boostVis = J.flames[0].scale.z > 1.4; J.dia.opacity += ((boostVis ? .75 : 0) - J.dia.opacity) * Math.min(1, dt * 8); }
