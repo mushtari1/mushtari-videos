@@ -378,13 +378,23 @@
   {
    "id": "021",
    "topic": "یاد",
-   "status": "rendered",
+   "status": "posted",
    "file": "wafa/021-yaad-musafir.mp4",
    "script": "auto/wafa/021-yaad-musafir.json",
    "duration": 13.7,
    "rendered_date": "2026-12-30",
    "slug": "yaad-musafir",
-   "note": "Original 2 ashaar (yaad, with the diya-of-hope image from the trend pick); Laksh voice; pictures free (sd-turbo rain window + reused diya picture), Gemini $0; RECHECK GATE OK 96%"
+   "note": "Original 2 ashaar (yaad, with the diya-of-hope image from the trend pick); Laksh voice; pictures free (sd-turbo rain window + reused diya picture), Gemini $0; RECHECK GATE OK 96%; upload gate OK; posted by the daily 10:42 PM task (IG+YT, IG teaser story); no new comments to reply",
+   "date": "2026-12-30",
+   "ig_media": "17877610746644447",
+   "ig_first_comment": "17985192318157089",
+   "ig_story": "18226396249352533",
+   "ig_user_tags": [
+    "afrozmerchant",
+    "mushtarieneki"
+   ],
+   "youtube": "https://www.youtube.com/watch?v=hAWyYQBV2LI",
+   "fb_post": "UNCONFIRMED: create_reel returned a network error (may or may not have posted); not retried to avoid a double post; FB story skipped"
   }
  ]
 }
