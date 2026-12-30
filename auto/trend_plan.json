@@ -156,8 +156,11 @@
      "afroz_ig_comment": "18665298748008977",
      "neki_ig_media": "18154746406604572",
      "neki_ig_comment": "18136134085824450",
-     "youtube": "pending: Windsor daily YouTube capacity used up; reminder set for 2026-12-30 08:10 UTC (Afroz 172109 + Neki 178188)"
-    }
+     "youtube": "pending: Windsor daily YouTube capacity used up; reminder set for 2026-12-30 08:10 UTC (Afroz 172109 + Neki 178188)",
+     "afroz_yt": "at7cGAxS0CA",
+     "neki_yt": "aqtvk8bbmGc"
+    },
+    "yt_note": "YouTube uploads done 2026-12-30 08:1x UTC after the capacity reset."
    },
    "youtube": {
     "id": "TY004",
