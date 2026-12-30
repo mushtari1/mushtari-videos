@@ -61,7 +61,10 @@ The pistol exists only inside these missions and is taken back afterwards. Free 
   and steering wheels, and head, tail and siren lights.
 
 ## Graphics
-- Quality LOW / MED / HIGH (button on the menu and in game). MED is the default; weak phones start on LOW.
+- Quality LOW / MED / HIGH (button on the menu and in game). HIGH is the default on every device (phones get 2k shadows,
+  no speed blur). HIGH adds half-resolution ambient occlusion, SMAA, two-level bloom and near ez-tree trees. The pixel ratio is
+  capped at 1.5 and drops automatically (dynamic resolution, down to 62%) while the frame rate is under ~28 fps.
+  LOW and MED stay as a fallback.
   - LOW: no shadows or post effects, short car detail range, no grass.
   - MED: shadows, bloom on neon at night, dusk god rays, light anti-aliasing, grass and bushes in parks.
   - HIGH: 1024 photo textures with roughness maps, larger shadow maps, more grass, longer detail range.
@@ -84,7 +87,12 @@ The pistol exists only inside these missions and is taken back afterwards. Free 
 - Sound and music are made in the page with Web Audio.
 - Third-party code and assets: three.js r128 with its GLTFLoader and RGBELoader (MIT licence, © 2010-2021 three.js
   authors, included in `index.html`). Textures and sky light (HDRI) are from Poly Haven (https://polyhaven.com), CC0 1.0
-  (credits below). Everything else is original.
+  (credits below).
+- postprocessing v6.25.0 by Raoul van Rüschen (https://github.com/pmndrs/postprocessing), zlib licence, inlined in
+  `index.html` (minified build, licence header kept); used for SMAA anti-aliasing on HIGH.
+- ez-tree v1.1.0 by Daniel Greenheck (https://github.com/dgreenheck/ez-tree), MIT licence, generator code (enums, rng,
+  branch, options, tree) inlined in `index.html`; its bark and leaf image files are not used (our own canvas leaf texture).
+- Everything else is original (sky, clouds, water, ambient occlusion, colour grade and dynamic resolution are our own code).
 - Test hooks: `window.__frames`, `window.__test` (begin, eval, teleport, quality, startMission, skipCutscene,
   quitMission, enterNearest, exit, qlevel, rain).
 

@@ -232,10 +232,18 @@
    "id": "G013",
    "slug": "zabarjad",
    "stone": "Zabarjad (Peridot)",
-   "status": "rendered",
+   "status": "posted",
    "file": "gems/G013-zabarjad.mp4",
    "duration": 78.5,
-   "credits": "voice only"
+   "credits": "voice only",
+   "posted_date": "2026-12-30",
+   "date": "2026-12-30",
+   "ig_media_id": "18594624853072861",
+   "ig_first_comment_id": "18121668518132908",
+   "ig_story_id": "18206703529385379",
+   "yt_video_id": "HIgckxP85Ds",
+   "story_file": "stories/new/2026-12-30-gems-G013-zabarjad.mp4",
+   "post_note": "RECHECK GATE OK 98%; talaffuz listener flagged outro words only (common words), gate passed"
   },
   {
    "id": "G014",
