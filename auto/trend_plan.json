@@ -158,6 +158,25 @@
      "neki_ig_comment": "18136134085824450",
      "youtube": "pending: Windsor daily YouTube capacity used up; reminder set for 2026-12-30 08:10 UTC (Afroz 172109 + Neki 178188)"
     }
+   },
+   "youtube": {
+    "id": "TY004",
+    "file": "trend/TY004-abbu-gaon-wale-chacha.mp4",
+    "script": "auto/trend/TY004-abbu-gaon-wale-chacha.json",
+    "duration": 72.7,
+    "topic": "Gaon wale chacha: first-person beta (shehar mein Manager) ne office mein sharam se apne gaon se aaye Abbu ko 'gaon ke chacha' keh diya; Abbu bus mein sab ko 'mera beta bara afsar hai' batate rahe (Quran 17:24)",
+    "research": {
+     "google_trends_pk": "AUS v NZ 3rd Test 20000+, 'Jo Bachay Hain Sang Samait Lo' (drama) 1000+, Easypaisa/banking apps cyber attacks 200+, new covid variant 200+, Juggun Kazim, FIA wheat scandal (sports/celebrity/politics/news not used)",
+     "youtube_this_week": "ghareeb maa-baap vs ameer aulaad: Maa Ghareeb Aur Beta Ameer 16,124 views in 3 days; Zalim Beti Ne Maa Baap Ko Nokar Bana Diya 254,498 (3 weeks); Ghareeb Maa Aur Karorpati Khandan 168,249 (6 days); old father in old age home 9,412 (2 weeks); lawaris bacha 531,958 (10 days) and 144,038 (8 days); fraud call stories 7,060 (15 h); Abbu ki purani cycle and padosi ka haq under 100",
+     "own_youtube": "not re-read today (no Windsor in this run); last notes: Qasas and Jumma lead, sabaq stories low",
+     "choice": "Poor parent / rich child shame is hot this week and fits our first-person Abbu sabaq format; new topic (not heater, jahez, garam paani, behen ka hissa, dost ka qarz, yateem ka hissa, signal wala bachcha, tankhwah); original story, no people shown"
+    },
+    "status": "rendered",
+    "talaffuz": "all 12 lines ok (line 7 took 3 takes); 3 lines shortened so the voice is never sped up (no 'voice fitted')",
+    "gate": "GATE OK 95% (Whisper small skipped half of the Quran line under music; Whisper medium heard the full line in the final mix)",
+    "sheet": "checked 12 frames, no people, hands or faces; bus picture redone (sd-turbo put fake writing on the bus) as a night highway; Quran picture swapped to the plain closed Quran on rehal",
+    "youtube_text": "auto/trend/TY004-youtube.txt",
+    "budget_note": "ElevenLabs 14,200 of 16,000 used before this render; voice only (Laksh), pictures free sd-turbo, music reused calm.mp3"
    }
   }
  ],

@@ -1,0 +1,181 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "emotional",
+ "music_volume": 0.16,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Cinematic realistic photography in Pakistan, warm soft light, vertical 9:16, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "length": [
+  45,
+  75
+ ],
+ "series": "سبق",
+ "subtitle": "",
+ "id": "TY004",
+ "slug": "abbu-gaon-wale-chacha",
+ "title": "گاؤں والے چاچا",
+ "part": "ایک بیٹے کی شرم",
+ "yt_title": "Office Mein Sab Ke Saamne Main Ne Apne Abbu Ko 'Gaon Ke Chacha' Keh Diya… | Sabaq #shorts",
+ "note": "Trend 2026-12-30: 'ghareeb maa-baap aur ameer aulaad' stories are hot on YouTube this week (Maa Ghareeb Aur Beta Ameer 16,124 views in 3 days; Zalim Beti Ne Maa Baap Ko Nokar Bana Diya 254,498 in 3 weeks; budhe baap / old age home 9,412 in 2 weeks; Ghareeb Maa Aur Karorpati Khandan 168,249 in 6 days). Original first-person story (a son ashamed of his village father), no real people, no copy of any channel's title, characters or plot. Quran 17:24 read from the quran-api (eng-ummmuhammad + urd-fatehmuhammadja). All pictures without people.",
+ "sources": [
+  "Quran 17:24 (read 2026-12-30 from github.com/fawazahmed0/quran-api editions eng-ummmuhammad and urd-fatehmuhammadja): 'And lower to them the wing of humility out of mercy and say, My Lord, have mercy upon them as they brought me up when I was small' / Urdu: اور عجز و نیاز سے ان کے آگے جھکے رہو اور ان کے حق میں دعا کرو کہ اے پروردگار جیسا انہوں نے مجھے بچپن میں پرورش کیا ہے تو بھی ان پر رحمت فرما",
+  "YouTube search 2026-12-30 (titles and view counts only)",
+  "Google Trends PK 2026-12-30 RSS"
+ ],
+ "scenes": [
+  {
+   "text": "دفتر میں سب کے سامنے، میں نے اپنے ابو کو کہا: یہ ہمارے گاؤں کے چاچا ہیں۔",
+   "roman": "Daftar mein sab ke saamne, main ne apne Abbu ko kaha: ye hamare GAON ke CHACHA hain.",
+   "say": "दफ़्तर में सब के सामने, मैं ने अपने अब्बू को कहा: ये हमारे गाँव के चाचा हैं।",
+   "hl": [
+    "gaon",
+    "chacha"
+   ],
+   "move": "in",
+   "sfx": "soft cinematic whoosh",
+   "img": "An old faded cloth bag tied with a knot resting on the polished floor of a modern glass office lobby, cold evening light, empty and quiet, emotional cinematic mood. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false,
+   "sticker": "follow"
+  },
+  {
+   "text": "میں شہر کی بڑی کمپنی میں Manager بن گیا تھا۔ نئی گاڑی، نئے دوست۔",
+   "roman": "Main shehar ki bari company mein MANAGER ban gaya tha. Nayi gaari, naye dost.",
+   "say": "मैं शहर की बड़ी कंपनी में मैनेजर बन गया था। नई गाड़ी, नए दोस्त।",
+   "hl": [
+    "manager"
+   ],
+   "move": "out",
+   "sfx": "soft piano note",
+   "img": "A shiny modern office desk with a laptop, a leather chair and a tall glass window over a big city skyline at sunset, polished and expensive, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "ایک دن ابو بغیر بتائے گاؤں سے آ گئے۔ ہاتھ میں کپڑے کا تھیلا، پاؤں میں ٹوٹی چپل۔",
+   "roman": "Ek din Abbu baghair bataye gaon se aa gaye. Haath mein kapre ka THAILA, paon mein TOOTI CHAPPAL.",
+   "say": "एक दिन अब्बू बग़ैर बताए गाँव से आ गए। हाथ में कपड़े का थैला, पाँव में टूटी चप्पल।",
+   "hl": [
+    "thaila",
+    "tooti chappal"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "A pair of old worn-out broken leather sandals standing alone on a shiny marble office floor next to a glass door, dusty and patched, emotional cinematic close-up. No people, no faces, no feet, no hands, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "کسی نے پوچھا: یہ کون ہیں؟ میں نے شرم سے کہا: گاؤں کے ایک چاچا ہیں۔",
+   "roman": "Kisi ne poocha: ye KAUN hain? Main ne SHARAM se kaha: gaon ke ek chacha hain.",
+   "say": "किसी ने पूछा: ये कौन हैं? मैं ने शर्म से कहा: गाँव के एक चाचा हैं।",
+   "hl": [
+    "kaun",
+    "sharam"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "A crisp new office tie and an expensive wristwatch lying on a glass desk beside a cup of cold coffee, dim evening light, heavy guilty cinematic mood. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "ابو نے سن لیا۔ کچھ نہیں بولے۔ بس تھیلا میری میز پر رکھا، اور مسکرا کر چلے گئے۔",
+   "roman": "Abbu ne sun liya. Kuch nahi bole. Bas thaila meri mez par rakha, aur MUSKURA kar chale gaye.",
+   "say": "अब्बू ने सुन लिया। कुछ नहीं बोले। बस थैला मेरी मेज़ पर रखा, और मुस्कुरा कर चले गए।",
+   "hl": [
+    "muskura"
+   ],
+   "move": "out",
+   "sfx": "soft piano note",
+   "img": "An old faded cloth bag tied with a knot placed on a shiny modern office desk next to a laptop, an empty open glass door behind, evening light, emotional cinematic mood. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "تھیلے میں امی کا اچار، دیسی گھی، اور میرے لیے ہاتھ سے بُنا سویٹر تھا۔",
+   "roman": "Thaile mein Ammi ka ACHAAR, desi ghee, aur mere liye haath se buna SWEATER tha.",
+   "say": "थैले में अम्मी का अचार, देसी घी, और मेरे लिए हाथ से बुना स्वेटर था।",
+   "hl": [
+    "achaar",
+    "sweater"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "An open old cloth bag on a desk showing a glass jar of homemade mango pickle, a steel tin of desi ghee and a folded hand-knitted brown wool sweater, warm soft light, emotional cinematic close-up. No people, no faces, no hands, no text, no labels, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "رات کو امی کا فون آیا: تمہارے ابو بس میں سب کو بتا رہے تھے، میرا بیٹا بڑا افسر ہے۔",
+   "roman": "Raat ko Ammi ka phone aaya: tumhare Abbu bus mein sab ko bata rahe the, mera beta BARA AFSAR hai.",
+   "say": "रात को अम्मी का फ़ोन आया: तुम्हारे अब्बू बस में सब को बता रहे थे, मेरा बेटा बड़ा अफ़सर है।",
+   "hl": [
+    "bara afsar"
+   ],
+   "move": "out",
+   "sfx": "soft piano note",
+   "img": "A lonely dark two-lane highway at night through flat Pakistani countryside, the small red tail lights of one distant vehicle far away, a few village lights on the horizon, light mist, lonely emotional cinematic wide shot. No vehicle close up, no people, no faces, no hands, no text, no road signs, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "میں نے انہیں چاچا کہا… اور وہ سارے راستے فخر سے مجھے بیٹا کہتے رہے۔",
+   "roman": "Main ne unhein CHACHA kaha… aur woh saare raaste FAKHAR se mujhe BETA kehte rahe.",
+   "say": "मैं ने उन्हें चाचा कहा… और वो सारे रास्ते फ़ख़्र से मुझे बेटा कहते रहे।",
+   "hl": [
+    "chacha",
+    "beta"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "An empty worn bus seat beside a rainy window at night, blurred highway lights outside, a small cloth handkerchief left on the seat, sad emotional cinematic close-up. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "اللہ فرماتا ہے: ماں باپ کے آگے عاجزی سے جھکے رہو، اور دعا کرو: اے رب، ان پر رحم فرما، جیسے انہوں نے مجھے بچپن میں پالا۔ سورۂ بنی اسرائیل، آیت چوبیس۔",
+   "roman": "Allah farmata hai: maa baap ke aage AAJIZI se jhuke raho, aur dua karo: aye Rab, un par reham farma, jaise unhon ne mujhe bachpan mein paala. (Surah Bani Israil 17:24)",
+   "say": "अल्लाह फ़रमाता है: माँ बाप के आगे आजिज़ी से झुके रहो, और दुआ करो: ऐ रब, उन पर रहम फ़रमा, जैसे उन्हों ने मुझे बचपन में पाला। सूरह बनी इसराईल, आयत चौबीस।",
+   "hl": [
+    "aajizi"
+   ],
+   "move": "out",
+   "sfx": "soft wind",
+   "img": "A closed Quran on a wooden rehal stand. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse_img": "neki-a-closed-quran-with-a-plain-657428.jpg"
+  },
+  {
+   "text": "اگلی صبح میں گاؤں پہنچا، اور سب کے سامنے کہا: یہ میرے ابو ہیں۔",
+   "roman": "Agli subah main gaon pohncha, aur sab ke saamne kaha: ye mere ABBU hain.",
+   "say": "अगली सुबह मैं गाँव पहुँचा, और सब के सामने कहा: ये मेरे अब्बू हैं।",
+   "hl": [
+    "abbu"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "A simple Pakistani village courtyard at sunrise with a mud-brick house, a wooden charpai, a clay water pot and a buffalo tied near a tree, golden morning mist, hopeful emotional cinematic mood. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "جن ماں باپ نے آپ کو چلنا سکھایا، ان کے ساتھ چلنے میں کبھی شرم نہ کیجیے۔",
+   "roman": "Jin maa baap ne aap ko CHALNA sikhaya, un ke saath chalne mein kabhi SHARAM na kijiye.",
+   "say": "जिन माँ बाप ने आप को चलना सिखाया, उन के साथ चलने में कभी शर्म न कीजिए।",
+   "hl": [
+    "chalna",
+    "sharam"
+   ],
+   "move": "out",
+   "sfx": "soft piano note",
+   "img": "A narrow village dirt path through green wheat fields at golden sunrise, two walking sticks leaning on an old wooden fence beside it, warm hopeful cinematic wide shot. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false
+  }
+ ],
+ "outro": {
+  "text": "ایسی اور سبق والی کہانیوں کے لیے Afroz Merchant کو subscribe کریں۔",
+  "roman": "Aisi aur sabaq wali kahaniyon ke liye Afroz Merchant ko subscribe karein.",
+  "say": "ऐसी और सबक़ वाली कहानियों के लिए अफ़रोज़ मर्चेंट को सब्सक्राइब करें।",
+  "hl": [
+   "subscribe"
+  ],
+  "big1": "سبق",
+  "big2": "گاؤں والے چاچا",
+  "line": "افروز مرچنٹ",
+  "img_from_scene": 10
+ }
+}
