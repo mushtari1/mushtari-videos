@@ -106,6 +106,16 @@ h2{font:clamp(30px,7vw,48px)/1.05 'Russo One',sans-serif;margin:0;color:#fff}
 .card p{font-size:17px;font-weight:500;margin:10px auto;max-width:48ch}
 .sec{font:13px/1 'Russo One',sans-serif;color:var(--gold2);margin:14px 0 7px;letter-spacing:.5px}
 .seg{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.pk{display:flex;gap:9px;overflow-x:auto;padding:4px 2px 10px;scroll-snap-type:x mandatory;max-width:100%;touch-action:pan-x}
+.pk button{flex:0 0 172px;scroll-snap-align:center;text-align:left;padding:6px 8px 8px;border-radius:14px;border:2px solid #ffffff30;background:linear-gradient(#25404c,#0b1a20 62%,#000c);color:#fff;cursor:pointer;font:700 15px Rajdhani,sans-serif;touch-action:pan-x}
+.pk button[aria-pressed=true]{border-color:var(--gold);box-shadow:0 0 14px #d4af3788}
+.pk canvas{width:100%;height:auto;aspect-ratio:16/9;display:block;margin-bottom:2px}
+.pk b{display:block;font:17px/1.1 'Russo One',sans-serif;color:#ffe2a0}
+.pk small{display:block;font-size:13px;opacity:.9;line-height:1.15}
+.pk span{display:block;font-size:12px;font-weight:600;opacity:.8;line-height:1.2;margin-top:2px}
+.pk em{display:block;font-style:normal;font-size:12px;margin-top:3px;color:#7fe0a0}.pk em.d3{color:#ffd56a}.pk em.d4{color:#ff9a7a}
+.pk button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (min-width:980px){.pk{justify-content:center;overflow:visible;flex-wrap:wrap}}
 .seg button,.mis button,.tog{min-height:46px;padding:7px 14px;border-radius:14px;border:2px solid #ffffff30;background:#000b;color:#fff;cursor:pointer;font:700 16px Rajdhani,sans-serif;touch-action:manipulation}
 .seg button small{display:block;font-size:12px;font-weight:500;opacity:.8}
 .seg button[aria-pressed=true]{border-color:var(--gold);box-shadow:0 0 14px #d4af3788;background:#0b3d2ecc}
@@ -179,10 +189,7 @@ h2{font:clamp(30px,7vw,48px)/1.05 'Russo One',sans-serif;margin:0;color:#fff}
     <h1>MUSHTARI<span>FLIGHT SIMULATOR</span></h1>
     <p>Jinnah Airport se jahaz uraao, poore Karachi ke upar chakkar lagao: Mazar-e-Quaid, Clifton, Sea View, Manora, aur runway par aahista se utaro.</p>
     <div class="sec">JAHAZ CHUNEIN</div>
-    <div class="seg" id="planes">
-      <button type="button" data-p="air">Bada Jahaz<small>Twin-engine airliner · takeoff 140 kts</small></button>
-      <button type="button" data-p="trn">Chhota Jahaz<small>Single-prop trainer · takeoff 60 kts</small></button>
-    </div>
+    <div class="pk" id="planes"></div>
     <div class="sec">WAQT</div>
     <div class="seg" id="tods">
       <button type="button" data-t="day">Din</button><button type="button" data-t="dusk">Shaam</button><button type="button" data-t="night">Raat</button>
@@ -972,7 +979,7 @@ const EXCL = [];   // circles (game xz, r) where landmarks replace the OSM footp
 const aptExcl = (x, z) => x > -560 && x < 780 && Math.abs(z) < 1950;
 const treeGeo = (() => {
   const a = new T.IcosahedronGeometry(3.4, 0); a.translate(0, 5.2, 0); const b = new T.CylinderGeometry(.3, .4, 3, 5); b.translate(0, 1.5, 0);
-  const g = mergeGeos([a, b]), n = g.attributes.position.count, c = new Float32Array(n * 3), ca = a.toNonIndexed().attributes.position.count, k1 = col('#ffffff'), k2 = col('#5a4632');
+  const g = mergeGeos([a, b]), n = g.attributes.position.count, c = new Float32Array(n * 3), ca = a.index ? a.index.count : a.attributes.position.count, k1 = col('#ffffff'), k2 = col('#5a4632');
   for (let i = 0; i < n; i++) { const k = i < ca ? k1 : k2; c[i * 3] = k.r; c[i * 3 + 1] = k.g; c[i * 3 + 2] = k.b; }
   g.setAttribute('color', new T.BufferAttribute(c, 3)); return g;
 })();
@@ -1096,142 +1103,429 @@ const obLights = (() => { const g = new T.BufferGeometry(); g.setAttribute('posi
 // city lights were added after the light points were made: rebuild them once
 lightGeo.setAttribute('position', new T.Float32BufferAttribute(LP, 3)); lightGeo.setAttribute('color', new T.Float32BufferAttribute(LC, 3));
 
-/* ---------- the planes (original models, MUSHTARI green + gold livery, no text, no logos) ---------- */
-function liveryTex(liv, windows, trainer) {
-  return canvasTex(512, 1024, (x, w, h) => {
-    x.fillStyle = liv.body; x.fillRect(0, 0, w, h);
-    const panels = () => { x.fillStyle = '#00000026'; for (let y = 40; y < h; y += trainer ? 96 : 70) x.fillRect(0, y, w, 2); for (const u of [.08, .44, .56, .92]) x.fillRect(w * u, 0, 1.5, h); x.fillStyle = '#ffffff14'; for (let y = 42; y < h; y += trainer ? 96 : 70) x.fillRect(0, y, w, 1); };
-    if (trainer) { x.fillStyle = liv.belly; x.fillRect(w * .27, 0, w * .46, h); x.fillStyle = liv.stripe; x.fillRect(w * .22, 0, w * .05, h); x.fillRect(w * .73, 0, w * .05, h); panels(); return; }
-    x.fillStyle = liv.belly; x.fillRect(w * .33, 0, w * .34, h);
-    x.fillStyle = liv.stripe; x.fillRect(w * .285, 0, w * .03, h); x.fillRect(w * .685, 0, w * .03, h);
-    if (windows) {
-      x.fillStyle = '#1b2430';
-      for (let y = h * .05; y < h * .95; y += 16) { if (Math.abs(y - h * .36) < 22) continue; x.fillRect(w * .21 - 6, y, 12, 8); x.fillRect(w * .79 - 6, y, 12, 8); }
-      x.strokeStyle = '#8d949b'; x.lineWidth = 2;
-      for (const yy of [h * .015, h * .345, h * .93]) { x.strokeRect(w * .2 - 10, yy, 20, 34); x.strokeRect(w * .8 - 10, yy, 20, 34); }
-    }
-    panels();
-  });
-}
-const tailBend = (g, z0, len, rise) => { const p = g.attributes.position; for (let i = 0; i < p.count; i++) { const t = clamp((p.getZ(i) - z0) / len, 0, 1); p.setY(i, p.getY(i) + Math.pow(t, 1.3) * rise); } g.computeVertexNormals(); return g; };
-function wingGeo(pts, depth, y, dih) { const s = new T.Shape(); s.moveTo(pts[0][0], pts[0][1]); for (let i = 1; i < pts.length; i++) s.lineTo(pts[i][0], pts[i][1]); s.closePath(); const g = new T.ExtrudeGeometry(s, { depth, bevelEnabled: false }); g.rotateX(-Math.PI / 2); g.translate(0, y, 0); if (dih) g.rotateZ(dih); return g; }
-const mirror = pts => pts.map(([x, y]) => [-x, y]);
-function finGeo(pts, depth) { const s = new T.Shape(); s.moveTo(-pts[0][0], pts[0][1]); for (let i = 1; i < pts.length; i++) s.lineTo(-pts[i][0], pts[i][1]); s.closePath(); const g = new T.ExtrudeGeometry(s, { depth, bevelEnabled: false }); g.rotateY(Math.PI / 2); g.translate(-depth / 2, 0, 0); return g; }
+/* ---------- the planes: five generic types, original models, MUSHTARI AIR livery (white, green and gold) ----------
+   Model frame: -z = nose, +x = right wing, +y = up, origin = centre of gravity on the fuselage axis; the ground is at y = -gearH. */
+const LIV = { body: '#f5f6f3', green: '#0b3d2e', gold: '#d4af37', wing: '#cfd4d8', metal: '#b9bec4', name: 'MUSHTARI AIR' };
+const LIVP = [   // plain generic liveries for the parked planes at the gates (no names, no logos)
+  { body: '#f2f3f4', green: '#2b5d8a', gold: '#c9ced4', wing: '#cfd3d7', metal: '#b9bec4' },
+  { body: '#f4f2ee', green: '#a33a2b', gold: '#d9d4ca', wing: '#cfd3d7', metal: '#b9bec4' },
+  { body: '#eef0f2', green: '#4d5d6c', gold: '#bfc6cc', wing: '#cfd3d7', metal: '#b9bec4' },
+  { body: '#f4f4f1', green: '#2f7a5a', gold: '#d8c690', wing: '#cfd3d7', metal: '#b9bec4' },
+];
 const MESH = (geo, mat, x = 0, y = 0, z = 0) => { const m = new T.Mesh(geo, mat); m.position.set(x, y, z); return m; };
 const RXg = g => { g.rotateX(-Math.PI / 2); return g; };
-
 const paintM = (o, hq) => hq ? new T.MeshPhysicalMaterial(Object.assign({ clearcoat: .9, clearcoatRoughness: .07, envMapIntensity: 1.15 }, o)) : new T.MeshStandardMaterial(o);
-function makeAirliner(liv, hq) {
-  const SM = o => paintM(o, hq);
-  const mats = {
-    fus: SM({ map: liveryTex(liv, true), metalness: .12, roughness: .34 }),
-    cone: SM({ map: liveryTex(liv, false), metalness: .12, roughness: .34 }),
-    white: SM({ color: col(liv.body), metalness: .12, roughness: .34 }),
-    wing: new T.MeshStandardMaterial({ color: col(liv.wing), metalness: .7, roughness: .36 }),
-    eng: SM({ color: col(liv.engine), metalness: .2, roughness: .32 }),
-    tail: SM({ color: col(liv.tail), metalness: .15, roughness: .35 }),
-    stripe: new T.MeshStandardMaterial({ color: col(liv.stripe), metalness: .8, roughness: .3 }),
-  };
-  const body = new T.Group(), wings = new T.Group(), gear = new T.Group();
-  body.add(MESH(RXg(new T.CylinderGeometry(2, 2, 30, 30, 1, true)), mats.fus));
-  const nose = new T.SphereGeometry(2, 28, 16); nose.scale(1, 1, 2.3); nose.translate(0, 0, -15); body.add(MESH(nose, mats.white));
-  const vis = new T.SphereGeometry(2.03, 18, 4, Math.PI * 1.5 - .8, 1.6, .58, .42); vis.scale(1, 1, 2.3); vis.translate(0, 0, -15); body.add(MESH(vis, M.pglass));
-  const cone = RXg(new T.CylinderGeometry(2, .35, 8, 30, 6, true)); cone.translate(0, 0, 19); tailBend(cone, 15, 8, 1.4); body.add(MESH(cone, mats.cone));
-  const capG = new T.CircleGeometry(.36, 12); capG.translate(0, 1.4, 23); body.add(MESH(capG, mats.white));
-  body.add(MESH(finGeo([[12, 1.4], [19.2, 10], [21.8, 10], [22.7, 1.4]], .5), mats.tail));
-  body.add(MESH(finGeo([[15.4, 3.6], [19.6, 8.4], [20.6, 8.4], [16.7, 3.6]], .56), mats.stripe));
-  const hs = [[.4, -17.6], [7.2, -21.6], [7.2, -22.8], [.4, -22.4]];
-  body.add(MESH(wingGeo(hs, .3, 1.05, .05), mats.wing)); body.add(MESH(wingGeo(mirror(hs), .3, 1.05, -.05), mats.wing));
-  // wings
-  const wp = [[1.6, 5], [17, -4.5], [17, -6.3], [1.6, -3]];
-  wings.add(MESH(wingGeo(wp, .45, -1.4, .08), mats.wing)); wings.add(MESH(wingGeo(mirror(wp), .45, -1.4, -.08), mats.wing));
-  for (const s of [1, -1]) {
-    const wl = MESH(new T.BoxGeometry(.18, 2, 1.3), mats.stripe, s * 17.05, .4, 5.5); wl.rotation.z = -s * .15; wings.add(wl);
-    const ex = s * 6.2;
-    wings.add(MESH(RXg(new T.CylinderGeometry(1.15, .95, 4.6, 22, 1, true)), mats.eng, ex, -2.3, -3.6));
-    wings.add(MESH(new T.TorusGeometry(1.1, .15, 8, 26), mats.stripe, ex, -2.3, -5.9));
-    const fan = new T.CircleGeometry(1.08, 22); fan.rotateY(Math.PI); wings.add(MESH(fan, M.dark, ex, -2.3, -5.75));
-    const sp = new T.ConeGeometry(.32, .7, 12); sp.rotateX(-Math.PI / 2); wings.add(MESH(sp, M.strut, ex, -2.3, -6));
-    wings.add(MESH(RXg(new T.CylinderGeometry(.72, .45, 1.3, 16)), M.strut, ex, -2.3, -.75));
-    wings.add(MESH(new T.BoxGeometry(.35, 1.1, 3.4), mats.eng, ex, -1.15, -2.9));
-  }
-  // gear (retracts by scaling up into the body)
-  for (const s of [1, -1]) {
-    gear.add(MESH(new T.CylinderGeometry(.17, .17, 2.6), M.strut, s * 3.2, -2.5, 1.6));
-    for (const dx of [-.36, .36]) { const w = new T.CylinderGeometry(.62, .62, .36, 18); w.rotateZ(Math.PI / 2); gear.add(MESH(w, M.tire, s * 3.2 + dx, -3.58, 1.6)); }
-  }
-  gear.add(MESH(new T.CylinderGeometry(.13, .13, 2.3), M.strut, 0, -2.6, -12.8));
-  for (const dx of [-.26, .26]) { const w = new T.CylinderGeometry(.5, .5, .26, 16); w.rotateZ(Math.PI / 2); gear.add(MESH(w, M.tire, dx, -3.7, -12.8)); }
-  // flaps on hinges
-  const flaps = [];
-  for (const s of [1, -1]) {
-    const pv = new T.Group(); pv.position.set(s * 5.5, -.78, 3.86); pv.rotation.order = 'YXZ'; pv.rotation.y = -s * .211;
-    const fg = new T.BoxGeometry(7, .14, 1.5); fg.translate(0, 0, .75); pv.add(MESH(fg, mats.wing)); flaps.push(pv);
-  }
-  return { body, wings, gear, flaps, navs: { l: [-17.1, -.2, 5.9], r: [17.1, -.2, 5.9], t: [0, 1.7, 23.2], b: [0, 2.05, 2] } };
+// mirror a geometry to the other side (x -> -x) keeping the faces pointing out
+function mirrorX(g) {
+  g = g.clone(); g.scale(-1, 1, 1);
+  if (g.index) { const a = g.index.array; for (let i = 0; i < a.length; i += 3) { const t = a[i + 1]; a[i + 1] = a[i + 2]; a[i + 2] = t; } }
+  else for (const k in g.attributes) { const at = g.attributes[k], s = at.itemSize, a = at.array; for (let i = 0; i < at.count; i += 3) for (let c = 0; c < s; c++) { const t = a[(i + 1) * s + c]; a[(i + 1) * s + c] = a[(i + 2) * s + c]; a[(i + 2) * s + c] = t; } }
+  g.computeVertexNormals(); return g;
 }
-function makeTrainer(liv, hq) {
-  const SM = o => paintM(o, hq);
-  const mats = {
-    fus: SM({ map: liveryTex(liv, false, true), metalness: .12, roughness: .36 }),
-    white: SM({ color: col(liv.body), metalness: .12, roughness: .36 }),
-    green: SM({ color: col(liv.belly), metalness: .15, roughness: .36 }),
-    gold: new T.MeshStandardMaterial({ color: col(liv.stripe), metalness: .55, roughness: .35 }),
-  };
-  const body = new T.Group(), wings = new T.Group(), gear = new T.Group(), prop = new T.Group();
-  const fus = RXg(new T.CylinderGeometry(.62, .56, 3.8, 16, 1, true)); fus.scale(1, 1.12, 1); body.add(MESH(fus, mats.fus, 0, 0, -.5));
-  const boom = RXg(new T.CylinderGeometry(.56, .13, 3.9, 16, 4, true)); boom.scale(1, 1.12, 1); boom.translate(0, 0, 3.35); tailBend(boom, 1.4, 3.9, .38); body.add(MESH(boom, mats.fus));
-  body.add(MESH(RXg(new T.CylinderGeometry(.5, .62, 1.1, 16, 1, true)), mats.green, 0, 0, -2.95));
-  const sp = new T.ConeGeometry(.24, .55, 14); sp.rotateX(-Math.PI / 2); body.add(MESH(sp, mats.gold, 0, 0, -3.77));
-  const can = new T.SphereGeometry(.56, 18, 10, 0, Math.PI * 2, 0, Math.PI / 2); can.scale(.95, .8, 2.1); body.add(MESH(can, M.pglass, 0, .42, -.55));
-  body.add(MESH(finGeo([[4.2, .3], [5.05, 1.6], [5.55, 1.6], [5.5, .3]], .1), mats.green));
-  body.add(MESH(finGeo([[4.75, .7], [5.15, 1.3], [5.38, 1.3], [5.1, .7]], .14), mats.gold));
-  const hs = [[.12, -4.5], [1.9, -4.75], [1.9, -5.3], [.12, -5.45]];
-  body.add(MESH(wingGeo(hs, .1, .32, 0), mats.white)); body.add(MESH(wingGeo(mirror(hs), .1, .32, 0), mats.white));
-  const wp = [[.5, .78], [5.4, .56], [5.4, -.56], [.5, -.86]];
-  wings.add(MESH(wingGeo(wp, .16, -.56, .06), mats.white)); wings.add(MESH(wingGeo(mirror(wp), .16, -.56, -.06), mats.white));
-  for (const s of [1, -1]) wings.add(MESH(new T.BoxGeometry(.14, .22, 1.16), mats.green, s * 5.42, -.15, -.02));
-  // fixed gear
-  for (const s of [1, -1]) {
-    const lg = MESH(new T.BoxGeometry(.1, 1, .14), M.strut, s * .8, -.95, .15); lg.rotation.z = s * .72; gear.add(lg);
-    const w = new T.CylinderGeometry(.3, .3, .16, 14); w.rotateZ(Math.PI / 2); gear.add(MESH(w, M.tire, s * 1.15, -1.2, .15));
-    const fr = new T.SphereGeometry(.34, 12, 8); fr.scale(.55, .7, 1.45); gear.add(MESH(fr, mats.green, s * 1.15, -1.12, .12));
-  }
-  gear.add(MESH(new T.CylinderGeometry(.06, .06, .85), M.strut, 0, -.85, -2.5));
-  { const w = new T.CylinderGeometry(.27, .27, .14, 14); w.rotateZ(Math.PI / 2); gear.add(MESH(w, M.tire, 0, -1.23, -2.5)); }
-  // propeller
-  for (const a of [0, Math.PI]) { const b = MESH(new T.BoxGeometry(.13, .96, .04), M.dark, 0, 0, 0); b.geometry.translate(0, .48, 0); b.rotation.z = a; prop.add(b); }
-  prop.position.set(0, 0, -3.62);
-  const disc = MESH(new T.CircleGeometry(.98, 28), new T.MeshBasicMaterial({ color: '#202428', transparent: true, opacity: .22, side: T.DoubleSide, depthWrite: false }), 0, 0, -3.63);
-  const flaps = [];
-  for (const s of [1, -1]) {
-    const pv = new T.Group(); pv.position.set(s * 1.95, -.5, .83); pv.rotation.order = 'YXZ';
-    const fg = new T.BoxGeometry(2.6, .07, .42); fg.translate(0, 0, .2); pv.add(MESH(fg, mats.white)); flaps.push(pv);
-  }
-  return { body, wings, gear, flaps, prop, disc, navs: { l: [-5.5, -.15, -.1], r: [5.5, -.15, -.1], t: [0, 1.55, 5.6], b: [0, .8, -.2] } };
+function gridGeo(P, nI, nJ, uvF, closeJ) {   // P[i][j] = [x,y,z]; faces (i,j)(i+1,j)(i,j+1)
+  const pos = [], uv = [], idx = [];
+  for (let i = 0; i < nI; i++) for (let j = 0; j < nJ; j++) { pos.push(...P[i][j]); uv.push(...(uvF ? uvF(i, j) : [i / (nI - 1), j / (nJ - 1)])); }
+  for (let i = 0; i < nI - 1; i++) for (let j = 0; j < nJ - 1; j++) { const a = i * nJ + j, b = a + nJ, c = a + 1, d = b + 1; idx.push(a, b, c, b, d, c); }
+  const g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new T.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals(); return g;
 }
-const LIV = { body: '#f4f5f2', belly: '#0b3d2e', stripe: '#d4af37', tail: '#0b3d2e', wing: '#d6dade', engine: '#0b3d2e' };
-const PLANES = {
-  air: { rot: 3.6, pLim: 18, name: 'Bada Jahaz', vs: 64, tw: .32, tfall: 1 / 380, cd0: .02, k: .055, gdrag: .018, qMax: .2, pMax: .75, rMax: .1, resp: 3, gLim: 2.5, gearH: 4.2, belly: 3.3, mainZ: 1.6, tail: 11, vsCrash: 4.3, brake: .38, steer: .5, vr: 72, vapp: 71, span: 34, len: 43, chase: [62, 15], eye: [-.55, .95, -16.9], retract: true, spool: .55, nose: -19.6, tailZ: 23, tipZ: 6 },
-  trn: { rot: 7, pLim: 16, name: 'Chhota Jahaz', vs: 27, tw: .4, tfall: 1 / 85, cd0: .03, k: .07, gdrag: 0, qMax: .45, pMax: 1.5, rMax: .3, resp: 5, gLim: 4, gearH: 1.5, belly: 1.5, mainZ: .15, tail: 14, vsCrash: 4.8, brake: .4, steer: .9, vr: 31, vapp: 33, span: 10.8, len: 9.6, chase: [19, 5], eye: [-.27, .62, -.45], retract: false, spool: 2.2, nose: -4, tailZ: 5.6, tipZ: 0 },
+// ---- fuselage: elliptic sections along z, rounded nose, upswept tail cone; uv.x along the body, uv.y around it
+function fusSection(F, z) {
+  const R = F.R, ry = F.ry || 1;
+  if (z < F.zN + F.Ln) {
+    const t = clamp((z - F.zN) / F.Ln, 0, 1), s = Math.sqrt(Math.max(0, 1 - Math.pow(1 - t, F.np || 2.3)));
+    const top = R * ry * Math.pow(s, F.topP || 1), bot = -R * ry * s;
+    return { rx: R * s, yc: (top + bot) / 2 - (F.droop || 0) * R * Math.pow(1 - t, 2), ryy: (top - bot) / 2 };
+  }
+  if (z > F.zT - F.Lt) {
+    const t = clamp((z - (F.zT - F.Lt)) / F.Lt, 0, 1), e = F.tailR || .12;
+    const top = R * ry * (1 - (F.topDrop || .3) * Math.pow(t, 1.6)), bot = -R * ry + R * ry * (1 + (F.up || .55)) * Math.pow(t, 1.25);
+    const h = Math.max(R * e * 2, top - bot);
+    return { rx: R * (e + (1 - e) * Math.pow(1 - t, 1.15)), yc: top - h / 2, ryy: h / 2 };
+  }
+  return { rx: R, yc: 0, ryy: R * ry };
+}
+function fuselageGeo(F, nA, nL) {
+  const zs = [], L = F.zT - F.zN;
+  for (let i = 0; i <= nL; i++) { const u = i / nL; let z; if (u < .3) z = F.zN + F.Ln * Math.pow(u / .3, 1.6); else if (u < .7) z = F.zN + F.Ln + (L - F.Ln - F.Lt) * (u - .3) / .4; else z = F.zT - F.Lt + F.Lt * (u - .7) / .3; zs.push(z); }
+  const P = zs.map(z => { const s = fusSection(F, z), row = []; for (let j = 0; j <= nA; j++) { const th = j / nA * Math.PI * 2; row.push([s.rx * Math.sin(th), s.yc - s.ryy * Math.cos(th), z]); } return row; });
+  const g = gridGeo(P, zs.length, nA + 1, (i, j) => [(zs[i] - F.zN) / L, 1 - j / nA]);
+  const n = g.attributes.normal; for (let j = 0; j <= nA; j++) n.setXYZ(j, 0, 0, -1);
+  // fix the seam at the belly (first and last ring vertex share a position)
+  for (let i = 0; i < zs.length; i++) { const a = i * (nA + 1), b = a + nA; const x = (n.getX(a) + n.getX(b)) / 2, y = (n.getY(a) + n.getY(b)) / 2, z = (n.getZ(a) + n.getZ(b)) / 2; n.setXYZ(a, x, y, z); n.setXYZ(b, x, y, z); }
+  return g;
+}
+// livery painted in (z, angle) space of the fuselage
+function fusTex(F, liv, W, Hc, hq) {
+  return canvasTex(W, Hc, (c, w, h) => {
+    const L = F.zT - F.zN, X = z => (z - F.zN) / L * w, Y = th => th / (Math.PI * 2) * h;
+    const thAt = (z, y, side) => { const s = fusSection(F, z), a = Math.acos(clamp(-(y - s.yc) / s.ryy, -1, 1)); return side > 0 ? a : Math.PI * 2 - a; };
+    const pxV = (z, y) => { const s = fusSection(F, z), a = Math.acos(clamp(-(y - s.yc) / s.ryy, -1, 1)); return h / (Math.PI * 2) / (s.ryy * Math.max(.25, Math.sin(a))); };
+    const pxU = w / L;
+    c.fillStyle = liv.body; c.fillRect(0, 0, w, h);
+    // green belly that sweeps up over the tail cone, with a gold pin stripe on top
+    const by = z => { const t = clamp((z - (F.zT - F.Lt * 1.15)) / (F.Lt * .9), 0, 1), s = t * t * (3 - 2 * t); return lerp(F.belly ?? -.42, 1.25, s) * F.R * (F.ry || 1); };
+    const band = (off, col) => { for (const side of [1, -1]) { c.beginPath(); c.moveTo(X(F.zN), side > 0 ? 0 : h); for (let i = 0; i <= 120; i++) { const z = F.zN + L * i / 120; c.lineTo(X(z), Y(thAt(z, by(z) + off, side))); } c.lineTo(w, side > 0 ? 0 : h); c.closePath(); c.fillStyle = col; c.fill(); } };
+    if (!F.noBelly) { band(F.R * .07, liv.gold); band(0, liv.green); }
+    // panel seams
+    c.fillStyle = '#0000001c'; for (let z = F.zN + F.Ln; z < F.zT - 1; z += F.seam || 2.2) c.fillRect(X(z), 0, 1.2, h);
+    c.fillStyle = '#ffffff10'; for (let z = F.zN + F.Ln + 1; z < F.zT - 1; z += F.seam || 2.2) c.fillRect(X(z) + 2, 0, 1, h);
+    const rrect = (x, y, ww, hh, r) => { c.beginPath(); if (c.roundRect) c.roundRect(x, y, ww, hh, r); else c.rect(x, y, ww, hh); c.fill(); };
+    // doors (outline + small window)
+    for (const d of F.doors || []) for (const side of [1, -1]) {
+      const [z, y0, dw, dh] = d, x0 = X(z - dw / 2), y1 = Y(thAt(z, y0 + dh, side)), y2 = Y(thAt(z, y0, side)), yy = Math.min(y1, y2), hh = Math.abs(y2 - y1);
+      c.strokeStyle = '#7d858c'; c.lineWidth = Math.max(1.2, pxU * .05); c.strokeRect(x0, yy, dw * pxU, hh);
+      c.fillStyle = '#1b2430'; const wy = Y(thAt(z, y0 + dh * .72, side)); rrect(X(z) - .12 * pxU, wy - .12 * pxV(z, y0 + dh * .72), .24 * pxU, .24 * pxV(z, y0 + dh * .72), 3);
+    }
+    // cabin window rows
+    c.fillStyle = '#18202a';
+    for (const r of F.rows || []) for (let z = r.z0; z <= r.z1; z += r.p) {
+      if ((F.doors || []).some(d => Math.abs(d[0] - z) < d[2] * .5 + r.w * .7)) continue;
+      if ((r.skip || []).some(([a, b]) => z > a && z < b)) continue;
+      for (const side of [1, -1]) { const yc = Y(thAt(z, r.y, side)), pv = pxV(z, r.y); rrect(X(z) - r.w * pxU / 2, yc - r.h * pv / 2, r.w * pxU, r.h * pv, Math.min(r.w * pxU, r.h * pv) * .45); }
+    }
+    // cockpit windows: windshield over the top of the nose, two side panes each side
+    if (F.ck) {
+      const k = F.ck, sw = (z0, z1, y0a, y0b, y1a, y1b, side) => { c.beginPath(); c.moveTo(X(z0), Y(thAt(z0, y0a, side))); c.lineTo(X(z1), Y(thAt(z1, y1a, side))); c.lineTo(X(z1), Y(thAt(z1, y1b, side))); c.lineTo(X(z0), Y(thAt(z0, y0b, side))); c.closePath(); c.fill(); };
+      c.fillStyle = '#121820';
+      for (const side of [1, -1]) {
+        sw(k.z0, k.z1, k.y0, k.y0 + k.h0, k.y1, k.y1 + k.h1, side);
+        sw(k.z1 + k.gap, k.z2, k.y1, k.y1 + k.h1 * .96, k.y1 + k.h1 * .05, k.y1 + k.h1 * .85, side);
+        if (k.z3) sw(k.z2 + k.gap, k.z3, k.y1 + k.h1 * .05, k.y1 + k.h1 * .85, k.y1 + k.h1 * .15, k.y1 + k.h1 * .7, side);
+      }
+      // the front panes meet over the nose top
+      c.beginPath(); c.moveTo(X(k.z0), Y(thAt(k.z0, k.y0 + k.h0, 1))); c.lineTo(X(k.z1), Y(thAt(k.z1, k.y1 + k.h1, 1))); c.lineTo(X(k.z1), Y(thAt(k.z1, k.y1 + k.h1, -1))); c.lineTo(X(k.z0), Y(thAt(k.z0, k.y0 + k.h0, -1))); c.closePath();
+      c.fillStyle = '#121820'; c.fill(); c.fillStyle = liv.body; c.fillRect(X(k.z0) - 1, Y(Math.PI) - Math.max(1.5, .06 * pxV(k.z1, k.y1 + k.h1)), X(k.z1) - X(k.z0) + 2, Math.max(3, .12 * pxV(k.z1, k.y1 + k.h1)));
+    }
+    // name on both sides (reads towards the nose on the right side, like real liveries)
+    if (liv.name && F.title) {
+      const [z0, z1, y, hgt] = F.title;
+      for (const side of [1, -1]) {
+        const zc = (z0 + z1) / 2, yc = Y(thAt(zc, y, side)), pv = pxV(zc, y), sy = hgt * pv, sx = hgt * pxU;
+        c.save(); c.translate(X(zc), yc); if (side < 0) c.rotate(Math.PI); c.scale(sx / sy, 1);
+        c.font = `${Math.round(sy * 1.3)}px 'Russo One',Rajdhani,sans-serif`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = liv.green;
+        const tw = c.measureText(liv.name).width, fit = Math.min(1, (z1 - z0) * pxU / (sx / sy) / tw); c.scale(fit, 1); c.fillText(liv.name, 0, 0);
+        c.fillStyle = liv.gold; c.fillRect(-tw / 2, sy * .62, tw, Math.max(1.5, sy * .1)); c.restore();
+      }
+    }
+    if (F.paint) F.paint(c, w, h, X, Y, thAt, pxU, pxV);
+  });
+}
+// ---- lifting surfaces: airfoil sections along the span (secs: [{x, y, zLE, c, t}] by increasing x), chord range f0..f1
+const afY = (f, t) => 5 * t * (.2969 * Math.sqrt(f) - .126 * f - .3516 * f * f + .2843 * f ** 3 - .1036 * f ** 4);
+function surfGeo(secs, o = {}) {
+  const f0 = o.f0 ?? 0, f1 = o.f1 ?? 1, nc = o.nc ?? 12, cam = o.cam ?? .02, fs = [];
+  for (let k = 0; k <= nc; k++) fs.push(f0 === 0 ? f1 * (1 - Math.cos(Math.PI * k / nc)) / 2 : f0 + (f1 - f0) * k / nc);
+  const loop = []; for (let k = nc; k >= 0; k--) loop.push([fs[k], 1]); for (let k = f0 === 0 ? 1 : 0; k <= nc; k++) loop.push([fs[k], -1]);
+  if (f1 < 1 || f0 > 0) loop.push(loop[0]);
+  const pt = (s, f, sd) => [s.x, s.y + s.c * (cam * Math.sin(Math.PI * f) * (s.camS ?? 1) + sd * afY(f, s.t)), s.zLE + f * s.c];
+  const P = secs.map(s => loop.map(([f, sd]) => pt(s, f, sd)));
+  const geos = [gridGeo(P, secs.length, loop.length, (i, j) => [secs[i].x / (o.span || 1), j / (loop.length - 1)])];
+  // end caps
+  for (const [i, out] of [[0, -1], [secs.length - 1, 1]]) {
+    if ((out < 0 && o.noRoot) || (out > 0 && o.noTip)) continue;
+    const r = P[i], cx = r.reduce((a, p) => a + p[0], 0) / r.length, cy = r.reduce((a, p) => a + p[1], 0) / r.length, cz = r.reduce((a, p) => a + p[2], 0) / r.length, pos = [];
+    for (let j = 0; j < r.length - 1; j++) { const a = r[j], b = r[j + 1]; if (out > 0) pos.push(cx, cy, cz, ...b, ...a); else pos.push(cx, cy, cz, ...a, ...b); }
+    const g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new T.Float32BufferAttribute(new Array(pos.length / 3 * 2).fill(.5), 2)); g.computeVertexNormals(); geos.push(g);
+  }
+  return mergeIdx(geos);
+}
+function mergeIdx(list) { return mergeGeos(list.map(g => g.index ? g.toNonIndexed() : g)); }
+// interpolate a planform (x stations) for control surfaces
+function secAt(secs, x) { for (let i = 0; i < secs.length - 1; i++) { const a = secs[i], b = secs[i + 1]; if (x <= b.x || i === secs.length - 2) { const t = clamp((x - a.x) / (b.x - a.x), 0, 1); return { x, y: lerp(a.y, b.y, t), zLE: lerp(a.zLE, b.zLE, t), c: lerp(a.c, b.c, t), t: lerp(a.t, b.t, t), camS: lerp(a.camS ?? 1, b.camS ?? 1, t) }; } } return secs[0]; }
+const span2 = (secs, xa, xb, n = 3) => { const out = []; for (let i = 0; i <= n; i++) out.push(secAt(secs, lerp(xa, xb, i / n))); return out; };
+// a moving surface: piece of the planform between xa..xb and chord f0..f1, hinged on the line at f0 (or f1 for slats)
+function ctrlSurf(secs, xa, xb, f0, f1, mat, o = {}) {
+  const ss = span2(secs, xa, xb, o.n || 2), g = surfGeo(ss, { f0, f1, nc: o.nc || 4, cam: o.cam ?? .02 });
+  const hf = o.lead ? f1 : f0, A = ss[0], B = ss[ss.length - 1], ha = new V3(A.x, A.y, A.zLE + hf * A.c), hb = new V3(B.x, B.y, B.zLE + hf * B.c);
+  if (ha.x > hb.x) { const t = ha.clone(); ha.copy(hb); hb.copy(t); }
+  g.translate(-ha.x, -ha.y, -ha.z);
+  const m = new T.Mesh(g, mat), pv = new T.Group(); pv.position.copy(ha); pv.add(m);
+  return { obj: pv, axis: hb.clone().sub(ha).normalize(), base: ha.clone(), c: (A.c + B.c) / 2 };
+}
+function finTx(g, x0, y0) { g.rotateZ(Math.PI / 2); g.translate(x0, y0, 0); return g; }   // a "wing" built along +x becomes a fin along +y
+// ---- engines
+function lathe(pts, seg) { const g = new T.LatheGeometry(pts.map(([r, z]) => new T.Vector2(Math.max(.0001, r), z)), seg); g.rotateX(Math.PI / 2); return g; }   // axis along +z
+function fanTex(blades) {
+  return canvasTex(256, 256, (c, w, h) => {
+    c.fillStyle = '#0d0f12'; c.fillRect(0, 0, w, h); c.translate(w / 2, h / 2);
+    for (let i = 0; i < blades; i++) { c.rotate(Math.PI * 2 / blades); const g = c.createLinearGradient(0, 0, w * .5, 0); g.addColorStop(0, '#3a3f45'); g.addColorStop(1, '#7c838b'); c.fillStyle = g; c.beginPath(); c.moveTo(w * .1, -2); c.quadraticCurveTo(w * .3, -w * .07, w * .5, -w * .05); c.lineTo(w * .5, w * .02); c.quadraticCurveTo(w * .3, 0, w * .1, 5); c.fill(); }
+  });
+}
+function turbofan(g, x, y, z, Rf, Ln, mats, seg) {   // intake lip at z, exhaust aft; Rf = fan radius
+  const R = Rf * 1.13, out = [[Rf * .98, z + Ln * .1], [Rf * .96, z + .04 * Ln], [Rf * 1.0, z + .005 * Ln], [R * .97, z + .01 * Ln], [R * 1.0, z + .07 * Ln], [R * 1.01, z + .3 * Ln], [R * .94, z + .62 * Ln], [R * .82, z + .78 * Ln], [R * .8, z + .785 * Ln]];
+  const cowl = lathe(out, seg); cowl.translate(x, y, 0); g.add(MESH(cowl, mats.eng));
+  const lip = lathe([[Rf * .99, z - .002], [R * .985, z + .012 * Ln], [R * .97, z + .03 * Ln]], seg); lip.translate(x, y, 0); g.add(MESH(lip, mats.lip));
+  const core = lathe([[R * .74, z + .7 * Ln], [R * .62, z + .9 * Ln], [R * .5, z + 1.0 * Ln], [R * .48, z + 1.0 * Ln], [R * .46, z + .99 * Ln]], seg); core.translate(x, y, 0); g.add(MESH(core, mats.metal));
+  const plug = lathe([[R * .4, z + .97 * Ln], [R * .3, z + 1.08 * Ln], [R * .02, z + 1.2 * Ln]], seg >> 1); plug.translate(x, y, 0); g.add(MESH(plug, mats.dark));
+  const fan = new T.CircleGeometry(Rf * .97, seg); fan.rotateY(Math.PI); fan.translate(x, y, z + Ln * .1); g.add(MESH(fan, mats.fan));
+  const sp = lathe([[.001, z + Ln * .02], [Rf * .16, z + Ln * .07], [Rf * .3, z + Ln * .11]], seg >> 1); sp.translate(x, y, 0); g.add(MESH(sp, mats.spin));
+  return { x, y, z: z + Ln * 1.1, r: R };
+}
+// ---- landing gear leg: hinge at (x, y, z), wheels below; returns the leg object (rotates up into the body)
+function gearLeg(x, y, z, len, o, mats, seg) {
+  const pv = new T.Group(); pv.position.set(x, y, z);
+  const ax = o.axles || 1, wpa = o.wpa || 2, wr = o.wr, ww = o.ww || wr * .55, pitch = o.pitch || wr * 2.25, bz0 = -(ax - 1) * pitch / 2;
+  pv.add(MESH(new T.CylinderGeometry(o.sr || wr * .2, o.sr || wr * .2, len, 12), mats.strut, 0, -len / 2, 0));
+  pv.add(MESH(new T.CylinderGeometry((o.sr || wr * .2) * 1.3, (o.sr || wr * .2) * 1.3, len * .4, 12), mats.metal, 0, -len * .25, 0));
+  if (ax > 1) { const bm = new T.BoxGeometry(wr * .3, wr * .3, pitch * (ax - 1) + wr * .6); pv.add(MESH(bm, mats.strut, 0, -len, 0)); }
+  const tire = new T.CylinderGeometry(wr, wr, ww, seg); tire.rotateZ(Math.PI / 2);
+  const hub = new T.CylinderGeometry(wr * .55, wr * .55, ww * 1.04, seg >> 1); hub.rotateZ(Math.PI / 2);
+  for (let a = 0; a < ax; a++) for (let k = 0; k < wpa; k++) {
+    const dx = wpa === 1 ? 0 : (k - (wpa - 1) / 2) * (ww + (o.gap ?? wr * .25)) * (wpa === 2 ? 1 : 1), zz = bz0 + a * pitch;
+    pv.add(MESH(tire, mats.tire, dx, -len, zz)); pv.add(MESH(hub, mats.hub, dx, -len, zz));
+  }
+  if (o.door) { const d = new T.BoxGeometry(.05, len * .9, o.door); pv.add(MESH(d, mats.body, (o.doorSide || 1) * ((wpa - 1) / 2 * (ww + wr * .25) + ww * .7), -len * .45, 0)); }
+  return pv;
+}
+/* ---- per-type builders (dimensions from typical real aircraft of each class) ---- */
+const PSPEC = {
+  // small single-engine high-wing trainer: span 11.0 m, length 8.3 m, height 2.7 m
+  trn: { F: { zN: -3.3, zT: 4.95, R: .62, ry: 1.12, Ln: 1.15, Lt: 4.1, up: .25, topDrop: .55, tailR: .14, droop: .12, np: 1.8, belly: -.1, seam: .9, noBelly: false,
+      rows: [], doors: [[-.35, -.55, 1.0, 1.05]], title: [1.25, 3.8, -.05, .26],
+      ck: { z0: -1.55, z1: -.8, z2: .42, z3: 1.15, y0: .25, h0: .32, y1: .02, h1: .62, gap: .07 } },
+    wing: { y: .95, root: [.45, -.62, 1.62, .15], kink: [2.6, -.62, 1.62, .15], tip: [5.5, -.4, 1.13, .12], dih: 1.7, sweep: 0 }, tail: { z: 3.85, y: .05, span: 1.72, c: [1.05, .72], sweep: 6, fin: { h: 1.45, c: [1.35, .72], sweep: 34, y: .25 } } },
+  // twin turboprop regional, 70 seats, high wing, T-tail: span 27.1 m, length 27.2 m, height 7.7 m
+  tp: { F: { zN: -12.4, zT: 14.8, R: 1.32, ry: 1.04, Ln: 3.2, Lt: 8.6, up: .55, topDrop: .34, tailR: .1, droop: .16, np: 2.0, seam: 1.6,
+      rows: [{ y: .28, z0: -7.6, z1: 7.4, p: .78, w: .32, h: .42 }], doors: [[-9.0, -.75, .8, 1.6], [8.4, -.75, .8, 1.65]], title: [-6.5, 2.8, .82, .42],
+      ck: { z0: -10.6, z1: -9.75, z2: -8.95, y0: .42, h0: .42, y1: .28, h1: .55, gap: .08 } },
+    wing: { y: 1.52, root: [1.0, -.95, 2.6, .17], kink: [4.2, -.95, 2.5, .17], tip: [13.55, -.55, 1.35, .13], dih: 2.5, sweep: 0 },
+    tail: { z: 13.4, y: 6.1, span: 3.65, c: [1.9, 1.15], sweep: 8, t: true, fin: { h: 5.0, c: [4.1, 2.1], sweep: 34, y: 1.1 } } },
+  // narrow-body twinjet, 180 seats: span 35.8 m, length 37.6 m, height 11.8 m
+  air: { F: { zN: -17.0, zT: 20.6, R: 1.98, ry: 1.04, Ln: 4.6, Lt: 10.8, up: .62, topDrop: .3, tailR: .09, droop: .13, np: 2.25, seam: 2.1,
+      rows: [{ y: .42, z0: -11.4, z1: 13.2, p: .9, w: .25, h: .36, skip: [[-.6, .8]] }], doors: [[-12.6, -.98, .9, 1.9], [14.4, -.98, .9, 1.9], [-.2, -.25, .55, 1.05], [.9, -.25, .55, 1.05]], title: [-8.8, 3.6, 1.32, .62],
+      ck: { z0: -14.9, z1: -14.05, z2: -13.2, z3: -12.55, y0: .62, h0: .5, y1: .42, h1: .62, gap: .07 } },
+    wing: { y: -1.45, root: [1.9, -3.1, 7.2, .15], kink: [6.3, -.95, 4.1, .12], tip: [16.8, 4.75, 1.55, .105], dih: 5.2, wl: { h: 2.4, cant: 14, c: [1.5, .5], sweep: 40, blend: true } },
+    eng: [{ x: 5.75, y: -2.55, z: -6.8, Rf: .98, Ln: 4.4 }], tail: { z: 16.4, y: .95, span: 6.25, c: [3.7, 1.25], sweep: 30, fin: { h: 6.2, c: [5.6, 1.9], sweep: 36, y: 1.6 } } },
+  // wide-body twinjet, long haul: span 64.8 m, length 66.8 m, height 18.6 m
+  wide: { F: { zN: -30.5, zT: 36.3, R: 3.05, ry: 1.03, Ln: 7.2, Lt: 18.5, up: .62, topDrop: .3, tailR: .07, droop: .12, np: 2.3, seam: 2.6,
+      rows: [{ y: .8, z0: -22.5, z1: 26.5, p: 1.06, w: .28, h: .42, skip: [[-1.6, 1.6]] }], doors: [[-24.3, -1.3, 1.05, 1.95], [-9.6, -1.3, 1.05, 1.95], [7.6, -1.3, 1.05, 1.95], [28.4, -1.3, 1.05, 1.95]], title: [-20.5, -1.4, 2.05, .95],
+      ck: { z0: -27.4, z1: -26.25, z2: -25.15, z3: -24.4, y0: .92, h0: .72, y1: .62, h1: .9, gap: .1 } },
+    wing: { y: -2.35, root: [3.0, -8.7, 13.4, .14], kink: [10.6, -3.3, 7.4, .11], tip: [29.2, 8.8, 2.8, .095], dih: 6, wl: { raked: true } },
+    eng: [{ x: 9.9, y: -3.7, z: -11.2, Rf: 1.62, Ln: 7.1 }], tail: { z: 29.6, y: 1.2, span: 10.8, c: [6.6, 2.1], sweep: 33, fin: { h: 9.2, c: [10.2, 3.1], sweep: 40, y: 2.4 } } },
+  // double-deck four-engine super-jumbo: span 79.8 m, length 72.7 m, height 24.1 m, full-length upper deck
+  jumbo: { F: { zN: -33.2, zT: 39.5, R: 3.57, ry: 1.18, Ln: 8.6, Lt: 20.5, up: .55, topDrop: .2, tailR: .07, droop: .24, np: 2.5, topP: .55, seam: 2.6, belly: -.5,
+      rows: [{ y: -.62, z0: -24.5, z1: 28.5, p: 1.02, w: .3, h: .44, skip: [[-2.6, 2.4]] }, { y: 2.45, z0: -21.5, z1: 26.5, p: 1.02, w: .28, h: .4 }],
+      doors: [[-26.5, -1.6, 1.07, 1.93], [-13.2, -1.6, 1.07, 1.93], [4.6, -1.6, 1.07, 1.93], [18.2, -1.6, 1.07, 1.93], [29.8, -1.6, 1.07, 1.93], [-17.5, 1.55, 1.07, 1.93], [10.5, 1.55, 1.07, 1.93], [24.8, 1.55, 1.07, 1.93]], title: [-15.8, 7.5, 3.55, 1.0],
+      ck: { z0: -30.8, z1: -29.7, z2: -28.6, z3: -27.8, y0: .72, h0: .72, y1: .45, h1: .88, gap: .1 } },
+    wing: { y: -2.9, root: [3.4, -11.8, 17.7, .15], kink: [14.5, -3.5, 9.6, .11], tip: [39.3, 13.3, 4.1, .09], dih: 5.6, wl: { fence: true } },
+    eng: [{ x: 15.3, y: -4.9, z: -12.0, Rf: 1.48, Ln: 6.6 }, { x: 25.7, y: -3.6, z: -4.3, Rf: 1.48, Ln: 6.6 }], tail: { z: 30.2, y: 1.8, span: 15.2, c: [9.2, 3.0], sweep: 33, fin: { h: 13.6, c: [14.8, 4.6], sweep: 40, y: 3.2 } } },
 };
-function navSprite(c, s) { return new T.Sprite(new T.SpriteMaterial({ map: dotTex, color: new T.Color(c).multiplyScalar(POST.enabled ? 1.5 : 1), blending: T.AdditiveBlending, depthWrite: false, fog: false, transparent: true })); }
-function buildPlayer(kind) {
-  const P = PLANES[kind], m = kind === 'air' ? makeAirliner(LIV, true) : makeTrainer(LIV, true);
-  const root = new T.Group(); root.rotation.order = 'YXZ';
-  const body = bake(m.body, true), wings = bake(m.wings, true), gear = bake(m.gear, true);
-  root.add(body, wings, gear);
-  for (const f of m.flaps) { f.children[0].castShadow = true; root.add(f); }
-  let prop = null, disc = null;
-  if (m.prop) { prop = m.prop; prop.children.forEach(c => c.castShadow = true); root.add(prop); disc = m.disc; root.add(disc); }
-  const nav = {};
-  for (const [k, c] of [['l', '#ff2a20'], ['r', '#2aff5a'], ['t', '#ffffff'], ['b', '#ff3020']]) { const s = navSprite(c); s.position.fromArray(m.navs[k]); s.scale.setScalar(P.span * .09); root.add(s); nav[k] = s; }
-  const strobe = [navSprite('#ffffff'), navSprite('#ffffff')]; strobe[0].position.fromArray(m.navs.l); strobe[1].position.fromArray(m.navs.r); strobe.forEach(s => { s.scale.setScalar(P.span * .14); root.add(s); });
-  const land = navSprite('#fffbe8'); land.material.color.setScalar(POST.enabled ? .55 : 1); land.position.set(0, -1, P.nose * .8); land.scale.setScalar(P.span * .3); root.add(land);
-  root.visible = false; scene.add(root);
-  return { root, body, wings, gear, flaps: m.flaps, prop, disc, nav, strobe, land };
+function wingSecs(W) { const S = [W.root, W.kink, W.tip].map(([x, zLE, c, t]) => ({ x, y: W.y + (x - W.root[0]) * Math.tan((W.dih || 0) * DEG), zLE, c, t })); return S; }
+function makePlane(kind, liv, lod) {
+  const SP = PSPEC[kind], F = SP.F, hq = lod === 'high', seg = hq ? 28 : 14, trn = kind === 'trn', tp = kind === 'tp', jet = !trn && !tp;
+  const SM = o => paintM(o, hq);
+  const big = kind === 'wide' || kind === 'jumbo';
+  const mats = {
+    fus: SM({ map: fusTex(F, liv, hq ? (big ? 2048 : 1024) : 512, hq ? 512 : 256, hq), metalness: .1, roughness: .32 }),
+    body: SM({ color: col(liv.body), metalness: .1, roughness: .32 }),
+    green: SM({ color: col(liv.green), metalness: .15, roughness: .32 }),
+    gold: new T.MeshStandardMaterial({ color: col(liv.gold), metalness: .75, roughness: .28 }),
+    wing: new T.MeshStandardMaterial({ color: col(liv.wing), metalness: .55, roughness: .38 }),
+    flap: new T.MeshStandardMaterial({ color: col('#b9bfc5'), metalness: .5, roughness: .42 }),
+    eng: SM({ color: col(liv.green), metalness: .2, roughness: .3 }), lip: new T.MeshStandardMaterial({ color: col('#d9dde1'), metalness: .9, roughness: .18 }),
+    metal: new T.MeshStandardMaterial({ color: col('#8d9399'), metalness: .85, roughness: .3 }), dark: new T.MeshStandardMaterial({ color: col('#3a3d42'), metalness: .6, roughness: .5 }),
+    fan: new T.MeshStandardMaterial({ map: fanTex(trn ? 2 : 22), metalness: .6, roughness: .4 }), spin: new T.MeshStandardMaterial({ color: col('#e8eaec'), metalness: .6, roughness: .25 }),
+    strut: M.strut, tire: M.tire, hub: new T.MeshStandardMaterial({ color: col('#9aa0a6'), metalness: .8, roughness: .35 }), glass: M.pglass,
+  };
+  mats.fus.map.anisotropy = 8;
+  const body = new T.Group(), wings = new T.Group(), surf = [], legs = [], props = [], exh = [];
+  // fuselage
+  body.add(MESH(fuselageGeo(F, hq ? 44 : 20, hq ? (big ? 90 : 70) : 32), mats.fus));
+  { const s = fusSection(F, F.zT), e = new T.CircleGeometry(Math.max(.06, s.rx * .9), 12); e.translate(0, s.yc, F.zT + .01); body.add(MESH(e, mats.dark)); }
+  // wings
+  const W = SP.wing, ws = wingSecs(W), wspan = W.tip[0], fsplit = trn || tp ? .74 : .72;
+  const wingG = surfGeo(ws, { f0: jet ? .1 : 0, f1: fsplit, nc: hq ? 10 : 5, span: wspan, noRoot: true });
+  wings.add(MESH(wingG, mats.wing), MESH(mirrorX(wingG), mats.wing));
+  // trailing-edge flaps and ailerons, leading-edge slats (jets)
+  const aileronX = trn ? [3.0, 5.2] : tp ? [9.4, 13.0] : [wspan * .74, wspan * .93];
+  const flapX = trn ? [[.55, 3.0]] : tp ? [[1.1, 4.0], [4.6, 9.3]] : [[W.root[0] + .1, W.kink[0]], [W.kink[0] + .15, aileronX[0] - .1]];
+  const addS = (s, type, side) => { surf.push(Object.assign(s, { type, side })); };
+  for (const side of [1, -1]) {
+    const S2 = side > 0 ? ws : ws.map(s => Object.assign({}, s, { x: -s.x })).reverse();
+    const sx = ([a, b]) => side > 0 ? [a, b] : [-b, -a];
+    for (const fx of flapX) { const [a, b] = sx(fx); addS(ctrlSurf(S2, a, b, fsplit, 1, mats.flap, { nc: hq ? 5 : 3 }), 'flap', side); }
+    { const [a, b] = sx(aileronX); addS(ctrlSurf(S2, a, b, fsplit, 1, mats.wing, { nc: hq ? 5 : 3 }), 'ail', side); }
+    if (jet) { const [a, b] = sx([W.root[0] + (big ? 2.2 : 1.0), wspan * .97]); addS(ctrlSurf(S2, a, b, 0, .1, mats.wing, { nc: hq ? 6 : 3, lead: true }), 'slat', side); }
+  }
+  // fixed leading / trailing edge pieces where no moving surface sits
+  const gaps = (x0, x1, cov) => { const out = []; let x = x0; for (const [a, b] of cov.slice().sort((p, q) => p[0] - q[0])) { if (a > x + .02) out.push([x, a]); x = Math.max(x, b); } if (x1 > x + .02) out.push([x, x1]); return out; };
+  const fixP = [];
+  for (const [a, b] of gaps(W.root[0], wspan, flapX.concat([aileronX]))) fixP.push(surfGeo(span2(ws, a, b, 2), { f0: fsplit, f1: 1, nc: 3 }));
+  if (jet) for (const [a, b] of gaps(W.root[0], wspan, [[W.root[0] + (big ? 2.2 : 1.0), wspan * .97]])) fixP.push(surfGeo(span2(ws, a, b, 2), { f0: 0, f1: .1, nc: hq ? 6 : 3, noRoot: a <= W.root[0] + .01 }));
+  for (const g of fixP) wings.add(MESH(g, mats.wing), MESH(mirrorX(g), mats.wing));
+  // wing tips
+  const tipS = ws[ws.length - 1];
+  if (W.wl && W.wl.blend) {   // blended winglet (sharklet)
+    const wl = W.wl, s0 = { x: 0, y: 0, zLE: 0, c: tipS.c, t: .09 }, s1 = { x: wl.h * .25, y: 0, zLE: tipS.c * .45, c: tipS.c * .7, t: .09 }, s2 = { x: wl.h, y: 0, zLE: wl.h * Math.tan(wl.sweep * DEG) + tipS.c * .4, c: tipS.c * .32, t: .08 };
+    const g = surfGeo([s0, s1, s2], { nc: hq ? 8 : 4, cam: .0, noRoot: true }); g.rotateZ(Math.PI / 2 - wl.cant * DEG); g.translate(tipS.x - .05, tipS.y, tipS.zLE);
+    wings.add(MESH(g, mats.green), MESH(mirrorX(g), mats.green));
+  } else if (W.wl && W.wl.raked) {   // raked tip
+    const s1 = { x: tipS.x + 3.2, y: tipS.y + .33, zLE: tipS.zLE + 3.4, c: tipS.c * .38, t: .08 };
+    const g = surfGeo([tipS, s1], { f0: .1, f1: 1, nc: hq ? 8 : 4, noRoot: true }); wings.add(MESH(g, mats.wing), MESH(mirrorX(g), mats.wing));
+  } else if (W.wl && W.wl.fence) {   // small wingtip fence above and below
+    for (const up of [1, -1]) { const s0 = { x: 0, y: 0, zLE: tipS.c * .1, c: tipS.c * .9, t: .07 }, s1 = { x: 2.0, y: 0, zLE: tipS.c * .55, c: tipS.c * .42, t: .07 }; const g = surfGeo([s0, s1], { nc: 4, cam: 0, noRoot: true }); g.rotateZ(up * Math.PI / 2); g.translate(tipS.x + .02, tipS.y, tipS.zLE); wings.add(MESH(g, mats.green), MESH(mirrorX(g), mats.green)); }
+  } else if (trn || tp) { /* plain rounded tip from the cap */ }
+  // wing root fairing (belly fairing on low-wing jets)
+  if (jet) {
+    const fr = new T.SphereGeometry(1, hq ? 28 : 12, hq ? 12 : 6); fr.scale(F.R * .98, F.R * .42, W.root[2] * .62); fr.translate(0, W.y - F.R * .05, W.root[1] + W.root[2] * .5); body.add(MESH(fr, mats.green));
+    // flap-track fairings under the wing
+    const nT = big ? 4 : 3;
+    for (let i = 0; i < nT; i++) { const x = lerp(W.root[0] + 2, aileronX[0] - .5, i / (nT - 1)), s = secAt(ws, x), ft = new T.SphereGeometry(1, 10, 6); ft.scale(s.c * .045, s.c * .06, s.c * .34); ft.translate(x, s.y - s.c * .06, s.zLE + s.c * .88); wings.add(MESH(ft, mats.wing), MESH(mirrorX(ft), mats.wing)); }
+  } else if (tp) {
+    const fr = new T.SphereGeometry(1, 20, 8, 0, Math.PI * 2, 0, Math.PI / 2); fr.scale(1.15, .5, 3.6); fr.translate(0, W.y - .2, W.root[1] + 1.3); body.add(MESH(fr, mats.body));
+    const sp = new T.SphereGeometry(1, 18, 8); sp.scale(.7, .7, 3.4); for (const s of [1, -1]) { const g = sp.clone(); g.translate(s * (F.R - .1), -F.R * .72, 1.0); body.add(MESH(g, mats.body)); }
+  } else {   // trainer struts
+    for (const s of [1, -1]) { const st = new T.CylinderGeometry(.028, .034, 1, 8); st.scale(1, 1, 2.2); const a = new V3(s * .52, -.55, -.12), b = new V3(s * 2.65, W.y - .08, -.2), m = MESH(st, mats.body); m.position.copy(a).add(b).multiplyScalar(.5); m.scale.y = a.distanceTo(b); m.lookAt(b); m.rotateX(Math.PI / 2); wings.add(m); }
+  }
+  // tailplane + elevators, fin + rudder
+  const TL = SP.tail, hsSecs = [{ x: .3, y: TL.y, zLE: TL.z - TL.c[0] * .25, c: TL.c[0], t: .1 }, { x: TL.span, y: TL.y + (jet ? TL.span * Math.tan(6 * DEG) : 0), zLE: TL.z - TL.c[0] * .25 + TL.span * Math.tan(TL.sweep * DEG), c: TL.c[1], t: .09 }];
+  const hsG = surfGeo(hsSecs, { f1: .7, nc: hq ? 8 : 4, cam: 0, noRoot: !TL.t });
+  body.add(MESH(hsG, mats.body), MESH(mirrorX(hsG), mats.body));
+  for (const side of [1, -1]) { const S2 = side > 0 ? hsSecs : hsSecs.map(s => Object.assign({}, s, { x: -s.x })).reverse(); const a = side > 0 ? .35 : -TL.span * .98, b = side > 0 ? TL.span * .98 : -.35; const e = ctrlSurf(S2, a, b, .7, 1, mats.body, { cam: 0 }); surf.push(Object.assign(e, { type: 'elev', side })); }
+  const FN = TL.fin, finTop = fusSection(F, TL.z).yc + FN.y;
+  const fz0 = (trn ? TL.z - .35 : TL.z - FN.c[0] * .55) - (tp ? .9 : 0), finSecs = [{ x: 0, y: 0, zLE: fz0, c: FN.c[0], t: .12 }, { x: FN.h, y: 0, zLE: fz0 + FN.h * Math.tan(FN.sweep * DEG), c: FN.c[1], t: .1 }];
+  const finG = surfGeo(finSecs, { f1: .7, nc: hq ? 8 : 4, cam: 0, noRoot: true }); finTx(finG, 0, finTop - (trn ? .25 : .6));
+  const finMat = new T.MeshPhysicalMaterial({ map: finTex(liv), metalness: .15, roughness: .32, clearcoat: hq ? .9 : 0, clearcoatRoughness: .07 });
+  { const p = finG.attributes.position, uv = finG.attributes.uv; for (let i = 0; i < p.count; i++) uv.setXY(i, (p.getZ(i) - fz0) / (FN.c[0] + FN.h * Math.tan(FN.sweep * DEG)), (p.getY(i) - finTop) / FN.h); }
+  body.add(MESH(finG, finMat));
+  { const g = surfGeo(finSecs.map(s => Object.assign({}, s)), { f0: .7, f1: 1, nc: 3, cam: 0, noRoot: true }); const ha = new V3(0, finTop - (trn ? .25 : .6), fz0 + .7 * FN.c[0]), hb = new V3(0, finTop - (trn ? .25 : .6) + FN.h, finSecs[1].zLE + .7 * FN.c[1]);
+    finTx(g, 0, finTop - (trn ? .25 : .6)); g.translate(-ha.x, -ha.y, -ha.z); const pv = new T.Group(); pv.position.copy(ha); pv.add(MESH(g, mats.green)); surf.push({ obj: pv, axis: hb.sub(ha).normalize(), type: 'rud', side: 1 }); }
+  if (jet) {   // dorsal fillet
+    const df = new T.SphereGeometry(1, 12, 6); df.scale(.25, FN.h * .12, FN.c[0] * .55); df.translate(0, finTop - .55, fz0 - FN.c[0] * .1); body.add(MESH(df, mats.body));
+  }
+  // engines
+  if (jet) {
+    for (const E of SP.eng) for (const s of [1, -1]) {
+      const g = new T.Group(); exh.push(turbofan(g, s * E.x, E.y, E.z, E.Rf, E.Ln, mats, hq ? 36 : 16));
+      const ws2 = secAt(ws, E.x), py = new T.BoxGeometry(E.Rf * .22, (ws2.y - E.y) - E.Rf * .7, E.Ln * .9); py.translate(s * E.x, (E.y + E.Rf * .85 + ws2.y) / 2, E.z + E.Ln * .55); g.add(MESH(py, mats.body));
+      wings.add(g);
+    }
+  } else if (tp) {
+    for (const s of [1, -1]) {
+      const x = s * 4.1, y = W.y - .15, z0 = -3.6, n = lathe([[.05, z0 - .9], [.32, z0 - .85], [.6, z0 - .2], [.72, z0 + .8], [.68, z0 + 4.0], [.42, z0 + 6.2], [.15, z0 + 6.8]], hq ? 28 : 14); n.translate(x, y - .15, 0); wings.add(MESH(n, mats.body));
+      const cap = lathe([[.001, z0 - 1.6], [.2, z0 - 1.45], [.34, z0 - 1.1], [.36, z0 - .95]], 18); cap.translate(x, y - .1, 0); wings.add(MESH(cap, mats.green));
+      const pr = new T.Group(); pr.position.set(x, y - .1, z0 - 1.0);
+      const bl = new T.BoxGeometry(.2, 1.86, .05); bl.translate(0, 1.04, 0);
+      for (let i = 0; i < 6; i++) { const b = MESH(bl, mats.dark); b.rotation.z = i * Math.PI / 3; b.rotation.y = .25; pr.add(b); }
+      props.push(pr);
+      const disc = MESH(new T.CircleGeometry(1.96, 36), new T.MeshBasicMaterial({ color: '#1e2226', transparent: true, opacity: .2, side: T.DoubleSide, depthWrite: false }), x, y - .1, z0 - 1.02); pr.userData.disc = disc;
+      exh.push({ x, y: y - .15, z: z0 + 5.5, r: .4 });
+    }
+  } else {   // trainer: cowling, spinner, two-blade prop
+    const pr = new T.Group(); pr.position.set(0, -.02, -3.42);
+    const bl = new T.BoxGeometry(.14, .9, .04); bl.translate(0, .5, 0); for (const a of [0, Math.PI]) { const b = MESH(bl, mats.dark); b.rotation.z = a; b.rotation.y = .2; pr.add(b); }
+    const spn = lathe([[.001, -.32], [.12, -.22], [.2, -.05], [.2, 0]], 18); pr.add(MESH(spn, mats.gold));
+    props.push(pr);
+    const disc = MESH(new T.CircleGeometry(.95, 32), new T.MeshBasicMaterial({ color: '#202428', transparent: true, opacity: .22, side: T.DoubleSide, depthWrite: false }), 0, -.02, -3.44); pr.userData.disc = disc;
+    exh.push({ x: .35, y: -.55, z: -2.4, r: .1 });
+  }
+  // landing gear (legs rotate about their hinge as the gear goes up)
+  const GL = { trn: [[0, -.5, -2.3, .85, { wr: .25, wpa: 1 }, 'n'], [1.1, -.55, .25, .78, { wr: .3, wpa: 1, sr: .05 }, 'f']],
+    tp: [[0, -.9, -10.2, 1.1, { wr: .36, wpa: 2 }, 'n'], [1.45, -1.0, 1.0, .98, { wr: .46, wpa: 2 }, 'm']],
+    air: [[0, -1.7, -12.6, 2.0, { wr: .4, wpa: 2 }, 'n'], [3.8, -1.55, 1.25, 2.05, { wr: .6, wpa: 2, door: 1.6 }, 'm']],
+    wide: [[0, -2.6, -25.0, 2.6, { wr: .6, wpa: 2 }, 'n'], [5.5, -2.4, 2.4, 2.55, { wr: .7, wpa: 2, axles: 3, door: 2.2 }, 'm']],
+    jumbo: [[0, -3.6, -27.2, 2.9, { wr: .64, wpa: 2 }, 'n'], [6.2, -3.2, 2.8, 3.25, { wr: .7, wpa: 2, axles: 2, door: 2.4 }, 'm'], [2.1, -3.95, 6.8, 2.5, { wr: .7, wpa: 2, axles: 3 }, 'b']] }[kind];
+  for (const [x, y, z, len, o, t] of GL) for (const s of (x ? [1, -1] : [1])) {
+    const leg = gearLeg(s * x, y, z, len, Object.assign({ doorSide: s }, o), mats, hq ? 22 : 12);
+    if (t === 'f') leg.rotation.z = s * .55;
+    legs.push({ obj: leg, axis: t === 'n' ? new V3(1, 0, 0) : t === 'm' && jet ? new V3(0, 0, 1) : new V3(1, 0, 0), ang: t === 'n' ? Math.PI * .5 : t === 'm' && jet ? -s * Math.PI * .5 : t === 'b' ? -Math.PI * .5 : Math.PI * .5, fixed: trn });
+  }
+  if (trn) for (const s of [1, -1]) { const fr = new T.SphereGeometry(.34, 14, 8); fr.scale(.5, .65, 1.45); legs[s > 0 ? 1 : 2].obj.add(MESH(fr, mats.green, s * .02, -.68, -.02)); }
+  // lights
+  const tipX = tipS.x + (W.wl && W.wl.raked ? 3.2 : 0), tipY = tipS.y + (W.wl && W.wl.raked ? .33 : 0), tipZ = tipS.zLE + tipS.c * (W.wl && W.wl.raked ? .7 : .35);
+  const finTipY = finTop - .6 + FN.h, finTipZ = finSecs[1].zLE + FN.c[1] * .6;
+  const navs = { l: [-tipX, tipY, tipZ], r: [tipX, tipY, tipZ], t: [0, fusSection(F, F.zT).yc, F.zT + .15], b: [0, F.R * (F.ry || 1) + .1, (W.root[1] + W.root[2] * .5)], bb: [0, -F.R * (F.ry || 1) - .1, W.root[1] + W.root[2] * .3], land: [[W.root[0] + 1, W.y - .2, W.root[1] + .2], [-W.root[0] - 1, W.y - .2, W.root[1] + .2]], logo: [0, finTipY * .7, finTipZ] };
+  if (trn) { navs.b = [0, finTipY + .05, finTipZ]; navs.bb = null; navs.land = [[-2.0, W.y - .05, W.root[1]], [2.0, W.y - .05, W.root[1]]]; }
+  // cockpit eye point
+  const ck = F.ck, eyeZ = (ck.z1 + ck.z2) / 2 + (trn ? .35 : .5), eyeY = ck.y1 + ck.h1 * (trn ? .3 : .45);
+  return { body, wings, surf, legs, props, exh, navs, eye: [trn ? -.27 : -F.R * .28, eyeY, eyeZ] };
 }
-const MODELS = { air: buildPlayer('air'), trn: buildPlayer('trn') };
+function finTex(liv) {   // green fin with an original gold emblem (a stylised rising wing and crescent arc)
+  return canvasTex(512, 512, (c, w, h) => {
+    c.fillStyle = liv.green; c.fillRect(0, 0, w, h);
+    c.save(); c.translate(w * .5, h * .5); c.rotate(-.12);
+    c.strokeStyle = liv.gold; c.lineWidth = w * .045; c.lineCap = 'round'; c.beginPath(); c.arc(0, 0, w * .2, Math.PI * .15, Math.PI * 1.2); c.stroke();
+    c.fillStyle = liv.gold; for (let i = 0; i < 4; i++) { c.beginPath(); c.moveTo(-w * .02, -w * .02 + i * w * .055); c.quadraticCurveTo(w * .15, i * w * .07, w * (.33 - i * .045), w * (.06 + i * .07)); c.quadraticCurveTo(w * .12, w * .02 + i * w * .065, -w * .02, w * .03 + i * w * .055); c.fill(); }
+    c.restore();
+    c.fillStyle = liv.gold; c.fillRect(0, h * .94, w, h * .06);
+  });
+}
+// flight model per type (per unit mass; vs = speed where CL 1 lifts 1 g at sea level, vr / vapp in m/s)
+const PLANES = {
+  trn: { name: 'Chiriya', cls: 'Chhota trainer', seats: 4, engTxt: '1 propeller', diff: 'Asaan', dl: 1, rot: 7, pLim: 16, vs: 27, tw: .4, tfall: 1 / 100, cd0: .03, k: .07, gdrag: 0, qMax: .45, pMax: 1.5, rMax: .3, resp: 5, gLim: 4, vsCrash: 4.8, brake: .4, steer: .9, vr: 31, vapp: 33, retract: false, spool: 2.2, lapse: 1, ceil: 14000, jet: false, maxK: 180, vsi: 2000, flapDeg: 12, ringS: 1, near: 1.5, appD: 4000, glass: false },
+  tp: { name: 'Koel', cls: 'Regional turboprop', seats: 70, engTxt: '2 turboprop', diff: 'Asaan', dl: 1, rot: 4.6, pLim: 17, vs: 49, tw: .36, tfall: 1 / 420, cd0: .026, k: .045, gdrag: .015, qMax: .3, pMax: 1.0, rMax: .16, resp: 3.6, gLim: 3, vsCrash: 4.6, brake: .4, steer: .65, vr: 55, vapp: 53, retract: true, spool: 1.3, lapse: .85, ceil: 27000, jet: false, turbo: true, maxK: 300, vsi: 3000, flapDeg: 10, ringS: 1.3, near: 3, appD: 4500, glass: true },
+  air: { name: 'Baaz', cls: 'Narrow-body jet', seats: 180, engTxt: '2 jet', diff: 'Darmiyana', dl: 2, rot: 3.6, pLim: 18, vs: 64, tw: .32, tfall: 1 / 600, cd0: .02, k: .055, gdrag: .018, qMax: .2, pMax: .75, rMax: .1, resp: 3, gLim: 2.5, vsCrash: 4.3, brake: .38, steer: .5, vr: 72, vapp: 70, retract: true, spool: .55, lapse: .72, ceil: 39000, jet: true, maxK: 400, vsi: 4000, flapDeg: 10, ringS: 1.6, near: 4, appD: 5000, glass: true },
+  wide: { name: 'Koonj', cls: 'Wide-body long-haul', seats: 350, engTxt: '2 bade jet', diff: 'Mushkil', dl: 3, rot: 3.0, pLim: 17, vs: 74, tw: .27, tfall: 1 / 620, cd0: .018, k: .045, gdrag: .02, qMax: .15, pMax: .48, rMax: .075, resp: 2.2, gLim: 2.5, vsCrash: 4.1, brake: .36, steer: .42, vr: 84, vapp: 78, retract: true, spool: .42, lapse: .72, ceil: 43000, jet: true, maxK: 450, vsi: 6000, flapDeg: 10, ringS: 2.2, near: 5, appD: 6000, glass: true },
+  jumbo: { name: 'Uqaab', cls: 'Double-deck super-jumbo', seats: 550, engTxt: '4 jet', diff: 'Bohat mushkil', dl: 4, rot: 2.7, pLim: 16, vs: 70, tw: .25, tfall: 1 / 620, cd0: .019, k: .045, gdrag: .022, qMax: .12, pMax: .36, rMax: .06, resp: 1.6, gLim: 2.5, vsCrash: 3.9, brake: .34, steer: .35, vr: 80, vapp: 74, retract: true, spool: .36, lapse: .72, ceil: 43000, jet: true, maxK: 450, vsi: 6000, flapDeg: 10, ringS: 2.6, near: 6, appD: 6000, glass: true },
+};
+const PKINDS = ['trn', 'tp', 'air', 'wide', 'jumbo'];
+// geometry the physics needs, taken from the model dimensions
+{
+  const GLH = { trn: [1.5, .25, 2.5], tp: [2.44, 1.0, 4.1], air: [4.2, 1.25, 7.6], wide: [6.1, 2.4, 11], jumbo: [7.15, 3.8, 12.4] };
+  for (const k of PKINDS) {
+    const P = PLANES[k], SP = PSPEC[k], F = SP.F, [gH, mZ, tr] = GLH[k], W = SP.wing;
+    P.gearH = gH; P.mainZ = mZ; P.track = tr; P.belly = F.R * (F.ry || 1) * (k === 'trn' ? 1.15 : 1.05);
+    const tip = W.tip, raked = W.wl && W.wl.raked ? 3.2 : 0;
+    P.span = 2 * (tip[0] + raked); P.len = F.zT - F.zN; P.nose = F.zN; P.tipZ = tip[1] + tip[2] * .5 + raked;
+    let best = 1e9, bz = F.zT; for (let z = mZ + 1; z <= F.zT; z += .1) { const s = fusSection(F, z), a = Math.atan2(s.yc - s.ryy + gH, z - mZ); if (a < best) { best = a; bz = z; } }
+    P.tail = best / DEG; P.tailZ = bz;
+    P.chase = [P.len * 1.45 + 6, P.len * .3 + 2.5];
+  }
+}
+// models are built on first use, per graphics level
+const MODELS = {};
+function navSprite(c) { return new T.Sprite(new T.SpriteMaterial({ map: dotTex, color: new T.Color(c).multiplyScalar(POST.enabled ? 1.5 : 1), blending: T.AdditiveBlending, depthWrite: false, fog: false, transparent: true })); }
+function buildPlayer(kind, lod) {
+  const P = PLANES[kind], m = makePlane(kind, LIV, lod), root = new T.Group(); root.rotation.order = 'YXZ';
+  const body = bake(m.body, true), wings = bake(m.wings, true); root.add(body, wings);
+  for (const s of m.surf) { s.obj.traverse(o => { if (o.isMesh) o.castShadow = true; }); root.add(s.obj); }
+  for (const l of m.legs) { l.obj.traverse(o => { if (o.isMesh) o.castShadow = true; }); root.add(l.obj); l.q0 = l.obj.quaternion.clone(); }
+  for (const p of m.props) { root.add(p); root.add(p.userData.disc); }
+  const sz = Math.max(.5, P.span * .028), nv = m.navs, nav = {};
+  for (const [k, c] of [['l', '#ff2a20'], ['r', '#2aff5a'], ['t', '#ffffff'], ['b', '#ff3020'], ['bb', '#ff3020']]) { if (!nv[k]) continue; const s = navSprite(c); s.position.fromArray(nv[k]); s.scale.setScalar(sz * (k === 'b' || k === 'bb' ? 1.3 : 1)); root.add(s); nav[k] = s; }
+  const strobe = [nv.l, nv.r, nv.t].map(p => { const s = navSprite('#ffffff'); s.position.fromArray(p); s.scale.setScalar(sz * 1.8); root.add(s); return s; });
+  const land = nv.land.map(p => { const s = navSprite('#fffbe8'); s.material.color.setScalar(POST.enabled ? .7 : 1); s.position.fromArray(p); s.position.z -= 1; s.scale.setScalar(Math.max(2.5, P.span * .12)); root.add(s); return s; });
+  const logo = navSprite('#fff4d8'); logo.position.fromArray(nv.logo); logo.position.x = 0; logo.scale.setScalar(P.span * .12); logo.material.opacity = .35; root.add(logo);
+  for (const s of Object.values(nav).concat(land)) s.material.opacity = TD.nav;
+  root.visible = false; scene.add(root);
+  let tris = 0; root.traverse(o => { if (o.isMesh) tris += (o.geometry.index ? o.geometry.index.count : o.geometry.attributes.position.count) / 3; });
+  return { kind, lod, root, body, wings, surf: m.surf, legs: m.legs, props: m.props, nav, strobe, land, logo, exh: m.exh, eye: m.eye, tris };
+}
+function getModel(kind) {
+  const lod = GFX === 'high' ? 'high' : 'low', key = kind + ':' + lod;
+  if (!MODELS[key]) MODELS[key] = buildPlayer(kind, lod);
+  PLANES[kind].eye = MODELS[key].eye;
+  return MODELS[key];
+}
+function usePlane(kind) {
+  planeKind = kind; K = PLANES[kind]; MD = getModel(kind);
+  for (const k in MODELS) MODELS[k].root.visible = MODELS[k] === MD;
+}
+// moving parts: surfaces follow the controls, gear legs swing up, props spin, lights blink
+function animatePlane(m, dt, ctl) {
+  const fl = S.flapPos / 3, ail = ctl.roll * 16 * DEG, el = -ctl.pitch * 18 * DEG, rd = ctl.yaw * 22 * DEG;
+  for (const s of m.surf) {
+    let a = 0;
+    if (s.type === 'flap') a = S.flapPos * K.flapDeg * DEG;
+    else if (s.type === 'ail') a = -s.side * ail + (K.jet ? 0 : 0);
+    else if (s.type === 'slat') a = -fl * 20 * DEG;
+    else if (s.type === 'elev') a = el;
+    else if (s.type === 'rud') a = rd;
+    s.obj.quaternion.setFromAxisAngle(s.axis, a);
+    if (s.type === 'flap' && s.base) s.obj.position.set(s.base.x, s.base.y - fl * s.c * .04, s.base.z + fl * s.c * .14);
+    if (s.type === 'slat' && s.base) s.obj.position.set(s.base.x, s.base.y - fl * s.c * .02, s.base.z - fl * s.c * .05);
+  }
+  const gv = S.gearT > .01 && camMode !== 1;
+  for (const l of m.legs) { l.obj.visible = l.fixed ? camMode !== 1 : gv; if (!l.fixed) l.obj.quaternion.setFromAxisAngle(l.axis, (1 - S.gearT) * l.ang); }
+  for (const p of m.props) { const rpm = state === 'crash' ? 0 : (.15 + S.n1 * .85); p.rotation.z += dt * rpm * (K.turbo ? 70 : 90); p.visible = camMode !== 1 && rpm < .2; const d = p.userData.disc; d.material.opacity = state === 'crash' ? 0 : clamp(rpm * .5, .08, .3); d.visible = rpm >= .2 && camMode !== 1; }
+  const blink = time % 1.2 < .07 || (time % 1.2 > .18 && time % 1.2 < .24), bcn = time % 1 < .12, live = state === 'fly' || state === 'menu' || state === 'done';
+  m.strobe.forEach(s => s.visible = blink && state === 'fly');
+  if (m.nav.b) m.nav.b.visible = bcn && live; if (m.nav.bb) m.nav.bb.visible = (time + .5) % 1 < .12 && live;
+  const night = tod !== 'day';
+  m.land.forEach(s => s.visible = night && (state === 'fly' || state === 'menu') && camMode !== 1 && (S.gearDown || S.agl < 300));
+  m.logo.visible = night && camMode !== 1;
+}
+
 
 /* ---------- airport buildings ---------- */
 {
@@ -1277,14 +1571,13 @@ const MODELS = { air: buildPlayer('air'), trn: buildPlayer('trn') };
   // parked airliners (generic, no markings) at the gates, nose toward the terminal
   const livs = [{ body: '#f2f3f4', belly: '#c9ced4', stripe: '#2b5d8a', tail: '#2b5d8a', wing: '#cfd3d7', engine: '#d8dce0' }, { body: '#f4f2ee', belly: '#d9d4ca', stripe: '#a33a2b', tail: '#a33a2b', wing: '#cfd3d7', engine: '#d8dce0' }, { body: '#eef0f2', belly: '#bfc6cc', stripe: '#6b7d8c', tail: '#3d4e5c', wing: '#cfd3d7', engine: '#c3c9ce' }, { body: '#f4f5f2', belly: '#0b3d2e', stripe: '#d4af37', tail: '#0b3d2e', wing: '#d6dade', engine: '#0b3d2e' }];
   const parked = new T.Group();
-  [-380, -230, -80, 70].forEach((zc, i) => {
-    const m = makeAirliner(livs[i]), g = new T.Group();
-    g.add(m.body, m.wings, m.gear, ...m.flaps);
-    g.position.set(500 - 19, GROUND + 4.2, zc); g.rotation.y = -Math.PI / 2; parked.add(g);
-    obst.push({ x0: 481 - 23, x1: 481 + 20, z0: zc - 17, z1: zc + 17, top: GROUND + 14 });
+  [['air', -380], ['wide', -215], ['air', -50], ['tp', 70]].forEach(([k, zc], i) => {
+    const m = makePlane(k, LIVP[i], 'low'), g = new T.Group(), P = PLANES[k];
+    g.add(m.body, m.wings, ...m.surf.map(o => o.obj), ...m.legs.map(o => o.obj), ...m.props);
+    const nx = 498, cx = nx + P.nose; g.position.set(cx, GROUND + P.gearH, zc); g.rotation.y = -Math.PI / 2; parked.add(g);
+    obst.push({ x0: cx - P.len * .55, x1: nx, z0: zc - P.span / 2, z1: zc + P.span / 2, top: GROUND + P.gearH + P.len * .25 });
   });
-  { const m = makeTrainer(LIV), g = new T.Group(); g.add(m.body, m.wings, m.gear, m.prop, ...m.flaps); g.position.set(262, GROUND + 1.5, 980); g.rotation.y = -Math.PI / 2 - .3; parked.add(g); }
-  { const m = makeTrainer({ body: '#f4f4f4', belly: '#2b5d8a', stripe: '#c9ced4' }), g = new T.Group(); g.add(m.body, m.wings, m.gear, m.prop, ...m.flaps); g.position.set(262, GROUND + 1.5, 940); g.rotation.y = -Math.PI / 2 - .3; parked.add(g); }
+  for (const [z, i] of [[980, 0], [940, 1]]) { const m = makePlane('trn', i ? LIVP[0] : LIV, 'low'), g = new T.Group(); g.add(m.body, m.wings, ...m.surf.map(o => o.obj), ...m.legs.map(o => o.obj), ...m.props); g.position.set(262, GROUND + PLANES.trn.gearH, z); g.rotation.y = -Math.PI / 2 - .3; parked.add(g); }
   A.add(parked);
   scene.add(bake(A));
   for (const zc of [820, 920, 1020]) addL(299, GROUND + 23, zc, '#ffe2b0');
@@ -1588,8 +1881,8 @@ function musicStop() { clearInterval(mTimer); mTimer = null; }
 document.addEventListener('visibilitychange', () => { if (!AC) return; if (document.hidden) { AC.suspend(); if (state === 'fly') pause(true); } else AC.resume(); });
 
 /* ---------- flight state ---------- */
-let planeKind = SET.plane === 'trn' ? 'trn' : 'air', tod = ['day', 'dusk', 'night'].includes(SET.tod) ? SET.tod : 'day';
-let K = PLANES[planeKind], MD = MODELS[planeKind];
+let planeKind = PLANES[SET.plane] ? SET.plane : 'air', tod = ['day', 'dusk', 'night'].includes(SET.tod) ? SET.tod : 'day';
+let K = PLANES[planeKind], MD = null;
 let state = 'menu', mission = 1, camMode = 0, time = 0;
 const S = { pos: new V3(), vel: new V3(), quat: new T.Quaternion(), p: 0, q: 0, r: 0, onGround: true, psi: 0, th: 0, gs: 0, thr: 0, n1: 0, flaps: 0, flapPos: 0, gearDown: true, gearT: 1, brake: false, stall: false, alpha: 0, beta: 0, crashed: false, agl: 0, surface: 'rwy', tailWarn: false };
 const fwd = new V3(), up = new V3(), right = new V3(), tmp = new V3(), tmp2 = new V3(), dq = new T.Quaternion(), eul = new T.Euler(0, 0, 0, 'YXZ');
@@ -1628,7 +1921,7 @@ function groundStep(h) {
   let acc = aT * Math.cos(S.th) - aD - mu * N * Math.sign(V);
   S.gs = Math.max(0, V + acc * h);
   if (V < .05 && acc <= 0) S.gs = 0;
-  const steer = clamp(IN.roll + IN.yaw, -1, 1);
+  const st0 = clamp(IN.roll + IN.yaw, -1, 1), steer = Math.abs(st0) < .12 ? 0 : (st0 - Math.sign(st0) * .12) / .88;   // small sideways slip of the thumb does not steer
   S.psi += steer * K.steer * Math.min(1, V / 3) / (1 + V / 22) * h;
   // rotation: near Vr the stick sets a nose-up attitude (full stick = just short of a tail strike), reached at a steady rate
   // (any clear pull lifts the nose at a steady rate; more pull = a bit faster; let go = the nose comes back down)
@@ -1642,7 +1935,7 @@ function groundStep(h) {
   S.alpha = S.th / DEG; S.stall = false; S.p = S.q = S.r = 0;
   S.vel.set(Math.sin(S.psi) * S.gs, 0, -Math.cos(S.psi) * S.gs);
   if (g.type === 'water') return crash('water');
-  if (g.type === 'grass' && V > 25 && K === PLANES.air && Math.random() < h * .02 * V / 25) shake = Math.max(shake, .15);
+  if (g.type === 'grass' && V > 25 && K.span > 20 && Math.random() < h * .02 * V / 25) shake = Math.max(shake, .15);
   if (aL + aT * Math.sin(S.th) > G * 1.01 && V > K.vs * .7) {   // lift-off
     S.onGround = false; S.vel.y = .6; S.pos.y += .05; S.q = S.rotQ || 0; S.liftT = time;
     if (window.__dbg) console.log('liftoff', V * KT);
@@ -1741,7 +2034,7 @@ function crash(why, vs) {
 function onTouchdown(vs, type) {
   const v = clamp(-vs / K.vsCrash, 0, 1);
   sScreech(v); shake = Math.max(shake, .2 + v * .6);
-  for (const s of [1, -1]) { tmp.set(s * (K === PLANES.air ? 3.2 : 1.15), -K.gearH, K.mainZ).applyQuaternion(S.quat).add(S.pos); for (let i = 0; i < 14; i++) emit(smoke, tmp.x, tmp.y + .3, tmp.z, rnd(-2, 2), rnd(.5, 2), rnd(-2, 2) + S.vel.z * .1, rnd(.8, 1.8), K.span * .06, K.span * .12, .85, .85, .85, .55); }
+  for (const s of [1, -1]) { tmp.set(s * K.track / 2, -K.gearH, K.mainZ).applyQuaternion(S.quat).add(S.pos); for (let i = 0; i < 14; i++) emit(smoke, tmp.x, tmp.y + .3, tmp.z, rnd(-2, 2), rnd(.5, 2), rnd(-2, 2) + S.vel.z * .1, rnd(.8, 1.8), K.span * .06, K.span * .12, .85, .85, .85, .55); }
   if (time - lastTouchT > 2) touch = { vs: vs * FPM, spd: S.gs * KT, x: S.pos.x, z: S.pos.z, rwy: type === 'rwy', t: time };
   lastTouchT = time;
   const fpm = Math.round(-vs * FPM);
@@ -1786,8 +2079,7 @@ let finishTO = 0;
 function startMission(id) {
   clearTimeout(finishTO); ['start', 'res', 'crash', 'pauseP'].forEach(i => $(i).classList.add('hide'));
   audioInit(); musicStart();
-  mission = id; K = PLANES[planeKind]; MD = MODELS[planeKind];
-  for (const k in MODELS) MODELS[k].root.visible = k === planeKind;
+  mission = id; usePlane(planeKind);
   clearMarkers(); applyTod();
   thrGoal = null; brakeBtn = false; $('bBrk').classList.remove('on'); S.crashed = false; crashReason = ''; crashPose = null; S.p = S.q = S.r = 0; S.brake = false; S.stall = false; touch = null; lastTouchT = -9; shake = 0;
   for (const P of [smoke, fire]) { P.life.fill(0); P.pos.fill(-1e5); }
@@ -1795,7 +2087,7 @@ function startMission(id) {
   apI = 0;
   DEST = null;
   if (id === 1 || id === 2 || id === 5) placeOnRunway();
-  else if (id === 3) { const d = K === PLANES.air ? 5000 : 4000; placeAir(0, GROUND + K.gearH + (d + 300) * Math.tan(3 * DEG), RZ + d, 0, K.vapp + 4, -3 * DEG, 1, false); }
+  else if (id === 3) { const d = K.appD; placeAir(0, GROUND + K.gearH + (d + 300) * Math.tan(3 * DEG), RZ + d, 0, K.vapp + 4, -3 * DEG, 1, false); }
   else placeAir(0, GROUND + 450, RZ + 600, Math.PI, K.vs * 1.7, 0, 0, false);
   if (id === 2) {
     for (const [x, z] of ['Mazar-e-Quaid', 'Frere Hall', 'Sea View'].map(n => [LMKP(n).x, LMKP(n).z])) {
@@ -1818,7 +2110,7 @@ function startMission(id) {
 function missionText(t, s) { if ($('mX').textContent !== t) $('mX').textContent = t; $('mS').textContent = s || ''; }
 const alt = () => (S.pos.y - GROUND - K.gearH) * FT;
 const kts = () => (S.onGround ? S.gs : S.vel.length()) * KT;
-const ringScale = () => K.ringS || (K === PLANES.air ? 1.6 : 1);
+const ringScale = () => K.ringS;
 function missionEvent(e) { if (e === 'touchdown' && (mission === 2 || mission === 3 || mission === 4 || mission === 5) && MS.step >= 0) MS.landed = true; }
 function missionUpdate(dt) {
   MS.t += dt;
@@ -1965,7 +2257,7 @@ function applyTod() {
   stars.material.opacity = TD.stars;
   for (const c of clouds) c.material.color.copy(col(TD.cloud));
   try { const pm = new T.PMREMGenerator(R), es = new T.Scene(); es.add(new T.Mesh(new T.SphereGeometry(50, 32, 16), skyMat)); { const gd = new T.Mesh(new T.CircleGeometry(48, 32), new T.MeshBasicMaterial({ color: col(TD.hg).multiplyScalar(tod === 'night' ? .3 : .9) })); gd.rotation.x = -Math.PI / 2; gd.position.y = -6; es.add(gd); } const old = scene.environment; scene.environment = pm.fromScene(es, .02).texture; if (old) old.dispose(); pm.dispose(); } catch (e) {}
-  for (const k in MODELS) { const m = MODELS[k]; for (const s of Object.values(m.nav)) s.material.opacity = TD.nav; m.land.material.opacity = TD.nav * .9; }
+  for (const k in MODELS) { const m = MODELS[k]; for (const s of Object.values(m.nav)) s.material.opacity = TD.nav; for (const s of m.land) s.material.opacity = TD.nav * .9; }
 }
 
 /* ---------- input ---------- */
@@ -2064,7 +2356,7 @@ function doFlaps(dir) {
 }
 const CAMN = ['CHASE', 'COCKPIT', 'TOWER'];
 function doCam() { if (state !== 'fly') return; camMode = (camMode + 1) % 3; sClick(); updCamBtn(); camInit = true; }
-function updCamBtn() { $('sCam').textContent = CAMN[camMode]; document.body.classList.toggle('cockpit', camMode === 1 && state !== 'menu'); for (const k in MODELS) { MODELS[k].body.visible = camMode !== 1; MODELS[k].gear.visible = camMode !== 1 && (MODELS[k].gearShown !== false); if (MODELS[k].prop) MODELS[k].prop.visible = camMode !== 1; } layoutPanel(); applyProj(); }
+function updCamBtn() { $('sCam').textContent = CAMN[camMode]; document.body.classList.toggle('cockpit', camMode === 1 && state !== 'menu'); for (const k in MODELS) { MODELS[k].body.visible = camMode !== 1; } layoutPanel(); applyProj(); }
 function updBtns() { $('sGear').textContent = K.retract ? (S.gearDown ? 'DOWN' : 'UP') : 'FIXED'; $('sFlap').textContent = S.flaps; }
 // tilt steering (asks permission only on tap)
 let tiltOn = false, tilt0 = null, tiltX = 0, tiltY = 0;
@@ -2107,7 +2399,7 @@ function toMenu() {
   $('mapP').classList.add('hide'); FM.open = false;
   state = 'menu'; for (const p of ['res', 'crash', 'pauseP']) $(p).classList.add('hide'); $('start').classList.remove('hide');
   document.body.classList.remove('flying'); camMode = 0; updCamBtn(); clearMarkers(); stickReset();
-  K = PLANES[planeKind]; MD = MODELS[planeKind]; for (const k in MODELS) MODELS[k].root.visible = k === planeKind;
+  usePlane(planeKind);
   S.crashed = false; placeOnRunway(); applyTod(); renderMenu();
 }
 // menu
@@ -2116,9 +2408,79 @@ function renderMenu() {
   document.querySelectorAll('#tods button').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === tod));
   $('mis').innerHTML = MISSIONS.slice(1).map((m, i) => { const s = STARS[i + 1] || 0; return `<button type="button" data-m="${i + 1}"><em>${'★'.repeat(s)}<i>${'★'.repeat(3 - s)}</i></em><b>${i + 1}. ${m.n}</b><small>${m.d}</small></button>`; }).join('');
 }
-$('planes').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; planeKind = b.dataset.p; K = PLANES[planeKind]; MD = MODELS[planeKind]; for (const k in MODELS) MODELS[k].root.visible = k === planeKind; placeOnRunway(); renderMenu(); saveSet(); audioInit(); musicStart(); sClick(); });
+$('planes').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; usePlane(b.dataset.p); placeOnRunway(); renderMenu(); saveSet(); audioInit(); musicStart(); sClick(); });
 $('tods').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; tod = b.dataset.t; applyTod(); renderMenu(); saveSet(); audioInit(); musicStart(); sClick(); });
 $('mis').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; startMission(+b.dataset.m); });
+
+/* ---------- engine heat shimmer (screen-space haze behind the two nearest exhausts) ---------- */
+const hzV = new V3();
+function exhaustHaze() {
+  const u = POST.uniforms; if (!u || !u.uHaze) return;
+  u.uHaze.value.w = 0; u.uHaze2.value.w = 0;
+  if (!POST.enabled || GFX !== 'high' || camMode === 1 || state === 'crash' || !MD.root.visible) return;
+  const L = [];
+  MD.root.updateMatrixWorld();
+  for (const e of MD.exh) {
+    hzV.set(e.x, e.y, e.z + e.r * 1.6).applyMatrix4(MD.root.matrixWorld);
+    const d = hzV.distanceTo(cam.position); hzV.project(cam);
+    if (hzV.z > 1 || Math.abs(hzV.x) > 1.1 || Math.abs(hzV.y) > 1.1) continue;
+    const rad = e.r * 2.4 / (d * Math.tan(cam.fov * DEG / 2)) * .5;
+    L.push([d, hzV.x * .5 + .5, hzV.y * .5 + .5, Math.min(.25, rad)]);
+  }
+  L.sort((a, b) => a[0] - b[0]);
+  const w = (.0025 + S.n1 * .006) * (K.jet ? 1 : .6);
+  if (L[0]) u.uHaze.value.set(L[0][1], L[0][2], L[0][3], w);
+  if (L[1]) u.uHaze2.value.set(L[1][1], L[1][2], L[1][3], w);
+}
+/* ---------- plane picker: cards with turntable previews rendered once from the real models ---------- */
+const PV = { n: 16, w: 256, h: 144, strips: {}, job: null, done: false, f: 0, t: 0 };
+$('planes').innerHTML = PKINDS.map(k => { const P = PLANES[k]; return `<button type="button" data-p="${k}" aria-pressed="false"><canvas width="${PV.w}" height="${PV.h}" aria-hidden="true"></canvas><b>${P.name}</b><small>${P.cls}</small><span>${Math.round(P.span)} m · ${P.seats} seats · ${P.engTxt}</span><em class="d${P.dl}">${'●'.repeat(P.dl)}${'○'.repeat(4 - P.dl)} ${P.diff}</em></button>`; }).join('');
+function* previewJob() {
+  const pvs = new T.Scene(), pc = new T.PerspectiveCamera(26, PV.w / PV.h, .5, 2000);
+  pvs.add(new T.HemisphereLight(0xdfeeff, 0x6a6050, .9)); const dl = new T.DirectionalLight(0xffffff, 2.2); dl.position.set(1, 2, 1.4); pvs.add(dl);
+  const rt = new T.WebGLRenderTarget(PV.w * 2, PV.h * 2, { encoding: T.sRGBEncoding }); rt.texture.encoding = T.sRGBEncoding;
+  const px = new Uint8Array(PV.w * 2 * PV.h * 2 * 4), tc = document.createElement('canvas'); tc.width = PV.w * 2; tc.height = PV.h * 2; const tx = tc.getContext('2d'), img = tx.createImageData(PV.w * 2, PV.h * 2);
+  for (const k of PKINDS) {
+    const key = k + ':low'; if (!MODELS[key]) { MODELS[key] = buildPlayer(k, 'low'); yield; }
+    const m = MODELS[key], P = PLANES[k], strip = document.createElement('canvas'); strip.width = PV.w * PV.n; strip.height = PV.h; const sx = strip.getContext('2d');
+    const d = Math.max(P.span, P.len) * 1.28 + 2;
+    for (let f = 0; f < PV.n; f++) {
+      const parent = m.root.parent, vis = m.root.visible, p0 = m.root.position.clone(), q0 = m.root.quaternion.clone(); pvs.add(m.root); m.root.visible = true; m.root.position.set(0, 0, 0); m.root.quaternion.identity();
+      const spr = [], lg = []; m.root.traverse(o => { if (o.isSprite) { spr.push([o, o.visible]); o.visible = false; } });
+      for (const l of m.legs) { lg.push([l, l.obj.visible, l.obj.quaternion.clone()]); l.obj.visible = true; if (!l.fixed) l.obj.quaternion.identity(); }
+      const a = f / PV.n * Math.PI * 2 + .6; pc.position.set(Math.sin(a) * d, d * .3 - P.gearH * .2, Math.cos(a) * d); pc.lookAt(0, -P.gearH * .35, 0);
+      const tm = R.toneMapping, te = R.toneMappingExposure, cc = R.getClearColor(new T.Color()), ca = R.getClearAlpha(), env = pvs.environment;
+      pvs.environment = scene.environment; R.toneMapping = T.ACESFilmicToneMapping; R.toneMappingExposure = 1; R.setClearColor(0x000000, 0);
+      R.setRenderTarget(rt); R.clear(); R.render(pvs, pc); R.readRenderTargetPixels(rt, 0, 0, PV.w * 2, PV.h * 2, px); R.setRenderTarget(null);
+      R.toneMapping = tm; R.toneMappingExposure = te; R.setClearColor(cc, ca); pvs.environment = env;
+      const W2 = PV.w * 2, H2 = PV.h * 2; for (let y = 0; y < H2; y++) img.data.set(px.subarray((H2 - 1 - y) * W2 * 4, (H2 - y) * W2 * 4), y * W2 * 4);
+      tx.putImageData(img, 0, 0); sx.drawImage(tc, f * PV.w, 0, PV.w, PV.h);
+      for (const [o, v] of spr) o.visible = v; for (const [l, v, q] of lg) { l.obj.visible = v; l.obj.quaternion.copy(q); }
+      parent.add(m.root); m.root.visible = vis; m.root.position.copy(p0); m.root.quaternion.copy(q0);
+      if (f % 4 === 3) yield;
+    }
+    PV.strips[k] = strip; yield;
+  }
+  rt.dispose(); PV.done = true;
+}
+function previewTick(dt) {
+  if (state !== 'menu') return;
+  if (!PV.done) { if (!PV.job) PV.job = previewJob(); const t0 = performance.now(); while (performance.now() - t0 < 12) { if (PV.job.next().done) break; } }
+  PV.t += dt; if (PV.t < .085) return; PV.t = 0; PV.f = (PV.f + 1) % PV.n;
+  document.querySelectorAll('#planes button').forEach(b => { const st = PV.strips[b.dataset.p]; if (!st) return; const c = b.firstChild.getContext('2d'), f = b.dataset.p === planeKind ? PV.f : 0; if (b._f === f) return; b._f = f; c.clearRect(0, 0, PV.w, PV.h); c.drawImage(st, f * PV.w, 0, PV.w, PV.h, 0, 0, PV.w, PV.h); });
+}
+// test hook: all five planes side by side on the apron
+window.__lmk = () => Object.fromEntries(LMK.map(l => [l.n, [Math.round(l.x), Math.round(l.z)]]));
+window.__models = () => Object.fromEntries(Object.entries(MODELS).map(([k, m]) => [k, m.tris]));
+window.__lineup = () => {
+  window.__lineupOn = true; const ks = PKINDS.slice().reverse(); let z = -620, out = {};
+  for (const k of ks) {
+    const m = getModel(k), P = PLANES[k]; z += P.span / 2 + 8; m.root.visible = true; m.root.position.set(395, GROUND + P.gearH, z); m.root.rotation.set(0, Math.PI / 2, 0); m.root.quaternion.setFromEuler(m.root.rotation);
+    for (const l of m.legs) { l.obj.visible = true; if (!l.fixed) l.obj.quaternion.identity(); }
+    S.gearT = 1; S.gearDown = true; out[k] = z; z += P.span / 2 + 8;
+  }
+  return out;
+};
 
 /* ---------- autopilot (test hook: window.__autopilot = true) ---------- */
 let apI = 0;
@@ -2175,7 +2537,7 @@ function applyProj() {
     cam.setViewOffset(W, F, 0, Hh - 2 * c, W, Hh);
     const want = W > Hh ? 55 : 68; cam.fov = 2 * Math.atan((F / Hh) * Math.tan(want * DEG / 2) * (2 * c / Hh < 1 ? 2 * c / Hh : 1)) / DEG;
     cam.fov = clamp(cam.fov, 30, 110); cam.near = .5;
-  } else { cam.clearViewOffset(); cam.fov = W > Hh ? 55 : 72; cam.near = state === 'menu' ? 3 : camMode === 2 ? 6 : K === PLANES.air ? 5 : 2; }
+  } else { cam.clearViewOffset(); cam.fov = W > Hh ? 55 : 72; cam.near = state === 'menu' ? 3 : camMode === 2 ? 6 : K.near; }
   cam.updateProjectionMatrix();
 }
 function updateCamera(dt) {
@@ -2369,7 +2731,8 @@ function layoutPanel() {
 }
 function gPos(i) { const c = PL.rows === 1 ? i : i % 3, rw = PL.rows === 1 ? 0 : Math.floor(i / 3); return [PL.x0 + c * (PL.g + 8) + (PL.g + 8) / 2, PL.top + 4 + rw * (PL.g + 8) + PL.g / 2]; }
 function dial(c, x, y, r, lab) {
-  c.beginPath(); c.arc(x, y, r, 0, 7); c.fillStyle = '#07080a'; c.fill(); c.lineWidth = r * .1; c.strokeStyle = '#3d424a'; c.stroke();
+  if (K.glass) { c.fillStyle = '#1a1d22'; c.fillRect(x - r * 1.12, y - r * 1.12, r * 2.24, r * 2.24); c.fillStyle = '#05070a'; c.fillRect(x - r * 1.04, y - r * 1.04, r * 2.08, r * 2.08); c.strokeStyle = '#2b4a5e'; c.lineWidth = 1; c.strokeRect(x - r * 1.04, y - r * 1.04, r * 2.08, r * 2.08); }
+  c.beginPath(); c.arc(x, y, r, 0, 7); c.fillStyle = K.glass ? '#0a0e14' : '#07080a'; c.fill(); c.lineWidth = r * .1; c.strokeStyle = K.glass ? '#1d3242' : '#3d424a'; c.stroke();
   c.lineWidth = 1; c.strokeStyle = '#000'; c.beginPath(); c.arc(x, y, r * 1.05, 0, 7); c.stroke();
   if (lab) { c.fillStyle = '#9aa3ad'; c.font = `700 ${Math.max(9, r * .17)}px Rajdhani,sans-serif`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(lab, x, y + r * .3); }
 }
@@ -2389,7 +2752,7 @@ function drawPanel() {
   gr.addColorStop(0, '#30353c'); gr.addColorStop(.05, '#1d2025'); gr.addColorStop(1, '#0d0f12');
   c.fillStyle = gr; c.beginPath(); c.moveTo(0, pt + 16); c.quadraticCurveTo(W / 2, pt - 16, W, pt + 16); c.lineTo(W, Hh); c.lineTo(0, Hh); c.closePath(); c.fill();
   c.strokeStyle = '#d4af3766'; c.lineWidth = 2; c.beginPath(); c.moveTo(0, pt + 16); c.quadraticCurveTo(W / 2, pt - 16, W, pt + 16); c.stroke();
-  const maxK = K === PLANES.air ? 400 : 180;
+  const maxK = K.maxK;
   // 1 airspeed
   let [x, y] = gPos(0); dial(c, x, y, r, 'KNOTS');
   const aK = v => -Math.PI / 2 + clamp(v / maxK, 0, 1) * Math.PI * 1.75;
@@ -2417,7 +2780,7 @@ function drawPanel() {
   c.fillStyle = '#000'; c.fillRect(x - r * .42, y + r * .52, r * .84, r * .28); c.fillStyle = '#ffe9a8'; c.font = `700 ${r * .24}px Rajdhani,sans-serif`; c.fillText(Math.round(A), x, y + r * .67);
   // 4 vertical speed
   [x, y] = gPos(3); dial(c, x, y, r, 'V/S ×1000');
-  const vm = K === PLANES.air ? 4000 : 2000, aV = v => Math.PI + clamp(v / vm, -1, 1) * Math.PI * .85;
+  const vm = K.vsi, aV = v => Math.PI + clamp(v / vm, -1, 1) * Math.PI * .85;
   ticks(c, x, y, r, aV(-vm), aV(vm), 16, 4, i => String(Math.abs((i - 8) / 8 * vm / 1000)));
   needle(c, x, y, r, aV(vsf), .82, r * .06, '#fff');
   // 5 heading
@@ -2515,11 +2878,11 @@ function updateHud(dt) {
 /* ---------- engine sound update ---------- */
 function audioUpdate() {
   if (!AC) return;
-  const flying = state === 'fly' || state === 'menu' || state === 'done', V = kts(), air = K === PLANES.air;
+  const flying = state === 'fly' || state === 'menu' || state === 'done', V = kts(), air = K.jet;
   const n1 = state === 'menu' ? .1 : S.n1, on = flying && state !== 'crash';
   setP(engN.gain, on && air ? .1 + n1 * .35 : 0); setP(engNF.frequency, 250 + n1 * 1800);
   setP(engWG.gain, on && air ? .008 + n1 * .03 : 0); setP(engW.frequency, 700 + n1 * 2600, .3);
-  setP(propG.gain, on && !air ? .06 + n1 * .14 : 0); setP(propO.frequency, 28 + n1 * 72, .2); setP(propO2.frequency, 56 + n1 * 144, .2); setP(propF.frequency, 300 + n1 * 1400);
+  setP(propG.gain, on && !air ? (K.turbo ? .05 : .06) + n1 * (K.turbo ? .1 : .14) : 0); if (K.turbo) { setP(engWG.gain, on ? .006 + n1 * .02 : 0); setP(engW.frequency, 900 + n1 * 2400, .3); } setP(propO.frequency, 28 + n1 * 72, .2); setP(propO2.frequency, 56 + n1 * 144, .2); setP(propF.frequency, 300 + n1 * 1400);
   setP(windG.gain, state === 'fly' ? Math.min(.25, (V / 300) ** 2 * .35) : 0); setP(windF.frequency, 300 + V * 6);
   setP(stallG.gain, state === 'fly' && S.stall && time % .5 < .32 ? .06 : 0, .01);
   setP(musG.gain, musicOn ? (state === 'fly' ? .1 : .3) : 0, .5);
@@ -2539,7 +2902,8 @@ function step(dt) {
   const inv = invertPitch ? -1 : 1;
   IN.pitch = clamp(kp * inv - stickCurve(ty) * inv + (tiltOn ? tiltY : 0), -1, 1);
   IN.praw = clamp(kp * inv - ty * inv + (tiltOn ? tiltY : 0), -1, 1);
-  IN.roll = clamp(kr + stickCurve(tx) + (tiltOn ? tiltX : 0), -1, 1); IN.yaw = ky;
+  const dzr = .1 * Math.min(1, Math.abs(ty)), rx = Math.sign(tx) * Math.max(0, Math.abs(tx) - dzr) / (1 - dzr);   // a strong pull with a slightly sideways thumb does not bank the plane
+  IN.roll = clamp(kr + stickCurve(rx) + (tiltOn ? tiltX : 0), -1, 1); IN.yaw = ky;
   if (thrGoal !== null) { if (kp || keys.ShiftLeft || keys.ControlLeft) thrGoal = null; else { const d = thrGoal - S.thr; setThr(Math.abs(d) < .02 ? thrGoal : S.thr + clamp(d, -dt * 1.6, dt * 1.6)); if (S.thr === thrGoal) thrGoal = null; } }
   if (keys.ShiftLeft || keys.ShiftRight || keys.Equal || keys.NumpadAdd || keys.PageUp) { thrGoal = null; S.thr = clamp(S.thr + dt * .5, 0, 1); }
   if (keys.ControlLeft || keys.ControlRight || keys.Minus || keys.NumpadSubtract || keys.PageDown) S.thr = clamp(S.thr - dt * .5, 0, 1);
@@ -2559,14 +2923,11 @@ function step(dt) {
   const sc = innerHeight * PR / 2 / Math.tan(cam.fov * DEG / 2); smoke.mat.uniforms.scale.value = sc; fire.mat.uniforms.scale.value = sc;
   // plane visuals
   const m = MD, root = m.root;
-  if (state !== 'crash') { root.position.copy(S.pos); root.quaternion.copy(S.quat); }
+  if (window.__lineupOn) {} else if (state !== 'crash') { root.position.copy(S.pos); root.quaternion.copy(S.quat); }
   else if (crashPose) { const u = 1 - Math.exp(-dt * 6); root.position.x = S.pos.x; root.position.z = S.pos.z; root.position.y = lerp(root.position.y, crashPose.y, u); root.quaternion.slerp(crashPose.q, u); }
   m.gearShown = S.gearT > .01;
-  m.gear.visible = m.gearShown && camMode !== 1; m.gear.scale.y = Math.max(.01, S.gearT); m.gear.position.y = 0;
-  for (const f of m.flaps) f.rotation.x = S.flapPos * (K === PLANES.air ? 10 : 12) * DEG;
-  if (m.prop) { const rpm = state === 'crash' ? 0 : (.15 + S.n1 * .85); m.prop.rotation.z += dt * rpm * 90; m.prop.visible = camMode !== 1 && rpm < .2; m.disc.material.opacity = state === 'crash' ? 0 : clamp(rpm * .5, .08, .3); m.disc.visible = rpm >= .2 && camMode !== 1; }
-  const blink = time % 1.2 < .08, bcn = time % 1 < .1;
-  m.strobe.forEach(s => s.visible = blink && state === 'fly'); m.nav.b.visible = bcn; m.land.visible = tod !== 'day' && (state === 'fly' || state === 'menu') && camMode !== 1;
+  animatePlane(m, dt, state === 'fly' ? IN : { pitch: 0, roll: 0, yaw: 0 });
+  exhaustHaze();
   beacon.rotation.y += dt * 2.4;
   sock.userData.pv.rotation.set(0, 0, -.12 + Math.sin(time * 2.3) * .05 + Math.sin(time * 5.1) * .02);
   // PAPI sprites for the camera view
@@ -2581,7 +2942,7 @@ function step(dt) {
   sky.position.copy(cam.position); stars.position.copy(cam.position);
   cityUpdate(S.pos.x, S.pos.z, S.agl || 0);
   water.position.set(Math.round(cam.position.x / 100) * 100, 0, Math.round(cam.position.z / 100) * 100);
-  updateHud(dt); drawLabels(dt);
+  updateHud(dt); drawLabels(dt); previewTick(dt);
   audioUpdate();
   // adaptive resolution
   if (state === 'fly') {
@@ -2604,7 +2965,7 @@ function setupGfx() {
   const sm = q.shadow; if (sunL.shadow.mapSize.x !== sm) { sunL.shadow.mapSize.set(sm, sm); if (sunL.shadow.map) { sunL.shadow.map.dispose(); sunL.shadow.map = null; } }
   for (const s of document.querySelectorAll('.gfxT')) s.textContent = 'Graphics: ' + (GFX === 'high' ? 'HIGH' : 'LOW');
 }
-function setGfx(q, auto) { GFX = q; setupGfx(); try { saveSet(); } catch (e) {} if (auto) flash('Graphics: LOW (tez chalne ke liye)'); }
+function setGfx(q, auto) { GFX = q; setupGfx(); if (MD && MD.lod !== (q === 'high' ? 'high' : 'low')) { const v = MD.root.visible; usePlane(planeKind); MD.root.visible = v || state !== 'menu'; } try { saveSet(); } catch (e) {} if (auto) flash('Graphics: LOW (tez chalne ke liye)'); }
 function renderFrame() {
   skyMat.uniforms.uT.value = time;
   if (rtRefl && cam.position.y > 0) {
@@ -2623,13 +2984,12 @@ window.__state = () => { axes(); return { speed: Math.round(kts()), alt: Math.ro
 window.__city = () => ({ tiles: TILES.size, loading: tilesLoading, built: [...TILES.values()].filter(t => t.tier).length, t2: [...TILES.values()].filter(t => t.tier === 2).length, tris: cityStat.tris, blocks: BLOCKS.length, job: !!buildJob });
 window.__dbgH = (x, z) => [H(x, z), meshH(x, z), seaAt(gX(x, z), gZ(x, z)), gX(x, z), gZ(x, z), MSK.fine.w, MSK.fine.a.reduce((a, b) => a + (b > 127), 0)];
 window.__top = (...a) => { window.__topCam = a; };
-window.__game = { place: (x, y, z, hdgDeg) => { placeAir(x, GROUND + y, z, hdgDeg * DEG, K.vs * 1.7, 0, 0, false); camInit = true; }, gfx: q => setGfx(q), post: () => ({ enabled: POST.enabled, gfx: GFX, w: POST.w, h: POST.h, msaa: POST.msaa, refl: !!rtRefl }), info: () => ({ calls: R.info.render.calls, triangles: R.info.render.triangles, geometries: R.info.memory.geometries, textures: R.info.memory.textures }), start: (m, o = {}) => { if (o.plane) planeKind = o.plane; if (o.tod) tod = o.tod; startMission(m); }, cam: i => { camMode = i; updCamBtn(); camInit = true; }, menu: () => toMenu() };
+window.__game = { place: (x, y, z, hdgDeg) => { placeAir(x, GROUND + y, z, hdgDeg * DEG, K.vs * 1.7, 0, 0, false); camInit = true; }, gfx: q => setGfx(q), post: () => ({ enabled: POST.enabled, gfx: GFX, w: POST.w, h: POST.h, msaa: POST.msaa, refl: !!rtRefl }), info: () => ({ calls: R.info.render.calls, triangles: R.info.render.triangles, geometries: R.info.memory.geometries, textures: R.info.memory.textures }), start: (m, o = {}) => { if (o.plane) usePlane(o.plane); if (o.tod) tod = o.tod; startMission(m); }, cam: i => { camMode = i; updCamBtn(); camInit = true; }, menu: () => toMenu() };
 
 function start() {
   if (location.protocol === 'file:') $('dl').classList.add('hide');
   window.claude?.hot?.snapshot?.(() => ({}));
-  resize(); placeOnRunway(); applyTod(); renderMenu(); updCamBtn();
-  for (const k in MODELS) MODELS[k].root.visible = k === planeKind;
+  usePlane(planeKind); resize(); placeOnRunway(); applyTod(); renderMenu(); updCamBtn();
   $('load').classList.add('hide');
   let last = performance.now();
   const frame = now => { requestAnimationFrame(frame); const dt = Math.min(.1, (now - last) / 1000) * (window.__speed || 1); last = now; step(dt); renderFrame(); window.__frames++; };

@@ -1,5 +1,63 @@
 # Mushtari Flight Simulator (Mushtari Games)
 
+## v1.3: Karachi map and five planes
+
+- **Karachi**: the world is now the real city, built from OpenStreetMap data (© OpenStreetMap contributors, ODbL). It includes
+  the coastline and the Arabian Sea, Manora, Keamari and the harbour, the creeks, and the Lyari and Malir river beds. The roads
+  are drawn as a map texture that glows at night. About 112,000 building footprints are extruded to their mapped or estimated
+  heights, with the v1.2 facade and roof detail. There are also parks, trees and mosques with domes.
+- **Streaming**:
+  - The 1 km data tiles (`kdata/t/*.js`) load around the plane.
+  - Near tiles are fully detailed and mid tiles are plain blocks. Far away, 100 m low blocks (`kdata/blocks.js`) fade into the haze.
+  - LOW uses smaller radii.
+- **Terrain heights** come from open SRTM-derived terrain tiles (Mapzen / Tilezen "terrarium" tiles on AWS Open Data), downsampled
+  to 200 m (`kdata/dem.js`).
+- **Ground and sea**: the coast outside the OSM sea polygons comes from Natural Earth 10m land (public domain). Day and night map
+  textures and sea masks are pre-rendered images in `kdata/maptex.js`.
+- **Jinnah International Airport** is at its real place and heading. Main runway 07R/25L (OSM way 7930084, about 3.4 km) and the
+  parallel 07L/25R are both included. The game frame is turned so that the runway runs along z; the HUD, map and compass show the
+  true heading.
+- **Labels**: area names, major roads and landmarks float over the city when you are near them (`kdata/labels.js`, names from
+  OSM).
+- **Landmarks** (simplified original models, exteriors only): Mazar-e-Quaid, Frere Hall, Teen Talwar, Port Grand, Do Darya,
+  Sea View, Clifton Beach and Manora lighthouse.
+- **Full map (NAQSHA)**:
+  - Open it by tapping the minimap or pressing M.
+  - The map is north-up and shows the plane. Drag or pinch to move and zoom, or use the + / - buttons.
+  - Tap anywhere, or pick a landmark from the list, to set a destination. A guidance marker and the distance then show in the
+    HUD. The OSM credit is on the map screen.
+- **Missions**:
+  1. Takeoff.
+  2. Karachi ke Nishan: Mazar-e-Quaid, Frere Hall and Sea View, then land.
+  3. Landing on 07R.
+  4. Karachi Rings: Mazar-e-Quaid, Clifton, Sea View, Port Grand, then back to Jinnah and land.
+  5. Karachi Sair: free flight from Jinnah. Fly anywhere and land back, with stars for landmarks seen and for the landing.
+- **Five planes** (generic types, invented names, MUSHTARI AIR livery in white, green and gold, with an original fin emblem;
+  no maker names or real logos):
+  - **Chiriya**: single-engine high-wing trainer, 11 m span, 4 seats, fixed gear. Twitchy and easy.
+  - **Koel**: twin turboprop regional airliner, high wing, T-tail, 27 m span, 70 seats.
+  - **Baaz**: narrow-body twinjet with sharklets, 36 m span, 180 seats.
+  - **Koonj**: long-haul wide-body twinjet with raked wingtips and six-wheel main bogies, 65 m span, 350 seats.
+  - **Uqaab**: double-deck four-engine super-jumbo, 80 m span, 550 seats. It has a full-length upper deck with two window rows,
+    22 wheels and wingtip fences. It is heavy and slow to respond.
+- **Models** are built in code:
+  - Elliptic-section fuselage with nose and tail cones, and a livery painted in code: cockpit windows, cabin windows, doors and
+    the name.
+  - Airfoil-section wings, belly and flap-track fairings, winglets.
+  - Nacelles with intake lip, fan face, core and exhaust plug; turboprop propellers.
+- **Moving parts**: flaps (with aft travel), slats, ailerons, elevators and rudder follow the controls. The gear legs swing up and
+  down.
+- **Lights**: nav, strobe, beacon, landing and logo lights. Screen-space heat shimmer behind the engines on HIGH.
+- **Triangle counts**: about 8k (trainer) to 20k (super-jumbo) triangles on HIGH, and about half that on LOW.
+- **Flight model per type** (`PLANES`): rotation rate, stall speed (Vr / Vapp), thrust, drag, roll/pitch/yaw rates, inertia,
+  engine spool, flap angle, ceiling and thrust lapse. Air density falls with height. Tail-strike angle, gear height and span
+  come from the model.
+- **Cockpit**: each type has its own eye point. The jets and the turboprop get glass screens; the trainer has round gauges. Each
+  type has its own speed and V/S scales.
+- **Picker**: menu cards (name, class, span, seats, engines, difficulty) with turntable previews rendered from the real models.
+  The choice is saved in `mushtariFlightSettings.plane`.
+- The APK build copies `kdata/` (about 15 MB) into the app, so the map works offline.
+
 Original 3D flight simulator in the browser. Fly from a coastal airport: a long runway with markings (centre line,
 threshold bars, touchdown zone, numbers 36/18), taxiways, apron, a glass terminal with jet bridges, a control tower with a
 rotating beacon, hangars, parked planes, fuel trucks, a windsock, runway / taxiway / approach lights and PAPI glide path
@@ -45,6 +103,9 @@ lights. Around it: a city skyline (windows light up at night), the sea, hills, r
 - Test hooks: `window.__frames`, `window.__state()`, `window.__autopilot = true` (takes off / lands by itself).
 
 ## Credits
+
+- Map data © OpenStreetMap contributors, ODbL 1.0 (roads, buildings, land use, names, coastline in the city).
+- Terrain heights: SRTM-derived Terrarium tiles (Mapzen / Tilezen, via AWS Open Data); coastline outside the city: Natural Earth (public domain).
 
 - three.js r128, MIT licence.
 - FastNoiseLite 1.1.1, MIT licence, (c) Jordan Peck and contributors (vendor/FastNoiseLite.js, licence header kept).
