@@ -1,6 +1,6 @@
 # Mushtari Racer
 
-An original night street racer for mushtaritrader.com and the Mushtari Android app. You drive a yellow coupe with black stripes through an endless Karachi avenue at night, weaving through traffic, scraping past cars for near-miss bonuses and firing nitro.
+An original night street racer for mushtaritrader.com and the Mushtari Android app. Ride a yellow/black Mushtari sport bike (default) or drive the yellow coupe through an endless Karachi avenue at night, weaving through traffic, scraping past cars for near-miss bonuses and firing nitro.
 
 Everything is in one file, `index.html`, plus three.js r128 from cdnjs. Open it in any modern browser.
 
@@ -14,13 +14,20 @@ Everything is in one file, `index.html`, plus three.js r128 from cdnjs. Open it 
 | Pause | Pause button (top left) | P or Esc |
 | Sound | Speaker button (top right), or the menu / pause panel | |
 
-The car accelerates by itself (auto-gas).
+The bike or car accelerates by itself (auto-gas).
+
+## Vehicles (menu: SAWARI / VEHICLE)
+
+- **BIKE** (default): our own sport bike design with a rider in a full riding suit and a closed helmet with a dark visor. The bike leans into turns (rider and bike tilt with the steering and the road curve), lifts its front wheel when nitro kicks in, steers more sharply for lane-splitting and has a slightly higher top speed. Passing between two cars at once is a **LANE SPLIT**: that near miss counts double. A crash only makes the bike wobble and slow down; the rider never falls. Camera: lower and closer, with a little roll in the lean and speed lines on nitro. Its own higher-pitched engine sound with a blip on every gear shift.
+- **CAR**: the original yellow coupe with black stripes.
+
+The choice is remembered on the device.
 
 ## Scoring
 
 - Distance and speed give points continuously.
 - Overtake a car: +100.
-- Near miss, passing very close at speed: +300 x combo, and the nitro meter refills a little.
+- Near miss, passing very close at speed: +300 x combo, and the nitro meter refills a little. On the bike, a lane split between two cars counts double.
 - Crashing ("TAKKAR!") does not end the run. It slows you down, shakes the camera and resets the combo.
 - The timer starts at 45 s. Every CHECKPOINT gantry gives +30 s. The run ends when time runs out ("WAQT KHATAM").
 - Your best score is saved on the device (localStorage).
@@ -50,9 +57,9 @@ Planar wet-road reflections with roughness streaks, HDR bloom, ACES tone mapping
 
 ## URL options (for testing)
 
-`?theme=rain|dusk|tunnel`, `?q=low|high`, `?test=1` (fixed resolution plus `window.__test` and `window.__state()` hooks for automated screenshots).
+`?v=bike|car`, `?theme=rain|dusk|tunnel`, `?q=low|high`, `?test=1` (fixed resolution plus `window.__test` and `window.__state()` hooks for automated screenshots).
 
 ## Credits
 
 - three.js r128, MIT licence (https://threejs.org).
-- Everything else is original and procedural: the car design, city, signs, textures, shaders, music and sound effects (made live with WebAudio). There are no third-party assets, brands or real car designs. No pedestrians, no weapons and no police.
+- Everything else is original and procedural: the bike, rider and car designs, city, signs, textures, shaders, music and sound effects (made live with WebAudio). There are no third-party assets, brands or real vehicle designs. No pedestrians, no weapons and no police.
