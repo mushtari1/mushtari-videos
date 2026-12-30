@@ -50,12 +50,18 @@
   },
   {
    "id": "MF020",
-   "status": "todo",
+   "status": "rendered",
    "kind": "case",
    "title": "Copy-paste ka jaal: wallet address ke aakhri 4 harf dekh kar 5 crore dollar gaye (address poisoning, Dec 2025)",
    "idea": "Real documented case: a crypto holder sent about 50 million USDT to a look-alike address that a scammer had planted in his history with a tiny 'test' payment (address poisoning). Explain the trick simply: same first and last characters, copied from history. Sabaq: always check the WHOLE address, use a saved address book, send a small test, never copy from transaction history. Question: 'Aap address kaise check karte ho: poora ya aakhri 4?'",
    "research": "Write ONLY from our own research with 2+ reliable sources (e.g. The Block, CoinDesk, on-chain reports, Dec 2025); amounts as 'taqreeban'. Never use the reference reel's transcript, wording, clips or audio.",
-   "topic_from": "user 2026-12-30 sent reel DhcPMo7BziW (@thedarkmoneyfiles) as a topic/style reference only"
+   "topic_from": "user 2026-12-30 sent reel DhcPMo7BziW (@thedarkmoneyfiles) as a topic/style reference only",
+   "file": "trader/money_files/MF020-address-poisoning.mp4",
+   "script": "auto/money_files/MF020-address-poisoning.json",
+   "duration": 97.2,
+   "sources_checked": true,
+   "gate": "OK 86%",
+   "file_no": 3
   },
   {
    "id": "MF021",

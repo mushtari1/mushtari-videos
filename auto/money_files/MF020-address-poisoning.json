@@ -1,0 +1,200 @@
+{
+ "id": "MF020",
+ "slug": "address-poisoning",
+ "kind": "case",
+ "handle": "@mushtaritrader",
+ "voice": "laksh",
+ "music": "suspense",
+ "music_volume": 0.2,
+ "sfx_volume": 0.3,
+ "voice_speed": 1.0,
+ "series": "مشتری منی فائلز",
+ "title": "کاپی پیسٹ کا جال",
+ "subtitle": "",
+ "part": "فائل نمبر 3",
+ "subs": true,
+ "engine": "cinema_engine",
+ "length": [
+  70,
+  110
+ ],
+ "yt_title": "Copy-Paste Ka Jaal: 5 Crore Dollar Ek Ghalti Mein | Mushtari Money Files #3",
+ "sources": [
+  "The Block, 'Crypto trader loses $50 million in address poisoning attack, offers $1 million bounty for return' (20 Dec 2025)",
+  "Cointelegraph, 'How a single copy-paste mistake cost a user $50M in USDT' (Dec 2025): on-chain analytics (Lookonchain) showed 49,999,950 USDT sent to a look-alike address after a small test transfer to the correct one; the attacker had seeded the victim's history with a spoofed address; funds swapped to DAI and ETH and moved through Tornado Cash",
+  "Also reported by crypto.news, BeInCrypto and Forklog (Dec 2025); a similar case in May 2024 cost one user about $71 million in wrapped bitcoin"
+ ],
+ "fact_notes": "kind case: documented on-chain event, the victim is anonymous (only a wallet). Amount said as 'taqreeban paanch crore dollar' (50 million). No person, no exchange or wallet brand, no logos, no readable addresses in pictures. The exact minutes between the test and the main transfer differ between reports, so none are claimed.",
+ "characters": {},
+ "outro": {
+  "text": "comment میں بتائیں: آپ address کیسے check کرتے ہیں، پورا یا صرف آخری چار؟ مشتری ٹریڈر کو follow کریں۔",
+  "roman": "Comment mein batayein: aap address kaise check karte hain, poora ya sirf aakhri chaar? Mushtari Trader ko follow karein.",
+  "say": "कमेंट में बताएँ: आप एड्रेस कैसे चेक करते हैं, पूरा या सिर्फ़ आख़िरी चार? मुश्तरी ट्रेडर को फ़ॉलो करें।",
+  "hl": [
+   "poora",
+   "aakhri chaar"
+  ],
+  "big1": "مشتری منی فائلز",
+  "big2": "کاپی پیسٹ کا جال",
+  "line": "اگلی فائل جلد",
+  "img_from_scene": 4
+ },
+ "scenes": [
+  {
+   "text": "ایک copy paste، اور تقریباً پانچ کروڑ ڈالر غائب! یہ کہانی بیس December دو ہزار پچیس کی ہے۔",
+   "roman": "Ek COPY PASTE, aur taqreeban paanch crore DOLLAR ghaib! Yeh kahani 20 December 2025 ki hai.",
+   "say": "एक कॉपी पेस्ट, और तक़रीबन पाँच करोड़ डॉलर ग़ायब! ये कहानी बीस दिसंबर दो हज़ार पच्चीस की है।",
+   "hl": [
+    "copy paste",
+    "dollar"
+   ],
+   "img": "A computer keyboard in a dark room with the copy and paste keys glowing red, a faint stream of golden digital coins flying away into darkness above it, tense cinematic mood. No people, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "low ominous drone, keyboard click"
+  },
+  {
+   "text": "ایک crypto trader کو اپنے wallet سے تقریباً پانچ کروڑ ڈالر کے USDT دوسرے wallet میں بھیجنے تھے۔",
+   "roman": "Ek crypto TRADER ko apne wallet se taqreeban paanch crore dollar ke USDT doosre WALLET mein bhejne the.",
+   "say": "एक क्रिप्टो ट्रेडर को अपने वॉलेट से तक़रीबन पाँच करोड़ डॉलर के यू एस डी टी दूसरे वॉलेट में भेजने थे।",
+   "hl": [
+    "trader",
+    "wallet"
+   ],
+   "img": "A dark modern trading desk at night with two monitors showing abstract glowing green charts without any words or numbers, a cold cup of coffee beside the keyboard. No people. No logos, no readable text or numbers anywhere.",
+   "move": "right",
+   "fx": "dust",
+   "sfx": "computer hum"
+  },
+  {
+   "text": "اس نے احتیاط کی: پہلے صحیح address پر تھوڑی سی test رقم بھیجی۔ وہ پہنچ گئی۔",
+   "roman": "Us ne ehtiyaat ki: pehle sahi address par thodi si TEST raqam bheji. Woh PAHUNCH gayi.",
+   "say": "उस ने एहतियात की: पहले सही एड्रेस पर थोड़ी सी टेस्ट रक़म भेजी। वो पहुँच गई।",
+   "hl": [
+    "test",
+    "pahunch"
+   ],
+   "img": "A single small glowing green coin travelling along a thin bright line of light between two dark metal boxes in a dark space, calm cinematic light. No people. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft success chime"
+  },
+  {
+   "text": "مگر scammer تاک میں تھا۔ اس نے ایسا جعلی address بنایا جس کے شروع اور آخر کے حروف بالکل ویسے ہی تھے۔",
+   "roman": "Magar SCAMMER taak mein tha. Us ne aisa JAALI address banaya jis ke shuru aur aakhir ke huroof bilkul waise hi the.",
+   "say": "मगर स्कैमर ताक में था। उस ने ऐसा जाली एड्रेस बनाया जिस के शुरू और आख़िर के हुरूफ़ बिल्कुल वैसे ही थे।",
+   "hl": [
+    "scammer",
+    "jaali"
+   ],
+   "img": "Two identical looking golden keys lying side by side on dark velvet, one with a tiny hidden red mark in the middle of its blade, dramatic spotlight. No people. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "suspense hit"
+  },
+  {
+   "text": "پھر اس جعلی address سے ایک ننھی سی رقم بھیج کر اسے trader کی history میں ڈال دیا۔ اسی کو address poisoning کہتے ہیں۔",
+   "roman": "Phir us jaali address se ek nanhi si raqam bhej kar use trader ki HISTORY mein daal diya. Isi ko address POISONING kehte hain.",
+   "say": "फिर उस जाली एड्रेस से एक नन्ही सी रक़म भेज कर उसे ट्रेडर की हिस्ट्री में डाल दिया। इसी को एड्रेस पॉइज़निंग कहते हैं।",
+   "hl": [
+    "history",
+    "poisoning"
+   ],
+   "img": "A single drop of green poison falling from a glass dropper into a clear glass of water on a dark table, the water starting to turn green, macro cinematic. No people, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "water drop, low drone"
+  },
+  {
+   "text": "اب بڑی رقم کی باری آئی۔ trader نے history سے address copy کیا، صرف شروع اور آخر کے حروف دیکھے، اور send دبا دیا۔",
+   "roman": "Ab bari raqam ki baari aayi. Trader ne history se address COPY kiya, sirf shuru aur aakhir ke huroof dekhe, aur SEND daba diya.",
+   "say": "अब बड़ी रक़म की बारी आई। ट्रेडर ने हिस्ट्री से एड्रेस कॉपी किया, सिर्फ़ शुरू और आख़िर के हुरूफ़ देखे, और सेंड दबा दिया।",
+   "hl": [
+    "copy",
+    "send"
+   ],
+   "img": "Extreme close-up of a glowing enter key on a dark keyboard, red light reflecting on it, a sense of a fateful moment, shallow depth of field. No people, no fingers. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "heartbeat, single key press"
+  },
+  {
+   "text": "تقریباً پانچ کروڑ ڈالر سیدھے scammer کے پاس۔ blockchain پر بھیجا ہوا پیسہ واپس نہیں ہوتا۔",
+   "roman": "Taqreeban paanch crore dollar seedhe scammer ke paas. BLOCKCHAIN par bheja hua paisa WAPAS nahi hota.",
+   "say": "तक़रीबन पाँच करोड़ डॉलर सीधे स्कैमर के पास। ब्लॉकचेन पर भेजा हुआ पैसा वापस नहीं होता।",
+   "hl": [
+    "blockchain",
+    "wapas"
+   ],
+   "img": "A long glowing chain of linked metal blocks stretching into darkness, a huge pile of golden coins disappearing at its far end, dramatic cinematic light. No people. No logos, no readable text or numbers anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "deep impact, whoosh"
+  },
+  {
+   "text": "scammer نے پیسہ فوراً دوسرے coins میں بدلا اور mixer سے گزار دیا، تاکہ نشان مٹ جائیں۔",
+   "roman": "Scammer ne paisa foran doosre coins mein badla aur MIXER se guzaar diya, taake NISHAAN mit jayein.",
+   "say": "स्कैमर ने पैसा फ़ौरन दूसरे कॉइन्स में बदला और मिक्सर से गुज़ार दिया, ताकि निशान मिट जाएँ।",
+   "hl": [
+    "mixer",
+    "nishaan"
+   ],
+   "img": "Golden coins swirling into a dark spinning vortex of smoke and light, abstract and ominous, cinematic. No people. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "swirling wind, low drone"
+  },
+  {
+   "text": "trader نے دس لاکھ ڈالر انعام کی پیشکش کی، کہ پیسہ واپس کر دو۔ ایک چھوٹی سی غلطی، اتنی بڑی قیمت۔",
+   "roman": "Trader ne das lakh dollar INAAM ki peshkash ki, ke paisa wapas kar do. Ek chhoti si ghalti, itni bari QEEMAT.",
+   "say": "ट्रेडर ने दस लाख डॉलर इनाम की पेशकश की, कि पैसा वापस कर दो। एक छोटी सी ग़लती, इतनी बड़ी क़ीमत।",
+   "hl": [
+    "inaam",
+    "qeemat"
+   ],
+   "img": "An empty open steel briefcase on a dark table under a single hanging lamp, only dust inside, melancholic cinematic mood. No people. No logos, no readable text or numbers anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "sad low piano note"
+  },
+  {
+   "text": "سبق: ایک، پورا address ملائیں، صرف آخری چار حروف نہیں۔ دو، کبھی history سے address copy نہ کریں۔",
+   "roman": "Sabaq: EK, poora address milayein, sirf aakhri chaar huroof nahi. DO, kabhi HISTORY se address copy na karein.",
+   "say": "सबक़: एक, पूरा एड्रेस मिलाएँ, सिर्फ़ आख़िरी चार हुरूफ़ नहीं। दो, कभी हिस्ट्री से एड्रेस कॉपी न करें।",
+   "hl": [
+    "poora",
+    "history"
+   ],
+   "img": "A magnifying glass resting on a dark desk over a long blurred line of glowing light, a warm lamp beside it, careful inspection mood. No people. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft chime"
+  },
+  {
+   "text": "تین، صحیح address اپنی محفوظ فہرست میں رکھیں، اور بڑی رقم سے پہلے ہر بار نیا test بھیج کر ملائیں۔",
+   "roman": "TEEN, sahi address apni MEHFOOZ fehrist mein rakhein, aur bari raqam se pehle har baar naya test bhej kar milayein.",
+   "say": "तीन, सही एड्रेस अपनी महफ़ूज़ फ़ेहरिस्त में रखें, और बड़ी रक़म से पहले हर बार नया टेस्ट भेज कर मिलाएँ।",
+   "hl": [
+    "teen",
+    "mehfooz"
+   ],
+   "img": "A closed leather notebook with a small steel padlock on it beside a glowing laptop on a dark desk, calm and safe warm light. No people. No logos, no readable text or numbers anywhere.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "lock click"
+  },
+  {
+   "text": "یہ صرف تعلیم کے لیے ہے، سرمایہ کاری کا مشورہ نہیں۔ یاد رکھیں، پیسے کے معاملے میں جلدی سب سے مہنگی پڑتی ہے۔",
+   "roman": "Yeh sirf taleem ke liye hai, sarmaya kaari ka mashwara nahi. Yaad rakhein, paise ke maamle mein JALDI sab se MEHENGI padti hai.",
+   "say": "ये सिर्फ़ तालीम के लिए है, सरमाया कारी का मशवरा नहीं। याद रखें, पैसे के मामले में जल्दी सब से महंगी पड़ती है।",
+   "hl": [
+    "jaldi",
+    "mehengi"
+   ],
+   "img": "An hourglass with glowing golden sand on a dark wooden table, the last grains falling, dramatic side light. No people. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "clock ticking, final hit"
+  }
+ ]
+}
