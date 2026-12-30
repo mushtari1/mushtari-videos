@@ -6150,7 +6150,7 @@ vec3 objectNormal = normalize(vec3(-rzDz, 0.0, 1.0));`)
     C.tScene.value = P.rtScene.texture; C.tBloom.value = bloomOn ? P.rtA.texture : P.black; C.tBloom2.value = k2 ? P.rtC.texture : P.black;
     C.bloomK.value = bloomOn ? (st.night ? 1.0 : 0.55) : 0; C.bloomK2.value = k2;
     C.tRays.value = raysK > 0 ? P.rtR.texture : P.black; C.raysK.value = raysK * 0.3; C.raysCol.value.copy(U.rzSunCol.value);
-    C.vig.value = FX.flags.vignette ? 0.38 : 0; C.grade.value = FX.postGrade === false ? 0 : 1;
+    C.vig.value = FX.flags.vignette ? (innerHeight > innerWidth ? 0.16 : 0.28) : 0; C.grade.value = FX.postGrade === false ? 0 : 1;
     C.fxaa.value = (Q.fxaa || P.aoOn) && FX.flags.fxaa && !P.rtOut ? 1 : 0;
     // motion (speed) blur on HIGH only: radial with speed + horizontal smear from camera yaw rate
     if (Q.mblur && FX.flags.mblur) {
@@ -6824,8 +6824,9 @@ float rn(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f); re
     .replace('#include <map_fragment>', `#include <map_fragment>
       if (rzOn > .5) {   // photo asphalt (Poly Haven CC0) in world units, fresh and worn mixed over large patches
         vec3 a0 = texture2D(rzAD, vRw * .28).rgb, a1 = texture2D(rzAD2, vRw * .2).rgb;
-        float wm = smoothstep(.3, .75, rn(vRw * .018) * .75 + rn(vRw * .11) * .25);
-        diffuseColor.rgb = diffuse * pow(mix(a0, a1, wm), vec3(2.2)) * 1.12;
+        float wm = smoothstep(.3, .75, rn(vRw * .018) * .75 + rn(vRw * .11) * .25) * .6;
+        vec3 a1g = mix(vec3(dot(a1, vec3(.33))), a1, .55);   // worn asphalt: lighter but not tan
+        diffuseColor.rgb = diffuse * pow(mix(a0, a1g, wm), vec3(2.2)) * 1.12;
       }`)
     .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
       if (rzOn > .5) { vec3 nT = texture2D(rzAN, vRw * .28).xyz * 2. - 1.; nT.xy *= .8;
@@ -6835,8 +6836,11 @@ float rn(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f); re
       if (rzOn > .5 && rzOrm > .5) roughnessFactor = .55 + .45 * texture2D(rzAO, vRw * .28).g;
       { vec2 q = vRw; float big = rn(q * .045), pat = rn(floor(q * .22) + 3.1), pot = rn(q * .8 + 7.);
         // rectangular repair patches (darker, smoother), rare potholes, dusty edges
-        float rpatch = step(.83, pat) * step(.45, big);
-        diffuseColor.rgb *= mix(1., .72, rpatch);
+        float pb = rn(q * .16 + 3.1) * .8 + rn(q * .9) * .2;   // irregular tar-seal repairs (no hard squares)
+        float rpatch = smoothstep(.74, .78, pb) * step(.5, big);
+        diffuseColor.rgb *= mix(1., .82, rpatch); roughnessFactor = mix(roughnessFactor, .7, rpatch);
+        float oil = smoothstep(.8, .9, rn(q * 1.3 + 17.)) * smoothstep(.55, .75, rn(q * .09 + 4.));   // oil drips
+        diffuseColor.rgb *= 1. - .35 * oil; roughnessFactor = mix(roughnessFactor, .35, oil * .8);
         float ph = smoothstep(.86, .93, pot) * step(.62, big);
         diffuseColor.rgb *= 1. - .55 * ph; roughnessFactor = mix(roughnessFactor, .55, ph * .7);
         diffuseColor.rgb *= .88 + .2 * rn(q * .12);
@@ -6864,6 +6868,18 @@ matWalk.onBeforeCompile = sh => {
 matWalk.customProgramCacheKey = () => 'walkRZ';
 const matMark = new T.MeshStandardMaterial({ map: wornTex, vertexColors: true, roughness: .55, metalness: 0, envMapIntensity: .7, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 });
 const matCurb = new T.MeshStandardMaterial({ map: curbTex, roughness: .7, metalness: 0, polygonOffset: true, polygonOffsetFactor: -3, polygonOffsetUnits: -3 });
+// worn lane paint and grimy kerbs (world-space noise, no extra textures)
+for (const [m, key, code] of [[matMark, 'markW', 'float w_ = rh2(floor(vRw2 * 3.)) * .35 + vn2(vRw2 * .7) * .65; diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.09, .09, .095), smoothstep(.55, .85, w_) * .75); diffuseColor.rgb *= .82 + .18 * vn2(vRw2 * 4.);'],
+                              [matCurb, 'curbW', 'diffuseColor.rgb *= .7 + .3 * vn2(vRw2 * 1.3) ; diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.3, .27, .22), .25 * vn2(vRw2 * .2 + 5.));']]) {
+  m.onBeforeCompile = sh => {
+    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec2 vRw2;').replace('#include <project_vertex>', '#include <project_vertex>\nvRw2 = (modelMatrix * vec4(transformed, 1.)).xz;');
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', `#include <common>
+varying vec2 vRw2; float rh2(vec2 p){ p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
+float vn2(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f); return mix(mix(rh2(i), rh2(i + vec2(1., 0.)), f.x), mix(rh2(i + vec2(0., 1.)), rh2(i + 1.), f.x), f.y); }`)
+      .replace('#include <map_fragment>', '#include <map_fragment>\n' + code);
+  };
+  m.customProgramCacheKey = () => key;
+}
 const matGround = new T.MeshLambertMaterial({ map: dustTex });
 const matSand = new T.MeshLambertMaterial({ map: sandTex });
 const matGrass = new T.MeshLambertMaterial({ map: grassTex, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1 });
@@ -7008,6 +7024,18 @@ matF.onBeforeCompile = sh => {
   sh.fragmentShader = sh.fragmentShader.replace('#include <uv_pars_fragment>', 'vec2 vUv; varying vec2 vTl; varying vec2 vUvR; varying vec3 vWp; varying float vUp;\n' + NOISE_GLSL + '\nvec2 atlasUV(vec2 tl, vec2 r){ vec2 f = fract(r); const float P = .0117; return vec2((tl.x + P + f.x * (1. - 2. * P)) * .25, 1. - (tl.y + P + (1. - f.y) * (1. - 2. * P)) * .25); }')
     .replace('void main() {', 'float vVar, vDk; vec2 rzDN;\nuniform float rzOn; uniform sampler2D rzD1, rzD2, rzN1, rzN2, rzN3;\nvoid main() {\n float vq_ = floor(vTl.x * .25 + .01); vDk = floor(vq_ * .25 + .01); vVar = vq_ - vDk * 4.; rzDN = vec2(0.); vUv = atlasUV(vec2(vTl.x - vq_ * 4., vTl.y), vUvR);')
     .replace('#include <metalnessmap_fragment>', `#include <metalnessmap_fragment>
+      if (vUp < .5 && metalnessFactor >= .45 && !(metalnessFactor < .49 && roughnessFactor < .6)) {   // recessed windows: parallax reveal (side and top jambs seen at an angle) and a soft top shadow
+        vec3 Nw = normalize((vec4(normalize(vNormal), 0.) * viewMatrix).xyz), Tw = vec3(-Nw.z, 0., Nw.x), Vw = normalize(cameraPosition - vWp);
+        vec3 Vt = vec3(dot(Vw, Tw), Vw.y, max(dot(Vw, Nw), .12));
+        vec2 off = -Vt.xy / Vt.z * .2 / vec2(12.8, 12.4);
+        vec2 tl_ = vec2(vTl.x - floor(vTl.x * .25 + .01) * 4., vTl.y);
+        vec2 uv2 = atlasUV(tl_, vUvR + off);
+        float m2 = texture2D(metalnessMap, uv2).b, mUp = texture2D(metalnessMap, atlasUV(tl_, vUvR + vec2(0., .02))).b;
+        if (m2 < .45) {   // the ray hits the jamb before the glass: show shaded plaster
+          vec3 wc = mapTexelToLinear(texture2D(map, uv2)).rgb * vColor.rgb * diffuse;
+          diffuseColor.rgb = wc * (.45 + .25 * clamp(Vt.y * -2. + .5, 0., 1.)); metalnessFactor = 0.; roughnessFactor = .9;
+        } else if (mUp < .45) { diffuseColor.rgb *= .7; roughnessFactor = min(1., roughnessFactor + .15); }
+      }
       if (metalnessFactor < .45 && vUp < .5) {   // plaster weathering: grime at the foot, rain streaks, sun-faded patches (not on glass)
         float s = vUvR.x * 12.8, y = vWp.y, sd = floor(vWp.x * .05) * 7.1 + floor(vWp.z * .05) * 3.7;
         float grime = 1. - .34 * (1. - smoothstep(0., 2.4, y));
@@ -7066,12 +7094,12 @@ function groundMat(map) {
           diffuseColor.rgb *= 1. + rp * .05 * sandy;
           float h = vWp3.y + .55, sw = .05 + .18 * (.5 + .5 * sin(gT * .5 + vWxz.x * .013 + vWxz.y * .009));
           gWet = (1. - smoothstep(sw, sw + .25, h)) * sandy;
-          diffuseColor.rgb *= 1. - gWet * .45; diffuseColor.rgb *= mix(vec3(1.), vec3(.9, .95, 1.02), gWet);
+          diffuseColor.rgb *= 1. - gWet * .5; diffuseColor.rgb *= mix(vec3(1.), vec3(.86, .84, .82), gWet);
           float fl = smoothstep(.045, 0., abs(h - sw)) * smoothstep(.35, .7, texture2D(detMap, vWxz / 2.5 + vec2(gT * .03, 0.)).r + .25);
           diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.92, .93, .9), fl * sandy * .8);
         }`)
       .replace('#include <fog_fragment>', `#ifdef USE_FOG
-        if (gWet > .01) { vec3 V_ = normalize(cameraPosition - vWp3); float fr_ = .04 + .96 * pow(1. - max(V_.y, 0.), 5.); gl_FragColor.rgb = mix(gl_FragColor.rgb, fogColor * 1.08, clamp(fr_ * gWet * .85, 0., .8)); }
+        if (gWet > .01) { vec3 V_ = normalize(cameraPosition - vWp3); float fr_ = .04 + .96 * pow(1. - max(V_.y, 0.), 5.); gl_FragColor.rgb = mix(gl_FragColor.rgb, fogColor * .95, clamp(fr_ * gWet * .6, 0., .38)); }
         #endif
         #include <fog_fragment>`);
   };
@@ -8480,12 +8508,12 @@ function buildBuildingF(fb, gp, b, tile, high, near) {
         const ux2 = vx / WL, uz2 = vz / WL, nx2 = uz2, nz2 = -ux2, an2 = Math.atan2(nx2, nz2), slots = Math.floor(WL / 3.2);
         for (let f = 1; f < floors; f++) for (let q = 0; q < slots; q++) {
           const hq = hsh(w * 131 + f * 17 + q, Math.round(cx * 5 + cz)); const t2 = (q + .5) / slots, px = wx + ux2 * WL * t2, pz = wz + uz2 * WL * t2;
-          if (hq < .075) { gp.add(BOX, M4(px + nx2 * .2, f * 3.1 + .55, pz + nz2 * .2, .84, .56, .34, an2), L3(hq < .05 ? '#cfcfc8' : '#e4e2dc'), PW); gp.add(BOX, M4(px + nx2 * .375, f * 3.1 + .55, pz + nz2 * .375, .5, .42, .02, an2), L3('#55575a'), PW); tile.det += 2; }
+          if (hq < .14) { gp.add(BOX, M4(px + nx2 * .2 + ux2 * (hq - .07) * 9, f * 3.1 + .55, pz + nz2 * .2 + uz2 * (hq - .07) * 9, .84, .56, .34, an2), L3(hq < .05 ? '#cfcfc8' : hq < .1 ? '#e4e2dc' : '#b9b8b0'), PW); gp.add(BOX, M4(px + nx2 * .375, f * 3.1 + .55, pz + nz2 * .375, .5, .42, .02, an2), L3('#55575a'), PW); tile.det += 2; }
           else if (bal && (w === li || st.bal && WL > 8) && hq > (st.bal ? .35 : .5) && q % 2 === 0) { const bw = Math.min(2.6, WL / slots * 1.6); gp.add(BOX, M4(px + nx2 * .48, f * 3.1 - .04, pz + nz2 * .48, bw, .14, .96, an2), tint(col, .82), PW); gp.add(BOX, M4(px + nx2 * .93, f * 3.1 + .45, pz + nz2 * .93, bw, .92, .05, an2), r < .7 ? L3('#3a3a3c') : tint(col, .7), PW); tile.det += 2; }
         }
       }
     }
-    if (b.cls !== 4 && b.cls !== 8 && H > 5 && H < 40 && (r < .45 || st.flats) && near) {
+    if (b.cls !== 4 && b.cls !== 8 && H > 5 && H < 40 && (r < .8 || st.flats) && near) {
       const tc = r < .3 ? L3('#1e1f22') : L3('#3a5aa0'), tx = cx + (r - .2) * 3, tz = cz + (r - .25) * 4;
       if (inRingF(tx, tz, p)) { gp.add(CYL6, M4(tx, H + .8, tz, .9, 1.6, .9), tc, PW); gp.add(CYL6, M4(tx, H + 1.65, tz, .5, .12, .5), tint(tc, 1.4), PW); }
       if (st.flats && lng > 14) { const t2x = cx - (r - .2) * 3 - 3.2, t2z = cz - (r - .25) * 4 + 1.5; if (inRingF(t2x, t2z, p)) { gp.add(CYL6, M4(t2x, H + .8, t2z, .9, 1.6, .9), tc, PW); gp.add(CYL6, M4(t2x, H + 1.65, t2z, .5, .12, .5), tint(tc, 1.4), PW); } }
@@ -15128,6 +15156,7 @@ function start(data) {
   let last = performance.now();
   const frame = now => {
     requestAnimationFrame(frame); window.__frames = (window.__frames || 0) + 1;
+    if (window.__rec) { last = now; return; }   // test hook: frame-by-frame recording drives step/render itself (window.__recStep)
     if (FM.open) { last = now; return; }   // paused while the full map is open
     const dt = Math.min(.05, (now - last) / 1000); last = now;
     fpsAcc += dt; fpsN++; if (fpsAcc > 1) { fps = fpsN / fpsAcc; fpsAcc = 0; fpsN = 0;
@@ -15137,6 +15166,7 @@ function start(data) {
     const t0 = performance.now(); step(dt); const t1 = performance.now(); if (window.__camOv) { const o = window.__camOv; cam.position.set(o.p[0], o.p[1], o.p[2]); cam.lookAt(o.l[0], o.l[1], o.l[2]); } renderFrame(); const t2 = performance.now();
     msStep = msStep * .95 + (t1 - t0) * .05; msRender = msRender * .95 + (t2 - t1) * .05;
   };
+  window.__recStep = (dt, n) => { for (let i = 0; i < (n || 1); i++) step(dt); if (window.__camOv) { const o = window.__camOv; cam.position.set(o.p[0], o.p[1], o.p[2]); cam.lookAt(o.l[0], o.l[1], o.l[2]); } renderFrame(); return 1; };
   requestAnimationFrame(frame);
 }
 window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});

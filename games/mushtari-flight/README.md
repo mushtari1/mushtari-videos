@@ -1,5 +1,28 @@
 # Mushtari Flight Simulator (Mushtari Games)
 
+## v1.5: realistic graphics (HIGH)
+
+All new looks are made in code (shaders and canvas textures). No new downloads, no outside textures or models.
+
+- **Sky and light**: physically based sky (Rayleigh, Mie and ozone single scattering, baked on the phone into a small lookup
+  table a few rows per frame), sun position for Karachi in late December by time of day, a real sun disc, a sunset that turns
+  the sky orange and pink, a moon at night. Sun, sky light, haze and cloud colours all come from the same atmosphere.
+- **Haze / aerial perspective**: height fog that is thick in the valleys and thin up high, takes the sun's colour towards the
+  sun and fades blue first. The water uses the same haze.
+- **Clouds**: volumetric-looking cumulus made of lit instanced puffs (one draw call, sorted back to front), with self-shadow, a
+  silver lining against the sun and a darker base; a cloud layer and cirrus streaks in the sky. LOW has fewer puffs.
+- **Water**: sky reflection from the new sky, sun glitter path, shallow shelf colour near the coast, surf foam along the
+  shoreline and white caps.
+- **Terrain**: farmland patchwork (fields with tree lines) in the plains, layered rock, gullies and scree on mountain slopes,
+  a snowline that is lower on north faces and streaked down gullies, rock outcrops through the snow, big ridge normals;
+  close-range grass and dirt detail around Karachi; street-light sparkle in the lit parts of Karachi at night.
+- **Planes**: glossy clear-coated paint with smooth window glass, wing skin with panel seams and rivet lines, landing
+  light beams at dusk and night. The fuselage title "MUSHTARI AIR" now reads correctly on both sides.
+- **Airports**: lighter, weathered grey asphalt with tyre rubber in the touchdown zones (Jinnah and the Pakistan airports); Pakistan
+  airports get a glass terminal facade whose windows light up at dusk and night, a curved roof, jet bridges, a hangar and apron
+  flood-light masts.
+- Android `versionName` 1.5 (`versionCode` 6). The APK is not rebuilt or signed here.
+
 ## v1.4: fly anywhere in Pakistan
 
 - **The whole country** around Karachi, from Gwadar to K2 (lon 60.4 to 78.2, lat 23.2 to 37.4):
@@ -140,4 +163,5 @@ lights. Around it: a city skyline (windows light up at night), the sea, hills, r
 
 - three.js r128, MIT licence.
 - FastNoiseLite 1.1.1, MIT licence, (c) Jordan Peck and contributors (vendor/FastNoiseLite.js, licence header kept).
-- Everything else (planes, airport, city, shaders, sounds) is original and made in code.
+- Everything else (planes, airport, city, shaders, sky, clouds, water, terrain and runway textures, sounds) is original and made
+  in code. v1.5 adds no outside assets.
