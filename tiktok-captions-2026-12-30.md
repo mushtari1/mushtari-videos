@@ -56,3 +56,40 @@ Taaza hara rang, wazan aur tester ke saath 💚
 DM ya WhatsApp: 0325-1556666
 #mushtarigems #gemstone #karachi #pakistan #fyp #foryou
 
+
+
+---
+
+## Nayi videos (subah 8:40 baje bheji gayin)
+
+### Afroz Merchant TikTok
+
+**1. AS008-abbu-seedhe-nahi-the**
+
+Main samajhta tha mere Abbu bohat seedhe hain… unhein kuch pata nahi chalta 💔
+#afrozmerchant #urdu #pakistan #karachi #fyp #foryou #sabaq #urdukahani
+
+**2. DB004-tuta-rishta**
+
+Haspataal ke corridor mein bhai saamne baitha tha… aur hum dono ne munh phair liya 💔
+#afrozmerchant #urdu #pakistan #karachi #fyp #foryou #dobhai #urdukahani
+
+**3. TI002-dost-ka-qarz**
+
+Main ne dost se pachaas hazaar udhaar liye… aur teen saal us ka phone nahi uthaya 💔
+#afrozmerchant #urdu #pakistan #karachi #fyp #foryou #dosti #sabaq
+
+### Mushtari Gems TikTok
+
+**1. GC09-gulabi-peela-do-rang**
+
+Ek taraf gulabi, ek taraf peela! 💗💛
+DM ya WhatsApp: 0325-1556666
+#mushtarigems #gemstone #karachi #pakistan #fyp #foryou
+
+**2. GN002-roz-pehnne-wale**
+
+Roz pehnne ke liye kaun sa pathar theek hai? 💎
+DM ya WhatsApp: 0325-1556666
+#mushtarigems #gemstone #karachi #pakistan #fyp #foryou
+
