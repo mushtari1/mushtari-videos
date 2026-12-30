@@ -46,14 +46,53 @@ The pistol exists only inside these missions and is taken back afterwards. Free 
   a dupatta or chadar that covers the hair at the front, sides and back.
 - Vehicles are generic shapes with no brands or badges: cars, a jeep, a pickup, vans, rickshaws, decorated buses, bikes,
   the plane, the helicopters and boats. The two moored cargo ships are generic too.
+- Road traffic, parked cars, police pickups and the player's car use 12 original 3D models: small hatch, tall hatch,
+  compact sedan, fast sedan, crossover SUV, large SUV, double-cab pickup, dala, minibus, rickshaw, motorbike and police
+  pickup. They were made for this game by script, with invented plates and no real brands, badges or model copies.
+  The W-11 style buses stay drawn in code. Each model has a detailed near version and a simple far version, spinning
+  and steering wheels, and head, tail and siren lights.
+
+## Graphics
+- Quality LOW / MED / HIGH (button on the menu and in game). MED is the default; weak phones start on LOW.
+  - LOW: no shadows or post effects, short car detail range, no grass.
+  - MED: shadows, bloom on neon at night, dusk god rays, light anti-aliasing, grass and bushes in parks.
+  - HIGH: 1024 photo textures with roughness maps, larger shadow maps, more grass, longer detail range.
+- Photo textures (asphalt, worn asphalt, footpath pavers, plaster, stained plaster, brick, sandstone, shutters, concrete,
+  rusty roofs) are placed with world coordinates on roads, footpaths, walls and roofs.
+- Photo sky light (HDRI) by day and at dusk; at night the reflections come from the game's own sky. ACES tone mapping.
+- BARISH / SOOKHA button: monsoon rain with grey sky, wet roads and puddles.
+- Trees and grass move in the wind. Smoke rises at BBQ, karahi and roll stalls. Dust trails behind fast vehicles.
 
 ## Files
 - `index.html` = the game: three.js r128 plus everything drawn in code.
 - `kdata/g.js` = road network and coast.
 - `kdata/people.js` = body meshes.
 - `kdata/t/*.js` = 1945 tiles of 1 km.
-- The Android build must copy `kdata/` (with `t/`) next to `index.html` in the assets.
+- `kdata/rz/*.js` = realism pack data, loaded after the game starts: `v_*.js` vehicle models (glTF), `t_low_*.js` and
+  `t_hi_*.js` photo textures, `h_*_512.js` sky light (HDRI). They are plain scripts with data URLs, so they also work
+  from file:// in the Android app.
+- The Android build must copy `kdata/` (with `t/` and `rz/`) next to `index.html` in the assets.
 - Sound and music are made in the page with Web Audio.
-- No code or assets from other repositories are used.
+- Third-party code and assets: three.js r128 with its GLTFLoader and RGBELoader (MIT licence, © 2010-2021 three.js
+  authors, included in `index.html`). Textures and sky light (HDRI) are from Poly Haven (https://polyhaven.com), CC0 1.0
+  (credits below). Everything else is original.
 - Test hooks: `window.__frames`, `window.__test` (begin, eval, teleport, quality, startMission, skipCutscene,
-  quitMission, enterNearest, exit).
+  quitMission, enterNearest, exit, qlevel, rain).
+
+## Credits: Poly Haven (CC0 1.0, public domain)
+Textures (resized and repacked; plaster and shutter in greyscale):
+- clean_asphalt "Clean Asphalt" by Dimitrios Savva
+- asphalt_02 "Asphalt 02" by Rob Tuytel
+- concrete_pavers "Concrete Pavers" by Amal Kumar
+- brushed_concrete "Brushed Concrete" by Dario Barresi and Dimitrios Savva
+- plaster_grey_04 "Plaster Grey 04" by Rob Tuytel
+- concrete_wall_003 "Concrete Wall 003" by Dimitrios Savva and Rico Cilliers
+- red_brick "Red Brick" by Rob Tuytel
+- sandstone_blocks_08 "Sandstone Blocks 08" by Rob Tuytel
+- painted_metal_shutter "Painted Metal Shutter" by Charlotte Baglioni, Rico Cilliers and Dario Barresi
+- rusty_corrugated_iron "Rusty Corrugated Iron" by Charlotte Baglioni
+
+HDRIs:
+- abandoned_tank_farm_03 (day) by Sergej Majboroda
+- cedar_bridge_sunset_2 (dusk) by Dario Barresi
+- cobblestone_street_night (night) by Greg Zaal and Jenelle van Heerden
