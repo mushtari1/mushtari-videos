@@ -1,0 +1,191 @@
+{
+ "handle": "@mushtarigems",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "GN004",
+ "slug": "bartan-aur-sabun",
+ "length": [
+  55,
+  82
+ ],
+ "series": "پتھر کی نزاکت",
+ "subtitle": "",
+ "title": "برتن، صابن اور کریم",
+ "part": "نزاکت نمبر ۴",
+ "yt_title": "Bartan, Sabun, Cream: Angoothi Kab Utaarein? | Pathar Ki Nazakat #shorts",
+ "note": "Care facts only. No protection, fate, health or money claims. No religious ruling about wuzu: only what water does to the stone. Voice reads the Devanagari 'say' (talaffuz engine).",
+ "sources": [
+  "Warm water, mild soap and a soft brush is safe cleaning for most gems such as diamond, ruby, sapphire (GIA gem care guides)",
+  "Harsh household chemicals such as bleach and chlorine can damage some gems and the metal of the setting; remove jewellery before cleaning and swimming (GIA jewellery care)",
+  "Lotions, soap and cosmetics leave a film that makes gems look dull; rinse and clean regularly (GIA diamond care)",
+  "Pearls, turquoise, coral and opal are porous or delicate: avoid chemicals, soaking and cosmetics; wipe with a soft damp cloth (GIA pearl, turquoise, opal care)",
+  "Emeralds are often treated with oils or resins; avoid hot water, steam and harsh cleaners (GIA emerald care)",
+  "Remove rings for heavy work to avoid knocks and chips (GIA jewellery care)"
+ ],
+ "outro": {
+  "text": "پتھر یا انگوٹھی کے لیے WhatsApp کریں، یا Mushtari Gem Jeweller dot com۔ follow کریں، روز ایک نئی بات۔",
+  "say": "पत्थर या अँगूठी के लिए व्हाट्सऐप करें, या मुश्तरी जेम ज्वेलर डॉट कॉम। फ़ॉलो करें, रोज़ एक नई बात।",
+  "roman": "Pathar ya angoothi ke liye WhatsApp karein, ya Mushtari Gem Jeweller dot com. Follow karein, roz ek nayi baat.",
+  "hl": [
+   "whatsapp",
+   "website",
+   "follow"
+  ],
+  "big1": "پتھر کی نزاکت",
+  "big2": "برتن، صابن اور کریم",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 11
+ },
+ "scenes": [
+  {
+   "text": "برتن دھوتے وقت انگوٹھی پہنی رہتی ہے؟ کچھ پتھروں کے لیے یہ نقصان دہ ہو سکتا ہے۔",
+   "say": "बर्तन धोते वक़्त अँगूठी पहनी रहती है? कुछ पत्थरों के लिए ये नुक़सान देह हो सकता है।",
+   "roman": "Bartan dhote waqt angoothi pehni rehti hai? Kuch pattharon ke liye yeh NUQSAAN deh ho sakta hai.",
+   "hl": [
+    "bartan",
+    "nuqsaan"
+   ],
+   "move": "in",
+   "img": "A silver ring with a deep red ruby gemstone resting on a white ceramic dish beside a kitchen sink with soap bubbles, warm evening kitchen light, macro photograph. No hands, no people, no faces, no text, no logos anywhere.",
+   "sfx": "soft suspense hit"
+  },
+  {
+   "text": "لوگ کہتے ہیں، تیز صابن یا bleach سے پتھر اور چمکتا ہے۔ مگر سچ کیا ہے؟",
+   "say": "लोग कहते हैं, तेज़ साबुन या ब्लीच से पत्थर और चमकता है। मगर सच क्या है?",
+   "roman": "Log kehte hain, tez sabun ya BLEACH se pathar aur chamakta hai. Magar SACH kya hai?",
+   "hl": [
+    "bleach",
+    "sach"
+   ],
+   "move": "out",
+   "img": "A plain white unlabelled plastic cleaning bottle beside a gemstone ring on a dark kitchen counter, moody side light. No hands, no people, no text, no labels, no logos anywhere.",
+   "sfx": "question sting"
+  },
+  {
+   "text": "سچ: bleach اور تیز کیمیکل، کچھ پتھروں اور انگوٹھی کی دھات کو بھی خراب کر سکتے ہیں۔",
+   "say": "सच: ब्लीच और तेज़ केमिकल, कुछ पत्थरों और अँगूठी की धात को भी ख़राब कर सकते हैं।",
+   "roman": "Sach: bleach aur tez CHEMICAL, kuch pattharon aur angoothi ki DHAAT ko bhi kharab kar sakte hain.",
+   "hl": [
+    "chemical",
+    "dhaat"
+   ],
+   "move": "in",
+   "img": "Macro close-up of a gold ring band with a dull stained patch next to a shiny polished part, on dark slate. No hands, no people, no text, no logos anywhere.",
+   "sfx": "low hit"
+  },
+  {
+   "text": "صابن اور کریم، پتھر پر ایک باریک تہہ چھوڑ دیتے ہیں، اور چمک پھیکی پڑ جاتی ہے۔",
+   "say": "साबुन और क्रीम, पत्थर पर एक बारीक तह छोड़ देते हैं, और चमक फीकी पड़ जाती है।",
+   "roman": "Sabun aur CREAM, pathar par ek bareek teh chhod dete hain, aur chamak PHEEKI pad jaati hai.",
+   "hl": [
+    "cream",
+    "pheeki"
+   ],
+   "move": "out",
+   "img": "A cloudy dull white diamond ring beside a small open jar of white hand cream on dark marble, soft light. No hands, no people, no text, no labels, no logos anywhere.",
+   "sfx": "soft whoosh"
+  },
+  {
+   "text": "سب سے نازک ہیں موتی، فیروزہ اور مرجان۔ یہ پانی اور کیمیکل جلدی جذب کرتے ہیں۔",
+   "say": "सब से नाज़ुक हैं मोती, फ़िरोज़ा और मरजान। ये पानी और केमिकल जल्दी जज़्ब करते हैं।",
+   "roman": "Sab se NAAZUK hain moti, feroza aur marjan. Yeh paani aur chemical jaldi JAZB karte hain.",
+   "hl": [
+    "naazuk",
+    "jazb"
+   ],
+   "move": "in",
+   "img": "Three loose gemstones on black velvet: a round creamy white pearl, an opaque sky blue turquoise oval cabochon with fine brown veins, and a smooth red coral bead, soft studio light, macro photograph. No eyes, no symbols, no hands, no people, no text, no logos anywhere.",
+   "sfx": "soft chime"
+  },
+  {
+   "text": "زمرد بھی اکثر تیل سے بھرا ہوتا ہے۔ گرم پانی اور تیز صابن سے اس کا تیل نکل سکتا ہے۔",
+   "say": "ज़मुर्रद भी अक्सर तेल से भरा होता है। गरम पानी और तेज़ साबुन से उस का तेल निकल सकता है।",
+   "roman": "ZAMURRAD bhi aksar tel se bhara hota hai. Garam paani aur tez sabun se us ka TEL nikal sakta hai.",
+   "hl": [
+    "zamurrad",
+    "tel"
+   ],
+   "move": "out",
+   "img": "A rectangular emerald-cut bright green emerald gemstone set in a gold ring on dark slate, deep green glow, faint steam in the background, macro photograph. No hands, no people, no text, no logos anywhere.",
+   "sfx": "steam hiss"
+  },
+  {
+   "text": "وضو کا سادہ پانی، ہیرے، یاقوت اور نیلم کو کچھ نہیں کرتا۔ بس بعد میں نرم کپڑے سے سُکھا لیں۔",
+   "say": "वुज़ू का सादा पानी, हीरे, याक़ूत और नीलम को कुछ नहीं करता। बस बाद में नर्म कपड़े से सुखा लें।",
+   "roman": "Wuzu ka SAADA paani, heere, yaqoot aur neelam ko kuch nahi karta. Bas baad mein narm kapde se SUKHA lein.",
+   "hl": [
+    "saada",
+    "sukha"
+   ],
+   "move": "in",
+   "img": "Clear water droplets resting on a blue sapphire ring lying on a soft white cotton cloth, calm morning light. No hands, no people, no text, no logos anywhere.",
+   "sfx": "water drop"
+  },
+  {
+   "text": "موتی یا فیروزہ ہو تو، بار بار گیلا نہ ہونے دیں، اور فوراً سُکھا لیں۔",
+   "say": "मोती या फ़िरोज़ा हो तो, बार बार गीला न होने दें, और फ़ौरन सुखा लें।",
+   "roman": "Moti ya feroza ho to, baar baar GEELA na hone dein, aur foran sukha lein.",
+   "hl": [
+    "geela",
+    "foran"
+   ],
+   "move": "out",
+   "img": "A turquoise silver ring being dried on a folded soft cloth beside a small wooden tray, warm light. No hands, no people, no text, no logos anywhere.",
+   "sfx": "soft cloth rustle"
+  },
+  {
+   "text": "برتن، کپڑے دھونا یا صفائی کا کام: انگوٹھی اتار کر ایک محفوظ جگہ رکھیں۔",
+   "say": "बर्तन, कपड़े धोना या सफ़ाई का काम: अँगूठी उतार कर एक महफ़ूज़ जगह रखें।",
+   "roman": "Bartan, kapde dhona ya SAFAI ka kaam: angoothi utaar kar ek MEHFOOZ jagah rakhein.",
+   "hl": [
+    "safai",
+    "mehfooz"
+   ],
+   "move": "in",
+   "img": "A small ceramic ring dish holding a gemstone ring on a kitchen shelf, away from the sink, soft light. No hands, no people, no text, no logos anywhere.",
+   "sfx": "soft click"
+  },
+  {
+   "text": "مگر sink کے کنارے کبھی نہ رکھیں۔ ایک جھٹکا، اور انگوٹھی نالی میں!",
+   "say": "मगर सिंक के किनारे कभी न रखें। एक झटका, और अँगूठी नाली में!",
+   "roman": "Magar SINK ke kinare kabhi na rakhein. Ek jhatka, aur angoothi NAALI mein!",
+   "hl": [
+    "sink",
+    "naali"
+   ],
+   "move": "out",
+   "img": "A gemstone ring balanced right on the edge of a steel sink drain, water running nearby, tense close-up. No hands, no people, no text, no logos anywhere.",
+   "sfx": "metal clink"
+  },
+  {
+   "text": "صفائی کا آسان طریقہ: ہلکا گرم پانی، تھوڑا نرم صابن، اور نرم برش۔ پھر صاف پانی سے دھو کر سُکھا لیں۔",
+   "say": "सफ़ाई का आसान तरीक़ा: हल्का गरम पानी, थोड़ा नर्म साबुन, और नर्म ब्रश। फिर साफ़ पानी से धो कर सुखा लें।",
+   "roman": "Safai ka aasaan tareeqa: halka garam paani, thoda narm sabun, aur NARM BRUSH. Phir saaf paani se dho kar sukha lein.",
+   "hl": [
+    "narm",
+    "brush"
+   ],
+   "move": "in",
+   "img": "A small glass bowl of water with a soft toothbrush and a sparkling ruby ring on a white cloth, clean bright light. No hands, no people, no text, no labels, no logos anywhere.",
+   "sfx": "soft sparkle"
+  },
+  {
+   "text": "آپ برتن دھوتے وقت انگوٹھی اتارتے ہیں یا نہیں؟ comment میں بتائیں۔",
+   "say": "आप बर्तन धोते वक़्त अँगूठी उतारते हैं या नहीं? कमेंट में बताएँ।",
+   "roman": "Aap bartan dhote waqt angoothi UTAARTE hain ya nahi? COMMENT mein batayein.",
+   "hl": [
+    "utaarte",
+    "comment"
+   ],
+   "move": "out",
+   "img": "A sparkling diamond ring, a ruby ring and a sapphire ring arranged together on black velvet, glowing clean and bright, elegant studio light. No hands, no people, no text, no logos anywhere.",
+   "sfx": "soft chime"
+  }
+ ]
+}

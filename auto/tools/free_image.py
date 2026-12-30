@@ -24,7 +24,7 @@ else:
     from diffusers import StableDiffusionXLPipeline, LCMScheduler
     w, h = {"9:16": (768, 1344), "16:9": (1344, 768)}.get(aspect, (1024, 1024))
     p = StableDiffusionXLPipeline.from_pretrained("segmind/Segmind-Vega", variant="fp16", torch_dtype=torch.float32)
-    p.load_lora_weights("segmind/Segmind-VegaRT"); p.fuse_lora()
+    p.load_lora_weights("segmind/Segmind-VegaRT", weight_name="pytorch_lora_weights.safetensors"); p.fuse_lora()
     p.scheduler = LCMScheduler.from_config(p.scheduler.config)
     im = p(prompt=prompt[:280] + STYLE, negative_prompt=NEG, num_inference_steps=4, guidance_scale=1.0, width=w, height=h).images[0]
 im.resize(FINAL, Image.LANCZOS).save(out); print("OK", out)
