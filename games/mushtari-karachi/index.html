@@ -7795,21 +7795,7 @@ function lmRoadAng(x, z) { const q = nearestEdge(x, z, ['main']); return Math.at
   for (const sd of [-1, 1]) for (let k = 0; k < 6; k++) { const a = sd * (L / 2 + 8), b = -W / 2 - 14 + k * 7, p = F.P(a, b); g.add(CYL6, M4(p[0], 1.4, p[1], .25, 2.8, .25), L3('#6a4a2a'), PW); g.add(SPH, M4(p[0], 3.8, p[1], 2, 1.8, 2), L3('#3f7a2c'), PW); }
   staticMesh(g, matB, true); addColl(F.rect(-L / 2, -W / 2 - 2.8, L / 2, W / 2), 9, 'house');
 }
-/* --- National Stadium: big oval ground with tiered stands, a roofed pavilion stand and four floodlight towers --- */
-{
-  const [cx, cz] = [5300, -3746], g = new GB(), R = 78, k = .86, gr = L3('#4f8a32'), gr2 = L3('#5f9a3c'), stc = L3('#d8d4cc'), seat = [L3('#2e8a4a'), L3('#f2f2ee'), L3('#2e8a4a')];
-  addExcl(rectFP(cx - R - 40, cz - R - 40, cx + R + 40, cz + R + 40));
-  g.add(CYL16, M4(cx, .1, cz, R, .04, R * k), gr, PW); for (let i = 0; i < 7; i++) g.add(CYL16, M4(cx, .11 + i * .001, cz, R * (.92 - i * .12), .02, R * k * (.92 - i * .12)), i % 2 ? gr : gr2, PW);
-  g.add(BOX, M4(cx, .13, cz, 3.2, .03, 20.1), L3('#c8b080'), PW); g.add(CYL24o, M4(cx, .35, cz, R * .94, .25, R * k * .94), L3('#f4f4f0'), UVW);
-  for (let s = 0; s < 32; s++) { const a = s / 32 * Math.PI * 2, a2 = (s + 1) / 32 * Math.PI * 2, am = (a + a2) / 2, len = R * (a2 - a) * 1.12;
-    for (let t = 0; t < 8; t++) { const rr = R + 3 + t * 2.4, px = cx + Math.sin(am) * rr, pz = cz + Math.cos(am) * rr * k; g.add(BOX, M4(px, .6 + t * 1.25, pz, len + t * .3, 1.2 + t * 2.5, 2.4, am), t === 7 ? stc : seat[(s + t) % 3], PW); }
-    const px = cx + Math.sin(am) * (R + 14), pz = cz + Math.cos(am) * (R + 14) * k; g.add(BOX, M4(px, 6, pz, len + 2, 12, 3, am), stc, PW);
-    if (s >= 6 && s <= 10) g.add(BOX, M4(cx + Math.sin(am) * (R + 10), 15, cz + Math.cos(am) * (R + 10) * k, len + 3, .6, 20, am, -.12), L3('#e8eaec'), PW);   // pavilion roof
-    addColl([[px - 6, pz - 6], [px + 6, pz - 6], [px + 6, pz + 6], [px - 6, pz + 6]], 12, 'stand'); }
-  for (const a of [.78, 2.36, 3.93, 5.5]) { const px = cx + Math.sin(a) * (R + 26), pz = cz + Math.cos(a) * (R + 26) * k;
-    g.add(CYL8, M4(px, 30, pz, 1, 60, 1), L3('#9aa0a6'), PW); g.add(BOX, M4(px, 61, pz, 10, 5, 1, a), L3('#e8eaec'), PW); addColl(rectFP(px - 1.2, pz - 1.2, px + 1.2, pz + 1.2), 60, 'pole'); }
-  staticMesh(g, matB, true);
-}
+/* National Stadium: the real OSM stand outline already forms the oval (no extra model) */
 /* --- Mohatta Palace (Clifton): a pink-stone palace with domed corner towers, a central dome and rooftop chhatris, arched windows, garden --- */
 {
   const c = [269.2, 5065], F = lmFrame(c[0], c[1], Math.atan2(5047 - 5053, 274 - 255)), g = new GB(), pk = L3('#d9a07c'), pk2 = L3('#c98c6a'), cr = L3('#ead2b8'), dk = L3('#5a3a2a'), L = 36, W = 28;
