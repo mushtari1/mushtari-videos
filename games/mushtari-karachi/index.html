@@ -9692,75 +9692,65 @@ float mn(vec3 x){ vec3 i = floor(x), f = fract(x); f = f * f * (3. - 2. * f);
     .replace('#include <roughnessmap_fragment>', '#include <roughnessmap_fragment>\nroughnessFactor = mix(.42, .18, smoothstep(.8, 3., vMw.y));');
 };
 MARBLE.customProgramCacheKey = () => 'marble';
-// straight sword blade: flat hexagonal section (two bevelled edges and a centre ridge), tapering to a point; base at y = 0, tip at y = 1
-const BLADEG = (() => {
-  const L = [[0, 1, 1], [.84, .7, .8], [1, 0, 0]], ring = (y, w, t) => [[.5 * w, y, 0], [.17 * w, y, .5 * t], [-.17 * w, y, .5 * t], [-.5 * w, y, 0], [-.17 * w, y, -.5 * t], [.17 * w, y, -.5 * t]];
-  const P = [], tri = (a, b, c, cy) => {   // wound so the face points away from the blade axis
-    const ux = b[0] - a[0], uy = b[1] - a[1], uz = b[2] - a[2], vx = c[0] - a[0], vy = c[1] - a[1], vz = c[2] - a[2];
-    const nx = uy * vz - uz * vy, nz = ux * vy - uy * vx, mx = (a[0] + b[0] + c[0]) / 3, mz = (a[2] + b[2] + c[2]) / 3;
-    if (nx * mx + nz * mz < 0) P.push(...a, ...c, ...b); else P.push(...a, ...b, ...c); };
-  for (let k = 0; k < 2; k++) { const r0 = ring(...L[k]), r1 = ring(...L[k + 1]);
-    for (let i = 0; i < 6; i++) { const j = (i + 1) % 6; if (k === 1) tri(r0[i], r0[j], [0, 1, 0]); else { tri(r0[i], r0[j], r1[j]); tri(r0[i], r1[j], r1[i]); } } }
-  const g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(P, 3)); g.computeVertexNormals(); return g;
-})();
 const CYL3 = new T.CylinderGeometry(1, 1, 1, 3, 1), CYL24 = new T.CylinderGeometry(1, 1, 1, 24, 1), HALFD = new T.CircleGeometry(1, 16, 0, Math.PI);
-// one sword standing point up: pommel, wrapped grip, curved crossguard with knobbed ends, ricasso, long blade. M = world placement of the pommel foot
-function addSword(g, M, col, o) {
-  const k = o.w / 1.4, gh = o.gh || 1.6 * k, gy = .55 * k + gh, put = (geo, m) => g.add(geo, M.clone().multiply(m), col, UVW), dk = tint(col, .9);
-  put(SPH, M4(0, .3 * k, 0, .34 * k, .3 * k, .34 * k));
-  put(CYL8, M4(0, .55 * k + gh / 2, 0, .2 * k, gh, .2 * k));
-  for (let r = 1; r <= 3; r++) g.add(CYL8, M.clone().multiply(M4(0, .55 * k + gh * r / 4, 0, .25 * k, .09 * k, .25 * k)), dk, UVW);
-  for (const sd of [-1, 1]) {
-    put(BOX, M4(sd * o.gw / 4, gy + .04 * k, 0, o.gw / 2, .46 * k, .56 * k, 0, 0, sd * -.08));
-    put(SPH, M4(sd * o.gw / 2, gy - .08 * k, 0, .24 * k, .3 * k, .3 * k));
-  }
-  put(BOX, M4(0, gy + .25 * k, 0, .62 * k, .5 * k, .62 * k));
-  put(BOX, M4(0, gy + .7 * k, 0, o.w * .92, .5 * k, o.t * 1.15));
-  put(BLADEG, M4(0, gy + .95 * k, 0, o.w, o.L, o.t));
-  return gy + .95 * k + o.L;
-}
+const PAINTW = new T.MeshStandardMaterial({ vertexColors: true, roughness: .78, metalness: 0, envMapIntensity: .8 });   // painted concrete
 function plaqueTex(t) { return textTex([t], 512, 128, '#123d2a', '#e8d38a', 'bold 58px serif'); }
-/* --- Teen Talwar (Clifton): three tall white marble swords standing point up, grouped close on a raised triangular base,
-       one creed on a plaque under each sword (Unity, Faith, Discipline); a small island in the junction --- */
+// round island with the yellow-and-black striped kerb used on Karachi roundabouts; R from the ring road around it
+function islandR(cx, cz, lo, hi) { const q = nearestEdge(cx, cz, ['main']); return Math.max(lo, Math.min(hi, q.d - q.e.hw - .6)); }
+function stripedKerb(g, cx, cz, R, n) { for (let k = 0; k < n; k++) { const a = (k + .5) / n * Math.PI * 2, x = cx + Math.sin(a) * R, z = cz + Math.cos(a) * R; g.add(BOX, M4(x, .14, z, .32, .28, 2 * Math.PI * R / n + .02, a), L3(k % 2 ? '#1c1c1e' : '#e8c020'), UVW); } }
+/* --- Teen Talwar (Clifton): three tall white painted columns in a straight row, close together, each tapering to a rounded
+       point; a third of the way up each one flares out like a sword's hilt and guard; below that the thicker shafts are joined
+       by a shared white base wall; a small kerbed island in the junction --- */
 {
-  const [cx, cz] = GEO(67.03368, 24.83382), g = new GB(), wh = L3('#f8f6f1'), st = L3('#d9d3c8'), gr = L3('#c9c2b4');
-  g.add(CYL24, M4(cx, .18, cz, 9.2, .36, 9.2), gr, UVW);                       // island kerb
-  g.add(CYL24, M4(cx, .55, cz, 7.4, .5, 7.4), st, UVW);                         // first step
-  g.add(CYL24, M4(cx, 1.15, cz, 4.0, .7, 4.0), wh, UVW);
+  const [cx, cz] = GEO(67.03368, 24.83382), g = new GB(), wh = L3('#f6f5f1'), ang = lmRoadAng(cx, cz), ux = Math.cos(ang), uz = -Math.sin(ang), S = 4.4;
+  const COLG = new T.LatheGeometry([[0, 0], [1.3, 0], [1.3, 4.6], [1.42, 5.3], [1.95, 5.95], [2.15, 6.35], [1.6, 6.75], [1.05, 7.2], [.98, 7.6], [.92, 11], [.8, 14.5], [.6, 17.2], [.38, 18.6], [.16, 19.4], [0, 19.6]].map(q => new T.Vector2(q[0], q[1])), 22);
+  const R = islandR(cx, cz, 7, 12);
+  g.add(CYL24, M4(cx, .1, cz, R, .2, R), L3('#9a9488'), UVW); stripedKerb(g, cx, cz, R, 36);
+  g.add(BOX, M4(cx, .35, cz, 2 * S + 4.4, .5, 4.2, ang + Math.PI / 2), L3('#e8e6e0'), UVW);           // low marble step
+  g.add(BOX, M4(cx, 1.05, cz, 2 * S + 3.2, 1.0, 3.2, ang + Math.PI / 2), wh, UVW);                    // shared plinth
+  for (let k = -1; k <= 1; k++) { const x = cx + ux * k * S, z = cz + uz * k * S; g.add(COLG, M4(x, 1.55, z, 1, 1, 1), wh, UVW); }
+  for (const k of [-.5, .5]) {   // the base wall between the shafts, with rounded shoulders rising into the guards
+    const x = cx + ux * k * S, z = cz + uz * k * S;
+    g.add(BOX, M4(x, 1.55 + 1.9, z, S - 1.6, 3.8, 1.5, ang + Math.PI / 2), wh, UVW);
+    g.add(CYL16, M4(x, 1.55 + 3.8, z, (S - 1.6) / 2, 1.5, 1.05, ang + Math.PI / 2, Math.PI / 2), wh, UVW);
+  }
+  staticMesh(g, PAINTW, true);
+  addColl([[cx - ux * (S + 2) - uz * 2, cz - uz * (S + 2) + ux * 2], [cx + ux * (S + 2) - uz * 2, cz + uz * (S + 2) + ux * 2], [cx + ux * (S + 2) + uz * 2, cz + uz * (S + 2) - ux * 2], [cx - ux * (S + 2) + uz * 2, cz - uz * (S + 2) - ux * 2]], 19, 'monument');
   const words = ['UNITY', 'FAITH', 'DISCIPLINE'];
-  for (let k = 0; k < 3; k++) {
-    const a = k / 3 * Math.PI * 2 + .3, x = cx + Math.sin(a) * 1.9, z = cz + Math.cos(a) * 1.9;
-    const M = M4(x, 1.5, z, 1, 1, 1, a + Math.PI / 2, 0, 0).multiply(M4(0, 0, 0, 1, 1, 1, 0, 0, 0)).multiply(new T.Matrix4().makeRotationX(-.035));
-    addSword(g, M, wh, { w: 1.65, t: .48, gw: 3.4, L: 15.2, gh: 1.7 });
-    addColl(rectFP(x - 1, z - 1, x + 1, z + 1), 19, 'monument');
-    const pq = new T.Mesh(new T.PlaneGeometry(2.2, .55), new T.MeshStandardMaterial({ map: plaqueTex(words[k]), roughness: .4 }));
-    const px = cx + Math.sin(a + Math.PI / 3) * 4.03, pz = cz + Math.cos(a + Math.PI / 3) * 4.03; pq.position.set(px, 1.15, pz); pq.rotation.y = a + Math.PI / 3; pq.userData.k = 1; scene.add(pq); LANDM.push(pq);
+  for (let k = -1; k <= 1; k++) for (const sd of [-1, 1]) {
+    const pq = new T.Mesh(new T.PlaneGeometry(2.2, .55), new T.MeshStandardMaterial({ map: plaqueTex(words[k + 1]), roughness: .4 }));
+    const nx = uz * sd, nz = -ux * sd; pq.position.set(cx + ux * k * S + nx * 1.62, 1.1, cz + uz * k * S + nz * 1.62); pq.rotation.y = Math.atan2(nx, nz); scene.add(pq); LANDM.push(pq);
   }
-  staticMesh(g, MARBLE, true);
 }
-/* --- Do Talwar (Clifton): two tall white marble swords, points up, leaning in so the tips almost meet (a tall slit
-       triangle), on a raised round platform inside a fountain pool with a small dedication plaque --- */
+/* --- Do Talwar (Clifton): two tall, thick, flat slab "blades" of grey-white veined marble standing side by side, very close;
+       the left one sweeps out at the foot like a curved sword, tops cut at a slant; a raised square plinth with low maroon stone
+       walls, a shallow blue pool round the blades and a white marble platform; a big round island of bare earth and dry grass
+       with a striped kerb, small dark planter boxes and blank low signs --- */
 {
-  const [cx, cz] = [413, 4316], g = new GB(), wh = L3('#f8f6f1'), st = L3('#d9d3c8'), ang = lmRoadAng(cx, cz);
+  const [cx, cz] = [413, 4316], g = new GB(), mb = L3('#e9e7e1'), mr = L3('#8a4a50'), wh = L3('#f2f0ea'), ang = lmRoadAng(cx, cz);
   addExcl(rectFP(cx - 60, cz - 60, cx + 60, cz + 60));
-  g.add(CYL24, M4(cx, .15, cz, 12.2, .3, 12.2), L3('#7f8c8a'), UVW);            // pool floor
-  g.add(CYL24o, M4(cx, .4, cz, 12.4, .8, 12.4), st, UVW);                        // pool wall
-  g.add(CYL24, M4(cx, .9, cz, 5.4, 1.8, 5.4), wh, UVW);                         // raised platform
-  g.add(CYL24, M4(cx, .45, cz, 6.2, .9, 6.2), st, UVW);
-  g.add(CYL24, M4(cx, 1.85, cz, 5.6, .12, 5.6), st, UVW);
-  const ux = Math.cos(ang), uz = -Math.sin(ang), H = 18.5, B = 2.9, lean = Math.atan2(B - .25, H);
-  for (const s of [-1, 1]) {
-    const bx = cx + ux * s * B, bz = cz + uz * s * B;
-    const M = M4(bx, 1.9, bz, 1, 1, 1, ang, 0, s * lean);
-    addSword(g, M, wh, { w: 1.5, t: .44, gw: 3.0, L: H - 3.4, gh: 1.6 });
-    addColl(rectFP(bx - 1, bz - 1, bx + 1, bz + 1), 19, 'monument');
-  }
-  // water in the pool (shared sea shader, calm) and a dedication plaque on the platform
-  { const wg = new T.RingGeometry(6.25, 12.1, 40, 1); wg.rotateX(-Math.PI / 2); wg.setAttribute('sd', new T.Float32BufferAttribute(new Array(wg.attributes.position.count).fill(40), 1));
-    const wm = new T.Mesh(wg, waterMat); wm.position.set(cx, .6, cz); scene.add(wm); LANDM.push(wm); }
-  const pq = new T.Mesh(new T.PlaneGeometry(2.6, .62), new T.MeshStandardMaterial({ map: plaqueTex('FREEDOM MOVEMENT'), roughness: .4 }));
-  const nx = -uz, nz = ux; pq.position.set(cx + nx * 5.42, 1.15, cz + nz * 5.42); pq.rotation.y = Math.atan2(nx, nz); scene.add(pq); LANDM.push(pq);
+  const R = islandR(cx, cz, 18, 42), ry = ang + Math.PI / 2;
+  g.add(CYL24, M4(cx, .06, cz, R, .12, R), L3('#8c7a5c'), UVW); stripedKerb(g, cx, cz, R, 72);
+  for (let k = 0; k < 9; k++) { const a = k / 9 * Math.PI * 2 + .2, r = R * (.45 + .4 * ((k * 37) % 10) / 10); g.add(CYL16, M4(cx + Math.sin(a) * r, .13, cz + Math.cos(a) * r, 3 + k % 3, .03, 2 + k % 2), L3('#857d52'), UVW); }   // dry grass patches
+  const F = lmFrame(cx, cz, ang);
+  F.box(g, 0, 0, .2, 30, .4, 30, wh);                                            // white marble platform
+  for (const s of [-1, 1]) { F.box(g, 0, s * 10.6, .85, 21.8, .9, .7, mr); F.box(g, s * 10.6, 0, .85, .7, .9, 21.8, mr); }   // low maroon stone walls
+  F.box(g, 0, 0, .3, 21, .2, 21, L3('#7aa6c0'));                                   // pool floor
+  F.box(g, -.6, .3, 1.25, 10.2, 1.6, 5.2, wh);                                     // the blades' plinth in the pool
+  F.box(g, -.6, .3, 2.1, 10.8, .2, 5.8, L3('#e0ddd4'));
+  // blade profiles (a along the row, y up), extruded to the blades' thickness
+  const blade = (pts, th, a, b) => { const sh = new T.Shape(pts.map(q => new T.Vector2(q[0], q[1]))); const ge = new T.ExtrudeGeometry(sh, { depth: th, bevelEnabled: true, bevelThickness: .06, bevelSize: .06, bevelSegments: 1, curveSegments: 10 }); ge.translate(0, 0, -th / 2); const p = F.P(a, b); g.add(ge, M4(p[0], 2.2, p[1], 1, 1, 1, F.RY), mb, UVW); };
+  const left = [[0, 0], [0, 17.2]]; left.push([-3.0, 16.4]); for (let k = 0; k <= 10; k++) { const t = k / 10, y = 6.5 * (1 - t); left.push([-3.0 - 3.4 * t * t, y]); }
+  blade(left, 1.35, -.2, -.5);
+  blade([[0, 0], [3.2, 0], [3.4, 1.2], [3.0, 3.5], [3.0, 15.6], [0, 16.3]], 1.35, .25, .55);
   staticMesh(g, MARBLE, true);
+  addColl(F.rect(-6.5, -2.5, 4.2, 2.5), 19, 'monument');
+  { const wg = new T.PlaneGeometry(20.6, 20.6); wg.rotateX(-Math.PI / 2); wg.setAttribute('sd', new T.Float32BufferAttribute([40, 40, 40, 40], 1));
+    const wm = new T.Mesh(wg, waterMat); const p = F.P(0, 0); wm.position.set(p[0], .62, p[1]); wm.rotation.y = F.RY; scene.add(wm); LANDM.push(wm); }
+  { const pl = new GB(); for (let k = 0; k < 8; k++) { const a = k / 8 * Math.PI * 2 + .4, r = R - 4.5, x = cx + Math.sin(a) * r, z = cz + Math.cos(a) * r;   // dark planter boxes and blank low signs
+      pl.add(BOX, M4(x, .5, z, 2.4, 1.0, 1.2, a), L3('#2a2c2e'), PW); pl.add(BOX, M4(x, 1.05, z, 2.2, .1, 1.0, a), L3('#4a6a32'), PW);
+      if (k % 3 === 0) { const x2 = cx + Math.sin(a + .3) * (r - 3), z2 = cz + Math.cos(a + .3) * (r - 3); pl.add(BOX, M4(x2, .9, z2, 3.2, 1.2, .12, a + .3), L3('#f0f0ec'), PW); pl.add(BOX, M4(x2, .2, z2, 3.3, .4, .3, a + .3), L3('#cfcac0'), PW); } }
+    staticMesh(pl, matP, true); }
 }
 /* --- the cricket ground by the Clifton interchange (OSM position): oval green field, pitch, low stands, floodlights --- */
 {

@@ -28,7 +28,7 @@
   "roman": "Aisi aur kahaniyon ke liye, Mushtari Cartoons ko follow karein.",
   "img_from_scene": 19
  },
- "note": "Ghar Ki Kahaniyan (MOTION_STORIES.md): no motion. Saved F001-F003 family pictures + 1 new picture (N1: Hamza gives his toy car to little cousin Ali, Sara with hair covered) + 3 free Vega pictures with no people (auto/clips/CS010/A,B,C). Cousin's mother (Khala) is only mentioned, never shown. Sahih Bukhari 13 read from fawazahmed0 hadith-api (eng+urd, saved auto/hadith/bukhari/13.json), meaning only, no Arabic voiced; honorific voiced in Devanagari.",
+ "note": "Ghar Ki Kahaniyan (MOTION_STORIES.md): no motion. Saved F002/F003 family pictures + 1 new picture (N1: Hamza gives his toy car to little cousin Ali, Sara with hair covered) + 3 free Vega pictures with no people (auto/clips/CS010/A,B,C). Cousin's mother (Khala) is only mentioned, never shown. Sahih Bukhari 13 read from fawazahmed0 hadith-api (eng+urd re-read; already saved as auto/hadith/bukhari/13.json), meaning only, no Arabic voiced; honorific voiced in Devanagari.",
  "new_pictures": {
   "N1": {
    "prompt": "Afternoon in a warm simple Pakistani living room: the 13-year-old boy (from the reference) sitting on a patterned carpet and happily handing a shiny plain red toy car (no logos, no stickers) to a small 5-year-old boy cousin in a light blue kurta with short black hair and big happy eyes, while the 7-year-old girl in a pink frock, her hair fully covered by a small pink dupatta (hair NOT visible), sits beside them clapping and smiling; a few crayons and a drawing paper on the carpet. No writing, no letters anywhere. Exactly three children, no adults.",
