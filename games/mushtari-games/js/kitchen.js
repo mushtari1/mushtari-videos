@@ -23,7 +23,8 @@
   function layout() {
     const top = MG.top, bot = H - MG.bottom;
     const cust = { y: top + 2, h: 178 }, binsH = 92, binsY = bot - binsH - 8;
-    const free = binsY - (cust.y + cust.h + 14), rows = [70, 104, 92], gap = Math.max(8, (free - rows.reduce((a, b) => a + b)) / 4);
+    let free = binsY - (cust.y + cust.h + 14); const rows = [70, 104, 92]; const left = Math.max(0, free - 266 - 4 * 22);
+    cust.h += Math.min(80, left * .5); free = binsY - (cust.y + cust.h + 14); const gap = Math.max(8, (free - 266) / 4);
     let y = cust.y + cust.h + 14 + gap; const platesY = y; y += rows[0] + gap; const stoveY = y; y += rows[1] + gap; const boardY = y;
     L = { top, cust, platesY, stoveY, boardY, binsY, binsH };
     // stations
@@ -71,8 +72,8 @@
     if (best < 0) { p.shake = .4; say('Kisi ne yeh nahi manga'); SFX.bad(); return; }
     const c = custs[best], tip = Math.round(c.pat / c.patMax * 8), earned = DISH[p.dish].price + tip;
     coins += earned; served++; MG.setScore(coins); c.leaving = true; c.happy = true; c.leaveT = 0; p.dish = null;
-    flyC.push({ x: slotX(best), y: L.cust.y + 110, t: 0, n: earned }); SFX.coin(); MG.pop('+' + earned + ' coins', '#ffd75a', 24);
-    MG.parts.burst(slotX(best), L.cust.y + 110, 16, ['#ffd75a', '#fff', '#ff9a1a'], 200, { shape: 3 }); info();
+    flyC.push({ x: slotX(best), y: L.cust.y + L.cust.h - 60, t: 0, n: earned }); SFX.coin(); MG.pop('+' + earned + ' coins', '#ffd75a', 24);
+    MG.parts.burst(slotX(best), L.cust.y + L.cust.h - 60, 16, ['#ffd75a', '#fff', '#ff9a1a'], 200, { shape: 3 }); info();
   }
   const slotX = i => W * (i * 2 + 1) / 6;
   let sizzleCD = 0; function sizzleStart() { if (sizzleCD <= 0) { AU.noise(.5, .06, 5000, .6, 'highpass'); sizzleCD = .5; } }
@@ -134,8 +135,8 @@
       if (phase === 'raw') { c.fillStyle = '#7a4a2a'; rr(c, x - s * .18, y - s * .22, s * .36, s * .44, 4); c.fill(); c.fillStyle = '#ffd23a'; c.fillRect(x - s * .18, y - s * .05, s * .36, s * .1); return; }
       if (phase === 'cook' || phase === 'burnt' || phase === 'ready') { c.fillStyle = burnt ? '#2a1a10' : `rgb(${Math.round(240 - p * 70)},${Math.round(225 - p * 100)},${Math.round(200 - p * 120)})`; c.beginPath(); c.ellipse(x, y, s * .3, s * .12, 0, 0, TAU); c.fill(); return; }
       // cup of tea
-      c.fillStyle = '#fff'; c.beginPath(); c.moveTo(x - s * .22, y - s * .14); c.lineTo(x + s * .22, y - s * .14); c.lineTo(x + s * .16, y + s * .2); c.lineTo(x - s * .16, y + s * .2); c.fill();
-      c.strokeStyle = '#fff'; c.lineWidth = 3.5; c.beginPath(); c.arc(x + s * .24, y, s * .09, -1.4, 1.4); c.stroke();
+      c.fillStyle = '#fff'; c.beginPath(); c.moveTo(x - s * .22, y - s * .14); c.lineTo(x + s * .22, y - s * .14); c.lineTo(x + s * .16, y + s * .2); c.lineTo(x - s * .16, y + s * .2); c.closePath(); c.fill(); c.strokeStyle = '#7a8aa8'; c.lineWidth = 1.5; c.stroke();
+      c.strokeStyle = '#7a8aa8'; c.lineWidth = 3.5; c.beginPath(); c.arc(x + s * .24, y, s * .09, -1.4, 1.4); c.stroke();
       c.fillStyle = '#b8743a'; c.beginPath(); c.ellipse(x, y - s * .14, s * .2, s * .05, 0, 0, TAU); c.fill();
       c.strokeStyle = '#2f6bd8'; c.lineWidth = 2; c.beginPath(); c.moveTo(x - s * .19, y); c.lineTo(x + s * .19, y); c.stroke();
     } else if (dk === 'paratha') {
@@ -201,14 +202,14 @@
     const cu = L.cust;
     // wall with tiles behind customers
     c.fillStyle = '#e8f2ff'; c.fillRect(0, 0, W, cu.y + cu.h);
-    const ts = 34; for (let y = 0; y < cu.y + cu.h; y += ts) for (let x = 0; x < W; x += ts) { c.fillStyle = ((x + y) / ts) % 2 ? '#d8e8ff' : '#eef5ff'; c.fillRect(x, y, ts, ts); c.strokeStyle = '#2f6bd8'; c.globalAlpha = .35; c.lineWidth = 1.5; c.beginPath(); c.arc(x + ts / 2, y + ts / 2, ts * .28, 0, TAU); c.stroke(); c.beginPath(); c.moveTo(x + ts / 2, y + 4); c.lineTo(x + ts / 2, y + ts - 4); c.moveTo(x + 4, y + ts / 2); c.lineTo(x + ts - 4, y + ts / 2); c.stroke(); c.globalAlpha = 1; }
+    if (!TILE) TILE = c.createPattern(tileCanvas(), 'repeat'); c.fillStyle = TILE; c.fillRect(0, 0, W, cu.y + cu.h);
     // awning
-    const aw = ['#ff2d55', '#ffd60a', '#22b46a', '#2d8cff']; const sw = W / 10; c.fillStyle = 'rgba(0,0,0,.2)'; c.fillRect(0, 0, W, MG.top - 2);
-    for (let i = 0; i < 10; i++) { c.fillStyle = aw[i % 4]; c.fillRect(i * sw, MG.top - 14, sw, 10); c.beginPath(); c.arc(i * sw + sw / 2, MG.top - 4, sw / 2, 0, Math.PI); c.fill(); }
+    const aw = ['#ff2d55', '#ffd60a', '#22b46a', '#2d8cff']; const sw = W / 10; const hg = c.createLinearGradient(0, 0, 0, MG.top); hg.addColorStop(0, '#3a1a0a'); hg.addColorStop(1, '#6a3414'); c.fillStyle = hg; c.fillRect(0, 0, W, MG.top);
+    for (let i = 0; i < 10; i++) { c.fillStyle = aw[i % 4]; c.fillRect(i * sw, MG.top - 4, sw, 8); c.beginPath(); c.arc(i * sw + sw / 2, MG.top + 4, sw / 2, 0, Math.PI); c.fill(); }
     // day timer
-    const k = clamp(timeLeft / DAYLEN, 0, 1); c.fillStyle = 'rgba(0,0,0,.25)'; rr(c, 10, cu.y + 8, W - 20, 8, 4); c.fill(); c.fillStyle = k < .2 ? '#ff3b5c' : '#ff9a1a'; rr(c, 10, cu.y + 8, (W - 20) * k, 8, 4); c.fill();
+    const k = clamp(timeLeft / DAYLEN, 0, 1); c.fillStyle = 'rgba(0,0,0,.25)'; rr(c, 10, cu.y + 26, W - 20, 8, 4); c.fill(); c.fillStyle = k < .2 ? '#ff3b5c' : '#ff9a1a'; rr(c, 10, cu.y + 26, (W - 20) * k, 8, 4); c.fill();
     // customers
-    for (let i = 0; i < 3; i++) { const cs = custs[i]; if (!cs) continue; const x = slotX(i), y = cu.y + 118;
+    for (let i = 0; i < 3; i++) { const cs = custs[i]; if (!cs) continue; const x = slotX(i), y = cu.y + cu.h - 60;
       let off = 0, alpha = 1; if (cs.t < .4) off = (1 - cs.t / .4) * 60; if (cs.leaving) { off = cs.leaveT * 70; alpha = 1 - cs.leaveT / .9; }
       c.globalAlpha = Math.max(0, alpha);
       const mood = cs.leaving ? (cs.happy ? 1 : 0) : cs.pat / cs.patMax;
@@ -216,12 +217,12 @@
       c.fillStyle = ['#2f6bff', '#f4f4f4', '#ff6fa8', '#2fb47a', '#8a5aff', '#f4f4f4'][cs.face]; c.beginPath(); c.ellipse(x, y + 66 + off, 40, 34, 0, Math.PI, TAU); c.fill();
       face(c, cs.face, x, y + off + Math.sin(cs.t * 3) * 1.5, 30, mood);
       if (!cs.leaving) { // order bubble
-        const bx = x - 40, by = cu.y + 22; c.fillStyle = 'rgba(0,0,0,.2)'; rr(c, bx + 2, by + 4, 80, 52, 14); c.fill(); c.fillStyle = '#fff'; rr(c, bx, by, 80, 52, 14); c.fill(); c.beginPath(); c.moveTo(x - 6, by + 51); c.lineTo(x, by + 60); c.lineTo(x + 6, by + 51); c.fill();
+        const bx = x - 40, by = y - 104; c.fillStyle = 'rgba(0,0,0,.2)'; rr(c, bx + 2, by + 4, 80, 52, 14); c.fill(); c.fillStyle = '#fff'; rr(c, bx, by, 80, 52, 14); c.fill(); c.beginPath(); c.moveTo(x - 6, by + 51); c.lineTo(x, by + 60); c.lineTo(x + 6, by + 51); c.fill();
         if (cs.order === 'anda' || cs.order === 'paratha' || cs.order === 'pakora' || cs.order === 'samosa' || cs.order === 'biryani') plateArt(c, x, by + 32, 24);
         food(c, cs.order, 'plate', x, by + (cs.order === 'chai' ? 26 : 28), 54);
         c.fillStyle = 'rgba(0,0,0,.15)'; rr(c, bx + 6, by + 44, 68, 5, 2.5); c.fill(); c.fillStyle = mood > .5 ? '#1fbf5a' : mood > .25 ? '#ffb21a' : '#ff3b5c'; rr(c, bx + 6, by + 44, 68 * mood, 5, 2.5); c.fill();
-      } else if (cs.happy) txt(c, 'Shukriya!', x, cu.y + 40, 14, '#1fbf5a', 'center', 900);
-      else txt(c, 'Hunh!', x, cu.y + 40, 14, '#ff3b5c', 'center', 900);
+      } else if (cs.happy) txt(c, 'Shukriya!', x, y - 70, 14, '#1fbf5a', 'center', 900);
+      else txt(c, 'Hunh!', x, y - 70, 14, '#ff3b5c', 'center', 900);
       c.globalAlpha = 1; }
     // counter
     const cy = cu.y + cu.h; const g = c.createLinearGradient(0, cy - 10, 0, cy + 14); g.addColorStop(0, '#c07a3a'); g.addColorStop(1, '#7a4a1a'); c.fillStyle = g; c.fillRect(0, cy - 10, W, 24);
@@ -248,13 +249,17 @@
     stations.forEach((st, i) => UI.rects.push({ id: 'st:' + i, x: st.x, y: st.y, w: st.w, h: st.h }));
     plates.forEach((p, i) => UI.rects.push({ id: 'pl:' + i, x: p.x, y: p.y, w: p.w, h: p.h }));
     // coins & target
-    c.fillStyle = 'rgba(0,0,0,.45)'; rr(c, W - 118, cu.y + 22 + 120, 108, 28, 14); c.fill(); coin(c, W - 102, cu.y + 156, 9); txt(c, coins + ' / ' + target(), W - 58, cu.y + 156, 13, '#ffe14d', 'center', 900);
-    for (const f of flyC) { const x = lerp(f.x, W - 102, f.t), y = lerp(f.y, cu.y + 156, f.t) - Math.sin(f.t * Math.PI) * 60; coin(c, x, y, 10); }
+    for (const f of flyC) { const x = lerp(f.x, W / 2, f.t), y = lerp(f.y, MG.top - 30, f.t) - Math.sin(f.t * Math.PI) * 40; coin(c, x, y, 10); }
     if (msgT > 0 && msg) { c.globalAlpha = Math.min(1, msgT * 3); c.fillStyle = 'rgba(0,0,0,.75)'; rr(c, W / 2 - 150, L.platesY - 40, 300, 34, 17); c.fill(); txt(c, msg, W / 2, L.platesY - 23, 13, '#fff'); c.globalAlpha = 1; }
     if (tutT < 7 && day === 1) { c.globalAlpha = Math.min(1, 7 - tutT) * (.75 + .25 * Math.sin(t * 6)); c.strokeStyle = '#ffe14d'; c.lineWidth = 3; rr(c, 10, L.binsY - 4, (W - 24 - 30) / 6 * 2 + 10, L.binsH + 8, 16); c.stroke(); txt(c, 'Neeche se cheez tap karo', W / 2, L.binsY - 16, 13, '#ffe14d', 'center', 900); c.globalAlpha = 1; }
   }
   function coin(c, x, y, r) { const g = c.createRadialGradient(x - r * .3, y - r * .3, 1, x, y, r); g.addColorStop(0, '#fff3a0'); g.addColorStop(.6, '#ffc61a'); g.addColorStop(1, '#c88a00'); c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, TAU); c.fill(); c.strokeStyle = '#a06a00'; c.lineWidth = 1.5; c.beginPath(); c.arc(x, y, r * .65, 0, TAU); c.stroke(); }
   const GL = glowSprite(40, 'rgba(255,240,150,.9)');
+  let TILE = null;
+  function tileCanvas() { const ts = 40, cv = mkCanvas(ts, ts), c = cv.getContext('2d'); c.fillStyle = '#f4f8ff'; c.fillRect(0, 0, ts, ts);
+    c.fillStyle = '#9cc0f0'; for (const [x, y] of [[0, 0], [ts, 0], [0, ts], [ts, ts]]) { c.beginPath(); c.arc(x, y, ts * .22, 0, TAU); c.fill(); }
+    c.fillStyle = '#2f6bd8'; for (let i = 0; i < 4; i++) { c.save(); c.translate(ts / 2, ts / 2); c.rotate(i * Math.PI / 2 + Math.PI / 4); c.beginPath(); c.ellipse(0, -ts * .17, ts * .07, ts * .15, 0, 0, TAU); c.fill(); c.restore(); }
+    c.fillStyle = '#ffb21a'; c.beginPath(); c.arc(ts / 2, ts / 2, ts * .06, 0, TAU); c.fill(); c.strokeStyle = 'rgba(47,107,216,.25)'; c.strokeRect(.5, .5, ts - 1, ts - 1); return cv; }
   MG.register({
     id: 'kitchen', name: 'Ammi ka Kitchen', sub: 'Chai, paratha, biryani...', grad: ['#ffb21a', '#ff5a3d'],
     music: { bpm: 108, key: 'Bb', scale: KAFI, prog: [0, 3, 4, 3], arp: [0, 4, 7, 4, 2, 4, 7, 9], mel: [4, null, 5, 4, 2, null, 0, 2, 4, null, 7, 5], wave: 'triangle', perc: true },
