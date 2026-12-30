@@ -77,7 +77,18 @@
    "id": "DB005",
    "slug": "dukaan-ka-galla",
    "idea": "Dono bhai ek dukaan chalate hain; Bilal ko shak hai Kashif paise nikaalta hai; pata chalta hai Kashif har mahine bewa padosan ka ration deta hai apne hisse se; sabaq: shak se pehle tehqeeq",
-   "status": "todo"
+   "status": "rendered",
+   "file": "personal/DB005-dukaan-ka-galla.mp4",
+   "script": "auto/bhai/DB005-dukaan-ka-galla.json",
+   "duration": 130.1,
+   "credits": "~12,800 (3 new pictures 1,836 + 4 clips 16 s ~9,700 + voice ~1,300)",
+   "rendered_date": "2026-12-31",
+   "rendered_utc": "2026-12-30T22:45Z",
+   "gate": "GATE: OK, alfaaz 98% sahi (auto/recheck/personal__DB005-dukaan-ka-galla.mp4.json)",
+   "talaffuz": "TALAFFUZ: OK, all 27 lines (auto/talaffuz/DB005-dukaan-ka-galla.json)",
+   "checks": "12-frame sheet ok (same faces, no writing; lane shop-door tags painted out in clips/DB005/lane.png; AS001/i2 not used because of jar labels); voice not sped up (no .fit files)",
+   "ref": "Surah Al-Hujurat 49:6 (read eng-muhammadasad + urd-fatehmuhammadja)",
+   "note_story": "Widow's ration changed to paying her house rent from Kashif's own share (avoids TI005 vegetable-seller food help and AS007 hidden food); Bilal asks Kashif instead of spying"
   },
   {
    "id": "DB006",

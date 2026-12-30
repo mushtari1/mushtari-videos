@@ -1,0 +1,427 @@
+{
+ "id": "DB005",
+ "slug": "dukaan-ka-galla",
+ "look": "2d animated",
+ "art": "2d",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "title": "دکان کا گلّہ",
+ "subtitle": "",
+ "series": "دو بھائی",
+ "part": "افروز مرچنٹ",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  95,
+  150
+ ],
+ "yt_title": "Dukaan Ka Galla | Do Bhai Sabaq Kahani | Afroz Merchant",
+ "moral": "Shak se pehle tehqeeq: kisi apne par ilzaam lagane se pehle us se seedha poochh lo",
+ "ref": "Surah Al-Hujurat 49:6",
+ "note": "Do Bhai series (MOTION_STORIES.md, Plan B). Original story; cast Bilal (narrator) + Kashif + Abbu, plus an invented old landlord (Haji sahab, N2) and only-mentioned people (Shakoor, Zubaida khala, late Rafiq chacha; no woman shown). The plan's 'widow's ration' was changed to paying her house rent from Kashif's own share, so it does not repeat food-help stories (TI005 vegetable seller, AS007 hidden food); Bilal ASKS Kashif (no spying) after Abbu says 'tehqeeq'. 4 motion scenes (AS001/i8 counting, N1 drawer, N2 envelope, N3 hug), 3 new pictures kept in auto/clips/DB005 for reuse. Quran 49:6 read from fawazahmed0/quran-api (eng-muhammadasad + urd-fatehmuhammadja), meaning only, no Arabic voiced. DB001 still skipped (inheritance).",
+ "characters": {
+  "bilal": "lib:bilal",
+  "kashif": "lib:kashif",
+  "abbu": "lib:abbu"
+ },
+ "new_pictures": {
+  "N1": {
+   "prompt": "Night inside a small old Pakistani neighbourhood grocery shop lit by one bare bulb, the metal shutter half down: Kashif (the bearded man in the grey shalwar kameez from the reference) standing alone behind the wooden counter, the small wooden cash drawer of the counter pulled open, slipping a few folded banknotes into the pocket of his kameez and glancing over his shoulder. Sacks of rice and flour, plain glass jars without any labels. One person only.",
+   "refs": [
+    "assets/chars/kahani/kashif.jpg",
+    "cache/kahani/AS001/i1.png"
+   ]
+  },
+  "N2": {
+   "prompt": "Early morning at dawn in a narrow old Pakistani brick lane, soft blue and golden light: Kashif (the bearded man in the grey shalwar kameez from the reference) standing at an old green wooden house door, handing a plain white folded envelope (no writing) to an invented kind elderly man with a neat white beard, a white knitted prayer cap and a brown waistcoat over a white kurta, who stands in the open doorway. Exactly two people.",
+   "refs": [
+    "assets/chars/kahani/kashif.jpg",
+    "cache/kahani/AS001/i10.png"
+   ]
+  },
+  "N3": {
+   "prompt": "Bright morning inside a small old Pakistani neighbourhood grocery shop: in front of the wooden counter Bilal (the slim young man in the olive-green shalwar kameez from the reference) is placing a plain white envelope (no writing) into the hand of Kashif (the bearded man in the grey shalwar kameez from the reference); Kashif looks at him with wet eyes and a warm smile. Sacks of rice and flour, plain glass jars without any labels. Exactly two people.",
+   "refs": [
+    "assets/chars/kahani/bilal.jpg",
+    "assets/chars/kahani/kashif.jpg",
+    "clips/DB005/N1.png"
+   ]
+  }
+ },
+ "outro": {
+  "text": "ایسے اور سبق کے لیے، افروز مرچنٹ کو فالو کریں۔",
+  "say": "ऐसे और सबक़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "roman": "Aise aur sabaq ke liye, Afroz Merchant ko follow karein.",
+  "img_from_scene": 24
+ },
+ "scenes": [
+  {
+   "text": "ابو کی پرانی کریانے کی دکان، اب ہم دونوں بھائی مل کر چلاتے ہیں۔",
+   "roman": "Abbu ki purani KIRYANE ki dukaan, ab hum dono bhai mil kar chalate hain.",
+   "say": "अब्बू की पुरानी किरयाने की दुकान, अब हम दोनों भाई मिल कर चलाते हैं।",
+   "hl": [
+    "kiryane"
+   ],
+   "src": "clips/DB005/lane.png",
+   "veo2d": "The young man stands at the door of the small old shop in the narrow lane in the morning.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/DB005/lane.png) The young man stands at the door of the small old shop in the narrow lane in the morning.",
+   "move": "in"
+  },
+  {
+   "text": "کاشف بھائی شام کو گلّہ سنبھالتے، اور رات کو حساب کی کاپی لکھتے۔",
+   "roman": "Kashif bhai shaam ko GALLA sambhalte, aur raat ko hisaab ki copy likhte.",
+   "say": "काशिफ़ भाई शाम को गल्ला सँभालते, और रात को हिसाब की कॉपी लिखते।",
+   "hl": [
+    "galla"
+   ],
+   "src": "assets/chars/kahani/kashif.jpg",
+   "veo2d": "The elder brother stands calm and serious.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture assets/chars/kahani/kashif.jpg) The elder brother stands calm and serious.",
+   "move": "out"
+  },
+  {
+   "text": "مگر ہر مہینے کی پہلی تاریخ کو، گلّے میں پیسے کم نکلتے۔",
+   "roman": "Magar har mahine ki pehli taareekh ko, galle mein paise KAM nikalte.",
+   "say": "मगर हर महीने की पहली तारीख़ को, गल्ले में पैसे कम निकलते।",
+   "hl": [
+    "kam"
+   ],
+   "src": "AS001/i8",
+   "veo2d": "Night in the closed shop under one bare bulb, the young man slowly counts the banknotes in his hands again, stops and frowns in confusion. Only one person.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS001/i8) Night in the closed shop under one bare bulb, the young man slowly counts the banknotes in his hands again, stops and frowns in confusion. Only one person.",
+   "motion": true
+  },
+  {
+   "text": "ایک رات میں نے دیکھا، بھائی گلّے سے نوٹ نکال کر جیب میں رکھ رہے تھے۔",
+   "roman": "Ek raat main ne dekha, bhai galle se NOTE nikaal kar jeb mein rakh rahe the.",
+   "say": "एक रात मैं ने देखा, भाई गल्ले से नोट निकाल कर जेब में रख रहे थे।",
+   "hl": [
+    "note"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Behind the shop counter at night, the bearded elder brother quietly slips the folded banknotes from the open wooden drawer into his kameez pocket and glances over his shoulder.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) Behind the shop counter at night, the bearded elder brother quietly slips the folded banknotes from the open wooden drawer into his kameez pocket and glances over his shoulder.",
+   "motion": true
+  },
+  {
+   "text": "مجھے دیکھ کر انہوں نے جلدی سے گلّہ بند کر دیا، اور کچھ نہیں بولے۔",
+   "roman": "Mujhe dekh kar unhon ne jaldi se galla BAND kar diya, aur kuch nahi bole.",
+   "say": "मुझे देख कर उन्हों ने जल्दी से गल्ला बंद कर दिया, और कुछ नहीं बोले।",
+   "hl": [
+    "band"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Slow push in on the elder brother behind the counter at night.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) Slow push in on the elder brother behind the counter at night.",
+   "move": "in"
+  },
+  {
+   "text": "ساتھ والے دکاندار شکور نے بھی کان بھرے: بلال، تیرا بھائی تجھے لوٹ رہا ہے۔",
+   "roman": "Saath wale dukaandaar Shakoor ne bhi kaan bhare: Bilal, tera bhai tujhe LOOT raha hai.",
+   "say": "साथ वाले दुकानदार शकूर ने भी कान भरे: बिलाल, तेरा भाई तुझे लूट रहा है।",
+   "hl": [
+    "loot"
+   ],
+   "src": "clips/DB005/lane.png",
+   "veo2d": "The young man stands at the shop door in the narrow lane, looking down the street.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/DB005/lane.png) The young man stands at the shop door in the narrow lane, looking down the street.",
+   "move": "right"
+  },
+  {
+   "text": "میرے دل میں شک بیٹھ گیا۔ جس بھائی نے مجھے پالا، کیا وہ مجھ سے چوری کر رہا ہے؟",
+   "roman": "Mere dil mein SHAK baith gaya. Jis bhai ne mujhe paala, kya woh mujh se chori kar raha hai?",
+   "say": "मेरे दिल में शक बैठ गया। जिस भाई ने मुझे पाला, क्या वो मुझ से चोरी कर रहा है?",
+   "hl": [
+    "shak"
+   ],
+   "src": "AS001/i18",
+   "veo2d": "Evening, the young man walks out of the narrow brick lane, troubled face, orange sunset sky.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS001/i18) Evening, the young man walks out of the narrow brick lane, troubled face, orange sunset sky.",
+   "move": "left"
+  },
+  {
+   "text": "میں نے غصے میں ابو سے کہا: کاشف بھائی گلّے سے پیسے چرا رہے ہیں۔",
+   "roman": "Main ne ghusse mein Abbu se kaha: Kashif bhai galle se paise CHURA rahe hain.",
+   "say": "मैं ने ग़ुस्से में अब्बू से कहा: काशिफ़ भाई गल्ले से पैसे चुरा रहे हैं।",
+   "hl": [
+    "chura"
+   ],
+   "src": "AS002/i7",
+   "veo2d": "Evening at home, the young man complains angrily, the father sits quietly on the charpai.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS002/i7) Evening at home, the young man complains angrily, the father sits quietly on the charpai.",
+   "move": "in"
+  },
+  {
+   "text": "کل پورے بازار کے سامنے ان سے حساب مانگوں گا۔",
+   "roman": "Kal poore bazaar ke saamne un se HISAAB maangunga.",
+   "say": "कल पूरे बाज़ार के सामने उन से हिसाब माँगूँगा।",
+   "hl": [
+    "hisaab"
+   ],
+   "src": "AS002/i7",
+   "veo2d": "Slow pull back on the quiet father on the charpai.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS002/i7) Slow pull back on the quiet father on the charpai.",
+   "move": "out"
+  },
+  {
+   "text": "ابو نے آرام سے کہا: بیٹا، الزام لگانے سے پہلے تحقیق کر لو۔",
+   "roman": "Abbu ne aaraam se kaha: beta, ilzaam lagane se pehle TEHQEEQ kar lo.",
+   "say": "अब्बू ने आराम से कहा: बेटा, इल्ज़ाम लगाने से पहले तहक़ीक़ कर लो।",
+   "hl": [
+    "tehqeeq"
+   ],
+   "src": "AS002/i9",
+   "veo2d": "Evening in the courtyard, the father speaks calmly to his worried son sitting on the steps.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS002/i9) Evening in the courtyard, the father speaks calmly to his worried son sitting on the steps.",
+   "move": "in"
+  },
+  {
+   "text": "سیدھا بھائی سے پوچھو۔ آنکھ جو دیکھتی ہے، وہ ہمیشہ پورا سچ نہیں ہوتا۔",
+   "roman": "Seedha bhai se poochho. Aankh jo dekhti hai, woh hamesha POORA SACH nahi hota.",
+   "say": "सीधा भाई से पूछो। आँख जो देखती है, वो हमेशा पूरा सच नहीं होता।",
+   "hl": [
+    "poora sach"
+   ],
+   "src": "AS002/i9",
+   "veo2d": "Slow pan across the father and the son in the evening courtyard.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS002/i9) Slow pan across the father and the son in the evening courtyard.",
+   "move": "right"
+  },
+  {
+   "text": "رات کو میں نے ہمت کر کے پوچھا: بھائی، گلّے کے پیسے کہاں جاتے ہیں؟",
+   "roman": "Raat ko main ne himmat kar ke poochha: bhai, galle ke paise KAHAN jaate hain?",
+   "say": "रात को मैं ने हिम्मत कर के पूछा: भाई, गल्ले के पैसे कहाँ जाते हैं?",
+   "hl": [
+    "kahan"
+   ],
+   "src": "assets/chars/kahani/kashif.jpg",
+   "veo2d": "The elder brother stands quiet and serious.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture assets/chars/kahani/kashif.jpg) The elder brother stands quiet and serious.",
+   "move": "in"
+  },
+  {
+   "text": "بھائی خاموش رہے۔ اگلی صبح فجر کے بعد بولے: چلو، میرے ساتھ چلو۔",
+   "roman": "Bhai khamosh rahe. Agli subah fajr ke baad bole: chalo, mere SAATH chalo.",
+   "say": "भाई ख़ामोश रहे। अगली सुबह फ़ज्र के बाद बोले: चलो, मेरे साथ चलो।",
+   "hl": [
+    "saath"
+   ],
+   "src": "clips/DB005/lane.png",
+   "veo2d": "Early morning in the empty narrow lane by the shop door.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/DB005/lane.png) Early morning in the empty narrow lane by the shop door.",
+   "move": "left"
+  },
+  {
+   "text": "ایک پرانے دروازے پر رک کر، بھائی نے حاجی صاحب کو لفافہ دیا۔",
+   "roman": "Ek purane darwaze par ruk kar, bhai ne Haji sahab ko LIFAFA diya.",
+   "say": "एक पुराने दरवाज़े पर रुक कर, भाई ने हाजी साहब को लिफ़ाफ़ा दिया।",
+   "hl": [
+    "lifafa"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "At the old wooden door in the dawn lane, the bearded elder brother hands the plain white envelope to the old man in the doorway, who takes it gently and nods.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N2) At the old wooden door in the dawn lane, the bearded elder brother hands the plain white envelope to the old man in the doorway, who takes it gently and nods.",
+   "motion": true
+  },
+  {
+   "text": "بولے: حاجی صاحب، زبیدہ خالہ کے گھر کا اس مہینے کا کرایہ۔",
+   "roman": "Bole: Haji sahab, Zubaida khala ke ghar ka is mahine ka KIRAYA.",
+   "say": "बोले: हाजी साहब, ज़ुबैदा ख़ाला के घर का इस महीने का किराया।",
+   "hl": [
+    "kiraya"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "Slow push in on the two men at the old door in the dawn lane.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N2) Slow push in on the two men at the old door in the dawn lane.",
+   "move": "in"
+  },
+  {
+   "text": "اور خالہ کو کبھی مت بتائیے گا کہ یہ کون دیتا ہے۔",
+   "roman": "Aur khala ko KABHI mat bataiyega ke yeh kaun deta hai.",
+   "say": "और ख़ाला को कभी मत बताइएगा कि ये कौन देता है।",
+   "hl": [
+    "kabhi"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "Slow pull back on the old door in the quiet dawn lane.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N2) Slow pull back on the old door in the quiet dawn lane.",
+   "move": "out"
+  },
+  {
+   "text": "زبیدہ خالہ، رفیق چچا کی بیوہ ہیں، جو بیس سال ہماری دکان پر کام کرتے رہے۔",
+   "roman": "Zubaida khala, Rafiq chacha ki BEWA hain, jo bees saal hamari dukaan par kaam karte rahe.",
+   "say": "ज़ुबैदा ख़ाला, रफ़ीक़ चचा की बेवा हैं, जो बीस साल हमारी दुकान पर काम करते रहे।",
+   "hl": [
+    "bewa"
+   ],
+   "src": "clips/DB003/bilal-face.png",
+   "veo2d": "Close-up of the young man's face, eyes wet.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/DB003/bilal-face.png) Close-up of the young man's face, eyes wet.",
+   "move": "in"
+  },
+  {
+   "text": "دکان آ کر میں نے حساب کی کاپی کھولی۔ ہر مہینے وہ پیسے بھائی نے اپنے حصے میں لکھے تھے۔",
+   "roman": "Dukaan aa kar main ne hisaab ki copy kholi. Har mahine woh paise bhai ne apne HISSE mein likhe the.",
+   "say": "दुकान आ कर मैं ने हिसाब की कॉपी खोली। हर महीने वो पैसे भाई ने अपने हिस्से में लिखे थे।",
+   "hl": [
+    "hisse"
+   ],
+   "src": "AS001/i8",
+   "veo2d": "Slow push in on the young man alone at the shop counter at night.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS001/i8) Slow push in on the young man alone at the shop counter at night.",
+   "move": "in"
+  },
+  {
+   "text": "میرے حصے سے ایک روپیہ کم نہیں ہوا تھا۔ اور میں نے انہیں چور سمجھ لیا۔",
+   "roman": "Mere hisse se ek rupaya kam nahi hua tha. Aur main ne unhein CHOR samajh liya.",
+   "say": "मेरे हिस्से से एक रुपया कम नहीं हुआ था। और मैं ने उन्हें चोर समझ लिया।",
+   "hl": [
+    "chor"
+   ],
+   "src": "clips/DB003/bilal-face.png",
+   "veo2d": "Close-up of the young man's face, eyes wet, ashamed.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/DB003/bilal-face.png) Close-up of the young man's face, eyes wet, ashamed.",
+   "move": "out"
+  },
+  {
+   "text": "اگلے مہینے میں نے بھائی کے ہاتھ میں اپنا لفافہ رکھا: آدھا کرایہ میرا۔",
+   "roman": "Agle mahine main ne bhai ke haath mein apna lifafa rakha: aadha kiraya MERA.",
+   "say": "अगले महीने मैं ने भाई के हाथ में अपना लिफ़ाफ़ा रखा: आधा किराया मेरा।",
+   "hl": [
+    "mera"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "In the shop, the younger brother presses the white envelope into his elder brother's hand; the elder brother looks at him with wet eyes, smiles and pulls him into a tight hug.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N3) In the shop, the younger brother presses the white envelope into his elder brother's hand; the elder brother looks at him with wet eyes, smiles and pulls him into a tight hug.",
+   "motion": true
+  },
+  {
+   "text": "میں نے کہا: بھائی، مجھے معاف کر دیں، میں نے آپ پر شک کیا۔",
+   "roman": "Main ne kaha: bhai, mujhe MAAF kar dein, main ne aap par shak kiya.",
+   "say": "मैं ने कहा: भाई, मुझे माफ़ कर दें, मैं ने आप पर शक किया।",
+   "hl": [
+    "maaf"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "Slow push in on the two brothers in the shop.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N3) Slow push in on the two brothers in the shop.",
+   "move": "in"
+  },
+  {
+   "text": "بھائی مسکرائے: چھوٹے، تم نے پوچھ لیا نا؟ یہی تو صحیح راستہ تھا۔",
+   "roman": "Bhai muskuraye: chhote, tum ne POOCHH liya na? Yahi to sahi raasta tha.",
+   "say": "भाई मुस्कुराए: छोटे, तुम ने पूछ लिया ना? यही तो सही रास्ता था।",
+   "hl": [
+    "poochh"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "Slow pull back on the two brothers smiling in the shop.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N3) Slow pull back on the two brothers smiling in the shop.",
+   "move": "out"
+  },
+  {
+   "text": "اللہ قرآن میں فرماتا ہے: اے ایمان والو، اگر کوئی بدکردار تمہارے پاس خبر لائے، تو خوب تحقیق کر لیا کرو۔",
+   "roman": "Allah Quran mein farmata hai: aye imaan walo, agar koi badkirdaar tumhare paas khabar laaye, to khoob TEHQEEQ kar liya karo.",
+   "say": "अल्लाह क़ुरआन में फ़रमाता है: ऐ ईमान वालो, अगर कोई बदकिरदार तुम्हारे पास ख़बर लाए, तो ख़ूब तहक़ीक़ कर लिया करो।",
+   "hl": [
+    "tehqeeq"
+   ],
+   "src": "AS004/i19",
+   "veo2d": "Soft light moves over the open book on the wooden stand in the quiet room.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS004/i19) Soft light moves over the open book on the wooden stand in the quiet room.",
+   "move": "out"
+  },
+  {
+   "text": "کہیں ایسا نہ ہو کہ نادانی میں کسی کو نقصان پہنچا دو، پھر اپنے کیے پر پچھتاؤ۔ سورۃ الحجرات، آیت چھ۔",
+   "roman": "Kahin aisa na ho ke nadani mein kisi ko nuqsan pahuncha do, phir apne kiye par PACHHTAO. (Surah Al-Hujurat 49:6)",
+   "say": "कहीं ऐसा न हो कि नादानी में किसी को नुक़सान पहुँचा दो, फिर अपने किए पर पछताओ। सूरह अल-हुजुरात, आयत छह।",
+   "hl": [
+    "pachhtao"
+   ],
+   "src": "AS004/i19",
+   "veo2d": "Slow push in on the open book in soft light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS004/i19) Slow push in on the open book in soft light.",
+   "move": "in"
+  },
+  {
+   "text": "شک سے پہلے تحقیق۔ کبھی کبھی جسے ہم چوری سمجھتے ہیں، وہ چھپی ہوئی نیکی ہوتی ہے۔",
+   "roman": "Shak se pehle tehqeeq. Kabhi kabhi jise hum chori samajhte hain, woh chhupi hui NEKI hoti hai.",
+   "say": "शक से पहले तहक़ीक़। कभी कभी जिसे हम चोरी समझते हैं, वो छुपी हुई नेकी होती है।",
+   "hl": [
+    "neki"
+   ],
+   "src": "clips/DB002/N3.png",
+   "veo2d": "On the village rooftop at sunset the two brothers stand together, warm light behind them.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/DB002/N3.png) On the village rooftop at sunset the two brothers stand together, warm light behind them.",
+   "move": "right"
+  },
+  {
+   "text": "کسی اپنے پر الزام لگانے سے پہلے، ایک بار اس سے پوچھ لیجیے۔",
+   "roman": "Kisi apne par ilzaam lagane se pehle, ek baar us se POOCHH lijiye.",
+   "say": "किसी अपने पर इल्ज़ाम लगाने से पहले, एक बार उस से पूछ लीजिए।",
+   "hl": [
+    "poochh"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "The two brothers together in the shop, warm morning light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N3) The two brothers together in the shop, warm morning light.",
+   "move": "left"
+  }
+ ]
+}

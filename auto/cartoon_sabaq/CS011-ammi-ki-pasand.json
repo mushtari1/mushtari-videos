@@ -1,0 +1,324 @@
+{
+ "look": "3d animated",
+ "art": "3d",
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "subtitle": "",
+ "series": "گھر کی کہانیاں",
+ "part": "مشتری کارٹونز",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  80,
+  125
+ ],
+ "id": "CS011",
+ "slug": "ammi-ki-pasand",
+ "title": "امی کی پسند",
+ "yt_title": "Ammi Ki Pasand | Ghar Ki Kahaniyan | Mushtari Cartoons",
+ "moral": "Maa baap ka shukriya kaam se bhi ada karo: jo Ammi sab ki pasand yaad rakhti hain, un ki pasand hum yaad rakhein",
+ "ref": "Surah Luqman 31:14",
+ "outro": {
+  "text": "ایسی اور کہانیوں کے لیے، مشتری کارٹونز کو فالو کریں۔",
+  "say": "ऐसी और कहानियों के लिए, मुश्तरी कार्टून्स को फ़ॉलो करें।",
+  "roman": "Aisi aur kahaniyon ke liye, Mushtari Cartoons ko follow karein.",
+  "img_from_scene": 18
+ },
+ "note": "Ghar Ki Kahaniyan (MOTION_STORIES.md): no motion. Plan idea CS011 'ammi-ka-janamdin' kept in spirit (children make food and a card for Ammi) but without a birthday: the angle is 'Ammi ki apni pasand' (she remembers everyone's favourite, nobody knows hers). Not a sick-Ammi story (F002/F009/CS001). Saved F002/F004 family pictures (F002/i5 copied to clips/CS011/breakfast.png with the framed photo painted out) + 1 new picture (N1: Abbu, Hamza, Sara with hair covered, cooking kheer) + 2 free Vega pictures with no people (auto/clips/CS011/A,B). Quran 31:14 read from fawazahmed0/quran-api (eng-muhammadasad + urd-fatehmuhammadja), meaning only, no Arabic voiced.",
+ "new_pictures": {
+  "N1": {
+   "prompt": "Morning in a small simple Pakistani home kitchen: the father (from the reference, short dark beard, beige kameez) stirring a big steel pot of milky rice kheer on the stove with a long ladle, the 13-year-old boy (from the reference) pouring sugar from a small bowl into the pot, and the 7-year-old girl in a pink frock, her hair fully covered by a small pink dupatta (hair NOT visible), standing on a small wooden stool washing rice in a steel bowl; everyone smiling happily. No calendar, no clock with numbers, no writing anywhere. Exactly three people.",
+   "refs": [
+    "assets/chars/kahani/f_abbu.jpg",
+    "assets/chars/kahani/f_hamza.jpg",
+    "cache/kahani/F002/i3.png"
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "گھر میں سب کی پسند امی کو یاد تھی۔",
+   "roman": "Ghar mein sab ki PASAND Ammi ko yaad thi.",
+   "say": "घर में सब की पसंद अम्मी को याद थी।",
+   "hl": [
+    "pasand"
+   ],
+   "src": "clips/CS011/breakfast.png",
+   "veo2d": "Breakfast on a floor mat, the mother serves tea to her children.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS011/breakfast.png) Breakfast on a floor mat, the mother serves tea to her children.",
+   "move": "in"
+  },
+  {
+   "text": "ابو کی گرم چائے، حمزہ کا آلو پراٹھا، اور سارہ کی میٹھی سویاں۔",
+   "roman": "Abbu ki garam chai, Hamza ka aloo PARATHA, aur Sara ki meethi seviyan.",
+   "say": "अब्बू की गरम चाय, हमज़ा का आलू पराठा, और सारा की मीठी सेवइयाँ।",
+   "hl": [
+    "paratha"
+   ],
+   "src": "clips/CS011/breakfast.png",
+   "veo2d": "Slow pan across the breakfast mat with parathas and tea.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS011/breakfast.png) Slow pan across the breakfast mat with parathas and tea.",
+   "move": "right"
+  },
+  {
+   "text": "ایک دن سارہ نے پوچھا: امی، آپ کو کیا پسند ہے؟",
+   "roman": "Ek din Sara ne poochha: Ammi, AAP ko kya pasand hai?",
+   "say": "एक दिन सारा ने पूछा: अम्मी, आप को क्या पसंद है?",
+   "hl": [
+    "aap"
+   ],
+   "src": "F002/i6",
+   "veo2d": "The mother in a maroon head scarf pours tea with a small smile.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i6) The mother in a maroon head scarf pours tea with a small smile.",
+   "move": "in"
+  },
+  {
+   "text": "امی ہنس کر بولیں: مجھے؟ جو تم سب کو پسند ہو، وہی میری پسند۔",
+   "roman": "Ammi hans kar bolin: mujhe? Jo tum sab ko pasand ho, wohi MERI pasand.",
+   "say": "अम्मी हँस कर बोलीं: मुझे? जो तुम सब को पसंद हो, वही मेरी पसंद।",
+   "hl": [
+    "meri"
+   ],
+   "src": "F002/i16",
+   "veo2d": "Close-up of the mother smiling softly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i16) Close-up of the mother smiling softly.",
+   "move": "out"
+  },
+  {
+   "text": "سارہ سوچ میں پڑ گئی: کیا امی کی اپنی کوئی پسند نہیں؟",
+   "roman": "Sara soch mein pad gayi: kya Ammi ki APNI koi pasand nahi?",
+   "say": "सारा सोच में पड़ गई: क्या अम्मी की अपनी कोई पसंद नहीं?",
+   "hl": [
+    "apni"
+   ],
+   "src": "F002/i3",
+   "veo2d": "Close-up of the little girl's thoughtful face.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i3) Close-up of the little girl's thoughtful face.",
+   "move": "in"
+  },
+  {
+   "text": "اگلی صبح بھی امی سب سے پہلے اٹھیں، اور سب کے لیے ناشتہ بنانے لگیں۔",
+   "roman": "Agli subah bhi Ammi sab se pehle uthin, aur sab ke liye NASHTA banane lagin.",
+   "say": "अगली सुबह भी अम्मी सब से पहले उठीं, और सब के लिए नाश्ता बनाने लगीं।",
+   "hl": [
+    "nashta"
+   ],
+   "src": "F002/i2",
+   "veo2d": "Before dawn the mother makes parathas on the griddle in the small kitchen.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i2) Before dawn the mother makes parathas on the griddle in the small kitchen.",
+   "move": "left"
+  },
+  {
+   "text": "سارہ نے حمزہ کے کان میں ایک پلان بتایا۔",
+   "roman": "Sara ne Hamza ke kaan mein ek PLAN bataya.",
+   "say": "सारा ने हमज़ा के कान में एक प्लान बताया।",
+   "hl": [
+    "plan"
+   ],
+   "src": "F002/i7",
+   "veo2d": "The little girl whispers a plan to her brother.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i7) The little girl whispers a plan to her brother.",
+   "move": "right"
+  },
+  {
+   "text": "دونوں نے چپکے سے ابو سے پوچھا: ابو، امی کو کیا پسند ہے؟",
+   "roman": "Dono ne chupke se Abbu se poochha: Abbu, AMMI ko kya pasand hai?",
+   "say": "दोनों ने चुपके से अब्बू से पूछा: अब्बू, अम्मी को क्या पसंद है?",
+   "hl": [
+    "ammi"
+   ],
+   "src": "F004/i11",
+   "veo2d": "The father sits on the floor mat with his son by the lamp.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F004/i11) The father sits on the floor mat with his son by the lamp.",
+   "move": "in"
+  },
+  {
+   "text": "ابو مسکرائے: تمہاری امی کو اپنی امی کے ہاتھ کی کھیر بہت پسند تھی۔",
+   "roman": "Abbu muskuraye: tumhari Ammi ko apni Ammi ke haath ki KHEER bohat pasand thi.",
+   "say": "अब्बू मुस्कुराए: तुम्हारी अम्मी को अपनी अम्मी के हाथ की खीर बहुत पसंद थी।",
+   "hl": [
+    "kheer"
+   ],
+   "src": "F004/i11",
+   "veo2d": "Slow pull back on the father smiling at his son.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F004/i11) Slow pull back on the father smiling at his son.",
+   "move": "out"
+  },
+  {
+   "text": "جمعے کی صبح، دونوں نے امی کو صوفے پر بٹھا دیا: آج آپ صرف آرام کریں گی!",
+   "roman": "Jumme ki subah, dono ne Ammi ko sofe par bitha diya: aaj aap sirf AARAAM karengi!",
+   "say": "जुमे की सुबह, दोनों ने अम्मी को सोफ़े पर बिठा दिया: आज आप सिर्फ़ आराम करेंगी!",
+   "hl": [
+    "aaraam"
+   ],
+   "src": "F002/i9",
+   "veo2d": "The children gently push their smiling mother to sit on the sofa.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i9) The children gently push their smiling mother to sit on the sofa.",
+   "move": "in"
+  },
+  {
+   "text": "ابو نے نانی سے فون پر ترکیب پوچھی، اور تینوں کچن میں لگ گئے۔",
+   "roman": "Abbu ne Nani se phone par TARKEEB poochhi, aur teenon kitchen mein lag gaye.",
+   "say": "अब्बू ने नानी से फ़ोन पर तरकीब पूछी, और तीनों किचन में लग गए।",
+   "hl": [
+    "tarkeeb"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "The father and the two children cook together in the kitchen.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) The father and the two children cook together in the kitchen.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ نے دودھ ابالا، سارہ نے چاول دھوئے، اور ابو چمچہ چلاتے رہے۔",
+   "roman": "Hamza ne doodh ubaala, Sara ne chawal dhoye, aur Abbu CHAMCHA chalate rahe.",
+   "say": "हमज़ा ने दूध उबाला, सारा ने चावल धोए, और अब्बू चमचा चलाते रहे।",
+   "hl": [
+    "chamcha"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Slow pan across the busy happy kitchen.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) Slow pan across the busy happy kitchen.",
+   "move": "left"
+  },
+  {
+   "text": "کھیر تھوڑی پتلی بنی، مگر اس میں بہت سا پیار تھا۔",
+   "roman": "Kheer thodi patli bani, magar us mein bohat sa PYAAR tha.",
+   "say": "खीर थोड़ी पतली बनी, मगर उस में बहुत सा प्यार था।",
+   "hl": [
+    "pyaar"
+   ],
+   "src": "clips/CS011/A.png",
+   "veo2d": "A bowl of homemade rice kheer with almonds on a tray.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS011/A.png) A bowl of homemade rice kheer with almonds on a tray.",
+   "move": "in"
+  },
+  {
+   "text": "سارہ نے کاغذ پر پھول بنا کر ایک کارڈ بنایا۔",
+   "roman": "Sara ne kaghaz par phool bana kar ek CARD banaya.",
+   "say": "सारा ने काग़ज़ पर फूल बना कर एक कार्ड बनाया।",
+   "hl": [
+    "card"
+   ],
+   "src": "clips/CS011/B.png",
+   "veo2d": "A hand-made paper card with drawn flowers.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS011/B.png) A hand-made paper card with drawn flowers.",
+   "move": "out"
+  },
+  {
+   "text": "امی نے پہلا چمچ چکھا، اور ان کی آنکھیں بھر آئیں۔",
+   "roman": "Ammi ne pehla chamach chakha, aur un ki AANKHEIN bhar aayin.",
+   "say": "अम्मी ने पहला चमच चखा, और उन की आँखें भर आईं।",
+   "hl": [
+    "aankhein"
+   ],
+   "src": "F002/i16",
+   "veo2d": "Close-up of the mother smiling with teary eyes.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i16) Close-up of the mother smiling with teary eyes.",
+   "move": "in"
+  },
+  {
+   "text": "بولیں: یہ تو بالکل میری امی کے ہاتھ کا مزہ ہے!",
+   "roman": "Bolin: yeh to bilkul meri Ammi ke haath ka MAZA hai!",
+   "say": "बोलीं: ये तो बिल्कुल मेरी अम्मी के हाथ का मज़ा है!",
+   "hl": [
+    "maza"
+   ],
+   "src": "F002/i9",
+   "veo2d": "The smiling mother sits on the sofa between her happy children.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i9) The smiling mother sits on the sofa between her happy children.",
+   "move": "out"
+  },
+  {
+   "text": "سارہ امی سے لپٹ گئی: امی، آپ سب کی پسند یاد رکھتی ہیں۔ آج ہم نے آپ کی یاد رکھی۔",
+   "roman": "Sara Ammi se lipat gayi: Ammi, aap sab ki pasand yaad rakhti hain. Aaj hum ne AAP ki yaad rakhi.",
+   "say": "सारा अम्मी से लिपट गई: अम्मी, आप सब की पसंद याद रखती हैं। आज हम ने आप की याद रखी।",
+   "hl": [
+    "aap"
+   ],
+   "src": "F002/i15",
+   "veo2d": "The little girl hugs her mother tightly on the sofa, the mother strokes her head with wet eyes.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i15) The little girl hugs her mother tightly on the sofa, the mother strokes her head with wet eyes.",
+   "move": "in"
+  },
+  {
+   "text": "اللہ قرآن میں ماں کی تکلیف کا ذکر کر کے فرماتا ہے: میرا شکر کرو، اور اپنے ماں باپ کا بھی۔",
+   "roman": "Allah Quran mein maa ki takleef ka zikr kar ke farmata hai: mera SHUKR karo, aur apne maa baap ka bhi. (Surah Luqman 31:14)",
+   "say": "अल्लाह क़ुरआन में माँ की तकलीफ़ का ज़िक्र कर के फ़रमाता है: मेरा शुक्र करो, और अपने माँ बाप का भी। सूरह लुक़मान।",
+   "hl": [
+    "shukr"
+   ],
+   "src": "F002/i21",
+   "veo2d": "The family sits together on the rooftop in the evening.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i21) The family sits together on the rooftop in the evening.",
+   "move": "in"
+  },
+  {
+   "text": "سبق: ماں باپ کا شکریہ صرف زبان سے نہیں، کام سے بھی ادا کرو۔",
+   "roman": "Sabaq: maa baap ka shukriya sirf zabaan se nahi, KAAM se bhi ada karo.",
+   "say": "सबक़: माँ बाप का शुक्रिया सिर्फ़ ज़बान से नहीं, काम से भी अदा करो।",
+   "hl": [
+    "kaam"
+   ],
+   "src": "F002/i20",
+   "veo2d": "The happy family works together in a bright home.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i20) The happy family works together in a bright home.",
+   "move": "out"
+  },
+  {
+   "text": "آج اپنی امی سے پوچھیے: امی، آپ کو کیا پسند ہے؟",
+   "roman": "Aaj apni Ammi se poochhiye: Ammi, aap ko kya PASAND hai?",
+   "say": "आज अपनी अम्मी से पूछिए: अम्मी, आप को क्या पसंद है?",
+   "hl": [
+    "pasand"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "The father and the children smile in the warm kitchen.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) The father and the children smile in the warm kitchen.",
+   "move": "in"
+  }
+ ]
+}

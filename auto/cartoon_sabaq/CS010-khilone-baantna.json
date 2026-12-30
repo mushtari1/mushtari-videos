@@ -1,0 +1,323 @@
+{
+ "look": "3d animated",
+ "art": "3d",
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "subtitle": "",
+ "series": "گھر کی کہانیاں",
+ "part": "مشتری کارٹونز",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  80,
+  125
+ ],
+ "id": "CS010",
+ "slug": "khilone-baantna",
+ "title": "کھلونے بانٹو",
+ "yt_title": "Khilone Baanto | Ghar Ki Kahaniyan | Mushtari Cartoons",
+ "moral": "Apni pyaari cheez mehmaan aur rishtedar ke saath baanto; baantne se khushi dogni hoti hai",
+ "ref": "Sahih Bukhari 13",
+ "outro": {
+  "text": "ایسی اور کہانیوں کے لیے، مشتری کارٹونز کو فالو کریں۔",
+  "say": "ऐसी और कहानियों के लिए, मुश्तरी कार्टून्स को फ़ॉलो करें।",
+  "roman": "Aisi aur kahaniyon ke liye, Mushtari Cartoons ko follow karein.",
+  "img_from_scene": 19
+ },
+ "note": "Ghar Ki Kahaniyan (MOTION_STORIES.md): no motion. Saved F001-F003 family pictures + 1 new picture (N1: Hamza gives his toy car to little cousin Ali, Sara with hair covered) + 3 free Vega pictures with no people (auto/clips/CS010/A,B,C). Cousin's mother (Khala) is only mentioned, never shown. Sahih Bukhari 13 read from fawazahmed0 hadith-api (eng+urd, saved auto/hadith/bukhari/13.json), meaning only, no Arabic voiced; honorific voiced in Devanagari.",
+ "new_pictures": {
+  "N1": {
+   "prompt": "Afternoon in a warm simple Pakistani living room: the 13-year-old boy (from the reference) sitting on a patterned carpet and happily handing a shiny plain red toy car (no logos, no stickers) to a small 5-year-old boy cousin in a light blue kurta with short black hair and big happy eyes, while the 7-year-old girl in a pink frock, her hair fully covered by a small pink dupatta (hair NOT visible), sits beside them clapping and smiling; a few crayons and a drawing paper on the carpet. No writing, no letters anywhere. Exactly three children, no adults.",
+   "refs": [
+    "assets/chars/kahani/f_hamza.jpg",
+    "cache/kahani/F002/i3.png"
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "حمزہ کے پاس ایک نئی لال کھلونا گاڑی تھی۔",
+   "roman": "Hamza ke paas ek nayi laal khilona GAARI thi.",
+   "say": "हमज़ा के पास एक नई लाल खिलौना गाड़ी थी।",
+   "hl": [
+    "gaari"
+   ],
+   "src": "clips/CS010/A.png",
+   "veo2d": "A shiny red toy car on a patterned carpet in warm light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS010/A.png) A shiny red toy car on a patterned carpet in warm light.",
+   "move": "in"
+  },
+  {
+   "text": "وہ اس کی سب سے پیاری چیز تھی، کسی کو ہاتھ نہیں لگانے دیتا تھا۔",
+   "roman": "Woh us ki sab se PYAARI cheez thi, kisi ko haath nahi lagane deta tha.",
+   "say": "वो उस की सब से प्यारी चीज़ थी, किसी को हाथ नहीं लगाने देता था।",
+   "hl": [
+    "pyaari"
+   ],
+   "src": "F002/i8",
+   "veo2d": "The boy lies on his bed, smiling proudly, hands behind his head.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i8) The boy lies on his bed, smiling proudly, hands behind his head.",
+   "move": "out"
+  },
+  {
+   "text": "ایک دن امی نے بتایا: آج خالہ اور چھوٹا علی ہمارے گھر آ رہے ہیں۔",
+   "roman": "Ek din Ammi ne bataya: aaj Khala aur chhota ALI hamare ghar aa rahe hain.",
+   "say": "एक दिन अम्मी ने बताया: आज ख़ाला और छोटा अली हमारे घर आ रहे हैं।",
+   "hl": [
+    "ali"
+   ],
+   "src": "F002/i6",
+   "veo2d": "The mother in a maroon head scarf pours tea and smiles.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i6) The mother in a maroon head scarf pours tea and smiles.",
+   "move": "right"
+  },
+  {
+   "text": "حمزہ گھبرا گیا: علی تو میری گاڑی توڑ دے گا!",
+   "roman": "Hamza ghabra gaya: Ali to meri gaari TOD dega!",
+   "say": "हमज़ा घबरा गया: अली तो मेरी गाड़ी तोड़ देगा!",
+   "hl": [
+    "tod"
+   ],
+   "src": "F003/i3",
+   "veo2d": "The boy peeks from behind his bedroom door, worried.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i3) The boy peeks from behind his bedroom door, worried.",
+   "move": "in"
+  },
+  {
+   "text": "اس نے جلدی سے گاڑی الماری میں کپڑوں کے پیچھے چھپا دی۔",
+   "roman": "Us ne jaldi se gaari almari mein kapdon ke peeche CHHUPA di.",
+   "say": "उस ने जल्दी से गाड़ी अलमारी में कपड़ों के पीछे छुपा दी।",
+   "hl": [
+    "chhupa"
+   ],
+   "src": "clips/CS010/B.png",
+   "veo2d": "The red toy car hidden behind folded clothes in a wooden cupboard.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS010/B.png) The red toy car hidden behind folded clothes in a wooden cupboard.",
+   "move": "in"
+  },
+  {
+   "text": "سارہ نے دیکھ لیا: بھائی، یہ کیا کر رہے ہو؟",
+   "roman": "Sara ne dekh liya: bhai, yeh KYA kar rahe ho?",
+   "say": "सारा ने देख लिया: भाई, ये क्या कर रहे हो?",
+   "hl": [
+    "kya"
+   ],
+   "src": "F003/i4",
+   "veo2d": "The little girl in a pink head scarf peeks into the room and asks her brother.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i4) The little girl in a pink head scarf peeks into the room and asks her brother.",
+   "move": "left"
+  },
+  {
+   "text": "حمزہ بولا: تم چپ رہو۔ یہ میری گاڑی ہے۔",
+   "roman": "Hamza bola: tum CHUP raho. Yeh meri gaari hai.",
+   "say": "हमज़ा बोला: तुम चुप रहो। ये मेरी गाड़ी है।",
+   "hl": [
+    "chup"
+   ],
+   "src": "F003/i5",
+   "veo2d": "The boy waves his hand at his little sister and turns away.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i5) The boy waves his hand at his little sister and turns away.",
+   "move": "right"
+  },
+  {
+   "text": "خالہ آئیں۔ چھوٹا علی ایک کونے میں چپ چاپ بیٹھا تھا، اس کے ہاتھ خالی تھے۔",
+   "roman": "Khala aayin. Chhota Ali ek kone mein chup chaap baitha tha, us ke haath KHAALI the.",
+   "say": "ख़ाला आईं। छोटा अली एक कोने में चुप चाप बैठा था, उस के हाथ ख़ाली थे।",
+   "hl": [
+    "khaali"
+   ],
+   "src": "F002/i3",
+   "veo2d": "Close-up of the little girl's thoughtful face.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i3) Close-up of the little girl's thoughtful face.",
+   "move": "in"
+  },
+  {
+   "text": "سارہ اپنے رنگ اور کاغذ لے آئی، اور علی کے ساتھ بیٹھ گئی۔",
+   "roman": "Sara apne RANG aur kaghaz le aayi, aur Ali ke saath baith gayi.",
+   "say": "सारा अपने रंग और काग़ज़ ले आई, और अली के साथ बैठ गई।",
+   "hl": [
+    "rang"
+   ],
+   "src": "clips/CS010/C.png",
+   "veo2d": "Colour crayons and a child's drawing paper on the carpet.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS010/C.png) Colour crayons and a child's drawing paper on the carpet.",
+   "move": "out"
+  },
+  {
+   "text": "دونوں نے مل کر ایک گھر اور سورج بنایا، اور علی کھلکھلا کر ہنسا۔",
+   "roman": "Dono ne mil kar ek ghar aur suraj banaya, aur Ali khilkhila kar HANSA.",
+   "say": "दोनों ने मिल कर एक घर और सूरज बनाया, और अली खिलखिला कर हँसा।",
+   "hl": [
+    "hansa"
+   ],
+   "src": "clips/CS010/C.png",
+   "veo2d": "Slow push in on the colourful child's drawing on the carpet.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS010/C.png) Slow push in on the colourful child's drawing on the carpet.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ دور سے دیکھ رہا تھا۔ اس کا دل عجیب سا ہو گیا۔",
+   "roman": "Hamza door se dekh raha tha. Us ka DIL ajeeb sa ho gaya.",
+   "say": "हमज़ा दूर से देख रहा था। उस का दिल अजीब सा हो गया।",
+   "hl": [
+    "dil"
+   ],
+   "src": "F003/i11",
+   "veo2d": "Emotional close-up of the boy, eyes wet, biting his lip.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F003/i11) Emotional close-up of the boy, eyes wet, biting his lip.",
+   "move": "left"
+  },
+  {
+   "text": "امی پاس آئیں اور پیار سے بولیں: بیٹا، مہمان اللہ کی رحمت ہوتے ہیں۔",
+   "roman": "Ammi paas aayin aur pyaar se bolin: beta, MEHMAAN Allah ki rehmat hote hain.",
+   "say": "अम्मी पास आईं और प्यार से बोलीं: बेटा, मेहमान अल्लाह की रहमत होते हैं।",
+   "hl": [
+    "mehmaan"
+   ],
+   "src": "F002/i17",
+   "veo2d": "The mother reaches out her arms gently to her son, who stands with his head bowed.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i17) The mother reaches out her arms gently to her son, who stands with his head bowed.",
+   "move": "in"
+  },
+  {
+   "text": "جو چیز اپنے لیے پسند ہو، وہی دوسرے کو دینے سے دل بڑا ہوتا ہے۔",
+   "roman": "Jo cheez apne liye pasand ho, wohi doosre ko dene se dil BARA hota hai.",
+   "say": "जो चीज़ अपने लिए पसंद हो, वही दूसरे को देने से दिल बड़ा होता है।",
+   "hl": [
+    "bara"
+   ],
+   "src": "F002/i17",
+   "veo2d": "Slow pull back on the mother and the son.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i17) Slow pull back on the mother and the son.",
+   "move": "out"
+  },
+  {
+   "text": "حمزہ الماری کی طرف گیا، اور اپنی گاڑی نکالی۔",
+   "roman": "Hamza almari ki taraf gaya, aur apni gaari NIKAALI.",
+   "say": "हमज़ा अलमारी की तरफ़ गया, और अपनी गाड़ी निकाली।",
+   "hl": [
+    "nikaali"
+   ],
+   "src": "clips/CS010/B.png",
+   "veo2d": "Slow push in on the red toy car in the cupboard.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS010/B.png) Slow push in on the red toy car in the cupboard.",
+   "move": "right"
+  },
+  {
+   "text": "علی، یہ لو! آج ہم دونوں مل کر کھیلیں گے۔",
+   "roman": "Ali, yeh lo! Aaj hum dono MIL kar khelenge.",
+   "say": "अली, ये लो! आज हम दोनों मिल कर खेलेंगे।",
+   "hl": [
+    "mil kar"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "The boy happily hands the red toy car to his little cousin, the sister claps.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) The boy happily hands the red toy car to his little cousin, the sister claps.",
+   "move": "in"
+  },
+  {
+   "text": "علی کی آنکھیں چمک اٹھیں۔ تینوں نے شام تک خوب کھیلا۔",
+   "roman": "Ali ki aankhein CHAMAK uthin. Teenon ne shaam tak khoob khela.",
+   "say": "अली की आँखें चमक उठीं। तीनों ने शाम तक ख़ूब खेला।",
+   "hl": [
+    "chamak"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Slow pan across the three children playing on the carpet.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) Slow pan across the three children playing on the carpet.",
+   "move": "left"
+  },
+  {
+   "text": "جاتے وقت علی نے حمزہ کو گلے لگایا: حمزہ بھیا، آپ سب سے اچھے ہو!",
+   "roman": "Jaate waqt Ali ne Hamza ko gale lagaya: Hamza bhaiya, aap SAB SE ACHHE ho!",
+   "say": "जाते वक़्त अली ने हमज़ा को गले लगाया: हमज़ा भैया, आप सब से अच्छे हो!",
+   "hl": [
+    "sab se achhe"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Slow pull back on the happy children.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) Slow pull back on the happy children.",
+   "move": "out"
+  },
+  {
+   "text": "نبی کریم ﷺ نے فرمایا: تم میں سے کوئی ایمان والا نہیں ہو سکتا،",
+   "roman": "Nabi Kareem (SAW) ne farmaya: tum mein se koi IMAAN wala nahi ho sakta,",
+   "say": "नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: तुम में से कोई ईमान वाला नहीं हो सकता,",
+   "hl": [
+    "imaan"
+   ],
+   "src": "F002/i21",
+   "veo2d": "The family sits together on the rooftop in the evening.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i21) The family sits together on the rooftop in the evening.",
+   "move": "in"
+  },
+  {
+   "text": "جب تک اپنے بھائی کے لیے وہی نہ چاہے، جو اپنے لیے چاہتا ہے۔ صحیح بخاری۔",
+   "roman": "jab tak apne bhai ke liye WOHI na chahe, jo apne liye chahta hai. (Sahih Bukhari 13)",
+   "say": "जब तक अपने भाई के लिए वही न चाहे, जो अपने लिए चाहता है। सहीह बुख़ारी।",
+   "hl": [
+    "wohi"
+   ],
+   "src": "F002/i21",
+   "veo2d": "Slow push in on the family on the rooftop at sunset.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F002/i21) Slow push in on the family on the rooftop at sunset.",
+   "move": "right"
+  },
+  {
+   "text": "سبق: اپنی پیاری چیز بانٹو۔ بانٹنے سے خوشی دوگنی ہو جاتی ہے۔",
+   "roman": "Sabaq: apni pyaari cheez BAANTO. Baantne se khushi doguni ho jaati hai.",
+   "say": "सबक़: अपनी प्यारी चीज़ बाँटो। बाँटने से ख़ुशी दोगुनी हो जाती है।",
+   "hl": [
+    "baanto"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "The children together, warm light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture NEW/N1) The children together, warm light.",
+   "move": "in"
+  }
+ ]
+}
