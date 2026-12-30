@@ -1114,7 +1114,7 @@ const LIVP = [   // plain generic liveries for the parked planes at the gates (n
 ];
 const MESH = (geo, mat, x = 0, y = 0, z = 0) => { const m = new T.Mesh(geo, mat); m.position.set(x, y, z); return m; };
 const RXg = g => { g.rotateX(-Math.PI / 2); return g; };
-const paintM = (o, hq) => hq ? new T.MeshPhysicalMaterial(Object.assign({ clearcoat: .9, clearcoatRoughness: .07, envMapIntensity: 1.15 }, o)) : new T.MeshStandardMaterial(o);
+const paintM = (o, hq) => hq ? new T.MeshPhysicalMaterial(Object.assign({ clearcoat: .8, clearcoatRoughness: .08, envMapIntensity: .85 }, o)) : new T.MeshStandardMaterial(o);
 // mirror a geometry to the other side (x -> -x) keeping the faces pointing out
 function mirrorX(g) {
   g = g.clone(); g.scale(-1, 1, 1);
@@ -1497,9 +1497,11 @@ function getModel(kind) {
   PLANES[kind].eye = MODELS[key].eye;
   return MODELS[key];
 }
+function camVis() { for (const k in MODELS) { const m = MODELS[k]; m.body.visible = camMode !== 1; m.wings.visible = camMode !== 1 || PLANES[m.kind].span < 30; for (const s of m.surf) s.obj.visible = m.wings.visible; } }
 function usePlane(kind) {
   planeKind = kind; K = PLANES[kind]; MD = getModel(kind);
   for (const k in MODELS) MODELS[k].root.visible = MODELS[k] === MD;
+  camVis();
 }
 // moving parts: surfaces follow the controls, gear legs swing up, props spin, lights blink
 function animatePlane(m, dt, ctl) {
@@ -2356,7 +2358,7 @@ function doFlaps(dir) {
 }
 const CAMN = ['CHASE', 'COCKPIT', 'TOWER'];
 function doCam() { if (state !== 'fly') return; camMode = (camMode + 1) % 3; sClick(); updCamBtn(); camInit = true; }
-function updCamBtn() { $('sCam').textContent = CAMN[camMode]; document.body.classList.toggle('cockpit', camMode === 1 && state !== 'menu'); for (const k in MODELS) { MODELS[k].body.visible = camMode !== 1; } layoutPanel(); applyProj(); }
+function updCamBtn() { $('sCam').textContent = CAMN[camMode]; document.body.classList.toggle('cockpit', camMode === 1 && state !== 'menu'); camVis(); layoutPanel(); applyProj(); }
 function updBtns() { $('sGear').textContent = K.retract ? (S.gearDown ? 'DOWN' : 'UP') : 'FIXED'; $('sFlap').textContent = S.flaps; }
 // tilt steering (asks permission only on tap)
 let tiltOn = false, tilt0 = null, tiltX = 0, tiltY = 0;
