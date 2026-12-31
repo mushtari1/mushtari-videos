@@ -50,5 +50,15 @@
  "countdown_story": {
   "file": "film/aakhri-call/AC01-countdown-story.mp4",
   "plan": "IG story on Afroz 2027-01-01 5:00 PM PKT (one-shot task trig_01BKNM2XFcudJUFrBYDKtwey)"
+ },
+ "ep1_remake_v2": {
+  "date": "2026-12-31",
+  "note": "2026-12-31: user asked for a 3-min realistic full-motion remake of Ep 1; release on hold.",
+  "script": "auto/film/aakhri-call/ep1v2/AC01v2.json (34 shots, 433 Urdu words, ~3:07 with the 17.6 s intro) + film/aakhri-call/AC01v2-script.md",
+  "cast": "film/aakhri-call/AC01v2-cast.jpg (portraits auto/assets/chars/aakhricall/)",
+  "scenes": "film/aakhri-call/AC01v2-scenes.jpg (start frames auto/clips/AC01v2/S01-S34.jpg)",
+  "phase1_credits": 26928,
+  "phase2_estimate_credits": 136356,
+  "status": "pictures waiting for the user's OK; no motion, no voice yet; not posted"
  }
 }

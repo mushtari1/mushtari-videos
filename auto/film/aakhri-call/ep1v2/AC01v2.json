@@ -1,0 +1,955 @@
+{
+ "id": "AC01v2",
+ "slug": "aakhri-call-ep1-v2",
+ "art": "real",
+ "look": "photoreal cinematic live-action drama, Karachi, moody low-key light, teal-amber grade",
+ "pic_style": "Photoreal cinematic film still from a live-action Pakistani drama series, Karachi, middle-class family, moody low-key light, shallow depth of field, anamorphic 35mm look, natural skin texture, subtle film grain, teal and warm amber grade. Every person looks exactly like their reference portrait (same face, age, hair, beard and clothes). Women's hair is always fully covered by the dupatta. Natural hands with five fingers. Full-frame vertical 9:16. No text, no letters, no numbers on screens, no logos, no brand names, no watermark, no blood, no violence.",
+ "motion_style": " Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+ "motion_negative": "cartoon, animation, illustration, text, letters, watermark, logo, extra people, distorted face, extra fingers, extra limbs, morphing, flicker, uncovered hair on the women",
+ "handle": "@afrozmerchant",
+ "brand": "Mushtari Production",
+ "title": "آخری کال",
+ "subtitle": "",
+ "series": "مشتری پروڈکشن",
+ "part": "ایپیسوڈ 1 · رات 2:13",
+ "voice": "laksh",
+ "voice_id": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 0.97,
+ "music": "suspense",
+ "music_volume": 0.22,
+ "music_note": "suspense bed under every shot, ducked under the voice, rises at S20, S23, S33-S34",
+ "sfx_volume": 0.3,
+ "subs": true,
+ "private": true,
+ "length": [
+  175,
+  190
+ ],
+ "max_motion_s": 200,
+ "intro": {
+  "file": "the 17.6 s opening titles of film/aakhri-call/AC01-aakhri-call-ep1-hd.mp4 (0-17.6 s): Mushtari Production presents, disclaimer, Written by / Directed by AFROZ MERCHANT, AAKHRI CALL 10 qiston ki web series, QIST 1 · EPISODE 1 · RAAT 2:13 - reused as is",
+  "seconds": 17.6
+ },
+ "name_tags": "shots with 'tag' show a lower-third name tag (white bold name + yellow line) for the first 2.5 s, only the first time a person appears",
+ "note": "2026-12-31 REMAKE of episode 1 (user: realistic, not cartoon; 'poori film jaisi harkat' = every shot an ElevenLabs image-to-video clip; suspense music throughout; 3 minutes; same opening titles; episode 1 only sets up the family and ends on 'Abbu ko kaise pata tha?', main story opens in episode 2). Voice Laksh only (VOICE LOCK), 'episode' never 'qist' in voice, कॉल, फ़हद, numbers as words. Phase 1 = script + cast + scene pictures; motion + voice only after the user OKs the pictures. Phase 2 needs art 'real' in tools/motion_story.py (STY/PIC_STY from motion_style/pic_style above, NEG from motion_negative) and MAX_MOTION_S=200.",
+ "outro": {
+  "text": "آخری کال، ایپیسوڈ دو، جلد۔",
+  "roman": "Aakhri Call, EPISODE 2, jald.",
+  "hl": [
+   "episode",
+   "2"
+  ],
+  "say": "आख़िरी कॉल, एपिसोड दो, जल्द।",
+  "img_from_scene": 33
+ },
+ "new_pictures": {
+  "S01": {
+   "prompt": "Close-up of a smartphone lying face up on a wooden bedside table in a dark bedroom at night, its blank screen just lighting up with a soft white glow, rain streaks on the window behind casting moving shadows, a glass of water and an old alarm clock beside it",
+   "refs": []
+  },
+  "S02": {
+   "prompt": "A narrow old bazaar lane in Karachi at golden evening, small cloth shops on both sides stacked with colourful fabric rolls, hanging bulbs, old colonial-era buildings with balconies and tangled wires above, a few shoppers and a chai seller with a steaming kettle, warm dusty light The shop signboards are plain and blank, with no writing on them.",
+   "refs": []
+  },
+  "S03": {
+   "prompt": "Javed Sahab (the older man from the reference) standing behind the wooden counter of his small traditional cloth shop, shelves full of folded fabric behind him, measuring a length of cream cloth with a wooden yard stick, warm tungsten light, medium shot",
+   "refs": [
+    "assets/chars/aakhricall/abbu.jpg"
+   ]
+  },
+  "S04": {
+   "prompt": "Dusk in the bazaar: Javed Sahab (same man) pulling down the metal shutter of his cloth shop, he pauses and looks back over his shoulder with a worried thoughtful face, street light just switching on, blue hour",
+   "refs": [
+    "assets/chars/aakhricall/abbu.jpg"
+   ]
+  },
+  "S05": {
+   "prompt": "Nasreen (the woman from the reference, hair fully covered by her maroon dupatta) in a small Pakistani home kitchen at evening, rolling roti dough on a round board, a tawa on the stove, steam, a single warm bulb, she looks up thoughtfully toward the doorway",
+   "refs": [
+    "assets/chars/aakhricall/ammi.jpg"
+   ]
+  },
+  "S06": {
+   "prompt": "Fahad (the young man from the reference, navy shirt) sitting at the side of the cloth shop counter in the evening, holding his smartphone low, its screen glow on his tense face, fabric rolls blurred behind him",
+   "refs": [
+    "assets/chars/aakhricall/fahad.jpg"
+   ]
+  },
+  "S07": {
+   "prompt": "Saad (the young man from the reference, olive-green hoodie) on the rooftop of a Karachi house at sunset, leaning on the parapet, wind in his wavy hair, kites in the orange sky, rooftops and water tanks behind",
+   "refs": [
+    "assets/chars/aakhricall/saad.jpg"
+   ]
+  },
+  "S08": {
+   "prompt": "Night at a roadside chai dhaba in Karachi: Saad (same young man, olive hoodie) and his friend Bilal, Bilal, a 23-year-old Pakistani young man, round friendly face, wide warm smile, short neat black hair with a fade, thin moustache and a light short beard, wearing a light-blue denim jacket over a white t-shirt, sitting on a wooden bench with cups of chai, Bilal laughing with his hand on Saad's shoulder, string lights, steam",
+   "refs": [
+    "assets/chars/aakhricall/saad.jpg"
+   ]
+  },
+  "S09": {
+   "prompt": "At the gate of an old two-storey Karachi house at dusk, Fahad (navy shirt) playfully ruffles the hair of his younger brother Saad (olive hoodie), both laughing, bougainvillea on the wall, warm porch light",
+   "refs": [
+    "assets/chars/aakhricall/fahad.jpg",
+    "assets/chars/aakhricall/saad.jpg"
+   ]
+  },
+  "S10": {
+   "prompt": "Wide shot of the family at a simple wooden dining table at night under a single hanging warm bulb: Abbu at the head of the table, Ammi with her maroon dupatta covering her hair serving qorma from a steel pot, Fahad and Saad on either side, rotis, plates, a jug of water, old wall clock, green painted wall",
+   "refs": [
+    "assets/chars/aakhricall/abbu.jpg",
+    "assets/chars/aakhricall/ammi.jpg",
+    "assets/chars/aakhricall/fahad.jpg",
+    "assets/chars/aakhricall/saad.jpg"
+   ]
+  },
+  "S11": {
+   "prompt": "Close shot at the dinner table: Fahad (navy shirt) looking down at his smartphone lying next to his plate, its screen glowing on his worried face, his hand about to turn it face down, plate of food untouched Only the four family members are at the table: Abbu (cream kameez, dark brown waistcoat, grey beard, glasses), Ammi (maroon dupatta over her hair, beige kameez), Fahad (navy shirt) and Saad (olive hoodie); no other people, no guests, no servants. Ammi and Abbu are soft and blurred in the background.",
+   "refs": [
+    "assets/chars/aakhricall/fahad.jpg"
+   ]
+  },
+  "S12": {
+   "prompt": "Close shot of Ammi at the dinner table, hair fully covered by her maroon dupatta, looking with gentle concern across the table, warm bulb light on her face, soft dark background",
+   "refs": [
+    "assets/chars/aakhricall/ammi.jpg"
+   ]
+  },
+  "S13": {
+   "prompt": "Close shot of Fahad at the dinner table forcing a small smile, but his eyes are tired and anxious, warm bulb light, shallow depth of field Only the four family members are at the table: Abbu (cream kameez, dark brown waistcoat, grey beard, glasses), Ammi (maroon dupatta over her hair, beige kameez), Fahad (navy shirt) and Saad (olive hoodie); no other people, no guests, no servants.",
+   "refs": [
+    "assets/chars/aakhricall/fahad.jpg"
+   ]
+  },
+  "S14": {
+   "prompt": "Saad (olive hoodie) at the dinner table grinning teasingly toward his brother, holding a piece of roti, warm bulb light, Ammi smiling softly in the blurred background with her maroon dupatta Only the four family members are at the table: Abbu (cream kameez, dark brown waistcoat, grey beard, glasses), Ammi (maroon dupatta over her hair, beige kameez), Fahad (navy shirt) and Saad (olive hoodie); no other people, no guests, no servants. Fahad is seen from behind on the left, out of focus, in his navy shirt.",
+   "refs": [
+    "assets/chars/aakhricall/saad.jpg"
+   ]
+  },
+  "S15": {
+   "prompt": "Close shot of Abbu at the head of the dinner table, holding a spoon still above his plate, staring silently across the table, half his face in shadow under the hanging bulb, serious unreadable expression Only the four family members are at the table: Abbu (cream kameez, dark brown waistcoat, grey beard, glasses), Ammi (maroon dupatta over her hair, beige kameez), Fahad (navy shirt) and Saad (olive hoodie); no other people, no guests, no servants.",
+   "refs": [
+    "assets/chars/aakhricall/abbu.jpg"
+   ]
+  },
+  "S16": {
+   "prompt": "Over-the-shoulder shot from behind Abbu's shoulder (cream kameez, brown waistcoat, out of focus) looking at Fahad across the dinner table, Fahad meeting his eyes with a guilty look, warm low light",
+   "refs": [
+    "assets/chars/aakhricall/fahad.jpg"
+   ]
+  },
+  "S17": {
+   "prompt": "Night, Saad's small bedroom lit by a bedside lamp: Saad (grey t-shirt) sitting on his bed with his phone, Fahad (navy shirt) standing beside him with his hand on Saad's shoulder, looking down at him with a serious tender face, posters and a cricket bat in the corner Plain painted walls with no posters and no writing anywhere.",
+   "refs": [
+    "assets/chars/aakhricall/fahad.jpg",
+    "assets/chars/aakhricall/saad.jpg"
+   ]
+  },
+  "S18": {
+   "prompt": "Saad (grey t-shirt) on his bed laughing lightly, looking toward his bedroom doorway where Fahad's silhouette is leaving into the dark corridor, bedside lamp light",
+   "refs": [
+    "assets/chars/aakhricall/saad.jpg"
+   ]
+  },
+  "S19": {
+   "prompt": "Exterior of the same old two-storey Karachi house at night in rain, one upstairs window still lit, a car parked in the small porch, wet street, a street lamp, overhead wires",
+   "refs": []
+  },
+  "S20": {
+   "prompt": "Close-up of an old round analog wall clock on a dark wall at night, hands pointing at thirteen minutes past two, moonlight from a rainy window across it",
+   "refs": []
+  },
+  "S21": {
+   "prompt": "Dark bedroom at night: Saad (grey t-shirt) asleep on his side, his smartphone on the pillow next to his face lighting up brightly, the bluish screen light on his sleeping face, rain on the window",
+   "refs": [
+    "assets/chars/aakhricall/saad.jpg"
+   ]
+  },
+  "S22": {
+   "prompt": "Close-up of sleepy Saad (grey t-shirt) half sitting up in bed in the dark, holding the glowing phone to his ear, eyes half open and confused, cold blue screen light",
+   "refs": [
+    "assets/chars/aakhricall/saad.jpg"
+   ]
+  },
+  "S23": {
+   "prompt": "Inside a dark car at night in heavy rain: Fahad (navy shirt) in the driver's seat whispering into his phone, half of his face lit by the dim dashboard light, rain streaming down the windshield, blurred city lights outside",
+   "refs": [
+    "assets/chars/aakhricall/fahad.jpg"
+   ]
+  },
+  "S24": {
+   "prompt": "Saad (grey t-shirt) sitting bolt upright in bed in the dark, shocked and scared, holding the phone in front of him staring at the screen, blue screen light on his face",
+   "refs": [
+    "assets/chars/aakhricall/saad.jpg"
+   ]
+  },
+  "S25": {
+   "prompt": "Saad (grey t-shirt) running barefoot down a dark narrow house corridor at night toward a closed door at the end, lit only by his phone torch, low angle at his feet on the tiled floor",
+   "refs": [
+    "assets/chars/aakhricall/saad.jpg"
+   ]
+  },
+  "S26": {
+   "prompt": "Fahad's empty bedroom at night: a neatly made empty bed, an open window with a white curtain blowing in, rain coming in, a wardrobe door ajar, dim blue moonlight, no people",
+   "refs": []
+  },
+  "S27": {
+   "prompt": "The small porch of the house at night in rain, seen from an upstairs window: an empty parking spot, the metal gate half open, fresh tyre tracks on the wet ground leading out to the empty street, street lamp",
+   "refs": []
+  },
+  "S28": {
+   "prompt": "Saad (grey t-shirt, soaked) standing alone at the open gate in the rain at night, looking down the empty wet street, street lamp behind him, rain on his face",
+   "refs": [
+    "assets/chars/aakhricall/saad.jpg"
+   ]
+  },
+  "S29": {
+   "prompt": "Morning, grey daylight in the living room: Ammi (hair fully covered by her maroon dupatta) sitting on the sofa crying, holding her phone to her ear, tears on her cheeks, a tissue in her other hand",
+   "refs": [
+    "assets/chars/aakhricall/ammi.jpg"
+   ]
+  },
+  "S30": {
+   "prompt": "Morning at the house's front door: worried Saad (olive hoodie) and his friend Bilal, Bilal, a 23-year-old Pakistani young man, round friendly face, wide warm smile, short neat black hair with a fade, thin moustache and a light short beard, wearing a light-blue denim jacket over a white t-shirt, just arrived, Bilal holding Saad by both shoulders reassuringly, grey morning light",
+   "refs": [
+    "assets/chars/aakhricall/saad.jpg"
+   ]
+  },
+  "S31": {
+   "prompt": "Morning verandah of the house: Abbu sitting calmly alone on an old cane chair, holding a cup of steaming chai, looking out at the courtyard, potted plants, soft grey light, an eerie stillness",
+   "refs": [
+    "assets/chars/aakhricall/abbu.jpg"
+   ]
+  },
+  "S32": {
+   "prompt": "Saad (olive hoodie) standing in the verandah doorway, angry and in tears, shouting toward his father who sits out of frame, morning light, Ammi with her maroon dupatta blurred behind him",
+   "refs": [
+    "assets/chars/aakhricall/saad.jpg"
+   ]
+  },
+  "S33": {
+   "prompt": "Close-up of Abbu on the verandah setting his chai cup down on a small table, looking up with a calm heavy face, eyes knowing and sad, half his face in soft shadow",
+   "refs": [
+    "assets/chars/aakhricall/abbu.jpg"
+   ]
+  },
+  "S34": {
+   "prompt": "Extreme close-up of Saad's shocked face, frozen, eyes wide with disbelief, morning light from one side, the background dark and blurred",
+   "refs": [
+    "assets/chars/aakhricall/saad.jpg"
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "shot": "S01",
+   "text": "کہتے ہیں، رات دو بجے کے بعد آنے والی کال... کبھی اچھی خبر نہیں لاتی۔",
+   "roman": "Kehte hain, raat do baje ke baad aane wali CALL… kabhi achhi khabar nahi laati.",
+   "hl": [
+    "call"
+   ],
+   "say": "कहते हैं, रात दो बजे के बाद आने वाली कॉल... कभी अच्छी ख़बर नहीं लाती।",
+   "src": "clips/AC01v2/S01.jpg",
+   "chars": [],
+   "motion": true,
+   "veo2d": "The phone screen lights up and the phone vibrates gently on the wood, rain-drop shadows slide down the wall, slow push in.",
+   "camera": "macro close-up, slow push in",
+   "sfx": "phone vibrating on a wooden table, soft rain",
+   "dur": 5.5,
+   "clip_s": 6,
+   "seen": "Andhere kamre mein bedside table par phone ki screen jalti hai, khidki par baarish."
+  },
+  {
+   "shot": "S02",
+   "text": "کراچی کا پرانا بازار۔ کپڑوں کے تھان، اور چائے کی خوشبو۔",
+   "roman": "Karachi ka purana BAZAAR. Kapdon ke thaan, aur chaay ki khushboo.",
+   "hl": [
+    "bazaar"
+   ],
+   "say": "कराची का पुराना बाज़ार। कपड़ों के थान, और चाय की ख़ुशबू।",
+   "src": "clips/AC01v2/S02.jpg",
+   "chars": [],
+   "motion": true,
+   "veo2d": "People walk slowly through the lane, steam rises from the chai kettle, hanging cloth sways, slow forward dolly down the lane.",
+   "camera": "wide establishing, slow dolly forward",
+   "sfx": "busy old bazaar ambience, distant traffic",
+   "dur": 4.3,
+   "clip_s": 4,
+   "seen": "Shaam ka purana bazaar: kapde ki dukaanein, thaan, chaay wala, bheed."
+  },
+  {
+   "shot": "S03",
+   "text": "یہ ہیں جاوید صاحب۔ تیس سال سے اسی بازار میں کپڑے کی دکان ہے۔",
+   "roman": "Ye hain JAVED SAHAB. Tees saal se isi bazaar mein kapde ki dukaan hai.",
+   "hl": [
+    "javed",
+    "sahab"
+   ],
+   "say": "ये हैं जावेद साहब। तीस साल से इसी बाज़ार में कपड़े की दुकान है।",
+   "src": "clips/AC01v2/S03.jpg",
+   "chars": [
+    "abbu"
+   ],
+   "motion": true,
+   "veo2d": "He measures the cloth along the wooden stick and slowly folds it, glances up briefly, a ceiling fan turns above, slow push in.",
+   "camera": "medium shot, slow push in",
+   "sfx": "cloth being folded, ceiling fan hum, bazaar murmur",
+   "dur": 5.0,
+   "clip_s": 6,
+   "tag": "ABBU · JAVED SAHAB",
+   "seen": "Javed Sahab (Abbu) apni kapde ki dukaan par gaz se kapda naap rahe hain. Name tag: ABBU · JAVED SAHAB."
+  },
+  {
+   "shot": "S04",
+   "text": "کم بولتے ہیں۔ اور آج کل... کچھ زیادہ ہی خاموش ہیں۔",
+   "roman": "Kam bolte hain. Aur aaj kal… kuch zyada hi KHAMOSH hain.",
+   "hl": [
+    "khamosh"
+   ],
+   "say": "कम बोलते हैं। और आज कल... कुछ ज़्यादा ही ख़ामोश हैं।",
+   "src": "clips/AC01v2/S04.jpg",
+   "chars": [
+    "abbu"
+   ],
+   "motion": true,
+   "veo2d": "He pulls the shutter halfway down, stops, slowly turns his head to look over his shoulder, the street lamp flickers on.",
+   "camera": "medium, slight low angle, static then slow push",
+   "sfx": "metal shutter rolling down, evening azaan far away",
+   "dur": 4.3,
+   "clip_s": 4,
+   "seen": "Shaam ko Abbu dukaan ka shutter girate hain, ruk kar pareshani se peeche dekhte hain."
+  },
+  {
+   "shot": "S05",
+   "text": "گھر سنبھالتی ہیں نسرین، سب کی امی۔ ہر بات کی خبر رکھتی ہیں۔",
+   "roman": "Ghar sambhalti hain NASREEN, sab ki Ammi. Har baat ki khabar rakhti hain.",
+   "hl": [
+    "nasreen"
+   ],
+   "say": "घर सँभालती हैं नसरीन, सब की अम्मी। हर बात की ख़बर रखती हैं।",
+   "src": "clips/AC01v2/S05.jpg",
+   "chars": [
+    "ammi"
+   ],
+   "motion": true,
+   "veo2d": "She rolls the roti, then pauses and looks up toward the door, steam rises from the tawa, her dupatta stays in place, gentle handheld.",
+   "camera": "medium close, gentle handheld",
+   "sfx": "roti on tawa sizzle, kitchen ambience",
+   "dur": 5.0,
+   "clip_s": 6,
+   "tag": "AMMI · NASREEN",
+   "seen": "Ammi (maroon dupatta) roti bela rahi hain, ruk kar darwaze ki taraf dekhti hain. Name tag: AMMI · NASREEN."
+  },
+  {
+   "shot": "S06",
+   "text": "بڑا بیٹا فہد، اٹھائیس سال کا۔ ابو کا ہاتھ بٹاتا ہے، مگر آج کل پریشان ہے۔",
+   "roman": "Bada beta FAHAD, atthaees saal ka. Abbu ka haath bataata hai, magar aaj kal pareshan hai.",
+   "hl": [
+    "fahad"
+   ],
+   "say": "बड़ा बेटा फ़हद, अट्ठाईस साल का। अब्बू का हाथ बटाता है, मगर आज कल परेशान है।",
+   "src": "clips/AC01v2/S06.jpg",
+   "chars": [
+    "fahad"
+   ],
+   "motion": true,
+   "veo2d": "He reads something on the phone, his jaw tightens, he locks the screen and looks around nervously, slow push in.",
+   "camera": "medium close, slow push in",
+   "sfx": "phone notification buzz, bazaar murmur",
+   "dur": 6.0,
+   "clip_s": 6,
+   "tag": "FAHAD · BADA BETA",
+   "seen": "Fahad dukaan par phone dekh kar ghabra jata hai, screen band kar deta hai. Name tag: FAHAD · BADA BETA."
+  },
+  {
+   "shot": "S07",
+   "text": "اور یہ ہے سعد، چھوٹا بیٹا، بائیس سال کا۔ ہماری کہانی کی آنکھیں۔",
+   "roman": "Aur ye hai SAAD, chhota beta, baais saal ka. Hamari kahani ki aankhein.",
+   "hl": [
+    "saad"
+   ],
+   "say": "और ये है साद, छोटा बेटा, बाईस साल का। हमारी कहानी की आँखें।",
+   "src": "clips/AC01v2/S07.jpg",
+   "chars": [
+    "saad"
+   ],
+   "motion": true,
+   "veo2d": "Wind moves his hair and hoodie, he turns from the skyline toward the camera with a light smile, kites drift in the sky, slow arc around him.",
+   "camera": "medium, slow arc",
+   "sfx": "rooftop wind, distant kids and pigeons",
+   "dur": 5.2,
+   "clip_s": 6,
+   "tag": "SAAD · CHHOTA BETA",
+   "seen": "Saad ghar ki chhat par, ghuroob-e-aaftab, patang, hawa. Name tag: SAAD · CHHOTA BETA."
+  },
+  {
+   "shot": "S08",
+   "text": "سعد کا بچپن کا دوست بلال۔ ہنس مکھ، اور سب کا بھروسے والا۔",
+   "roman": "Saad ka bachpan ka dost BILAL. Hansmukh, aur sab ka bharose wala.",
+   "hl": [
+    "bilal"
+   ],
+   "say": "साद का बचपन का दोस्त बिलाल। हँसमुख, और सब का भरोसे वाला।",
+   "src": "clips/AC01v2/S08.jpg",
+   "chars": [
+    "saad"
+   ],
+   "motion": true,
+   "veo2d": "Bilal laughs and pats Saad's shoulder, Saad smiles and sips his chai, steam curls from the cups, string lights twinkle.",
+   "camera": "medium two-shot, static with slight drift",
+   "sfx": "dhaba chatter, cups clinking",
+   "dur": 5.0,
+   "clip_s": 6,
+   "tag": "BILAL · SAAD KA DOST",
+   "seen": "Raat ko chaay ke dhabe par Saad aur Bilal hans rahe hain. Name tag: BILAL · SAAD KA DOST."
+  },
+  {
+   "shot": "S09",
+   "text": "سعد کے لیے بڑا بھائی سب کچھ تھا۔ دوست بھی، اور ہیرو بھی۔",
+   "roman": "Saad ke liye bada bhai sab kuch tha. Dost bhi, aur HERO bhi.",
+   "hl": [
+    "hero"
+   ],
+   "say": "साद के लिए बड़ा भाई सब कुछ था। दोस्त भी, और हीरो भी।",
+   "src": "clips/AC01v2/S09.jpg",
+   "chars": [
+    "fahad",
+    "saad"
+   ],
+   "motion": true,
+   "veo2d": "Fahad ruffles Saad's hair, Saad laughs and pushes his hand away, they both laugh, bougainvillea leaves move in the breeze.",
+   "camera": "medium two-shot, handheld",
+   "sfx": "light laughter, evening birds",
+   "dur": 5.0,
+   "clip_s": 6,
+   "seen": "Ghar ke gate par Fahad, Saad ke baal bigaadta hai, dono hanste hain."
+  },
+  {
+   "shot": "S10",
+   "text": "اُس رات کھانے پر امی نے فہد کی پسند کا قورمہ بنایا تھا۔",
+   "roman": "Us raat KHAANE par Ammi ne Fahad ki pasand ka qorma banaya tha.",
+   "hl": [
+    "khaane"
+   ],
+   "say": "उस रात खाने पर अम्मी ने फ़हद की पसंद का क़ोरमा बनाया था।",
+   "src": "clips/AC01v2/S10.jpg",
+   "chars": [
+    "abbu",
+    "ammi",
+    "fahad",
+    "saad"
+   ],
+   "motion": true,
+   "veo2d": "Ammi serves qorma onto Fahad's plate, steam rises, the hanging bulb sways slightly, everyone starts eating, slow push in.",
+   "camera": "wide, slow push in",
+   "sfx": "plates and spoons, quiet dinner",
+   "dur": 4.5,
+   "clip_s": 4,
+   "seen": "Poora ghar khaane ki mez par, Ammi Fahad ko qorma de rahi hain, upar latakta bulb."
+  },
+  {
+   "shot": "S11",
+   "text": "مگر فہد کا دھیان کہیں اور تھا۔ فون جلتا، اور وہ اُسے اُلٹا کر دیتا۔",
+   "roman": "Magar Fahad ka dhyaan kahin aur tha. PHONE jalta, aur woh use ulta kar deta.",
+   "hl": [
+    "phone"
+   ],
+   "say": "मगर फ़हद का ध्यान कहीं और था। फ़ोन जलता, और वो उसे उल्टा कर देता।",
+   "src": "clips/AC01v2/S11.jpg",
+   "chars": [
+    "fahad"
+   ],
+   "motion": true,
+   "veo2d": "The phone screen lights up, Fahad quickly flips it face down and stares at his plate, the bulb light flickers softly.",
+   "camera": "close-up, rack focus phone to face",
+   "sfx": "phone buzz on wood",
+   "dur": 5.5,
+   "clip_s": 6,
+   "seen": "Fahad ka phone jalta hai, woh foran use ulta kar deta hai."
+  },
+  {
+   "shot": "S12",
+   "text": "امی نے پوچھا: بیٹا، سب ٹھیک ہے؟ کھانا ٹھنڈا ہو رہا ہے۔",
+   "roman": "Ammi ne poocha: beta, sab THEEK hai? Khaana thanda ho raha hai.",
+   "hl": [
+    "theek"
+   ],
+   "say": "अम्मी ने पूछा: बेटा, सब ठीक है? खाना ठंडा हो रहा है।",
+   "src": "clips/AC01v2/S12.jpg",
+   "chars": [
+    "ammi"
+   ],
+   "motion": true,
+   "veo2d": "Ammi tilts her head and speaks softly with concern, her eyes searching, the bulb light sways slightly.",
+   "camera": "close-up, static",
+   "sfx": "quiet room tone, clock ticking",
+   "dur": 4.9,
+   "clip_s": 6,
+   "seen": "Ammi fikr se poochti hain: beta, sab theek hai?"
+  },
+  {
+   "shot": "S13",
+   "text": "فہد مسکرایا: جی امی، دکان کا حساب ہے۔ مگر مسکراہٹ جھوٹی تھی۔",
+   "roman": "Fahad muskuraya: ji Ammi, dukaan ka hisaab hai. Magar muskurahat JHOOTI thi.",
+   "hl": [
+    "jhooti"
+   ],
+   "say": "फ़हद मुस्कुराया: जी अम्मी, दुकान का हिसाब है। मगर मुस्कुराहट झूठी थी।",
+   "src": "clips/AC01v2/S13.jpg",
+   "chars": [
+    "fahad"
+   ],
+   "motion": true,
+   "veo2d": "Fahad forces a small smile and nods, then the smile slowly fades as he looks down.",
+   "camera": "close-up, very slow push in",
+   "sfx": "room tone, soft music sting",
+   "dur": 4.9,
+   "clip_s": 6,
+   "seen": "Fahad zabardasti muskurata hai, phir muskurahat utar jaati hai.",
+   "pic_note": "picture = crop of take 1 (take 1 had 2 extra women at the edges, take 2 came out sideways)"
+  },
+  {
+   "shot": "S14",
+   "text": "سعد نے چھیڑا: بھائی، کس کے میسج ہیں؟ امی ہنس دیں۔ دو لوگ نہیں ہنسے۔",
+   "roman": "Saad ne chheda: bhai, kis ke message hain? Ammi hans din. Do log nahi HANSE.",
+   "hl": [
+    "hanse"
+   ],
+   "say": "साद ने छेड़ा: भाई, किस के मैसेज हैं? अम्मी हँस दीं। दो लोग नहीं हँसे।",
+   "src": "clips/AC01v2/S14.jpg",
+   "chars": [
+    "saad"
+   ],
+   "motion": true,
+   "veo2d": "Saad grins and points at his brother with the roti, Ammi laughs softly behind him, then Saad's grin fades as he notices the silence.",
+   "camera": "medium close, static",
+   "sfx": "light laugh, then silence",
+   "dur": 6.0,
+   "clip_s": 6,
+   "seen": "Saad roti haath mein le kar bhai ko chhedta hai, Ammi hansti hain."
+  },
+  {
+   "shot": "S15",
+   "text": "فہد... اور ابو۔ ابو بس خاموشی سے فہد کو دیکھتے رہے۔",
+   "roman": "Fahad… aur ABBU. Abbu bas khamoshi se Fahad ko dekhte rahe.",
+   "hl": [
+    "abbu"
+   ],
+   "say": "फ़हद... और अब्बू। अब्बू बस ख़ामोशी से फ़हद को देखते रहे।",
+   "src": "clips/AC01v2/S15.jpg",
+   "chars": [
+    "abbu"
+   ],
+   "motion": true,
+   "veo2d": "Abbu slowly lowers his spoon and keeps staring, unblinking, the hanging bulb sways and shadows cross his face.",
+   "camera": "close-up, slow push in",
+   "sfx": "clock ticking, low drone",
+   "dur": 4.3,
+   "clip_s": 4,
+   "seen": "Abbu chammach rok kar khamoshi se Fahad ko ghoorte hain."
+  },
+  {
+   "shot": "S16",
+   "text": "ایک پل کو نظریں ملیں۔ فہد نے فوراً نظریں جھکا لیں۔",
+   "roman": "Ek pal ko NAZREIN milin. Fahad ne foran nazrein jhuka leen.",
+   "hl": [
+    "nazrein"
+   ],
+   "say": "एक पल को नज़रें मिलीं। फ़हद ने फ़ौरन नज़रें झुका लीं।",
+   "src": "clips/AC01v2/S16.jpg",
+   "chars": [
+    "fahad"
+   ],
+   "motion": true,
+   "veo2d": "Fahad meets Abbu's eyes for a moment, then quickly lowers his gaze to his plate, shallow focus holds on Fahad.",
+   "camera": "over-the-shoulder, static",
+   "sfx": "heartbeat, clock ticking",
+   "dur": 4.2,
+   "clip_s": 4,
+   "seen": "Abbu ke kandhe ke peeche se: Fahad nazrein jhuka leta hai."
+  },
+  {
+   "shot": "S17",
+   "text": "رات کو فہد، سعد کے کمرے میں آیا: چھوٹے، امی کا خیال رکھنا۔",
+   "roman": "Raat ko Fahad, Saad ke kamre mein aaya: chhote, Ammi ka KHAYAL rakhna.",
+   "hl": [
+    "khayal"
+   ],
+   "say": "रात को फ़हद, साद के कमरे में आया: छोटे, अम्मी का ख़याल रखना।",
+   "src": "clips/AC01v2/S17.jpg",
+   "chars": [
+    "fahad",
+    "saad"
+   ],
+   "motion": true,
+   "veo2d": "Fahad squeezes Saad's shoulder and speaks quietly, Saad looks up at him, the lamp light flickers slightly.",
+   "camera": "medium two-shot, slow push in",
+   "sfx": "night crickets, fan hum",
+   "dur": 5.2,
+   "clip_s": 6,
+   "seen": "Raat ko Fahad, Saad ke kamre mein aa kar kandha dabata hai."
+  },
+  {
+   "shot": "S18",
+   "text": "سعد ہنسا: کہیں جا رہے ہو کیا؟ فہد بس مسکرایا... اور چلا گیا۔",
+   "roman": "Saad hansa: kahin ja rahe ho kya? Fahad bas muskuraya… aur CHALA GAYA.",
+   "hl": [
+    "chala",
+    "gaya"
+   ],
+   "say": "साद हँसा: कहीं जा रहे हो क्या? फ़हद बस मुस्कुराया... और चला गया।",
+   "src": "clips/AC01v2/S18.jpg",
+   "chars": [
+    "saad"
+   ],
+   "motion": true,
+   "veo2d": "Saad laughs, Fahad's silhouette pauses at the door, then walks away into the dark corridor, the door slowly swings half closed.",
+   "camera": "medium, static",
+   "sfx": "door creak, footsteps fading",
+   "dur": 5.2,
+   "clip_s": 6,
+   "seen": "Saad hansta hai, Fahad andhere mein darwaze se chala jata hai."
+  },
+  {
+   "shot": "S19",
+   "text": "رات گہری ہوئی۔ گھر کی بتیاں بجھ گئیں۔ باہر بارش شروع ہو گئی۔",
+   "roman": "Raat gehri hui. Ghar ki battiyan bujh gayin. Bahar BAARISH shuru ho gayi.",
+   "hl": [
+    "baarish"
+   ],
+   "say": "रात गहरी हुई। घर की बत्तियाँ बुझ गईं। बाहर बारिश शुरू हो गई।",
+   "src": "clips/AC01v2/S19.jpg",
+   "chars": [],
+   "motion": true,
+   "veo2d": "Rain begins to fall harder, the last lit window switches off, wires sway, puddles ripple under the street lamp.",
+   "camera": "wide, static, slow push",
+   "sfx": "rain starting, distant thunder",
+   "dur": 5.0,
+   "clip_s": 6,
+   "seen": "Raat ki baarish mein ghar, aakhri batti bujh jaati hai."
+  },
+  {
+   "shot": "S20",
+   "text": "اور پھر... رات کے ٹھیک دو بج کر تیرہ منٹ پر...",
+   "roman": "Aur phir… raat ke theek DO BAJ KAR TERAH minute par…",
+   "hl": [
+    "do",
+    "baj",
+    "kar",
+    "terah"
+   ],
+   "say": "और फिर... रात के ठीक दो बज कर तेरह मिनट पर...",
+   "src": "clips/AC01v2/S20.jpg",
+   "chars": [],
+   "motion": true,
+   "veo2d": "The second hand ticks forward, rain shadows run across the clock face, very slow push in.",
+   "camera": "extreme close-up, slow push in",
+   "sfx": "loud clock ticking",
+   "dur": 4.2,
+   "clip_s": 4,
+   "seen": "Deewar ghadi: raat ke do baj kar terah minute."
+  },
+  {
+   "shot": "S21",
+   "text": "سعد کا فون بجنے لگا۔ اسکرین پر نام تھا: فہد بھائی۔",
+   "roman": "Saad ka phone bajne laga. Screen par naam tha: FAHAD BHAI.",
+   "hl": [
+    "fahad",
+    "bhai"
+   ],
+   "say": "साद का फ़ोन बजने लगा। स्क्रीन पर नाम था: फ़हद भाई।",
+   "src": "clips/AC01v2/S21.jpg",
+   "chars": [
+    "saad"
+   ],
+   "motion": true,
+   "veo2d": "The phone vibrates and glows, light flickers on Saad's face, his eyes slowly open, rain streaks on the window.",
+   "camera": "close, slow push in",
+   "sfx": "phone ringing and vibrating, rain",
+   "dur": 4.3,
+   "clip_s": 4,
+   "seen": "Saad so raha hai, takiye par phone jalta aur bajta hai."
+  },
+  {
+   "shot": "S22",
+   "text": "سعد نے نیند میں فون اُٹھایا۔ بھائی کی سانسیں تیز تھیں۔",
+   "roman": "Saad ne neend mein phone uthaya. Bhai ki SAANSEIN tez thin.",
+   "hl": [
+    "saansein"
+   ],
+   "say": "साद ने नींद में फ़ोन उठाया। भाई की साँसें तेज़ थीं।",
+   "src": "clips/AC01v2/S22.jpg",
+   "chars": [
+    "saad"
+   ],
+   "motion": true,
+   "veo2d": "Saad presses the phone to his ear, his sleepy eyes open wider, he frowns and listens, his breath visible in the cold light.",
+   "camera": "close-up, handheld",
+   "sfx": "heavy breathing on a phone line",
+   "dur": 4.2,
+   "clip_s": 4,
+   "seen": "Saad neend mein phone kaan se lagata hai."
+  },
+  {
+   "shot": "S23",
+   "text": "سعد... ابو کو کچھ مت بتانا... میں ٹھیک ہوں۔",
+   "roman": "Saad… ABBU KO KUCH MAT BATANA… main theek hoon.",
+   "hl": [
+    "abbu",
+    "ko",
+    "kuch",
+    "mat",
+    "batana"
+   ],
+   "say": "साद... अब्बू को कुछ मत बताना... मैं ठीक हूँ।",
+   "src": "clips/AC01v2/S23.jpg",
+   "chars": [
+    "fahad"
+   ],
+   "motion": true,
+   "veo2d": "Fahad whispers into the phone and glances at the rear-view mirror, rain streams down the glass, wipers sweep once.",
+   "camera": "close-up through the side, static",
+   "sfx": "rain on a car roof, wipers, whisper",
+   "dur": 4.0,
+   "clip_s": 4,
+   "seen": "Baarish mein gaadi ke andar Fahad phone par sargoshi karta hai."
+  },
+  {
+   "shot": "S24",
+   "text": "بھائی، کہاں ہو آپ؟ مگر لائن کٹ چکی تھی۔ دوبارہ ملایا: نمبر بند۔",
+   "roman": "Bhai, kahan ho aap? Magar line KAT chuki thi. Dobara milaya: number band.",
+   "hl": [
+    "kat"
+   ],
+   "say": "भाई, कहाँ हो आप? मगर लाइन कट चुकी थी। दोबारा मिलाया: नंबर बंद।",
+   "src": "clips/AC01v2/S24.jpg",
+   "chars": [
+    "saad"
+   ],
+   "motion": true,
+   "veo2d": "Saad sits up sharply, looks at the phone, presses it again and holds it to his ear, panic growing on his face.",
+   "camera": "medium close, handheld",
+   "sfx": "call disconnect beep, rain",
+   "dur": 5.4,
+   "clip_s": 6,
+   "seen": "Saad uth baithta hai, phone dekhta hai: line kat chuki, number band."
+  },
+  {
+   "shot": "S25",
+   "text": "وہ ننگے پاؤں فہد کے کمرے کی طرف بھاگا۔",
+   "roman": "Woh nange paon Fahad ke kamre ki taraf BHAAGA.",
+   "hl": [
+    "bhaaga"
+   ],
+   "say": "वो नंगे पाँव फ़हद के कमरे की तरफ़ भागा।",
+   "src": "clips/AC01v2/S25.jpg",
+   "chars": [
+    "saad"
+   ],
+   "motion": true,
+   "veo2d": "Saad runs barefoot down the corridor toward the door, the phone torch beam shakes on the walls, low tracking shot.",
+   "camera": "low tracking shot",
+   "sfx": "bare feet running on tiles, heartbeat",
+   "dur": 4.0,
+   "clip_s": 4,
+   "seen": "Saad andhere corridor mein nange paon bhaagta hai."
+  },
+  {
+   "shot": "S26",
+   "text": "دروازہ کھلا تھا۔ بستر خالی۔ کھڑکی کھلی، پردہ ہوا میں اُڑ رہا تھا۔",
+   "roman": "Darwaza khula tha. Bistar KHAALI. Khidki khuli, parda hawa mein ud raha tha.",
+   "hl": [
+    "khaali"
+   ],
+   "say": "दरवाज़ा खुला था। बिस्तर ख़ाली। खिड़की खुली, पर्दा हवा में उड़ रहा था।",
+   "src": "clips/AC01v2/S26.jpg",
+   "chars": [],
+   "motion": true,
+   "veo2d": "The curtain billows into the room, rain sprays through the window, the wardrobe door creaks slowly, slow push toward the empty bed.",
+   "camera": "wide POV, slow push in",
+   "sfx": "wind, rain through a window, curtain flapping",
+   "dur": 5.2,
+   "clip_s": 6,
+   "seen": "Fahad ka kamra: khaali bistar, khuli khidki, udta parda."
+  },
+  {
+   "shot": "S27",
+   "text": "پورچ میں فہد کی گاڑی بھی نہیں تھی۔ بس ٹائر کے نشان۔",
+   "roman": "Porch mein Fahad ki GAADI bhi nahi thi. Bas tyre ke nishaan.",
+   "hl": [
+    "gaadi"
+   ],
+   "say": "पोर्च में फ़हद की गाड़ी भी नहीं थी। बस टायर के निशान।",
+   "src": "clips/AC01v2/S27.jpg",
+   "chars": [],
+   "motion": true,
+   "veo2d": "Rain falls on the empty porch, the half-open gate swings slightly in the wind, water flows in the tyre tracks.",
+   "camera": "high angle POV, static",
+   "sfx": "rain, gate creaking",
+   "dur": 4.5,
+   "clip_s": 4,
+   "seen": "Upar se porch: gaadi nahi, gate khula, geeli zameen par tyre ke nishaan."
+  },
+  {
+   "shot": "S28",
+   "text": "بھائی نے کہا تھا: ابو کو مت بتانا۔ مگر کیوں؟",
+   "roman": "Bhai ne kaha tha: Abbu ko mat batana. Magar KYUN?",
+   "hl": [
+    "kyun"
+   ],
+   "say": "भाई ने कहा था: अब्बू को मत बताना। मगर क्यों?",
+   "src": "clips/AC01v2/S28.jpg",
+   "chars": [
+    "saad"
+   ],
+   "motion": true,
+   "veo2d": "Rain pours on Saad, he slowly turns his head to look back at the dark house, the street lamp flickers.",
+   "camera": "medium, slow push in",
+   "sfx": "heavy rain, low suspense drone",
+   "dur": 4.0,
+   "clip_s": 4,
+   "seen": "Saad baarish mein gate par akela khada, sooni gali."
+  },
+  {
+   "shot": "S29",
+   "text": "صبح گھر میں کہرام مچ گیا۔ امی روتی رہیں، فون ملاتی رہیں۔",
+   "roman": "Subah ghar mein KOHRAAM mach gaya. Ammi roti rahin, phone milati rahin.",
+   "hl": [
+    "kohraam"
+   ],
+   "say": "सुबह घर में कोहराम मच गया। अम्मी रोती रहीं, फ़ोन मिलाती रहीं।",
+   "src": "clips/AC01v2/S29.jpg",
+   "chars": [
+    "ammi"
+   ],
+   "motion": true,
+   "veo2d": "Ammi presses the phone to her ear, lowers it, looks at it and cries, then dials again with shaking hands.",
+   "camera": "medium close, handheld",
+   "sfx": "soft crying, phone ringing unanswered",
+   "dur": 4.7,
+   "clip_s": 4,
+   "seen": "Subah, Ammi sofe par ro ro kar phone mila rahi hain."
+  },
+  {
+   "shot": "S30",
+   "text": "سعد نے دوستوں کو فون کیا۔ بلال فوراً آ گیا: فکر مت کر، مل جائے گا۔",
+   "roman": "Saad ne doston ko phone kiya. BILAL foran aa gaya: fikr mat kar, mil jayega.",
+   "hl": [
+    "bilal"
+   ],
+   "say": "साद ने दोस्तों को फ़ोन किया। बिलाल फ़ौरन आ गया: फ़िक्र मत कर, मिल जाएगा।",
+   "src": "clips/AC01v2/S30.jpg",
+   "chars": [
+    "saad"
+   ],
+   "motion": true,
+   "veo2d": "Bilal steps in and grips Saad's shoulders, speaking reassuringly, Saad nods, still anxious, a motorbike behind them.",
+   "camera": "medium two-shot, handheld",
+   "sfx": "motorbike engine stopping, morning street",
+   "dur": 6.0,
+   "clip_s": 6,
+   "seen": "Bilal aata hai, Saad ke kandhe pakad kar tasalli deta hai."
+  },
+  {
+   "shot": "S31",
+   "text": "اور ابو؟ برآمدے میں بیٹھے تھے۔ ہاتھ میں چائے کا کپ۔ بالکل پُرسکون۔",
+   "roman": "Aur Abbu? Barande mein baithe the. Haath mein CHAAY ka cup. Bilkul pursukoon.",
+   "hl": [
+    "chaay"
+   ],
+   "say": "और अब्बू? बरामदे में बैठे थे। हाथ में चाय का कप। बिल्कुल पुरसुकून।",
+   "src": "clips/AC01v2/S31.jpg",
+   "chars": [
+    "abbu"
+   ],
+   "motion": true,
+   "veo2d": "Steam rises from the chai, Abbu takes a slow sip, completely calm, a sparrow hops on the railing, slow push in.",
+   "camera": "wide to medium, slow push in",
+   "sfx": "sparrows, distant crying inside",
+   "dur": 5.2,
+   "clip_s": 6,
+   "seen": "Barande mein Abbu bilkul sukoon se chaay pi rahe hain."
+  },
+  {
+   "shot": "S32",
+   "text": "سعد چیخ پڑا: ابو، بھائی غائب ہیں! آپ کو کوئی فکر نہیں؟",
+   "roman": "Saad cheekh pada: Abbu, bhai GHAYAB hain! Aap ko koi fikr nahi?",
+   "hl": [
+    "ghayab"
+   ],
+   "say": "साद चीख़ पड़ा: अब्बू, भाई ग़ायब हैं! आप को कोई फ़िक्र नहीं?",
+   "src": "clips/AC01v2/S32.jpg",
+   "chars": [
+    "saad"
+   ],
+   "motion": true,
+   "veo2d": "Saad steps forward and shouts, his hand gesturing, his eyes wet, handheld camera shakes slightly.",
+   "camera": "medium close, handheld",
+   "sfx": "silence after a shout",
+   "dur": 4.7,
+   "clip_s": 4,
+   "seen": "Saad roti aankhon se Abbu par cheekhta hai, peeche Ammi."
+  },
+  {
+   "shot": "S33",
+   "text": "ابو نے کپ رکھا، اور آہستہ سے بولے: مجھے پتا تھا... ایک دن یہ کال آئے گی۔",
+   "roman": "Abbu ne cup rakha, aur aahista se bole: Mujhe pata tha… ek din ye CALL aayegi.",
+   "hl": [
+    "call"
+   ],
+   "say": "अब्बू ने कप रखा, और आहिस्ता से बोले: मुझे पता था... एक दिन ये कॉल आएगी।",
+   "src": "clips/AC01v2/S33.jpg",
+   "chars": [
+    "abbu"
+   ],
+   "motion": true,
+   "veo2d": "Abbu sets the cup down slowly, raises his eyes and speaks quietly, steam drifts past his face, very slow push in.",
+   "camera": "close-up, very slow push in",
+   "sfx": "cup set on a saucer, low drone",
+   "dur": 6.4,
+   "clip_s": 6,
+   "seen": "Abbu cup rakh kar aahista se bolte hain: mujhe pata tha..."
+  },
+  {
+   "shot": "S34",
+   "text": "سعد کے پیروں تلے زمین نکل گئی۔ ابو کو کیسے پتا تھا؟",
+   "roman": "Saad ke pairon tale zameen nikal gayi. ABBU KO KAISE PATA THA?",
+   "hl": [
+    "abbu",
+    "ko",
+    "kaise",
+    "pata",
+    "tha"
+   ],
+   "say": "साद के पैरों तले ज़मीन निकल गई। अब्बू को कैसे पता था?",
+   "src": "clips/AC01v2/S34.jpg",
+   "chars": [
+    "saad"
+   ],
+   "motion": true,
+   "veo2d": "Saad freezes, his eyes widen in disbelief, a slow dolly-zoom pulls the background away behind him.",
+   "camera": "extreme close-up, dolly zoom",
+   "sfx": "heartbeat, music hit",
+   "dur": 4.5,
+   "clip_s": 4,
+   "seen": "Saad ka sakte mein chehra (dolly zoom). Phir: Aakhri Call, episode 2, jald."
+  }
+ ],
+ "estimate": {
+  "shots": 34,
+  "urdu_words": 433,
+  "voice_note": "dur = estimated voice + 0.45 s gap (Laksh at 0.97 ≈ 0.30 s a word + short pauses, calibrated on the old episode 1); clip_s = 4 s clip if the voice fits 4.3 s, else 6 s (a 6 s clip is slowed at most ~1.15x or its last frame held for longer lines)",
+  "story_seconds": 169.3,
+  "with_intro_seconds": 186.9,
+  "motion_seconds": 174
+ },
+ "phase1": {
+  "date": "2026-12-31",
+  "portraits": 4,
+  "scene_pictures": 34,
+  "retakes": 6,
+  "credits": 26928,
+  "talaffuz_text_check": "OK, 35 say-lines (फ़हद, कॉल, साद, अब्बू, अम्मी, numbers as words, no qist)"
+ }
+}

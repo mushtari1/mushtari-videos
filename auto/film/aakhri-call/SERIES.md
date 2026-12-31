@@ -68,3 +68,10 @@ drawer, a shadow at the gate. Narrator: "Ek phone call… jis ne ek ghar ki saar
 - 29 Dec: render episode 1 + teaser, talaffuz check, frames check, send to the user.
 - 30 Dec: teaser goes out (after the user approves).
 - 1 Jan: episode 1. Next episodes on the schedule the user picks.
+
+## Episode 1 remake (2026-12-31)
+2026-12-31: user asked for a 3-min realistic full-motion remake of Ep 1; release on hold.
+Realistic look (not cartoon), every shot an ElevenLabs image-to-video clip, suspense music throughout, same opening titles.
+Episode 1 now only introduces the family (name tags) and ends on "Abbu ko kaise pata tha?"; the main story opens in episode 2.
+Script auto/film/aakhri-call/ep1v2/AC01v2.json (34 shots) + film/aakhri-call/AC01v2-script.md; realistic cast (descriptions +
+portraits) in auto/assets/chars/aakhricall/ (cast.json) — use these faces and clothes in every later episode.
