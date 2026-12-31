@@ -14541,19 +14541,19 @@ const HELIPADS = [];
       win(arch(3.4, 11, true), sd * 176, B(FRONT - 2.25), 5.5);
     }
     // elevated departures ramp on columns across the whole front, drive-under kerb below, light green welcome band in the middle
-    F.box(t, 0, B(FRONT + 8), 6.6, 372, 1.1, 15, L3('#cfc7b6')); F.box(t, 0, B(FRONT + 15.3), 7.4, 372, 2.2, .5, L3('#bcb4a2')); F.box(t, 0, B(FRONT + 8), 6.0, 372, .12, 15, L3('#9a9488'));
+    F.box(t, 0, B(FRONT + 8), 6.6, 372, 1.1, 15, L3('#cfc7b6')); F.box(t, 0, B(FRONT + 15.3), 7.6, 372, 2.6, .5, L3('#bcb4a2')); F.box(t, 0, B(FRONT + 8), 6.0, 372, .12, 15, L3('#9a9488'));
     for (let a = -180; a <= 180; a += 12) for (const b of [FRONT + 3, FRONT + 14]) F.box(t, a, B(b), 3, .9, 6, .9, L3('#d8d2c4'));
     F.box(t, 0, B(FRONT + 9), .14, 376, .28, 18, L3('#c8c4ba')); F.box(t, 0, B(FRONT + 18.2), .16, 376, .32, .4, L3('#e8e4da'));
     F.box(t, 0, B(FRONT + 26), .065, 380, .05, 15, L3('#3d3f43')); for (let a = -186; a <= 186; a += 9) F.box(t, a, B(FRONT + 26), .095, 4.5, .02, .25, L3('#f2f2ee'));
     F.box(t, 0, B(BACK - 6), 9.6, 384, .5, 9, L3('#e2dccd'));                                    // apron-side canopy
     // forecourt: lawns with trimmed hedges along a straight walkway to the entrance, tall white lamp posts, a big car park, a low red-roofed pavilion
-    const lawn = L3('#7c9a40'), lawn2 = L3('#86a446'), hedge = L3('#4f7a30'), hedge2 = L3('#5f8a3a'), pave = L3('#8e8f8c'), kerb = L3('#b5533c');
+    const lawn = L3('#93a24e'), lawn2 = L3('#9aaa54'), hedge = L3('#355e22'), hedge2 = L3('#44702c'), pave = L3('#8e8f8c'), kerb = L3('#b5533c');
     for (const sd of [-1, 1]) { F.box(t, sd * 32, B(FRONT + 62), .06, 50, .08, 56, lawn); for (let k = 0; k < 7; k++) F.box(t, sd * (10 + k * 7), B(FRONT + 62), .07, 3.5, .08, 56, lawn2);
-      F.box(t, sd * 5.3, B(FRONT + 62), .5, 3, 1.0, 56, hedge); { const hp = F.P(sd * 5.3, B(FRONT + 62)); t.add(CYL12, M4(hp[0], 1.0, hp[1], 1.5, 55.6, .5, F.RY, Math.PI / 2), hedge2, UVW); }   // thick trimmed hedges, rounded tops
-      F.box(t, sd * 3.68, B(FRONT + 62), .1, .36, .2, 56, kerb); }                                                                        // red kerb edging
-    F.box(t, 0, B(FRONT + 62), .05, 7, .06, 56, pave);
-    F.box(t, 0, B(FRONT + 145), .045, 400, .06, 70, L3('#7f9446')); F.box(t, 0, B(FRONT + 145), .06, 7, .06, 70, pave);
-    for (const sd of [-1, 1]) { F.box(t, sd * 3.68, B(FRONT + 150), .1, .36, .2, 60, kerb); F.box(t, sd * 5.3, B(FRONT + 150), .5, 3, 1.0, 60, hedge); const hp = F.P(sd * 5.3, B(FRONT + 150)); t.add(CYL12, M4(hp[0], 1.0, hp[1], 1.5, 59.6, .5, F.RY, Math.PI / 2), hedge2, UVW);
+      F.box(t, sd * 4.75, B(FRONT + 62), .5, 3, 1.0, 56, hedge); { const hp = F.P(sd * 4.75, B(FRONT + 62)); t.add(CYL12, M4(hp[0], 1.0, hp[1], 1.5, 55.6, .5, F.RY, Math.PI / 2), hedge2, UVW); }   // thick trimmed hedges, rounded tops
+      F.box(t, sd * 3.0, B(FRONT + 62), .1, .36, .2, 56, kerb); }                                                                        // red kerb edging
+    F.box(t, 0, B(FRONT + 62), .05, 5.6, .06, 56, pave);
+    F.box(t, 0, B(FRONT + 145), .045, 400, .06, 70, L3('#7f9446')); F.box(t, 0, B(FRONT + 145), .06, 5.6, .06, 70, pave);
+    for (const sd of [-1, 1]) { F.box(t, sd * 3.0, B(FRONT + 150), .1, .36, .2, 60, kerb); F.box(t, sd * 4.75, B(FRONT + 150), .5, 3, 1.0, 60, hedge); const hp = F.P(sd * 4.75, B(FRONT + 150)); t.add(CYL12, M4(hp[0], 1.0, hp[1], 1.5, 59.6, .5, F.RY, Math.PI / 2), hedge2, UVW);
       F.box(t, sd * 32, B(FRONT + 125), .055, 50, .08, 10, lawn); }
     for (let b = FRONT + 38; b <= FRONT + 54; b += 16) for (const sd of [-1, 1]) for (const la0 of [16, 52, 88]) { const la = sd * la0, lc = L3('#e8e8e4'); F.box(t, la, B(b), 6.5, .3, 13, .3, lc);
       for (const e of [-1, 1]) { F.box(t, la + e * 1.1, B(b), 12.9, 2.2, .18, .22, lc); F.box(t, la + e * 2.1, B(b), 12.75, .9, .22, .45, L3('#fff6dc')); } }
@@ -14575,8 +14575,8 @@ const HELIPADS = [];
       x.fillStyle = '#1d5233'; x.font = 'bold 80px sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('Welcome to Jinnah International', 860, 78);
       x.fillStyle = '#e8efe9'; x.fillRect(1660, 30, 300, 90); x.fillStyle = '#1d5233'; x.fillRect(1668, 38, 284, 74); x.fillStyle = '#e8efe9'; x.font = 'bold 50px sans-serif'; x.fillText('Departures  \u2192', 1810, 78);
       const tx = new T.CanvasTexture(c); tx.anisotropy = 4;
-      const wm = new T.Mesh(new T.PlaneGeometry(70, 5.2), new T.MeshLambertMaterial({ map: tx, emissive: new T.Color('#ffffff'), emissiveIntensity: .12 }));
-      const p = F.P(0, B(30 + 15.58)); wm.position.set(p[0], 8.6, p[1]); wm.rotation.y = F.RY + (B(1) > 0 ? 0 : Math.PI); scene.add(wm); LANDM.push(wm); }
+      const wm = new T.Mesh(new T.PlaneGeometry(72, 6.2), new T.MeshLambertMaterial({ map: tx, emissive: new T.Color('#ffffff'), emissiveIntensity: .12 }));
+      const p = F.P(0, B(30 + 15.58)); wm.position.set(p[0], 9.0, p[1]); wm.rotation.y = F.RY + (B(1) > 0 ? 0 : Math.PI); scene.add(wm); LANDM.push(wm); }
     APT.signM = signM;
     for (const s of [-1, 1]) { const m = new T.Mesh(new T.PlaneGeometry(70, 2.2), signM), p = F.P(0, B(s * 31.75)); m.position.set(p[0], 25.2, p[1]); m.rotation.y = F.RY + (B(s) > 0 ? 0 : Math.PI); scene.add(m); LANDM.push(m); }
     { const gs = new GB(), p0 = F.P(0, B(330)); for (const s of [-1, 1]) F.box(gs, s * 22, B(330), 6, 1.2, 12, 1.2, gr); F.box(gs, 0, B(330), 12.6, 47, 1.2, 1.6, dk); staticMesh(gs, matB, true);

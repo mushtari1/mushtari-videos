@@ -498,9 +498,19 @@ function carAOAdd(im, k, cm, mw, x, y, z, yaw, W, L) {
   return k;
 }
 
+// profile data for the offline Blender body builder (stations, cross-sections, spec)
+function carDump(id) {
+  const S = CAR_SPECS[id]; S.ax = [S.axF, S.axR].filter(z => z < S.L + S.wr);
+  const P = carProf(S), L = S.L, set = new Set(carStations(S)), add = z => { if (z >= 0 && z <= L) set.add(Math.round(z * 1000) / 1000); };
+  (S.seams || []).forEach(z => { add(z - .006); add(z + .006); });
+  (S.side || []).forEach(([a, b]) => { add(a); add(b); add(a - .03); add(b + .03); });
+  [S.zCowl, S.zRoofF, S.zRoofR, S.zDeck, S.lamp && S.lamp.len, S.tail && L - S.tail.len, S.mirZ].forEach(z => z != null && add(z));
+  const zs = [...set].sort((a, b) => a - b);
+  return { id, S, zs, secs: zs.map(z => carSec(P, S, z)), V: CAR_V, half: zs.map(z => P.half(z)), top: zs.map(z => P.top(z)), belt: zs.map(z => P.belt(z)) };
+}
 window.MushtariCars = {
   version: '2.1', ids: Object.keys(CAR_SPECS), specs: CAR_SPECS, plates: CAR_PLATES,
   config(o) { Object.assign(CFG, o || {}); return CFG; },
-  design: carDesign, make: carMake, wheels, aoTexture, aoAdd: carAOAdd
+  design: carDesign, make: carMake, wheels, aoTexture, aoAdd: carAOAdd, _dump: carDump
 };
 })();
