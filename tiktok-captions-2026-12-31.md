@@ -38,3 +38,16 @@ Main ne sabzi wale Baba se sirf DAS rupay ke liye poore bazaar ke saamne mol bha
 
 #afrozmerchant #urdu #pakistan #karachi #fyp #foryou #sabaq #urdukahani
 ```
+
+
+## Update (5:40 AM PKT): Afroz inbox
+
+1. DB005 Dukaan Ka Galla
+
+```
+Raat ko main ne bhai ko galle se note nikaal kar jeb mein rakhte dekha… aur subah poore bazaar ke saamne hisaab maangne wala tha 💔
+
+Do Bhai | Dukaan Ka Galla. Sabaq: shak se pehle tehqeeq 🤍
+
+#afrozmerchant #urdu #pakistan #karachi #fyp #foryou #dobhai #sabaq
+```

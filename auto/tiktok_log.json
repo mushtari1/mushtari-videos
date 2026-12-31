@@ -1,162 +1,170 @@
 {
- "note": "see TIKTOK.md",
- "sent": [
-  {
-   "account": "afroz",
-   "file": "personal/AS009-do-nazariye.mp4",
-   "publish_id": "v_inbox_file~v2.7724903244829378612",
-   "status": "SEND_TO_USER_INBOX",
-   "date": "2026-12-30",
-   "captions": "tiktok-captions-2026-12-30.md"
-  },
-  {
-   "account": "afroz",
-   "file": "trend/TI003-yateem-ka-hissa.mp4",
-   "publish_id": "v_inbox_file~v2.7724903552174524424",
-   "status": "SEND_TO_USER_INBOX",
-   "date": "2026-12-30",
-   "captions": "tiktok-captions-2026-12-30.md"
-  },
-  {
-   "account": "afroz",
-   "file": "promo/APP8-mushtari-apps.mp4",
-   "publish_id": "v_inbox_file~v2.7724903505554819078",
-   "status": "SEND_TO_USER_INBOX",
-   "date": "2026-12-30",
-   "captions": "tiktok-captions-2026-12-30.md"
-  },
-  {
-   "account": "afroz",
-   "file": "personal/DB003-ek-thappar.mp4",
-   "publish_id": "v_inbox_file~v2.7724903695686846470",
-   "status": "SEND_TO_USER_INBOX",
-   "date": "2026-12-30",
-   "captions": "tiktok-captions-2026-12-30.md"
-  },
-  {
-   "account": "afroz",
-   "file": "trend/TI004-signal-wala-bachcha.mp4",
-   "publish_id": "v_inbox_file~v2.7724903949492537364",
-   "status": "SEND_TO_USER_INBOX",
-   "date": "2026-12-30",
-   "captions": "tiktok-captions-2026-12-30.md"
-  },
-  {
-   "account": "gems",
-   "file": "gems/G012-blue-topaz.mp4",
-   "publish_id": "v_inbox_file~v2.7724904101531846676",
-   "status": "SEND_TO_USER_INBOX",
-   "date": "2026-12-30",
-   "captions": "tiktok-captions-2026-12-30.md"
-  },
-  {
-   "account": "gems",
-   "file": "gems/nazakat/GN003-dhoop-se-rang.mp4",
-   "publish_id": "v_inbox_file~v2.7724904722355750933",
-   "status": "SEND_TO_USER_INBOX",
-   "date": "2026-12-30",
-   "captions": "tiktok-captions-2026-12-30.md"
-  },
-  {
-   "account": "gems",
-   "file": "gems/class/HC01-heera-class-1.mp4",
-   "publish_id": "v_inbox_file~v2.7724904730253789202",
-   "status": "SEND_TO_USER_INBOX",
-   "date": "2026-12-30",
-   "captions": "tiktok-captions-2026-12-30.md"
-  },
-  {
-   "account": "gems",
-   "file": "gems/collection/GC10-halka-hara-oval.mp4",
-   "publish_id": "v_inbox_file~v2.7724904755722373172",
-   "status": "SEND_TO_USER_INBOX",
-   "date": "2026-12-30",
-   "captions": "tiktok-captions-2026-12-30.md"
-  },
-  {
-   "account": "afroz",
-   "file": "personal/AS008-abbu-seedhe-nahi-the.mp4",
-   "publish_id": "v_inbox_file~v2.7724935802359236626",
-   "status": "SEND_TO_USER_INBOX",
-   "date": "2026-12-30",
-   "caption": "Main samajhta tha mere Abbu bohat seedhe hain… unhein kuch pata nahi chalta 💔\n#afrozmerchant #urdu #pakistan #karachi #fyp #foryou #sabaq #urdukahani",
-   "captions": "tiktok-captions-2026-12-30.md"
-  },
-  {
-   "account": "afroz",
-   "file": "personal/DB004-tuta-rishta.mp4",
-   "publish_id": "v_inbox_file~v2.7724936435664685076",
-   "status": "SEND_TO_USER_INBOX",
-   "date": "2026-12-30",
-   "caption": "Haspataal ke corridor mein bhai saamne baitha tha… aur hum dono ne munh phair liya 💔\n#afrozmerchant #urdu #pakistan #karachi #fyp #foryou #dobhai #urdukahani",
-   "captions": "tiktok-captions-2026-12-30.md"
-  },
-  {
-   "account": "afroz",
-   "file": "trend/TI002-dost-ka-qarz.mp4",
-   "publish_id": "v_inbox_file~v2.7724936584231077940",
-   "status": "SEND_TO_USER_INBOX",
-   "date": "2026-12-30",
-   "caption": "Main ne dost se pachaas hazaar udhaar liye… aur teen saal us ka phone nahi uthaya 💔\n#afrozmerchant #urdu #pakistan #karachi #fyp #foryou #dosti #sabaq",
-   "captions": "tiktok-captions-2026-12-30.md"
-  },
-  {
-   "account": "gems",
-   "file": "gems/collection/GC09-gulabi-peela-do-rang.mp4",
-   "publish_id": "v_inbox_file~v2.7724936803014297618",
-   "status": "SEND_TO_USER_INBOX",
-   "date": "2026-12-30",
-   "caption": "Ek taraf gulabi, ek taraf peela! 💗💛\nDM ya WhatsApp: 0325-1556666\n#mushtarigems #gemstone #karachi #pakistan #fyp #foryou",
-   "captions": "tiktok-captions-2026-12-30.md"
-  },
-  {
-   "account": "gems",
-   "file": "gems/nazakat/GN002-roz-pehnne-wale.mp4",
-   "publish_id": "v_inbox_file~v2.7724936798665033748",
-   "status": "SEND_TO_USER_INBOX",
-   "date": "2026-12-30",
-   "caption": "Roz pehnne ke liye kaun sa pathar theek hai? 💎\nDM ya WhatsApp: 0325-1556666\n#mushtarigems #gemstone #karachi #pakistan #fyp #foryou",
-   "captions": "tiktok-captions-2026-12-30.md"
-  },
-  {
-   "file": "gems/G013-zabarjad.mp4",
-   "account": "gems",
-   "publish_id": "v_inbox_file~v2.7725123716190996488",
-   "status": "SEND_TO_USER_INBOX",
-   "date": "2026-12-30",
-   "caption": "Zabarjad (Peridot) — log kehte hain yeh Jannat ka pathar hai, pehnne se barkat aati hai… magar sach kya hai? 3 baatein jo log ghalat samajhte hain! 💚\nDM ya WhatsApp: 0325-1556666\n#mushtarigems #gemstone #zabarjad #peridot #karachi #pakistan #fyp #foryou"
-  },
-  {
-   "file": "personal/AS037-saanvla-rang.mp4",
-   "account": "afroz",
-   "publish_id": "v_inbox_file~v2.7725208972008916993",
-   "status": "SEND_TO_USER_INBOX",
-   "date": "2026-12-31",
-   "caption": "\"Hina pyaari hai, bas rang thoda daba hua hai…\" Yeh ek jumla, aur saari zindagi ka dard 💔\n\n#afrozmerchant #urdu #pakistan #karachi #fyp #foryou #sabaq #saanvlarang"
-  },
-  {
-   "file": "gems/collection/GC11-neela-emerald-cut.mp4",
-   "account": "gems",
-   "publish_id": "v_inbox_file~v2.7725209484339005448",
-   "status": "SEND_TO_USER_INBOX",
-   "date": "2026-12-31",
-   "caption": "Neela rang, saaf cut 💙 Mushtari Gems: Neela Emerald-Cut Pathar\nDM ya WhatsApp: 0325-1556666\n\n#mushtarigems #gemstone #karachi #pakistan #fyp #foryou #bluegemstone"
-  },
-  {
-   "file": "gems/nazakat/GN004-bartan-aur-sabun.mp4",
-   "account": "gems",
-   "publish_id": "v_inbox_file~v2.7725209462357624850",
-   "status": "SEND_TO_USER_INBOX",
-   "date": "2026-12-31",
-   "caption": "Bartan dhote waqt angoothi pehni rehti hai? 🍽️💍 Kuch pattharon ke liye yeh nuqsaan deh ho sakta hai!\nDM ya WhatsApp: 0325-1556666\n\n#mushtarigems #gemstone #karachi #pakistan #fyp #foryou #jewellerycare"
-  },
-  {
-   "file": "trend/TI005-das-rupay-ka-mol-bhaav.mp4",
-   "account": "afroz",
-   "publish_id": "v_inbox_file~v2.7725236012863817735",
-   "status": "SEND_TO_USER_INBOX",
-   "date": "2026-12-31",
-   "caption": "Main ne sabzi wale Baba se sirf DAS rupay ke liye poore bazaar ke saamne mol bhaav kiya… phir Ammi ne ek raaz bataya 💔\n\n#afrozmerchant #urdu #pakistan #karachi #fyp #foryou #sabaq #urdukahani"
-  }
- ]
+  "note": "see TIKTOK.md",
+  "sent": [
+    {
+      "account": "afroz",
+      "file": "personal/AS009-do-nazariye.mp4",
+      "publish_id": "v_inbox_file~v2.7724903244829378612",
+      "status": "SEND_TO_USER_INBOX",
+      "date": "2026-12-30",
+      "captions": "tiktok-captions-2026-12-30.md"
+    },
+    {
+      "account": "afroz",
+      "file": "trend/TI003-yateem-ka-hissa.mp4",
+      "publish_id": "v_inbox_file~v2.7724903552174524424",
+      "status": "SEND_TO_USER_INBOX",
+      "date": "2026-12-30",
+      "captions": "tiktok-captions-2026-12-30.md"
+    },
+    {
+      "account": "afroz",
+      "file": "promo/APP8-mushtari-apps.mp4",
+      "publish_id": "v_inbox_file~v2.7724903505554819078",
+      "status": "SEND_TO_USER_INBOX",
+      "date": "2026-12-30",
+      "captions": "tiktok-captions-2026-12-30.md"
+    },
+    {
+      "account": "afroz",
+      "file": "personal/DB003-ek-thappar.mp4",
+      "publish_id": "v_inbox_file~v2.7724903695686846470",
+      "status": "SEND_TO_USER_INBOX",
+      "date": "2026-12-30",
+      "captions": "tiktok-captions-2026-12-30.md"
+    },
+    {
+      "account": "afroz",
+      "file": "trend/TI004-signal-wala-bachcha.mp4",
+      "publish_id": "v_inbox_file~v2.7724903949492537364",
+      "status": "SEND_TO_USER_INBOX",
+      "date": "2026-12-30",
+      "captions": "tiktok-captions-2026-12-30.md"
+    },
+    {
+      "account": "gems",
+      "file": "gems/G012-blue-topaz.mp4",
+      "publish_id": "v_inbox_file~v2.7724904101531846676",
+      "status": "SEND_TO_USER_INBOX",
+      "date": "2026-12-30",
+      "captions": "tiktok-captions-2026-12-30.md"
+    },
+    {
+      "account": "gems",
+      "file": "gems/nazakat/GN003-dhoop-se-rang.mp4",
+      "publish_id": "v_inbox_file~v2.7724904722355750933",
+      "status": "SEND_TO_USER_INBOX",
+      "date": "2026-12-30",
+      "captions": "tiktok-captions-2026-12-30.md"
+    },
+    {
+      "account": "gems",
+      "file": "gems/class/HC01-heera-class-1.mp4",
+      "publish_id": "v_inbox_file~v2.7724904730253789202",
+      "status": "SEND_TO_USER_INBOX",
+      "date": "2026-12-30",
+      "captions": "tiktok-captions-2026-12-30.md"
+    },
+    {
+      "account": "gems",
+      "file": "gems/collection/GC10-halka-hara-oval.mp4",
+      "publish_id": "v_inbox_file~v2.7724904755722373172",
+      "status": "SEND_TO_USER_INBOX",
+      "date": "2026-12-30",
+      "captions": "tiktok-captions-2026-12-30.md"
+    },
+    {
+      "account": "afroz",
+      "file": "personal/AS008-abbu-seedhe-nahi-the.mp4",
+      "publish_id": "v_inbox_file~v2.7724935802359236626",
+      "status": "SEND_TO_USER_INBOX",
+      "date": "2026-12-30",
+      "caption": "Main samajhta tha mere Abbu bohat seedhe hain… unhein kuch pata nahi chalta 💔\n#afrozmerchant #urdu #pakistan #karachi #fyp #foryou #sabaq #urdukahani",
+      "captions": "tiktok-captions-2026-12-30.md"
+    },
+    {
+      "account": "afroz",
+      "file": "personal/DB004-tuta-rishta.mp4",
+      "publish_id": "v_inbox_file~v2.7724936435664685076",
+      "status": "SEND_TO_USER_INBOX",
+      "date": "2026-12-30",
+      "caption": "Haspataal ke corridor mein bhai saamne baitha tha… aur hum dono ne munh phair liya 💔\n#afrozmerchant #urdu #pakistan #karachi #fyp #foryou #dobhai #urdukahani",
+      "captions": "tiktok-captions-2026-12-30.md"
+    },
+    {
+      "account": "afroz",
+      "file": "trend/TI002-dost-ka-qarz.mp4",
+      "publish_id": "v_inbox_file~v2.7724936584231077940",
+      "status": "SEND_TO_USER_INBOX",
+      "date": "2026-12-30",
+      "caption": "Main ne dost se pachaas hazaar udhaar liye… aur teen saal us ka phone nahi uthaya 💔\n#afrozmerchant #urdu #pakistan #karachi #fyp #foryou #dosti #sabaq",
+      "captions": "tiktok-captions-2026-12-30.md"
+    },
+    {
+      "account": "gems",
+      "file": "gems/collection/GC09-gulabi-peela-do-rang.mp4",
+      "publish_id": "v_inbox_file~v2.7724936803014297618",
+      "status": "SEND_TO_USER_INBOX",
+      "date": "2026-12-30",
+      "caption": "Ek taraf gulabi, ek taraf peela! 💗💛\nDM ya WhatsApp: 0325-1556666\n#mushtarigems #gemstone #karachi #pakistan #fyp #foryou",
+      "captions": "tiktok-captions-2026-12-30.md"
+    },
+    {
+      "account": "gems",
+      "file": "gems/nazakat/GN002-roz-pehnne-wale.mp4",
+      "publish_id": "v_inbox_file~v2.7724936798665033748",
+      "status": "SEND_TO_USER_INBOX",
+      "date": "2026-12-30",
+      "caption": "Roz pehnne ke liye kaun sa pathar theek hai? 💎\nDM ya WhatsApp: 0325-1556666\n#mushtarigems #gemstone #karachi #pakistan #fyp #foryou",
+      "captions": "tiktok-captions-2026-12-30.md"
+    },
+    {
+      "file": "gems/G013-zabarjad.mp4",
+      "account": "gems",
+      "publish_id": "v_inbox_file~v2.7725123716190996488",
+      "status": "SEND_TO_USER_INBOX",
+      "date": "2026-12-30",
+      "caption": "Zabarjad (Peridot) — log kehte hain yeh Jannat ka pathar hai, pehnne se barkat aati hai… magar sach kya hai? 3 baatein jo log ghalat samajhte hain! 💚\nDM ya WhatsApp: 0325-1556666\n#mushtarigems #gemstone #zabarjad #peridot #karachi #pakistan #fyp #foryou"
+    },
+    {
+      "file": "personal/AS037-saanvla-rang.mp4",
+      "account": "afroz",
+      "publish_id": "v_inbox_file~v2.7725208972008916993",
+      "status": "SEND_TO_USER_INBOX",
+      "date": "2026-12-31",
+      "caption": "\"Hina pyaari hai, bas rang thoda daba hua hai…\" Yeh ek jumla, aur saari zindagi ka dard 💔\n\n#afrozmerchant #urdu #pakistan #karachi #fyp #foryou #sabaq #saanvlarang"
+    },
+    {
+      "file": "gems/collection/GC11-neela-emerald-cut.mp4",
+      "account": "gems",
+      "publish_id": "v_inbox_file~v2.7725209484339005448",
+      "status": "SEND_TO_USER_INBOX",
+      "date": "2026-12-31",
+      "caption": "Neela rang, saaf cut 💙 Mushtari Gems: Neela Emerald-Cut Pathar\nDM ya WhatsApp: 0325-1556666\n\n#mushtarigems #gemstone #karachi #pakistan #fyp #foryou #bluegemstone"
+    },
+    {
+      "file": "gems/nazakat/GN004-bartan-aur-sabun.mp4",
+      "account": "gems",
+      "publish_id": "v_inbox_file~v2.7725209462357624850",
+      "status": "SEND_TO_USER_INBOX",
+      "date": "2026-12-31",
+      "caption": "Bartan dhote waqt angoothi pehni rehti hai? 🍽️💍 Kuch pattharon ke liye yeh nuqsaan deh ho sakta hai!\nDM ya WhatsApp: 0325-1556666\n\n#mushtarigems #gemstone #karachi #pakistan #fyp #foryou #jewellerycare"
+    },
+    {
+      "file": "trend/TI005-das-rupay-ka-mol-bhaav.mp4",
+      "account": "afroz",
+      "publish_id": "v_inbox_file~v2.7725236012863817735",
+      "status": "SEND_TO_USER_INBOX",
+      "date": "2026-12-31",
+      "caption": "Main ne sabzi wale Baba se sirf DAS rupay ke liye poore bazaar ke saamne mol bhaav kiya… phir Ammi ne ek raaz bataya 💔\n\n#afrozmerchant #urdu #pakistan #karachi #fyp #foryou #sabaq #urdukahani"
+    },
+    {
+      "account": "afroz",
+      "file": "personal/DB005-dukaan-ka-galla.mp4",
+      "publish_id": "v_inbox_file~v2.7725260637568944136",
+      "status": "SEND_TO_USER_INBOX",
+      "date": "2026-12-31",
+      "captions": "Raat ko main ne bhai ko galle se note nikaal kar jeb mein rakhte dekha… aur subah poore bazaar ke saamne hisaab maangne wala tha 💔\n\nDo Bhai | Dukaan Ka Galla. Sabaq: shak se pehle tehqeeq 🤍\n\n#afrozmerchant #urdu #pakistan #karachi #fyp #foryou #dobhai #sabaq"
+    }
+  ]
 }
