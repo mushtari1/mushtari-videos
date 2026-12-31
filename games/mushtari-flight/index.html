@@ -211,7 +211,7 @@ body.studio > *:not(#c) { visibility: hidden !important; }
     <div class="mis" id="mis"></div>
     <div class="keys"><div>Joystick: nose upar/neeche, ghumao</div><div>Daayein slider: throttle</div><div class="kb">Computer: W/S pitch, A/D roll, Q/E rudder, Shift/Ctrl ya +/- throttle, G gear, F flaps, B brake, C camera, M naqsha, Z autopilot, T waqt tez, P pause</div><div>Chhota naqsha dabao: poora Karachi ka naqsha</div></div>
     <div><a class="dl" id="dl" href="https://github.com/mushtari1/mushtari-videos/raw/main/games/mushtari-flight/Mushtari-Flight.apk">Android App download karein (APK)</a></div>
-    <p style="font-size:12px;opacity:.6;margin:8px 0 0">Naqsha: &copy; OpenStreetMap contributors (ODbL) &middot; zameen ki unchai: SRTM (Mapzen/Tilezen terrain tiles) &middot; sahil: Natural Earth (public domain)<br>Graphics: three.js r128 (MIT) &middot; FastNoiseLite (MIT, Jordan Peck) &middot; baaki sab original, code se bana</p>
+    <p style="font-size:12px;opacity:.6;margin:8px 0 0">Naqsha: &copy; OpenStreetMap contributors (ODbL) &middot; zameen ki unchai: SRTM (Mapzen/Tilezen terrain tiles) &middot; sahil: Natural Earth (public domain)<br>Graphics: three.js r128 (MIT) &middot; Baaz, Koonj, Uqaab ke 3D model: amvlab (CC BY 4.0, github.com/amvlab/aircraft-models; naam aur rang badle gaye) &middot; FastNoiseLite (MIT, Jordan Peck) &middot; baaki sab original, code se bana</p>
   </div>
 </div>
 <div class="panel hide" id="res">
@@ -262,6 +262,7 @@ function KBOOT(main) {
   Promise.all(jobs).then(() => { for (const k of ['fine', 'coarse']) for (const f of ['day', 'night', 'mask']) delete M[k][f]; main(); }, () => { el.textContent = 'Map load nahi hua.'; });
 }
 </script>
+<script src="models/air.js"></script><script src="models/wide.js"></script><script src="models/jumbo.js"></script>
 <script src="kdata/dem.js"></script><script src="kdata/maptex.js"></script><script src="kdata/blocks.js"></script><script src="kdata/labels.js"></script><script src="kdata/trees.js"></script><script src="kdata/pk.js"></script>
 <script>
 function MAIN() {
@@ -2141,7 +2142,7 @@ const PKINDS = ['trn', 'tp', 'air', 'wide', 'jumbo'];
 const MODELS = {};
 function navSprite(c) { return new T.Sprite(new T.SpriteMaterial({ map: dotTex, color: new T.Color(c).multiplyScalar(POST.enabled ? 1.5 : 1), blending: T.AdditiveBlending, depthWrite: false, fog: false, transparent: true })); }
 function buildPlayer(kind, lod) {
-  const P = PLANES[kind], m = makePlane(kind, LIV, lod), root = new T.Group(); root.rotation.order = 'YXZ';
+  const P = PLANES[kind], m = glbWrap(kind, makePlane(kind, LIV, lod), lod), root = new T.Group(); root.rotation.order = 'YXZ';
   const body = bake(m.body, true), wings = bake(m.wings, true); root.add(body, wings);
   for (const s of m.surf) { s.obj.traverse(o => { if (o.isMesh) o.castShadow = true; }); root.add(s.obj); }
   for (const l of m.legs) { l.obj.traverse(o => { if (o.isMesh) o.castShadow = true; }); root.add(l.obj); l.q0 = l.obj.quaternion.clone(); }
@@ -2245,7 +2246,7 @@ function animatePlane(m, dt, ctl) {
   const livs = [{ body: '#f2f3f4', belly: '#c9ced4', stripe: '#2b5d8a', tail: '#2b5d8a', wing: '#cfd3d7', engine: '#d8dce0' }, { body: '#f4f2ee', belly: '#d9d4ca', stripe: '#a33a2b', tail: '#a33a2b', wing: '#cfd3d7', engine: '#d8dce0' }, { body: '#eef0f2', belly: '#bfc6cc', stripe: '#6b7d8c', tail: '#3d4e5c', wing: '#cfd3d7', engine: '#c3c9ce' }, { body: '#f4f5f2', belly: '#0b3d2e', stripe: '#d4af37', tail: '#0b3d2e', wing: '#d6dade', engine: '#0b3d2e' }];
   const parked = new T.Group();
   [['air', -380], ['wide', -215], ['air', -50], ['tp', 70]].forEach(([k, zc], i) => {
-    const m = makePlane(k, LIVP[i], 'low'), g = new T.Group(), P = PLANES[k];
+    const m = glbWrap(k, makePlane(k, LIVP[i], 'low'), 'low'), g = new T.Group(), P = PLANES[k];
     g.add(m.body, m.wings, ...m.surf.map(o => o.obj), ...m.legs.map(o => o.obj), ...m.props);
     const nx = 498, cx = nx + P.nose; g.position.set(cx, GROUND + P.gearH, zc); g.rotation.y = -Math.PI / 2; parked.add(g);
     obst.push({ x0: cx - P.len * .55, x1: nx, z0: zc - P.span / 2, z1: zc + P.span / 2, top: GROUND + P.gearH + P.len * .25 });
@@ -3955,6 +3956,30 @@ window.__game = { place: (x, y, z, hdgDeg) => { placeAir(x, GROUND + y, z, hdgDe
 
 const APP = 'flight';
 let STUDIO = null;
+/* ---------- v2.0 realistic airliners: Baaz, Koonj and Uqaab use open-licensed 3D models (amvlab, CC BY 4.0,
+   github.com/amvlab/aircraft-models), renamed and repainted in our own Mushtari Air livery (models/*.js, offline).
+   Our own moving gear, lights, exhaust and cockpit stay; Chiriya and Koel keep the procedural models. ---------- */
+function glbGeo(kind) {
+  const GLBC = glbGeo.c || (glbGeo.c = {}); if (GLBC[kind]) return GLBC[kind];
+  const o = PGLB[kind], b64 = (s, A) => { const bin = atob(s), u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return new A(u.buffer); };
+  const g = new T.BufferGeometry();
+  g.setAttribute('position', new T.BufferAttribute(b64(o.pos, Float32Array), 3)); g.setAttribute('normal', new T.BufferAttribute(b64(o.nrm, Float32Array), 3));
+  g.setAttribute('uv', new T.BufferAttribute(b64(o.uv, Float32Array), 2)); g.setIndex(new T.BufferAttribute(b64(o.idx, Uint32Array), 1)); g.computeBoundingSphere();
+  const img = new Image(), tex = new T.Texture(img); tex.flipY = false; tex.encoding = T.sRGBEncoding; tex.anisotropy = MAXANI;
+  img.onload = () => { tex.needsUpdate = true; }; img.src = o.tex;
+  return (GLBC[kind] = { g, tex, info: o.info });
+}
+function glbWrap(kind, m, lod) {
+  if (!(window.PGLB && PGLB[kind])) return m;
+  const hq = lod === 'high', G = glbGeo(kind);
+  const mat = new T.MeshPhysicalMaterial({ map: G.tex, metalness: .18, roughness: .3, clearcoat: hq ? 1 : .4, clearcoatRoughness: .06, envMapIntensity: 1.15 });
+  const shell = new T.Mesh(G.g, mat); shell.castShadow = true; shell.receiveShadow = true;
+  const body = new T.Group(); body.add(shell);
+  const sx = G.info.span / PLANES[kind].span, navs = Object.assign({}, m.navs);
+  for (const k of ['l', 'r']) if (navs[k]) navs[k] = [navs[k][0] * sx, navs[k][1], navs[k][2]];
+  return Object.assign({}, m, { body, wings: new T.Group(), surf: [], navs, glb: true });
+}
+
 /* ---------- update check: only inside the Android app (its user agent has MGVC/<versionCode>) ---------- */
 (function updCheck() {
   const m = /MGVC\/(\d+)/.exec(navigator.userAgent); if (!m) return;

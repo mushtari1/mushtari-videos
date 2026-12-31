@@ -14480,7 +14480,7 @@ const HELIPADS = [];
 {
   const g = new GB(), asph = L3('#3d3f43'), conc = L3('#8e8b83'), white = L3('#f2f2ee'), yel = L3('#e8c020');
   const slab = (a0, a1, b0, b1, y, col) => { const p = [APT.P(a0, b0), APT.P(a1, b0), APT.P(a1, b1), APT.P(a0, b1)]; g.quadUp([p[0][0], y, p[0][1]], [p[1][0], y, p[1][1]], [p[2][0], y, p[2][1]], [p[3][0], y, p[3][1]], () => [(PW[0] + PW[2]) / 2, (PW[1] + PW[3]) / 2], col); };
-  { const gc = [L3('#7a9148'), L3('#86994f'), L3('#718a43')];   // dry grass verges, mown in bands, instead of bare sand
+  { const gc = [L3('#5f7a38'), L3('#6a8240'), L3('#58733a')];   // dry grass verges, mown in bands, instead of bare sand
     for (let a = -APT.L - 240, k = 0; a < APT.L + 240; a += 80, k++) { slab(a, a + 80, -420, -327, .035, gc[k % 3]); slab(a, a + 80, -283, 140, .035, gc[(k + 1) % 3]); } }
   slab(-APT.L, APT.L, -APT.W, APT.W, .06, asph);
   for (const s of [-1, 1]) slab(-APT.L, APT.L, s * APT.W, s * (APT.W + 7), .05, L3('#6e6c64'));   // paved shoulders
@@ -14552,8 +14552,9 @@ const HELIPADS = [];
       F.box(t, sd * 5.3, B(FRONT + 62), .5, 3, 1.0, 56, hedge); { const hp = F.P(sd * 5.3, B(FRONT + 62)); t.add(CYL12, M4(hp[0], 1.0, hp[1], 1.5, 55.6, .5, F.RY, Math.PI / 2), hedge2, UVW); }   // thick trimmed hedges, rounded tops
       F.box(t, sd * 3.68, B(FRONT + 62), .1, .36, .2, 56, kerb); }                                                                        // red kerb edging
     F.box(t, 0, B(FRONT + 62), .05, 7, .06, 56, pave);
-    F.box(t, 0, B(FRONT + 150), .045, 400, .06, 60, L3('#7f9446')); F.box(t, 0, B(FRONT + 150), .06, 7, .06, 60, pave);
-    for (const sd of [-1, 1]) { F.box(t, sd * 3.68, B(FRONT + 150), .1, .36, .2, 60, kerb); F.box(t, sd * 5.3, B(FRONT + 150), .5, 3, 1.0, 60, hedge); const hp = F.P(sd * 5.3, B(FRONT + 150)); t.add(CYL12, M4(hp[0], 1.0, hp[1], 1.5, 59.6, .5, F.RY, Math.PI / 2), hedge2, UVW); }
+    F.box(t, 0, B(FRONT + 145), .045, 400, .06, 70, L3('#7f9446')); F.box(t, 0, B(FRONT + 145), .06, 7, .06, 70, pave);
+    for (const sd of [-1, 1]) { F.box(t, sd * 3.68, B(FRONT + 150), .1, .36, .2, 60, kerb); F.box(t, sd * 5.3, B(FRONT + 150), .5, 3, 1.0, 60, hedge); const hp = F.P(sd * 5.3, B(FRONT + 150)); t.add(CYL12, M4(hp[0], 1.0, hp[1], 1.5, 59.6, .5, F.RY, Math.PI / 2), hedge2, UVW);
+      F.box(t, sd * 32, B(FRONT + 125), .055, 50, .08, 10, lawn); }
     for (let b = FRONT + 38; b <= FRONT + 54; b += 16) for (const sd of [-1, 1]) for (const la0 of [16, 52, 88]) { const la = sd * la0, lc = L3('#e8e8e4'); F.box(t, la, B(b), 6.5, .3, 13, .3, lc);
       for (const e of [-1, 1]) { F.box(t, la + e * 1.1, B(b), 12.9, 2.2, .18, .22, lc); F.box(t, la + e * 2.1, B(b), 12.75, .9, .22, .45, L3('#fff6dc')); } }
     { const pa = -150; F.box(t, pa, B(FRONT + 112), 2.2, 44, 4.4, 20, L3('#e6e0d2'));
@@ -14578,9 +14579,9 @@ const HELIPADS = [];
       const p = F.P(0, B(30 + 15.58)); wm.position.set(p[0], 8.6, p[1]); wm.rotation.y = F.RY + (B(1) > 0 ? 0 : Math.PI); scene.add(wm); LANDM.push(wm); }
     APT.signM = signM;
     for (const s of [-1, 1]) { const m = new T.Mesh(new T.PlaneGeometry(70, 2.2), signM), p = F.P(0, B(s * 31.75)); m.position.set(p[0], 25.2, p[1]); m.rotation.y = F.RY + (B(s) > 0 ? 0 : Math.PI); scene.add(m); LANDM.push(m); }
-    { const gs = new GB(), p0 = F.P(0, B(175)); for (const s of [-1, 1]) F.box(gs, s * 22, B(175), 6, 1.2, 12, 1.2, gr); F.box(gs, 0, B(175), 12.6, 47, 1.2, 1.6, dk); staticMesh(gs, matB, true);
-      for (const s of [-1, 1]) { const m = new T.Mesh(new T.PlaneGeometry(44, 5.5), signM); const p = F.P(0, B(175 + s * .85)); m.position.set(p[0], 9.4, p[1]); m.rotation.y = F.RY + (B(s) > 0 ? 0 : Math.PI); scene.add(m); LANDM.push(m); }
-      for (const s of [-1, 1]) addColl(F.rect(s * 22 - .6, B(175) - .6, s * 22 + .6, B(175) + .6), 12, 'sign'); }
+    { const gs = new GB(), p0 = F.P(0, B(330)); for (const s of [-1, 1]) F.box(gs, s * 22, B(330), 6, 1.2, 12, 1.2, gr); F.box(gs, 0, B(330), 12.6, 47, 1.2, 1.6, dk); staticMesh(gs, matB, true);
+      for (const s of [-1, 1]) { const m = new T.Mesh(new T.PlaneGeometry(44, 5.5), signM); const p = F.P(0, B(330 + s * .85)); m.position.set(p[0], 9.4, p[1]); m.rotation.y = F.RY + (B(s) > 0 ? 0 : Math.PI); scene.add(m); LANDM.push(m); }
+      for (const s of [-1, 1]) addColl(F.rect(s * 22 - .6, B(330) - .6, s * 22 + .6, B(330) + .6), 12, 'sign'); }
     APT.term = F; APT.termSgn = sgn;
   }
   // edge, threshold, taxi and apron flood lights as one glowing point cloud (brighter at night)
@@ -15844,10 +15845,10 @@ function start(data) {
       if (DYN.on && state === 'play' && ++DYN.t >= 2) { DYN.t = 0; const k0 = DYN.k;   // dynamic resolution, checked every 2 s
         if (fps < 28 && DYN.k > .62) DYN.k = Math.max(.62, DYN.k - .1); else if (fps > 48 && DYN.k < 1) DYN.k = Math.min(1, DYN.k + .05);
         if (DYN.k !== k0) { R.setPixelRatio(pixRatio()); resize(); } } }
-    const t0 = performance.now(); step(dt); const t1 = performance.now(); if (window.__camOv) { const o = window.__camOv; cam.position.set(o.p[0], o.p[1], o.p[2]); cam.lookAt(o.l[0], o.l[1], o.l[2]); } renderFrame(); const t2 = performance.now();
+    const t0 = performance.now(); step(dt); const t1 = performance.now(); if (window.__camOv) { const o = window.__camOv; cam.position.set(o.p[0], o.p[1], o.p[2]); cam.lookAt(o.l[0], o.l[1], o.l[2]); if (o.fov && cam.fov !== o.fov) { cam.fov = o.fov; cam.updateProjectionMatrix(); } } renderFrame(); const t2 = performance.now();
     msStep = msStep * .95 + (t1 - t0) * .05; msRender = msRender * .95 + (t2 - t1) * .05;
   };
-  window.__recStep = (dt, n) => { for (let i = 0; i < (n || 1); i++) step(dt); if (window.__camOv) { const o = window.__camOv; cam.position.set(o.p[0], o.p[1], o.p[2]); cam.lookAt(o.l[0], o.l[1], o.l[2]); } renderFrame(); return 1; };
+  window.__recStep = (dt, n) => { for (let i = 0; i < (n || 1); i++) step(dt); if (window.__camOv) { const o = window.__camOv; cam.position.set(o.p[0], o.p[1], o.p[2]); cam.lookAt(o.l[0], o.l[1], o.l[2]); if (o.fov && cam.fov !== o.fov) { cam.fov = o.fov; cam.updateProjectionMatrix(); } } renderFrame(); return 1; };
   requestAnimationFrame(frame);
 }
 window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});

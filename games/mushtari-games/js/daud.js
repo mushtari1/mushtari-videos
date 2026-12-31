@@ -39,11 +39,11 @@
   function init3d() {
     if (R) return R; const T = THREE;
     const canvas = document.createElement('canvas'); canvas.id = 'glb'; canvas.style.cssText = 'position:fixed;left:0;top:0;width:100vw;height:100vh;z-index:0'; document.body.insertBefore(canvas, document.body.firstChild);
-    const renderer = new T.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' }); renderer.setPixelRatio(gfxHigh ? Math.min(DPR, 1.5) : 1); renderer.setSize(W, H, false); renderer.shadowMap.enabled = true; renderer.shadowMap.type = T.PCFSoftShadowMap;
+    const renderer = new T.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' }); renderer.setPixelRatio(gfxHigh ? Math.min(DPR, 1.35) : 1); renderer.setSize(W, H, false); renderer.shadowMap.enabled = true; renderer.shadowMap.type = T.PCFSoftShadowMap;
     const scene = new T.Scene(), camera = new T.PerspectiveCamera(62, W / H, 2.6, 300); scene.add(camera);
     scene.fog = new T.Fog(0xcfe9ff, 40, 150); scene.background = new T.Color(0x9fd8ff);
     const hemi = new T.HemisphereLight(0xffffff, 0x887766, .75), sun = new T.DirectionalLight(0xffffff, .75); sun.position.set(-4, 10, 6); scene.add(hemi, sun, sun.target);
-    sun.castShadow = !!gfxHigh; sun.shadow.mapSize.set(1024, 1024); Object.assign(sun.shadow.camera, { left: -9, right: 9, top: 12, bottom: -9, near: 1, far: 40 }); sun.shadow.bias = -.0012; sun.shadow.normalBias = .02;
+    sun.castShadow = !!gfxHigh; sun.shadow.mapSize.set(512, 512); sun.shadow.autoUpdate = true; Object.assign(sun.shadow.camera, { left: -6, right: 6, top: 9, bottom: -7, near: 2, far: 30 }); sun.shadow.bias = -.0012; sun.shadow.normalBias = .02;
     const skyMat = new T.ShaderMaterial({ uniforms: { top: { value: new T.Color(0x4a9ae0) }, hor: { value: new T.Color(0xffe0b0) } }, side: T.BackSide, depthWrite: false, fog: false,
       vertexShader: 'varying float vY; void main(){ vY = normalize(position).y; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
       fragmentShader: 'uniform vec3 top; uniform vec3 hor; varying float vY; void main(){ float k = pow(clamp(vY*1.6+0.05,0.0,1.0),0.7); vec3 c = mix(hor, top, k); c += vec3(1.0,0.85,0.6)*0.12*pow(1.0-abs(vY),8.0); gl_FragColor = vec4(c,1.0); }' });
@@ -51,18 +51,18 @@
     const glowT = tex(64, 64, (c, w) => { const g = c.createRadialGradient(w / 2, w / 2, 0, w / 2, w / 2, w / 2); g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(.25, 'rgba(255,240,200,.6)'); g.addColorStop(1, 'rgba(255,220,150,0)'); c.fillStyle = g; c.fillRect(0, 0, w, w); });
     const glow = (col, x, y2, z, s2) => { const sp = new T.Sprite(new T.SpriteMaterial({ map: glowT, color: col, blending: T.AdditiveBlending, depthWrite: false, transparent: true })); sp.position.set(x, y2, z); sp.scale.set(s2, s2, 1); return sp; };
     const parts = []; for (let i = 0; i < 48; i++) { const sp = glow(0xffd75a, 0, -50, 0, .3); sp.visible = false; scene.add(sp); parts.push({ sp, t: 9, life: 1 }); }
-    function spark(x, y2, z, col, n, dust) { for (let i = 0; i < n; i++) { const q = parts.find(o => o.t >= o.life); if (!q) return; q.t = 0; q.life = dust ? .5 : .6 + Math.random() * .3; q.sp.visible = true; q.sp.material.color.setHex(col); q.sp.material.blending = dust ? T.NormalBlending : T.AdditiveBlending; q.sp.material.opacity = dust ? .5 : 1; q.sp.position.set(x, y2, z); q.v = [(Math.random() - .5) * (dust ? 1.2 : 3), (dust ? .6 : 1.5) + Math.random() * 2, (Math.random() - .5) * 2 + (dust ? 2 : 0)]; q.s0 = dust ? .5 : .35; } }
-    function stepParts(dt) { for (const q of parts) { if (q.t >= q.life) continue; q.t += dt; if (q.t >= q.life) { q.sp.visible = false; continue; } q.sp.position.x += q.v[0] * dt; q.sp.position.y += q.v[1] * dt; q.sp.position.z += q.v[2] * dt; q.v[1] -= 3 * dt; const k = 1 - q.t / q.life; q.sp.scale.setScalar(q.s0 * (.6 + k)); q.sp.material.opacity = k * (q.sp.material.blending === T.NormalBlending ? .5 : 1); } }
+    function spark(x, y2, z, col, n, dust) { for (let i = 0; i < n; i++) { const q = parts.find(o => o.t >= o.life); if (!q) return; q.t = 0; q.life = dust ? .5 : .6 + Math.random() * .3; q.sp.visible = true; q.sp.material.color.setHex(col); q.sp.material.blending = dust ? T.NormalBlending : T.AdditiveBlending; q.sp.material.opacity = dust ? .5 : 1; q.sp.position.set(x, y2, z); q.v = [(Math.random() - .5) * (dust ? .8 : 2.2), (dust ? .4 : 1.2) + Math.random() * (dust ? .5 : 1.5), (Math.random() - .5) * (dust ? .4 : 1.2) + (dust ? 1.2 : 0)]; q.s0 = dust ? .32 : .16; } }
+    function stepParts(dt) { for (const q of parts) { if (q.t >= q.life) continue; q.t += dt; if (q.t >= q.life) { q.sp.visible = false; continue; } q.sp.position.x += q.v[0] * dt; q.sp.position.y += q.v[1] * dt; q.sp.position.z += q.v[2] * dt; q.v[1] -= 3 * dt; const k = 1 - q.t / q.life; q.sp.scale.setScalar(q.s0 * (.6 + k)); q.sp.material.opacity = k * (q.sp.material.blending === T.NormalBlending ? .32 : .9); } }
     const M = (c, o) => new T.MeshLambertMaterial(Object.assign({ color: c }, o || {})), B = (w, h, d) => new T.BoxGeometry(w, h, d);
     const G = { box: B(1, 1, 1), cyl: new T.CylinderGeometry(.5, .5, 1, 12), cone: new T.ConeGeometry(.5, 1, 10), sph: new T.SphereGeometry(.5, 14, 10), rock: new T.DodecahedronGeometry(.6, 0), plane: new T.PlaneGeometry(1, 1) };
     // bake a static group into one mesh per material (far fewer draw calls on phones)
-    function merge(grp) {
+    function merge(grp, cast) {
       grp.updateMatrixWorld(true); const inv = new T.Matrix4().copy(grp.matrixWorld).invert(), by = new Map();
       grp.traverse(o => { if (!o.isMesh) return; const g = (o.geometry.index ? o.geometry.toNonIndexed() : o.geometry.clone()); g.applyMatrix4(new T.Matrix4().multiplyMatrices(inv, o.matrixWorld)); if (!by.has(o.material)) by.set(o.material, []); by.get(o.material).push(g); });
       grp.children.filter(o => o.isMesh || o.isGroup).forEach(o => grp.remove(o));
       by.forEach((gs, mat) => { const out = new T.BufferGeometry(); ['position', 'normal', 'uv'].forEach(a => { let n = 0; gs.forEach(g => n += g.attributes[a] ? g.attributes[a].array.length : g.attributes.position.count * (a === 'uv' ? 2 : 3)); const arr = new Float32Array(n); let off = 0;
           gs.forEach(g => { const at = g.attributes[a]; if (at) arr.set(at.array, off); off += at ? at.array.length : g.attributes.position.count * (a === 'uv' ? 2 : 3); g.dispose(); }); out.setAttribute(a, new T.BufferAttribute(arr, a === 'uv' ? 2 : 3)); });
-        out.computeBoundingSphere(); const mm = new T.Mesh(out, mat); mm.castShadow = mm.receiveShadow = true; grp.add(mm); });
+        out.computeBoundingSphere(); const mm = new T.Mesh(out, mat); mm.castShadow = !!cast; mm.receiveShadow = false; grp.add(mm); });
       return grp;
     }
     const mesh = (g, m, x, y2, z, sx, sy, sz) => { const o = new T.Mesh(g, m); o.position.set(x, y2, z); o.scale.set(sx, sy, sz); return o; };
@@ -131,7 +131,7 @@
         for (let i = 0; i < 9; i++) g.add(mesh(G.sph, fruitM[i % 4], (i % 3 - 1) * .45, .98 + Math.floor(i / 3) * .05, (Math.floor(i / 3) - 1) * .35, .38, .38, .38)); const h = mesh(G.box, woodM, 0, .75, .9, .12, .12, .9); h.rotation.x = .4; g.add(h); }
       else if (kind === 'high') { [-1, 1].forEach(k => g.add(mesh(G.box, postM, k * 1.05, 1.15, 0, .14, 2.3, .14))); g.add(mesh(G.box, banM, 0, 1.75, 0, 2.2, .75, .1)); }
       else { g.add(mesh(G.box, truckM, 0, 1.75, -3.4, 2.1, 2.5, 6.8)); g.add(mesh(G.box, cabM, 0, 1.3, -7.6, 2.1, 1.9, 1.6)); [[-1, -1], [1, -1], [-1, -4], [1, -4], [-1, -7.4], [1, -7.4]].forEach(([x, z]) => { const wh = mesh(G.cyl, tyreM, x * .98, .45, z, .9, .22, .9); wh.rotation.z = Math.PI / 2; g.add(wh); }); }
-      merge(g); g.visible = false; scene.add(g); return g; }
+      merge(g, true); g.visible = false; scene.add(g); return g; }
     const pool = { low: [], high: [], block: [] }; for (let i = 0; i < 10; i++) { pool.low.push(mkObs('low')); pool.high.push(mkObs('high')); pool.block.push(mkObs('block')); }
     // coins: one instanced mesh
     const coinT = tex(64, 64, (c, w) => { const g = c.createRadialGradient(w * .4, w * .35, 2, w / 2, w / 2, w / 2); g.addColorStop(0, '#fff3a0'); g.addColorStop(1, '#e09a00'); c.fillStyle = g; c.fillRect(0, 0, w, w); c.fillStyle = '#a86a00'; c.font = '900 40px sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('M', w / 2, w / 2 + 2); });
@@ -164,10 +164,10 @@
       const body = part(latheG([[.0001, .62], [.07, .61], [.16, .58], [.21, .52], [.22, .38], [.2, .2], [.19, .06], [.2, 0]]), sh, 0, 0, 0, 1, 1, .78); torso.add(body);
       if (o.chacha) torso.add(part(latheG([[.0001, .6], [.12, .6], [.225, .53], [.235, .36], [.215, .14], [.21, .1]]), SM(0x5a3a22), 0, 0, 0, 1, 1, .82)); // waistcoat
       // kameez hem / skirt hangs from the hips and sways with the run
-      const skirt = joint(hips, 0, .02, 0); J.skirt = skirt; const hem = o.long; skirt.add(part(latheG([[.205, 0], [.225, -hem * .4], [.25, -hem * .8], [.262, -hem], [.0001, -hem * .98]]), sh, 0, 0, 0, 1, 1, .84));
-      skirt.add(part(latheG([[.263, -hem], [.266, -hem + .045], [.245, -hem * .8 + .03]]), SM(o.trim || 0xffffff), 0, 0, 0, 1.005, 1, .845)); // embroidered hem band
+      const skirt = joint(hips, 0, .02, 0); J.skirt = skirt; const hem = o.long; skirt.add(part(latheG([[.205, 0], [.225, -hem * .4], [.25, -hem * .8], [.262, -hem]]), sh, 0, 0, 0, 1, 1, .84));
+      
       [['L', -1], ['R', 1]].forEach(([s, sd]) => { // arms: sleeve, elbow, forearm, hand with thumb
-        const ua = joint(torso, sd * .235, .54, 0); ua.rotation.z = sd * .1; ua.add(part(capG(.062, .052, .25), sh, 0, 0, 0));
+        const ua = joint(torso, sd * .235, .54, 0); ua.rotation.z = sd * .1; ua.add(part(capG(.062, .052, .25), sh, 0, 0, 0)); ua.add(part(sphG, sh, -sd * .02, .005, 0, .085, .07, .075)); // rounded shoulder
         const el = joint(ua, 0, -.25, 0); el.add(part(capG(.05, .042, .2), sh, 0, 0, 0)); el.add(part(capG(.036, .03, .03), sk, 0, -.2, 0));
         const hd = joint(el, 0, -.25, 0); hd.add(part(sphG, sk, 0, -.03, 0, .045, .062, .03)); hd.add(part(sphG, sk, sd * -.03, -.01, -.02, .018, .03, .018));
         J['ua' + s] = ua; J['el' + s] = el; J['hd' + s] = hd; });
@@ -184,7 +184,7 @@
         head.add(part(new T.SphereGeometry(1, 28, 18, Math.PI * 1.5 + gap / 2, Math.PI * 2 - gap, 0, Math.PI), hj, 0, .004, .01, .158, .178, .162));
         head.add(part(new T.SphereGeometry(1, 28, 10, 0, Math.PI * 2, 0, Math.PI * .36), hj, 0, .006, .006, .16, .18, .164)); // over the forehead
         head.add(part(new T.SphereGeometry(1, 28, 8, 0, Math.PI * 2, Math.PI * .74, Math.PI * .26), hj, 0, -.004, .004, .16, .18, .162)); // under the chin
-        const drape = part(latheG([[.11, .1], [.17, .02], [.25, -.06], [.29, -.17], [.3, -.3], [.0001, -.29]]), hj, 0, -.08, .01, 1, 1, .9); neck.add(drape); J.drape = drape;
+        const drape = part(latheG([[.1, .13], [.175, .07], [.24, 0], [.255, -.1], [.25, -.2]]), hj, 0, -.08, .005, 1, 1, .86); neck.add(drape); J.drape = drape;
         const pin = part(sphG, SM(0xffd75a, { metalness: .6, roughness: .3 }), .1, -.12, -.12, .012, .012, .012); head.add(pin);
       } else {
         const hair = part(new T.SphereGeometry(1, 24, 12, 0, Math.PI * 2, 0, Math.PI * .5), SM(o.chacha ? 0x9a9a9a : 0x24160c, { roughness: .95 }), 0, .02, .012, .142, .16, .148); hair.rotation.x = -.25; head.add(hair);
@@ -213,7 +213,7 @@
       L(J.thL, 'x', P.thL); L(J.thR, 'x', P.thR); L(J.knL, 'x', P.knL); L(J.knR, 'x', P.knR); L(J.anL, 'x', P.anL); L(J.anR, 'x', P.anR);
       L(J.uaL, 'x', P.uaL); L(J.uaR, 'x', P.uaR); L(J.elL, 'x', P.elL); L(J.elR, 'x', P.elR); L(J.skirt, 'x', P.skirt); L(J.head, 'x', P.head); L(J.head, 'y', -P.twist * .7); }
     R_POSE = { POSE, applyPose };
-    const kids = [makeKid(0), makeKid(1)]; kids.forEach(k => scene.add(k.g)); const chacha = makeChacha(); scene.add(chacha.g); coinMesh.castShadow = true;
+    const kids = [makeKid(0), makeKid(1)]; kids.forEach(k => scene.add(k.g)); const chacha = makeChacha(); scene.add(chacha.g);
     const shield = new T.Mesh(new T.SphereGeometry(1.15, 20, 14), new T.MeshBasicMaterial({ color: 0x7fd8ff, transparent: true, opacity: .25, depthWrite: false })); scene.add(shield);
     const blob = new T.Mesh(new T.CircleGeometry(.6, 18), new T.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: .28, depthWrite: false })); blob.rotation.x = -Math.PI / 2; scene.add(blob);
     R = { T, renderer, scene, camera, hemi, sun, sky, skyMat, spark, stepParts, phase: 0, segs, mats, backT, backs, pool, coinMesh, powS, kids, chacha, shield, blob, canvas, mat4: new T.Matrix4(), q: new T.Quaternion(), e: new T.Euler(), v: new T.Vector3(), one: new T.Vector3(1, 1, 1), c1: new T.Color(), c2: new T.Color() };
@@ -241,8 +241,8 @@
   }
 
   /* ---------- run ---------- */
-  function setGfx(v) { gfxHigh = v ? 1 : 0; store.set('bhaag_gfx', gfxHigh); if (R) { R.renderer.setPixelRatio(gfxHigh ? Math.min(DPR, 1.5) : 1); R.renderer.setSize(W, H, false); R.sun.castShadow = !!gfxHigh; } }
-  function startRun() {
+  function setGfx(v, auto) { gfxHigh = v ? 1 : 0; if (!auto) store.set('bhaag_gfx', gfxHigh); if (R) { R.renderer.setPixelRatio(gfxHigh ? Math.min(DPR, 1.35) : 1); R.renderer.setSize(W, H, false); R.sun.castShadow = !!gfxHigh; } }
+  function startRun() { fpsAcc = 0; fpsN = 0;
     mode = 'run'; dist = 0; speed = 11; lane = prevLane = 1; laneX = 0; y = vy = 0; slideT = 0; coins = 0; dead = false; deadT = 0; stumbleT = 0; chachaK = 1; chachaT = 2.6; nextRow = 30; hitFlash = 0;
     obs.forEach(o => o.m.visible = false); obs = []; cns = []; pws.forEach(p => p.s.visible = false); pws = []; pw = { chumbak: 0, joote: 0, dhaal: 0, x2: 0 }; worldIdx = 0; bannerT = 2.5; tutT = 0;
     R.segs.forEach((s, i) => { s.w = -1; placeSeg(s, -i * SEG + SEG); }); R.kids.forEach((k, i) => k.g.visible = i === girl); R.chacha.g.visible = true;
@@ -268,7 +268,7 @@
   function update(dt) {
     t += dt; if (!R) return; if (mode !== 'run') return;
     if (dead) { deadT += dt; return; }
-    if (gfxHigh) { fpsAcc += dt; fpsN++; if (fpsAcc > 5) { if (fpsN / fpsAcc < 34) { setGfx(0); MG.pop('Graphics LOW (tez chalne ke liye)', '#fff', 16); } fpsAcc = 0; fpsN = 0; } }
+    if (gfxHigh && dist > 60 && !window.__bhaagHigh) { fpsAcc += dt; fpsN++; if (fpsAcc > 6) { if (fpsN / fpsAcc < 26) { setGfx(0, 1); MG.pop('Graphics LOW (tez chalne ke liye)', '#fff', 16); } fpsAcc = 0; fpsN = 0; } }
     speed = Math.min(27, 11 + dist / 120); const dz = speed * dt; dist += dz; tutT += dt;
     laneX += (laneXof(lane) - laneX) * Math.min(1, dt * 14);
     vy -= (pw.joote > 0 ? 26 : 34) * dt; y = Math.max(0, y + vy * dt); if (y === 0) vy = Math.max(0, vy); slideT = Math.max(0, slideT - dt);
