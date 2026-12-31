@@ -438,7 +438,7 @@ def main():
     mp4 = os.path.join(out_dir, f"{date}-market-update.mp4")
     total = build(cards, mp4, os.path.join(HERE, "assets", "music", "trader_beat.mp3"))
     cards[0][0].convert("RGB").save(os.path.join(out_dir, f"{date}-cover.jpg"), quality=88)
-    snap = {"date": date, "time_pkt": now.strftime("%H:%M"), "market": {k: {kk: vv for kk, vv in v.items() if kk != "series"} for k, v in m.items()},
+    snap = {"date": date, "time_pkt": now.strftime("%H:%M"), "market": {k: {kk: vv for kk, vv in v.items() if kk != "series"} for k, v in m.items() if v},
             "liq": nd["liq"], "news": nd["news"], "events": nd["events"], "sources": nd["sources"], "duration": round(total, 1)}
     json.dump(snap, open(os.path.join(out_dir, f"{date}.json"), "w"), indent=1, ensure_ascii=False)
     cap = [f"📊 Market Update | {now.strftime('%d %b %Y')} | New York session se pehle", "",
