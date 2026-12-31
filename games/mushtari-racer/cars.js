@@ -210,6 +210,7 @@ function carPaint(S, B, res) {
   }
   if (gi.slot) fill(rC(F, -gi.slot, gi.slot, .64, .73, 8, true), M.grille);
   if (S.skid) fill(pC(F, [[0, .015], [.42, .015], [.36, .1], [0, .1]]), M.rail);
+  if (S.fbar) fill(rC(F, -S.lamp.inner - .02, S.lamp.inner + .02, S.fbar - .018, S.fbar + .018, 4, true), M.chrome);
   if (S.splitter) fill(pC(F, [[0, -.02], [.98, -.02], [.95, .03], [0, .03]]), M.gblk);
   if (S.fog) { fill(eC(F, .78, .2, .07, .07), M.black); fill(eC(F, .78, .2, .045, .05), M.refl); }
   // face part of the headlamps
@@ -327,24 +328,24 @@ function wheels(scene, n) {
 // ---- the 9 designs (metres; z from the front tip)
 const CAR_SPECS = {
   // 4.60 x 1.78 x 1.45, wb 2.70, 205/55 R16: conservative 3-box
-  sitara: { L: 4.6, W: 1.78, H: 1.45, wr: .316, tyreW: .205, rimK: 'mp', gap: .035, axF: .93, axR: 3.63, rim: 'alloyA', noseH: .74, hoodF: .82, hoodC: .94, zCowl: 1.5, zRoofF: 2.22, roofH: 1.45, roofDrop: .02, zRoofR: 3.06, zDeck: 3.72, deckH: 1.06, tailH: 1.0, rear: 'notch',
-    beltF: .93, beltR: 1.01, noseW: .74, tailW: .7, roofW: .64, cowlW: .78, deckW: .74, cl: .16, fl: .28, rl: .37, noseR: .22, tailR: .3, side: [[1.55, 2.46], [2.56, 3.2]], seams: [1.5, 2.51, 3.27], handles: [2.34, 3.13], mirZ: 1.64,
-    lamp: { kind: 'rect', len: .34, v0: .46, v1: .64, inner: .46 }, tail: { kind: 'wrap', len: .32, v0: .42, v1: .58, inner: .55 }, grille: { k: 'bars', a: .42, b0: .5, b1: .8, frame: true }, intake: { a: .62, b0: .1, b1: .3 }, fog: true, fplateB: .36, rplateB: .52, chromeBelt: true, chromeHandle: true, chromeTail: true, fin: true,
+  sitara: { L: 4.6, W: 1.78, H: 1.45, wr: .316, tyreW: .205, rimK: 'mp', gap: .035, axF: .93, axR: 3.63, rim: 'alloyA', noseH: .7, hoodF: .8, hoodC: .93, zCowl: 1.5, zRoofF: 2.22, roofH: 1.45, roofDrop: .02, zRoofR: 3.06, zDeck: 3.72, deckH: 1.06, tailH: 1.0, rear: 'notch', wsBow: .64, crown: .04,
+    beltF: .9, beltR: 1.02, noseW: .66, tailW: .66, roofW: .6, cowlW: .76, deckW: .72, cl: .16, fl: .26, rl: .36, noseR: .4, tailR: .36, side: [[1.55, 2.46], [2.56, 3.2]], seams: [1.5, 2.51, 3.27], handles: [2.34, 3.13], mirZ: 1.64,
+    lamp: { kind: 'swept', len: .5, v0: .5, v1: .64, inner: .42 }, tail: { kind: 'wrap', len: .38, v0: .44, v1: .6, inner: .42 }, grille: { k: 'hex', a: .4, b0: .3, b1: .6, frame: true }, intake: { a: .6, b0: .06, b1: .2 }, fog: true, fbar: .62, warp: { p: .2, e: .1, l: .03, h: .05, pr: .16, er: .06, lr: .02, k: .018 }, fplateB: .36, rplateB: .52, chromeBelt: true, chromeHandle: true, chromeTail: true, fin: true,
     paint: '#ecebe6', metal: .25, rough: .17 },
   // 4.70 x 1.80 x 1.42, wb 2.73, 225/40 R18: low nose, long sloping fastback roof into a short deck
   raftaar: { L: 4.7, W: 1.8, H: 1.42, wr: .32, tyreW: .225, rimK: 'lp', gap: .03, axF: .97, axR: 3.7, rim: 'alloyB', cal: '#c0141c', noseH: .6, hoodF: .7, hoodC: .88, zCowl: 1.58, zRoofF: 2.4, roofH: 1.42, roofDrop: .05, zRoofR: 2.9, zDeck: 4.22, deckH: 1.0, tailH: .97, rear: 'notch', wsBow: .64, crown: .05,
     beltF: .88, beltR: .99, noseW: .56, tailW: .66, roofW: .6, cowlW: .74, deckW: .72, cl: .13, fl: .21, rl: .33, noseR: .38, tailR: .3, side: [[1.63, 2.52], [2.62, 3.62]], dloRise: .03, seams: [1.58, 2.57, 3.62], handles: [2.4, 3.22], mirZ: 1.72,
-    lamp: { kind: 'slim', len: .64, v0: .5, v1: .6, inner: .44 }, tail: { kind: 'wrap', len: .34, v0: .45, v1: .57, inner: .45, bar: true }, grille: { k: 'hex', a: .5, b0: .36, b1: .74 }, intake: { a: .62, b0: .08, b1: .3, side: true }, fplateB: .3, rplateB: .4, roofCol: '#0b0b0c', spoiler: 'lip', exhaust: 2, splitter: true, diffuser: true,
+    lamp: { kind: 'slim', len: .64, v0: .5, v1: .6, inner: .44 }, tail: { kind: 'wrap', len: .34, v0: .45, v1: .57, inner: .45, bar: true }, grille: { k: 'hex', a: .5, b0: .2, b1: .52, frame: true }, intake: { a: .62, b0: .05, b1: .16, side: true }, fplateB: .3, rplateB: .4, roofCol: '#0b0b0c', warp: { p: .24, e: .12, l: .04, h: .03, pr: .18, er: .07, lr: .02, k: .02 }, spoiler: 'lip', exhaust: 2, splitter: true, diffuser: true,
     paint: '#1f4e8c', metal: .7, rough: .14 },
   // 4.50 x 1.85 x 1.70, wb 2.68, 225/60 R18: boxy-modern crossover with cladding and rails
-  shaheen: { L: 4.5, W: 1.85, H: 1.7, wr: .364, tyreW: .225, rimK: 'mp', gap: .045, axF: .93, axR: 3.61, rim: 'alloyA', noseH: .87, hoodF: .97, hoodC: 1.09, zCowl: 1.38, zRoofF: 2.08, roofH: 1.67, roofDrop: .02, zRoofR: 3.82, zDeck: 4.36, deckH: 1.16, tailH: 1.08, rear: 'hatch', crown: .03,
-    beltF: 1.08, beltR: 1.16, noseW: .68, tailW: .76, roofW: .7, cowlW: .8, deckW: .7, cl: .2, fl: .4, rl: .47, noseR: .28, tailR: .24, side: [[1.44, 2.38], [2.48, 3.2], [3.28, 3.9]], seams: [1.4, 2.43, 3.24], handles: [2.28, 3.08], mirZ: 1.54,
-    lamp: { kind: 'box', len: .4, v0: .46, v1: .6, inner: .52 }, tail: { kind: 'vert', len: .2, v0: .4, v1: .64, inner: .66 }, grille: { k: 'bars', a: .52, b0: .44, b1: .8, frame: true }, intake: { a: .55, b0: .1, b1: .3 }, skid: true, fplateB: .34, rplateB: .45, clad: true, rails: 'black', fin: true, spoiler: 'roof',
+  shaheen: { L: 4.5, W: 1.85, H: 1.7, wr: .364, tyreW: .225, rimK: 'mp', gap: .045, axF: .93, axR: 3.61, rim: 'alloyA', noseH: .84, hoodF: .96, hoodC: 1.08, zCowl: 1.38, zRoofF: 2.08, roofH: 1.67, roofDrop: .02, zRoofR: 3.82, zDeck: 4.36, deckH: 1.16, tailH: 1.08, rear: 'hatch', crown: .03,
+    beltF: 1.08, beltR: 1.16, noseW: .68, tailW: .76, roofW: .7, cowlW: .8, deckW: .7, cl: .2, fl: .38, rl: .45, noseR: .36, tailR: .3, side: [[1.44, 2.38], [2.48, 3.2], [3.28, 3.9]], seams: [1.4, 2.43, 3.24], handles: [2.28, 3.08], mirZ: 1.54,
+    lamp: { kind: 'slim', len: .46, v0: .58, v1: .68, inner: .5 }, tail: { kind: 'wrap', len: .3, v0: .5, v1: .66, inner: .5, bar: true }, grille: { k: 'hex', a: .58, b0: .2, b1: .66, frame: true }, intake: { a: .5, b0: .06, b1: .16 }, skid: true, fog: true, warp: { p: .18, e: .09, l: .03, h: .04, pr: .12, er: .05, lr: .02, k: 0 }, fplateB: .34, rplateB: .45, clad: true, rails: 'black', fin: true, spoiler: 'roof',
     paint: '#5f748e', metal: .55, rough: .19 },
   // 4.95 x 1.98 x 1.92, wb 2.85, 285/60 R18: full-size body-on-frame, tall flat bonnet, upright screen, square shoulders
-  badshah: { L: 4.95, W: 1.98, H: 1.92, wr: .4, tyreW: .285, rimK: 'hp', gap: .06, axF: .95, axR: 3.8, rim: 'alloyC', noseH: 1.12, hoodF: 1.2, hoodC: 1.25, zCowl: 1.7, zRoofF: 2.16, roofH: 1.92, roofDrop: .0, zRoofR: 4.8, zDeck: 4.92, deckH: 1.34, tailH: 1.3, rear: 'hatch', wsBow: .52, crown: .02, bev: .6,
-    beltF: 1.3, beltR: 1.36, noseW: .88, tailW: .9, roofW: .87, cowlW: .91, deckW: .87, cl: .24, fl: .5, rl: .56, noseR: .15, tailR: .12, side: [[1.76, 2.68], [2.78, 3.66], [3.76, 4.68]], seams: [1.7, 2.73, 3.71], handles: [2.58, 3.46], mirZ: 1.84,
-    lamp: { kind: 'box', len: .26, v0: .44, v1: .62, inner: .6 }, tail: { kind: 'vert', len: .16, v0: .3, v1: .66, inner: .76 }, grille: { k: 'big', a: .6, b0: .42, b1: .9 }, intake: { a: .5, b0: .1, b1: .26 }, fog: true, fplateB: .3, rplateB: .55, chromeBelt: true, chromeHandle: true, chromeTail: true, rails: 'chrome', steps: true, spare: true,
+  badshah: { L: 4.95, W: 1.98, H: 1.92, wr: .4, tyreW: .285, rimK: 'hp', gap: .06, axF: .95, axR: 3.8, rim: 'alloyC', noseH: 1.08, hoodF: 1.19, hoodC: 1.25, zCowl: 1.7, zRoofF: 2.16, roofH: 1.92, roofDrop: .0, zRoofR: 4.8, zDeck: 4.92, deckH: 1.34, tailH: 1.3, rear: 'hatch', wsBow: .52, crown: .03, bev: 1.3,
+    beltF: 1.3, beltR: 1.36, noseW: .88, tailW: .9, roofW: .87, cowlW: .91, deckW: .87, cl: .24, fl: .48, rl: .54, noseR: .22, tailR: .16, side: [[1.76, 2.68], [2.78, 3.66], [3.76, 4.68]], seams: [1.7, 2.73, 3.71], handles: [2.58, 3.46], mirZ: 1.84,
+    lamp: { kind: 'box', len: .3, v0: .5, v1: .7, inner: .56 }, tail: { kind: 'vert', len: .16, v0: .3, v1: .66, inner: .76 }, grille: { k: 'big', a: .56, b0: .36, b1: .86 }, intake: { a: .5, b0: .06, b1: .2 }, fog: true, fbar: .78, skid: true, warp: { p: .1, e: .06, l: .04, h: .02, pr: .06, er: .02, lr: .03, k: 0 }, flare: .04, fplateB: .3, rplateB: .55, chromeBelt: true, chromeHandle: true, chromeTail: true, rails: 'chrome', steps: true, spare: true,
     paint: '#c8bc9e', metal: .55, rough: .15 },
   // 5.30 x 1.85 x 1.80, wb 3.08, 265/65 R17: high bonnet, 4 doors, 1.5 m open bed, high clearance
   pahalwan: { L: 5.3, W: 1.85, H: 1.8, wr: .388, tyreW: .265, rimK: 'hp', gap: .07, axF: .92, axR: 4.0, rim: 'alloyC', noseH: 1.06, hoodF: 1.14, hoodC: 1.21, zCowl: 1.64, zRoofF: 2.24, roofH: 1.8, roofDrop: .01, zRoofR: 3.6, zDeck: 3.74, deckH: 1.22, tailH: 1.18, rear: 'bed', crown: .03, bev: .8,
@@ -465,18 +466,21 @@ function carDesign(id, paint, q) {
     }
   }
   const tailGeo = tails.length ? mergeG(tails.map(g => [g, [1, 1, 1]])) : null;
+  const WF = carWarpFn(S);
+  if (WF) { carWarpGeo(geo, WF); carWarpGeo(plateGeo, WF); if (tailGeo) carWarpGeo(tailGeo, WF); }
   const wx = S.track ? S.track / 2 : W2 - S.tyreW / 2 - .012;
   const d = { S, geo, mat, plateGeo, tailGeo, wheels: [[-wx, gz(S.axF), 1], [wx, gz(S.axF), 1], [-wx, gz(S.axR), 0], [wx, gz(S.axR), 0]].map(([x, z, f]) => ({ x, z, f })),
     wr: S.wr, ww: S.tyreW, tk: S.rimK || 'mp', rim: S.rim, calCol: S.cal ? lin(S.cal) : new THREE.Color(.09, .09, .1), L: Lt, off,
     tailP: S.deckBed ? [W2 - .16, 1.07, gz(Lt) + .05] : S.rear === 'bed' ? [P.half(S.L - .4) - .03, S.deckH - .2, gz(S.L) + .05] : [(Tl ? (Tl.inner + carEdge(B, false, Tl.v1)[0]) / 2 : .7) * cr.xm, capY(cr, Tl ? (carEdge(B, false, Tl.v1)[1] + carEdge(B, false, Tl.v0)[1]) / 2 : .7), cr.z + .05],
     headP: [(S.lamp.inner + .2) * cf.xm, capY(cf, (carEdge(B, true, S.lamp.v1)[1] + carEdge(B, true, S.lamp.v0)[1]) / 2), cf.z - .03],
     hood: [0, P.top(S.zCowl * .5) + .05, gz(S.zCowl * .5)], roof: S.roofH, eye: [-.36, S.beltF + .32, gz(S.zCowl + .55)] };
+  if (WF) for (const k of ['tailP', 'headP']) { const r = WF(...d[k]); d[k] = r; }
   d.lift = S.lift || 0; if (d.lift) for (const k of ['tailP', 'headP', 'hood', 'eye']) d[k][1] += d.lift;
   // high quality: swap in the Blender body when carbodies.js is loaded (falls back to the procedural mesh)
   const BB = q !== 'low' && window.MushtariCarBodies && window.MushtariCarBodies[id];
   if (BB) try {
     const r = carBodyDecode(BB), bm = carBodyMats(), mv = mat.clone(); mv.vertexColors = true;
-    const gm = mat.clone(); gm.transparent = true; gm.opacity = .94; gm.depthWrite = false; gm.emissiveIntensity = 0; gm.envMapIntensity = .85; gm.color.setRGB(.75, .8, .85); if (gm.isMeshPhysicalMaterial) gm.clearcoat = 0;
+    const gm = mat.clone(); gm.transparent = true; gm.opacity = .97; gm.depthWrite = false; gm.emissiveIntensity = 0; gm.envMapIntensity = .85; gm.color.setRGB(.75, .8, .85); if (gm.isMeshPhysicalMaterial) gm.clearcoat = 0;
     d.geo = r.geo; d.mats = r.names.map(nm => nm === 'Body' ? mv : nm === 'Glass' ? gm : bm[nm] || mv); d.bodyMat = mv; d.blender = r.tris;
   } catch (e) { console.warn('car body', id, e); }
   carDesigns[key] = d; return d;
@@ -492,7 +496,7 @@ function carBodyMats() {
     Frit: new THREE.MeshStandardMaterial({ color: c(.008, .008, .009), roughness: .3, metalness: 0, envMapIntensity: 1.2 }),
     Lens: new P({ color: c(.9, .92, .95), roughness: .02, metalness: 0, transparent: true, opacity: .16, envMapIntensity: 2.2, depthWrite: false, clearcoat: 1, clearcoatRoughness: .01 }),
     LensRed: new P({ color: c(.55, .015, .01), roughness: .03, metalness: 0, transparent: true, opacity: .42, envMapIntensity: 1.8, depthWrite: false, clearcoat: 1, clearcoatRoughness: .02 }),
-    Interior: new THREE.MeshStandardMaterial({ color: c(.035, .035, .038), roughness: .92, metalness: 0, vertexColors: true }),
+    Interior: new THREE.MeshStandardMaterial({ color: c(.008, .008, .009), roughness: .95, metalness: 0, vertexColors: true, envMapIntensity: .15 }),
     Trim: new THREE.MeshStandardMaterial({ color: c(.016, .016, .018), roughness: .55, metalness: .1, vertexColors: true }),
     Chrome: new THREE.MeshStandardMaterial({ color: c(.85, .86, .88), roughness: .08, metalness: 1, envMapIntensity: 1.6 })
   };
@@ -516,6 +520,21 @@ function carBodyDecode(b64) {
   H.groups.forEach((gr, i) => g.addGroup(gr.start, gr.count, i)); g.computeBoundingSphere();
   return { geo: g, names: H.groups.map(gr => gr.m), tris: nIdx / 3 };
 }
+// shape warp shared with the Blender builder (blend/build_car.py): curves the flat front and rear faces
+function carWarpFn(S) {
+  const w = S.warp; if (!w || CFG.noWarp) return null;
+  const L = S.L, Lt = S.Ltot || L, off = Lt / 2, W2 = S.W / 2, sm = (a, b, x) => { const t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
+  const Lf = .9, Lr = .8, cab = S.rear === 'cab' || S.rear === 'bed';
+  return (x, y, z) => {
+    const zz = z + off, xn = Math.min(1, Math.abs(x) / W2); let dz = 0, dy = 0;
+    const tf = clamp(1 - zz / Lf, 0, 1), wf = tf * tf * (3 - 2 * tf);
+    if (wf > 0) { const hn = (y - S.fl) / Math.max(.1, S.noseH - S.fl); dz += wf * (w.p * Math.pow(xn, 2.2) + w.e * sm(.45, 1.1, hn) - w.l * (1 - sm(0, .22, hn))); dy -= wf * w.h * sm(.5, 1.2, hn); }
+    if (!cab) { const tr = clamp(1 - (L - zz) / Lr, 0, 1), wr = tr * tr * (3 - 2 * tr);
+      if (wr > 0) { const hn = (y - S.rl) / Math.max(.1, S.tailH - S.rl); dz -= wr * (w.pr * Math.pow(xn, 2.2) + w.er * sm(.55, 1.1, hn) - w.lr * (1 - sm(0, .22, hn))); dy += wr * w.k * sm(.85, 1.02, hn) * (S.rear === 'notch' ? 1 : 0); } }
+    return [x, y + dy, z + dz];
+  };
+}
+function carWarpGeo(g, f) { const p = g.attributes.position; for (let i = 0; i < p.count; i++) { const r = f(p.getX(i), p.getY(i), p.getZ(i)); p.setXYZ(i, r[0], r[1], r[2]); } p.needsUpdate = true; g.computeBoundingSphere(); }
 function carEdge(B, f, v) { const c = B.caps[f ? 'f' : 'r'], s = c.s; let j = 0; while (j < 12 && CAR_V[j + 1] < v) j++; const t = clamp((v - CAR_V[j]) / (CAR_V[j + 1] - CAR_V[j]), 0, 1); return [lerp(s[j][0], s[j + 1][0], t) / c.xm, (lerp(s[j][1], s[j + 1][1], t) - c.y0) / (c.y1 - c.y0)]; }
 // one car instance (shares geometry and material with others of the same design / colour / quality)
 // opts: { scene, paint: '#rrggbb', quality: 'low' | 'high' }

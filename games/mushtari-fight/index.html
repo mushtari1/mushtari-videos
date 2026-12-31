@@ -4736,11 +4736,11 @@ function nFacadeTex(kind) {
     for (let i = 0; i < 8; i++) for (let k = 0; k < 8; k++) {
       const x = i * s, y = k * s;
       if (kind === 'glass') { // ribbon glazing with thin spandrels
-        if (lit) { if (Math.random() < .42) { const t = Math.random(); c.fillStyle = t < .5 ? '#ffd9a0' : t < .8 ? '#fff1d8' : '#bfe0ff'; c.globalAlpha = .55 + Math.random() * .45; c.fillRect(x + 1, y + s * .16, s - 2, s * .78); c.globalAlpha = 1; } }
+        if (lit) { if (Math.random() < .24) { const t = Math.random(); c.fillStyle = t < .5 ? '#ffd9a0' : t < .8 ? '#fff1d8' : '#bfe0ff'; c.globalAlpha = .4 + Math.random() * .45; c.fillRect(x + 1, y + s * .16, s - 2, s * .78); c.globalAlpha = 1; } }
         else { const g = c.createLinearGradient(0, y, 0, y + s); g.addColorStop(0, '#2c3d4f'); g.addColorStop(1, '#4d6a86'); c.fillStyle = g; c.fillRect(x, y + s * .16, s, s * .78); c.fillStyle = '#8ea3b5'; c.fillRect(x, y + s * .14, s, 2); c.fillStyle = '#1d2935'; c.fillRect(x + s - 1, y, 1, s); }
       } else {
         const wx = x + s * .22, wy = y + s * .24, ww = s * .56, wh = s * .5;
-        if (lit) { if (Math.random() < .36) { const t = Math.random(); c.fillStyle = t < .6 ? '#ffcf8a' : t < .85 ? '#fff0d0' : '#a8d4ff'; c.globalAlpha = .5 + Math.random() * .5; c.fillRect(wx, wy, ww, wh); c.globalAlpha = 1; } }
+        if (lit) { if (Math.random() < .2) { const t = Math.random(); c.fillStyle = t < .6 ? '#ffcf8a' : t < .85 ? '#fff0d0' : '#a8d4ff'; c.globalAlpha = .35 + Math.random() * .45; c.fillRect(wx, wy, ww, wh); c.globalAlpha = 1; } }
         else { c.fillStyle = '#2a333c'; c.fillRect(wx, wy, ww, wh); c.fillStyle = '#ffffff30'; c.fillRect(wx, wy, ww, 2); c.fillStyle = '#00000022'; c.fillRect(x, y + s - 3, s, 3); }
       }
     }
@@ -4768,10 +4768,10 @@ function nFacadeMat(kind, o) {
 function nagarGroundTex(blocks, roads) {
   const N = 2048, S0 = 8000, px = N / S0, P = (u, v) => [(u + S0 / 2) * px, (v + S0 / 2) * px];
   return canvasTex(N, N, (c) => {
-    c.fillStyle = '#8b8468'; c.fillRect(0, 0, N, N);
-    const g = c.createRadialGradient(N / 2, N / 2, CITY.R * px * .6, N / 2, N / 2, (CITY.R + 500) * px); g.addColorStop(0, '#6f6d68'); g.addColorStop(1, '#8b846800'); c.fillStyle = g; c.fillRect(0, 0, N, N);
+    c.fillStyle = '#77736a'; c.fillRect(0, 0, N, N);
     for (const b of blocks) { const [x, y] = P(b.u0, b.v0); c.fillStyle = b.park ? '#4f6a3a' : b.plaza ? '#b8b0a0' : `rgb(${120 + b.t * 30},${118 + b.t * 28},${112 + b.t * 24})`; c.fillRect(x, y, (b.u1 - b.u0) * px, (b.v1 - b.v0) * px); if (b.park) { c.fillStyle = '#3e5a2e'; for (let k = 0; k < 30; k++) { c.beginPath(); c.arc(x + Math.random() * (b.u1 - b.u0) * px, y + Math.random() * (b.v1 - b.v0) * px, 2 + Math.random() * 3, 0, 6.3); c.fill(); } } }
     for (const r of roads) { c.strokeStyle = r.hw ? '#2d2f31' : '#45474a'; c.lineWidth = r.w * px; c.beginPath(); const [a, b] = P(r.a[0], r.a[1]), [d, e] = P(r.b[0], r.b[1]); c.moveTo(a, b); c.lineTo(d, e); c.stroke(); if (r.hw) { c.strokeStyle = '#d8c060'; c.lineWidth = 1.2; c.setLineDash([6, 6]); c.beginPath(); c.moveTo(a, b); c.lineTo(d, e); c.stroke(); c.setLineDash([]); } }
+    { c.globalCompositeOperation = 'destination-in'; const g = c.createRadialGradient(N / 2, N / 2, (CITY.R + 150) * px, N / 2, N / 2, (CITY.R + 900) * px); g.addColorStop(0, '#000'); g.addColorStop(1, '#0000'); c.fillStyle = g; c.fillRect(0, 0, N, N); c.globalCompositeOperation = 'source-over'; }
     c.strokeStyle = '#3d5560'; c.lineWidth = (RIVW + 30) * px; c.beginPath(); for (let v = -S0 / 2; v <= S0 / 2; v += 50) { const [x, y] = P(riverU(v), v); v === -S0 / 2 ? c.moveTo(x, y) : c.lineTo(x, y); } c.stroke();
   });
 }
@@ -4832,7 +4832,7 @@ function nagarBuild() {
   roads.push({ a: [CITY.R, 0], b: [5200, 0], w: HWY, hw: true }, { a: [-CITY.R, 0], b: [-5200, 0], w: HWY, hw: true });
   // ground
   { const g = new T.PlaneGeometry(8000, 8000); g.rotateX(-Math.PI / 2); const tex = nagarGroundTex(blocks, roads); tex.anisotropy = MAXANI;
-    const m = new T.Mesh(g, new T.MeshStandardMaterial({ map: tex, roughness: .95, metalness: 0, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 })); m.position.set(cx, Y - .4, cz); m.receiveShadow = true; G0.add(m);
+    const m = new T.Mesh(g, new T.MeshStandardMaterial({ map: tex, roughness: .95, metalness: 0, transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 })); m.position.set(cx, Y - .4, cz); m.receiveShadow = true; G0.add(m);
     const sk = new T.CylinderGeometry(5657, 5657, 60, 4, 1, true); sk.rotateY(Math.PI / 4); const skm = new T.Mesh(sk, new T.MeshStandardMaterial({ color: col('#8b8468'), roughness: 1 })); skm.position.set(cx, Y - 30.5, cz); skm.visible = false; G0.add(skm); }
   // river
   { const pts = []; for (let v = -4000; v <= 4000; v += 40) pts.push([riverU(v), v]); const pos = [], idx = [];
@@ -4948,7 +4948,7 @@ function nagarBuild() {
 function nagarShow(m) {
   nagarBuild(); CITY.on = true; CITY.grp.visible = true; CITY.gi = 0;
   const night = tod === 'night' ? 1 : tod === 'dusk' ? .55 : 0;
-  for (const f of CITY.fac) f.emissiveIntensity = night * (POST.enabled ? 1.25 : 1);
+  for (const f of CITY.fac) f.emissiveIntensity = night * (POST.enabled ? .95 : .8);
   CITY.lampM.opacity = night ? .55 + night * .45 : 0; CITY.lightU.uI.value = night; CITY.field.emissiveIntensity = night * .35;
   for (const g of CITY.gates) { g.m.visible = m.type === 'gates'; g.m.material = CITY.ringM; g.m.scale.setScalar(1); }
 }
@@ -5057,7 +5057,7 @@ function spawnEnemy(type, p, dir, mode, extra) {
   return e;
 }
 function spawnWave(k) {
-  const m = FG.m, w = m.waves[k]; if (!w) return; FG.wave = k + 1; FG.waveT = 0;
+  const m = FG.m, w = m.waves && m.waves[k]; if (!w) return; FG.wave = k + 1; FG.waveT = 0;
   if (m.type === 'sky') return nagarWave(k);
   let anchor, dirFrom = bearV((m.multi && k ? rnd(0, 360) : m.from) + rnd(-25, 25));
   if (m.type === 'defend' || m.type === 'escort') anchor = FG.cargo.p.clone(); else if (m.type === 'city') anchor = FG.city.clone(); else anchor = (FG.base || S.pos).clone();
@@ -5915,7 +5915,7 @@ function fKey(e) {
   if (e.code === 'KeyP' || e.code === 'Escape') pause(true);
 }
 // test hooks for the fighter mode
-window.__fighter = { hangar: () => { FG.tod0 = FG.tod0 || tod; fgHangar(); }, start: i => { FG.tod0 = FG.tod0 || tod; if (HGR.jet) { HGR.turn.remove(HGR.jet.root); HGR.jet = null; } fgStart(i || 0); }, st: () => ({ state, t: +FG.t.toFixed(1), hp: FG.hp, mis: FG.mis, kills: FG.kills, enemies: FG.E.filter(e => e.alive).length, gt: FG.GT.filter(g => g.alive).length, lock: !!FG.lock, locked: FG.locked, inbound: FG.inbound, res: FG.res, spd: Math.round(S.vel.length()), alt: Math.round(S.pos.y), agl: Math.round(S.agl || 0), coins: FSAVE.coins, jet: FG.jet }), FG, FSAVE, give: c => { FSAVE.coins += c; fSave(); }, kill: () => { for (const e of FG.E) if (e.alive) killEnemy(e); for (const g of FG.GT) if (g.alive) hitGT(g, 1e6, g.p); }, near: (d = 600) => { const e = FG.E.find(q => q.alive); if (e) { axes(); e.p.copy(S.pos).addScaledVector(fwd, d); e.dir.copy(fwd); } return !!e; }, gun: on => { FG.gunOn = on; }, fire: () => fFireMissile(), flare: () => fFlare(), cam: m => { camMode = m; updCamBtn(); }, eject: () => fDown('shot'), thr: v => { S.thr = v; syncThr(); }, g: () => +FG.g.toFixed(1), kf: () => { const b = KF.d.body; const m = new T.Matrix4(); b.getMatrixAt(0, m); const e = FG.E.find(q => q.alive); return { count: b.count, vis: b.visible, inScene: !!b.parent, verts: b.geometry.attributes.position.count, nrm: !!b.geometry.attributes.normal, el: m.elements.map(v => +v.toFixed(1)), ep: e && [e.p.x, e.p.y, e.p.z].map(Math.round), pp: [S.pos.x, S.pos.y, S.pos.z].map(Math.round), bs: b.geometry.boundingSphere && b.geometry.boundingSphere.radius }; }, dbg: side => { const e = FG.E.find(q => q.alive); const m = new T.Mesh(KF.d.body.geometry, new T.MeshBasicMaterial({ color: '#ff0000', side: side ? T.DoubleSide : T.FrontSide })); m.position.copy(e.p).add(new V3(0, 12, 0)); scene.add(m); return 1; }, studio: (k, a, d, h) => { if (k) { usePlane(k); placeOnRunway(); } STUDIO = a === undefined ? null : { a, d, h }; document.body.classList.toggle('studio', !!STUDIO); return K.span; }, city: () => { const [x, z] = LL(NAGAR_AT[0], NAGAR_AT[1]); let lo = 1e9, hi = -1e9; for (let r = 0; r <= 4000; r += 500) for (let a = 0; a < 6.28; a += .5) { const h = meshH(x + Math.cos(a) * r, z + Math.sin(a) * r); lo = Math.min(lo, h); hi = Math.max(hi, h); } let nd = 1e9; for (const p of PKP) nd = Math.min(nd, Math.hypot(p.x - x, p.z - z)); return { lo, hi, townKm: Math.round(nd / 1000), built: CITY.built, n: CITY.count, items: CITY.items.length, y: CITY.y, on: CITY.on }; }, ribs: v => RIBS.forEach(r => r.mesh.visible = v), ribInfo: () => RIBS.map(r => r.pts.length + ':' + (r.pts[0] ? r.pts[0].a.toFixed(2) : '-')) };
+window.__fighter = { hangar: () => { FG.tod0 = FG.tod0 || tod; fgHangar(); }, start: i => { FG.tod0 = FG.tod0 || tod; if (HGR.jet) { HGR.turn.remove(HGR.jet.root); HGR.jet = null; } fgStart(i || 0); }, st: () => ({ state, t: +FG.t.toFixed(1), hp: FG.hp, mis: FG.mis, kills: FG.kills, enemies: FG.E.filter(e => e.alive).length, gt: FG.GT.filter(g => g.alive).length, lock: !!FG.lock, locked: FG.locked, inbound: FG.inbound, res: FG.res, spd: Math.round(S.vel.length()), alt: Math.round(S.pos.y), agl: Math.round(S.agl || 0), coins: FSAVE.coins, jet: FG.jet }), FG, FSAVE, give: c => { FSAVE.coins += c; fSave(); }, kill: () => { for (const e of FG.E) if (e.alive) killEnemy(e); for (const g of FG.GT) if (g.alive) hitGT(g, 1e6, g.p); }, near: (d = 600) => { const e = FG.E.find(q => q.alive); if (e) { axes(); e.p.copy(S.pos).addScaledVector(fwd, d); e.dir.copy(fwd); } return !!e; }, gun: on => { FG.gunOn = on; }, fire: () => fFireMissile(), flare: () => fFlare(), cam: m => { camMode = m; updCamBtn(); }, eject: () => fDown('shot'), thr: v => { S.thr = v; syncThr(); }, g: () => +FG.g.toFixed(1), kf: () => { const b = KF.d.body; const m = new T.Matrix4(); b.getMatrixAt(0, m); const e = FG.E.find(q => q.alive); return { count: b.count, vis: b.visible, inScene: !!b.parent, verts: b.geometry.attributes.position.count, nrm: !!b.geometry.attributes.normal, el: m.elements.map(v => +v.toFixed(1)), ep: e && [e.p.x, e.p.y, e.p.z].map(Math.round), pp: [S.pos.x, S.pos.y, S.pos.z].map(Math.round), bs: b.geometry.boundingSphere && b.geometry.boundingSphere.radius }; }, dbg: side => { const e = FG.E.find(q => q.alive); const m = new T.Mesh(KF.d.body.geometry, new T.MeshBasicMaterial({ color: '#ff0000', side: side ? T.DoubleSide : T.FrontSide })); m.position.copy(e.p).add(new V3(0, 12, 0)); scene.add(m); return 1; }, studio: (k, a, d, h) => { if (k) { usePlane(k); placeOnRunway(); } STUDIO = a === undefined ? null : { a, d, h }; document.body.classList.toggle('studio', !!STUDIO); return K.span; }, city: () => { const [x, z] = LL(NAGAR_AT[0], NAGAR_AT[1]); let lo = 1e9, hi = -1e9; for (let r = 0; r <= 4000; r += 500) for (let a = 0; a < 6.28; a += .5) { const h = meshH(x + Math.cos(a) * r, z + Math.sin(a) * r); lo = Math.min(lo, h); hi = Math.max(hi, h); } let nd = 1e9; for (const p of PKP) nd = Math.min(nd, Math.hypot(p.x - x, p.z - z)); return { lo, hi, townKm: Math.round(nd / 1000), built: CITY.built, n: CITY.count, items: CITY.items.length, y: CITY.y, on: CITY.on, cx: CITY.c.x, cz: CITY.c.z, g: GROUND }; }, gate: i => { const g = CITY.gates[i]; const h = Math.atan2(g.n.x, -g.n.z); placeAir(g.p.x - g.n.x * 250, g.p.y, g.p.z - g.n.z * 250, h, 200, 0, 0, false); FG.prevP.copy(S.pos); camInit = true; return { gi: CITY.gi, n: CITY.gates.length }; }, gi: () => CITY.gi, cityAt: (u, v, h, hdg) => { placeAir(CITY.c.x + u, CITY.y + h, CITY.c.z + v, hdg * DEG, 200, 0, 0, false); FG.camInit = true; camInit = true; return CITY.y; }, ribs: v => RIBS.forEach(r => r.mesh.visible = v), ribInfo: () => RIBS.map(r => r.pts.length + ':' + (r.pts[0] ? r.pts[0].a.toFixed(2) : '-')) };
 if (APP === 'fight') {
   const tg = document.querySelector('#pauseP .tg'), tgHome = tg.parentNode, tgNext = tg.nextSibling;
   const setOpen = on => { $('hgSet').classList.toggle('hide', !on); if (on) $('hgSetB').appendChild(tg); else tgHome.insertBefore(tg, tgNext); };

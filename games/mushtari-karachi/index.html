@@ -14535,7 +14535,8 @@ const HELIPADS = [];
       F.box(t, sd * TA, B(FRONT - 4), TH + 1.4, 11.6, 2.8, 10, bg); F.box(t, sd * TA, B(FRONT - 4.5), TH + 3.6, 8.4, 1.6, 7, bg); F.box(t, sd * TA, B(FRONT + .95), TH + 2.8, 11.8, .4, .4, bg2);   // stepped crown
       win(arch(4.4, 24, true), sd * TA, B(FRONT + 1.05), 7); win(arch(4.4, 24, true), sd * TA, B(BACK - 1.05), 7, true);
       // lower wing, flush with the centre front, with two big round-arched dark glass windows
-      F.box(t, sd * 97, B(2), 9, 86, 18, 56, bg); F.box(t, sd * 97, B(FRONT + .6), 17.6, 87, .8, 1.4, bg2); crsF(sd * 97, 86, FRONT, 17);
+      F.box(t, sd * 97, B(2), 9, 86, 18, 56, L3('#d2b994')); F.box(t, sd * 97, B(FRONT + .6), 17.6, 87, .8, 1.4, bg2); crsF(sd * 97, 86, FRONT, 17);
+      F.box(t, sd * 97, B(FRONT + .25), 9.6, 86.2, 1.3, .5, L3('#a8895f')); F.box(t, sd * 97, B(FRONT + .2), 1.2, 86.2, 2.4, .4, L3('#b89c74'));   // darker band at canopy level and a plinth
       for (const wa of [70, 96, 122]) { win(arch(14, 5.6, false), sd * wa, B(FRONT + .05), 2.4); F.box(t, sd * wa, B(FRONT + .1), 5.2, .3, 5.6, .2, mul); F.box(t, sd * wa, B(FRONT + .1), 8, 14, .3, .2, mul); }
       for (let k = 0; k < 7; k++) win(arch(3.2, 5.5, true), sd * (62 + k * 12.5), B(-26.05), 7.4, true);
       // a smaller tower with a pointed slot, then a low end block: the front steps down at the ends
@@ -14590,7 +14591,7 @@ float hn3(vec3 x) { vec3 i = floor(x), f = fract(x); f = f * f * (3. - 2. * f);
       const hmesh = new T.Mesh(gh.build(), hm); hmesh.castShadow = hmesh.receiveShadow = true; scene.add(hmesh); LANDM.push(hmesh);
       const gw = new GB(); F.box(gw, 0, B(FRONT + 62), .06, 5.6, .08, 56, WHITE); F.box(gw, 0, B(FRONT + 145), .07, 5.6, .08, 70, WHITE);
       const wmesh = new T.Mesh(gw.build(), matWalk); wmesh.receiveShadow = true; scene.add(wmesh); LANDM.push(wmesh);
-      const PALMS = []; for (const sd of [-1, 1]) for (let b = FRONT + 40; b <= FRONT + 112; b += 12) { PALMS.push(F.P(sd * 14, B(b))); PALMS.push(F.P(sd * 58, B(b + 6))); }
+      const PALMS = []; for (const sd of [-1, 1]) for (let b = FRONT + 40; b <= FRONT + 112; b += 12) { PALMS.push(F.P(sd * 24, B(b))); PALMS.push(F.P(sd * 58, B(b + 6))); }
       const pm = new T.InstancedMesh(palmGeo, vegMat, PALMS.length), o = new T.Object3D();
       PALMS.forEach((q, i) => { o.position.set(q[0], 0, q[1]); o.rotation.set(0, i * 2.1, 0); o.scale.setScalar(.85 + (i % 4) * .08); o.updateMatrix(); pm.setMatrixAt(i, o.matrix); pm.setColorAt(i, new T.Color(1, 1, 1)); }); pm.castShadow = true; scene.add(pm); LANDM.push(pm);
       const ad = (l1, l2, bgc, fg) => { const c = document.createElement('canvas'); c.width = 256; c.height = 360; const x = c.getContext('2d'); const gr = x.createLinearGradient(0, 0, 0, 360); gr.addColorStop(0, bgc[0]); gr.addColorStop(1, bgc[1]); x.fillStyle = gr; x.fillRect(0, 0, 256, 360);
