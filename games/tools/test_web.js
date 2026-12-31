@@ -1,0 +1,172 @@
+#!/usr/bin/env node
+/* Headless test of the CrazyGames web builds made by build_web.py.
+     node games/tools/test_web.js <out-dir> [game ...] [--nosdk] [--shots]
+   For each game: serve <out-dir>/<game> with python http.server on 127.0.0.1, open it in Chromium (SwiftShader WebGL),
+   click through to gameplay, and check
+     (a) it reaches gameplay (CG.playing) with no page errors,
+     (b) no outbound link / APK / website text is visible on the menu or in play,
+     (c) bytes fetched until gameplay starts (and 8 s later),
+   plus that the SDK calls arrive (a mock SDK is served for sdk.crazygames.com; --nosdk blocks it instead) and that a
+   hidden tab sends gameplayStop. --shots saves a 1920x1080 screenshot per game in <out-dir>/shots/.
+   Results: <out-dir>/test_report[_nosdk].json */
+'use strict';
+const { chromium } = require('playwright');
+const { spawn } = require('child_process');
+const path = require('path');
+const fs = require('fs');
+
+const args = process.argv.slice(2);
+const OUT = path.resolve(args.find(a => !a.startsWith('--')) || '/tmp/claude-0/s/466858583335/scratchpad/crazygames');
+const NOSDK = args.includes('--nosdk');
+const SHOTS = args.includes('--shots');
+let games = args.filter(a => !a.startsWith('--')).slice(1);
+if (!games.length) games = fs.readdirSync(OUT).filter(d => fs.existsSync(path.join(OUT, d, 'index.html'))).sort();
+
+const SDK_URL = 'https://sdk.crazygames.com/crazygames-sdk-v3.js';
+const MOCK_SDK = `(function(){var c=window.__sdkCalls=[];function f(n){return function(){c.push(n);}}
+window.CrazyGames={SDK:{environment:'local',init:function(){c.push('init');return new Promise(function(r){setTimeout(r,30);});},
+game:{loadingStart:f('loadingStart'),loadingStop:f('loadingStop'),gameplayStart:f('gameplayStart'),gameplayStop:f('gameplayStop'),happytime:f('happytime')},
+ad:{requestAd:function(t,cb){cb&&cb.adFinished&&cb.adFinished();}}}};})();`;
+
+// clicks needed to get from the title screen to gameplay (each: wait until the element is visible, then click)
+const STEPS = {
+  'mushtari-racer': [{ sel: '#start' }],
+  'mushtari-dangal': [{ sel: '#go' }, { sel: '#howX', optional: true, wait: 2500 }],
+  'mushtari-flight': [{ sel: '#mis button' }],
+  'mushtari-fight': [{ sel: '#fmisL button:not([disabled])' }],
+  'mushtari-karachi': [{ sel: '#go', wait: 120000 }],
+};
+const HUB_STEPS = [{ sel: '[data-a="gohow"]', optional: true, wait: 6000 }];
+// some play input after gameplay starts, so the screenshot shows action
+const PLAY = {
+  'mushtari-racer': async p => { await p.keyboard.down('ArrowUp'); },
+  'mushtari-karachi': async p => { await p.keyboard.down('KeyW'); },
+  'mushtari-flight': async p => { },
+  'mushtari-dangal': async p => { for (let i = 0; i < 6; i++) { await p.keyboard.press('KeyD'); await p.keyboard.press('KeyJ'); } },
+};
+
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+function serve(dir, port) {
+  const ps = spawn('nice', ['-n', '10', 'python3', '-m', 'http.server', String(port), '--bind', '127.0.0.1'], { cwd: dir, stdio: 'ignore' });
+  return ps;
+}
+
+async function waitVisible(page, sel, ms) {
+  const t0 = Date.now();
+  while (Date.now() - t0 < ms) {
+    const ok = await page.evaluate(s => { const e = document.querySelector(s); if (!e) return false; const r = e.getBoundingClientRect(), cs = getComputedStyle(e); return r.width > 0 && r.height > 0 && cs.visibility !== 'hidden' && cs.display !== 'none'; }, sel).catch(() => false);
+    if (ok) return true;
+    await sleep(250);
+  }
+  return false;
+}
+
+const LEAK_JS = () => {
+  const vis = e => { const r = e.getBoundingClientRect(), cs = getComputedStyle(e); return r.width > 0 && r.height > 0 && cs.visibility !== 'hidden' && cs.display !== 'none' && +cs.opacity !== 0; };
+  const out = [];
+  for (const a of document.querySelectorAll('a[href]')) {
+    const h = a.getAttribute('href');
+    if (vis(a) && !/^(#|javascript:)/.test(h) && !a.href.startsWith(location.origin)) out.push('link: ' + a.href);
+  }
+  const t = document.body.innerText || '';
+  for (const re of [/\bAPK\b/, /download/i, /mushtaritrader/i, /update aaya/i, /play store|app store|google play/i]) { const m = t.match(re); if (m) out.push('text: ' + m[0]); }
+  return out;
+};
+
+async function testGame(browser, game, port) {
+  const dir = path.join(OUT, game);
+  const srv = serve(dir, port);
+  await sleep(700);
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 720 }, deviceScaleFactor: SHOTS ? 1.5 : 1 });
+  const page = await ctx.newPage();
+  const res = { game, mode: NOSDK ? 'nosdk' : 'mocksdk', errors: [], leaks: [], ok: false };
+  let bytes = 0, reqs = 0, external = [];
+  await page.route('**/*', route => {
+    const u = route.request().url();
+    if (u.startsWith(SDK_URL)) return NOSDK ? route.abort() : route.fulfill({ status: 200, contentType: 'text/javascript', body: MOCK_SDK });
+    if (!u.startsWith('http://127.0.0.1:' + port) && !u.startsWith('data:') && !u.startsWith('blob:')) { external.push(u); return route.abort(); }
+    return route.continue();
+  });
+  page.on('response', r => { if (r.url().startsWith('http://127.0.0.1')) { reqs++; bytes += +(r.headers()['content-length'] || 0); } });
+  page.on('pageerror', e => res.errors.push('pageerror: ' + String(e.message || e).slice(0, 300)));
+  page.on('console', m => {
+    if (m.type() !== 'error') return;
+    const loc = (m.location() && m.location().url) || '';
+    if (/crazygames/.test(loc + m.text())) return;
+    res.errors.push('console: ' + m.text().slice(0, 300));
+  });
+  const t0 = Date.now();
+  try {
+    await page.goto(`http://127.0.0.1:${port}/index.html`, { waitUntil: 'load', timeout: 120000 });
+    res.load_s = +((Date.now() - t0) / 1000).toFixed(1);
+    const steps = STEPS[game] || HUB_STEPS;
+    // menu screen: wait for the first step's element (or a moment), check for leaks
+    if (steps[0]) await waitVisible(page, steps[0].sel, steps[0].wait || 60000); else await sleep(1500);
+    res.leaks.push(...(await page.evaluate(LEAK_JS)).map(x => 'menu ' + x));
+    if (SHOTS) await page.screenshot({ path: path.join(OUT, 'shots', game + '-menu.png') });
+    res.menu_bytes = bytes;
+    for (const st of steps) {
+      const ok = await waitVisible(page, st.sel, st.wait || 60000);
+      if (!ok) { if (!st.optional) res.errors.push('step not visible: ' + st.sel); continue; }
+      await page.click(st.sel, { timeout: 5000 }).catch(e => res.errors.push('click ' + st.sel + ': ' + e.message.split('\n')[0]));
+      await sleep(400);
+    }
+    // wait for gameplay (as the adapter sees it)
+    const tp = Date.now(); let playing = false;
+    while (Date.now() - tp < 90000) {
+      playing = await page.evaluate(() => !!(window.CG && window.CG.playing)).catch(() => false);
+      if (playing) break;
+      // the hub games show a first-time "how to play" panel
+      if (await page.evaluate(() => { const b = document.querySelector('[data-a="gohow"]'); if (b && b.offsetWidth) { b.click(); return true; } return false; }).catch(() => false)) continue;
+      await sleep(250);
+    }
+    res.playing = playing;
+    res.to_play_s = +((Date.now() - t0) / 1000).toFixed(1);
+    res.bytes_to_play = bytes; res.requests_to_play = reqs;
+    if (playing && PLAY[game]) await PLAY[game](page);
+    await sleep(8000);
+    res.bytes_after_8s = bytes;
+    res.leaks.push(...(await page.evaluate(LEAK_JS)).map(x => 'play ' + x));
+    res.fps = await page.evaluate(() => new Promise(r => { let n = 0; const t = performance.now(); (function f() { n++; if (performance.now() - t < 2000) requestAnimationFrame(f); else r(Math.round(n / 2)); })(); }));
+    if (SHOTS) await page.screenshot({ path: path.join(OUT, 'shots', game + '.png') });
+    // hidden tab -> gameplayStop; visible again -> the game decides (most stay paused)
+    await page.evaluate(() => { Object.defineProperty(document, 'hidden', { value: true, configurable: true }); Object.defineProperty(document, 'visibilityState', { value: 'hidden', configurable: true }); document.dispatchEvent(new Event('visibilitychange')); });
+    await sleep(600);
+    res.stopped_when_hidden = await page.evaluate(() => !(window.CG && window.CG.playing));
+    await page.evaluate(() => { Object.defineProperty(document, 'hidden', { value: false, configurable: true }); Object.defineProperty(document, 'visibilityState', { value: 'visible', configurable: true }); document.dispatchEvent(new Event('visibilitychange')); });
+    await sleep(400);
+    res.adapter_log = await page.evaluate(() => window.CG ? window.CG.log.map(x => x[0]) : null);
+    res.sdk_calls = await page.evaluate(() => window.__sdkCalls || null);
+    res.sdk_failed = await page.evaluate(() => window.CG ? window.CG.sdkFailed : null);
+    res.external_requests = [...new Set(external)].filter(u => !u.startsWith(SDK_URL));
+    const need = ['loadingStart', 'loadingStop', 'gameplayStart', 'gameplayStop'];
+    const calls = NOSDK ? (res.adapter_log || []) : (res.sdk_calls || []);
+    res.missing_calls = need.filter(n => !calls.includes(n));
+    res.ok = playing && !res.errors.length && !res.leaks.length && !res.missing_calls.length && res.stopped_when_hidden && !res.external_requests.length;
+  } catch (e) {
+    res.errors.push('test: ' + e.message.split('\n')[0]);
+  }
+  await ctx.close();
+  srv.kill();
+  return res;
+}
+
+(async () => {
+  if (SHOTS) fs.mkdirSync(path.join(OUT, 'shots'), { recursive: true });
+  const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--autoplay-policy=no-user-gesture-required'] });
+  const repf = path.join(OUT, NOSDK ? 'test_report_nosdk.json' : 'test_report.json');
+  const all = fs.existsSync(repf) ? JSON.parse(fs.readFileSync(repf, 'utf8')) : {};
+  let port = 8711;
+  for (const g of games) {
+    const r = await testGame(browser, g, port++);
+    all[g] = r;
+    fs.writeFileSync(repf, JSON.stringify(all, null, 1));
+    console.log(`${r.ok ? 'PASS' : 'FAIL'} ${g.padEnd(20)} play=${r.playing} t=${r.to_play_s}s bytes_to_play=${((r.bytes_to_play || 0) / 1048576).toFixed(2)}MB +8s=${((r.bytes_after_8s || 0) / 1048576).toFixed(2)}MB fps=${r.fps} hiddenStop=${r.stopped_when_hidden} calls=${JSON.stringify(NOSDK ? r.adapter_log : r.sdk_calls)}`);
+    for (const e of r.errors.slice(0, 6)) console.log('   ERR ' + e);
+    for (const e of r.leaks) console.log('   LEAK ' + e);
+    if (r.missing_calls && r.missing_calls.length) console.log('   MISSING ' + r.missing_calls.join(','));
+    if (r.external_requests && r.external_requests.length) console.log('   EXTERNAL ' + r.external_requests.slice(0, 5).join(' '));
+  }
+  await browser.close();
+})();
