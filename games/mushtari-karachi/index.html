@@ -9697,7 +9697,7 @@ const PAINTW = new T.MeshStandardMaterial({ vertexColors: true, roughness: .78, 
 function plaqueTex(t) { return textTex([t], 512, 128, '#123d2a', '#e8d38a', 'bold 58px serif'); }
 // round island with the yellow-and-black striped kerb used on Karachi roundabouts; R from the ring road around it
 function islandR(cx, cz, lo, hi) { const q = nearestEdge(cx, cz, ['main']); return Math.max(lo, Math.min(hi, q.d - q.e.hw - .6)); }
-function stripedKerb(g, cx, cz, R, n) { for (let k = 0; k < n; k++) { const a = (k + .5) / n * Math.PI * 2, x = cx + Math.sin(a) * R, z = cz + Math.cos(a) * R; g.add(BOX, M4(x, .14, z, .32, .28, 2 * Math.PI * R / n + .02, a), L3(k % 2 ? '#1c1c1e' : '#e8c020'), UVW); } }
+function stripedKerb(g, cx, cz, R, n) { for (let k = 0; k < n; k++) { const a = (k + .5) / n * Math.PI * 2, x = cx + Math.sin(a) * R, z = cz + Math.cos(a) * R; g.add(BOX, M4(x, .14, z, 2 * Math.PI * R / n + .03, .28, .34, a), L3(k % 2 ? '#1c1c1e' : '#e8c020'), UVW); } }
 /* --- Teen Talwar (Clifton): three tall white painted columns in a straight row, close together, each tapering to a rounded
        point; a third of the way up each one flares out like a sword's hilt and guard; below that the thicker shafts are joined
        by a shared white base wall; a small kerbed island in the junction --- */
@@ -9739,12 +9739,12 @@ function stripedKerb(g, cx, cz, R, n) { for (let k = 0; k < n; k++) { const a = 
   F.box(g, -.6, .3, 1.25, 10.2, 1.6, 5.2, wh);                                     // the blades' plinth in the pool
   F.box(g, -.6, .3, 2.1, 10.8, .2, 5.8, L3('#e0ddd4'));
   // blade profiles (a along the row, y up), extruded to the blades' thickness
-  const blade = (pts, th, a, b) => { const sh = new T.Shape(pts.map(q => new T.Vector2(q[0], q[1]))); const ge = new T.ExtrudeGeometry(sh, { depth: th, bevelEnabled: true, bevelThickness: .06, bevelSize: .06, bevelSegments: 1, curveSegments: 10 }); ge.translate(0, 0, -th / 2); const p = F.P(a, b); g.add(ge, M4(p[0], 2.2, p[1], 1, 1, 1, F.RY), mb, UVW); };
+  const blade = (pts, th, a, b) => { const sh = new T.Shape(pts.map(q => new T.Vector2(q[0], q[1]))); const ge = new T.ExtrudeGeometry(sh, { depth: th, bevelEnabled: true, bevelThickness: .06, bevelSize: .06, bevelSegments: 1, curveSegments: 10 }); ge.translate(0, 0, -th / 2); const p = F.P(a, b); g.add(ge, M4(p[0], 2.2, p[1], 1.15, 1.2, 1, F.RY), mb, UVW); };
   const left = [[0, 0], [0, 17.2]]; left.push([-3.0, 16.4]); for (let k = 0; k <= 10; k++) { const t = k / 10, y = 6.5 * (1 - t); left.push([-3.0 - 3.4 * t * t, y]); }
   blade(left, 1.35, -.2, -.5);
   blade([[0, 0], [3.2, 0], [3.4, 1.2], [3.0, 3.5], [3.0, 15.6], [0, 16.3]], 1.35, .25, .55);
   staticMesh(g, MARBLE, true);
-  addColl(F.rect(-6.5, -2.5, 4.2, 2.5), 19, 'monument');
+  addColl(F.rect(-7.6, -2.5, 4.6, 2.5), 22, 'monument');
   { const wg = new T.PlaneGeometry(20.6, 20.6); wg.rotateX(-Math.PI / 2); wg.setAttribute('sd', new T.Float32BufferAttribute([40, 40, 40, 40], 1));
     const wm = new T.Mesh(wg, waterMat); const p = F.P(0, 0); wm.position.set(p[0], .62, p[1]); wm.rotation.y = F.RY; scene.add(wm); LANDM.push(wm); }
   { const pl = new GB(); for (let k = 0; k < 8; k++) { const a = k / 8 * Math.PI * 2 + .4, r = R - 4.5, x = cx + Math.sin(a) * r, z = cz + Math.cos(a) * r;   // dark planter boxes and blank low signs
@@ -10093,6 +10093,84 @@ const SANDST = L3('#d9bc8c'), SANDD = L3('#b8986a'), STONEG = L3('#9a948a'), ROO
   LMPOS.tower = F.P(0, -22);
 }
 
+const XPARK = [], NIGHTLIT = [];   // NIGHTLIT: { m, b, k } materials whose glow follows the night factor   // extra parked-car spots placed by landmarks (car parks), drawn by the parked-car system
+/* --- Karachi Cantonment railway station: colonial two-storey Gizri-sandstone building on the real line (OSM rails), centre
+   block with a pediment and three big arched entrances, arcaded wings with an upper verandah (green railings under a sloping
+   maroon tin canopy), end towers with steep red pyramid roofs and iron cresting; stone platforms, extra tracks, signals,
+   a steel footbridge and the blue name board --- */
+const CANTT = (() => {
+  const g0 = GEO(67.0344, 24.8422); let best = null;
+  for (const r of GD.rail) for (let i = 0; i + 3 < r.length; i += 2) { const q = closestOnSeg(g0[0], g0[1], r[i], r[i + 1], r[i + 2], r[i + 3]); if (!best || q.d < best.d) best = { d: q.d, x: q.x, z: q.z, ang: Math.atan2(r[i + 3] - r[i + 1], r[i + 2] - r[i]) }; }
+  if (!best || best.d > 500) return null;
+  const F = lmFrame(best.x, best.z, best.ang), nb = F.P(0, 1), sgn = nb[1] < best.z ? 1 : -1, B = b => b * sgn;   // building on the north side
+  const g = new GB(), st = L3('#c9a46c'), st2 = L3('#b48e58'), dk = L3('#2a2622'), red = L3('#b0453a'), mar = L3('#6e2a2a'), grn = L3('#2f6a4a'), wh = L3('#e8e2d2');
+  const Fry = F.RY + (sgn > 0 ? 0 : Math.PI);   // a wall facing +b (away from the tracks)
+  const archG = (w, h) => { const sh = new T.Shape(); sh.moveTo(-w / 2, 0); sh.lineTo(w / 2, 0); sh.lineTo(w / 2, h); sh.absarc(0, h, w / 2, 0, Math.PI, false); sh.lineTo(-w / 2, 0); return new T.ShapeGeometry(sh, 8); };
+  const arch = (w, h, a, b, y, back) => { const p = F.P(a, b); g.add(archG(w, h), M4(p[0], y, p[1], 1, 1, 1, back ? Fry + Math.PI : Fry), dk, UVW); };
+  const BF = 34, BB = 18;   // building front / back (b)
+  addExcl(F.rect(-90, B(10), 90, B(96)));
+  // centre block (taller) with a pediment
+  F.box(g, 0, B(26), 8.5, 26, 17, 16, st); F.box(g, 0, B(26), 17.2, 27, .8, 17, st2);
+  { const P = [], c = F.P(0, B(BF + .3)); const sh = new T.Shape(); sh.moveTo(-13.5, 0); sh.lineTo(13.5, 0); sh.lineTo(0, 5.2); sh.lineTo(-13.5, 0);
+    const pg = new T.ExtrudeGeometry(sh, { depth: 15.6, bevelEnabled: false }); pg.translate(0, 0, -15.6); g.add(pg, M4(c[0], 17.6, c[1], 1, 1, 1, Fry), st2, UVW); }
+  for (const a of [-7, 0, 7]) arch(5, 4.4, a, B(BF + .05), 0);                          // three big arched entrances
+  for (const a of [-7, 0, 7]) { arch(2, 2.6, a, B(BF + .05), 9.6); arch(2, 2.6, a, B(BB - .05), 9.6, true); }
+  arch(1.6, 1.2, 0, B(BF + .2), 18.4);
+  for (const a of [-12.4, 12.4]) F.box(g, a, B(BF + .3), 8.5, 1.4, 17, .8, st2);     // pilasters
+  F.box(g, 0, B(BF + .3), 8.6, 26, .5, .6, st2);
+  // wings: arcade below, verandah with green railings and a sloping maroon tin canopy above
+  for (const sd of [-1, 1]) {
+    const ac = sd * 33;
+    F.box(g, ac, B(25), 5.5, 40, 11, 13, st); F.box(g, ac, B(25), 11.2, 40.4, .6, 13.4, st2);
+    for (let k = 0; k < 9; k++) arch(2.6, 2.6, ac - 17.6 + k * 4.4, B(31.55), 0);
+    F.box(g, ac, B(32.6), 5.4, 40, .5, 3.2, st2);                                         // verandah floor
+    for (let k = 0; k <= 10; k++) F.box(g, ac - 20 + k * 4, B(33.9), 6.6, .5, 2.4, .5, st2);
+    F.box(g, ac, B(34), 6.5, 40, .08, .08, grn); F.box(g, ac, B(34), 7.0, 40, .1, .1, grn);
+    for (let k = 0; k < 80; k++) F.box(g, ac - 19.75 + k * .5, B(34), 6.2, .05, 1, .05, grn);
+    F.box(g, ac, B(33.6), 9.9, 40.6, .14, 4.2, mar, sd > 0 ? 0 : 0, 0); { const p = F.P(ac, B(33.4)); g.add(BOX, M4(p[0], 9.95, p[1], 40.6, .14, 4.4, F.RY, sgn * .28), mar, UVW); }
+    for (let k = 0; k < 9; k++) arch(1.6, 2, ac - 17.6 + k * 4.4, B(31.55), 7.2);
+    for (let k = 0; k < 9; k++) arch(1.6, 2, ac - 17.6 + k * 4.4, B(BB - .55), 6.2, true);
+    // end towers
+    const at = sd * 57;
+    F.box(g, at, B(25), 7.5, 10, 15, 14, st); F.box(g, at, B(25), 15.2, 10.6, .7, 14.6, st2);
+    for (const q of [-2, 2]) { arch(1.4, 2.6, at + q, B(32.05), 10); arch(1.6, 2.4, at + q, B(32.05), 1.4); }
+    { const p = F.P(at, B(25)); g.add(new T.ConeGeometry(1, 1, 4, 1), M4(p[0], 18.2, p[1], 8.6, 5.4, 10.6, F.RY + Math.PI / 4), red, UVW); }
+    for (let k = -3; k <= 3; k++) F.box(g, at + k * .25, B(25), 21.2, .06, .7, .06, dk);
+    F.box(g, at, B(25), 20.9, 1.8, .08, .08, dk);
+  }
+  F.box(g, 0, B(26), .35, 128, .7, 18, st2);                                             // plinth / steps line
+  // forecourt: paved, low railings, kiosks (no brands)
+  F.box(g, 0, B(55), .04, 150, .06, 40, L3('#8e8a82'));
+  for (let a = -64; a <= 64; a += 8) { F.box(g, a, B(37.5), .5, .06, 1, .06, grn); } F.box(g, 0, B(37.5), .95, 128, .07, .07, grn);
+  for (const a of [-48, -40, 44, 52]) { F.box(g, a, B(44), 1.3, 3, 2.6, 2.4, L3(a > 0 ? '#3d7f9e' : '#c7b48a')); F.box(g, a, B(44), 2.75, 3.6, .2, 3, L3('#8a3a2a')); }
+  // platforms (grey stone slabs with a light edge strip), extra tracks, a short canopy by the building
+  const plat = L3('#8a8780'), edge = L3('#d8d4c8'), bal = L3('#4a4640'), slp = L3('#3a3430'), rl = L3('#8c8a88');
+  F.box(g, 0, B(10.5), .45, 300, .9, 14.6, plat); F.box(g, 0, B(3.45), .91, 300, .04, .55, edge);
+  F.box(g, 0, B(-17), .45, 300, .9, 8, plat); F.box(g, 0, B(-13.25), .91, 300, .04, .5, edge); F.box(g, 0, B(-20.75), .91, 300, .04, .5, edge);
+  for (const tb of [-6.5, -27]) { F.box(g, 0, B(tb), .09, 420, .18, 3.6, bal); for (let a = -208; a <= 208; a += .7) F.box(g, a, B(tb), .2, .26, .1, 2.6, slp); for (const r of [-.72, .72]) F.box(g, 0, B(tb + r), .31, 420, .14, .08, rl); }
+  for (let a = -148; a <= 148; a += 2.6) { F.box(g, a, B(10.5), .905, .06, .02, 14.4, L3('#6e6b66')); F.box(g, a, B(-17), .905, .06, .02, 7.8, L3('#6e6b66')); }
+  for (const bb of [6.5, 13]) F.box(g, 0, B(bb), .905, 300, .02, .05, L3('#6e6b66'));
+  for (let k = 0; k < 24; k++) { const a = -50 + k * 4.4; if (Math.abs(a) < 12.5) continue; arch(2.4, 2.4, a, B(BB - .55), .9, true); }
+  for (const a of [-7, 0, 7]) arch(3.2, 3.4, a, B(BB - .05), .9, true);
+  for (let a = -110; a <= 110; a += 8.5) F.box(g, a, B(14), 3.3, .3, 6.6, .3, L3('#5a6066'));
+  { const p = F.P(0, B(13)); g.add(BOX, M4(p[0], 6.7, p[1], 230, .12, 5.2, F.RY, -sgn * .08), L3('#8d9296'), UVW); }
+  // blue name boards on blue and black posts
+  const nbm = new T.MeshLambertMaterial({ map: textTex(['کراچی چھاؤنی', 'KARACHI CANTT'], 512, 200, '#1c58b8', '#ffffff', 'bold 64px sans-serif'), emissive: new T.Color('#ffffff'), emissiveIntensity: .08 });
+  for (const a of [-70, 30, 110]) for (const [bb, f] of [[8, 0], [-17, 1]]) { for (const q of [-1.1, 1.1]) { F.box(g, a + q, B(bb), 1.4, .12, 1.9, .12, L3('#111')); F.box(g, a + q, B(bb), 2.7, .12, .8, .12, L3('#1c58b8')); }
+    const m = new T.Mesh(new T.PlaneGeometry(3, 1.15), nbm), p = F.P(a, B(bb)); m.position.set(p[0], 3.6, p[1]); m.rotation.y = F.RY + (f ? Math.PI : 0); const m2 = m.clone(); m2.rotation.y += Math.PI; scene.add(m, m2); LANDM.push(m, m2); }
+  // signal posts and a steel footbridge
+  for (const [a, bb] of [[-150, -3], [155, -9], [150, -24]]) { F.box(g, a, B(bb), 2.5, .16, 5, .16, L3('#222')); F.box(g, a, B(bb), 5.2, .5, 1.1, .4, L3('#111')); }
+  { const fa = 92, col = L3('#4c5a62'); for (const bb of [9, -17]) { F.box(g, fa, B(bb), 3.6, .5, 7.2, .5, col); F.box(g, fa + 3, B(bb), 3.6, .5, 7.2, .5, col); }
+    F.box(g, fa + 1.5, B(-4), 7.4, 3.6, .3, 30, col); for (const s2 of [0, 3]) F.box(g, fa + s2, B(-4), 8.4, .12, 2, 30, col);
+    for (let k = 0; k < 12; k++) F.box(g, fa + 1.5, B(-18.5 + k * 2.6), 8.4, 3.2, .12, .12, col);
+    F.box(g, fa - 6, B(9), 3.7, 2.4, .3, 10, col, -.65 * sgn, 0); }
+  for (let q = 0; q < 22; q++) for (const [bb, fl] of [[50, 0], [62, 1]]) { const h = ((q * 31 + bb) * 2654435761 % 1000) / 1000; if (h > .7) continue; const pp = F.P(-60 + q * 5.6, B(bb)); XPARK.push([pp[0], pp[1], F.RY + (fl ? Math.PI : 0) + (sgn < 0 ? Math.PI : 0), (h * 5.17) % 1]); }
+  staticMesh(g, matB, true);
+  addColl(F.rect(-62, B(18) - (sgn < 0 ? 16 : 0), 62, B(18) + (sgn > 0 ? 16 : 0)), 16, 'cantt');
+  for (const bb of [10.5, -17]) { const w = bb > 0 ? 7.3 : 4; addColl(F.rect(-150, B(bb) - w, 150, B(bb) + w), .9, 'platform'); }
+  return { F, B, sgn, x: best.x, z: best.z, ang: best.ang };
+})();
+
 /* --- Clifton skyline (our own generic designs, no names): the super-tall tower with a slanted sail top by the
    Abdullah Shah Ghazi interchange, the twin towers with fin tops near the coast, all at their OSM footprints --- */
 const glassTowerMat = (() => {
@@ -10129,17 +10207,38 @@ const GLASST = (() => {
     addColl(F.rect(-W / 2, -D / 2, W / 2, D / 2 + 2), H + RISE, 'glass');
     SKY.push({ x: c[0], z: c[1], top: H + RISE + 22 });
   }
-  // 2. the twin towers near the coast: rounded glass shafts with a tapering fin on top
-  for (const c of [[-2112.5, 5163.5], [-2160, 5155]]) {
-    const H = 128, R = 13.5, p = c;
-    addExcl([[c[0] - 16, c[1] - 16], [c[0] + 16, c[1] - 16], [c[0] + 16, c[1] + 16], [c[0] - 16, c[1] + 16]]);
-    gg.add(CYL16, M4(p[0], H / 2, p[1], R, H, R * .86), WHITE, glassUV(80, H));
-    for (let y = 3.5; y < H; y += 3.5) g.add(CYL16, M4(p[0], y, p[1], R + .25, .3, R * .86 + .25), con, UVW);
-    g.add(CYL16, M4(p[0], H + .8, p[1], R + .6, 1.6, R * .86 + .6), wh, UVW);
-    const fa = Math.atan2(c[1] - 5159, c[0] + 2136);   // the fins face away from each other
-    for (const [o, h, w] of [[0, 34, 9], [5, 22, 6]]) g.add(OBELG, M4(p[0] + Math.cos(fa) * (o - 3), H + h / 2, p[1] + Math.sin(fa) * (o - 3), w, h, 2.2, -fa), wh, UVW);
-    addColl([[c[0] - R, c[1] - R * .86], [c[0] + R, c[1] - R * .86], [c[0] + R, c[1] + R * .86], [c[0] - R, c[1] + R * .86]], H, 'glass');
-    SKY.push({ x: c[0], z: c[1], top: H + 34 });
+  // 2. the twin slim blue-glass towers near the coast road: chamfered rectangular shafts close together, white mullion lines,
+  //    a slightly stepped and slanted top with a thin mast (from the user's photos)
+  { const CH = new T.CylinderGeometry(1, 1, 1, 8, 1); CH.rotateY(Math.PI / 8);
+    const ta = Math.atan2(5155 - 5163.5, -2160 + 2112.5);
+    for (const [c, H] of [[[-2112.5, 5163.5], 132], [[-2160, 5155], 122]]) {
+      const F = lmFrame(c[0], c[1], ta), W = 15.5, D = 12;
+      addExcl(F.rect(-18, -18, 18, 18));
+      gg.add(CH, M4(c[0], H / 2, c[1], W, H, D, F.RY), WHITE, glassUV(90, H));
+      for (let y = 4; y < H; y += 3.6) g.add(CH, M4(c[0], y, c[1], W + .18, .22, D + .18, F.RY), con, UVW);
+      for (const q of [-.5, 0, .5]) F.box(g, q * W * .82, -D - .02, H / 2, .35, H, .2, con);
+      // stepped, slanted crown
+      let p = F.P(-2.5, 0); gg.add(wedgeGeo(.55), M4(p[0], H, p[1], W * 1.2, 6, D * 1.6, F.RY + Math.PI / 2), WHITE, glassUV(40, 10));
+      p = F.P(-5, 0); gg.add(wedgeGeo(.7), M4(p[0], H + 6, p[1], W * .9, 5, D * .9, F.RY + Math.PI / 2), WHITE, glassUV(30, 8));
+      p = F.P(-6, 0); g.add(CYL8, M4(p[0], H + 20, p[1], .25, 18, .25), wh, UVW);
+      F.box(g, 0, 0, 3, W * 2.3, 6, D * 2.2, L3('#cfd3d6'));   // podium
+      addColl(F.rect(-W, -D, W, D), H, 'glass');
+      SKY.push({ x: c[0], z: c[1], top: H + 29 });
+    }
+  }
+  // 3. two towers under construction with tower cranes, inland of the super-tall (concrete frame, open floors)
+  for (const [dx, dz, H] of [[-95, -70, 96], [80, -85, 72]]) {
+    const cx = -135.6 + dx, cz = 5359.2 + dz, F = lmFrame(cx, cz, .4), W = 26;
+    addExcl(F.rect(-20, -20, 20, 20));
+    for (let y = 0; y < H; y += 3.4) F.box(g, 0, 0, y + .15, W, .3, W * .8, con);
+    for (const a of [-1, -.33, .33, 1]) for (const b of [-1, 1]) F.box(g, a * W / 2.1, b * W * .38, H / 2, .7, H, .7, con);
+    F.box(g, 0, 0, H * .3, W - 1, H * .6, W * .8 - 1, L3('#b8b2a6'));
+    const cy = H + 22, cp = F.P(W / 2 + 3, 0), cr = L3('#e8b820');
+    g.add(BOX, M4(cp[0], cy / 2, cp[1], 1.6, cy, 1.6, F.RY), cr, UVW);
+    const jx = Math.cos(F.RY + .9), jz = -Math.sin(F.RY + .9);
+    g.add(BOX, M4(cp[0] + jx * 14, cy, cp[1] + jz * 14, 40, 1, 1, F.RY + .9), cr, UVW); g.add(BOX, M4(cp[0] - jx * 9, cy - .6, cp[1] - jz * 9, 6, 2, 2, F.RY + .9), L3('#777'), UVW);
+    g.add(BOX, M4(cp[0] + jx * 24, cy - 12, cp[1] + jz * 24, .06, 24, .06, 0), L3('#333'), UVW);
+    addColl(F.rect(-W / 2, -W * .4, W / 2, W * .4), H, 'site');
   }
   const tower = new T.Mesh(gg.build(), glassTowerMat); tower.castShadow = true; tower.receiveShadow = QHIGH; scene.add(tower); LANDM.push(tower);
   staticMesh(g, matB, true);
@@ -10182,6 +10281,101 @@ const GLASST = (() => {
   }
   staticMesh(g, matB, true);
 }
+
+/* --- Sea View road dressing (from the user's photos, no names or signs): yellow-black striped median kerbs, very tall
+   double-arm median lights, small pitched-roof kiosks and shelters along the promenade, a tall flagpole with the national
+   flag, parked small cars on the sea side; plus two towers under construction with cranes inland of the coastal skyline --- */
+const SVR = { med: [] };
+try {
+  const g = new GB(), yel = L3('#e8c020'), blk = L3('#1c1c1e'), pole = L3('#9a9ea2'), sand = L3('#b9a585'), wh = L3('#eeeeea'), roofB = L3('#5f8fb0');
+  let k = 0;
+  for (let si = 0; si < BEACH.S.length - 1; si++) {
+    const A = BEACH.S[si], Bq = BEACH.S[si + 1]; if (!A.ok || !Bq.ok) continue;
+    const q = nearestEdge(A.x, A.z, ['main']); if (!q) continue; const hw = q.e.hw;
+    // the inland carriageway (another OSM way) if the road is split; else the median is the centre line of a wide road
+    const ip = [A.x - A.nx * (hw + 6), A.z - A.nz * (hw + 6)], q2 = nearestEdge(ip[0], ip[1], ['main'], e => e.r !== q.e.r);
+    let o0, o1;   // median from offset o0 to o1 (negative = inland of the sea-side carriageway centre)
+    const d2 = q2 ? (q2.x - A.x) * -A.nx + (q2.z - A.z) * -A.nz : 0;
+    if (q2 && d2 > hw + 2 && d2 < hw + q2.e.hw + 14) { o0 = -hw; o1 = -(d2 - q2.e.hw); } else if (hw > 6) { o0 = -.9; o1 = .9; } else continue;
+    const ax = A.x, az = A.z, bx = Bq.x, bz = Bq.z, L = Math.hypot(bx - ax, bz - az), ang = Math.atan2(bx - ax, bz - az), nx = A.nx, nz = A.nz, mo = (o0 + o1) / 2, mw = Math.abs(o1 - o0);
+    SVR.med.push([(ax + bx) / 2 + nx * mo, (az + bz) / 2 + nz * mo, ang, mw]);
+    const n = Math.max(1, Math.round(L / 1.6));
+    for (let j = 0; j < n; j++) { const t = (j + .5) / n, x = ax + (bx - ax) * t, z = az + (bz - az) * t;
+      for (const o of [o0, o1]) { const px = x + nx * (o + (o === o0 ? -.17 : .17) * Math.sign(o1 - o0) * -1), pz = z + nz * (o + (o === o0 ? -.17 : .17) * Math.sign(o1 - o0) * -1);
+        g.add(BOX, M4(px, .15, pz, .34, .3, L / n + .02, ang), L3((k++ % 2) ? '#1c1c1e' : '#e8c020'), UVW); } }
+    if (mw > 1.2) g.add(BOX, M4((ax + bx) / 2 + nx * mo, .12, (az + bz) / 2 + nz * mo, mw - .5, .2, L + .05, ang), sand, UVW);
+    // very tall double-arm lights on the median every 40 m
+    if (si % 4 === 0) { const x = ax + nx * mo, z = az + nz * mo; g.add(CYL8, M4(x, 8, z, .22, 16, .22), pole, UVW);
+      for (const sd of [-1, 1]) { const ex = x + nx * sd * 3.4, ez = z + nz * sd * 3.4; g.add(BOX, M4((x + ex) / 2, 15.9, (z + ez) / 2, .14, .14, 6.8, Math.atan2(nx, nz)), pole, UVW); g.add(BOX, M4(ex, 15.75, ez, .5, .22, 1.1, Math.atan2(nx, nz)), wh, UVW); } }
+    // promenade kiosks and shelters on the sea side, every 70 m
+    if (si % 7 === 3) { const o = A.a + 5, x = ax + nx * o, z = az + nz * o, ry = Math.atan2(nx, nz);
+      for (const [dx, dz] of [[-1.6, -1.6], [1.6, -1.6], [-1.6, 1.6], [1.6, 1.6]]) { const px = x + Math.cos(ry) * dx + Math.sin(ry) * dz, pz = z - Math.sin(ry) * dx + Math.cos(ry) * dz; g.add(BOX, M4(px, 1.3, pz, .14, 2.6, .14, ry), wh, UVW); }
+      g.add(new T.ConeGeometry(1, 1, 4, 1), M4(x, 3.15, z, 3.2, 1.1, 3.2, ry + Math.PI / 4), roofB, UVW);
+      if (si % 14 === 3) { const kx = x - Math.sin(ry) * 0 + Math.cos(ry) * 6, kz = z - Math.sin(ry) * 6; g.add(BOX, M4(kx, 1.2, kz, 2.6, 2.4, 2.2, ry), L3('#d8c9a8'), UVW); g.add(new T.ConeGeometry(1, 1, 4, 1), M4(kx, 2.85, kz, 2.3, .9, 2.0, ry + Math.PI / 4), L3('#a8483a'), UVW); }
+      for (const dd of [-5, 5]) { const bx2 = x + Math.cos(ry) * dd, bz2 = z - Math.sin(ry) * dd; g.add(BOX, M4(bx2, .45, bz2, 1.8, .08, .45, ry), L3('#8a6240'), UVW); g.add(BOX, M4(bx2, .22, bz2, .12, .44, .4, ry), pole, UVW); } }
+    // parked small cars on the sea side shoulder
+    if (si % 2 === 0) { const h = ((si * 2654435761) % 1000) / 1000; if (h < .55) { const o = hw + 1.4, x = ax + nx * o, z = az + nz * o; XPARK.push([x, z, ang + (h < .3 ? 0 : Math.PI), (h * 3.7) % .7]); } }
+  }
+  // the tall flagpole on the promenade
+  { const A = BEACH.S[Math.floor(BEACH.S.length * .45)], o = A.a + 9, x = A.x + A.nx * o, z = A.z + A.nz * o;
+    g.add(CYL8, M4(x, 20, z, .32, 40, .32), wh, UVW); g.add(CYL8, M4(x, .5, z, 1.4, 1, 1.4), L3('#cfc6b4'), UVW);
+    const fc = mkCanvas(256, 170), fx = fc.getContext('2d'); fx.fillStyle = '#f4f4f0'; fx.fillRect(0, 0, 64, 170); fx.fillStyle = '#0b5a2a'; fx.fillRect(64, 0, 192, 170);
+    fx.fillStyle = '#f4f4f0'; fx.beginPath(); fx.arc(160, 85, 52, 0, Math.PI * 2); fx.fill(); fx.fillStyle = '#0b5a2a'; fx.beginPath(); fx.arc(176, 72, 46, 0, Math.PI * 2); fx.fill();
+    fx.fillStyle = '#f4f4f0'; fx.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5 + .5, r = i % 2 ? 7 : 17; fx[i ? 'lineTo' : 'moveTo'](188 + Math.cos(a) * r, 62 + Math.sin(a) * r); } fx.fill();
+    const ft = new T.CanvasTexture(fc); ft.encoding = T.sRGBEncoding;
+    const fg = new T.PlaneGeometry(9, 6, 12, 1); fg.translate(4.5, 0, 0);
+    const fm = new T.Mesh(fg, new T.MeshLambertMaterial({ map: ft, side: T.DoubleSide })); fm.position.set(x, 37, z); scene.add(fm); LANDM.push(fm); SVR.flag = fm;
+    const P0 = Float32Array.from(fg.attributes.position.array); fm.onBeforeRender = () => { const t = performance.now() / 1000, P = fg.attributes.position; for (let i = 0; i < P.count; i++) { const u = P0[i * 3] / 9; P.setZ(i, Math.sin(u * 5 - t * 4.5) * .55 * u); } P.needsUpdate = true; }; }
+  staticMesh(g, matB, true);
+} catch (e) { console.warn('sea view dressing', e); }
+
+/* --- Bahadurabad Chowrangi: the Charminar-style square gateway (after Hyderabad Deccan's Charminar) on the big round island
+   with a low railing fence, lawn, palms and bushes and two light-blue fountain pools; warm golden sandstone, floodlit warm
+   yellow-orange at night --- */
+const floodMat = (col) => { const m = new T.MeshStandardMaterial({ vertexColors: true, roughness: .78, metalness: 0, emissive: new T.Color(col), emissiveIntensity: 0 });
+  m.onBeforeCompile = sh => { sh.fragmentShader = sh.fragmentShader.replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\n  totalEmissiveRadiance *= vColor.rgb * vColor.rgb * 1.6;'); };
+  m.customProgramCacheKey = () => 'flood'; return m; };
+const BAHAD = (() => { try {
+  const g0 = GEO(67.0706, 24.8822); let best = null;
+  for (const r of GD.roads) { const p = r.p, n = p.length / 2; if (n < 6) continue; if (Math.hypot(p[0] - p[n * 2 - 2], p[1] - p[n * 2 - 1]) > 3) continue;
+    let cx = 0, cz = 0; for (let i = 0; i < n; i++) { cx += p[i * 2]; cz += p[i * 2 + 1]; } cx /= n; cz /= n; const d = Math.hypot(cx - g0[0], cz - g0[1]); if (d > 600) continue;
+    let R = 0; for (let i = 0; i < n; i++) R += Math.hypot(p[i * 2] - cx, p[i * 2 + 1] - cz); R /= n; if (R < 14 || R > 70) continue;
+    if (!best || d < best.d) best = { d, x: cx, z: cz, R, hw: r.w / 2 }; }
+  const c = best || { x: g0[0], z: g0[1], R: 32, hw: 6 }, RI = Math.max(12, c.R - c.hw - 1.2);
+  const F = lmFrame(c.x, c.z, roadAng(c.x, c.z)), g = new GB(), gs = new GB();
+  const sst = L3('#dba65c'), sst2 = L3('#c48f48'), dk = L3('#3a2a1c'), grass = L3('#4f8a34'), rail = L3('#d8d8d0'), blu = L3('#7cc8e8'), wh = L3('#f2f2ee');
+  addExcl([[c.x - RI, c.z - RI], [c.x + RI, c.z - RI], [c.x + RI, c.z + RI], [c.x - RI, c.z + RI]]);
+  // island: kerb, lawn, low railing fence, palms and bushes, two fountain pools
+  g.add(CYL24, M4(c.x, .12, c.z, RI, .24, RI), L3('#bdb8ac'), UVW); g.add(CYL24, M4(c.x, .25, c.z, RI - .5, .04, RI - .5), grass, UVW);
+  const nP = Math.round(RI * 2 * Math.PI / 2.2);
+  for (let i = 0; i < nP; i++) { const a = i / nP * Math.PI * 2, x = c.x + Math.cos(a) * (RI - .4), z = c.z + Math.sin(a) * (RI - .4); g.add(BOX, M4(x, .75, z, .08, 1, .08), rail, UVW);
+    const a2 = (i + .5) / nP * Math.PI * 2; g.add(BOX, M4(c.x + Math.cos(a2) * (RI - .4), 1.2, c.z + Math.sin(a2) * (RI - .4), .05, .05, 2.25, -a2), rail, UVW); g.add(BOX, M4(c.x + Math.cos(a2) * (RI - .4), .6, c.z + Math.sin(a2) * (RI - .4), .05, .05, 2.25, -a2), rail, UVW); }
+  for (const sd of [-1, 1]) { const p = F.P(0, sd * RI * .55), pr = RI * .26; g.add(CYL24, M4(p[0], .35, p[1], pr + .5, .5, pr + .5), L3('#e6e2d6'), UVW); g.add(CYL24, M4(p[0], .58, p[1], pr, .04, pr), blu, UVW);
+    for (const [r, h] of [[0, 3.6], [pr * .5, 1.6]]) for (let k = 0; k < (r ? 6 : 1); k++) { const a = k / 6 * Math.PI * 2; gs.add(CONE8, M4(p[0] + Math.cos(a) * r, .6 + h / 2, p[1] + Math.sin(a) * r, r ? .12 : .3, h, r ? .12 : .3), L3('#e8f4ff'), UVW); } }
+  for (let k = 0; k < 14; k++) { const a = k / 14 * Math.PI * 2 + .2, rr = RI * (.62 + .2 * ((k * 7) % 3) / 2), x = c.x + Math.cos(a) * rr, z = c.z + Math.sin(a) * rr; g.add(SPH, M4(x, .6, z, 1.1, .8, 1.1), L3(k % 2 ? '#3f7a2c' : '#5a8f34'), UVW); }
+  { const pm = new T.InstancedMesh(palmGeo, vegMat, 8), o = new T.Object3D(); for (let k = 0; k < 8; k++) { const a = k / 8 * Math.PI * 2 + .4, rr = RI * .8; o.position.set(c.x + Math.cos(a) * rr, .25, c.z + Math.sin(a) * rr); o.rotation.set(0, k * 1.7, 0); o.scale.setScalar(.9 + (k % 3) * .12); o.updateMatrix(); pm.setMatrixAt(k, o.matrix); } pm.castShadow = true; scene.add(pm); LANDM.push(pm); }
+  // the gateway: a hollow square of four arched walls (pointed arches), corner minarets with balconies and small domes, niche parapet
+  const W = 12, H = 9.5, AW = 5.6, AH = 4.6;
+  const wallG = (() => { const sh = new T.Shape(); sh.moveTo(-W / 2, 0); sh.lineTo(W / 2, 0); sh.lineTo(W / 2, H); sh.lineTo(-W / 2, H); sh.lineTo(-W / 2, 0);
+    const ho = new T.Path(); ho.moveTo(-AW / 2, 0); ho.lineTo(-AW / 2, AH); ho.quadraticCurveTo(-AW / 2, AH + AW * .55, 0, AH + AW * .9); ho.quadraticCurveTo(AW / 2, AH + AW * .55, AW / 2, AH); ho.lineTo(AW / 2, 0); ho.lineTo(-AW / 2, 0); sh.holes.push(ho);
+    const e = new T.ExtrudeGeometry(sh, { depth: 1.4, bevelEnabled: false, curveSegments: 8 }); e.translate(0, 0, -.7); return e; })();
+  const base = .5; g.add(BOX, M4(c.x, .25 + .25, c.z, W + 3, .5, W + 3, F.RY), L3('#cdb898'), UVW);
+  for (let k = 0; k < 4; k++) { const a = k * Math.PI / 2, ox = Math.sin(a + F.RY) * (W / 2 - .7), oz = Math.cos(a + F.RY) * (W / 2 - .7); gs.add(wallG, M4(c.x + ox, base + .5, c.z + oz, 1, 1, 1, a + F.RY), sst, UVW);
+    for (let q = -3; q <= 3; q++) { const t = q * 1.45, px = c.x + Math.sin(a + F.RY) * (W / 2 + .02) + Math.cos(a + F.RY) * t, pz = c.z + Math.cos(a + F.RY) * (W / 2 + .02) - Math.sin(a + F.RY) * t;   // niche row on the parapet
+      gs.add(BOX, M4(px, base + H + 1.25, pz, .7, 1.1, .2, a + F.RY), sst2, UVW); }
+    const fx = c.x + Math.sin(a + F.RY) * (W / 2 + .05), fz = c.z + Math.cos(a + F.RY) * (W / 2 + .05); gs.add(BOX, M4(fx, base + H + .2, fz, W, .4, .3, a + F.RY), sst2, UVW); gs.add(BOX, M4(fx, base + .5 + AH + AW * .9 + .5, fz, AW + 1.6, .3, .3, a + F.RY), sst2, UVW); }
+  gs.add(BOX, M4(c.x, base + H + .5 + .9, c.z, W - .4, 1.8, W - .4, F.RY), sst, UVW); gs.add(BOX, M4(c.x, base + H + .5 + 1.95, c.z, W + .3, .3, W + .3, F.RY), sst2, UVW);
+  gs.add(BOX, M4(c.x, base + H + .5 + 2.9, c.z, W * .55, 1.6, W * .55, F.RY), sst, UVW); gs.add(SPH, M4(c.x, base + H + .5 + 3.7, c.z, 2.2, 1.9, 2.2), sst2, UVW);
+  for (const [sa, sb] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) { const p = F.P(sa * (W / 2 - .2), sb * (W / 2 - .2)), y0 = base + .5, MH = 19;
+    gs.add(CYL8, M4(p[0], y0 + MH / 2, p[1], 1.05, MH, 1.05), sst, UVW);
+    for (const y of [H + .6, 14.2, 17.3]) { gs.add(CYL16, M4(p[0], y0 + y, p[1], 1.6, .32, 1.6), sst2, UVW); for (let k = 0; k < 10; k++) { const a = k / 10 * Math.PI * 2; gs.add(BOX, M4(p[0] + Math.cos(a) * 1.5, y0 + y + .45, p[1] + Math.sin(a) * 1.5, .1, .6, .1), sst2, UVW); } }
+    gs.add(CYL8, M4(p[0], y0 + MH + .8, p[1], .85, 1.6, .85), sst, UVW); gs.add(SPH, M4(p[0], y0 + MH + 2.1, p[1], 1, 1.3, 1), sst2, UVW); gs.add(CYL8, M4(p[0], y0 + MH + 3.6, p[1], .06, 1.4, .06), sst2, UVW); }
+  staticMesh(g, matB, true);
+  const fm = floodMat('#ffa040'); const mon = new T.Mesh(gs.build(), fm); mon.castShadow = true; mon.receiveShadow = QHIGH; scene.add(mon); LANDM.push(mon); NIGHTLIT.push({ m: fm, b: 0, k: 1.05 });
+  addColl(F.rect(-W / 2 - 1.5, -W / 2 - 1.5, W / 2 + 1.5, W / 2 + 1.5), 20, 'charminar');
+  { const n = 24, pts = []; for (let i = 0; i < n; i++) { const a = i / n * Math.PI * 2; pts.push([c.x + Math.cos(a) * RI, c.z + Math.sin(a) * RI]); } addColl(pts, 1.1, 'island'); }
+  return { x: c.x, z: c.z, R: c.R, RI, found: !!best };
+} catch (e) { console.warn('bahadurabad', e); return null; } })();
 
 /* --- the port (generic, no names or logos): container quay with blue gantry cranes and stacked containers, two moored ships,
    the fishing harbour packed with blue and white wooden boats, and the old steel truss Native Jetty bridge beside the
@@ -10861,13 +11055,13 @@ const driverBodyGeo = gbOf(g => {
 const carVT = (kind, o) => { const S = CARSPEC[kind]; return Object.assign({ parts: carParts(kind), len: S.L, wid: S.W, seat: [-S.W * .215, S.belt - .4, (S.ws0 + Math.max(S.bpil, S.bw0 + .3)) / 2 - .1], kind: 'car', cam: 7.5, mass: 1.2, cruise: 1 }, o); };
 // each drivable type feels different: top speed, pull, brakes, steering, grip, weight
 const VT = {
-  sedan: carVT('sedan', { max: 31, acc: 9, brk: 17, turn: 1.75, grip: 7 }),
+  sedan: carVT('sedan', { max: 31, acc: 9, brk: 17, turn: 1.75, grip: 7.05, mass: 1.25 }),   // feel tuned per class (relative mass / top speed / brake / grip / steering lock)
   taxi: carVT('taxi', { max: 29, acc: 8.5, brk: 16, turn: 1.8, grip: 6.8, cruise: 1.05 }),
-  lsedan: carVT('lsedan', { max: 36, acc: 9.5, brk: 18, turn: 1.45, grip: 7.6, cam: 8.3, mass: 1.6, cruise: .95 }),
-  hatch: carVT('hatch', { max: 28, acc: 8.5, brk: 17, turn: 1.95, grip: 7, cam: 7, mass: 1, cruise: .95 }),
-  hatch2: carVT('hatch2', { max: 24, acc: 7.6, brk: 16, turn: 2.15, grip: 6.8, cam: 6.8, mass: .85, cruise: .9 }),
-  suv: carVT('suv', { max: 30, acc: 8.2, brk: 15, turn: 1.5, grip: 6.2, cam: 8.4, mass: 1.8, cruise: .95 }),
-  pickup: carVT('pickup', { max: 27, acc: 7.4, brk: 14, turn: 1.45, grip: 6, cam: 8.6, mass: 1.6, cruise: .9 }),
+  lsedan: carVT('lsedan', { max: 35, acc: 10, brk: 19, turn: 1.85, grip: 7.5, cam: 8.3, mass: 1.3, cruise: .95 }),
+  hatch: carVT('hatch', { max: 28, acc: 8.8, brk: 16, turn: 2.0, grip: 7, cam: 7, mass: .9, cruise: .95 }),
+  hatch2: carVT('hatch2', { max: 21, acc: 7.8, brk: 13, turn: 2.0, grip: 5.9, cam: 6.8, mass: .75, cruise: .9 }),
+  suv: carVT('suv', { max: 31, acc: 8.4, brk: 17, turn: 1.62, grip: 6.9, cam: 8.4, mass: 1.5, cruise: .95 }),
+  pickup: carVT('pickup', { max: 29, acc: 7.8, brk: 15, turn: 1.46, grip: 6.4, cam: 8.6, mass: 1.9, cruise: .9 }),
   sports: carVT('sports', { max: 45, acc: 13.5, brk: 21, turn: 2.05, grip: 9.2, cam: 7, mass: 1.1, cruise: 1.1 }),
   van: carVT('van', { max: 25, acc: 7, brk: 15, turn: 1.7, grip: 6.5, cam: 8, mass: 1.3, cruise: .9 }),
   rick: { parts: rickParts(), len: 2.7, wid: 1.3, max: 17, acc: 5.5, brk: 12, turn: 2.1, grip: 6, cam: 6.2, mass: .6, seat: [0, .62, .45], kind: 'rickshaw', cruise: .7 },
@@ -10878,7 +11072,7 @@ const VT = {
 VT.police = Object.assign({}, VT.sedan, { max: 33, acc: 10.5, brk: 19, turn: 1.9, grip: 8 });   // generic patrol car: white with a blue stripe and a light bar
 VT.pbike = Object.assign({}, VT.bike, { max: 36 });
 // v5.1: two more traffic types that only exist as realism-pack models (procedural stand-ins until the models load)
-VT.dala = Object.assign(carVT('pickup', {}), { max: 24, acc: 6.8, brk: 14, turn: 1.75, grip: 6.2, cam: 7.8, mass: 1.4, cruise: .85 });
+VT.dala = Object.assign(carVT('pickup', {}), { max: 20, acc: 6.8, brk: 12, turn: 1.4, grip: 5.6, cam: 7.8, mass: 1.4, cruise: .85 });
 VT.mini = Object.assign(carVT('van', {}), { max: 24, acc: 5.2, brk: 12, turn: 1.15, grip: 7.6, cam: 10.5, mass: 2.6, cruise: .85 });
 /* realism-pack vehicle models (original designs, see README): which model each traffic type uses, real size and the driver's seat
    (x: right-hand drive = -x, y: hip height above the road, z: along the car). Wheels sit on y = 0, so every car touches the road. */
@@ -11118,12 +11312,27 @@ function makeCamel(x) {
 for (const x of [-250, 60, 380]) makeCamel(x);
 const TRAIN = new T.Group();
 {
-  const coachG = (() => { const g = new GB(); g.add(BOX, M4(0, 2.3, 0, 3, 2.9, 19.5), L3('#2f6a3a'), PW, f => f < 2 ? ptileUV(14) : null); g.add(BOX, M4(0, 3.85, 0, 2.8, .25, 19.3), L3('#8a8a86'), PW); for (const z of [-7, 7]) g.add(BOX, M4(0, .55, z, 2.4, .7, 2.6), DK, PW); return g.build(); })();
+  const coachG = (() => { const g = new GB(), gr = L3('#1d5e34'); g.add(BOX, M4(0, 2.3, 0, 3, 2.9, 19.5), gr, PW); g.add(CYL16, M4(0, 3.62, 0, 1.5, 19.3, .32, 0, Math.PI / 2), L3('#9a9c98'), PW);
+    for (const sx of [-1, 1]) { for (let z = -8.2; z <= 8.2; z += 1.37) g.add(BOX, M4(sx * 1.51, 2.75, z, .04, .7, .9), L3('#1a2422'), PW); g.add(BOX, M4(sx * 1.515, 1.8, 0, .04, .2, 19.4), L3('#e6c22a'), PW); g.add(BOX, M4(sx * 1.515, 1.55, 0, .04, .06, 19.4), L3('#e6c22a'), PW);
+      for (const z of [-9.1, 9.1]) g.add(BOX, M4(sx * 1.515, 2.2, z, .04, 2, .7), L3('#16482a'), PW); }
+    for (const z of [-7, 7]) g.add(BOX, M4(0, .55, z, 2.4, .7, 2.6), DK, PW); return g.build(); })();
   const locoG = (() => { const g = new GB(); g.add(BOX, M4(0, 2.0, 0, 3, 2.4, 16), L3('#d8b020'), PW); g.add(BOX, M4(0, 3.4, 5.5, 2.9, 1.0, 4), L3('#2f6a3a'), PW, f => f === 4 ? GLASS : null); g.add(BOX, M4(0, 1.4, 0, 3.05, .4, 16.05), L3('#2f6a3a'), PW); g.add(BOX, M4(0, 2.2, 8.02, 1.2, .3, .04), WHITE, HEAD); for (const z of [-5, 5]) g.add(BOX, M4(0, .55, z, 2.4, .7, 3), DK, PW); return g.build(); })();
   const L = new T.Mesh(locoG, matP); L.position.z = 0; TRAIN.add(L);
   for (let i = 0; i < 6; i++) { const m = new T.Mesh(coachG, matP); m.position.z = -18.5 - i * 20.2; TRAIN.add(m); }
   scene.add(TRAIN);
-  TRAIN.line = GD.rail.reduce((b, r) => r.length > b.length ? r : b, GD.rail[0]); TRAIN.cum = [0]; for (let i = 1; i < TRAIN.line.length / 2; i++) TRAIN.cum.push(TRAIN.cum[i - 1] + Math.hypot(TRAIN.line[i * 2] - TRAIN.line[i * 2 - 2], TRAIN.line[i * 2 + 1] - TRAIN.line[i * 2 - 1])); TRAIN.s = 0;
+  TRAIN.line = GD.rail.reduce((b, r) => r.length > b.length ? r : b, GD.rail[0]);
+  if (CANTT) { let bl = 0; for (const r of GD.rail) { let d = 1e9; for (let i = 0; i + 3 < r.length; i += 2) d = Math.min(d, closestOnSeg(CANTT.x, CANTT.z, r[i], r[i + 1], r[i + 2], r[i + 3]).d); if (d < 40 && r.length > bl) { bl = r.length; TRAIN.line = r; } } }
+  if (CANTT) {   // OSM splits the line into many ways: chain the pieces that meet end to end (going straightest) into one long line
+    const used = new Set([TRAIN.line]); let P = Array.from(TRAIN.line);
+    const grow = atEnd => { for (let k = 0; k < 400; k++) { const n = P.length / 2, ex = atEnd ? P[n * 2 - 2] : P[0], ez = atEnd ? P[n * 2 - 1] : P[1], px = atEnd ? P[n * 2 - 4] : P[2], pz = atEnd ? P[n * 2 - 3] : P[3];
+        const dx = ex - px, dz = ez - pz, dl = Math.hypot(dx, dz) || 1; let best = null, bs = -2;
+        for (const r of GD.rail) { if (used.has(r) || r.length < 4) continue; const m = r.length / 2;
+          for (const rev of [0, 1]) { const sx = rev ? r[m * 2 - 2] : r[0], sz = rev ? r[m * 2 - 1] : r[1], nx = rev ? r[m * 2 - 4] : r[2], nz = rev ? r[m * 2 - 3] : r[3];
+            if (Math.hypot(sx - ex, sz - ez) > 6) continue; const c = ((nx - sx) * dx + (nz - sz) * dz) / (Math.hypot(nx - sx, nz - sz) || 1) / dl; if (c > bs) { bs = c; best = [r, rev]; } } }
+        if (!best || bs < .85) return; used.add(best[0]); const r = best[0], m = r.length / 2, pts = []; for (let i = 0; i < m; i++) { const j = best[1] ? m - 1 - i : i; pts.push(r[j * 2], r[j * 2 + 1]); }
+        if (atEnd) P = P.concat(pts.slice(2)); else { const rp = []; for (let i = pts.length / 2 - 1; i >= 1; i--) rp.push(pts[i * 2], pts[i * 2 + 1]); P = rp.concat(P); }
+        if (P.length > 6000) return; } };
+    grow(true); grow(false); TRAIN.line = P; } TRAIN.cum = [0]; for (let i = 1; i < TRAIN.line.length / 2; i++) TRAIN.cum.push(TRAIN.cum[i - 1] + Math.hypot(TRAIN.line[i * 2] - TRAIN.line[i * 2 - 2], TRAIN.line[i * 2 + 1] - TRAIN.line[i * 2 - 1])); TRAIN.s = 0;
 }
 
 /* =================== blob shadows =================== */
@@ -11146,6 +11355,7 @@ function parkUpdate(px, pz, dt) {
   PARK.t -= dt; if (PARK.t > 0) return; PARK.t = .8;
   if (RZV.on) return rzvPark(px, pz);
   const list = [];
+  for (const c of XPARK) { const d = Math.hypot(c[0] - px, c[1] - pz); if (d < (QHIGH ? 420 : 260)) list.push([d, c]); }
   for (const t of TILES.values()) if (t.park && t.st >= 3) for (const c of t.park) { const d = Math.hypot(c[0] - px, c[1] - pz); if (d < (QHIGH ? 420 : 260)) list.push([d, c]); }
   const key = list.length + ':' + Math.round(px / 60) + ':' + Math.round(pz / 60); if (key === PARK.key) return; PARK.key = key;
   list.sort((a, b) => a[0] - b[0]);
@@ -12016,7 +12226,7 @@ function applyDay(t) {
   const glw = (1 - nt * .6) * (.3 + .7 * ev); skyMat.uniforms.glow.value = glw; waterMat.uniforms.glow.value = glw; FOGU.fogSunCol.value.copy(SUNC).multiplyScalar(glw);
   NIGHTF = nf; cloudMat.uniforms.night.value = nt;
   matB.emissiveIntensity = matF.emissiveIntensity = nf * .8; glassTowerMat.emissiveIntensity = nf * .9; FSIGN.mat.emissiveIntensity = .05 + nf * .6; BBS.mat.emissiveIntensity = .08 + nf * .5; matP.emissiveIntensity = .2 + nf * 1.7; if (typeof coinMat !== 'undefined') coinMat.emissiveIntensity = .7 + nf * .5;
-  lampMat.emissiveIntensity = nf * 2.6; glowMat.opacity = nf * .9;
+  lampMat.emissiveIntensity = nf * 2.6; glowMat.opacity = nf * .9; for (const q of NIGHTLIT) q.m.emissiveIntensity = q.b + nf * q.k;
   R.toneMappingExposure = lerp(1.05, 1.3, nt); ROADWET.value = nt * (QHIGH ? .85 : .5);
   if ((!RZE_READY || t >= .86 || RAIN.f > .3) && Math.abs(t - envT) > .05) { envT = t; makeEnv(); }   // night and monsoon: reflections of our own sky
   if (RZBOOT) rzDay(t, ev, nt, nf);
@@ -13889,25 +14099,64 @@ function textTex(lines, w, h, bg, fg, font) {
   if (bg) { x.fillStyle = bg; x.fillRect(0, 0, w, h); } x.fillStyle = fg; x.font = font; x.textAlign = 'center'; x.textBaseline = 'middle';
   lines.forEach((t, i) => x.fillText(t, w / 2, h * (i + .5) / lines.length + 2)); const t = new T.CanvasTexture(c); t.anisotropy = 4; return t;
 }
-const LIVERY = textTex(['MUSHTARI AIR'], 1024, 128, null, '#13804a', 'bold 92px sans-serif');
+const LIVERY = textTex(['MUSHTARI AIR'], 1024, 128, null, '#0c5a34', 'bold 92px sans-serif');
 const liveryM = new T.MeshLambertMaterial({ map: LIVERY, transparent: true, depthWrite: false, side: T.DoubleSide, polygonOffset: true, polygonOffsetFactor: -2 });
 const airPaint = new T.MeshStandardMaterial({ vertexColors: true, roughness: .35, metalness: .25 });
 const AW = L3('#f4f5f3'), AG = L3('#15884e'), AGd = L3('#0c5a34'), AWin = L3('#1c2630'), AGrey = L3('#9aa0a6'), ADark = L3('#2a2c30');
-// big generic airliner (about 38 m), built along +z
+// MUSHTARI AIR long-range twin-engine wide-body (about 64 m long, 62 m span), our own design and livery, built along +z (nose),
+// wheels at y = 0: round fuselage with a nose cone and upswept tail cone, cockpit band, passenger windows, outlined doors,
+// dark-green and gold cheatline, swept wings with raked tips, two big turbofans with dark intakes and fans, tall swept fin
+// in dark green with a gold stripe and star, swept tailplanes; the landing gear is a separate mesh so it can retract
+const solid8 = (v, P) => {   // hexahedron from 8 corners [top: a b c d, bottom: e f g h], faces wound outwards
+  const c = [0, 1, 2].map(k => v.reduce((s, q) => s + q[k], 0) / 8), tri = (a, b, d) => { const u = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], w = [d[0] - a[0], d[1] - a[1], d[2] - a[2]];
+    const n = [u[1] * w[2] - u[2] * w[1], u[2] * w[0] - u[0] * w[2], u[0] * w[1] - u[1] * w[0]], m = [(a[0] + b[0] + d[0]) / 3 - c[0], (a[1] + b[1] + d[1]) / 3 - c[1], (a[2] + b[2] + d[2]) / 3 - c[2]];
+    if (n[0] * m[0] + n[1] * m[1] + n[2] * m[2] < 0) P.push(...a, ...d, ...b); else P.push(...a, ...b, ...d); };
+  const q = (i, j, k, l) => { tri(v[i], v[j], v[k]); tri(v[i], v[k], v[l]); };
+  q(0, 1, 2, 3); q(4, 5, 6, 7); q(0, 1, 5, 4); q(1, 2, 6, 5); q(2, 3, 7, 6); q(3, 0, 4, 7);
+};
+const geoOf = P => { const g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(P, 3)); g.computeVertexNormals(); return g; };
+const AGold = L3('#c9a23a'), AMet = L3('#b8bcc2');
+const FUSEG = (() => {
+  const prof = [[0, -32.2], [.45, -31.8], [1.1, -30], [1.9, -26.5], [2.6, -21], [2.95, -16], [3.0, -12], [3.0, 22], [2.9, 24.6], [2.62, 27], [2.15, 29.1], [1.5, 30.7], [.8, 31.7], [.25, 32.2], [0, 32.3]];
+  const g = new T.LatheGeometry(prof.map(q => new T.Vector2(q[0], q[1])), 28); g.rotateX(Math.PI / 2);
+  const P = g.attributes.position; for (let i = 0; i < P.count; i++) { const z = P.getZ(i); if (z < -14) { const k = (-14 - z) / 18; P.setY(i, P.getY(i) * (1 - .25 * k) + 1.9 * k * k); } if (z > 26) { const k = (z - 26) / 6.3; P.setY(i, P.getY(i) - .55 * k * k); } }
+  g.computeVertexNormals(); return g;
+})();
+const wingG = (s, root, tip, rootY, tipY, tr, tt) => { const P = []; const v = [[s * root[0], rootY + tr, root[1]], [s * root[0], rootY + tr * .6, root[2]], [s * tip[0], tipY + tt * .6, tip[2]], [s * tip[0], tipY + tt, tip[1]],
+  [s * root[0], rootY - tr * .5, root[1]], [s * root[0], rootY - tr * .4, root[2]], [s * tip[0], tipY - tt * .4, tip[2]], [s * tip[0], tipY - tt * .5, tip[1]]]; solid8(v, P); return geoOf(P); };
+const STARG = (() => { const sh = new T.Shape(); for (let k = 0; k < 10; k++) { const a = k / 10 * Math.PI * 2, r = k % 2 ? .42 : 1; const x = Math.sin(a) * r, y = Math.cos(a) * r; if (k) sh.lineTo(x, y); else sh.moveTo(x, y); } return new T.ShapeGeometry(sh); })();
 const airlinerGeo = gbOf(g => {
-  g.add(CYL16, M4(0, 3.2, 0, 2.05, 34, 2.05, 0, Math.PI / 2), AW, PW);
-  g.add(SPH, M4(0, 3.2, 17, 2.05, 2.05, 3.6), AW, PW); g.add(CONE8, M4(0, 3.6, -20.2, 2.0, 7, 1.6, 0, -Math.PI / 2), AW, PW);
-  g.add(BOX, M4(0, 3.55, 17.4, 2.2, .55, 1.0, 0, .35), AWin, PW);   // cockpit windows
+  const Y = 5.0;
+  g.add(FUSEG, M4(0, Y, 0), AW, PW);
+  g.add(BOX, M4(0, Y + 1.72, 28.35, 2.5, .42, 1.25, 0, .5), AWin, PW);                             // cockpit window band
   for (const s of [-1, 1]) {
-    g.add(BOX, M4(s * 2.04, 3.85, 0, .05, .32, 28), AWin, PW);                     // window band
-    g.add(BOX, M4(s * 2.06, 2.75, -1, .05, .5, 33), AG, PW);                       // green cheat line
-    g.add(BOX, M4(s * 8.5, 2.35, -1.5, 13.5, .32, 4.2, s * -.5), AW, PW);         // swept wings
-    g.add(CYL12, M4(s * 6.2, 1.5, 1.2, .95, 3.6, .95, 0, Math.PI / 2), AGrey, PW); g.add(CYL12, M4(s * 6.2, 1.5, 3.05, .8, .1, .8, 0, Math.PI / 2), ADark, PW);   // engines
-    g.add(BOX, M4(s * 3.6, 4.1, -19.2, 6, .22, 2.4, s * -.45), AW, PW);           // tail plane
-    g.add(CYL8, M4(s * 1.2, .8, -1, .14, 1.6, .14), ADark, PW); g.add(CYL12, M4(s * 1.2, .45, -1, .45, .35, .45, 0, 0, Math.PI / 2), ADark, PW);
+    g.add(BOX, M4(s * 1.32, Y + 1.62, 28.0, .9, .36, 1.0, s * .55, .45), AWin, PW);
+    for (let z = -16; z <= 23; z += .92) if (Math.abs(z - 10.4) > .9 && Math.abs(z + 4.2) > .9) g.add(BOX, M4(s * 2.93, Y + .95, z, .1, .36, .26), AWin, PW);   // passenger windows
+    for (const zd of [25.0, 10.4, -4.2, -17.5]) { const yy = Y + .75, xx = s * 2.97; g.add(BOX, M4(xx, yy + .95, zd, .06, .06, 1.1), ADark, PW); g.add(BOX, M4(xx, yy - .95, zd, .06, .06, 1.1), ADark, PW);   // door outlines
+      for (const e of [-.55, .55]) g.add(BOX, M4(xx, yy, zd + e, .06, 1.9, .06), ADark, PW); }
+    g.add(BOX, M4(s * 2.99, Y + .32, 3, .07, .26, 44), AGd, PW); g.add(BOX, M4(s * 2.995, Y + .1, 3, .07, .1, 44), AGold, PW);   // dark-green and gold cheatline
+    g.add(wingG(s, [2.6, 7.5, -5.5], [30.5, -10.6, -13.2], Y - 1.3, Y + 1.2, .62, .16), new T.Matrix4(), AW, PW);              // swept wing
+    g.add(BOX, M4(s * 31.0, Y + 2.0, -12.6, .14, 2.4, 2.0, 0, -.35, s * -.35), AW, PW);                                       // raked tip / winglet
+    g.add(wingG(s, [.8, -24.8, -30.4], [10.4, -30.2, -32.4], Y + 1.4, Y + 2.0, .3, .1), new T.Matrix4(), AW, PW);             // tailplane
+    // turbofan: nacelle, metal intake lip, dark intake, fan with spinner, exhaust cone, pylon
+    const ex = s * 10.4, ey = Y - 2.35, ez = 4.2;
+    g.add(CYL24, M4(ex, ey, ez, 1.72, 6.4, 1.72, 0, Math.PI / 2), AW, PW);
+    g.add(CYL24, M4(ex, ey, ez + 3.25, 1.78, .3, 1.78, 0, Math.PI / 2), AMet, PW);
+    g.add(CYL24, M4(ex, ey, ez + 3.32, 1.5, .1, 1.5, 0, Math.PI / 2), L3('#15171a'), PW);
+    for (let b = 0; b < 12; b++) g.add(BOX, M4(ex, ey, ez + 3.25, .14, 2.8, .05, 0, 0, b / 12 * Math.PI), L3('#3a3e44'), PW);
+    g.add(CONE8, M4(ex, ey, ez + 3.6, .42, .7, .42, 0, Math.PI / 2), AMet, PW);
+    g.add(CYL24, M4(ex, ey, ez - 3.6, 1.25, 1.2, 1.25, 0, Math.PI / 2), AMet, PW); g.add(CONE8, M4(ex, ey, ez - 4.6, .7, 1.4, .7, 0, -Math.PI / 2), L3('#55595e'), PW);
+    g.add(BOX, M4(ex, ey + 1.6, ez - .6, .5, 1.3, 6.2), AW, PW);
   }
-  g.add(BOX, M4(0, 7.4, -18.6, .3, 6.4, 4.4, 0, -.5), AG, PW); g.add(BOX, M4(0, 7.6, -18.8, .32, 2.2, 2.6, 0, -.5), AGd, PW);   // tail fin
-  g.add(CYL8, M4(0, .8, 13, .12, 1.6, .12), ADark, PW); g.add(CYL12, M4(0, .4, 13, .38, .3, .38, 0, 0, Math.PI / 2), ADark, PW);
+  // fin: dark green with a gold stripe and a gold star on each side
+  { const P = []; solid8([[0, Y + 2.6, -21.8], [0, Y + 2.6, -31.6], [0, Y + 14.6, -32.8], [0, Y + 14.6, -29.4], [.4, Y + 2.6, -21.8], [.4, Y + 2.6, -31.6], [.4, Y + 14.6, -32.8], [.4, Y + 14.6, -29.4]].map(q => [q[0] - .2, q[1], q[2]]), P); g.add(geoOf(P), new T.Matrix4(), AGd, PW); }
+  for (const s of [-1, 1]) { g.add(BOX, M4(s * .22, Y + 8, -28.4, .04, .55, 9.5, 0, -.95), AGold, PW); g.add(STARG, M4(s * .23, Y + 11.2, -30.4, 1.25, 1.25, 1, s * Math.PI / 2), AGold, PW); }
+  g.add(BOX, M4(0, Y + 2.4, -24.5, .5, .6, 6), AW, PW);   // fin fillet
+});
+const gearGeo = gbOf(g => {
+  for (const s of [-1, 1]) { g.add(CYL8, M4(s * 4.6, 2.6, -1, .22, 4.2, .22), AGrey, PW); g.add(BOX, M4(s * 4.6, .75, -1, .3, .3, 3.6), AGrey, PW);
+    for (const dz of [-1.5, 0, 1.5]) for (const dx of [-.42, .42]) g.add(CYL12, M4(s * 4.6 + dx, .62, -1 + dz, .62, .42, .62, 0, 0, Math.PI / 2), ADark, PW); }
+  g.add(CYL8, M4(0, 2.3, 25, .16, 3.6, .16), AGrey, PW); for (const dx of [-.3, .3]) g.add(CYL12, M4(dx, .5, 25, .5, .34, .5, 0, 0, Math.PI / 2), ADark, PW);
 });
 // small high-wing propeller plane (the one you fly), along +z, wheels at y = 0
 const planeGeo = gbOf(g => {
@@ -13936,7 +14185,7 @@ function livery(grp, side, x, y, z, w, h) { for (const s of [-1, 1]) { const m =
 /* --- the airfield: runway with markings and lights, taxiway, apron, hangar, helipads --- */
 const HELIPADS = [];
 {
-  const g = new GB(), asph = L3('#3d3f43'), conc = L3('#b8b4aa'), white = L3('#f2f2ee'), yel = L3('#e8c020');
+  const g = new GB(), asph = L3('#3d3f43'), conc = L3('#8e8b83'), white = L3('#f2f2ee'), yel = L3('#e8c020');
   const slab = (a0, a1, b0, b1, y, col) => { const p = [APT.P(a0, b0), APT.P(a1, b0), APT.P(a1, b1), APT.P(a0, b1)]; g.quadUp([p[0][0], y, p[0][1]], [p[1][0], y, p[1][1]], [p[2][0], y, p[2][1]], [p[3][0], y, p[3][1]], () => [(PW[0] + PW[2]) / 2, (PW[1] + PW[3]) / 2], col); };
   { const gc = [L3('#8e8a58'), L3('#98935f'), L3('#84874f')];   // dry grass verges, mown in bands, instead of bare sand
     for (let a = -APT.L - 240, k = 0; a < APT.L + 240; a += 80, k++) { slab(a, a + 80, -420, -327, .035, gc[k % 3]); slab(a, a + 80, -283, 140, .035, gc[(k + 1) % 3]); } }
@@ -13969,36 +14218,59 @@ const HELIPADS = [];
     // in this frame +b points towards the apron's opposite side; apron side is b < 0 (APT.n points away from the runway, so flip)
     const ab = F.P(0, 1), sgn = ((ab[0] - F.x) * APT.n[0] + (ab[1] - F.z) * APT.n[1]) > 0 ? 1 : -1;   // +1: F's +b points away from the runway
     const B = b => b * sgn;   // b measured away from the runway
-    // long white hall under a row of barrel vaults (the real terminal's repeated arched roof), glass below and in every arch
-    const roofW = L3('#f6f6f3'), NM = 15, MW = 380 / NM;
-    F.box(t, 0, B(0), 5, 380, 10, 58, wh);                                       // hall body up to the springing line
-    for (const s of [-1, 1]) { F.box(t, 0, B(s * 29.6), 5.2, 376, 9.4, .4, gl); for (let a = -188; a <= 188; a += 4.2) F.box(t, a, B(s * 29.8), 5.2, .22, 9.4, .25, gr); }   // glass fronts with mullions
-    for (let m = 0; m < NM; m++) {
-      const a0 = -190 + (m + .5) * MW, NS = 10;
-      for (let k = 0; k < NS; k++) { const t0 = k / NS * Math.PI, t1 = (k + 1) / NS * Math.PI, x0 = Math.cos(t0) * MW / 2, y0 = Math.sin(t0) * 7, x1 = Math.cos(t1) * MW / 2, y1 = Math.sin(t1) * 7;
-        F.box(t, a0 + (x0 + x1) / 2, B(0), 10.2 + (y0 + y1) / 2, Math.hypot(x1 - x0, y1 - y0) + .25, .55, 64, roofW, 0, Math.atan2(y1 - y0, x1 - x0)); }
-      for (const s of [-1, 1]) { const p = F.P(a0, B(s * 31.6)); t.add(HALFD, M4(p[0], 10.1, p[1], MW / 2 - .5, 6.6, 1, F.RY + (B(s) > 0 ? 0 : Math.PI)), gl, UVW);
-        for (let q = -2; q <= 2; q++) F.box(t, a0 + q * MW / 6, B(s * 31.7), 10.1 + 3.2 * Math.sqrt(1 - (q / 3) ** 2), .25, 6.4 * Math.sqrt(1 - (q / 3) ** 2), .2, gr);   // arch mullions
-        F.box(t, a0 - MW / 2, B(s * 31.9), 8.6, 1.3, 17.2, 1.6, wh); if (m === NM - 1) F.box(t, a0 + MW / 2, B(s * 31.9), 8.6, 1.3, 17.2, 1.6, wh); }   // piers between the vaults
+    // the real terminal's landside look: a wide centre block with a huge dark glass wall in three tall bays under a flat beige
+    // parapet, a tall square sand-stone tower each side with one very tall pointed (Mughal) arch window, lower wings with smaller
+    // pointed arches and round-arch openings ending in shorter towers, and an elevated departures ramp across the whole front
+    const bg = L3('#dcc79f'), bg2 = L3('#cdb58a'), dg = L3('#26313a'), mul = L3('#4a545c'), FR = F.RY + (B(1) > 0 ? 0 : Math.PI), FB = F.RY + (B(1) > 0 ? Math.PI : 0);
+    const arch = (w, h, pt) => { const sh = new T.Shape(); sh.moveTo(-w / 2, 0); sh.lineTo(w / 2, 0); sh.lineTo(w / 2, h);
+      if (pt) { sh.quadraticCurveTo(w / 2, h + w * .55, 0, h + w * .95); sh.quadraticCurveTo(-w / 2, h + w * .55, -w / 2, h); } else sh.absarc(0, h, w / 2, 0, Math.PI, false);
+      sh.lineTo(-w / 2, 0); return new T.ShapeGeometry(sh, 10); };
+    const win = (geo, a, b, y, back) => { const p = F.P(a, b); t.add(geo, M4(p[0], y, p[1], 1, 1, 1, back ? FB : FR), dg, UVW); };
+    const FRONT = 30, BACK = -30;
+    F.box(t, 0, B(0), 13, 112, 26, 60, bg);                                                       // centre block
+    F.box(t, 0, B(FRONT + .2), 15, 104, 18, .4, dg);                                               // dark glass curtain wall
+    for (const q of [-17.3, 17.3]) F.box(t, q, B(FRONT + .6), 15, 2.2, 18.4, 1.2, bg2);           // the two piers between the three bays
+    for (let y = 8; y <= 23; y += 3) F.box(t, 0, B(FRONT + .45), y, 104, .18, .3, mul);
+    for (let a = -50; a <= 50; a += 4.2) F.box(t, a, B(FRONT + .45), 15, .14, 18, .3, mul);
+    F.box(t, 0, B(FRONT + .8), 25.2, 114, 2.6, 1.8, bg2);                                          // flat parapet band
+    for (const sd of [-1, 1]) {
+      F.box(t, sd * 63, B(0), 16, 14, 32, 62, bg); F.box(t, sd * 63, B(FRONT + 1.2), 31.6, 14.6, .9, 1.8, bg2);    // tall towers
+      win(arch(4.2, 19, true), sd * 63, B(FRONT + 1.05), 7); win(arch(4.2, 19, true), sd * 63, B(BACK - 1.05), 7, true);
+      F.box(t, sd * 120, B(-2), 8, 100, 16, 52, bg); F.box(t, sd * 120, B(FRONT - 3.6), 15.6, 101, .8, 1.4, bg2);     // lower wings
+      for (let k = 0; k < 7; k++) { const a = sd * (78 + k * 13.5); win(arch(3.2, 5.5, true), a, B(FRONT - 2.95), 7.4); win(arch(3.6, 3.2, false), a, B(FRONT - 2.95), .2); win(arch(3.2, 5.5, true), a, B(BACK + 1.05), 7.4, true); }
+      F.box(t, sd * 176, B(-2), 11, 13, 22, 54, bg); F.box(t, sd * 176, B(FRONT - 2.2), 21.6, 13.6, .8, 1.6, bg2);   // end towers
+      win(arch(3.4, 11, true), sd * 176, B(FRONT - 2.25), 5.5);
     }
-    F.box(t, 0, B(-36), 9.6, 384, .5, 9, wh);                                    // apron-side canopy
-    // landside: drop-off canopy on slender columns, raised kerb, forecourt lanes
-    F.box(t, 0, B(39), 7.6, 360, .6, 14, wh); for (let a = -176; a <= 176; a += 16) F.box(t, a, B(45), 3.8, .45, 7.6, .45, gr);
-    F.box(t, 0, B(38.5), .14, 370, .28, 13, L3('#c8c4ba')); F.box(t, 0, B(45.2), .16, 370, .32, .4, L3('#e8e4da'));
-    F.box(t, 0, B(53), .065, 380, .05, 15, L3('#3d3f43')); for (let a = -186; a <= 186; a += 9) F.box(t, a, B(53), .095, 4.5, .02, .25, L3('#f2f2ee'));
-    for (let a = -180; a <= 180; a += 4) F.box(t, a, B(45.6), .5, .2, .9, .2, L3('#5a5e62'));   // bollards
-    for (const a of APT_GATES) { const la = a - 780; F.box(t, la, B(-30 - 26), 5.2, 3.2, 3.4, 52, L3('#c9ccd0')); F.box(t, la, B(-30 - 50), 2.6, .6, 5.2, .6, gr); F.box(t, la, B(-30 - 52), 5.2, 4, 3.8, 3, L3('#b8bcc0')); }
+    // elevated departures ramp on columns across the whole front, drive-under kerb below, light green welcome band in the middle
+    F.box(t, 0, B(FRONT + 8), 6.6, 372, 1.1, 15, L3('#e2dccd')); F.box(t, 0, B(FRONT + 15.3), 7.7, 372, 1.2, .4, bg2);
+    for (let a = -180; a <= 180; a += 12) for (const b of [FRONT + 3, FRONT + 14]) F.box(t, a, B(b), 3, .9, 6, .9, L3('#d8d2c4'));
+    F.box(t, 0, B(FRONT + 9), .14, 376, .28, 18, L3('#c8c4ba')); F.box(t, 0, B(FRONT + 18.2), .16, 376, .32, .4, L3('#e8e4da'));
+    F.box(t, 0, B(FRONT + 26), .065, 380, .05, 15, L3('#3d3f43')); for (let a = -186; a <= 186; a += 9) F.box(t, a, B(FRONT + 26), .095, 4.5, .02, .25, L3('#f2f2ee'));
+    F.box(t, 0, B(BACK - 6), 9.6, 384, .5, 9, L3('#e2dccd'));                                    // apron-side canopy
+    // forecourt: lawns with trimmed hedges along a straight walkway to the entrance, tall white lamp posts, a big car park, a low red-roofed pavilion
+    const lawn = L3('#5f8f3a'), hedge = L3('#3e6a2a'), pave = L3('#a8a49a');
+    for (const sd of [-1, 1]) { F.box(t, sd * 30, B(FRONT + 62), .06, 52, .08, 56, lawn); F.box(t, sd * 3.6, B(FRONT + 62), .55, 1.2, 1.1, 56, hedge); }
+    F.box(t, 0, B(FRONT + 62), .05, 6, .06, 56, pave);
+    for (let b = FRONT + 38; b <= FRONT + 90; b += 13) for (const sd of [-1, 1]) { F.box(t, sd * 5.2, B(b), 6, .28, 12, .28, L3('#f2f2ee')); F.box(t, sd * 4.4, B(b), 12.1, 1.8, .25, .5, L3('#f2f2ee')); }
+    { const pa = -150; F.box(t, pa, B(FRONT + 112), 2.2, 44, 4.4, 20, L3('#e6e0d2'));
+      for (let k = -1.5; k <= 1.5; k++) for (const sd of [-1, 1]) F.box(t, pa + k * 11, B(FRONT + 112 + sd * 4.6), 5, 10.8, .35, 10.5, L3('#b03a30'), sd * sgn * .32, 0); }
+    F.box(t, 0, B(FRONT + 64), .03, 380, .04, 74, L3('#7d7b76'));                                 // paved forecourt and car park
+    for (const sd of [-1, 1]) for (let r = 0; r < 6; r++) { F.box(t, sd * 123, B(FRONT + 40 + r * 9.6 + 2.4), .055, 118, .02, .14, L3('#e8e4d8'));
+      for (let q = 0; q < 26; q++) { const h = ((q * 7 + r * 13) * 2654435761 % 1000) / 1000; if (h > .78) continue;
+        const a = sd * (68 + q * 4.4), pp = F.P(a, B(FRONT + 40 + r * 9.6 + (r % 2 ? 4.8 : 0))); XPARK.push([pp[0], pp[1], F.RY + (r % 2 ? Math.PI : 0), (h * 7.31) % 1]); } }
     // control tower at the east end
     F.cyl(t, CYL12, 215, B(-10), 24, 3.2, 48, 3.2, wh); F.cyl(t, CYL12, 215, B(-10), 50, 7.5, 6, 7.5, gl); F.cyl(t, CYL12, 215, B(-10), 53.6, 8.4, 1.2, 8.4, wh); F.cyl(t, CYL8, 215, B(-10), 57, .2, 6, .2, dk);
     staticMesh(t, matB, true);
     addColl(F.rect(-190, sgn > 0 ? -30 : -30, 190, 30), 17, 'terminal'); addColl(F.rect(211, B(-10) - 4, 219, B(-10) + 4), 55, 'tower');
     // big signs: on the roof edge facing the apron and on the landside front, plus a gate sign at the approach road
-    const signM = new T.MeshLambertMaterial({ map: textTex(['JINNAH INTERNATIONAL AIRPORT'], 2048, 160, '#123b6e', '#ffffff', 'bold 104px sans-serif'), emissive: new T.Color('#ffffff'), emissiveIntensity: .25 });
+    const signM = new T.MeshLambertMaterial({ map: textTex(['JINNAH INTERNATIONAL'], 2048, 128, '#cdb58a', '#2a3a2e', 'bold 92px serif'), emissive: new T.Color('#ffffff'), emissiveIntensity: .12 });
+    { const wm = new T.Mesh(new T.PlaneGeometry(96, 3.2), new T.MeshLambertMaterial({ map: textTex(['WELCOME TO JINNAH INTERNATIONAL'], 2048, 96, '#bfe0c4', '#1f6a3a', 'bold 64px sans-serif'), emissive: new T.Color('#ffffff'), emissiveIntensity: .15 }));
+      const p = F.P(0, B(30 + 15.55)); wm.position.set(p[0], 8.4, p[1]); wm.rotation.y = F.RY + (B(1) > 0 ? 0 : Math.PI); scene.add(wm); LANDM.push(wm); }
     APT.signM = signM;
-    for (const s of [-1, 1]) { const m = new T.Mesh(new T.PlaneGeometry(90, 6.5), signM), p = F.P(0, B(s * 32.9)); m.position.set(p[0], 13.6, p[1]); m.rotation.y = F.RY + (B(s) > 0 ? 0 : Math.PI); scene.add(m); LANDM.push(m); }
-    { const gs = new GB(), p0 = F.P(0, B(120)); for (const s of [-1, 1]) F.box(gs, s * 22, B(120), 6, 1.2, 12, 1.2, gr); F.box(gs, 0, B(120), 12.6, 47, 1.2, 1.6, dk); staticMesh(gs, matB, true);
-      for (const s of [-1, 1]) { const m = new T.Mesh(new T.PlaneGeometry(44, 5.5), signM); const p = F.P(0, B(120 + s * .85)); m.position.set(p[0], 9.4, p[1]); m.rotation.y = F.RY + (B(s) > 0 ? 0 : Math.PI); scene.add(m); LANDM.push(m); }
-      for (const s of [-1, 1]) addColl(F.rect(s * 22 - .6, B(120) - .6, s * 22 + .6, B(120) + .6), 12, 'sign'); }
+    for (const s of [-1, 1]) { const m = new T.Mesh(new T.PlaneGeometry(70, 2.2), signM), p = F.P(0, B(s * 31.75)); m.position.set(p[0], 25.2, p[1]); m.rotation.y = F.RY + (B(s) > 0 ? 0 : Math.PI); scene.add(m); LANDM.push(m); }
+    { const gs = new GB(), p0 = F.P(0, B(175)); for (const s of [-1, 1]) F.box(gs, s * 22, B(175), 6, 1.2, 12, 1.2, gr); F.box(gs, 0, B(175), 12.6, 47, 1.2, 1.6, dk); staticMesh(gs, matB, true);
+      for (const s of [-1, 1]) { const m = new T.Mesh(new T.PlaneGeometry(44, 5.5), signM); const p = F.P(0, B(175 + s * .85)); m.position.set(p[0], 9.4, p[1]); m.rotation.y = F.RY + (B(s) > 0 ? 0 : Math.PI); scene.add(m); LANDM.push(m); }
+      for (const s of [-1, 1]) addColl(F.rect(s * 22 - .6, B(175) - .6, s * 22 + .6, B(175) + .6), 12, 'sign'); }
     APT.term = F; APT.termSgn = sgn;
   }
   // edge, threshold, taxi and apron flood lights as one glowing point cloud (brighter at night)
@@ -14017,10 +14289,10 @@ const HELIPADS = [];
   { const pool = new T.Mesh(new T.PlaneGeometry(1600, 330), new T.MeshBasicMaterial({ color: '#ffd9a0', transparent: true, opacity: 0, depthWrite: false, blending: T.AdditiveBlending })); const p = APT.P(300, 320); pool.rotation.set(-Math.PI / 2, 0, Math.atan2(APT.d[1], APT.d[0]) * -1); pool.position.set(p[0], .12, p[1]); scene.add(pool); APT.pool = pool; }
   // airliners at the gates (noses to the terminal) and two on remote stands
   const liner = (a, b, nose) => {
-    const grp = new T.Group(), m = new T.Mesh(airlinerGeo, airPaint); m.castShadow = true; m.receiveShadow = true; grp.add(m); livery(grp, 0, 2.08, 3.7, 6, 15, 1.9);
+    const grp = new T.Group(), m = new T.Mesh(airlinerGeo, airPaint); m.castShadow = true; m.receiveShadow = true; grp.add(m); const gm = new T.Mesh(gearGeo, airPaint); gm.name = 'gear'; grp.add(gm); livery(grp, 0, 2.5, 6.85, 13.5, 11, 1.05);
     const p = APT.P(a, b); grp.position.set(p[0], .05, p[1]); grp.rotation.y = nose > 0 ? Math.atan2(APT.n[0], APT.n[1]) : Math.atan2(-APT.n[0], -APT.n[1]); scene.add(grp); LANDM.push(grp);
-    addColl([APT.P(a - 2.2, b - 20), APT.P(a + 2.2, b - 20), APT.P(a + 2.2, b + 20), APT.P(a - 2.2, b + 20)], 5, 'plane');
-    addColl([APT.P(a - 15, b - 1 * nose), APT.P(a + 15, b - 1 * nose), APT.P(a + 15, b - 5 * nose), APT.P(a - 15, b - 5 * nose)], 3, 'wing');
+    addColl([APT.P(a - 3.1, b - 32), APT.P(a + 3.1, b - 32), APT.P(a + 3.1, b + 32), APT.P(a - 3.1, b + 32)], 8, 'plane');
+    addColl([APT.P(a - 30, b + 6 * nose), APT.P(a + 30, b + 6 * nose), APT.P(a + 30, b - 12 * nose), APT.P(a - 30, b - 12 * nose)], 5, 'wing');
   };
   for (const a of APT_GATES) liner(a, 428, 1);
   { const sv = new GB(), ry = Math.atan2(APT.d[0], APT.d[1]), yl = L3('#e8b820'), gyc = L3('#8a9096'), wt = L3('#f0f0ec'), dkc = L3('#2a2c30');
@@ -14919,6 +15191,7 @@ function rzvWrite(v, mv, st) {
 }
 function rzvPark(px, pz) {
   const list = [];
+  for (const c of XPARK) { const d = Math.hypot(c[0] - px, c[1] - pz); if (d < (QHIGH ? 420 : 260)) list.push([d, c]); }
   for (const t of TILES.values()) if (t.park && t.st >= 3) for (const c of t.park) { const d = Math.hypot(c[0] - px, c[1] - pz); if (d < (QHIGH ? 420 : 260)) list.push([d, c]); }
   const key = list.length + ':' + Math.round(px / 60) + ':' + Math.round(pz / 60); if (key === PARK.key) return; PARK.key = key;
   list.sort((a, b) => a[0] - b[0]);
@@ -15150,7 +15423,11 @@ let msStream = 0, coastT = 0, coastD = 999;
 function coastDist() { if (time - coastT > .5) { coastT = time; const c = coastNear(cam.position.x, cam.position.z, 300); coastD = c ? c.d : 999; } return coastD; }
 function trainStep(dt) {
   const L = TRAIN.line, C = TRAIN.cum, tot = C[C.length - 1]; if (!L || tot < 50) { TRAIN.visible = false; return; }
-  TRAIN.s = (TRAIN.s + dt * 11) % tot;
+  if (TRAIN.stS === undefined) { TRAIN.stS = -1; TRAIN.dw = 0; if (CANTT) { let bd = 1e9; for (let i = 0; i + 1 < L.length / 2; i++) { const q = closestOnSeg(CANTT.x, CANTT.z, L[i * 2], L[i * 2 + 1], L[i * 2 + 2], L[i * 2 + 3]); if (q.d < bd) { bd = q.d; TRAIN.stS = C[i] + (C[i + 1] - C[i]) * q.t; } } if (bd > 60) TRAIN.stS = -1; } }
+  let v = 11;
+  if (TRAIN.stS >= 0) { const d = (TRAIN.stS + 62 - TRAIN.s + tot) % tot;   // stop with the coaches along the platform, wait, go on
+    if (TRAIN.dw > 0) { TRAIN.dw -= dt; v = TRAIN.dw > 0 ? 0 : 1; } else if (d < 1.2 && !TRAIN.gone) { TRAIN.dw = 22; TRAIN.gone = 1; v = 0; } else { if (d > 300) TRAIN.gone = 0; if (d < 220 && !TRAIN.gone) v = Math.max(.7, 11 * Math.sqrt(d / 220)); else if (TRAIN.gone && d > tot - 200) v = Math.max(1.2, 11 * Math.sqrt((tot - d) / 200)); } }
+  TRAIN.s = (TRAIN.s + dt * v) % tot;
   // only show it when near the player
   const at = s => { let lo = 0, hi = C.length - 1; while (hi - lo > 1) { const m = (lo + hi) >> 1; if (C[m] > s) hi = m; else lo = m; } const f = (s - C[lo]) / Math.max(.01, C[hi] - C[lo]); return [L[lo * 2] + (L[hi * 2] - L[lo * 2]) * f, L[lo * 2 + 1] + (L[hi * 2 + 1] - L[lo * 2 + 1]) * f]; };
   const p = at(TRAIN.s); TRAIN.visible = Math.hypot(p[0] - PL.x, p[1] - PL.z) < 700;

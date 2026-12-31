@@ -2,6 +2,7 @@ package com.mushtari.games;
 
 import android.app.Activity;
 import android.graphics.Color;
+import android.media.AudioManager;
 import android.os.Bundle;
 import android.view.View;
 import android.view.WindowManager;
@@ -9,7 +10,7 @@ import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 
-/** Mushtari Racer: the whole game (with three.js) is in assets/ and runs offline, full screen, portrait. */
+/** Mushtari Games: all the games (and three.js for Gola Daud) are in assets/ and run offline, full screen, portrait. */
 public class MainActivity extends Activity {
     private WebView web;
 
@@ -17,13 +18,14 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle state) {
         super.onCreate(state);
         getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+        setVolumeControlStream(AudioManager.STREAM_MUSIC); // the phone volume buttons change the game (media) volume, not the ringer
         web = new WebView(this);
         web.setBackgroundColor(Color.parseColor("#05070D"));
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);              // best score, quality, theme and sound switches are kept in localStorage
-        s.setMediaPlaybackRequiresUserGesture(false);
-        s.setUserAgentString(s.getUserAgentString() + " MushtariApp/1.0"); // the page hides its "Download APK" button inside the app
+        s.setMediaPlaybackRequiresUserGesture(false); // lets WebAudio start without waiting for a "real" gesture
+        s.setUserAgentString(s.getUserAgentString() + " MushtariApp/1.1"); // the page hides its "Download APK" button inside the app
         web.setWebViewClient(new WebViewClient());
         setContentView(web);
         hideBars();
