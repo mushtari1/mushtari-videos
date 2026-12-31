@@ -247,7 +247,7 @@ BIG = {
     ),
     'mushtari-fight': dict(
         title='Mushtari Jet Fighter', cfg=CFG_FLIGHT, three='three.min.js', packs=['kdata/t'],
-        subtitle=(r'(<h2>Mission chunein</h2>)', 'Choose a mission'),
+        subtitle=None,   # the mission heading itself is translated to English (i18n/mushtari-fight.json)
     ),
     'mushtari-karachi': dict(
         title='Mushtari Karachi', cfg=CFG_KARACHI, three='three.min.js', packs=['kdata/t', 'kdata/b'],

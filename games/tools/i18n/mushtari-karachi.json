@@ -556,7 +556,9 @@
   "seth",
   "zorawar",
   "rafiq",
-  "chacha"
+  "chacha",
+  "jeeta",
+  "toofan"
  ],
  "@keep": [
   "Zaiqa Biryani Ghar",
@@ -600,6 +602,15 @@
   "chor",
   "khatai",
   "dala",
-  "gaari"
- ]
+  "gaari",
+  "mc_jeeta",
+  "Jeeta",
+  "toofan",
+  "pahalwan",
+  "mc_pahalwan",
+  "mc_dala"
+ ],
+ "Keamari Bandargah": "Keamari Port",
+ "Kiryana Store": "Grocery Store",
+ "Computer: WASD/Arrows, Space, J, K, F, Shift, H": "Keyboard: WASD/Arrows, Space, J, K, F, Shift, H"
 }

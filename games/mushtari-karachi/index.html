@@ -307,6 +307,8 @@ body.fly .pad.fly{display:grid}.pad.fly{grid-template-columns:70px 70px;grid-tem
 })();
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<!-- v4.3: Mushtari Racer car module (our own 9 car designs; bodies modelled in Blender by our own script) -->
+<script src="cars.js"></script>
 <!-- postprocessing v6.25.0 (pmndrs, https://github.com/pmndrs/postprocessing), zlib licence; used for SMAA anti-aliasing on HIGH -->
 <script>/**
  * postprocessing v6.25.0 build Wed Mar 09 2022
@@ -11311,12 +11313,21 @@ const RZDIM = {   // [width, length, seat]
   suv_cross: [1.9, 4.7, [-.42, .66, -.08]], suv_large: [2.0, 5.02, [-.44, .76, .02]], pickup_dc: [1.92, 5.55, [-.44, .74, .38]], police_pickup: [1.92, 5.67, [-.44, .74, .38]],
   dala: [1.66, 3.48, [-.36, .74, .72]], rickshaw: [1.3, 2.68, [0, .64, .4]], minibus: [2.12, 7.02, [-.6, 1.08, 2.62]], motorbike: [.72, 1.61, [0, .8, -.2]]
 };
-const RZMAP = { sedan: ['sedan_compact'], taxi: ['hatch_800'], lsedan: ['sedan_fast'], hatch: ['hatch_tall'], hatch2: ['hatch_800'], suv: ['suv_cross', 'suv_cross', 'suv_large'],
+// v4.3: cars come from the Mushtari Racer module (cars.js + carbodies.js, names starting 'mc_'); the bike, rickshaw, wagon
+// and bus use the Racer's vehicles.js models near the camera (with this game's own far versions)
+const MCS = window.MushtariCars ? window.MushtariCars.specs : null;
+function mcDim(id) { const S = MCS[id], Lt = S.Ltot || S.L, lift = S.lift || 0, ey = S.beltF + .32 + lift; return [S.W, Lt, [-.37, Math.max(.42, ey - .76), Lt / 2 - S.zCowl - .8]]; }
+if (MCS) { for (const id in MCS) RZDIM['mc_' + id] = mcDim(id); RZDIM.mc_police = mcDim('pahalwan'); }
+RZDIM.minibus_long = [2.12, 9.97, [-.6, 1.08, 3.72]];
+const RZMAP = MCS ? { sedan: ['mc_sitara'], taxi: ['mc_chhotu'], lsedan: ['mc_raftaar'], hatch: ['mc_bulbul'], hatch2: ['mc_chhotu'], suv: ['mc_shaheen', 'mc_jeeta', 'mc_badshah'],
+  pickup: ['mc_pahalwan'], dala: ['mc_dala'], sports: ['mc_raftaar'], van: ['mc_jeeta'], rick: ['rickshaw'], mini: ['minibus'], busA: ['minibus_long'], busB: ['minibus_long'], bike: ['motorbike'], pbike: ['motorbike'], police: ['mc_police'] }
+  : { sedan: ['sedan_compact'], taxi: ['hatch_800'], lsedan: ['sedan_fast'], hatch: ['hatch_tall'], hatch2: ['hatch_800'], suv: ['suv_cross', 'suv_cross', 'suv_large'],
   pickup: ['pickup_dc'], dala: ['dala'], sports: ['sedan_fast'], van: ['hatch_tall'], rick: ['rickshaw'], mini: ['minibus'], bike: ['motorbike'], pbike: ['motorbike'], police: ['police_pickup'] };
 for (const t in RZMAP) { const d = RZDIM[RZMAP[t][RZMAP[t].length - 1]]; VT[t] = Object.assign({}, VT[t], { wid: d[0], len: d[1], seat: d[2].slice() }); }
 // names shown when you get in (generic, no brands)
-const VNAME = { police: 'POLICE', pbike: 'POLICE Bike', sedan: 'Sitara', taxi: 'Peeli Taxi', lsedan: 'Raftaar', hatch: 'Bulbul Hatch', hatch2: 'Chhotu', suv: 'Shaheen', pickup: 'Pahalwan', sports: 'Raftaar Sport', van: 'City Van', rick: 'Rickshaw', busA: 'Shan-e-Karachi', busB: 'Rangeela Bus', bike: 'Bike 70', mini: 'Minibus', dala: 'Dala', qing: 'Chingchi 6-Seater', truck: 'Pahalwan Truck', dcart: 'Gadha Gaari' };
-const vName = v => (v.gm === 'suv_large' ? 'Badshah' : VNAME[v.type]) || 'Gaari';
+const VNAME = { police: 'POLICE', pbike: 'POLICE', sedan: 'Sitara', taxi: 'Chhotu', lsedan: 'Raftaar', hatch: 'Bulbul', hatch2: 'Chhotu', suv: 'Shaheen', pickup: 'Pahalwan', sports: 'Raftaar', van: 'Jeeta', rick: 'Rickshaw', busA: 'Minibus', busB: 'Minibus', bike: 'Bike', mini: 'Minibus', dala: 'Dala', dcart: 'Gadha Gaari' };
+const MCNAME = { mc_sitara: 'Sitara', mc_raftaar: 'Raftaar', mc_badshah: 'Badshah', mc_shaheen: 'Shaheen', mc_pahalwan: 'Pahalwan', mc_chhotu: 'Chhotu', mc_bulbul: 'Bulbul', mc_dala: 'Dala', mc_jeeta: 'Jeeta', suv_large: 'Badshah' };
+const vName = v => (v.police ? 'POLICE' : MCNAME[v.gm] || VNAME[v.type]) || 'Gaari';
 const CARCOL = ['#f4f4f2', '#ecebe6', '#c9ccd0', '#a4a8ae', '#6e7378', '#1c1d20', '#0f1012', '#8e1c1c', '#f4f4f2', '#1d3f78', '#c9ccd0', '#cfc3a4', '#f4f4f2', '#5a1f2e', '#f4f4f2', '#d9dadc', '#a4a8ae', '#1c1d20', '#ecebe6', '#6e7378'];   // mostly white, silver, grey and black
 const SPORTCOL = ['#c8141a', '#e8b010', '#1c1d20', '#f4f4f2', '#1d4fb8', '#e05a10'];
 const RICKCOL = ['#2f9a4a', '#e8c020', '#2a6ad0', '#1f8a5a', '#d83a2a'];
@@ -11366,7 +11377,7 @@ function newVeh(type) {
     steer: 0, lean: 0, roll: 0, pitch: 0, dmg: 0, shake: 0, bx: 0, bz: 0, stopT: 0, blockT: 0, shiftT: 0, honkT: 0, e: -1, from: -1, d: 0, mode: 'edge', path: null, ps: 0, next: -1, commit: false, sleep: false, wob: Math.random() * 6 };
   wheelN += P.parts.wheels.length;
   const gms = RZMAP[type]; if (gms) { v.gm = gms[Math.floor(Math.random() * gms.length)]; if (v.gm !== gms[gms.length - 1]) v.gseat = RZDIM[v.gm][2]; }
-  const col = type === 'rick' ? pick(RICKCOL) : type === 'bike' ? pick(BIKECOL) : type.startsWith('bus') ? '#ffffff' : type === 'taxi' ? '#e8b818' : type === 'sports' ? pick(SPORTCOL) : type === 'mini' ? pick(MINICOL) : type === 'dala' ? pick(DALACOL) : pick(CARCOL);
+  const col = type === 'rick' ? pick(RICKCOL) : type === 'bike' ? pick(BIKECOL) : type.startsWith('bus') ? (RZMAP.busA ? pick(['#f6c21a', '#e8e2cc', '#2f7ad0', '#d8402a', '#f2f2ee']) : '#ffffff') : type === 'taxi' ? '#e8b818' : type === 'sports' ? pick(SPORTCOL) : type === 'mini' ? pick(MINICOL) : type === 'dala' ? pick(DALACOL) : pick(CARCOL);
   v.colL = new T.Color(col).convertSRGBToLinear(); v.mesh.setColorAt(v.idx, v.colL);
   v.shirt = pick(SHIRTS); v.skin = pick(SKINS); v.look = driverLook(type);
   v.shirtL = new T.Color(v.shirt).convertSRGBToLinear(); v.skinL = new T.Color(v.skin).convertSRGBToLinear(); drvBody.setColorAt(v.id, v.shirtL); drvHead.setColorAt(v.id, v.skinL);
@@ -15456,8 +15467,9 @@ async function rzEnvLoad() {
 }
 
 /* ---------- glTF traffic: one set of instanced meshes per model, LOD0 near the camera, LOD1 (one draw call) further away ---------- */
-const RZV = { on: false, M: {}, U: { pDay: { value: 1 }, rzHead: { value: 0 }, rzTail: { value: 0 }, rzSirR: { value: 0 }, rzSirB: { value: 0 } }, lod0: 38, far: 330, park: [], cf: new T.Vector3() };
-const RZPARK = { hatch2: ['hatch_800'], hatch: ['hatch_tall'], sedan: ['sedan_compact'], suv: ['suv_cross', 'suv_large'] };
+const RZV = { on: false, M: {}, U: { pDay: { value: 1 }, rzHead: { value: 0 }, rzTail: { value: 0 }, rzSirR: { value: 0 }, rzSirB: { value: 0 } }, lod0: 38, far: 330, far2: 95, d2: 0, park: [], cf: new T.Vector3() };
+const RZPARK = MCS ? { hatch2: ['mc_chhotu', 'mc_bulbul'], hatch: ['mc_bulbul', 'mc_sitara'], sedan: ['mc_sitara', 'mc_raftaar'], suv: ['mc_shaheen', 'mc_jeeta', 'mc_badshah', 'mc_pahalwan'] }
+  : { hatch2: ['hatch_800'], hatch: ['hatch_tall'], sedan: ['sedan_compact'], suv: ['suv_cross', 'suv_large'] };
 const RZEK = { HeadLight: 1, TailLight: 2, SirenRed: 3, SirenBlue: 4 };
 // one shader for every textured / plain vehicle part: per-vertex flags say paint (instance colour), textured (atlas), roughness, metalness, lamp kind
 function rzVehMat(src, em, ic) {   // ic: used with per-instance colour (r128 keeps one program per material)
@@ -15536,16 +15548,19 @@ function rzvBuild(name, gltf, cap) {
   const root = gltf.scene; root.updateMatrixWorld(true);
   const wheelOf = o => { for (let p = o; p && p !== root; p = p.parent) if (/^(L1_)?wheel_/.test(p.name)) return p; return null; };
   let src = null, em = null, art = null, glassM = null;
-  root.traverse(o => { if (!o.isMesh) return; const mn = o.material.name; if (mn === 'Trim' && !src) src = o.material; if (mn === 'HeadLight' && !em) em = o.material.emissiveMap; if (mn === 'Art') art = o.material; if (mn === 'Glass') glassM = o.material; });
-  const vmat = rzVehMat(src || {}, em, false), vmatC = rzVehMat(src || {}, em, true);
+  const l0n = root.getObjectByName('LOD0') || root, l1n = root.getObjectByName('LOD1');
+  l0n.traverse(o => { if (!o.isMesh) return; const mn = o.material.name; if (mn === 'Trim' && !src) src = o.material; if (mn === 'HeadLight' && !em) em = o.material.emissiveMap; if (mn === 'Art') art = o.material; if (mn === 'Glass') glassM = o.material; });
+  let src1 = null, em1 = null; if (l1n) l1n.traverse(o => { if (!o.isMesh) return; const mn = o.material.name; if (mn === 'Trim' && !src1) src1 = o.material; if (mn === 'HeadLight' && !em1) em1 = o.material.emissiveMap; });
+  const vmat = rzVehMat(src || {}, em, false), vmatC = rzVehMat(src1 || src || {}, em1 || em, true), racer = !!l0n.userData.racer;
   const lin = c => [c.r, c.g, c.b];
   const L = [[], []], body0 = { paint: [], lit: [], glass: [], art: [] }, wheels = []; let wgeo = null, wmat4 = null;
   for (const lod of [0, 1]) {
     const node = root.getObjectByName('LOD' + lod); if (!node) continue;
     node.traverse(o => {
       if (!o.isMesh) return; const mn = o.material.name; if (mn === 'Lens' || mn === 'Shadow') return;
-      const w = wheelOf(o), g = o.geometry, k = mn === 'Paint' ? [1, 0, .32, .42] : mn === 'Glass' ? [0, 0, .06, 0] : mn === 'Art' ? [0, lod ? 0 : 1, .4, .1] : [0, 1, 1, 1];
-      const c = mn === 'Paint' ? [1, 1, 1] : mn === 'Glass' ? lin(o.material.color) : mn === 'Art' && lod ? [.75, .62, .42] : [1, 1, 1];
+      const plain = racer && !lod && !o.material.map && mn !== 'Paint' && mn !== 'Glass';   // Racer parts with a plain colour (chrome, amber lamps)
+      const w = wheelOf(o), g = o.geometry, k = plain ? [0, 0, o.material.roughness, o.material.metalness] : mn === 'Paint' ? [1, 0, .32, .42] : mn === 'Glass' ? [0, 0, .06, 0] : mn === 'Art' ? [0, lod ? 0 : 1, .4, .1] : [0, 1, 1, 1];
+      const c = plain ? lin(o.material.color) : mn === 'Paint' ? [1, 1, 1] : mn === 'Glass' ? lin(o.material.color) : mn === 'Art' && lod ? [.75, .62, .42] : [1, 1, 1];
       const e = RZEK[mn] || 0;
       if (lod === 1) { L[1].push({ g, m: rzPart(o, root), c, k, e }); return; }
       if (w) {   // wheel: keep one geometry (left side); every wheel node becomes an instance
@@ -15590,9 +15605,10 @@ function rzShadow(M, mv) {
   if (!M.shS || RZSH.n >= 420) return;
   RZSH.s4.makeScale(M.shS[0], 1, M.shS[1]).setPosition(M.shS[2], .035, M.shS[3]); RZSH.m4.multiplyMatrices(mv, RZSH.s4); RZSH.im.setMatrixAt(RZSH.n++, RZSH.m4);
 }
-function rzvBegin() { for (const k in RZV.M) { const M = RZV.M[k]; M.n0 = M.n1 = M.nw = 0; } RZSH.n = 0; cam.getWorldDirection(RZV.cf); }
+function rzvBegin() { for (const k in RZV.M) { const M = RZV.M[k]; M.n0 = M.n1 = M.n2 = M.nw = 0; } RZSH.n = 0; cam.getWorldDirection(RZV.cf); if (MCV.W) MCV.W.reset(); }
 function rzvPut(M, mv, col, spin, st, near, lights) {
   rzShadow(M, mv);
+  if (M.mc) return mcPut(M, mv, col, spin, st, near, lights);
   if (near && M.paint && M.n0 < M.cap) {
     const i = M.n0++;
     M.paint.setMatrixAt(i, mv); M.paint.setColorAt(i, col);
@@ -15610,7 +15626,7 @@ function rzvWrite(v, mv, st) {
   const dx = v.x - cam.position.x, dz = v.z - cam.position.z, d2 = dx * dx + dz * dz;
   v.rzSkip = d2 > 900 && dx * RZV.cf.x + dz * RZV.cf.z < -14 && !v.player;   // well behind the camera: not drawn (no driver either)
   if (v.rzSkip) return;
-  const lr = RZV.lod0; rzvPut(M, mv, v.colL, v.spin, st, d2 < lr * lr || v.player, v.driver || v.player || v.chase ? 1 : 0);
+  const lr = RZV.lod0; RZV.d2 = v.player ? 0 : d2; rzvPut(M, mv, v.colL, v.spin, st, d2 < lr * lr || v.player, v.driver || v.player || v.chase ? 1 : 0);
 }
 function rzvPark(px, pz) {
   const list = [];
@@ -15634,38 +15650,231 @@ function rzvEnd() {
   for (const p of RZV.park) {
     const M = RZV.M[p.gm]; if (!M) continue; const dx = p.x - cam.position.x, dz = p.z - cam.position.z, d2 = dx * dx + dz * dz;
     if (d2 > 900 && dx * RZV.cf.x + dz * RZV.cf.z < -14) continue;
-    rzvPut(M, p.m, p.col, 0, 0, d2 < lr2, 0);
+    RZV.d2 = d2; rzvPut(M, p.m, p.col, 0, 0, d2 < lr2, 0);
   }
-  RZSH.im.count = RZSH.n; RZSH.im.visible = RZSH.n > 0; RZSH.im.instanceMatrix.needsUpdate = true;
+  RZSH.im.count = RZSH.n; RZSH.im.visible = RZSH.n > 0; RZSH.im.instanceMatrix.needsUpdate = true; mcWheelsEnd();
   for (const k in RZV.M) {
     const M = RZV.M[k];
-    for (const [im, n] of [[M.paint, M.n0], [M.lit, M.n0], [M.glass, M.n0], [M.art, M.n0], [M.wheel, M.nw], [M.lod1, M.n1]]) {
+    for (const [im, n] of [[M.paint, M.n0], [M.lit, M.n0], [M.glass, M.n0], [M.art, M.n0], [M.wheel, M.nw], [M.lod1, M.n1], [M.lod2, M.n2]]) {
       if (!im) continue; im.count = n; im.visible = n > 0; if (!n) continue;
       im.instanceMatrix.needsUpdate = true; if (im.instanceColor) im.instanceColor.needsUpdate = true; if (im.geometry.attributes.rzL && im !== M.wheel && im !== M.glass && im !== M.art) im.geometry.attributes.rzL.needsUpdate = true;
     }
   }
 }
+/* ---------- v4.3: Mushtari Racer cars (cars.js + carbodies.js) as instanced traffic, parked cars and the player's car ----------
+   Near the camera: the Blender body (paint, lit trim, glass) + the Racer's instanced wheels; further away: the Racer's simple
+   procedural body (one draw call per design, wheels baked in). The car atlases are painted in a key colour (magenta) and the
+   shader swaps it for each car's own colour, so one material serves every colour. */
+const MCK = '#ff00ff', MCV = { W: null, cm: {} };
+const _mcm = new T.Matrix4();
+function mcSub(g, ranges) {   // the triangles of some index ranges as a compact geometry (same attributes)
+  const I = g.index.array, nv = g.attributes.position.count, map = new Int32Array(nv).fill(-1); let n = 0, ni = 0;
+  for (const r of ranges) ni += r[1];
+  const idx = new Uint32Array(ni); let o = 0;
+  for (const [s0, c] of ranges) for (let i = s0; i < s0 + c; i++) { const v = I[i]; if (map[v] < 0) map[v] = n++; idx[o++] = map[v]; }
+  const out = new T.BufferGeometry();
+  for (const k in g.attributes) { const a = g.attributes[k], sz = a.itemSize, src = a.array, arr = new src.constructor(n * sz);
+    for (let v = 0; v < nv; v++) { const m = map[v]; if (m >= 0) for (let j = 0; j < sz; j++) arr[m * sz + j] = src[v * sz + j]; }
+    out.setAttribute(k, new T.BufferAttribute(arr, sz, a.normalized)); }
+  out.setIndex(new T.BufferAttribute(n > 65535 ? idx : new Uint16Array(idx), 1)); out.computeBoundingSphere(); return out;
+}
+function mcBodyMat(src, low) {   // car atlas with the key colour -> instance colour; lights by uniform x per-car flag; road dust low down
+  const P = low ? T.MeshStandardMaterial : T.MeshPhysicalMaterial;
+  const m = new P({ map: src.map, roughnessMap: src.roughnessMap, metalnessMap: src.metalnessMap, emissiveMap: src.emissiveMap, emissive: new T.Color(1, 1, 1), roughness: 1, metalness: 1, vertexColors: true, envMapIntensity: low ? 1.05 : 1.25 });
+  if (!low) { m.clearcoat = 1; m.clearcoatRoughness = .03; m.clearcoatMap = src.roughnessMap; }
+  m.onBeforeCompile = sh => {
+    Object.assign(sh.uniforms, { pDay: RZV.U.pDay, rzHead: RZV.U.rzHead, rzTail: RZV.U.rzTail });
+    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nattribute float rzL; varying float vMcL; varying vec3 vMcP; varying float vRzH; varying float vAo;')
+      .replace('#include <color_vertex>', '#include <color_vertex>\nvMcP = vec3(1.);\n#ifdef USE_INSTANCING_COLOR\nvMcP = instanceColor; vColor = color;\n#endif\nvMcL = rzL; vRzH = position.y; vAo = color.r;');
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nuniform float pDay, rzHead, rzTail; varying float vMcL; varying vec3 vMcP; varying float vRzH; varying float vAo;')
+      .replace('#include <map_fragment>', `float mcPm = 0.;
+#ifdef USE_MAP
+ { vec4 tx = mapTexelToLinear(texture2D(map, vUv)); float mk = min(tx.r, tx.b); mcPm = smoothstep(.04, .2, mk - tx.g);
+   diffuseColor.rgb *= mix(tx.rgb, vMcP * mk + tx.g, mcPm);
+   diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.42, .37, .3), (1. - smoothstep(.12, .5, vRzH)) * .26 * mcPm); }
+#endif`)
+      .replace('#include <emissivemap_fragment>', `#ifdef USE_EMISSIVEMAP
+ { vec3 em = emissiveMapTexelToLinear(texture2D(emissiveMap, vUv)).rgb; float wt = smoothstep(.15, .5, min(em.g, em.b));
+   totalEmissiveRadiance *= em * vMcL * mix(rzTail + .25 * pDay, .12 * pDay + rzHead * 1.2, wt); }
+#endif`)
+      .replace('#include <aomap_fragment>', `#include <aomap_fragment>
+  reflectedLight.indirectSpecular *= mix(1., vAo * vAo, .8);
+  { vec3 Vv = normalize(vViewPosition), Rv = reflect(-Vv, normal), Rw = (vec4(Rv, 0.) * viewMatrix).xyz;
+    float hz = smoothstep(-.02, .05, Rw.y), line = exp(-abs(Rw.y - .015) * 60.);
+    vec3 e2 = mix(vec3(.05, .05, .055), vec3(.62, .7, .8) * (.75 + .35 * Rw.y), hz) + vec3(.5) * line;
+    float F = .04 + .96 * pow(1. - clamp(dot(normal, Vv), 0., 1.), 5.);
+    reflectedLight.indirectSpecular += e2 * F * pDay * vAo * vAo * mcPm * ${low ? '.7' : '1.0'}; }`);
+  };
+  m.customProgramCacheKey = () => 'mcBody' + (low ? 'L' : 'H');
+  return hazeMat(m);
+}
+function mcLitMat(plateTex) {   // trim, chrome, interior, plates and tail lamps of one design (per-vertex colour, roughness, metalness, lamp kind)
+  const m = new T.MeshStandardMaterial({ map: plateTex || null, vertexColors: true, roughness: 1, metalness: 1, envMapIntensity: 1.1 });
+  m.onBeforeCompile = sh => {
+    Object.assign(sh.uniforms, RZV.U);
+    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nattribute vec4 rzK; attribute float rzE; attribute float rzL; varying vec4 vRzK; varying float vRzE;')
+      .replace('#include <color_vertex>', '#include <color_vertex>\nvRzK = rzK; vRzE = rzE * rzL;');
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec4 vRzK; varying float vRzE; uniform float rzHead, rzTail, rzSirR, rzSirB, pDay;')
+      .replace('#include <map_fragment>', '#ifdef USE_MAP\n diffuseColor *= mix(vec4(1.), mapTexelToLinear(texture2D(map, vUv)), vRzK.y);\n#endif')
+      .replace('#include <roughnessmap_fragment>', 'float roughnessFactor = vRzK.z;').replace('#include <metalnessmap_fragment>', 'float metalnessFactor = vRzK.w;')
+      .replace('#include <emissivemap_fragment>', '{ float ek = vRzE < .5 ? 0. : vRzE < 1.5 ? rzHead : vRzE < 2.5 ? rzTail + .15 * pDay : vRzE < 3.5 ? rzSirR : rzSirB; totalEmissiveRadiance = vColor.rgb * ek * 2.; }');
+  };
+  m.customProgramCacheKey = () => 'mcLit';
+  return hazeMat(m);
+}
+let MCGLASS = null;
+function mcGlassMat() {
+  if (MCGLASS) return MCGLASS;
+  const gm = new T.MeshStandardMaterial({ color: new T.Color(.012, .014, .018), roughness: .015, metalness: .05, transparent: true, opacity: .8, depthWrite: false, envMapIntensity: 2.4 });
+  gm.onBeforeCompile = sh => { sh.uniforms.pDay = RZV.U.pDay; sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nuniform float pDay;').replace('#include <aomap_fragment>', `#include <aomap_fragment>
+    { vec3 Vv = normalize(vViewPosition), Rv = reflect(-Vv, normal), Rw = (vec4(Rv, 0.) * viewMatrix).xyz; float hz = smoothstep(-.03, .08, Rw.y);
+      vec3 e2 = mix(vec3(.04), vec3(.6, .68, .78) * (.7 + .4 * Rw.y), hz); float F = .06 + .94 * pow(1. - clamp(dot(normal, Vv), 0., 1.), 4.);
+      reflectedLight.indirectSpecular += e2 * F * pDay * 1.3; }`); };
+  gm.customProgramCacheKey = () => 'mcGlass';
+  return (MCGLASS = hazeMat(gm));
+}
+// one Racer design -> the same model record the glTF traffic uses (paint / lit / glass near, lod1 far), plus the wheel data
+function mcBuild(name, cap) {
+  const MC = window.MushtariCars, pol = name === 'mc_police', id = pol ? 'pahalwan' : name.slice(3);
+  const dH = MC.design(id, MCK, 'high'), dL = MC.design(id, MCK, 'low'), lift = dH.lift || 0;
+  const M = { name, cap, n0: 0, n1: 0, nw: 0, wheels: [], mc: true, d: dH };
+  M.cm = { wheels: dH.wheels, wr: dH.wr, ww: dH.ww, tk: dH.tk, rim: pol ? 'steel' : dH.rim, calCol: dH.calCol };
+  M.shS = [dH.S.W + .25, dH.L + .35, 0, 0];
+  const lin3 = c => [c.r, c.g, c.b], up = new T.Matrix4().makeTranslation(0, lift, 0);
+  const lit = [], glassR = [], bodyR = [];
+  if (dH.mats) {   // the Blender body: split its material groups into paint (atlas), lit (plain parts) and glass
+    const g = dH.geo, lp = [];
+    for (const gr of g.groups) {
+      const mt = dH.mats[gr.materialIndex];
+      if (mt === dH.bodyMat || (!mt.transparent && mt.map)) bodyR.push([gr.start, gr.count]);
+      else if (mt.transparent) { if (mt.opacity > .3) glassR.push([gr.start, gr.count]); }
+      else lp.push([[gr.start, gr.count], mt]);
+    }
+    for (const [r, mt] of lp) lit.push({ g: mcSub(g, [r]), m: up, c: lin3(mt.color), k: [0, 0, mt.roughness, mt.metalness], e: 0 });
+  }
+  // number plates (our own texts) and the brake-lamp strips
+  const mk = MC.make(id, { paint: MCK, quality: 'high' }), inner = mk.body.children[0], plateM = inner.children[1] && inner.children[1].material;
+  if (dH.plateGeo) lit.push({ g: dH.plateGeo, m: up, c: [1, 1, 1], k: [0, 1, .45, 0], e: 0 });
+  if (dH.tailGeo) lit.push({ g: dH.tailGeo, m: up, c: [.7, .02, .015], k: [0, 0, .3, 0], e: 2 });
+  if (pol) {   // light bar on the cab roof (red / blue flash) for the police Pahalwan
+    const ry = dH.S.roofH + lift + .02, z = -(dH.S.zRoofF + dH.S.zRoofR) / 2 + dH.L / 2;
+    const bx = (w, h, d, x, y, zz) => new T.BoxGeometry(w, h, d).translate(x, y, zz);
+    lit.push({ g: bx(1.2, .1, .3, 0, ry + .05, -z), m: new T.Matrix4(), c: [.02, .02, .025], k: [0, 0, .4, .3], e: 0 });
+    lit.push({ g: bx(.5, .11, .24, -.33, ry + .15, -z), m: new T.Matrix4(), c: [.9, .05, .04], k: [0, 0, .2, 0], e: 3 });
+    lit.push({ g: bx(.5, .11, .24, .33, ry + .15, -z), m: new T.Matrix4(), c: [.05, .2, 1], k: [0, 0, .2, 0], e: 4 });
+  }
+  const matH = mcBodyMat(dH.mat, false), matL = mcBodyMat(dH.mat, true);
+  M.matH = matH; M.matL = matL;
+  if (bodyR.length) { const bg = mcSub(dH.geo, bodyR); bg.translate(0, lift, 0); M.paint = rzInst(bg, QLVL === 'LOW' ? matL : matH, cap, true, true); }
+  else { const bg = dH.geo.clone(); if (!bg.attributes.color) bg.setAttribute('color', new T.BufferAttribute(new Float32Array(bg.attributes.position.count * 3).fill(1), 3)); bg.translate(0, lift, 0); M.paint = rzInst(bg, QLVL === 'LOW' ? matL : matH, cap, true, true); }
+  if (lit.length) M.lit = rzInst(rzMerge(lit), mcLitMat(plateM && plateM.map), cap, false, true);
+  if (glassR.length) { const gg = mcSub(dH.geo, glassR); gg.translate(0, lift, 0); M.glass = rzInst(gg, mcGlassMat(), cap, false, false); M.glass.castShadow = false; M.glass.renderOrder = 2; }
+  // far version: the procedural body with simple dark wheels baked in (black swatch of the atlas), one draw call
+  { const g0 = dL.geo.index ? dL.geo.toNonIndexed() : dL.geo.clone(); const parts = [g0];
+    const wl = dL.wheels;
+    for (const w of wl) { const c = new T.CylinderGeometry(dL.wr, dL.wr, dL.ww, 10, 1).rotateZ(Math.PI / 2).translate(w.x, dL.wr - (dL.lift || 0), w.z).toNonIndexed(); const uv = c.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, 48 / 1024, 1 - 496 / 512); parts.push(c); }
+    let n = 0; for (const p of parts) n += p.attributes.position.count;
+    const P = new Float32Array(n * 3), N = new Float32Array(n * 3), U = new Float32Array(n * 2), C = new Float32Array(n * 3).fill(1); let o = 0;
+    for (const p of parts) { const k = p.attributes.position.count; P.set(p.attributes.position.array, o * 3); N.set(p.attributes.normal.array, o * 3); if (p.attributes.uv) U.set(p.attributes.uv.array, o * 2); o += k; }
+    for (let i = 1; i < n * 3; i += 3) P[i] += dL.lift || 0;
+    const fg = new T.BufferGeometry(); fg.setAttribute('position', new T.BufferAttribute(P, 3)); fg.setAttribute('normal', new T.BufferAttribute(N, 3)); fg.setAttribute('uv', new T.BufferAttribute(U, 2)); fg.setAttribute('color', new T.BufferAttribute(C, 3)); fg.computeBoundingSphere();
+    M.lod1 = rzInst(fg, mcBodyMat(dL.mat, true), cap, true, true); }
+  M.lod2 = rzInst(mcImpGeo(dH), mcImpMat(), cap, true, false); M.lod2.castShadow = false;
+  return M;
+}
+// far impostor (beyond RZV.far2): a few boxes in the car's own proportions (paint = instance colour, dark glass and tyres)
+let MCIMP = null;
+function mcImpMat() { return MCIMP || (MCIMP = hazeMat(new T.MeshStandardMaterial({ vertexColors: true, roughness: .4, metalness: .35, envMapIntensity: 1.2 }))); }
+function mcImpGeo(d) {
+  const S = d.S, L = d.L, W = S.W, off = L / 2, lift = d.lift || 0, cl = (S.cl || .18) + lift, belt = (S.beltF || .9) + lift, roof = S.roofH + lift, gl = [.06, .07, .08], dk = [.03, .03, .03];
+  const parts = [], bx = (w, h, dd, x, y, z, c) => parts.push([new T.BoxGeometry(w, h, dd).translate(x, y, z), c]);
+  bx(W - .04, belt - cl, L - .1, 0, (cl + belt) / 2, 0, [1, 1, 1]);
+  const z0 = (S.zCowl || L * .3) - off, z1 = (S.rear === 'cab' || S.rear === 'bed' || S.deckBed ? (S.zRoofR || L * .6) + .1 : (S.zDeck || S.zRoofR || L * .75)) - off;
+  bx((S.roofW || W * .42) * 2, roof - belt, Math.max(.6, z1 - z0), 0, (belt + roof) / 2, (z0 + z1) / 2, gl);
+  bx((S.roofW || W * .42) * 2 - .08, .05, Math.max(.5, (S.zRoofR || L * .6) - (S.zRoofF || L * .4)), 0, roof + .01, ((S.zRoofF || L * .4) + (S.zRoofR || L * .6)) / 2 - off, [1, 1, 1]);
+  for (const w of d.wheels) bx(d.ww, d.wr * 2, d.wr * 2, w.x, d.wr, w.z, dk);
+  let n = 0; const gs = parts.map(([g, c]) => { const q = g.toNonIndexed(); n += q.attributes.position.count; return [q, c]; });
+  const P = new Float32Array(n * 3), N = new Float32Array(n * 3), C = new Float32Array(n * 3); let o = 0;
+  for (const [g, c] of gs) { const k = g.attributes.position.count; P.set(g.attributes.position.array, o * 3); N.set(g.attributes.normal.array, o * 3); for (let i = 0; i < k; i++) C.set(c, (o + i) * 3); o += k; }
+  const g = new T.BufferGeometry(); g.setAttribute('position', new T.BufferAttribute(P, 3)); g.setAttribute('normal', new T.BufferAttribute(N, 3)); g.setAttribute('color', new T.BufferAttribute(C, 3)); g.computeBoundingSphere(); return g;
+}
+function mcPut(M, mv, col, spin, st, near, lights) {
+  _mcm.multiplyMatrices(mv, _rzRy);   // Racer cars face -z; this game's vehicles face +z
+  if (near && M.n0 < M.cap) {
+    const i = M.n0++;
+    M.paint.setMatrixAt(i, _mcm); M.paint.setColorAt(i, col); M.paint.geometry.attributes.rzL.array[i] = lights;
+    if (M.lit) { M.lit.setMatrixAt(i, _mcm); M.lit.geometry.attributes.rzL.array[i] = lights; }
+    if (M.glass) M.glass.setMatrixAt(i, _mcm);
+    if (MCV.W) MCV.W.add(M.cm, _mcm, spin / M.cm.wr, st);
+  } else if (M.lod2 && RZV.d2 > RZV.far2 * RZV.far2) { if (M.n2 < M.cap) { const j = M.n2++; M.lod2.setMatrixAt(j, _mcm); M.lod2.setColorAt(j, col); } }
+  else if (M.n1 < M.cap) { const j = M.n1++; M.lod1.setMatrixAt(j, _mcm); M.lod1.setColorAt(j, col); M.lod1.geometry.attributes.rzL.array[j] = lights; }
+}
+function mcWheelsEnd() { const W = MCV.W; if (!W) return; W.flush(); for (const k in W.im) W.im[k].visible = W.im[k].count > 0; }
+// Racer vehicles.js models near the camera: bike (Toofan), rickshaw, wagon (minibus) and the long bus; this game's own far versions stay
+const RZRACER = { rickshaw: 'rickshaw', minibus: 'minibus', motorbike: 'toofan', minibus_long: 'minibus' };
+function rzStretch(root, K) {   // the long bus: the minibus body stretched along its length, wheels moved, wheel meshes unchanged
+  root.updateMatrixWorld(true);
+  root.traverse(o => { if (/^(L1_)?wheel_/.test(o.name)) o.position.z *= K; });
+  root.traverse(o => { if (!o.isMesh) return; for (let a = o; a; a = a.parent) if (/^(L1_)?wheel_/.test(a.name)) return; o.geometry = o.geometry.clone(); o.geometry.scale(1, 1, K); });
+}
+async function rzRacerSwap(n, g, loader) {
+  const src = window.MushtariVehicles && window.MushtariVehicles[RZRACER[n]]; if (!src || !g) return g;
+  const bin = atob(src), buf = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) buf[i] = bin.charCodeAt(i);
+  const rg = await new Promise(res => loader.parse(buf.buffer, '', x => res(x), e => { console.warn('racer vehicle', n, e); res(null); }));
+  const l0 = rg && rg.scene.getObjectByName('LOD0'), old = g.scene.getObjectByName('LOD0'); if (!l0 || !old) return g;
+  const drop = []; rg.scene.traverse(o => { if (/^(rider|driver)/.test(o.name)) drop.push(o); }); drop.forEach(o => o.parent && o.parent.remove(o));   // this game seats its own riders
+  l0.position.copy(old.position); l0.quaternion.copy(old.quaternion); l0.scale.copy(old.scale); l0.userData.racer = true;
+  const par = old.parent; par.remove(old); par.add(l0);
+  return g;
+}
+function jsLoad(src) { return new Promise(res => { const s = document.createElement('script'); s.src = src; s.onload = () => { s.remove(); res(true); }; s.onerror = () => { s.remove(); console.warn('missing:', src); res(false); }; document.head.appendChild(s); }); }
 async function rzVehicles() {
   const names = [...new Set(VEH.map(v => v.gm).filter(Boolean).concat(...Object.values(RZPARK)))];
-  const loader = new T.GLTFLoader(), gl = {};
+  if (!T.GLTFLoader) await jsLoad('vendor/GLTFLoader.js');   // normally inlined above
+  const mcs = names.filter(n => /^mc_/.test(n));
+  if (mcs.length) { await jsLoad('carbodies.js'); window.MushtariCars.config({ quality: 'high', maxAniso: MAXANI }); }
+  if (names.some(n => RZRACER[n])) await jsLoad('vehicles.js');
+  const loader = new T.GLTFLoader(), gl = {}, bufs = {};
   for (const n of names) {
-    if (!(await rzScript('v_' + n))) continue;
-    const u = rzTake('vehicles/' + n + '.glb'); if (!u) continue;
-    const bin = atob(u.slice(u.indexOf(',') + 1)), buf = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) buf[i] = bin.charCodeAt(i);
-    gl[n] = await new Promise(res => loader.parse(buf.buffer, '', g => res(g), e => { console.warn('vehicle model', n, e); res(null); }));
+    if (/^mc_/.test(n)) continue;
+    const fn = n === 'minibus_long' ? 'minibus' : n;
+    if (!bufs[fn]) {
+      if (!(await rzScript('v_' + fn))) continue;
+      const u = rzTake('vehicles/' + fn + '.glb'); if (!u) continue;
+      const bin = atob(u.slice(u.indexOf(',') + 1)), buf = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) buf[i] = bin.charCodeAt(i); bufs[fn] = buf;
+    }
+    gl[n] = await new Promise(res => loader.parse(bufs[fn].buffer.slice(0), '', g => res(g), e => { console.warn('vehicle model', n, e); res(null); }));
+    if (RZRACER[n]) try { gl[n] = await rzRacerSwap(n, gl[n], loader); } catch (e) { console.warn('racer swap', n, e); }
+    if (n === 'minibus_long' && gl[n]) rzStretch(gl[n].scene, 1.42);
   }
+  if (window.MushtariVehicles) delete window.MushtariVehicles;
+  const capOf = n => { let cap = VEH.filter(v => v.gm === n).length; for (const t in RZPARK) if (RZPARK[t].includes(n)) cap += PARK.cap; return Math.max(4, cap); };
   for (const n of names) {
+    if (/^mc_/.test(n)) { if (window.MushtariCars) try { RZV.M[n] = mcBuild(n, capOf(n)); } catch (e) { console.warn('car', n, e); } continue; }
     if (!gl[n]) continue;
-    let cap = VEH.filter(v => v.gm === n).length; for (const t in RZPARK) if (RZPARK[t].includes(n)) cap += PARK.cap;
-    RZV.M[n] = rzvBuild(n, gl[n], Math.max(4, cap));
+    RZV.M[n] = rzvBuild(n, gl[n], capOf(n));
+  }
+  if (mcs.length && window.MushtariCars) {   // shared instanced wheels (tyres, rims, discs, calipers) for every near car
+    MCV.W = window.MushtariCars.wheels(scene, 420); const seen = new Set();
+    for (const k in MCV.W.im) { const im = MCV.W.im[k]; im.castShadow = QHIGH; im.visible = false; if (!seen.has(im.material)) { seen.add(im.material); hazeMat(im.material); } }
+    if (window.MushtariCarBodies) delete window.MushtariCarBodies;   // decoded; free the base64 text
   }
   // vehicles whose model did not load keep the procedural body
   for (const v of VEH) if (v.gm && !RZV.M[v.gm]) v.gm = null;
   for (const u of POL.units) if (u.v.gm === 'police_pickup') u.g.children.forEach(c => { if (c.isSprite) c.position.y = 2.42; else c.visible = false; });
+  for (const u of POL.units) if (u.v.gm === 'mc_police') {   // the Racer police Pahalwan has its own lit bar: keep the POLICE boards and glows, moved onto its body
+    const d = RZV.M.mc_police.d, S = d.S, lift = d.lift || 0, ry = S.roofH + lift, zb = -(-(S.zRoofF + S.zRoofR) / 2 + d.L / 2);
+    u.g.children.forEach((c, i) => {
+      if (c.isSprite) c.position.set(c.position.x, ry + .26, zb);
+      else if (i < 3) c.visible = false;
+      else if (Math.abs(c.position.x) > .1) { c.position.x = Math.sign(c.position.x) * (S.W / 2 + .03); c.position.y = (S.cl + S.beltF) / 2 + lift; c.position.z = -.4; }
+      else c.position.set(0, d.hood[1] + .02, -d.hood[2]);
+    });
+  }
   rzLod(); PARK.key = ''; PARK.t = 0; RZV.on = true;
   for (const k in VMESH) { VMESH[k].m.count = VMESH[k].m2.count = 0; }
 }
-function rzLod() { RZV.lod0 = QLVL === 'LOW' ? 16 : QLVL === 'HIGH' ? 55 : 38; for (const k in RZV.M) { const M = RZV.M[k]; if (M.paint) M.paint.material = QLVL === 'LOW' ? RZPAINT.L : RZPAINT.H; } }
+function rzLod() { RZV.lod0 = QLVL === 'LOW' ? 16 : QLVL === 'HIGH' ? 55 : 38; RZV.far2 = QLVL === 'LOW' ? 60 : QLVL === 'HIGH' ? 130 : 95; for (const k in RZV.M) { const M = RZV.M[k]; if (M.paint) M.paint.material = M.mc ? (QLVL === 'LOW' ? M.matL : M.matH) : QLVL === 'LOW' ? RZPAINT.L : RZPAINT.H; } if (MCV.W) for (const k in MCV.W.im) MCV.W.im[k].castShadow = QHIGH; }
 
 /* ---------- trees sway, grass in the parks, smoke at the grills, dust behind fast vehicles ---------- */
 vegMat.onBeforeCompile = sh => {   // tree crowns (green vertices) sway with the shared wind; trunks stay put
