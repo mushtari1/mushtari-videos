@@ -414,14 +414,21 @@
       "part": "پارٹ 3",
       "topic": "Breaking the idols, leaving the big one; 'ask them if they can speak'",
       "refs": "Al-Anbiya 21:51-67",
-      "status": "rendered",
+      "status": "posted",
       "file": "islamic/021-ibrahim-3.mp4",
       "script": "auto/episodes/021-ibrahim-3.json",
       "duration": 84.0,
       "rendered_date": "2026-12-31",
       "story_image": "islamic/021-story.jpg",
       "stt_checked": true,
-      "note": "Laksh voice (ElevenLabs), everything else free (saved Qasas shadow/crowd/town/temple pictures, chief picture cropped so no statues show + new faceless stone-block idol and rubble pictures drawn free); father not shown; prophet only as black shadow, his words only narrated; people's lines only from 21:53, 55, 59, 60, 61-62, 64-65; ayah text read from quran-api 21:51-67; voice NOT sped up; TALAFFUZ 15/16 OK (line 1 only a Latin-letters listener artifact); RECHECK GATE OK 98%"
+      "note": "Laksh voice (ElevenLabs), everything else free (saved Qasas shadow/crowd/town/temple pictures, chief picture cropped so no statues show + new faceless stone-block idol and rubble pictures drawn free); father not shown; prophet only as black shadow, his words only narrated; people's lines only from 21:53, 55, 59, 60, 61-62, 64-65; ayah text read from quran-api 21:51-67; voice NOT sped up; TALAFFUZ 15/16 OK (line 1 only a Latin-letters listener artifact); RECHECK GATE OK 98%",
+      "date": "2026-12-31",
+      "youtube": "https://www.youtube.com/watch?v=qNDbwoNYY50",
+      "ig_media_id": "18079403208006186",
+      "ig_first_comment": "18003946038013877",
+      "fb_post_id": "1531020293434977_122112021711578572",
+      "story_teaser": "stories/new/2026-12-31-neki-021-ibrahim-3.mp4",
+      "posted_note": "posted ~9:10 PM PKT; GATE OK 98%"
     },
     {
       "id": "022",
