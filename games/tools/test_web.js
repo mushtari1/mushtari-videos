@@ -47,6 +47,53 @@ const PLAY = {
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
+// ---- English UI check: Roman Urdu words left in the DOM text (visible and hidden panels) and in canvas text
+const UW = JSON.parse(fs.readFileSync(path.join(__dirname, 'i18n', 'urdu_words.json'), 'utf8'));
+function keepWordsFor(game) {
+  const out = [];
+  for (const f of ['common.json', game + '.json']) {
+    const p = path.join(__dirname, 'i18n', f);
+    if (!fs.existsSync(p) || (f === 'common.json' && /^mushtari-(racer|dangal|flight|fight|karachi)$/.test(game))) continue;
+    const d = JSON.parse(fs.readFileSync(p, 'utf8'));
+    out.push(...(d['@keep_words'] || []), ...(d['@keep'] || []).map(k => '#' + k));
+  }
+  return out;
+}
+const CANVAS_HOOK = () => {
+  const seen = window.__cgText = new Set();
+  const P = CanvasRenderingContext2D.prototype;
+  for (const n of ['fillText', 'strokeText']) {
+    const o = P[n];
+    P[n] = function (t) { if (typeof t === 'string' && seen.size < 4000) seen.add(t); return o.apply(this, arguments); };
+  }
+};
+const URDU_JS = ({ words, keep, keepw }) => {
+  const W = new Set(words), KW = new Set(keepw.filter(k => k[0] !== '#').map(k => k.toLowerCase()));
+  const KS = new Set(keepw.filter(k => k[0] === '#').map(k => k.slice(1).replace(/\s+/g, ' ').trim().toLowerCase()));
+  const KP = new RegExp('\\b(' + keep.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')\\b', 'gi');
+  const bad = t => {
+    t = t.replace(/\s+/g, ' ').trim(); if (!t || KS.has(t.toLowerCase())) return null;
+    const ws = (t.replace(KP, ' ').match(/[A-Za-z']+/g) || []).filter(w => { const l = w.toLowerCase().replace(/^'+|'+$/g, ''); return W.has(l) && !KW.has(l); });
+    return ws.length ? t.slice(0, 90) + '  [' + ws.slice(0, 4).join(' ') + ']' : null;
+  };
+  const vis = new Set(), hid = new Set(), can = new Set(), scr = new Set();
+  // visible text lines
+  for (const line of (document.body.innerText || '').split('\n')) { const b = bad(line); if (b) vis.add(b); }
+  // every text node, hidden panels too (pause, game over, help)
+  const tw = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  let n;
+  while ((n = tw.nextNode())) {
+    const p = n.parentNode; if (!p || p.tagName === 'SCRIPT' || p.tagName === 'STYLE') continue;
+    const b = bad(n.nodeValue || ''); if (b && ![...vis].some(v => v.startsWith(b.split('  [')[0].slice(0, 40)))) hid.add(b);
+    if (/[\u0600-\u06FF]/.test(n.nodeValue || '')) scr.add('dom: ' + n.nodeValue.trim().slice(0, 40));
+  }
+  for (const t of (window.__cgText || [])) { const b = bad(t); if (b) can.add(b); else if (/[\u0600-\u06FF]/.test(t)) scr.add('canvas: ' + t.slice(0, 40)); }
+  return { visible: [...vis], hidden: [...hid], canvas: [...can], urdu_script: [...scr].slice(0, 30), canvas_strings: (window.__cgText || new Set()).size };
+};
+async function urduCheck(page, game) {
+  return page.evaluate(URDU_JS, { words: UW.words, keep: UW.keep, keepw: keepWordsFor(game) }).catch(e => ({ error: String(e) }));
+}
+
 function serve(dir, port) {
   const ps = spawn('nice', ['-n', '10', 'python3', '-m', 'http.server', String(port), '--bind', '127.0.0.1'], { cwd: dir, stdio: 'ignore' });
   return ps;
@@ -80,6 +127,7 @@ async function testGame(browser, game, port) {
   await sleep(700);
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 720 }, deviceScaleFactor: SHOTS ? 1.5 : 1 });
   const page = await ctx.newPage();
+  await page.addInitScript(CANVAS_HOOK);
   const res = { game, mode: NOSDK ? 'nosdk' : 'mocksdk', errors: [], leaks: [], ok: false };
   let bytes = 0, reqs = 0, external = [];
   await page.route('**/*', route => {
@@ -112,6 +160,7 @@ async function testGame(browser, game, port) {
     res.loaded_s = +((Date.now() - t0) / 1000).toFixed(1);
     if (steps[0]) await waitVisible(page, steps[0].sel, steps[0].wait || 60000); else await sleep(1500);
     res.leaks.push(...(await page.evaluate(LEAK_JS)).map(x => 'menu ' + x));
+    res.urdu_menu = await urduCheck(page, game);
     if (SHOTS) await page.screenshot({ path: path.join(OUT, 'shots', game + '-menu.png') });
     res.menu_bytes = bytes;
     for (const st of steps) {
@@ -138,6 +187,10 @@ async function testGame(browser, game, port) {
     await sleep(8000);
     res.bytes_after_8s = bytes;
     res.leaks.push(...(await page.evaluate(LEAK_JS)).map(x => 'play ' + x));
+    res.urdu_play = await urduCheck(page, game);
+    { const u = [res.urdu_menu || {}, res.urdu_play || {}], cat = k => [...new Set(u.flatMap(x => x[k] || []))];
+      res.urdu = { visible: cat('visible'), hidden: cat('hidden'), canvas: cat('canvas'), urdu_script: cat('urdu_script') };
+      res.urdu_count = res.urdu.visible.length + res.urdu.hidden.length + res.urdu.canvas.length; delete res.urdu_menu; delete res.urdu_play; }
     res.fps = await page.evaluate(() => new Promise(r => { let n = 0; const t = performance.now(); (function f() { n++; if (performance.now() - t < 2000) requestAnimationFrame(f); else r(Math.round(n / 2)); })(); }));
     // packed map tiles (kpack.js): how many tiles the game has parsed (st 2) or failed (st 9)
     res.tiles = await page.evaluate(() => { try { if (typeof TILES === 'undefined') return null; const c = {}; for (const t of TILES.values()) c[t.st] = (c[t.st] || 0) + 1; return c; } catch (e) { return null; } });
@@ -169,7 +222,7 @@ async function testGame(browser, game, port) {
   const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--autoplay-policy=no-user-gesture-required'] });
   const repf = path.join(OUT, NOSDK ? 'test_report_nosdk.json' : 'test_report.json');
   const all = fs.existsSync(repf) ? JSON.parse(fs.readFileSync(repf, 'utf8')) : {};
-  let port = 8711;
+  let port = +(process.env.TEST_PORT || 8711);
   for (const g of games) {
     const r = await testGame(browser, g, port++);
     all[g] = r;
@@ -177,6 +230,10 @@ async function testGame(browser, game, port) {
     console.log(`${r.ok ? 'PASS' : 'FAIL'} ${g.padEnd(20)} play=${r.playing} t=${r.to_play_s}s bytes_to_play=${((r.bytes_to_play || 0) / 1048576).toFixed(2)}MB +8s=${((r.bytes_after_8s || 0) / 1048576).toFixed(2)}MB fps=${r.fps}${r.tiles ? ' tiles=' + JSON.stringify(r.tiles) : ''} hiddenStop=${r.stopped_when_hidden} calls=${JSON.stringify(NOSDK ? r.adapter_log : r.sdk_calls)}`);
     for (const e of r.errors.slice(0, 6)) console.log('   ERR ' + e);
     for (const e of r.leaks) console.log('   LEAK ' + e);
+    if (r.urdu) {
+      console.log(`   ENGLISH roman-urdu leftovers: ${r.urdu_count} (visible ${r.urdu.visible.length}, hidden panels ${r.urdu.hidden.length}, canvas ${r.urdu.canvas.length}); urdu-script ${r.urdu.urdu_script.length}`);
+      for (const k of ['visible', 'hidden', 'canvas']) for (const e of r.urdu[k].slice(0, 12)) console.log(`     ${k}: ${e}`);
+    }
     if (r.missing_calls && r.missing_calls.length) console.log('   MISSING ' + r.missing_calls.join(','));
     if (r.external_requests && r.external_requests.length) console.log('   EXTERNAL ' + r.external_requests.slice(0, 5).join(' '));
   }

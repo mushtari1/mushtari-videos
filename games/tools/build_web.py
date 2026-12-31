@@ -21,13 +21,19 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
+import html as htmlmod
 import zipfile
 from pathlib import Path
 
 TOOLS = Path(__file__).resolve().parent
 GAMES = TOOLS.parent
 FONTS = TOOLS / 'web_fonts'
+I18N = TOOLS / 'i18n'                 # English UI dictionaries (web builds only; the Android apps keep Roman Urdu)
+I18N_TOOL = TOOLS / 'i18n_tool.js'
+I18N_RUNTIME = TOOLS / 'i18n_runtime.js'
+I18N_TAG = '<script src="i18n.js"></script>\n'
 DEFAULT_OUT = Path('/tmp/claude-0/s/466858583335/scratchpad/crazygames')
 SDK_URL = 'https://sdk.crazygames.com/crazygames-sdk-v3.js'
 THREE_CDN = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js'
@@ -190,17 +196,17 @@ HIDE_CSS = ('#dl,#upd,#updBox,#ucheck,#umsg,#site,.site,.cg-hide{display:none!im
 CFG_RACER = """{
   loaded: function (H) { return document.readyState === 'complete' && H.vis('#menu'); },
   playing: function (H) { return !H.vis('#menu') && !H.vis('#pause') && !H.vis('#over') && !H.vis('#gres') && (H.vis('#hud') || H.vis('#ghud')); },
-  win: function (H) { return H.vis('#gres') && /^\\s*1/.test(H.text('#r-t')); }
+  win: function (H) { return H.vis('#gres') && /^\\s*1|YOU WIN/i.test(H.text('#r-t')); }
 }"""
 CFG_DANGAL = """{
   loaded: function (H) { return document.readyState === 'complete' && !H.vis('#load'); },
   playing: function (H) { return H.body('fighting') && !H.vis('#pausep') && !H.vis('#over') && !H.vis('#start'); },
-  win: function (H) { return H.vis('#over') && /jeet/i.test(H.text('#oT')); }
+  win: function (H) { return H.vis('#over') && /jeet|champion|you won/i.test(H.text('#oT')); }
 }"""
 CFG_FLIGHT = """{
   loaded: function (H) { return document.readyState === 'complete' && !H.vis('#load'); },
   playing: function (H) { return H.body('flying') && !H.vis('#start') && !H.vis('#pauseP') && !H.vis('#crash') && !H.vis('#res') && !H.vis('#mapP') && !H.vis('#fres') && !H.vis('#fmis'); },
-  win: function (H) { return (H.vis('#res') && !/nakaam/i.test(H.text('#rT'))) || (H.vis('#fres') && /kamyab/i.test(H.text('#frT'))); }
+  win: function (H) { return (H.vis('#res') && !/nakaam|fail/i.test(H.text('#rT'))) || (H.vis('#fres') && /kamyab|complete/i.test(H.text('#frT'))); }
 }"""
 CFG_KARACHI = """{
   loaded: function (H) { return document.readyState === 'complete' && !H.vis('#load'); },
@@ -222,7 +228,7 @@ COMMON_SUBS = []   # (regex, replacement, label) applied to every index.html (se
 
 BIG = {
     'mushtari-racer': dict(
-        title='Mushtari Racer', cfg=CFG_RACER, three='three.min.js',
+        title='Mushtari Racer', cfg=CFG_RACER, three='three.min.js', i18n_js=['cars.js'],
         subs=[
             ('<div id="site">mushtaritrader.com</div>', '<div id="site"></div>', 'website name in the HUD corner'),
             ('<br>mushtaritrader.com</div>', '</div>', 'website name under the street-run help'),
@@ -266,19 +272,9 @@ HUB_TITLES = {   # id -> (web title, english subtitle for <meta description>)
     'bhaag': ('Mushtari Bhaag', '3D endless runner through a busy bazaar.'),
 }
 
-# Roman Urdu marker words: a UI string with any of these is counted as non-English
-URDU = set('''hai hain ho hon karo karein kare karna karta karte kar ka ki ke ko se mein me aur nahi nahin dabao dabayein
-chalo chalao jao jaao aao wapas dobara shuru khelo khelein khel khelna kaise samajh gaya gayi theek jaari rakho rakhein
-ruko ruka ruk gaye jeet jeeto jeete haar haaro naya nayi purana pehle baad abhi phir yahan wahan upar neeche daayein
-baayein seedha ulta tez dheema waqt khatam awaaz awaz zameen jahaz gaari gaariyan sawari raasta raat din shaam barish
-shehar naqsha manzil uraan uraao pohncho pohncha pahuncho khana khao kaam paisa sikke sikkay chunein chuno chunain
-apna apni apne aap tum hum mera meri koi kuch sab bas zyada kam jaldi dhire chhota bara bada qareeb door taraf
-ghuma ghumao mukka mukkon ladai pakad phenko bachao waar lagne zara lagti baar dabayein bhaagna bhaago bhaag
-phal kaato jodo tasveer jawahar goti ghar dhoondo lafz moti peeche hisse todo shabaash shabash zabardast kamaal
-kamyab nakaam mukammal mehfooz dabaa kholein karain milegi mila mil gaya chahiye wala wali wale hua hui hue
-liye saath sath bhi tak jab tab agar lekin magar kyun kya kab kahan kaun yeh woh ye wo is us inhe unhe
-kahani muqabla dushman pehalwan pehelwan taqat raftaar jaan josh daao khaas bhar bhara bhari jaye jayega
-sakte sakta sakti hota hoti hote raha rahi rahe karke dekho dikhao dikhana jagah lambi lamba'''.split())
+# Roman Urdu marker words (shared with i18n_tool.js / test_web.js): a UI string with any of these is counted as non-English
+_UW = json.loads((Path(__file__).resolve().parent / 'i18n' / 'urdu_words.json').read_text(encoding='utf-8'))
+URDU = set(_UW['words'])
 
 
 # ----------------------------------------------------------------------------------------------- helpers
@@ -454,7 +450,8 @@ def lang_report(html_paths, js_paths):
     for t in segs:
         if t not in seen:
             seen.add(t); uniq.append(t)
-    urdu = [t for t in uniq if any(w.lower().strip("'") in URDU for w in re.findall(r"[A-Za-z']+", t))]
+    keep = re.compile(r'\b(' + '|'.join(re.escape(k) for k in _UW['keep']) + r')\b', re.I)
+    urdu = [t for t in uniq if re.search(r'[\u0600-\u06ff]', t) or any(w.lower().strip("'") in URDU for w in re.findall(r"[A-Za-z']+", keep.sub(' ', t)))]
     words_all = sum(len(re.findall(r'[A-Za-z]+', t)) for t in uniq)
     words_ur = sum(len(re.findall(r'[A-Za-z]+', t)) for t in urdu)
     return {'ui_strings': len(uniq), 'roman_urdu_strings': len(urdu),
@@ -483,6 +480,58 @@ def final_scan(d: Path):
     return bad
 
 
+
+# ----------------------------------------------------------------------------------------------- English UI
+def load_dicts(paths):
+    d = {}
+    for p in paths:
+        if p.exists():
+            d.update(json.loads(p.read_text(encoding='utf-8')))
+    return d
+
+
+def translate(name, dst: Path, files, dict_paths, removed, warnings):
+    """English UI: replace whole Roman Urdu string literals / text nodes in the copied files (i18n_tool.js), and write
+    i18n.js, the runtime fallback (exact-text map for DOM text nodes and canvas text) that index.html loads first."""
+    dict_paths = [p for p in dict_paths if p.exists()]
+    if not dict_paths:
+        warnings.append('no English dictionary (i18n/%s.json)' % name)
+        return {}
+    rep_path = dst / '.i18n_report.json'
+    cmd = ['node', str(I18N_TOOL), 'apply', '--dict', ','.join(str(p) for p in dict_paths), '--report', str(rep_path)] + [str(f) for f in files]
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    if r.returncode != 0:
+        warnings.append('i18n_tool failed: ' + (r.stderr or r.stdout)[-400:])
+        return {}
+    rep = json.loads(rep_path.read_text(encoding='utf-8'))
+    rep_path.unlink()
+    d = load_dicts(dict_paths)
+    keep = set(d.get('@keep', []))
+    rt = {}
+    for k, v in d.items():
+        if k.startswith('@') or k.startswith('_') or '<' in k or '${' in k or not isinstance(v, str):
+            continue
+        k2, v2 = ' '.join(htmlmod.unescape(k).split()), htmlmod.unescape(v)
+        if k2 and k2 != v2 and '<' not in v2:
+            rt[k2] = v2
+    for k in list(rt):           # no chains (A -> B -> C)
+        if rt[k] in rt:
+            del rt[k]
+    (dst / 'i18n.js').write_text(I18N_RUNTIME.read_text(encoding='utf-8').replace('__DICT__', json.dumps(rt, ensure_ascii=False, separators=(',', ':'))), encoding='utf-8')
+    script = lambda t: re.search(r'[\u0600-\u06ff]', t) and not re.search(r'[A-Za-z]{3}', t)
+    left = {f: [t for t in l if t not in keep and not script(t)] for f, l in rep['leftovers'].items()}
+    left = {f: l for f, l in left.items() if l}
+    decor = sorted({t for l in rep['leftovers'].values() for t in l if script(t)})
+    nleft = sum(len(l) for l in left.values())
+    removed.append('English UI: %d text replacements (%d dictionary entries used), runtime fallback i18n.js (%d entries)'
+                   % (rep['replacements'], rep['translated_keys'], len(rt)))
+    if rep['unused_raw']:
+        warnings.append('i18n raw patches not found (source changed?): %s' % rep['unused_raw'])
+    if rep['errors']:
+        warnings.append('i18n parse errors: %s' % rep['errors'][:3])
+    return dict(replacements=rep['replacements'], translated_keys=rep['translated_keys'], runtime_entries=len(rt),
+                leftovers=nleft, leftover_text=left, urdu_script_text=decor, skipped_id_like=rep['skipped'][:40], comparisons=rep['cmp'][:40])
+
 # ----------------------------------------------------------------------------------------------- builders
 def build_big(name, cfgd, out: Path):
     src = GAMES / name
@@ -494,13 +543,13 @@ def build_big(name, cfgd, out: Path):
     if cfgd.get('copy_three', True):
         shutil.copy2(src / 'android' / 'three.min.js', dst / 'three.min.js')
     (dst / 'cg.js').write_text(CG_JS, encoding='utf-8')
-    extra = ''
+    extra = I18N_TAG
     info = {}
     if packs:
         other, _ = count_files(dst)
         manifest, info, nloose = pack_tiles(src, dst, packs, other + 2)
         (dst / 'kpack.js').write_text(KPACK_JS.replace('__MANIFEST__', json.dumps(manifest, separators=(',', ':'))), encoding='utf-8')
-        extra = '<script src="kpack.js"></script>\n'
+        extra += '<script src="kpack.js"></script>\n'
         for d, s in info.items():
             removed.append('packed %s: %s' % (d, s))
         if nloose:
@@ -517,8 +566,9 @@ def build_big(name, cfgd, out: Path):
         if re.search(r'mushtaritrader\.com', s, re.I):
             p.write_text(re.sub(r'mushtaritrader\.com', cfgd['title'].upper(), s, flags=re.I), encoding='utf-8')
             removed.append('website name in %s' % p.name)
-    js = [p for p in dst.glob('*.js') if p.name not in ('three.min.js', 'cg.js', 'kpack.js', 'carbodies.js')]
-    return finish(name, cfgd['title'], dst, out, removed, warnings, lang_report([dst / 'index.html'], js))
+    tr = translate(name, dst, [dst / 'index.html'] + [dst / f for f in cfgd.get('i18n_js', [])], [I18N / (name + '.json')], removed, warnings)
+    js = [p for p in dst.glob('*.js') if p.name not in ('three.min.js', 'cg.js', 'kpack.js', 'carbodies.js', 'i18n.js', 'vehicles.js')]
+    return finish(name, cfgd['title'], dst, out, removed, warnings, lang_report([dst / 'index.html'], js), tr)
 
 
 def hub_games():
@@ -538,6 +588,13 @@ def hub_games():
             res[m.group(1)] = dict(file=f, name=m.group(2), need3d='need3d: true' in m.group(3), deps=deps,
                                    cards='CARDS' in s, gltf='GLTFLoader' in s, models='bhaag_models' in s)
     return res
+
+
+def gid_of(js_file):
+    for g, m in hub_games().items():
+        if m['file'] == js_file:
+            return g
+    return Path(js_file).stem
 
 
 def build_hub_game(gid, meta, out: Path):
@@ -586,18 +643,20 @@ def build_hub_game(gid, meta, out: Path):
     html, n = re.subn(r'<div class="foot">[^<]*</div>', '', html)
     if n: removed.append('"Koi ads nahi" footer text')
     subs = [('<div class="site">mushtaritrader.com</div>', '', 'website name under the hub menu')]
-    html = web_transform(html, title, CFG_HUB, 'three.min.js', subs, None, removed, warnings, fonts_ok)
+    html = web_transform(html, title, CFG_HUB, 'three.min.js', subs, None, removed, warnings, fonts_ok, I18N_TAG)
     (dst / 'index.html').write_text(html, encoding='utf-8')
     for p in (dst / 'js').glob('*.js'):
         s = p.read_text(encoding='utf-8', errors='ignore')
         if re.search(r'mushtaritrader\.com', s, re.I):
             p.write_text(re.sub(r'mushtaritrader\.com', title.upper(), s, flags=re.I), encoding='utf-8')
             removed.append('website name drawn in the game (%s) -> %s' % (p.name, title.upper()))
+    tr = translate(name, dst, [dst / 'index.html'] + [dst / 'js' / f for f in files if f != 'bhaag_models.js'],
+                   [I18N / 'common.json', I18N / (name + '.json')] + [I18N / ('mushtari-%s.json' % gid_of(f)) for f in meta['deps']], removed, warnings)
     js = [dst / 'js' / meta['file']]
-    return finish(name, title, dst, out, removed, warnings, lang_report([dst / 'index.html'], js))
+    return finish(name, title, dst, out, removed, warnings, lang_report([dst / 'index.html'], js), tr)
 
 
-def finish(name, title, dst, out, removed, warnings, lang):
+def finish(name, title, dst, out, removed, warnings, lang, i18n=None):
     nfiles, nbytes = count_files(dst)
     bad = final_scan(dst)
     if nfiles > MAX_FILES:
@@ -608,8 +667,9 @@ def finish(name, title, dst, out, removed, warnings, lang):
         warnings.append('no index.html at the root')
     zsize = zip_dir(dst, out / (name + '.zip'))
     rep = dict(game=name, title=title, folder=str(dst), zip=str(out / (name + '.zip')), zip_bytes=zsize,
-               files=nfiles, bytes=nbytes, removed=removed, warnings=warnings, scan=bad, lang=lang)
-    log('%-22s %4d files  %6.1f MB  zip %6.1f MB  %s%s' % (name, nfiles, nbytes / 1048576, zsize / 1048576,
+               files=nfiles, bytes=nbytes, removed=removed, warnings=warnings, scan=bad, lang=lang, i18n=i18n or {})
+    log('%-22s %4d files  %6.1f MB  zip %6.1f MB  EN %4d repl, %3d left  %s%s' % (name, nfiles, nbytes / 1048576, zsize / 1048576,
+        (i18n or {}).get('replacements', 0), (i18n or {}).get('leftovers', 0),
         ('WARN %d ' % len(warnings)) if warnings else '', ('SCAN %d' % len(bad)) if bad else ''))
     return rep
 

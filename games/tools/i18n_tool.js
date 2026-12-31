@@ -28,10 +28,12 @@ const UW = JSON.parse(fs.readFileSync(path.join(__dirname, 'i18n', 'urdu_words.j
 const URDU = new Set(UW.words);
 const KEEP = new RegExp('\\b(' + UW.keep.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')\\b', 'gi');
 const URDU_SCRIPT = /[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/;
+let KEEPW = new Set();
 function urduWords(t) {
   const out = [];
   for (const w of t.replace(/<[^>]*>|&[a-z#0-9]+;|\$\{[^}]*\}/gi, ' ').replace(KEEP, ' ').match(/[A-Za-z']+/g) || []) {
-    if (URDU.has(w.toLowerCase().replace(/^'+|'+$/g, ''))) out.push(w);
+    const lw = w.toLowerCase().replace(/^'+|'+$/g, '');
+    if (URDU.has(lw) && !KEEPW.has(lw)) out.push(w);
   }
   return out;
 }
@@ -198,7 +200,12 @@ function fileSegments(src, isHtml) {
     } else {
       const { lits, error } = jsLiterals(src.slice(r.start, r.end), r.start);
       if (error) errors.push('js parse @' + r.start + ': ' + error);
-      for (const l of lits) segs.push({ kind: 'js-' + l.kind, start: l.start, end: l.end, value: l.value, lit: l });
+      for (const l of lits) {
+        // data, not UI: very long literals and literals on very long lines (map / name tables, minified shaders)
+        const ls = src.lastIndexOf('\n', l.start) + 1, le0 = src.indexOf('\n', l.end), le = le0 < 0 ? src.length : le0;
+        if (l.end - l.start > 3000 || le - ls > 5000) continue;
+        segs.push({ kind: 'js-' + l.kind, start: l.start, end: l.end, value: l.value, lit: l });
+      }
     }
   }
   return { segs, errors };
@@ -263,6 +270,7 @@ function looksUi(v) {
   if (URDU_SCRIPT.test(v)) return true;
   if (v.length > 600) return false;
   if (/^[a-z0-9_$.\-\/]+$/.test(v) && !/\s/.test(v)) return urduWords(v).length > 0 && v.length > 2;   // single lowercase word: maybe
+  v = v.replace(/&[a-z]+;|&#\d+;/gi, ' ');
   if (/(^|\s)(function|return|var|let|const)\s|=>|[{};]\s*$|^\s*[.#][\w-]+\s*\{|rgba?\(|#[0-9a-f]{6}\b|\bpx\b|\bvec[234]\b|gl_/.test(v)) return false;
   return true;
 }
@@ -294,12 +302,12 @@ function main() {
           if (!n || L.has(n)) continue;
           if (!(all ? /[A-Za-z]{2}/.test(n) && looksUi(n) : isUrdu(n) && looksUi(n))) continue;
           const k = n;
-          const e = res[k] || (res[k] = { n: 0, files: new Set(), kinds: new Set() });
+          const e = res[k] || (res[k] = { n: 0, files: new Set(), kinds: new Set(), ctx: src.slice(Math.max(0, s.start - 70), Math.min(src.length, s.end + 50)).replace(/\s+/g, ' ') });
           e.n++; e.files.add(path.basename(f)); e.kinds.add(s.kind + (s.lit && s.lit.cmp ? '(cmp)' : ''));
         }
       }
     }
-    const list = Object.entries(res).map(([k, e]) => ({ text: k, n: e.n, files: [...e.files], kinds: [...e.kinds] }));
+    const list = Object.entries(res).map(([k, e]) => ({ text: k, n: e.n, files: [...e.files], kinds: [...e.kinds], ctx: e.ctx }));
     if (jsonOut) fs.writeFileSync(jsonOut, JSON.stringify(list, null, 1));
     else for (const e of list) console.log(JSON.stringify(e.text) + '  #' + e.n + ' ' + e.kinds.join(','));
     console.error(list.length + ' segments');
@@ -308,7 +316,10 @@ function main() {
   if (cmd === 'apply') {
     const dictF = opt('--dict');
     const repF = opt('--report');
-    const dict = Object.assign({}, ...dictF.split(',').filter(Boolean).map(f => JSON.parse(fs.readFileSync(f, 'utf8'))));
+    const dicts = dictF.split(',').filter(Boolean).map(f => JSON.parse(fs.readFileSync(f, 'utf8')));
+    const dict = Object.assign({}, ...dicts);
+    const keepSeg = new Set(dicts.flatMap(d => d['@keep'] || []).map(norm));
+    KEEPW = new Set(dicts.flatMap(d => d['@keep_words'] || []).map(w => w.toLowerCase()));
     const L = makeLookup(dict);
     const stats = { replacements: 0, used: {}, skipped: [], cmp: [], errors: [], leftovers: {} };
     for (const f of a) {
@@ -316,7 +327,7 @@ function main() {
       const src = fs.readFileSync(f, 'utf8');
       const out = applyFile(src, isHtml, dict, L, stats);
       if (out !== src) fs.writeFileSync(f, out);
-      const left = leftovers(out, isHtml);
+      const left = leftovers(out, isHtml).filter(t => !keepSeg.has(t));
       if (left.length) stats.leftovers[path.basename(f)] = [...new Set(left)];
     }
     const keys = Object.keys(dict).filter(k => !k.startsWith('@') || k.startsWith('@raw:'));

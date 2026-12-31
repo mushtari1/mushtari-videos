@@ -1,0 +1,18 @@
+{
+ "_note": "Mushtari Games: fruit (web build).",
+ "KHARAB!": "ROTTEN!",
+ "Kharab tamatar! -1 jaan": "Rotten tomato! -1 life",
+ "SONE KA AAM! +50": "GOLDEN MANGO! +50",
+ "Kaate gaye phal": "Fruit sliced",
+ "Chhoot gaya!": "Missed!",
+ "Ungli ghuma ke phal kaato!": "Swipe to slice the fruit!",
+ "Kharab tamatar se bacho": "Avoid the rotten tomatoes",
+ "Swipe karo, phal kaato": "Swipe and slice fruit",
+ "Phal upar uchhalte hain. Ungli screen par tezi se ghuma kar unhe kaato.": "Fruit flies up. Swipe fast across the screen to slice it.",
+ "Aam, tarbooz, santra, kela, anaar aur seb: har phal +10. Sone ka aam +50!": "Mango, watermelon, orange, banana, pomegranate and apple: +10 each. Golden mango +50!",
+ "Ek swipe mein 3 ya zyada phal = COMBO bonus.": "3 or more fruit in one swipe = COMBO bonus.",
+ "Kharab tamatar (bhoora, badboo wala) mat kaato! Woh ya chhoota hua phal ek jaan leta hai. 3 jaan.": "Don't slice the rotten tomato (brown and smelly)! It, or a missed fruit, costs a life. 3 lives.",
+ "Phal": "Fruit",
+ "PHAL COMBO!": "FRUIT COMBO!",
+ "@raw:bestCombo + ' phal' : '-'], ['Sitare', '12 / 40 / 80 phal']": "bestCombo + ' fruit' : '-'], ['Sitare', '12 / 40 / 80 fruit']"
+}

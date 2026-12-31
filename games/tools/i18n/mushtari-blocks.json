@@ -1,0 +1,17 @@
+{
+ "_note": "Mushtari Games: blocks (web build).",
+ "BOARD SAAF! +300": "BOARD CLEAR! +300",
+ "Jagah khatam!": "Out of space!",
+ "Koi tukra fit nahi hota": "No piece fits",
+ "Lines saaf": "Lines cleared",
+ "Tukre rakhe": "Pieces placed",
+ "Jagah nahi": "No room",
+ "Dhyan se! Jagah kam hai": "Careful! Space is running out",
+ "Neeche se tukra uthao aur board par rakho": "Pick a piece from below and place it on the board",
+ "Jawahar blocks, lines saaf": "Jewel blocks, clear the lines",
+ "Neeche 3 tukre hain. Ek tukra ungli se uthao aur 8x8 board par rakho. (Thoda idhar udhar ho to khud jagah par baith jata hai.)": "There are 3 pieces below. Drag a piece onto the 8x8 board. (If it's slightly off, it snaps into place.)",
+ "Poori line (row ya column) bhar jaye to saaf ho jaati hai. Jo line saaf hogi woh pehle se chamakti hai.": "A full row or column is cleared. Lines about to clear glow in advance.",
+ "Ek saath kai lines: SHABAASH, KAMAAL, ZABARDAST, MUSHTARI COMBO! Sitare wale jawahar wali line saaf karo: +50.": "Several lines at once: NICE, AMAZING, AWESOME, MUSHTARI COMBO! Clear a line with a star jewel: +50.",
+ "Jab koi tukra fit na ho, khel khatam. \"Jagah kam hai\" dikhe to dhyan se!": "When no piece fits, the game ends. Be careful when you see \"Space is running out\"!",
+ "JAWAHAR +": "JEWELS +"
+}
