@@ -20,10 +20,18 @@
  "ep1_graded": {
   "file": "film/aakhri-call/AC01-aakhri-call-ep1-hd.mp4",
   "date": "2026-12-30",
-  "note": "User asked for better graphics: film grade (contrast, teal-orange balance, sharpen, vignette) and the dark Abbu scene (100.5-113.3 s) lifted so Abbu and subtitles are readable. Sent to the user; not posted. Release planned 1 Jan.",
-  "release": "user 2026-12-31: 'Raat 8 baje laga do' -> post 2027-01-01 ~8:00 PM PKT on Afroz IG reel + first comment + story + YT 172109 (one-shot scheduled task in this session). Gate OK 98% on the HD file (2026-12-31).",
+  "note": "User asked for better graphics: film grade (contrast, teal-orange balance, sharpen, vignette) and the dark Abbu scene (100.5-113.3 s) lifted so Abbu and subtitles are readable. Sent to the user; released 2026-12-31 23:36 PKT.",
+  "release": "user 2026-12-31: 'Raat 8 baje laga do' -> post 2027-01-01 ~8:00 PM PKT on Afroz IG reel + first comment + story + YT 172109 (one-shot scheduled task in this session). Gate OK 98% on the HD file (2026-12-31). -> superseded: released early on user's 'Abhi wali 2.5 minute lagao' (see 'released'); the 8 PM scheduled release must NOT post again.",
   "intro": "2026-12-31: opening titles added at the start (user: 'Mushtari Production, disclaimer, Writer/Director Afroz Merchant, is ki 10 qistein hain, phir pehli qist'): 17.6 s = Mushtari Production presents (light sweep) 2.8 s, disclaimer (Roman + Urdu) 3.7 s, Written by AFROZ MERCHANT 2 s, Directed by AFROZ MERCHANT 2 s, AAKHRI CALL + '10 qiston ki web series' + 'Har qist: naya raaz' over flashes of the episode 3.6 s, 'QIST 1 · EPISODE 1 · RAAT 2:13' 3.5 s; Laksh VO (50 credits): 'Mushtari Production pesh karta hai… Aakhri call… das episode ki kahani. Pehla episode: raat do baj kar terah minute.' Music suspense.mp3 + saved SFX. Episode video joined losslessly (stream copy, frames identical), audio re-encoded once, sync checked 0 samples. New duration 143.27 s (was 125.67 s), 85.5 MB, same path. Preview: film/aakhri-call/AC01-intro-preview.mp4. Gate script auto/scripts_recheck/AC01-aakhri-call-ep1-hd.json.",
-  "duration_s": 143.27
+  "duration_s": 143.27,
+  "ig_afroz": "18137667253701288",
+  "ig_afroz_comment": "17927085429464900",
+  "ig_afroz_story": "18245400877317602",
+  "story_file": "stories/new/2027-01-01-afroz-AC01-ep1-story.mp4",
+  "yt_afroz": "-XLppUzb1Jg",
+  "yt_url": "https://www.youtube.com/watch?v=-XLppUzb1Jg",
+  "gate": "GATE OK 99%",
+  "released": "released 2026-12-31 23:36 PKT (18:36Z) on user's 'Abhi wali 2.5 minute lagao' (143.3 s with intro); IG reel + first comment + 58 s story (from 17.6 s, after the intro) + YT 172109 public. IG post call timed out but succeeded at 18:36:53Z (identical retry returned already completed; not reposted). No Facebook."
  },
  "ep1_promo": {
   "file": "film/aakhri-call/AC01-promo.mp4",
@@ -53,7 +61,7 @@
  },
  "ep1_remake_v2": {
   "date": "2026-12-31",
-  "note": "2026-12-31: user asked for a 3-min realistic full-motion remake of Ep 1; release on hold.",
+  "note": "2026-12-31: user asked for a 3-min realistic full-motion remake of Ep 1; release hold resolved: user chose to release the current 2.5-min ep1 now ('Abhi wali 2.5 minute lagao', 2026-12-31 23:36 PKT); v2 remake stays a separate project.",
   "script": "auto/film/aakhri-call/ep1v2/AC01v2.json (34 shots, 433 Urdu words, ~3:07 with the 17.6 s intro) + film/aakhri-call/AC01v2-script.md",
   "cast": "film/aakhri-call/AC01v2-cast.jpg (portraits auto/assets/chars/aakhricall/)",
   "scenes": "film/aakhri-call/AC01v2-scenes.jpg (start frames auto/clips/AC01v2/S01-S34.jpg)",
