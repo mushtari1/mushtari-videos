@@ -159,6 +159,7 @@ Render tasks, stories, comment replies, reports: unchanged. Weak evidence: Perfu
 **Change 2026-12-29 (user: "Roz ek kahani lagao"):** one Islamic Sabaq Kahani a day on Mushtari Neki IG + FB + YT 178188 at 11:41 PM PKT (Neki's best 9 PM-12 AM slot, 2 h 38 min after Qasas). The same task renders the next day's story (FREE pictures, Laksh voice only). Task trig_01MAQvmKHm9GCpbifffSUZea, guide ISLAMIC_STORY.md, plan auto/islamic_story_plan.json. IS001 posted 2026-12-29 03:16 PKT, so the first new post (IS002) goes out on 2026-12-30. Neki = 3 posts a day.
 
 **Change 2026-12-29 (user: "haan bana do section"):** mushtarigemjewller.com has a "Hamari Videos" section (Gems YouTube videos, filters Aaj ka Pathar / Nazakat / Collection / Pathar Class) read from videos.json. Daily 1:07 AM PKT task trig_016ZGCPV6mWeNo7L8cVkqde4 runs auto/tools/gems_site_videos.py and pushes videos.json (website only, no posting).
+**Change 2027-01-01 (user: "jem stone wali website pe video nahi daalna, jo hai wo sahi hai"):** that daily refresh task is DISABLED. The site keeps its current 32 videos; add no more unless the user asks.
 
 ## Audit note 2026-12-31 (ids only, nothing changed)
 - RENDER: Do Bhai (Afroz) + 2 Ghar Ki Kahaniyan (Cartoons), Plan B, 12:43 AM PKT = trig_01YRZmnqnjATKPZVrMmJuUrB (user 2026-12-26).
