@@ -1,31 +1,47 @@
-# Mushtari Fight (Mushtari Games)
+# Mushtari Jet Fighter (Mushtari Games)
 
-Original 3D jet game: fly a fighter jet through a winding mountain canyon, shoot down red enemy jets (they fire back),
-pass through gold rings, avoid cliffs and water. Round joystick bottom-left, FIRE and BOOST buttons, original music made
-in the page with Web Audio (no songs or files of anyone else).
+v2.0 (versionCode 4): the whole app is now a 3D jet fighter game on the Mushtari Flight engine (real Pakistan terrain from
+OpenStreetMap data, day / dusk / night skies). The app opens straight into the hangar. The only enemy is the
+imaginary **Kaali Fauj**: unmanned drones and drone bombers. There are no people and no real country's forces.
 
-- `index.html` = the game (three.js r128 from cdnjs). Claude artifact "Mushtari Fight".
-- Graphics (v1.2): HDR rendering with soft bloom, filmic ACES tone mapping and a warm desert grade; dusty atmospheric haze;
-  sky with sun disc, halo and high cloud layer; canyon rock with layered strata, triplanar rock grain, cracks, bump detail and damp
-  dark rock at the waterline; river with planar reflections of the canyon (HIGH), flowing ripples, Fresnel, sun glitter and the
-  jet's shadow; smooth jet fuselage with panel lines, clear-coat paint and a reflective canopy; soft sun shadow; HDR afterburner
-  with shock diamonds and heat haze; explosions made of fireball, smoke and spark particles with a light flash, a short screen
-  flash and camera shake; shot-down jets fall burning with a smoke trail; damaged jets (enemy or yours) trail smoke. Aircraft and
-  drones only, no people, no gore.
-- **Graphics: HIGH / LOW** button on the start and game-over screens (saved). LOW = 0.75 render scale, no reflections, simpler rock
-  shading, fewer particles, smaller shadow map, for mid-range phones. First choice comes from screen size and CPU cores; below about
-  22 fps on HIGH it switches to LOW by itself. `?gfx=low|high`.
-- `vendor/FastNoiseLite.js` = FastNoiseLite 1.1.1 by Jordan Peck (MIT, https://github.com/Auburn/FastNoiseLite), used to make the
-  detail-noise texture (rock, water, clouds, smoke). The APK build copies it into the app (offline). Without it the game uses its
-  own value noise.
-- `Mushtari-Fight.apk` = Android app (full-screen WebView, works offline with its own `android/three.min.js`, MIT licence).
-  Package `com.mushtari.fight`, v1.0 (versionCode 1), signed with the same key as Ali ka Quiz.
-  Download link: https://github.com/mushtari1/mushtari-videos/raw/main/games/mushtari-fight/Mushtari-Fight.apk
-- `android/` = app source + `build_apk.sh`. The signing key is NOT in git (this repo is public). Every update must be signed
-  with the same key and raise versionCode, else phones refuse it as an update.
+- **3 jets** (original designs, not copies of real aircraft), each with its own look, paint and stats:
+  - **Shaheen**: balanced, free.
+  - **Tez Parwaz**: fastest, 6,000 sikke.
+  - **Baaz-e-Toofan**: heavy, more missiles and flares, 12,000 sikke.
+  Paint schemes can be chosen in the hangar. Coins come only from winning missions.
+- **Mushtari Nagar**: a big imaginary city in open desert, about 75 km from any real town.
+  - Downtown towers, three stepped supertalls, a TV tower, a stadium with floodlights and a mosque with four minarets.
+  - A river with 4 bridges (cable-stayed, two arches, one deck), two highways and street grids.
+  - At night: lit windows, street lamps, moving car lights and red aviation lights.
+  - City rules: missiles and cannon only hit drones. A miss vanishes harmlessly; buildings, the mosque and people on the
+    ground are never damaged. If **you** clip a building, it counts as a crash: you eject and come down by parachute.
+- **17 missions.** The 5 city missions are:
+  - **Skyline ka Peecha**: drones hide between the towers.
+  - **Neechi Parwaz**: 14-gate low-level slalom over the highway, the river, a bridge arch and the TV tower.
+  - **Shehar ka Aasman**: at night, protect the city sky from drones coming from all sides.
+  - **Jhund ko Roko**: at dusk, intercept a big swarm before the city edge.
+  - **Raat ki Neechi Parwaz**: the slalom again, at night.
+  The older missions are unchanged: coast, desert, mountains, escort, radar strike and so on.
+- **Controls (v2.0 steady controls)**:
+  - The joystick sets a bank angle (up to 75°) and holds it in a steady, coordinated turn; let go and the wings level by
+    themselves in about 1 s. Dead-zone 10% with an expo curve.
+  - **Stunt: On** in Settings gives free 360° rolls.
+  - MISSILE (lock-on), CANNON, FLARE, CAM and AB (afterburner) buttons, plus the throttle.
+- Effects: an additive afterburner glow with shock diamonds, wingtip vapour in hard turns, smoke and fireballs on shot-down
+  drones. Drones only, no gore.
+- **Update button**: the app checks `https://mushtaritrader.com/games/fight/version.json`. If that has a higher `versionCode`,
+  a "NAYA UPDATE AAYA HAI" banner shows in the hangar. Saved coins and jets are kept.
+- `index.html` = the game, generated from the Mushtari Flight engine plus the fighter modules.
+  `kdata/` = terrain and map data (plain .js files, offline). `music/fighter.mp3` = our own track.
+- `android/` = app source + `build_apk.sh`.
+  - Package `com.mushtari.fight`, label "Mushtari Jet Fighter", INTERNET permission (update check).
+  - The WebView user agent carries `MushtariApp/1.0 MGVC/<versionCode>`; `LinkClient` opens outside links in the browser.
+  - The signing key is NOT in git (this repo is public). Every update must be signed with the same key and raise
+    versionCode, or phones refuse it as an update.
 
 ## Credits
 
-- three.js r128, MIT licence.
+- three.js r128, MIT licence (android/three.min.js).
 - FastNoiseLite 1.1.1, MIT licence, (c) Jordan Peck and contributors (vendor/FastNoiseLite.js, licence header kept).
-- Everything else (jets, canyon, shaders, music, sounds) is original and made in code.
+- Terrain and map data (c) OpenStreetMap contributors, ODbL.
+- Everything else (jets, drones, city, shaders, music, sounds) is original and made in code.
