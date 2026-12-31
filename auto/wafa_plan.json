@@ -399,13 +399,25 @@
   {
    "id": "022",
    "topic": "زندگی",
-   "status": "rendered",
+   "status": "posted",
    "file": "wafa/022-naya-safha.mp4",
    "script": "auto/wafa/022-naya-safha.json",
    "duration": 14.0,
    "rendered_date": "2026-12-31",
    "slug": "naya-safha",
-   "note": "Original 2 ashaar (zindagi / naye saal ka naya safha, with the trend pick's 'magar ek diya ab bhi jalta hai' hook); Laksh voice, nasheed music; pictures free sd-turbo, Gemini $0; upload gate OK 100%"
+   "note": "Original 2 ashaar (zindagi / naye saal ka naya safha, with the trend pick's 'magar ek diya ab bhi jalta hai' hook); Laksh voice, nasheed music; pictures free sd-turbo, Gemini $0; upload gate OK 100%; upload gate re-run OK before upload; posted by the daily 10:42 PM task (IG+FB+YT, IG+FB teaser stories); no new comments to reply",
+   "date": "2026-12-31",
+   "ig_media": "18122077964016365",
+   "ig_first_comment": "18171347254490921",
+   "ig_story": "18122220641332700",
+   "ig_user_tags": [
+    "afrozmerchant",
+    "mushtarieneki"
+   ],
+   "youtube": "https://www.youtube.com/watch?v=6vCehT4s7p4",
+   "fb_post": "107850922254910_1158275077215849",
+   "fb_video": "1478808377793920",
+   "fb_story": "1810447623351746"
   }
  ]
 }
