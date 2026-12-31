@@ -1,0 +1,172 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.16,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Cinematic realistic photography in Pakistan, warm soft light, vertical 9:16, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "length": [
+  45,
+  75
+ ],
+ "series": "سبق",
+ "subtitle": "",
+ "id": "TY005",
+ "slug": "naye-saal-ki-list",
+ "title": "نئے سال کی لسٹ",
+ "part": "آخری لائن",
+ "yt_title": "Har Saal Meri New Year List Ki Aakhri Line Abbu Hote… | Sabaq #shorts",
+ "note": "Trend 2026-12-31 (New Year's Eve): New Year resolution / regret stories are the hottest on YouTube today (New Year Resolution 2027 emotional Short 3,488,201 views in 1 day; naye saal family stories 67,048 in 2 days and 217,357 in 11 days; 'Don't waste 2027' / 'Naye saal mein kya karein' bayans 73,684 and 121,088 in 4 days). Original first-person story (a son who postponed time with his Abbu every New Year), no real people, no copy of any channel's title, characters or plot. Hadith Sahih Bukhari 6412 read from auto/hadith/bukhari/6412.json (fawazahmed0 hadith-api, eng-bukhari). All pictures without people. Not a dua video.",
+ "sources": [
+  "Sahih Bukhari 6412 (read 2026-12-31 from auto/hadith/bukhari/6412.json = github.com/fawazahmed0/hadith-api eng-bukhari/ara-bukhari): 'There are two blessings that many people are deceived into losing: health and free time' (ni'matani maghboonun feehima katheerun minan naas: as-sihhah wal-faragh)",
+  "YouTube search 2026-12-31 (titles and view counts only)",
+  "Google Trends PK 2026-12-31 RSS"
+ ],
+ "scenes": [
+  {
+   "text": "ہر سال اکتیس دسمبر کو میں نئے سال کی لسٹ بناتا۔ آخری لائن ہمیشہ: ابو کے ساتھ وقت۔",
+   "roman": "Har saal 31 December ko main naye saal ki LIST banata. Aakhri line hamesha: ABBU ke saath WAQT.",
+   "say": "हर साल इकतीस दिसंबर को मैं नए साल की लिस्ट बनाता। आख़िरी लाइन हमेशा: अब्बू के साथ वक़्त।",
+   "hl": [
+    "abbu",
+    "waqt"
+   ],
+   "move": "in",
+   "sfx": "soft cinematic whoosh",
+   "img": "A small closed brown diary with a pen lying on top of it on a wooden desk at night beside a warm table lamp, a window behind showing distant fireworks over a dark city, quiet reflective emotional cinematic mood. No people, no faces, no hands, no text, no writing, no logos anywhere.",
+   "reuse": false,
+   "sticker": "follow"
+  },
+  {
+   "text": "گاڑی، پروموشن، دبئی کا ٹرپ، سب پورا ہوا۔ بس آخری لائن، ہر سال اگلے سال پر چلی جاتی۔",
+   "roman": "Gaari, PROMOTION, Dubai ka trip, sab poora hua. Bas aakhri line, har saal AGLE SAAL par chali jaati.",
+   "say": "गाड़ी, प्रमोशन, दुबई का ट्रिप, सब पूरा हुआ। बस आख़िरी लाइन, हर साल अगले साल पर चली जाती।",
+   "hl": [
+    "promotion",
+    "agle saal"
+   ],
+   "move": "out",
+   "sfx": "soft piano note",
+   "img": "A single car key and one wristwatch on a glass desk, night city lights through a big window, lonely mood. No people, no hands, no text, no logos.",
+   "reuse": false
+  },
+  {
+   "text": "ابو ہر اتوار فون کرتے: بیٹا، اس بار آؤ گے؟ میں کہتا: بس اگلے مہینے، ابو۔",
+   "roman": "Abbu har itwaar phone karte: beta, is baar AAOGE? Main kehta: bas AGLE MAHINE, Abbu.",
+   "say": "अब्बू हर इतवार फ़ोन करते: बेटा, इस बार आओगे? मैं कहता: बस अगले महीने, अब्बू।",
+   "hl": [
+    "aaoge",
+    "agle mahine"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "An empty old wooden charpai bed with woven rope in a plain village room, soft afternoon window light, lonely and quiet. No people, no hands, no text.",
+   "reuse": false
+  },
+  {
+   "text": "اس سال، اکتیس دسمبر کی صبح، امی کا فون آیا: تمہارے ابو گر گئے ہیں۔",
+   "roman": "Is saal, 31 December ki subah, Ammi ka phone aaya: tumhare Abbu GIR gaye hain.",
+   "say": "इस साल, इकतीस दिसंबर की सुबह, अम्मी का फ़ोन आया: तुम्हारे अब्बू गिर गए हैं।",
+   "hl": [
+    "gir"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "One smartphone glowing on a small wooden bedside table in a dark bedroom at dawn, close-up. No people, no hands, no text, no logos.",
+   "reuse": false
+  },
+  {
+   "text": "میں پہلی فلائٹ سے گھر پہنچا۔ ابو کے تکیے کے نیچے ایک پرانا کاغذ ملا۔ ان کی بھی ایک لسٹ تھی۔",
+   "roman": "Main pehli flight se ghar pohncha. Abbu ke TAKIYE ke neeche ek purana kaghaz mila. Un ki bhi ek LIST thi.",
+   "say": "मैं पहली फ़्लाइट से घर पहुँचा। अब्बू के तकिए के नीचे एक पुराना काग़ज़ मिला। उन की भी एक लिस्ट थी।",
+   "hl": [
+    "takiye",
+    "list"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "One folded old yellow paper note lying on a white pillow on a simple bed, soft morning light, close-up. No writing, no people, no hands, no text.",
+   "reuse": false
+  },
+  {
+   "text": "ہر سال ایک ہی لائن: بیٹا آئے گا، تو اس کے ساتھ چھت پر بیٹھ کر چائے پئیں گے۔",
+   "roman": "Har saal EK HI line: beta aayega, to us ke saath CHHAT par baith kar CHAI piyenge.",
+   "say": "हर साल एक ही लाइन: बेटा आएगा, तो उस के साथ छत पर बैठ कर चाय पिएँगे।",
+   "hl": [
+    "ek hi",
+    "chhat",
+    "chai"
+   ],
+   "move": "out",
+   "sfx": "soft piano note",
+   "img": "Two empty plastic chairs facing each other beside a small wooden table on the flat rooftop of a simple Pakistani house at dusk, an old steel tea kettle on the table, faded winter sky, waiting lonely emotional cinematic wide shot. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "اور آج، ابو چھت کی سیڑھیاں نہیں چڑھ سکتے تھے۔",
+   "roman": "Aur aaj, Abbu chhat ki SEERHIYAN nahi chadh sakte the.",
+   "say": "और आज, अब्बू छत की सीढ़ियाँ नहीं चढ़ सकते थे।",
+   "hl": [
+    "seerhiyan"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "A narrow steep plain concrete staircase going up to a small rooftop door in a simple Pakistani house, an old wooden walking stick leaning against the bottom step, dim evening light falling from above, sad emotional cinematic mood. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "نبی کریم ﷺ نے فرمایا: دو نعمتیں ایسی ہیں جن میں اکثر لوگ گھاٹے میں ہیں: صحت اور فرصت۔ صحیح بخاری۔",
+   "roman": "Nabi Kareem (SAW) ne farmaya: do naimatein aisi hain jin mein aksar log ghaate mein hain: SEHAT aur FURSAT. (Sahih Bukhari 6412)",
+   "say": "नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: दो नेमतें ऐसी हैं जिन में अक्सर लोग घाटे में हैं: सेहत और फ़ुरसत। सहीह बुख़ारी।",
+   "hl": [
+    "sehat",
+    "fursat"
+   ],
+   "move": "out",
+   "sfx": "soft drone",
+   "img": "An old closed book with a plain dark cover resting on a carved wooden stand beside a small glowing oil lamp, calm night, soft golden light, respectful peaceful mood. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse_img": "gems-an-old-closed-leather-bound-book-with-6d9c17.jpg"
+  },
+  {
+   "text": "اس رات میں نے ابو کو سہارا دے کر، ایک ایک سیڑھی، چھت پر پہنچایا۔ نئے سال کی پہلی چائے، ہم نے ساتھ پی۔",
+   "roman": "Us raat main ne Abbu ko SAHARA de kar, ek ek seerhi, chhat par pohnchaya. Naye saal ki PEHLI CHAI, hum ne saath pi.",
+   "say": "उस रात मैं ने अब्बू को सहारा दे कर, एक एक सीढ़ी, छत पर पहुँचाया। नए साल की पहली चाय, हम ने साथ पी।",
+   "hl": [
+    "sahara",
+    "pehli chai"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "Two steaming cups of chai on a small wooden table on the flat rooftop of a simple Pakistani house at night, a warm folded shawl on one plastic chair and an old wooden walking stick leaning on the other, distant fireworks in the dark sky over the town, warm hopeful emotional cinematic mood. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "نئے سال کی لسٹ میں ماں باپ کو آخری لائن مت بنائیے۔ پہلی لائن بنائیے۔",
+   "roman": "Naye saal ki list mein maa baap ko AAKHRI line mat banaiye. PEHLI line banaiye.",
+   "say": "नए साल की लिस्ट में माँ बाप को आख़िरी लाइन मत बनाइए। पहली लाइन बनाइए।",
+   "hl": [
+    "aakhri",
+    "pehli"
+   ],
+   "move": "out",
+   "sfx": "soft piano note",
+   "img": "Golden sunrise over the flat rooftops of a small Pakistani town on a misty winter morning, the first light of a new day, two empty chairs and a small table on the nearest rooftop, calm hopeful cinematic wide shot. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse_img": "neki-winter-sunrise-over-a-quiet-pakistani-4e1102.jpg"
+  }
+ ],
+ "outro": {
+  "text": "ایسی اور سبق والی کہانیوں کے لیے Afroz Merchant کو subscribe کریں۔",
+  "roman": "Aisi aur sabaq wali kahaniyon ke liye Afroz Merchant ko subscribe karein.",
+  "say": "ऐसी और सबक़ वाली कहानियों के लिए अफ़रोज़ मर्चेंट को सब्सक्राइब करें।",
+  "hl": [
+   "subscribe"
+  ],
+  "big1": "سبق",
+  "big2": "نئے سال کی لسٹ",
+  "line": "افروز مرچنٹ",
+  "img_from_scene": 9
+ }
+}
