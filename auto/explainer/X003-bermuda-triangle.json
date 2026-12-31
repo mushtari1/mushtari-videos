@@ -1,0 +1,544 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "music_volume": 0.2,
+ "sfx_volume": 0.28,
+ "series": "اصل کہانی",
+ "subtitle": "",
+ "subs": true,
+ "engine": "cinema_engine",
+ "length": [
+  240,
+  320
+ ],
+ "id": "X003",
+ "slug": "bermuda-triangle",
+ "person": "",
+ "title": "برمودا ٹرائی اینگل",
+ "part": "تیسری کہانی",
+ "yt_title": "Bermuda Triangle Ka Asal Sach | Kya Waqai Jahaz Ghaib Hote Hain? | Asal Kahani",
+ "style_note": "Zem TV style only (user 2026-12-25): cold-open scene, 3 questions, history, cost, twist, today, lesson. Our own research and words; never copy another channel's script or music. Voice never sped up: voice_speed 1.0.",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bermuda_Triangle",
+  "https://en.wikipedia.org/wiki/Flight_19",
+  "https://en.wikipedia.org/wiki/USS_Cyclops_(AC-4)",
+  "https://en.wikipedia.org/wiki/Larry_Kusche",
+  "https://en.wikipedia.org/wiki/The_Bermuda_Triangle_(book)",
+  "https://en.wikipedia.org/wiki/Rogue_wave",
+  "https://en.wikipedia.org/wiki/Magnetic_declination",
+  "https://oceanservice.noaa.gov/facts/bermudatri.html",
+  "https://www.kirkusreviews.com/book-reviews/lawrence-david-kusche/the-bermuda-triangle-mystery-solved",
+  "https://www.foxweather.com/earth-space/bermuda-triangle-mystery-solved"
+ ],
+ "fact_notes": "Flight 19: 5 December 1945, five Navy TBM Avenger torpedo bombers (type not named in script), 14 airmen, from NAS Fort Lauderdale, Florida, 'Navigation problem No. 1' (navigation + bombing training); take-off delayed to 14:10 (said 'taqreeban 2 baje'); leader reported both compasses failed and believed he was over the Florida Keys; weather got worse, sunset about 18:04; radioed they would fly west 'until landfall or running out of gas'; last transmission about 18:20, about four hours after take-off. PBM Mariner rescue flying boat, 13 crew, left 19:27, never heard from; tanker SS Gaines Mills reported a fireball about 21:15. Navy board: PBM probable mid-air explosion; Avengers lost by the leader's navigation error; later amended to 'cause unknown'. No wreckage confirmed found (Wikipedia Flight 19). USS Cyclops: collier, 306 crew and passengers lost; left Rio 16 Feb 1918, Salvador, unscheduled stop Barbados, left 4 March for Baltimore with manganese ore; 10,800 long tons vs normal max 8,000; starboard engine cracked cylinder, not operative; Naval History and Heritage Command: 'probably sank in an unexpected storm' (Wikipedia USS Cyclops). Name: Vincent Gaddis, Argosy 1964, 'The Deadly Bermuda Triangle', vertices Miami, San Juan (Puerto Rico), Bermuda; no official boundary, writers give 1.3-3.9 million km2 (Wikipedia; area not said as a number in the script). Charles Berlitz 1974 book 'The Bermuda Triangle': nearly 20 million copies in 30 languages (Wikipedia book page; said as 'zaraye ke mutabiq taqreeban 2 crore'); one theory linked to Atlantis. Larry Kusche: research librarian at Arizona State University, also a pilot; wrote letters to official bodies, studied the Navy report, flew the likely Flight 19 route himself; 1975 'The Bermuda Triangle Mystery - Solved': losses not greater proportionally than elsewhere, writers left out storms, many incidents outside the area, some had no proof they happened, an ore carrier 'lost' in the Atlantic was lost from a same-named port in the Pacific; 'manufactured mystery' (Wikipedia, Kirkus). Lloyd's of London: no unusual number of sinkings, no higher rates; US Coast Guard records agree (Wikipedia). NOAA: no evidence disappearances occur more often than in any other large, well-traveled ocean area; Gulf Stream can cause rapid violent weather; compass sometimes points to true north there (NOAA Ocean Facts, via search snippet; host not reachable from this session). Gulf Stream max surface speed about 2 m/s, carries debris like a river (Wikipedia). Hurricanes pass through; before satellites little warning (Wikipedia). Rogue wave = more than twice the significant wave height (Wikipedia Rogue wave); some scientists cite them for the Triangle (said as 'kuch scientist'). Compass: shows magnetic north, declination differs by place and must be corrected (Wikipedia Magnetic declination). Human error 'one of the most-cited explanations' in official inquiries (Wikipedia). WWF 2013: 10 most dangerous waters for shipping, Triangle not among them (Wikipedia). 'Hazaron log har roz' is general (heavily travelled area per NOAA / Kruszelnicki), no exact count claimed. No real person shown in any picture; no aircraft model named.",
+ "characters": {},
+ "scenes": [
+  {
+   "text": "ہائے Merchant Family! پانچ دسمبر اُنیس سو پینتالیس۔ نیوی کے پانچ تارپیڈو بمبار جہاز ایک تربیتی پرواز پر نکلے، اور پھر کبھی واپس نہیں آئے۔",
+   "roman": "Hi Merchant Family! 5 December 1945. Navy ke 5 torpedo bomber jahaz ek tarbiyati parwaz par nikle, aur phir kabhi wapas nahi aaye.",
+   "hl": [
+    "1945",
+    "wapas"
+   ],
+   "img": "Five tiny dark airplane silhouettes flying in a row far away in a vast stormy dusk sky above a dark rough ocean, dramatic clouds, cinematic wide shot. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "propeller planes droning, wind",
+   "say": "हाय Merchant Family! पाँच दिसंबर, उन्नीस सौ पैंतालीस। नेवी के पाँच टॉरपीडो बॉम्बर जहाज़ एक तरबियती परवाज़ पर निकले, और फिर कभी वापस नहीं आए।",
+   "reuse": false
+  },
+  {
+   "text": "انہیں ڈھونڈنے ایک بڑا ریسکیو جہاز گیا، تیرہ لوگوں کے ساتھ۔ وہ بھی غائب ہو گیا۔",
+   "roman": "Unhein dhoondne ek bara rescue jahaz gaya, 13 logon ke saath. Woh bhi ghaib ho gaya.",
+   "hl": [
+    "rescue",
+    "ghaib"
+   ],
+   "img": "A dark stormy night sky over a black ocean, a single searchlight beam shining down from the low clouds onto the waves, heavy rain, ominous cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "heavy rain, distant thunder",
+   "say": "उन्हें ढूँढने एक बड़ा रेस्क्यू जहाज़ गया, तेरह लोगों के साथ। वो भी ग़ायब हो गया।",
+   "reuse": false
+  },
+  {
+   "text": "اُس دن کے بعد سمندر کے ایک حصے کو ایک ڈراؤنا نام مل گیا: برمودا ٹرائی اینگل۔",
+   "roman": "Us din ke baad samandar ke ek hisse ko ek daraona naam mil gaya: Bermuda Triangle.",
+   "hl": [
+    "daraona",
+    "bermuda",
+    "triangle"
+   ],
+   "img": "A vast dark ocean seen from high above under swirling storm clouds, a faint triangle of lightning flashes on the horizon, mysterious and eerie, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "deep cinematic boom",
+   "say": "उस दिन के बाद समंदर के एक हिस्से को एक डरावना नाम मिल गया: बरमूडा ट्राइऐंगल।"
+  },
+  {
+   "text": "کیا واقعی یہاں جہاز اور ہوائی جہاز غائب ہو جاتے ہیں؟",
+   "roman": "Kya waqai yahan jahaz aur hawai jahaz ghaib ho jate hain?",
+   "hl": [
+    "waqai",
+    "ghaib"
+   ],
+   "img": "An empty old wooden lifeboat drifting alone on a calm misty grey ocean, no one aboard, eerie silence, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "low suspense drone"
+  },
+  {
+   "text": "کہتے ہیں یہاں کمپاس پاگل ہو جاتا ہے۔ کیا یہ سچ ہے؟",
+   "roman": "Kehte hain yahan compass pagal ho jata hai. Kya yeh sach hai?",
+   "hl": [
+    "compass",
+    "sach"
+   ],
+   "img": "Close-up of an antique brass ship compass with a blank plain dial without letters or numbers, the needle spinning, on a wet wooden deck, dramatic light. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "clock ticking, low drone",
+   "say": "कहते हैं यहाँ कम्पास पागल हो जाता है। क्या ये सच है?"
+  },
+  {
+   "text": "اور یہ ڈراؤنی کہانی شروع کس نے کی، اور کیوں؟",
+   "roman": "Aur yeh daraoni kahani shuru kis ne ki, aur kyun?",
+   "hl": [
+    "kyun"
+   ],
+   "img": "A burning candle beside a stack of closed old leather books with blank plain spines on a dark wooden desk, mysterious shadows, cinematic still life. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "paper rustle",
+   "reuse": false
+  },
+  {
+   "text": "آج کی اصل کہانی میں سب جانتے ہیں۔ آخر تک ضرور دیکھیں۔",
+   "roman": "Aaj ki Asal Kahani mein sab jaante hain. Aakhir tak zaroor dekhein.",
+   "hl": [
+    "asal",
+    "kahani"
+   ],
+   "img": "Dramatic ocean waves under a dark sky with a single beam of sunlight breaking through the clouds onto the water, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "cinematic whoosh"
+  },
+  {
+   "text": "یہ بحرِ اوقیانوس کا ایک تکون جیسا حصہ ہے۔ ایک کونا میامی، دوسرا برمودا، اور تیسرا پورٹو ریکو۔",
+   "roman": "Yeh Bahr-e-Auqiyanoos ka ek tikon jaisa hissa hai. Ek kona Miami, doosra Bermuda, aur teesra Puerto Rico.",
+   "hl": [
+    "miami",
+    "bermuda",
+    "puerto",
+    "rico"
+   ],
+   "img": "Aerial view of turquoise tropical sea with small green islands and coral reefs, a sunny coastline far away, bright clear day, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "seagulls, waves",
+   "say": "ये बहर-ए-औक़ियानूस का एक तिकोन जैसा हिस्सा है। एक कोना मियामी, दूसरा बरमूडा, और तीसरा पोर्टो रीको।"
+  },
+  {
+   "text": "یہ نام اُنیس سو چونسٹھ میں ایک امریکی رسالے کے مضمون سے مشہور ہوا، جس کا عنوان تھا: موت کا برمودا ٹرائی اینگل۔",
+   "roman": "Yeh naam 1964 mein ek Amreeki risale ke mazmoon se mashhoor hua, jis ka unwan tha: Maut ka Bermuda Triangle.",
+   "hl": [
+    "1964",
+    "maut"
+   ],
+   "img": "An old typewriter on a wooden desk with a blank sheet of paper, a cup of coffee and a desk lamp at night, vintage 1960s mood, cinematic still life. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "typewriter keys",
+   "say": "ये नाम उन्नीस सौ चौंसठ में एक अमरीकी रिसाले के मज़मून से मशहूर हुआ, जिस का उनवान था: मौत का बरमूडा ट्राइऐंगल।"
+  },
+  {
+   "text": "پھر اُنیس سو چوہتر میں چارلس برلٹز کی کتاب آئی۔ ذرائع کے مطابق اس کی تقریباً دو کروڑ کاپیاں، تیس زبانوں میں بکیں۔",
+   "roman": "Phir 1974 mein Charles Berlitz ki kitaab aayi. Zaraye ke mutabiq us ki taqreeban 2 crore copies, 30 zubanon mein bikeen.",
+   "hl": [
+    "1974",
+    "crore"
+   ],
+   "img": "Tall stacks of identical new hardback books with plain dark covers in a bookshop window display at night, warm light, no titles, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "pages flipping",
+   "say": "फिर उन्नीस सौ चौहत्तर में चार्ल्स बर्लिट्ज़ की किताब आई। ज़राए के मुताबिक़ उस की तक़रीबन दो करोड़ कॉपियाँ, तीस ज़बानों में बिकीं।"
+  },
+  {
+   "text": "اب چلتے ہیں اُس دن کی طرف۔ امریکہ کی ریاست فلوریڈا۔",
+   "roman": "Ab chalte hain us din ki taraf. America ki riyasat Florida.",
+   "hl": [
+    "florida",
+    "navy"
+   ],
+   "img": "An empty old seaside airfield runway with palm trees and green grass beside the blue sea, warm afternoon haze, vintage 1940s film look, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "propeller engine starting",
+   "say": "अब चलते हैं उस दिन की तरफ़। अमरीका की रियासत फ़्लोरिडा।",
+   "reuse": false
+  },
+  {
+   "text": "دوپہر تقریباً دو بجے پانچ جہاز اُڑے، چودہ لوگ۔ یہ راستہ ڈھونڈنے اور نشانہ لگانے کی مشق تھی۔",
+   "roman": "Dopahar taqreeban 2 baje 5 jahaz ure, 14 log. Yeh raasta dhoondne aur nishana lagane ki mashq thi.",
+   "hl": [
+    "14",
+    "mashq"
+   ],
+   "img": "Tiny distant airplane silhouettes climbing into a hazy blue afternoon sky above a sunny sea coast with palm trees, seen from far away, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "planes taking off",
+   "say": "दोपहर तक़रीबन दो बजे पाँच जहाज़ उड़े, चौदह लोग। ये रास्ता ढूँढने और निशाना लगाने की मश्क़ थी।",
+   "reuse": false
+  },
+  {
+   "text": "پھر لیڈر نے ریڈیو پر کہا کہ اُس کے دونوں کمپاس کام نہیں کر رہے۔",
+   "roman": "Phir leader ne radio par kaha ke us ke dono compass kaam nahi kar rahe.",
+   "hl": [
+    "compass",
+    "radio"
+   ],
+   "img": "Rain streaking across the glass window of an old aircraft cockpit, a dark stormy sea and grey clouds visible outside, moody blue light, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "radio static",
+   "say": "फिर लीडर ने रेडियो पर कहा कि उस के दोनों कम्पास काम नहीं कर रहे।",
+   "reuse": false
+  },
+  {
+   "text": "اُسے لگا کہ وہ فلوریڈا کے جنوب میں چھوٹے جزیروں کے اوپر ہے، جبکہ وہ کہیں اور تھا۔",
+   "roman": "Use laga ke woh Florida ke junoob mein chhote jazeeron ke oopar hai, jabke woh kahin aur tha.",
+   "hl": [
+    "jazeeron",
+    "kahin"
+   ],
+   "img": "A chain of small sandy islands in a turquoise sea seen from a high plane window, the sky darkening with clouds, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "wind, radio static",
+   "say": "उसे लगा कि वो फ़्लोरिडा के जुनूब में छोटे जज़ीरों के ऊपर है, जबकि वो कहीं और था।"
+  },
+  {
+   "text": "موسم بگڑتا گیا۔ سورج ڈوب گیا، اور نیچے صرف کالا سمندر تھا۔",
+   "roman": "Mausam bigarta gaya. Sooraj doob gaya, aur neeche sirf kaala samandar tha.",
+   "hl": [
+    "mausam",
+    "kaala"
+   ],
+   "img": "A tiny distant airplane silhouette against the last orange light of sunset over a rough black ocean, heavy storm clouds, lonely and tense, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "strong wind, thunder",
+   "reuse": false
+  },
+  {
+   "text": "آخری پیغاموں میں سے ایک تھا: ہم مغرب کی طرف اُڑیں گے، جب تک زمین نہ ملے، یا تیل ختم نہ ہو جائے۔",
+   "roman": "Aakhri paighamon mein se ek tha: hum maghrib ki taraf urenge, jab tak zameen na mile, ya tel khatam na ho jaye.",
+   "hl": [
+    "zameen",
+    "tel"
+   ],
+   "img": "A red warning light glowing inside a dark cockpit, rain running down the window glass, storm clouds outside, close-up, moody cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "radio static, engine sputter",
+   "say": "आख़िरी पैग़ामों में से एक था: हम मग़रिब की तरफ़ उड़ेंगे, जब तक ज़मीन न मिले, या तेल ख़त्म न हो जाए।",
+   "reuse": false
+  },
+  {
+   "text": "پرواز کے تقریباً چار گھنٹے بعد، رابطہ ٹوٹ گیا۔ پھر خاموشی۔",
+   "roman": "Parwaz ke taqreeban 4 ghante baad, raabta toot gaya. Phir khamoshi.",
+   "hl": [
+    "khamoshi"
+   ],
+   "img": "An old 1940s radio set with glowing valves on a wooden table in a dark room, its dial lamp flickering out, silence, cinematic still life. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "radio static fading to silence",
+   "say": "परवाज़ के तक़रीबन चार घंटे बाद, राब्ता टूट गया। फिर ख़ामोशी।"
+  },
+  {
+   "text": "اُسی رات ڈھونڈنے نکلا ریسکیو جہاز بھی لوٹ کر نہیں آیا۔ ایک ٹینکر جہاز نے سمندر پر آگ کا گولا دیکھا۔",
+   "roman": "Usi raat dhoondne nikla rescue jahaz bhi laut kar nahi aaya. Ek tanker jahaz ne samandar par aag ka gola dekha.",
+   "hl": [
+    "aag",
+    "gola"
+   ],
+   "img": "A distant fireball glowing on the dark night horizon over the ocean, seen from the deck rail of an old cargo ship, smoke and orange reflections on the waves. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "distant explosion, waves",
+   "say": "उसी रात ढूँढने निकला रेस्क्यू जहाज़ भी लौट कर नहीं आया। एक टैंकर जहाज़ ने समंदर पर आग का गोला देखा।"
+  },
+  {
+   "text": "نیوی کی تحقیق نے کہا: ریسکیو جہاز شاید ہوا میں پھٹ گیا، اور پانچ جہاز راستہ بھٹکنے کی غلطی سے کھو گئے۔",
+   "roman": "Navy ki tehqeeq ne kaha: rescue jahaz shayad hawa mein phat gaya, aur 5 jahaz raasta bhatakne ki ghalti se kho gaye.",
+   "hl": [
+    "tehqeeq",
+    "ghalti"
+   ],
+   "img": "A thick old file folder with blank pages and a magnifying glass on a wooden desk under a green desk lamp, 1940s office, cinematic still life. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "paper rustle, clock ticking",
+   "say": "नेवी की तहक़ीक़ ने कहा: रेस्क्यू जहाज़ शायद हवा में फट गया, और पाँच जहाज़ रास्ता भटकने की ग़लती से खो गए।"
+  },
+  {
+   "text": "مگر بعد میں رپورٹ بدل کر لکھا گیا: وجہ معلوم نہیں۔",
+   "roman": "Magar baad mein report badal kar likha gaya: wajah maloom nahi.",
+   "hl": [
+    "maloom",
+    "nahi"
+   ],
+   "img": "A single closed grey cardboard archive box on a dark wooden shelf in a dim old archive room, dust floating in a beam of light, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "stamp thud",
+   "say": "मगर बाद में रिपोर्ट बदल कर लिखा गया: वजह मालूम नहीं।",
+   "reuse": false
+  },
+  {
+   "text": "دوسری مشہور کہانی، اُنیس سو اٹھارہ کی ہے۔ امریکی نیوی کا ایک بہت بڑا مال بردار جہاز، سائیکلوپس۔ تین سو چھ لوگ سوار۔",
+   "roman": "Doosri mashhoor kahani, 1918 ki hai. Amreeki Navy ka ek bohat bara maal-bardar jahaz, Cyclops. 306 log sawar.",
+   "hl": [
+    "1918",
+    "cyclops",
+    "306"
+   ],
+   "img": "A huge old steam cargo ship from the 1910s with tall cranes and a single funnel, sailing on a grey ocean, black and white vintage film look, wide shot. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "ship horn, waves",
+   "say": "दूसरी मशहूर कहानी, उन्नीस सौ अठारह की है। अमरीकी नेवी का एक बहुत बड़ा माल-बरदार जहाज़, साइक्लॉप्स। तीन सौ छह लोग सवार।",
+   "reuse": false
+  },
+  {
+   "text": "یہ برازیل سے دھات کا کچا مال لے کر امریکہ جا رہا تھا۔ چار مارچ کو ایک جزیرے سے نکلا، اور پھر کبھی نہیں پہنچا۔",
+   "roman": "Yeh Brazil se dhaat ka kacha maal le kar America ja raha tha. 4 March ko ek jazeere se nikla, aur phir kabhi nahi pahuncha.",
+   "hl": [
+    "brazil",
+    "kabhi"
+   ],
+   "img": "An old steam cargo ship leaving a tropical island harbour at dawn, palm trees and calm water, heavy dark clouds gathering on the horizon, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "ship engine, seagulls",
+   "say": "ये ब्राज़ील से धात का कच्चा माल ले कर अमरीका जा रहा था। चार मार्च को एक जज़ीरे से निकला, और फिर कभी नहीं पहुँचा।"
+  },
+  {
+   "text": "مگر اصل سچ یہ ہے: جہاز پر تقریباً دس ہزار آٹھ سو ٹن مال لدا تھا، جبکہ اس کی عام حد تقریباً آٹھ ہزار ٹن تھی۔",
+   "roman": "Magar asal sach yeh hai: jahaz par taqreeban 10,800 ton maal lada tha, jabke us ki aam had taqreeban 8,000 ton thi.",
+   "hl": [
+    "asal",
+    "sach",
+    "had"
+   ],
+   "img": "A massive cargo hold of an old steel ship overfilled with heaps of dark grey ore rocks, rusty walls, dim light, heavy and dangerous mood. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "rocks pouring, metal creak",
+   "say": "मगर असल सच ये है: जहाज़ पर तक़रीबन दस हज़ार आठ सौ टन माल लदा था, जबकि उस की आम हद तक़रीबन आठ हज़ार टन थी।"
+  },
+  {
+   "text": "اور اس کا ایک انجن خراب تھا۔ امریکی نیوی کے تاریخی ادارے کے مطابق، وہ شاید اچانک طوفان میں ڈوب گیا۔",
+   "roman": "Aur us ka ek engine kharab tha. Amreeki Navy ke tareekhi idare ke mutabiq, woh shayad achanak toofan mein doob gaya.",
+   "hl": [
+    "engine",
+    "toofan"
+   ],
+   "img": "A heavily loaded old steam ship tilting in a violent storm with huge waves crashing over its deck at night, lightning in the sky, dramatic cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "storm waves crashing",
+   "say": "और उस का एक इंजन ख़राब था। अमरीकी नेवी के तारीख़ी इदारे के मुताबिक़, वो शायद अचानक तूफ़ान में डूब गया।"
+  },
+  {
+   "text": "اب آتا ہے اصل موڑ۔ اُنیس سو پچھتر میں ایک امریکی لائبریرین اور پائلٹ، لیری کوشی نے ہر کہانی کا اصل ریکارڈ ڈھونڈا۔",
+   "roman": "Ab aata hai asal mor. 1975 mein ek Amreeki librarian aur pilot, Larry Kusche ne har kahani ka asal record dhoonda.",
+   "hl": [
+    "1975",
+    "record"
+   ],
+   "img": "A quiet old library at night with tall wooden shelves of books with plain spines, a single reading lamp on a table with open notebooks, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "pages turning, quiet room",
+   "say": "अब आता है असल मोड़। उन्नीस सौ पचहत्तर में एक अमरीकी लाइब्रेरियन और पायलट, लैरी कूशी ने हर कहानी का असल रिकॉर्ड ढूँढा।"
+  },
+  {
+   "text": "نتیجہ حیران کن تھا۔ بہت سے غائب جہاز طوفان میں ڈوبے تھے، مگر کہانیوں میں طوفان کا ذکر ہی نہیں تھا۔",
+   "roman": "Nateeja hairan kun tha. Bohat se ghaib jahaz toofan mein doobe the, magar kahaniyon mein toofan ka zikr hi nahi tha.",
+   "hl": [
+    "nateeja",
+    "toofan"
+   ],
+   "img": "A small fishing boat struggling in a powerful storm with giant grey waves and heavy rain, dark sky, dramatic cinematic wide shot. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "storm, heavy rain",
+   "say": "नतीजा हैरान कुन था। बहुत से ग़ायब जहाज़ तूफ़ान में डूबे थे, मगर कहानियों में तूफ़ान का ज़िक्र ही नहीं था।"
+  },
+  {
+   "text": "ایک جہاز جو اٹلانٹک میں غائب بتایا گیا، اصل میں پیسیفک سمندر میں ڈوبا تھا۔",
+   "roman": "Ek jahaz jo Atlantic mein ghaib bataya gaya, asal mein Pacific samandar mein dooba tha.",
+   "hl": [
+    "atlantic",
+    "pacific"
+   ],
+   "img": "An old harbour with wooden piers and moored cargo ships on a far coast at sunset, calm golden water, cinematic wide shot. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "harbour bells, waves",
+   "say": "एक जहाज़ जो ऐटलांटिक में ग़ायब बताया गया, असल में पैसिफ़िक समंदर में डूबा था।"
+  },
+  {
+   "text": "لیری کوشی نے کہا: یہ کوئی اصل مسٹری نہیں، یہ بنائی ہوئی مسٹری ہے۔",
+   "roman": "Larry Kusche ne kaha: yeh koi asal mystery nahi, yeh banayi hui mystery hai.",
+   "hl": [
+    "banayi",
+    "mystery"
+   ],
+   "img": "A theatre stage with heavy red curtains half open, revealing only painted cardboard waves and a toy ship on strings under a spotlight, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "cinematic hit",
+   "say": "लैरी कूशी ने कहा: ये कोई असल मिस्ट्री नहीं, ये बनाई हुई मिस्ट्री है।"
+  },
+  {
+   "text": "تو اصل وجہ کیا ہے؟ پہلی: یہ سمندر کا بہت مصروف حصہ ہے۔ جہاں ٹریفک زیادہ، وہاں حادثے بھی زیادہ۔",
+   "roman": "To asal wajah kya hai? Pehli: yeh samandar ka bohat masroof hissa hai. Jahan traffic zyada, wahan haadse bhi zyada.",
+   "hl": [
+    "masroof",
+    "traffic"
+   ],
+   "img": "Many large cargo ships and tankers sailing across a wide blue ocean towards a busy port, seen from high above on a sunny day, cinematic aerial. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "ship horns, waves",
+   "say": "तो असल वजह क्या है? पहली: ये समंदर का बहुत मसरूफ़ हिस्सा है। जहाँ ट्रैफ़िक ज़्यादा, वहाँ हादसे भी ज़्यादा।"
+  },
+  {
+   "text": "دوسری: گلف اسٹریم۔ سمندر کے اندر دریا جیسی ایک تیز دھارا، جو تقریباً دو میٹر فی سیکنڈ تک چلتی ہے۔",
+   "roman": "Doosri: Gulf Stream. Samandar ke andar darya jaisi ek tez dhaara, jo taqreeban 2 meter fi second tak chalti hai.",
+   "hl": [
+    "gulf",
+    "stream",
+    "dhaara"
+   ],
+   "img": "A powerful deep blue ocean current flowing like a river through lighter green water, visible swirls and foam lines, seen from above, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "rushing water",
+   "say": "दूसरी: गल्फ़ स्ट्रीम। समंदर के अंदर दरिया जैसी एक तेज़ धारा, जो तक़रीबन दो मीटर फ़ी सेकंड तक चलती है।"
+  },
+  {
+   "text": "یہ دھارا ملبے کو جلدی دُور بہا لے جاتی ہے، اس لیے نشان بھی نہیں ملتے۔",
+   "roman": "Yeh dhaara malbe ko jaldi door baha le jaati hai, is liye nishaan bhi nahi milte.",
+   "hl": [
+    "malbe",
+    "nishaan"
+   ],
+   "img": "Broken wooden planks and debris floating and drifting fast on a strong ocean current, grey sky, lonely and empty, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "water flowing",
+   "say": "ये धारा मलबे को जल्दी दूर बहा ले जाती है, इस लिए निशान भी नहीं मिलते।"
+  },
+  {
+   "text": "تیسری: موسم۔ یہاں سے کئی سمندری طوفان گزرتے ہیں، اور پرانے زمانے میں پہلے سے خبر بھی نہیں ملتی تھی۔",
+   "roman": "Teesri: mausam. Yahan se kai samandari toofan guzarte hain, aur purane zamane mein pehle se khabar bhi nahi milti thi.",
+   "hl": [
+    "toofan",
+    "khabar"
+   ],
+   "img": "A giant hurricane spiral of white clouds over a dark blue ocean seen from space, the eye of the storm clearly visible, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "howling storm wind",
+   "say": "तीसरी: मौसम। यहाँ से कई समंदरी तूफ़ान गुज़रते हैं, और पुराने ज़माने में पहले से ख़बर भी नहीं मिलती थी।"
+  },
+  {
+   "text": "کچھ سائنسدان اچانک اُٹھنے والی ایسی لہروں کی بات بھی کرتے ہیں، جو آس پاس کی لہروں سے دو گنا سے بھی اونچی ہوں۔",
+   "roman": "Kuch scientist achanak uthne wali aisi lehron ki baat bhi karte hain, jo aas paas ki lehron se do guna se bhi oonchi hon.",
+   "hl": [
+    "lehron",
+    "oonchi"
+   ],
+   "img": "A gigantic dark wall of ocean water, a monster wave rising high above a small cargo ship in a storm, spray and foam, terrifying scale, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "huge wave crash",
+   "say": "कुछ साइंसदान अचानक उठने वाली ऐसी लहरों की बात भी करते हैं, जो आस पास की लहरों से दो गुना से भी ऊँची हों।"
+  },
+  {
+   "text": "اور کمپاس؟ وہ اصل شمال نہیں، مقناطیسی شمال دکھاتا ہے، اور یہ فرق ہر جگہ بدلتا ہے۔ فرق ٹھیک نہ کریں، تو راستہ بھٹک جاتا ہے۔",
+   "roman": "Aur compass? Woh asal shimaal nahi, maqnatisi shimaal dikhata hai, aur yeh farq har jagah badalta hai. Farq theek na karein, to raasta bhatak jata hai.",
+   "hl": [
+    "compass",
+    "farq"
+   ],
+   "img": "An antique brass compass with a plain blank dial resting on a wooden table beside a ship's wheel, warm lamplight, calm and clear, cinematic still life. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "clock ticking",
+   "say": "और कम्पास? वो असल शुमाल नहीं, मक़नातीसी शुमाल दिखाता है, और ये फ़र्क़ हर जगह बदलता है। फ़र्क़ ठीक न करें, तो रास्ता भटक जाता है।"
+  },
+  {
+   "text": "اور سب سے عام وجہ: انسانی غلطی۔ سرکاری تحقیقات میں یہی وجہ سب سے زیادہ ملتی ہے۔",
+   "roman": "Aur sab se aam wajah: insaani ghalti. Sarkari tehqeeqat mein yahi wajah sab se zyada milti hai.",
+   "hl": [
+    "insaani",
+    "ghalti"
+   ],
+   "img": "A ship's wooden steering wheel on an empty bridge at night during rough weather, rain on the windows, dim instrument lights, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "rain on glass, creaking ship",
+   "say": "और सब से आम वजह: इंसानी ग़लती। सरकारी तहक़ीक़ात में यही वजह सब से ज़्यादा मिलती है।"
+  },
+  {
+   "text": "سمندری انشورنس کی مشہور مارکیٹ، لائیڈز آف لندن کے مطابق یہاں زیادہ جہاز نہیں ڈوبے، اور یہاں کا انشورنس بھی مہنگا نہیں۔",
+   "roman": "Samandari insurance ki mashhoor market, Lloyd's of London ke mutabiq yahan zyada jahaz nahi doobe, aur yahan ka insurance bhi mehenga nahi.",
+   "hl": [
+    "insurance",
+    "mehenga"
+   ],
+   "img": "An old grand hall with tall stone columns and wooden desks with ledger books under warm chandeliers, historic and calm, no people, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "quiet hall ambience",
+   "say": "समंदरी इंश्योरेंस की मशहूर मार्केट, लॉयड्स ऑफ़ लंदन के मुताबिक़ यहाँ ज़्यादा जहाज़ नहीं डूबे, और यहाँ का इंश्योरेंस भी महँगा नहीं।"
+  },
+  {
+   "text": "امریکی کوسٹ گارڈ اور سرکاری ادارہ نوآ بھی کہتے ہیں: کسی دوسرے مصروف سمندر سے زیادہ، یہاں غائب ہونے کا کوئی ثبوت نہیں۔",
+   "roman": "Amreeki Coast Guard aur sarkari idara NOAA bhi kehte hain: kisi doosre masroof samandar se zyada, yahan ghaib hone ka koi saboot nahi.",
+   "hl": [
+    "coast",
+    "guard",
+    "saboot"
+   ],
+   "img": "A small white boat speeding far away across a calm blue sea leaving a long white wake, aerial view from high above, sunny day, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "boat engine, spray",
+   "say": "अमरीकी कोस्ट गार्ड और सरकारी इदारा नोआ भी कहते हैं: किसी दूसरे मसरूफ़ समंदर से ज़्यादा, यहाँ ग़ायब होने का कोई सबूत नहीं।",
+   "reuse": false
+  },
+  {
+   "text": "دو ہزار تیرہ میں ڈبلیو ڈبلیو ایف نے دنیا کے دس سب سے خطرناک سمندری راستوں کی لسٹ بنائی۔ برمودا ٹرائی اینگل اس میں تھا ہی نہیں۔",
+   "roman": "2013 mein WWF ne duniya ke 10 sab se khatarnak samandari raaston ki list banayi. Bermuda Triangle us mein tha hi nahi.",
+   "hl": [
+    "2013",
+    "khatarnak"
+   ],
+   "img": "A calm turquoise tropical sea with a big modern cruise ship with no markings sailing peacefully under a bright blue sky, cheerful, cinematic aerial. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "seagulls, calm waves",
+   "say": "दो हज़ार तेरह में डब्ल्यू डब्ल्यू एफ़ ने दुनिया के दस सब से ख़तरनाक समंदरी रास्तों की लिस्ट बनाई। बरमूडा ट्राइऐंगल उस में था ही नहीं।"
+  },
+  {
+   "text": "تو اصل سچ یہ ہے: برمودا ٹرائی اینگل کوئی جادو نہیں۔ مصروف سمندر، تیز دھارا، طوفان، انسانی غلطیاں، اور مرچ مصالحے والی کہانیاں۔",
+   "roman": "To asal sach yeh hai: Bermuda Triangle koi jaadu nahi. Masroof samandar, tez dhaara, toofan, insaani ghaltiyan, aur mirch masale wali kahaniyan.",
+   "hl": [
+    "jaadu",
+    "kahaniyan"
+   ],
+   "img": "A beautiful wide ocean at golden sunset with gentle waves, a single sailing ship far away on the horizon, calm and hopeful, cinematic. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "out",
+   "sfx": "calm waves, soft wind",
+   "say": "तो असल सच ये है: बरमूडा ट्राइऐंगल कोई जादू नहीं। मसरूफ़ समंदर, तेज़ धारा, तूफ़ान, इंसानी ग़लतियाँ, और मिर्च मसाले वाली कहानियाँ।"
+  },
+  {
+   "text": "سبق یہ ہے Merchant Family: ہر ڈراؤنی کہانی پر یقین کرنے سے پہلے، اُس کا اصل ریکارڈ ضرور دیکھیں۔",
+   "roman": "Sabaq yeh hai Merchant Family: har daraoni kahani par yaqeen karne se pehle, us ka asal record zaroor dekhein.",
+   "hl": [
+    "sabaq",
+    "record"
+   ],
+   "img": "A tall white lighthouse on a rocky coast shining its beam across a calm sea at golden dusk, gentle waves, hopeful and peaceful, cinematic wide shot. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
+   "move": "in",
+   "sfx": "cinematic rise",
+   "say": "सबक़ ये है Merchant Family: हर डरावनी कहानी पर यक़ीन करने से पहले, उस का असल रिकॉर्ड ज़रूर देखें।",
+   "reuse": false
+  }
+ ],
+ "outro": {
+  "text": "comment میں بتائیں، کیا آپ نے بھی برمودا ٹرائی اینگل کی کوئی ڈراؤنی کہانی سنی تھی؟ اگلی اصل کہانی تین دن بعد۔ اللہ حافظ۔",
+  "roman": "Comment mein batayein, kya aap ne bhi Bermuda Triangle ki koi daraoni kahani suni thi? Agli Asal Kahani teen din baad. Allah Hafiz.",
+  "hl": [
+   "comment"
+  ],
+  "big1": "اگلی اصل کہانی",
+  "big2": "تین دن بعد",
+  "line": "ہر تین دن، ایک اصل کہانی",
+  "img_from_scene": 38,
+  "say": "Comment में बताएँ, क्या आप ने भी बरमूडा ट्राइऐंगल की कोई डरावनी कहानी सुनी थी? अगली असल कहानी तीन दिन बाद। अल्लाह हाफ़िज़।"
+ }
+}

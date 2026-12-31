@@ -46,7 +46,14 @@
    "id": "X003",
    "slug": "bermuda-triangle",
    "topic": "Bermuda Triangle ka asal sach",
-   "status": "idea"
+   "status": "rendered",
+   "script": "auto/explainer/X003-bermuda-triangle.json",
+   "file": "explainer/X003-bermuda-triangle.mp4",
+   "duration_s": 289.2,
+   "size_mb": 64.5,
+   "talaffuz": "TALAFFUZ: all lines ok (41/41); RECHECK GATE OK, 97% words heard right",
+   "rendered_date": "2026-12-31",
+   "voice_speed": 1.0
   },
   {
    "id": "X004",
@@ -59,7 +66,25 @@
    "slug": "mohenjo-daro",
    "topic": "Mohenjo-daro: 4,500 saal purana shehar kaise ujda",
    "status": "idea"
+  },
+  {
+   "id": "X006",
+   "slug": "makli-qabristan",
+   "topic": "Makli, Thatta: duniya ke sab se bare qabristanon mein se ek, aur us ki asal kahani",
+   "status": "idea"
+  },
+  {
+   "id": "X007",
+   "slug": "qila-rohtas",
+   "topic": "Qila Rohtas, Jhelum: Sher Shah Suri ka qila kyun aur kaise bana",
+   "status": "idea"
+  },
+  {
+   "id": "X008",
+   "slug": "saiful-malook",
+   "topic": "Jheel Saif-ul-Malook: pariyon ki kahani ka asal sach",
+   "status": "idea"
   }
  ],
- "cadence": "one episode every 3 days on Afroz Merchant IG + YT; next due 2026-12-28"
+ "cadence": "one episode every 3 days on Afroz Merchant IG + YT; next due 2026-12-31"
 }
