@@ -246,6 +246,33 @@
     "posted_utc": "2026-12-31 17:2x",
     "post_note": "Afroz IG (share_to_feed, user_tags mushtarieneki, as TI004) + Afroz YT 172109 (public, not for kids, category 22, no #shorts: 71.5 s)"
    }
+  },
+  {
+   "date": "2027-01-01",
+   "instagram": {
+    "id": "TI007",
+    "file": "trend/TI007-naye-saal-ke-pataakhe.mp4",
+    "script": "auto/trend/TI007-naye-saal-ke-pataakhe.json",
+    "duration": 70.3,
+    "topic": "Naye saal ke pataakhe (first-person: narrator's New Year firecrackers and loud speaker hurt heart-patient neighbour Dada Noor; at the hospital Saleem Chacha only offers him tea and says Dada Noor had asked not to stop him; Sahih Bukhari 6018)",
+    "research": {
+     "afrozmerchant_last_30d": "First-person 'Main ne…' stories where the narrator wrongs someone still lead: yateem ka hissa 1,650 views/92 likes; dost ka qarz 1,643/70/34 shares; mulazim ki tankhwah 1,598/120/176 shares; Do Bhai 1,417-1,483 (galla 1,483/83); saanvla rang 1,478/48. Signal 691, kanjoos 655, mol bhaav 443 (1 day data). Biographies/teasers/Aakhri Call teaser 430-439.",
+     "other_ig_pages": "mushtaricartoon family stories lead (Ammi aakhir soti kab hain 2,748/112; padosi ko thaal 2,072/166 likes): family + neighbour kindness works; mushtarigems Neelam 5,861 and Marjan 5,494 (myth-buster facts).",
+     "caption_line1": "First-person confession + time/twist + 💔",
+     "google_trends_pk": "countdown 200+, new year's day, new year wishes 2027, fireworks lahore 500+, time 2000+, football, Shehbaz Sharif (politics/sports not used)",
+     "choice": "New Year night fireworks (trending today) + our best IG format (narrator harms someone's right, kindness twist) = padosi ka haq; new topic, different from TY005 (naye saal ki list) and today's YT slot not yet run."
+    },
+    "status": "posted",
+    "talaffuz": "all 12 lines ok (talaffuz_check: no CHECK lines)",
+    "gate": "GATE: OK, alfaaz 99% sahi",
+    "sheet": "checked 12 frames: no people, faces, hands or logos; 4 free pictures remade (rooftop looked like a burning building, blue light missing, doubled bed, cap); 5 saved pictures reused (door, hospital corridor, hospital window, book+lamp, sunrise)",
+    "pictures": "free (local Segmind-Vega), no paid pictures; voice Laksh only",
+    "ig_media": "18098812313194560",
+    "ig_first_comment": "18058276577619199",
+    "posted_utc": "2026-12-31 20:0x",
+    "caption_line1": "Naye saal ki raat main ne chhat par pataakhe chalaye… aur raat teen baje gali mein ambulance ki neeli batti ghoom rahi thi 💔",
+    "first_comment": "Aap ke mohalle mein naye saal ki raat kaisi guzri? Kya kabhi kisi padosi ki takleef ka khayal aaya? 👇"
+   }
   }
  ],
  "best_time_engine": {
