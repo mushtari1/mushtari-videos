@@ -13,74 +13,77 @@
  "subs": true,
  "private": true,
  "length": [
-  45,
-  85
+  60,
+  95
  ],
- "id": "NY2027F",
+ "id": "NY2027F2",
  "slug": "family-sabaq",
  "title": "اصلی خوشی",
  "title_roman": "NAYA SAAL · ASLI KHUSHI",
  "end_roman": "Family hi sab kuch hai ♥ · @afrozmerchant",
- "yt_title": "Naya Saal, Asli Khushi | Family Hi Sab Kuch Hai | New Year 2027 Kahani",
+ "yt_title": "31 December 2026, Raat 11:58 | Naya Saal 2027, Asli Khushi | Family Hi Sab Kuch Hai",
  "moral": "Naya saal naye phone ya kapdon se nahi, apnon ke saath baithne se aata hai: family hi sab kuch hai, baaqi kuch nahi",
  "ref": "none (original story in our own words; no hadith, no Islamic claim)",
- "note": "ORIGINAL New Year's Eve family story for Afroz Merchant (user 2026-12-31: 'New year ki bhi video bana do, is mein sab ho aur achha sa sabak: family hi sab kuch hai'). FREE MODE: only paid part = Laksh voice. Pictures: saved family pictures (cache/kahani F011/F012, clips/CS003/CS008/CS011) + free local Segmind-Vega pictures in clips/NY2027F (dastarkhwan, office desk, candles, wall clock with hands drawn in PIL, family from behind). No Veo, no Gemini, no paid pictures, no motion. Not posted: user sees it first.",
+ "note": "VERSION 2 (user 2026-12-31 after v1: 'thoda isko aur achha karo, 2027 ki kahani, aakhir mein MUSHTARI PRODUCTION, neeche saare pages, thodi advertising'). ORIGINAL 2027 New Year's Eve family story + Mushtari Production brand end card (~10 s: 1 s flashes of our own reels, then gold brand card with all pages). FREE MODE: only paid part = Laksh voice (6 lines reused from v1 cache NY2027F, 8 new). Pictures: saved family pictures + free Vega pictures (clips/NY2027F) + PIL composites in clips/NY2027F2 (H0 time stamp, H7 candle-lit night grade) + PIL countdown clip. v1 = personal/NY2027-family-sabaq.mp4 (kept). Not posted.",
  "characters": {},
  "new_pictures": {},
+ "version": 2,
+ "v1_video": "personal/NY2027-family-sabaq.mp4",
  "outro": {
-  "text": "یہ ویڈیو اپنی فیملی کو ضرور بھیجیے۔",
-  "say": "ये वीडियो अपनी फैमिली को ज़रूर भेजिए।",
-  "roman": "Ye video apni FAMILY ko zaroor bhejiye.",
+  "text": "مشتری پروڈکشن کی طرف سے آپ سب کو نیا سال مبارک۔ یہ ویڈیو اپنی فیملی کو ضرور بھیجیے۔",
+  "say": "मुश्तरी प्रोडक्शन की तरफ़ से आप सब को नया साल मुबारक। ये वीडियो अपनी फैमिली को ज़रूर भेजिए।",
+  "roman": "MUSHTARI PRODUCTION ki taraf se aap sab ko naya saal mubarak. Ye video apni FAMILY ko zaroor bhejiye.",
   "hl": [
    "family"
   ],
-  "big1": "فیملی ہی سب کچھ ہے",
-  "big2": "باقی کچھ نہیں",
-  "line": "یہ ویڈیو اپنی فیملی کو بھیجیں",
-  "img_from_scene": 10
+  "big1": "مشتری پروڈکشن",
+  "big2": "نیا سال مبارک",
+  "line": "",
+  "img_from_scene": 11,
+  "note": "Visually replaced in post by the Mushtari Production brand card (montage of our own reels + all pages)."
  },
  "scenes": [
   {
-   "text": "سال کی آخری رات تھی۔ دادی نے صبح سے سب کی پسند کا کھانا بنایا تھا۔",
-   "say": "साल की आख़िरी रात थी। दादी ने सुबह से सब की पसंद का खाना बनाया था।",
-   "roman": "Saal ki aakhri raat thi. DADI ne subah se sab ki pasand ka KHANA banaya tha.",
+   "text": "اکتیس دسمبر، دو ہزار چھبیس، رات کے گیارہ بج کر پچاس منٹ۔ دادی نے آج سب کے لیے کھانا بنایا تھا... مگر دسترخوان خالی تھا۔",
+   "say": "इकत्तीस दिसंबर, दो हज़ार छब्बीस, रात के ग्यारह बज कर पचास मिनट। दादी ने आज सब के लिए खाना बनाया था... मगर दस्तरख़्वान ख़ाली था।",
+   "roman": "31 December 2026, raat ke 11 baj kar 50 minute. DADI ne aaj sab ke liye khana banaya tha... magar dastarkhwan KHAALI tha.",
    "hl": [
     "dadi",
-    "khana"
+    "khaali"
    ],
-   "src": "clips/CS008/B.png",
-   "veo2d": "Homemade sweets and cups of tea laid out on a wooden table, waiting for the family.",
+   "src": "clips/NY2027F2/H0.png",
+   "veo2d": "Homemade sweets and tea laid out, nobody there, a 31 Dec 2026 11:50 PM time stamp (PIL).",
    "fx": "dust",
    "move": "in",
-   "img": "(saved picture clips/CS008/B.png) Homemade sweets and cups of tea laid out on a wooden table, waiting for the family."
+   "img": "(saved picture clips/NY2027F2/H0.png) Homemade sweets and tea laid out, nobody there, a 31 Dec 2026 11:50 PM time stamp (PIL)."
   },
   {
-   "text": "مگر ابو ابھی تک آفس میں تھے، سال کا آخری کام ختم کر رہے تھے۔",
-   "say": "मगर अब्बू अभी तक ऑफिस में थे, साल का आख़िरी काम ख़त्म कर रहे थे।",
-   "roman": "Magar ABBU abhi tak OFFICE mein the, saal ka aakhri kaam khatam kar rahe the.",
+   "text": "ابو آفس میں تھے۔ سال کا آخری ٹارگٹ پورا کرنا تھا۔",
+   "say": "अब्बू ऑफिस में थे। साल का आख़िरी टारगेट पूरा करना था।",
+   "roman": "ABBU office mein the. Saal ka aakhri TARGET poora karna tha.",
    "hl": [
     "abbu",
-    "office"
+    "target"
    ],
    "src": "clips/NY2027F/N2.png",
-   "veo2d": "An office desk late at night with files, a desk lamp and tea, city lights through the window.",
+   "veo2d": "An office desk late at night with files and a desk lamp.",
    "fx": "none",
    "move": "left",
-   "img": "(saved picture clips/NY2027F/N2.png) An office desk late at night with files, a desk lamp and tea, city lights through the window."
+   "img": "(saved picture clips/NY2027F/N2.png) An office desk late at night with files and a desk lamp."
   },
   {
-   "text": "بیٹا اور بیٹی اپنے کمرے میں، اپنے اپنے موبائل میں گم۔",
-   "say": "बेटा और बेटी अपने कमरे में, अपने अपने मोबाइल में गुम।",
-   "roman": "BETA aur BETI apne kamre mein, apne apne mobile mein gum.",
+   "text": "بیٹا دوستوں کی پارٹی کے پلان میں، اور بیٹی اپنی دو ہزار ستائیس کی پہلی ریل کی تیاری میں۔",
+   "say": "बेटा दोस्तों की पार्टी के प्लान में, और बेटी अपनी दो हज़ार सत्ताईस की पहली रील की तैयारी में।",
+   "roman": "Beta doston ki PARTY ke plan mein, aur beti apni 2027 ki pehli REEL ki tayyari mein.",
    "hl": [
-    "beta",
-    "beti"
+    "party",
+    "reel"
    ],
    "src": "F012/i11",
-   "veo2d": "The boy and his little sister (hair covered by a pink dupatta) in their room at night by a lamp.",
+   "veo2d": "The boy and his little sister (pink dupatta) in their room at night.",
    "fx": "none",
    "move": "right",
-   "img": "(saved picture F012/i11) The boy and his little sister (hair covered by a pink dupatta) in their room at night by a lamp."
+   "img": "(saved picture F012/i11) The boy and his little sister (pink dupatta) in their room at night."
   },
   {
    "text": "اور دادی، اکیلی دسترخوان پر بیٹھی، بار بار دروازے کو دیکھتی رہیں۔",
@@ -97,12 +100,26 @@
    "img": "(saved picture clips/CS008/E.png) A half open wooden door at night with warm lamp light inside, nobody coming."
   },
   {
-   "text": "پھر اچانک بجلی چلی گئی، اور موبائل کی بیٹری بھی جواب دے گئی۔",
-   "say": "फिर अचानक बिजली चली गई, और मोबाइल की बैटरी भी जवाब दे गई।",
-   "roman": "Phir achanak BIJLI chali gayi, aur mobile ki BATTERY bhi jawab de gayi.",
+   "text": "امی نے آواز دی، کھانا ٹھنڈا ہو رہا ہے! مگر کسی نے سنا ہی نہیں۔",
+   "say": "अम्मी ने आवाज़ दी, खाना ठंडा हो रहा है! मगर किसी ने सुना ही नहीं।",
+   "roman": "AMMI ne awaaz di, khana thanda ho raha hai! Magar kisi ne SUNA hi nahi.",
+   "hl": [
+    "ammi",
+    "suna"
+   ],
+   "src": "F011/i19",
+   "veo2d": "Close-up of the mother with teary eyes, hair fully covered by a maroon dupatta.",
+   "fx": "dust",
+   "move": "in",
+   "img": "(saved picture F011/i19) Close-up of the mother with teary eyes, hair fully covered by a maroon dupatta."
+  },
+  {
+   "text": "پھر گیارہ بج کر اٹھاون منٹ پر اچانک بجلی چلی گئی... اور سب کے موبائل بھی بند۔",
+   "say": "फिर ग्यारह बज कर अट्ठावन मिनट पर अचानक बिजली चली गई... और सब के मोबाइल भी बंद।",
+   "roman": "Phir 11:58 par achanak BIJLI chali gayi... aur sab ke MOBILE bhi band.",
    "hl": [
     "bijli",
-    "battery"
+    "mobile"
    ],
    "src": "clips/NY2027F/N4.png",
    "veo2d": "Candles burning in a dark room during load-shedding.",
@@ -134,11 +151,11 @@
     "ek",
     "saath"
    ],
-   "src": "clips/CS011/breakfast.png",
+   "src": "clips/NY2027F2/H7.png",
    "veo2d": "The mother (maroon dupatta) serves the boy and the little girl (pink dupatta) at a floor dastarkhwan, everyone smiling.",
    "fx": "dust",
    "move": "out",
-   "img": "(saved picture clips/CS011/breakfast.png) The mother (maroon dupatta) serves the boy and the little girl (pink dupatta) at a floor dastarkhwan, everyone smiling."
+   "img": "(saved picture clips/NY2027F2/H7.png) The mother (maroon dupatta) serves the boy and the little girl (pink dupatta) at a floor dastarkhwan, everyone smiling."
   },
   {
    "text": "دادا نے اپنے بچپن کا قصہ سنایا، اور سب ہنس ہنس کر لوٹ پوٹ ہو گئے۔",
@@ -155,34 +172,35 @@
    "img": "(saved picture clips/CS003/N1.png) The grandfather (white beard, glasses, white cap) tells a story to the boy and the little girl (hair covered by a pink head scarf)."
   },
   {
-   "text": "دادی کی آنکھوں میں خوشی کے آنسو تھے۔ آج ان کا پورا گھر ان کے پاس تھا۔",
-   "say": "दादी की आँखों में ख़ुशी के आँसू थे। आज उन का पूरा घर उन के पास था।",
-   "roman": "Dadi ki aankhon mein KHUSHI ke aansu the. Aaj unka POORA GHAR unke paas tha.",
+   "text": "پھر کسی نے دھیرے سے گنتی شروع کی... دس، نو، آٹھ... تین، دو، ایک!",
+   "say": "फिर किसी ने धीरे से गिनती शुरू की... दस, नौ, आठ... तीन, दो, एक!",
+   "roman": "Phir kisi ne dheere se GINTI shuru ki... das, nau, aath... teen, do, EK!",
    "hl": [
-    "khushi",
+    "ginti",
+    "ek"
+   ],
+   "src": "clips/NY2027F/N5c.png",
+   "veo2d": "PIL countdown clip 10..1 -> 2027 with soft candle light (cache c9.mp4).",
+   "fx": "dust",
+   "move": "in",
+   "img": "(saved picture clips/NY2027F/N5c.png) PIL countdown clip 10..1 -> 2027 with soft candle light (cache c9.mp4)."
+  },
+  {
+   "text": "اندھیرے میں دادی نے مسکرا کر کہا، نیا سال مبارک ہو، میرے بچو۔ آج ان کا پورا گھر ان کے پاس تھا۔",
+   "say": "अंधेरे में दादी ने मुस्कुरा कर कहा, नया साल मुबारक हो, मेरे बच्चो। आज उन का पूरा घर उन के पास था।",
+   "roman": "Andhere mein Dadi ne muskura kar kaha, NAYA SAAL MUBARAK ho, mere bachcho. Aaj unka POORA GHAR unke paas tha.",
+   "hl": [
+    "naya",
+    "saal",
+    "mubarak",
     "poora",
     "ghar"
    ],
    "src": "clips/CS008/N1.png",
-   "veo2d": "The grandmother (head covered by a white dupatta) smiles with the boy and the little girl (pink dupatta) on the sofa.",
+   "veo2d": "The grandmother (white dupatta) smiles with the boy and the little girl (pink dupatta).",
    "fx": "dust",
    "move": "in",
-   "img": "(saved picture clips/CS008/N1.png) The grandmother (head covered by a white dupatta) smiles with the boy and the little girl (pink dupatta) on the sofa."
-  },
-  {
-   "text": "بجلی واپس آئی تو بارہ بج چکے تھے۔ نیا سال آ گیا تھا، اور کسی کو پتا ہی نہیں چلا۔",
-   "say": "बिजली वापस आई तो बारह बज चुके थे। नया साल आ गया था, और किसी को पता ही नहीं चला।",
-   "roman": "Bijli wapas aayi to BAARA baj chuke the. NAYA SAAL aa gaya tha, aur kisi ko pata hi nahi chala.",
-   "hl": [
-    "baara",
-    "naya",
-    "saal"
-   ],
-   "src": "clips/NY2027F/N5c.png",
-   "veo2d": "A wall clock with both hands at twelve, lit by a candle.",
-   "fx": "dust",
-   "move": "in",
-   "img": "(saved picture clips/NY2027F/N5c.png) A wall clock with both hands at twelve, lit by a candle."
+   "img": "(saved picture clips/CS008/N1.png) The grandmother (white dupatta) smiles with the boy and the little girl (pink dupatta)."
   },
   {
    "text": "نیا سال نئے فون یا نئے کپڑوں سے نہیں آتا، اپنوں کے ساتھ بیٹھنے سے آتا ہے۔",
