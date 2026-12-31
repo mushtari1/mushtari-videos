@@ -203,7 +203,7 @@
   },
   {
    "id": "AS011",
-   "status": "rendered",
+   "status": "posted",
    "idea": "Bilal pehli tankhwah par apne liye phone leta hai; Abbu ki ghisi hui chappal dekh kar wapas jaata hai; sabaq: pehla haq walidain ka",
    "file": "personal/AS011-pehli-tankhwah.mp4",
    "script": "auto/sabaq/AS011-pehli-tankhwah.json",
@@ -211,7 +211,14 @@
    "motion_seconds": 20,
    "credits": "~12,120 clips + ~612 picture + voice",
    "talaffuz": "all lines ok",
-   "yt_title": "Pehli Tankhwah | Abbu Ki Chappal | Sabaq Amoz Kahani | Afroz Merchant"
+   "yt_title": "Pehli Tankhwah | Abbu Ki Chappal | Sabaq Amoz Kahani | Afroz Merchant",
+   "posted_date": "2026-12-31",
+   "ig_media_id": "18077295908787614",
+   "ig_first_comment_id": "17880827646594301",
+   "ig_story_id": "17891640894504913",
+   "yt_video_id": "pending",
+   "yt_note": "YouTube daily capacity used up; reminder at 2026-12-31T08:25Z",
+   "fb": "skipped (no Afroz FB page)"
   },
   {
    "id": "AS012",
