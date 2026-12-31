@@ -90,7 +90,24 @@ body.gp .tl,body.gp .tr,body.gp #speedo,body.gp #site{display:none}
 body.gp #pbtn{left:auto;right:56px;top:calc(env(safe-area-inset-top) + 84px)}body.gp #sbtn{top:calc(env(safe-area-inset-top) + 84px)}
 @media (orientation:landscape) and (min-width:760px){body.gp #pbtn,body.gp #sbtn{top:calc(env(safe-area-inset-top) + 10px)}}
 #ghud{position:fixed;inset:0;pointer-events:none;z-index:2;font-family:Inter,Roboto,"Segoe UI",system-ui,sans-serif}
-#gpos{position:absolute;left:0;top:calc(env(safe-area-inset-top) + 80px);font-size:10.5px;font-weight:800;letter-spacing:.3px}
+#gpos{position:absolute;left:0;top:calc(env(safe-area-inset-top) + 128px);font-size:10.5px;font-weight:800;letter-spacing:.3px}
+#gpbox{position:absolute;left:0;top:calc(env(safe-area-inset-top) + 6px);padding:4px 16px 6px 10px;background:linear-gradient(90deg,rgba(8,10,16,.86),rgba(8,10,16,.6) 75%,rgba(8,10,16,0));border-left:4px solid #ffd04a;min-width:150px}
+#gpn{display:flex;align-items:baseline;gap:4px;line-height:1}#gpn small{writing-mode:vertical-rl;transform:rotate(180deg);font-size:8.5px;letter-spacing:1.5px;color:#ffd04a;margin-right:2px}
+#gpn-n{font-size:46px;font-weight:900;font-style:italic;color:#fff;text-shadow:0 2px 4px #000}#gpn-of{font-size:20px;font-weight:900;color:#c8d0dc}
+#gpbox.up{animation:gpUp .9s}#gpbox.dn{animation:gpDn .9s}
+@keyframes gpUp{0%,60%{border-left-color:#3fff8a;background-color:rgba(40,200,110,.45)}100%{}}@keyframes gpDn{0%,60%{border-left-color:#ff4a3a;background-color:rgba(220,50,40,.45)}100%{}}
+#gpl{font-size:14px;font-weight:900;letter-spacing:1px;color:#ffd04a;margin:1px 0 2px}
+#gpbox .gap{font-size:11px;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}#gpa{color:#ff9d8a}#gpb{color:#8affb8}
+#gcorner{position:absolute;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top) + 104px);display:none;font-size:15px;font-weight:900;padding:3px 14px;border-radius:14px;background:rgba(8,10,16,.72);border:2px solid #3fdc5a;color:#fff;white-space:nowrap}
+#gcorner b{font-size:22px;vertical-align:-2px;margin-right:6px}#gcorner.am{border-color:#ffc23a}#gcorner.rd{border-color:#ff4a3a;background:rgba(150,20,14,.8);animation:gpBlink .35s infinite alternate}
+@keyframes gpBlink{to{opacity:.55}}
+#gwarn{position:absolute;left:0;right:0;top:46%;text-align:center;font-size:20px;font-weight:900;color:#ffb03a;text-shadow:0 2px 4px #000,0 0 14px rgba(255,120,0,.8);opacity:0;transition:opacity .2s}
+.gtag b{color:#ffd04a;margin-right:4px}.gtag i{position:absolute;left:3px;right:3px;bottom:1px;height:2px;background:#3fdc5a;transform-origin:0 50%}.gtag.hurt i{background:#ff4a3a}
+@media (orientation:landscape) and (max-height:540px){#gpos{display:none}#gcorner{top:calc(env(safe-area-inset-top) + 98px)}#gmap{width:108px!important;height:108px!important;bottom:calc(env(safe-area-inset-bottom) + 112px)!important;left:10px!important}#gpbox{min-width:128px}#gpn-n{font-size:38px}}
+.podium{display:flex;align-items:flex-end;justify-content:center;gap:6px;margin:6px 0 4px;height:112px}.podium div{width:31%;text-align:center;font-size:11px;font-weight:900}.podium em{display:block;border-radius:6px 6px 0 0;background:linear-gradient(#ffd04a,#b9861a);color:#1a1200;font-style:normal;font-size:22px;padding-top:4px}
+.podium .p2 em{background:linear-gradient(#e3e8ee,#8e98a4)}.podium .p3 em{background:linear-gradient(#e7a46a,#94582a)}.podium .me{color:#7dffb0}.podium i{display:block;width:26px;height:9px;border-radius:4px;margin:0 auto 3px;border:1px solid rgba(255,255,255,.5)}
+.chq{height:12px;margin:-4px -4px 8px;background:repeating-conic-gradient(#fff 0 25%,#111 0 50%) 0 0/12px 12px;border-radius:3px;opacity:.9}
+.rew{display:flex;justify-content:center;gap:16px;align-items:center;margin:6px 0 2px;font-weight:900}.rew .st{font-size:26px;color:#ffd04a;letter-spacing:3px;text-shadow:0 0 10px rgba(255,180,0,.6)}.rew .st s{color:#555;text-decoration:none}.rew .co{font-size:16px;color:#ffe9a0}
 .pr{background:linear-gradient(90deg,rgba(8,10,16,.8),rgba(8,10,16,.55) 70%,rgba(8,10,16,0));padding:2px 26px 2px 9px;margin-bottom:2px;white-space:nowrap;text-shadow:0 1px 2px #000}
 .pr.me{color:#ffc94a;background:linear-gradient(90deg,rgba(60,42,6,.85),rgba(40,30,6,.6) 70%,rgba(8,10,16,0))}.pr i{font-style:normal}
 #gtop{position:absolute;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top) + 6px);text-align:center;white-space:nowrap}
@@ -153,7 +170,10 @@ body.gp #menu .row:not(.mode) button{padding:6px 4px;font-size:12px}body.gp #men
   <div class="rbtn" id="gas">GAS</div>
 </div>
 <div id="ghud" class="hide">
+  <div id="gpbox"><div id="gpn"><small>POSITION</small><b id="gpn-n">1</b><span id="gpn-of">/9</span></div><div id="gpl">LAP 1/3</div><div id="gpa" class="gap"></div><div id="gpb" class="gap"></div></div>
   <div id="gpos"></div>
+  <div id="gcorner"></div>
+  <div id="gwarn"></div>
   <div id="gtop"><div id="gname">MOTORWAY GRAND PRIX | LAP 1/3</div><div id="gtime">00:00.00</div><div id="glap"></div></div>
   <canvas id="gmap" width="150" height="150"></canvas>
   <canvas id="gspd" width="196" height="170"></canvas>
@@ -220,7 +240,10 @@ body.gp #menu .row:not(.mode) button{padding:6px 4px;font-size:12px}body.gp #men
 </div>
 <div class="panel mid hide" id="gres">
   <div class="card">
+    <div class="chq"></div>
     <div class="big" id="r-t">1st</div>
+    <div class="podium" id="r-pod"></div>
+    <div class="rew" id="r-rew"></div>
     <div class="nb hide" id="r-nb">NEW BEST TIME!</div>
     <div class="rtab" id="r-tab"></div>
     <div class="stats" id="r-st"></div>
@@ -1870,11 +1893,12 @@ const LAPS = 3;
 // Cross section (u, metres, + = driver's right): our 3 lanes -5.5..5.5, hard shoulder to -8.5, inner shoulder to 6.5,
 // median 6.5..9.5 (guard rails at 6.95 / 9.05, concrete barrier and lamp posts at 8), other carriageway 9.5..24.5.
 const TK = (function () {
-  const SC = .85, CP = [[0, 0], [420, -30], [820, 10], [1120, 120], [1270, 330], [1220, 560], [1010, 680], [770, 665], [530, 720], [300, 820], [40, 800], [-200, 660], [-300, 430], [-250, 190], [-140, 50]];
+  // a technical lap: start straight, chicane, fast right, esses, the hairpin finger, sweepers back up the hill
+  const SC = .88, CP = [[0, 0], [250, 0], [480, 0], [560, -15], [640, 15], [720, 0], [860, 10], [930, 70], [950, 170], [950, 320], [925, 400], [960, 480], [950, 560], [930, 660], [860, 710], [760, 720], [620, 720], [500, 720], [440, 700], [420, 640], [420, 520], [420, 420], [410, 370], [385, 350], [360, 370], [350, 430], [350, 560], [340, 650], [300, 700], [230, 720], [100, 720], [-60, 700], [-150, 640], [-190, 520], [-200, 330], [-170, 180], [-120, 60], [-60, 10]];
   const curve = new THREE.CatmullRomCurve3(CP.map(p => new THREE.Vector3(p[0] * SC, 0, p[1] * SC)), true, 'centripetal'); curve.arcLengthDivisions = 6000;
   const L = curve.getLength(), N = Math.round(L), D = L / N, pts = curve.getSpacedPoints(N);
   const X = new Float32Array(N), Y = new Float32Array(N), Z = new Float32Array(N), TX = new Float32Array(N), TZ = new Float32Array(N), K = new Float32Array(N), GR = new Float32Array(N);
-  const el = s => { const a = s / L * Math.PI * 2; return 8 * Math.sin(2 * a + .5) + 4.5 * Math.sin(3 * a + 2.1) + 3 * Math.sin(a + 1); };
+  const el = s => { const a = s / L * Math.PI * 2; return 13 * Math.sin(2 * a + .5) + 6 * Math.sin(3 * a + 2.1) + 6 * Math.sin(a + 1); };
   for (let i = 0; i < N; i++) { X[i] = pts[i].x; Z[i] = pts[i].z; Y[i] = el(i * D); }
   for (let i = 0; i < N; i++) { const a = (i + 1) % N, b = (i - 1 + N) % N; const tx = X[a] - X[b], tz = Z[a] - Z[b], l = Math.hypot(tx, tz); TX[i] = tx / l; TZ[i] = tz / l; GR[i] = (Y[a] - Y[b]) / (2 * D); }
   const K0 = new Float32Array(N);
@@ -1884,6 +1908,8 @@ const TK = (function () {
   return { L, N, D, X, Y, Z, TX, TZ, K, GR, box: [x0, x1, z0, z1], cx: (x0 + x1) / 2, cz: (z0 + z1) / 2 };
 })();
 const TS = { x: 0, y: 0, z: 0, tx: 0, tz: 1, k: 0, g: 0 };
+// corners of the lap (for pace notes, braking boards and chevrons)
+const GP_CORNERS = (function () { const out = [], N = TK.N; let i0 = -1; const k0 = 1 / 140; for (let i = 0; i <= N + 1; i++) { const k = TK.K[i % N], on = Math.abs(k) > k0; if (on && i0 < 0) i0 = i; if (!on && i0 >= 0) { let mk = 0, mi = i0; for (let j = i0; j < i; j++) if (Math.abs(TK.K[j % N]) > Math.abs(mk)) { mk = TK.K[j % N]; mi = j; } out.push({ s0: i0 * TK.D, s1: i * TK.D, apex: mi * TK.D, dir: mk > 0 ? 1 : -1, R: 1 / Math.abs(mk) }); i0 = -1; } } return out; })();
 function tAt(s, o) {
   o = o || TS; const f = mod(s, TK.L) / TK.D, fi = Math.floor(f), i = fi % TK.N, j = (i + 1) % TK.N, a = f - fi;
   o.x = TK.X[i] + (TK.X[j] - TK.X[i]) * a; o.y = TK.Y[i] + (TK.Y[j] - TK.Y[i]) * a; o.z = TK.Z[i] + (TK.Z[j] - TK.Z[i]) * a;
@@ -1913,7 +1939,7 @@ function hsh(a, b) { let n = (Math.imul(a, 374761393) + Math.imul(b, 668265263))
 function vnz(x, y) { const xi = Math.floor(x), yi = Math.floor(y); let xf = x - xi, yf = y - yi; xf = xf * xf * (3 - 2 * xf); yf = yf * yf * (3 - 2 * yf); return lerp(lerp(hsh(xi, yi), hsh(xi + 1, yi), xf), lerp(hsh(xi, yi + 1), hsh(xi + 1, yi + 1), xf), yf); }
 function fbm(x, y, o) { let s = 0, a = .5, f = 1, n = 0; for (let i = 0; i < o; i++) { s += a * vnz(x * f + i * 17.3, y * f - i * 9.1); n += a; a *= .5; f *= 2.03; } return s / n; }
 // bridges (overpasses): crossing the corridor at right angles
-const BRIDGES = [.37, .79].map(f => { const s = f * TK.L; tAt(s); const o = { s, tx: TS.tx, tz: TS.tz, cx: TS.x - TS.tz * CORR_U, cz: TS.z + TS.tx * CORR_U, y: TS.y }; o.top = o.y + 8.3; return o; });
+const BRIDGES = [.08, .86].map(f => { const s = f * TK.L; tAt(s); const o = { s, tx: TS.tx, tz: TS.tz, cx: TS.x - TS.tz * CORR_U, cz: TS.z + TS.tx * CORR_U, y: TS.y }; o.top = o.y + 8.3; return o; });
 function hills(x, z) {
   const n = fbm(x / 640, z / 640, 4), r = 1 - Math.abs(fbm(x / 230 + 7.3, z / 230 - 3.1, 3) * 2 - 1);
   const dc = Math.hypot(x - TK.cx, z - TK.cz);
@@ -2153,8 +2179,28 @@ function gantry(s, items, span) {
 }
 gantry(0, [{ tex: SIGN_SF, w: 13.5, h: 2.35, u: -1.2, y: 7.75 }, { lights: true, u: -1.2 }, { flag: 1, u: -8.2 }, { flag: 1, u: 5.6 }]);
 gantry(TK.L * .16, [{ tex: SIGN_M2, w: 3.9, h: 2.3, u: -3.8 }, { tex: SIGN_IL, w: 4.9, h: 2.3, u: .9 }, { flag: 1, u: 4.6 }, { flag: 1, u: -7.7 }]);
-gantry(TK.L * .55, [{ tex: SIGN_KK, w: 5.2, h: 2.45, u: -3.4 }, { tex: SIGN_LH, w: 3.9, h: 2.3, u: 1.8 }]);
-gantry(TK.L * .9, [{ flag: 1, u: -7.6 }, { flag: 1, u: -5.2 }, { flag: 1, u: -2.8 }, { tex: SIGN_M2, w: 3.9, h: 2.3, u: 1.4 }, { flag: 1, u: 4.8 }]);
+gantry(TK.L * .46, [{ tex: SIGN_KK, w: 5.2, h: 2.45, u: -3.4 }, { tex: SIGN_LH, w: 3.9, h: 2.3, u: 1.8 }]);
+gantry(TK.L * .93, [{ flag: 1, u: -7.6 }, { flag: 1, u: -5.2 }, { flag: 1, u: -2.8 }, { tex: SIGN_M2, w: 3.9, h: 2.3, u: 1.4 }, { flag: 1, u: 4.8 }]);
+// braking boards (150 / 100 / 50 m) before the slow corners and chevrons round their outside
+(function () {
+  const board = t => canvasTex(128, 160, (x, w, h) => { x.fillStyle = '#f4f4f0'; x.fillRect(0, 0, w, h); x.lineWidth = 12; x.strokeStyle = '#d0201a'; x.strokeRect(6, 6, w - 12, h - 12); x.fillStyle = '#111'; x.font = '900 64px Arial, sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(t, w / 2, h / 2 + 4); });
+  const chev = d => canvasTex(128, 128, (x, w, h) => { x.fillStyle = '#ffd21a'; x.fillRect(0, 0, w, h); x.fillStyle = '#111'; x.beginPath(); const a = d > 0 ? 1 : -1, c = w / 2; x.moveTo(c - a * 34, 14); x.lineTo(c + a * 30, h / 2); x.lineTo(c - a * 34, h - 14); x.lineTo(c - a * 10, h - 14); x.lineTo(c + a * 54, h / 2); x.lineTo(c - a * 10, 14); x.closePath(); x.fill(); x.lineWidth = 6; x.strokeStyle = '#111'; x.strokeRect(3, 3, w - 6, h - 6); });
+  const kinds = [{ tex: board('150'), w: .9, h: 1.15 }, { tex: board('100'), w: .9, h: 1.15 }, { tex: board('50'), w: .9, h: 1.15 }, { tex: chev(1), w: 1.1, h: 1.1 }, { tex: chev(-1), w: 1.1, h: 1.1 }];
+  const lists = kinds.map(() => []), posts = [];
+  for (const k of GP_CORNERS) {
+    if (k.R > 95) continue;
+    [150, 100, 50].forEach((d, n) => { const s0 = k.s0 - d; lists[n].push([s0, -10.2, 1.35]); posts.push([s0, -10.2]); });
+    const u = k.dir > 0 ? -10.1 : 6.75, kk = k.dir > 0 ? 3 : 4;
+    for (let s1 = k.s0 + 4; s1 < k.s1 - 2; s1 += 13) { lists[kk].push([s1, u, 1.25]); posts.push([s1, u]); }
+  }
+  kinds.forEach((kd, n) => {
+    const L = lists[n]; if (!L.length) return;
+    const im = new THREE.InstancedMesh(new THREE.PlaneGeometry(kd.w, kd.h), new THREE.MeshLambertMaterial({ map: kd.tex, side: THREE.DoubleSide }), L.length);
+    L.forEach(([s0, u, h], i) => im.setMatrixAt(i, placeAt(gpDummy, s0, u, h))); im.instanceMatrix.needsUpdate = true; gpScene.add(im);
+  });
+  const pm = new THREE.InstancedMesh(new THREE.BoxGeometry(.08, 1, .08).translate(0, .5, -.03), new THREE.MeshLambertMaterial({ color: 0x9a9ea4 }), posts.length);
+  posts.forEach(([s0, u], i) => { placeAt(gpDummy, s0, u, 0); gpDummy.scale.set(1, .8, 1); gpDummy.updateMatrix(); pm.setMatrixAt(i, gpDummy.matrix); }); pm.instanceMatrix.needsUpdate = true; gpScene.add(pm);
+})();
 // checkered start/finish line
 (function () { const m = new THREE.Mesh(new THREE.PlaneGeometry(15, 1.3), new THREE.MeshLambertMaterial({ map: CHECK_TEX, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 })); CHECK_TEX.repeat.set(1, 1); const mt = placeAt(gpDummy, 0, -1, .02); m.matrixAutoUpdate = false; m.matrix.copy(mt).multiply(new THREE.Matrix4().makeRotationX(-Math.PI / 2)); gpScene.add(m); })();
 // overpass bridges
@@ -2282,11 +2328,13 @@ function gpGrid(forMenu) {
     const tq = ((c.i * 7 + 3) % 8) / 7, r = Math.random();
     c.ai.skill = lerp(dif.s[0], dif.s[1], (tq + r) / 2); c.ai.margin = lerp(dif.m[0], dif.m[1], r);
     c.ai.lane = ((c.i * 5) % 7 - 3) * .9; c.ai.passT = 0; c.ai.passO = null; c.ai.nitT = 0; c.ai.react = .15 + Math.random() * .45; c.ai.wob = 0; c.ai.wobT = 0;
-    // rivals are tuned half way towards the player's class so every car can race
-    c.vt = c.i === GP.pl ? c.def.vt / 3.6 : lerp(c.def.vt / 3.6, pv, .5);
+    // rivals are tuned most of the way towards the player's class so every car gets a close race
+    const pd = GP.cars[GP.pl].def, me = c.i === GP.pl;
+    c.vt = me ? c.def.vt / 3.6 : lerp(c.def.vt / 3.6, pv, .65);
+    c.acc = me ? c.def.acc : lerp(c.def.acc, pd.acc, .6); c.aLat = (me ? c.def.grip : lerp(c.def.grip, pd.grip, .6)) * 9.8 * 1.6; c.brk = (me ? c.def.brk : lerp(c.def.brk, pd.brk, .6)) * .72;
   });
   GP.order = order.slice();
-  GP.raceT = 0; GP.phase = forMenu ? 'menu' : 'count'; GP.cd = 3.9; GP.lastBeep = 9; GP.doneT = 0; GP.newBest = GP.newCarBest = false;
+  GP.raceT = 0; GP.phase = forMenu ? 'menu' : 'count'; GP.cd = 3.9; GP.paid = false; GP.warnT = 0; ASSIST = ASSISTS[GP.diff] ?? .3; GP.order.forEach(c => { c.pen = 0; c.cutT = 0; c.shT = 0; }); GP.lastBeep = 9; GP.doneT = 0; GP.newBest = GP.newCarBest = false;
   GP.camU = GP.cars[GP.pl].u; GP.camP = null;
   startLights.forEach(m => m.material.color.setRGB(.05, .01, .01));
 }
@@ -2298,7 +2346,7 @@ function gpInput() {
   const gasK = !!(keys.ArrowUp || keys.KeyW || touch.gas || touch.joyGas);
   return { steer: clamp(st, -1, 1), gas: brake ? 0 : (GP.autoGas || gasK ? 1 : 0), brake: brake ? 1 : 0, nitro: !!(touch.nitro || keys.Space || keys.ShiftLeft || keys.ShiftRight) };
 }
-const ASSIST = .7;
+let ASSIST = .3; const ASSISTS = [.55, .3, .12];
 const GA = { x: 0, y: 0, z: 0, tx: 0, tz: 1, k: 0, g: 0 };
 function gpYawMax(c) { return Math.min(c.turnK * Math.min(1, .25 + c.v / 6), c.aLat / Math.max(c.v, .5)); }
 // ------------------------------------------------------------------ AI driver
@@ -2424,7 +2472,7 @@ function gpStep(dt) {
   if (GP.phase === 'menu') { for (const c of GP.cars) c.v = 0; return; }
   if (GP.phase === 'count') {
     GP.cd -= dt; const n = Math.ceil(GP.cd - .9);
-    if (n !== GP.lastBeep && n >= 1 && n <= 3) { GP.lastBeep = n; sfxTone([440], .22, 'square', .14); }
+    if (n !== GP.lastBeep && n >= 1 && n <= 3) { GP.lastBeep = n; sfxTone([440], .22, 'square', .14); if (n === 3) toast('GRID: ' + ordn(pl.rank) + ' se start<small>' + (GP.cars.length) + ' gaariyan &middot; ' + LAPS + ' laps</small>', 1.6); }
     const lit = clamp(Math.floor((3.9 - GP.cd) / .6), 0, 5); startLights.forEach((m, k) => m.material.color.setRGB(k < lit ? 6 : .05, .02, .01));
     $('gmsg').textContent = GP.cd > 3.9 ? '' : String(clamp(n, 1, 3)); $('gmsg').style.opacity = 1;
     for (const c of GP.cars) { c.inp.gas = 0; c.inp.brake = 1; c.v = 0; }
@@ -2442,18 +2490,25 @@ function gpStep(dt) {
   }
   for (const c of GP.cars) {
     // light rubber band (AI only) and slipstream
-    if (c !== pl) { const gap = pl.p - c.p; c.vk = c.ai.skill * (1 + clamp((gap - 90) / 3500, 0, .035) - clamp((-gap - 140) / 3500, 0, .03)); } else c.vk = 1;
+    if (c !== pl) { const gap = pl.p - c.p; c.vk = c.ai.skill * (1 + clamp((gap - 60) / 2600, 0, .055) - clamp((-gap - 110) / 2600, 0, .05)); } else c.vk = 1;
     let dr = 0; for (const o of GP.cars) { if (o === c) continue; const ds = wrapD(o.p - c.p); if (ds > 4 && ds < 26 && Math.abs(o.u - c.u) < 1.6 && o.v > 18) dr = Math.max(dr, 1 - (ds - 4) / 22); }
     c.draft = lerp(c.draft, dr, Math.min(1, dt * 3));
     gpPhys(c, dt);
   }
   gpCollide();
+  // using the hard shoulder / inner shoulder to cut corners costs time
+  if (GP.phase === 'race' && !pl.fin) {
+    const off = pl.u < -6.25 || pl.u > 5.95;
+    if (off && pl.v > 12) { pl.cutT += dt; pl.shT = .4; if (pl.cutT > 1.3) { pl.cutT = 0; pl.pen += 1; gpWarn('SHOULDER CUT +1s', 1.4); sfxTone([220], .18, 'square', .12); } else if (!GP.warnT || GP.warnT < .2) gpWarn('SHOULDER PAR NA CHALAAYEIN', .4); }
+    else pl.cutT = Math.max(0, pl.cutT - dt * .5);
+  }
+  if (GP.warnT > 0) { GP.warnT -= dt; if (GP.warnT <= 0) $('gwarn').style.opacity = 0; }
   // laps, finish, positions
   for (const c of GP.cars) {
     const ln = Math.floor(c.p / L);
     if (ln > c.lapDone && ln >= 1) {
       c.lapDone = ln; const lt = GP.raceT - c.lapStartT; c.lastLap = lt; c.lapStartT = GP.raceT; if (!c.bestLap || lt < c.bestLap) c.bestLap = lt;
-      if (ln >= LAPS && !c.fin) { c.fin = true; c.finT = GP.raceT; }
+      if (ln >= LAPS && !c.fin) { c.fin = true; c.finT = GP.raceT + (c.pen || 0); }
       if (c === pl && !c.fin) { toast((ln === LAPS - 1 ? 'AAKHRI LAP' : 'LAP ' + (ln + 1) + '/' + LAPS) + '<small>' + fmtT(lt) + (lt <= c.bestLap ? ' &middot; BEST LAP' : '') + '</small>', 1.8); sfxTone([660, 880], .25, 'triangle', .2); }
     }
   }
@@ -2468,6 +2523,7 @@ function gpStep(dt) {
   }
   if (GP.phase === 'done') { GP.doneT += dt; if (GP.doneT > 3.6 && state === 'play') gpShowResults(); }
 }
+function gpWarn(t, d) { const w = $('gwarn'); if (w.textContent !== t) w.textContent = t; w.style.opacity = 1; GP.warnT = d; }
 function gpBestGet() { try { return JSON.parse(LSg('mrGpBest') || 'null'); } catch (e) { return null; } }
 function gpSaveBest() {
   const pl = gpPlayer(), bt = gpBestGet(), carKey = 'mrGpBest_' + pl.def.id, cb = +(LSg(carKey) || 0);
@@ -2480,11 +2536,15 @@ function gpShowResults() {
   state = 'over'; const pl = gpPlayer(), L = TK.L;
   const est = c => c.fin ? c.finT : GP.raceT + (LAPS * L - c.p) / Math.max(c.v, 18);
   const rows = GP.cars.slice().sort((a, b) => est(a) - est(b)), t0 = est(rows[0]), myPos = rows.indexOf(pl) + 1;
-  $('r-t').textContent = myPos === 1 ? 'JEET GAYE! 1st' : ordn(myPos) + ' POSITION';
+  $('r-t').textContent = myPos === 1 ? 'JEET GAYE! 1st' : myPos <= 3 ? 'PODIUM! ' + ordn(myPos) : ordn(myPos) + ' POSITION';
+  $('r-pod').innerHTML = [1, 0, 2].map(k => { const c = rows[k]; if (!c) return ''; return `<div class="p${k + 1}${c === pl ? ' me' : ''}"><i style="background:${c.def.dot}"></i>${c.def.name}${c === pl ? '<br>(YOU)' : ''}<em style="height:${[96, 70, 52][k]}px">${k + 1}</em></div>`; }).join('');
+  const stars = !pl.fin ? 0 : myPos === 1 ? 3 : myPos <= 3 ? 2 : 1, coins = (pl.fin ? [150, 100, 75, 50, 40, 30, 25, 20, 15][myPos - 1] || 10 : 5) + (GP.newBest ? 50 : 0);
+  if (!GP.paid) { GP.paid = true; LSs('mrCoins', String((+(LSg('mrCoins') || 0)) + coins)); const sk = 'mrGpStars', bs = +(LSg(sk) || 0); if (stars > bs) LSs(sk, String(stars)); }
+  $('r-rew').innerHTML = `<span class="st">${'\u2605'.repeat(stars)}<s>${'\u2605'.repeat(3 - stars)}</s></span><span class="co">+${coins} COINS<br><small>Total: ${LSg('mrCoins')}</small></span>`;
   $('r-nb').classList.toggle('hide', !GP.newBest && !GP.newCarBest); $('r-nb').textContent = GP.newBest ? 'NEW BEST TIME!' : 'NEW BEST FOR ' + pl.def.name + '!';
   $('r-tab').innerHTML = rows.map((c, k) => `<div class="${c === pl ? 'me' : ''}"><b>${ordn(k + 1)}</b><span><i style="background:${c.def.dot}"></i>${c.def.name}${c === pl ? ' (YOU)' : ''}</span><em>${k === 0 ? fmtT(est(c)) : '+' + (est(c) - t0).toFixed(2) + 's'}${c.fin ? '' : '*'}</em></div>`).join('');
   const bt = gpBestGet();
-  $('r-st').innerHTML = `<div><span>Your time</span><b>${fmtT(pl.finT)}</b></div><div><span>Best lap</span><b>${fmtT(pl.bestLap)}</b></div><div><span>HP left</span><b>${Math.ceil(pl.hp)} / ${pl.def.hp}</b></div><div><span>Best ever</span><b>${bt ? fmtT(bt.t) + ' (' + bt.car + ')' : '--'}</b></div>`;
+  $('r-st').innerHTML = `<div><span>Your time</span><b>${fmtT(pl.finT)}</b></div><div><span>Best lap</span><b>${fmtT(pl.bestLap)}</b></div><div><span>HP left</span><b>${Math.ceil(pl.hp)} / ${pl.def.hp}</b></div>${pl.pen ? `<div><span>Shoulder penalty</span><b>+${pl.pen}s</b></div>` : ''}<div><span>Best ever</span><b>${bt ? fmtT(bt.t) + ' (' + bt.car + ')' : '--'}</b></div>`;
   show('gres', true); show('ctl', false); show('ghud', false); show('hud', false);
 }
 
@@ -2675,7 +2735,7 @@ function gpHUD(dt) {
     const sc = clamp(1.25 - t.d / 90, .62, 1.1), hw = 70 * sc, hh = 13 * sc;
     if (placed.some(q => Math.abs(q.x - t.x) < q.hw + hw && Math.abs(q.y - t.y) < q.hh + hh)) continue;
     placed.push({ x: t.x, y: t.y, hw, hh }); t.tg.on = true;
-    const c = t.c, tg = t.tg, txt = c.def.name + ' | HP: ' + Math.ceil(c.hp); if (txt !== tg.txt) { tg.el.textContent = txt; tg.txt = txt; }
+    const c = t.c, tg = t.tg, txt = ordn(c.rank) + '|' + c.def.name + '|' + Math.round(c.hp / c.def.hp * 20); if (txt !== tg.txt) { tg.el.innerHTML = `<b>${ordn(c.rank)}</b>${c.def.name}<i style="transform:scaleX(${clamp(c.hp / c.def.hp, 0, 1).toFixed(2)})"></i>`; tg.txt = txt; }
     tg.el.style.display = 'block';
     tg.el.style.transform = `translate(${t.x.toFixed(1)}px,${t.y.toFixed(1)}px) translate(-50%,-100%) scale(${sc.toFixed(2)})`;
     tg.el.style.opacity = clamp((75 - t.d) / 15, 0, 1).toFixed(2); tg.el.classList.toggle('hurt', c.hp / c.def.hp < .32);
@@ -2684,9 +2744,24 @@ function gpHUD(dt) {
   gpHudT -= dt; if (gpHudT > 0) return; gpHudT = 1 / 30;
   const lap = clamp(Math.floor(pl.p / TK.L) + 1, 1, LAPS);
   $('gname').textContent = 'MOTORWAY GRAND PRIX | LAP ' + lap + '/' + LAPS;
+  // big position, lap and gaps to the cars around us
+  const nC = GP.cars.length; if ($('gpn-n').textContent !== String(pl.rank)) { const bx = $('gpbox'), was = +$('gpn-n').textContent; $('gpn-n').textContent = pl.rank; if (GP.phase === 'race' && was) { bx.classList.remove('up', 'dn'); void bx.offsetWidth; bx.classList.add(pl.rank < was ? 'up' : 'dn'); } }
+  $('gpn-of').textContent = '/' + nC; const lt = 'LAP ' + lap + '/' + LAPS + (pl.pen ? '  +' + pl.pen + 's' : ''); if ($('gpl').textContent !== lt) $('gpl').textContent = lt;
+  const ah = GP.order[pl.rank - 2], bh = GP.order[pl.rank], gs = o => Math.abs(o.p - pl.p) / Math.max(pl.v, o.v, 12);
+  const ta = ah && GP.phase !== 'count' ? '\u25B2 ' + ah.def.name + '  +' + gs(ah).toFixed(1) + 's' : (GP.phase === 'race' && pl.rank === 1 ? '\u2605 AAP SAB SE AAGE!' : ''), tb = bh && GP.phase !== 'count' ? '\u25BC ' + bh.def.name + '  -' + gs(bh).toFixed(1) + 's' : '';
+  if ($('gpa').textContent !== ta) $('gpa').textContent = ta; if ($('gpb').textContent !== tb) $('gpb').textContent = tb;
+  // pace note for the next real corner
+  let cn = null, cd = 1e9; for (const k of GP_CORNERS) { if (k.R > 125) continue; let d = mod(k.s0 - mod(pl.p, TK.L), TK.L); if (mod(pl.p, TK.L) >= k.s0 && mod(pl.p, TK.L) <= k.s1) d = 0; if (d < cd) { cd = d; cn = k; } }
+  const ce = $('gcorner');
+  if (cn && cd < 230 && GP.phase === 'race' && !pl.fin) {
+    const vs = Math.sqrt(pl.aLat * .9 * cn.R), kv = Math.round(vs * 3.6 / 5) * 5, need = (pl.v * pl.v - vs * vs) / (2 * pl.brk * .8), cls = pl.v > vs + 2 && need > cd - 15 ? 'rd' : pl.v > vs + 2 ? 'am' : '';
+    const ar = cn.R < 35 ? (cn.dir > 0 ? '\u21B7' : '\u21B6') : (cn.dir > 0 ? '\u21B1' : '\u21B0'), nm = cn.R < 35 ? 'HAIRPIN' : cn.R < 70 ? 'TEZ MOD' : 'MOD';
+    const h = `<b>${ar}</b>${nm} ${kv} &middot; ${cd > 0 ? Math.round(cd / 10) * 10 + 'm' : 'AB'}${cls === 'rd' ? ' &middot; BRAKE!' : ''}`;
+    if (ce._h !== h) { ce.innerHTML = h; ce._h = h; } if (ce.className !== cls) ce.className = cls; ce.style.display = 'block';
+  } else if (ce.style.display !== 'none') ce.style.display = 'none';
   const tt = GP.phase === 'count' ? 0 : (pl.fin ? pl.finT : GP.raceT); $('gtime').textContent = tt > 0 ? fmtT(tt) : '00:00.00';
   $('glap').textContent = pl.draft > .45 ? 'SLIPSTREAM' : (pl.bestLap ? 'BEST LAP ' + fmtT(pl.bestLap) : '');
-  const html = GP.order.map(c => `<div class="pr${c === pl ? ' me' : ''}"><b>${ordn(c.rank)}</b> - ${c.def.name} (${c.def.drv})${c === pl ? ' <i>(YOU)</i>' : ''}</div>`).join('');
+  const rowsB = GP.order.filter((c, k) => k < 3 || c === pl), html = rowsB.map(c => `<div class="pr${c === pl ? ' me' : ''}"><b>${ordn(c.rank)}</b> ${c.def.name}${c === pl ? ' <i>(YOU)</i>' : ''}</div>`).join('');
   if (html !== gpPosHTML) { $('gpos').innerHTML = html; gpPosHTML = html; }
   // minimap (heading up)
   const mw = gmap.clientWidth || 150, MW = Math.round(mw * dpr); if (gmap.width !== MW) { gmap.width = gmap.height = MW; }
@@ -2696,7 +2771,7 @@ function gpHUD(dt) {
   x.translate(R, R * 1.2); x.rotate(rot); x.scale(sc, sc); x.translate(-px, -pz);
   x.lineJoin = 'round'; x.strokeStyle = 'rgba(210,214,220,.55)'; x.lineWidth = 26; x.stroke(gpPath); x.strokeStyle = 'rgba(60,64,72,.9)'; x.lineWidth = 15; x.stroke(gpPath);
   tAt(0, GA); x.strokeStyle = '#fff'; x.lineWidth = 6; x.beginPath(); x.moveTo(GA.x + GA.tz * 14, GA.z - GA.tx * 14); x.lineTo(GA.x - GA.tz * 14, GA.z + GA.tx * 14); x.stroke();
-  for (const c of GP.cars) { if (c === pl) continue; tAt(c.p, GA); x.fillStyle = c.def.dot; x.strokeStyle = 'rgba(0,0,0,.7)'; x.lineWidth = 2 * dpr / sc; x.beginPath(); x.arc(GA.x - GA.tz * c.u, GA.z + GA.tx * c.u, 5.5 * dpr / sc, 0, Math.PI * 2); x.fill(); x.stroke(); }
+  for (const c of GP.cars) { if (c === pl) continue; tAt(c.p, GA); x.fillStyle = c.def.dot; x.strokeStyle = 'rgba(0,0,0,.7)'; x.lineWidth = 2 * dpr / sc; x.beginPath(); x.arc(GA.x - GA.tz * c.u, GA.z + GA.tx * c.u, (c.rank === 1 ? 7.5 : 6) * dpr / sc, 0, Math.PI * 2); x.fill(); x.lineWidth = (c.rank === 1 ? 3.5 : 2) * dpr / sc; x.strokeStyle = c.rank === 1 ? '#ffd04a' : 'rgba(0,0,0,.7)'; x.stroke(); }
   x.restore();
   x.save(); x.translate(R, R * 1.2); x.fillStyle = '#ffc94a'; x.strokeStyle = 'rgba(0,0,0,.7)'; x.lineWidth = 2 * dpr; const s = 9 * dpr; x.beginPath(); x.moveTo(0, -s * 1.3); x.lineTo(s * .85, s * .8); x.lineTo(0, s * .35); x.lineTo(-s * .85, s * .8); x.closePath(); x.fill(); x.stroke(); x.restore();
   x.beginPath(); x.arc(R, R, R - 2 * dpr, 0, Math.PI * 2); x.strokeStyle = 'rgba(255,255,255,.55)'; x.lineWidth = 2 * dpr; x.stroke();
