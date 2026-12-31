@@ -50,7 +50,7 @@
   },
   {
    "id": "MF020",
-   "status": "rendered",
+   "status": "posted",
    "kind": "case",
    "title": "Copy-paste ka jaal: wallet address ke aakhri 4 harf dekh kar 5 crore dollar gaye (address poisoning, Dec 2025)",
    "idea": "Real documented case: a crypto holder sent about 50 million USDT to a look-alike address that a scammer had planted in his history with a tiny 'test' payment (address poisoning). Explain the trick simply: same first and last characters, copied from history. Sabaq: always check the WHOLE address, use a saved address book, send a small test, never copy from transaction history. Question: 'Aap address kaise check karte ho: poora ya aakhri 4?'",
@@ -61,7 +61,19 @@
    "duration": 97.2,
    "sources_checked": true,
    "gate": "OK 86%",
-   "file_no": 3
+   "file_no": 3,
+   "posted_date": "2026-12-31",
+   "ig_media_id": "18659539012009956",
+   "ig_first_comment_id": "18490093114113374",
+   "ig_story_id": "18256268404311506",
+   "yt_video_id": "O0kw60qGhzA",
+   "fb_post_id": "1442612532274194_122112157089578932",
+   "fb_video_id": "1709792430495045",
+   "fb_story_id": "1445461120784001",
+   "afroz_story_id": "18129925663709677",
+   "afroz_story_file": "stories/promo/2026-12-31-trader-MF020.mp4",
+   "story_file": "stories/new/2026-12-31-trader-MF020-address-poisoning.mp4",
+   "post_note": "IG reel and FB video calls timed out; identical retries returned the first result, not reposted. 97 s: YT without #shorts, FB create_video_post. GATE OK 86%"
   },
   {
    "id": "MF021",
