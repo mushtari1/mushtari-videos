@@ -146,5 +146,7 @@
  "@keep": [
   "HALWA PURI"
  ],
- "MITHAI HOUSE": "SWEET HOUSE"
+ "MITHAI HOUSE": "SWEET HOUSE",
+ "Computer: Arrows / WASD, W / Up = gas, S / Down = brake, Space = nitro, P = pause": "Keyboard: Arrows / WASD, W / Up = gas, S / Down = brake, Space = nitro, P = pause",
+ "Computer: Arrows / WASD, Space = Nitro, S / Down = Brake, P = Pause": "Keyboard: Arrows / WASD, Space = Nitro, S / Down = Brake, P = Pause"
 }

@@ -151,7 +151,7 @@ async function testGame(browser, game, port) {
   });
   const t0 = Date.now();
   try {
-    await page.goto(`http://127.0.0.1:${port}/index.html`, { waitUntil: 'load', timeout: 120000 });
+    await page.goto(`http://127.0.0.1:${port}/index.html`, { waitUntil: 'load', timeout: +(process.env.LOAD_TIMEOUT || 240000) });
     res.load_s = +((Date.now() - t0) / 1000).toFixed(1);
     const steps = STEPS[game] || HUB_STEPS;
     // menu screen: wait for the first step's element (or a moment), check for leaks

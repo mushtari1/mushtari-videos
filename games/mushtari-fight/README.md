@@ -1,5 +1,14 @@
 # Mushtari Jet Fighter (Mushtari Games)
 
+v2.1 (versionCode 5): clearer turns with the on-screen joystick.
+- Stick right always banked and turned right (measured); the turn is now easier to see. The chase camera follows only about
+  30% of the jet's bank (fully in steep or inverted flight and near the vertical, so loops and rolls still work), so the jet
+  is seen banking right instead of the ground spinning.
+- Steady turns keep the nose up (no sink), and a centred stick levels the wings gently (up to 30 deg/s).
+- The flight-sim part has the same changes as Mushtari Flight 2.2: turns that hold height, a turn assist, a gentle release,
+  a chase camera that trails the heading, AUTO cancelled by any stick input above 15%, and tilt from the gravity direction for
+  every screen angle (Off by default).
+
 v2.0 (versionCode 4): the whole app is now a 3D jet fighter game on the Mushtari Flight engine (real Pakistan terrain from
 OpenStreetMap data, day / dusk / night skies). The app opens straight into the hangar. The only enemy is the
 imaginary **Kaali Fauj**: unmanned drones and drone bombers. There are no people and no real country's forces.

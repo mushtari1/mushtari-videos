@@ -1,0 +1,200 @@
+{
+ "look": "2d animated",
+ "art": "2d",
+ "handle": "@afrozmerchant · @mushtarieneki",
+ "brand": "Afroz Merchant + Mushtari Neki",
+ "subtitle": "",
+ "series": "سال کی آخری رات",
+ "part": "۳۱ دسمبر",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.16,
+ "subs": true,
+ "private": true,
+ "length": [
+  40,
+  80
+ ],
+ "id": "NY2027",
+ "slug": "naye-saal-ki-dua",
+ "title": "نئے سال کی دعا",
+ "yt_title": "Naye Saal Ki Dua | Saal Badla, Dil Bhi Badal De | 2027",
+ "moral": "Tareekh insaan badalta hai, dil sirf Allah badalta hai: naye saal ki shuruaat dua se",
+ "ref": "none (personal Urdu dua in our own words; not a masnoon/new-year dua, no Arabic, no hadith)",
+ "note": "ORIGINAL New Year's Eve 2026->2027 reflection + personal Urdu dua for Afroz Merchant + Mushtari Neki (user asked for this theme after seeing another creator's reel; their lines and audio NOT used, reel not downloaded). FREE MODE: only paid part = Laksh voice. Pictures: saved 2D Sabaq pictures of Bilal/Abbu (cache/kahani AS001/AS002/AS004) + free Segmind-Vega 2D pictures in clips/NY2027 (dua from behind, moon, lamp, wall) + a free PIL calendar page-turn clip (c1). No Veo, no Gemini, no new_pictures, no motion. Arabic never voiced; no ayah/hadith shown. Length range 40-80 only so the engine never speeds up the voice; target 40-60 s.",
+ "characters": {},
+ "new_pictures": {},
+ "outro": {
+  "text": "آمین۔ آپ دو ہزار ستائیس میں کس کے لیے دعا کریں گے؟ کمنٹ میں ضرور لکھیں۔",
+  "say": "आमीन। आप दो हज़ार सत्ताईस में किस के लिए दुआ करेंगे? कमेंट में ज़रूर लिखें।",
+  "roman": "Aameen. Aap 2027 mein kis ke liye dua karenge? Comment mein zaroor likhein.",
+  "big1": "آمین",
+  "big2": "۲۰۲۷ میں آپ کس کے لیے دعا کریں گے؟",
+  "line": "کمنٹ میں ضرور لکھیں",
+  "img_from_scene": 4
+ },
+ "scenes": [
+  {
+   "text": "آج رات بارہ بجیں گے اور سال بدل جائے گا۔ مگر دل کا بوجھ، گھڑی کی سوئیوں سے ہلکا نہیں ہوتا۔",
+   "say": "आज रात बारह बजेंगे और साल बदल जाएगा। मगर दिल का बोझ, घड़ी की सुइयों से हल्का नहीं होता।",
+   "roman": "Aaj raat baara bajenge aur SAAL badal jayega. Magar dil ka BOJH, ghadi ki suiyon se halka nahi hota.",
+   "hl": [
+    "saal",
+    "bojh"
+   ],
+   "src": "AS004/i10",
+   "veo2d": "The young man sits by a bus window at night, quiet and thoughtful, road lights pass by.",
+   "cx": 0.5,
+   "fx": "dust",
+   "img": "(saved picture AS004/i10) The young man sits by a bus window at night, quiet and thoughtful, road lights pass by.",
+   "move": "in"
+  },
+  {
+   "text": "دو ہزار چھبیس کا آخری صفحہ پلٹا، اور دو ہزار ستائیس شروع ہو گیا۔",
+   "say": "दो हज़ार छब्बीस का आख़िरी सफ़्हा पलटा, और दो हज़ार सत्ताईस शुरू हो गया।",
+   "roman": "2026 ka aakhri SAFHA palta, aur 2027 shuru ho gaya.",
+   "hl": [
+    "safha",
+    "2027"
+   ],
+   "src": "AS004/i7",
+   "veo2d": "Night desk with a wall clock; a calendar page turns from 31 December 2026 to 1 January 2027 (free PIL page-turn clip clips/NY2027/c1.mp4).",
+   "cx": 0.5,
+   "fx": "dust",
+   "img": "(saved picture AS004/i7) Night desk with a wall clock; a calendar page turns from 31 December 2026 to 1 January 2027 (free PIL page-turn clip clips/NY2027/c1.mp4).",
+   "move": "in"
+  },
+  {
+   "text": "تاریخ بدلنا آسان ہے، مگر دلوں کو بدلنا صرف اللہ کے اختیار میں ہے۔",
+   "say": "तारीख़ बदलना आसान है, मगर दिलों को बदलना सिर्फ़ अल्लाह के इख़्तियार में है।",
+   "roman": "Tareekh badalna aasaan hai, magar DILON ko badalna sirf ALLAH ke ikhtiyar mein hai.",
+   "hl": [
+    "dilon",
+    "allah"
+   ],
+   "src": "clips/NY2027/moon.png",
+   "veo2d": "A quiet mohalla at night under a thin crescent moon and stars.",
+   "cx": 0.5,
+   "fx": "stars",
+   "img": "(saved picture clips/NY2027/moon.png) A quiet mohalla at night under a thin crescent moon and stars.",
+   "move": "up"
+  },
+  {
+   "text": "اس سال کچھ دعائیں پوری ہوئیں، کچھ ادھوری رہ گئیں، اور کچھ غلطیاں ہم سے بھی ہوئیں۔",
+   "say": "इस साल कुछ दुआएँ पूरी हुईं, कुछ अधूरी रह गईं, और कुछ ग़लतियाँ हम से भी हुईं।",
+   "roman": "Is saal kuch duaein poori huin, kuch ADHOORI reh gayin, aur kuch GHALATIYAN hum se bhi huin.",
+   "hl": [
+    "adhoori",
+    "ghalatiyan"
+   ],
+   "src": "AS004/i21",
+   "veo2d": "The young man sits tired at a laptop by a city window at dusk.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture AS004/i21) The young man sits tired at a laptop by a city window at dusk.",
+   "move": "right"
+  },
+  {
+   "text": "تو آئیے، سال کی اس آخری رات، ہاتھ اٹھا کر اپنے رب سے بات کریں۔",
+   "say": "तो आइए, साल की इस आख़िरी रात, हाथ उठा कर अपने रब से बात करें।",
+   "roman": "To aaiye, saal ki is aakhri raat, haath utha kar apne RAB se baat karein.",
+   "hl": [
+    "rab"
+   ],
+   "src": "clips/NY2027/dua1.png",
+   "veo2d": "The young man seen from behind on a prayer mat by a night window, both hands raised in dua.",
+   "cx": 0.5,
+   "fx": "dust",
+   "img": "(saved picture clips/NY2027/dua1.png) The young man seen from behind on a prayer mat by a night window, both hands raised in dua.",
+   "move": "in"
+  },
+  {
+   "text": "یا اللہ، گزرے سال کی ہماری ہر غلطی، ہر کوتاہی، معاف فرما دے۔",
+   "say": "या अल्लाह, गुज़रे साल की हमारी हर ग़लती, हर कोताही, माफ़ फ़रमा दे।",
+   "roman": "Ya Allah, guzre saal ki hamari har ghalti, har kotahi, MAAF farma de.",
+   "hl": [
+    "maaf"
+   ],
+   "src": "clips/NY2027/dua1.png",
+   "veo2d": "The young man sits quietly in dua on the prayer mat by the night window, slow pull back.",
+   "cx": 0.5,
+   "fx": "dust",
+   "img": "(saved picture clips/NY2027/dua1.png) The young man sits quietly in dua on the prayer mat by the night window, slow pull back.",
+   "move": "out"
+  },
+  {
+   "text": "ہمارے تھکے ہوئے دلوں کو اپنی یاد سے سکون عطا فرما۔",
+   "say": "हमारे थके हुए दिलों को अपनी याद से सुकून अता फ़रमा।",
+   "roman": "Hamare thake hue dilon ko apni yaad se SUKOON ata farma.",
+   "hl": [
+    "sukoon"
+   ],
+   "src": "AS003/i19",
+   "veo2d": "A Quran on a wooden rehal on a prayer mat, soft light through a jali window, no readable script.",
+   "cx": 0.5,
+   "fx": "stars",
+   "img": "(saved picture AS003/i19) A Quran on a wooden rehal on a prayer mat, soft light through a jali window, no readable script.",
+   "move": "in"
+  },
+  {
+   "text": "ہمارے ماں باپ کو صحت والی، عزت والی لمبی زندگی دے۔",
+   "say": "हमारे माँ बाप को सेहत वाली, इज़्ज़त वाली लंबी ज़िंदगी दे।",
+   "roman": "Hamare MAA BAAP ko sehat wali, izzat wali lambi zindagi de.",
+   "hl": [
+    "maa",
+    "baap"
+   ],
+   "src": "AS002/i18",
+   "veo2d": "The father gently holds his son's head, a warm blessing.",
+   "cx": 0.5,
+   "fx": "dust",
+   "img": "(saved picture AS002/i18) The father gently holds his son's head, a warm blessing.",
+   "move": "in"
+  },
+  {
+   "text": "ہمیں حلال رزق دے، اور حرام کے ہر راستے سے بچا لے۔",
+   "say": "हमें हलाल रिज़्क़ दे, और हराम के हर रास्ते से बचा ले।",
+   "roman": "Hamein HALAL RIZQ de, aur haraam ke har raaste se bacha le.",
+   "hl": [
+    "halal",
+    "rizq"
+   ],
+   "src": "AS001/i8",
+   "veo2d": "The young man alone in his small shop at night, counting a few banknotes.",
+   "cx": 0.5,
+   "fx": "dust",
+   "img": "(saved picture AS001/i8) The young man alone in his small shop at night, counting a few banknotes.",
+   "move": "left"
+  },
+  {
+   "text": "اور جب آزمائش آئے، تو ہمیں صبر دے، اور تجھ پر پورا بھروسہ۔",
+   "say": "और जब आज़माइश आए, तो हमें सब्र दे, और तुझ पर पूरा भरोसा।",
+   "roman": "Aur jab aazmaish aaye, to hamein SABR de, aur Tujh par poora BHAROSA.",
+   "hl": [
+    "sabr",
+    "bharosa"
+   ],
+   "src": "AS001/i18",
+   "veo2d": "The young man walks out of the brick lane at sunset with tears, then a soft calm.",
+   "cx": 0.5,
+   "fx": "dust",
+   "img": "(saved picture AS001/i18) The young man walks out of the brick lane at sunset with tears, then a soft calm.",
+   "move": "out"
+  },
+  {
+   "text": "یا اللہ، نئے سال میں ہمارے دلوں کو اپنی طرف پھیر دے۔",
+   "say": "या अल्लाह, नए साल में हमारे दिलों को अपनी तरफ़ फेर दे।",
+   "roman": "Ya Allah, naye saal mein hamare DILON ko apni taraf pher de.",
+   "hl": [
+    "dilon"
+   ],
+   "src": "clips/NY2027/moon.png",
+   "veo2d": "The quiet mohalla under the stars at night.",
+   "cx": 0.5,
+   "fx": "stars",
+   "img": "(saved picture clips/NY2027/moon.png) The quiet mohalla under the stars at night.",
+   "move": "down"
+  }
+ ]
+}

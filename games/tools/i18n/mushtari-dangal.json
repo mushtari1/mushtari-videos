@@ -1,6 +1,20 @@
 {
  "_note": "Mushtari Fight (dangal) web build. Wrestler names are kept; special-move names are translated.",
- "@keep_words": ["toofan", "bijli", "chattan", "pahalwan", "babar", "baaz", "dhamaka", "dara", "rustam", "chaudhry", "pasha", "tariq", "sher"],
+ "@keep_words": [
+  "toofan",
+  "bijli",
+  "chattan",
+  "pahalwan",
+  "babar",
+  "baaz",
+  "dhamaka",
+  "dara",
+  "rustam",
+  "chaudhry",
+  "pasha",
+  "tariq",
+  "sher"
+ ],
  "Arena tayyar ho raha hai…": "Getting the arena ready…",
  "JALDI BUTTON DABAO!": "TAP ANY BUTTON FAST!",
  "PAKAD": "GRAB",

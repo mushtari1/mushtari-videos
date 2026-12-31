@@ -1,5 +1,22 @@
 # Mushtari Flight Simulator (Mushtari Games)
 
+## v2.2: clearer turns with the on-screen joystick
+
+- The sign chain was measured and is correct: stick right banks the plane right and the heading increases on the HUD, the
+  compass and the minimap. What looked like "right goes left" was a weak, sinking turn followed by a quick roll back to level.
+  The changes below make the right turn strong and obvious.
+- **Steady mode turns hold height.** In a bank the nose comes up by the extra angle of attack for lift = weight / cos(bank),
+  and with the pitch stick centred a small flight-path hold keeps the turn level. Roll-in is quicker.
+- **Turn assist** (steady mode only): at full stick the heading swings an extra 3 deg/s (Chiriya) to 5 deg/s (Koonj, Uqaab)
+  on top of the coordinated rate, together with the flight path (no skid); big jets also answer the roll stick a little quicker. Chiriya turns about 15 deg/s at 45 deg of bank.
+- **Gentle release:** a centred stick rolls the wings back to level at up to 14 deg/s (about 2.5-3 s), not with a snap.
+- **Chase camera** trails the heading a little (up to 10 deg), so in a turn the plane's nose is seen swinging the way the
+  stick was pushed. The horizon still leans only about 30% of the bank.
+- **AUTO** is cancelled by any deliberate stick input (more than 15%), with an "AUTO band" message.
+- **Tilt** (still Off by default) is worked out from the gravity direction for every screen angle (0, 90, 180, 270), so
+  holding the phone upright or turning it round no longer flips the tilt; a new neutral is taken when the screen turns.
+- Android `versionName` 2.2 (`versionCode` 11).
+
 ## v2.0: realistic airliners, steady controls, Azaad Uraan extras
 
 - **Realistic airliners**: Baaz, Koonj and Uqaab now use real 3D airliner shapes: 3D aircraft models by amvlab

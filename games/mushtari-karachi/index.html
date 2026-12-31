@@ -11349,8 +11349,9 @@ const PARKED = [];   // [type, x, z, heading]
   kerb('suv', PLACE.dha, 0); kerb('taxi', PLACE.empress, 10); kerb('busA', PLACE.civil, 0); kerb('pickup', PLACE.lyari, 0); kerb('sports', PLACE.gizri, 0); kerb('van', PLACE.korangi, 0);
 }
 const POLV = ['police', 'police', 'pbike'];
+const APTV = ['taxi', 'sedan', 'hatch2', 'suv', 'lsedan', 'hatch', 'taxi', 'suv'];   // airport kerb cars (APTL): 5 on the departures loop, 3 on the arrivals loop
 const STORYV = ['van', 'sedan', 'sedan', 'sedan', 'sedan', 'bike', 'rick', 'rick', 'bike', 'rick', 'bike', 'taxi', 'busA', 'pickup'];   // last 5: work vehicles (KAAM)
-const vCount = {}; for (const [t, n] of PLAN) vCount[t] = (vCount[t] || 0) + n; for (const p of PARKED) vCount[p[0]] = (vCount[p[0]] || 0) + 1; for (const t of STORYV) vCount[t] = (vCount[t] || 0) + 1; for (const t of POLV) vCount[t] = (vCount[t] || 0) + 1; vCount.rick += 1;
+const vCount = {}; for (const [t, n] of PLAN) vCount[t] = (vCount[t] || 0) + n; for (const p of PARKED) vCount[p[0]] = (vCount[p[0]] || 0) + 1; for (const t of STORYV) vCount[t] = (vCount[t] || 0) + 1; for (const t of POLV) vCount[t] = (vCount[t] || 0) + 1; for (const t of APTV) vCount[t] = (vCount[t] || 0) + 1; vCount.rick += 1;
 const _c0 = new T.Color();
 const VMESH = {};
 // glossy car paint (instance colour) + a trim mesh (glass, lights, rubber, chrome from the props atlas) per vehicle type
@@ -11472,9 +11473,10 @@ for (const [t, x, z, h] of PARKED) { const v = newVeh(t); v.x = x; v.z = z; v.h 
 const RIVAL = newVeh('rick'); RIVAL.hidden = true; RIVAL.driver = true;
 const SVEH = STORYV.map(t => { const v = newVeh(t); v.hidden = true; v.story = true; v.x = 3000; v.z = 3000; return v; });
 const POLU = POLV.map(t => { const v = newVeh(t); v.hidden = true; v.police = true; v.noEnter = true; v.x = 3200; v.z = 3200; v.colL = new T.Color('#f4f5f6').convertSRGBToLinear(); return v; });
+const APTVEH = APTV.map(t => { const v = newVeh(t); v.hidden = true; v.aptCar = true; v.driver = true; v.x = 3600; v.z = 3600; return v; });
 
 /* =================== people =================== */
-const NP = 176;
+const NP = 206;   // 4.3: +30 airport passengers
 const PM = { hand: new T.InstancedMesh(HAND, pedMat, NP * 2), leg: new T.InstancedMesh(LEG, pedMat, NP * 2), arm: new T.InstancedMesh(ARM, pedMat, NP * 2), torso: new T.InstancedMesh(TORSO, pedMat, NP), skirt: new T.InstancedMesh(SKIRT, pedMat, NP), head: new T.InstancedMesh(headGeo, pedMat, NP), eyes: new T.InstancedMesh(EYES, eyeMat, NP), hair: new T.InstancedMesh(hairGeo, pedMat, NP), cover: new T.InstancedMesh(COVER, pedMat, NP), beard: new T.InstancedMesh(BEARD_G, pedMat, NP), hat: new T.InstancedMesh(TOPI_G, pedMat, NP), vest: new T.InstancedMesh(VEST_G, pedMat, NP) };
 const PN = {};   // visible people are packed into the first instances every frame; the rest are not drawn at all
 for (const k in PM) { const m = PM[k]; m.frustumCulled = false; m.castShadow = k !== 'eyes'; m.receiveShadow = true; if (k !== 'eyes') m.setColorAt(0, _c0.set(1, 1, 1)); m.count = 0; m.visible = false; PN[k] = 0; if (!KPD) scene.add(m); }
@@ -11517,6 +11519,7 @@ function spawnPedStreet(p, near) {
 }
 function wanderTarget(p) {
   const r = p.region;
+  if (r.pick) return r.pick(p);
   if (r.beach) { const s0 = clamp(((p.x - SVF.x) * SVF.ux + (p.z - SVF.z) * SVF.uz) || 0, BEACH.s0, BEACH.s1); for (let k = 0; k < 10; k++) { const q = beachPt(clamp(s0 + rnd(-60, 60), BEACH.s0 + 5, BEACH.s1 - 5), rnd(.12, .92)); if (!STALLS.some(s => Math.abs(s[0] - q[0]) < 3 && Math.abs(s[1] - q[1]) < 3) && !isSea(q[0], q[1])) return q; } return [p.x, p.z]; }
   for (let k = 0; k < 10; k++) { const x = rnd(r.x0, r.x1), z = rnd(r.z0, r.z1); if (!r.avoid || ((x - r.avoid.cx) / (r.avoid.rx + 3)) ** 2 + ((z - r.avoid.cz) / (r.avoid.rz + 3)) ** 2 > 1) return [x, z]; }
   return [p.x, p.z];
@@ -11529,6 +11532,7 @@ function spawnPedWander(p, region, near) {
 }
 for (let i = 0; i < 100; i++) spawnPedStreet(newPed(), null);
 for (const r of WANDER) for (let i = 0; i < r.n; i++) spawnPedWander(newPed(), r, null);
+const APTPEDS = []; for (let i = 0; i < 30; i++) { const p = newPed(); spawnPedStreet(p, null); p.spare = true; p.aptHold = true; APTPEDS.push(p); }   // airport passengers (APTL)
 while (PEDS.length < NP) { const p = newPed(); spawnPedStreet(p, null); p.spare = true; }
 
 /* =================== camels on the beach, train =================== */
@@ -11821,7 +11825,7 @@ function nearestVehicle(maxD) {
 }
 function grabPed() {   // a pedestrian far away (or a spare one) becomes the driver who gets out
   let best = null, bd = -1;
-  for (const p of PEDS) { if (p.mode === 'down' || p.mode === 'fight' || p.mode === 'getup') continue; const d = p.spare ? 1e6 : Math.hypot(p.x - PL.x, p.z - PL.z); if (d > bd) { bd = d; best = p; } }
+  for (const p of PEDS) { if (p.aptHold || p.mode === 'down' || p.mode === 'fight' || p.mode === 'getup') continue; const d = p.spare ? 1e6 : Math.hypot(p.x - PL.x, p.z - PL.z); if (d > bd) { bd = d; best = p; } }
   return best;
 }
 function ejectDriver(v) {
@@ -12082,6 +12086,10 @@ function writePed(p) {
   else if (p.mode === 'down') poseAct(_ppose, 'down', time);
   else if (p.mode === 'angry') { poseAct(_ppose, 'talk', time + p.idx); _ppose[PPOSE.uaRX] = -2.3 + Math.sin(time * 10) * .3; _ppose[PPOSE.faR] = -.9; _ppose[PPOSE.uaRZ] = -.25; }
   else if (p.talkT > 0 || p.say) poseAct(_ppose, 'talk', time + p.idx);
+  else if (p.lug && p.mode === 'wander') {   // airport: both hands on the trolley handle, or one hand on the case handle
+    if (p.lug === 'trolley') { _ppose[PPOSE.uaLX] = _ppose[PPOSE.uaRX] = -.62; _ppose[PPOSE.faL] = _ppose[PPOSE.faR] = -.85; _ppose[PPOSE.uaLZ] = .1; _ppose[PPOSE.uaRZ] = -.1; }
+    else if ((p.vel || 0) > .25) { _ppose[PPOSE.uaRX] = .32; _ppose[PPOSE.faR] = -.12; _ppose[PPOSE.uaRZ] = -.12; } else { _ppose[PPOSE.uaRX] = 0; _ppose[PPOSE.faR] = -.1; _ppose[PPOSE.uaRZ] = -.3; }
+  }
   if (KPD) pplPut(p.look, _mb, _ppose, Math.hypot(p.x - cam.position.x, p.z - cam.position.z));
   _ep.set(0, 0, 0); _qp.setFromEuler(_ep);
   const dn = p.mode === 'down', lx = dn ? -Math.sin(p.h) * .8 : 0, lz = dn ? -Math.cos(p.h) * .8 : 0;
@@ -12110,6 +12118,7 @@ function pedMoveTo(p, tx, tz, spd, dt) {
   return d <= spd * dt + .05;
 }
 function resnapPed(p) {
+  if (p.aptR) { p.region = p.aptR; p.mode = 'wander'; p.tgt = wanderTarget(p); p.t = 0; return; }
   if (onBeach(p.x, p.z)) { p.region = WANDER.find(r => r.beach); p.mode = 'wander'; p.tgt = wanderTarget(p); p.t = 0; return; }
   let best = null, bd = 1e9;
   for (const id of edgesNear(p.x, p.z, 120, _pc)) { const e = EDGES[id]; if (e.fly) continue; const A = NODES[e.a], B = NODES[e.b], q = closestOnSeg(p.x, p.z, A.x, A.z, B.x, B.z); if (q.d < bd) { bd = q.d; best = [e, q]; } }
@@ -12190,7 +12199,7 @@ function pedStep(p, dt) {
     }
   }
   if (p.dizzy > 0) p.dizzy -= dt;
-  if (p.mode !== 'dodge') p.y = gy + (p.jumpT > 0 ? Math.sin(p.jumpT / .5 * Math.PI) * .4 : 0);
+  if (p.mode !== 'dodge') p.y = (p.aptR ? p.aptR.yAt(p.x, p.z, gy) : gy) + (p.jumpT > 0 ? Math.sin(p.jumpT / .5 * Math.PI) * .4 : 0);
   { // measured ground speed and turn rate drive the walk cycle (no foot sliding)
     const dd = p.lx === undefined ? 0 : Math.hypot(p.x - p.lx, p.z - p.lz), vv = dd < 2.5 && dt > 1e-4 ? dd / dt : 0;
     p.vel = (p.vel || 0) + (vv - (p.vel || 0)) * Math.min(1, dt * 10); if (p.mode === 'down' || p.mode === 'getup' || p.mode === 'dodge' || p.mode === 'fight' || p.mode === 'stagger') p.vel *= Math.exp(-dt * 12);
@@ -14594,7 +14603,7 @@ const HELIPADS = [];
     for (const a of [-36, -12, 12, 36]) { F.box(t, a, B(FRONT + .12), 1.6, 6, 3.2, .1, L3('#1e2630')); F.box(t, a, B(FRONT + .15), 3.3, 6.4, .25, .14, L3('#b8bcc2')); }   // arrival exit doors
     for (const a of [-30, -10, 10, 30]) { F.box(t, a, B(FRONT + .12), DY + 1.7, 5, 3.2, .1, L3('#1e2630')); F.box(t, a, B(FRONT + .15), DY + 3.4, 5.4, .25, .14, L3('#b8bcc2')); }   // departure doors
     for (let a = -60; a <= 60; a += 8) { if (Math.abs(a) < 6) continue; const pp = F.P(a, B(FRONT + 9)); XPARK.push([pp[0], pp[1], F.RY + Math.PI / 2, ((a * 2.13) % 1 + 1) % 1]); }   // the taxi line under the deck
-    APT.dep = { F, B, DA, RL, DY, DBC, k: F.P(0, B(DB0 + 7)), foot: [F.P(DA + RL + 30, B(DBC)), F.P(DA + RL, B(DBC)), F.P(DA, B(DBC)), F.P(60, B(DBC))] };
+    APT.dep = { F, B, DA, RL, DY, DBC, DB0, DB1, FRONT, k: F.P(0, B(DB0 + 7)), foot: [F.P(DA + RL + 30, B(DBC)), F.P(DA + RL, B(DBC)), F.P(DA, B(DBC)), F.P(60, B(DBC))] };
     APT.arr = { k: F.P(0, B(FRONT + 11.5)), foot: [F.P(DA + RL + 30, B(FRONT + 24)), F.P(DA, B(FRONT + 12)), F.P(60, B(FRONT + 11.5))] };
     { const sg = (l1, l2, w) => { const c = document.createElement('canvas'); c.width = 512; c.height = 160; const x = c.getContext('2d'); x.fillStyle = '#e8efe9'; x.fillRect(0, 0, 512, 160); x.fillStyle = '#1d6a3a'; x.fillRect(6, 6, 500, 148);
         x.fillStyle = '#fff'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = 'bold 54px sans-serif'; x.fillText(l1, 256, 52); x.font = 'bold 50px sans-serif'; x.fillText(l2, 256, 116); const tx = new T.CanvasTexture(c); tx.anisotropy = 4;
@@ -14771,6 +14780,127 @@ HELI.home = { x: PAD_APT.x, z: PAD_APT.z, yaw: APT.hd }; HELI2.home = { x: HOSP.
 const CRAFTS = [PLANE, HELI, HELI2];
 function craftHome(c) { c.x = c.home.x; c.z = c.home.z; c.y = groundAt(c.x, c.z, 1); c.yaw = c.home.yaw; c.pitch = c.roll = 0; c.V = c.vx = c.vy = c.vz = 0; c.thr = 0; c.spin = 0; c.ground = true; }
 CRAFTS.forEach(craftHome);
+/* ---------- v4.3 airport life: passengers with luggage and trolleys at the departures kerb (on the deck) and at the arrivals
+   exit, people waiting at the barrier, and cars on two one-way loops: up the ramp to the departures kerb (someone gets out with
+   a bag) and down again, and through the arrivals road under the deck (someone waiting gets in); both kerbs on the left ---------- */
+const APTL = (() => {
+  const D = APT.dep, F = D.F, B = D.B, P = (a, b) => F.P(a, B(b)), DY = D.DY, DB0 = D.DB0, FR = D.FRONT, DA = D.DA, RL = D.RL, DBC = D.DBC;
+  const ab = (x, z) => { const dx = x - F.x, dz = z - F.z; return [dx * F.ux + dz * F.uz, B(-dx * F.uz + dz * F.ux)]; };   // world -> (a, b)
+  { const g = new GB(), rc = L3('#3d3f43'), wl = L3('#e8e8e2');   // the landside return roads and the bends that join them
+    for (const sd of [-1, 1]) { F.box(g, sd * (DA + RL + 52), B(FR + 46), .045, 44, .05, 30, rc); F.box(g, sd * (DA + 34), B(FR + 33), .045, 60, .05, 40, rc); }
+    F.box(g, 0, B(FR + 55), .045, (DA + RL + 74) * 2, .05, 13, rc);
+    for (let a = -(DA + RL + 50); a < DA + RL + 50; a += 9) F.box(g, a, B(FR + 55), .075, 4.5, .02, .2, wl);
+    staticMesh(g, matB, false); }
+  const u = [P(1, DBC)[0] - P(0, DBC)[0], P(1, DBC)[1] - P(0, DBC)[1]], nb = [P(0, DB0)[0] - P(0, DB0 + 9)[0], P(0, DB0)[1] - P(0, DB0 + 9)[1]];
+  const s = (u[1] * nb[0] - u[0] * nb[1]) > 0 ? 1 : -1;   // travelling -s -> +s along a keeps the glass hall (the kerbs) on the left
+  const E = DA + RL;
+  const KD = [[-s * (E + 20), DBC, null], [-s * E, DBC, 0], [-s * DA, DBC, DY], [-s * (DA - 30), DB0 + 10, DY], [-s * 90, DB0 + 10, DY], [-s * 70, DB0 + 6.2, DY],
+    [s * 70, DB0 + 6.2, DY], [s * 90, DB0 + 10, DY], [s * (DA - 30), DB0 + 10, DY], [s * DA, DBC, DY], [s * E, DBC, 0], [s * (E + 20), DBC, null], [s * (E + 50), FR + 25, null],
+    [s * (E + 60), FR + 45, null], [s * (E + 45), FR + 58, null], [-s * (E + 45), FR + 58, null], [-s * (E + 60), FR + 45, null], [-s * (E + 50), FR + 25, null]];
+  const KA = [[-s * (DA + 62), FR + 34, null], [-s * (DA + 50), FR + 20, null], [-s * (DA + 34), FR + 14.4, null], [-s * (DA + 20), FR + 14, null], [-s * (DA - 6), FR + 12, null], [-s * 78, FR + 12, null],
+    [-s * 64, FR + 6.75, null], [s * 64, FR + 6.75, null], [s * 78, FR + 12, null], [s * (DA - 6), FR + 12, null], [s * (DA + 20), FR + 14, null], [s * (DA + 34), FR + 14.4, null],
+    [s * (DA + 50), FR + 20, null], [s * (DA + 62), FR + 34, null], [s * (DA + 50), FR + 52, null], [-s * (DA + 50), FR + 52, null]];
+  function mkLoop(K) {
+    let pts = K.map(k => { const p = P(k[0], k[1]); return [p[0], k[2] === null ? 0 : k[2], p[1], k[2] === null ? 1 : 0]; });
+    const dense = []; for (let i = 0; i < pts.length; i++) { const a = pts[i], b = pts[(i + 1) % pts.length], n = Math.max(1, Math.ceil(Math.hypot(b[0] - a[0], b[2] - a[2]) / 10));
+      for (let k = 0; k < n; k++) { const t = k / n; dense.push([lerp(a[0], b[0], t), lerp(a[1], b[1], t), lerp(a[2], b[2], t), a[3] && b[3] ? 1 : 0]); } }
+    pts = dense; for (let it = 0; it < 3; it++) { const o = []; for (let i = 0; i < pts.length; i++) { const a = pts[i], b = pts[(i + 1) % pts.length], g = a[3] && b[3] ? 1 : 0;
+      o.push([a[0] * .75 + b[0] * .25, a[1] * .75 + b[1] * .25, a[2] * .75 + b[2] * .25, g], [a[0] * .25 + b[0] * .75, a[1] * .25 + b[1] * .75, a[2] * .25 + b[2] * .75, g]); } pts = o; }
+    const N = pts.length, X = new Float32Array(N), Y = new Float32Array(N), Z = new Float32Array(N), G = new Uint8Array(N), S = new Float32Array(N + 1);
+    for (let i = 0; i < N; i++) { X[i] = pts[i][0]; Y[i] = pts[i][1]; Z[i] = pts[i][2]; G[i] = pts[i][3]; if (i) S[i] = S[i - 1] + Math.hypot(X[i] - X[i - 1], Z[i] - Z[i - 1], Y[i] - Y[i - 1]); }
+    S[N] = S[N - 1] + Math.hypot(X[0] - X[N - 1], Z[0] - Z[N - 1], Y[0] - Y[N - 1]);
+    const L = { N, X, Y, Z, G, S, LEN: S[N] };
+    L.zone = test => { let s0 = -1, s1 = -1; for (let i = 0; i < N; i++) if (test(X[i], Y[i], Z[i])) { if (s0 < 0) s0 = S[i]; s1 = S[i]; } return [s0 + 4, s1 - 4]; };
+    L.at = (sv, out) => { sv = ((sv % L.LEN) + L.LEN) % L.LEN; let lo = 0, hi = N; while (hi - lo > 1) { const m = (lo + hi) >> 1; if (S[m] <= sv) lo = m; else hi = m; }
+      const j = (lo + 1) % N, t = (sv - S[lo]) / Math.max(1e-3, S[lo + 1] - S[lo]); out[0] = lerp(X[lo], X[j], t); out[2] = lerp(Z[lo], Z[j], t);
+      out[1] = G[lo] && G[j] ? groundBase(out[0], out[2]) : lerp(Y[lo], Y[j], t);
+      out[3] = Math.atan2(X[j] - X[lo], Z[j] - Z[lo]); out[4] = -Math.atan2(Y[j] - Y[lo], Math.hypot(X[j] - X[lo], Z[j] - Z[lo])); return out; };
+    return L;
+  }
+  const LD = mkLoop(KD), LA = mkLoop(KA);
+  LD.stop = LD.zone((x, y, z) => { const q = ab(x, z); return y > DY - .2 && Math.abs(q[0]) < 62 && Math.abs(q[1] - DB0 - 6.2) < .5; }); LD.kind = 'd';
+  LA.stop = LA.zone((x, y, z) => { const q = ab(x, z); return Math.abs(q[0]) < 52 && Math.abs(q[1] - FR - 6.75) < .5; }); LA.kind = 'a';
+  // passengers. yAt: standing height (the kerbs are raised); pick: the next spot to walk to
+  const face = Math.atan2(nb[0], nb[1]);
+  const pil = a => Math.abs(((a + 180) % 12 + 12) % 12 - 0) < 1.1 || Math.abs(((a + 180) % 12 + 12) % 12 - 12) < 1.1;   // the deck pillars stand on the arrivals kerb edge
+  const RDEP = { apt: 'dep', yAt(x, z, gy) { return ab(x, z)[1] < DB0 + 4.2 && gy > DY - .5 ? DY + .22 : gy; },
+    pick() { return Math.random() < .25 ? P(pick([-30, -10, 10, 30]) + rnd(-1.5, 1.5), DB0 + rnd(.6, 1.2)) : P(rnd(-80, 80), DB0 + rnd(.8, 3.7)); } };
+  const RARR = { apt: 'arr', yAt(x, z, gy) { return ab(x, z)[1] < FR + 5.05 && gy < 1 ? .24 : gy; },
+    pick() { if (Math.random() < .25) return P(pick([-36, -12, 12, 36]) + rnd(-1.5, 1.5), FR + rnd(.6, 1.2)); return P(rnd(-58, 58), FR + rnd(.8, 3.9)); } };
+  const RGRT = { apt: 'arr', yAt: RARR.yAt, pick() { for (let k = 0; k < 8; k++) { const a = rnd(-23, 23); if (!pil(a)) return P(a, FR + rnd(4.4, 4.6)); } return P(6, FR + 4.5); } };
+  const peds = [];
+  const take = (r, n, lugs) => { for (let i = 0; i < n; i++) { const p = APTPEDS.find(q => !q.aptR); if (!p) return; p.spare = false; p.aptR = r; p.lug = lugs[i % lugs.length];
+    p.y = r.apt === 'dep' ? DY + .3 : .3; spawnPedWander(p, r, null); p.y = r.apt === 'dep' ? DY + .3 : .3; p.t = rnd(0, 5); if (p.lug === 'trolley') p.spd = rnd(.95, 1.15); peds.push(p); } };
+  take(RDEP, 13, ['case', 'trolley', 'case', 'case', 'trolley', null, 'case']);
+  take(RARR, 11, ['trolley', 'case', 'case', 'trolley', null]);
+  take(RGRT, 6, [null]);
+  // luggage: rolling cases (instance colour) and trolleys with bags
+  const caseG = (() => { const g = new GB(), dk = L3('#2a2c30'), gy = L3('#8a8e94');
+    g.add(BOX, M4(0, .37, 0, .4, .58, .24), [1, 1, 1], PW); for (const y of [.2, .37, .54]) g.add(BOX, M4(0, y, .122, .36, .03, .01), [.7, .7, .7], PW);
+    for (const x of [-.14, .14]) { g.add(CYL8, M4(x, .045, -.09, .045, .03, .045, 0, 0, Math.PI / 2), dk, PW); g.add(BOX, M4(x, .84, -.1, .022, .36, .022), gy, PW); }
+    g.add(BOX, M4(0, 1.02, -.1, .31, .035, .035), dk, PW); return g.build(); })();
+  const trolG = (() => { const g = new GB(), mt = L3('#a4aab0'), dk = L3('#222428');
+    for (const x of [-.27, .27]) { g.add(BOX, M4(x, .6, .05, .03, 1.0, .03, 0, -.12), mt, PW); g.add(BOX, M4(x, .2, .6, .03, .03, 1.05), mt, PW); for (const z of [.12, 1.05]) g.add(CYL8, M4(x, .07, z, .07, .04, .07, 0, 0, Math.PI / 2), dk, PW); }
+    g.add(BOX, M4(0, 1.08, -.01, .6, .045, .045), dk, PW); g.add(BOX, M4(0, .23, .6, .56, .02, 1.0), mt, PW); g.add(BOX, M4(0, .5, 1.08, .56, .55, .02), mt, PW);
+    g.add(BOX, M4(0, .43, .63, .5, .36, .8), L3('#1f3550'), PW); g.add(BOX, M4(.02, .75, .56, .42, .28, .56), L3('#7a2a22'), PW); g.add(BOX, M4(-.05, .96, .5, .3, .15, .36), L3('#c9b28a'), PW); return g.build(); })();
+  const lm = hazeMat(new T.MeshStandardMaterial({ vertexColors: true, roughness: .55, metalness: .15 }));
+  const mk = (g, n) => { const m = new T.InstancedMesh(g, lm, n); m.frustumCulled = false; m.castShadow = true; m.count = 0; m.visible = false; m.instanceMatrix.setUsage(T.DynamicDrawUsage);
+    m.instanceColor = new T.InstancedBufferAttribute(new Float32Array(n * 3).fill(1), 3); scene.add(m); return m; };
+  const LC = mk(caseG, 24), LT = mk(trolG, 14), CASEC = ['#1d2a44', '#2a2a2e', '#7a1e22', '#3a5a3a', '#5a4a8a', '#c0c4c8', '#d8a020', '#1f5f7a'].map(c => new T.Color(c).convertSRGBToLinear());
+  peds.forEach((p, i) => { p.lugC = CASEC[(i * 3) % CASEC.length]; });
+  const _m = new T.Matrix4(), _o = new T.Matrix4(), _r = new T.Matrix4(), _q = new T.Quaternion(), _e = new T.Euler(0, 0, 0, 'YXZ'), _v = new T.Vector3(), _s = new T.Vector3(1, 1, 1), _w = new T.Color(1, 1, 1);
+  function lugRender() {
+    let nc = 0, nt = 0;
+    for (const p of peds) {
+      if (!p.lug || p.hidden || p.mode !== 'wander') continue;
+      _e.set(0, p.h, 0); _q.setFromEuler(_e); _m.compose(_v.set(p.x, p.y, p.z), _q, _s);
+      if (p.lug === 'trolley') { _o.makeTranslation(0, 0, .3); _o.premultiply(_m); if (nt < 14) { LT.setMatrixAt(nt, _o); LT.setColorAt(nt++, _w); } continue; }
+      if ((p.vel || 0) > .25) { _o.makeRotationX(.55); _o.setPosition(-.3, 0, -.6); } else _o.makeTranslation(-.46, 0, .04);
+      _o.premultiply(_m); if (nc < 24) { LC.setMatrixAt(nc, _o); LC.setColorAt(nc++, p.lugC); }
+    }
+    for (const [m, n] of [[LC, nc], [LT, nt]]) { m.count = n; m.visible = n > 0; m.instanceMatrix.needsUpdate = true; m.instanceColor.needsUpdate = true; }
+  }
+  // the cars on the two loops
+  const cars = APTVEH.slice(), C = new Float64Array(5), CEN = D.k; let on = false;
+  cars.forEach((v, i) => { v.aptL = i < 5 ? LD : LA; });
+  function place() { for (const L of [LD, LA]) { const cs = cars.filter(v => v.aptL === L && v.aptCar); cs.forEach((v, i) => { v.aptS = (i + .4 * Math.random()) * L.LEN / cs.length; v.aptStop = 0; v.aptDone = false; v.aptZ = rnd(L.stop[0], L.stop[1]);
+    v.spd = 6; v.hidden = false; v.driver = true; v.ai = false; v.sleep = false; v.dmg = 0; L.at(v.aptS, C); v.x = C[0]; v.y = C[1]; v.z = C[2]; v.h = C[3]; }); } }
+  function stopAt(v, L) {
+    v.aptStop = rnd(6, 10); L.at(v.aptS, C); const lx = Math.cos(C[3]), lz = -Math.sin(C[3]);   // left of the car: the kerb side
+    if (L.kind === 'd') {   // a passenger with a bag gets out on the kerb side and walks off to the doors
+      let best = null, bd = -1; for (const p of peds) { if (p.aptR !== RDEP || p.mode !== 'wander') continue; const d = Math.hypot(p.x - cam.position.x, p.z - cam.position.z) + (p.hidden ? 200 : 0); if (d > bd) { bd = d; best = p; } }
+      if (best) { best.x = C[0] + lx * 2.3; best.z = C[2] + lz * 2.3; best.y = DY + .22; best.t = .8; best.tgt = P(pick([-30, -10, 10, 30]) + rnd(-1.5, 1.5), DB0 + rnd(.6, 1.2)); best.lx = undefined; best.h = C[3] + Math.PI / 2; }
+    } else {   // someone waiting at arrivals with a bag walks over to the car and gets in
+      let best = null, bd = 16; for (const p of peds) { if (p.aptR !== RARR || p.mode !== 'wander') continue; const d = Math.hypot(p.x - C[0], p.z - C[2]); if (d < bd) { bd = d; best = p; } }
+      if (best) { best.tgt = [C[0] + lx * 1.5, C[2] + lz * 1.5]; v.aptPt = best.tgt.slice(); best.t = 0; v.aptPax = best; v.aptStop = Math.max(v.aptStop, bd / best.spd + 3); }
+    }
+  }
+  function step(dt, px, pz) {
+    const near = Math.hypot(px - CEN[0], pz - CEN[1]) < 900;
+    if (near !== on) { on = near; if (on) place(); else for (const v of cars) if (v.aptCar && !v.player) { v.hidden = true; v.x = 3600; v.z = 3600; } }
+    for (const v of cars) if (v.aptCar && (v.player || v.chase || v.follow)) { v.aptCar = false; if (v.aptPax) { const q = RARR.pick(); v.aptPax.x = q[0]; v.aptPax.z = q[1]; v.aptPax.y = .24; } v.aptPax = null; }   // taken by the player: an ordinary car from now on
+    if (!on) return;
+    for (const L of [LD, LA]) {
+      const live = cars.filter(v => v.aptCar && v.aptL === L && !v.hidden); live.sort((a, b) => a.aptS - b.aptS);
+      for (let i = 0; i < live.length; i++) {
+        const v = live[i], nx = live[(i + 1) % live.length];
+        let gap = live.length > 1 ? ((nx.aptS - v.aptS) % L.LEN + L.LEN) % L.LEN - (v.P.len + nx.P.len) / 2 : 99, tgt = 9;
+        if (v.aptStop > 0) { v.aptStop -= dt; tgt = 0;
+          const p = v.aptPax; if (p && p.x < 9e4 && p.mode === 'wander' && Math.hypot(v.aptPt[0] - p.x, v.aptPt[1] - p.z) < .45) { v.aptStop = Math.min(v.aptStop, 1.2); p.x = 1e5; }   // he got in
+          if (v.aptStop <= 0 && p) { v.aptPax = null; const q = RARR.pick(); p.x = q[0]; p.z = q[1]; p.y = .24; p.tgt = RARR.pick(); p.t = rnd(1, 3); p.lx = undefined; } }   // the next one comes out of the doors
+        else if (!v.aptDone) { const ds = ((v.aptZ - v.aptS) % L.LEN + L.LEN) % L.LEN; if (ds < 32) tgt = Math.min(tgt, Math.sqrt(ds * 2.4) + .2); if (ds < .4) { v.aptDone = true; stopAt(v, L); tgt = 0; v.spd = 0; } }
+        L.at(v.aptS, C); const fx = Math.sin(C[3]), fz = Math.cos(C[3]), dx = px - C[0], dz = pz - C[2], al = dx * fx + dz * fz;   // the player in front: wait (honk)
+        if (al > 0 && al < 10 && Math.abs(dx * fz - dz * fx) < 1.9 && Math.abs(PL.y - C[1]) < 2.5) { gap = Math.min(gap, al - v.P.len / 2 - (PL.veh ? PL.veh.P.len / 2 : .5)); }
+        tgt = Math.min(tgt, Math.max(0, (gap - 2.5) * .9));
+        v.spd += clamp(tgt - v.spd, -8 * dt, 2.6 * dt); if (v.spd < 0) v.spd = 0;
+        v.aptS += v.spd * dt; if (v.aptS >= L.LEN) { v.aptS -= L.LEN; v.aptDone = false; v.aptZ = rnd(L.stop[0], L.stop[1]); }
+        L.at(v.aptS, C); v.vx = Math.sin(C[3]) * v.spd; v.vz = Math.cos(C[3]) * v.spd;
+        v.x = C[0]; v.y = C[1]; v.z = C[2]; v.h = C[3]; v.pitch = C[4]; v.steer = 0; v.roll = 0;
+      }
+    }
+  }
+  return { step, lugRender, peds, cars, LD, LA, R: { RDEP, RARR, RGRT }, face };
+})();
 // UDAAN marker at the plane's spot and at the helipads
 const UDAAN = (() => {
   const tm = new T.SpriteMaterial({ map: textTex(['UDAAN'], 256, 64, '#13804acc', '#ffffff', 'bold 40px sans-serif'), depthTest: false, transparent: true });
@@ -15990,7 +16120,7 @@ function step(dt) {
     gunStep(dt);
     storyStep(dt);
   } else menuCam(dt);
-  const px = PL.x, pz = PL.z; pplBegin(); parkUpdate(px, pz, dt); farStep(px, pz, dt); vehBegin();
+  const px = PL.x, pz = PL.z; pplBegin(); parkUpdate(px, pz, dt); farStep(px, pz, dt); APTL.step(dt, px, pz); vehBegin();
   for (const v of VEH) {
     if (v.lowOff) {   // LOW quality: a third of the traffic is parked away; it comes back on HIGH
       if (!QHIGH && v.ai && !v.player) { v.ai = false; v.hidden = true; v.lowHid = true; v.x = PL0[0]; v.z = PL0[1] + 3000; }
@@ -15999,6 +16129,7 @@ function step(dt) {
     if (v.hidden && v.retry && (frameNo + v.id) % 15 === 0 && (QHIGH || !v.lowOff)) { if (spawnAI(v, { x: px, z: pz, view: true })) { v.hidden = false; v.retry = false; } }   // traffic that found no free road yet
     if (v.hidden) { writeVeh(v, false); continue; }
     const d = Math.hypot(v.x - px, v.z - pz);
+    if (v.aptCar && !v.player) { v.spin += v.spd * dt; writeVeh(v, d < 330); continue; }   // airport kerb loops (APTL)
     if (v.ai) { if (!window.__freezeAI) aiStep(v, dt); if (d > 320) spawnAI(v, { x: px, z: pz, view: true }); }
     else if (!v.player && v !== RIVAL && !v.follow && !v.chase) {
       if (!v.sleep) vehStep(v, { thr: 0, brk: 0, steer: 0, hand: true }, dt);
@@ -16024,7 +16155,7 @@ function step(dt) {
     if (vis && p.dizzy > 0 && si < starSets.length) { const st = starSets[si++]; st.g.visible = true; st.g.position.set(p.x, p.y + 2.12 * p.sc, p.z); st.g.children.forEach((c, k) => { const a = time * 4 + k * 2.09; c.position.set(Math.cos(a) * .3, Math.sin(time * 3 + k) * .05, Math.sin(a) * .3); }); }
   }
   for (; si < starSets.length; si++) starSets[si].g.visible = false;
-  pedEnd();
+  pedEnd(); APTL.lugRender();
   _ev.set(0, 0, 0); _qv.setFromEuler(_ev); _sv.set(1, 1, 1);
   if (PL.mode === 'foot') { _mv.compose(_pv.set(PL.x, groundAt(PL.x, PL.z, PL.y + .2) + .06, PL.z), _qv, _sv); blobs.setMatrixAt(BLOBN - 1, _mv); } else blobs.setMatrixAt(BLOBN - 1, ZERO);
   blobs.instanceMatrix.needsUpdate = true;

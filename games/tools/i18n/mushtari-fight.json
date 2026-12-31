@@ -45,7 +45,7 @@
  "MISSION CHUNEIN": "CHOOSE A MISSION",
  "Joystick: nose upar/neeche, ghumao": "Joystick: nose up / down, turn",
  "Daayein slider: throttle": "Right slider: throttle",
- "Computer: W/S pitch, A/D roll, Q/E rudder, Shift/Ctrl ya +/- throttle, G gear, F flaps, B brake, C camera, M naqsha, Z autopilot, T waqt tez, P pause": "Computer: W/S pitch, A/D roll, Q/E rudder, Shift/Ctrl or +/- throttle, G gear, F flaps, B brake, C camera, M map, Z autopilot, T time speed, P pause",
+ "Computer: W/S pitch, A/D roll, Q/E rudder, Shift/Ctrl ya +/- throttle, G gear, F flaps, B brake, C camera, M naqsha, Z autopilot, T waqt tez, P pause": "Keyboard: W/S pitch, A/D roll, Q/E rudder, Shift/Ctrl or +/- throttle, G gear, F flaps, B brake, C camera, M map, Z autopilot, T time speed, P pause",
  "Chhota naqsha dabao: poora Karachi ka naqsha": "Tap the mini map: full map of Karachi",
  "Android App download karein (APK)": "Download the Android app (APK)",
  "Naqsha: &copy; OpenStreetMap contributors (ODbL) &middot; zameen ki unchai: SRTM (Mapzen/Tilezen terrain tiles) &middot; sahil: Natural Earth (public domain)": "Map: &copy; OpenStreetMap contributors (ODbL) &middot; terrain height: SRTM (Mapzen/Tilezen terrain tiles) &middot; coastline: Natural Earth (public domain)",
@@ -236,7 +236,7 @@
  "Kaali Fauj: be-pilot kaale drone (unmanned). Shehron se door muqabla hota hai, koi insaan nahi marta.": "The Black Army: black drones with no pilot (unmanned). Battles happen away from cities and nobody gets hurt.",
  "Joystick: mudo / upar-neeche &middot; Throttle 90% se upar: AFTERBURNER": "Joystick: turn / up-down &middot; Throttle above 90%: AFTERBURNER",
  "CANNON daba kar rakho &middot; MISSILE: pehle LOCK (sunehri) &middot; FLARE: dushman ke missile ko bhatkao": "Hold CANNON &middot; MISSILE: LOCK first (gold) &middot; FLARE: decoy enemy missiles",
- "Computer: W/S/A/D udaan, Shift/Ctrl throttle, Space cannon, X missile, F flare, C camera, P pause": "Computer: W/S/A/D fly, Shift/Ctrl throttle, Space cannon, X missile, F flare, C camera, P pause",
+ "Computer: W/S/A/D udaan, Shift/Ctrl throttle, Space cannon, X missile, F flare, C camera, P pause": "Keyboard: W/S/A/D fly, Shift/Ctrl throttle, Space cannon, X missile, F flare, C camera, P pause",
  "Wapas hangar": "Back to hangar",
  "Agla mission": "Next mission",
  "Graphics: three.js r128 (MIT) &middot; FastNoiseLite (MIT, Jordan Peck) &middot; baaki sab original, code se bana": "Graphics: three.js r128 (MIT) &middot; FastNoiseLite (MIT, Jordan Peck) &middot; everything else is original, made in code",
@@ -349,5 +349,6 @@
  "khul gaya!": "unlocked!",
  "4 jet": "4 jets",
  "2 jet": "2 jets",
- "2 turboprop": "2 turboprops"
+ "2 turboprop": "2 turboprops",
+ "AUTO band (aap ne controls sambhale)": "AUTO off (you took the controls)"
 }
