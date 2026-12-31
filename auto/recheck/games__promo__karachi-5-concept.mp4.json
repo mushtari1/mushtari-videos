@@ -1,7 +1,7 @@
 {
  "video": "games/promo/karachi-5-concept.mp4",
- "sha256": "b5bd7b5fb148af0806aab76de75ccd1891c169ce567ed64f2284544419dfe526",
- "checked_at": "2026-12-31T18:49:58Z",
+ "sha256": "97ccd6e1fba9a41908a1fd705637c424d8c8b1b9faa0d41ea5d598cc66bb7b9a",
+ "checked_at": "2026-12-31T21:32:32Z",
  "script": "auto/scripts_recheck/karachi-5-concept.json",
  "problems": [],
  "tech": {
@@ -9,7 +9,7 @@
   "video": true,
   "audio": true,
   "size": "1080x1920",
-  "mb": 31.1,
+  "mb": 33.8,
   "problems": [],
   "mean_db": -17.5,
   "silent_gaps": []
@@ -79,5 +79,5 @@
   }
  ],
  "pass": true,
- "seconds": 24
+ "seconds": 14
 }
