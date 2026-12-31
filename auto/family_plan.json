@@ -231,7 +231,7 @@
       "slug": "buzurg-padosi",
       "title": "Akele Chacha",
       "idea": "Akele buzurg padosi ki madad; padosi ka haq",
-      "status": "rendered",
+      "status": "posted",
       "file": "cartoons/family/F012-buzurg-padosi.mp4",
       "script": "auto/family/F012-buzurg-padosi.json",
       "duration": 116.2,
@@ -239,7 +239,17 @@
       "rendered_date": "2026-12-31",
       "ref": "Sahih Bukhari 6019",
       "yt_title": "Akele Chacha | Family Mini Movie #shorts",
-      "note": "Laksh voice (~1,090 credits incl. 8 lines re-voiced after trimming; voice never sped up, no .fit files); all 19 pictures are existing saved pictures (F011 cache, clips/CS003 N1, CS005 N1 cropped to leave out the burnt shop, CS008 B/C/E, CS011 A/breakfast), 0 picture credits, no new people pictures; Ammi and Sara only with covered hair; hadith read from auto/hadith/bukhari/6019.json (first clause only); TALAFFUZ OK all 23 lines; GATE OK 99%"
+      "note": "Laksh voice (~1,090 credits incl. 8 lines re-voiced after trimming; voice never sped up, no .fit files); all 19 pictures are existing saved pictures (F011 cache, clips/CS003 N1, CS005 N1 cropped to leave out the burnt shop, CS008 B/C/E, CS011 A/breakfast), 0 picture credits, no new people pictures; Ammi and Sara only with covered hair; hadith read from auto/hadith/bukhari/6019.json (first clause only); TALAFFUZ OK all 23 lines; GATE OK 99%",
+      "posted_date": "2026-12-31",
+      "yt_video_id": "JCnOaWoreNM",
+      "fb_post_id": "1544190658774018_122105287917599013",
+      "fb_video_id": "1182368884723213",
+      "ig_media_id": "18113582477338248",
+      "ig_first_comment_id": "18115473166912563",
+      "ig_story_id": "18116243246269531",
+      "fb_story_id": "1099082173232838",
+      "fb_story_post_id": "29684497557872715",
+      "story_file": "stories/new/2026-12-31-cartoons-F012-buzurg-padosi.mp4"
     },
     {
       "id": "F013",
