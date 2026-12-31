@@ -1,5 +1,35 @@
 # Mushtari Flight Simulator (Mushtari Games)
 
+## v2.0: realistic airliners, steady controls, Azaad Uraan extras
+
+- **Realistic airliners**: Baaz, Koonj and Uqaab now use real 3D airliner shapes: 3D aircraft models by amvlab
+  (CC BY 4.0, github.com/amvlab/aircraft-models), modified.
+  - We gave them our own names and repainted them in the Mushtari Air livery (green, white and gold, "MUSHTARI AIR" titles on
+    both sides, registrations AP-MSH / AP-MSK / AP-MSU), with no third-party branding. They are also re-oriented and scaled.
+  - They are stored offline as plain .js data in `models/baaz.js`, `models/koonj.js` and `models/uqaab.js` (0.5-0.85 MB each),
+    with clear-coat PBR paint and environment reflections.
+  - Our own retractable gear, nav lights, strobes and landing lights are kept on them. If a model file is missing, the old
+    procedural plane is used.
+  - Licence: `vendor/licenses/amvlab-aircraft-models-CC-BY-4.0.txt`. The credit is on the main menu.
+  - Chiriya and Koel are still our own procedural models.
+- **Steady controls (default)**:
+  - The joystick sets a bank angle and the plane holds it in a coordinated turn (yaw follows bank). Max bank: Chiriya 45°,
+    Koel 35°, Baaz 33°, Koonj / Uqaab 30°.
+  - Let go and the wings level by themselves within about 2 s. Pitch is held to a set attitude, about +20° / -15° for airliners.
+  - Dead-zone 10%, expo curve, smoothing.
+  - **Stunt: On** in the settings (off by default) gives free 360° rolls.
+- **Titli**: a new red-white-gold aerobatic stunt plane. It does free rolls and loops, and its smoke trail is on by default.
+- **Azaad Uraan extras**:
+  - The chase camera leans into turns and widens its view with throttle and speed; a small shake near top speed.
+  - White vapour from the wingtips in hard turns and pull-ups; contrails behind jet engines above about 25,000 ft.
+  - **SMOKE** button for a smoke trail.
+  - Gold rings to chase: each ring is +100 sikke and a new one appears ahead.
+  - Landing bonus on any runway: under 180 ft/min "Makhan jaisi landing!" +1,500; under 360 +700; under 650 +200.
+- No fighter jets in this app: those are in the separate **Mushtari Jet Fighter** app.
+- **Update button**: the app checks `https://mushtaritrader.com/games/flight/version.json` and shows "NAYA UPDATE AAYA HAI"
+  when there is a newer versionCode.
+- Android `versionName` 2.0 (`versionCode` 9). The APK build copies `models/` and `vendor/licenses/` into the app.
+
 ## v1.5: realistic graphics (HIGH)
 
 All new looks are made in code (shaders and canvas textures). No new downloads, no outside textures or models.
@@ -162,6 +192,7 @@ lights. Around it: a city skyline (windows light up at night), the sea, hills, r
 - Terrain heights: SRTM-derived Terrarium tiles (Mapzen / Tilezen, via AWS Open Data); coastline outside the city: Natural Earth (public domain).
 
 - three.js r128, MIT licence.
+- Baaz, Koonj and Uqaab: 3D aircraft models by amvlab (CC BY 4.0, https://github.com/amvlab/aircraft-models), modified (renamed, repainted, re-oriented, scaled). Licence in vendor/licenses/.
 - FastNoiseLite 1.1.1, MIT licence, (c) Jordan Peck and contributors (vendor/FastNoiseLite.js, licence header kept).
-- Everything else (planes, airport, city, shaders, sky, clouds, water, terrain and runway textures, sounds) is original and made
+- Everything else (the other planes, airport, city, shaders, sky, clouds, water, terrain and runway textures, sounds) is original and made
   in code. v1.5 adds no outside assets.

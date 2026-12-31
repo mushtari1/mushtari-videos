@@ -44,7 +44,7 @@
       const e = Math.min(x, y, 255 - x, 255 - y); if (e < 10) k -= (10 - e) * 3.5; if (e < 3) k -= 25; if ((x < 10 || y < 10) && e < 10) k += 12; // bevel: light from the top-left, darker rim and grout
       return [k, k * .99, k * .975]; });
     tileTex.encoding = T.sRGBEncoding;
-    const tiles = new T.InstancedMesh(new T.BoxGeometry(LW - .06, .55, RL - .06), new T.MeshStandardMaterial({ map: tileTex, roughness: .32, metalness: 0, envMapIntensity: .55 }), LANES * (AHEAD + BEHIND + 4)); tiles.receiveShadow = true;
+    const tiles = new T.InstancedMesh(new T.BoxGeometry(LW - .06, .55, RL - .06), (hi ? new T.MeshStandardMaterial({ map: tileTex, roughness: .32, metalness: 0, envMapIntensity: .55 }) : new T.MeshLambertMaterial({ map: tileTex })), LANES * (AHEAD + BEHIND + 4)); tiles.receiveShadow = true;
     tiles.instanceMatrix.setUsage(T.DynamicDrawUsage); tiles.setColorAt(0, new T.Color(1, 1, 1)); tiles.instanceColor.setUsage(T.DynamicDrawUsage); scene.add(tiles);
     // ball with our own stripes
     const ballTex = tex(256, 128, (c, w, h) => { const g = c.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#ffd23a'); g.addColorStop(1, '#ff7a1a'); c.fillStyle = g; c.fillRect(0, 0, w, h); c.fillStyle = '#7a2cff'; for (let i = 0; i < 4; i++) c.fillRect(i * 64 + 20, 0, 22, h); c.fillStyle = '#fff'; c.fillRect(0, h / 2 - 7, w, 14); c.font = '900 44px sans-serif'; c.fillStyle = '#7a2cff'; c.textAlign = 'center'; c.fillText('M', 192 - 74, 50); });
