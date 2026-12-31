@@ -1,0 +1,199 @@
+{
+ "handle": "@mushtarigems",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "GN005",
+ "slug": "heera-ki-safai",
+ "length": [
+  55,
+  82
+ ],
+ "series": "پتھر کی نزاکت",
+ "subtitle": "",
+ "title": "ہیرا دھندلا کیوں؟",
+ "part": "نزاکت نمبر ۵",
+ "yt_title": "Heera Dhundla Kyun Lagta Hai? Ghar Par Saaf Karne Ka Sahi Tareeqa | Pathar Ki Nazakat #shorts",
+ "note": "Care facts only. No protection, fate, health or money claims. No prices. Voice reads the Devanagari 'say' (talaffuz engine).",
+ "sources": [
+  "Diamonds attract grease and oil: skin oils, lotion, soap and cosmetics form a film that makes a diamond look dull (GIA diamond care / How to clean a diamond)",
+  "Touching a diamond with the fingers leaves oil on it; handle a diamond ring by its edges or band (GIA diamond care)",
+  "Safe home cleaning: soak in warm water with a mild dish detergent, scrub gently with a soft toothbrush, especially under the stone, rinse and dry with a lint-free cloth (GIA How to clean a diamond)",
+  "Avoid abrasive cleaners such as toothpaste or baking soda: they can scratch the metal of the setting (GIA jewellery cleaning guidance)",
+  "Chlorine bleach and harsh household chemicals can damage the metal of the setting; remove rings before cleaning work and swimming (GIA jewellery care)",
+  "Fracture-filled or otherwise treated diamonds should not be cleaned with ultrasonic or steam cleaners (GIA diamond treatments / care)"
+ ],
+ "outro": {
+  "text": "پتھر یا انگوٹھی کے لیے WhatsApp کریں، یا Mushtari Gem Jeweller dot com۔ follow کریں، روز ایک نئی بات۔",
+  "say": "पत्थर या अँगूठी के लिए व्हाट्सऐप करें, या मुश्तरी जेम ज्वेलर डॉट कॉम। फ़ॉलो करें, रोज़ एक नई बात।",
+  "roman": "Pathar ya angoothi ke liye WhatsApp karein, ya Mushtari Gem Jeweller dot com. Follow karein, roz ek nayi baat.",
+  "hl": [
+   "whatsapp",
+   "website",
+   "follow"
+  ],
+  "big1": "پتھر کی نزاکت",
+  "big2": "ہیرا دھندلا کیوں؟",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 11
+ },
+ "scenes": [
+  {
+   "text": "آپ کا ہیرا پہلے جیسا نہیں چمکتا؟ وجہ پتھر نہیں، اس پر جمی ہوئی تہہ ہے۔",
+   "say": "आप का हीरा पहले जैसा नहीं चमकता? वजह पत्थर नहीं, उस पर जमी हुई तह है।",
+   "roman": "Aap ka HEERA pehle jaisa nahi chamakta? Wajah pathar nahi, us par jami hui TEH hai.",
+   "hl": [
+    "heera",
+    "teh"
+   ],
+   "move": "in",
+   "img": "A diamond solitaire ring on dark slate, the diamond looking cloudy and greasy, faint smudges on its surface, moody side light, macro photograph. No hands, no people, no faces, no text, no logos anywhere.",
+   "sfx": "soft suspense hit"
+  },
+  {
+   "text": "لوگ کہتے ہیں، اصلی ہیرا کبھی دھندلا نہیں ہوتا۔ مگر سچ کیا ہے؟",
+   "say": "लोग कहते हैं, असली हीरा कभी धुँधला नहीं होता। मगर सच क्या है?",
+   "roman": "Log kehte hain, ASLI heera kabhi DHUNDLA nahi hota. Magar SACH kya hai?",
+   "hl": [
+    "asli",
+    "dhundla",
+    "sach"
+   ],
+   "move": "out",
+   "img": "A single round brilliant diamond on black velvet under a dim spotlight, mysterious dark mood, macro photograph. No hands, no people, no faces, no text, no logos anywhere.",
+   "sfx": "question sting"
+  },
+  {
+   "text": "سچ: ہیرا تیل کو اپنی طرف کھینچتا ہے۔ ہاتھ کا تیل اور کریم، اصلی ہیرے کو بھی دھندلا کر دیتے ہیں۔",
+   "say": "सच: हीरा तेल को अपनी तरफ़ खींचता है। हाथ का तेल और क्रीम, असली हीरे को भी धुँधला कर देते हैं।",
+   "roman": "Sach: heera TEL ko apni taraf kheenchta hai. Haath ka tel aur CREAM, asli heere ko bhi dhundla kar dete hain.",
+   "hl": [
+    "tel",
+    "cream"
+   ],
+   "move": "in",
+   "img": "A diamond ring beside a small open jar of white face cream and a single golden oil drop on dark marble, soft light, macro photograph. No hands, no people, no text, no labels, no logos anywhere.",
+   "sfx": "low hit",
+   "reuse_img": "neki-a-cloudy-dull-white-diamond-ring-39d1d4.jpg"
+  },
+  {
+   "text": "اسی لیے ہیرے کو انگلی سے نہ چھوئیں۔ انگوٹھی کو ہمیشہ کناروں سے پکڑیں۔",
+   "say": "इसी लिए हीरे को उँगली से न छुएँ। अँगूठी को हमेशा किनारों से पकड़ें।",
+   "roman": "Isi liye heere ko UNGLI se na chhuein. Angoothi ko hamesha KINARON se pakdein.",
+   "hl": [
+    "ungli",
+    "kinaron"
+   ],
+   "move": "out",
+   "img": "A diamond engagement ring standing upright in a small open velvet ring box on a dark table, warm soft light. No hands, no people, no faces, no text, no logos anywhere.",
+   "sfx": "soft whoosh"
+  },
+  {
+   "text": "گھر میں صفائی: ایک پیالے میں ہلکا گرم پانی، اور برتن دھونے والا نرم صابن۔",
+   "say": "घर में सफ़ाई: एक प्याले में हल्का गरम पानी, और बर्तन धोने वाला नर्म साबुन।",
+   "roman": "Ghar mein SAFAI: ek pyale mein halka garam paani, aur bartan dhone wala NARM sabun.",
+   "hl": [
+    "safai",
+    "narm"
+   ],
+   "move": "in",
+   "img": "A diamond ring beside a small clear glass bowl of warm soapy water with white foam bubbles on a white marble kitchen counter, soft morning light. No hands, no people, no text, no labels, no logos anywhere.",
+   "sfx": "water drop",
+   "reuse_img": "neki-a-small-glass-bowl-of-water-9b403a.jpg"
+  },
+  {
+   "text": "انگوٹھی کو چند منٹ اس پانی میں رہنے دیں، تاکہ جمی ہوئی میل نرم ہو جائے۔",
+   "say": "अँगूठी को चंद मिनट उस पानी में रहने दें, ताकि जमी हुई मैल नर्म हो जाए।",
+   "roman": "Angoothi ko chand MINUTE us paani mein rehne dein, taake jami hui MAIL narm ho jaaye.",
+   "hl": [
+    "minute",
+    "mail"
+   ],
+   "move": "out",
+   "img": "Top-down view of a diamond ring lying at the bottom of a clear glass bowl filled with clean water, small air bubbles, bright white light. No hands, no people, no text, no labels, no logos anywhere.",
+   "sfx": "soft bubbles",
+   "reuse_img": "gems-a-blue-topaz-ring-resting-in-9a4624.jpg"
+  },
+  {
+   "text": "پھر نرم برش سے ہلکا ہلکا صاف کریں، ہیرے کے پیچھے بھی۔ میل وہیں سب سے زیادہ جمتی ہے۔",
+   "say": "फिर नर्म ब्रश से हल्का हल्का साफ़ करें, हीरे के पीछे भी। मैल वहीं सब से ज़्यादा जमती है।",
+   "roman": "Phir NARM BRUSH se halka halka saaf karein, heere ke PEECHHE bhi. Mail wahin sab se zyada jamti hai.",
+   "hl": [
+    "brush",
+    "peechhe"
+   ],
+   "move": "in",
+   "img": "Extreme macro of the underside of a diamond ring setting, the prongs and the back of the diamond, a soft toothbrush beside it on a white cloth. No hands, no people, no text, no logos anywhere.",
+   "sfx": "soft brush"
+  },
+  {
+   "text": "صاف پانی سے دھو کر، نرم کپڑے سے سُکھا لیں۔ اور sink کی نالی پہلے بند کر لیں!",
+   "say": "साफ़ पानी से धो कर, नर्म कपड़े से सुखा लें। और सिंक की नाली पहले बंद कर लें!",
+   "roman": "Saaf paani se dho kar, narm KAPDE se sukha lein. Aur SINK ki naali pehle band kar lein!",
+   "hl": [
+    "kapde",
+    "sink"
+   ],
+   "move": "out",
+   "img": "A sparkling clean diamond ring lying on a folded soft white cotton cloth beside a closed steel sink drain, bright clean light. No hands, no people, no text, no logos anywhere.",
+   "sfx": "soft cloth rustle"
+  },
+  {
+   "text": "لوگ کہتے ہیں، toothpaste سے ہیرا اور چمکتا ہے۔",
+   "say": "लोग कहते हैं, टूथपेस्ट से हीरा और चमकता है।",
+   "roman": "Log kehte hain, TOOTHPASTE se heera aur CHAMAKTA hai.",
+   "hl": [
+    "toothpaste",
+    "chamakta"
+   ],
+   "move": "in",
+   "img": "A plain white toothpaste tube without any label lying next to a diamond ring on dark slate, moody side light. No hands, no people, no text, no labels, no logos anywhere.",
+   "sfx": "question sting",
+   "reuse_img": "neki-a-plain-white-unlabelled-plastic-cleanin-2e1389.jpg"
+  },
+  {
+   "text": "سچ: toothpaste رگڑنے والی چیز ہے۔ یہ سونے اور چاندی پر خراشیں ڈال سکتا ہے۔",
+   "say": "सच: टूथपेस्ट रगड़ने वाली चीज़ है। ये सोने और चाँदी पर ख़राशें डाल सकता है।",
+   "roman": "Sach: toothpaste RAGADNE wali cheez hai. Yeh sone aur chandi par KHARASHEIN daal sakta hai.",
+   "hl": [
+    "ragadne",
+    "kharashein"
+   ],
+   "move": "out",
+   "img": "Macro photograph of a scratched yellow gold ring band with many fine scratch lines and swirl marks, on black velvet, studio light. No hands, no people, no text, no labels, no logos anywhere.",
+   "sfx": "low hit",
+   "reuse_img": "gems-a-jeweller-s-loupe-resting-beside-a-43825d.jpg"
+  },
+  {
+   "text": "اور اگر ہیرے کی دراڑیں بھری گئی ہوں، تو بھاپ یا ultrasonic مشین سے صفائی نہ کرائیں۔",
+   "say": "और अगर हीरे की दराड़ें भरी गई हों, तो भाप या अल्ट्रासोनिक मशीन से सफ़ाई न कराएँ।",
+   "roman": "Aur agar heere ki DARAADEIN bhari gayi hon, to bhaap ya ULTRASONIC machine se safai na karayein.",
+   "hl": [
+    "daraadein",
+    "ultrasonic"
+   ],
+   "move": "in",
+   "img": "A small stainless steel ultrasonic jewellery cleaning machine with a clear water tank on a wooden jeweller's workbench, soft steam rising, warm workshop light. No hands, no people, no text, no labels, no logos anywhere.",
+   "sfx": "steam hiss",
+   "reuse_img": "neki-a-green-emerald-ring-placed-safely-81678e.jpg"
+  },
+  {
+   "text": "آپ نے آخری بار اپنی انگوٹھی کب صاف کی تھی؟ comment میں بتائیں۔",
+   "say": "आप ने आख़िरी बार अपनी अँगूठी कब साफ़ की थी? कमेंट में बताएँ।",
+   "roman": "Aap ne AAKHRI baar apni angoothi kab saaf ki thi? COMMENT mein batayein.",
+   "hl": [
+    "aakhri",
+    "comment"
+   ],
+   "move": "out",
+   "img": "A perfectly clean brilliant round diamond solitaire ring sparkling with rainbow fire on black velvet, elegant studio light. No hands, no people, no text, no labels, no logos anywhere.",
+   "sfx": "soft sparkle",
+   "reuse_img": "neki-a-sparkling-diamond-ring-a-ruby-b9566b.jpg"
+  }
+ ]
+}
