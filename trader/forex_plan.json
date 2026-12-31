@@ -21,7 +21,7 @@
    "hook": "Account aadha ho gaya? Wapas aane ke liye 100% profit chahiye.",
    "angle": "Recovery math table 10/20/30/50/90% + ESMA 74-89% stat.",
    "why": "Numbers hook (GROWTH.md 16); nobody in the research covered the math of losses; one-number comment answer drives comments.",
-   "status": "scripted",
+   "status": "rendered",
    "answer": "25",
    "slug": "recovery-math",
    "lines": [
@@ -43,7 +43,7 @@
     },
     {
      "text": "Aur 90% loss ke baad? Poore 900% profit.",
-     "say": "और नब्बे percent Loss के बाद? पूरे नौ सौ percent Profit।"
+     "say": "और नव्वे percent Loss के बाद? पूरे नौ सौ percent Profit।"
     },
     {
      "text": "Europe ke regulator ESMA ki 2018 ki report: 74 se 89% retail accounts loss mein jaate hain.",
@@ -72,7 +72,14 @@
    "sources": [
     "ESMA press release 27 Mar 2018 'ESMA agrees to prohibit binary options and restrict CFDs' (74-89% retail accounts typically lose money): https://www.esma.europa.eu/press-news/esma-news/esma-agrees-prohibit-binary-options-and-restrict-CFDS-protect-retail-investors",
     "Recovery math: needed gain = loss / (1 - loss): 10%→11.1%, 20%→25%, 30%→42.9%, 50%→100%, 90%→900%"
-   ]
+   ],
+   "file": "trader/videos/forex-FX001-recovery-math.mp4",
+   "duration_s": 57.7,
+   "gate": "GATE: OK, alfaaz 96% sahi",
+   "credits": 793,
+   "gate_script": "auto/scripts_recheck/forex-FX001.json",
+   "contact_sheet": "trader/posts/2027-01-forex/sheets/FX001.jpg",
+   "rendered": "2026-12-31 (not posted; waiting for the user to watch)"
   },
   {
    "id": "FX002",
@@ -86,11 +93,11 @@
    "lines": [
     {
      "text": "1:100 leverage par sirf 1% ulti chaal, aur poora account saaf.",
-     "say": "एक बटा सौ Leverage पर सिर्फ़ एक percent उल्टी चाल, और पूरा Account साफ़।"
+     "say": "वन इज़ टू हंड्रेड Leverage पर सिर्फ़ एक percent उल्टी चाल, और पूरा Account साफ़।"
     },
     {
      "text": "1:100 par 1,000 dollar se 1 lakh dollar ka sauda khul jaata hai.",
-     "say": "एक बटा सौ पर एक हज़ार dollar से एक लाख dollar का सौदा खुल जाता है।"
+     "say": "वन इज़ टू हंड्रेड पर एक हज़ार dollar से एक लाख dollar का सौदा खुल जाता है।"
     },
     {
      "text": "Market sirf 1% khilaaf gayi: 1 lakh ka 1% = 1,000 dollar. Yani poora account.",
@@ -106,7 +113,7 @@
     },
     {
      "text": "Isi liye Europe mein 2018 se aam traders ki had major pairs par 1:30 hai, aur gold par 1:20.",
-     "say": "इसी लिए यूरोप में दो हज़ार अठारह से आम traders की हद major pairs पर एक बटा तीस है, और Gold पर एक बटा बीस।"
+     "say": "इसी लिए यूरोप में दो हज़ार अठारह से आम traders की हद major pairs पर वन इज़ टू थर्टी है, और Gold पर वन इज़ टू ट्वेंटी।"
     },
     {
      "text": "Sabaq: leverage faida aur nuqsaan dono barhata hai. Asal sawal: sauda kitna bara khola?",
@@ -114,7 +121,7 @@
     },
     {
      "text": "Batao: 1:50 par 1,000 dollar se kitne ka sauda khulega? Comment karo.",
-     "say": "बताओ: एक बटा पचास पर एक हज़ार dollar से कितने का सौदा खुलेगा? Comment करो।"
+     "say": "बताओ: वन इज़ टू फ़िफ़्टी पर एक हज़ार dollar से कितने का सौदा खुलेगा? Comment करो।"
     },
     {
      "text": "Follow karein Mushtari Trader. Ye sirf taleem hai, financial advice nahi.",
@@ -149,15 +156,15 @@
     },
     {
      "text": "Pip yani EURUSD mein price ke chauthe decimal ki ek harkat: 1.1000 se 1.1001.",
-     "say": "Pip यानी EURUSD में Price के चौथे decimal की एक हरकत: वन point वन ज़ीरो ज़ीरो ज़ीरो से वन point वन ज़ीरो ज़ीरो वन।"
+     "say": "Pip यानी यूरो डॉलर में Price के चौथे decimal की एक हरकत: वन पॉइंट वन ज़ीरो ज़ीरो ज़ीरो से वन पॉइंट वन ज़ीरो ज़ीरो वन।"
     },
     {
      "text": "1 standard lot yani 1 lakh units. EURUSD par is ka 1 pip = 10 dollar.",
-     "say": "एक standard Lot यानी एक लाख units। EURUSD पर इसका एक Pip, दस dollar।"
+     "say": "एक standard Lot यानी एक लाख units। यूरो डॉलर पर इसका एक Pip, दस dollar।"
     },
     {
      "text": "0.1 lot, yani mini: 1 pip = 1 dollar. Aur 0.01 lot, yani micro: 1 pip = 10 cent.",
-     "say": "ज़ीरो point एक Lot, यानी mini: एक Pip, एक dollar। और ज़ीरो point ज़ीरो एक Lot, यानी micro: एक Pip, दस cent।"
+     "say": "ज़ीरो पॉइंट एक Lot, यानी mini: एक Pip, एक dollar। और ज़ीरो पॉइंट ज़ीरो एक Lot, यानी micro: एक Pip, दस cent।"
     },
     {
      "text": "Ab 30 pip ki ulti chaal: micro par 3 dollar, mini par 30, aur standard par 300 dollar.",
@@ -173,7 +180,7 @@
     },
     {
      "text": "Batao: 0.05 lot par 20 pip, kitne dollar? Comment karo.",
-     "say": "बताओ: ज़ीरो point ज़ीरो पाँच Lot पर बीस Pip, कितने dollar? Comment करो।"
+     "say": "बताओ: ज़ीरो पॉइंट ज़ीरो पाँच Lot पर बीस Pip, कितने dollar? Comment करो।"
     },
     {
      "text": "Follow karein Mushtari Trader. Ye sirf taleem hai, financial advice nahi.",
@@ -215,15 +222,15 @@
     },
     {
      "text": "Misaal: 10 dollar, stop loss 20 pip: 50 cent fi pip. EURUSD par ye 0.05 lot.",
-     "say": "मिसाल: दस dollar, Stop Loss बीस Pip: पचास cent फ़ी Pip। EURUSD पर ये ज़ीरो point ज़ीरो पाँच Lot।"
+     "say": "मिसाल: दस dollar, Stop Loss बीस Pip: पचास cent फ़ी Pip। यूरो डॉलर पर ये ज़ीरो पॉइंट ज़ीरो पाँच Lot।"
     },
     {
      "text": "Stop loss 40 pip ho to lot aadha: 0.025. Aur hamesha neeche round karo, yani 0.02.",
-     "say": "Stop Loss चालीस Pip हो तो Lot आधा: ज़ीरो point ज़ीरो दो पाँच। और हमेशा नीचे round करो, यानी ज़ीरो point ज़ीरो दो।"
+     "say": "Stop Loss चालीस Pip हो तो Lot आधा: ज़ीरो पॉइंट ज़ीरो दो पाँच। और हमेशा नीचे round करो, यानी ज़ीरो पॉइंट ज़ीरो दो।"
     },
     {
      "text": "Is usool se 10 trade lagataar ghalat hon, phir bhi account ka taqreeban 90% bacha rehta hai.",
-     "say": "इस उसूल से दस trade लगातार ग़लत हों, फिर भी Account का तक़रीबन नब्बे percent बचा रहता है।"
+     "say": "इस उसूल से दस trade लगातार ग़लत हों, फिर भी Account का तक़रीबन नव्वे percent बचा रहता है।"
     },
     {
      "text": "Sabaq: stop loss chart se aata hai, lot size hisaab se. Jazbaat se kuch nahi.",
