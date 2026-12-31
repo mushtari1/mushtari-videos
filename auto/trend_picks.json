@@ -1,20 +1,21 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "neki": {
-  "hook": "'… magar …' twist from the part's most dramatic moment (FB 30d best: 'Qaum khush thi ke baadal aa raha hai… magar woh barish nahi thi' 2,525; IG best 'Pahaad taraash kar ghar banaye… magar Allah ko bhool gaye' 167)"
+  "hook": "one small concrete number or object + '… magar …' twist from the part's strongest moment (FB 7d best 'Saat din tak sirf TEEN Musalman the… magar ye chiragh kabhi nahi bujha' 256; IG 'Pahaad taraash kar ghar banaye… magar Allah ko bhool gaye' 167, 'Ek kunwan… ek din oontni ka' 161, 'Ek sitara, ek chaand, ek sooraj… magar teeno doob gaye' 155)"
  },
  "wafa": {
-  "theme": "umeed ka diya: andhere aur hawa ke bawajood jalta chiragh",
-  "hook": "'… magar ek diya ab bhi jalta hai' form (IG 136 and 134 views, the two best this week; FB 'Wafa ki raah mein hum ne chiragh rakhe the' 347)"
+  "theme": "waqt aur yaad: naya saal aaya, kya waqt sach mein sab bhula deta hai?",
+  "hook": "'Log kehte hain waqt sab bhula deta hai… magar sach kya hai? 🥹' form (FB 'Log kehte hain qismat achhi hai… magar sach kya hai?' 293 reach, best Wafa FB this week; IG 129). Not a diya hook again: diya was line 1 on 28 and 31 Dec."
  },
  "cartoons": {
-  "topic": "Allah ki khoobsurat makhlooq: zoo / jungle janwaron par reham aur dar ke waqt Allah ko yaad karna (kids Islamic Urdu leaders: 'White Tiger ke saath kya hua' 350k in 4 weeks, 'Zoo Adventure: Allah ki khoobsurat makhlooq' 20.9k in 1 day, 'Lahore Zoo mein bear ka peecha' 58k in 8 h; 'Allah say dosti' 190k)",
-  "note": "our own story and characters only, never their title, characters or plot"
+  "topic": "sardi ki raat baantna aur reham: ek bachcha apna garam kambal ya roti kisi thand mein kaanpte padosi bachche / janwar ke saath baant-ta hai, aur Allah ka shukr (kids Islamic Urdu leaders: 'The Only Roti' heart-touching moral 76k in 9 days, 'Sardi ke mausam mein bachon ki shararatein aur Ammi ka raaz' 65k + 20k, zoo/animal adventures still top the last day: 'Lahore Zoo mein bear ka peecha' 111k in 1 day)",
+  "hook": "child's question, e.g. 'Ammi ki garam shawl raat ko kahan gayi? 🥹'",
+  "note": "our own story and characters only, never their title, characters or plot; our own YT best this month is the sach/jhoot episode 'Hamesha Sach Bolna' 602"
  },
  "evidence": [
-  "IG 7d: Afroz 18,577, Gems 15,987, Neki 1,659, Wafa 597, Trader 368",
-  "FB 30d reach: Neki 17,810, Trader 9,559, Wafa 3,513, Cartoons 58",
-  "yt_search 2026-12-30: animal/zoo Islamic moral stories lead the last day",
-  "Google Trends PK today: football (Man Utd, Arsenal), cricket, 'Zara si mohabbat' drama, Maryam Nawaz: nothing that fits the Islamic brands"
+  "IG 7d (25-31 Dec): Afroz 19,816, Gems 13,746, Neki 1,751, Wafa 561, Trader 382",
+  "FB 7d reach: Neki 8,315, Trader 1,646, Wafa 1,093, Cartoons 64",
+  "yt_search 2026-12-31: 'Lahore Zoo mein bear' 111k/1d, 'Zoo Adventure: Allah ki khoobsurat makhlooq' 24k/2d, 'The Only Roti' 76k/9d, 'Park mein chor! Mithu ne chor ko kaise roka?' 51k/3d, sardi/Ammi raaz 65k",
+  "Google Trends PK 2026-12-31: New Year fireworks Lahore, football, petrol prices, Shehbaz Sharif scholarships: nothing that fits the Islamic brands"
  ]
 }

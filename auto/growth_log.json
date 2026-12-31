@@ -697,6 +697,80 @@
     "Cartoons FB reach stays ~0 per post (58 in 30 days)",
     "YouTube monetization still far: best channel Gems 6.6k views/90d vs 10M Shorts views needed; subscribers gained 90d: Neki 44, Afroz 23"
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "time": "18:45Z",
+   "run": "nightly growth agent",
+   "window": "IG last 7 days incl. today (25-31 Dec, Windsor cache, tonight's posts partly missing); YT 90 days; FB 30 days",
+   "instagram_views_7d": {
+    "afrozmerchant": 19816,
+    "mushtarigems": 13746,
+    "mushtarieneki": 1751,
+    "mushtariewafa": 561,
+    "mushtaritrader": 382
+   },
+   "instagram_views_posts_last_24h": {
+    "afrozmerchant": 4412,
+    "mushtarigems": 748,
+    "mushtarieneki": 268,
+    "mushtaritrader": 24,
+    "mushtariewafa": 8
+   },
+   "instagram_daily_avg_7d_all": 5179,
+   "youtube_views_90d": {
+    "gems_222732": 6603,
+    "afroz_172109": 6387,
+    "neki_178188": 6141,
+    "wafa_178209": 3904,
+    "cartoons_214801": 1952,
+    "trader_178215": 144
+   },
+   "youtube_subscribers": {
+    "afroz_172109": 970,
+    "neki_178188": 46,
+    "gems_222732": 19,
+    "cartoons_214801": 14,
+    "wafa_178209": 12,
+    "trader_178215": 3
+   },
+   "youtube_subs_gained_90d": {
+    "neki_178188": 44,
+    "afroz_172109": 23,
+    "wafa_178209": 12,
+    "cartoons_214801": 12,
+    "gems_222732": 5,
+    "trader_178215": 1
+   },
+   "facebook_reach_30d": {
+    "neki": 18413,
+    "trader": 9763,
+    "wafa": 3517,
+    "cartoons": 80
+   },
+   "facebook_reach_7d": {
+    "neki": 8315,
+    "trader": 1646,
+    "wafa": 1093,
+    "cartoons": 64
+   },
+   "best": {
+    "afroz": "'Bhai ke janaze ke teesre din… dukaan ki chaabi apni jeb mein' 1,650; 'Main ne dost se pachaas hazaar udhaar liye…' 1,643 (34 shares); 'Woh roz kehta tha mere malik…' 1,598 (176 shares)",
+    "gems": "Durr-e-Najaf 'log kehte hain bas sheesha hai… magar sach kya hai?' 1,484 (71 likes); Zabarjad 1,300 (42 likes, 25 shares); care tip 'Bartan dhote waqt angoothi pehni rehti hai?' 1,166 (10 shares)",
+    "neki": "IG Qasas Saleh 'Pahaad taraash kar ghar banaye… magar' 167; FB Seerat 'Saat din tak sirf TEEN Musalman the… magar' 256 (7d)",
+    "wafa": "IG 'Toofan ne sab chiragh bujha diye… magar ek diya' 136; FB 'Log kehte hain qismat achhi hai… magar sach kya hai?' 293 (best Wafa FB this week)",
+    "trader": "IG Market Update 26 Dec 122; FB Money File '15 din mein paisa double!' 225 and wallet-12-lafz 199",
+    "cartoons": "YT 'Hamesha Sach Bolna | Ali Ne Sach Bataya' 602 (28d); YT channel 90d views 1,396 -> 1,952 in one day"
+   },
+   "worst": "Afroz title/promo posts ('Is naye saal… ek call sab badal degi' 50, Aakhri Call hook post 64, hashtag-only post 17); Trader IG Money Files 4-8; greeting/calendar posts 2-12",
+   "insights": [
+    "IG 7-day average all pages 5.2k/day vs goal 10k; Afroz + Gems = 93% of IG views",
+    "Gems care-tip hooks (daily habit that harms the stone: bartan, perfume) reached 1,166-1,184 with 10-11 shares, as strong as the myth-buster stones",
+    "Wafa: the Gems 'Log kehte hain… magar sach kya hai?' hook gave Wafa its best FB reach (293) and 129 IG",
+    "Trader: Money Files reach 199-225 on FB but 4-8 on IG; FB is the better home for them",
+    "Cartoons YT up +556 views in a day, led by the sach/jhoot episode; FB Cartoons still ~0 (80 in 30 days)",
+    "YT monetization: subs Afroz 970 (30 to 1,000), Neki 46; best 90d Shorts views 6.6k (Gems) vs 10M needed"
+   ]
   }
  ],
  "experiments": [
