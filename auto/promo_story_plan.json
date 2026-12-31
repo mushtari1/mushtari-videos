@@ -692,6 +692,100 @@
    "ig_media_id": "18121331911852768",
    "story_file": "stories/promo/2026-12-31-cartoons-CS010.mp4",
    "story_id": "18116533844618614"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "trader",
+   "reel": "trader/market/2026-12-31-market-update.mp4",
+   "ig_media_id": "17927804238522770",
+   "story_file": "stories/promo/2026-12-31-trader-MKT.mp4",
+   "story_id": "17877838194643973"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "cartoons",
+   "reel": "cartoons/family/F012-buzurg-padosi.mp4",
+   "ig_media_id": "18113582477338248",
+   "story_file": "stories/promo/2026-12-31-cartoons-F012.mp4",
+   "story_id": "18152242105598809"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "neki",
+   "reel": "islamic/021-ibrahim-3.mp4",
+   "ig_media_id": "18079403208006186",
+   "story_file": "stories/promo/2026-12-31-neki-Q021.mp4",
+   "story_id": "18112718159629858"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "gems",
+   "reel": "gems/G014-lahsunia.mp4",
+   "ig_media_id": "18126249154962600",
+   "story_file": "stories/promo/2026-12-31-gems-G014.mp4",
+   "story_id": "18170115370494569",
+   "note": "create timed out; history showed one success, identical retry returned already completed (posted once)"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "cartoons",
+   "reel": "cartoons/sabaq/CS011-ammi-ki-pasand.mp4",
+   "ig_media_id": "17897413542511869",
+   "story_file": "stories/promo/2026-12-31-cartoons-CS011.mp4",
+   "story_id": "18103856276674294"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "gems",
+   "reel": "gems/collection/GC12-surkh-gulabi-oval.mp4",
+   "ig_media_id": "18122488247077925",
+   "story_file": "stories/promo/2026-12-31-gems-GC12.mp4",
+   "story_id": "17922657087260751",
+   "note": "create timed out; history showed one success, identical retry returned already completed (posted once)"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "gems",
+   "reel": "gems/nazakat/GN005-heera-ki-safai.mp4",
+   "ig_media_id": "18132957238851615",
+   "story_file": "stories/promo/2026-12-31-gems-GN005.mp4",
+   "story_id": "18423589921093297"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "trader",
+   "reel": "trader/money_files/MF020-address-poisoning.mp4",
+   "ig_media_id": "18659539012009956",
+   "story_file": null,
+   "story_id": null,
+   "note": "skipped: promo story already posted on Afroz at 15:22 UTC by the Money Files task (story 18129925663709677)"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "trader",
+   "reel": "games/promo/mushtari-games-promo.mp4",
+   "ig_media_id": "17937320577165610",
+   "story_file": null,
+   "story_id": null,
+   "note": "skipped: the same Mushtari Games promo is already a reel + story on afrozmerchant (2026-12-31)"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "cartoons",
+   "reel": "personal/NY2027-family-sabaq-v3.mp4",
+   "ig_media_id": "18085293962774932",
+   "story_file": null,
+   "story_id": null,
+   "note": "skipped: the same NY2027 family video is already a reel + story on afrozmerchant (2026-12-31)"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "neki",
+   "reel": "specials/NY2027-naye-saal-ki-dua.mp4",
+   "ig_media_id": "18122694713157470",
+   "story_file": null,
+   "story_id": null,
+   "note": "skipped: the same New Year dua video is already a reel + story on afrozmerchant (2026-12-31)"
   }
  ]
 }
