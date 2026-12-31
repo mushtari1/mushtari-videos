@@ -234,7 +234,7 @@ BIG = {
             ('<br>mushtaritrader.com</div>', '</div>', 'website name under the street-run help'),
             ("x.fillText('mushtaritrader.com',", "x.fillText('MUSHTARI RACER',", 'website name painted on a roadside billboard -> MUSHTARI RACER'),
         ],
-        subtitle=(r'(<div class="t3" id="t3">.*?</div>)', 'Motorway Grand Prix and night street racing'),
+        subtitle=None,   # the t3 tagline is translated to English (i18n/mushtari-racer.json)
     ),
     'mushtari-dangal': dict(
         title='Mushtari Fight', cfg=CFG_DANGAL, three='vendor/three.min.js', copy_three=False,

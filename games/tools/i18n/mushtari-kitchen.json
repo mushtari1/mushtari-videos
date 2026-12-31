@@ -87,8 +87,6 @@
  "Har cheez ek hi tareeqe se:": "Everything works the same way:",
  "TAP karke uthao": "TAP to pick up",
  ", phir": ", then",
- "chamakti jagah TAP": "TAP the glowing spot",
- "karo. (Kheench ke chhorna bhi chalta hai.)": ". (Dragging works too.)",
  "Neeche menu se khana chuno (jaise Paratha). Takhte par tap tap karke belo/kaato, phir tawa, karahi, degchi ya tandoor par rakho.": "Choose a dish from the menu below (e.g. Paratha). Tap on the board to roll/cut it, then put it on the tawa, karahi, big pot or tandoor.",
  "\"HILAO!\" ya \"PALTO!\" aaye to us station ko tap karo. \"UTHAO\" aaye to jaldi uthao, warna jal jayega!": "When \"STIR!\" or \"FLIP!\" shows up, tap that station. When \"TAKE\" shows up, take it quickly or it will burn!",
  "Tayyar khana counter par rakho, \"SAJAO\" ho to tap karo, phir customer ko tap karke do. Coins se Dukaan mein naye chulhe aur karahi lo.": "Put the finished dish on the counter, tap it if it says \"GARNISH\", then tap a customer to serve it. Spend coins in the Shop on new stoves and karahis.",
@@ -99,5 +97,6 @@
   "aanch",
   "Seekh Kabab",
   "Daal Chawal"
- ]
+ ],
+ "@raw:<b style=\"all:unset;color:#ffd75a\">chamakti jagah TAP</b> karo. (Kheench ke chhorna bhi chalta hai.)": "<b style=\"all:unset;color:#ffd75a\">TAP the glowing spot</b>. (Dragging works too.)"
 }
