@@ -426,7 +426,7 @@
   },
   {
    "id": "C022",
-   "status": "rendered",
+   "status": "posted",
    "slug": "raasta-saaf",
    "title": "Raaste se takleef dene wali cheez hatana",
    "file": "cartoons/C022-raasta-saaf.mp4",
@@ -435,7 +435,19 @@
    "duration": 54.1,
    "rendered_date": "2026-12-30",
    "ref": "Sahih Bukhari 2989, 652",
-   "note": "2D cut-out, Laksh voice; new street scene + stone/thorny-branch items; durood STT OK (try 2); GATE OK 99%"
+   "note": "2D cut-out, Laksh voice; new street scene + stone/thorny-branch items; durood STT OK (try 2); GATE OK 99%",
+   "date": "2026-12-31",
+   "slot": "morning",
+   "yt_video_id": "pending: Windsor daily YouTube capacity used up; retry after 08:00 UTC (1 PM PKT)",
+   "yt_note": "Refused 05:0x UTC 2026-12-31 (capacity). Full title/description/tags are in Windsor get_action_history (youtube 214801). Session reminder 08:21 UTC; check history before any retry.",
+   "fb_video_id": "1470565984784159",
+   "fb_post_id": "1544190658774018_122104848333599013",
+   "ig_media_id": "18123584657274995",
+   "ig_comment_id": "17999019941887474",
+   "ig_story_id": "18150333220514984",
+   "fb_story_id": "1125893323828955",
+   "story_video": "stories/new/2026-12-31-cartoons-C022-raasta-saaf.mp4",
+   "recheck": "GATE: OK, 99% (2026-12-31)"
   },
   {
    "id": "C023",
