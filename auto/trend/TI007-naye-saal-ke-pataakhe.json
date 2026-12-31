@@ -1,0 +1,174 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "emotional",
+ "music_volume": 0.16,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Cinematic realistic photography of an old Pakistani family home and small town, warm emotional light, vertical 9:16, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "length": [
+  50,
+  75
+ ],
+ "series": "سبق",
+ "subtitle": "",
+ "id": "TI007",
+ "slug": "naye-saal-ke-pataakhe",
+ "title": "نئے سال کے پٹاخے",
+ "part": "پڑوسی کا حق",
+ "yt_title": "",
+ "note": "Instagram trend agent 2027-01-01 PKT: first-person 'Main ne...' stories where the narrator wrongs someone lead afrozmerchant (yateem ka hissa 1,650 views/92 likes; dost ka qarz 1,643/34 shares; mulazim ki tankhwah 1,598/176 shares; Do Bhai 1,417-1,483). Google Trends PK today: countdown, new year wishes 2027, fireworks lahore 500+. Topic: narrator's New Year firecrackers hurt a heart-patient neighbour; the neighbour's family answers with kindness. New topic (not wirasat, qarz, yateem, mol bhaav, naye saal ki list). Original story, fictional characters.",
+ "sources": [
+  "Sahih Bukhari 6018 (read 2027-01-01 from auto/hadith/bukhari/6018.json, fawazahmed0/hadith-api eng+urd): Anybody who believes in Allah and the Last Day should not harm his neighbor",
+  "Instagram afrozmerchant + other IG pages last 30/14 days (Windsor, 2027-01-01)",
+  "Google Trends PK RSS 2027-01-01: fireworks lahore 500+, new year wishes 2027, countdown"
+ ],
+ "outro": {
+  "text": "ایسی اور سبق والی کہانیوں کے لیے Afroz Merchant کو follow کریں۔",
+  "roman": "Aisi aur sabaq wali kahaniyon ke liye Afroz Merchant ko follow karein.",
+  "hl": [
+   "follow"
+  ],
+  "big1": "سبق",
+  "big2": "نئے سال کے پٹاخے",
+  "line": "افروز مرچنٹ",
+  "img_from_scene": 10,
+  "say": "ऐसी और सबक़ वाली कहानियों के लिए अफ़रोज़ मर्चेंट को फ़ॉलो करें।"
+ },
+ "scenes": [
+  {
+   "text": "نئے سال کی رات میں نے چھت پر اتنے پٹاخے چلائے کہ پوری گلی جاگ گئی۔",
+   "roman": "Naye saal ki raat main ne chhat par itne PATAAKHE chalaye ke poori gali jaag gayi.",
+   "hl": [
+    "pataakhe"
+   ],
+   "move": "in",
+   "img": "Colourful festive fireworks bursting in a clear night sky above the flat rooftops of a Pakistani mohalla, small golden sparklers on a rooftop parapet, string lights, happy celebration mood, no fire on buildings No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "firecrackers popping at night",
+   "say": "नए साल की रात मैं ने छत पर इतने पटाख़े चलाए कि पूरी गली जाग गई।",
+   "reuse": false
+  },
+  {
+   "text": "رات ایک بجے سلیم چچا نے دروازہ کھٹکھٹایا۔ آہستہ سے بولے: بیٹا، ابو کی طبیعت ٹھیک نہیں۔",
+   "roman": "Raat ek baje Saleem Chacha ne darwaza khatkhataya. Aahista se bole: beta, ABBU ki tabiyat theek nahi.",
+   "hl": [
+    "abbu"
+   ],
+   "move": "in",
+   "img": "An old small Pakistani house door at night with a single warm bulb, quiet narrow street No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "soft knocking on a wooden door",
+   "say": "रात एक बजे सलीम चचा ने दरवाज़ा खटखटाया। आहिस्ता से बोले: बेटा, अब्बू की तबीयत ठीक नहीं।",
+   "reuse_img": "neki-an-old-small-pakistani-house-door-fd73ca.jpg"
+  },
+  {
+   "text": "میں ہنس دیا: چچا، سال میں ایک ہی رات ہے! اور اسپیکر کی آواز اور اونچی کر دی۔",
+   "roman": "Main hans diya: Chacha, saal mein ek hi raat hai! Aur speaker ki awaaz aur UNCHI kar di.",
+   "hl": [
+    "unchi"
+   ],
+   "move": "out",
+   "img": "A big black loudspeaker box standing on a rooftop parapet at night, colourful party string lights, smoke in the air, city glow No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "loud muffled party music",
+   "say": "मैं हँस दिया: चचा, साल में एक ही रात है! और स्पीकर की आवाज़ और ऊँची कर दी।",
+   "reuse": false
+  },
+  {
+   "text": "رات تین بجے گلی میں ایک نیلی بتی گھوم رہی تھی۔",
+   "roman": "Raat teen baje gali mein ek NEELI BATTI ghoom rahi thi.",
+   "hl": [
+    "neeli batti"
+   ],
+   "move": "in",
+   "img": "A narrow old Pakistani brick street at night bathed in strong flashing blue light coming from around the corner, closed wooden doors, wet ground, quiet and tense No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "distant ambulance siren",
+   "say": "रात तीन बजे गली में एक नीली बत्ती घूम रही थी।",
+   "reuse": false
+  },
+  {
+   "text": "صبح پتا چلا: دادا نور دل کے مریض تھے۔ دھماکوں میں ان کی سانس اکھڑ گئی تھی۔",
+   "roman": "Subah pata chala: Dada Noor DIL ke mareez the. Dhamakon mein un ki saans ukhar gayi thi.",
+   "hl": [
+    "dil"
+   ],
+   "move": "left",
+   "img": "A single empty wooden charpai bed with a crumpled blanket in a simple old room at dawn, one wooden walking stick leaning against it, a small stool with medicine strips and a glass of water No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "clock ticking",
+   "say": "सुबह पता चला: दादा नूर दिल के मरीज़ थे। धमाकों में उन की साँस उखड़ गई थी।",
+   "reuse": false
+  },
+  {
+   "text": "میں شرمندہ سا ہسپتال گیا۔ سوچا تھا چچا ڈانٹیں گے۔",
+   "roman": "Main SHARMINDA sa haspataal gaya. Socha tha Chacha daantenge.",
+   "hl": [
+    "sharminda"
+   ],
+   "move": "in",
+   "img": "An empty hospital corridor at night with one empty plastic chair under a cold white light No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "hospital corridor ambience",
+   "say": "मैं शर्मिंदा सा हस्पताल गया। सोचा था चचा डाँटेंगे।",
+   "reuse_img": "neki-an-empty-hospital-corridor-at-night-66f8a0.jpg"
+  },
+  {
+   "text": "چچا نے بس تھرماس میری طرف بڑھایا: رات بھر سردی میں کھڑے رہے ہو، چائے پی لو۔",
+   "roman": "Chacha ne bas THERMOS meri taraf barhaya: raat bhar sardi mein khade rahe ho, chai pi lo.",
+   "hl": [
+    "thermos"
+   ],
+   "move": "out",
+   "img": "An old steel tea thermos and two small glass cups of hot milky tea with rising steam on a plain wooden hospital waiting bench, early morning light No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "tea pouring",
+   "say": "चचा ने बस थर्मस मेरी तरफ़ बढ़ाया: रात भर सर्दी में खड़े रहे हो, चाय पी लो।",
+   "reuse": false
+  },
+  {
+   "text": "پھر بولے: ابو نے کہا تھا، اسے مت روکنا۔ بچہ ہے، خوش ہونے دو۔",
+   "roman": "Phir bole: Abbu ne kaha tha, use mat ROKNA. Bachcha hai, khush hone do.",
+   "hl": [
+    "rokna"
+   ],
+   "move": "in",
+   "img": "A white knitted prayer cap and a pair of old round reading spectacles lying on a white hospital bedside table, soft morning window light No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "soft heart monitor beep",
+   "say": "फिर बोले: अब्बू ने कहा था, उसे मत रोकना। बच्चा है, ख़ुश होने दो।",
+   "reuse": false
+  },
+  {
+   "text": "دادا نور بچ گئے۔ مگر اس دن سمجھ آیا: میری ایک رات کی خوشی، کسی کی سانس تھی۔",
+   "roman": "Dada Noor bach gaye. Magar us din samajh aaya: meri ek raat ki khushi, kisi ki SAANS thi.",
+   "hl": [
+    "saans"
+   ],
+   "move": "out",
+   "img": "A hospital room window at dawn, soft pink light falling on a small vase of fresh flowers on the bedside table No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "calm morning wind",
+   "say": "दादा नूर बच गए। मगर उस दिन समझ आया: मेरी एक रात की ख़ुशी, किसी की साँस थी।",
+   "reuse_img": "neki-a-hospital-room-window-at-dawn-d49a9b.jpg"
+  },
+  {
+   "text": "نبی کریم ﷺ نے فرمایا: جو اللہ اور آخرت کے دن پر ایمان رکھتا ہو، وہ اپنے پڑوسی کو تکلیف نہ پہنچائے۔ صحیح بخاری۔",
+   "roman": "Nabi Kareem (SAW) ne farmaya: jo Allah aur aakhirat ke din par imaan rakhta ho, woh apne PADOSI ko takleef na pahunchaye. (Sahih Bukhari 6018)",
+   "hl": [
+    "padosi"
+   ],
+   "move": "in",
+   "img": "A closed old leather-bound book on a wooden reading stand beside a softly glowing oil lamp, warm light No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "soft drone",
+   "say": "नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: जो अल्लाह और आख़िरत के दिन पर ईमान रखता हो, वो अपने पड़ोसी को तकलीफ़ न पहुँचाए। सहीह बुख़ारी।",
+   "reuse_img": "gems-a-closed-old-leather-bound-book-on-959da1.jpg"
+  },
+  {
+   "text": "سبق: خوشی ضرور مناؤ، مگر پڑوسی کی نیند اور سکون اس کا حق ہے۔",
+   "roman": "Sabaq: khushi zaroor manao, magar padosi ki neend aur sukoon us ka HAQ hai.",
+   "hl": [
+    "haq"
+   ],
+   "move": "in",
+   "img": "A calm sunrise over the rooftops of an old Pakistani town, birds in the sky No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "calm morning birds",
+   "say": "सबक़: ख़ुशी ज़रूर मनाओ, मगर पड़ोसी की नींद और सुकून उस का हक़ है।",
+   "reuse_img": "neki-a-calm-sunrise-over-the-rooftops-e7ba4e.jpg"
+  }
+ ]
+}

@@ -196,5 +196,12 @@
    "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 21120
   },
   "spent": 118116
+ },
+ "2027-01-01": {
+  "calls": {
+   "/v1/flows/image": 1836,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 1261
+  },
+  "spent": 3097
  }
 }
