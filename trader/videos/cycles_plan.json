@@ -271,7 +271,9 @@
    "day": 8,
    "duration": 57.7,
    "checked": "STT clean + frames checked 2026-12-22",
-   "gate_note": "2026-12-30 08:5x UTC: NOT posted. Word gate BLOCKED. Whisper small and medium both hear '69%' where the script says '59%' (56 -> 23 rupay is -59%). All other numbers are heard right; the low 10% score is mostly the gate failing to line up Roman-digit lines. Waiting for the user: re-render the line or post as is."
+   "gate_note": "2026-12-30 08:5x UTC: NOT posted. Word gate BLOCKED. Whisper small and medium both hear '69%' where the script says '59%' (56 -> 23 rupay is -59%). All other numbers are heard right; the low 10% score is mostly the gate failing to line up Roman-digit lines. Waiting for the user: re-render the line or post as is.",
+   "recheck": "GATE OK 93% (2026-12-31, after line-1 fix)",
+   "fix_note": "2026-12-31: user 'FFC line theek karo'. Line 1 re-voiced (Laksh, speed 1.05, said as 'fifty nine percent') and spliced into the same video at 8.25-19.76 s with the same music bed; STT hears 59%. Rest of video unchanged."
   },
   {
    "day": 9,

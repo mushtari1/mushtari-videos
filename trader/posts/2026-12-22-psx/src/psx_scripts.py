@@ -34,7 +34,7 @@ S = {
  (END,) + FOLLOW],
 'ffc': [
  (2008.0, "Hi Merchant Family! Fauji Fertilizer, yani FFC ka share, 2008 se aaj tak. Dekhiye ye cycle.", "हाय Merchant Family! फ़ौजी फ़र्टिलाइज़र, यानी एफ़ एफ़ सी का share, दो हज़ार आठ से आज तक। देखिए ये cycle।"),
- (2009.0, "March 2008 mein FFC 56 rupay par tha, aur 8 mahine mein 59% gir kar 23 rupay. " + ADJ[0], "March दो हज़ार आठ में एफ़ एफ़ सी छप्पन रुपये पर था, और आठ महीने में उनसठ percent गिर कर तेईस रुपये। " + ADJ[1]),
+ (2009.0, "March 2008 mein FFC 56 rupay par tha, aur 8 mahine mein 59% gir kar 23 rupay. " + ADJ[0], "March दो हज़ार आठ में एफ़ एफ़ सी छप्पन रुपये पर था, और आठ महीने में fifty nine percent गिर कर तेईस रुपये। " + ADJ[1]),
  (2015.45, "Phir 6 saal teizi, aur May 2015 mein 149 rupay.", "फिर छह साल तेज़ी, और May दो हज़ार पंद्रह में एक सौ उनचास रुपये।"),
  (2017.6, "Phir 2 saal mein 53% girawat, July 2017 mein 71 rupay.", "फिर दो साल में तिरपन percent गिरावट, July दो हज़ार सत्रह में इकहत्तर रुपये।"),
  (2026.0, "Phir 8 saal ki lambi teizi. 734% upar, aur November 2025 mein 591 rupay.", "फिर आठ साल की लंबी तेज़ी। सात सौ चौंतीस percent ऊपर, और November दो हज़ार पच्चीस में पाँच सौ इक्यानवे रुपये।"),
