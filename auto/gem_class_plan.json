@@ -30,8 +30,7 @@
    "script": "auto/gem_class/HC02-heera-class-2.json",
    "duration": 64.7,
    "rendered_date": "2026-12-29",
-   "hold": true,
-   "hold_note": "User 2026-12-29: 'HC02 ka sample bhi mujhe pehle dikhana' - do NOT post until the user OKs it (then remove hold)."
+   "note": "User 2027-01-01: 'Haan' after seeing HC02"
   },
   {
    "id": "HC03",
