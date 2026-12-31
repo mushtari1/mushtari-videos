@@ -221,8 +221,20 @@
   },
   {
    "id": "AS012",
-   "status": "todo",
-   "idea": "Bilal dost ke saamne Abbu ki purani dukaan ka zikr nahi karta; Abbu kehte hain imaandari ka kaam sharm nahi; sabaq: halal rozi par fakhr"
+   "status": "rendered",
+   "idea": "Bilal dost ke saamne Abbu ki purani dukaan ka zikr nahi karta; Abbu kehte hain imaandari ka kaam sharm nahi; sabaq: halal rozi par fakhr",
+   "slug": "abbu-ki-dukaan",
+   "script": "auto/sabaq/AS012-abbu-ki-dukaan.json",
+   "file": "personal/AS012-abbu-ki-dukaan.mp4",
+   "duration": 127.2,
+   "motion_seconds": 20,
+   "rendered_date": "2026-12-31",
+   "ref": "Sahih Bukhari 2072",
+   "talaffuz": "all 27 lines ok",
+   "gate": "GATE OK 100%",
+   "credits": "~12,120 clips + ~612 picture (N1 hug) + ~1,800 voice",
+   "yt_title": "Abbu Ki Dukaan | Halal Rozi Par Fakhr | Sabaq Amoz Kahani | Afroz Merchant",
+   "note_render": "saved AS001-AS006 cache pictures were gone from disk; stills are clean frames from the AS007 clips, saved in auto/clips/AS012/*.jpg for reuse"
   },
   {
    "id": "AS013",

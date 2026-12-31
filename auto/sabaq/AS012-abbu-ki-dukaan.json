@@ -1,0 +1,385 @@
+{
+ "id": "AS012",
+ "slug": "abbu-ki-dukaan",
+ "look": "2d animated",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "title": "ابو کی دکان",
+ "subtitle": "",
+ "series": "سبق آموز کہانی",
+ "part": "افروز مرچنٹ",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  95,
+  150
+ ],
+ "yt_title": "Abbu Ki Dukaan | Halal Rozi Par Fakhr | Sabaq Amoz Kahani | Afroz Merchant",
+ "moral": "Halal rozi par sharm nahi, fakhr karo",
+ "ref": "Sahih Bukhari 2072",
+ "note": "Plan idea AS012. PLAN B: 4 motion scenes (hiding behind the wall, counting the halal notes, the old fee receipt, the hug), 1 new picture (N1: hug at the shop counter). The saved AS001-AS006 cache pictures were gone from disk, so the stills are clean frames taken from the AS007 clips (auto/clips/AS012/*.jpg, reusable) plus AS007/N4 and AS011/N1. Hadith Sahih Bukhari 2072 (first sentence, text read from the saved Bukhari data), no Arabic voiced. Original story, cast Bilal + Abbu only; friends and customers only spoken about.",
+ "characters": {
+  "bilal": "lib:bilal",
+  "abbu": "lib:abbu"
+ },
+ "outro": {
+  "text": "ایسے اور سبق کے لیے، افروز مرچنٹ کو فالو کریں۔",
+  "say": "ऐसे और सबक़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "roman": "Aise aur sabaq ke liye, Afroz Merchant ko follow karein.",
+  "img_from_scene": 24
+ },
+ "new_pictures": {
+  "N1": {
+   "prompt": "Daytime inside the same small old Pakistani neighbourhood grocery shop as the first reference picture (glass jars on wooden shelves, flour sacks, the old wooden counter). ONLY TWO people: the young man (same face, black hair and olive green shalwar kameez as the young man in the reference pictures) hugs his old father (same face, short white beard, white shalwar kameez and brown shawl as the old man in the second reference picture) tightly beside the wooden counter; the father smiles with wet eyes, one hand on his son's back. No other people. No writing, no labels, no logos.",
+   "refs": [
+    "clips/AS012/shop.jpg",
+    "clips/AS012/steps_read.jpg"
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "اس شام میں نے ابو کی آواز سنی، اور ان سنی کر دی۔",
+   "roman": "Us shaam main ne Abbu ki aawaz suni, aur AN-SUNI kar di.",
+   "hl": [
+    "an-suni"
+   ],
+   "src": "clips/AS012/wall_sad.jpg",
+   "veo2d": "The young man stands still beside the wall in the dark lane and lowers his eyes in shame.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/wall_sad.jpg) The young man stands still beside the wall in the dark lane and lowers his eyes in shame.",
+   "move": "in"
+  },
+  {
+   "text": "ہمارے محلے کی پرانی گلی میں، ابو کی ایک چھوٹی سی کریانے کی دکان ہے۔ تیس سال پرانی۔",
+   "roman": "Hamare mohalle ki purani gali mein, Abbu ki ek chhoti si kiryane ki DUKAAN hai. Tees saal purani.",
+   "hl": [
+    "dukaan"
+   ],
+   "src": "clips/AS012/shopdoor.jpg",
+   "veo2d": "Morning light in the old narrow lane, the young man stands at the small shop door.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/shopdoor.jpg) Morning light in the old narrow lane, the young man stands at the small shop door.",
+   "move": "out"
+  },
+  {
+   "text": "اسی دکان کی کمائی سے میری فیس بھری گئی، میری کتابیں آئیں۔",
+   "roman": "Isi dukaan ki kamai se meri FEES bhari gayi, meri kitaabein aayin.",
+   "hl": [
+    "fees"
+   ],
+   "src": "clips/AS012/shop.jpg",
+   "veo2d": "Inside the small grocery shop with jars and flour sacks, the young man sits behind the old wooden counter.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/shop.jpg) Inside the small grocery shop with jars and flour sacks, the young man sits behind the old wooden counter.",
+   "move": "left"
+  },
+  {
+   "text": "ابو روز فجر کے بعد سائیکل پر منڈی جاتے، اور سامان لاتے۔",
+   "roman": "Abbu roz Fajr ke baad CYCLE par mandi jaate, aur samaan laate.",
+   "hl": [
+    "cycle"
+   ],
+   "src": "clips/AS012/cycle.jpg",
+   "veo2d": "In the misty dawn the old father oils the chain of his old bicycle.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/cycle.jpg) In the misty dawn the old father oils the chain of his old bicycle.",
+   "move": "right"
+  },
+  {
+   "text": "پھر میں کالج پہنچا۔ نئے دوست بنے، بڑے گھروں والے۔",
+   "roman": "Phir main college pahuncha. Naye DOST bane, bade gharon wale.",
+   "hl": [
+    "dost"
+   ],
+   "src": "clips/AS012/shopdoor2.jpg",
+   "veo2d": "The young man stands in the lane and looks ahead.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/shopdoor2.jpg) The young man stands in the lane and looks ahead.",
+   "move": "in"
+  },
+  {
+   "text": "ایک دن ایک دوست نے پوچھا: بلال، تمہارے ابو کیا کرتے ہیں؟",
+   "roman": "Ek din ek dost ne poocha: Bilal, tumhare Abbu kya KARTE hain?",
+   "hl": [
+    "karte"
+   ],
+   "src": "clips/AS012/notes_think.jpg",
+   "veo2d": "The young man rests his head on his hand and thinks.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/notes_think.jpg) The young man rests his head on his hand and thinks.",
+   "move": "out"
+  },
+  {
+   "text": "میں نے نظر چرا کر جھوٹ بول دیا: ان کا اپنا بڑا بزنس ہے۔",
+   "roman": "Main ne nazar chura kar JHOOT bol diya: un ka apna bada business hai.",
+   "hl": [
+    "jhoot"
+   ],
+   "src": "clips/AS012/notes_think.jpg",
+   "veo2d": "The young man looks away uneasily.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/notes_think.jpg) The young man looks away uneasily.",
+   "move": "left"
+  },
+  {
+   "text": "ایک شام ہم سب دوست اسی گلی سے گزرے۔",
+   "roman": "Ek shaam hum sab dost usi GALI se guzre.",
+   "hl": [
+    "gali"
+   ],
+   "src": "clips/AS012/peek.jpg",
+   "veo2d": "Evening in the lamp-lit lane, the young man looks around the corner of the wall.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/peek.jpg) Evening in the lamp-lit lane, the young man looks around the corner of the wall.",
+   "move": "right"
+  },
+  {
+   "text": "ابو نے دور سے پکارا: بلال بیٹا! اور میں دیوار کے پیچھے چھپ گیا۔",
+   "roman": "Abbu ne door se pukaara: Bilal beta! Aur main deewar ke peeche CHHUP gaya.",
+   "hl": [
+    "chhup"
+   ],
+   "src": "clips/AS012/peek2.jpg",
+   "veo2d": "The young man quickly pulls back behind the brick wall to hide, presses his back to the wall and glances nervously down the lamp-lit lane.",
+   "cx": 0.5,
+   "fx": "none",
+   "motion": true,
+   "img": "(saved picture clips/AS012/peek2.jpg) The young man quickly pulls back behind the brick wall to hide, presses his back to the wall and glances nervously down the lamp-lit lane."
+  },
+  {
+   "text": "ابو نے مجھے دیکھ لیا تھا۔ وہ کچھ نہیں بولے، چپ چاپ اندر چلے گئے۔",
+   "roman": "Abbu ne mujhe dekh liya tha. Woh kuch nahi bole, CHUPCHAAP andar chale gaye.",
+   "hl": [
+    "chupchaap"
+   ],
+   "src": "clips/AS012/abbu_inside.jpg",
+   "veo2d": "The old father slowly walks in through the door with his back to us.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/abbu_inside.jpg) The old father slowly walks in through the door with his back to us.",
+   "move": "out"
+  },
+  {
+   "text": "رات کو ابو چارپائی پر خاموش بیٹھے رہے۔",
+   "roman": "Raat ko Abbu charpai par KHAMOSH baithe rahe.",
+   "hl": [
+    "khamosh"
+   ],
+   "src": "clips/AS012/abbu_charpai.jpg",
+   "veo2d": "The old father sits quietly on the charpai under the lantern.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/abbu_charpai.jpg) The old father sits quietly on the charpai under the lantern.",
+   "move": "left"
+  },
+  {
+   "text": "میں الٹا بگڑ گیا: ابو، یہ پرانی دکان بند کر دیں! لوگ کیا کہیں گے؟",
+   "roman": "Main ulta bigad gaya: Abbu, yeh purani dukaan BAND kar dein! Log kya kahenge?",
+   "hl": [
+    "band"
+   ],
+   "src": "clips/AS012/argue.jpg",
+   "veo2d": "The young man gestures angrily, the old father sits quietly on the charpai.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/argue.jpg) The young man gestures angrily, the old father sits quietly on the charpai.",
+   "move": "right"
+  },
+  {
+   "text": "ابو نے سر اٹھایا، اور بس اتنا کہا: بیٹا، کل دکان تم کھول لینا۔",
+   "roman": "Abbu ne sar uthaya, aur bas itna kaha: beta, kal dukaan TUM khol lena.",
+   "hl": [
+    "tum"
+   ],
+   "src": "clips/AS012/abbu_calm.jpg",
+   "veo2d": "The old father raises his head and looks calmly at his son.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/abbu_calm.jpg) The old father raises his head and looks calmly at his son.",
+   "move": "in"
+  },
+  {
+   "text": "اگلی صبح ابو دوائی لینے شہر چلے گئے۔ دکان کی چابی میرے ہاتھ میں تھی۔",
+   "roman": "Agli subah Abbu dawai lene shehar chale gaye. Dukaan ki CHAABI mere haath mein thi.",
+   "hl": [
+    "chaabi"
+   ],
+   "src": "clips/AS012/cycle2.jpg",
+   "veo2d": "In the misty dawn the old father wraps his shawl beside his bicycle.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/cycle2.jpg) In the misty dawn the old father wraps his shawl beside his bicycle.",
+   "move": "out"
+  },
+  {
+   "text": "سارا دن میں کاؤنٹر پر بیٹھا رہا۔ ہر گاہک پہلے ابو کا حال پوچھتا۔",
+   "roman": "Saara din main counter par baitha raha. Har GAAHAK pehle Abbu ka haal poochta.",
+   "hl": [
+    "gaahak"
+   ],
+   "src": "clips/AS012/shop.jpg",
+   "veo2d": "The young man sits behind the shop counter through the day.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/shop.jpg) The young man sits behind the shop counter through the day.",
+   "move": "left"
+  },
+  {
+   "text": "ایک بوڑھے چچا بولے: بیٹا، تمہارے ابو نے تیس سال میں کبھی کم نہیں تولا۔",
+   "roman": "Ek boodhe chacha bole: beta, tumhare Abbu ne tees saal mein kabhi KAM nahi tola.",
+   "hl": [
+    "kam"
+   ],
+   "src": "clips/AS012/shop_talk.jpg",
+   "veo2d": "The young man at the counter turns and listens to someone outside.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/shop_talk.jpg) The young man at the counter turns and listens to someone outside.",
+   "move": "right"
+  },
+  {
+   "text": "ایک اماں نے دعا دی: مشکل وقت میں انہوں نے ادھار دیا، کبھی تقاضا نہیں کیا۔",
+   "roman": "Ek amma ne DUA di: mushkil waqt mein unhon ne udhaar diya, kabhi taqaza nahi kiya.",
+   "hl": [
+    "dua"
+   ],
+   "src": "clips/AS012/shop_talk.jpg",
+   "veo2d": "The young man at the counter listens quietly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/shop_talk.jpg) The young man at the counter listens quietly.",
+   "move": "in"
+  },
+  {
+   "text": "رات کو میں نے دن بھر کے نوٹ گنے۔ تھوڑے سے تھے، مگر ہر نوٹ حلال کا تھا۔",
+   "roman": "Raat ko main ne din bhar ke note gine. Thode se the, magar har note HALAL ka tha.",
+   "hl": [
+    "halal"
+   ],
+   "src": "clips/AS012/notes.jpg",
+   "veo2d": "Under the single bare bulb the young man slowly counts the few banknotes, then stops and looks at them with wet eyes.",
+   "cx": 0.5,
+   "fx": "none",
+   "motion": true,
+   "img": "(saved picture clips/AS012/notes.jpg) Under the single bare bulb the young man slowly counts the few banknotes, then stops and looks at them with wet eyes."
+  },
+  {
+   "text": "مجھے پہلی بار شرم آئی۔ دکان پر نہیں، اپنے جھوٹ پر۔",
+   "roman": "Mujhe pehli baar SHARM aayi. Dukaan par nahi, apne jhoot par.",
+   "hl": [
+    "sharm"
+   ],
+   "src": "clips/AS012/notes_think.jpg",
+   "veo2d": "The young man rests his head on his hand, ashamed.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/notes_think.jpg) The young man rests his head on his hand, ashamed.",
+   "move": "left"
+  },
+  {
+   "text": "گھر پہنچا تو ابو صحن میں کھڑے تھے۔ میں سر جھکا کر سیڑھی پر بیٹھ گیا۔",
+   "roman": "Ghar pahuncha to Abbu sehan mein khade the. Main sar jhuka kar SEERHI par baith gaya.",
+   "hl": [
+    "seerhi"
+   ],
+   "src": "clips/AS012/steps_close.jpg",
+   "veo2d": "The old father stands beside his son, who sits on the step with his head down.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/steps_close.jpg) The old father stands beside his son, who sits on the step with his head down.",
+   "move": "right"
+  },
+  {
+   "text": "ابو نے ایک پرانی پرچی دی۔ میری پہلی فیس کی رسید۔",
+   "roman": "Abbu ne ek purani parchi di. Meri pehli FEES ki raseed.",
+   "hl": [
+    "fees"
+   ],
+   "src": "clips/AS012/steps_paper.jpg",
+   "veo2d": "The old father gently hands an old folded paper to his son on the step, the son takes it slowly and his eyes fill with tears.",
+   "cx": 0.5,
+   "fx": "none",
+   "motion": true,
+   "img": "(saved picture clips/AS012/steps_paper.jpg) The old father gently hands an old folded paper to his son on the step, the son takes it slowly and his eyes fill with tears."
+  },
+  {
+   "text": "بولے: بیٹا، ایمانداری کا کام شرم نہیں ہوتا۔ شرم تو حرام کی کمائی میں ہے۔",
+   "roman": "Bole: beta, imaandari ka kaam SHARM nahi hota. Sharm to haraam ki kamai mein hai.",
+   "hl": [
+    "sharm"
+   ],
+   "src": "clips/AS012/steps_read.jpg",
+   "veo2d": "The father keeps his hand on his son's shoulder, the son reads the paper.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/steps_read.jpg) The father keeps his hand on his son's shoulder, the son reads the paper.",
+   "move": "out"
+  },
+  {
+   "text": "پیارے نبی ﷺ نے فرمایا: کسی نے اس کھانے سے بہتر کھانا کبھی نہیں کھایا، جو اس نے اپنے ہاتھوں کی محنت سے کمایا ہو۔ صحیح بخاری۔",
+   "roman": "Pyare Nabi (SAW) ne farmaya: kisi ne us khane se behtar khana kabhi nahi khaya, jo us ne apne haathon ki MEHNAT se kamaya ho. Sahih Bukhari.",
+   "hl": [
+    "mehnat"
+   ],
+   "src": "clips/AS011/N1.png",
+   "veo2d": "Slow push in on the old father's worn slippers pressing the bicycle pedal.",
+   "cx": 0.5,
+   "fx": "none",
+   "say": "प्यारे नबी ने फ़रमाया: किसी ने उस खाने से बेहतर खाना कभी नहीं खाया, जो उस ने अपने हाथों की मेहनत से कमाया हो। सहीह बुख़ारी।",
+   "img": "(saved picture clips/AS011/N1.png) Slow push in on the old father's worn slippers pressing the bicycle pedal.",
+   "move": "left"
+  },
+  {
+   "text": "اگلے دن میں اپنے دوستوں کو خود ابو کی دکان پر لے کر گیا۔",
+   "roman": "Agle din main apne doston ko KHUD Abbu ki dukaan par le kar gaya.",
+   "hl": [
+    "khud"
+   ],
+   "src": "clips/AS012/shopdoor.jpg",
+   "veo2d": "Morning in the lane, the young man stands proudly at the shop door.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/shopdoor.jpg) Morning in the lane, the young man stands proudly at the shop door.",
+   "move": "right"
+  },
+  {
+   "text": "ابو کے گلے لگ کر میں نے کہا: یہ میرے ابو ہیں!",
+   "roman": "Abbu ke gale lag kar main ne kaha: yeh mere ABBU hain!",
+   "hl": [
+    "abbu"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "The young man hugs his old father tightly beside the shop counter, the father smiles with wet eyes and slowly pats his son's back.",
+   "cx": 0.5,
+   "fx": "none",
+   "motion": true,
+   "img": "(saved picture NEW/N1) The young man hugs his old father tightly beside the shop counter, the father smiles with wet eyes and slowly pats his son's back."
+  },
+  {
+   "text": "سبق: حلال روزی پر شرم نہیں، فخر کرو۔ ایمانداری سے کمانے والے ہاتھ، سب سے عزت والے ہاتھ ہیں۔",
+   "roman": "Sabaq: halal rozi par sharm nahi, FAKHR karo. Imaandari se kamaane wale haath, sab se izzat wale haath hain.",
+   "hl": [
+    "fakhr"
+   ],
+   "src": "clips/AS007/N4.png",
+   "veo2d": "The father and son walk together slowly down the lamp-lit lane.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS007/N4.png) The father and son walk together slowly down the lamp-lit lane.",
+   "move": "out"
+  }
+ ]
+}
