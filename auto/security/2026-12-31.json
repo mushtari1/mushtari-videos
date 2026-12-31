@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-31",
+ "checked_at": "2026-12-31T21:38:11Z",
+ "repos": {
+  "mushtari-videos": [],
+  "mushtaritrader": [],
+  "Mushtari-gemstone": [],
+  "mushtarifancylight": []
+ },
+ "sites": {
+  "https://mushtaritrader.com": [
+   {
+    "severity": "INFO",
+    "rule": "missing security headers (GitHub Pages cannot set most of them)",
+    "where": "mushtaritrader.com",
+    "match": "strict-transport-security, x-content-type-options, content-security-policy, x-frame-options, referrer-policy"
+   },
+   {
+    "severity": "INFO",
+    "rule": "outside script hosts",
+    "where": "mushtaritrader.com",
+    "match": "s3.tradingview.com, www.googletagmanager.com"
+   }
+  ],
+  "https://mushtarigemjewller.com": [
+   {
+    "severity": "INFO",
+    "rule": "missing security headers (GitHub Pages cannot set most of them)",
+    "where": "mushtarigemjewller.com",
+    "match": "strict-transport-security, x-content-type-options, content-security-policy, x-frame-options, referrer-policy"
+   },
+   {
+    "severity": "INFO",
+    "rule": "outside script hosts",
+    "where": "mushtarigemjewller.com",
+    "match": "www.googletagmanager.com"
+   },
+   {
+    "severity": "LOW",
+    "rule": "http:// does not redirect to https:// on the server (page script redirects browsers; turn on GitHub Settings > Pages > Enforce HTTPS)",
+    "where": "mushtarigemjewller.com",
+    "match": ""
+   }
+  ],
+  "https://mushtarifancylight.com": [
+   {
+    "severity": "INFO",
+    "rule": "missing security headers (GitHub Pages cannot set most of them)",
+    "where": "mushtarifancylight.com",
+    "match": "strict-transport-security, x-content-type-options, content-security-policy, x-frame-options, referrer-policy"
+   },
+   {
+    "severity": "INFO",
+    "rule": "outside script hosts",
+    "where": "mushtarifancylight.com",
+    "match": "www.googletagmanager.com"
+   }
+  ]
+ },
+ "count": {
+  "HIGH": 0,
+  "MEDIUM": 0,
+  "LOW": 1,
+  "INFO": 6
+ }
+}
