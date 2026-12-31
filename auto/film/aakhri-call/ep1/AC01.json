@@ -19,7 +19,7 @@
   120,
   150
  ],
- "note": "Aakhri Call episode 1 (user 2026-12-27: 'thaali wali jaisi motion wali ... pehla episode bana ke dikhao'). Original story; free sd-turbo pictures (faceless silhouettes); Laksh narrates; Urdu text with the user's talaffuz fixes (فاہد). Motion clips only after the user okays the cost. | FULL MOTION approved by the user 2026-12-27 ('har scene motion lagao, thaali wali jaisa'): 22/22 clips, 126 s, ~76,356 credits. Final: film/aakhri-call/AC01-aakhri-call-ep1.mp4 (127.9 s). | 2026-12-28 user: name is FAHAD (فہد, not Faahid) and 'screen' must sound like screen: 'say' (Devanagari) added on the 10 lines; motion clips reused, only those voices redone.",
+ "note": "Aakhri Call episode 1 (user 2026-12-27: 'thaali wali jaisi motion wali ... pehla episode bana ke dikhao'). Original story; free sd-turbo pictures (faceless silhouettes); Laksh narrates; Urdu text with the user's talaffuz fixes (فاہد). Motion clips only after the user okays the cost. | FULL MOTION approved by the user 2026-12-27 ('har scene motion lagao, thaali wali jaisa'): 22/22 clips, 126 s, ~76,356 credits. Final: film/aakhri-call/AC01-aakhri-call-ep1.mp4 (127.9 s). | 2026-12-28 user: name is FAHAD (فہد, not Faahid) and 'screen' must sound like screen: 'say' (Devanagari) added on the 10 lines; motion clips reused, only those voices redone. | 2026-12-31 user: 'Call ka talaffuz sahi karo ... Faahid nahi, Fahad bhai' (chose sample 1 = फ़हद and 4 = कॉल): new takes for scenes 0,2,3,4,6,9,10,13,15,20,21 and the outro (say added on 0 and the outro), best of 3-5 takes per line by speech check; spliced into the graded HD file (video untouched, each take at the start of its scene like the engine, music bed rebuilt from 'suspense' and ducked, matched to the original loudness). Before/after of scene 9: film/aakhri-call/talaffuz-fix-before-after.mp3. The plain file AC01-aakhri-call-ep1.mp4 still has the old voice.",
  "outro": {
   "text": "آخری کال، ایپیسوڈ دو، جلد۔ مشتری کے ساتھ جُڑے رہیے۔",
   "roman": "Aakhri Call, EPISODE 2, jald. Mushtari ke saath jude rahiye.",
@@ -27,7 +27,8 @@
    "episode",
    "2"
   ],
-  "img_from_scene": 21
+  "img_from_scene": 21,
+  "say": "आख़िरी कॉल, एपिसोड दो, जल्द। मुश्तरी के साथ जुड़े रहिए।"
  },
  "scenes": [
   {
@@ -40,7 +41,8 @@
    "motion": true,
    "veo2d": "The phone screen glows and pulses softly in the dark, the lamp light flickers, slow push in.",
    "fx": "none",
-   "img": "(saved picture film/aakhri-call/teaser/phone.png) The phone screen glows and pulses softly in the dark, the lamp light flickers, slow push in."
+   "img": "(saved picture film/aakhri-call/teaser/phone.png) The phone screen glows and pulses softly in the dark, the lamp light flickers, slow push in.",
+   "say": "कहते हैं, रात दो बजे के बाद आने वाली कॉल... कभी अच्छी ख़बर नहीं लाती।"
   },
   {
    "text": "یہ کہانی ہے جاوید صاحب کے گھر کی۔ پرانے بازار میں کپڑے کی دکان، اور ایک سیدھا سادہ گھرانہ۔",
