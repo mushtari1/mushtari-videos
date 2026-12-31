@@ -109,7 +109,9 @@ async function testGame(browser, game, port) {
     for (const st of steps) {
       const ok = await waitVisible(page, st.sel, st.wait || 60000);
       if (!ok) { if (!st.optional) res.errors.push('step not visible: ' + st.sel); continue; }
-      await page.click(st.sel, { timeout: 5000 }).catch(e => res.errors.push('click ' + st.sel + ': ' + e.message.split('\n')[0]));
+      // a DOM click (not a mouse click): slow SwiftShader frames make Playwright's stability checks time out
+      const clicked = await page.evaluate(s => { const e = document.querySelector(s); if (!e) return false; e.click(); return true; }, st.sel).catch(() => false);
+      if (!clicked) res.errors.push('click failed: ' + st.sel);
       await sleep(400);
     }
     // wait for gameplay (as the adapter sees it)

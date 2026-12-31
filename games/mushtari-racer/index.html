@@ -2592,13 +2592,17 @@ function gpStudioSet(i) {
   if (!gpStudio.grp) {
     const g = new THREE.Group(), bg = new THREE.Color(.16, .165, .175);
     const fl = new THREE.Mesh(new THREE.CircleGeometry(80, 64).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: new THREE.Color(.07, .072, .077), roughness: .85, metalness: 0, envMapIntensity: .12 })); g.add(fl);
-    const key = new THREE.DirectionalLight(new THREE.Color(1, .97, .92), 2.6); key.position.set(-6, 9, -5); g.add(key);
-    const rim = new THREE.DirectionalLight(new THREE.Color(.85, .92, 1), 2.4); rim.position.set(5, 4, 8); g.add(rim);
+    const key = new THREE.DirectionalLight(new THREE.Color(1, .97, .92), 1.8); key.position.set(-6, 9, -5); g.add(key);
+    const rim = new THREE.DirectionalLight(new THREE.Color(.85, .92, 1), 1.7); rim.position.set(5, 4, 8); g.add(rim);
     const fill = new THREE.HemisphereLight(new THREE.Color(.75, .78, .85), new THREE.Color(.22, .22, .23), .7); g.add(fill);
     // soft-box environment for reflections
-    const es = new THREE.Scene(), wall = new THREE.Mesh(new THREE.SphereGeometry(20, 24, 12), new THREE.MeshBasicMaterial({ color: new THREE.Color(.12, .12, .13), side: THREE.BackSide })); es.add(wall);
+    // sky-to-ground gradient dome (crisp horizon line in the paint) plus one soft overhead panel
+    const dg = new THREE.SphereGeometry(20, 32, 16), dc = [], dp = dg.attributes.position;
+    for (let i = 0; i < dp.count; i++) { const h = dp.getY(i) / 20, k = h > 0 ? .55 + .5 * Math.pow(h, .6) : .07 + .1 * (1 + h); dc.push(k * .96, k * .98, k * 1.04); }
+    dg.setAttribute('color', new THREE.Float32BufferAttribute(dc, 3));
+    const es = new THREE.Scene(), wall = new THREE.Mesh(dg, new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.BackSide })); es.add(wall);
     const box = (w, h, x, y, z, k) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: new THREE.Color(k, k, k), side: THREE.DoubleSide })); m.position.set(x, y, z); m.lookAt(0, 0, 0); es.add(m); };
-    box(16, 5, 0, 12, 0, 3.2); box(10, 4, -12, 5, -4, 2.2); box(10, 4, 12, 5, 4, 1.8); box(14, 2, 0, 4, 13, 1.5); box(14, 2, 0, 4, -13, 1.2);
+    box(12, 3, 0, 14, 0, 1.6); box(8, 2.5, -12, 6, -4, 1.1); box(8, 2.5, 12, 6, 4, .9);
     const fl2 = new THREE.Mesh(new THREE.PlaneGeometry(60, 60).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ color: new THREE.Color(.09, .09, .095) })); fl2.position.y = -1; es.add(fl2);
     const pm = new THREE.PMREMGenerator(renderer); gpStudio.env = pm.fromScene(es, .03).texture; pm.dispose();
     gpStudio.bg = bg; gpStudio.grp = g; g.visible = false; gpScene.add(g);

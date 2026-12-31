@@ -7013,7 +7013,7 @@ function collide(x, z, r, y = 0) {
     let any = false;
     for (const b of list) {
       const px = pushOut.x, pz = pushOut.z;
-      if (px < b.x0 - r || px > b.x1 + r || pz < b.z0 - r || pz > b.z1 + r || y > b.h) continue;
+      if (px < b.x0 - r || px > b.x1 + r || pz < b.z0 - r || pz > b.z1 + r || y > b.h || (b.y0 && y + 1.6 < b.y0)) continue;
       const inside = inPoly(px, pz, b.fp);
       let bd = 1e9, bx = 0, bz = 0;
       for (let i = 0; i < b.fp.length; i++) { const a = b.fp[i], c = b.fp[(i + 1) % b.fp.length], q = closestOnSeg(px, pz, a[0], a[1], c[0], c[1]); if (q.d < bd) { bd = q.d; bx = q.x; bz = q.z; } }
@@ -7029,7 +7029,7 @@ function collide(x, z, r, y = 0) {
   }
   return pushOut;
 }
-function solidAt(x, z, y) { const list = cgrid.get(Math.floor(x / CG) * 65536 + Math.floor(z / CG)); if (!list) return false; for (const b of list) if (y < b.h && x >= b.x0 && x <= b.x1 && z >= b.z0 && z <= b.z1 && inPoly(x, z, b.fp)) return true; return false; }
+function solidAt(x, z, y) { const list = cgrid.get(Math.floor(x / CG) * 65536 + Math.floor(z / CG)); if (!list) return false; for (const b of list) if (y < b.h && !(b.y0 && y + 1.6 < b.y0) && x >= b.x0 && x <= b.x1 && z >= b.z0 && z <= b.z1 && inPoly(x, z, b.fp)) return true; return false; }
 
 /* ---------- materials made for the streamed city ---------- */
 // facades: atlas tile per vertex + uv in "tile units" that repeat (one quad per wall instead of one per tile)
@@ -9608,10 +9608,11 @@ function groundBase(x, z) {
 }
 // deck height of a bridge above (x,z) (the highest one at most y+1.2 when y is given); null if none
 var EXTRA_BRG = [];   // walkable decks added by other modules (jetty piers): { key, s: [x0,z0,x1,z1,h0,h1,hw] }
+var XBRG = [];   // extra drivable decks [x0, z0, x1, z1, h0, h1, halfWidth] (the airport departures level)
 function bridgeAt(x, z, y) {
-  const t = tileAt(x, z); if (!t || !t.brg || !t.brg.length) return null;
+  const t = tileAt(x, z); const tb = t && t.brg && t.brg.length ? t.brg : null; if (!tb && !XBRG.length) return null;
   let best = null;
-  for (const s of t.brg) { const q = closestOnSeg(x, z, s[0], s[1], s[2], s[3]); if (q.d > s[6] + .4) continue; const h = lerp(s[4], s[5], q.t); if (y !== undefined && h > y + 1.2) continue; if (!best || h > best.h) best = { h, lat: q.d, hw: s[6], ux: (s[2] - s[0]), uz: (s[3] - s[1]) }; }
+  for (const s of (tb ? (XBRG.length ? tb.concat(XBRG) : tb) : XBRG)) { const q = closestOnSeg(x, z, s[0], s[1], s[2], s[3]); if (q.d > s[6] + .4) continue; const h = lerp(s[4], s[5], q.t); if (y !== undefined && h > y + 1.2) continue; if (!best || h > best.h) best = { h, lat: q.d, hw: s[6], ux: (s[2] - s[0]), uz: (s[3] - s[1]) }; }
   return best;
 }
 function groundAt(x, z, y) {
@@ -9624,7 +9625,8 @@ const areaAt = (x, z) => areaName(x, z);
 // keeps a round body out of bridge sides (from below), deep water and the edge of the map
 function worldLimit(o, r, y, prev) {
   const t = tileAt(o.x, o.z);
-  if (t && t.brg && t.brg.length) for (const s of t.brg) {
+  const tb = t && t.brg && t.brg.length ? (XBRG.length ? t.brg.concat(XBRG) : t.brg) : XBRG;
+  if (tb.length) for (const s of tb) {
     const q = closestOnSeg(o.x, o.z, s[0], s[1], s[2], s[3]); if (q.d > s[6] + r + .5) continue; const h = lerp(s[4], s[5], q.t);
     if (h > .9 && h < 5.2 && y < h - .9 && q.t > 0 && q.t < 1) { const L = Math.hypot(s[2] - s[0], s[3] - s[1]) || 1, nx = (s[3] - s[1]) / L, nz = -(s[2] - s[0]) / L, side = ((o.x - s[0]) * nx + (o.z - s[1]) * nz) >= 0 ? 1 : -1, push = (s[6] + .5 + r) - q.d; if (push > 0) { o.x += nx * side * push; o.z += nz * side * push; return true; } }
   }
@@ -14546,9 +14548,48 @@ const HELIPADS = [];
       for (let k = 0; k < 3; k++) win(arch(2.8, 4.6, true), sd * (158 + k * 10), B(FRONT - 5.95), 5);
     }
     // elevated departures ramp on columns across the whole front, drive-under kerb below, light green welcome band in the middle
-    F.box(t, 0, B(FRONT + 8), 6.6, 372, 1.1, 15, L3('#cfc7b6')); F.box(t, 0, B(FRONT + 15.3), 7.6, 372, 2.6, .5, L3('#bcb4a2')); F.box(t, 0, B(FRONT + 8), 6.0, 372, .12, 15, L3('#9a9488'));
-    for (let a = -180; a <= 180; a += 12) for (const b of [FRONT + 3, FRONT + 14]) F.box(t, a, B(b), 3, .9, 6, .9, L3('#d8d2c4'));
-    F.box(t, 0, B(FRONT + 9), .14, 376, .28, 18, L3('#c8c4ba')); F.box(t, 0, B(FRONT + 18.2), .16, 376, .32, .4, L3('#e8e4da'));
+    // TWO LEVELS like the real terminal: upper DEPARTURES deck (a drivable road at 7.2 m on pillars, with its own kerb at the
+    // glass hall, parapet, road lamps and ramps down at both ends) and ground ARRIVALS (road under the deck in shade, kerb by the
+    // arrival doors, a waiting barrier, the taxi line)
+    addExcl(F.rect(-400, 18, 400, 72));   // keep OSM blocks off the ramps and the kerb roads
+    const DY = 7.2, DB0 = FRONT + .6, DB1 = FRONT + 16, DBC = (DB0 + DB1) / 2, DA = 186, RL = 105;
+    F.box(t, 0, B(DBC), DY - .55, DA * 2, 1.1, DB1 - DB0, L3('#cfc7b6')); F.box(t, 0, B(DBC), DY - .02, DA * 2, .06, DB1 - DB0 - 4.6, L3('#45474b'));   // deck + road surface
+    F.box(t, 0, B(DB0 + 2.1), DY + .1, DA * 2, .24, 4.2, L3('#b8b2a6'));                                       // upper kerb at the glass hall
+    for (let a = -DA + 4; a < DA; a += 9) F.box(t, a, B(DB0 + 9), DY + .015, 4.5, .02, .22, L3('#f2f2ee'));
+    F.box(t, 0, B(DB1 - .3), DY + 1.1, DA * 2, 2.6, .5, L3('#bcb4a2')); F.box(t, 0, B(DBC), DY - 1.15, DA * 2, .12, DB1 - DB0, L3('#9a9488'));   // parapet / fascia, soffit
+    for (let a = -DA + 6; a <= DA - 6; a += 12) for (const b of [DB0 + 4.6, DB1 - 1]) F.box(t, a, B(b), (DY - 1.1) / 2, 1, DY - 1.1, 1, L3('#d8d2c4'));   // pillars
+    for (let a = -DA + 12; a <= DA - 12; a += 24) { F.box(t, a, B(DB1 - .9), DY + 4.5, .25, 9, .25, L3('#e8e8e4')); F.box(t, a, B(DB1 - 2.2), DY + 8.9, .2, .2, 2.8, L3('#e8e8e4')); F.box(t, a, B(DB1 - 3.4), DY + 8.75, .6, .22, .9, L3('#fff6dc')); }
+    for (const sd of [-1, 1]) {   // ramps down to the ground beyond both ends, with parapets
+      const ang = Math.atan2(DY, RL), am = sd * (DA + RL / 2), hl = Math.hypot(DY, RL);
+      F.box(t, am, B(DBC), DY / 2 - .5, hl, 1, DB1 - DB0, L3('#cfc7b6'), 0, -sd * ang); F.box(t, am, B(DBC), DY / 2 + .01, hl, .06, DB1 - DB0 - 4.6, L3('#45474b'), 0, -sd * ang);
+      for (const b of [DB0 + .3, DB1 - .3]) F.box(t, am, B(b), DY / 2 + .5, hl, 1.1, .4, L3('#bcb4a2'), 0, -sd * ang);
+      for (let k = 1; k < 5; k++) { const a = sd * (DA + k * RL / 5); F.box(t, a, B(DBC), (DY * (1 - k / 5) - .6) / 2, 1.2, Math.max(.2, DY * (1 - k / 5) - .6), 9, L3('#d8d2c4')); }
+      XBRG.push([...F.P(sd * DA, B(DBC)), ...F.P(sd * (DA + RL), B(DBC)), DY, 0, (DB1 - DB0) / 2]);
+      for (const b of [DB0 + .3, DB1 - .3]) for (let k = 0; k < 10; k++) { const a0 = sd * (DA + k * RL / 10), a1 = sd * (DA + (k + 1) * RL / 10), yy = DY * (1 - (k + .5) / 10); const c = addColl(F.rect(Math.min(a0, a1), B(b) - .25, Math.max(a0, a1), B(b) + .25), yy + 1.2, 'ramp'); c.y0 = yy - .2; }
+      F.box(t, sd * (DA + RL + 40), B(DBC + 6), .06, 80, .05, 34, L3('#3d3f43'));   // the ground road the ramps come down to
+    }
+    XBRG.push([...F.P(-DA, B(DBC)), ...F.P(DA, B(DBC)), DY, DY, (DB1 - DB0) / 2]);
+    { const c = addColl(F.rect(-DA, B(DB1 - .55), DA, B(DB1)), DY + 2.4, 'parapet'); c.y0 = DY - .4; }
+    for (let a = -DA + 6; a <= DA - 6; a += 12) for (const b of [DB0 + 4.6, DB1 - 1]) addColl(F.rect(a - .5, B(b) - .5, a + .5, B(b) + .5), DY - 1.1, 'pillar');
+    // ground level under the deck: arrivals kerb by the doors, the road in the shade, a waiting barrier
+    F.box(t, 0, B(FRONT + 2.5), .12, DA * 2, .24, 5, L3('#c8c4ba')); F.box(t, 0, B(FRONT + 5.05), .13, DA * 2, .26, .3, L3('#e8e4da'));
+    F.box(t, 0, B(FRONT + 11.5), .055, DA * 2, .05, 13, L3('#3d3f43')); for (let a = -DA + 4; a < DA; a += 9) F.box(t, a, B(FRONT + 11.5), .085, 4.5, .02, .22, L3('#f2f2ee'));
+    for (let a = -24; a <= 24; a += 2) { F.box(t, a, B(FRONT + 4.2), .55, .06, 1.1, .06, L3('#b8bcc2')); } F.box(t, 0, B(FRONT + 4.2), 1.08, 48, .07, .07, L3('#b8bcc2')); F.box(t, 0, B(FRONT + 4.2), .6, 48, .05, .05, L3('#b8bcc2'));
+    for (const a of [-36, -12, 12, 36]) { F.box(t, a, B(FRONT + .12), 1.6, 6, 3.2, .1, L3('#1e2630')); F.box(t, a, B(FRONT + .15), 3.3, 6.4, .25, .14, L3('#b8bcc2')); }   // arrival exit doors
+    for (const a of [-30, -10, 10, 30]) { F.box(t, a, B(FRONT + .12), DY + 1.7, 5, 3.2, .1, L3('#1e2630')); F.box(t, a, B(FRONT + .15), DY + 3.4, 5.4, .25, .14, L3('#b8bcc2')); }   // departure doors
+    for (let a = -60; a <= 60; a += 8) { if (Math.abs(a) < 6) continue; const pp = F.P(a, B(FRONT + 9)); XPARK.push([pp[0], pp[1], F.RY + Math.PI / 2, ((a * 2.13) % 1 + 1) % 1]); }   // the taxi line under the deck
+    APT.dep = { F, B, DA, RL, DY, DBC, k: F.P(0, B(DB0 + 7)), foot: [F.P(DA + RL + 30, B(DBC)), F.P(DA + RL, B(DBC)), F.P(DA, B(DBC)), F.P(60, B(DBC))] };
+    APT.arr = { k: F.P(0, B(FRONT + 11.5)), foot: [F.P(DA + RL + 30, B(FRONT + 24)), F.P(DA, B(FRONT + 12)), F.P(60, B(FRONT + 11.5))] };
+    { const sg = (l1, l2, w) => { const c = document.createElement('canvas'); c.width = 512; c.height = 160; const x = c.getContext('2d'); x.fillStyle = '#e8efe9'; x.fillRect(0, 0, 512, 160); x.fillStyle = '#1d6a3a'; x.fillRect(6, 6, 500, 148);
+        x.fillStyle = '#fff'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = 'bold 54px sans-serif'; x.fillText(l1, 256, 52); x.font = 'bold 50px sans-serif'; x.fillText(l2, 256, 116); const tx = new T.CanvasTexture(c); tx.anisotropy = 4;
+        return new T.MeshLambertMaterial({ map: tx, side: T.DoubleSide, emissive: new T.Color('#ffffff'), emissiveIntensity: .1 }); };
+      const dep = sg('DEPARTURES \u2191', '\u0631\u0648\u0627\u0646\u06af\u06cc'), arr = sg('ARRIVALS \u2192', '\u0622\u0645\u062f'), gs2 = new GB();
+      for (const sd of [-1, 1]) {
+        const pd = F.P(sd * (DA + 20), B(DBC)); const md = new T.Mesh(new T.PlaneGeometry(8, 2.5), dep); md.position.set(pd[0], DY * .8 + 6.2, pd[1]); md.rotation.y = F.RY + Math.PI / 2; scene.add(md); LANDM.push(md); NIGHTLIT.push({ m: dep, b: .1, k: .7 });
+        F.box(gs2, sd * (DA + 20), B(DBC), DY * .8 + 7.6, .3, .3, 15.5, L3('#9aa0a6')); for (const e of [DB0, DB1]) F.box(gs2, sd * (DA + 20), B(e), (DY * .8 + 7.6) / 2, .3, DY * .8 + 7.6, .3, L3('#9aa0a6'));
+        const pa = F.P(sd * (DA - 4), B(FRONT + 11.5)); const ma = new T.Mesh(new T.PlaneGeometry(6, 1.9), arr); ma.position.set(pa[0], DY - 2.4, pa[1]); ma.rotation.y = F.RY + Math.PI / 2; scene.add(ma); LANDM.push(ma); NIGHTLIT.push({ m: arr, b: .1, k: .7 });
+        F.box(gs2, sd * (DA - 4), B(FRONT + 11.5), DY - 1.35, .15, .9, .15, L3('#9aa0a6')); }
+      staticMesh(gs2, matB, true); }
     F.box(t, 0, B(FRONT + 26), .065, 380, .05, 15, L3('#3d3f43')); for (let a = -186; a <= 186; a += 9) F.box(t, a, B(FRONT + 26), .095, 4.5, .02, .25, L3('#f2f2ee'));
     F.box(t, 0, B(BACK - 6), 9.6, 384, .5, 9, L3('#e2dccd'));                                    // apron-side canopy
     // forecourt: lawns with trimmed hedges along a straight walkway to the entrance, tall white lamp posts, a big car park, a low red-roofed pavilion
@@ -14600,7 +14641,7 @@ float hn3(vec3 x) { vec3 i = floor(x), f = fract(x); f = f * f * (3. - 2. * f);
       [-1, 1].forEach((sd, i) => { const pp = F.P(sd * 8.2, B(FRONT + 37)); const m = new T.Mesh(new T.PlaneGeometry(2.4, 3.4), new T.MeshLambertMaterial({ map: ads[i], emissive: new T.Color('#ffffff'), emissiveIntensity: .05 }));
         m.position.set(pp[0], 2.6, pp[1]); m.rotation.y = F.RY + (B(1) > 0 ? 0 : Math.PI); scene.add(m); LANDM.push(m); NIGHTLIT.push({ m: m.material, b: .05, k: .6 });
         F.box(gp, sd * 8.2, B(FRONT + 36.9), 2.6, 2.7, 3.7, .18, L3('#3a3c40')); for (const e of [-1, 1]) F.box(gp, sd * 8.2 + e * 1.1, B(FRONT + 36.9), .45, .14, .9, .14, L3('#3a3c40')); });
-      for (let k2 = 0; k2 < 14; k2++) { const a = -30 + k2 * 4.6 + ((k2 * 7) % 3), bb = FRONT + 4 + (k2 % 3) * 2.2; F.box(gp, a, B(bb), .5, .7, .08, 1.2, L3('#9aa0a6')); F.box(gp, a, B(bb - .55), .85, .7, .7, .06, L3('#9aa0a6'));
+      for (let k2 = 0; k2 < 14; k2++) { const a = -30 + k2 * 4.6 + ((k2 * 7) % 3), bb = FRONT + 1.6 + (k2 % 2) * 1.6; F.box(gp, a, B(bb), .5, .7, .08, 1.2, L3('#9aa0a6')); F.box(gp, a, B(bb - .55), .85, .7, .7, .06, L3('#9aa0a6'));
         F.box(gp, a, B(bb + .1), .8, .55, .5, .8, [L3('#2a3a5a'), L3('#6a2a2a'), L3('#3a3a3a')][k2 % 3]); }
       staticMesh(gp, matB, true);
       for (let a = -60; a <= 60; a += 7.5) { if (Math.abs(a) < 6 || ((a * 7.3) % 4 + 4) % 4 > 2.6) continue; const pp = F.P(a, B(FRONT + 21.5)); XPARK.push([pp[0], pp[1], F.RY + Math.PI / 2, ((a * 5.17) % 1 + 1) % 1]); }

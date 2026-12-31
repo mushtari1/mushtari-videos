@@ -522,11 +522,18 @@ def build_big(name, cfgd, out: Path):
 def hub_games():
     """id -> js file, read from the hub's js/*.js (MG.register({ id: '...' }))."""
     res = {}
-    for p in sorted((GAMES / HUB / 'js').glob('*.js')):
-        s = p.read_text(encoding='utf-8', errors='ignore')
+    srcs = {p.name: p.read_text(encoding='utf-8', errors='ignore') for p in sorted((GAMES / HUB / 'js').glob('*.js'))
+            if p.name != 'bhaag_models.js'}
+    # globals one game file shares with others (window.MG_SPARKLE = ... in puzzle.js is used by fruit.js)
+    exports = {}
+    for f, s in srcs.items():
+        for name in re.findall(r'window\.([A-Z][A-Z0-9_]{2,})\s*=', s):
+            exports[name] = f
+    for f, s in srcs.items():
         m = re.search(r"MG\.register\(\{\s*id:\s*'(\w+)'\s*,\s*name:\s*'([^']+)'(.*?)\n", s, re.S)
         if m:
-            res[m.group(1)] = dict(file=p.name, name=m.group(2), need3d='need3d: true' in m.group(3),
+            deps = sorted({ef for name, ef in exports.items() if ef != f and re.search(r'(?<![\w.])' + name + r'\b', s)})
+            res[m.group(1)] = dict(file=f, name=m.group(2), need3d='need3d: true' in m.group(3), deps=deps,
                                    cards='CARDS' in s, gltf='GLTFLoader' in s, models='bhaag_models' in s)
     return res
 
@@ -541,7 +548,9 @@ def build_hub_game(gid, meta, out: Path):
     removed, warnings = [], []
     title, desc = HUB_TITLES.get(gid, (meta['name'], meta['name']))
     (dst / 'js').mkdir()
-    files = [meta['file']] + (['cards.js'] if meta['cards'] or gid in ('solitaire', 'rung') else [])
+    files = (['cards.js'] if meta['cards'] or gid in ('solitaire', 'rung') else []) + meta['deps'] + [meta['file']]
+    if meta['deps']:
+        removed.append('kept %s because %s uses its shared drawing helpers (its game stays unreachable)' % (', '.join(meta['deps']), meta['file']))
     if meta['models']:
         files.append('bhaag_models.js')
     for f in files:
