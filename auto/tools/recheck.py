@@ -89,7 +89,32 @@ def words_for_digits(text):
     text = text.translate(str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩", "01234567890123456789"))
     return re.sub(r"\d+", lambda d: num_words(int(d.group(0))) if len(d.group(0)) < 13 else d.group(0), text)
 
+def listen_sherpa(mp4, stt_model, mdir):
+    """Same OpenAI Whisper model (small/medium), run by sherpa-onnx from its GitHub release, for sessions where
+    huggingface.co is blocked. Set SHERPA_WHISPER_DIR to the folder holding sherpa-onnx-whisper-<model>/."""
+    import sherpa_onnx, librosa, numpy as np
+    d = os.path.join(mdir, f"sherpa-onnx-whisper-{stt_model}")
+    if not os.path.isdir(d): raise RuntimeError(f"sherpa model missing: {d}")
+    pick = lambda n: next(os.path.join(d, f) for f in sorted(os.listdir(d)) if f.endswith(n))
+    rec = sherpa_onnx.OfflineRecognizer.from_whisper(encoder=pick("encoder.int8.onnx"), decoder=pick("decoder.int8.onnx"),
+                                                     tokens=pick("tokens.txt"), language=RULES.get("language", "ur"), task="transcribe", num_threads=os.cpu_count() or 2)
+    wav = tempfile.mktemp(suffix=".wav")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp4, "-vn", "-ac", "1", "-ar", "16000", wav], check=True)
+    y = librosa.load(wav, sr=16000, mono=True)[0]; os.remove(wav)
+    out, step = [], 16000 * 22  # pieces (cut at the quietest point near the edge) keep greedy Whisper from looping
+    i = 0
+    while i < len(y):
+        j = min(len(y), i + step)
+        if j < len(y):
+            win = y[j - 16000 * 3:j]; e = np.convolve(win ** 2, np.ones(1600), "same"); j = j - 16000 * 3 + int(np.argmin(e))
+        s = rec.create_stream()
+        for k, v in (("max_tokens_per_second", "20"), ("max_context_tokens", "440")):
+            s.set_option(k, v)
+        s.accept_waveform(16000, y[i:j]); rec.decode_stream(s); out.append(s.result.text.strip()); i = j
+    return words_for_digits(" ".join(out))
+
 def listen(mp4, stt_model):
+    if os.environ.get("SHERPA_WHISPER_DIR"): return listen_sherpa(mp4, stt_model, os.environ["SHERPA_WHISPER_DIR"])
     from faster_whisper import WhisperModel
     import librosa
     wav = tempfile.mktemp(suffix=".wav")
