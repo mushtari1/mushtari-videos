@@ -25,12 +25,19 @@
    "id": "HC02",
    "stone": "heera",
    "topic": "Carat = wazan, size nahi: 1 ct = 0.2 g, 100 points; deep cut chhota dikhta hai (jawab HC01). Q: ratti aur carat ek hain?",
-   "status": "rendered",
+   "status": "posted",
    "file": "gems/class/HC02-heera-class-2.mp4",
    "script": "auto/gem_class/HC02-heera-class-2.json",
    "duration": 64.7,
    "rendered_date": "2026-12-29",
-   "note": "User 2027-01-01: 'Haan' after seeing HC02"
+   "note": "User 2027-01-01: 'Haan' after seeing HC02",
+   "posted_date": "2027-01-01",
+   "ig_media_id": "18660619780062874",
+   "ig_first_comment_id": "18101283557669340",
+   "ig_story_id": "17976178205960267",
+   "yt_video_id": null,
+   "yt_pending": true,
+   "yt_note": "2026-12-31 ~18:35 UTC: Windsor daily YouTube upload capacity used up (resets midnight PT). Upload HC02 to YT 222732 after reset with title 'Heera Class 2: Carat Wazan Hai, Size Nahi | Diamond Urdu #shorts', description = IG caption, public, made_for_kids false, category 26; check get_action_history first."
   },
   {
    "id": "HC03",
