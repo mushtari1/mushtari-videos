@@ -1,4 +1,19 @@
-# Mushtari Racer 2.2
+# Mushtari Racer 3.0
+
+## New in 3.0 (free update, no ads, no in-app purchases)
+
+- **Game wallet (Rs)**: you earn game rupees from races (1st Rs 30,000 ... 9th Rs 4,000, x0.7 / x1 / x1.4 for EASY / NORMAL / HARD, +Rs 5,000 for a race with no damage, +Rs 5,000 for a new record, Rs 1,000 for a DNF), missions (Rs 8,000 + Rs 4,000 per star) and Free Drive trips (coins x 100). The wallet starts at Rs 60,000 plus your old coins. It is game money only: it cannot be bought, sold or cashed out.
+- **Garage**: Sitara, Chhotu, Bulbul and Dala are free; Shaheen (Rs 180,000), Jeeta (210,000), Pahalwan (260,000), Raftaar (320,000) and Badshah (450,000) are bought with the wallet. Locked cars show a lock and cannot start a race. Each owned car has 4 upgrades with 3 levels: ENGINE (+3% top speed per level), TURBO (+8% pickup), TYRES (+4% grip) and BODY (-12% damage). Bikes, rickshaws and buses stay free.
+- **Apni number plate**: type your own plate (A-Z, 0-9, space, dash; 2-8 characters). It shows on the front and back of your car in the race. Abusive words (English and Roman Urdu / Hindi, also with number swaps like 4 for A) are refused. PURANI PLATE goes back to the car's own plate.
+- **Damage per part**: ENGINE, AGLA BUMPER, PICHLA BUMPER, LIGHTS, WINDSCREEN and PAINT / DENT. Front hits hurt the bumper, lights and engine; rear hits the back bumper; side hits and rails the paint. Effects: dull and rough paint, a cracked windscreen, dim and flickering headlights at night, engine smoke above 55% engine damage, and less top speed and pickup. A DAMAGE box on the race HUD shows every part. Damage is saved per car until you repair it.
+- **Repair bill and Tow & Repair**: the results screen lists the damage with a price per part and a **Repair bill** (bigger cars cost more). REPAIR KARAO opens the WORKSHOP at the **Bhera Service Area**. If HP reaches 0 in a race, a **TOW & REPAIR** button appears: the tow truck (Rs 3,500) takes the car to the workshop. With too little money, the cheapest parts are fixed first.
+- **Time of day** (menu WAQT): DIN (midday), SHAAM (golden hour, default) and RAAT (night with lit street lights and light pools on the road, headlight beams, lit signboards and tail lights on traffic).
+- **Motorway**: a toll plaza with booths, raised barriers and "KALLAR KAHAR TOLL PLAZA" signs; a service area on the left with a petrol / diesel / CNG canopy, the "BHERA SERVICE AREA" restaurant, a small masjid, a WORKSHOP · TOW & REPAIR building with a tow truck, parked cars and a tall sign; new green gantries ("BHERA · PINDI BHATTIAN · SERVICE AREA 500 m", "ISLAMABAD 145 · LAHORE 230", "TOLL PLAZA 500 m"); painted trucks and coaches on the other carriageway.
+- **Graphics**: real sun shadows from cars, bridges, gantries, rails and (on HIGH) trees; FXAA anti-aliasing; road and hills with real CC0 photo textures (Poly Haven asphalt, dry ground, rock face on steep cuts) with normal and roughness maps; a new MEDIUM quality between LOW and HIGH. The automatic choice is HIGH on computers, MEDIUM on phones with 6 GB+ memory, LOW on others, and slow phones step down HIGH > MEDIUM > LOW by themselves.
+- **Raftaar** is now a 2-door sporty coupe (RWD) with a rear wing, rebuilt in Blender.
+- **CAMERA** button (or key C) in the race: PEECHE SE (behind), DOOR SE (far) and BUMPER CAM.
+- Progress (wallet, cars, upgrades, plate, damage) is saved on the device in localStorage (`mrEco3`). There is no online play in 3.0 (it needs a server).
+
 
 An original racing game for mushtaritrader.com and the Mushtari Android app, with four modes (menu: MODE):
 
@@ -7,7 +22,7 @@ An original racing game for mushtaritrader.com and the Mushtari Android app, wit
 - **FREE DRIVE** (new in 2.2): an open map with a full-screen map, GPS route and day / dusk / night (see below).
 - **STREET RUN**: the original endless night ride through a Karachi avenue on the Mushtari sport bike or the yellow coupe, weaving through traffic for near-miss bonuses.
 
-The game code is in `index.html`. It loads, with relative paths: three.js r128 (from cdnjs on the web; the app bundles `three.min.js` next to `index.html`), `vendor/GLTFLoader.js`, `vehicles.js`, `carbodies.js` and `cars.js`. Keep these files next to `index.html` (the hub copy too). Open it in any modern browser. It also runs from `file://` with relative paths only, so the Mushtari Games hub can copy it to `assets/big/racer/`.
+The game code is in `index.html`. It loads, with relative paths: three.js r128 (from cdnjs on the web; the app bundles `three.min.js` next to `index.html`), `vendor/GLTFLoader.js`, `vendor/FXAAShader.js`, `textures.js` (CC0 textures as data URIs), `vehicles.js`, `carbodies.js` and `cars.js`. Keep these files next to `index.html` (the hub copy too). Open it in any modern browser. It also runs from `file://` with relative paths only, so the Mushtari Games hub can copy it to `assets/big/racer/`.
 
 ## Motorway Grand Prix
 
@@ -24,7 +39,7 @@ All 9 are our own names and our own procedural designs, with no real brands, mod
 | Car | Type | Drive | Race top speed | Accel | Grip | HP | Mass |
 |---|---|---|---|---|---|---|---|
 | Sitara | Family sedan | FWD | 189 km/h | 5.9 | 0.86 | 125 | 1280 kg |
-| Raftaar | Sporty turbo sedan | FWD | 196 km/h | 7.1 | 0.91 | 115 | 1320 kg |
+| Raftaar | Sporty coupe (2-door, wing) | RWD | 196 km/h | 7.1 | 0.91 | 115 | 1320 kg |
 | Shaheen | Compact SUV | AWD | 189 km/h | 5.7 | 0.84 | 130 | 1550 kg |
 | Badshah | Full-size 4x4 | 4WD | 193 km/h | 6.0 | 0.80 | 220 | 2580 kg |
 | Pahalwan | 4x4 double cabin | 4WD | 184 km/h | 5.3 | 0.78 | 175 | 2050 kg |
@@ -126,12 +141,13 @@ The choice is remembered on the device.
 
 ## Quality
 
+- **MEDIUM** (3.0): 1024 px shadows, FXAA, CC0 textures, a little fewer trees and effects than HIGH.
 - **HIGH**: full reflections, bloom, light cones, 1700 rain streaks and 14 traffic cars.
 - **LOW** ("tez phone ke liye", for slower phones): lower resolution, cheaper reflections and bloom, fewer rain streaks, buildings and cars, and no light cones.
 
 In the Grand Prix, LOW also uses fewer trees, bushes, rocks and dust particles. Far trees always use a simpler model, and the terrain is split into tiles so only what is in view is drawn.
 
-Resolution also adapts automatically. If the frame rate stays under about 22 fps on HIGH, the game switches to LOW by itself.
+Resolution also adapts automatically. If the frame rate stays under about 22 fps, the game steps down HIGH > MEDIUM > LOW by itself.
 
 ## Graphics
 
@@ -141,7 +157,7 @@ Planar wet-road reflections with roughness streaks, HDR bloom, ACES tone mapping
 
 - The `#dl` "Download APK" button links to `Mushtari-Racer.apk` in this folder. It is hidden inside the app, which adds `MushtariApp` to its user agent.
 - **Update check (app only)**: the app adds `MGVC/<versionCode>` to its user agent. On the menu, the page reads `https://mushtaritrader.com/games/racer/version.json` (no-store, 6 s timeout, at most once every 6 hours; the last answer is cached in localStorage). If that file's `versionCode` is higher, a gold banner shows "NAYA UPDATE AAYA HAI: v<versionName> · Dabayein". Tapping it opens the `apk` URL in the phone's browser. The banner also says "Download ke baad file par tap karein → Install (Update). Aap ka data mehfooz rahega." When offline, nothing is shown. The check is skipped on the website and inside the Mushtari Games hub (path contains `/big/`). After publishing a new APK, raise `versionCode` in `version.json` on the website.
-- `android/src/.../LinkClient.java` keeps `file://` pages in the WebView and opens http(s) links and `.apk` files in the browser. It is a top-level class because d8 34 fails on inner and anonymous classes. The manifest has the INTERNET permission for the update check. Version 2.0 is versionCode 3; 2.2 is versionCode 7.
+- `android/src/.../LinkClient.java` keeps `file://` pages in the WebView and opens http(s) links and `.apk` files in the browser. It is a top-level class because d8 34 fails on inner and anonymous classes. The manifest has the INTERNET permission for the update check. Version 2.0 is versionCode 3; 2.2 is versionCode 7; 3.0 is versionCode 8.
 - `android/` is a small WebView wrapper (package `com.mushtari.racer`). To build it, run `android/build_apk.sh` with `KEYSTORE=` and `KSP=` set (the key is not in git). It writes `Mushtari-Racer.apk` next to `index.html`. Raise `versionCode` in `AndroidManifest.xml` for every update. The app bundles its own `three.min.js`, so it works offline.
 - Icons: `icon-512.png` and `icon-192.png`, rendered from the game with `index.html?icon=1` (512x512). The adaptive-icon foreground is rendered with `?icon=2` (432x432).
 
@@ -151,5 +167,8 @@ Planar wet-road reflections with roughness streaks, HDR bloom, ACES tone mapping
 
 ## Credits
 
+See `CREDITS.md` for the full list (3.0 adds CC0 textures from Poly Haven and the three.js FXAA shader).
+
+
 - three.js r128 and its `GLTFLoader.js` (examples/js, in `vendor/`), © 2010-2021 three.js authors, MIT licence (https://threejs.org). The licence text is in `vendor/licenses/LICENSE-three.txt`.
-- Everything else is original: the bike, rider and all car designs, the car bodies (built by our own Blender Python script), the bike, rickshaw and bus models (our own procedural Blender models; their textures are generated by script), the city, the motorway and the Free Drive map, the signs (the Urdu text uses the phone's own Nastaliq/Arabic font, with no font files), the flags, textures, shaders, music and sound effects (made live with WebAudio). There are no downloaded models, textures or CC0 assets, and no brands, logos or real vehicle designs. No pedestrians, no weapons and no betting. The police car only drives ahead in the escort mission.
+- Everything else is original: the bike, rider and all car designs, the car bodies (built by our own Blender Python script), the bike, rickshaw and bus models (our own procedural Blender models; their textures are generated by script), the city, the motorway and the Free Drive map, the signs (the Urdu text uses the phone's own Nastaliq/Arabic font, with no font files), the flags, textures, shaders, music and sound effects (made live with WebAudio). Since 3.0 the road and hill textures are CC0 photos from Poly Haven (see `CREDITS.md`); there are no downloaded models and no brands, logos or real vehicle designs. No pedestrians, no weapons and no betting. The police car only drives ahead in the escort mission.
