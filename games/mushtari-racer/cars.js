@@ -330,7 +330,7 @@ const CAR_SPECS = {
   // 4.60 x 1.78 x 1.45, wb 2.70, 205/55 R16: conservative 3-box
   sitara: { L: 4.6, W: 1.78, H: 1.45, wr: .316, tyreW: .205, rimK: 'mp', gap: .035, axF: .93, axR: 3.63, rim: 'alloyA', noseH: .7, hoodF: .8, hoodC: .93, zCowl: 1.5, zRoofF: 2.22, roofH: 1.45, roofDrop: .02, zRoofR: 3.06, zDeck: 3.72, deckH: 1.06, tailH: 1.0, rear: 'notch', wsBow: .64, crown: .04,
     beltF: .9, beltR: 1.02, noseW: .66, tailW: .66, roofW: .6, cowlW: .76, deckW: .72, cl: .16, fl: .26, rl: .36, noseR: .4, tailR: .36, side: [[1.55, 2.46], [2.56, 3.2]], seams: [1.5, 2.51, 3.27], handles: [2.34, 3.13], mirZ: 1.64,
-    lamp: { kind: 'swept', len: .5, v0: .5, v1: .64, inner: .42 }, tail: { kind: 'wrap', len: .38, v0: .44, v1: .6, inner: .42 }, grille: { k: 'hex', a: .4, b0: .3, b1: .6, frame: true }, intake: { a: .6, b0: .06, b1: .2 }, fog: true, fbar: .62, warp: { p: .2, e: .1, l: .03, h: .05, pr: .16, er: .06, lr: .02, k: .018 }, fplateB: .36, rplateB: .52, chromeBelt: true, chromeHandle: true, chromeTail: true, fin: true,
+    lamp: { kind: 'swept', len: .5, v0: .5, v1: .64, inner: .42 }, tail: { kind: 'wrap', len: .38, v0: .44, v1: .6, inner: .42 }, grille: { k: 'hex', a: .42, b0: .4, b1: .6, frame: true }, intake: { a: .6, b0: .04, b1: .15 }, fog: true, fbar: .66, warp: { p: .2, e: .1, l: .03, h: .05, pr: .16, er: .06, lr: .02, k: .018 }, fplateB: .26, rplateB: .52, chromeBelt: true, chromeHandle: true, chromeTail: true, fin: true,
     paint: '#ecebe6', metal: .25, rough: .17 },
   // 4.70 x 1.80 x 1.42, wb 2.73, 225/40 R18: low nose, long sloping fastback roof into a short deck
   raftaar: { L: 4.7, W: 1.8, H: 1.42, wr: .32, tyreW: .225, rimK: 'lp', gap: .03, axF: .97, axR: 3.7, rim: 'alloyB', cal: '#c0141c', noseH: .6, hoodF: .7, hoodC: .88, zCowl: 1.58, zRoofF: 2.4, roofH: 1.42, roofDrop: .05, zRoofR: 2.9, zDeck: 4.22, deckH: 1.0, tailH: .97, rear: 'notch', wsBow: .64, crown: .05,
@@ -350,27 +350,27 @@ const CAR_SPECS = {
   // 5.30 x 1.85 x 1.80, wb 3.08, 265/65 R17: high bonnet, 4 doors, 1.5 m open bed, high clearance
   pahalwan: { L: 5.3, W: 1.85, H: 1.8, wr: .388, tyreW: .265, rimK: 'hp', gap: .07, axF: .92, axR: 4.0, rim: 'alloyC', noseH: 1.06, hoodF: 1.14, hoodC: 1.21, zCowl: 1.64, zRoofF: 2.24, roofH: 1.8, roofDrop: .01, zRoofR: 3.6, zDeck: 3.74, deckH: 1.22, tailH: 1.18, rear: 'bed', crown: .03, bev: .8,
     beltF: 1.21, beltR: 1.25, noseW: .78, tailW: .88, roofW: .74, cowlW: .8, deckW: .87, cl: .27, fl: .52, rl: .6, noseR: .22, tailR: .08, side: [[1.7, 2.62], [2.72, 3.5]], seams: [1.64, 2.67, 3.55, 3.74], handles: [2.52, 3.36], mirZ: 1.78,
-    lamp: { kind: 'box', len: .32, v0: .46, v1: .62, inner: .55 }, tail: null, bedF: .86, grille: { k: 'bold', a: .6, b0: .44, b1: .86 }, intake: { a: .4, b0: .1, b1: .24 }, fog: true, skid: true, fplateB: .3, rplateB: .3, clad: true, steps: true, sportsBar: true,
+    lamp: { kind: 'box', len: .32, v0: .46, v1: .62, inner: .55 }, tail: null, bedF: .86, grille: { k: 'bold', a: .6, b0: .44, b1: .86 }, intake: { a: .4, b0: .1, b1: .24 }, fog: true, skid: true, warp: { p: .1, e: .05, l: .03, h: .02, pr: 0, er: 0, lr: 0, k: 0 }, flare: .04, fplateB: .3, rplateB: .3, clad: true, steps: true, sportsBar: true,
     paint: '#4a5058', metal: .6, rough: .18 },
   // 3.40 x 1.47 x 1.50 (shown a touch taller), wb 2.36, 145/80 R13: tall-boy kei box, short bonnet, near-vertical tailgate
   bulbul: { L: 3.4, W: 1.47, H: 1.56, wr: .28, tyreW: .145, rimK: 'hp', gap: .03, axF: .56, axR: 2.92, rim: 'alloyA', noseH: .74, hoodF: .83, hoodC: .93, zCowl: .8, zRoofF: 1.42, roofH: 1.56, roofDrop: .01, zRoofR: 3.22, zDeck: 3.35, deckH: 1.03, tailH: .97, rear: 'hatch', wsBow: .58, crown: .03, bev: 1.3,
     beltF: .92, beltR: .97, noseW: .55, tailW: .66, roofW: .62, cowlW: .64, deckW: .62, cl: .15, fl: .28, rl: .34, noseR: .26, tailR: .14, side: [[.88, 1.68], [1.78, 2.58], [2.65, 3.13]], seams: [.84, 1.73, 2.61], handles: [1.58, 2.46], mirZ: .98,
-    lamp: { kind: 'round', len: .36, v0: .44, v1: .64, inner: .5 }, tail: { kind: 'vert', len: .1, v0: .42, v1: .72, inner: .72 }, grille: { k: 'smile', a: .46, b0: .12, b1: .42, slot: .3 }, fplateB: .28, rplateB: .45, spoiler: 'roof',
+    lamp: { kind: 'round', len: .36, v0: .44, v1: .64, inner: .5 }, tail: { kind: 'vert', len: .1, v0: .42, v1: .72, inner: .72 }, grille: { k: 'smile', a: .46, b0: .12, b1: .42, slot: .3 }, warp: { p: .15, e: .07, l: .02, h: .03, pr: .08, er: .03, lr: .01, k: 0 }, fplateB: .28, rplateB: .45, spoiler: 'roof',
     paint: '#c3161d', metal: .25, rough: .17 },
   // 3.55 x 1.40 x 1.40, wb 2.18, 145/70 R12: tiny narrow upright 3-box with a short separate boot, chrome bumpers
   chhotu: { L: 3.55, W: 1.4, H: 1.44, wr: .254, tyreW: .145, rimK: 'mp', gap: .035, lift: .045, track: 1.17, axF: .64, axR: 2.82, rim: 'steel', noseH: .68, hoodF: .73, hoodC: .79, zCowl: .98, zRoofF: 1.46, roofH: 1.4, roofDrop: .0, zRoofR: 2.56, zDeck: 2.92, deckH: .93, tailH: .88, rear: 'notch', wsBow: .48, crown: .02, bev: 1.6,
     beltF: .81, beltR: .85, noseW: .6, tailW: .6, roofW: .58, cowlW: .62, deckW: .62, cl: .15, fl: .25, rl: .28, noseR: .2, tailR: .18, side: [[1.04, 1.78], [1.85, 2.5]], seams: [1.0, 1.82, 2.55], handles: [1.7, 2.42], mirZ: 1.08, mirRound: true, bPillar: 'paint',
-    lamp: { kind: 'rect', len: .06, v0: .36, v1: .56, inner: .55 }, tail: { kind: 'small', len: .06, v0: .34, v1: .58, inner: .62 }, grille: { k: 'slats', a: .45, b0: .48, b1: .78 }, fplateB: .24, rplateB: .45, bumpers: true, gutters: true, chromeFrame: true,
+    lamp: { kind: 'rect', len: .06, v0: .36, v1: .56, inner: .55 }, tail: { kind: 'small', len: .06, v0: .34, v1: .58, inner: .62 }, grille: { k: 'slats', a: .45, b0: .48, b1: .78 }, warp: { p: .08, e: .03, l: 0, h: .015, pr: .07, er: .03, lr: 0, k: .01 }, fplateB: .24, rplateB: .45, bumpers: true, gutters: true, chromeFrame: true,
     paint: '#a6d6c4', metal: .1, rough: .28 },
   // 3.95 x 1.50 x 1.85, cab-over mini loader: flat front, narrow track, small wheels, drop-side bed
   dala: { L: 1.46, Ltot: 3.95, W: 1.5, H: 1.85, wr: .27, tyreW: .145, rimK: 'hp', gap: .04, track: 1.28, axF: .62, axR: 2.78, rim: 'steel', noseH: 1.0, hoodF: 1.02, hoodC: 1.04, zCowl: .1, zRoofF: .5, roofH: 1.85, zRoofR: 1.36, zDeck: 1.46, deckH: 1.78, tailH: 1.77, rear: 'cab', wsBow: .55, crown: .03, bev: 1.8,
     beltF: 1.02, beltR: 1.06, noseW: .64, tailW: .7, roofW: .64, cowlW: .68, deckW: .64, cl: .3, fl: .34, rl: .42, noseR: .2, tailR: .08, side: [[.14, 1.1]], seams: [.07, 1.14], handles: [1.04], mirZ: .12, mirRound: true, bPillar: 'paint',
-    lamp: { kind: 'rect', len: .05, v0: .3, v1: .42, inner: .52 }, tail: null, grille: { k: 'slats', a: .3, b0: .62, b1: .8 }, fplateB: .2, rplateB: .4, deckBed: true,
+    lamp: { kind: 'rect', len: .05, v0: .3, v1: .42, inner: .52 }, tail: null, grille: { k: 'slats', a: .3, b0: .62, b1: .8 }, warp: { p: .07, e: .025, l: 0, h: 0, pr: 0, er: 0, lr: 0, k: 0 }, fplateB: .2, rplateB: .4, deckBed: true,
     paint: '#e9e7df', metal: .1, rough: .3 },
   // ~4.52 x 1.86 x 1.66, wb 2.68, 225/55 R18: rounded-modern crossover, coupe-like window line, chrome strip
   jeeta: { L: 4.52, W: 1.86, H: 1.66, wr: .355, tyreW: .225, rimK: 'mp', gap: .04, axF: .92, axR: 3.6, rim: 'alloyD', noseH: .82, hoodF: .93, hoodC: 1.05, zCowl: 1.3, zRoofF: 2.14, roofH: 1.66, roofDrop: .09, zRoofR: 3.48, zDeck: 4.28, deckH: 1.12, tailH: 1.04, rear: 'hatch', wsBow: .66, crown: .07,
     beltF: 1.03, beltR: 1.16, noseW: .58, tailW: .66, roofW: .64, cowlW: .78, deckW: .62, cl: .19, fl: .36, rl: .45, noseR: .44, tailR: .38, side: [[1.4, 2.36], [2.46, 3.22], [3.28, 3.62]], dloRise: .07, seams: [1.36, 2.41, 3.25], handles: [2.26, 3.08], mirZ: 1.5,
-    lamp: { kind: 'swept', len: .56, v0: .48, v1: .62, inner: .46 }, tail: { kind: 'wrap', len: .38, v0: .46, v1: .6, inner: .42, bar: true }, grille: { k: 'hex', a: .54, b0: .28, b1: .74, frame: true }, intake: { a: .6, b0: .08, b1: .24 }, fplateB: .32, rplateB: .42, clad: true, chromeFrame: true, chromeBelt: true, fin: true, spoiler: 'roof',
+    lamp: { kind: 'swept', len: .56, v0: .48, v1: .62, inner: .46 }, tail: { kind: 'wrap', len: .38, v0: .46, v1: .6, inner: .42, bar: true }, grille: { k: 'hex', a: .54, b0: .28, b1: .74, frame: true }, intake: { a: .6, b0: .08, b1: .24 }, warp: { p: .22, e: .1, l: .03, h: .04, pr: .15, er: .06, lr: .02, k: 0 }, fplateB: .32, rplateB: .42, clad: true, chromeFrame: true, chromeBelt: true, fin: true, spoiler: 'roof',
     paint: '#b5512a', metal: .6, rough: .15 }
 };
 // build (once per design) the merged body geometry, textures and extra parts
@@ -481,6 +481,7 @@ function carDesign(id, paint, q) {
   if (BB) try {
     const r = carBodyDecode(BB), bm = carBodyMats(), mv = mat.clone(); mv.vertexColors = true;
     const gm = mat.clone(); gm.transparent = true; gm.opacity = .97; gm.depthWrite = false; gm.emissiveIntensity = 0; gm.envMapIntensity = .85; gm.color.setRGB(.75, .8, .85); if (gm.isMeshPhysicalMaterial) gm.clearcoat = 0;
+    d.plateGeo = d.plateGeo.clone(); { const pp = d.plateGeo.attributes.position; for (let i = 0; i < pp.count; i++) pp.setZ(i, pp.getZ(i) + (pp.getZ(i) < 0 ? -.016 : .016)); }
     d.geo = r.geo; d.mats = r.names.map(nm => nm === 'Body' ? mv : nm === 'Glass' ? gm : bm[nm] || mv); d.bodyMat = mv; d.blender = r.tris;
   } catch (e) { console.warn('car body', id, e); }
   carDesigns[key] = d; return d;
