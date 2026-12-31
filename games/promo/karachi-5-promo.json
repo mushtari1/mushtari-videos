@@ -1,0 +1,106 @@
+{
+ "file": "games/promo/karachi-5-promo.mp4",
+ "made": "2026-12-31",
+ "length_s": 40.42,
+ "format": "1080x1920 H.264 30 fps + AAC",
+ "app": {
+  "Mushtari Karachi": "5.0 (versionCode 10)"
+ },
+ "footage": "Real Mushtari Karachi 5.0 gameplay, recorded from the web build with Playwright frame by frame (the game's own window.__rec / __recStep test hook, HIGH quality), HUD hidden, no AI pictures",
+ "style": "Reel style 'Maine apni Karachi game mein ___ banaya. Kaisa laga?' with big white captions (Roman Urdu)",
+ "segments": [
+  {
+   "t0": 0.0,
+   "dur": 5.2,
+   "clip": "s1_dotalwar",
+   "text": [
+    "Maine apni Karachi game",
+    "mein Do Talwar banaya.",
+    "Kaisa laga?"
+   ],
+   "shows": "Do Talwar roundabout (Clifton), our own model at its OSM position, golden hour, slow orbit; v5.0 grass island, hedge ring, flower beds, palms"
+  },
+  {
+   "t0": 4.85,
+   "dur": 6.67,
+   "clip": "s2_khaliq",
+   "text": [
+    "Khaliquzzaman Road",
+    "par drive"
+   ],
+   "shows": "Player car driving on Khaleeq-uz-Zaman (Khaliquzzaman) Road, Clifton, OSM road; third-person chase camera"
+  },
+  {
+   "t0": 11.17,
+   "dur": 5.6,
+   "clip": "s3_teennight",
+   "text": [
+    "Teen Talwar,",
+    "raat ko"
+   ],
+   "shows": "Teen Talwar at night: v5.0 ground flood lamps, light beams, flower beds"
+  },
+  {
+   "t0": 16.42,
+   "dur": 6.0,
+   "clip": "s4_empress",
+   "text": [
+    "Saddar ·",
+    "Empress Market"
+   ],
+   "shows": "Empress Market, Saddar, with traffic; slow dolly along Shahrah-e-Liaquat"
+  },
+  {
+   "t0": 22.07,
+   "dur": 6.0,
+   "clip": "s5_boat",
+   "text": [
+    "Keamari se Manora",
+    "kashti"
+   ],
+   "shows": "The launch leaves Keamari jetty towards Manora; third-person boat camera"
+  },
+  {
+   "t0": 27.72,
+   "dur": 4.2,
+   "clip": "s6_nightdrive",
+   "text": [
+    "Raat ki Karachi"
+   ],
+   "shows": "Night drive on Abdullah Haroon Road (Saddar / Frere Hall): headlights, street lights, lit windows"
+  },
+  {
+   "t0": 31.57,
+   "dur": 4.6,
+   "clip": "s7_aerial",
+   "text": [
+    "Asli naqsha,",
+    "asli sarkein"
+   ],
+   "shows": "Aerial view over Clifton, afternoon"
+  },
+  {
+   "t0": 35.82,
+   "dur": 4.6,
+   "clip": "end",
+   "text": [
+    "MUSHTARI KARACHI 5.0",
+    "Jald aa rahi hai",
+    "mushtaritrader.com/games",
+    "Follow @afrozmerchant"
+   ],
+   "shows": "End card"
+  }
+ ],
+ "music": "auto/assets/music/epic.mp3 (our own track), from 0 s, fade in 0.4 s / out 2.2 s, loudnorm -14 LUFS",
+ "voice": "none (music + Roman Urdu text only)",
+ "credits_on_screen": [
+  "Asli gameplay · Naqsha: © OpenStreetMap contributors (ODbL) (every shot)",
+  "End card: Naqsha: © OpenStreetMap contributors (ODbL)"
+ ],
+ "url": "mushtaritrader.com/games",
+ "follow": "@afrozmerchant",
+ "posted": null,
+ "status": "NOT POSTED: waits for the owner's OK",
+ "checks": "No comparison with other games, no real car brand names or logos, no pistol/knockout/fight, no blood, no mosque close-up; no woman in close-up."
+}

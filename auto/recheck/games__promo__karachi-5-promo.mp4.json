@@ -1,0 +1,20 @@
+{
+ "video": "games/promo/karachi-5-promo.mp4",
+ "sha256": "a2143e76fd4ca116a4be975fcfe3848de93d0ed8dbee68e0dc92a229a0a5957f",
+ "checked_at": "2026-12-31T17:47:01Z",
+ "script": "games/promo/karachi-5-promo.json",
+ "problems": [],
+ "tech": {
+  "duration": 40.4,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 31.3,
+  "problems": [],
+  "mean_db": -14.8,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 1
+}

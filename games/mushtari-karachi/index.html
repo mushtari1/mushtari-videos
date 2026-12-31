@@ -277,7 +277,7 @@ body.fly .pad.fly{display:grid}.pad.fly{grid-template-columns:70px 70px;grid-tem
 <div class="panel" id="start">
   <div class="card">
     <div id="updBox" hidden style="margin:0 0 10px"><a id="updBtn" href="#" style="display:block;background:linear-gradient(#f2cf5b,#d4a72c);color:#2a1f00;font-weight:800;padding:10px 12px;border-radius:10px;text-decoration:none;text-align:center;letter-spacing:.3px"></a><div style="font-size:12px;opacity:.85;margin-top:5px;text-align:center">Download ke baad file par tap karein → Install (Update). Aap ka data mehfooz rahega.</div></div>
-    <div class="kicker">Mushtari Games</div>
+    <div class="kicker">Mushtari Games · v5.0</div>
     <h1>MUSHTARI KARACHI</h1>
     <p>Karachi jaisa shehar ghoomo: Sea View ka samandar, Saddar ki market, Teen Talwar Chowk aur flyover. Kisi bhi gaari, rickshaw, bike ya bus ke paas ja kar <b>GAARI</b> dabao aur chala lo. Ladai sirf mukkon se, koi zakhmi nahi hota, log chakkar kha kar bhaag jaate hain!</p>
     <div class="keys"><div>Joystick: chalo / steering</div><div>PUNCH, KICK, JUMP</div><div>GAARI: baitho / utro</div><div>GAS, BRAKE, HAND brake, HORN</div><div>Daayein taraf ungli ghuma kar camera</div><div class="pc">Computer: WASD/Arrows, Space, J, K, F, Shift, H</div></div>
@@ -5227,7 +5227,7 @@ THREE.ShaderChunk.tonemapping_pars_fragment = THREE.ShaderChunk.tonemapping_pars
       if (!R._hemi) { R._hemi = new THREE.HemisphereLight(0xdfe8f5, 0x8c7c68, name === 'night' ? 0.25 : 0.8); scene.add(R._hemi); }
       return Promise.resolve(null);
     }
-    const file = { day: S.quality === 'HIGH' ? 'day_1k.hdr' : 'day_512.hdr', dusk: 'dusk_512.hdr', night: 'night_512.hdr' }[name] || name;
+    const file = { day: (S.quality === 'HIGH' || S.quality === 'ULTRA') ? 'day_1k.hdr' : 'day_512.hdr', dusk: 'dusk_512.hdr', night: 'night_512.hdr' }[name] || name;
     return new Promise((res, rej) => {
       new THREE.RGBELoader().setDataType(THREE.UnsignedByteType).load(R.url('hdr/' + file), (hdr) => {
         if (!pmrem) { pmrem = new THREE.PMREMGenerator(renderer); pmrem.compileEquirectangularShader(); }
@@ -5418,7 +5418,7 @@ THREE.ShaderChunk.tonemapping_pars_fragment = THREE.ShaderChunk.tonemapping_pars
   };
 
   // ================================================================== GRAPHICS PACK (R.fx)
-  // Quality levels: 'LOW' | 'MEDIUM' | 'HIGH'. Everything below works on three.js r128, WebGL1 and WebGL2.
+  // Quality levels: 'LOW' | 'MEDIUM' | 'HIGH' | 'ULTRA' (v5.0, flagship phones). Everything below works on three.js r128, WebGL1 and WebGL2.
   //   R.fx.setup({ sun, hemi, camera })      call once after R.init (creates sun/hemi if not given)
   //   R.fx.applyToScene(scene)               patch every material (fog, grade, wetness). Call again after adding new materials.
   //   R.fx.update(dt, camera, {speed})       per frame (wind, shadows follow camera, particles, rain)
@@ -5431,6 +5431,7 @@ THREE.ShaderChunk.tonemapping_pars_fragment = THREE.ShaderChunk.tonemapping_pars
     LOW:    { shadow: 1024, radius: 35, shadowEvery: 3, soft: false, post: false, bloom: 0, rays: false, mblur: false, msaa: 0, fxaa: false, particles: 250, rain: 1200, grass: 0.35 },
     MEDIUM: { shadow: 2048, radius: 55, shadowEvery: 1, soft: true, post: true, bloom: 1, rays: true, mblur: false, msaa: 0, fxaa: true, particles: 700, rain: 3000, grass: 0.7 },
     HIGH:   { shadow: 4096, radius: 80, shadowEvery: 1, soft: true, post: true, bloom: 2, rays: true, mblur: true, msaa: 4, fxaa: false, particles: 1600, rain: 6000, grass: 1.0, ao: true },
+    ULTRA:  { shadow: 4096, radius: 120, shadowEvery: 1, soft: true, post: true, bloom: 2, rays: true, mblur: true, msaa: 4, fxaa: false, particles: 2400, rain: 8000, grass: 1.4, ao: true },
   };
   FX.QUALITY = QUALITY;
   // phones and tablets run the HIGH look too (owner's choice), tuned for mobile GPUs: 2k shadows, 2x MSAA, no speed blur
@@ -6217,7 +6218,7 @@ vec3 objectNormal = normalize(vec3(-rzDz, 0.0, 1.0));`)
     renderer = r; scene = sc;
     S.base = opts.base !== undefined ? opts.base : S.base;
     S.quality = (opts.quality || 'HIGH').toUpperCase();
-    S.low = S.quality === 'LOW'; S.texHi = opts.texHi !== undefined ? !!opts.texHi : S.quality === 'HIGH';
+    S.low = S.quality === 'LOW'; S.texHi = opts.texHi !== undefined ? !!opts.texHi : (S.quality === 'HIGH' || S.quality === 'ULTRA');
     if (R.fx && R.fx._init) R.fx._init(r, sc, S);
     return Promise.resolve(R);
   };
@@ -6427,16 +6428,30 @@ const OPTKEY = 'mushtariKarachiOpts';
 // LOW: no post effects, no shadows, low-res textures. MEDIUM (default): bloom, god rays, FXAA, 2k shadows. HIGH: + MSAA, 4k shadows, motion blur, 1k textures, sharper pixels
 let QLVL = (() => {
   // HIGH is the default on every device (owner's choice); LOW/MED stay as a fallback in the menu. Old saves (no qv) start on HIGH again.
-  try { const s = JSON.parse(localStorage.getItem(OPTKEY) || '{}'); if (s.qv === 2 && (s.q === 'high' || s.q === 'low' || s.q === 'medium')) return s.q.toUpperCase(); } catch (e) {}
-  return 'HIGH';
+  try { const s = JSON.parse(localStorage.getItem(OPTKEY) || '{}'); if (s.qv === 2 && (s.q === 'high' || s.q === 'low' || s.q === 'medium' || s.q === 'ultra')) return s.q.toUpperCase(); } catch (e) {}
+  return flagshipGPU() ? 'ULTRA' : 'HIGH';   // v5.0: ULTRA on a first run on flagship phones (and strong PCs); the frame-rate probe steps it down if needed
 })();
+// v5.0: a strong device = 8 GB+ memory, 8+ cores, a big texture limit and a known high-end GPU (Adreno 730+, Mali-G7xx/Immortalis, Xclipse, Apple, desktop GPUs)
+function flagshipGPU() {
+  try {
+    if ((navigator.deviceMemory || 8) < 8 || (navigator.hardwareConcurrency || 4) < 8) return false;
+    const c = document.createElement('canvas'), gl = c.getContext('webgl'); if (!gl) return false;
+    const ext = gl.getExtension('WEBGL_debug_renderer_info'), name = ext ? gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) : '';
+    const ok = gl.getParameter(gl.MAX_TEXTURE_SIZE) >= 8192 && /Adreno \(TM\) (7[3-9]\d|[89]\d\d)|Mali-G7[1-9]|Mali-G[7-9]\d\d|Immortalis|Xclipse|Apple|NVIDIA|GeForce|Radeon|AMD|Intel.*(Iris|Arc)/i.test(name || '');
+    const lose = gl.getExtension('WEBGL_lose_context'); if (lose) lose.loseContext(); return ok;
+  } catch (e) { return false; }
+}
+const QUP = () => QLVL === 'HIGH' || QLVL === 'ULTRA';   // the HIGH-or-better features
 let QHIGH = QLVL !== 'LOW';   // world detail (tiles, traffic, people) is the same on MEDIUM and HIGH
 const cv = $('c');
 // the post pipeline renders into its own target, so the screen buffer only needs MSAA when there is no post (LOW)
 const R = new T.WebGLRenderer({ canvas: cv, antialias: QLVL === 'LOW', powerPreference: 'high-performance' });
 // pixel ratio: capped (1.5 on HIGH), times a dynamic-resolution factor that drops when the frame rate falls under ~30
 const DYN = { k: 1, t: 0, on: !navigator.webdriver };
-const pixRatio = () => Math.max(.6, Math.min(devicePixelRatio || 1, QLVL === 'HIGH' ? 1.5 : 1) * DYN.k);
+// v5.0 auto graphics: on a first run (no saved choice) the game starts on HIGH; if the frame rate stays under ~20 fps even at the
+// lowest dynamic resolution, it steps down once to MED (and if still slow, to LOW). A choice made in the menu is always kept.
+const AUTOQ = { on: DYN.on && (() => { try { return JSON.parse(localStorage.getItem(OPTKEY) || '{}').qv !== 2; } catch (e) { return true; } })(), t: 0, acc: [], n: 0 };
+const pixRatio = () => Math.max(.6, Math.min(devicePixelRatio || 1, QLVL === 'ULTRA' ? 2 : QLVL === 'HIGH' ? 1.5 : 1) * DYN.k);   // ULTRA: up to 2x (S23 Ultra class)
 R.setPixelRatio(pixRatio());
 R.outputEncoding = T.sRGBEncoding;
 R.toneMapping = T.CustomToneMapping;
@@ -6548,7 +6563,7 @@ const facC = mkCanvas(FA, FA), facE = mkCanvas(FA, FA), facM = mkCanvas(FA, FA);
   E.fillStyle = '#000'; E.fillRect(0, 0, FA, FA); M.fillStyle = 'rgb(0,235,0)'; M.fillRect(0, 0, FA, FA);
   const at = i => [(i % 4) * FT, Math.floor(i / 4) * FT];
   const R3 = (x, y, w, h, c, e, m) => { if (c) { C.fillStyle = c; C.fillRect(x, y, w, h); } if (e) { E.fillStyle = e; E.fillRect(x, y, w, h); } if (m) { M.fillStyle = m; M.fillRect(x, y, w, h); } };
-  const warm = () => pick(['#ffdca0', '#ffe9c4', '#ffd08a', '#fff2d8', '#cfe6ff']);
+  const warm = () => pick(['#d09a5c', '#e0b070', '#b8804c', '#e8c890', '#d8a868', '#8ea8c8', '#c8b8a0', '#f0d4a0']);   // v5.0: lamp-lit rooms in many tones, none burning white
   const glassM = 'rgb(0,60,170)';
   // T0 apartment A, T1 apartment B
   for (const ti of [0, 1]) {
@@ -6584,23 +6599,47 @@ const facC = mkCanvas(FA, FA), facE = mkCanvas(FA, FA), facM = mkCanvas(FA, FA);
     C.fillStyle = g; C.fillRect(x0, y0, FT, FT); M.fillStyle = 'rgb(0,35,215)'; M.fillRect(x0, y0, FT, FT);
     for (let fy = 0; fy < 4; fy++) {
       R3(x0, y0 + fy * 64 + 54, FT, 10, ti === 2 ? '#24384a' : '#c9c4b8', null, 'rgb(0,150,40)');
-      for (let bx = 0; bx < 8; bx++) { if (Math.random() < .35) R3(x0 + bx * 32 + 2, y0 + fy * 64 + 2, 28, 50, null, pick(['#e8f2ff', '#fff3dc', '#d9ecff'])); }
+      for (let bx = 0; bx < 8; bx++) { if (Math.random() < .35) R3(x0 + bx * 32 + 2, y0 + fy * 64 + 2, 28, 50, null, pick(['#b8c8d8', '#d8c8a8', '#a8bccc', '#c8b898'])); }
     }
     C.fillStyle = ti === 2 ? '#8fb0c8' : '#e0ddd2'; for (let bx = 0; bx <= 8; bx++) C.fillRect(x0 + bx * 32 - 1, y0, ti === 2 ? 2 : 5, FT);
   }
-  // T4, T5 shop fronts: 4 rows x 4 shops each
+  // T4, T5 shop fronts: 4 rows x 4 shops each. v5.0: real-looking shops (half-raised shutter drum, shelves with rows of goods
+  // per shop type, a counter, one tube light); the night light is a dim warm wash, so open shops glow instead of burning white
   for (const ti of [4, 5]) {
     const [x0, y0] = at(ti);
     for (let ry = 0; ry < 4; ry++) for (let sx = 0; sx < 4; sx++) {
-      const x = x0 + sx * 64, y = y0 + ry * 64, open = Math.random() < .7;
-      R3(x, y, 64, 64, '#bdb6aa'); R3(x, y, 5, 64, '#8a8378'); R3(x + 59, y, 5, 64, '#8a8378');
+      const x = x0 + sx * 64, y = y0 + ry * 64, open = Math.random() < .72, kind = Math.floor(Math.random() * 6);
+      R3(x, y, 64, 64, '#b8b0a2'); R3(x, y, 5, 64, '#8f877b'); R3(x + 59, y, 5, 64, '#8f877b');
+      C.fillStyle = 'rgba(0,0,0,.18)'; C.fillRect(x + 4, y, 1, 64); C.fillRect(x + 59, y, 1, 64);
+      R3(x + 3, y, 58, 7, '#6e6a64', null, 'rgb(0,120,140)'); C.fillStyle = 'rgba(255,255,255,.18)'; C.fillRect(x + 3, y + 1, 58, 1); C.fillStyle = 'rgba(0,0,0,.3)'; C.fillRect(x + 3, y + 6, 58, 1);   // shutter drum
       if (open) {
-        R3(x + 5, y + 8, 54, 56, ti === 4 ? '#3b2f28' : '#2c3a44', '#ffe7b0');
-        for (let k = 0; k < 9; k++) { const c = pick(['#d84a3a', '#e7b84a', '#3a8ad8', '#4ab86a', '#e8e0d0', '#b84ad8', '#f07a2a']); R3(x + 8 + Math.random() * 44, y + 14 + Math.random() * 42, 6 + Math.random() * 8, 5 + Math.random() * 8, c, c); }
-        if (ti === 5) { C.fillStyle = 'rgba(200,230,255,.25)'; C.fillRect(x + 5, y + 8, 54, 56); M.fillStyle = 'rgb(0,60,120)'; M.fillRect(x + 5, y + 8, 54, 56); }
+        const g = C.createLinearGradient(0, y + 7, 0, y + 64); g.addColorStop(0, ti === 4 ? '#6a5640' : '#50606a'); g.addColorStop(1, ti === 4 ? '#2e241c' : '#253038');
+        C.fillStyle = g; C.fillRect(x + 5, y + 7, 54, 57);
+        const ge = E.createLinearGradient(0, y + 7, 0, y + 64); ge.addColorStop(0, '#8a6a3c'); ge.addColorStop(.5, '#4a3820'); ge.addColorStop(1, '#1e160c');
+        E.fillStyle = ge; E.fillRect(x + 5, y + 7, 54, 57); E.fillStyle = '#f4ead0'; E.fillRect(x + 12, y + 8, 40, 2);   // tube light
+        C.fillStyle = '#f4f0e4'; C.fillRect(x + 12, y + 8, 40, 2);
+        const pal = [['#c8402e', '#e8b84a', '#3a7ac0', '#e8e2d2', '#5a9a4a'], ['#8a2a3a', '#2a4a8a', '#c89a3a', '#e8d8c0', '#3a6a5a'], ['#2a2c30', '#3a3e44', '#5a6068', '#c8ccd0', '#1a1c20'],
+          ['#6a4a32', '#2a2a2a', '#8a5a3a', '#c8a070', '#3a2a20'], ['#e8c070', '#d89040', '#f0e0b0', '#c06030', '#e8d8a8'], ['#4a7ab0', '#e8e8e0', '#c03a3a', '#3a9a6a', '#e8c040']][kind];
+        if (kind === 1) {   // cloth house: hanging lengths of fabric
+          for (let k = 0; k < 10; k++) { const c = pal[k % 5]; C.fillStyle = c; C.fillRect(x + 7 + k * 5, y + 12, 4, 30 + (k % 3) * 4); C.fillStyle = 'rgba(0,0,0,.2)'; C.fillRect(x + 10 + k * 5, y + 12, 1, 30); }
+        } else {   // shelves with rows of goods
+          for (let r = 0; r < 3; r++) {
+            const sy = y + 20 + r * 12; C.fillStyle = '#9a8a6a'; C.fillRect(x + 6, sy, 52, 2); C.fillStyle = 'rgba(0,0,0,.35)'; C.fillRect(x + 6, sy + 2, 52, 1);
+            let px = x + 7; while (px < x + 56) { const w = kind === 2 ? 6 + Math.random() * 6 : 2 + Math.random() * 3, h = kind === 4 ? 4 : 5 + Math.random() * 5; C.fillStyle = pick(pal); C.globalAlpha = .9; C.fillRect(px, sy - h, Math.min(w, x + 57 - px), h); C.globalAlpha = 1;
+              if (kind === 2 && Math.random() < .5) { C.fillStyle = '#7ab0d0'; C.fillRect(px + 1, sy - h + 1, Math.max(1, w - 3), Math.max(1, h - 3)); }
+              px += w + (Math.random() < .2 ? 2 : .6); }
+          }
+        }
+        C.fillStyle = 'rgba(255,240,210,.12)'; C.fillRect(x + 5, y + 7, 54, 14);
+        R3(x + 8, y + 50, 48, 14, ti === 4 ? '#7a6248' : '#9ab0b8', null, ti === 5 ? 'rgb(0,40,200)' : null); C.fillStyle = 'rgba(255,255,255,.25)'; C.fillRect(x + 8, y + 50, 48, 2);   // counter (glass on T5)
+        if (ti === 5) { C.fillStyle = 'rgba(200,230,255,.18)'; C.fillRect(x + 5, y + 7, 54, 57); M.fillStyle = 'rgb(0,50,150)'; M.fillRect(x + 5, y + 7, 54, 43); C.fillStyle = 'rgba(255,255,255,.22)'; C.beginPath(); C.moveTo(x + 10, y + 50); C.lineTo(x + 22, y + 8); C.lineTo(x + 28, y + 8); C.lineTo(x + 16, y + 50); C.fill(); }
+        else { C.fillStyle = '#5a5650'; for (let k = 0; k < 8; k++) C.fillRect(x + 5, y + 8 + k * 1.2, 54, .6); }   // the raised shutter edge
       } else {
-        R3(x + 5, y + 8, 54, 56, '#8e9296'); C.fillStyle = 'rgba(0,0,0,.25)'; for (let k = 0; k < 14; k++) C.fillRect(x + 5, y + 10 + k * 4, 54, 1.5);
-        M.fillStyle = 'rgb(0,120,110)'; M.fillRect(x + 5, y + 8, 54, 56);
+        const sc = pick(['#8e9296', '#7c8a96', '#9a8e7a', '#6a7a6e', '#8a7a6e']);
+        R3(x + 5, y + 7, 54, 57, sc, null, 'rgb(0,110,150)');
+        for (let k = 0; k < 19; k++) { C.fillStyle = 'rgba(255,255,255,.16)'; C.fillRect(x + 5, y + 8 + k * 3, 54, 1); C.fillStyle = 'rgba(0,0,0,.28)'; C.fillRect(x + 5, y + 9.4 + k * 3, 54, 1); }
+        const gs = C.createLinearGradient(0, y + 7, 0, y + 64); gs.addColorStop(0, 'rgba(0,0,0,0)'); gs.addColorStop(1, 'rgba(40,30,20,.3)'); C.fillStyle = gs; C.fillRect(x + 5, y + 7, 54, 57);
+        C.fillStyle = '#2a2a2a'; C.fillRect(x + 29, y + 59, 6, 3); C.fillStyle = '#c8a040'; C.fillRect(x + 31, y + 57, 2, 3);   // handle and padlock
       }
     }
   }
@@ -8720,7 +8759,7 @@ function* buildOB(t, d) {
 
 /* near layer: the exact footprints (OSM style builder: real outlines, shop rows, balconies, tanks, boundary walls along the
    real edges, one merged mesh per tile quarter) for tiles close to the player; their instanced boxes are hidden meanwhile */
-const OBNEAR = { R: QLVL === 'LOW' ? 220 : QLVL === 'HIGH' ? 540 : 400, gen: null, t: null };
+const OBNEAR = { R: QLVL === 'LOW' ? 220 : QLVL === 'ULTRA' ? 720 : QLVL === 'HIGH' ? 540 : 400, gen: null, t: null };
 function* buildOBNear(t) {
   const d = t.d, O = d.OB, ox = d.ox, oz = d.oz, FBQ = [new FB(), new FB(), new FB(), new FB()], gp = new GB();
   const coll = [], proxy = { det: 0, coll, key: t.key }, high = QDET;
@@ -9581,7 +9620,7 @@ function disposeTile(t) {
 }
 
 /* ---------- streaming manager ---------- */
-let LOADR = QHIGH ? 950 : 700;   // tiles closer than this (rect distance) are loaded
+let LOADR = QLVL === 'ULTRA' ? 1200 : QHIGH ? 950 : 700;   // tiles closer than this (rect distance) are loaded
 const rectD = (t, x, z) => { const ox = t.ix * TS, oz = t.iz * TS; const dx = Math.max(ox - x, 0, x - ox - TS), dz = Math.max(oz - z, 0, z - oz - TS); return Math.hypot(dx, dz); };
 let BUILDING = null;
 function streamStep(x, z, budgetMs) {
@@ -9739,6 +9778,7 @@ function plaqueTex(t) { return textTex([t], 512, 128, '#123d2a', '#e8d38a', 'bol
 // round island with the yellow-and-black striped kerb used on Karachi roundabouts; R from the ring road around it
 function islandR(cx, cz, lo, hi) { const q = nearestEdge(cx, cz, ['main']); return Math.max(lo, Math.min(hi, q.d - q.e.hw - .6)); }
 function stripedKerb(g, cx, cz, R, n) { for (let k = 0; k < n; k++) { const a = (k + .5) / n * Math.PI * 2, x = cx + Math.sin(a) * R, z = cz + Math.cos(a) * R; g.add(BOX, M4(x, .14, z, 2 * Math.PI * R / n + .03, .28, .34, a), L3(k % 2 ? '#1c1c1e' : '#e8c020'), UVW); } }
+const MONU = {};   // v5.0: the two Clifton monuments (meshes, centres, island radii) for night lighting and greenery
 /* --- Teen Talwar (Clifton): three tall white painted columns in a straight row, close together, each tapering to a rounded
        point; a third of the way up each one flares out like a sword's hilt and guard; below that the thicker shafts are joined
        by a shared white base wall; a small kerbed island in the junction --- */
@@ -9755,7 +9795,7 @@ function stripedKerb(g, cx, cz, R, n) { for (let k = 0; k < n; k++) { const a = 
     g.add(BOX, M4(x, 1.55 + 1.9, z, S - 1.6, 3.8, 1.5, ang + Math.PI / 2), wh, UVW);
     g.add(CYL16, M4(x, 1.55 + 3.8, z, (S - 1.6) / 2, 1.5, 1.05, ang + Math.PI / 2, Math.PI / 2), wh, UVW);
   }
-  staticMesh(g, PAINTW, true);
+  MONU.tt = { m: staticMesh(g, PAINTW, true), cx, cz, R, ang };
   addColl([[cx - ux * (S + 2) - uz * 2, cz - uz * (S + 2) + ux * 2], [cx + ux * (S + 2) - uz * 2, cz + uz * (S + 2) + ux * 2], [cx + ux * (S + 2) + uz * 2, cz + uz * (S + 2) - ux * 2], [cx - ux * (S + 2) + uz * 2, cz - uz * (S + 2) - ux * 2]], 19, 'monument');
   const words = ['UNITY', 'FAITH', 'DISCIPLINE'];
   for (let k = -1; k <= 1; k++) for (const sd of [-1, 1]) {
@@ -9784,7 +9824,7 @@ function stripedKerb(g, cx, cz, R, n) { for (let k = 0; k < n; k++) { const a = 
   const left = [[0, 0], [0, 17.2]]; left.push([-3.0, 16.4]); for (let k = 0; k <= 10; k++) { const t = k / 10, y = 6.5 * (1 - t); left.push([-3.0 - 3.4 * t * t, y]); }
   blade(left, 1.35, -.2, -.5);
   blade([[0, 0], [3.2, 0], [3.4, 1.2], [3.0, 3.5], [3.0, 15.6], [0, 16.3]], 1.35, .25, .55);
-  staticMesh(g, MARBLE, true);
+  MONU.dt = { m: staticMesh(g, MARBLE, true), cx, cz, R, ang };
   addColl(F.rect(-7.6, -2.5, 4.6, 2.5), 22, 'monument');
   { const wg = new T.PlaneGeometry(20.6, 20.6); wg.rotateX(-Math.PI / 2); wg.setAttribute('sd', new T.Float32BufferAttribute([40, 40, 40, 40], 1));
     const wm = new T.Mesh(wg, waterMat); const p = F.P(0, 0); wm.position.set(p[0], .62, p[1]); wm.rotation.y = F.RY; scene.add(wm); LANDM.push(wm); }
@@ -10376,6 +10416,45 @@ try {
 const floodMat = (col) => { const m = new T.MeshStandardMaterial({ vertexColors: true, roughness: .78, metalness: 0, emissive: new T.Color(col), emissiveIntensity: 0 });
   m.onBeforeCompile = sh => { sh.fragmentShader = sh.fragmentShader.replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\n  totalEmissiveRadiance *= vColor.rgb * vColor.rgb * 1.6;'); };
   m.customProgramCacheKey = () => 'flood'; return m; };
+/* --- v5.0: the Clifton monuments at night and in green: flood-lit blades, soft light beams and pools of light from ground
+       lamps, a mowed grass island with a low hedge ring, flower beds and a few palms (our own simple shapes) --- */
+{
+  const beamMat = new T.MeshBasicMaterial({ color: '#ffe6bc', transparent: true, opacity: 0, blending: T.AdditiveBlending, depthWrite: false, side: T.DoubleSide, fog: false });
+  NIGHTLIT.push({ m: beamMat, b: 0, k: .02, p: 'opacity' });
+  const beamGeo = new T.CylinderGeometry(.2, 1.9, 1, 14, 1, true); beamGeo.translate(0, .5, 0);
+  const poolTex = (() => { const c = mkCanvas(64, 64), x = c.getContext('2d'), g = x.createRadialGradient(32, 32, 0, 32, 32, 32); g.addColorStop(0, 'rgba(255,225,170,1)'); g.addColorStop(1, 'rgba(255,225,170,0)'); x.fillStyle = g; x.fillRect(0, 0, 64, 64); return tex(c); })();
+  const poolM = new T.MeshBasicMaterial({ map: poolTex, transparent: true, opacity: 0, blending: T.AdditiveBlending, depthWrite: false, fog: false });
+  NIGHTLIT.push({ m: poolM, b: 0, k: .32, p: 'opacity' });
+  const fixM = floodMat('#fff0d0'); NIGHTLIT.push({ m: fixM, b: 0, k: 2.4 });
+  const FLOW = ['#d8344a', '#f2b830', '#f4f0e8', '#e8702a', '#b04ab8'].map(L3);
+  for (const key of ['tt', 'dt']) {
+    const M = MONU[key]; if (!M) continue;
+    const fm = floodMat(key === 'tt' ? '#fff2dc' : '#fff5e6'); fm.roughness = key === 'tt' ? .62 : .3; fm.envMapIntensity = 1.1; M.m.material = fm; NIGHTLIT.push({ m: fm, b: 0, k: .085 });
+    const { cx, cz, R } = M, g = new GB(), lf = new GB(), y0 = key === 'tt' ? .205 : .125, inner = key === 'tt' ? 0 : 17;
+    g.add(CYL24, M4(cx, y0 + .01, cz, R - .35, .02, R - .35), L3('#5a8a38'), PW);                       // mowed grass
+    const nh = Math.max(16, Math.round(R * 2.2)), rh = R - 1.1;                                          // low hedge ring
+    for (let k = 0; k < nh; k++) { if (k % 9 === 4) continue; const a = (k + .5) / nh * Math.PI * 2; g.add(BOX, M4(cx + Math.sin(a) * rh, y0 + .3, cz + Math.cos(a) * rh, 2 * Math.PI * rh / nh * .92, .6, .75, a), L3(k % 2 ? '#3d6a2a' : '#42702c'), PW); }
+    const nb = key === 'tt' ? 6 : 10, rb = key === 'tt' ? R - 2.6 : Math.max(inner + 3, R - 4.5);          // flower beds
+    for (let k = 0; k < nb; k++) { const a = (k + .25) / nb * Math.PI * 2, x = cx + Math.sin(a) * rb, z = cz + Math.cos(a) * rb;
+      g.add(CYL16, M4(x, y0 + .12, z, 1.5, .24, 1.5), L3('#6a5038'), PW);
+      for (let f = 0; f < 9; f++) { const b = f / 9 * 6.283 + k, r = f ? .55 + (f % 3) * .28 : 0; g.add(BOX, M4(x + Math.cos(b) * r, y0 + .3, z + Math.sin(b) * r, .32, .14, .32, b), FLOW[(k + f) % 5], PW); } }
+    const lamps = key === 'tt' ? [-1, 0, 1].flatMap(i => [[i, 1], [i, -1]]) : [[-1.2, 1], [1.2, 1], [-1.2, -1], [1.2, -1]];
+    const ux = Math.cos(M.ang), uz = -Math.sin(M.ang), vx = -uz, vz = ux;
+    for (const [i, sd] of lamps) {   // ground flood lamps aimed up at the monument, each with a faint beam and a pool of light
+      const a0 = key === 'tt' ? i * 4.4 : i * 3.2, b0 = key === 'tt' ? sd * 3.4 : sd * 5.4, x = cx + ux * a0 + vx * b0, z = cz + uz * a0 + vz * b0, yb = key === 'tt' ? 1.1 : 2.25;
+      lf.add(BOX, M4(x, yb + .12, z, .45, .24, .45), L3('#f6f2e6'), PW);
+      const bm = new T.Mesh(beamGeo, beamMat); bm.position.set(x, yb + .2, z); bm.scale.set(1, key === 'tt' ? 15 : 13, 1); bm.rotation.set(-sd * .12, M.ang, 0); bm.renderOrder = 3; scene.add(bm); LANDM.push(bm);
+      const pm = new T.Mesh(new T.PlaneGeometry(1, 1), poolM); pm.rotation.x = -Math.PI / 2; pm.position.set(x, yb + .03, z); pm.scale.setScalar(5.5); pm.renderOrder = 2; scene.add(pm); LANDM.push(pm);
+    }
+    staticMesh(g, matP, false); staticMesh(lf, fixM, false);
+    if (key === 'dt' && R > 24) {   // a few palms on the big island
+      const PAL = []; for (let k = 0; k < 7; k++) { const a = (k + .6) / 7 * Math.PI * 2, r = (inner + 4 + R - 3) / 2 + (k % 2 ? 2 : -2); PAL.push([cx + Math.sin(a) * r, cz + Math.cos(a) * r]); }
+      const pm = new T.InstancedMesh(palmGeo, vegMat, PAL.length), o = new T.Object3D();
+      PAL.forEach((q, k) => { o.position.set(q[0], y0, q[1]); o.rotation.set(0, k * 2.1, 0); o.scale.setScalar(.9 + (k % 3) * .12); o.updateMatrix(); pm.setMatrixAt(k, o.matrix); });
+      pm.castShadow = true; scene.add(pm); LANDM.push(pm);
+    }
+  }
+}
 const BAHAD = (() => { try {
   const g0 = GEO(67.0706, 24.8822); let best = null;
   for (const r of GD.roads) { const p = r.p, n = p.length / 2; if (n < 6) continue; if (Math.hypot(p[0] - p[n * 2 - 2], p[1] - p[n * 2 - 1]) > 3) continue;
@@ -11491,7 +11570,7 @@ const POLU = POLV.map(t => { const v = newVeh(t); v.hidden = true; v.police = tr
 const APTVEH = APTV.map(t => { const v = newVeh(t); v.hidden = true; v.aptCar = true; v.driver = true; v.x = 3600; v.z = 3600; return v; });
 
 /* =================== people =================== */
-const NP = 206;   // 4.3: +30 airport passengers
+const NP = QLVL === 'LOW' ? 206 : QLVL === 'ULTRA' ? 286 : 246;   // 4.3: +30 airport passengers; v5.0: +40 street walkers on MED/HIGH
 const PM = { hand: new T.InstancedMesh(HAND, pedMat, NP * 2), leg: new T.InstancedMesh(LEG, pedMat, NP * 2), arm: new T.InstancedMesh(ARM, pedMat, NP * 2), torso: new T.InstancedMesh(TORSO, pedMat, NP), skirt: new T.InstancedMesh(SKIRT, pedMat, NP), head: new T.InstancedMesh(headGeo, pedMat, NP), eyes: new T.InstancedMesh(EYES, eyeMat, NP), hair: new T.InstancedMesh(hairGeo, pedMat, NP), cover: new T.InstancedMesh(COVER, pedMat, NP), beard: new T.InstancedMesh(BEARD_G, pedMat, NP), hat: new T.InstancedMesh(TOPI_G, pedMat, NP), vest: new T.InstancedMesh(VEST_G, pedMat, NP) };
 const PN = {};   // visible people are packed into the first instances every frame; the rest are not drawn at all
 for (const k in PM) { const m = PM[k]; m.frustumCulled = false; m.castShadow = k !== 'eyes'; m.receiveShadow = true; if (k !== 'eyes') m.setColorAt(0, _c0.set(1, 1, 1)); m.count = 0; m.visible = false; PN[k] = 0; if (!KPD) scene.add(m); }
@@ -11529,6 +11608,7 @@ function spawnPedStreet(p, near) {
     const from = Math.random() < .5 ? e.a : e.b, d = rnd(0, e.len), side = Math.random() < .5 ? 1 : -1;
     const A = NODES[from], s = from === e.a ? 1 : -1, x = A.x + e.ux * s * d, z = A.z + e.uz * s * d;
     const dd = Math.hypot(x - near.x, z - near.z); if ((!near.far && dd < 60) || dd > 210) continue;
+    if (k < 30 && !(zoneOf(x, z) === 'old' || zoneOf(x, z) === 'pechs' || e.r.k <= 4) && Math.random() < .55) continue;   // v5.0: more people on market streets and main roads
     pedPlaceEdge(p, e.id, from, d, side); p.hp = 2; p.hidden = false; return;
   }
 }
@@ -11545,7 +11625,7 @@ function spawnPedWander(p, region, near) {
   if (region.beach) { const s0 = near ? clamp((near.x - SVF.x) * SVF.ux + (near.z - SVF.z) * SVF.uz, BEACH.s0, BEACH.s1) : rnd(-300, 300); q = beachPt(clamp(s0 + rnd(-150, 150), BEACH.s0 + 5, BEACH.s1 - 5), rnd(.12, .9)); }
   p.x = q[0]; p.z = q[1]; p.tgt = wanderTarget(p); p.t = 0; p.hp = 2;
 }
-for (let i = 0; i < 100; i++) spawnPedStreet(newPed(), null);
+for (let i = 0; i < 100 + (NP - 206); i++) spawnPedStreet(newPed(), null);
 for (const r of WANDER) for (let i = 0; i < r.n; i++) spawnPedWander(newPed(), r, null);
 const APTPEDS = []; for (let i = 0; i < 30; i++) { const p = newPed(); spawnPedStreet(p, null); p.spare = true; p.aptHold = true; APTPEDS.push(p); }   // airport passengers (APTL)
 while (PEDS.length < NP) { const p = newPed(); spawnPedStreet(p, null); p.spare = true; }
@@ -12569,13 +12649,14 @@ function syncToggles() {
   $('tRain').textContent = RAIN.on ? 'BARISH' : 'SOOKHA'; $('tRain').classList.toggle('off', !RAIN.on);
 }
 $('mMusic').addEventListener('click', () => setMusic(!musicOn)); $('mSound').addEventListener('click', () => setSound(!soundOn));
-const nextQ = () => setQuality(QORDER[(QORDER.indexOf(QLVL) + 1) % 3]);
+const nextQ = () => { AUTOQ.on = false; setQuality(QORDER[(QORDER.indexOf(QLVL) + 1) % QORDER.length]); };   // a choice by hand ends the auto step-down
 $('mQ').addEventListener('click', nextQ); btn('tQ', nextQ); btn('tRain', () => setRain(!RAIN.on));
 btn('tMusic', () => setMusic(!musicOn)); btn('tSound', () => setSound(!soundOn)); btn('tDay', () => setDay(dayT > .62 ? .22 : .86));
 
 /* =================== day and evening =================== */
-let dayT = .58, dayClock = 0, envT = -1;
-const DAYC = { hor: [new T.Color('#a8c8e8'), new T.Color('#f39a5c'), new T.Color('#2a2d48')], zen: [new T.Color('#4f86c6'), new T.Color('#34458e'), new T.Color('#0a0f22')], sun: [new T.Color('#fff1d6'), new T.Color('#ff9a4a'), new T.Color('#8a6aa8')], sky: [new T.Color('#c6d2dc'), new T.Color('#a08aa8'), new T.Color('#2a3050')], gnd: [new T.Color('#8a7860'), new T.Color('#6a4a3a'), new T.Color('#1a1820')] };
+let dayT = .64, dayClock = 0, envT = -1;   // v5.0: the game starts in the warm late afternoon (was .58)
+// v5.0: Karachi palette: a dusty, slightly milky day sky, a gold (not pink) golden hour with a soft blue-grey zenith, a deep blue night
+const DAYC = { hor: [new T.Color('#b2c6d6'), new T.Color('#eab47c'), new T.Color('#24304a')], zen: [new T.Color('#5288c2'), new T.Color('#4d6c9c'), new T.Color('#081126')], sun: [new T.Color('#fff0d4'), new T.Color('#ffae58'), new T.Color('#7a74a8')], sky: [new T.Color('#c8d4dc'), new T.Color('#c0a888'), new T.Color('#263252')], gnd: [new T.Color('#8f7c62'), new T.Color('#7a5a40'), new T.Color('#1a1820')] };
 for (const k of ['hor', 'zen', 'sun']) DAYC[k].forEach(c => c.convertSRGBToLinear());
 const c3 = (arr, a, b, out) => out.copy(arr[0]).lerp(arr[1], a).lerp(arr[2], b);
 const CYCLE = 900, _hc = new T.Color(), _gc = new T.Color();
@@ -12587,7 +12668,7 @@ function applyDay(t) {
   SUN.set(Math.sin(az) * Math.cos(el), Math.sin(el), Math.cos(az) * Math.cos(el) * .9 + .25).normalize();
   sunL.position.copy(SUN).multiplyScalar(100); sunL.color.copy(SUNC); sunL.intensity = lerp(1.65, .55, ev) * (1 - nt * .7);
   hemi.color.copy(c3(DAYC.sky, ev, nt, _hc)); hemi.groundColor.copy(c3(DAYC.gnd, ev, nt, _gc)); hemi.intensity = lerp(.62, .5, ev) * (1 - nt * .25) + nt * .22;
-  scene.fog.color.copy(HOR); scene.fog.near = lerp(QHIGH ? 160 : 110, 80, ev); scene.fog.far = lerp(QHIGH ? 880 : 640, QHIGH ? 640 : 480, ev);
+  scene.fog.color.copy(HOR); scene.fog.near = lerp(QHIGH ? 160 : 110, 80, ev); scene.fog.far = lerp(QLVL === 'ULTRA' ? 1150 : QHIGH ? 880 : 640, QLVL === 'ULTRA' ? 820 : QHIGH ? 640 : 480, ev);   // ULTRA sees further
   waterMat.uniforms.fogN.value = scene.fog.near; waterMat.uniforms.fogF.value = scene.fog.far; waterMat.uniforms.night.value = nt;
   waterMat.uniforms.deep.value.set('#173f4a').lerp(_hc.set('#06121c'), nt); waterMat.uniforms.shal.value.set('#4a807a').lerp(_hc.set('#162a34'), nt);
   const glw = (1 - nt * .6) * (.3 + .7 * ev); skyMat.uniforms.glow.value = glw; waterMat.uniforms.glow.value = glw; FOGU.fogSunCol.value.copy(SUNC).multiplyScalar(glw);
@@ -13167,12 +13248,12 @@ function renderFrame() {
 }
 
 /* --- quality toggle --- */
-const QORDER = ['LOW', 'MEDIUM', 'HIGH'];
+const QORDER = ['LOW', 'MEDIUM', 'HIGH', 'ULTRA'];
 function setQuality(level) {
   if (level === true) level = 'HIGH'; else if (level === false) level = 'LOW';
   level = QORDER.includes(level) ? level : 'MEDIUM'; FVU.value = level === 'LOW' ? 0 : 1;
   const was = QLVL, high = level !== 'LOW', det = high !== QHIGH;
-  QLVL = level; QHIGH = high; QDET = high; saveOpts(); LOADR = high ? 950 : 700; if (det) rebuildTiles();
+  QLVL = level; QHIGH = high; QDET = high; saveOpts(); LOADR = level === 'ULTRA' ? 1200 : high ? 950 : 700; OBNEAR.R = level === 'LOW' ? 220 : level === 'ULTRA' ? 720 : level === 'HIGH' ? 540 : 400; if (det) rebuildTiles();
   R.setPixelRatio(pixRatio()); resize();
   cloudGeo.setDrawRange(0, (high ? NCL : NCL_LOW) * 6);
   blobMat.opacity = high ? .55 : 1;
@@ -16016,7 +16097,7 @@ RZFX.flags.grade = false;    // our grade runs once in the post pass
 RZFX.ownFog = true;          // patched materials keep our sun-tinted haze
 RZFX.external = true;        // our day cycle drives sun, sky and fog (the pack's time-of-day table is not used)
 RZFX.envScale = 1; RZFX.uniforms.rzEnv.value = 1;
-RZ.init(R, scene, { base: 'kdata/rz/', quality: QLVL, texHi: QLVL === 'HIGH' });
+RZ.init(R, scene, { base: 'kdata/rz/', quality: QLVL, texHi: QUP() });
 RZFX.setup({ sun: sunL, hemi, camera: cam });
 R.shadowMap.enabled = QHIGH; sunL.castShadow = QHIGH;
 const RZU = RZFX.uniforms;
@@ -16047,7 +16128,7 @@ function rzPack(ims, size, normals) {
 }
 async function rzTextures(level) {
   if (RZT.busy) return; RZT.busy = true;
-  const hi = level === 'HIGH', dir = hi ? 'tex/hi/' : 'tex/low/', sz = hi ? 1024 : 512;
+  const hi = level === 'HIGH' || level === 'ULTRA', dir = hi ? 'tex/hi/' : 'tex/low/', sz = hi ? 1024 : 512;
   const sets = ['asphalt', 'asphalt_worn', 'footpath', 'plaster', 'plaster_stained', 'brick', 'sandstone', 'shutter', 'concrete', 'roof_rusty'];
   for (const s of sets) await rzScript('t_' + (hi ? 'hi' : 'low') + '_' + s);
   const I = {};
@@ -16061,7 +16142,7 @@ async function rzTextures(level) {
   U.rzD2.value = own(rzPack([I.plaster_diff, I.concrete_diff, I.roof_rusty_diff, null], sz));
   U.rzN1.value = own(rzPack([I.plaster_stained_nor, I.brick_nor], sz, true)); U.rzN2.value = own(rzPack([I.sandstone_nor, I.shutter_nor], sz, true)); U.rzN3.value = own(rzPack([I.concrete_nor, I.roof_rusty_nor], sz, true));
   U.rzOn.value = 1; RZT.level = level; RZT.busy = false;
-  if ((QLVL === 'HIGH') !== hi) return rzTextures(QLVL);   // quality changed while loading
+  if (QUP() !== hi) return rzTextures(QLVL);   // quality changed while loading
 }
 async function rzEnvLoad() {
   const pm = new T.PMREMGenerator(R); pm.compileEquirectangularShader();
@@ -16481,7 +16562,7 @@ async function rzVehicles() {
   rzLod(); PARK.key = ''; PARK.t = 0; RZV.on = true;
   for (const k in VMESH) { VMESH[k].m.count = VMESH[k].m2.count = 0; }
 }
-function rzLod() { RZV.lod0 = QLVL === 'LOW' ? 16 : QLVL === 'HIGH' ? 55 : 38; RZV.far2 = QLVL === 'LOW' ? 60 : QLVL === 'HIGH' ? 130 : 95; for (const k in RZV.M) { const M = RZV.M[k]; if (M.paint) M.paint.material = M.mc ? (QLVL === 'LOW' ? M.matL : M.matH) : QLVL === 'LOW' ? RZPAINT.L : RZPAINT.H; } if (MCV.W) for (const k in MCV.W.im) MCV.W.im[k].castShadow = QHIGH; }
+function rzLod() { RZV.lod0 = QLVL === 'LOW' ? 16 : QLVL === 'ULTRA' ? 80 : QLVL === 'HIGH' ? 55 : 38; RZV.far2 = QLVL === 'LOW' ? 60 : QLVL === 'ULTRA' ? 180 : QLVL === 'HIGH' ? 130 : 95; for (const k in RZV.M) { const M = RZV.M[k]; if (M.paint) M.paint.material = M.mc ? (QLVL === 'LOW' ? M.matL : M.matH) : QLVL === 'LOW' ? RZPAINT.L : RZPAINT.H; } if (MCV.W) for (const k in MCV.W.im) MCV.W.im[k].castShadow = QHIGH; }
 
 /* ---------- trees sway, grass in the parks, smoke at the grills, dust behind fast vehicles ---------- */
 vegMat.onBeforeCompile = sh => {   // tree crowns (green vertices) sway with the shared wind; trunks stay put
@@ -16498,24 +16579,24 @@ function rzVegClear() { for (const o of RZG.objs) { scene.remove(o); o.traverse(
 function rzVegStep(dt, px, pz) {
   RZG.t -= dt; if (RZG.t > 0) return; RZG.t = 1.2;
   if (QLVL === 'LOW' || PL.mode === 'air') { if (RZG.objs.length) rzVegClear(); return; }
-  const R0 = QLVL === 'HIGH' ? 60 : 40, key = Math.round(px / 30) + ':' + Math.round(pz / 30) + QLVL; if (key === RZG.key) return;
+  const R0 = QLVL === 'ULTRA' ? 78 : QLVL === 'HIGH' ? 60 : 40, key = Math.round(px / 30) + ':' + Math.round(pz / 30) + QLVL; if (key === RZG.key) return;
   const near = PARKS.filter(p => p.rings.some(r => { for (let i = 0; i < r.length; i += 2) if (Math.abs(r[i] - px) < R0 + 400 && Math.abs(r[i + 1] - pz) < R0 + 400) return true; return false; }));
   const inPark = (x, z) => { for (const p of near) { let k = 0; for (const r of p.rings) if (inRingF(x, z, r)) k++; if (k % 2) return true; } return false; };
   const okAt = (x, z) => { if (!inPark(x, z) || solidAt(x, z, .3)) return false; const e = nearestEdge(x, z); return !e || e.d > e.e.hw + 1.6; };
   const t = tileAt(px, pz); if (!t || t.st < 3) return;   // wait for the ground
   rzVegClear(); RZG.key = key;
   if (!near.length) return;
-  const g = RZFX.grass({ x0: px - R0, x1: px + R0, z0: pz - R0, z1: pz + R0, density: 2.0, height: .42, max: QLVL === 'HIGH' ? 14000 : 6000, seed: Math.round(px + pz) & 255,
+  const g = RZFX.grass({ x0: px - R0, x1: px + R0, z0: pz - R0, z1: pz + R0, density: 2.0, height: .42, max: QLVL === 'ULTRA' ? 22000 : QLVL === 'HIGH' ? 14000 : 6000, seed: Math.round(px + pz) & 255,
     sampler: r => { const x = px + (r() * 2 - 1) * R0, z = pz + (r() * 2 - 1) * R0; return (x - px) ** 2 + (z - pz) ** 2 < R0 * R0 && okAt(x, z) ? [x, z] : null; } });
   if (g.count) { const m = new T.Matrix4(), p = new T.Vector3(), q = new T.Quaternion(), s = new T.Vector3(); for (let i = 0; i < g.count; i++) { g.getMatrixAt(i, m); m.decompose(p, q, s); p.y = groundAt(p.x, p.z, 1) - .02; m.compose(p, q, s); g.setMatrixAt(i, m); } g.instanceMatrix.needsUpdate = true; hazeAll(g); scene.add(g); RZG.objs.push(g); }
   else g.geometry.dispose();
-  const bushes = []; for (let i = 0; i < (QLVL === 'HIGH' ? 260 : 130) && bushes.length < 60; i++) { const a = hsh(i * 7 + 1, Math.round(px)) * 6.283, d = Math.sqrt(hsh(i * 3 + 2, Math.round(pz))) * R0, x = px + Math.cos(a) * d, z = pz + Math.sin(a) * d; if (okAt(x, z)) bushes.push([x, z, .7 + hsh(i, 9) * .6]); }
+  const bushes = []; for (let i = 0; i < (QLVL === 'ULTRA' ? 380 : QLVL === 'HIGH' ? 260 : 130) && bushes.length < (QLVL === 'ULTRA' ? 90 : 60); i++) { const a = hsh(i * 7 + 1, Math.round(px)) * 6.283, d = Math.sqrt(hsh(i * 3 + 2, Math.round(pz))) * R0, x = px + Math.cos(a) * d, z = pz + Math.sin(a) * d; if (okAt(x, z)) bushes.push([x, z, .7 + hsh(i, 9) * .6]); }
   if (bushes.length) { const b = RZFX.bushes(bushes); const m = new T.Matrix4(), p = new T.Vector3(), q = new T.Quaternion(), s = new T.Vector3(); for (let i = 0; i < bushes.length; i++) { b.getMatrixAt(i, m); m.decompose(p, q, s); p.y = groundAt(p.x, p.z, 1) - .05; m.compose(p, q, s); b.setMatrixAt(i, m); } hazeAll(b); scene.add(b); RZG.objs.push(b); }
 }
 const RZSMOKE = new Set(['bbq', 'karahi', 'bunkabab', 'roll', 'paratha']);
 function rzSmokeStep(dt, px, pz) {
   RZG.smokeT -= dt; if (RZG.smokeT > 0) return; RZG.smokeT = 1;
-  const max = QLVL === 'LOW' ? 2 : QLVL === 'HIGH' ? 8 : 5, want = [];
+  const max = QLVL === 'LOW' ? 2 : QLVL === 'ULTRA' ? 12 : QLVL === 'HIGH' ? 8 : 5, want = [];
   if (PL.mode !== 'air') for (const f of FOOD) { if (!f.steam || !RZSMOKE.has(f.type)) continue; const d = Math.hypot(f.x - px, f.z - pz); if (d < 60) want.push([d, f]); }
   want.sort((a, b) => a[0] - b[0]); const keep = new Set(want.slice(0, max).map(w => w[1]));
   for (const [f, stop] of RZG.smoke) if (!keep.has(f)) { stop(); RZG.smoke.delete(f); }
@@ -16564,7 +16645,7 @@ function rzDay(t, ev, nt, nf) {
 function rzQuality(level, was) {
   RZ.state.quality = level; RZ.state.low = level === 'LOW'; RZFX.setQuality(level);
   rzLod(); rzVegClear();
-  if ((level === 'HIGH') !== (RZT.level === 'HIGH') && RZT.level && !RZT.busy) rzTextures(level);
+  const up = l => l === 'HIGH' || l === 'ULTRA'; if (up(level) !== up(RZT.level) && RZT.level && !RZT.busy) rzTextures(level);
 }
 function rzStep(dt) {
   const px = PL.x, pz = PL.z;
@@ -16749,7 +16830,12 @@ function start(data) {
     fpsAcc += dt; fpsN++; if (fpsAcc > 1) { fps = fpsN / fpsAcc; fpsAcc = 0; fpsN = 0;
       if (DYN.on && state === 'play' && ++DYN.t >= 2) { DYN.t = 0; const k0 = DYN.k;   // dynamic resolution, checked every 2 s
         if (fps < 28 && DYN.k > .62) DYN.k = Math.max(.62, DYN.k - .1); else if (fps > 48 && DYN.k < 1) DYN.k = Math.min(1, DYN.k + .05);
-        if (DYN.k !== k0) { R.setPixelRatio(pixRatio()); resize(); } } }
+        if (DYN.k !== k0) { R.setPixelRatio(pixRatio()); resize(); } }
+      if (AUTOQ.on && state === 'play' && !CUT.on && ++AUTOQ.t > 8) {   // v5.0 auto graphics (first run only)
+        AUTOQ.acc.push(fps); if (AUTOQ.acc.length > 8) AUTOQ.acc.shift();
+        const a = AUTOQ.acc.reduce((x, y) => x + y, 0) / AUTOQ.acc.length;
+        if (AUTOQ.acc.length >= 8) { if ((QLVL === 'ULTRA' && a < 27) || (a < 20 && DYN.k <= .63 && QLVL !== 'LOW')) { setQuality(QLVL === 'ULTRA' ? 'HIGH' : QLVL === 'HIGH' ? 'MEDIUM' : 'LOW'); flash('Graphics: ' + QLVL, 'Aap ke phone ke hisaab se (menu se badal sakte hain)', 3000); AUTOQ.acc.length = 0; AUTOQ.t = 0; if (++AUTOQ.n >= 3) AUTOQ.on = false; }
+          else if (a >= 26) AUTOQ.on = false; } } }
     const t0 = performance.now(); step(dt); const t1 = performance.now(); if (window.__camOv) { const o = window.__camOv; cam.position.set(o.p[0], o.p[1], o.p[2]); cam.lookAt(o.l[0], o.l[1], o.l[2]); if (o.fov && cam.fov !== o.fov) { cam.fov = o.fov; cam.updateProjectionMatrix(); } } renderFrame(); const t2 = performance.now();
     msStep = msStep * .95 + (t1 - t0) * .05; msRender = msRender * .95 + (t2 - t1) * .05;
   };

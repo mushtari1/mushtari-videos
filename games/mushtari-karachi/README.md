@@ -1,4 +1,4 @@
-# Mushtari Karachi (Mushtari Games), version 5
+# Mushtari Karachi (Mushtari Games), version 5.0 (Android versionCode 10)
 
 An original 3D open-world city game set on Karachi's real map. The streets, buildings, coast, parks, railway, flyovers
 and place names come from OpenStreetMap. The map is streamed in 1 km tiles around the player.
@@ -60,6 +60,29 @@ near a masjid.
   (Boat Basin) and Charming Snack (Khaliquzzaman Road).
 - No Google Earth or Google Maps data is used. No brand logos, real car model names or real people.
 
+## Version 5.0 (graphics update, free)
+- Sky and light: a new Karachi palette for the day cycle: a dusty, slightly milky day sky, a gold golden hour (no more pink
+  and purple), a deep blue night. A new game starts in the warm late afternoon. Sun shadows, HDRI light, ACES tone mapping, bloom and the warm grade stay as in 4.3.
+- Shops: every shop front in the facade atlas was redrawn: a shutter drum on top, half-raised shutters, shelves with rows of
+  goods per kind of shop (general store, cloth house with hanging fabric, electronics, shoes, sweets, toys), a counter and one
+  tube light; closed shops show ribbed painted shutters with a padlock. Shop names stay our own generic ones.
+- Night: lit rooms now come in many lamp tones and never burn white; open shops glow with a dim warm light. Office glass
+  is softer too.
+- Do Talwar and Teen Talwar (our own models at their OpenStreetMap positions): flood-lit at night by ground lamps with faint
+  light beams and pools of light; the islands are mowed grass with a low hedge ring, flower beds and, at Do Talwar, palms.
+- People: 40 more people on the streets on MED and HIGH (LOW keeps the 4.3 numbers), and new walkers prefer market streets
+  (Saddar, the old city, Tariq Road and PECHS) and main roads.
+- ULTRA graphics (new, for flagship phones such as an S23 Ultra and strong PCs): up to 2x pixel ratio, 1.5x shadow area,
+  a longer draw distance (tiles to 1200 m, far fog pushed out), denser grass and bushes, more street props, more people
+  and a longer detailed-vehicle range. It is picked on a first run only when the phone has 8 GB+ memory, 8+ cores and a
+  high-end GPU (Adreno 730 and up, Mali-G7xx / Immortalis, Xclipse, Apple, desktop GPUs); the graphics button now cycles
+  LOW > MED > HIGH > ULTRA.
+- Auto graphics: on a first run the game starts on ULTRA (flagships) or HIGH; ULTRA steps down to HIGH under ~27 fps, and
+  HIGH steps down to MED (then LOW) if the phone stays under ~20 fps even at the lowest dynamic resolution, with a message.
+  A choice in the menu is always kept.
+- The menu shows "v5.0". All 4.3 gameplay (missions, swimming, boats, police boat, airport, shops, BEHOSH knockouts, masjid
+  respect zones, OSM road names and credits) is unchanged.
+
 ## Version 4.3
 - Cars: the Mushtari Racer car module (`cars.js`, Blender bodies in `carbodies.js`, extra models in `vehicles.js`) for
   traffic, parked cars and police, with our own invented names and plates.
@@ -110,6 +133,7 @@ near a masjid.
 
 ## Files
 - `index.html` = the game: three.js r128 plus everything drawn in code.
+- `CREDITS.md` = all third-party data, code and assets with their licences.
 - `kdata/g.js` = road network and coast.
 - `cars.js`, `carbodies.js`, `vehicles.js` = Mushtari Racer car module, car bodies and extra vehicle models (v4.3).
 - `models/baaz.js` = the Baaz airliner shell (amvlab, CC BY 4.0, modified); `vendor/` = glTF loader and licence texts.
