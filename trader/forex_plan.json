@@ -462,6 +462,102 @@
    "angle": "Drawdown rules, review journal, size down; not a trading signal.",
    "why": "Emotional + practical; closes the series and points back to FX001.",
    "status": "todo"
+  },
+  {
+   "id": "FX021",
+   "title": "EURUSD ka koi maalik nahi: price kaun chalata hai?",
+   "hook": "Is currency ka koi maalik nahi. Phir rate har second kaun badalta hai?",
+   "angle": "Buyers vs sellers (supply/demand), bid aur ask, news aur interest rate se rate kaise hilta hai; ek simple order-book misaal (apni banai hui). No prediction.",
+   "why": "Naive-question hook worked as a concept opener in the research; nobody in our plan explains WHY price moves. Facts (BIS FX survey, central bank explainer) checked at script time. Topic from research/dollarswithprasad (structure only).",
+   "status": "todo"
+  },
+  {
+   "id": "FX022",
+   "title": "Trading ya investing? 3 sawal ka farq",
+   "hook": "Aap trader ho ya investor? 3 sawal ka jawab do, pata chal jayega.",
+   "angle": "Time (minutes/days vs saal), maqsad (price move vs business growth), risk/fees; leverage sirf trading mein aam. Beginner basics, Part 'Zero se'.",
+   "why": "Beginner 'from zero' series was the creator's 2nd best post; we have no basics episode before the money maths. Topic from research/dollarswithprasad (structure only).",
+   "status": "todo"
+  },
+  {
+   "id": "FX023",
+   "title": "4 bazaar ek nazar mein: forex, shares, commodity, crypto",
+   "hook": "Ek hi chart app, 4 alag bazaar. Har ek mein khatra alag hai.",
+   "angle": "What is traded in each, trading hours (PKT), typical leverage/volatility, who regulates in Pakistan (SBP/SECP) at a high level; no app or broker named.",
+   "why": "Fills the 'what is the market' beginner gap with Pakistani context; facts from SBP/SECP/PSX pages checked at script time. Topic from research/dollarswithprasad (structure only).",
+   "status": "todo"
+  },
+  {
+   "id": "FX024",
+   "title": "PSX aur KSE-100: Pakistan ka share bazaar 60 second mein",
+   "hook": "KSE-100 upar gaya to kya har share upar gaya? Nahi. Dekhiye kyun.",
+   "angle": "What a share is, what PSX is, what an index is (100 companies, weighted), why the index can rise while many shares fall; no stock tips, no 'buy now'.",
+   "why": "The creator explained his home exchanges (BSE/NSE) for India; our audience needs PSX. Index method and timings checked on psx.com.pk at script time. Topic from research/dollarswithprasad (structure only).",
+   "status": "todo"
+  },
+  {
+   "id": "FX025",
+   "title": "Ek candle, 4 qeematein",
+   "hook": "Har candle 4 numbers chhupati hai. Teen log sirf ek dekhte hain.",
+   "angle": "Open, high, low, close; green/red; wick ka matlab; same 4 numbers ko line chart vs candle chart mein dikhana. Pure education.",
+   "why": "Basic chart literacy before our ICT course parts; simple visual, one-number comment answer ('4'). Topic from research/dollarswithprasad (structure only).",
+   "status": "todo"
+  },
+  {
+   "id": "FX026",
+   "title": "Timeframe ka dhoka: 1 minute vs daily chart",
+   "hook": "1 minute chart par girta hua market, daily chart par upar ja raha ho sakta hai.",
+   "angle": "Same price data on 3 timeframes; noise vs trend; smaller timeframe = more trades = more spread cost (links FX017).",
+   "why": "Common beginner confusion seen in research comments ('which timeframe?'); visual and save-able. Topic from research/dollarswithprasad (structure only).",
+   "status": "todo"
+  },
+  {
+   "id": "FX027",
+   "title": "Seekhne ki fees: loss budget pehle tay karo",
+   "hook": "Har seekhne wala kuch na kuch harta hai. Sawal ye hai: kitna, pehle se tay hai?",
+   "angle": "Decide a fixed 'learning budget' you can afford to lose fully (example numbers), demo first (FX012), stop when the budget is used; never borrowed or family money.",
+   "why": "The top research post (10x likes) was an emotional big-loss story; our version is the practical rule that prevents it, with our own numbers, no copied story. Topic from research/dollarswithprasad (structure only).",
+   "status": "todo"
+  },
+  {
+   "id": "FX028",
+   "title": "Har hafte nayi strategy = koi strategy nahi",
+   "hook": "Is hafte nayi strategy, agle hafte phir nayi? Isi liye result zero hai.",
+   "angle": "Why switching methods after 3-5 losses tells you nothing: sample size; test ONE written plan for ~100 demo trades and journal it (links FX011, FX012). No course or mentor recommended.",
+   "why": "Habit-joke format performed well in research; our angle is statistics, not 'find the right mentor'. Topic from research/dollarswithprasad (structure only).",
+   "status": "todo"
+  },
+  {
+   "id": "FX029",
+   "title": "Balance aur equity: screen par 2 number kyun?",
+   "hook": "Balance 1,000 dollar, equity 850. Asal mein aap ke paas kitne hain?",
+   "angle": "Balance = closed trades only; equity = balance plus/minus open trades; free margin; why equity matters for stop-out (links FX016). Example numbers.",
+   "why": "Platform basics nobody explains simply (research had a platform tutorial short); no platform or broker promoted. Topic from research/dollarswithprasad (structure only).",
+   "status": "todo"
+  },
+  {
+   "id": "FX030",
+   "title": "Market, limit, stop order: 3 button ka farq",
+   "hook": "Galat button dabaya, aur trade us price par khuli jo aap ne socha bhi nahi.",
+   "angle": "Market vs limit vs stop orders, slippage on news, pending order examples with numbers; generic terms, no app named.",
+   "why": "Practical platform-basics gap; pairs with FX005 NFP slippage. Topic from research/dollarswithprasad (structure only).",
+   "status": "todo"
+  },
+  {
+   "id": "FX031",
+   "title": "Cashback ka chakkar: 'har lot par wapsi' aur overtrading",
+   "hook": "Har lot par 2 dollar wapas? Hisaab lagao, kharcha phir bhi aap ka hai.",
+   "angle": "Rebate/cashback per lot vs spread+commission per lot (example numbers): net cost still negative; rebates reward MORE trades, not better trades. Warning only; no broker, site or offer named.",
+   "why": "Research showed a broker-cashback funnel; nobody tells beginners the maths. Real cost examples checked at script time. Topic from research/dollarswithprasad (structure only).",
+   "status": "todo"
+  },
+  {
+   "id": "FX032",
+   "title": "Sirf jeetne wale dikhte hain: survivorship bias",
+   "hook": "Aap ko 10 jeetne wale dikhte hain. 1,000 haarne wale kabhi post nahi karte.",
+   "angle": "Survivorship bias explained with a simple coin-flip misaal (our own): out of many random traders some win by chance; ask for full history, not one screenshot or payout. Ties to ESMA 74-89% stat (FX001 source).",
+   "why": "Research account leaned on testimonials/payout stories; we teach how to read such claims without naming anyone. Topic from research/dollarswithprasad (structure only).",
+   "status": "todo"
   }
  ]
 }

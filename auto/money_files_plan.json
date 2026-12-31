@@ -202,6 +202,78 @@
    "topic": "Wirecard: 1.9 arab euro jo kabhi the hi nahi (2020)",
    "status": "todo",
    "kind": "case"
+  },
+  {
+   "id": "MF022",
+   "status": "todo",
+   "kind": "trick",
+   "title": "Jaali trading seminar: hotel ka hall, VIP seat ka ticket, aur organiser gayab",
+   "idea": "Clearly labelled illustrative story (not a real person): a young man pays for a 'live trading seminar' ticket advertised with luxury cars and profit screenshots; at the event the real pitch is a 'VIP signal group' / deposit into an unlicensed platform; later the group vanishes. Every step of the trick, then 'aise bachein' (3 points: check SECP/registration, never deposit on the spot, profit screenshots prove nothing). Yes/no question: 'Kya aap ne kabhi aisa seminar dekha?'",
+   "research": "Write ONLY from our own research with 2+ reliable security/regulator sources (SECP public warnings, FIA cybercrime/PTA advisories, FTC/FCA consumer alerts); amounts as 'taqreeban'. Clearly labelled 'misaal ki kahani'. Never use the reference account's wording, stories, clips or audio. Educational only, not financial advice.",
+   "topic_from": "user 2026-12-31 sent instagram.com/dollarswithprasad as a topic/structure reference only (research/dollarswithprasad/ANALYSIS.md); never their words, stories, clips, audio or pictures"
+  },
+  {
+   "id": "MF023",
+   "status": "todo",
+   "kind": "trick",
+   "title": "Account management ka jaal: 'login de do, hum aap ke liye trade karenge'",
+   "idea": "Illustrative story: a stranger offers to 'manage' a trading account for a profit share and asks for the login/password; account is overtraded or emptied, or the 'manager' asks for 'unlock fees'. Explain why giving a trading login is like giving a bank card PIN; aise bachein: never share logins/OTP, licensed managers need regulator approval, guaranteed share of profit = red flag. Question: 'Kya kisi ne aap se trading account ka password maanga?'",
+   "research": "Write ONLY from our own research with 2+ reliable security/regulator sources (SECP public warnings, FIA cybercrime/PTA advisories, FTC/FCA consumer alerts); amounts as 'taqreeban'. Clearly labelled 'misaal ki kahani'. Never use the reference account's wording, stories, clips or audio. Educational only, not financial advice.",
+   "topic_from": "user 2026-12-31 sent instagram.com/dollarswithprasad as a topic/structure reference only (research/dollarswithprasad/ANALYSIS.md); never their words, stories, clips, audio or pictures"
+  },
+  {
+   "id": "MF024",
+   "status": "todo",
+   "kind": "trick",
+   "title": "Jaali payout certificate: 'funded trader' ki screenshot jo Photoshop thi",
+   "idea": "Illustrative story: an online 'mentor' shows big prop-firm payout certificates to sell a paid group; the certificates and P&L screens are edited. Explain how easy such images are to fake, survivorship bias, and why one payout says nothing about total results. Aise bachein: ask for full verified history, never pay for 'secret strategy', trading is risky (ESMA 74-89% retail CFD loss stat). No firm, influencer or app named. Question: 'Kya aap screenshot dekh kar join kar lete ho?'",
+   "research": "Write ONLY from our own research with 2+ reliable security/regulator sources (SECP public warnings, FIA cybercrime/PTA advisories, FTC/FCA consumer alerts); amounts as 'taqreeban'. Clearly labelled 'misaal ki kahani'. Never use the reference account's wording, stories, clips or audio. Educational only, not financial advice.",
+   "topic_from": "user 2026-12-31 sent instagram.com/dollarswithprasad as a topic/structure reference only (research/dollarswithprasad/ANALYSIS.md); never their words, stories, clips, audio or pictures"
+  },
+  {
+   "id": "MF025",
+   "status": "todo",
+   "kind": "case",
+   "title": "Jesse Livermore: Wall Street ka 'boy plunger', jo kai dafa ameer aur kai dafa diwaliya hua",
+   "idea": "Documented life of the famous early-1900s speculator: big wins (1907, 1929 short) and several bankruptcies; leverage and breaking his own rules; tragic end (1940). Sabaq: one great trade does not make a safe method; risk rules matter more than talent. No face/likeness (period objects, ticker tape, newspapers without readable text).",
+   "research": "Documented case only: facts from 2+ reliable sources (Wikipedia + the court/regulator/news sources it cites: SEC, CFTC, DOJ, Fed, Reuters, BBC); unclear numbers as 'taqreeban' or left out; nothing beyond the public record about living people. Never use the reference account's wording, stories, clips or audio. Educational only, not financial advice.",
+   "topic_from": "user 2026-12-31 sent instagram.com/dollarswithprasad as a topic/structure reference only (research/dollarswithprasad/ANALYSIS.md); never their words, stories, clips, audio or pictures"
+  },
+  {
+   "id": "MF026",
+   "status": "todo",
+   "kind": "case",
+   "title": "LTCM 1998: Nobel inaam wale aur 25 guna leverage",
+   "idea": "Long-Term Capital Management: star traders and Nobel economists, very high leverage, the 1998 Russia default, losses of taqreeban 4.6 arab dollar in months, Fed-organised bank rescue. Sabaq: leverage turns small, 'impossible' moves into a wipe-out (links FX002). No faces.",
+   "research": "Documented case only: facts from 2+ reliable sources (Wikipedia + the court/regulator/news sources it cites: SEC, CFTC, DOJ, Fed, Reuters, BBC); unclear numbers as 'taqreeban' or left out; nothing beyond the public record about living people. Never use the reference account's wording, stories, clips or audio. Educational only, not financial advice.",
+   "topic_from": "user 2026-12-31 sent instagram.com/dollarswithprasad as a topic/structure reference only (research/dollarswithprasad/ANALYSIS.md); never their words, stories, clips, audio or pictures"
+  },
+  {
+   "id": "MF027",
+   "status": "todo",
+   "kind": "case",
+   "title": "Amaranth 2006: natural gas par ek trader ki bet, aur 6 arab dollar gaye",
+   "idea": "Hedge fund Amaranth Advisors lost taqreeban 6 arab dollar in weeks on concentrated natural-gas bets; later CFTC/FERC actions. Sabaq: one market, one idea, too big a size = account risk; position sizing (FX004). Facts and amounts from CFTC/FERC + major news; no faces.",
+   "research": "Documented case only: facts from 2+ reliable sources (Wikipedia + the court/regulator/news sources it cites: SEC, CFTC, DOJ, Fed, Reuters, BBC); unclear numbers as 'taqreeban' or left out; nothing beyond the public record about living people. Never use the reference account's wording, stories, clips or audio. Educational only, not financial advice.",
+   "topic_from": "user 2026-12-31 sent instagram.com/dollarswithprasad as a topic/structure reference only (research/dollarswithprasad/ANALYSIS.md); never their words, stories, clips, audio or pictures"
+  },
+  {
+   "id": "MF028",
+   "status": "todo",
+   "kind": "case",
+   "title": "Archegos 2021: chhupa hua leverage, 2 din mein arbon dollar saaf",
+   "idea": "Archegos Capital: hidden leverage through total-return swaps across several banks; March 2021 margin calls, banks lost over 10 arab dollar; founder convicted of fraud in 2024 (SEC/DOJ record). Sabaq: leverage you cannot see is still leverage; margin call mechanics (FX016). Only facts on the court record; no faces.",
+   "research": "Documented case only: facts from 2+ reliable sources (Wikipedia + the court/regulator/news sources it cites: SEC, CFTC, DOJ, Fed, Reuters, BBC); unclear numbers as 'taqreeban' or left out; nothing beyond the public record about living people. Never use the reference account's wording, stories, clips or audio. Educational only, not financial advice.",
+   "topic_from": "user 2026-12-31 sent instagram.com/dollarswithprasad as a topic/structure reference only (research/dollarswithprasad/ANALYSIS.md); never their words, stories, clips, audio or pictures"
+  },
+  {
+   "id": "MF029",
+   "status": "todo",
+   "kind": "case",
+   "title": "Flash Crash 2010: 36 minute mein market ka dil baith gaya",
+   "idea": "6 May 2010: US stocks fell sharply and recovered within about 36 minutes; SEC-CFTC joint report on a large sell algorithm and liquidity vanishing; later a UK trader pleaded guilty to spoofing linked to the day. Sabaq: stop orders can fill far away in a crash (slippage), liquidity can disappear (FX005/FX030). Facts from the SEC-CFTC report + DOJ; no faces.",
+   "research": "Documented case only: facts from 2+ reliable sources (Wikipedia + the court/regulator/news sources it cites: SEC, CFTC, DOJ, Fed, Reuters, BBC); unclear numbers as 'taqreeban' or left out; nothing beyond the public record about living people. Never use the reference account's wording, stories, clips or audio. Educational only, not financial advice.",
+   "topic_from": "user 2026-12-31 sent instagram.com/dollarswithprasad as a topic/structure reference only (research/dollarswithprasad/ANALYSIS.md); never their words, stories, clips, audio or pictures"
   }
  ],
  "style_note": "User 2026-12-29: 'teenon reels isi style ki banana'. Reference reel DhhmuP3RHb5 (@thedarkmoneyfiles): short illustrative scam story (found crypto wallet with USDT behind two locks), mixed Roman Urdu/English, cites security reports, ends with a yes/no question, #ScamAlert. So alternate: kind 'trick' (today's scam trick as a clearly labelled illustrative story + how to stay safe) and kind 'case' (real documented case)."
