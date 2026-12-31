@@ -436,7 +436,7 @@
     "Seerat Ibn Hisham",
     "Sahih Bukhari 1590 (the pact of boycott)"
    ],
-   "notes": "Rendered 2026-12-30 (Seerat task). Quran 94:6; Bukhari 1589/1590 read EN+UR (saved hadith/bukhari/1590.json). Duration ikhtilaf stated. No people in any picture (sheet checked). Voice NOT sped up (lines shortened twice; no 'voice fitted'). TALAFFUZ OK. Scene 10 uses the saved rolled-parchment picture (the new termite picture had fake writing). Upload gate to run before posting. 2026-12-31 Fajr run: gate GATE: OK 97% (huggingface blocked; same Whisper small run via sherpa-onnx from GitHub: SHERPA_WHISPER_DIR in recheck.py). Frames re-checked: no people. Posted IG reel+comment+story, FB reel+story. YouTube: Windsor daily capacity used up; retry after 08:00 UTC.",
+   "notes": "Rendered 2026-12-30 (Seerat task). Quran 94:6; Bukhari 1589/1590 read EN+UR (saved hadith/bukhari/1590.json). Duration ikhtilaf stated. No people in any picture (sheet checked). Voice NOT sped up (lines shortened twice; no 'voice fitted'). TALAFFUZ OK. Scene 10 uses the saved rolled-parchment picture (the new termite picture had fake writing). Upload gate to run before posting. 2026-12-31 Fajr run: gate GATE: OK 97% (huggingface blocked; same Whisper small run via sherpa-onnx from GitHub: SHERPA_WHISPER_DIR in recheck.py). Frames re-checked: no people. Posted IG reel+comment+story, FB reel+story. YouTube: Windsor daily capacity used up; retry after 08:00 UTC. YouTube Neki uploaded 2026-12-31 08:11 UTC after the capacity reset.",
    "status": "posted",
    "file": "seerat/S018-shib-e-abi-talib.mp4",
    "script": "auto/seerat/S018-shib-e-abi-talib.json",
@@ -450,7 +450,8 @@
    "fb_post_id": "1531020293434977_122111803305578572",
    "fb_story_id": "1665085762033224",
    "story_mp4": "stories/new/2026-12-31-neki-S018-shib-e-abi-talib.mp4",
-   "youtube_url": ""
+   "youtube_url": "https://www.youtube.com/watch?v=GXKsb63_3UE",
+   "yt_video_id": "GXKsb63_3UE"
   },
   {
    "id": "S019",
