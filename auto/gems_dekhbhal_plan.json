@@ -1,0 +1,81 @@
+{
+ "series": "Pathar Ki Dekhbhal (Gems; user 2027-01-01: 'Gemstone ke liye 1 aur series nikalo: ruby ka dhyan kaise rakhte, emerald ka, aqeeq ka')",
+ "rule": "ONE stone per video, everything about caring for that stone (hardness / daily wear, cleaning, what to avoid, storage, knocks). Different from Pathar Ki Nazakat, which goes by topic (perfume, sun, soap). Care facts from GIA only (2+ sources where possible, list them in 'sources'); at least one 'Log kehte hain... magar sach kya hai?' care myth (never a spiritual claim); no luck, health, money or nazar claims; no prices; free pictures, no people (women always with hair covered if ever shown), no logos; Laksh voice only, never sped up; 60-70 s; ends with a comment question + 'DM ya WhatsApp 0325-1556666'. Engine: cd auto && python3 talaffuz_run.py gems_dekhbhal/<id>-<slug>.json && python3 cinema_engine.py gems_dekhbhal/<id>-<slug>.json ../gems/dekhbhal/<id>-<slug>.mp4; then upload_gate GATE: OK.",
+ "approved": false,
+ "status": "sample first; user sees DK01 before any posting/schedule",
+ "accounts": {
+  "instagram": "17841415252777362",
+  "youtube": "222732"
+ },
+ "episodes": [
+  {
+   "id": "DK01",
+   "slug": "yaqoot-ki-dekhbhal",
+   "stone": "Yaqoot (Ruby)",
+   "status": "rendered",
+   "file": "gems/dekhbhal/DK01-yaqoot-ki-dekhbhal.mp4",
+   "script": "auto/gems_dekhbhal/DK01-yaqoot-ki-dekhbhal.json",
+   "duration": 65.7,
+   "rendered_date": "2027-01-01",
+   "gate": "OK 97%",
+   "credits": "voice only (Laksh, ~600 per ledger); pictures free (8 saved reused, 3 new Segmind-Vega)",
+   "hold": true,
+   "hold_note": "SAMPLE: user sees DK01 first; no posting or schedule until he OKs it (then set approved true).",
+   "yt_title": "Yaqoot (Ruby) Ki Dekhbhal: Saaf Kaise Karein, Kya Na Karein | Pathar Ki Dekhbhal #shorts"
+  },
+  {
+   "id": "DK02",
+   "slug": "zamurrad-ki-dekhbhal",
+   "stone": "Zamurrad (Emerald)",
+   "status": "todo"
+  },
+  {
+   "id": "DK03",
+   "slug": "aqeeq-ki-dekhbhal",
+   "stone": "Aqeeq (Agate)",
+   "status": "todo"
+  },
+  {
+   "id": "DK04",
+   "slug": "feroza-ki-dekhbhal",
+   "stone": "Feroza (Turquoise)",
+   "status": "todo"
+  },
+  {
+   "id": "DK05",
+   "slug": "neelam-ki-dekhbhal",
+   "stone": "Neelam (Blue Sapphire)",
+   "status": "todo"
+  },
+  {
+   "id": "DK06",
+   "slug": "pukhraj-ki-dekhbhal",
+   "stone": "Pukhraj (Yellow Sapphire)",
+   "status": "todo"
+  },
+  {
+   "id": "DK07",
+   "slug": "moti-ki-dekhbhal",
+   "stone": "Moti (Pearl)",
+   "status": "todo"
+  },
+  {
+   "id": "DK08",
+   "slug": "marjan-ki-dekhbhal",
+   "stone": "Marjan (Coral)",
+   "status": "todo"
+  },
+  {
+   "id": "DK09",
+   "slug": "heera-ki-dekhbhal",
+   "stone": "Heera (Diamond)",
+   "status": "todo"
+  },
+  {
+   "id": "DK10",
+   "slug": "lahsunia-ki-dekhbhal",
+   "stone": "Lahsunia (Cat's eye chrysoberyl)",
+   "status": "todo"
+  }
+ ]
+}

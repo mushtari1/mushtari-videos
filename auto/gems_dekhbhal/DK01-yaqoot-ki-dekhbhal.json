@@ -1,0 +1,194 @@
+{
+ "handle": "@mushtarigems",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "DK01",
+ "slug": "yaqoot-ki-dekhbhal",
+ "length": [
+  55,
+  75
+ ],
+ "series": "پتھر کی دیکھ بھال",
+ "subtitle": "",
+ "title": "یاقوت کی دیکھ بھال",
+ "part": "دیکھ بھال نمبر ۱",
+ "yt_title": "Yaqoot (Ruby) Ki Dekhbhal: Saaf Kaise Karein, Kya Na Karein | Pathar Ki Dekhbhal #shorts",
+ "note": "SAMPLE for the new series (user sees it first). Care facts only (GIA). No luck, health, money or nazar claims. No prices. No people. Voice reads the Devanagari 'say' (talaffuz engine), never sped up.",
+ "sources": [
+  "GIA Ruby Care and Cleaning (gia.edu/ruby-care-cleaning): corundum (ruby and sapphire) is relatively hard, 9 on the Mohs scale, with excellent toughness and no cleavage, a great choice for rings subject to daily wear",
+  "GIA Ruby Care and Cleaning: warm soapy water is always safe; ultrasonic and steam cleaners are usually safe for untreated, heat-treated and lattice-diffusion-treated rubies",
+  "GIA Ruby Care and Cleaning: large numbers of rubies on the market are filled with high-lead glass; these need greater care, only a damp cloth, no ultrasonic or steam; even mild acids such as lemon juice can damage the glass filling",
+  "GIA Gem Cleaning and Display Chart (rev. 2018) and GIA 'Tips on caring for jewelry': fracture-filled / cavity-filled stones only a damp cloth; if unsure of a treatment, avoid steam and ultrasonic; a GIA lab report identifies treatments such as glass filling",
+  "GIA ruby description / Jewelers of America ruby guide (jewelers.org): ruby can scratch softer gems such as emerald and topaz; store each piece separately in a soft cloth or padded box",
+  "GIA (gia.edu ruby care): glass-filled rubies are much less durable than untreated or heat-treated ruby, so avoid hard knocks",
+  "Mohs scale: diamond 10, corundum (ruby) 9 (GIA 'More than Mohs: gem durability', 4cs.gia.edu)"
+ ],
+ "outro": {
+  "text": "یاقوت یا انگوٹھی کے لیے DM یا WhatsApp کریں۔ follow کریں، ہر پتھر کی دیکھ بھال۔",
+  "say": "याक़ूत या अँगूठी के लिए डी एम या व्हाट्सऐप करें। फ़ॉलो करें, हर पत्थर की देखभाल।",
+  "roman": "Yaqoot ya angoothi ke liye DM ya WhatsApp karein. Follow karein, har pathar ki dekhbhal.",
+  "hl": [
+   "whatsapp",
+   "follow"
+  ],
+  "big1": "پتھر کی دیکھ بھال",
+  "big2": "یاقوت کی دیکھ بھال",
+  "line": "ڈی ایم یا واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 0
+ },
+ "scenes": [
+  {
+   "text": "یاقوت آپ کی انگوٹھی میں ہے؟ اس کی دیکھ بھال کے چند آسان اصول۔",
+   "say": "याक़ूत आप की अँगूठी में है? उस की देखभाल के चंद आसान उसूल।",
+   "roman": "YAQOOT aap ki angoothi mein hai? Us ki DEKHBHAL ke chand aasaan usool.",
+   "hl": [
+    "yaqoot",
+    "dekhbhal"
+   ],
+   "move": "in",
+   "img": "Luxury product photo of an elegant handcrafted men's sterling silver ring with a deep red oval ruby on dark slate, soft studio light. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "soft sparkle",
+   "reuse_img": "gems-luxury-product-photo-of-an-elegant-4fd0a8.jpg"
+  },
+  {
+   "text": "یاقوت سخت پتھر ہے، سختی نو۔ اسی لیے روز پہننے کے لیے اچھا ہے۔",
+   "say": "याक़ूत सख़्त पत्थर है, सख़्ती नौ। इसी लिए रोज़ पहनने के लिए अच्छा है।",
+   "roman": "Yaqoot SAKHT pathar hai, sakhti NAU. Isi liye ROZ pehnne ke liye achha hai.",
+   "hl": [
+    "sakht",
+    "nau",
+    "roz"
+   ],
+   "move": "out",
+   "img": "Extreme macro close-up of a single polished deep blood-red oval ruby glowing with inner red fire, black background. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "low hit",
+   "reuse_img": "gems-extreme-macro-close-up-of-a-single-afef15.jpg"
+  },
+  {
+   "text": "صفائی: ہلکا گرم پانی، تھوڑا نرم صابن، اور نرم برش۔ پھر صاف پانی سے دھو کر سکھا لیں۔",
+   "say": "सफ़ाई: हल्का गरम पानी, थोड़ा नर्म साबुन, और नर्म ब्रश। फिर साफ़ पानी से धो कर सुखा लें।",
+   "roman": "SAFAI: halka garam paani, thoda NARM sabun, aur narm BRUSH. Phir saaf paani se dho kar sukha lein.",
+   "hl": [
+    "safai",
+    "narm",
+    "brush"
+   ],
+   "move": "in",
+   "img": "A small glass bowl of warm soapy water with a soft toothbrush and a sparkling ruby ring on a white cloth, clean bright light. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "water drop",
+   "reuse_img": "neki-a-small-glass-bowl-of-water-9b403a.jpg"
+  },
+  {
+   "text": "لوگ کہتے ہیں، یاقوت اتنا سخت ہے کہ کوئی مشین اسے نقصان نہیں دیتی۔ مگر سچ کیا ہے؟",
+   "say": "लोग कहते हैं, याक़ूत इतना सख़्त है कि कोई मशीन उसे नुक़सान नहीं देती। मगर सच क्या है?",
+   "roman": "Log kehte hain, yaqoot itna sakht hai ke koi MACHINE use nuqsaan nahi deti. Magar SACH kya hai?",
+   "hl": [
+    "machine",
+    "sach"
+   ],
+   "move": "out",
+   "img": "A single red ruby on a dark table under a narrow beam of cool light, the rest of the room in deep shadow, mysterious mood. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "question sting",
+   "reuse_img": "gems-a-single-red-ruby-on-a-97e374.jpg"
+  },
+  {
+   "text": "سچ: بازار میں بہت سے یاقوت شیشے سے بھرے ہوتے ہیں۔ ان کی دراڑوں میں شیشہ ہوتا ہے۔",
+   "say": "सच: बाज़ार में बहुत से याक़ूत शीशे से भरे होते हैं। उन की दराड़ों में शीशा होता है।",
+   "roman": "Sach: bazaar mein bohat se yaqoot SHEESHE se bhare hote hain. Un ki DARAADON mein sheesha hota hai.",
+   "hl": [
+    "sheeshe",
+    "daraadon"
+   ],
+   "move": "in",
+   "img": "A jeweller's loupe magnifying glass held above a red ruby on a white cloth, the inside of the stone visible through the lens. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "low hit",
+   "reuse_img": "gems-a-plain-unmarked-black-jeweller-s-loupe-efe5d6.jpg"
+  },
+  {
+   "text": "ایسے یاقوت کو بھاپ یا ultrasonic مشین سے صاف نہ کریں۔ صرف گیلے کپڑے سے پونچھیں۔",
+   "say": "ऐसे याक़ूत को भाप या अल्ट्रासोनिक मशीन से साफ़ न करें। सिर्फ़ गीले कपड़े से पोंछें।",
+   "roman": "Aise yaqoot ko BHAAP ya ULTRASONIC machine se saaf na karein. Sirf geele KAPDE se ponchhein.",
+   "hl": [
+    "bhaap",
+    "ultrasonic",
+    "kapde"
+   ],
+   "move": "out",
+   "img": "A silver ring with a deep red oval ruby lying on a soft damp grey cloth with small water droplets, dark background, soft studio light, macro photograph. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "steam hiss",
+   "reuse_img": "neki-a-silver-ring-with-a-deep-ea1109.jpg"
+  },
+  {
+   "text": "اور لیموں جیسا ہلکا تیزاب بھی، بھرے ہوئے یاقوت کا شیشہ خراب کر سکتا ہے۔",
+   "say": "और लीमूँ जैसा हल्का तेज़ाब भी, भरे हुए याक़ूत का शीशा ख़राब कर सकता है।",
+   "roman": "Aur LEMON jaisa halka TEZAAB bhi, bhare hue yaqoot ka sheesha kharab kar sakta hai.",
+   "hl": [
+    "lemon",
+    "tezaab"
+   ],
+   "move": "in",
+   "img": "A silver ring with a deep red ruby gemstone resting on a white ceramic dish beside a kitchen sink with soap bubbles. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "low hit",
+   "reuse_img": "neki-a-silver-ring-with-a-deep-9df633.jpg"
+  },
+  {
+   "text": "اسی لیے lab report ضرور مانگیں، تاکہ پتا چلے کہ پتھر بھرا ہوا تو نہیں۔",
+   "say": "इसी लिए लैब रिपोर्ट ज़रूर माँगें, ताकि पता चले कि पत्थर भरा हुआ तो नहीं।",
+   "roman": "Isi liye LAB REPORT zaroor maangein, taake pata chale ke pathar BHARA hua to nahi.",
+   "hl": [
+    "lab report",
+    "bhara"
+   ],
+   "move": "out",
+   "img": "A blank cream-coloured gemstone report card with no writing lying on a dark wooden desk beside a loose oval red ruby and a pair of steel tweezers, soft desk lamp light. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "soft whoosh",
+   "reuse_img": "neki-a-blank-cream-coloured-gemstone-report-c-c0c5c2.jpg"
+  },
+  {
+   "text": "یاقوت کو الگ تھیلی میں رکھیں۔ یہ نرم پتھروں، جیسے زمرد، پر خراش ڈال سکتا ہے۔",
+   "say": "याक़ूत को अलग थैली में रखें। ये नर्म पत्थरों, जैसे ज़मुर्रद, पर ख़राश डाल सकता है।",
+   "roman": "Yaqoot ko ALAG thaili mein rakhein. Yeh narm pattharon, jaise ZAMURRAD, par KHARASH daal sakta hai.",
+   "hl": [
+    "alag",
+    "zamurrad",
+    "kharash"
+   ],
+   "move": "in",
+   "img": "An open dark velvet jewellery box with separate compartments, each holding one gemstone ring, soft dim light. No hands, no people, no faces, no text, no logos anywhere.",
+   "sfx": "soft cloth rustle",
+   "reuse_img": "neki-an-open-dark-velvet-jewellery-box-c144b8.jpg"
+  },
+  {
+   "text": "اور زور کی چوٹ سے بچائیں۔ بھرا ہوا یاقوت خاص طور پر کمزور ہوتا ہے۔",
+   "say": "और ज़ोर की चोट से बचाएँ। भरा हुआ याक़ूत ख़ास तौर पर कमज़ोर होता है।",
+   "roman": "Aur ZOR ki chot se bachayein. Bhara hua yaqoot khaas taur par KAMZOR hota hai.",
+   "hl": [
+    "zor",
+    "kamzor"
+   ],
+   "move": "out",
+   "img": "A silver ruby ring resting on a folded soft cloth on a wooden table, far away from a heavy steel hammer lying on the other side of the table, dramatic side light. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "low hit",
+   "reuse_img": "neki-a-silver-ruby-ring-resting-on-58cd1b.jpg"
+  },
+  {
+   "text": "آپ اپنا یاقوت کیسے صاف کرتے ہیں؟ comment میں بتائیں۔",
+   "say": "आप अपना याक़ूत कैसे साफ़ करते हैं? कमेंट में बताएँ।",
+   "roman": "Aap apna yaqoot KAISE saaf karte hain? COMMENT mein batayein.",
+   "hl": [
+    "kaise",
+    "comment"
+   ],
+   "move": "in",
+   "img": "A clear deep red ruby resting on soft cream silk beside a warm glow, elegant macro photograph. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "soft sparkle",
+   "reuse_img": "gems-a-clear-deep-red-ruby-and-13c66a.jpg"
+  }
+ ]
+}
