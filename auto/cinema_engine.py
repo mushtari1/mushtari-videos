@@ -276,15 +276,16 @@ def fit_voices(files, max_total, gap=0.0, extra=0.0):
     Returns the list of files to use (originals are kept, fitted copies end in .fit.mp3)."""
     speech = sum(dur(f) for f in files); budget = max_total - gap * len(files) - extra
     if speech <= budget: return list(files)
-    fac = min(1.25, speech / max(1.0, budget - 0.6))
+    # User rule: NEVER speed up the voice. Only long pauses are shortened; if it is still too long,
+    # the video simply runs longer (shorten the script instead).
     out = []
     for f in files:
         g = f[:-4] + ".fit.mp3"
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", f, "-af",
-                        f"silenceremove=stop_periods=-1:stop_duration=0.45:stop_threshold=-40dB:stop_silence=0.3,atempo={fac:.4f}",
+                        "silenceremove=stop_periods=-1:stop_duration=0.45:stop_threshold=-40dB:stop_silence=0.3",
                         "-c:a", "libmp3lame", "-b:a", "160k", g], check=True)
         out.append(g)
-    log(f"voice fitted: {speech:.1f}s -> {sum(dur(g) for g in out):.1f}s (x{fac:.2f}) to stay under {max_total}s")
+    log(f"voice fitted (pauses only, no speed-up): {speech:.1f}s -> {sum(dur(g) for g in out):.1f}s; target was {max_total}s")
     return out
 
 # Pronunciation (user 2026-12-17: "jo padhne mein aata hai wo alag hai, bolne mein pronunciation sahi rakho").
