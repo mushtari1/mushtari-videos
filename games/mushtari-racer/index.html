@@ -128,6 +128,8 @@ body.gp #menu .card{padding:10px 12px}body.gp #menu .row{margin-bottom:7px}body.
 body.gp #menu .row:not(.mode) button{padding:6px 4px;font-size:12px}body.gp #menu .go{padding:10px;font-size:20px;margin:0 0 6px}body.gp #menu .dl{padding:7px}body.gp #menu .info{margin-bottom:6px}
 @media (orientation:portrait){body.gp .help.gph{display:none}}
 .cars{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-bottom:8px}
+.vcat{display:flex;gap:4px;overflow-x:auto;margin-bottom:6px;scrollbar-width:none}.vcat::-webkit-scrollbar{display:none}
+.vcat button{flex:0 0 auto;padding:5px 9px;font-size:10px;letter-spacing:.4px;border-radius:14px}
 .cars button{padding:5px 2px 4px;font-size:10.5px;letter-spacing:.3px;border-radius:10px;position:relative}
 .cars button i{display:block;width:16px;height:6px;border-radius:3px;margin:0 auto 3px;border:1px solid rgba(255,255,255,.4)}
 .cars button small{font-size:8.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -190,7 +192,8 @@ body.gp #menu .row:not(.mode) button{padding:6px 4px;font-size:12px}body.gp #men
       <button data-m="street" id="m-st">STREET RUN<small>endless night ride</small></button>
     </div>
     <div id="gpopts">
-    <div class="sec">GAARI / CAR</div>
+    <div class="sec">SAWARI / VEHICLE</div>
+    <div class="vcat" id="vcat"></div>
     <div class="cars" id="cars"></div>
     <div id="cstat"></div>
     <div class="row"><button id="g-auto">AUTO-GAS<small id="g-auto-s">ON</small></button><button id="g-diff">LEVEL<small id="g-diff-s">NORMAL</small></button></div>
@@ -254,6 +257,8 @@ body.gp #menu .row:not(.mode) button{padding:6px 4px;font-size:12px}body.gp #men
 <div id="ilab"><div class="t1">MUSHTARI</div><div class="t2">RACER</div></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>window.THREE||document.write('<script src="three.min.js"><\/script>')</script>
+<script src="vendor/GLTFLoader.js"></script>
+<script src="vehicles.js"></script>
 <script src="carbodies.js"></script>
 <script src="cars.js"></script>
 <script>
@@ -2286,13 +2291,30 @@ const VEH = {
   pahalwan: { cls: 'double cabin', drv: '4WD', physics: { massKg: 2050, engineForce: 15500, cargoCapacityKg: 900 }, stats: { topSpeedKmh: 180, brakeForce: 17, handlingGrip: .78, turnRateDeg: 54, offRoadFactor: .94, durabilityHp: 175, fuelCapacityL: 80 }, suspension: { height: .25, stiffness: 42, damping: 6.0 }, cargo: 250 },
   dala:     { cls: 'mini loader', drv: 'RWD', physics: { massKg: 1350, engineForce: 7000, cargoCapacityKg: 850 }, stats: { topSpeedKmh: 115, brakeForce: 13, handlingGrip: .68, turnRateDeg: 50, offRoadFactor: .72, durabilityHp: 155, fuelCapacityL: 45 }, suspension: { height: .22, stiffness: 45, damping: 5.5 }, cargo: 400 }
 };
+// two-wheelers, three-wheeler and buses (same VehicleController-style data, our own names)
+Object.assign(VEH, {
+  toofan:   { cls: '70cc commuter bike', drv: 'CHAIN', physics: { massKg: 85, engineForce: 1150, cargoCapacityKg: 120 }, stats: { topSpeedKmh: 95, brakeForce: 16, handlingGrip: .9, turnRateDeg: 80, offRoadFactor: .7, durabilityHp: 70, fuelCapacityL: 9 }, suspension: { height: .14, stiffness: 18, damping: 4 }, cargo: 70 },
+  cheetah:  { cls: '250cc sports bike', drv: 'CHAIN', physics: { massKg: 160, engineForce: 2600, cargoCapacityKg: 120 }, stats: { topSpeedKmh: 185, brakeForce: 22, handlingGrip: .95, turnRateDeg: 84, offRoadFactor: .5, durabilityHp: 80, fuelCapacityL: 14 }, suspension: { height: .13, stiffness: 24, damping: 4.5 }, cargo: 70 },
+  rangeela: { cls: 'auto rickshaw', drv: 'RWD', physics: { massKg: 380, engineForce: 2350, cargoCapacityKg: 300 }, stats: { topSpeedKmh: 80, brakeForce: 12, handlingGrip: .7, turnRateDeg: 70, offRoadFactor: .6, durabilityHp: 90, fuelCapacityL: 8 }, suspension: { height: .14, stiffness: 13, damping: 3 }, cargo: 70 },
+  musafir:  { cls: 'coaster minibus', drv: 'RWD', physics: { massKg: 4300, engineForce: 27000, cargoCapacityKg: 1800 }, stats: { topSpeedKmh: 125, brakeForce: 13, handlingGrip: .66, turnRateDeg: 46, offRoadFactor: .6, durabilityHp: 260, fuelCapacityL: 100 }, suspension: { height: .24, stiffness: 20, damping: 4.5 }, cargo: 0 },
+  sawari:   { cls: 'sajawat wali bus', drv: 'RWD', physics: { massKg: 9200, engineForce: 52000, cargoCapacityKg: 3000 }, stats: { topSpeedKmh: 130, brakeForce: 12, handlingGrip: .62, turnRateDeg: 42, offRoadFactor: .55, durabilityHp: 320, fuelCapacityL: 200 }, suspension: { height: .26, stiffness: 19, damping: 4.2 }, cargo: 0 }
+});
+// model, size, paint and kind of the extra vehicles (sizes match the Blender models in vehicles.js)
+const XV = {
+  toofan:   { src: 'toofan', kind: 'bike', name: 'TOOFAN 70', L: 2.0, W: .78, H: 1.72, wr: .3, paint: '#c8202a' },
+  cheetah:  { src: 'cheetah', kind: 'bike', name: 'CHEETAH 250', L: 2.05, W: .8, H: 1.6, wr: .3, paint: '#1d6fe0' },
+  rangeela: { src: 'rickshaw', kind: 'rick', name: 'RANGEELA', L: 2.75, W: 1.46, H: 1.8, wr: .21, paint: '#1f9a4a' },
+  musafir:  { src: 'minibus', kind: 'bus', name: 'MUSAFIR', L: 7.46, W: 2.3, H: 2.86, wr: .4, paint: '#f2f0ea' },
+  sawari:   { src: 'minibus', kind: 'bus', name: 'SAWARI', L: 10.6, W: 2.3, H: 2.86, wr: .4, paint: '#f6c21a', stretch: 1.42 }
+};
 const GP_DOTS = { sitara: '#ffffff', raftaar: '#ff6a3c', shaheen: '#4fc3ff', jeeta: '#ffb03a', badshah: '#ffd04a', pahalwan: '#b07cff', bulbul: '#ff4f8a', chhotu: '#7dffb0', dala: '#3a8bff' };
-const GP_CARS = ['sitara', 'raftaar', 'shaheen', 'badshah', 'pahalwan', 'bulbul', 'chhotu', 'dala', 'jeeta'].map(id => {
+const GP_ALL = ['sitara', 'raftaar', 'shaheen', 'badshah', 'pahalwan', 'bulbul', 'chhotu', 'dala', 'jeeta', 'toofan', 'cheetah', 'rangeela', 'musafir', 'sawari'].map(id => {
   const V = VEH[id], ph = V.physics, st = V.stats, m = ph.massKg + V.cargo;
   return { id, name: id.toUpperCase(), cls: V.cls, drv: V.drv, top: st.topSpeedKmh, acc: +(ph.engineForce / m * .72).toFixed(2), brk: st.brakeForce, grip: st.handlingGrip, turn: st.turnRateDeg, hp: st.durabilityHp, mass: m, off: st.offRoadFactor,
-    roll: 30 / V.suspension.stiffness, damp: V.suspension.damping, fuel: st.fuelCapacityL, cargo: V.cargo, cargoMax: ph.cargoCapacityKg, dot: GP_DOTS[id], veh: V };
+    roll: 30 / V.suspension.stiffness, damp: V.suspension.damping, fuel: st.fuelCapacityL, cargo: V.cargo, cargoMax: ph.cargoCapacityKg, dot: GP_DOTS[id] || (XV[id] && XV[id].paint), veh: V, kind: XV[id] ? XV[id].kind : 'car', x: XV[id] };
 });
-GP_CARS.forEach(d => { d.vt = 182 + (d.top - 172) * .3; });
+const GP_CARS = GP_ALL.slice(0, 9);
+GP_ALL.forEach(d => { d.vt = 182 + (d.top - 172) * .3; });
 // ------------------------------------------------------------------ cars: our own generic models live in cars.js (window.MushtariCars, shared with other Mushtari games)
 const MC = window.MushtariCars; MC.config({ quality, maxAniso: MAXANI });
 const CAR_SPECS = MC.specs, carDesign = id => MC.design(id);
@@ -2306,26 +2328,105 @@ const carAOTex = MC.aoTexture(), carAOAdd = MC.aoAdd;
 const gpAO = new THREE.InstancedMesh(new THREE.PlaneGeometry(1, 1).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ map: carAOTex, transparent: true, depthWrite: false, opacity: .9, color: 0x000000, polygonOffset: true, polygonOffsetFactor: -6, polygonOffsetUnits: -6 }), 80); gpAO.frustumCulled = false; gpAO.renderOrder = 2; gpScene.add(gpAO);
 function gpBuildCar(def) { return carMake(def.id); }
 GP_CARS.forEach(d => { const S = CAR_SPECS[d.id]; d.L = S.Ltot || S.L; d.W = S.W; d.H = S.H; d.paint = S.paint; });
+GP_ALL.forEach(d => { if (d.x) { d.L = d.x.L; d.W = d.x.W; d.H = d.x.H; d.paint = d.x.paint; d.name = d.x.name; } });
+// ------------------------------------------------------------------ glTF vehicles (bikes with riders, rickshaw with driver, buses), parsed from embedded binaries
+const XT = {}; let xtReady = false;
+const xtLoad = new Promise(res => {
+  const src = window.MushtariVehicles, L = THREE.GLTFLoader;
+  if (!src || !L) { res(); return; }
+  const ld = new L(), keys = Object.keys(src); let left = keys.length;
+  const done = () => { if (--left === 0) { xtReady = true; res(); } };
+  for (const k of keys) {
+    try {
+      const raw = atob(src[k]), u = new Uint8Array(raw.length); for (let i = 0; i < raw.length; i++) u[i] = raw.charCodeAt(i);
+      ld.parse(u.buffer, '', g => { XT[k] = g.scene; g.scene.traverse(o => { if (o.isMesh) { o.frustumCulled = false; const m = o.material; if (m && m.isMeshStandardMaterial) { m.envMapIntensity = m.name === 'Paint' ? .8 : .6; if (m.name === 'Paint' || m.name === 'Trim') m.side = THREE.DoubleSide; if (m.name === 'Glass') { m.transparent = true; m.depthWrite = false; } } } }); done(); }, e => { console.warn('vehicle', k, e); done(); });
+    } catch (e) { console.warn('vehicle', k, e); done(); }
+  }
+});
+const xq = new THREE.Quaternion(), xAx = new THREE.Vector3(1, 0, 0), yAx = new THREE.Vector3(0, 1, 0);
+function vehMakeX(d, paint) {
+  const X = d.x, T = XT[X.src]; if (!T) return null;
+  const root = T.clone(true), g = new THREE.Group(); g.rotation.order = 'YXZ';
+  const body = new THREE.Group(); g.add(body); root.rotation.y = Math.PI; body.add(root);
+  const pm = new THREE.MeshStandardMaterial(), tailMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(1.6, .06, .04) }), headMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(2.2, 2.1, 1.9) });
+  let pmDone = false; const spin = [], steer = [], tail = new THREE.Box3(), bb = new THREE.Box3(), K = X.stretch || 1;
+  root.traverse(o => {
+    if (o.name === 'contact_shadow') o.visible = false;
+    if (/^wheel_/.test(o.name)) { if (K !== 1) o.position.z *= K; spin.push({ o, q: o.quaternion.clone() }); }
+    if (o.name === 'steer_F') steer.push({ o, q: o.quaternion.clone() });
+    if (!o.isMesh) return;
+    let inWheel = false; for (let a = o; a; a = a.parent) if (/^wheel_|^steer_F/.test(a.name)) inWheel = true;
+    if (K !== 1 && !inWheel) { o.geometry = o.geometry.clone(); o.geometry.scale(1, 1, K); }
+    const nm = o.material && o.material.name;
+    if (nm === 'Paint') { if (!pmDone) { pm.copy(o.material); pm.color.set(paint); pmDone = true; } o.material = pm; }
+    else if (nm === 'TailLight') o.material = tailMat;
+    else if (nm === 'HeadLight' || nm === 'HeadLED') o.material = headMat;
+  });
+  root.updateMatrixWorld(true); g.updateMatrixWorld(true);
+  root.traverse(o => { if (o.isMesh && o.visible) { o.geometry.computeBoundingBox(); const b = o.geometry.boundingBox.clone().applyMatrix4(o.matrixWorld); bb.union(b); if (o.material === tailMat) tail.union(b); } });
+  const tc = tail.isEmpty() ? new THREE.Vector3(0, X.H * .45, bb.max.z) : tail.getCenter(new THREE.Vector3());
+  const ao = spin.map(w => { const p = new THREE.Vector3(); w.o.getWorldPosition(p); return { x: p.x, z: p.z }; });
+  gpScene.add(g);
+  return { id: d.id, g, body, paintMat: pm, tailMat, glb: true, kind: X.kind, wheels: ao, wr: X.wr, ww: X.kind === 'bike' ? .1 : X.kind === 'rick' ? .14 : .26,
+    tailP: [X.kind === 'bike' ? 0 : Math.abs(tc.x), tc.y, tc.z], headP: [0, X.H * .4, bb.min.z], hood: [0, X.H * .5, bb.min.z * .6], roof: bb.max.y, L: X.L, W: X.W, H: X.H,
+    spin(a, st) { for (const w of spin) w.o.quaternion.copy(w.q).multiply(xq.setFromAxisAngle(xAx, a)); for (const s of steer) s.o.quaternion.copy(s.q).multiply(xq.setFromAxisAngle(yAx, -st)); } };
+}
+// race classes: every race is a field of 9 from one class, or a mix of everything
+const VCATS = [
+  { k: 'cars', n: 'GAARI', ids: ['sitara', 'raftaar', 'shaheen', 'badshah', 'pahalwan', 'bulbul', 'chhotu', 'dala', 'jeeta'] },
+  { k: 'bike', n: 'BIKE', ids: ['toofan', 'cheetah'], field: ['toofan', 'cheetah', 'toofan', 'cheetah', 'toofan', 'cheetah', 'toofan', 'cheetah', 'toofan'] },
+  { k: 'rick', n: 'RICKSHAW', ids: ['rangeela'], field: Array(9).fill('rangeela') },
+  { k: 'bus', n: 'BUS / COASTER', ids: ['musafir', 'sawari'], field: ['musafir', 'sawari', 'musafir', 'sawari', 'musafir', 'sawari', 'musafir', 'sawari', 'musafir'] },
+  { k: 'dala', n: 'DALA', ids: ['dala', 'pahalwan'], field: ['dala', 'dala', 'pahalwan', 'dala', 'dala', 'pahalwan', 'dala', 'dala', 'pahalwan'] },
+  { k: 'mix', n: 'SAB KI RACE', ids: GP_ALL.map(d => d.id), field: ['sitara', 'toofan', 'rangeela', 'badshah', 'cheetah', 'musafir', 'dala', 'raftaar', 'sawari'] }
+];
+const XPAINT = ['#c8202a', '#1d6fe0', '#1f9a4a', '#f2b51c', '#7a3cc8', '#ef6a1a', '#18a8b0', '#e8e6e0', '#2b2d33', '#d43c8c'];
+const GP_BYID = Object.fromEntries(GP_ALL.map(d => [d.id, d]));
 
 // ------------------------------------------------------------------ race state
-const GP = { cars: [], pl: 0, sel: LSg('mrGpCar') || 'sitara', phase: 'menu', t: 0, raceT: 0, cd: 0, autoGas: LSg('mrGpAuto') !== '0', diff: +(LSg('mrGpDiff') || 1), order: [], doneT: 0, camU: 0, camP: null, shake: 0, thr: 0, menuA: 0, lastBeep: 9, msgT: 0 };
-if (!GP_CARS.some(d => d.id === GP.sel)) GP.sel = 'sitara';
-GP_CARS.forEach((d, i) => {
-  const m = gpBuildCar(d);
-  GP.cars.push({ i, def: d, m, p: 0, u: 0, ang: 0, v: 0, steer: 0, hp: d.hp, nitro: .4, boost: false, draft: 0, vk: 1, acc: d.acc, brk: d.brk * .72, aLat: d.grip * 9.8 * 1.6, turnK: d.turn / 65 * 1.25, vt: d.vt / 3.6,
-    lapDone: 0, lapStartT: 0, bestLap: 0, lastLap: 0, fin: false, finT: 0, hitCd: 0, scrape: 0, wheelA: 0, roll: 0, pitch: 0, brakeOn: false, smokeAcc: 0, dustAcc: 0, slide: 0, latA: 0, acl: 0,
-    ai: { skill: 1, margin: .92, lane: 0, passT: 0, passU: 0, passO: null, nitT: 0, wob: 0, wobT: 0, react: 0 }, inp: { steer: 0, gas: 0, brake: 0, nitro: false }, rank: i + 1, auto: true, limpMsg: false });
-});
+const GP = { cars: [], pl: 0, cat: LSg('mrGpCat') || 'cars', fieldKey: '', sel: LSg('mrGpCar') || 'sitara', phase: 'menu', t: 0, raceT: 0, cd: 0, autoGas: LSg('mrGpAuto') !== '0', diff: +(LSg('mrGpDiff') || 1), order: [], doneT: 0, camU: 0, camP: null, shake: 0, thr: 0, menuA: 0, lastBeep: 9, msgT: 0 };
+if (!VCATS.some(c => c.k === GP.cat)) GP.cat = 'cars';
+if (!GP_BYID[GP.sel]) GP.sel = 'sitara';
+const gpModels = new Map();
+function gpVehModel(d, paint) {
+  const key = d.id + '|' + paint; let m = gpModels.get(key);
+  if (!m) { m = d.x ? vehMakeX(d, paint) : (paint === d.paint ? gpBuildCar(d) : MC.make(d.id, { scene: gpScene, paint })); if (m) gpModels.set(key, m); }
+  return m;
+}
+// (re)build the 9-vehicle field for the chosen class; the player's vehicle takes the first matching slot
+function gpField() {
+  const cat = VCATS.find(c => c.k === GP.cat) || VCATS[0];
+  if (!cat.ids.includes(GP.sel)) GP.sel = cat.ids[0];
+  const key = cat.k + '/' + GP.sel + '/' + xtReady; if (key === GP.fieldKey && GP.cars.length) return;
+  let ids = (cat.field || cat.ids).slice(); const j = ids.indexOf(GP.sel);
+  if (j >= 0) ids.splice(j, 1); else ids.pop();
+  ids.unshift(GP.sel);
+  if (!xtReady) ids = ids.map((id, k) => GP_BYID[id].x ? (k === 0 ? 'sitara' : GP_CARS[k].id) : id);   // models still loading
+  for (const m of gpModels.values()) m.g.visible = false;
+  GP.cars.length = 0; const used = {};
+  ids.forEach((id, i) => {
+    const b = GP_BYID[id], n = used[id] = (used[id] || 0) + 1;
+    const paint = n === 1 ? b.paint : XPAINT[(n * 3 + id.length) % XPAINT.length];
+    const d = n === 1 ? b : Object.assign({}, b, { paint, dot: paint });
+    const m = gpVehModel(d, paint); m.g.visible = true;
+    GP.cars.push({ i, def: d, m, p: 0, u: 0, ang: 0, v: 0, steer: 0, hp: d.hp, nitro: .4, boost: false, draft: 0, vk: 1, acc: d.acc, brk: d.brk * .72, aLat: d.grip * 9.8 * 1.6, turnK: d.turn / 65 * 1.25, vt: d.vt / 3.6,
+      lapDone: 0, lapStartT: 0, bestLap: 0, lastLap: 0, fin: false, finT: 0, hitCd: 0, scrape: 0, wheelA: 0, roll: 0, pitch: 0, brakeOn: false, smokeAcc: 0, dustAcc: 0, slide: 0, latA: 0, acl: 0,
+      ai: { skill: 1, margin: .92, lane: 0, passT: 0, passU: 0, passO: null, nitT: 0, wob: 0, wobT: 0, react: 0 }, inp: { steer: 0, gas: 0, brake: 0, nitro: false }, rank: i + 1, auto: true, limpMsg: false });
+  });
+  GP.pl = 0; GP.fieldKey = key;
+}
+gpField();
+xtLoad.then(() => { GP.fieldKey = ''; if (typeof gpCarCards === 'function' && mode === 'gp' && state !== 'play') { gpField(); gpCarCards(); gpGrid(true); } });
 const gpPlayer = () => GP.cars[GP.pl];
 const DIFF = [{ n: 'EASY', s: [.86, .92], m: [.84, .9] }, { n: 'NORMAL', s: [.91, .97], m: [.88, .95] }, { n: 'HARD', s: [.96, 1.01], m: [.93, .99] }];
 function gpGrid(forMenu) {
-  GP.pl = GP_CARS.findIndex(d => d.id === GP.sel);
+  gpField();
   // slower classes start further up the grid
   const order = GP.cars.slice().sort((a, b) => a.def.vt - b.def.vt || a.i - b.i);
-  const dif = DIFF[GP.diff] || DIFF[1], pv = GP.cars[GP.pl].def.vt / 3.6;
+  const dif = DIFF[GP.diff] || DIFF[1], pv = GP.cars[GP.pl].def.vt / 3.6, RG = Math.max(10, Math.max(...GP.cars.map(c => c.def.L)) + 2.5);
   order.forEach((c, k) => {
     const row = Math.floor(k / 2), col = k % 2;
-    Object.assign(c, { p: -9 - row * 10 - col * 4.5, u: col ? 2.4 : -2.6, ang: 0, v: 0, steer: 0, hp: c.def.hp, nitro: .4, boost: false, draft: 0, lapDone: 0, lapStartT: 0, bestLap: 0, lastLap: 0, fin: false, finT: 0, hitCd: 0, scrape: 0, rank: k + 1, auto: c.i !== GP.pl, limpMsg: false, brakeOn: false, slide: 0, latA: 0, acl: 0 });
+    Object.assign(c, { p: -9 - row * RG - col * 4.5, u: col ? 2.4 : -2.6, ang: 0, v: 0, steer: 0, hp: c.def.hp, nitro: .4, boost: false, draft: 0, lapDone: 0, lapStartT: 0, bestLap: 0, lastLap: 0, fin: false, finT: 0, hitCd: 0, scrape: 0, rank: k + 1, auto: c.i !== GP.pl, limpMsg: false, brakeOn: false, slide: 0, latA: 0, acl: 0 });
     const tq = ((c.i * 7 + 3) % 8) / 7, r = Math.random();
     c.ai.skill = lerp(dif.s[0], dif.s[1], (tq + r) / 2); c.ai.margin = lerp(dif.m[0], dif.m[1], r);
     c.ai.lane = ((c.i * 5) % 7 - 3) * .9; c.ai.passT = 0; c.ai.passO = null; c.ai.nitT = 0; c.ai.react = .15 + Math.random() * .45; c.ai.wob = 0; c.ai.wobT = 0;
@@ -2617,7 +2718,7 @@ function gpStudioSet(i) {
 function gpStudioVis() {
   const c = GP.cars[gpStudio.i], g = c.m.g; carWheelsReset();
   g.position.set(0, 0, 0); g.rotation.set(0, 0, 0); c.m.body.rotation.set(0, 0, 0); c.m.body.position.y = 0; g.updateMatrixWorld(true);
-  carWheelsAdd(c.m, g.matrixWorld, .4, 0); carWheelsFlush();
+  if (c.m.glb) c.m.spin(.4, 0); else carWheelsAdd(c.m, g.matrixWorld, .4, 0); carWheelsFlush();
   gpShadows.count = 0; gpAO.count = carAOAdd(gpAO, 0, c.m, g.matrixWorld, 0, 0, 0, 0, c.def.W, c.def.L); gpAO.instanceMatrix.needsUpdate = true;
   c.m.tailMat.color.setRGB(1.6, .06, .04);
 }
@@ -2633,12 +2734,22 @@ function gpVisuals(dt, t) {
     const x = GA.x + rx * c.u, z = GA.z + rz * c.u, y = GA.y;
     const dx = GA.tx * Math.cos(c.ang) + rx * Math.sin(c.ang), dz = GA.tz * Math.cos(c.ang) + rz * Math.sin(c.ang);
     const yaw = Math.atan2(-dx, -dz);
-    c.roll = lerp(c.roll, clamp(c.latA * -.011 * c.def.roll, -.08, .08), Math.min(1, dt * c.def.damp));
-    c.pitch = lerp(c.pitch, clamp(c.acl * -.0042 * c.def.roll, -.045, .035), Math.min(1, dt * c.def.damp * .9));
+    const kd = c.def.kind;
+    if (kd === 'bike') {
+      // two-wheelers lean into the corner; a sports bike lifts its front wheel on nitro
+      c.roll = lerp(c.roll, clamp(c.latA * .042, -.62, .62), Math.min(1, dt * 5));
+      const wh = c.boost && c.v > 8 && c.def.id === 'cheetah' ? .2 + Math.sin(t * 3 + c.i) * .03 : c.boost && c.v > 8 ? .07 : 0;
+      c.pitch = lerp(c.pitch, wh || clamp(c.acl * -.002, -.03, .02), Math.min(1, dt * 3.5));
+    } else {
+      const rl = kd === 'rick' ? .17 : kd === 'bus' ? .1 : .08;
+      c.roll = lerp(c.roll, clamp(c.latA * -.011 * c.def.roll, -rl, rl), Math.min(1, dt * c.def.damp));
+      c.pitch = lerp(c.pitch, clamp(c.acl * -.0042 * c.def.roll, -.045, .035), Math.min(1, dt * c.def.damp * .9));
+    }
     const g = c.m.g; g.position.set(x, y, z); g.rotation.set(Math.atan(GA.g), yaw, 0);
     c.m.body.rotation.set(c.pitch, 0, c.roll); c.m.body.position.y = (c.v > 1 ? Math.sin(t * 23 + c.i) * .006 : Math.sin(t * 40 + c.i) * .003) + (c.scrape > 0 ? Math.sin(t * 60) * .01 : 0);
+    if (kd === 'bike') { c.m.body.position.y += Math.max(0, c.pitch) * c.def.L * .4; c.m.body.position.z = -Math.max(0, c.pitch) * .25; }
     g.updateMatrixWorld(true);
-    carWheelsAdd(c.m, g.matrixWorld, c.wheelA, c.steer * .35);
+    if (c.m.glb) c.m.spin(c.wheelA, c.steer * .35); else carWheelsAdd(c.m, g.matrixWorld, c.wheelA, c.steer * .35);
     // long soft shadow, pushed away from the low sun
     gpDummy.position.set(x - SUN_DIR.x * 1.1, y + .03, z - SUN_DIR.z * 1.1); gpDummy.rotation.set(0, yaw, 0); gpDummy.scale.set(c.def.W * 1.3, 1, c.def.L * 1.25); gpDummy.updateMatrix(); gpShadows.setMatrixAt(si++, gpDummy.matrix);
     ai = carAOAdd(gpAO, ai, c.m, g.matrixWorld, x, y, z, yaw, c.def.W, c.def.L);
@@ -2690,7 +2801,7 @@ function gpCamera(dt, t) {
     if (!port && W >= 760) gpCam.setViewOffset(W * 1.3, H, W * .3, 0, W, H); else if (port) gpCam.setViewOffset(W, H * 1.5, 0, H * .32, W, H); else if (gpCam.view && gpCam.view.enabled) gpCam.clearViewOffset();
   } else {
     if (gpCam.view && gpCam.view.enabled) gpCam.clearViewOffset();
-    const back = 6.4 + pl.def.L * .25 + pl.v * .02, h = 1.65 + pl.def.H * .55 + pl.v * .006;
+    const tall = Math.max(0, pl.def.H - 2), back = 6.4 + pl.def.L * .25 + pl.v * .02 + tall * 1.5, h = 1.65 + pl.def.H * .55 + pl.v * .006 + tall * 2.2;
     GP.camU = lerp(GP.camU, pl.u - Math.sin(pl.ang) * back * .7, Math.min(1, dt * 4.5));
     tAt(pl.p - back, GA);
     const sk = GP.shake, sx = (Math.random() - .5) * sk * .3, sy = (Math.random() - .5) * sk * .2;
@@ -2698,7 +2809,7 @@ function gpCamera(dt, t) {
     if (!GP.camP) GP.camP = gv1.clone(); else GP.camP.lerp(gv1, Math.min(1, dt * 12));
     gpCam.position.copy(GP.camP);
     tAt(pl.p + 13, GA); const lu = pl.u + Math.sin(pl.ang) * 6;
-    gpCam.lookAt(GA.x - GA.tz * lu, GA.y + 1.15, GA.z + GA.tx * lu);
+    gpCam.lookAt(GA.x - GA.tz * lu, GA.y + 1.15 + tall * 1.1, GA.z + GA.tx * lu);
     gpCam.rotateZ(-pl.latA * .0025 + (Math.random() - .5) * sk * .015);
     const fk = clamp(pl.v / 50, 0, 1.2) + (pl.boost ? .45 : 0);
     gpCam.fov = lerp(gpCam.fov, (port ? 66 : 52) + fk * 8, Math.min(1, dt * 3));
@@ -2820,8 +2931,11 @@ function gpAudio() {
 
 // ------------------------------------------------------------------ menu, start, mode switch
 function gpCarCards() {
-  $('cars').innerHTML = GP_CARS.map(d => `<button data-c="${d.id}" class="${d.id === GP.sel ? 'sel' : ''}"><i style="background:${d.paint}"></i>${d.name}<small>${d.cls}</small></button>`).join('');
-  const d = GP_CARS.find(c => c.id === GP.sel), bar = (n, v, m, txt) => `<div><span>${n}</span><em><u style="width:${(clamp(v / m, .04, 1) * 100).toFixed(0)}%"></u></em><b>${txt}</b></div>`;
+  const cat = VCATS.find(c => c.k === GP.cat) || VCATS[0]; if (!cat.ids.includes(GP.sel)) GP.sel = cat.ids[0];
+  $('vcat').innerHTML = VCATS.map(c => `<button data-vc="${c.k}" class="${c.k === cat.k ? 'sel' : ''}">${c.n}</button>`).join('');
+  $('cars').innerHTML = cat.ids.map(id => GP_BYID[id]).map(d => `<button data-c="${d.id}" class="${d.id === GP.sel ? 'sel' : ''}"><i style="background:${d.paint}"></i>${d.name}<small>${d.cls}</small></button>`).join('');
+  document.querySelectorAll('[data-vc]').forEach(b => b.onclick = () => { GP.cat = b.dataset.vc; LSs('mrGpCat', GP.cat); const c2 = VCATS.find(c => c.k === GP.cat); if (!c2.ids.includes(GP.sel)) GP.sel = c2.ids[0]; LSs('mrGpCar', GP.sel); gpCarCards(); gpGrid(true); });
+  const d = GP_BYID[GP.sel], bar = (n, v, m, txt) => `<div><span>${n}</span><em><u style="width:${(clamp(v / m, .04, 1) * 100).toFixed(0)}%"></u></em><b>${txt}</b></div>`;
   const cb = +(LSg('mrGpBest_' + d.id) || 0);
   $('cstat').innerHTML = `<div class="cn">${d.name} <small>${d.cls} &middot; ${d.drv} &middot; ${d.mass} kg</small></div>` + bar('SPEED', d.vt - 150, 48, Math.round(d.vt) + ' km/h') + bar('ACCEL', d.acc - 3, 4.1, d.acc.toFixed(1)) + bar('GRIP', d.grip - .55, .36, d.grip.toFixed(2)) + bar('HP', d.hp, 220, d.hp) + `<div class="cb">BEST: ${cb ? fmtT(cb) : '--'}</div>`;
   document.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { GP.sel = b.dataset.c; LSs('mrGpCar', GP.sel); gpCarCards(); gpGrid(true); });
@@ -2909,7 +3023,7 @@ window.__test = {
 window.__gp = { rinfo: () => { renderer.info.autoReset = false; renderer.info.reset(); renderer.setRenderTarget(rtScene); renderer.render(gpScene, gpCam); const r = [RW, RH, renderer.info.render.calls, renderer.info.render.triangles]; renderer.info.autoReset = true; let t0 = performance.now(); for (let i = 0; i < 5; i++) { renderer.render(gpScene, gpCam); } renderer.getContext().finish(); const a = (performance.now() - t0) / 5; t0 = performance.now(); for (let i = 0; i < 5; i++) postFX(); renderer.getContext().finish(); r.push(+a.toFixed(1), +((performance.now() - t0) / 5).toFixed(1)); return r; },
   start: () => { setMode('gp'); startGame(); },
   sim: (sec, auto) => { const pl = gpPlayer(); if (auto !== undefined) pl.auto = auto; const n = Math.round(sec * 30); for (let i = 0; i < n; i++) step(1 / 30); },
-  car: id => { GP.sel = id; gpCarCards(); gpGrid(true); },
+  car: (id, cat) => { if (cat) GP.cat = cat; GP.sel = id; gpCarCards(); gpGrid(true); }, ready: () => xtReady,
   set: o => { const pl = gpPlayer(); Object.assign(pl, o); },
   cars: () => GP.cars.map(c => ({ n: c.def.name, p: +c.p.toFixed(1), u: +c.u.toFixed(2), v: +(c.v * 3.6).toFixed(0), hp: Math.round(c.hp), rank: c.rank, fin: c.fin, lap: c.lapDone })),
   results: () => gpShowResults(), cam: o => { window.__gpCamO = o; }, studio: i => gpStudioSet(i), TK, GP, scene: gpScene, chunks: gpChunks

@@ -33,7 +33,7 @@ const STEPS = {
   'mushtari-racer': [{ sel: '#start' }],
   'mushtari-dangal': [{ sel: '#go' }, { sel: '#howX', optional: true, wait: 2500 }],
   'mushtari-flight': [{ sel: '#mis button' }],
-  'mushtari-fight': [{ sel: '#fmisL button:not([disabled])' }],
+  'mushtari-fight': [{ sel: '#hgGo' }, { sel: '#fmisL button:not([disabled])' }],
   'mushtari-karachi': [{ sel: '#go', wait: 120000 }],
 };
 const HUB_STEPS = [{ sel: '[data-a="gohow"]', optional: true, wait: 6000 }];
@@ -139,6 +139,8 @@ async function testGame(browser, game, port) {
     res.bytes_after_8s = bytes;
     res.leaks.push(...(await page.evaluate(LEAK_JS)).map(x => 'play ' + x));
     res.fps = await page.evaluate(() => new Promise(r => { let n = 0; const t = performance.now(); (function f() { n++; if (performance.now() - t < 2000) requestAnimationFrame(f); else r(Math.round(n / 2)); })(); }));
+    // packed map tiles (kpack.js): how many tiles the game has parsed (st 2) or failed (st 9)
+    res.tiles = await page.evaluate(() => { try { if (typeof TILES === 'undefined') return null; const c = {}; for (const t of TILES.values()) c[t.st] = (c[t.st] || 0) + 1; return c; } catch (e) { return null; } });
     if (SHOTS) await page.screenshot({ path: path.join(OUT, 'shots', game + '.png') });
     // hidden tab -> gameplayStop; visible again -> the game decides (most stay paused)
     await page.evaluate(() => { Object.defineProperty(document, 'hidden', { value: true, configurable: true }); Object.defineProperty(document, 'visibilityState', { value: 'hidden', configurable: true }); document.dispatchEvent(new Event('visibilitychange')); });
@@ -172,7 +174,7 @@ async function testGame(browser, game, port) {
     const r = await testGame(browser, g, port++);
     all[g] = r;
     fs.writeFileSync(repf, JSON.stringify(all, null, 1));
-    console.log(`${r.ok ? 'PASS' : 'FAIL'} ${g.padEnd(20)} play=${r.playing} t=${r.to_play_s}s bytes_to_play=${((r.bytes_to_play || 0) / 1048576).toFixed(2)}MB +8s=${((r.bytes_after_8s || 0) / 1048576).toFixed(2)}MB fps=${r.fps} hiddenStop=${r.stopped_when_hidden} calls=${JSON.stringify(NOSDK ? r.adapter_log : r.sdk_calls)}`);
+    console.log(`${r.ok ? 'PASS' : 'FAIL'} ${g.padEnd(20)} play=${r.playing} t=${r.to_play_s}s bytes_to_play=${((r.bytes_to_play || 0) / 1048576).toFixed(2)}MB +8s=${((r.bytes_after_8s || 0) / 1048576).toFixed(2)}MB fps=${r.fps}${r.tiles ? ' tiles=' + JSON.stringify(r.tiles) : ''} hiddenStop=${r.stopped_when_hidden} calls=${JSON.stringify(NOSDK ? r.adapter_log : r.sdk_calls)}`);
     for (const e of r.errors.slice(0, 6)) console.log('   ERR ' + e);
     for (const e of r.leaks) console.log('   LEAK ' + e);
     if (r.missing_calls && r.missing_calls.length) console.log('   MISSING ' + r.missing_calls.join(','));
