@@ -1,0 +1,121 @@
+{
+ "note": "Mushtari Neki idea list from research/asalsamajhdar/ (2026-12-31). The user sent the reel 'Ek bakri par itna shukr kyun?' (asalsamajhdar, a different creator from aurex.motion) and said: 'Is ki bhi transcript nikaal ke mujhko ye NEKI ke liye lagao, add karo saari videos.' One idea per visible post, each an ORIGINAL story with our own characters, setting and twist (never their names, plots, pictures, voice or captions). Every source below was read on 2026-12-31 from fawazahmed0 hadith-api (eng-bukhari + urd-bukhari, saved in auto/hadith/bukhari/) or quran-api (eng-ummmuhammad). Neki rules: only Quran and Sahih Bukhari/Muslim; never show or voice the Prophet ﷺ, Sahaba, angels, Maryam (AS) or the Prophet's family; women with covered hair; Arabic never voiced by TTS. No video made yet (user asked research + list only).",
+ "source_research": "research/asalsamajhdar/ALL_posts.md + ANALYSIS.md (local only, git-excluded)",
+ "ideas": [
+  {
+   "id": "NKA01",
+   "slug": "ek-kamre-ka-sukoon",
+   "title": "Ek Kamre Ka Sukoon",
+   "hook_line1": "Bade bungle wale Chacha ek raat hamare EK kamre mein kyun so gaye? 🤲",
+   "angle": "From the reel the user sent (shukr). Our story: a family of five in one rented room laughs over one pot of daal; rich Chacha with a big house cannot sleep from worry and asks to stay a night. Lesson: real wealth is a content heart. First comment keyword: 'Alhamdulillah, main shukr karunga'.",
+   "series": "Islamic Sabaq Kahani (ISLAMIC_STORY.md, auto/islamic_story_plan.json)",
+   "sources": "Sahih Bukhari 6446 (read 2026-12-31): wealth is not in many possessions, true wealth is sufficiency of the soul",
+   "sources_status": "read 2026-12-31",
+   "status": "todo",
+   "note": "next video candidate (user-sent reel); not IS015 (6490 'look below') - different hadith and angle"
+  },
+  {
+   "id": "NKA02",
+   "slug": "chaand-raat-ki-mazdoori",
+   "title": "Chaand Raat Ki Mazdoori",
+   "hook_line1": "Chaand raat ko meri jeb mein 40 hazaar the… aur Rafiq mistri ki mazdoori baaqi thi 🤲",
+   "angle": "First-person employer holds back a mason's pay for Eid shopping; finds the mason's children without Eid clothes; pays the same night.",
+   "series": "Islamic Sabaq Kahani (ISLAMIC_STORY.md, auto/islamic_story_plan.json)",
+   "sources": "Sahih Bukhari 2227 (read): Allah will be against one who employs a labourer, takes full work and does not pay his wages",
+   "sources_status": "read 2026-12-31",
+   "status": "todo"
+  },
+  {
+   "id": "NKA03",
+   "slug": "gali-ka-gaddha",
+   "title": "Gali Ka Gaddha",
+   "hook_line1": "Roz Fajr se pehle koi gali ka gaddha mitti se bharta tha… woh kaun tha? 🤲",
+   "angle": "A retired chowkidar quietly fills a dangerous pothole every dawn; a boy finds out; whole lane joins. Every small good act is sadqa.",
+   "series": "Islamic Sabaq Kahani (ISLAMIC_STORY.md, auto/islamic_story_plan.json)",
+   "sources": "Sahih Bukhari 2989 (read): a good word is sadqa, every step to prayer is sadqa, removing a harmful thing from the way is sadqa",
+   "sources_status": "read 2026-12-31",
+   "status": "todo",
+   "note": "not the same as their masjid-fan story"
+  },
+  {
+   "id": "NKA04",
+   "slug": "wasiyat-mein-pehla-naam",
+   "title": "Wasiyat Mein Pehla Naam",
+   "hook_line1": "Abbu ki wasiyat khuli to pehla naam behen ka tha… bhai chup kyun ho gaye? 🤲",
+   "angle": "Brothers expect the shop for themselves; father's will gives the daughter her full Quran share and a note. Daughter only with covered hair.",
+   "series": "Islamic Sabaq Kahani (ISLAMIC_STORY.md, auto/islamic_story_plan.json)",
+   "sources": "Quran 4:11 (read, quran-api eng-ummmuhammad): Allah instructs you concerning your children (shares incl. daughters); Sahih Bukhari 5995 (read): whoever is tested with daughters and treats them generously, they will be a shield for him from the Fire",
+   "sources_status": "read 2026-12-31",
+   "status": "todo",
+   "note": "women always covered; no inheritance rulings beyond the ayah's plain meaning"
+  },
+  {
+   "id": "NKA05",
+   "slug": "generator-ki-awaaz",
+   "title": "Generator Ki Awaaz",
+   "hook_line1": "Hamare generator ki awaaz se padosi ka bimar bachcha raat bhar nahi sota tha 🤲",
+   "angle": "Neighbour's right from the other side: our comfort harms the neighbour; narrator moves the generator and shares the line. Different angle from IS002 (padosi ka haq, 6018).",
+   "series": "Islamic Sabaq Kahani (ISLAMIC_STORY.md, auto/islamic_story_plan.json)",
+   "sources": "Sahih Bukhari 6014 (read): Jibreel kept recommending the neighbour until the Prophet ﷺ thought he would make them heirs",
+   "sources_status": "read 2026-12-31",
+   "status": "todo"
+  },
+  {
+   "id": "NKA06",
+   "slug": "chhooti-hui-bus",
+   "title": "Chhooti Hui Bus",
+   "hook_line1": "Imtihaan ki bus chhoot gayi… kyunke sadak par ek buzurg gire hue the 🤲",
+   "angle": "Student misses his exam bus to take a fallen old man to hospital; one year lost, one life saved; years later. No sad promises of reward beyond the ayah.",
+   "series": "Islamic Sabaq Kahani (ISLAMIC_STORY.md, auto/islamic_story_plan.json)",
+   "sources": "Quran 5:32 (read): whoever saves one soul, it is as if he had saved mankind entirely",
+   "sources_status": "read 2026-12-31",
+   "status": "todo"
+  },
+  {
+   "id": "NKA07",
+   "slug": "shaadi-ka-khana-ya-janaza",
+   "title": "Shaadi Ka Khana Ya Janaza?",
+   "hook_line1": "Biryani lag chuki thi… phir main ek anjaan ke janaze ke peeche kyun chal pada? 🤲",
+   "angle": "Young man leaves a wedding dinner when a poor stranger's janaza has only 4 men; the reward of two qirats.",
+   "series": "Islamic Sabaq Kahani (ISLAMIC_STORY.md, auto/islamic_story_plan.json)",
+   "sources": "Sahih Bukhari 1325 (read): attending a funeral until the prayer is one qirat, until burial two qirats, like two huge mountains",
+   "sources_status": "read 2026-12-31",
+   "status": "todo",
+   "note": "janaza shown as men from behind, no faces"
+  },
+  {
+   "id": "NKA08",
+   "slug": "do-lakh-ki-ghalti",
+   "title": "Do Lakh Ki Ghalti",
+   "hook_line1": "Office ke hisaab mein 2 lakh kam the… aur ghalti meri thi 🤲",
+   "angle": "First-person: a clerk could blame the peon; he tells the truth and faces the loss; the truth later saves the peon's job and his own name.",
+   "series": "Islamic Sabaq Kahani (ISLAMIC_STORY.md, auto/islamic_story_plan.json)",
+   "sources": "Sahih Bukhari 6094 (read): truthfulness leads to righteousness and righteousness leads to Paradise",
+   "sources_status": "read 2026-12-31",
+   "status": "todo"
+  },
+  {
+   "id": "NKA09",
+   "slug": "meter-ka-pachaas-ml",
+   "title": "Meter Ka Pachaas ML",
+   "hook_line1": "Pump ka meter har litre mein 50 ml kam deta tha… aur main manager tha 🤲",
+   "angle": "First-person petrol pump manager and the rigged meter (modern naap-tol); a rickshaw driver's daughter's school fee; he fixes it at a cost.",
+   "series": "Islamic Sabaq Kahani (ISLAMIC_STORY.md, auto/islamic_story_plan.json)",
+   "sources": "Quran 83:1-3 (read): woe to those who give less than due, who take in full but give less by measure or weight",
+   "sources_status": "read 2026-12-31",
+   "status": "todo",
+   "note": "different object from their scale story"
+  },
+  {
+   "id": "NKA10",
+   "slug": "larki-ke-ghar-se-kya-milega",
+   "title": "Larki Ke Ghar Se Kya Milega?",
+   "hook_line1": "Rishte wale ne poocha: 'Larki ke ghar se kya milega?'… Abbu ne kya jawab diya? 🤲",
+   "angle": "A father answers a dowry demand with the four reasons for marriage and the mahr ayah; the boy's side changes its mind (or leaves). Bride only with covered hair, no romance.",
+   "series": "Islamic Sabaq Kahani (ISLAMIC_STORY.md, auto/islamic_story_plan.json)",
+   "sources": "Sahih Bukhari 5090 (read): a woman is married for four things, choose the religious one; Quran 4:4 (read): give women their bridal gifts (mahr) graciously",
+   "sources_status": "read 2026-12-31",
+   "status": "todo"
+  }
+ ]
+}

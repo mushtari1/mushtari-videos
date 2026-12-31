@@ -1,0 +1,239 @@
+{
+ "note": "Afroz Merchant idea list from research/aurex.motion/ (2026-12-31). The user sent the reel 'Luxury ki duniya ka asli raaz' (aurex.motion) and asked to research that page and add ideas for Afroz. These are OUR OWN stories and facts: never their words, plots, pictures, audio or titles. Afroz gets only Sabaq Kahani, Asal Kahani, Do Bhai, daily trend videos and the drama; no Islamic content, no market-cycle/PSX. Hook line 1 per GROWTH.md item 20 (first-person confession or question with one concrete number/object + a twist). Never write the Urdu word for 'qist' in a script: auto/recheck_rules.json bans it (drama rule) and the gate blocks; say 'udhaar' or 'installment'.",
+ "source_research": "research/aurex.motion/ALL_posts.md + ANALYSIS.md (local only, git-excluded)",
+ "ideas": [
+  {
+   "id": "AMX01",
+   "slug": "udhaar-wali-ghadi",
+   "title": "Udhaar Wali Ghadi",
+   "hook_line1": "Main ne 2 lakh ki ghadi 12 mahine ke udhaar par li… sirf dikhane ke liye 💔",
+   "angle": "First-person dikhawa confession: watch on installments to impress at a wedding; the hall stands for Abbu's old good deed instead; fact: Veblen (1899) 'conspicuous consumption'.",
+   "series": "daily trend (IG reel)",
+   "sources_needed": [
+    "Wikipedia: Conspicuous consumption",
+    "Wikipedia: Veblen good",
+    "Britannica: The Theory of the Leisure Class"
+   ],
+   "status": "made",
+   "note": "TI006 rendered 2026-12-31 (trend/TI006-udhaar-wali-ghadi.mp4)"
+  },
+  {
+   "id": "AMX02",
+   "slug": "udhaar-wala-phone",
+   "title": "Udhaar Wala Phone",
+   "hook_line1": "Main ne 1.5 lakh ka phone installment par liya… aur Ammi ki ainak 6 mahine se tooti thi 💔",
+   "angle": "Status phone on loan vs. a parent's small unmet need; twist: Ammi had been saving for my qist.",
+   "series": "Sabaq Kahani",
+   "sources_needed": [
+    "fiction (no facts)"
+   ],
+   "status": "todo"
+  },
+  {
+   "id": "AMX03",
+   "slug": "hall-ki-booking",
+   "title": "Hall Ki Booking",
+   "hook_line1": "Behen ki shaadi ke liye 9 lakh ka hall book kiya… Abbu ne pension girvi rakh di 💔",
+   "angle": "Wedding dikhawa (hall, 12 dishes) told by the brother who insisted; guests forget the food in a week, Abbu pays for 3 years.",
+   "series": "Sabaq Kahani",
+   "sources_needed": [
+    "fiction"
+   ],
+   "status": "todo",
+   "note": "not TY002 jahez: this is the hall/food show"
+  },
+  {
+   "id": "AMX04",
+   "slug": "committee-ki-aakhri-baari",
+   "title": "Committee Ki Aakhri Baari",
+   "hook_line1": "Committee ki pehli baari main ne li… aakhri baari wali bewa ko paise kabhi nahi mile 💔",
+   "angle": "Haq held back (the winning Afroz pattern): narrator runs a mohalla committee, spends the pot; last member is a widow.",
+   "series": "Sabaq Kahani",
+   "sources_needed": [
+    "fiction"
+   ],
+   "status": "todo"
+  },
+  {
+   "id": "AMX05",
+   "slug": "dost-ka-raaz",
+   "title": "Dost Ka Raaz",
+   "hook_line1": "Main ne dost ka EK raaz sirf 3 logon ko bataya… aur woh shehar chhod gaya 💔",
+   "angle": "Friendship trust/betrayal (the researched page's top topic) as our own first-person story; ends with a yes/no question.",
+   "series": "Sabaq Kahani",
+   "sources_needed": [
+    "fiction"
+   ],
+   "status": "todo"
+  },
+  {
+   "id": "AMX06",
+   "slug": "nayi-gaadi-purana-dost",
+   "title": "Nayi Gaadi, Purana Dost",
+   "hook_line1": "Nayi gaadi aayi to purane dost ka phone uthana chhod diya… phir raat 2 baje gaadi ruk gayi",
+   "angle": "Status changes friendships; the ignored friend is the only one who comes at 2 AM.",
+   "series": "Sabaq Kahani",
+   "sources_needed": [
+    "fiction"
+   ],
+   "status": "todo"
+  },
+  {
+   "id": "AMX07",
+   "slug": "bina-naam-ke-joote",
+   "title": "Bina Naam Ke Joote",
+   "hook_line1": "Abbu ke laaye joote main ne school ke bahar phenk diye… un par koi naam nahi tha 💔",
+   "angle": "Child's brand pressure; Abbu walked to work for 2 months to buy them (child's-eye parent-sacrifice hook, GROWTH 14/19).",
+   "series": "Sabaq Kahani",
+   "sources_needed": [
+    "fiction"
+   ],
+   "status": "todo"
+  },
+  {
+   "id": "AMX08",
+   "slug": "motorcycle-wala-rishta",
+   "title": "Motorcycle Wala Rishta",
+   "hook_line1": "Behen ka rishta main ne thukra diya… larka motorcycle par aaya tha 💔",
+   "angle": "Brother judges a proposal by status; twist years later. Sister only with covered hair, or not shown.",
+   "series": "Sabaq Kahani",
+   "sources_needed": [
+    "fiction"
+   ],
+   "status": "todo",
+   "note": "women always with covered hair"
+  },
+  {
+   "id": "AMX09",
+   "slug": "1200-ki-chai",
+   "title": "1,200 Ki Chai",
+   "hook_line1": "Main ne 1,200 ki chai ki photo lagayi… dhabe wale chacha ka 300 udhaar baaqi tha 💔",
+   "angle": "Social-media dikhawa vs a small real debt; short and relatable.",
+   "series": "daily trend (IG reel)",
+   "sources_needed": [
+    "fiction"
+   ],
+   "status": "todo"
+  },
+  {
+   "id": "AMX10",
+   "slug": "bhai-ki-gaadi-mera-udhaar",
+   "title": "Bhai Ki Gaadi, Mera Udhaar",
+   "hook_line1": "Bhai ne nayi gaadi ki chaabi dikhayi… use pata nahi tha har mahine ka udhaar main bhar raha tha 💔",
+   "angle": "Elder brother's show car; younger brother secretly pays when he loses his job. Do Bhai cast.",
+   "series": "Do Bhai",
+   "sources_needed": [
+    "fiction"
+   ],
+   "status": "todo"
+  },
+  {
+   "id": "AMX11",
+   "slug": "kiraye-ki-sherwani",
+   "title": "Kiraye Ki Sherwani",
+   "hook_line1": "Bhai ki shaadi mein meri sherwani kiraye ki thi… aur bhai ne sab ke saamne mazaq udaya",
+   "angle": "Status gap between brothers; the money saved on the sherwani paid the caterer.",
+   "series": "Do Bhai",
+   "sources_needed": [
+    "fiction"
+   ],
+   "status": "todo"
+  },
+  {
+   "id": "AMX12",
+   "slug": "kaan-bharne-wala-dost",
+   "title": "Kaan Bharne Wala Dost",
+   "hook_line1": "Ek dost ki baat par main ne 5 saal bhai se baat nahi ki",
+   "angle": "A third person poisons two brothers; ending yes/no question 'Aap ne kabhi kisi ki baat par apno ko chhoda?'.",
+   "series": "Do Bhai",
+   "sources_needed": [
+    "fiction"
+   ],
+   "status": "todo"
+  },
+  {
+   "id": "AMX13",
+   "slug": "heera-itna-mehnga-kyun",
+   "title": "Heera Itna Mehnga Kyun? Asal Sach",
+   "hook_line1": "1947 ki EK line ne heere ko 'hamesha ke liye' bana diya",
+   "angle": "Asal Kahani explainer (4-5 min): how a 1947 advertising line built diamond demand; mined vs lab-grown today; no logos or brand pictures.",
+   "series": "Asal Kahani",
+   "sources_needed": [
+    "Wikipedia: A Diamond Is Forever",
+    "Wikipedia: De Beers",
+    "BBC or Reuters on lab-grown diamond prices"
+   ],
+   "status": "todo",
+   "note": "check every number; no logos on screen"
+  },
+  {
+   "id": "AMX14",
+   "slug": "kohinoor-ka-safar",
+   "title": "Kohinoor Ka Safar",
+   "hook_line1": "Ek heera jo 4 badshahon ke haath se nikla… aaj kahan hai?",
+   "angle": "Asal Kahani explainer: Kohinoor history (Golconda, Mughals, Nadir Shah, Ranjit Singh, Britain). No faces; history only, no politics.",
+   "series": "Asal Kahani",
+   "sources_needed": [
+    "Wikipedia: Koh-i-Noor",
+    "Britannica: Koh-i-noor",
+    "BBC article"
+   ],
+   "status": "todo"
+  },
+  {
+   "id": "AMX15",
+   "slug": "noor-mahal-bahawalpur",
+   "title": "Noor Mahal Bahawalpur Ka Asal Sach",
+   "hook_line1": "Kehte hain is mehal mein begum sirf EK raat rahin… sach kya hai?",
+   "angle": "Asal Kahani myth-buster (log kehte hain vs sach) on a Pakistani palace of the 1870s: luxury + legend.",
+   "series": "Asal Kahani",
+   "sources_needed": [
+    "Wikipedia: Noor Mahal",
+    "Dawn article",
+    "Punjab tourism / official page"
+   ],
+   "status": "todo",
+   "note": "verify the 'one night' legend; say 'riwayat' if unproven"
+  },
+  {
+   "id": "AMX16",
+   "slug": "lottery-ke-baad",
+   "title": "Lottery Ke Baad Kya Hua?",
+   "hook_line1": "Lottery jeetne wale 1 saal baad utne hi khush the jitne pehle",
+   "angle": "Trend explainer (45-75 s): hedonic treadmill, Brickman et al. 1978; lesson: cheezein khushi ek din deti hain.",
+   "series": "daily trend (YT Short)",
+   "sources_needed": [
+    "Wikipedia: Hedonic treadmill",
+    "Brickman, Coates & Janoff-Bulman 1978"
+   ],
+   "status": "todo"
+  },
+  {
+   "id": "AMX17",
+   "slug": "log-kya-kahenge-experiment",
+   "title": "Log Kya Kahenge: Ek Purana Experiment",
+   "hook_line1": "Log jaan boojh kar ghalat jawab dene lage… sirf doosron ko dekh kar",
+   "angle": "Trend explainer: Asch conformity experiments (1950s); tie to dikhawa and peer pressure.",
+   "series": "daily trend (YT Short)",
+   "sources_needed": [
+    "Wikipedia: Asch conformity experiments",
+    "Britannica or Simply Psychology on Asch"
+   ],
+   "status": "todo",
+   "note": "use the exact percentages from the sources"
+  },
+  {
+   "id": "AMX18",
+   "slug": "installment-ka-hisaab",
+   "title": "Installment Ka Asal Hisaab",
+   "hook_line1": "1 lakh ka phone, 12 installments… aakhir mein kitna diya?",
+   "angle": "Trend explainer with our own simple math example (markup vs cash price); no bank or app names; 'khareedne se pehle hisaab karo'.",
+   "series": "daily trend (IG reel)",
+   "sources_needed": [
+    "a published Pakistani installment price list or consumer-finance rate, read on the day"
+   ],
+   "status": "todo",
+   "note": "consumer money sense only; not trading/PSX"
+  }
+ ]
+}

@@ -225,6 +225,19 @@
     "budget_note": "ElevenLabs day already at 35,471 of 16,000 before this render (other videos); TY005 voice about 650 credits (36,121 after); voice only (Laksh, NO VIDEO STOPS rule); pictures free (local diffusion), music reused calm.mp3, sfx saved/Earshot",
     "yt_video_id": "edIMMYi4vpM",
     "posted_at": "2026-12-31T08:10Z"
+   },
+   "user_request": {
+    "id": "TI006",
+    "file": "trend/TI006-udhaar-wali-ghadi.mp4",
+    "script": "auto/trend/TI006-udhaar-wali-ghadi.json",
+    "captions": "auto/trend/TI006-captions.txt",
+    "note": "user sent a reel 2026-12-31 (aurex.motion, luxury/status psychology) and asked for an Afroz video + idea list; own first-person dikhawa story (watch bought on 12-month udhaar to show off at a wedding) + one checked fact (Veblen 1899); no Islamic quote (Afroz rule); idea list auto/afroz_ideas_aurex-motion.json",
+    "duration": 71.5,
+    "talaffuz": "all ok (the year line was reworded after 'atharah' failed 4 takes; 'qist' replaced by 'udhaar' because recheck_rules bans it)",
+    "gate": "GATE OK 99%",
+    "sheet": "checked; 2 pictures redone (tea cups without the watch, shop sign); 3 saved pictures reused (wedding gate, school bag, sunrise)",
+    "pictures": "free (local CPU model), no paid pictures",
+    "status": "rendered, not posted"
    }
   }
  ],

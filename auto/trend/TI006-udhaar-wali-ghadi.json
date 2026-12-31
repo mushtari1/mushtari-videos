@@ -1,0 +1,190 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "emotional",
+ "music_volume": 0.16,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Cinematic realistic photography of a Pakistani family home, a wedding hall and city streets at evening, warm emotional light, vertical 9:16, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "length": [
+  50,
+  75
+ ],
+ "series": "سبق",
+ "subtitle": "",
+ "id": "TI006",
+ "slug": "udhaar-wali-ghadi",
+ "title": "ادھار والی گھڑی",
+ "part": "دکھاوا",
+ "yt_title": "Dikhawa Ki Kahani | Udhaar Wali Ghadi #shorts",
+ "note": "User 2026-12-31 sent an Instagram reel (aurex.motion, 'luxury ki duniya ka asli raaz', the psychology of luxury/status) and asked for our own video on Afroz. Idea/feeling only: our own original first-person story (fictional characters) + one checked fact. No words, pictures, audio or plot from the reel. Research notes: research/aurex.motion/ (local only). No Islamic quote (Afroz rule). Word 'qist' avoided: recheck_rules bans it (drama rule), so 'udhaar' is used.",
+ "sources": [
+  "Wikipedia 'Conspicuous consumption' (read 2026-12-31): in 1899 Thorstein Veblen coined the term for buying luxury goods as a public display of wealth/status",
+  "Wikipedia 'Veblen good' (read 2026-12-31): a luxury good for which demand increases as the price increases",
+  "Britannica 'The Theory of the Leisure Class' (search summary read 2026-12-31; page itself blocked 403): Veblen coined 'conspicuous consumption' for buying goods not for their utility but to display wealth"
+ ],
+ "fact_notes": "Scene 8: 'Sau saal se bhi zyada pehle ... ek Amreeki maahir' (1899, 127 years ago; the number was dropped because the voice said 'atharah' wrong 4 times) = Thorstein Veblen (American economist/sociologist), The Theory of the Leisure Class (1899). Scene 9: 'jitni mehngi, utni zyada bikti' = Veblen good (for some luxury goods only: 'kuch cheezein'). Story itself is fiction.",
+ "outro": {
+  "text": "ایسی اور سبق والی کہانیوں کے لیے Afroz Merchant کو follow کریں۔",
+  "roman": "Aisi aur sabaq wali kahaniyon ke liye Afroz Merchant ko follow karein.",
+  "hl": [
+   "follow"
+  ],
+  "big1": "سبق",
+  "big2": "ادھار والی گھڑی",
+  "line": "افروز مرچنٹ",
+  "img_from_scene": 11,
+  "say": "ऐसी और सबक़ वाली कहानियों के लिए अफ़रोज़ मर्चेंट को फ़ॉलो करें।"
+ },
+ "scenes": [
+  {
+   "text": "میں نے دو لاکھ کی گھڑی بارہ مہینے کے ادھار پر لی… صرف اس لیے کہ شادی میں لوگ مجھے دیکھیں۔",
+   "roman": "Main ne do LAAKH ki ghadi baarah mahine ke udhaar par li… sirf is liye ke shaadi mein log mujhe dekhein.",
+   "hl": [
+    "laakh"
+   ],
+   "move": "in",
+   "img": "A shiny new gold wristwatch with a plain dial resting in an open dark velvet gift box on a glass shop counter, bright showroom lights, close up. No people, no faces, no hands, no text, no letters, no numbers, no logos anywhere.",
+   "reuse": false,
+   "sfx": "shop bell",
+   "say": "मैं ने दो लाख की घड़ी बारह महीने के उधार पर ली… सिर्फ़ इस लिए कि शादी में लोग मुझे देखें।"
+  },
+  {
+   "text": "ابو کی کلائی پر وہی پرانی گھڑی تھی۔ تیس سال پرانی، شیشے پر خراشیں۔",
+   "roman": "Abbu ki kalaai par wohi PURANI ghadi thi. Tees saal purani, sheeshe par kharaashein.",
+   "hl": [
+    "purani"
+   ],
+   "move": "in",
+   "img": "An old steel wristwatch with a scratched glass and a worn brown leather strap lying on a wooden side table beside old reading glasses, warm lamp light, close up. No people, no faces, no hands, no text, no letters, no numbers, no logos anywhere.",
+   "reuse": false,
+   "sfx": "clock ticking",
+   "say": "अब्बू की कलाई पर वही पुरानी घड़ी थी। तीस साल पुरानी, शीशे पर ख़राशें।"
+  },
+  {
+   "text": "میں نے ہنس کر کہا: ابو، یہ اتار دیں، لوگ کیا کہیں گے؟",
+   "roman": "Main ne hans kar kaha: Abbu, ye utaar dein, LOG KYA KAHENGE?",
+   "hl": [
+    "log kya kahenge"
+   ],
+   "move": "out",
+   "img": "A wooden dressing table in a Pakistani home at evening with a neatly folded white kurta, a comb and a small glass perfume bottle, soft warm light, empty mirror. No people, no faces, no hands, no text, no letters, no numbers, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft room tone",
+   "say": "मैं ने हँस कर कहा: अब्बू, ये उतार दें, लोग क्या कहेंगे?"
+  },
+  {
+   "text": "شادی میں میں بار بار آستین اوپر کرتا رہا۔ کسی نے پوچھا تک نہیں۔",
+   "roman": "Shaadi mein main baar baar aasteen upar karta raha. Kisi ne POOCHHA tak nahi.",
+   "hl": [
+    "poochha"
+   ],
+   "move": "left",
+   "img": "A Pakistani wedding hall decorated with orange marigold flower strings and golden fairy lights, rows of chairs with white covers, warm festive glow. No people, no faces, no hands, no text, no letters, no numbers, no logos anywhere.",
+   "reuse": false,
+   "sfx": "wedding crowd murmur",
+   "say": "शादी में मैं बार बार आस्तीन ऊपर करता रहा। किसी ने पूछा तक नहीं।",
+   "reuse_img": "neki-a-decorated-wedding-house-gate-at-862f28.jpg"
+  },
+  {
+   "text": "پھر ایک بزرگ آئے، سیدھے ابو کے پاس، اور ان کا ہاتھ تھام لیا۔",
+   "roman": "Phir ek BUZURG aaye, seedhe Abbu ke paas, aur un ka haath thaam liya.",
+   "hl": [
+    "buzurg"
+   ],
+   "move": "in",
+   "img": "An old wooden walking stick leaning against a white-covered chair in a wedding hall, marigold flowers and soft golden lights blurred behind. No people, no faces, no hands, no text, no letters, no numbers, no logos anywhere.",
+   "reuse": false,
+   "sfx": "footsteps",
+   "say": "फिर एक बुज़ुर्ग आए, सीधे अब्बू के पास, और उन का हाथ थाम लिया।"
+  },
+  {
+   "text": "بولے: پندرہ سال پہلے آپ نے میرے بیٹے کی فیس بھری تھی۔ آج وہ خود اسکول چلاتا ہے۔",
+   "roman": "Bole: pandrah saal pehle aap ne mere bete ki FEES bhari thi. Aaj woh khud school chalata hai.",
+   "hl": [
+    "fees"
+   ],
+   "move": "out",
+   "img": "A simple small school classroom with old wooden desks and a clean blank green chalkboard, morning sunlight through a window. No people, no faces, no hands, no text, no letters, no numbers, no logos anywhere.",
+   "reuse": false,
+   "sfx": "school bell far",
+   "say": "बोले: पंद्रह साल पहले आप ने मेरे बेटे की फ़ीस भरी थी। आज वो ख़ुद स्कूल चलाता है।"
+  },
+  {
+   "text": "ساری محفل ابو کے لیے کھڑی ہو گئی۔ میری گھڑی کی طرف کسی نے نہیں دیکھا۔",
+   "roman": "Saari mehfil Abbu ke liye KHADI ho gayi. Meri ghadi ki taraf kisi ne nahi dekha.",
+   "hl": [
+    "khadi"
+   ],
+   "move": "in",
+   "img": "A shiny gold wristwatch lying alone on a white wedding table cloth among scattered red rose petals, wedding lights blurred behind, lonely mood. No people, no faces, no hands, no text, no letters, no numbers, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft applause",
+   "say": "सारी महफ़िल अब्बू के लिए खड़ी हो गई। मेरी घड़ी की तरफ़ किसी ने नहीं देखा।"
+  },
+  {
+   "text": "سو سال سے بھی زیادہ پہلے، ایک امریکی ماہر نے اس کا نام رکھا: دکھاوے کی خریداری۔",
+   "roman": "Sau saal se bhi zyada pehle, ek Amreeki maahir ne is ka naam rakha: DIKHAWE ki khareedari.",
+   "hl": [
+    "dikhawe"
+   ],
+   "move": "in",
+   "img": "A closed antique leather-bound book on an old wooden desk next to a brass pocket watch and an ink pen, old study room, soft window light. No people, no faces, no hands, no text, no letters, no numbers, no logos anywhere.",
+   "reuse": false,
+   "sfx": "page turn",
+   "say": "सौ साल से भी ज़्यादा पहले, एक अमरीकी माहिर ने इस का नाम रखा: दिखावे की ख़रीदारी।"
+  },
+  {
+   "text": "کچھ چیزیں جتنی مہنگی ہوں، اتنی زیادہ بکتی ہیں۔ وہ گھڑی نہیں، لوگوں کی نظر بیچتے ہیں۔",
+   "roman": "Kuch cheezein jitni mehngi hon, utni zyada bikti hain. Woh ghadi nahi, logon ki NAZAR bechte hain.",
+   "hl": [
+    "nazar"
+   ],
+   "move": "left",
+   "img": "A luxury jewellery shop display at night seen through glass: rows of glittering gold wristwatches on dark velvet stands, soft reflections, no signboards. No people, no faces, no hands, no text, no letters, no numbers, no logos anywhere.",
+   "reuse": false,
+   "sfx": "city night hum",
+   "say": "कुछ चीज़ें जितनी महंगी हों, उतनी ज़्यादा बिकती हैं। वो घड़ी नहीं, लोगों की नज़र बेचते हैं।"
+  },
+  {
+   "text": "گھر آ کر ابو بس مسکرائے: بیٹا، وقت تو سستی گھڑی بھی ٹھیک بتاتی ہے۔ عزت کام سے ملتی ہے۔",
+   "roman": "Ghar aa kar Abbu bas muskuraye: beta, waqt to sasti ghadi bhi theek batati hai. IZZAT kaam se milti hai.",
+   "hl": [
+    "izzat"
+   ],
+   "move": "in",
+   "img": "Close up of one old steel wristwatch with a scratched glass and a worn brown leather strap lying next to a single cup of tea on a small wooden table, quiet Pakistani living room at night, one warm lamp. No people, no faces, no hands, no text, no letters, no numbers, no logos anywhere.",
+   "reuse": false,
+   "sfx": "clock ticking",
+   "say": "घर आ कर अब्बू बस मुस्कुराए: बेटा, वक़्त तो सस्ती घड़ी भी ठीक बताती है। इज़्ज़त काम से मिलती है।"
+  },
+  {
+   "text": "اب میری کلائی پر ابو والی گھڑی ہے، اور جو پیسے ہر مہینے ادھار میں جاتے، وہ اب ایک بچے کی فیس میں جاتے ہیں۔",
+   "roman": "Ab meri kalaai par Abbu wali ghadi hai, aur jo paise har mahine udhaar mein jaate, woh ab ek bachche ki FEES mein jaate hain.",
+   "hl": [
+    "fees"
+   ],
+   "move": "out",
+   "img": "A small school bag and a stack of new notebooks with plain covers on a wooden bench in a sunny school courtyard, morning light. No people, no faces, no hands, no text, no letters, no numbers, no logos anywhere.",
+   "reuse": false,
+   "sfx": "children playing far",
+   "say": "अब मेरी कलाई पर अब्बू वाली घड़ी है, और जो पैसे हर महीने उधार में जाते, वो अब एक बच्चे की फ़ीस में जाते हैं।",
+   "reuse_img": "neki-a-small-worn-child-s-school-bag-4559e5.jpg"
+  },
+  {
+   "text": "سبق: مہنگی چیز کو لوگ ایک دن دیکھتے ہیں، اچھے کام کو ساری عمر یاد رکھتے ہیں۔",
+   "roman": "Sabaq: mehngi cheez ko log ek din dekhte hain, achhe KAAM ko saari umar yaad rakhte hain.",
+   "hl": [
+    "kaam"
+   ],
+   "move": "in",
+   "img": "A calm sunrise over the rooftops of an old Pakistani town, birds in the sky, golden light. No people, no faces, no hands, no text, no letters, no numbers, no logos anywhere.",
+   "reuse": false,
+   "sfx": "calm morning wind",
+   "say": "सबक़: महंगी चीज़ को लोग एक दिन देखते हैं, अच्छे काम को सारी उम्र याद रखते हैं।",
+   "reuse_img": "neki-a-calm-sunrise-over-the-rooftops-e7ba4e.jpg"
+  }
+ ]
+}
