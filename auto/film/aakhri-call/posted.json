@@ -21,5 +21,16 @@
   "file": "film/aakhri-call/AC01-aakhri-call-ep1-hd.mp4",
   "date": "2026-12-30",
   "note": "User asked for better graphics: film grade (contrast, teal-orange balance, sharpen, vignette) and the dark Abbu scene (100.5-113.3 s) lifted so Abbu and subtitles are readable. Sent to the user; not posted. Release planned 1 Jan."
+ },
+ "ep1_promo": {
+  "file": "film/aakhri-call/AC01-promo.mp4",
+  "date": "2026-12-31",
+  "user_request": "1 promo abi lagado afroz merchant pe",
+  "content": "scenes 8-11 of the graded HD ep1 (54.3-72.9 s) + end card 'AAKHRI CALL Episode 1 · Kal aa raha hai'",
+  "gate": "GATE OK 98%",
+  "ig_afroz": "18124734506596103",
+  "ig_afroz_comment": "18131027002982908",
+  "ig_afroz_story": "18125930044948808",
+  "yt_afroz": "f-n_5PEOxXE"
  }
 }
