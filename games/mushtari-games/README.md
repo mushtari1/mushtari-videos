@@ -10,24 +10,45 @@ Only Gola Daud uses three.js r128, loaded from cdnjs when you open that game. Ev
 
 | # | Game | File | What you do |
 |---|---|---|---|
-| 1 | **Mushtari Pinball** | `js/pinball.js` | Neon flipper table with real 2D physics. It has a plunger (hold, then release), 3 pop bumpers, slingshots, an orbit lane, 3 top rollover lanes (light all three for the next multiplier, up to x5), 3 drop targets for the JACKPOT, ball save and 3 balls. The left and right halves of the screen are the left and right flippers (BAYAN / DAYAN). |
+| 1 | **Mushtari Pinball** | `js/pinball.js` | Neon flipper table with real 2D physics. Three big banded **Jupiter planets** are the bumpers (the middle one says MUSHTARI), with two small moons orbiting it. Every planet hit wobbles and flashes, plays a deep "boing" with a slightly different pitch, throws star sparkles and gives +250 ("MUSHTARI +250"). Hit all three to light **MUSHTARI x2** for 20 seconds; a moon gives +500. Also: plunger, slingshots, orbit lane, 3 rollover lanes (multiplier up to x5), 3 drop targets for the JACKPOT, ball save and 3 balls. The left and right halves of the screen are the flippers. |
 | 2 | **Jodo Puzzle** | `js/puzzle.js` | Sliding-tile puzzle at 3x3, 4x4 or 5x5. Pictures drawn in code: Karachi Shaam (skyline at sunset), Masjid Raat (a mosque silhouette at night, no people), Truck Art and Jawahar (gemstones). Tap or swipe tiles. Has a move counter, a timer, a peek at the full picture and a numbers toggle. |
-| 3 | **Makdi Patta** | `js/spider.js` | Spider patience with 1, 2 or 4 suits and 10 columns. Deal from the stock (5 deals) and complete K to A runs of one suit. Drag and drop, or tap a card to auto-move it. Has undo and hints. |
+| 3 | **Mushtari Solitaire** | `js/solitaire.js` | Classic Klondike patience with the full 52-card deck. Draw 1 or Draw 3. Drag and drop, or tap a card to send it to the best place (double tap: to a foundation). Undo, hint, AUTO finish, score and timer, optional Vegas-style points (points only, no money). 3 tables (green felt, blue velvet, truck-art wood) and 3 card backs (gem pattern, Mushtari Jupiter, truck art). The classic bouncing-cards win. Replaces Makdi Patta (Spider), which was removed in 1.1; its old best score in localStorage is simply unused. |
 | 4 | **Gola Daud** | `js/roller.js` | 3D ball rolling on an endless sky track: gaps, holes, moving blocks, narrow and zig-zag parts, jump arrows and gems. The speed rises and the sky changes every 400 m. Steer by dragging (or tilt), and tap or swipe up to jump. |
 | 5 | **Do Hisse** | `js/splitter.js` | Coloured balls fall towards colour gates. Hold to split a ball into its two colours, then release so each half drops into its matching gate. Twists: a "MAT TODO" solid ball must not be split, and an "ULTA" ball must be tapped first to swap its sides. Levels speed up and add gates. |
 | 6 | **Phal Kaato** | `js/fruit.js` | Fruit is tossed up: mango, watermelon, orange, banana, pomegranate, apple and a rare golden mango. Swipe to slice them into halves with juice splashes. A missed fruit or a sliced "kharab tamatar" (rotten tomato) costs a life. Combos for several fruits in one swipe. No knife is shown, only the swipe trail. |
-| 7 | **Ammi ka Kitchen** | `js/kitchen.js` | Time-management cooking: anda fry, chai, paratha, pakora, samosa and biryani, with dishes unlocking by day. Chop (tap), fry, stir ("HILAO!"), plate and serve the cartoon customers before their patience runs out. Food burns if left too long. Coins per order and a daily coin target. The women customers wear a hijab or dupatta that covers their hair. |
-| 8 | **Mushtari Ludo** | `js/ludo.js` | Classic Ludo on our own board with a truck-art border. 4 colours, glossy tokens and a 3D dice. A 6 is needed to leave home and gives an extra turn; three 6s lose the turn. Capture by landing on a token, safe star squares, home column. Modes: you vs 1 to 3 computer players, or pass-and-play for 2 to 4 friends on one phone. |
-| 9 | **Mushtari Blocks** | `js/blocks.js` | 8x8 board with 3 random block pieces at a time. Drag a piece (it is lifted above your finger, with a ghost preview that snaps to the grid). Full rows or columns clear with a burst. Combo bonus for several lines at once, streak bonus for clearing on consecutive moves, and +300 for an empty board. The game ends when no piece fits. Glossy gem colours: ruby, emerald, sapphire, topaz, amethyst and aquamarine. |
+| 7 | **Ammi ka Kitchen** | `js/kitchen.js` | Time-management cooking with **26 desi dishes** that unlock day by day (list below). One control rule: tap a thing to pick it up, then tap a glowing place to put it down (dragging works too, and taps in the gaps go to the nearest box). Stations: patila, tawa, karahi, degchi, tandoor, takhta (chopping/rolling board) and lassi jug, each drawn in code with gas flames, oil bubbles, steam and smoke. Tap a busy station to chop or roll, and tap when "HILAO!", "PALTO!" or "GHUMAO!" appears; tap a dish on the counter for "SAJAO" garnish steps. Food burns if left too long. Customers have patience bars, give tips, sometimes order two dishes (combo bonus), and quick serving builds a "JALDI JALDI" streak. Coins earned in play buy upgrades in Ammi ki Dukaan: faster stove, second takhta, second karahi, auto chai, more patience, low flame (burns later), longer counter. The women customers wear a hijab or dupatta that covers their hair. |
+| 8 | **Mushtari Ludo** | `js/ludo.js` | Classic Ludo on a felt table: wooden board with grain, a truck-art border and big outlined safe stars. A real 3D dice that tumbles and lands on the rolled face, with clacks. Tokens hop square by square with a squash and a wood knock; movable tokens glow, get a bouncing arrow, and show where they would land (tap the token or that spot). With only one real move the token moves by itself. Captures fly the token home with a "dhishoom" sound; reaching home sets off fireworks. A turn banner, and a thinking ring for the computer. Rules: a 6 is needed to leave home and gives another turn, three 6s lose the turn, a capture or reaching home gives another turn, exact roll to finish. You vs 1 to 3 computer players, or pass-and-play for 2 to 4 people. |
+| 9 | **Mushtari Blocks** | `js/blocks.js` | 8x8 board on a deep-blue starry background with soft cells, and glossy bevelled gem blocks in 6 colours. A crown shows the best score. Pieces lift smoothly with a shadow and snap to the nearest free spot; rows and columns that would clear glow while you drag. Clears pop into sparkles with screen shake on big clears, and combo texts SHABAASH!, KAMAAL!, ZABARDAST! and MUSHTARI COMBO! with a rising-pitch sound. Some blocks carry a star gem (+50 when cleared). A "Jagah kam hai" warning near the end. Fair mix: every new set has pieces that fit, early sets are small, and two giant pieces never come together. |
 | 10 | **Mushtari Rung** | `js/rung.js` | Court Piece (Rung) for 4 players: you and your partner (Saathi) vs 2 computer players. 5 cards are dealt, and the player to the dealer's right picks the trump (rung). Then everyone gets 13. Follow suit; the highest trump wins, otherwise the highest card of the suit led. **Seedha**: the first team to 7 tricks wins the hand (1 point), all 13 is a COURT (3 points). **Sar** (optional): tricks pile up until one player wins two in a row. The match is to 3, 5 or 7 points. The computer plays without signals: it plays winners, ducks low and trumps when void. |
 
-`js/cards.js` holds the shared card faces and backs (our own design), used by Makdi Patta and Mushtari Rung. No game has betting, chips or money.
+`js/cards.js` holds the shared card faces and backs (our own design), used by Mushtari Solitaire and Mushtari Rung. Every card game uses all 4 suits. The default is the easy 4-colour deck: ♠ Hukum black, ♥ Paan red, ♦ Eent blue, ♣ Chiryi green. Solitaire settings can switch to classic 2 colours (♠ ♣ black #111, ♥ ♦ red #d81b2c); the setting (`mg_cards_4c`) is shared with Rung. The corner index is a big rank (about 40% of the card width) with the suit directly under it, so it stays readable when cards overlap. No game has betting, chips or money.
+
+### Ammi ka Kitchen: the 26 dishes
+
+| Day | New dishes |
+|---|---|
+| 1 | Chai, Anda Fry, Paratha |
+| 2 | Omelette, Doodh Patti |
+| 3 | Samosa, Pakora (combo orders start) |
+| 4 | Halwa Puri, Lassi |
+| 5 | Roti, Seekh Kabab |
+| 6 | Biryani, Gulab Sharbat (a rose sharbat; no brand name) |
+| 7 | Bun Kabab, Roll Paratha |
+| 8 | Chicken Tikka, Naan |
+| 9 | Chicken Karahi, Kheer |
+| 10 | Nihari, Chaat |
+| 11 | Haleem, Gulab Jamun |
+| 12 | Daal Chawal, Gol Gappay |
+| 13 | Jalebi |
+
+Each dish has 1 to 3 steps (for example Biryani: kaato on the takhta, degchi with two HILAO, then SAJAO). Each day's menu has 3 to 6 dishes and always includes the newest ones.
 
 ## Shared features
 
 - Home menu with big colourful cards and animated previews drawn in code.
 - Best score per game, saved on the device (localStorage, keys `mg_*`).
-- Back button, pause, sound and music toggles, and a how-to card the first time each game is opened.
+- Back button, pause, sound and music toggles, a master volume slider (menu and pause panel), and a how-to card the first time each game is opened.
+- Sound on phones: the AudioContext is unlocked on the first touch of any kind (pointer, touch, mouse or key). Low notes get extra harmonics so small phone speakers can play them, and a limiter keeps the mix loud without clipping. In the app the phone's volume buttons control the media volume.
 - Original music generated live with WebAudio, with a different style for each game, plus sound effects.
 - Particles, screen shake, vibration (in the app) and floating score text.
 - Targets 60 fps. Canvas resolution is capped at 2x the device pixel ratio.
@@ -39,13 +60,16 @@ Only Gola Daud uses three.js r128, loaded from cdnjs when you open that game. Ev
 - `android/` is a small WebView wrapper (package `com.mushtari.games`, label "Mushtari Games", sensorPortrait).
   - Build: run `android/build_apk.sh` with `KEYSTORE=` and `KSP=` set (the key is not in git). It writes `Mushtari-Games.apk` next to `index.html`.
   - The script copies `index.html` and `js/`. It also points three.js at the bundled `three.min.js`, so the app works fully offline.
-  - Updates: raise `versionCode` in `AndroidManifest.xml` for every update.
+  - Updates: raise `versionCode` in `AndroidManifest.xml` for every update (1.1 is versionCode 4).
+  - **In-app update button.** The app adds `MGVC/<versionCode>` to its user agent. On the menu (at most every 6 hours) the page fetches `https://mushtaritrader.com/games/all/version.json` (`{"versionCode", "versionName", "apk", "notes"}`) with a 6-second timeout. If the website's `versionCode` is higher, a gold "NAYA UPDATE AAYA HAI" banner appears; tapping it opens the APK link, which `HubClient.java` hands to the phone's browser to download, and a short panel explains how to install it. "Update check karein" in the footer checks now. Offline, nothing is shown. On the website (no `MGVC`) there is no check.
+  - **Release step:** every time a new APK is shipped, bump `versionCode` and `versionName` (and `notes`) in `games/all/version.json` on the website, after the new APK is uploaded.
+  - Keep every Java class top-level in its own file: d8 34.0.0 crashes on inner or anonymous classes here.
   - Test build: `android/build_apk.sh --unsigned` builds and aligns without signing, then deletes the build folder.
 - Icons: `icon-512.png` and `icon-192.png` are rendered from `index.html?icon=1` (512x512). The adaptive-icon foreground (`android/res/drawable-nodpi/ic_fg.png`) is rendered with `?icon=2` (432x432).
 
 ## URL options (for testing)
 
-- `?g=<id>` opens a game directly. The ids are `pinball`, `puzzle`, `spider`, `roller`, `splitter`, `fruit`, `kitchen`, `ludo`, `blocks` and `rung`.
+- `?g=<id>` opens a game directly. The ids are `pinball`, `puzzle`, `solitaire`, `roller`, `splitter`, `fruit`, `kitchen`, `ludo`, `blocks` and `rung`.
 - `?test=1` skips the how-to cards.
 - `window.__mg` exposes the game list and the UI state for automated tests.
 

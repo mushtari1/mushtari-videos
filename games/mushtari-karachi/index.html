@@ -190,7 +190,7 @@ body.drive .pad.side.dv{display:flex}
 #cgServe{width:96px;height:60px;border-radius:18px;border-color:#7dffa8;background:#2fc06a55;font-size:18px}
 #fmGo{position:absolute;left:50%;top:calc(52px + env(safe-area-inset-top));transform:translateX(-50%);display:none;align-items:center;gap:8px;padding:8px 12px;border-radius:16px;background:#0e141bf0;border:2px solid var(--gold);font:700 14px Rajdhani,sans-serif;color:#fff;white-space:nowrap;max-width:94vw}
 #fmApt{position:absolute;left:12px;top:calc(52px + env(safe-area-inset-top));padding:8px 14px;border-radius:16px;border:2px solid #5ae0ff;background:#0e2a3af0;color:#fff;font:700 15px Rajdhani,sans-serif;z-index:2}#fmGo.on~#fmApt,#fmGo.on+.fmz~#fmApt{display:none}
-#fmGo.on{display:flex}#fmGoY{border-color:#7dffa8;background:#2fc06a55}#fmGoT{overflow:hidden;text-overflow:ellipsis;max-width:40vw}
+#mapB{position:absolute;left:50%;bottom:4px;transform:translateX(-50%);padding:1px 8px;border-radius:9px;background:var(--gold);color:#1b1b1b;font:800 12px Rajdhani,Arial,sans-serif;letter-spacing:.5px;pointer-events:none;box-shadow:0 1px 4px #000a}#gpsD{position:absolute;left:50%;top:6px;transform:translateX(-50%);padding:1px 7px;border-radius:9px;background:#0b3a4cdd;border:1px solid #3fd8ff;color:#fff;font:700 12px Rajdhani,Arial,sans-serif;white-space:nowrap;pointer-events:none}#fmGo{flex-wrap:wrap;justify-content:center;white-space:normal}#fmGoG{border-color:#3fd8ff;background:#3fd8ff44}#fmap .fmhint{position:absolute;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);padding:6px 14px;border-radius:14px;background:#0e141bd8;border:1px solid #3fd8ff;color:#fff;font:700 14px Rajdhani,sans-serif;white-space:nowrap;pointer-events:none;text-align:center}#fmGo.on{display:flex}#fmGoY{border-color:#7dffa8;background:#2fc06a55}#fmGoT{overflow:hidden;text-overflow:ellipsis;max-width:40vw}
 #fade{position:fixed;inset:0;background:#000;opacity:0;pointer-events:none;transition:opacity .35s;z-index:60}#fade.on{opacity:1}
 #wanted{position:absolute;left:50%;top:calc(8px + env(safe-area-inset-top));transform:translateX(-50%);display:none;flex-direction:column;align-items:center;gap:3px;padding:6px 14px 7px;border-radius:14px;background:#0c1220e8;border:2px solid #3a7aff;color:#fff;font:700 13px Rajdhani,sans-serif;z-index:6;pointer-events:none;max-width:70vw;text-align:center}
 #wanted.on{display:flex}#wanted b{font:16px 'Russo One',sans-serif;letter-spacing:1px;color:#ff5a4a;animation:wfl .5s steps(2) infinite}
@@ -211,8 +211,9 @@ body.fly .pad.fly{display:grid}.pad.fly{grid-template-columns:70px 70px;grid-tem
 <div id="res"><div class="box"><div id="resK"></div><div id="resT"></div><div id="resS"></div><div id="resM"></div><div class="row"><button class="go" id="resOk" type="button">Aage barho</button><button class="go" id="resRe" type="button" style="background:#2b3440;color:#fff">Dobara koshish</button></div></div></div>
 <div id="fmap"><canvas id="fmc"></canvas>
   <div class="fmtop"><b>Karachi ka naqsha</b><button class="tog" id="fmClose" type="button">Band karo ✕</button></div>
-  <div id="fmGo"><span id="fmGoT">Yahan jao?</span><button class="tog" id="fmGoY" type="button">Haan, yahan jao</button><button class="tog" id="fmGoN" type="button">Nahi</button></div>
+  <div id="fmGo"><span id="fmGoT">Yahan jao?</span><button class="tog" id="fmGoG" type="button">GPS: raasta dikhao</button><button class="tog" id="fmGoY" type="button">Foran pohncho</button><button class="tog" id="fmGoN" type="button">Nahi</button></div>
   <button id="fmApt" type="button">✈ Airport jao</button>
+  <div class="fmhint" id="fmHint">Naqshe par tap karein, wahan jayein · lamba dabayein: GPS hatao</div>
   <div class="fmz"><button id="fmIn" type="button" aria-label="Zoom in">+</button><button id="fmOut" type="button" aria-label="Zoom out">−</button><button id="fmMe" type="button" aria-label="Meri jagah">◎</button></div>
   <div class="fmbot"><span><span class="lg"><i style="background:#fff;border:2px solid #c8302a"></i>Aap</span><span class="lg"><i style="background:#ff6ab4"></i>Mission</span><span class="lg"><i style="background:#ffd24a"></i>Sikka</span><span class="lg"><i style="background:#5ae0ff"></i>Jahaz / Helicopter</span><span class="lg"><i style="background:#5aa8ff"></i>Kashti</span><span class="lg"><i style="background:#ff8a3a"></i>Khana</span><span class="lg"><i style="background:#f2c230"></i>Kaam</span><span class="lg"><i style="background:#ffb020"></i>Parcel</span><span class="lg"><i style="background:#4ab8ff"></i>Race</span></span><span class="osm">Naqsha: © OpenStreetMap contributors (ODbL) · Imaratein: Google Open Buildings (CC BY 4.0)</span></div>
 </div>
@@ -235,7 +236,7 @@ body.fly .pad.fly{display:grid}.pad.fly{grid-template-columns:70px 70px;grid-tem
   </div>
   <div id="area"></div>
   <div id="vname"></div>
-  <div id="mapw"><canvas id="map" width="256" height="256"></canvas></div>
+  <div id="mapw"><canvas id="map" width="256" height="256"></canvas><b id="mapB">MAP</b><b id="gpsD" hidden></b></div>
   <div class="togs">
     <button class="tog" id="tMusic" type="button">MUSIC</button>
     <button class="tog" id="tSound" type="button">AWAAZ</button>
@@ -12218,6 +12219,7 @@ const coinM = new T.InstancedMesh(coinGeo, coinMat, COINS.length); coinM.frustum
 const beamGeo = new T.CylinderGeometry(1.6, 1.6, 36, 20, 1, true); beamGeo.translate(0, 18, 0);
 function marker(col) { const m = new T.Mesh(beamGeo, new T.MeshBasicMaterial({ map: beamTex, color: col, transparent: true, depthWrite: false, blending: T.AdditiveBlending, side: T.DoubleSide, opacity: .8, fog: false })); m.visible = true; scene.add(m); return m; }
 const MK = { parcel: marker('#ffd24a'), race: marker('#4ab8ff'), target: marker('#5aff8a') }; MK.target.visible = false;
+const GPS = { on: false, x: 0, z: 0, route: null, i: 0, t: 0, rt: 0, left: 0 };   // the player's map waypoint (see gpsStep)
 const RACE_START = onWalk(PLACE.teentalwar[0], PLACE.teentalwar[1] - 260, ['main']);
 MK.parcel.position.set(PARCEL_START[0], 0, PARCEL_START[1]); MK.race.position.set(RACE_START[0], 0, RACE_START[1]);
 const MIS = { kind: null, t: 0, target: null, cool: 0, reward: 0, rpath: null, rs: 0, cd: 0 };
@@ -12644,6 +12646,8 @@ function drawMap() {
   else if (MIS.kind) dot(MIS.target[0], MIS.target[1], '#5aff8a', 5, true);
   if (MIS.kind === 'race') dot(RIVAL.x, RIVAL.z, '#ff4a3a', 3.5, true);
   lifeMapDots(dot, false); policeMapDots(dot); airMapDots(dot); airMissionDots(dot);
+  if (GPS.route && GPS.route.pts.length > 1) { mapX.strokeStyle = '#3fd8ff'; mapX.lineWidth = 4; mapX.lineJoin = mapX.lineCap = 'round'; mapX.beginPath(); const Q = GPS.route.pts; for (let i = Math.max(0, GPS.i - 1); i < Q.length; i++) { const r = P(Q[i][0], Q[i][1]); i > Math.max(0, GPS.i - 1) ? mapX.lineTo(r[0], r[1]) : mapX.moveTo(r[0], r[1]); } mapX.stroke(); }
+  if (GPS.on) dot(GPS.x, GPS.z, '#3fd8ff', 5, true);
   if (LIFE.route && LIFE.route.length > 1) { mapX.strokeStyle = '#ffd24a'; mapX.lineWidth = 3.5; mapX.lineJoin = mapX.lineCap = 'round'; mapX.beginPath(); LIFE.route.forEach((q, i) => { const r = P(q[0], q[1]); i ? mapX.lineTo(r[0], r[1]) : mapX.moveTo(r[0], r[1]); }); mapX.stroke(); if (LIFE.job) dot(LIFE.job.tx, LIFE.job.tz, '#ffd24a', 5, true); }
   mapX.restore();
   // player arrow (points along the player's heading relative to the turning map)
@@ -12681,6 +12685,8 @@ function fmDraw() {
   if (MIS.kind) dot(MIS.target[0], MIS.target[1], '#5aff8a', 7, true);
   if (STORY.route && STORY.cur && STORY.route.length > 1) { x.strokeStyle = '#3fe08a'; x.lineWidth = 4; x.lineJoin = x.lineCap = 'round'; x.beginPath(); STORY.route.forEach((q, i) => { const r = P(q[0], q[1]); i ? x.lineTo(r[0], r[1]) : x.moveTo(r[0], r[1]); }); x.stroke(); }
   if (STORY.cur && STORY.tgt) dot(STORY.tgt[0], STORY.tgt[1], '#3fe08a', 8, true);
+  if (GPS.route && GPS.route.pts.length > 1) { x.strokeStyle = '#0b3a4c'; x.lineWidth = 7; x.lineJoin = x.lineCap = 'round'; x.beginPath(); GPS.route.pts.forEach((q, i) => { const r = P(q[0], q[1]); i ? x.lineTo(r[0], r[1]) : x.moveTo(r[0], r[1]); }); x.stroke(); x.strokeStyle = '#3fd8ff'; x.lineWidth = 4; x.stroke(); }
+  if (GPS.on) { const q2 = dot(GPS.x, GPS.z, '#3fd8ff', 8, true); x.fillStyle = '#fff'; x.strokeStyle = '#000c'; x.lineWidth = 3; x.font = 'bold 13px Rajdhani,Arial,sans-serif'; x.textAlign = 'center'; const t = 'GPS ' + gpsDistTxt(); x.strokeText(t, q2[0], q2[1] - 16); x.fillText(t, q2[0], q2[1] - 16); }
   x.font = 'bold 13px Rajdhani,Arial,sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle';
   MISSIONS.forEach((m, i) => {
     const n = i + 1, done = STORY.done >= n, next = !STORY.cur && STORY.done + 1 === n;
@@ -12748,6 +12754,7 @@ function airportJump() {
     wait();
   }, 380);
 }
+$('fmGoG').addEventListener('click', () => { const p = FM.pin; FM.pin = null; $('fmGo').classList.remove('on'); if (p) { gpsSet(p[0], p[1]); fmClose(); } });
 $('fmGoY').addEventListener('click', () => { const p = FM.pin; FM.pin = null; $('fmGo').classList.remove('on'); if (p) mapJump(p[0], p[1]); });
 let jumping = false;
 function mapJump(x, z) {
@@ -12772,6 +12779,64 @@ function mapJump(x, z) {
     wait();
   }, 380);
 }
+/* ---------- GPS waypoint: tap the full map -> "GPS: raasta dikhao". A* over the OSM road graph (one-ways respected), the route is drawn
+   on the minimap and the full map, glowing arrows lie on the road ahead, the distance shows on the minimap; long-press the map to remove it. */
+function astar(a, b) {
+  const N = NODES.length, g = astar.g || (astar.g = new Float64Array(N)), prev = astar.p || (astar.p = new Int32Array(N)), cl = astar.c || (astar.c = new Uint8Array(N));
+  g.fill(1e18); prev.fill(-1); cl.fill(0); g[a] = 0; const B = NODES[b], H = [];
+  const push = (f, u) => { H.push([f, u]); let i = H.length - 1; while (i) { const j = (i - 1) >> 1; if (H[j][0] <= H[i][0]) break; const t = H[i]; H[i] = H[j]; H[j] = t; i = j; } };
+  const pop = () => { const top = H[0], last = H.pop(); if (H.length) { H[0] = last; let i = 0; for (;;) { const l = i * 2 + 1, r = l + 1; let m = i; if (l < H.length && H[l][0] < H[m][0]) m = l; if (r < H.length && H[r][0] < H[m][0]) m = r; if (m === i) break; const t = H[i]; H[i] = H[m]; H[m] = t; i = m; } } return top; };
+  push(0, a); let it = 0;
+  while (H.length && it++ < 400000) {
+    const u = pop()[1]; if (cl[u]) continue; cl[u] = 1; if (u === b) break;
+    for (const id of NODES[u].edges) { const e = EDGES[id]; if (e.ow && e.a !== u) continue; const w = other(e, u); if (cl[w]) continue; const nd = g[u] + e.len;
+      if (nd < g[w]) { g[w] = nd; prev[w] = id; const W = NODES[w]; push(nd + Math.hypot(W.x - B.x, W.z - B.z), w); } }
+  }
+  const path = []; let cur = b, guard = 0; while (cur !== a && prev[cur] >= 0 && guard++ < 40000) { const e = EDGES[prev[cur]]; const from = other(e, cur); path.unshift([e, from]); cur = from; }
+  return path;
+}
+function gpsRoute(x0, z0, x1, z1) {
+  const a = nearestNode(x0, z0), b = nearestNode(x1, z1), pts = [[x0, z0, 0]];
+  for (const [e, from] of astar(a.id, b.id)) { for (let d = 0; d < e.len; d += 6) { const p = lanePos(e, from, d, 0); pts.push([p[0], p[1], p[2]]); } const p = lanePos(e, from, e.len, 0); pts.push([p[0], p[1], p[2]]); }
+  pts.push([x1, z1, 0]);
+  const cum = [0]; for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
+  return { pts, cum, len: cum[cum.length - 1] };
+}
+const gpsDistTxt = () => GPS.left >= 1000 ? (GPS.left / 1000).toFixed(1) + ' km' : Math.max(0, Math.round(GPS.left / 10) * 10) + ' m';
+const gpsArrows = (() => {
+  const sh = new T.Shape(); sh.moveTo(0, 1.6); sh.lineTo(1.5, -.2); sh.lineTo(.8, -.2); sh.lineTo(0, .75); sh.lineTo(-.8, -.2); sh.lineTo(-1.5, -.2); sh.closePath();
+  const geo = new T.ShapeGeometry(sh); geo.rotateX(Math.PI / 2);
+  const m = new T.InstancedMesh(geo, new T.MeshBasicMaterial({ color: '#3fd8ff', transparent: true, opacity: .85, depthWrite: false, blending: T.AdditiveBlending, side: T.DoubleSide, fog: false }), 48);
+  m.frustumCulled = false; m.count = 0; m.renderOrder = 3; scene.add(m); return m;
+})();
+MK.gps = marker('#3fd8ff'); MK.gps.visible = false;
+function gpsSet(x, z) {
+  GPS.on = true; GPS.x = x; GPS.z = z; GPS.i = 0; GPS.t = 0; GPS.rt = 0;
+  try { GPS.route = gpsRoute(PL.x, PL.z, x, z); } catch (e) { GPS.route = null; }
+  GPS.left = GPS.route ? GPS.route.len : Math.hypot(x - PL.x, z - PL.z);
+  MK.gps.position.set(x, groundAt(x, z, 0), z); MK.gps.visible = true; $('gpsD').hidden = false; $('gpsD').textContent = 'GPS ' + gpsDistTxt();
+  flash('GPS: ' + areaName(x, z), gpsDistTxt() + ' · neeli teer ke saath chalo', 2200);
+}
+function gpsClear(msg) { GPS.on = false; GPS.route = null; gpsArrows.count = 0; MK.gps.visible = false; $('gpsD').hidden = true; if (msg) flash(msg, '', 1600); if (FM.open) FM.dirty = true; }
+function gpsStep(dt) {
+  if (!GPS.on) return; GPS.t -= dt; GPS.rt -= dt; if (GPS.t > 0) return; GPS.t = .2;
+  if (Math.hypot(PL.x - GPS.x, PL.z - GPS.z) < 25) { gpsClear(); flash('Manzil par pohnch gaye!', areaName(PL.x, PL.z), 2600); return; }
+  let R = GPS.route;
+  // where on the route the player is (searches a window ahead of the last index); off the route by 40 m -> new route
+  let bi = GPS.i, bd = 1e9; if (R) for (let i = Math.max(0, GPS.i - 8); i < Math.min(R.pts.length, GPS.i + 80); i++) { const d = Math.hypot(R.pts[i][0] - PL.x, R.pts[i][1] - PL.z); if (d < bd) { bd = d; bi = i; } }
+  if ((!R || bd > 40) && GPS.rt <= 0) { GPS.rt = 2.5; try { R = GPS.route = gpsRoute(PL.x, PL.z, GPS.x, GPS.z); } catch (e) { R = GPS.route = null; } bi = 0; bd = 0; }
+  GPS.i = bi; GPS.left = R ? R.len - R.cum[bi] + bd : Math.hypot(PL.x - GPS.x, PL.z - GPS.z); $('gpsD').textContent = 'GPS ' + gpsDistTxt();
+  // the glowing arrows on the road ahead (not while flying)
+  let n = 0; const o = gpsArrows, M = new T.Object3D();
+  if (R && PL.mode !== 'air') { let k = bi; for (let s = R.cum[bi] + 8; n < 48 && s < R.len - 4; s += 12) { while (k < R.cum.length - 2 && R.cum[k + 1] < s) k++;
+      const A = R.pts[k], Bq = R.pts[k + 1], t = clamp((s - R.cum[k]) / (R.cum[k + 1] - R.cum[k] || 1), 0, 1), x = A[0] + (Bq[0] - A[0]) * t, z = A[1] + (Bq[1] - A[1]) * t, yy = A[2] + (Bq[2] - A[2]) * t;
+      M.position.set(x, (yy > .5 ? yy : groundAt(x, z, 0)) + .22, z); M.rotation.set(0, Math.atan2(Bq[0] - A[0], Bq[1] - A[1]), 0); M.scale.setScalar(PL.veh ? 1.3 : .8); M.updateMatrix(); o.setMatrixAt(n++, M.matrix); } }
+  o.count = n; o.instanceMatrix.needsUpdate = true; o.material.opacity = .6 + .3 * Math.sin(performance.now() / 260);
+}
+{ let lp = null; const off = () => { if (lp) { clearTimeout(lp.t); lp = null; } };
+  fmC.addEventListener('pointerdown', e => { off(); if (FM.ptr.size !== 1) return; lp = { x: e.clientX, y: e.clientY, t: setTimeout(() => { lp = null; FM.tap = null; FM.pin = null; $('fmGo').classList.remove('on'); FM.dirty = true; if (GPS.on) gpsClear('GPS hata diya'); }, 650) }; });
+  fmC.addEventListener('pointermove', e => { if (lp && Math.hypot(e.clientX - lp.x, e.clientY - lp.y) > 10) off(); });
+  fmC.addEventListener('pointerup', off); fmC.addEventListener('pointercancel', off); }
 fmC.addEventListener('pointerup', fmUp); fmC.addEventListener('pointercancel', fmUp);
 fmC.addEventListener('wheel', e => { e.preventDefault(); fmZoom(e.deltaY < 0 ? 1.2 : 1 / 1.2, e.clientX, e.clientY); }, { passive: false });
 addEventListener('resize', () => { if (FM.open) fmResize(); });
@@ -15631,7 +15696,7 @@ function step(dt) {
     c.g.position.set(c.x, groundBaseG(c.x, c.z), c.z); c.g.rotation.y = Math.atan2(b2[0] - bp[0], b2[1] - bp[1]);
     c.legs.forEach((l, i) => l.rotation.x = Math.sin(c.ph + (i % 2 ? Math.PI : 0) + (i > 1 ? Math.PI / 2 : 0)) * .35);
   }
-  trainStep(dt);
+  trainStep(dt); gpsStep(dt);
   if (MEMON && PL.mode === 'foot') { const dx = PL.x - MEMON.x, dz = PL.z - MEMON.z, a = dx * MEMON.F.ux + dz * MEMON.F.uz, b = MEMON.E(-dx * MEMON.F.uz + dz * MEMON.F.ux);
     const inC = Math.abs(a) < MEMON.L / 2 && b > MEMON.b0 && b < MEMON.b1; if (inC && !MEMON.in) flash('Masjid — ehtiraam karein', '', 2200); MEMON.in = inC; }
   COINS.forEach((c, i) => { if (c.got) { coinM.setMatrixAt(i, ZERO); return; } _ev.set(0, time * 2 + i, 0); _qv.setFromEuler(_ev); _mv.compose(_pv.set(c.x, c.y + Math.sin(time * 2 + i) * .15, c.z), _qv, _sv); coinM.setMatrixAt(i, _mv); });
