@@ -100,7 +100,7 @@
    "id": "DB006",
    "slug": "bhabhi-ki-izzat",
    "idea": "Bilal ki biwi aur Kashif ki biwi mein takrar; dono bhai beech mein nahi aate balke dono ghar walon ko jodte hain; sabaq: ghar ko jodna mard ki zimmedari",
-   "status": "rendered",
+   "status": "posted",
    "file": "personal/DB006-bhabhi-ki-izzat.mp4",
    "script": "auto/bhai/DB006-bhabhi-ki-izzat.json",
    "duration": 129.7,
@@ -111,7 +111,13 @@
    "talaffuz": "TALAFFUZ: all 27 lines ok (dry run before paid clips)",
    "checks": "12-frame sheet ok (same faces, no writing, no woman shown); voice not sped up (voice_speed 1.0, no .fit files)",
    "ref": "Surah Al-Hujurat 49:10 (read eng-ummmuhammad + eng-muhammadasad + urd-fatehmuhammadja)",
-   "note_story": "Wives' quarrel over the courtyard clothesline; wives only mentioned, never shown; Abbu: 'mard aag nahi, paani bante hain'; each brother apologises to the other's wife; one dastarkhwan"
+   "note_story": "Wives' quarrel over the courtyard clothesline; wives only mentioned, never shown; Abbu: 'mard aag nahi, paani bante hain'; each brother apologises to the other's wife; one dastarkhwan",
+   "posted_date": "2027-01-01",
+   "ig_media_id": "18144132025725873",
+   "ig_first_comment_id": "18136193815835481",
+   "ig_story_id": "18353536057250679",
+   "yt_video_id": "-HJ8UAkB2JE",
+   "fb": "skipped: no Afroz Merchant facebook_organic page"
   },
   {
    "id": "DB007",
