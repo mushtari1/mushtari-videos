@@ -1,0 +1,20 @@
+{
+ "video": "games/promo/racer-3-promo.mp4",
+ "sha256": "2648f887de8ff4c27722d096da942611b2c19d05f74ff3f2319c720fec23e0f2",
+ "checked_at": "2026-12-31T17:39:17Z",
+ "script": "auto/tools/rec_plans/racer.json",
+ "problems": [],
+ "tech": {
+  "duration": 36.9,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 34.6,
+  "problems": [],
+  "mean_db": -14.9,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 0
+}
