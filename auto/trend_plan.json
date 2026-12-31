@@ -217,12 +217,14 @@
      "own_youtube": "Windsor YouTube quota used up today (get_data refused); last log 2026-12-30: Afroz 172109 6,379 views / 23 subs gained in 90 days; per-video: Qasas and Jumma lead, sabaq stories low. IG afrozmerchant: first-person 'Main ne…' haq stories lead (1,600+ views)",
      "choice": "New Year resolution regret is the #1 hot theme today and fits our first-person Abbu/haq sabaq format; new topic (not chacha, garam paani, heater, jahez, qarz, yateem, mol bhaav); original story, no copy of any title/plot; not a dua video; no people shown"
     },
-    "status": "rendered",
+    "status": "posted",
     "talaffuz": "all 11 lines ok (talaffuz engine: 4 lines shortened so the voice is never sped up; talaffuz_check on cache: no CHECK lines)",
     "gate": "GATE: OK, alfaaz 96% sahi",
     "sheet": "checked 12 frames: no people, faces, hands or logos; 3 free pictures cropped (fake text on a diary label / watch dial, a doubled phone), pillow picture re-used from the first take; book (gems) and winter-sunrise-tea (neki) pictures reused from the library",
     "youtube_text": "auto/trend/TY005-youtube.txt",
-    "budget_note": "ElevenLabs day already at 35,471 of 16,000 before this render (other videos); TY005 voice about 650 credits (36,121 after); voice only (Laksh, NO VIDEO STOPS rule); pictures free (local diffusion), music reused calm.mp3, sfx saved/Earshot"
+    "budget_note": "ElevenLabs day already at 35,471 of 16,000 before this render (other videos); TY005 voice about 650 credits (36,121 after); voice only (Laksh, NO VIDEO STOPS rule); pictures free (local diffusion), music reused calm.mp3, sfx saved/Earshot",
+    "yt_video_id": "edIMMYi4vpM",
+    "posted_at": "2026-12-31T08:10Z"
    }
   }
  ],
