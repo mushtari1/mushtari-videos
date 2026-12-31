@@ -1,0 +1,215 @@
+{
+ "look": "3d animated",
+ "art": "3d",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "subtitle": "",
+ "series": "نیا سال",
+ "part": "۲۰۲۷",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.14,
+ "subs": true,
+ "private": true,
+ "length": [
+  45,
+  85
+ ],
+ "id": "NY2027F",
+ "slug": "family-sabaq",
+ "title": "اصلی خوشی",
+ "title_roman": "NAYA SAAL · ASLI KHUSHI",
+ "end_roman": "Family hi sab kuch hai ♥ · @afrozmerchant",
+ "yt_title": "Naya Saal, Asli Khushi | Family Hi Sab Kuch Hai | New Year 2027 Kahani",
+ "moral": "Naya saal naye phone ya kapdon se nahi, apnon ke saath baithne se aata hai: family hi sab kuch hai, baaqi kuch nahi",
+ "ref": "none (original story in our own words; no hadith, no Islamic claim)",
+ "note": "ORIGINAL New Year's Eve family story for Afroz Merchant (user 2026-12-31: 'New year ki bhi video bana do, is mein sab ho aur achha sa sabak: family hi sab kuch hai'). FREE MODE: only paid part = Laksh voice. Pictures: saved family pictures (cache/kahani F011/F012, clips/CS003/CS008/CS011) + free local Segmind-Vega pictures in clips/NY2027F (dastarkhwan, office desk, candles, wall clock with hands drawn in PIL, family from behind). No Veo, no Gemini, no paid pictures, no motion. Not posted: user sees it first.",
+ "characters": {},
+ "new_pictures": {},
+ "outro": {
+  "text": "یہ ویڈیو اپنی فیملی کو ضرور بھیجیے۔",
+  "say": "ये वीडियो अपनी फैमिली को ज़रूर भेजिए।",
+  "roman": "Ye video apni FAMILY ko zaroor bhejiye.",
+  "hl": [
+   "family"
+  ],
+  "big1": "فیملی ہی سب کچھ ہے",
+  "big2": "باقی کچھ نہیں",
+  "line": "یہ ویڈیو اپنی فیملی کو بھیجیں",
+  "img_from_scene": 10
+ },
+ "scenes": [
+  {
+   "text": "سال کی آخری رات تھی۔ دادی نے صبح سے سب کی پسند کا کھانا بنایا تھا۔",
+   "say": "साल की आख़िरी रात थी। दादी ने सुबह से सब की पसंद का खाना बनाया था।",
+   "roman": "Saal ki aakhri raat thi. DADI ne subah se sab ki pasand ka KHANA banaya tha.",
+   "hl": [
+    "dadi",
+    "khana"
+   ],
+   "src": "clips/CS008/B.png",
+   "veo2d": "Homemade sweets and cups of tea laid out on a wooden table, waiting for the family.",
+   "fx": "dust",
+   "move": "in",
+   "img": "(saved picture clips/CS008/B.png) Homemade sweets and cups of tea laid out on a wooden table, waiting for the family."
+  },
+  {
+   "text": "مگر ابو ابھی تک آفس میں تھے، سال کا آخری کام ختم کر رہے تھے۔",
+   "say": "मगर अब्बू अभी तक ऑफिस में थे, साल का आख़िरी काम ख़त्म कर रहे थे।",
+   "roman": "Magar ABBU abhi tak OFFICE mein the, saal ka aakhri kaam khatam kar rahe the.",
+   "hl": [
+    "abbu",
+    "office"
+   ],
+   "src": "clips/NY2027F/N2.png",
+   "veo2d": "An office desk late at night with files, a desk lamp and tea, city lights through the window.",
+   "fx": "none",
+   "move": "left",
+   "img": "(saved picture clips/NY2027F/N2.png) An office desk late at night with files, a desk lamp and tea, city lights through the window."
+  },
+  {
+   "text": "بیٹا اور بیٹی اپنے کمرے میں، اپنے اپنے موبائل میں گم۔",
+   "say": "बेटा और बेटी अपने कमरे में, अपने अपने मोबाइल में गुम।",
+   "roman": "BETA aur BETI apne kamre mein, apne apne mobile mein gum.",
+   "hl": [
+    "beta",
+    "beti"
+   ],
+   "src": "F012/i11",
+   "veo2d": "The boy and his little sister (hair covered by a pink dupatta) in their room at night by a lamp.",
+   "fx": "none",
+   "move": "right",
+   "img": "(saved picture F012/i11) The boy and his little sister (hair covered by a pink dupatta) in their room at night by a lamp."
+  },
+  {
+   "text": "اور دادی، اکیلی دسترخوان پر بیٹھی، بار بار دروازے کو دیکھتی رہیں۔",
+   "say": "और दादी, अकेली दस्तरख़्वान पर बैठी, बार बार दरवाज़े को देखती रहीं।",
+   "roman": "Aur Dadi, AKELI dastarkhwan par baithi, baar baar DARWAZE ko dekhti rahin.",
+   "hl": [
+    "akeli",
+    "darwaze"
+   ],
+   "src": "clips/CS008/E.png",
+   "veo2d": "A half open wooden door at night with warm lamp light inside, nobody coming.",
+   "fx": "dust",
+   "move": "in",
+   "img": "(saved picture clips/CS008/E.png) A half open wooden door at night with warm lamp light inside, nobody coming."
+  },
+  {
+   "text": "پھر اچانک بجلی چلی گئی، اور موبائل کی بیٹری بھی جواب دے گئی۔",
+   "say": "फिर अचानक बिजली चली गई, और मोबाइल की बैटरी भी जवाब दे गई।",
+   "roman": "Phir achanak BIJLI chali gayi, aur mobile ki BATTERY bhi jawab de gayi.",
+   "hl": [
+    "bijli",
+    "battery"
+   ],
+   "src": "clips/NY2027F/N4.png",
+   "veo2d": "Candles burning in a dark room during load-shedding.",
+   "fx": "dust",
+   "move": "out",
+   "img": "(saved picture clips/NY2027F/N4.png) Candles burning in a dark room during load-shedding."
+  },
+  {
+   "text": "اندھیرے میں سب ایک ہی کمرے میں آ گئے، اور ابو بھی گھر پہنچ گئے۔",
+   "say": "अंधेरे में सब एक ही कमरे में आ गए, और अब्बू भी घर पहुँच गए।",
+   "roman": "Andhere mein sab EK HI KAMRE mein aa gaye, aur Abbu bhi GHAR pahunch gaye.",
+   "hl": [
+    "ek",
+    "hi",
+    "kamre",
+    "ghar"
+   ],
+   "src": "F011/i10",
+   "veo2d": "The father sits on the floor mat and puts his hand on his son's shoulder, soft lamp light.",
+   "fx": "dust",
+   "move": "in",
+   "img": "(saved picture F011/i10) The father sits on the floor mat and puts his hand on his son's shoulder, soft lamp light."
+  },
+  {
+   "text": "بہت دنوں بعد، سب نے ایک ساتھ بیٹھ کر دادی کا کھانا کھایا۔",
+   "say": "बहुत दिनों बाद, सब ने एक साथ बैठ कर दादी का खाना खाया।",
+   "roman": "Bohat dinon baad, sab ne EK SAATH baith kar Dadi ka khana khaya.",
+   "hl": [
+    "ek",
+    "saath"
+   ],
+   "src": "clips/CS011/breakfast.png",
+   "veo2d": "The mother (maroon dupatta) serves the boy and the little girl (pink dupatta) at a floor dastarkhwan, everyone smiling.",
+   "fx": "dust",
+   "move": "out",
+   "img": "(saved picture clips/CS011/breakfast.png) The mother (maroon dupatta) serves the boy and the little girl (pink dupatta) at a floor dastarkhwan, everyone smiling."
+  },
+  {
+   "text": "دادا نے اپنے بچپن کا قصہ سنایا، اور سب ہنس ہنس کر لوٹ پوٹ ہو گئے۔",
+   "say": "दादा ने अपने बचपन का क़िस्सा सुनाया, और सब हँस हँस कर लोट पोट हो गए।",
+   "roman": "DADA ne apne bachpan ka QISSA sunaya, aur sab hans hans kar lot pot ho gaye.",
+   "hl": [
+    "dada",
+    "qissa"
+   ],
+   "src": "clips/CS003/N1.png",
+   "veo2d": "The grandfather (white beard, glasses, white cap) tells a story to the boy and the little girl (hair covered by a pink head scarf).",
+   "fx": "dust",
+   "move": "left",
+   "img": "(saved picture clips/CS003/N1.png) The grandfather (white beard, glasses, white cap) tells a story to the boy and the little girl (hair covered by a pink head scarf)."
+  },
+  {
+   "text": "دادی کی آنکھوں میں خوشی کے آنسو تھے۔ آج ان کا پورا گھر ان کے پاس تھا۔",
+   "say": "दादी की आँखों में ख़ुशी के आँसू थे। आज उन का पूरा घर उन के पास था।",
+   "roman": "Dadi ki aankhon mein KHUSHI ke aansu the. Aaj unka POORA GHAR unke paas tha.",
+   "hl": [
+    "khushi",
+    "poora",
+    "ghar"
+   ],
+   "src": "clips/CS008/N1.png",
+   "veo2d": "The grandmother (head covered by a white dupatta) smiles with the boy and the little girl (pink dupatta) on the sofa.",
+   "fx": "dust",
+   "move": "in",
+   "img": "(saved picture clips/CS008/N1.png) The grandmother (head covered by a white dupatta) smiles with the boy and the little girl (pink dupatta) on the sofa."
+  },
+  {
+   "text": "بجلی واپس آئی تو بارہ بج چکے تھے۔ نیا سال آ گیا تھا، اور کسی کو پتا ہی نہیں چلا۔",
+   "say": "बिजली वापस आई तो बारह बज चुके थे। नया साल आ गया था, और किसी को पता ही नहीं चला।",
+   "roman": "Bijli wapas aayi to BAARA baj chuke the. NAYA SAAL aa gaya tha, aur kisi ko pata hi nahi chala.",
+   "hl": [
+    "baara",
+    "naya",
+    "saal"
+   ],
+   "src": "clips/NY2027F/N5c.png",
+   "veo2d": "A wall clock with both hands at twelve, lit by a candle.",
+   "fx": "dust",
+   "move": "in",
+   "img": "(saved picture clips/NY2027F/N5c.png) A wall clock with both hands at twelve, lit by a candle."
+  },
+  {
+   "text": "نیا سال نئے فون یا نئے کپڑوں سے نہیں آتا، اپنوں کے ساتھ بیٹھنے سے آتا ہے۔",
+   "say": "नया साल नए फ़ोन या नए कपड़ों से नहीं आता, अपनों के साथ बैठने से आता है।",
+   "roman": "Naya saal naye phone ya naye kapdon se nahi aata, APNON ke saath baithne se aata hai.",
+   "hl": [
+    "apnon"
+   ],
+   "src": "F012/i20",
+   "veo2d": "Evening family scene on a simple rooftop: the mother (maroon dupatta), the father and the little girl (pink dupatta) by a small lamp.",
+   "fx": "stars",
+   "move": "out",
+   "img": "(saved picture F012/i20) Evening family scene on a simple rooftop: the mother (maroon dupatta), the father and the little girl (pink dupatta) by a small lamp."
+  },
+  {
+   "text": "فیملی ہی سب کچھ ہے، باقی کچھ نہیں۔ اس نئے سال، اپنے گھر والوں کو وقت دیجیے۔",
+   "say": "फैमिली ही सब कुछ है, बाक़ी कुछ नहीं। इस नए साल, अपने घर वालों को वक़्त दीजिए।",
+   "roman": "FAMILY hi sab kuch hai, baaqi kuch nahi. Is naye saal, apne ghar walon ko WAQT dijiye.",
+   "hl": [
+    "family",
+    "waqt"
+   ],
+   "src": "clips/CS008/D.png",
+   "veo2d": "Phones put away in wicker baskets.",
+   "fx": "dust",
+   "move": "in",
+   "img": "(saved picture clips/CS008/D.png) Phones put away in wicker baskets."
+  }
+ ]
+}
