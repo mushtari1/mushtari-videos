@@ -5256,6 +5256,15 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-close-crop-the-temple-chief-shouting-7b15c4.jpg": {
+  "chars": [
+   "sardar"
+  ],
+  "desc": "Close crop: the temple chief shouting in fury, fists clenched, angry worshippers with burning torches behind him in a smoky ancient temple (cropped from the broken idols shot, no statues visible).",
+  "from": "021/crop-of-e13eee",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-close-portrait-of-the-proud-tribal-caf7ee.jpg": {
   "chars": [
    "nuh_sardar"
@@ -5480,6 +5489,13 @@
   "group": "qasas",
   "shadow": false
  },
+ "qasas-low-angle-view-of-one-giant-35cd2f.jpg": {
+  "chars": [],
+  "desc": "Low angle view of one giant plain rough grey stone monolith block with a blank smooth surface, towering over a floor of shattered stone rubble inside a dim ancient mud-brick hall, warm flickering torchlight and dust, cold and silent. No people, no faces, no statues with faces, no text, no logos anywhere.",
+  "from": "021/i11",
+  "group": "qasas",
+  "shadow": false
+ },
  "qasas-majestic-golden-light-beams-breaking-thr-cea296.jpg": {
   "chars": [],
   "desc": "Majestic golden light beams breaking through heavy clouds above towering ancient mountain peaks at dawn, epic vertical sky, sense of height and glory. No people.",
@@ -5535,6 +5551,13 @@
   "from": "010/i8",
   "group": "qasas",
   "shadow": true
+ },
+ "qasas-one-huge-tall-rough-grey-stone-d9e98f.jpg": {
+  "chars": [],
+  "desc": "One huge tall rough grey stone block idol, plain and faceless, standing alone at the back of a dim ancient mud-brick temple, the floor around it covered with shattered grey stone rubble, dust in shafts of dawn light. No people, no faces, no statues with faces, no text, no logos anywhere.",
+  "from": "021/i0",
+  "group": "qasas",
+  "shadow": false
  },
  "qasas-one-single-very-bright-star-shining-eeaac5.jpg": {
   "chars": [],
@@ -5610,6 +5633,13 @@
   "chars": [],
   "desc": "The dark silhouette of a single tall she-camel standing on a sandstone ridge against a huge glowing orange sunset sky, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
   "from": "017/i5",
+  "group": "qasas",
+  "shadow": false
+ },
+ "qasas-the-floor-of-an-empty-ancient-ad955f.jpg": {
+  "chars": [],
+  "desc": "The floor of an empty ancient mud-brick temple at dawn covered with smashed rough grey stone pieces, broken stone blocks and dust, light shafts from a high window, quiet and still. No people, no faces, no statues with faces, no text, no logos anywhere.",
+  "from": "021/i7",
   "group": "qasas",
   "shadow": false
  },

@@ -1,0 +1,255 @@
+{
+ "id": "021",
+ "series": "قصص الانبیاء",
+ "title": "حضرت ابراہیم",
+ "subtitle": "علیہ السلام",
+ "part": "پارٹ 3",
+ "source": "ماخذ: قرآن مجید، سورۃ الانبیاء (21:51-67)",
+ "handle": "@mushtarieneki",
+ "yt_title": "Hazrat Ibrahim Ka Waqia Part 3 | Buton Ko Tod Diya | Qasas ul Anbiya Urdu",
+ "refs": "Al-Anbiya 21:51-67",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "subs": true,
+ "length": [
+  80,
+  90
+ ],
+ "look": "Photoreal cinematic, ancient Mesopotamian river plain with mud-brick towns and dim stone temples, dramatic light, vertical 9:16, one single upright full-frame image, never a collage.",
+ "note": "FREE MODE + PAID VOICE: Laksh voice only; shadow, crowd, town and temple pictures reused from the saved Qasas library (the chief picture cropped so no broken statues show); new faceless stone-block idol and rubble pictures drawn free with no people. Ayah text read from fawazahmed0 quran-api (urd-fatehmuhammadja, eng-ummmuhammad) 21:52-67 (21:51 not voiced, to stay under 88 s without speeding the voice). The father is never shown (prophet's family); the prophet only as a black shadow; his words only narrated; the people's lines (21:53, 55, 59, 60, 61-62, 64-65) are only what the Quran reports; no Arabic voiced.",
+ "outro": {
+  "text": "اگلا قصہ، پارٹ 4۔ مشتری نیکی کو follow کریں۔",
+  "roman": "Agla qissa, Part 4. Mushtari Neki ko follow karein.",
+  "say": "अगला क़िस्सा, पार्ट फ़ोर। मुश्तरी नेकी को फ़ॉलो करें।",
+  "hl": [
+   "ibrahim",
+   "part"
+  ],
+  "big1": "اگلا قصہ",
+  "big2": "حضرت ابراہیم",
+  "line": "پارٹ 4 جلد آ رہا ہے",
+  "img_from_scene": 5
+ },
+ "scenes": [
+  {
+   "text": "سارے بت ٹکڑے ٹکڑے… بس بڑا بت سلامت! حضرت ابراہیم علیہ السلام، پارٹ 3۔",
+   "roman": "Saare but TUKDE TUKDE… bas bada but SALAAMAT! Hazrat Ibrahim alaihissalam, PART 3.",
+   "say": "सारे बुत टुकड़े टुकड़े… बस बड़ा बुत सलामत! हज़रत इब्राहीम अलैहिस्सलाम, पार्ट थ्री।",
+   "hl": [
+    "tukde",
+    "salaamat",
+    "part"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "soft cinematic whoosh",
+   "img": "One huge tall rough grey stone block idol, plain and faceless, standing alone at the back of a dim ancient mud-brick temple, the floor around it covered with shattered grey stone rubble, dust in shafts of dawn light. No people, no faces, no statues with faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sticker": "follow"
+  },
+  {
+   "text": "آپ نے قوم سے پوچھا: یہ کیسی مورتیاں ہیں، جن پر تم جمے بیٹھے ہو؟",
+   "roman": "Aap ne qaum se poocha: yeh kaisi MOORATIYAN hain, jin par tum JAME baithe ho?",
+   "say": "आप ने क़ौम से पूछा: ये कैसी मूरतियाँ हैं, जिन पर तुम जमे बैठे हो?",
+   "hl": [
+    "mooratiyan",
+    "jame"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "low murmuring crowd chanting in a stone temple hall",
+   "img": "qasas-inside-a-vast-torch-lit-ancient-mesopota-0e632b.jpg",
+   "reuse_img": "qasas-inside-a-vast-torch-lit-ancient-mesopota-0e632b.jpg",
+   "shadow": true
+  },
+  {
+   "text": "قوم بولی: ہم نے باپ دادا کو انہی کی پوجا کرتے پایا!",
+   "roman": "Qaum boli: hum ne BAAP DAADA ko inhi ki pooja karte paaya!",
+   "say": "क़ौम बोली: हम ने बाप दादा को इन्हीं की पूजा करते पाया!",
+   "hl": [
+    "baap",
+    "daada"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "a village crowd murmuring",
+   "img": "qasas-a-crowded-ancient-mesopotamian-town-on-90366e.jpg",
+   "reuse_img": "qasas-a-crowded-ancient-mesopotamian-town-on-90366e.jpg"
+  },
+  {
+   "text": "آپ نے فرمایا: تم اور تمہارے باپ دادا، کھلی گمراہی میں رہے۔",
+   "roman": "Aap ne farmaya: tum aur tumhare baap daada, KHULI GUMRAHI mein rahe.",
+   "say": "आप ने फ़रमाया: तुम और तुम्हारे बाप दादा, खुली गुमराही में रहे।",
+   "hl": [
+    "khuli",
+    "gumrahi"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "low drone",
+   "img": "qasas-a-lone-man-standing-on-a-d6e70c.jpg",
+   "reuse_img": "qasas-a-lone-man-standing-on-a-d6e70c.jpg",
+   "shadow": true
+  },
+  {
+   "text": "وہ بولے: کیا تم حق لائے ہو، یا مذاق کرتے ہو؟",
+   "roman": "Woh bole: kya tum HAQ laaye ho, ya MAZAAQ karte ho?",
+   "say": "वो बोले: क्या तुम हक़ लाए हो, या मज़ाक़ करते हो?",
+   "hl": [
+    "haq",
+    "mazaaq"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "rustling heavy cloth and scornful murmurs",
+   "img": "qasas-a-crowd-of-ancient-townspeople-in-789595.jpg",
+   "reuse_img": "qasas-a-crowd-of-ancient-townspeople-in-789595.jpg"
+  },
+  {
+   "text": "آپ نے فرمایا: تمہارا رب وہ ہے، جس نے آسمان اور زمین پیدا کیے۔",
+   "roman": "Aap ne farmaya: tumhara RABB woh hai, jis ne aasmaan aur zameen PAIDA kiye.",
+   "say": "आप ने फ़रमाया: तुम्हारा रब वो है, जिस ने आसमान और ज़मीन पैदा किए।",
+   "hl": [
+    "rabb",
+    "paida"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind",
+   "img": "qasas-a-lone-man-standing-on-a-865ea0.jpg",
+   "reuse_img": "qasas-a-lone-man-standing-on-a-865ea0.jpg",
+   "shadow": true
+  },
+  {
+   "text": "اور فرمایا: اللہ کی قسم! تمہارے جانے کے بعد، میں تمہارے بتوں سے چال چلوں گا۔",
+   "roman": "Aur farmaya: Allah ki QASAM! Tumhare jaane ke baad, main tumhare buton se CHAAL chalunga.",
+   "say": "और फ़रमाया: अल्लाह की क़सम! तुम्हारे जाने के बाद, मैं तुम्हारे बुतों से चाल चलूँगा।",
+   "hl": [
+    "qasam",
+    "chaal"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "footsteps on stone, leaves rustling",
+   "img": "qasas-ancient-townspeople-in-wool-robes-hurryi-ed8333.jpg",
+   "reuse_img": "qasas-ancient-townspeople-in-wool-robes-hurryi-ed8333.jpg"
+  },
+  {
+   "text": "پھر آپ نے سب بت ریزہ ریزہ کر دیے، سوائے بڑے کے، تاکہ وہ اس کی طرف رجوع کریں۔",
+   "roman": "Phir aap ne sab but REZA REZA kar diye, siwaye BADE ke, taake woh us ki taraf rujoo karein.",
+   "say": "फिर आप ने सब बुत रेज़ा रेज़ा कर दिए, सिवाए बड़े के, ताकि वो उस की तरफ़ रुजू करें।",
+   "hl": [
+    "reza",
+    "bade"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "deep tension hit",
+   "img": "The floor of an empty ancient mud-brick temple at dawn covered with smashed rough grey stone pieces, broken stone blocks and dust, light shafts from a high window, quiet and still. No people, no faces, no statues with faces, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "لوگ بولے: ہمارے معبودوں کا یہ حال کس نے کیا؟ وہ ضرور ظالم ہے!",
+   "roman": "Log bole: hamare maaboodon ka yeh haal KIS ne kiya? Woh zaroor ZAALIM hai!",
+   "say": "लोग बोले: हमारे माबूदों का ये हाल किस ने किया? वो ज़रूर ज़ालिम है!",
+   "hl": [
+    "kis",
+    "zaalim"
+   ],
+   "move": "out",
+   "fx": "embers",
+   "sfx": "angry crowd shouting in a stone hall",
+   "img": "qasas-close-crop-the-temple-chief-shouting-7b15c4.jpg",
+   "reuse_img": "qasas-close-crop-the-temple-chief-shouting-7b15c4.jpg"
+  },
+  {
+   "text": "لوگوں نے کہا: ہم نے ایک جوان کو ان کا ذکر کرتے سنا، اسے ابراہیم کہتے ہیں۔",
+   "roman": "Logon ne kaha: hum ne ek JAWAN ko un ka zikr karte suna, use IBRAHIM kehte hain.",
+   "say": "लोगों ने कहा: हम ने एक जवान को उन का ज़िक्र करते सुना, उसे इब्राहीम कहते हैं।",
+   "hl": [
+    "jawan",
+    "ibrahim"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "chairs scraping, angry murmurs in a hall",
+   "img": "qasas-a-large-crowd-of-ancient-mesopotamian-703f03.jpg",
+   "reuse_img": "qasas-a-large-crowd-of-ancient-mesopotamian-703f03.jpg"
+  },
+  {
+   "text": "بولے: اسے سب کے سامنے لاؤ! پھر پوچھا: ابراہیم! کیا یہ تم نے کیا ہے؟",
+   "roman": "Bole: use sab ke SAAMNE laao! Phir poocha: Ibrahim! Kya yeh TUM ne kiya hai?",
+   "say": "बोले: उसे सब के सामने लाओ! फिर पूछा: इब्राहीम! क्या ये तुम ने किया है?",
+   "hl": [
+    "saamne",
+    "tum"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "a man shouting over a crowd, torches",
+   "img": "qasas-a-temple-hall-with-broken-idols-3efbaa.jpg",
+   "reuse_img": "qasas-a-temple-hall-with-broken-idols-3efbaa.jpg",
+   "shadow": true
+  },
+  {
+   "text": "آپ نے فرمایا: بلکہ یہ ان کے بڑے نے کیا ہوگا۔ ان سے پوچھ لو، اگر یہ بولتے ہیں!",
+   "roman": "Aap ne farmaya: balke yeh un ke BADE ne kiya hoga. In se POOCH lo, agar yeh bolte hain!",
+   "say": "आप ने फ़रमाया: बल्कि ये उन के बड़े ने किया होगा। इन से पूछ लो, अगर ये बोलते हैं!",
+   "hl": [
+    "bade",
+    "pooch"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "low drone",
+   "img": "Low angle view of one giant plain rough grey stone monolith block with a blank smooth surface, towering over a floor of shattered stone rubble inside a dim ancient mud-brick hall, warm flickering torchlight and dust, cold and silent. No people, no faces, no statues with faces, no text, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "وہ قائل ہو گئے، پھر سر جھکا کر بولے: تم جانتے ہو، یہ بولتے نہیں!",
+   "roman": "Woh QAAYAL ho gaye, phir SAR JHUKA kar bole: tum jaante ho, yeh bolte nahin!",
+   "say": "वो क़ायल हो गए, फिर सर झुका कर बोले: तुम जानते हो, ये बोलते नहीं!",
+   "hl": [
+    "qaayal",
+    "sar",
+    "jhuka"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "lonely wind",
+   "img": "qasas-the-proud-tribal-chief-and-a-57ce1b.jpg",
+   "reuse_img": "qasas-the-proud-tribal-chief-and-a-57ce1b.jpg"
+  },
+  {
+   "text": "آپ نے فرمایا: کیا اللہ کو چھوڑ کر انہیں پوجتے ہو، جو نہ نفع دیں نہ نقصان؟ تف ہے تم پر!",
+   "roman": "Aap ne farmaya: kya Allah ko chhod kar inhein poojte ho, jo na NAFA dein na NUQSAAN? TUF hai tum par!",
+   "say": "आप ने फ़रमाया: क्या अल्लाह को छोड़ कर इन्हें पूजते हो, जो न नफ़ा दें न नुक़सान? तुफ़ है तुम पर!",
+   "hl": [
+    "nafa",
+    "nuqsaan"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind",
+   "img": "qasas-a-lone-man-standing-on-a-5d5fb0.jpg",
+   "reuse_img": "qasas-a-lone-man-standing-on-a-5d5fb0.jpg",
+   "shadow": true
+  },
+  {
+   "text": "سبق: جو بول نہ سکے، وہ معبود نہیں۔ عبادت صرف اللہ کی۔",
+   "roman": "SABAQ: jo bol na sake, woh MAABOOD nahin. Ibadat sirf ALLAH ki.",
+   "say": "सबक़: जो बोल न सके, वो माबूद नहीं। इबादत सिर्फ़ अल्लाह की।",
+   "hl": [
+    "sabaq",
+    "maabood",
+    "allah"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft piano note",
+   "img": "qasas-an-ordinary-modern-man-seen-only-2b144a.jpg",
+   "reuse_img": "qasas-an-ordinary-modern-man-seen-only-2b144a.jpg"
+  }
+ ]
+}
