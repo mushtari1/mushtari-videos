@@ -10,7 +10,7 @@ mkdir -p build/assets/vendor && cp ../vendor/FastNoiseLite.js build/assets/vendo
 cp -r ../kdata build/assets/kdata   # Karachi map data (OpenStreetMap, ODbL) + terrain / map textures: plain .js files, offline
 test -f build/assets/kdata/dem.js && test -f build/assets/kdata/maptex.js && test -d build/assets/kdata/t
 mkdir -p build/assets/brand && cp ../brand/logo.svg build/assets/brand/   # menu logo
-cp -r ../models build/assets/models && test -f build/assets/models/air.js   # Baaz / Koonj / Uqaab 3D models (amvlab, CC BY 4.0, repainted)
+cp -r ../models build/assets/models && test -f build/assets/models/baaz.js   # Baaz / Koonj / Uqaab 3D models (amvlab, CC BY 4.0, repainted)
 cp -r ../vendor/licenses build/assets/vendor/licenses
 $BT/aapt2 compile --dir res -o build/res.zip
 $BT/aapt2 link -o build/base.apk -I $JAR --manifest AndroidManifest.xml -A build/assets build/res.zip --java build/gen

@@ -1,5 +1,5 @@
-3D airliner models used for Baaz, Koonj and Uqaab in Mushtari Flight (models/air.js, models/wide.js, models/jumbo.js)
-Source: amvlab, https://github.com/amvlab/aircraft-models (logo-free variants), licence CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+3D airliner models used for Baaz, Koonj and Uqaab in Mushtari Flight (models/baaz.js, models/koonj.js, models/uqaab.js)
+3D aircraft models by amvlab (CC BY 4.0), modified. Source: https://github.com/amvlab/aircraft-models (logo-free variants), licence CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 Changes made: renamed, repainted in our own Mushtari Air livery (no third-party branding), re-oriented, re-scaled, converted to a plain .js data file. amvlab does not endorse this game.
 
 ----- original LICENSE -----

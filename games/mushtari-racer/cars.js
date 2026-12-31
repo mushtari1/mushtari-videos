@@ -472,7 +472,49 @@ function carDesign(id, paint, q) {
     headP: [(S.lamp.inner + .2) * cf.xm, capY(cf, (carEdge(B, true, S.lamp.v1)[1] + carEdge(B, true, S.lamp.v0)[1]) / 2), cf.z - .03],
     hood: [0, P.top(S.zCowl * .5) + .05, gz(S.zCowl * .5)], roof: S.roofH, eye: [-.36, S.beltF + .32, gz(S.zCowl + .55)] };
   d.lift = S.lift || 0; if (d.lift) for (const k of ['tailP', 'headP', 'hood', 'eye']) d[k][1] += d.lift;
+  // high quality: swap in the Blender body when carbodies.js is loaded (falls back to the procedural mesh)
+  const BB = q !== 'low' && window.MushtariCarBodies && window.MushtariCarBodies[id];
+  if (BB) try {
+    const r = carBodyDecode(BB), bm = carBodyMats(), mv = mat.clone(); mv.vertexColors = true;
+    const gm = mat.clone(); gm.transparent = true; gm.opacity = .94; gm.depthWrite = false; gm.emissiveIntensity = 0; gm.envMapIntensity = .85; gm.color.setRGB(.75, .8, .85); if (gm.isMeshPhysicalMaterial) gm.clearcoat = 0;
+    d.geo = r.geo; d.mats = r.names.map(nm => nm === 'Body' ? mv : nm === 'Glass' ? gm : bm[nm] || mv); d.bodyMat = mv; d.blender = r.tris;
+  } catch (e) { console.warn('car body', id, e); }
   carDesigns[key] = d; return d;
+}
+// ---- Blender bodies (carbodies.js: window.MushtariCarBodies[id] = base64 of a compact quantised mesh) ----
+// header json + positions u16x3 + normals i8x3 + uv u16x2 + baked AO u8 + indices; groups name the materials
+let bodyMats = null;
+function carBodyMats() {
+  if (bodyMats) return bodyMats;
+  const P = THREE.MeshPhysicalMaterial, c = (r, g, b) => new THREE.Color(r, g, b);
+  bodyMats = {
+    Glass: new P({ color: c(.004, .006, .008), roughness: .02, metalness: .1, transparent: true, opacity: .9, envMapIntensity: .9, depthWrite: false }),
+    Frit: new THREE.MeshStandardMaterial({ color: c(.008, .008, .009), roughness: .3, metalness: 0, envMapIntensity: 1.2 }),
+    Lens: new P({ color: c(.9, .92, .95), roughness: .02, metalness: 0, transparent: true, opacity: .16, envMapIntensity: 2.2, depthWrite: false, clearcoat: 1, clearcoatRoughness: .01 }),
+    LensRed: new P({ color: c(.55, .015, .01), roughness: .03, metalness: 0, transparent: true, opacity: .42, envMapIntensity: 1.8, depthWrite: false, clearcoat: 1, clearcoatRoughness: .02 }),
+    Interior: new THREE.MeshStandardMaterial({ color: c(.035, .035, .038), roughness: .92, metalness: 0, vertexColors: true }),
+    Trim: new THREE.MeshStandardMaterial({ color: c(.016, .016, .018), roughness: .55, metalness: .1, vertexColors: true }),
+    Chrome: new THREE.MeshStandardMaterial({ color: c(.85, .86, .88), roughness: .08, metalness: 1, envMapIntensity: 1.6 })
+  };
+  for (const m of Object.values(bodyMats)) if (m.transparent) m.userData.glass = true;
+  return bodyMats;
+}
+function carBodyDecode(b64) {
+  const bin = atob(b64), u8 = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i);
+  const dv = new DataView(u8.buffer), hl = dv.getUint32(0, true), H = JSON.parse(new TextDecoder().decode(u8.subarray(4, 4 + hl))), n = H.nv;
+  let o = 4 + hl; const q = new Uint16Array(u8.buffer.slice(o, o + n * 6)); o += n * 6;
+  const nq = new Int8Array(u8.buffer.slice(o, o + n * 3)); o += n * 3;
+  const uq = new Uint16Array(u8.buffer.slice(o, o + n * 4)); o += n * 4;
+  const aq = u8.subarray(o, o + n); o += n; o += (4 - o % 4) % 4;
+  const nIdx = H.groups.reduce((s, g) => s + g.count, 0), idx = H.it === 2 ? new Uint16Array(u8.buffer.slice(o, o + nIdx * 2)) : new Uint32Array(u8.buffer.slice(o, o + nIdx * 4));
+  const pos = new Float32Array(n * 3), nor = new Float32Array(n * 3), uv = new Float32Array(n * 2), col = new Float32Array(n * 3);
+  for (let i = 0; i < n; i++) {
+    for (let k = 0; k < 3; k++) { pos[i * 3 + k] = H.lo[k] + q[i * 3 + k] / 65535 * H.sc[k]; nor[i * 3 + k] = nq[i * 3 + k] / 127; }
+    uv[i * 2] = uq[i * 2] / 65535; uv[i * 2 + 1] = uq[i * 2 + 1] / 65535; const a = Math.pow(aq[i] / 255, 1.25); col[i * 3] = col[i * 3 + 1] = col[i * 3 + 2] = a;
+  }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('normal', new THREE.BufferAttribute(nor, 3)); g.setAttribute('uv', new THREE.BufferAttribute(uv, 2)); g.setAttribute('color', new THREE.BufferAttribute(col, 3)); g.setIndex(new THREE.BufferAttribute(idx, 1));
+  H.groups.forEach((gr, i) => g.addGroup(gr.start, gr.count, i)); g.computeBoundingSphere();
+  return { geo: g, names: H.groups.map(gr => gr.m), tris: nIdx / 3 };
 }
 function carEdge(B, f, v) { const c = B.caps[f ? 'f' : 'r'], s = c.s; let j = 0; while (j < 12 && CAR_V[j + 1] < v) j++; const t = clamp((v - CAR_V[j]) / (CAR_V[j + 1] - CAR_V[j]), 0, 1); return [lerp(s[j][0], s[j + 1][0], t) / c.xm, (lerp(s[j][1], s[j + 1][1], t) - c.y0) / (c.y1 - c.y0)]; }
 // one car instance (shares geometry and material with others of the same design / colour / quality)
@@ -481,11 +523,11 @@ function carMake(id, opts) {
   opts = opts || {}; const d = carDesign(id, opts.paint, opts.quality), g = new THREE.Group(); g.rotation.order = 'YXZ';
   const body = new THREE.Group(); g.add(body);
   const inner = new THREE.Group(); inner.position.y = d.lift; body.add(inner);
-  inner.add(new THREE.Mesh(d.geo, d.mat)); inner.add(new THREE.Mesh(d.plateGeo, plateMat()));
+  inner.add(new THREE.Mesh(d.geo, d.mats || d.mat)); inner.add(new THREE.Mesh(d.plateGeo, plateMat()));
   const tailMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(1.6, .06, .04) });
   if (d.tailGeo) inner.add(new THREE.Mesh(d.tailGeo, tailMat));
   if (opts.scene) opts.scene.add(g);
-  return { id, g, body, paintMat: d.mat, tailMat, wheels: d.wheels, wr: d.wr, ww: d.ww, tk: d.tk, rim: d.rim, calCol: d.calCol, tailP: d.tailP, headP: d.headP, hood: d.hood, roof: d.roof, eye: d.eye, L: d.L, W: d.S.W, H: d.S.H, design: d };
+  return { id, g, body, paintMat: d.bodyMat || d.mat, tailMat, wheels: d.wheels, wr: d.wr, ww: d.ww, tk: d.tk, rim: d.rim, calCol: d.calCol, tailP: d.tailP, headP: d.headP, hood: d.hood, roof: d.roof, eye: d.eye, L: d.L, W: d.S.W, H: d.S.H, design: d };
 }
 let aoT = null;
 function aoTexture() { if (aoT) return aoT; aoT = (function () { const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d'); x.filter = 'blur(9px)'; x.fillStyle = '#000'; x.beginPath(); x.moveTo(30, 18); x.arcTo(110, 18, 110, 110, 18); x.arcTo(110, 110, 18, 110, 18); x.arcTo(18, 110, 18, 18, 18); x.arcTo(18, 18, 110, 18, 18); x.fill(); const t = new THREE.CanvasTexture(c); return t; })(); return aoT; }

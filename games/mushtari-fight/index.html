@@ -351,7 +351,7 @@ body.fighter #thr .tv{color:#ffd36b}
   <div class="card">
     <h2>Ruk gaye</h2>
     <div style="margin-top:12px"><button class="go" id="pRes" type="button">Jaari rakhein</button><button class="go alt" id="pRe" type="button">Dobara shuru</button><button class="go alt" id="pMenu" type="button">Menu</button></div>
-    <div class="tg"><button class="tog" id="tSnd" type="button">Awaaz: On</button><button class="tog" id="tMus" type="button">Music: On</button><button class="tog" id="tTilt" type="button">Tilt: Off</button><button class="tog" id="tInv" type="button">Pitch: Seedha</button><button class="tog gfxT" id="tGfx" type="button">Graphics: HIGH</button></div>
+    <div class="tg"><button class="tog" id="tSnd" type="button">Awaaz: On</button><button class="tog" id="tMus" type="button">Music: On</button><button class="tog" id="tTilt" type="button">Tilt: Off</button><button class="tog" id="tInv" type="button">Pitch: Seedha</button><button class="tog gfxT" id="tGfx" type="button">Graphics: HIGH</button><button class="tog" id="tStunt" type="button">Stunt: Off</button></div>
     <p style="font-size:14px;opacity:.8">Tilt: phone jhuka kar jahaz chalao. Pitch Ulta: joystick upar = nose neeche (pilot style).</p>
   </div>
 </div>
@@ -2813,7 +2813,11 @@ function airStep(h) {
   // rotation rates (rate command, attitude hold when centred, auto-coordinated turns)
   const eff = clamp(q2, .08, 1.2), bank = bankA();
   let pT = IN.roll * K.pMax * eff, qT = IN.pitch * K.qMax * eff, rT = IN.yaw * K.rMax * eff;
-  if (Math.abs(IN.roll) < .05 && Math.abs(bank) < 1.1) pT -= bank * .3;
+  if (attOn()) {   // steady controls: bank and pitch attitude commands, coordinated turn added below
+    pT = bankCmd(IN.roll, bank, BANKMAX[planeKind] || 33, K.pMax * eff, 1.15);
+    const th = pitchA(), thC = (IN.pitch >= 0 ? IN.pitch * (PITCHMAX[planeKind] || 20) : IN.pitch * 15) * DEG + 2 * DEG * (1 - Math.abs(IN.pitch));
+    qT = clamp((thC - th) * 1.3, -K.qMax * eff, K.qMax * eff) * Math.cos(bank);
+  } else if (Math.abs(IN.roll) < .05 && Math.abs(bank) < 1.1) pT -= bank * .3;
   if (Math.abs(bank) < 1.3 && !S.stall) { const w = clamp(G * Math.tan(bank) / Math.max(V, 20), -.5, .5); rT += w * Math.cos(bank); qT += w * Math.sin(bank) * .9; }
   rT += beta * 1.8 * eff;
   if (S.stall) { qT -= (aDeg - stallA()) * DEG * 2.5 + .06; pT += Math.sin(time * 1.7) * .18; }
@@ -3321,7 +3325,7 @@ const stickMove = (x, y) => {
   knob.style.transform = `translate(${(tx * rad).toFixed(1)}px,${(ty * rad).toFixed(1)}px)`;
 };
 // small dead zone, then a gentle curve: fine control near the centre, full rate at the edge
-const stickCurve = v => { const a = Math.max(0, Math.abs(v) - .08) / .92; return Math.sign(v) * a * (.45 + .55 * a * a); };
+const stickCurve = v => { const a = Math.max(0, Math.abs(v) - .1) / .9; return Math.sign(v) * a * (.45 + .55 * a * a); };
 function stickReset() { stickId = null; tx = ty = 0; stick.classList.remove('act'); knob.style.transform = ''; }
 cv.addEventListener('pointerdown', e => {
   if (stickId !== null || state !== 'fly' || e.clientX > innerWidth * .62) return;
@@ -3968,7 +3972,7 @@ function step(dt) {
   IN.pitch = clamp(kp * inv - stickCurve(ty) * inv + (tiltOn ? tiltY : 0), -1, 1);
   IN.praw = clamp(kp * inv - ty * inv + (tiltOn ? tiltY : 0), -1, 1);
   const dzr = .1 * Math.min(1, Math.abs(ty)), rx = Math.sign(tx) * Math.max(0, Math.abs(tx) - dzr) / (1 - dzr);   // a strong pull with a slightly sideways thumb does not bank the plane
-  IN.roll = clamp(kr + stickCurve(rx) + (tiltOn ? tiltX : 0), -1, 1); IN.yaw = ky;
+  { const tr = clamp(kr + stickCurve(rx) + (tiltOn ? tiltX : 0), -1, 1), tp = IN.pitch, ks = 1 - Math.exp(-dt * 14); INS.r += (tr - INS.r) * ks; INS.p += (tp - INS.p) * ks; if (!tr) INS.r = Math.abs(INS.r) < .02 ? 0 : INS.r; IN.roll = INS.r; IN.pitch = INS.p; } IN.yaw = ky;
   if (thrGoal !== null) { if (kp || keys.ShiftLeft || keys.ControlLeft) thrGoal = null; else { const d = thrGoal - S.thr; setThr(Math.abs(d) < .02 ? thrGoal : S.thr + clamp(d, -dt * 1.6, dt * 1.6)); if (S.thr === thrGoal) thrGoal = null; } }
   if (keys.ShiftLeft || keys.ShiftRight || keys.Equal || keys.NumpadAdd || keys.PageUp) { thrGoal = null; S.thr = clamp(S.thr + dt * .5, 0, 1); }
   if (keys.ControlLeft || keys.ControlRight || keys.Minus || keys.NumpadSubtract || keys.PageDown) S.thr = clamp(S.thr - dt * .5, 0, 1);
@@ -4703,7 +4707,7 @@ function cargoModel() {
    over highways and a stadium. Nothing in it is ever damaged: shots that miss vanish, missiles fizzle in the air,
    and a jet that clips a building is a crash plus eject (the building stays as it is). ---------- */
 const NAGAR_AT = [69.35, 27.2];
-const CITY = { on: false, built: false, c: new V3(), y: 0, R: 3400, maxH: 0, items: [], hash: new Map(), cell: 200, grp: null, nightObjs: [], fac: [], gates: [], gi: 0, ringM: null, DC: new V3(), tvP: new V3(), stadP: new V3(), parkP: new V3(), lightU: { uTime: { value: 0 }, uI: { value: 0 } } };
+var CITY = { on: false, built: false, c: new V3(), y: 0, R: 3400, maxH: 0, items: [], hash: new Map(), cell: 200, grp: null, nightObjs: [], fac: [], gates: [], gi: 0, ringM: null, DC: new V3(), tvP: new V3(), stadP: new V3(), parkP: new V3(), lightU: { uTime: { value: 0 }, uI: { value: 0 } } };
 // deterministic random so the city looks the same every time
 let nSeed = 7; const nr = () => { nSeed = (nSeed * 16807) % 2147483647; return (nSeed - 1) / 2147483646; }, nrr = (a, b) => a + (b - a) * nr();
 const riverU = v => -700 + 520 * Math.sin(v * .0011) + 160 * Math.sin(v * .0031 + 1), RIVW = 220;
@@ -4713,7 +4717,7 @@ function nagarAdd(it) {   // collision item: box {x0,x1,z0,z1,y0,y1} or cylinder
   CITY.items.push(it); CITY.maxH = Math.max(CITY.maxH, it.y1);
 }
 function nagarItem(p, r) {
-  if (!CITY.on || p.y > CITY.maxH + r || Math.abs(p.x - CITY.c.x) > CITY.R + 900 || Math.abs(p.z - CITY.c.z) > CITY.R + 900) return null;
+  if (!CITY || !CITY.on || p.y > CITY.maxH + r || Math.abs(p.x - CITY.c.x) > CITY.R + 900 || Math.abs(p.z - CITY.c.z) > CITY.R + 900) return null;
   const L = CITY.hash.get(Math.floor(p.x / CITY.cell) * 100003 + Math.floor(p.z / CITY.cell)); if (!L) return null;
   for (const it of L) {
     if (p.y > it.y1 + r || p.y < it.y0 - r) continue;
@@ -4722,10 +4726,10 @@ function nagarItem(p, r) {
   }
   return null;
 }
-const nagarHit = (p, r) => !!nagarItem(p, r);
-const nagarIn = (x, z) => CITY.on && Math.hypot(x - CITY.c.x, z - CITY.c.z) < CITY.R + 500;
+function nagarHit(p, r) { return !!nagarItem(p, r); }
+function nagarIn(x, z) { return !!CITY && CITY.on && Math.hypot(x - CITY.c.x, z - CITY.c.z) < CITY.R + 500; }
 // facade: a tile of 8 x 8 windows, its uv scaled per instance from the instance size (so windows keep their size)
-function facadeTex(kind) {
+function nFacadeTex(kind) {
   const tile = (lit) => canvasTex(256, 256, (c, w, h) => {
     const s = w / 8;
     c.fillStyle = lit ? '#000' : kind === 'glass' ? '#5d6f80' : kind === 'stone' ? '#cbbd9f' : '#d9d6cf'; c.fillRect(0, 0, w, h);
@@ -4744,8 +4748,8 @@ function facadeTex(kind) {
   const a = tile(false), b = tile(true); for (const t of [a, b]) { t.wrapS = t.wrapT = T.RepeatWrapping; t.anisotropy = MAXANI; }
   return [a, b];
 }
-function facadeMat(kind, o) {
-  const [map, emap] = facadeTex(kind), tw = kind === 'glass' ? 26 : 24, th = kind === 'glass' ? 30 : 28.8;
+function nFacadeMat(kind, o) {
+  const [map, emap] = nFacadeTex(kind), tw = kind === 'glass' ? 26 : 24, th = kind === 'glass' ? 30 : 28.8;
   const m = new T.MeshStandardMaterial(Object.assign({ map, emissiveMap: emap, emissive: new T.Color(1, 1, 1), emissiveIntensity: 0 }, o));
   m.onBeforeCompile = sh => {
     sh.vertexShader = sh.vertexShader.replace('void main() {', 'varying float vRoof;\nvoid main() {').replace('#include <uv_vertex>', `#include <uv_vertex>
@@ -4838,7 +4842,7 @@ function nagarBuild() {
   // buildings: 3 instanced meshes
   const box = new T.BoxGeometry(1, 1, 1); box.translate(0, .5, 0);
   const tint = { glass: ['#9fb8cf', '#b9c9d6', '#8aa7c0', '#c7d4de', '#a9b3bd'], stone: ['#ffffff', '#efe3cf', '#e2d6c2', '#f4efe6', '#d8d2c8'], low: ['#efe7da', '#e6dccb', '#f3efe8', '#dcd3c3', '#efe2c9', '#d9d9d4'] };
-  const mats = { glass: facadeMat('glass', { roughness: .16, metalness: .65, envMapIntensity: 1.4 }), stone: facadeMat('stone', { roughness: .72, metalness: .05 }), low: facadeMat('low', { roughness: .85, metalness: 0 }) };
+  const mats = { glass: nFacadeMat('glass', { roughness: .16, metalness: .65, envMapIntensity: 1.4 }), stone: nFacadeMat('stone', { roughness: .72, metalness: .05 }), low: nFacadeMat('low', { roughness: .85, metalness: 0 }) };
   for (const kind of ['glass', 'stone', 'low']) {
     const L = inst[kind], im = new T.InstancedMesh(box, mats[kind], L.length); im.frustumCulled = false; im.castShadow = kind !== 'low'; im.receiveShadow = true;
     const m4 = new T.Matrix4(), q0 = new T.Quaternion(), cc = new T.Color();
@@ -4848,7 +4852,7 @@ function nagarBuild() {
   }
   // landmarks
   const land = [], landM = new T.MeshStandardMaterial({ color: col('#e9edf1'), roughness: .3, metalness: .5, envMapIntensity: 1.2 });
-  const glassL = facadeMat('glass', { roughness: .1, metalness: .75, envMapIntensity: 1.5 });
+  const glassL = nFacadeMat('glass', { roughness: .1, metalness: .75, envMapIntensity: 1.5 });
   const supers = [[CITY.DC.x - cx + 40, CITY.DC.z - cz + 40, 440, 34], [CITY.DC.x - cx - 230, CITY.DC.z - cz - 260, 370, 30], [CITY.DC.x - cx + 300, CITY.DC.z - cz - 200, 320, 28]];
   for (const [u, v, h, r] of supers) {   // stepped supertall: three tapering tiers, crown and spire
     const tiers = [[r, h * .45], [r * .78, h * .3], [r * .58, h * .17]]; let y0 = 0;
@@ -4898,7 +4902,7 @@ function nagarBuild() {
       if (kind === 'cable') for (const s of [-1, 1]) {
         const px = cx + u + s * 70; for (const e of [-1, 1]) { const t = new T.BoxGeometry(5, 115, 5); t.translate(px, dy + 57, z + e * (wd / 2 + 3)); st.push(t); nagarAdd({ x0: px - 4, x1: px + 4, z0: z + e * (wd / 2 + 3) - 4, z1: z + e * (wd / 2 + 3) + 4, y0: Y, y1: dy + 115 }); }
         const cb = new T.BoxGeometry(6, 5, wd + 11); cb.translate(px, dy + 112, z); st.push(cb);
-        for (let k = 1; k <= 6; k++) for (const e of [-1, 1]) for (const dir of [-1, 1]) { const a = new V3(px, dy + 108 - k * 6, z + e * (wd / 2 + 3)), b = new V3(px + dir * k * 14, dy + 1.5, z + e * (wd / 2 + 1)), len = a.distanceTo(b), c = new T.CylinderGeometry(.35, .35, len, 4); c.translate(0, len / 2, 0); const q = new T.Quaternion().setFromUnitVectors(new V3(0, 1, 0), b.clone().sub(a).normalize()); c.applyQuaternion(q); c.translate(a.x, a.y, a.z); st.push(c); }
+        for (let k = 1; k <= 6; k++) for (const e of [-1, 1]) for (const dir of [-1, 1]) { const a = new V3(px, dy + 108 - k * 6, z + e * (wd / 2 + 3)), b = new V3(px + dir * k * 14, dy + 1.5, z + e * (wd / 2 + 1)), len = a.distanceTo(b), c = new T.CylinderGeometry(.35, .35, len, 4); c.translate(0, len / 2, 0); const q = new T.Quaternion().setFromUnitVectors(new V3(0, 1, 0), b.clone().sub(a).normalize()); c.applyMatrix4(new T.Matrix4().makeRotationFromQuaternion(q)); c.translate(a.x, a.y, a.z); st.push(c); }
         CITY.nightObjs.push(['red', px, dy + 116, z]);
       } else if (kind === 'arch') for (const e of [-1, 1]) {
         const ar = new T.TorusGeometry(RIVW / 2 + 30, 1.8, 6, 32, Math.PI); ar.scale(1, .55, 1); ar.translate(cx + u, dy, z + e * (wd / 2 + 1)); st.push(ar);
@@ -5158,7 +5162,8 @@ function fgPhys(h) {
   const ag = .7 + J.agi / 300;
   const qLim = Math.min(J.qMax, J.gLim * G / Math.max(V, 80)) * ag * clamp(V / 120, .35, 1) * (.6 + .4 * Math.sqrt(sg));
   let qT = IN.pitch * qLim, pT = IN.roll * J.pMax * clamp(V / 110, .35, 1) * ag, rT = IN.yaw * .35;
-  if (Math.abs(IN.roll) < .05 && Math.abs(bank) < 1.05) pT -= bank * 1.2;   // gentle wing leveller when the stick is centred
+  if (!STUNT) pT = bankCmd(IN.roll, bank, 75, J.pMax * clamp(V / 110, .35, 1) * ag, 2.2);   // steady: bank held at up to 75 deg, centred stick levels the wings
+  else if (Math.abs(IN.roll) < .05 && Math.abs(bank) < 1.05) pT -= bank * 1.2;
   if (Math.abs(bank) < 1.4) { const w = clamp(G * Math.tan(bank) / Math.max(V, 60), -.6, .6); rT += w * Math.cos(bank) * .95; qT += w * Math.sin(bank) * .9; }
   const vs = 70 / Math.sqrt(sg);
   FG.stall = V < vs;
@@ -5910,7 +5915,7 @@ function fKey(e) {
   if (e.code === 'KeyP' || e.code === 'Escape') pause(true);
 }
 // test hooks for the fighter mode
-window.__fighter = { hangar: () => { FG.tod0 = FG.tod0 || tod; fgHangar(); }, start: i => { FG.tod0 = FG.tod0 || tod; if (HGR.jet) { HGR.turn.remove(HGR.jet.root); HGR.jet = null; } fgStart(i || 0); }, st: () => ({ state, t: +FG.t.toFixed(1), hp: FG.hp, mis: FG.mis, kills: FG.kills, enemies: FG.E.filter(e => e.alive).length, gt: FG.GT.filter(g => g.alive).length, lock: !!FG.lock, locked: FG.locked, inbound: FG.inbound, res: FG.res, spd: Math.round(S.vel.length()), alt: Math.round(S.pos.y), agl: Math.round(S.agl || 0), coins: FSAVE.coins, jet: FG.jet }), FG, FSAVE, give: c => { FSAVE.coins += c; fSave(); }, kill: () => { for (const e of FG.E) if (e.alive) killEnemy(e); for (const g of FG.GT) if (g.alive) hitGT(g, 1e6, g.p); }, near: (d = 600) => { const e = FG.E.find(q => q.alive); if (e) { axes(); e.p.copy(S.pos).addScaledVector(fwd, d); e.dir.copy(fwd); } return !!e; }, gun: on => { FG.gunOn = on; }, fire: () => fFireMissile(), flare: () => fFlare(), cam: m => { camMode = m; updCamBtn(); }, eject: () => fDown('shot'), thr: v => { S.thr = v; syncThr(); }, g: () => +FG.g.toFixed(1), kf: () => { const b = KF.d.body; const m = new T.Matrix4(); b.getMatrixAt(0, m); const e = FG.E.find(q => q.alive); return { count: b.count, vis: b.visible, inScene: !!b.parent, verts: b.geometry.attributes.position.count, nrm: !!b.geometry.attributes.normal, el: m.elements.map(v => +v.toFixed(1)), ep: e && [e.p.x, e.p.y, e.p.z].map(Math.round), pp: [S.pos.x, S.pos.y, S.pos.z].map(Math.round), bs: b.geometry.boundingSphere && b.geometry.boundingSphere.radius }; }, dbg: side => { const e = FG.E.find(q => q.alive); const m = new T.Mesh(KF.d.body.geometry, new T.MeshBasicMaterial({ color: '#ff0000', side: side ? T.DoubleSide : T.FrontSide })); m.position.copy(e.p).add(new V3(0, 12, 0)); scene.add(m); return 1; }, studio: (k, a, d, h) => { if (k) { usePlane(k); placeOnRunway(); } STUDIO = a === undefined ? null : { a, d, h }; document.body.classList.toggle('studio', !!STUDIO); return K.span; }, ribs: v => RIBS.forEach(r => r.mesh.visible = v), ribInfo: () => RIBS.map(r => r.pts.length + ':' + (r.pts[0] ? r.pts[0].a.toFixed(2) : '-')) };
+window.__fighter = { hangar: () => { FG.tod0 = FG.tod0 || tod; fgHangar(); }, start: i => { FG.tod0 = FG.tod0 || tod; if (HGR.jet) { HGR.turn.remove(HGR.jet.root); HGR.jet = null; } fgStart(i || 0); }, st: () => ({ state, t: +FG.t.toFixed(1), hp: FG.hp, mis: FG.mis, kills: FG.kills, enemies: FG.E.filter(e => e.alive).length, gt: FG.GT.filter(g => g.alive).length, lock: !!FG.lock, locked: FG.locked, inbound: FG.inbound, res: FG.res, spd: Math.round(S.vel.length()), alt: Math.round(S.pos.y), agl: Math.round(S.agl || 0), coins: FSAVE.coins, jet: FG.jet }), FG, FSAVE, give: c => { FSAVE.coins += c; fSave(); }, kill: () => { for (const e of FG.E) if (e.alive) killEnemy(e); for (const g of FG.GT) if (g.alive) hitGT(g, 1e6, g.p); }, near: (d = 600) => { const e = FG.E.find(q => q.alive); if (e) { axes(); e.p.copy(S.pos).addScaledVector(fwd, d); e.dir.copy(fwd); } return !!e; }, gun: on => { FG.gunOn = on; }, fire: () => fFireMissile(), flare: () => fFlare(), cam: m => { camMode = m; updCamBtn(); }, eject: () => fDown('shot'), thr: v => { S.thr = v; syncThr(); }, g: () => +FG.g.toFixed(1), kf: () => { const b = KF.d.body; const m = new T.Matrix4(); b.getMatrixAt(0, m); const e = FG.E.find(q => q.alive); return { count: b.count, vis: b.visible, inScene: !!b.parent, verts: b.geometry.attributes.position.count, nrm: !!b.geometry.attributes.normal, el: m.elements.map(v => +v.toFixed(1)), ep: e && [e.p.x, e.p.y, e.p.z].map(Math.round), pp: [S.pos.x, S.pos.y, S.pos.z].map(Math.round), bs: b.geometry.boundingSphere && b.geometry.boundingSphere.radius }; }, dbg: side => { const e = FG.E.find(q => q.alive); const m = new T.Mesh(KF.d.body.geometry, new T.MeshBasicMaterial({ color: '#ff0000', side: side ? T.DoubleSide : T.FrontSide })); m.position.copy(e.p).add(new V3(0, 12, 0)); scene.add(m); return 1; }, studio: (k, a, d, h) => { if (k) { usePlane(k); placeOnRunway(); } STUDIO = a === undefined ? null : { a, d, h }; document.body.classList.toggle('studio', !!STUDIO); return K.span; }, city: () => { const [x, z] = LL(NAGAR_AT[0], NAGAR_AT[1]); let lo = 1e9, hi = -1e9; for (let r = 0; r <= 4000; r += 500) for (let a = 0; a < 6.28; a += .5) { const h = meshH(x + Math.cos(a) * r, z + Math.sin(a) * r); lo = Math.min(lo, h); hi = Math.max(hi, h); } let nd = 1e9; for (const p of PKP) nd = Math.min(nd, Math.hypot(p.x - x, p.z - z)); return { lo, hi, townKm: Math.round(nd / 1000), built: CITY.built, n: CITY.count, items: CITY.items.length, y: CITY.y, on: CITY.on }; }, ribs: v => RIBS.forEach(r => r.mesh.visible = v), ribInfo: () => RIBS.map(r => r.pts.length + ':' + (r.pts[0] ? r.pts[0].a.toFixed(2) : '-')) };
 if (APP === 'fight') {
   const tg = document.querySelector('#pauseP .tg'), tgHome = tg.parentNode, tgNext = tg.nextSibling;
   const setOpen = on => { $('hgSet').classList.toggle('hide', !on); if (on) $('hgSetB').appendChild(tg); else tgHome.insertBefore(tg, tgNext); };
@@ -5942,6 +5947,17 @@ if (QMODE === 'fighter' || APP === 'fight') setTimeout(() => { if (state === 'me
 })();
 // test hook: fixed studio camera around the parked plane (used for the before/after model sheets)
 window.__studio = (k, a, d, h) => { if (k && PLANES[k]) { usePlane(k); placeOnRunway(); } STUDIO = a === undefined ? null : { a, d, h }; document.body.classList.toggle('studio', !!STUDIO); return K.span; };
+/* ---------- v2.0 steady controls (default): the stick sets a bank angle that is held (a steady, coordinated turn);
+   a centred stick rolls back to wings level in about a second; pitch follows a commanded attitude (airliners +-20 deg).
+   Free 360-degree rolls only with "Stunt: On" in the settings. ---------- */
+let STUNT = (() => { try { return localStorage.getItem('mushtariStunt') === '1'; } catch (e) { return false; } })();
+const BANKMAX = { trn: 45, tp: 35, air: 33, wide: 30, jumbo: 30 }, PITCHMAX = { trn: 25, tp: 20, air: 20, wide: 18, jumbo: 18 };
+function bankCmd(roll, bank, bMaxDeg, pMax, k) { return clamp((roll * bMaxDeg * DEG - bank) * k, -pMax, pMax); }
+function attOn() { return !STUNT && !AP.on && !window.__autopilot; }
+{ const b = $('tStunt'), lab = () => { b.textContent = 'Stunt: ' + (STUNT ? 'On' : 'Off'); }; lab();
+  b.addEventListener('click', () => { STUNT = !STUNT; lab(); try { localStorage.setItem('mushtariStunt', STUNT ? '1' : '0'); } catch (e) { } }); }
+const INS = { r: 0, p: 0 };
+window.__att = () => ({ t: +time.toFixed(1), bank: +(bankA() / DEG).toFixed(1), pitch: +(pitchA() / DEG).toFixed(1), hdg: Math.round(((headA() / DEG) % 360 + 360) % 360), roll: +IN.roll.toFixed(2), stunt: STUNT });
 
 
 function start() {

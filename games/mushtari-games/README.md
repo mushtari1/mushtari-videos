@@ -63,7 +63,7 @@ Each dish has 1 to 3 steps (for example Biryani: kaato on the takhta, degchi wit
 - `android/` is a small WebView wrapper (package `com.mushtari.games`, label "Mushtari Games", sensorPortrait).
   - Build: run `android/build_apk.sh` with `KEYSTORE=` and `KSP=` set (the key is not in git). It writes `Mushtari-Games.apk` next to `index.html`.
   - The script copies `index.html` and `js/`. It also points three.js at the bundled `three.min.js`, so the app works fully offline.
-  - Updates: raise `versionCode` in `AndroidManifest.xml` for every update (1.1 is versionCode 4, 1.2 is versionCode 5, 1.3 is versionCode 6).
+  - Updates: raise `versionCode` in `AndroidManifest.xml` for every update (1.1 is versionCode 4, 1.2 is versionCode 5, 1.3 is versionCode 6, 1.4 is versionCode 7).
   - **In-app update button.** The app adds `MGVC/<versionCode>` to its user agent. On the menu (at most every 6 hours) the page fetches `https://mushtaritrader.com/games/all/version.json` (`{"versionCode", "versionName", "apk", "notes"}`) with a 6-second timeout. If the website's `versionCode` is higher, a gold "NAYA UPDATE AAYA HAI" banner appears; tapping it opens the APK link, which `HubClient.java` hands to the phone's browser to download, and a short panel explains how to install it. "Update check karein" in the footer checks now. Offline, nothing is shown. On the website (no `MGVC`) there is no check.
   - **Release step:** every time a new APK is shipped, bump `versionCode` and `versionName` (and `notes`) in `games/all/version.json` on the website, after the new APK is uploaded.
   - Keep every Java class top-level in its own file: d8 34.0.0 crashes on inner or anonymous classes here.

@@ -211,7 +211,7 @@ body.studio > *:not(#c) { visibility: hidden !important; }
     <div class="mis" id="mis"></div>
     <div class="keys"><div>Joystick: nose upar/neeche, ghumao</div><div>Daayein slider: throttle</div><div class="kb">Computer: W/S pitch, A/D roll, Q/E rudder, Shift/Ctrl ya +/- throttle, G gear, F flaps, B brake, C camera, M naqsha, Z autopilot, T waqt tez, P pause</div><div>Chhota naqsha dabao: poora Karachi ka naqsha</div></div>
     <div><a class="dl" id="dl" href="https://github.com/mushtari1/mushtari-videos/raw/main/games/mushtari-flight/Mushtari-Flight.apk">Android App download karein (APK)</a></div>
-    <p style="font-size:12px;opacity:.6;margin:8px 0 0">Naqsha: &copy; OpenStreetMap contributors (ODbL) &middot; zameen ki unchai: SRTM (Mapzen/Tilezen terrain tiles) &middot; sahil: Natural Earth (public domain)<br>Graphics: three.js r128 (MIT) &middot; Baaz, Koonj, Uqaab ke 3D model: amvlab (CC BY 4.0, github.com/amvlab/aircraft-models; naam aur rang badle gaye) &middot; FastNoiseLite (MIT, Jordan Peck) &middot; baaki sab original, code se bana</p>
+    <p style="font-size:12px;opacity:.6;margin:8px 0 0">Naqsha: &copy; OpenStreetMap contributors (ODbL) &middot; zameen ki unchai: SRTM (Mapzen/Tilezen terrain tiles) &middot; sahil: Natural Earth (public domain)<br>Graphics: three.js r128 (MIT) &middot; 3D aircraft models by amvlab (CC BY 4.0, github.com/amvlab/aircraft-models), modified &middot; FastNoiseLite (MIT, Jordan Peck) &middot; baaki sab original, code se bana</p>
   </div>
 </div>
 <div class="panel hide" id="res">
@@ -243,7 +243,7 @@ body.studio > *:not(#c) { visibility: hidden !important; }
   <div class="card">
     <h2>Ruk gaye</h2>
     <div style="margin-top:12px"><button class="go" id="pRes" type="button">Jaari rakhein</button><button class="go alt" id="pRe" type="button">Dobara shuru</button><button class="go alt" id="pMenu" type="button">Menu</button></div>
-    <div class="tg"><button class="tog" id="tSnd" type="button">Awaaz: On</button><button class="tog" id="tMus" type="button">Music: On</button><button class="tog" id="tTilt" type="button">Tilt: Off</button><button class="tog" id="tInv" type="button">Pitch: Seedha</button><button class="tog gfxT" id="tGfx" type="button">Graphics: HIGH</button></div>
+    <div class="tg"><button class="tog" id="tSnd" type="button">Awaaz: On</button><button class="tog" id="tMus" type="button">Music: On</button><button class="tog" id="tTilt" type="button">Tilt: Off</button><button class="tog" id="tInv" type="button">Pitch: Seedha</button><button class="tog gfxT" id="tGfx" type="button">Graphics: HIGH</button><button class="tog" id="tStunt" type="button">Stunt: Off</button></div>
     <p style="font-size:14px;opacity:.8">Tilt: phone jhuka kar jahaz chalao. Pitch Ulta: joystick upar = nose neeche (pilot style).</p>
   </div>
 </div>
@@ -262,7 +262,7 @@ function KBOOT(main) {
   Promise.all(jobs).then(() => { for (const k of ['fine', 'coarse']) for (const f of ['day', 'night', 'mask']) delete M[k][f]; main(); }, () => { el.textContent = 'Map load nahi hua.'; });
 }
 </script>
-<script src="models/air.js"></script><script src="models/wide.js"></script><script src="models/jumbo.js"></script>
+<script src="models/baaz.js"></script><script src="models/koonj.js"></script><script src="models/uqaab.js"></script>
 <script src="kdata/dem.js"></script><script src="kdata/maptex.js"></script><script src="kdata/blocks.js"></script><script src="kdata/labels.js"></script><script src="kdata/trees.js"></script><script src="kdata/pk.js"></script>
 <script>
 function MAIN() {
@@ -2706,7 +2706,11 @@ function airStep(h) {
   // rotation rates (rate command, attitude hold when centred, auto-coordinated turns)
   const eff = clamp(q2, .08, 1.2), bank = bankA();
   let pT = IN.roll * K.pMax * eff, qT = IN.pitch * K.qMax * eff, rT = IN.yaw * K.rMax * eff;
-  if (Math.abs(IN.roll) < .05 && Math.abs(bank) < 1.1) pT -= bank * .3;
+  if (attOn()) {   // steady controls: bank and pitch attitude commands, coordinated turn added below
+    pT = bankCmd(IN.roll, bank, BANKMAX[planeKind] || 33, K.pMax * eff, 1.15);
+    const th = pitchA(), thC = (IN.pitch >= 0 ? IN.pitch * (PITCHMAX[planeKind] || 20) : IN.pitch * 15) * DEG + 2 * DEG * (1 - Math.abs(IN.pitch));
+    qT = clamp((thC - th) * 1.3, -K.qMax * eff, K.qMax * eff) * Math.cos(bank);
+  } else if (Math.abs(IN.roll) < .05 && Math.abs(bank) < 1.1) pT -= bank * .3;
   if (Math.abs(bank) < 1.3 && !S.stall) { const w = clamp(G * Math.tan(bank) / Math.max(V, 20), -.5, .5); rT += w * Math.cos(bank); qT += w * Math.sin(bank) * .9; }
   rT += beta * 1.8 * eff;
   if (S.stall) { qT -= (aDeg - stallA()) * DEG * 2.5 + .06; pT += Math.sin(time * 1.7) * .18; }
@@ -3213,7 +3217,7 @@ const stickMove = (x, y) => {
   knob.style.transform = `translate(${(tx * rad).toFixed(1)}px,${(ty * rad).toFixed(1)}px)`;
 };
 // small dead zone, then a gentle curve: fine control near the centre, full rate at the edge
-const stickCurve = v => { const a = Math.max(0, Math.abs(v) - .08) / .92; return Math.sign(v) * a * (.45 + .55 * a * a); };
+const stickCurve = v => { const a = Math.max(0, Math.abs(v) - .1) / .9; return Math.sign(v) * a * (.45 + .55 * a * a); };
 function stickReset() { stickId = null; tx = ty = 0; stick.classList.remove('act'); knob.style.transform = ''; }
 cv.addEventListener('pointerdown', e => {
   if (stickId !== null || state !== 'fly' || e.clientX > innerWidth * .62) return;
@@ -3854,7 +3858,7 @@ function step(dt) {
   IN.pitch = clamp(kp * inv - stickCurve(ty) * inv + (tiltOn ? tiltY : 0), -1, 1);
   IN.praw = clamp(kp * inv - ty * inv + (tiltOn ? tiltY : 0), -1, 1);
   const dzr = .1 * Math.min(1, Math.abs(ty)), rx = Math.sign(tx) * Math.max(0, Math.abs(tx) - dzr) / (1 - dzr);   // a strong pull with a slightly sideways thumb does not bank the plane
-  IN.roll = clamp(kr + stickCurve(rx) + (tiltOn ? tiltX : 0), -1, 1); IN.yaw = ky;
+  { const tr = clamp(kr + stickCurve(rx) + (tiltOn ? tiltX : 0), -1, 1), tp = IN.pitch, ks = 1 - Math.exp(-dt * 14); INS.r += (tr - INS.r) * ks; INS.p += (tp - INS.p) * ks; if (!tr) INS.r = Math.abs(INS.r) < .02 ? 0 : INS.r; IN.roll = INS.r; IN.pitch = INS.p; } IN.yaw = ky;
   if (thrGoal !== null) { if (kp || keys.ShiftLeft || keys.ControlLeft) thrGoal = null; else { const d = thrGoal - S.thr; setThr(Math.abs(d) < .02 ? thrGoal : S.thr + clamp(d, -dt * 1.6, dt * 1.6)); if (S.thr === thrGoal) thrGoal = null; } }
   if (keys.ShiftLeft || keys.ShiftRight || keys.Equal || keys.NumpadAdd || keys.PageUp) { thrGoal = null; S.thr = clamp(S.thr + dt * .5, 0, 1); }
   if (keys.ControlLeft || keys.ControlRight || keys.Minus || keys.NumpadSubtract || keys.PageDown) S.thr = clamp(S.thr - dt * .5, 0, 1);
@@ -3956,8 +3960,8 @@ window.__game = { place: (x, y, z, hdgDeg) => { placeAir(x, GROUND + y, z, hdgDe
 
 const APP = 'flight';
 let STUDIO = null;
-/* ---------- v2.0 realistic airliners: Baaz, Koonj and Uqaab use open-licensed 3D models (amvlab, CC BY 4.0,
-   github.com/amvlab/aircraft-models), renamed and repainted in our own Mushtari Air livery (models/*.js, offline).
+/* ---------- v2.0 realistic airliners: Baaz, Koonj and Uqaab use 3D aircraft models by amvlab (CC BY 4.0,
+   github.com/amvlab/aircraft-models), modified: our names, our Mushtari Air livery (models/baaz.js, koonj.js, uqaab.js, offline).
    Our own moving gear, lights, exhaust and cockpit stay; Chiriya and Koel keep the procedural models. ---------- */
 function glbGeo(kind) {
   const GLBC = glbGeo.c || (glbGeo.c = {}); if (GLBC[kind]) return GLBC[kind];
@@ -3998,6 +4002,17 @@ function glbWrap(kind, m, lod) {
 })();
 // test hook: fixed studio camera around the parked plane (used for the before/after model sheets)
 window.__studio = (k, a, d, h) => { if (k && PLANES[k]) { usePlane(k); placeOnRunway(); } STUDIO = a === undefined ? null : { a, d, h }; document.body.classList.toggle('studio', !!STUDIO); return K.span; };
+/* ---------- v2.0 steady controls (default): the stick sets a bank angle that is held (a steady, coordinated turn);
+   a centred stick rolls back to wings level in about a second; pitch follows a commanded attitude (airliners +-20 deg).
+   Free 360-degree rolls only with "Stunt: On" in the settings. ---------- */
+let STUNT = (() => { try { return localStorage.getItem('mushtariStunt') === '1'; } catch (e) { return false; } })();
+const BANKMAX = { trn: 45, tp: 35, air: 33, wide: 30, jumbo: 30 }, PITCHMAX = { trn: 25, tp: 20, air: 20, wide: 18, jumbo: 18 };
+function bankCmd(roll, bank, bMaxDeg, pMax, k) { return clamp((roll * bMaxDeg * DEG - bank) * k, -pMax, pMax); }
+function attOn() { return !STUNT && !AP.on && !window.__autopilot; }
+{ const b = $('tStunt'), lab = () => { b.textContent = 'Stunt: ' + (STUNT ? 'On' : 'Off'); }; lab();
+  b.addEventListener('click', () => { STUNT = !STUNT; lab(); try { localStorage.setItem('mushtariStunt', STUNT ? '1' : '0'); } catch (e) { } }); }
+const INS = { r: 0, p: 0 };
+window.__att = () => ({ t: +time.toFixed(1), bank: +(bankA() / DEG).toFixed(1), pitch: +(pitchA() / DEG).toFixed(1), hdg: Math.round(((headA() / DEG) % 360 + 360) % 360), roll: +IN.roll.toFixed(2), stunt: STUNT });
 
 
 function start() {

@@ -12436,7 +12436,7 @@ btn('tMusic', () => setMusic(!musicOn)); btn('tSound', () => setSound(!soundOn))
 
 /* =================== day and evening =================== */
 let dayT = .58, dayClock = 0, envT = -1;
-const DAYC = { hor: [new T.Color('#a8c4e0'), new T.Color('#f39a5c'), new T.Color('#2a2d48')], zen: [new T.Color('#5f92cc'), new T.Color('#34458e'), new T.Color('#0a0f22')], sun: [new T.Color('#fff1d6'), new T.Color('#ff9a4a'), new T.Color('#8a6aa8')], sky: [new T.Color('#c6d2dc'), new T.Color('#a08aa8'), new T.Color('#2a3050')], gnd: [new T.Color('#8a7860'), new T.Color('#6a4a3a'), new T.Color('#1a1820')] };
+const DAYC = { hor: [new T.Color('#a8c8e8'), new T.Color('#f39a5c'), new T.Color('#2a2d48')], zen: [new T.Color('#4f86c6'), new T.Color('#34458e'), new T.Color('#0a0f22')], sun: [new T.Color('#fff1d6'), new T.Color('#ff9a4a'), new T.Color('#8a6aa8')], sky: [new T.Color('#c6d2dc'), new T.Color('#a08aa8'), new T.Color('#2a3050')], gnd: [new T.Color('#8a7860'), new T.Color('#6a4a3a'), new T.Color('#1a1820')] };
 for (const k of ['hor', 'zen', 'sun']) DAYC[k].forEach(c => c.convertSRGBToLinear());
 const c3 = (arr, a, b, out) => out.copy(arr[0]).lerp(arr[1], a).lerp(arr[2], b);
 const CYCLE = 900, _hc = new T.Color(), _gc = new T.Color();
@@ -12455,7 +12455,7 @@ function applyDay(t) {
   NIGHTF = nf; cloudMat.uniforms.night.value = nt;
   matB.emissiveIntensity = matF.emissiveIntensity = nf * .8; glassTowerMat.emissiveIntensity = nf * .9; FSIGN.mat.emissiveIntensity = .05 + nf * .6; BBS.mat.emissiveIntensity = .08 + nf * .5; matP.emissiveIntensity = .2 + nf * 1.7; if (typeof coinMat !== 'undefined') coinMat.emissiveIntensity = .7 + nf * .5;
   lampMat.emissiveIntensity = nf * 2.6; glowMat.opacity = nf * .9; for (const q of NIGHTLIT) q.m[q.p || 'emissiveIntensity'] = q.b + nf * q.k;
-  R.toneMappingExposure = lerp(1.05, 1.3, nt); ROADWET.value = nt * (QHIGH ? .85 : .5);
+  R.toneMappingExposure = lerp(1.0, 1.3, nt); ROADWET.value = nt * (QHIGH ? .85 : .5);
   if ((!RZE_READY || t >= .86 || RAIN.f > .3) && Math.abs(t - envT) > .05) { envT = t; makeEnv(); }   // night and monsoon: reflections of our own sky
   if (RZBOOT) rzDay(t, ev, nt, nf);
 }
@@ -14514,31 +14514,35 @@ const HELIPADS = [];
     // the real terminal's landside look: a wide centre block with a huge dark glass wall in three tall bays under a flat beige
     // parapet, a tall square sand-stone tower each side with one very tall pointed (Mughal) arch window, lower wings with smaller
     // pointed arches and round-arch openings ending in shorter towers, and an elevated departures ramp across the whole front
-    const bg = L3('#d8c2a0'), bg2 = L3('#bfa27c'), dg = L3('#2f3a48'), mul = L3('#56606c'), crs = L3('#c4ab86'), FR = F.RY + (B(1) > 0 ? 0 : Math.PI), FB = F.RY + (B(1) > 0 ? Math.PI : 0);
+    const bg = L3('#d8c2a0'), bg2 = L3('#bfa27c'), dg = L3('#222b36'), mul = L3('#56606c'), crs = L3('#c4ab86'), FR = F.RY + (B(1) > 0 ? 0 : Math.PI), FB = F.RY + (B(1) > 0 ? Math.PI : 0);
     const arch = (w, h, pt) => { const sh = new T.Shape(); sh.moveTo(-w / 2, 0); sh.lineTo(w / 2, 0); sh.lineTo(w / 2, h);
       if (pt) { sh.quadraticCurveTo(w / 2, h + w * .55, 0, h + w * .95); sh.quadraticCurveTo(-w / 2, h + w * .55, -w / 2, h); } else sh.absarc(0, h, w / 2, 0, Math.PI, false);
       sh.lineTo(-w / 2, 0); return new T.ShapeGeometry(sh, 10); };
     const win = (geo, a, b, y, back) => { const p = F.P(a, b); t.add(geo, M4(p[0], y, p[1], 1, 1, 1, back ? FB : FR), dg, UVW); };
     const FRONT = 30, BACK = -30;
-    F.box(t, 0, B(0), 13, 112, 26, 60, bg);                                                       // centre block
-    F.box(t, 0, B(FRONT + .2), 15, 104, 18, .4, dg);                                               // dark glass curtain wall
-    for (const q of [-17.3, 17.3]) F.box(t, q, B(FRONT + .6), 15, 2.2, 18.4, 1.2, bg2);           // the two piers between the three bays
-    for (let y = 12, k = 0; y <= 21; y += 4.5, k++) F.box(t, 0, B(FRONT + .5), y, 104, .22, .4, mul);    // big dark glass panels, thin grey mullions
-    for (let a = -51; a <= 51; a += 8.5) if (Math.abs(Math.abs(a) - 17.3) > 2) F.box(t, a, B(FRONT + .5), 15, .26, 18, .4, mul);
-    for (const q of [-34.6, 34.6]) F.box(t, q, B(FRONT + .55), 15, .9, 18.2, .7, bg2);
-    // subtle horizontal stone courses on the stone fronts
-    for (let y = 1.6; y < 31; y += 1.6) for (const sd of [-1, 1]) { F.box(t, sd * 63, B(FRONT + 1.03), y, 14.04, .07, .08, crs); if (y < 16) F.box(t, sd * 120, B(FRONT - 2.97), y, 100.04, .07, .08, crs); if (y < 22) F.box(t, sd * 176, B(FRONT - 1.97), y, 13.04, .07, .08, crs); if (y < 6 || y > 24) F.box(t, sd * 54, B(FRONT + .03), y, 4, .07, .08, crs); }
-    F.box(t, 0, B(FRONT + .8), 25.2, 114, 2.6, 1.8, bg2);                                          // flat parapet band
+    // proportions from the photos: a narrower centre whose dark glass rises almost to the tower tops under a beige name band,
+    // tall towers close beside it, lower wings with big round-arched dark windows, then smaller towers and blocks stepping down
+    const CW = 40, TA = 47, TH = 40;
+    F.box(t, 0, B(0), 16, CW * 2, 32, 60, bg);                                                    // centre block
+    F.box(t, 0, B(FRONT + .2), 17, CW * 2 - 6, 24, .4, dg);                                       // dark glass curtain wall, y 5 .. 29
+    for (const q of [-12.3, 12.3]) F.box(t, q, B(FRONT + .6), 17, 1.8, 24.4, 1.2, bg2);           // the two piers between the three bays
+    for (const y of [11, 17, 23]) F.box(t, 0, B(FRONT + .5), y, CW * 2 - 6, .22, .4, mul);       // big dark glass panels, thin grey mullions
+    for (let a = -32.8; a <= 32.8; a += 8.2) if (Math.abs(Math.abs(a) - 12.3) > 2) F.box(t, a, B(FRONT + .5), 17, .26, 24, .4, mul);
+    F.box(t, 0, B(FRONT + .8), 30.6, CW * 2 + 2, 2.8, 1.8, bg2);                                  // the beige name band on top
+    const crsF = (a, w, bf, y1) => { for (let y = 1.6; y < y1; y += 1.6) F.box(t, a, B(bf + .03), y, w + .04, .07, .08, crs); };   // subtle stone courses
     for (const sd of [-1, 1]) {
-      F.box(t, sd * 63, B(0), 16, 14, 32, 62, bg); F.box(t, sd * 63, B(FRONT + 1.2), 31.6, 14.6, .9, 1.8, bg2);    // tall towers
-      F.box(t, sd * 63, B(FRONT - 4), 33.4, 11.6, 2.8, 10, bg); F.box(t, sd * 63, B(FRONT - 4.5), 35.6, 8.4, 1.6, 7, bg); F.box(t, sd * 63, B(FRONT + .95), 34.8, 11.8, .4, .4, bg2);   // stepped crown
-      F.box(t, sd * 176, B(FRONT - 6), 22.8, 10.6, 1.6, 8, bg);
-      win(arch(4.2, 19, true), sd * 63, B(FRONT + 1.05), 7); win(arch(4.2, 19, true), sd * 63, B(BACK - 1.05), 7, true);
-      F.box(t, sd * 120, B(-2), 8, 100, 16, 52, bg); F.box(t, sd * 120, B(FRONT - 3.6), 15.6, 101, .8, 1.4, bg2);     // lower wings
-      win(arch(14, 5.2, false), sd * 84, B(FRONT - 2.95), 1.2); F.box(t, sd * 84, B(FRONT - 2.9), 4.2, .3, 6, .2, mul); F.box(t, sd * 84, B(FRONT - 2.9), 7.6, 14, .3, .2, mul);
-      for (let k = 0; k < 4; k++) { const a = sd * (104 + k * 14); win(arch(3, 5.5, true), a, B(FRONT - 2.95), 6.6); } for (let k = 0; k < 7; k++) win(arch(3.2, 5.5, true), sd * (78 + k * 13.5), B(BACK + 1.05), 7.4, true);
-      F.box(t, sd * 176, B(-2), 11, 13, 22, 54, bg); F.box(t, sd * 176, B(FRONT - 2.2), 21.6, 13.6, .8, 1.6, bg2);   // end towers
-      win(arch(3.4, 11, true), sd * 176, B(FRONT - 2.25), 5.5);
+      F.box(t, sd * TA, B(0), TH / 2, 14, TH, 62, bg); F.box(t, sd * TA, B(FRONT + 1.2), TH - .4, 14.6, .9, 1.8, bg2); crsF(sd * TA, 14, FRONT + 1, TH - 1);   // tall towers
+      F.box(t, sd * TA, B(FRONT - 4), TH + 1.4, 11.6, 2.8, 10, bg); F.box(t, sd * TA, B(FRONT - 4.5), TH + 3.6, 8.4, 1.6, 7, bg); F.box(t, sd * TA, B(FRONT + .95), TH + 2.8, 11.8, .4, .4, bg2);   // stepped crown
+      win(arch(4.4, 24, true), sd * TA, B(FRONT + 1.05), 7); win(arch(4.4, 24, true), sd * TA, B(BACK - 1.05), 7, true);
+      // lower wing, flush with the centre front, with two big round-arched dark glass windows
+      F.box(t, sd * 97, B(2), 9, 86, 18, 56, bg); F.box(t, sd * 97, B(FRONT + .6), 17.6, 87, .8, 1.4, bg2); crsF(sd * 97, 86, FRONT, 17);
+      for (const wa of [70, 96, 122]) { win(arch(14, 5.6, false), sd * wa, B(FRONT + .05), 2.4); F.box(t, sd * wa, B(FRONT + .1), 5.2, .3, 5.6, .2, mul); F.box(t, sd * wa, B(FRONT + .1), 8, 14, .3, .2, mul); }
+      for (let k = 0; k < 7; k++) win(arch(3.2, 5.5, true), sd * (62 + k * 12.5), B(-26.05), 7.4, true);
+      // a smaller tower with a pointed slot, then a low end block: the front steps down at the ends
+      F.box(t, sd * 146, B(0), 13, 12, 26, 56, bg); F.box(t, sd * 146, B(FRONT - .8), 25.6, 12.6, .8, 1.6, bg2); F.box(t, sd * 146, B(FRONT - 5), 27, 9.6, 2.2, 8, bg); crsF(sd * 146, 12, FRONT - 2, 25);
+      win(arch(3.2, 13, true), sd * 146, B(FRONT - 1.95), 6);
+      F.box(t, sd * 169, B(-2), 6.5, 34, 13, 52, bg); F.box(t, sd * 169, B(FRONT - 4.4), 13.2, 34.6, .7, 1.4, bg2); crsF(sd * 169, 34, FRONT - 6, 12);
+      for (let k = 0; k < 3; k++) win(arch(2.8, 4.6, true), sd * (158 + k * 10), B(FRONT - 5.95), 5);
     }
     // elevated departures ramp on columns across the whole front, drive-under kerb below, light green welcome band in the middle
     F.box(t, 0, B(FRONT + 8), 6.6, 372, 1.1, 15, L3('#cfc7b6')); F.box(t, 0, B(FRONT + 15.3), 7.6, 372, 2.6, .5, L3('#bcb4a2')); F.box(t, 0, B(FRONT + 8), 6.0, 372, .12, 15, L3('#9a9488'));
@@ -14547,13 +14551,13 @@ const HELIPADS = [];
     F.box(t, 0, B(FRONT + 26), .065, 380, .05, 15, L3('#3d3f43')); for (let a = -186; a <= 186; a += 9) F.box(t, a, B(FRONT + 26), .095, 4.5, .02, .25, L3('#f2f2ee'));
     F.box(t, 0, B(BACK - 6), 9.6, 384, .5, 9, L3('#e2dccd'));                                    // apron-side canopy
     // forecourt: lawns with trimmed hedges along a straight walkway to the entrance, tall white lamp posts, a big car park, a low red-roofed pavilion
-    const lawn = L3('#93a24e'), lawn2 = L3('#9aaa54'), hedge = L3('#355e22'), hedge2 = L3('#44702c'), pave = L3('#8e8f8c'), kerb = L3('#b5533c');
+    const HEDGE = [];
+    const lawn = L3('#8c9846'), lawn2 = L3('#94a04c'), hedge = L3('#2a4818'), hedge2 = L3('#355a20'), pave = L3('#77787a'), kerb = L3('#b5533c');
     for (const sd of [-1, 1]) { F.box(t, sd * 32, B(FRONT + 62), .06, 50, .08, 56, lawn); for (let k = 0; k < 7; k++) F.box(t, sd * (10 + k * 7), B(FRONT + 62), .07, 3.5, .08, 56, lawn2);
-      F.box(t, sd * 4.75, B(FRONT + 62), .5, 3, 1.0, 56, hedge); { const hp = F.P(sd * 4.75, B(FRONT + 62)); t.add(CYL12, M4(hp[0], 1.0, hp[1], 1.5, 55.6, .5, F.RY, Math.PI / 2), hedge2, UVW); }   // thick trimmed hedges, rounded tops
+      HEDGE.push([sd * 4.75, FRONT + 34, FRONT + 90]);
       F.box(t, sd * 3.0, B(FRONT + 62), .1, .36, .2, 56, kerb); }                                                                        // red kerb edging
-    F.box(t, 0, B(FRONT + 62), .05, 5.6, .06, 56, pave);
-    F.box(t, 0, B(FRONT + 145), .045, 400, .06, 70, L3('#7f9446')); F.box(t, 0, B(FRONT + 145), .06, 5.6, .06, 70, pave);
-    for (const sd of [-1, 1]) { F.box(t, sd * 3.0, B(FRONT + 150), .1, .36, .2, 60, kerb); F.box(t, sd * 4.75, B(FRONT + 150), .5, 3, 1.0, 60, hedge); const hp = F.P(sd * 4.75, B(FRONT + 150)); t.add(CYL12, M4(hp[0], 1.0, hp[1], 1.5, 59.6, .5, F.RY, Math.PI / 2), hedge2, UVW);
+    F.box(t, 0, B(FRONT + 145), .045, 400, .06, 70, L3('#7f9446')); 
+    for (const sd of [-1, 1]) { F.box(t, sd * 3.0, B(FRONT + 150), .1, .36, .2, 60, kerb); HEDGE.push([sd * 4.75, FRONT + 120, FRONT + 180]);
       F.box(t, sd * 32, B(FRONT + 125), .055, 50, .08, 10, lawn); }
     for (let b = FRONT + 38; b <= FRONT + 54; b += 16) for (const sd of [-1, 1]) for (const la0 of [16, 52, 88]) { const la = sd * la0, lc = L3('#e8e8e4'); F.box(t, la, B(b), 6.5, .3, 13, .3, lc);
       for (const e of [-1, 1]) { F.box(t, la + e * 1.1, B(b), 12.9, 2.2, .18, .22, lc); F.box(t, la + e * 2.1, B(b), 12.75, .9, .22, .45, L3('#fff6dc')); } }
@@ -14564,21 +14568,57 @@ const HELIPADS = [];
       for (let q = 0; q < 26; q++) { const h = ((q * 7 + r * 13) * 2654435761 % 1000) / 1000; if (h > .78) continue;
         const a = sd * (68 + q * 4.4), pp = F.P(a, B(FRONT + 40 + r * 9.6 + (r % 2 ? 4.8 : 0))); XPARK.push([pp[0], pp[1], F.RY + (r % 2 ? Math.PI : 0), (h * 7.31) % 1]); } }
     for (let a = -170; a <= 170; a += 6.2) { if (Math.abs(a) < 12 || ((a * 13.7) % 5 + 5) % 5 > 3.4) continue; const pp = F.P(a, B(FRONT + 31.6)); XPARK.push([pp[0], pp[1], F.RY + Math.PI / 2, ((a * 3.17) % 1 + 1) % 1]); }
+    // leafy trimmed hedges (world-space leaf noise, lumpy rounded tops, lighter yellow-green on top), interlocking paver walkway,
+    // palms behind the hedges, two poster boards with our own ads, luggage trolleys and cars at the kerb
+    { const hm = new T.MeshStandardMaterial({ color: '#ffffff', roughness: .95, metalness: 0 });
+      hm.onBeforeCompile = sh => {
+        sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vHp; varying vec3 vHn;').replace('#include <project_vertex>', '#include <project_vertex>\nvHp = (modelMatrix * vec4(transformed, 1.)).xyz; vHn = normalize(mat3(modelMatrix) * objectNormal);');
+        sh.fragmentShader = sh.fragmentShader.replace('#include <common>', `#include <common>
+varying vec3 vHp; varying vec3 vHn;
+float hh3(vec3 p) { p = fract(p * .3183099 + .1); p *= 17.; return fract(p.x * p.y * p.z * (p.x + p.y + p.z)); }
+float hn3(vec3 x) { vec3 i = floor(x), f = fract(x); f = f * f * (3. - 2. * f);
+  return mix(mix(mix(hh3(i), hh3(i + vec3(1, 0, 0)), f.x), mix(hh3(i + vec3(0, 1, 0)), hh3(i + vec3(1, 1, 0)), f.x), f.y), mix(mix(hh3(i + vec3(0, 0, 1)), hh3(i + vec3(1, 0, 1)), f.x), mix(hh3(i + vec3(0, 1, 1)), hh3(i + vec3(1, 1, 1)), f.x), f.y), f.z); }`)
+          .replace('#include <color_fragment>', `#include <color_fragment>
+  { float n = hn3(vHp * 2.3) * .45 + hn3(vHp * 7.9) * .33 + hn3(vHp * 21.) * .22;
+    vec3 c = mix(vec3(.022, .055, .011), vec3(.095, .17, .03), n); c = mix(c, vec3(.2, .26, .045) * (.75 + .5 * n), smoothstep(.45, .9, vHn.y));
+    diffuseColor.rgb = c * (.8 + .4 * step(.62, hn3(vHp * 13.))); }`);
+      };
+      hm.customProgramCacheKey = () => 'hedgeLeaf';
+      const gh = new GB(); let k = 0;
+      for (const [a, b0, b1] of HEDGE) { F.box(gh, a, B((b0 + b1) / 2), .5, 3, 1.0, b1 - b0, WHITE);
+        for (let b = b0 + .8; b < b1 - .6; b += 1.25) { const r = ((k++ * 2654435761) % 1000) / 1000, pp = F.P(a + (r - .5) * .5, B(b)); gh.add(SPH, M4(pp[0], 1.0 + r * .12, pp[1], 1.55 + r * .2, .42 + r * .14, .9 + r * .3, F.RY), WHITE, UVW); } }
+      const hmesh = new T.Mesh(gh.build(), hm); hmesh.castShadow = hmesh.receiveShadow = true; scene.add(hmesh); LANDM.push(hmesh);
+      const gw = new GB(); F.box(gw, 0, B(FRONT + 62), .06, 5.6, .08, 56, WHITE); F.box(gw, 0, B(FRONT + 145), .07, 5.6, .08, 70, WHITE);
+      const wmesh = new T.Mesh(gw.build(), matWalk); wmesh.receiveShadow = true; scene.add(wmesh); LANDM.push(wmesh);
+      const PALMS = []; for (const sd of [-1, 1]) for (let b = FRONT + 40; b <= FRONT + 112; b += 12) { PALMS.push(F.P(sd * 14, B(b))); PALMS.push(F.P(sd * 58, B(b + 6))); }
+      const pm = new T.InstancedMesh(palmGeo, vegMat, PALMS.length), o = new T.Object3D();
+      PALMS.forEach((q, i) => { o.position.set(q[0], 0, q[1]); o.rotation.set(0, i * 2.1, 0); o.scale.setScalar(.85 + (i % 4) * .08); o.updateMatrix(); pm.setMatrixAt(i, o.matrix); pm.setColorAt(i, new T.Color(1, 1, 1)); }); pm.castShadow = true; scene.add(pm); LANDM.push(pm);
+      const ad = (l1, l2, bgc, fg) => { const c = document.createElement('canvas'); c.width = 256; c.height = 360; const x = c.getContext('2d'); const gr = x.createLinearGradient(0, 0, 0, 360); gr.addColorStop(0, bgc[0]); gr.addColorStop(1, bgc[1]); x.fillStyle = gr; x.fillRect(0, 0, 256, 360);
+        x.fillStyle = 'rgba(255,255,255,.18)'; x.beginPath(); x.arc(128, 150, 92, 0, 7); x.fill(); x.fillStyle = fg; x.textAlign = 'center'; x.font = 'bold 40px sans-serif'; x.fillText(l1, 128, 70); x.font = 'bold 30px sans-serif'; x.fillText(l2, 128, 310); const tx = new T.CanvasTexture(c); tx.anisotropy = 4; return tx; };
+      const ads = [ad('MUSHTARI', 'Chai · Garam!', ['#e07a2a', '#7a2a12'], '#fff6e0'), ad('MUSHTARI', 'Games · Khelo!', ['#2a7ae0', '#1a2a7a'], '#ffffff')], gp = new GB();
+      [-1, 1].forEach((sd, i) => { const pp = F.P(sd * 8.2, B(FRONT + 37)); const m = new T.Mesh(new T.PlaneGeometry(2.4, 3.4), new T.MeshLambertMaterial({ map: ads[i], emissive: new T.Color('#ffffff'), emissiveIntensity: .05 }));
+        m.position.set(pp[0], 2.6, pp[1]); m.rotation.y = F.RY + (B(1) > 0 ? 0 : Math.PI); scene.add(m); LANDM.push(m); NIGHTLIT.push({ m: m.material, b: .05, k: .6 });
+        F.box(gp, sd * 8.2, B(FRONT + 36.9), 2.6, 2.7, 3.7, .18, L3('#3a3c40')); for (const e of [-1, 1]) F.box(gp, sd * 8.2 + e * 1.1, B(FRONT + 36.9), .45, .14, .9, .14, L3('#3a3c40')); });
+      for (let k2 = 0; k2 < 14; k2++) { const a = -30 + k2 * 4.6 + ((k2 * 7) % 3), bb = FRONT + 4 + (k2 % 3) * 2.2; F.box(gp, a, B(bb), .5, .7, .08, 1.2, L3('#9aa0a6')); F.box(gp, a, B(bb - .55), .85, .7, .7, .06, L3('#9aa0a6'));
+        F.box(gp, a, B(bb + .1), .8, .55, .5, .8, [L3('#2a3a5a'), L3('#6a2a2a'), L3('#3a3a3a')][k2 % 3]); }
+      staticMesh(gp, matB, true);
+      for (let a = -60; a <= 60; a += 7.5) { if (Math.abs(a) < 6 || ((a * 7.3) % 4 + 4) % 4 > 2.6) continue; const pp = F.P(a, B(FRONT + 21.5)); XPARK.push([pp[0], pp[1], F.RY + Math.PI / 2, ((a * 5.17) % 1 + 1) % 1]); }
+    }
     // control tower at the east end
     F.cyl(t, CYL12, 215, B(-10), 24, 3.2, 48, 3.2, wh); F.cyl(t, CYL12, 215, B(-10), 50, 7.5, 6, 7.5, gl); F.cyl(t, CYL12, 215, B(-10), 53.6, 8.4, 1.2, 8.4, wh); F.cyl(t, CYL8, 215, B(-10), 57, .2, 6, .2, dk);
     staticMesh(t, matB, true);
-    addColl(F.rect(-190, sgn > 0 ? -30 : -30, 190, 30), 17, 'terminal'); addColl(F.rect(211, B(-10) - 4, 219, B(-10) + 4), 55, 'tower');
+    addColl(F.rect(-186, -30, 186, 30), 30, 'terminal'); addColl(F.rect(211, B(-10) - 4, 219, B(-10) + 4), 55, 'tower');
     // big signs: on the roof edge facing the apron and on the landside front, plus a gate sign at the approach road
     const signM = new T.MeshLambertMaterial({ map: textTex(['Jinnah International      جناح انٹرنیشنل'], 2048, 128, '#d4bd98', '#7a3326', 'bold 78px serif'), emissive: new T.Color('#ffffff'), emissiveIntensity: .12 });
     { const c = document.createElement('canvas'); c.width = 2048; c.height = 150; const x = c.getContext('2d');
-      x.fillStyle = '#5e8c7a'; x.fillRect(0, 0, 2048, 150); x.fillStyle = '#8fb3a3'; x.fillRect(10, 10, 2028, 130);
+      x.fillStyle = '#5e8c7a'; x.fillRect(0, 0, 2048, 150); x.fillStyle = '#8fb3a3'; x.fillRect(12, 12, 2024, 126);
       x.fillStyle = '#1d5233'; x.font = 'bold 80px sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('Welcome to Jinnah International', 860, 78);
       x.fillStyle = '#e8efe9'; x.fillRect(1660, 30, 300, 90); x.fillStyle = '#1d5233'; x.fillRect(1668, 38, 284, 74); x.fillStyle = '#e8efe9'; x.font = 'bold 50px sans-serif'; x.fillText('Departures  \u2192', 1810, 78);
       const tx = new T.CanvasTexture(c); tx.anisotropy = 4;
-      const wm = new T.Mesh(new T.PlaneGeometry(72, 6.2), new T.MeshLambertMaterial({ map: tx, emissive: new T.Color('#ffffff'), emissiveIntensity: .12 }));
+      const wm = new T.Mesh(new T.PlaneGeometry(72, 6.2), new T.MeshBasicMaterial({ map: tx, color: '#c8c8c8' }));
       const p = F.P(0, B(30 + 15.58)); wm.position.set(p[0], 9.0, p[1]); wm.rotation.y = F.RY + (B(1) > 0 ? 0 : Math.PI); scene.add(wm); LANDM.push(wm); }
     APT.signM = signM;
-    for (const s of [-1, 1]) { const m = new T.Mesh(new T.PlaneGeometry(70, 2.2), signM), p = F.P(0, B(s * 31.75)); m.position.set(p[0], 25.2, p[1]); m.rotation.y = F.RY + (B(s) > 0 ? 0 : Math.PI); scene.add(m); LANDM.push(m); }
+    for (const s of [-1, 1]) { const m = new T.Mesh(new T.PlaneGeometry(64, 2.3), signM), p = F.P(0, B(s * 31.75)); m.position.set(p[0], 30.6, p[1]); m.rotation.y = F.RY + (B(s) > 0 ? 0 : Math.PI); scene.add(m); LANDM.push(m); }
     { const gs = new GB(), p0 = F.P(0, B(330)); for (const s of [-1, 1]) F.box(gs, s * 22, B(330), 6, 1.2, 12, 1.2, gr); F.box(gs, 0, B(330), 12.6, 47, 1.2, 1.6, dk); staticMesh(gs, matB, true);
       for (const s of [-1, 1]) { const m = new T.Mesh(new T.PlaneGeometry(44, 5.5), signM); const p = F.P(0, B(330 + s * .85)); m.position.set(p[0], 9.4, p[1]); m.rotation.y = F.RY + (B(s) > 0 ? 0 : Math.PI); scene.add(m); LANDM.push(m); }
       for (const s of [-1, 1]) addColl(F.rect(s * 22 - .6, B(330) - .6, s * 22 + .6, B(330) + .6), 12, 'sign'); }
