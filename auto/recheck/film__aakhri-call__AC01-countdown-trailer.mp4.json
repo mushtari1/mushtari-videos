@@ -1,0 +1,31 @@
+{
+ "video": "film/aakhri-call/AC01-countdown-trailer.mp4",
+ "sha256": "a74f1b32c3bbb2335e29867fb03216f1271ec9399d6d0f25f860a64a779f0d5e",
+ "checked_at": "2026-12-31T14:37:03Z",
+ "script": "auto/scripts_recheck/AC01-countdown-trailer.json",
+ "problems": [],
+ "tech": {
+  "duration": 31.0,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 36.3,
+  "problems": [],
+  "mean_db": -16.7,
+  "silent_gaps": []
+ },
+ "heard": {
+  "small": "ساد مجھے دھوننا مت اور ابو کو کچھ مت بتانا"
+ },
+ "word_score": 1.0,
+ "lines": [
+  {
+   "line": 0,
+   "score": 1.0,
+   "text": "سعد... مجھے ڈھونڈنا مت... اور ابو کو کچھ مت بتانا۔",
+   "words": []
+  }
+ ],
+ "pass": true,
+ "seconds": 32
+}
