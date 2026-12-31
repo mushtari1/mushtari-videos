@@ -1,0 +1,310 @@
+{
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "follow": "Family movies • follow karein",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "nasheed",
+ "music_volume": 0.32,
+ "sfx_volume": 0.35,
+ "audience": "family (general audience, not made for kids)",
+ "max_len": 118,
+ "min_len": 90,
+ "characters": {
+  "f_abbu": "lib:f_abbu",
+  "f_ammi": "lib:f_ammi",
+  "f_hamza": "lib:f_hamza",
+  "f_sara": "lib:f_sara",
+  "f_dost": "lib:f_dost"
+ },
+ "id": "F012",
+ "ref": "Sahih Bukhari 6019",
+ "title": [
+  "Gali ke akele Chacha",
+  "aur ek chhoti si neki"
+ ],
+ "yt_title": "Akele Chacha | Family Mini Movie | Padosi Ka Haq | Mushtari Cartoons",
+ "note": "FREE MODE + PAID VOICE (Laksh): every picture is an existing saved picture (F011 cache i*.png, clips/CS003, CS005 (cropped, burnt shop left out), CS008, CS011), 0 picture credits, no new people pictures. Original story: Hamza and Bilal think the lonely old neighbour Rasheed Chacha is bad-tempered; Hamza hears him coughing alone at night, Ammi tells him Chacha's wife died and his sons live abroad; the family starts visiting him daily with kheer, tea and stories, and his silent house laughs again. Lesson Sahih Bukhari 6019 (read: auto/hadith/bukhari/6019.json, eng-bukhari, Abu Shuraih Al-Adawi: 'Anybody who believes in Allah and the Last Day, should serve his neighbor generously ...'; Arabic 'falyukrim jarahu'), first clause only, meaning only, no Arabic voiced. Ammi and Sara only in pictures with covered hair.",
+ "outro": {
+  "text": "آپ کے محلے میں کون اکیلا ہے؟ آج ان کا حال پوچھیں۔ ایسی فیملی موویز کے لیے مشتری کارٹونز کو فالو کریں۔",
+  "roman": "Aap ke mohalle mein kaun akela hai? Aaj un ka haal poochhein. Aisi family movies ke liye Mushtari Cartoons ko follow karein."
+ },
+ "scenes": [
+  {
+   "text": "ہر شام حمزہ اور اس کا دوست بلال گلی میں کرکٹ کھیلتے تھے۔",
+   "roman": "Har shaam Hamza aur us ka dost Bilal gali mein CRICKET khelte the.",
+   "hl": [
+    "cricket"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(saved picture F011/i0) Two 13-year-old Pakistani boys playing street cricket in a narrow residential lane at golden evening light",
+   "from": "F011/i0"
+  },
+  {
+   "text": "گلی کے کونے پر رشید چاچا اکیلے ایک اسٹول پر چپ چاپ بیٹھے رہتے۔",
+   "roman": "Gali ke kone par Rasheed Chacha AKELE ek stool par chup chaap baithe rehte.",
+   "hl": [
+    "akele"
+   ],
+   "chars": [
+    "f_chacha"
+   ],
+   "img": "(saved picture CS005/N1-crop) A kind elderly man with a neat white beard, round glasses, white prayer cap, grey shalwar kameez and brown waistcoat sitting alone on a stool in an old lane, head down, lonely (cropped from clips/CS005/N1.png, burnt shop left out)",
+   "from": "CS005/N1-crop"
+  },
+  {
+   "text": "بلال کہتا: یہ چاچا کسی سے بات نہیں کرتے، بڑے غصے والے ہیں۔",
+   "roman": "Bilal kehta: yeh Chacha kisi se baat nahi karte, bade GHUSSE wale hain.",
+   "hl": [
+    "ghusse"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(saved picture F011/i3) Inside a simple Pakistani classroom, the schoolboy friend whispering to the 13-year-old boy, both at a wooden desk",
+   "from": "F011/i3"
+  },
+  {
+   "text": "ایک رات حمزہ نے دیکھا، چاچا کا دروازہ آدھا کھلا تھا، اور اندر سے کھانسنے کی آواز آ رہی تھی۔",
+   "roman": "Ek raat Hamza ne dekha, Chacha ka darwaza aadha khula tha, aur andar se KHAANSNE ki awaaz aa rahi thi.",
+   "hl": [
+    "khaansne"
+   ],
+   "chars": [],
+   "img": "(saved picture CS008/E) A half open door at night with warm lamp light inside",
+   "from": "CS008/E"
+  },
+  {
+   "text": "بستر پر لیٹا حمزہ سوچتا رہا: بیمار چاچا کو پانی کون دیتا ہوگا؟",
+   "roman": "Bistar par leta Hamza sochta raha: bimaar Chacha ko PAANI kaun deta hoga?",
+   "hl": [
+    "paani"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(saved picture F011/i8) The 13-year-old boy lying awake in bed at night, worried, moonlight from the window",
+   "from": "F011/i8"
+  },
+  {
+   "text": "صبح ناشتے پر اس نے امی سے پوچھا: امی، رشید چاچا اکیلے کیوں رہتے ہیں؟",
+   "roman": "Subah naashte par us ne Ammi se poochha: Ammi, Rasheed Chacha AKELE kyun rehte hain?",
+   "hl": [
+    "akele"
+   ],
+   "chars": [
+    "f_ammi",
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "(saved picture CS011/breakfast) Breakfast on a floor mat, the mother (hair fully covered by a maroon dupatta) serves tea to the boy and the little girl (hair covered by a pink dupatta)",
+   "from": "CS011/breakfast"
+  },
+  {
+   "text": "امی بولیں: بیٹا، ان کی بیگم کا انتقال ہو گیا، اور بیٹے پردیس میں ہیں۔",
+   "roman": "Ammi bolin: beta, un ki begum ka INTEQAAL ho gaya, aur bete pardes mein hain.",
+   "hl": [
+    "inteqaal"
+   ],
+   "chars": [
+    "f_ammi"
+   ],
+   "img": "(saved picture F011/i19) Close-up of the loving mother with teary eyes, her hair fully covered by a maroon dupatta",
+   "from": "F011/i19"
+  },
+  {
+   "text": "سال بھر سے کوئی ملنے نہیں آیا۔ وہ کھڑکی کے پاس گھنٹوں راستہ تکتے رہتے ہیں۔",
+   "roman": "Saal bhar se koi milne nahi aaya. Woh khidki ke paas ghanton RAASTA takte rehte hain.",
+   "hl": [
+    "raasta"
+   ],
+   "chars": [],
+   "img": "(saved picture CS008/C) An empty wooden armchair with a white shawl by a window",
+   "from": "CS008/C"
+  },
+  {
+   "text": "حمزہ کو بہت شرمندگی ہوئی: اور ہم انہیں غصے والا سمجھتے رہے!",
+   "roman": "Hamza ko bahut SHARMINDAGI hui: aur hum unhein ghusse wala samajhte rahe!",
+   "hl": [
+    "sharmindagi"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(saved picture F011/i7) Emotional close-up of the 13-year-old boy at a dinner floor mat, eyes wet, biting his lip",
+   "from": "F011/i7"
+  },
+  {
+   "text": "رات کو ابو نے سمجھایا: بیٹا، پڑوسی کا بھی حق ہوتا ہے۔",
+   "roman": "Raat ko Abbu ne samjhaya: beta, PADOSI ka bhi haq hota hai.",
+   "hl": [
+    "padosi"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "(saved picture F011/i10) Night in a modest Pakistani home, the father gently placing his hand on the shoulder of the boy, soft lamp",
+   "from": "F011/i10"
+  },
+  {
+   "text": "جو اکیلا ہو، اس کے پاس تھوڑی دیر بیٹھ جانا بھی بڑی نیکی ہے۔",
+   "roman": "Jo akela ho, us ke paas thodi der baith jana bhi badi NEKI hai.",
+   "hl": [
+    "neki"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "(same picture as scene 9)",
+   "same": 9
+  },
+  {
+   "text": "سارہ نے حمزہ کے کان میں کہا: بھائی، کل سے ہم روز چاچا کے پاس چلیں گے!",
+   "roman": "Sara ne Hamza ke kaan mein kaha: bhai, kal se hum ROZ Chacha ke paas chalenge!",
+   "hl": [
+    "roz"
+   ],
+   "chars": [
+    "f_sara",
+    "f_hamza"
+   ],
+   "img": "(saved picture F011/i17) The little girl (hair fully covered by a pink dupatta) whispering a plan to her older brother on the bed at night",
+   "from": "F011/i17"
+  },
+  {
+   "text": "اگلے دن امی نے چاچا کے لیے خاص کھیر بنائی۔",
+   "roman": "Agle din Ammi ne Chacha ke liye khaas KHEER banayi.",
+   "hl": [
+    "kheer"
+   ],
+   "chars": [],
+   "img": "(saved picture CS011/A) A bowl of homemade rice kheer with almonds",
+   "from": "CS011/A"
+  },
+  {
+   "text": "شام کو ابو اور حمزہ کھیر لے کر چاچا کے دروازے پر پہنچے۔",
+   "roman": "Shaam ko Abbu aur Hamza kheer le kar Chacha ke DARWAZE par pahunche.",
+   "hl": [
+    "darwaze"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "(saved picture F011/i13) The father and the 13-year-old son at the old wooden door of a neighbour's house in a narrow lane, the boy knocking",
+   "from": "F011/i13"
+  },
+  {
+   "text": "دروازہ کھلا تو چاچا حیران رہ گئے: آج میرے گھر کوئی آیا ہے؟",
+   "roman": "Darwaza khula to Chacha HAIRAAN reh gaye: aaj mere ghar koi aaya hai?",
+   "hl": [
+    "hairaan"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "(same picture as scene 13)",
+   "same": 13
+  },
+  {
+   "text": "پھر ہر شام حمزہ اور سارہ چاچا کے پاس جاتے، اور چاچا انہیں بچپن کے قصے سناتے۔",
+   "roman": "Phir har shaam Hamza aur Sara Chacha ke paas jaate, aur Chacha unhein bachpan ke QISSE sunate.",
+   "hl": [
+    "qisse"
+   ],
+   "chars": [
+    "f_chacha",
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "(saved picture CS003/N1) In a warm living room the kind elderly man (white beard, round glasses, white cap) sits with the boy and the little girl (hair covered by a pink head scarf), telling them something",
+   "from": "CS003/N1"
+  },
+  {
+   "text": "امی کبھی چائے بھیجتیں، کبھی مٹھائی۔ چاچا کا خاموش گھر پھر سے ہنسنے لگا۔",
+   "roman": "Ammi kabhi chai bhejtin, kabhi mithai. Chacha ka khamosh ghar phir se HANSNE laga.",
+   "hl": [
+    "hansne"
+   ],
+   "chars": [],
+   "img": "(saved picture CS008/B) A plate of sesame sweets and cups of tea on a wooden table",
+   "from": "CS008/B"
+  },
+  {
+   "text": "بلال کو پتا چلا تو بولا: یار، کل سے میں بھی ساتھ چلوں گا۔",
+   "roman": "Bilal ko pata chala to bola: yaar, kal se main bhi SAATH chalunga.",
+   "hl": [
+    "saath"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(saved picture F011/i2) Two schoolboys at a simple Pakistani school gate, arm on shoulder",
+   "from": "F011/i2"
+  },
+  {
+   "text": "جمعے کو ابو اور حمزہ بازار سے چاچا کا سودا بھی لے آتے۔",
+   "roman": "Jumme ko Abbu aur Hamza bazaar se Chacha ka SAUDA bhi le aate.",
+   "hl": [
+    "sauda"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "(saved picture F011/i11) The father and the 13-year-old boy walking through a sunny old bazaar lane, the father explaining",
+   "from": "F011/i11"
+  },
+  {
+   "text": "چاچا کی آنکھیں چمک اٹھیں: بیٹا، تم نے میرا اکیلا پن بانٹ لیا۔ اللہ تمہیں خوش رکھے۔",
+   "roman": "Chacha ki aankhein chamak uthin: beta, tum ne mera AKELAPAN baant liya. Allah tumhein khush rakhe.",
+   "hl": [
+    "akelapan"
+   ],
+   "chars": [
+    "f_chacha",
+    "f_hamza",
+    "f_abbu"
+   ],
+   "img": "(saved picture F011/i15) The elderly neighbour smiling and placing his hand on the head of the 13-year-old boy, blessing him, the father smiling behind, bright window",
+   "from": "F011/i15"
+  },
+  {
+   "text": "نبی کریم ﷺ نے فرمایا: جو اللہ اور آخرت کے دن پر ایمان رکھتا ہے،",
+   "roman": "Nabi Kareem (SAW) ne farmaya: jo Allah aur aakhirat ke din par IMAAN rakhta hai,",
+   "hl": [
+    "imaan"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_ammi",
+    "f_sara"
+   ],
+   "say": "नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: जो अल्लाह और आख़िरत के दिन पर ईमान रखता है,",
+   "img": "(saved picture F011/i20) Evening family scene on a simple rooftop, the mother (hair fully covered by a maroon dupatta) and the father sitting, the little girl (hair covered by a pink dupatta) serving tea",
+   "from": "F011/i20"
+  },
+  {
+   "text": "وہ اپنے پڑوسی کی عزت کرے۔ صحیح بخاری، حدیث 6019۔",
+   "roman": "woh apne PADOSI ki izzat kare. (Sahih Bukhari 6019)",
+   "hl": [
+    "padosi"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_ammi",
+    "f_sara"
+   ],
+   "say": "वह अपने पड़ोसी की इज़्ज़त करे। सहीह बुख़ारी, हदीस छह हज़ार उन्नीस।",
+   "img": "(same picture as scene 20)",
+   "same": 20
+  }
+ ]
+}
