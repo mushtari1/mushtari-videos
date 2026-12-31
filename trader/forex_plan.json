@@ -1,0 +1,432 @@
+{
+ "series": "Forex ki Asli Math (Mushtari Trader)",
+ "note": "Original Mushtari Trader forex-basics series (2026-12-31). Inspired ONLY by topics/structure seen in research/forextradingbywaleed/ANALYSIS.md (research only: never their words, stories, data, clips, audio or pictures; see MONEY_FILES.md rule). Educational only: no signals, no profit promises, no broker/app/prop-firm/group promotion, no real person's face or other logos, no Islamic content. Every script ends with 'Ye sirf taleem hai, financial advice nahi'. Not rendered and not posted yet: needs the user's OK, then the FREE_MODE engines (no paid credits) and upload_gate.py.",
+ "format": {
+  "handle": "@mushtaritrader",
+  "voice": "Laksh (FREE_MODE voice rules apply)",
+  "voice_speed": 1.0,
+  "length_s": [
+   45,
+   60
+  ],
+  "lines": "7-10, each {text: Roman Urdu subtitle, say: Devanagari with nukta, English trading words in English letters, numbers spoken as words}",
+  "hook": "line 1 spoken in the first 2 seconds + shown big on frame 0",
+  "caption": "line 1 hook, series line, bullets, comment question, save/send, website, disclaimer, 5 hashtags (GROWTH.md)",
+  "where": "Mushtari Trader only (IG 17841437644369584, YT 178215, FB 1442612532274194) as in TRADER_AUTOMATION.md"
+ },
+ "episodes": [
+  {
+   "id": "FX001",
+   "title": "50% loss ka asli hisaab",
+   "hook": "Account aadha ho gaya? Wapas aane ke liye 100% profit chahiye.",
+   "angle": "Recovery math table 10/20/30/50/90% + ESMA 74-89% stat.",
+   "why": "Numbers hook (GROWTH.md 16); nobody in the research covered the math of losses; one-number comment answer drives comments.",
+   "status": "scripted",
+   "answer": "25",
+   "slug": "recovery-math",
+   "lines": [
+    {
+     "text": "Account aadha ho gaya? Wapas aane ke liye poora 100% profit chahiye.",
+     "say": "Account आधा हो गया? वापस आने के लिए पूरा सौ percent Profit चाहिए।"
+    },
+    {
+     "text": "Misaal lijiye: 1,000 dollar ka account. 50% loss hua, to bache 500 dollar.",
+     "say": "मिसाल लीजिए: एक हज़ार dollar का Account। पचास percent Loss हुआ, तो बचे पाँच सौ dollar।"
+    },
+    {
+     "text": "Wapas 1,000 ke liye 500 par poora 100% kamana hoga.",
+     "say": "वापस एक हज़ार के लिए पाँच सौ पर पूरा सौ percent कमाना होगा।"
+    },
+    {
+     "text": "10% loss ke baad 11% chahiye. 20% ke baad 25%. Aur 30% ke baad taqreeban 43%.",
+     "say": "दस percent Loss के बाद ग्यारह percent चाहिए। बीस के बाद पच्चीस। और तीस के बाद तक़रीबन तैंतालीस percent।"
+    },
+    {
+     "text": "Aur 90% loss ke baad? Poore 900% profit.",
+     "say": "और नब्बे percent Loss के बाद? पूरे नौ सौ percent Profit।"
+    },
+    {
+     "text": "Europe ke regulator ESMA ki 2018 ki report: 74 se 89% retail accounts loss mein jaate hain.",
+     "say": "यूरोप के regulator ई एस एम ए की दो हज़ार अठारह की report: चौहत्तर से नवासी percent retail Account Loss में जाते हैं।"
+    },
+    {
+     "text": "Sabaq: pehle account bachao, phir profit. Isi liye bohat se traders ek trade par 1 se 2% se zyada risk nahi lete.",
+     "say": "सबक़: पहले Account बचाओ, फिर Profit। इसी लिए बहुत से traders एक trade पर एक से दो percent से ज़्यादा Risk नहीं लेते।"
+    },
+    {
+     "text": "Batao: 20% loss ke baad kitna profit chahiye? Comment mein number likho.",
+     "say": "बताओ: बीस percent Loss के बाद कितना Profit चाहिए? Comment में number लिखो।"
+    },
+    {
+     "text": "Follow karein Mushtari Trader. Ye sirf taleem hai, financial advice nahi.",
+     "say": "फ़ॉलो करें मुश्तरी ट्रेडर। ये सिर्फ़ तालीम है, फ़ाइनैंशियल एडवाइस नहीं।"
+    }
+   ],
+   "words": 121,
+   "est_seconds": 53,
+   "visual_note": "Bara number card '-50% = +100%?' frame 0; ek bar (account) aadha hota hai phir double hone ki animation; table 10/20/30/50/90; koi chehra nahi, koi logo nahi.",
+   "caption": "Account aadha ho gaya? Wapas aane ke liye 100% profit chahiye.\n\nForex ki Asli Math · Part 1: 50% loss ka asli hisaab\n• 1,000 dollar ka account, 50% loss = 500 bache\n• Wapas 1,000 = 500 par 100% profit\n• 10% loss → 11% · 20% → 25% · 30% → ~43% · 90% → 900%\n• ESMA (2018): 74-89% retail CFD accounts aam taur par loss mein\n• 📌 Sabaq: pehle account bachao, phir profit socho\n\n20% loss ke baad kitna profit chahiye? Sirf number likho 👇\nSave karo, aur us dost ko bhejo jo ye hisaab nahi karta.\n\n📊 Trading seekhiye: mushtaritrader.com\n👉 Follow @mushtaritrader\n⚠️ Ye sirf taleem hai, financial advice nahi.\n\n#forex #riskmanagement #tradingurdu #forexpakistan #MushtariTrader",
+   "first_comment": "20% loss ke baad kitna profit chahiye? Sirf number likho 👇",
+   "hashtags": "#forex #riskmanagement #tradingurdu #forexpakistan #MushtariTrader",
+   "yt_title": "50% loss ka asli hisaab (Urdu) | Forex ki Asli Math | Mushtari Trader #shorts",
+   "sources": [
+    "ESMA press release 27 Mar 2018 'ESMA agrees to prohibit binary options and restrict CFDs' (74-89% retail accounts typically lose money): https://www.esma.europa.eu/press-news/esma-news/esma-agrees-prohibit-binary-options-and-restrict-CFDS-protect-retail-investors",
+    "Recovery math: needed gain = loss / (1 - loss): 10%→11.1%, 20%→25%, 30%→42.9%, 50%→100%, 90%→900%"
+   ]
+  },
+  {
+   "id": "FX002",
+   "title": "1:100 leverage: 1% mein account saaf",
+   "hook": "1:100 leverage par sirf 1% ulti chaal, aur poora account saaf.",
+   "angle": "Leverage = exposure, stop out, ESMA 1:30 / 1:20 limits.",
+   "why": "Shock number in line 1; gap: leverage math not shown by the research account.",
+   "status": "scripted",
+   "answer": "50,000 dollar",
+   "slug": "leverage-1-percent",
+   "lines": [
+    {
+     "text": "1:100 leverage par sirf 1% ulti chaal, aur poora account saaf.",
+     "say": "एक बटा सौ Leverage पर सिर्फ़ एक percent उल्टी चाल, और पूरा Account साफ़।"
+    },
+    {
+     "text": "1:100 par 1,000 dollar se 1 lakh dollar ka sauda khul jaata hai.",
+     "say": "एक बटा सौ पर एक हज़ार dollar से एक लाख dollar का सौदा खुल जाता है।"
+    },
+    {
+     "text": "Market sirf 1% khilaaf gayi: 1 lakh ka 1% = 1,000 dollar. Yani poora account.",
+     "say": "Market सिर्फ़ एक percent ख़िलाफ़ गई: एक लाख का एक percent, एक हज़ार dollar। यानी पूरा Account।"
+    },
+    {
+     "text": "Aur asal mein broker is se pehle hi trade band kar deta hai. Ise stop out kehte hain.",
+     "say": "और असल में broker इस से पहले ही trade बंद कर देता है। इसे Stop Out कहते हैं।"
+    },
+    {
+     "text": "Gold mein to 1% ki chaal kayi dafa ek hi din mein ho jaati hai.",
+     "say": "Gold में तो एक percent की चाल कई दफ़ा एक ही दिन में हो जाती है।"
+    },
+    {
+     "text": "Isi liye Europe mein 2018 se aam traders ki had major pairs par 1:30 hai, aur gold par 1:20.",
+     "say": "इसी लिए यूरोप में दो हज़ार अठारह से आम traders की हद major pairs पर एक बटा तीस है, और Gold पर एक बटा बीस।"
+    },
+    {
+     "text": "Sabaq: leverage faida aur nuqsaan dono barhata hai. Asal sawal: sauda kitna bara khola?",
+     "say": "सबक़: Leverage फ़ायदा और नुक़सान दोनों बढ़ाता है। असल सवाल: सौदा कितना बड़ा खोला?"
+    },
+    {
+     "text": "Batao: 1:50 par 1,000 dollar se kitne ka sauda khulega? Comment karo.",
+     "say": "बताओ: एक बटा पचास पर एक हज़ार dollar से कितने का सौदा खुलेगा? Comment करो।"
+    },
+    {
+     "text": "Follow karein Mushtari Trader. Ye sirf taleem hai, financial advice nahi.",
+     "say": "फ़ॉलो करें मुश्तरी ट्रेडर। ये सिर्फ़ तालीम है, फ़ाइनैंशियल एडवाइस नहीं।"
+    }
+   ],
+   "words": 128,
+   "est_seconds": 56,
+   "visual_note": "Frame 0: '1:100' bara + '1% = 0' ; ek chhota sikka ek bari tijori ko utha raha hai (leverage); line chart 1% neeche jaati hai aur account bar khali; koi broker logo nahi.",
+   "caption": "1:100 leverage par sirf 1% ulti chaal, aur poora account saaf.\n\nForex ki Asli Math · Part 2: 1:100 leverage: 1% mein account saaf\n• 1:100 = 1,000 dollar se 1,00,000 ka sauda\n• 1% ulti chaal = 1,000 dollar = poora account\n• Broker pehle hi 'stop out' kar deta hai\n• Europe (ESMA, 2018): retail had major pairs 1:30, gold 1:20\n• 📌 Sabaq: leverage nahi, sauda ka size asal risk hai\n\n1:50 par 1,000 dollar se kitne ka sauda khulega? Number likho 👇\nSave karo, aur us dost ko bhejo jo ye hisaab nahi karta.\n\n📊 Trading seekhiye: mushtaritrader.com\n👉 Follow @mushtaritrader\n⚠️ Ye sirf taleem hai, financial advice nahi.\n\n#forex #leverage #tradingurdu #forexpakistan #MushtariTrader",
+   "first_comment": "1:50 par 1,000 dollar se kitne ka sauda khulega? Number likho 👇",
+   "hashtags": "#forex #leverage #tradingurdu #forexpakistan #MushtariTrader",
+   "yt_title": "1:100 leverage: 1% mein account saaf (Urdu) | Forex ki Asli Math | Mushtari Trader #shorts",
+   "sources": [
+    "ESMA final product intervention measures (1 Jun 2018; CFD limits from 1 Aug 2018): 30:1 major pairs, 20:1 non-major pairs, gold, major indices: https://www.esma.europa.eu/sites/default/files/library/esma35-43-1135_notice_of_pi_decisions_on_cfds_and_binary_options.pdf",
+    "Math: 1,000 x 100 = 100,000 exposure; 1% of 100,000 = 1,000"
+   ]
+  },
+  {
+   "id": "FX003",
+   "title": "Pip aur lot: 10 cent ya 10 dollar",
+   "hook": "Ek hi chaal: kisi ka 10 cent gaya, kisi ka 10 dollar.",
+   "angle": "Pip and lot sizes with one 30-pip example.",
+   "why": "Beginner basics are searched a lot; ours has money numbers instead of a plain definition (their plain basics got the fewest likes).",
+   "status": "scripted",
+   "answer": "10",
+   "slug": "pip-lot",
+   "lines": [
+    {
+     "text": "Ek hi chaal: kisi ka 10 cent gaya, kisi ka 10 dollar. Farq sirf lot ka.",
+     "say": "एक ही चाल: किसी का दस cent गया, किसी का दस dollar। फ़र्क़ सिर्फ़ Lot का।"
+    },
+    {
+     "text": "Pip yani EURUSD mein price ke chauthe decimal ki ek harkat: 1.1000 se 1.1001.",
+     "say": "Pip यानी EURUSD में Price के चौथे decimal की एक हरकत: वन point वन ज़ीरो ज़ीरो ज़ीरो से वन point वन ज़ीरो ज़ीरो वन।"
+    },
+    {
+     "text": "1 standard lot yani 1 lakh units. EURUSD par is ka 1 pip = 10 dollar.",
+     "say": "एक standard Lot यानी एक लाख units। EURUSD पर इसका एक Pip, दस dollar।"
+    },
+    {
+     "text": "0.1 lot, yani mini: 1 pip = 1 dollar. Aur 0.01 lot, yani micro: 1 pip = 10 cent.",
+     "say": "ज़ीरो point एक Lot, यानी mini: एक Pip, एक dollar। और ज़ीरो point ज़ीरो एक Lot, यानी micro: एक Pip, दस cent।"
+    },
+    {
+     "text": "Ab 30 pip ki ulti chaal: micro par 3 dollar, mini par 30, aur standard par 300 dollar.",
+     "say": "अब तीस Pip की उल्टी चाल: micro पर तीन dollar, mini पर तीस, और standard पर तीन सौ dollar।"
+    },
+    {
+     "text": "Yani nuqsaan chart tay nahi karta, aap ka lot size tay karta hai.",
+     "say": "यानी नुक़सान Chart तय नहीं करता, आप का Lot size तय करता है।"
+    },
+    {
+     "text": "Har pair aur gold mein pip ki qeemat alag hai. Trade se pehle hisaab karo.",
+     "say": "हर pair और Gold में Pip की क़ीमत अलग है। Trade से पहले हिसाब करो।"
+    },
+    {
+     "text": "Batao: 0.05 lot par 20 pip, kitne dollar? Comment karo.",
+     "say": "बताओ: ज़ीरो point ज़ीरो पाँच Lot पर बीस Pip, कितने dollar? Comment करो।"
+    },
+    {
+     "text": "Follow karein Mushtari Trader. Ye sirf taleem hai, financial advice nahi.",
+     "say": "फ़ॉलो करें मुश्तरी ट्रेडर। ये सिर्फ़ तालीम है, फ़ाइनैंशियल एडवाइस नहीं।"
+    }
+   ],
+   "words": 132,
+   "est_seconds": 57,
+   "visual_note": "Frame 0: teen dabbe '0.01 = 10¢', '0.1 = $1', '1.0 = $10'; price ke chauthe decimal par highlight; 30 pip ki girti line ke saath teen alag nuqsaan numbers.",
+   "caption": "Ek hi chaal: kisi ka 10 cent gaya, kisi ka 10 dollar. Farq sirf lot ka.\n\nForex ki Asli Math · Part 3: Pip aur lot: 10 cent ya 10 dollar\n• Pip = EURUSD mein chautha decimal (1.1000 → 1.1001)\n• 1 lot (1,00,000 units): 1 pip = 10 dollar\n• 0.1 lot: 1 dollar · 0.01 lot: 10 cent\n• 30 pip loss: 3 / 30 / 300 dollar\n• 📌 Sabaq: nuqsaan lot size tay karta hai\n\n0.05 lot par 20 pip = kitne dollar? Number likho 👇\nSave karo, aur us dost ko bhejo jo ye hisaab nahi karta.\n\n📊 Trading seekhiye: mushtaritrader.com\n👉 Follow @mushtaritrader\n⚠️ Ye sirf taleem hai, financial advice nahi.\n\n#forex #forexbasics #tradingurdu #forexpakistan #MushtariTrader",
+   "first_comment": "0.05 lot par 20 pip = kitne dollar? Number likho 👇",
+   "hashtags": "#forex #forexbasics #tradingurdu #forexpakistan #MushtariTrader",
+   "yt_title": "Pip aur lot: 10 cent ya 10 dollar (Urdu) | Forex ki Asli Math | Mushtari Trader #shorts",
+   "sources": [
+    "Standard definitions: 1 standard lot = 100,000 base units; for USD-quoted pairs (EURUSD, GBPUSD) 1 pip = 0.0001 = 10 USD per standard lot, 1 USD per mini (0.1), 0.10 USD per micro (0.01)"
+   ]
+  },
+  {
+   "id": "FX004",
+   "title": "1% ka usool: lot size kaise nikalein",
+   "hook": "1,000 dollar ka account? Ek trade par sirf 10 dollar ka risk.",
+   "angle": "Position-size formula, worked example, rounding down, 10-loss survival.",
+   "why": "Save-able formula card (their checklist posts got saves); a homework question with one answer.",
+   "status": "scripted",
+   "answer": "0.08",
+   "slug": "one-percent-rule",
+   "lines": [
+    {
+     "text": "1,000 dollar ka account? Ek trade par sirf 10 dollar ka risk. Ye hai 1% ka usool.",
+     "say": "एक हज़ार dollar का Account? एक trade पर सिर्फ़ दस dollar का Risk। ये है एक percent का उसूल।"
+    },
+    {
+     "text": "Pehle tay karo ke ghalat hue to kitna jaayega. Phir lot nikalo. Ulta nahi.",
+     "say": "पहले तय करो कि ग़लत हुए तो कितना जाएगा। फिर Lot निकालो। उल्टा नहीं।"
+    },
+    {
+     "text": "Formula: risk dollar, taqseem stop loss pip, phir 1 pip ki qeemat se lot.",
+     "say": "Formula: Risk dollar, तक़सीम Stop Loss Pip, फिर एक Pip की क़ीमत से Lot।"
+    },
+    {
+     "text": "Misaal: 10 dollar, stop loss 20 pip: 50 cent fi pip. EURUSD par ye 0.05 lot.",
+     "say": "मिसाल: दस dollar, Stop Loss बीस Pip: पचास cent फ़ी Pip। EURUSD पर ये ज़ीरो point ज़ीरो पाँच Lot।"
+    },
+    {
+     "text": "Stop loss 40 pip ho to lot aadha: 0.025. Aur hamesha neeche round karo, yani 0.02.",
+     "say": "Stop Loss चालीस Pip हो तो Lot आधा: ज़ीरो point ज़ीरो दो पाँच। और हमेशा नीचे round करो, यानी ज़ीरो point ज़ीरो दो।"
+    },
+    {
+     "text": "Is usool se 10 trade lagataar ghalat hon, phir bhi account ka taqreeban 90% bacha rehta hai.",
+     "say": "इस उसूल से दस trade लगातार ग़लत हों, फिर भी Account का तक़रीबन नब्बे percent बचा रहता है।"
+    },
+    {
+     "text": "Sabaq: stop loss chart se aata hai, lot size hisaab se. Jazbaat se kuch nahi.",
+     "say": "सबक़: Stop Loss Chart से आता है, Lot size हिसाब से। जज़्बात से कुछ नहीं।"
+    },
+    {
+     "text": "Batao: 2,000 dollar, 1% risk, 25 pip stop loss. Kitna lot? Comment karo.",
+     "say": "बताओ: दो हज़ार dollar, एक percent Risk, पच्चीस Pip Stop Loss। कितना Lot? Comment करो।"
+    },
+    {
+     "text": "Follow karein Mushtari Trader. Ye sirf taleem hai, financial advice nahi.",
+     "say": "फ़ॉलो करें मुश्तरी ट्रेडर। ये सिर्फ़ तालीम है, फ़ाइनैंशियल एडवाइस नहीं।"
+    }
+   ],
+   "words": 133,
+   "est_seconds": 58,
+   "visual_note": "Frame 0: '$1,000 → $10' bara; formula card (step by step); chart par entry aur stop loss ki do lines (koi asli signal ya level nahi, sirf misaal); 10 laal candles ke baad bar 90% par.",
+   "caption": "1,000 dollar ka account? Ek trade par sirf 10 dollar ka risk.\n\nForex ki Asli Math · Part 4: 1% ka usool: lot size kaise nikalein\n• 1% risk: 1,000 dollar account = 10 dollar fi trade\n• Lot = risk ÷ (stop loss pip × 1 pip ki qeemat)\n• 10 dollar ÷ 20 pip = 0.50/pip = 0.05 lot (EURUSD)\n• Stop 40 pip → 0.025 → neeche round: 0.02\n• 10 loss lagataar → account ~90% bacha\n• 📌 Sabaq: pehle risk, phir lot\n\n2,000 dollar account, 1% risk, 25 pip stop loss: kitna lot? 👇\nSave karo, aur us dost ko bhejo jo ye hisaab nahi karta.\n\n📊 Trading seekhiye: mushtaritrader.com\n👉 Follow @mushtaritrader\n⚠️ Ye sirf taleem hai, financial advice nahi.\n\n#forex #riskmanagement #positionsize #tradingurdu #MushtariTrader",
+   "first_comment": "2,000 dollar account, 1% risk, 25 pip stop loss: kitna lot? 👇",
+   "hashtags": "#forex #riskmanagement #positionsize #tradingurdu #MushtariTrader",
+   "yt_title": "1% ka usool: lot size kaise nikalein (Urdu) | Forex ki Asli Math | Mushtari Trader #shorts",
+   "sources": [
+    "Math: 1% of 1,000 = 10; 10/20 = 0.50 USD per pip = 0.05 lot on EURUSD (0.01 lot = 0.10 USD/pip); 10 losses of 10 USD = 900 left (90%); compounding 0.99^10 = 90.4%"
+   ]
+  },
+  {
+   "id": "FX005",
+   "title": "NFP Friday: shaam 6:30 ka khatra",
+   "hook": "Aksar mahine ka pehla Friday, Pakistan mein shaam 6:30.",
+   "angle": "NFP/CPI in PKT, slippage, spread; ties to our Jan 2027 calendar.",
+   "why": "Tied to something happening now (GROWTH.md 12b); Pakistan clock is our edge; posts right before 8 Jan NFP.",
+   "status": "scripted",
+   "slug": "nfp-news-day",
+   "lines": [
+    {
+     "text": "Aksar mahine ka pehla Friday, Pakistan mein shaam 6:30: forex ka sab se khatarnak waqt.",
+     "say": "अक्सर महीने का पहला Friday, पाकिस्तान में शाम साढ़े छह: Forex का सब से ख़तरनाक वक़्त।"
+    },
+    {
+     "text": "Naam hai NFP: America ki naukriyon ki sarkari report.",
+     "say": "नाम है एन एफ़ पी: अमरीका की नौकरियों की सरकारी report।"
+    },
+    {
+     "text": "Is January ye 8 tareekh ko hai. March se November tak American waqt badalta hai, to 5:30.",
+     "say": "इस January ये आठ तारीख़ को है। March से November तक अमरीकी वक़्त बदलता है, तो साढ़े पाँच।"
+    },
+    {
+     "text": "Report aate hi chand second mein gold aur dollar ke pairs zor se hilte hain.",
+     "say": "Report आते ही चंद सेकंड में Gold और dollar के pairs ज़ोर से हिलते हैं।"
+    },
+    {
+     "text": "Spread khul jaata hai, aur stop loss kabhi soche hue price se door lagta hai. Ise slippage kehte hain.",
+     "say": "Spread खुल जाता है, और Stop Loss कभी सोचे हुए Price से दूर लगता है। इसे Slippage कहते हैं।"
+    },
+    {
+     "text": "CPI, yani mehngai ki report bhi aisi hi hai. January mein 13 tareekh, shaam 6:30.",
+     "say": "सी पी आई, यानी महंगाई की report भी ऐसी ही है। January में तेरह तारीख़, शाम साढ़े छह।"
+    },
+    {
+     "text": "Sabaq: bohat se tajurbakaar traders bari news se pehle aur baad kuch minute rukte hain.",
+     "say": "सबक़: बहुत से तजुर्बेकार traders बड़ी news से पहले और बाद कुछ मिनट रुकते हैं।"
+    },
+    {
+     "text": "Aap news ke waqt trade karte ho? Comment mein HAAN ya NA likho.",
+     "say": "आप news के वक़्त trade करते हो? Comment में हाँ या ना लिखो।"
+    },
+    {
+     "text": "Follow karein Mushtari Trader. Ye sirf taleem hai, financial advice nahi.",
+     "say": "फ़ॉलो करें मुश्तरी ट्रेडर। ये सिर्फ़ तालीम है, फ़ाइनैंशियल एडवाइस नहीं।"
+    }
+   ],
+   "words": 129,
+   "est_seconds": 56,
+   "visual_note": "Frame 0: ghari 6:30 PM + 'NFP' bara; calendar card (8 Jan, 13 Jan); ek candle achanak lambi hoti hai, spread ki do lines door hoti hain; koi logo nahi, koi asli person nahi.",
+   "caption": "Aksar mahine ka pehla Friday, Pakistan mein shaam 6:30: forex ka sab se tez waqt.\n\nForex ki Asli Math · Part 5: NFP Friday: shaam 6:30 ka khatra\n• NFP = America ki naukriyon ki report (BLS)\n• January 2027: Friday 8 Jan, 6:30 PM PKT\n• CPI (mehngai): Wednesday 13 Jan, 6:30 PM PKT\n• US daylight time (Mar-Nov) mein 5:30 PM PKT\n• Spread khulta hai, slippage hoti hai\n• 📌 Sabaq: bari news par pehle aur baad kuch minute rukna\n\nAap news ke waqt trade karte ho? HAAN ya NA likho 👇\nSave karo, aur us dost ko bhejo jo ye hisaab nahi karta.\n\n📊 Trading seekhiye: mushtaritrader.com\n👉 Follow @mushtaritrader\n⚠️ Ye sirf taleem hai, financial advice nahi.\n\n#forex #nfp #xauusd #tradingurdu #MushtariTrader",
+   "first_comment": "Aap news ke waqt trade karte ho? HAAN ya NA likho 👇",
+   "hashtags": "#forex #nfp #xauusd #tradingurdu #MushtariTrader",
+   "yt_title": "NFP Friday: shaam 6:30 ka khatra (Urdu) | Forex ki Asli Math | Mushtari Trader #shorts",
+   "sources": [
+    "BLS release schedule as checked in trader/calendar/2027-01.json (Employment Situation Jan 8, CPI Jan 13, 8:30 AM ET = 6:30 PM PKT)",
+    "8:30 AM EST (UTC-5) = 6:30 PM PKT (UTC+5); during US daylight time (EDT, UTC-4, mid-March to early November) = 5:30 PM PKT"
+   ],
+   "post_by": "2027-01-07 (dates are for January 2027; update the NFP/CPI dates from trader/calendar before any later use)"
+  },
+  {
+   "id": "FX006",
+   "title": "Stop loss kahan lagayein?",
+   "hook": "Stop loss paise se nahi, chart se lagta hai.",
+   "angle": "Stop beyond the last swing / invalidation point, then size the lot (links FX004).",
+   "why": "Their top post's pain line was 'stop loss hit'; we answer the why with our own method.",
+   "status": "todo"
+  },
+  {
+   "id": "FX007",
+   "title": "10 mein se 4 trade sahi, phir bhi faida?",
+   "hook": "10 trade, sirf 4 sahi, phir bhi account upar? Kaise?",
+   "angle": "Risk:reward 1:2 worked example including spread cost; never a promise.",
+   "why": "Curiosity + math; leads into the journal episode.",
+   "status": "todo"
+  },
+  {
+   "id": "FX008",
+   "title": "Gold ke 3 session, Pakistan time mein",
+   "hook": "Gold sab se zyada kab hilta hai? Pakistan time mein 3 waqt.",
+   "angle": "Asia, London (about 1 PM PKT), New York (about 6:30 PM PKT) in winter; summer times.",
+   "why": "XAUUSD is the most-used hashtag in the niche; PKT times are a local gap.",
+   "status": "todo"
+  },
+  {
+   "id": "FX009",
+   "title": "Spread aur swap: chhupi fees",
+   "hook": "Har trade khulte hi aap thore loss mein kyun hote ho?",
+   "angle": "Spread, commission, overnight swap with one worked number.",
+   "why": "Surprise fact; save-able.",
+   "status": "todo"
+  },
+  {
+   "id": "FX010",
+   "title": "Revenge trading: doosri trade zyada khatarnak",
+   "hook": "Loss ke baad foran agli trade? Yahin account jaata hai.",
+   "angle": "Illustrative misaal story (our own, say 'misaal'), 3 stop rules (break, daily loss limit, journal).",
+   "why": "Story + psychology posts got the most likes in the research; emotional hook.",
+   "status": "todo"
+  },
+  {
+   "id": "FX011",
+   "title": "Trading journal: 5 column",
+   "hook": "Jo trader likhta nahi, woh seekhta nahi.",
+   "angle": "Date, pair, reason, risk, result + one screenshot; review every weekend.",
+   "why": "Practical, save-able; fills ICT plan part 018 gap.",
+   "status": "todo"
+  },
+  {
+   "id": "FX012",
+   "title": "Demo pehle: 100 trade ka imtihaan",
+   "hook": "Asli paisa lagane se pehle 100 trade ka imtihaan.",
+   "angle": "Demo/backtest rules, what to measure, why demo feels different.",
+   "why": "Safety-first brand angle; easy one-word comment (DEMO).",
+   "status": "todo"
+  },
+  {
+   "id": "FX013",
+   "title": "Signal group ka jaal: 5 nishaniyan",
+   "hook": "'100% sure signal' wala group? 5 nishaniyan pehchano.",
+   "angle": "Warning only: guaranteed claims, paid VIP, screenshots of profit, pressure, deposit links. No names.",
+   "why": "Pairs with Money Files scam audience; protects viewers; no promotion.",
+   "status": "todo"
+  },
+  {
+   "id": "FX014",
+   "title": "'Har mahine 20% fixed profit' = khatra",
+   "hook": "Har mahine fixed 20% profit? Ye trading nahi, khatra hai.",
+   "angle": "Why fixed returns are a red flag; math of 20% monthly compounding (about 8.9x a year) shows it is not realistic.",
+   "why": "Numbers hook + scam awareness; real math, verifiable.",
+   "status": "todo"
+  },
+  {
+   "id": "FX015",
+   "title": "Prop-firm challenge: woh rule jo sab torte hain",
+   "hook": "Challenge fail hone ki sab se bari wajah: daily loss limit.",
+   "angle": "Warning: fee-based challenges, daily/overall drawdown rules, most fail; no firm named, no link.",
+   "why": "Very searched niche topic; we give the warning side only.",
+   "status": "todo"
+  },
+  {
+   "id": "FX016",
+   "title": "Margin call aur stop out",
+   "hook": "Broker ne khud aap ki trade band kyun kar di?",
+   "angle": "Margin, free margin, margin level %, stop out level (varies by broker).",
+   "why": "Follows FX002; common beginner shock.",
+   "status": "todo"
+  },
+  {
+   "id": "FX017",
+   "title": "Din mein 10 trade = 10 dafa fees",
+   "hook": "Zyada trade, zyada kamaai? Hisaab ulta kehta hai.",
+   "angle": "Overtrading math with spread cost per trade.",
+   "why": "Numbers hook; links to FX009.",
+   "status": "todo"
+  },
+  {
+   "id": "FX018",
+   "title": "Weekend gap: Friday ki trade Monday ko",
+   "hook": "Friday ko band nahi ki? Monday market kahin aur khul sakti hai.",
+   "angle": "Gap risk, stop loss can be jumped, weekend news.",
+   "why": "Ties to the real Friday/Monday cycle; surprise.",
+   "status": "todo"
+  },
+  {
+   "id": "FX019",
+   "title": "EURUSD aur GBPUSD dono BUY = double risk",
+   "hook": "Do alag trade, ek hi risk? Correlation samjho.",
+   "angle": "Correlated pairs, total risk per idea, not per trade.",
+   "why": "Advanced-but-simple; nobody covered it.",
+   "status": "todo"
+  },
+  {
+   "id": "FX020",
+   "title": "Lagataar 5 loss: ab kya karein?",
+   "hook": "5 loss lagataar ho gaye? Pehle trading band, phir ye 3 kaam.",
+   "angle": "Drawdown rules, review journal, size down; not a trading signal.",
+   "why": "Emotional + practical; closes the series and points back to FX001.",
+   "status": "todo"
+  }
+ ]
+}
