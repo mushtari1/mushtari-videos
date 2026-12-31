@@ -2072,8 +2072,18 @@ const gpChunks = [];
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.BufferAttribute(uv, 2)); g.setIndex(new THREE.BufferAttribute(idx, 1)); g.computeVertexNormals();
   const nor = g.attributes.normal.array, col = new Float32Array(pos.length);
   for (let k = 0; k < pos.length / 3; k++) { const c = groundCol(pos[k * 3], pos[k * 3 + 2], 1 - nor[k * 3 + 1], pos[k * 3 + 1], dR[k]); col[k * 3] = c[0]; col[k * 3 + 1] = c[1]; col[k * 3 + 2] = c[2]; }
-  g.setAttribute('color', new THREE.BufferAttribute(col, 3));
-  const m = new THREE.Mesh(g, gpGroundMat); gpScene.add(m);
+  // split into 32x32-cell tiles so three.js can frustum-cull what is behind the camera
+  const T = 32;
+  for (let tj = 0; tj < nz; tj += T) for (let ti = 0; ti < nx; ti += T) {
+    const w = Math.min(T, nx - ti), d = Math.min(T, nz - tj), nv = (w + 1) * (d + 1);
+    const P = new Float32Array(nv * 3), N = new Float32Array(nv * 3), C = new Float32Array(nv * 3), U = new Float32Array(nv * 2);
+    for (let j = 0; j <= d; j++) for (let i = 0; i <= w; i++) { const k = (tj + j) * (nx + 1) + ti + i, q = j * (w + 1) + i; for (let e = 0; e < 3; e++) { P[q * 3 + e] = pos[k * 3 + e]; N[q * 3 + e] = nor[k * 3 + e]; C[q * 3 + e] = col[k * 3 + e]; } U[q * 2] = uv[k * 2]; U[q * 2 + 1] = uv[k * 2 + 1]; }
+    const I = new Uint16Array(w * d * 6); let o2 = 0;
+    for (let j = 0; j < d; j++) for (let i = 0; i < w; i++) { const a = j * (w + 1) + i, b = a + 1, c = a + w + 1, e = c + 1; I[o2++] = a; I[o2++] = c; I[o2++] = b; I[o2++] = b; I[o2++] = c; I[o2++] = e; }
+    const tg = new THREE.BufferGeometry(); tg.setAttribute('position', new THREE.BufferAttribute(P, 3)); tg.setAttribute('normal', new THREE.BufferAttribute(N, 3)); tg.setAttribute('color', new THREE.BufferAttribute(C, 3)); tg.setAttribute('uv', new THREE.BufferAttribute(U, 2)); tg.setIndex(new THREE.BufferAttribute(I, 1)); tg.computeBoundingSphere();
+    const m = new THREE.Mesh(tg, gpGroundMat); m.matrixAutoUpdate = false; gpScene.add(m);
+  }
+  g.dispose();
 })();
 
 // ------------------------------------------------------------------ roadside props
@@ -2153,10 +2163,14 @@ const gpVeg = [];
   const tr = [], bu = [], rk = [];
   const trunk = [.22, .15, .09];
   tr.push(limb([0, -.5, 0], [.25, 2.6, .1], .2, .13, trunk, 6)); tr.push(limb([.25, 2.4, .1], [-.7, 3.3, .2], .1, .07, trunk, 5)); tr.push(limb([.25, 2.4, .1], [1.1, 3.4, -.2], .1, .07, trunk, 5));
-  const blob = (x, y, z, sx, sy, sz, c) => { const g = new THREE.IcosahedronGeometry(1, 1); return [g, c, M4(x, y, z, 0, 0, 0, sx, sy, sz)]; };
+  let det = 1; const blob = (x, y, z, sx, sy, sz, c) => { const g = new THREE.IcosahedronGeometry(1, det); return [g, c, M4(x, y, z, 0, 0, 0, sx, sy, sz)]; };
   tr.push(blob(-.6, 3.6, .2, 1.8, .65, 1.7, [.75, .8, .6])); tr.push(blob(1.0, 3.75, -.1, 1.9, .7, 1.8, [.82, .86, .65])); tr.push(blob(.2, 4.2, .1, 1.6, .7, 1.5, [.9, .95, .72]));
   const tg = mergeG(tr);
   bu.push(blob(0, .35, 0, 1.2, .8, 1.1, [.8, .82, .62])); bu.push(blob(.8, .25, .3, .8, .55, .8, [.7, .74, .55])); const bg = mergeG(bu);
+  // far LOD: one coarse crown / blob, trunk as a single limb
+  det = 0;
+  const tgF = mergeG([limb([0, -.5, 0], [.25, 2.6, .1], .2, .13, trunk, 4), blob(.2, 3.8, 0, 2.5, .95, 2.3, [.82, .86, .65])]);
+  const bgF = mergeG([blob(.25, .32, .1, 1.4, .8, 1.3, [.78, .8, .6])]);
   rk.push([new THREE.IcosahedronGeometry(1, 0), [1, 1, 1], M4(0, .1, 0, 0, 0, 0, 1.3, .7, 1)]); const rg = mergeG(rk);
   const q = GPQ.high, cells = new Map();
   const cellOf = (x, z) => { const k = Math.floor(x / 400) * 1000 + Math.floor(z / 400); if (!cells.has(k)) cells.set(k, { t: [], b: [], r: [], x: (Math.floor(x / 400) + .5) * 400, z: (Math.floor(z / 400) + .5) * 400 }); return cells.get(k); };
@@ -2180,11 +2194,12 @@ const gpVeg = [];
   const tint = (k, v) => k === 0 ? lin(['#7d8a46', '#6b7a3a', '#8e8f4a', '#5f6c35'][Math.floor(v * 4)]) : k === 1 ? lin(['#7b7d45', '#8a8048', '#6a7040', '#94884e'][Math.floor(v * 4)]) : lin(['#9a8670', '#8a735f', '#a99880'][Math.floor(v * 3)]);
   for (const c of cells.values()) {
     const grp = new THREE.Group(); grp.userData.cx = c.x; grp.userData.cz = c.z;
-    [[c.t, tg, 0], [c.b, bg, 1], [c.r, rg, 2]].forEach(([arr, geo, kind]) => {
+    [[c.t, tg, 0, tgF], [c.b, bg, 1, bgF], [c.r, rg, 2, null]].forEach(([arr, geo, kind, geoF]) => {
       if (!arr.length) return; const im = new THREE.InstancedMesh(geo, gpTreeMat, arr.length); im.frustumCulled = false;
       im.instanceColor = new THREE.InstancedBufferAttribute(new Float32Array(arr.length * 3), 3);
       arr.forEach((p, i) => { gpDummy.position.set(p[0], p[1] - (kind === 2 ? .3 : .05), p[2]); gpDummy.rotation.set(0, p[3], kind === 2 ? p[5] : 0); gpDummy.scale.setScalar(p[4]); gpDummy.updateMatrix(); im.setMatrixAt(i, gpDummy.matrix); im.setColorAt(i, tint(kind, p[5])); });
       im.userData.full = arr.length; im.userData.kind = kind; grp.add(im);
+      if (geoF) { const f = new THREE.InstancedMesh(geoF, gpTreeMat, arr.length); f.frustumCulled = false; f.instanceMatrix = im.instanceMatrix; f.instanceColor = im.instanceColor; f.userData.full = arr.length; f.userData.kind = kind; f.userData.far = true; f.visible = false; grp.add(f); }
     });
     grp.userData.y = c.t.length ? c.t[0][1] : 0;
     gpScene.add(grp); gpVeg.push(grp);
@@ -2640,7 +2655,7 @@ function gpVisuals(dt, t) {
 function gpCullVeg() {
   gFr.setFromProjectionMatrix(gm1.multiplyMatrices(gpCam.projectionMatrix, gpCam.matrixWorldInverse));
   const cx = gpCam.position.x, cz = gpCam.position.z;
-  for (const g of gpVeg) { const dx = g.userData.cx - cx, dz = g.userData.cz - cz; if (dx * dx + dz * dz > 1500 * 1500) { g.visible = false; continue; } gSph.center.set(g.userData.cx, g.userData.y, g.userData.cz); gSph.radius = 340; g.visible = gFr.intersectsSphere(gSph); }
+  for (const g of gpVeg) { const dx = g.userData.cx - cx, dz = g.userData.cz - cz, d2 = dx * dx + dz * dz; if (d2 > 1500 * 1500) { g.visible = false; continue; } gSph.center.set(g.userData.cx, g.userData.y, g.userData.cz); gSph.radius = 340; g.visible = gFr.intersectsSphere(gSph); if (!g.visible) continue; const far = d2 > 330 * 330; for (const im of g.children) if (im.userData.kind !== 2) im.visible = !!im.userData.far === far; }
 }
 function gpCamera(dt, t) {
   const pl = gpPlayer(), port = W / H < 1;
@@ -2686,17 +2701,28 @@ const gtags = []; for (let i = 0; i < 8; i++) { const d = document.createElement
 let gpHudT = 0, gpPosHTML = '';
 function gpHUD(dt) {
   const pl = gpPlayer(), dpr = Math.min(2, window.devicePixelRatio || 1);
-  // name tags over nearby rivals
+  // name tags over the 3 nearest rivals; a tag that would overlap a nearer one is hidden
+  const tagList = [];
   GP.cars.forEach((c, k) => {
-    const tg = gtags[k]; if (c === pl || state !== 'play') { tg.el.style.display = 'none'; return; }
+    const tg = gtags[k]; tg.on = false; if (c === pl || state !== 'play') return;
     gv1.set(0, c.m.roof + .75, 0).applyMatrix4(c.m.g.matrixWorld);
     const d = gv1.distanceTo(gpCam.position); gv2.copy(gv1).project(gpCam);
-    if (d > 75 || gv2.z > 1 || gv2.x < -1.1 || gv2.x > 1.1 || gv2.y < -1 || gv2.y > 1) { tg.el.style.display = 'none'; return; }
-    const txt = c.def.name + ' | HP: ' + Math.ceil(c.hp); if (txt !== tg.txt) { tg.el.textContent = txt; tg.txt = txt; }
-    tg.el.style.display = 'block'; const sc = clamp(1.25 - d / 90, .62, 1.1);
-    tg.el.style.transform = `translate(${((gv2.x * .5 + .5) * W).toFixed(1)}px,${((-gv2.y * .5 + .5) * H).toFixed(1)}px) translate(-50%,-100%) scale(${sc.toFixed(2)})`;
-    tg.el.style.opacity = clamp((75 - d) / 15, 0, 1).toFixed(2); tg.el.classList.toggle('hurt', c.hp / c.def.hp < .32);
+    if (d > 75 || gv2.z > 1 || gv2.x < -1.1 || gv2.x > 1.1 || gv2.y < -1 || gv2.y > 1) return;
+    tagList.push({ c, tg, d, x: (gv2.x * .5 + .5) * W, y: (-gv2.y * .5 + .5) * H });
   });
+  tagList.sort((p, q) => p.d - q.d);
+  const placed = [];
+  for (const t of tagList) {
+    if (placed.length >= 3) break;
+    const sc = clamp(1.25 - t.d / 90, .62, 1.1), hw = 70 * sc, hh = 13 * sc;
+    if (placed.some(q => Math.abs(q.x - t.x) < q.hw + hw && Math.abs(q.y - t.y) < q.hh + hh)) continue;
+    placed.push({ x: t.x, y: t.y, hw, hh }); t.tg.on = true;
+    const c = t.c, tg = t.tg, txt = c.def.name + ' | HP: ' + Math.ceil(c.hp); if (txt !== tg.txt) { tg.el.textContent = txt; tg.txt = txt; }
+    tg.el.style.display = 'block';
+    tg.el.style.transform = `translate(${t.x.toFixed(1)}px,${t.y.toFixed(1)}px) translate(-50%,-100%) scale(${sc.toFixed(2)})`;
+    tg.el.style.opacity = clamp((75 - t.d) / 15, 0, 1).toFixed(2); tg.el.classList.toggle('hurt', c.hp / c.def.hp < .32);
+  }
+  for (const tg of gtags) if (!tg.on && tg.el.style.display !== 'none') tg.el.style.display = 'none';
   gpHudT -= dt; if (gpHudT > 0) return; gpHudT = 1 / 30;
   const lap = clamp(Math.floor(pl.p / TK.L) + 1, 1, LAPS);
   $('gname').textContent = 'MOTORWAY GRAND PRIX | LAP ' + lap + '/' + LAPS;
@@ -2842,7 +2868,7 @@ window.__test = {
   pos: (s, u) => { P.s = s; if (u !== undefined) P.u = u; resetWorld(s); traffic.forEach((t, i) => { if (i < trCount) spawnCar(t, s + 40 + i * 36); }); }
 };
 
-window.__gp = {
+window.__gp = { rinfo: () => { renderer.info.autoReset = false; renderer.info.reset(); renderer.setRenderTarget(rtScene); renderer.render(gpScene, gpCam); const r = [RW, RH, renderer.info.render.calls, renderer.info.render.triangles]; renderer.info.autoReset = true; let t0 = performance.now(); for (let i = 0; i < 5; i++) { renderer.render(gpScene, gpCam); } renderer.getContext().finish(); const a = (performance.now() - t0) / 5; t0 = performance.now(); for (let i = 0; i < 5; i++) postFX(); renderer.getContext().finish(); r.push(+a.toFixed(1), +((performance.now() - t0) / 5).toFixed(1)); return r; },
   start: () => { setMode('gp'); startGame(); },
   sim: (sec, auto) => { const pl = gpPlayer(); if (auto !== undefined) pl.auto = auto; const n = Math.round(sec * 30); for (let i = 0; i < n; i++) step(1 / 30); },
   car: id => { GP.sel = id; gpCarCards(); gpGrid(true); },

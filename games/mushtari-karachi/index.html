@@ -10093,13 +10093,13 @@ const SANDST = L3('#d9bc8c'), SANDD = L3('#b8986a'), STONEG = L3('#9a948a'), ROO
   LMPOS.tower = F.P(0, -22);
 }
 
-const XPARK = [], NIGHTLIT = [], EXTRALBL = [];   // NIGHTLIT: { m, b, k } materials whose glow follows the night factor   // extra parked-car spots placed by landmarks (car parks), drawn by the parked-car system
+const XPARK = [], NIGHTLIT = [], EXTRALBL = [], HOLY = [];   // HOLY: { x, z, r } respect zones (no pistol use)   // NIGHTLIT: { m, b, k } materials whose glow follows the night factor   // extra parked-car spots placed by landmarks (car parks), drawn by the parked-car system
 /* --- Karachi Cantonment railway station: colonial two-storey Gizri-sandstone building on the real line (OSM rails), centre
    block with a pediment and three big arched entrances, arcaded wings with an upper verandah (green railings under a sloping
    maroon tin canopy), end towers with steep red pyramid roofs and iron cresting; stone platforms, extra tracks, signals,
    a steel footbridge and the blue name board --- */
 const CANTT = (() => {
-  const g0 = GEO(67.0344, 24.8422); let best = null;
+  const g0 = [1127, 1787]; let best = null;   // the OSM station node 'Karachi Cantonment'
   for (const r of GD.rail) for (let i = 0; i + 3 < r.length; i += 2) { const q = closestOnSeg(g0[0], g0[1], r[i], r[i + 1], r[i + 2], r[i + 3]); if (!best || q.d < best.d) best = { d: q.d, x: q.x, z: q.z, ang: Math.atan2(r[i + 3] - r[i + 1], r[i + 2] - r[i]) }; }
   if (!best || best.d > 500) return null;
   const F = lmFrame(best.x, best.z, best.ang), nb = F.P(0, 1), sgn = nb[1] < best.z ? 1 : -1, B = b => b * sgn;   // building on the north side
@@ -10353,7 +10353,7 @@ const BAHAD = (() => { try {
   for (const sd of [-1, 1]) { const p = F.P(0, sd * RI * .55), pr = RI * .26; g.add(CYL24, M4(p[0], .35, p[1], pr + .5, .5, pr + .5), L3('#e6e2d6'), UVW); g.add(CYL24, M4(p[0], .58, p[1], pr, .04, pr), blu, UVW);
     for (const [r, h] of [[0, 3.6], [pr * .5, 1.6]]) for (let k = 0; k < (r ? 6 : 1); k++) { const a = k / 6 * Math.PI * 2; gs.add(CONE8, M4(p[0] + Math.cos(a) * r, .6 + h / 2, p[1] + Math.sin(a) * r, r ? .12 : .3, h, r ? .12 : .3), L3('#e8f4ff'), UVW); } }
   for (let k = 0; k < 14; k++) { const a = k / 14 * Math.PI * 2 + .2, rr = RI * (.62 + .2 * ((k * 7) % 3) / 2), x = c.x + Math.cos(a) * rr, z = c.z + Math.sin(a) * rr; g.add(SPH, M4(x, .6, z, 1.1, .8, 1.1), L3(k % 2 ? '#3f7a2c' : '#5a8f34'), UVW); }
-  { const pm = new T.InstancedMesh(palmGeo, vegMat, 8), o = new T.Object3D(); for (let k = 0; k < 8; k++) { const a = k / 8 * Math.PI * 2 + .4, rr = RI * .8; o.position.set(c.x + Math.cos(a) * rr, .25, c.z + Math.sin(a) * rr); o.rotation.set(0, k * 1.7, 0); o.scale.setScalar(.9 + (k % 3) * .12); o.updateMatrix(); pm.setMatrixAt(k, o.matrix); } pm.castShadow = true; scene.add(pm); LANDM.push(pm); }
+  { const pm = new T.InstancedMesh(palmGeo, vegMat, 8), o = new T.Object3D(); for (let k = 0; k < 8; k++) { const a = k / 8 * Math.PI * 2 + .4, rr = RI * .8; o.position.set(c.x + Math.cos(a) * rr, .25, c.z + Math.sin(a) * rr); o.rotation.set(0, k * 1.7, 0); o.scale.setScalar(.9 + (k % 3) * .12); o.updateMatrix(); pm.setMatrixAt(k, o.matrix); pm.setColorAt(k, new T.Color(1, 1, 1)); } pm.castShadow = true; scene.add(pm); LANDM.push(pm); }
   // the gateway: a hollow square of four arched walls (pointed arches), corner minarets with balconies and small domes, niche parapet
   const W = 12, H = 9.5, AW = 5.6, AH = 4.6;
   const wallG = (() => { const sh = new T.Shape(); sh.moveTo(-W / 2, 0); sh.lineTo(W / 2, 0); sh.lineTo(W / 2, H); sh.lineTo(-W / 2, H); sh.lineTo(-W / 2, 0);
@@ -10392,67 +10392,136 @@ const gridMat = (() => { const c = mkCanvas(128, 128), e = mkCanvas(128, 128), x
 function gridBox(W, H, D, cw, ch) { const g = new T.BoxGeometry(W, H, D), uv = g.attributes.uv; const dims = [[D, H], [D, H], [W, D], [W, D], [W, H], [W, H]];
   for (let f = 0; f < 6; f++) for (let i = f * 4; i < f * 4 + 4; i++) uv.setXY(i, uv.getX(i) * dims[f][0] / cw, uv.getY(i) * dims[f][1] / ch); return g; }
 try {
-  // ---- Clifton Tower
-  const F = lmFrame(380.5, 4219, Math.atan2(4209.5 - 4192, 415 - 355.8)), g = new GB(), gg = new GB();
+  // ---- Clifton Tower (front towards the south-west, Do Talwar side)
+  const F = lmFrame(504, 4249, Math.atan2(16, 53)), g = new GB(), gg = new GB();
   const pod = L3('#e4cdbb'), podD = L3('#cdb2a0'), wh = L3('#f2f0ea'), dk = L3('#28323a'), con = L3('#d8d6d0');
-  addExcl(F.rect(-36, -21, 36, 21));
-  F.box(g, 0, 0, 11, 64, 22, 36, pod); F.box(g, 0, 0, 22.2, 64.6, .5, 36.6, podD);
-  F.box(g, 0, 18.05, 2.2, 56, 4.2, .2, dk);                                                      // shop glass at street level
-  for (const [a, y] of [[-21, 15], [-7, 15], [7, 15], [21, 15], [-14, 8.5], [14, 8.5]]) { F.box(g, a, 18.1, y, 6.2, 4.6, .3, wh); F.box(g, a, 18.2, y, 5.4, 3.8, .3, L3('#ded6cc')); }   // blank framed panels
-  for (let a = -24; a <= 24; a += 6) F.box(g, a, 12, 26.5, 1.1, 8.5, 1.1, wh);                    // colonnade level
-  F.box(g, 0, 4, 26.5, 50, 8.4, 14, dk); F.box(g, 0, 3, 31, 56, .5, 26, wh);
-  { const p = F.P(-3, -2), m = new T.Mesh(gridBox(38, 92, 26, 3.4, 3.4), gridMat); m.position.set(p[0], 31 + 46, p[1]); m.rotation.y = F.RY; m.castShadow = true; m.receiveShadow = QHIGH; scene.add(m); LANDM.push(m); }
+  addExcl(F.rect(-31, -43, 31, 43));
+  F.box(g, 0, 0, 11, 52, 22, 74, pod); F.box(g, 0, 0, 22.2, 52.6, .5, 74.6, podD);
+  F.box(g, 0, 37.05, 2.2, 46, 4.2, .2, dk);                                                      // shop glass at street level
+  for (const [a, y] of [[-18, 15], [-6, 15], [6, 15], [18, 15], [-12, 8.5], [12, 8.5]]) { F.box(g, a, 37.1, y, 6.2, 4.6, .3, wh); F.box(g, a, 37.2, y, 5.4, 3.8, .3, L3('#ded6cc')); }   // blank framed panels
+  for (let a = -20; a <= 20; a += 5) F.box(g, a, 31, 26.5, 1.1, 8.5, 1.1, wh);                    // colonnade level
+  F.box(g, -3, 26.5, 26.5, 38, 8.4, 5, dk); F.box(g, -2, 27, 31, 46, .5, 10, wh);
+  { const p = F.P(-3, 12), m = new T.Mesh(gridBox(38, 92, 26, 3.4, 3.4), gridMat); m.position.set(p[0], 31 + 46, p[1]); m.rotation.y = F.RY; m.castShadow = true; m.receiveShadow = QHIGH; scene.add(m); LANDM.push(m); }
   // white top floors with deep horizontal window bands
-  F.box(g, -3, -2, 123 + 2, 38.4, 4, 26.4, wh); for (let k = 0; k < 7; k++) { F.box(g, -3, 11.25, 98 + k * 3.6, 34, 1.5, .3, dk); }
-  for (const sd of [-1, 1]) for (let k = 0; k < 7; k++) F.box(g, -3 + sd * 19.25, -2, 98 + k * 3.6, .3, 1.5, 22, dk);
+  F.box(g, -3, 12, 125, 38.4, 4, 26.4, wh); for (let k = 0; k < 7; k++) { F.box(g, -3, 25.25, 98 + k * 3.6, 34, 1.5, .3, dk); }
+  for (const sd of [-1, 1]) for (let k = 0; k < 7; k++) F.box(g, -3 + sd * 19.25, 12, 98 + k * 3.6, .3, 1.5, 22, dk);
   // the curved glass bulge on the front over the middle floors
-  { const R = 22, cb = -2 - 5, p = F.P(-3, cb), y0 = 36, y1 = 96, th = 1.55;
+  { const R = 22, p = F.P(-3, 8), y0 = 36, y1 = 96, th = 1.55;
     const cg = new T.CylinderGeometry(R, R, y1 - y0, 28, 1, true, -th / 2, th); gg.add(cg, M4(p[0], (y0 + y1) / 2, p[1], 1, 1, 1, F.RY), WHITE, glassUV(110, y1 - y0));
     for (let y = y0; y <= y1; y += 3.6) { const rg = new T.CylinderGeometry(R + .15, R + .15, .28, 28, 1, true, -th / 2, th); g.add(rg, M4(p[0], y, p[1], 1, 1, 1, F.RY), con, UVW); }
     for (const y of [y0, y1]) { const cap = new T.CircleGeometry(R + .2, 28, -th / 2 + Math.PI / 2, th); cap.rotateX(-Math.PI / 2); g.add(cap, M4(p[0], y, p[1], 1, 1, 1, F.RY), wh, UVW); } }
   // the rounded white drum on the corner
-  { const p = F.P(31, 14); g.add(CYL16, M4(p[0], 18, p[1], 8, 36, 8), wh, UVW); for (let y = 6; y < 36; y += 4.5) g.add(CYL16, M4(p[0], y, p[1], 8.1, 1.4, 8.1), L3('#c8ccd0'), UVW); g.add(CYL16, M4(p[0], 36.4, p[1], 8.6, .8, 8.6), wh, UVW); }
+  { const p = F.P(22, 32); g.add(CYL16, M4(p[0], 18, p[1], 8, 36, 8), wh, UVW); for (let y = 6; y < 36; y += 4.5) g.add(CYL16, M4(p[0], y, p[1], 8.1, 1.4, 8.1), L3('#c8ccd0'), UVW); g.add(CYL16, M4(p[0], 36.4, p[1], 8.6, .8, 8.6), wh, UVW); }
   // ground: palms, bushes, flagpoles, a drop-off with parked cars
-  { const pm = new T.InstancedMesh(palmGeo, vegMat, 7), o = new T.Object3D(); for (let k = 0; k < 7; k++) { const p = F.P(-27 + k * 9, 23); o.position.set(p[0], 0, p[1]); o.rotation.set(0, k * 2.1, 0); o.scale.setScalar(1 + (k % 2) * .15); o.updateMatrix(); pm.setMatrixAt(k, o.matrix); } pm.castShadow = true; scene.add(pm); LANDM.push(pm); }
-  for (let k = 0; k < 8; k++) { const p = F.P(-34 + k * 4.4, 21); g.add(SPH, M4(p[0], .7, p[1], 1.4, 1, 1.4), L3(k % 2 ? '#3f7a2c' : '#4f8a34'), UVW); }
-  for (const a of [26, 29]) { const p = F.P(a, 22); g.add(CYL8, M4(p[0], 6, p[1], .09, 12, .09), wh, UVW); const q = F.P(a + .9, 22); g.add(BOX, M4(q[0], 11, q[1], 1.8, 1.1, .03, F.RY), L3(a > 27 ? '#f2f2ee' : '#1f7a3e'), UVW); }
-  for (let k = 0; k < 9; k++) { if (k % 3 === 1) continue; const p = F.P(-24 + k * 5.5, 28); XPARK.push([p[0], p[1], F.RY + (k % 2 ? Math.PI : 0), ((k * 37) % 100) / 100]); }
+  { const pm = new T.InstancedMesh(palmGeo, vegMat, 6), o = new T.Object3D(); for (let k = 0; k < 6; k++) { const p = F.P(-22 + k * 8, 42); o.position.set(p[0], 0, p[1]); o.rotation.set(0, k * 2.1, 0); o.scale.setScalar(1 + (k % 2) * .15); o.updateMatrix(); pm.setMatrixAt(k, o.matrix); pm.setColorAt(k, new T.Color(1, 1, 1)); } pm.castShadow = true; scene.add(pm); LANDM.push(pm); }
+  for (let k = 0; k < 8; k++) { const p = F.P(-26 + k * 4.4, 40); g.add(SPH, M4(p[0], .7, p[1], 1.4, 1, 1.4), L3(k % 2 ? '#3f7a2c' : '#4f8a34'), UVW); }
+  for (const a of [12, 15]) { const p = F.P(a, 41); g.add(CYL8, M4(p[0], 6, p[1], .09, 12, .09), wh, UVW); const q = F.P(a + .9, 41); g.add(BOX, M4(q[0], 11, q[1], 1.8, 1.1, .03, F.RY), L3(a > 13 ? '#f2f2ee' : '#1f7a3e'), UVW); }
+  for (let k = 0; k < 8; k++) { if (k % 3 === 1) continue; const p = F.P(-20 + k * 5.5, 47); XPARK.push([p[0], p[1], F.RY + (k % 2 ? Math.PI : 0), ((k * 37) % 100) / 100]); }
   staticMesh(g, matB, true); { const m = new T.Mesh(gg.build(), glassTowerMat); m.castShadow = true; m.receiveShadow = QHIGH; scene.add(m); LANDM.push(m); }
-  addColl(F.rect(-32, -18, 32, 18), 22, 'cliftonT'); addColl(F.rect(-22, -15, 16, 11), 128, 'cliftonT');
+  addColl(F.rect(-26, -37, 26, 37), 22, 'cliftonT'); addColl(F.rect(-22, -1, 16, 30), 128, 'cliftonT');
   SKY.push({ x: F.x, z: F.z, top: 128 }); EXTRALBL.push(['Clifton Tower', F.x, F.z, 200]);
 } catch (e) { console.warn('clifton tower', e); }
 try {
-  // ---- the curved shopping building: a quarter-round sector (centre at the back corner, facade arc facing the junction)
-  const C = [538, 4212], R = 66, H = 23.5, g = new GB(), gf = new GB(), wh = L3('#f4f4f0'), dk = L3('#1e2830');
-  addExcl([[470, 4200], [544, 4200], [544, 4296], [470, 4296]]);
-  const a0 = Math.PI, a1 = Math.PI * 1.5;   // shape angles: x <= 0 (west) and shape y <= 0, which becomes world +z (south)
-  const sh = new T.Shape(); sh.moveTo(0, 0); for (let i = 0; i <= 24; i++) { const t = a0 + (a1 - a0) * i / 24; sh.lineTo(Math.cos(t) * R, Math.sin(t) * R); } sh.lineTo(0, 0);
-  const eg = new T.ExtrudeGeometry(sh, { depth: H, bevelEnabled: false, curveSegments: 4 }); eg.rotateX(-Math.PI / 2);
-  g.add(eg, M4(C[0], 0, C[1], 1, 1, 1, 0), wh, UVW);
-  // facade bands along the arc (open cylinder pieces, theta 1.5pi..2pi = west..south): dark glass / white, floors of 4.6 m
-  const arc = (r, y, h, col, tgt) => { const cg = new T.CylinderGeometry(r, r, h, 28, 1, true, Math.PI * 1.5, Math.PI / 2); tgt.add(cg, M4(C[0], y, C[1], 1, 1, 1, 0), col, UVW); };
-  for (let k = 1; k < 5; k++) arc(R + .12, k * 4.6 + 1.3, 2.4, dk, g);
-  arc(R + .1, 2, 3.6, L3('#2e3a44'), g);
-  // round white columns along the shop arcade, coloured blank shop panels, the arcade slab
-  for (let i = 0; i <= 14; i++) { const t = Math.PI * 1.5 + (Math.PI / 2) * i / 14, x = C[0] + Math.sin(t) * (R + 3.2), z = C[1] + Math.cos(t) * (R + 3.2); g.add(CYL12, M4(x, 2.3, z, .45, 4.6, .45), wh, UVW);
-    if (i % 3 === 1) { const xp = C[0] + Math.sin(t + .05) * (R + .35), zp = C[1] + Math.cos(t + .05) * (R + .35); g.add(BOX, M4(xp, 3.3, zp, 3.6, 1.1, .2, t), L3(['#c8402e', '#2a6aa8', '#e0b020', '#2f8a4a'][i % 4]), UVW); } }
-  arc(R + 3.8, 4.75, .5, wh, g);
-  // fairy lights: warm dots along every band edge (Points, only visible at night)
-  { const P = []; for (let k = 0; k <= 5; k++) { const y = k * 4.6 + .2 + (k ? 0 : 4.5), r = R + (k ? .3 : 4.1); for (let i = 0; i <= 160; i++) { const t = Math.PI * 1.5 + (Math.PI / 2) * i / 160; P.push(C[0] + Math.sin(t) * r, y, C[1] + Math.cos(t) * r); } }
-    for (let i = 0; i <= 14; i++) { const t = Math.PI * 1.5 + (Math.PI / 2) * i / 14; for (let y = .6; y < H; y += .9) P.push(C[0] + Math.sin(t) * (R + .3), y, C[1] + Math.cos(t) * (R + .3)); }
-    const pg = new T.BufferGeometry(); pg.setAttribute('position', new T.Float32BufferAttribute(P, 3));
+  // ---- the curved shopping building on its real rounded footprint: white walls, dark glass bands on every floor,
+  //      round white columns along the shop arcade, blank coloured shop panels, a garden island, fairy lights at night
+  const FP = [[-281, 5019], [-272, 5022], [-267, 5028], [-264, 5036], [-263, 5040], [-255, 5046], [-251, 5050], [-244, 5060], [-240, 5058], [-238, 5068], [-236, 5077], [-232, 5080], [-229, 5092], [-229, 5099], [-231, 5104], [-237, 5112], [-245, 5115], [-252, 5116], [-259, 5113], [-264, 5110], [-268, 5104], [-271, 5098], [-285, 5102], [-288, 5089], [-292, 5090], [-299, 5091], [-309, 5089], [-316, 5084], [-319, 5078], [-320, 5073], [-320, 5065], [-317, 5058], [-312, 5053], [-306, 5049], [-298, 5046], [-298, 5041], [-296, 5035], [-293, 5030], [-288, 5028], [-289, 5024], [-286, 5023], [-284, 5019]];
+  const H = 23.5, g = new GB(), gf = new GB(), wh = L3('#f4f4f0'), dk = L3('#1e2830');
+  let cx = 0, cz = 0; for (const p of FP) { cx += p[0]; cz += p[1]; } cx /= FP.length; cz /= FP.length;
+  addExcl(FP);
+  const sh = new T.Shape(); FP.forEach((p, i) => i ? sh.lineTo(p[0] - cx, -(p[1] - cz)) : sh.moveTo(p[0] - cx, -(p[1] - cz)));
+  const eg = new T.ExtrudeGeometry(sh, { depth: H, bevelEnabled: false }); eg.rotateX(-Math.PI / 2); g.add(eg, M4(cx, 0, cz, 1, 1, 1, 0), wh, UVW);
+  // outward normal per edge (the polygon may wind either way)
+  let ar = 0; for (let i = 0; i < FP.length; i++) { const a = FP[i], b = FP[(i + 1) % FP.length]; ar += a[0] * b[1] - b[0] * a[1]; } const ws = ar > 0 ? 1 : -1;
+  const P = [], q0 = nearestEdge(cx, cz, ['main', 'side']); let fdx = q0 ? q0.x - cx : 1, fdz = q0 ? q0.z - cz : 0; const fl = Math.hypot(fdx, fdz) || 1; fdx /= fl; fdz /= fl;
+  for (let i = 0; i < FP.length; i++) { const a = FP[i], b = FP[(i + 1) % FP.length], L = Math.hypot(b[0] - a[0], b[1] - a[1]); if (L < .5) continue;
+    const ux = (b[0] - a[0]) / L, uz = (b[1] - a[1]) / L, nx = uz * ws, nz = -ux * ws, mx = (a[0] + b[0]) / 2, mz = (a[1] + b[1]) / 2, ang = Math.atan2(ux, uz);
+    for (let k = 1; k < 5; k++) g.add(BOX, M4(mx + nx * .1, k * 4.6 + 1.3, mz + nz * .1, .2, 2.4, L + .1, ang), dk, UVW);
+    g.add(BOX, M4(mx + nx * .1, 2, mz + nz * .1, .2, 3.6, L + .1, ang), L3('#2e3a44'), UVW);
+    const front = nx * fdx + nz * fdz > .2;
+    if (front) { g.add(BOX, M4(mx + nx * 2.6, 4.75, mz + nz * 2.6, 5.4, .45, L + .4, ang), wh, UVW);
+      for (let t = 0; t < L; t += 6) { const x = a[0] + ux * (t + 3) + nx * 4.6, z = a[1] + uz * (t + 3) + nz * 4.6; if (t + 3 < L) g.add(CYL12, M4(x, 2.3, z, .45, 4.6, .45), wh, UVW); }
+      if (i % 4 === 1 && L > 5) g.add(BOX, M4(mx + nx * .3, 3.3, mz + nz * .3, .2, 1.1, Math.min(L - 1, 4), ang), L3(['#c8402e', '#2a6aa8', '#e0b020', '#2f8a4a'][i % 4 === 1 ? (i >> 2) % 4 : 0]), UVW); }
+    for (let k = 0; k <= 5; k++) { const y = k * 4.6 + .2 + (k ? 0 : 4.5), o = k || !front ? .35 : 5.4; if (!k && !front) continue; for (let t = 0; t < L; t += .45) P.push(a[0] + ux * t + nx * o, y, a[1] + uz * t + nz * o); }
+  }
+  { const pg = new T.BufferGeometry(); pg.setAttribute('position', new T.Float32BufferAttribute(P, 3));
     const pm = new T.PointsMaterial({ color: '#ffd486', size: .55, transparent: true, opacity: 0, depthWrite: false, blending: T.AdditiveBlending, map: glowTex });
     const pts = new T.Points(pg, pm); scene.add(pts); LANDM.push(pts); NIGHTLIT.push({ m: pm, b: 0, k: 1, p: 'opacity' }); }
-  // garden island with flowers and a low arched blank stone slab out front, parking
-  { const t = Math.PI * 1.75, cx = C[0] + Math.sin(t) * (R + 16), cz = C[1] + Math.cos(t) * (R + 16), ry = t;
-    gf.add(CYL16, M4(cx, .2, cz, 7, .4, 4.2), L3('#b8b2a6'), UVW); gf.add(CYL16, M4(cx, .42, cz, 6.6, .06, 3.8), L3('#4f8a34'), UVW);
-    for (let k = 0; k < 18; k++) { const a = k / 18 * Math.PI * 2; gf.add(SPH, M4(cx + Math.cos(a) * 5.4, .6, cz + Math.sin(a) * 3, .5, .35, .5), L3(['#e8c020', '#d84a3a', '#f08a30', '#e85a8a'][k % 4]), UVW); }
+  // garden island with flowers and a low arched blank stone slab out front, parking along the front
+  { let best = null; for (const p of FP) { const d = (p[0] - cx) * fdx + (p[1] - cz) * fdz; if (!best || d > best) best = d; }
+    const ix = cx + fdx * (best + 13), iz = cz + fdz * (best + 13), ry = Math.atan2(fdx, fdz);
+    gf.add(CYL16, M4(ix, .2, iz, 7, .4, 4.2), L3('#b8b2a6'), UVW); gf.add(CYL16, M4(ix, .42, iz, 6.6, .06, 3.8), L3('#4f8a34'), UVW);
+    for (let k = 0; k < 18; k++) { const a = k / 18 * Math.PI * 2; gf.add(SPH, M4(ix + Math.cos(a) * 5.4, .6, iz + Math.sin(a) * 3, .5, .35, .5), L3(['#e8c020', '#d84a3a', '#f08a30', '#e85a8a'][k % 4]), UVW); }
     const ss = new T.Shape(); ss.moveTo(-3, 0); ss.lineTo(3, 0); ss.lineTo(3, 1.6); ss.quadraticCurveTo(0, 3.4, -3, 1.6); ss.lineTo(-3, 0);
-    const sg = new T.ExtrudeGeometry(ss, { depth: .5, bevelEnabled: false }); gf.add(sg, M4(cx, .4, cz, 1, 1, 1, ry), L3('#c8a878'), UVW);
-    for (let k = 0; k < 12; k++) { const tt = Math.PI * 1.5 + .12 + (Math.PI / 2 - .24) * k / 11, r = R + 9; if (k % 4 === 2) continue; XPARK.push([C[0] + Math.sin(tt) * r, C[1] + Math.cos(tt) * r, tt + Math.PI / 2, ((k * 53) % 100) / 100]); } }
+    gf.add(new T.ExtrudeGeometry(ss, { depth: .5, bevelEnabled: false }), M4(ix, .4, iz, 1, 1, 1, ry), L3('#c8a878'), UVW);
+    for (let k = -5; k <= 5; k++) { if (Math.abs(k) < 2 || k % 3 === 0) continue; XPARK.push([ix + fdz * k * 4.4 - fdx * 4, iz - fdx * k * 4.4 - fdz * 4, ry + Math.PI / 2, ((k * 53 + 500) % 100) / 100]); } }
   staticMesh(g, matB, true); staticMesh(gf, matB, false);
-  { const n = 12, pts = [C]; for (let i = 0; i <= n; i++) { const t = Math.PI * 1.5 + (Math.PI / 2) * i / n; pts.push([C[0] + Math.sin(t) * R, C[1] + Math.cos(t) * R]); } addColl(pts, H, 'cliftonM'); }
+  addColl(FP, H, 'cliftonM');
 } catch (e) { console.warn('clifton curved', e); }
+
+/* --- New Memon Masjid (Bolton Market, M.A. Jinnah Road), a respectful landmark model on its OSM footprint: the long
+   prayer hall in pinkish-red sandstone with a pointed-arch arcade and small dome finials along the parapet, three white
+   ribbed onion domes (the middle one bigger), two very tall slim red octagonal minarets with two white balcony rings and an
+   open white chhatri with an onion dome, the wide white-marble courtyard with arcades and bollarded gates (no cars inside).
+   No people, no text on it. Night: soft white floodlit domes, warm white arches, a soft green glow in the chhatris and thin
+   violet bands on the balcony rings. Pistol use is blocked around it (HOLY). --- */
+const MEMON = (() => { try {
+  const A = [-3029, 923.5], Bp = [-3016.8, 1003.5], C = [-3046.5, 1007.2], D = [-3059.8, 928.2];
+  const cx = (A[0] + Bp[0] + C[0] + D[0]) / 4, cz = (A[1] + Bp[1] + C[1] + D[1]) / 4, F = lmFrame(cx, cz, Math.atan2(Bp[1] - A[1], Bp[0] - A[0]));
+  const E = b => F.P(0, 1)[0] < cx ? -b : b;   // b measured towards the east (the courtyard side, away from the qibla)
+  const L = 80, Wd = 30, HH = 13, CD = 46, red = L3('#b85a4c'), red2 = L3('#9c4a3e'), wh = L3('#f4f2ec'), marble = L3('#eeece6'), dk = L3('#3a2a26');
+  const g = new GB(), gw = new GB(), ga = new GB(), gg = new GB(), gv = new GB();
+  addExcl(F.rect(-L / 2 - 3, Math.min(E(-Wd / 2 - 2), E(Wd / 2 + CD + 4)), L / 2 + 3, Math.max(E(-Wd / 2 - 2), E(Wd / 2 + CD + 4))));
+  const FR = F.RY + (E(1) > 0 ? 0 : Math.PI);   // a wall facing east (+E)
+  const archG = (w, h) => { const sh = new T.Shape(); sh.moveTo(-w / 2, 0); sh.lineTo(w / 2, 0); sh.lineTo(w / 2, h); sh.quadraticCurveTo(w / 2, h + w * .5, 0, h + w * .85); sh.quadraticCurveTo(-w / 2, h + w * .5, -w / 2, h); sh.lineTo(-w / 2, 0); return new T.ShapeGeometry(sh, 8); };
+  // prayer hall + arcade front
+  F.box(g, 0, E(0), HH / 2, L, HH, Wd, red); F.box(g, 0, E(0), HH + .3, L + .6, .6, Wd + .6, red2);
+  for (let k = 0; k < 15; k++) { const a = -L / 2 + 2.67 + k * 5.33, p = F.P(a, E(Wd / 2 + .04)); ga.add(archG(3.6, 5.2), M4(p[0], .4, p[1], 1, 1, 1, FR), dk, UVW);
+    F.box(g, a + 2.66, E(Wd / 2 + .3), 4.5, .7, 9, .6, red2); }
+  for (let a = -L / 2 + 3; a <= L / 2 - 3; a += 4.4) for (const b of [-Wd / 2, Wd / 2]) { const p = F.P(a, E(b)); gw.add(SPH, M4(p[0], HH + 1.1, p[1], .45, .8, .45), wh, UVW); gw.add(CYL8, M4(p[0], HH + .7, p[1], .35, .6, .35), wh, UVW); }
+  // three ribbed onion domes
+  const onion = (() => { const pr = []; const prof = [[1, 0], [1, .25], [1.12, .45], [1.2, .7], [1.16, .95], [1.0, 1.2], [.72, 1.48], [.42, 1.72], [.18, 1.92], [.06, 2.05], [0, 2.12]]; for (const q of prof) pr.push(new T.Vector2(q[0], q[1]));
+    const lg = new T.LatheGeometry(pr, 32), P = lg.attributes.position; for (let i = 0; i < P.count; i++) { const x = P.getX(i), z = P.getZ(i), th = Math.atan2(z, x), k = 1 + .035 * Math.cos(th * 16); P.setX(i, x * k); P.setZ(i, z * k); } lg.computeVertexNormals(); return lg; })();
+  for (const [a, r] of [[-17, 5], [0, 6.6], [17, 5]]) { const p = F.P(a, E(-2)); gw.add(CYL16, M4(p[0], HH + 1.4, p[1], r * .98, 2.8, r * .98), wh, UVW); gw.add(onion, M4(p[0], HH + 2.8, p[1], r, r * 1.05, r), wh, UVW);
+    gw.add(CYL8, M4(p[0], HH + 2.8 + r * 2.2 + .8, p[1], .12, 2, .12), L3('#d8c890'), UVW); gw.add(SPH, M4(p[0], HH + 2.8 + r * 2.2 + .3, p[1], .4, .4, .4), L3('#d8c890'), UVW); }
+  // two very tall slim red octagonal minarets at the courtyard corners of the hall
+  const MH = 54, chh = new T.MeshStandardMaterial({ color: '#f4f2ec', roughness: .6, emissive: new T.Color('#5cff9a'), emissiveIntensity: 0 }), vio = new T.MeshStandardMaterial({ color: '#d8d4e8', roughness: .5, emissive: new T.Color('#8a4dff'), emissiveIntensity: 0 });
+  NIGHTLIT.push({ m: chh, b: 0, k: .9 }, { m: vio, b: 0, k: 1.6 });
+  for (const sa of [-1, 1]) { const p = F.P(sa * (L / 2 - 1.5), E(Wd / 2 + 1.5));
+    g.add(CYL8, M4(p[0], 2, p[1], 2.6, 4, 2.6), red2, UVW); g.add(CYL8, M4(p[0], MH / 2, p[1], 1.85, MH, 1.85), red, UVW);
+    for (let y = 6; y < MH; y += 3) g.add(CYL8, M4(p[0], y, p[1], 1.92, .18, 1.92), red2, UVW);
+    for (const y of [32, 45]) { gw.add(CYL16, M4(p[0], y, p[1], 3, .45, 3), wh, UVW); gw.add(CONE8, M4(p[0], y - .9, p[1], 2.9, 1.4, 2.9, 0, Math.PI), wh, UVW);
+      for (let k = 0; k < 16; k++) { const an = k / 16 * Math.PI * 2; gw.add(BOX, M4(p[0] + Math.cos(an) * 2.85, y + .7, p[1] + Math.sin(an) * 2.85, .1, 1, .1), wh, UVW); } gw.add(CYL16, M4(p[0], y + 1.2, p[1], 2.9, .12, 2.9), wh, UVW);
+      gv.add(CYL16, M4(p[0], y - .35, p[1], 3.05, .14, 3.05), WHITE, UVW); }
+    gw.add(CYL16, M4(p[0], MH + .2, p[1], 2.6, .4, 2.6), wh, UVW);
+    for (let k = 0; k < 8; k++) { const an = k / 8 * Math.PI * 2; gg.add(BOX, M4(p[0] + Math.cos(an) * 1.7, MH + 2.2, p[1] + Math.sin(an) * 1.7, .28, 3.6, .28), WHITE, UVW); }
+    gg.add(CYL16, M4(p[0], MH + 4.2, p[1], 2.3, .5, 2.3), WHITE, UVW); gg.add(onion, M4(p[0], MH + 4.4, p[1], 1.75, 1.75, 1.75), WHITE, UVW);
+    gw.add(CYL8, M4(p[0], MH + 8.9, p[1], .08, 1.6, .08), L3('#d8c890'), UVW);
+    addColl(rectFP(p[0] - 2.6, p[1] - 2.6, p[0] + 2.6, p[1] + 2.6), MH, 'minaret'); }
+  // courtyard: white marble floor, arcaded enclosure on the other three sides with gates in the middle, bollards at the gates
+  const b0 = Wd / 2, b1 = Wd / 2 + CD;
+  F.box(g, 0, E((b0 + b1) / 2), .1, L, .2, CD, marble); for (let a = -L / 2 + 5; a < L / 2; a += 5) F.box(g, a, E((b0 + b1) / 2), .21, .08, .02, CD, L3('#d6d2c8')); for (let b = b0 + 5; b < b1; b += 5) F.box(g, 0, E(b), .21, L, .02, .08, L3('#d6d2c8'));
+  const wallSeg = (a0, a1, bb, alongA) => { const len = Math.abs(a1 - a0), mid = (a0 + a1) / 2; if (len < .5) return;
+    if (alongA) { F.box(g, mid, E(bb), 3.5, len, 7, 2.2, red); F.box(g, mid, E(bb), 7.2, len + .2, .4, 2.6, red2); const n = Math.floor(len / 4.4); for (let k = 0; k < n; k++) { const a = a0 + (k + .5) * len / n, pp = F.P(a, E(bb - 1.12)); ga.add(archG(2.6, 3), M4(pp[0], .3, pp[1], 1, 1, 1, FR + Math.PI), dk, UVW); } }
+    else { const c = F.P(bb, 0); F.box(g, bb, E(mid), 3.5, 2.2, 7, len, red); F.box(g, bb, E(mid), 7.2, 2.6, .4, len + .2, red2); } };
+  const gate = 7;
+  wallSeg(-L / 2, -gate / 2, b1, true); wallSeg(gate / 2, L / 2, b1, true);
+  for (const sa of [-1, 1]) { wallSeg(b0 + 2, (b0 + b1) / 2 - gate / 2, sa * L / 2, false); wallSeg((b0 + b1) / 2 + gate / 2, b1, sa * L / 2, false); }
+  F.box(g, 0, E(b1), 9.5, gate + 3, 2.4, 2.8, red2); for (const s2 of [-1, 1]) F.box(g, s2 * (gate / 2 + .9), E(b1), 5, 1.8, 10, 2.8, red2);
+  // collision: hall, enclosure walls, bollards across the gates (people pass, cars cannot)
+  addColl(F.rect(-L / 2, Math.min(E(-b0), E(b0)), L / 2, Math.max(E(-b0), E(b0))), HH, 'masjid');
+  const wr = (a0, a1, c0, c1) => addColl(F.rect(a0, Math.min(E(c0), E(c1)), a1, Math.max(E(c0), E(c1))), 7, 'masjid');
+  wr(-L / 2, -gate / 2, b1 - 1.1, b1 + 1.1); wr(gate / 2, L / 2, b1 - 1.1, b1 + 1.1);
+  for (const sa of [-1, 1]) { const a0 = sa * L / 2 - 1.1, a1 = sa * L / 2 + 1.1; wr(a0, a1, b0, (b0 + b1) / 2 - gate / 2); wr(a0, a1, (b0 + b1) / 2 + gate / 2, b1); }
+  const bol = (a, b) => { const p = F.P(a, E(b)); g.add(CYL8, M4(p[0], .5, p[1], .16, 1, .16), L3('#d8d4c8'), UVW); addColl(rectFP(p[0] - .16, p[1] - .16, p[0] + .16, p[1] + .16), 1, 'bollard'); };
+  for (let k = -2; k <= 2; k++) bol(k * 1.55, b1); for (const sa of [-1, 1]) for (let k = -2; k <= 2; k++) bol(sa * L / 2, (b0 + b1) / 2 + k * 1.55);
+  staticMesh(g, matB, true);
+  { const fm = floodMat('#ffffff'); const m = new T.Mesh(gw.build(), fm); m.castShadow = true; scene.add(m); LANDM.push(m); NIGHTLIT.push({ m: fm, b: 0, k: .55 }); }
+  { const am = new T.MeshStandardMaterial({ vertexColors: true, roughness: .9, emissive: new T.Color('#ffe2b0'), emissiveIntensity: 0 }); const m = new T.Mesh(ga.build(), am); scene.add(m); LANDM.push(m); NIGHTLIT.push({ m: am, b: 0, k: .9 }); }
+  { const m = new T.Mesh(gg.build(), chh); m.castShadow = true; scene.add(m); LANDM.push(m); const v = new T.Mesh(gv.build(), vio); scene.add(v); LANDM.push(v); }
+  const ctr = F.P(0, E(Wd / 2 + CD / 2));
+  HOLY.push({ x: cx, z: cz, r: 60 + CD }); EXTRALBL.push(['Memon Masjid', cx, cz, 200]);
+  return { x: cx, z: cz, F, E, court: ctr, b0, b1, L };
+} catch (e) { console.warn('memon masjid', e); return null; } })();
 
 /* --- the port (generic, no names or logos): container quay with blue gantry cranes and stacked containers, two moored ships,
    the fishing harbour packed with blue and white wooden boats, and the old steel truss Native Jetty bridge beside the
@@ -13987,6 +14056,7 @@ function los(x0, z0, x1, z1) { const dx = x1 - x0, dz = z1 - z0, d = Math.hypot(
 // FIRE: auto-aim at the nearest standing enemy in front; otherwise the shot goes ahead and stops (it never affects anyone else)
 function gunFire() {
   if (!GUN.has || PL.mode !== 'foot' || PL.downT > 0 || state !== 'play' || CUT.on) return;
+  for (const h of HOLY) if (Math.hypot(PL.x - h.x, PL.z - h.z) < h.r) return;   // never near a masjid
   if (GUN.reloadT > 0 || GUN.cd > 0) return;
   if (GUN.ammo <= 0) { gunReload(); return; }
   let best = null, bd = 42; const fx = Math.sin(PL.h), fz = Math.cos(PL.h);
@@ -15482,6 +15552,8 @@ function step(dt) {
     c.legs.forEach((l, i) => l.rotation.x = Math.sin(c.ph + (i % 2 ? Math.PI : 0) + (i > 1 ? Math.PI / 2 : 0)) * .35);
   }
   trainStep(dt);
+  if (MEMON && PL.mode === 'foot') { const dx = PL.x - MEMON.x, dz = PL.z - MEMON.z, a = dx * MEMON.F.ux + dz * MEMON.F.uz, b = MEMON.E(-dx * MEMON.F.uz + dz * MEMON.F.ux);
+    const inC = Math.abs(a) < MEMON.L / 2 && b > MEMON.b0 && b < MEMON.b1; if (inC && !MEMON.in) flash('Masjid — ehtiraam karein', '', 2200); MEMON.in = inC; }
   COINS.forEach((c, i) => { if (c.got) { coinM.setMatrixAt(i, ZERO); return; } _ev.set(0, time * 2 + i, 0); _qv.setFromEuler(_ev); _mv.compose(_pv.set(c.x, c.y + Math.sin(time * 2 + i) * .15, c.z), _qv, _sv); coinM.setMatrixAt(i, _mv); });
   coinM.instanceMatrix.needsUpdate = true;
   for (const m of [MK.parcel, MK.race, MK.target]) m.material.opacity = .55 + Math.sin(time * 4) * .2;
