@@ -297,5 +297,32 @@
    "move": "in",
    "img": "(saved picture clips/CS003/N1.png) Phones put away in wicker baskets."
   }
- ]
+ ],
+ "posted_v3": {
+  "date": "2026-12-31",
+  "video": "personal/NY2027-family-sabaq-v3.mp4",
+  "approved": "user 'Afroz aur Cartoons dono par laga do' 2026-12-31",
+  "afroz": {
+   "ig_media": "18659212813044608",
+   "ig_first_comment": "18053787491836506",
+   "ig_story": "18115060985339601",
+   "story_file": "stories/new/2026-12-31-afroz-NY2027-family-sabaq-v3.mp4",
+   "yt": "6d6ytMRiMiw",
+   "yt_category": "22"
+  },
+  "cartoons": {
+   "ig_media": "18085293962774932",
+   "ig_first_comment": "18003565419082684",
+   "ig_story": "17970947490012323",
+   "story_file": "stories/new/2026-12-31-cartoons-NY2027-family-sabaq-v3.mp4",
+   "yt": "DhawFfEd7BY",
+   "yt_category": "27",
+   "yt_made_for_kids": false,
+   "fb_post": "1544190658774018_122105367639599013",
+   "fb_video": "1156138797417282",
+   "fb_story_video": "1662764128327079",
+   "fb_story_post": "1161390010276201"
+  },
+  "note": "IG reel calls (both accounts) and the FB video call timed out; identical retries returned the first results (posted once). Afroz IG user_tags mushtarieneki, is_ai_generated true (as the NY dua); Cartoons IG user_tags afrozmerchant + mushtarieneki. YouTube titles without #shorts (103 s)."
+ }
 }
