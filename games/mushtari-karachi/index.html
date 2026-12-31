@@ -190,7 +190,7 @@ body.drive .pad.side.dv{display:flex}
 #cgServe{width:96px;height:60px;border-radius:18px;border-color:#7dffa8;background:#2fc06a55;font-size:18px}
 #fmGo{position:absolute;left:50%;top:calc(52px + env(safe-area-inset-top));transform:translateX(-50%);display:none;align-items:center;gap:8px;padding:8px 12px;border-radius:16px;background:#0e141bf0;border:2px solid var(--gold);font:700 14px Rajdhani,sans-serif;color:#fff;white-space:nowrap;max-width:94vw}
 #fmApt{position:absolute;left:12px;top:calc(52px + env(safe-area-inset-top));padding:8px 14px;border-radius:16px;border:2px solid #5ae0ff;background:#0e2a3af0;color:#fff;font:700 15px Rajdhani,sans-serif;z-index:2}#fmGo.on~#fmApt,#fmGo.on+.fmz~#fmApt{display:none}
-#mapB{position:absolute;left:50%;bottom:4px;transform:translateX(-50%);padding:1px 8px;border-radius:9px;background:var(--gold);color:#1b1b1b;font:800 12px Rajdhani,Arial,sans-serif;letter-spacing:.5px;pointer-events:none;box-shadow:0 1px 4px #000a}#gpsD{position:absolute;left:50%;top:6px;transform:translateX(-50%);padding:1px 7px;border-radius:9px;background:#0b3a4cdd;border:1px solid #3fd8ff;color:#fff;font:700 12px Rajdhani,Arial,sans-serif;white-space:nowrap;pointer-events:none}#fmGo{flex-wrap:wrap;justify-content:center;white-space:normal}#fmGoG{border-color:#3fd8ff;background:#3fd8ff44}#fmap .fmhint{position:absolute;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);padding:6px 14px;border-radius:14px;background:#0e141bd8;border:1px solid #3fd8ff;color:#fff;font:700 14px Rajdhani,sans-serif;white-space:nowrap;pointer-events:none;text-align:center}#fmGo.on{display:flex}#fmGoY{border-color:#7dffa8;background:#2fc06a55}#fmGoT{overflow:hidden;text-overflow:ellipsis;max-width:40vw}
+#mapB{position:absolute;left:50%;bottom:4px;transform:translateX(-50%);padding:1px 8px;border-radius:9px;background:var(--gold);color:#1b1b1b;font:800 12px Rajdhani,Arial,sans-serif;letter-spacing:.5px;pointer-events:none;box-shadow:0 1px 4px #000a}#gpsD{position:absolute;left:50%;top:6px;transform:translateX(-50%);padding:1px 7px;border-radius:9px;background:#0b3a4cdd;border:1px solid #3fd8ff;color:#fff;font:700 12px Rajdhani,Arial,sans-serif;white-space:nowrap;pointer-events:none}#fmGo{flex-wrap:wrap;justify-content:center;white-space:normal}#fmGoG{border-color:#3fd8ff;background:#3fd8ff44}#fmap .fmhint{position:absolute;left:50%;bottom:calc(112px + env(safe-area-inset-bottom));transform:translateX(-50%);padding:5px 12px;border-radius:14px;background:#0e141bd8;border:1px solid #3fd8ff;color:#fff;font:700 13px Rajdhani,sans-serif;width:max-content;max-width:min(88vw,460px);line-height:1.25;pointer-events:none;text-align:center}#fmGo.on{display:flex}#fmGoY{border-color:#7dffa8;background:#2fc06a55}#fmGoT{overflow:hidden;text-overflow:ellipsis;max-width:40vw}
 #fade{position:fixed;inset:0;background:#000;opacity:0;pointer-events:none;transition:opacity .35s;z-index:60}#fade.on{opacity:1}
 #wanted{position:absolute;left:50%;top:calc(8px + env(safe-area-inset-top));transform:translateX(-50%);display:none;flex-direction:column;align-items:center;gap:3px;padding:6px 14px 7px;border-radius:14px;background:#0c1220e8;border:2px solid #3a7aff;color:#fff;font:700 13px Rajdhani,sans-serif;z-index:6;pointer-events:none;max-width:70vw;text-align:center}
 #wanted.on{display:flex}#wanted b{font:16px 'Russo One',sans-serif;letter-spacing:1px;color:#ff5a4a;animation:wfl .5s steps(2) infinite}
@@ -213,7 +213,7 @@ body.fly .pad.fly{display:grid}.pad.fly{grid-template-columns:70px 70px;grid-tem
   <div class="fmtop"><b>Karachi ka naqsha</b><button class="tog" id="fmClose" type="button">Band karo ✕</button></div>
   <div id="fmGo"><span id="fmGoT">Yahan jao?</span><button class="tog" id="fmGoG" type="button">GPS: raasta dikhao</button><button class="tog" id="fmGoY" type="button">Foran pohncho</button><button class="tog" id="fmGoN" type="button">Nahi</button></div>
   <button id="fmApt" type="button">✈ Airport jao</button>
-  <div class="fmhint" id="fmHint">Naqshe par tap karein, wahan jayein · lamba dabayein: GPS hatao</div>
+  <div class="fmhint" id="fmHint">Naqshe par tap karein, wahan jayein<br><small>Lamba dabayein: GPS hatao</small></div>
   <div class="fmz"><button id="fmIn" type="button" aria-label="Zoom in">+</button><button id="fmOut" type="button" aria-label="Zoom out">−</button><button id="fmMe" type="button" aria-label="Meri jagah">◎</button></div>
   <div class="fmbot"><span><span class="lg"><i style="background:#fff;border:2px solid #c8302a"></i>Aap</span><span class="lg"><i style="background:#ff6ab4"></i>Mission</span><span class="lg"><i style="background:#ffd24a"></i>Sikka</span><span class="lg"><i style="background:#5ae0ff"></i>Jahaz / Helicopter</span><span class="lg"><i style="background:#5aa8ff"></i>Kashti</span><span class="lg"><i style="background:#ff8a3a"></i>Khana</span><span class="lg"><i style="background:#f2c230"></i>Kaam</span><span class="lg"><i style="background:#ffb020"></i>Parcel</span><span class="lg"><i style="background:#4ab8ff"></i>Race</span></span><span class="osm">Naqsha: © OpenStreetMap contributors (ODbL) · Imaratein: Google Open Buildings (CC BY 4.0)</span></div>
 </div>
@@ -10596,7 +10596,7 @@ const NAYA = (() => { try {
     F.box(g, a, b, 3, w * 1.6, 6, w * 1.3, L3('#d8d4cc')); addColl(F.rect(a - w / 2, b - w * .4, a + w / 2, b + w * .4), h, 'tower'); });
   { const pm = new T.InstancedMesh(palmGeo, vegMat, PALM.length), o = new T.Object3D(); PALM.forEach((q, k) => { o.position.set(q[0], .2, q[1]); o.rotation.set(0, k * 2.3, 0); o.scale.setScalar(.95 + (k % 3) * .1); o.updateMatrix(); pm.setMatrixAt(k, o.matrix); pm.setColorAt(k, new T.Color(1, 1, 1)); }); pm.castShadow = true; scene.add(pm); LANDM.push(pm); }
   staticMesh(g, matB, true); { const m = new T.Mesh(gl.build(), glassTowerMat); scene.add(m); LANDM.push(m); }
-  { const fm = floodMat('#ffc060'); const m = new T.Mesh(gq.build(), fm); m.castShadow = true; scene.add(m); LANDM.push(m); NIGHTLIT.push({ m: fm, b: 0, k: .5 }); }
+  { const fm = floodMat('#ffc060'); const m = new T.Mesh(gq.build(), fm); m.castShadow = true; scene.add(m); LANDM.push(m); NIGHTLIT.push({ m: fm, b: 0, k: .2 }); }
   for (const sd of [-1, 1]) for (let k = 0; k < 6; k++) { const b = sd * (9.8 + k * 3.4); addColl(F.rect(-1.6, b - .7, 1.6, b + .7), 3, 'booth'); }
   for (const sd of [-1, 1]) for (const e of [-1, 1]) for (const da of [-4, 4]) { const b = sd * 18 + e * 12; addColl(F.rect(da - 1, b - 1, da + 1, b + 1), 16, 'gate'); }
   for (const sd of [-1, 1]) addColl(F.rect(40, sd * 62 - 6, 200, sd * 62 + 6), 10, 'colonnade');
@@ -12436,7 +12436,7 @@ btn('tMusic', () => setMusic(!musicOn)); btn('tSound', () => setSound(!soundOn))
 
 /* =================== day and evening =================== */
 let dayT = .58, dayClock = 0, envT = -1;
-const DAYC = { hor: [new T.Color('#d3d8d6'), new T.Color('#f39a5c'), new T.Color('#2a2d48')], zen: [new T.Color('#4f82c4'), new T.Color('#34458e'), new T.Color('#0a0f22')], sun: [new T.Color('#fff1d6'), new T.Color('#ff9a4a'), new T.Color('#8a6aa8')], sky: [new T.Color('#c6d2dc'), new T.Color('#a08aa8'), new T.Color('#2a3050')], gnd: [new T.Color('#8a7860'), new T.Color('#6a4a3a'), new T.Color('#1a1820')] };
+const DAYC = { hor: [new T.Color('#a8c4e0'), new T.Color('#f39a5c'), new T.Color('#2a2d48')], zen: [new T.Color('#5f92cc'), new T.Color('#34458e'), new T.Color('#0a0f22')], sun: [new T.Color('#fff1d6'), new T.Color('#ff9a4a'), new T.Color('#8a6aa8')], sky: [new T.Color('#c6d2dc'), new T.Color('#a08aa8'), new T.Color('#2a3050')], gnd: [new T.Color('#8a7860'), new T.Color('#6a4a3a'), new T.Color('#1a1820')] };
 for (const k of ['hor', 'zen', 'sun']) DAYC[k].forEach(c => c.convertSRGBToLinear());
 const c3 = (arr, a, b, out) => out.copy(arr[0]).lerp(arr[1], a).lerp(arr[2], b);
 const CYCLE = 900, _hc = new T.Color(), _gc = new T.Color();
@@ -14480,7 +14480,7 @@ const HELIPADS = [];
 {
   const g = new GB(), asph = L3('#3d3f43'), conc = L3('#8e8b83'), white = L3('#f2f2ee'), yel = L3('#e8c020');
   const slab = (a0, a1, b0, b1, y, col) => { const p = [APT.P(a0, b0), APT.P(a1, b0), APT.P(a1, b1), APT.P(a0, b1)]; g.quadUp([p[0][0], y, p[0][1]], [p[1][0], y, p[1][1]], [p[2][0], y, p[2][1]], [p[3][0], y, p[3][1]], () => [(PW[0] + PW[2]) / 2, (PW[1] + PW[3]) / 2], col); };
-  { const gc = [L3('#8e8a58'), L3('#98935f'), L3('#84874f')];   // dry grass verges, mown in bands, instead of bare sand
+  { const gc = [L3('#7a9148'), L3('#86994f'), L3('#718a43')];   // dry grass verges, mown in bands, instead of bare sand
     for (let a = -APT.L - 240, k = 0; a < APT.L + 240; a += 80, k++) { slab(a, a + 80, -420, -327, .035, gc[k % 3]); slab(a, a + 80, -283, 140, .035, gc[(k + 1) % 3]); } }
   slab(-APT.L, APT.L, -APT.W, APT.W, .06, asph);
   for (const s of [-1, 1]) slab(-APT.L, APT.L, s * APT.W, s * (APT.W + 7), .05, L3('#6e6c64'));   // paved shoulders
@@ -14492,7 +14492,7 @@ const HELIPADS = [];
   slab(-1200, 1200, 140, 163, .05, asph); for (let a = -1200; a < 1200; a += 12) slab(a, a + 6, 151.2, 151.8, .065, yel);   // taxiway
   for (const a of [-1180, -400, 400, 1180]) slab(a - 12, a + 12, APT.W, 140, .05, asph);
   // apron on the real apron (OSM aeroway=apron), in front of the real departure terminal
-  slab(-500, 1100, 163, 482, .045, conc);
+  slab(-500, 1100, 163, 482, .045, L3('#7c7a73')); for (let a = -480; a < 1100; a += 20) slab(a - .12, a + .12, 165, 480, .05, L3('#6a6862')); for (let b = 180; b < 480; b += 20) slab(-498, 1098, b - .12, b + .12, .05, L3('#6a6862'));
   for (let a = -470; a <= 1080; a += 70) slab(a - .3, a + .3, 175, 470, .055, yel);
   for (const a of APT_GATES) { slab(a - .35, a + .35, 390, 482, .058, yel); slab(a - 9, a + 9, 474, 475, .058, L3('#d84030')); }
   // hangar (open-front arched shed) west of the terminal, facing the runway
@@ -14514,7 +14514,7 @@ const HELIPADS = [];
     // the real terminal's landside look: a wide centre block with a huge dark glass wall in three tall bays under a flat beige
     // parapet, a tall square sand-stone tower each side with one very tall pointed (Mughal) arch window, lower wings with smaller
     // pointed arches and round-arch openings ending in shorter towers, and an elevated departures ramp across the whole front
-    const bg = L3('#dcc79f'), bg2 = L3('#cdb58a'), dg = L3('#26313a'), mul = L3('#4a545c'), FR = F.RY + (B(1) > 0 ? 0 : Math.PI), FB = F.RY + (B(1) > 0 ? Math.PI : 0);
+    const bg = L3('#d8c2a0'), bg2 = L3('#bfa27c'), dg = L3('#2f3a48'), mul = L3('#56606c'), crs = L3('#c4ab86'), FR = F.RY + (B(1) > 0 ? 0 : Math.PI), FB = F.RY + (B(1) > 0 ? Math.PI : 0);
     const arch = (w, h, pt) => { const sh = new T.Shape(); sh.moveTo(-w / 2, 0); sh.lineTo(w / 2, 0); sh.lineTo(w / 2, h);
       if (pt) { sh.quadraticCurveTo(w / 2, h + w * .55, 0, h + w * .95); sh.quadraticCurveTo(-w / 2, h + w * .55, -w / 2, h); } else sh.absarc(0, h, w / 2, 0, Math.PI, false);
       sh.lineTo(-w / 2, 0); return new T.ShapeGeometry(sh, 10); };
@@ -14523,42 +14523,59 @@ const HELIPADS = [];
     F.box(t, 0, B(0), 13, 112, 26, 60, bg);                                                       // centre block
     F.box(t, 0, B(FRONT + .2), 15, 104, 18, .4, dg);                                               // dark glass curtain wall
     for (const q of [-17.3, 17.3]) F.box(t, q, B(FRONT + .6), 15, 2.2, 18.4, 1.2, bg2);           // the two piers between the three bays
-    for (let y = 8; y <= 23; y += 3) F.box(t, 0, B(FRONT + .45), y, 104, .18, .3, mul);
-    for (let a = -50; a <= 50; a += 4.2) F.box(t, a, B(FRONT + .45), 15, .14, 18, .3, mul);
+    for (let y = 12, k = 0; y <= 21; y += 4.5, k++) F.box(t, 0, B(FRONT + .5), y, 104, .22, .4, mul);    // big dark glass panels, thin grey mullions
+    for (let a = -51; a <= 51; a += 8.5) if (Math.abs(Math.abs(a) - 17.3) > 2) F.box(t, a, B(FRONT + .5), 15, .26, 18, .4, mul);
+    for (const q of [-34.6, 34.6]) F.box(t, q, B(FRONT + .55), 15, .9, 18.2, .7, bg2);
+    // subtle horizontal stone courses on the stone fronts
+    for (let y = 1.6; y < 31; y += 1.6) for (const sd of [-1, 1]) { F.box(t, sd * 63, B(FRONT + 1.03), y, 14.04, .07, .08, crs); if (y < 16) F.box(t, sd * 120, B(FRONT - 2.97), y, 100.04, .07, .08, crs); if (y < 22) F.box(t, sd * 176, B(FRONT - 1.97), y, 13.04, .07, .08, crs); if (y < 6 || y > 24) F.box(t, sd * 54, B(FRONT + .03), y, 4, .07, .08, crs); }
     F.box(t, 0, B(FRONT + .8), 25.2, 114, 2.6, 1.8, bg2);                                          // flat parapet band
     for (const sd of [-1, 1]) {
       F.box(t, sd * 63, B(0), 16, 14, 32, 62, bg); F.box(t, sd * 63, B(FRONT + 1.2), 31.6, 14.6, .9, 1.8, bg2);    // tall towers
+      F.box(t, sd * 63, B(FRONT - 4), 33.4, 11.6, 2.8, 10, bg); F.box(t, sd * 63, B(FRONT - 4.5), 35.6, 8.4, 1.6, 7, bg); F.box(t, sd * 63, B(FRONT + .95), 34.8, 11.8, .4, .4, bg2);   // stepped crown
+      F.box(t, sd * 176, B(FRONT - 6), 22.8, 10.6, 1.6, 8, bg);
       win(arch(4.2, 19, true), sd * 63, B(FRONT + 1.05), 7); win(arch(4.2, 19, true), sd * 63, B(BACK - 1.05), 7, true);
       F.box(t, sd * 120, B(-2), 8, 100, 16, 52, bg); F.box(t, sd * 120, B(FRONT - 3.6), 15.6, 101, .8, 1.4, bg2);     // lower wings
-      for (let k = 0; k < 7; k++) { const a = sd * (78 + k * 13.5); win(arch(3.2, 5.5, true), a, B(FRONT - 2.95), 7.4); win(arch(3.6, 3.2, false), a, B(FRONT - 2.95), .2); win(arch(3.2, 5.5, true), a, B(BACK + 1.05), 7.4, true); }
+      win(arch(14, 5.2, false), sd * 84, B(FRONT - 2.95), 1.2); F.box(t, sd * 84, B(FRONT - 2.9), 4.2, .3, 6, .2, mul); F.box(t, sd * 84, B(FRONT - 2.9), 7.6, 14, .3, .2, mul);
+      for (let k = 0; k < 4; k++) { const a = sd * (104 + k * 14); win(arch(3, 5.5, true), a, B(FRONT - 2.95), 6.6); } for (let k = 0; k < 7; k++) win(arch(3.2, 5.5, true), sd * (78 + k * 13.5), B(BACK + 1.05), 7.4, true);
       F.box(t, sd * 176, B(-2), 11, 13, 22, 54, bg); F.box(t, sd * 176, B(FRONT - 2.2), 21.6, 13.6, .8, 1.6, bg2);   // end towers
       win(arch(3.4, 11, true), sd * 176, B(FRONT - 2.25), 5.5);
     }
     // elevated departures ramp on columns across the whole front, drive-under kerb below, light green welcome band in the middle
-    F.box(t, 0, B(FRONT + 8), 6.6, 372, 1.1, 15, L3('#e2dccd')); F.box(t, 0, B(FRONT + 15.3), 7.7, 372, 1.2, .4, bg2);
+    F.box(t, 0, B(FRONT + 8), 6.6, 372, 1.1, 15, L3('#cfc7b6')); F.box(t, 0, B(FRONT + 15.3), 7.4, 372, 2.2, .5, L3('#bcb4a2')); F.box(t, 0, B(FRONT + 8), 6.0, 372, .12, 15, L3('#9a9488'));
     for (let a = -180; a <= 180; a += 12) for (const b of [FRONT + 3, FRONT + 14]) F.box(t, a, B(b), 3, .9, 6, .9, L3('#d8d2c4'));
     F.box(t, 0, B(FRONT + 9), .14, 376, .28, 18, L3('#c8c4ba')); F.box(t, 0, B(FRONT + 18.2), .16, 376, .32, .4, L3('#e8e4da'));
     F.box(t, 0, B(FRONT + 26), .065, 380, .05, 15, L3('#3d3f43')); for (let a = -186; a <= 186; a += 9) F.box(t, a, B(FRONT + 26), .095, 4.5, .02, .25, L3('#f2f2ee'));
     F.box(t, 0, B(BACK - 6), 9.6, 384, .5, 9, L3('#e2dccd'));                                    // apron-side canopy
     // forecourt: lawns with trimmed hedges along a straight walkway to the entrance, tall white lamp posts, a big car park, a low red-roofed pavilion
-    const lawn = L3('#5f8f3a'), hedge = L3('#3e6a2a'), pave = L3('#a8a49a');
-    for (const sd of [-1, 1]) { F.box(t, sd * 30, B(FRONT + 62), .06, 52, .08, 56, lawn); F.box(t, sd * 3.6, B(FRONT + 62), .55, 1.2, 1.1, 56, hedge); }
-    F.box(t, 0, B(FRONT + 62), .05, 6, .06, 56, pave);
-    for (let b = FRONT + 38; b <= FRONT + 90; b += 13) for (const sd of [-1, 1]) { F.box(t, sd * 5.2, B(b), 6, .28, 12, .28, L3('#f2f2ee')); F.box(t, sd * 4.4, B(b), 12.1, 1.8, .25, .5, L3('#f2f2ee')); }
+    const lawn = L3('#7c9a40'), lawn2 = L3('#86a446'), hedge = L3('#4f7a30'), hedge2 = L3('#5f8a3a'), pave = L3('#8e8f8c'), kerb = L3('#b5533c');
+    for (const sd of [-1, 1]) { F.box(t, sd * 32, B(FRONT + 62), .06, 50, .08, 56, lawn); for (let k = 0; k < 7; k++) F.box(t, sd * (10 + k * 7), B(FRONT + 62), .07, 3.5, .08, 56, lawn2);
+      F.box(t, sd * 5.3, B(FRONT + 62), .5, 3, 1.0, 56, hedge); { const hp = F.P(sd * 5.3, B(FRONT + 62)); t.add(CYL12, M4(hp[0], 1.0, hp[1], 1.5, 55.6, .5, F.RY, Math.PI / 2), hedge2, UVW); }   // thick trimmed hedges, rounded tops
+      F.box(t, sd * 3.68, B(FRONT + 62), .1, .36, .2, 56, kerb); }                                                                        // red kerb edging
+    F.box(t, 0, B(FRONT + 62), .05, 7, .06, 56, pave);
+    F.box(t, 0, B(FRONT + 150), .045, 400, .06, 60, L3('#7f9446')); F.box(t, 0, B(FRONT + 150), .06, 7, .06, 60, pave);
+    for (const sd of [-1, 1]) { F.box(t, sd * 3.68, B(FRONT + 150), .1, .36, .2, 60, kerb); F.box(t, sd * 5.3, B(FRONT + 150), .5, 3, 1.0, 60, hedge); const hp = F.P(sd * 5.3, B(FRONT + 150)); t.add(CYL12, M4(hp[0], 1.0, hp[1], 1.5, 59.6, .5, F.RY, Math.PI / 2), hedge2, UVW); }
+    for (let b = FRONT + 38; b <= FRONT + 54; b += 16) for (const sd of [-1, 1]) for (const la0 of [16, 52, 88]) { const la = sd * la0, lc = L3('#e8e8e4'); F.box(t, la, B(b), 6.5, .3, 13, .3, lc);
+      for (const e of [-1, 1]) { F.box(t, la + e * 1.1, B(b), 12.9, 2.2, .18, .22, lc); F.box(t, la + e * 2.1, B(b), 12.75, .9, .22, .45, L3('#fff6dc')); } }
     { const pa = -150; F.box(t, pa, B(FRONT + 112), 2.2, 44, 4.4, 20, L3('#e6e0d2'));
       for (let k = -1.5; k <= 1.5; k++) for (const sd of [-1, 1]) F.box(t, pa + k * 11, B(FRONT + 112 + sd * 4.6), 5, 10.8, .35, 10.5, L3('#b03a30'), sd * sgn * .32, 0); }
     F.box(t, 0, B(FRONT + 64), .03, 380, .04, 74, L3('#7d7b76'));                                 // paved forecourt and car park
     for (const sd of [-1, 1]) for (let r = 0; r < 6; r++) { F.box(t, sd * 123, B(FRONT + 40 + r * 9.6 + 2.4), .055, 118, .02, .14, L3('#e8e4d8'));
       for (let q = 0; q < 26; q++) { const h = ((q * 7 + r * 13) * 2654435761 % 1000) / 1000; if (h > .78) continue;
         const a = sd * (68 + q * 4.4), pp = F.P(a, B(FRONT + 40 + r * 9.6 + (r % 2 ? 4.8 : 0))); XPARK.push([pp[0], pp[1], F.RY + (r % 2 ? Math.PI : 0), (h * 7.31) % 1]); } }
+    for (let a = -170; a <= 170; a += 6.2) { if (Math.abs(a) < 12 || ((a * 13.7) % 5 + 5) % 5 > 3.4) continue; const pp = F.P(a, B(FRONT + 31.6)); XPARK.push([pp[0], pp[1], F.RY + Math.PI / 2, ((a * 3.17) % 1 + 1) % 1]); }
     // control tower at the east end
     F.cyl(t, CYL12, 215, B(-10), 24, 3.2, 48, 3.2, wh); F.cyl(t, CYL12, 215, B(-10), 50, 7.5, 6, 7.5, gl); F.cyl(t, CYL12, 215, B(-10), 53.6, 8.4, 1.2, 8.4, wh); F.cyl(t, CYL8, 215, B(-10), 57, .2, 6, .2, dk);
     staticMesh(t, matB, true);
     addColl(F.rect(-190, sgn > 0 ? -30 : -30, 190, 30), 17, 'terminal'); addColl(F.rect(211, B(-10) - 4, 219, B(-10) + 4), 55, 'tower');
     // big signs: on the roof edge facing the apron and on the landside front, plus a gate sign at the approach road
-    const signM = new T.MeshLambertMaterial({ map: textTex(['JINNAH INTERNATIONAL'], 2048, 128, '#cdb58a', '#2a3a2e', 'bold 92px serif'), emissive: new T.Color('#ffffff'), emissiveIntensity: .12 });
-    { const wm = new T.Mesh(new T.PlaneGeometry(96, 3.2), new T.MeshLambertMaterial({ map: textTex(['WELCOME TO JINNAH INTERNATIONAL'], 2048, 96, '#bfe0c4', '#1f6a3a', 'bold 64px sans-serif'), emissive: new T.Color('#ffffff'), emissiveIntensity: .15 }));
-      const p = F.P(0, B(30 + 15.55)); wm.position.set(p[0], 8.4, p[1]); wm.rotation.y = F.RY + (B(1) > 0 ? 0 : Math.PI); scene.add(wm); LANDM.push(wm); }
+    const signM = new T.MeshLambertMaterial({ map: textTex(['Jinnah International      جناح انٹرنیشنل'], 2048, 128, '#d4bd98', '#7a3326', 'bold 78px serif'), emissive: new T.Color('#ffffff'), emissiveIntensity: .12 });
+    { const c = document.createElement('canvas'); c.width = 2048; c.height = 150; const x = c.getContext('2d');
+      x.fillStyle = '#5e8c7a'; x.fillRect(0, 0, 2048, 150); x.fillStyle = '#8fb3a3'; x.fillRect(10, 10, 2028, 130);
+      x.fillStyle = '#1d5233'; x.font = 'bold 80px sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('Welcome to Jinnah International', 860, 78);
+      x.fillStyle = '#e8efe9'; x.fillRect(1660, 30, 300, 90); x.fillStyle = '#1d5233'; x.fillRect(1668, 38, 284, 74); x.fillStyle = '#e8efe9'; x.font = 'bold 50px sans-serif'; x.fillText('Departures  \u2192', 1810, 78);
+      const tx = new T.CanvasTexture(c); tx.anisotropy = 4;
+      const wm = new T.Mesh(new T.PlaneGeometry(70, 5.2), new T.MeshLambertMaterial({ map: tx, emissive: new T.Color('#ffffff'), emissiveIntensity: .12 }));
+      const p = F.P(0, B(30 + 15.58)); wm.position.set(p[0], 8.6, p[1]); wm.rotation.y = F.RY + (B(1) > 0 ? 0 : Math.PI); scene.add(wm); LANDM.push(wm); }
     APT.signM = signM;
     for (const s of [-1, 1]) { const m = new T.Mesh(new T.PlaneGeometry(70, 2.2), signM), p = F.P(0, B(s * 31.75)); m.position.set(p[0], 25.2, p[1]); m.rotation.y = F.RY + (B(s) > 0 ? 0 : Math.PI); scene.add(m); LANDM.push(m); }
     { const gs = new GB(), p0 = F.P(0, B(175)); for (const s of [-1, 1]) F.box(gs, s * 22, B(175), 6, 1.2, 12, 1.2, gr); F.box(gs, 0, B(175), 12.6, 47, 1.2, 1.6, dk); staticMesh(gs, matB, true);
@@ -14588,6 +14605,30 @@ const HELIPADS = [];
     addColl([APT.P(a - 30, b + 6 * nose), APT.P(a + 30, b + 6 * nose), APT.P(a + 30, b - 12 * nose), APT.P(a - 30, b - 12 * nose)], 5, 'wing');
   };
   for (const a of APT_GATES) liner(a, 428, 1);
+  // jet bridges from the terminal's apron face to the front door of each gate plane, with a rotunda, a lifting leg on wheels and a cab
+  { const jb = new GB(), RYn = Math.atan2(APT.n[0], APT.n[1]), jw = L3('#d9dcdf'), jg = L3('#2c3440'), jd = L3('#4a4e54');
+    for (const a of APT_GATES) { const ax = a - 6, b0 = 457.5, b1 = 503, mid = APT.P(ax, (b0 + b1) / 2), len = b1 - b0;
+      jb.add(BOX, M4(mid[0], 6.1, mid[1], 2.9, 3, len, RYn), jw, PW); for (const e of [-1, 1]) { const q = APT.P(ax + e * 1.47, (b0 + b1) / 2); jb.add(BOX, M4(q[0], 6.5, q[1], .06, .9, len - 1, RYn), jg, PW); }
+      for (let k = 1; k < 6; k++) { const q = APT.P(ax, b0 + k * len / 6); jb.add(BOX, M4(q[0], 6.1, q[1], 3.05, 3.15, .25, RYn), L3('#c4c8cc'), PW); }
+      const ro = APT.P(ax, 505.5); jb.add(CYL12, M4(ro[0], 3.9, ro[1], 2.4, 7.8, 2.4), jw, PW); jb.add(CYL12, M4(ro[0], 7.9, ro[1], 2.6, .3, 2.6), jd, PW);
+      const lg = APT.P(ax, 466); for (const e of [-1, 1]) { const q = APT.P(ax + e * 1, 466); jb.add(BOX, M4(q[0], 2.3, q[1], .45, 4.6, .45, RYn), jd, PW); } jb.add(BOX, M4(lg[0], .55, lg[1], 3.4, .7, 1.4, RYn), jd, PW);
+      for (const e of [-1, 1]) { const q = APT.P(ax + e * 1.5, 466); jb.add(CYL12, M4(q[0], .45, q[1], .45, .4, .45, 0, 0, Math.PI / 2), L3('#1e2024'), PW); }
+      const cab = APT.P(a - 4.6, 455.2); jb.add(BOX, M4(cab[0], 6.0, cab[1], 3.6, 3.2, 3.4, RYn + .5), jw, PW); jb.add(BOX, M4(cab[0], 6.4, cab[1], 3.7, .9, 3.5, RYn + .5), jg, PW);
+      addColl([APT.P(ax - 1.2, 465.5), APT.P(ax + 1.2, 465.5), APT.P(ax + 1.2, 466.5), APT.P(ax - 1.2, 466.5)], 4.6, 'bridge'); addColl([APT.P(ax - 2.4, 503), APT.P(ax + 2.4, 503), APT.P(ax + 2.4, 508), APT.P(ax - 2.4, 508)], 7.8, 'bridge'); }
+    staticMesh(jb, matP, true); }
+  // runway numbers at both ends, touchdown and aiming-point markings, yellow taxiway signs
+  { const num = (txt, a, yaw) => { const m = new T.Mesh(new T.PlaneGeometry(16, 24), new T.MeshLambertMaterial({ map: textTex([txt], 256, 384, null, '#f2f2ee', 'bold 280px sans-serif'), transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2 }));
+      m.rotation.order = 'YXZ'; m.rotation.set(-Math.PI / 2, yaw, 0); const p = APT.P(a, 0); m.position.set(p[0], .09, p[1]); scene.add(m); LANDM.push(m); };
+    num('07', -APT.L + 75, Math.atan2(-APT.d[0], -APT.d[1])); num('25', APT.L - 75, Math.atan2(APT.d[0], APT.d[1]));
+    const mk = new GB(); const sl = (a0, a1, b0, b1) => { const q = [APT.P(a0, b0), APT.P(a1, b0), APT.P(a1, b1), APT.P(a0, b1)]; mk.quadUp([q[0][0], .078, q[0][1]], [q[1][0], .078, q[1][1]], [q[2][0], .078, q[2][1]], [q[3][0], .078, q[3][1]], () => [(PW[0] + PW[2]) / 2, (PW[1] + PW[3]) / 2], L3('#f2f2ee')); };
+    for (const s of [-1, 1]) { for (const b of [-11, 7]) sl(s * (APT.L - 330) - 25, s * (APT.L - 330) + 25, b, b + 4.5);
+      for (let k = 0; k < 5; k++) { const a = s * (APT.L - 160 - k * 150); for (const b of [-16, -12.5, 9.5, 13]) sl(a - 11, a + 11, b, b + 2.2); } }
+    staticMesh(mk, matP, false);
+    const signs = [['A', -1180], ['B', -400], ['C', 400], ['D', 1180]], spost = new GB();
+    for (const [l, a] of signs) for (const e of [-1, 1]) { const m = new T.Mesh(new T.PlaneGeometry(3.4, 1.3), new T.MeshLambertMaterial({ map: textTex([l + ' \u2192'], 256, 96, '#f2c21a', '#111', 'bold 70px sans-serif'), side: T.DoubleSide, emissive: new T.Color('#ffd040'), emissiveIntensity: .1 }));
+      const p = APT.P(a + e * 20, APT.W + 32); m.position.set(p[0], 1.35, p[1]); m.rotation.y = Math.atan2(APT.d[0], APT.d[1]) + Math.PI / 2; scene.add(m); LANDM.push(m);
+      for (const f of [-1.3, 1.3]) { const q = APT.P(a + e * 20 + f, APT.W + 32); spost.add(BOX, M4(q[0], .35, q[1], .14, .7, .14), L3('#3a3c40'), PW); } }
+    staticMesh(spost, matP, false); }
   { const sv = new GB(), ry = Math.atan2(APT.d[0], APT.d[1]), yl = L3('#e8b820'), gyc = L3('#8a9096'), wt = L3('#f0f0ec'), dkc = L3('#2a2c30');
     APT_GATES.forEach((a, i) => { const tug = APT.P(a - 24, 452 - i * 3); sv.add(BOX, M4(tug[0], .8, tug[1], 1.6, 1.2, 2.8, ry), yl, PW); sv.add(BOX, M4(tug[0], 1.7, tug[1], 1.4, .6, 1.2, ry), dkc, PW);
       for (let c = 1; c <= 3; c++) { const q = APT.P(a - 24 - c * 3.4 * APT.d[0] * 0, 452 - i * 3 + 0), p = [q[0] - APT.d[0] * c * 3.4, q[1] - APT.d[1] * c * 3.4]; sv.add(BOX, M4(p[0], .75, p[1], 1.5, 1.1, 2.6, ry + Math.PI / 2), gyc, PW); }
@@ -14763,7 +14804,8 @@ function airRender(dt) {
   // fog closes in with height so the edge of the streamed city fades into haze
   { const f = scene.fog; if (f.far !== AIR.lastF || f.near !== AIR.lastN) { AIR.baseN = f.near; AIR.baseF = f.far; }
     const c = AIR.c, h = c ? clamp((c.y - groundAt(c.x, c.z, 1e9) - 30) / 150, 0, 1) : 0; AIR.fk = (AIR.fk || 0) + (h - (AIR.fk || 0)) * Math.min(1, dt * 1.5);
-    f.near = AIR.baseN * (1 - .55 * AIR.fk); f.far = AIR.baseF * (1 - .3 * AIR.fk); AIR.lastN = f.near; AIR.lastF = f.far;
+    const ka = 1 - clamp((Math.hypot(cam.position.x - APT.C[0], cam.position.z - APT.C[1]) - 1800) / 900, 0, 1); AIR.ka = (AIR.ka || 0) + (ka - (AIR.ka || 0)) * Math.min(1, dt * 2);   // thinner haze over the airfield
+    f.near = AIR.baseN * (1 - .55 * AIR.fk) * (1 + .7 * AIR.ka); f.far = AIR.baseF * (1 - .3 * AIR.fk) * (1 + .45 * AIR.ka); AIR.lastN = f.near; AIR.lastF = f.far; if (RZBOOT) RZU.rzFog.value.x = 1.4 / Math.max(200, f.far);
     waterMat.uniforms.fogN.value = f.near; waterMat.uniforms.fogF.value = f.far; }
   APT.lightM.opacity = .35 + NIGHTF * .65; APT.lightM.size = 3.2 + NIGHTF * 5; APT.pool.material.opacity = NIGHTF * .22; APT.signM.emissiveIntensity = .25 + NIGHTF * .9;
   CRAFTS.forEach((c, i) => {

@@ -4699,28 +4699,335 @@ function cargoModel() {
   cargoObj = { g, eng, props: m.props }; return cargoObj;
 }
 
-/* ---------- missions: 12 sorties in different parts of Pakistan, harder as they go ---------- */
+/* ---------- Mushtari Nagar: a fictional big city for low-level dogfights between towers, along a river with bridges,
+   over highways and a stadium. Nothing in it is ever damaged: shots that miss vanish, missiles fizzle in the air,
+   and a jet that clips a building is a crash plus eject (the building stays as it is). ---------- */
+const NAGAR_AT = [69.35, 27.2];
+const CITY = { on: false, built: false, c: new V3(), y: 0, R: 3400, maxH: 0, items: [], hash: new Map(), cell: 200, grp: null, nightObjs: [], fac: [], gates: [], gi: 0, ringM: null, DC: new V3(), tvP: new V3(), stadP: new V3(), parkP: new V3(), lightU: { uTime: { value: 0 }, uI: { value: 0 } } };
+// deterministic random so the city looks the same every time
+let nSeed = 7; const nr = () => { nSeed = (nSeed * 16807) % 2147483647; return (nSeed - 1) / 2147483646; }, nrr = (a, b) => a + (b - a) * nr();
+const riverU = v => -700 + 520 * Math.sin(v * .0011) + 160 * Math.sin(v * .0031 + 1), RIVW = 220;
+function nagarAdd(it) {   // collision item: box {x0,x1,z0,z1,y0,y1} or cylinder {cx,cz,r,y0,y1} in world coordinates
+  const c = CITY.cell, a = it.r ? [it.cx - it.r, it.cx + it.r, it.cz - it.r, it.cz + it.r] : [it.x0, it.x1, it.z0, it.z1];
+  for (let i = Math.floor(a[0] / c); i <= Math.floor(a[1] / c); i++) for (let k = Math.floor(a[2] / c); k <= Math.floor(a[3] / c); k++) { const key = i * 100003 + k; let L = CITY.hash.get(key); if (!L) CITY.hash.set(key, L = []); L.push(it); }
+  CITY.items.push(it); CITY.maxH = Math.max(CITY.maxH, it.y1);
+}
+function nagarItem(p, r) {
+  if (!CITY.on || p.y > CITY.maxH + r || Math.abs(p.x - CITY.c.x) > CITY.R + 900 || Math.abs(p.z - CITY.c.z) > CITY.R + 900) return null;
+  const L = CITY.hash.get(Math.floor(p.x / CITY.cell) * 100003 + Math.floor(p.z / CITY.cell)); if (!L) return null;
+  for (const it of L) {
+    if (p.y > it.y1 + r || p.y < it.y0 - r) continue;
+    if (it.r) { if (Math.hypot(p.x - it.cx, p.z - it.cz) < it.r + r) return it; }
+    else if (p.x > it.x0 - r && p.x < it.x1 + r && p.z > it.z0 - r && p.z < it.z1 + r) return it;
+  }
+  return null;
+}
+const nagarHit = (p, r) => !!nagarItem(p, r);
+const nagarIn = (x, z) => CITY.on && Math.hypot(x - CITY.c.x, z - CITY.c.z) < CITY.R + 500;
+// facade: a tile of 8 x 8 windows, its uv scaled per instance from the instance size (so windows keep their size)
+function facadeTex(kind) {
+  const tile = (lit) => canvasTex(256, 256, (c, w, h) => {
+    const s = w / 8;
+    c.fillStyle = lit ? '#000' : kind === 'glass' ? '#5d6f80' : kind === 'stone' ? '#cbbd9f' : '#d9d6cf'; c.fillRect(0, 0, w, h);
+    for (let i = 0; i < 8; i++) for (let k = 0; k < 8; k++) {
+      const x = i * s, y = k * s;
+      if (kind === 'glass') { // ribbon glazing with thin spandrels
+        if (lit) { if (Math.random() < .42) { const t = Math.random(); c.fillStyle = t < .5 ? '#ffd9a0' : t < .8 ? '#fff1d8' : '#bfe0ff'; c.globalAlpha = .55 + Math.random() * .45; c.fillRect(x + 1, y + s * .16, s - 2, s * .78); c.globalAlpha = 1; } }
+        else { const g = c.createLinearGradient(0, y, 0, y + s); g.addColorStop(0, '#2c3d4f'); g.addColorStop(1, '#4d6a86'); c.fillStyle = g; c.fillRect(x, y + s * .16, s, s * .78); c.fillStyle = '#8ea3b5'; c.fillRect(x, y + s * .14, s, 2); c.fillStyle = '#1d2935'; c.fillRect(x + s - 1, y, 1, s); }
+      } else {
+        const wx = x + s * .22, wy = y + s * .24, ww = s * .56, wh = s * .5;
+        if (lit) { if (Math.random() < .36) { const t = Math.random(); c.fillStyle = t < .6 ? '#ffcf8a' : t < .85 ? '#fff0d0' : '#a8d4ff'; c.globalAlpha = .5 + Math.random() * .5; c.fillRect(wx, wy, ww, wh); c.globalAlpha = 1; } }
+        else { c.fillStyle = '#2a333c'; c.fillRect(wx, wy, ww, wh); c.fillStyle = '#ffffff30'; c.fillRect(wx, wy, ww, 2); c.fillStyle = '#00000022'; c.fillRect(x, y + s - 3, s, 3); }
+      }
+    }
+  });
+  const a = tile(false), b = tile(true); for (const t of [a, b]) { t.wrapS = t.wrapT = T.RepeatWrapping; t.anisotropy = MAXANI; }
+  return [a, b];
+}
+function facadeMat(kind, o) {
+  const [map, emap] = facadeTex(kind), tw = kind === 'glass' ? 26 : 24, th = kind === 'glass' ? 30 : 28.8;
+  const m = new T.MeshStandardMaterial(Object.assign({ map, emissiveMap: emap, emissive: new T.Color(1, 1, 1), emissiveIntensity: 0 }, o));
+  m.onBeforeCompile = sh => {
+    sh.vertexShader = sh.vertexShader.replace('void main() {', 'varying float vRoof;\nvoid main() {').replace('#include <uv_vertex>', `#include <uv_vertex>
+      vRoof = abs(normal.y);
+      #ifdef USE_INSTANCING
+      { vec3 sc = vec3(length(instanceMatrix[0].xyz), length(instanceMatrix[1].xyz), length(instanceMatrix[2].xyz));
+        float w = abs(normal.x) > .5 ? sc.z : sc.x; float sd = fract(sin(dot(instanceMatrix[3].xz, vec2(12.9898, 78.233))) * 43758.5453);
+        vUv = uv * vec2(max(1., floor(w / ${tw.toFixed(1)} * 8.)) / 8., sc.y / ${th.toFixed(1)}) + floor(vec2(sd * 8., fract(sd * 7.3) * 8.)) / 8.; }
+      #endif`);
+    sh.fragmentShader = sh.fragmentShader.replace('void main() {', 'varying float vRoof;\nvoid main() {')
+      .replace('#include <map_fragment>', '#include <map_fragment>\n diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.30, .31, .32), step(.5, vRoof));')
+      .replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\n totalEmissiveRadiance *= 1. - step(.5, vRoof);');
+  };
+  CITY.fac.push(m); return m;
+}
+function nagarGroundTex(blocks, roads) {
+  const N = 2048, S0 = 8000, px = N / S0, P = (u, v) => [(u + S0 / 2) * px, (v + S0 / 2) * px];
+  return canvasTex(N, N, (c) => {
+    c.fillStyle = '#8b8468'; c.fillRect(0, 0, N, N);
+    const g = c.createRadialGradient(N / 2, N / 2, CITY.R * px * .6, N / 2, N / 2, (CITY.R + 500) * px); g.addColorStop(0, '#6f6d68'); g.addColorStop(1, '#8b846800'); c.fillStyle = g; c.fillRect(0, 0, N, N);
+    for (const b of blocks) { const [x, y] = P(b.u0, b.v0); c.fillStyle = b.park ? '#4f6a3a' : b.plaza ? '#b8b0a0' : `rgb(${120 + b.t * 30},${118 + b.t * 28},${112 + b.t * 24})`; c.fillRect(x, y, (b.u1 - b.u0) * px, (b.v1 - b.v0) * px); if (b.park) { c.fillStyle = '#3e5a2e'; for (let k = 0; k < 30; k++) { c.beginPath(); c.arc(x + Math.random() * (b.u1 - b.u0) * px, y + Math.random() * (b.v1 - b.v0) * px, 2 + Math.random() * 3, 0, 6.3); c.fill(); } } }
+    for (const r of roads) { c.strokeStyle = r.hw ? '#2d2f31' : '#45474a'; c.lineWidth = r.w * px; c.beginPath(); const [a, b] = P(r.a[0], r.a[1]), [d, e] = P(r.b[0], r.b[1]); c.moveTo(a, b); c.lineTo(d, e); c.stroke(); if (r.hw) { c.strokeStyle = '#d8c060'; c.lineWidth = 1.2; c.setLineDash([6, 6]); c.beginPath(); c.moveTo(a, b); c.lineTo(d, e); c.stroke(); c.setLineDash([]); } }
+    c.strokeStyle = '#3d5560'; c.lineWidth = (RIVW + 30) * px; c.beginPath(); for (let v = -S0 / 2; v <= S0 / 2; v += 50) { const [x, y] = P(riverU(v), v); v === -S0 / 2 ? c.moveTo(x, y) : c.lineTo(x, y); } c.stroke();
+  });
+}
+// builds the city once (about 3,500 buildings in 3 instanced meshes + landmarks), then it is shown only for city missions
+function nagarBuild() {
+  if (CITY.built) return; CITY.built = true; nSeed = 7;
+  const [cx, cz] = LL(NAGAR_AT[0], NAGAR_AT[1]); CITY.c.set(cx, 0, cz);
+  let gm = -1e9; for (let r = 0; r <= CITY.R + 600; r += 300) for (let a = 0; a < 6.283; a += r ? 300 / r : 7) gm = Math.max(gm, meshH(cx + Math.cos(a) * r, cz + Math.sin(a) * r));
+  CITY.y = Math.max(0, gm) + 1.2; CITY.c.y = CITY.y; const Y = CITY.y;
+  const G0 = new T.Group(); G0.visible = false; scene.add(G0); CITY.grp = G0;
+  const W = (u, v) => [cx + u, cz + v];
+  CITY.DC.set(cx + 350, Y, cz - 520); CITY.tvP.set(cx - 1750, Y, cz + 2650); CITY.stadP.set(cx + 1650, Y, cz - 1750); CITY.parkP.set(cx + 350, Y, cz + 300);
+  const mosqP = [cx + 1450, cz + 950];
+  // gates route (local u, v, height above the city floor): highway, river, under the arch, round the TV tower, over the park, stadium
+  const route = [[4200, 0, 170], [3000, 0, 95], [2000, 0, 75], [1150, 0, 85], [300, 0, 120], [riverU(500), 500, 55], [riverU(1250), 1250, 45], [riverU(1900), 1900, 34], [riverU(2600), 2600, 60], [CITY.tvP.x - cx + 260, CITY.tvP.z - cz - 120, 150], [CITY.tvP.x - cx - 60, CITY.tvP.z - cz - 330, 190], [CITY.parkP.x - cx, CITY.parkP.z - cz, 150], [CITY.stadP.x - cx, CITY.stadP.z - cz + 520, 110], [CITY.stadP.x - cx, CITY.stadP.z - cz, 95]];
+  const segClear = (u, v, hb) => { for (let i = 0; i < route.length - 1; i++) { const a = route[i], b = route[i + 1], dx = b[0] - a[0], dz = b[1] - a[1], L2 = dx * dx + dz * dz, t = clamp(((u - a[0]) * dx + (v - a[1]) * dz) / L2, 0, 1); if (Math.hypot(u - a[0] - dx * t, v - a[1] - dz * t) < 95 && hb > Math.min(a[2], b[2]) - 40) return false; } return true; };
+  const BL = 190, ST = 26, HWY = 58, blocks = [], roads = [], inst = { glass: [], stone: [], low: [] };
+  const dcU = CITY.DC.x - cx, dcV = CITY.DC.z - cz;
+  for (let i = -19; i <= 19; i++) for (let k = -19; k <= 19; k++) {
+    const u0 = 300 + i * BL + ST / 2, v0 = k * BL + ST / 2, u1 = u0 + BL - ST, v1 = v0 + BL - ST, um = (u0 + u1) / 2, vm = (v0 + v1) / 2, rr = Math.hypot(um, vm);
+    if (rr > CITY.R) continue;
+    const ru = riverU(vm); if (Math.abs(um - ru) < RIVW / 2 + BL * .62) continue;
+    const b = { u0, v0, u1, v1, t: nr() }; blocks.push(b);
+    const hw0 = Math.abs(v0) < 40 || Math.abs(v1) < 40, hw1 = Math.abs(u0 - 300) < 40 || Math.abs(u1 - 300) < 40;
+    const pad = (hw0 || hw1) ? 22 : 6;
+    const near = (p) => Math.hypot(um - (p.x - cx), vm - (p.z - cz));
+    if (near(CITY.parkP) < 260) { b.park = true; continue; }
+    if (near(CITY.stadP) < 330 || near(CITY.tvP) < 330 || Math.hypot(um - (mosqP[0] - cx), vm - (mosqP[1] - cz)) < 200) { b.plaza = near(CITY.stadP) >= 330; b.park = !b.plaza; continue; }
+    if (nr() < .06) { b.park = true; continue; }
+    const dd = Math.hypot(um - dcU, vm - dcV), fade = clamp(1.15 - rr / CITY.R, 0, 1);
+    const put = (kind, x0, z0, x1, z1, h) => { const u = (x0 + x1) / 2, v = (z0 + z1) / 2; if (!segClear(u, v, h)) return; inst[kind].push([u, v, x1 - x0, z1 - z0, h]); const [wx, wz] = W(0, 0); nagarAdd({ x0: wx + x0, x1: wx + x1, z0: wz + z0, z1: wz + z1, y0: Y - 30, y1: Y + h }); };
+    const ia0 = u0 + pad, ia1 = u1 - pad, ib0 = v0 + pad, ib1 = v1 - pad;
+    if (dd < 950) {         // downtown: 1-2 towers per block
+      const n = nr() < .55 ? 1 : 2;
+      for (let q = 0; q < n; q++) {
+        const fw = nrr(38, 66), fd = nrr(38, 66), x0 = n === 1 ? (ia0 + ia1) / 2 - fw / 2 : (q ? ia1 - fw : ia0), z0 = n === 1 ? (ib0 + ib1) / 2 - fd / 2 : (q ? ib0 : ib1 - fd);
+        const h = 110 + 250 * Math.pow(1 - dd / 950, 1.2) * nrr(.55, 1.05);
+        put(nr() < .7 ? 'glass' : 'stone', x0, z0, x0 + fw, z0 + fd, h);
+        if (nr() < .5) put('low', x0 - 6, z0 - 6, x0 + fw + 6, z0 + fd + 6, nrr(10, 22));   // podium
+      }
+    } else if (dd < 1900) { // midtown
+      const cols = 2, rows = nr() < .5 ? 1 : 2;
+      for (let a = 0; a < cols; a++) for (let c2 = 0; c2 < rows; c2++) {
+        if (nr() < .15) continue; const cw = (ia1 - ia0) / cols, ch = (ib1 - ib0) / rows, fw = cw * nrr(.6, .9), fd = ch * nrr(.6, .9), x0 = ia0 + a * cw + (cw - fw) / 2, z0 = ib0 + c2 * ch + (ch - fd) / 2;
+        const h = (28 + 110 * Math.pow(1 - (dd - 950) / 950, 1.4) * nrr(.4, 1.1)) * (.6 + .4 * fade);
+        put(h > 70 && nr() < .5 ? 'glass' : 'stone', x0, z0, x0 + fw, z0 + fd, h);
+      }
+    } else {                // outer: dense low-rise
+      for (let a = 0; a < 3; a++) for (let c2 = 0; c2 < 2; c2++) {
+        if (nr() < .22 + (1 - fade) * .5) continue; const cw = (ia1 - ia0) / 3, ch = (ib1 - ib0) / 2, fw = cw * nrr(.65, .92), fd = ch * nrr(.6, .9), x0 = ia0 + a * cw + (cw - fw) / 2, z0 = ib0 + c2 * ch + (ch - fd) / 2;
+        put('low', x0, z0, x0 + fw, z0 + fd, nrr(7, 30) * (.5 + .5 * fade));
+      }
+    }
+  }
+  // street grid and the two highways (E-W at v = 0, N-S at u = 300)
+  for (let i = -19; i <= 19; i++) { const u = 300 + i * BL; if (Math.abs(u) > CITY.R) continue; const L = Math.sqrt(Math.max(0, CITY.R * CITY.R - u * u)); roads.push({ a: [u, -L], b: [u, L], w: u === 300 ? HWY : ST, hw: u === 300 }); }
+  for (let k = -19; k <= 19; k++) { const v = k * BL; if (Math.abs(v) > CITY.R) continue; const L = Math.sqrt(Math.max(0, CITY.R * CITY.R - v * v)); roads.push({ a: [-L, v], b: [L, v], w: v === 0 ? HWY : ST, hw: v === 0 }); }
+  roads.push({ a: [CITY.R, 0], b: [5200, 0], w: HWY, hw: true }, { a: [-CITY.R, 0], b: [-5200, 0], w: HWY, hw: true });
+  // ground
+  { const g = new T.PlaneGeometry(8000, 8000); g.rotateX(-Math.PI / 2); const tex = nagarGroundTex(blocks, roads); tex.anisotropy = MAXANI;
+    const m = new T.Mesh(g, new T.MeshStandardMaterial({ map: tex, roughness: .95, metalness: 0, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 })); m.position.set(cx, Y - .4, cz); m.receiveShadow = true; G0.add(m);
+    const sk = new T.CylinderGeometry(5657, 5657, 60, 4, 1, true); sk.rotateY(Math.PI / 4); const skm = new T.Mesh(sk, new T.MeshStandardMaterial({ color: col('#8b8468'), roughness: 1 })); skm.position.set(cx, Y - 30.5, cz); skm.visible = false; G0.add(skm); }
+  // river
+  { const pts = []; for (let v = -4000; v <= 4000; v += 40) pts.push([riverU(v), v]); const pos = [], idx = [];
+    pts.forEach(([u, v], i) => { pos.push(cx + u - RIVW / 2, Y - .1, cz + v, cx + u + RIVW / 2, Y - .1, cz + v); if (i) idx.push(i * 2 - 2, i * 2, i * 2 - 1, i * 2 - 1, i * 2, i * 2 + 1); });
+    const g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); g.setIndex(idx); g.computeVertexNormals();
+    const m = new T.Mesh(g, new T.MeshStandardMaterial({ color: col('#24414f'), roughness: .12, metalness: .55, envMapIntensity: 1.3, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 })); G0.add(m); }
+  // buildings: 3 instanced meshes
+  const box = new T.BoxGeometry(1, 1, 1); box.translate(0, .5, 0);
+  const tint = { glass: ['#9fb8cf', '#b9c9d6', '#8aa7c0', '#c7d4de', '#a9b3bd'], stone: ['#ffffff', '#efe3cf', '#e2d6c2', '#f4efe6', '#d8d2c8'], low: ['#efe7da', '#e6dccb', '#f3efe8', '#dcd3c3', '#efe2c9', '#d9d9d4'] };
+  const mats = { glass: facadeMat('glass', { roughness: .16, metalness: .65, envMapIntensity: 1.4 }), stone: facadeMat('stone', { roughness: .72, metalness: .05 }), low: facadeMat('low', { roughness: .85, metalness: 0 }) };
+  for (const kind of ['glass', 'stone', 'low']) {
+    const L = inst[kind], im = new T.InstancedMesh(box, mats[kind], L.length); im.frustumCulled = false; im.castShadow = kind !== 'low'; im.receiveShadow = true;
+    const m4 = new T.Matrix4(), q0 = new T.Quaternion(), cc = new T.Color();
+    L.forEach(([u, v, w, d, h], i) => { m4.compose(fv1.set(cx + u, Y - 30, cz + v), q0, fv2.set(w, h + 30, d)); im.setMatrixAt(i, m4); im.setColorAt(i, cc.set(tint[kind][i % tint[kind].length])); });
+    G0.add(im);
+    CITY.count = (CITY.count || 0) + L.length;
+  }
+  // landmarks
+  const land = [], landM = new T.MeshStandardMaterial({ color: col('#e9edf1'), roughness: .3, metalness: .5, envMapIntensity: 1.2 });
+  const glassL = facadeMat('glass', { roughness: .1, metalness: .75, envMapIntensity: 1.5 });
+  const supers = [[CITY.DC.x - cx + 40, CITY.DC.z - cz + 40, 440, 34], [CITY.DC.x - cx - 230, CITY.DC.z - cz - 260, 370, 30], [CITY.DC.x - cx + 300, CITY.DC.z - cz - 200, 320, 28]];
+  for (const [u, v, h, r] of supers) {   // stepped supertall: three tapering tiers, crown and spire
+    const tiers = [[r, h * .45], [r * .78, h * .3], [r * .58, h * .17]]; let y0 = 0;
+    for (const [tr, th] of tiers) {
+      const g = new T.CylinderGeometry(tr * .97, tr, th, 8, 1); g.rotateY(Math.PI / 8); g.translate(0, y0 + th / 2, 0);
+      const uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * tr * 6.3 / 26, uv.getY(i) * th / 30);
+      const mm = new T.Mesh(g, glassL); mm.position.set(cx + u, Y, cz + v); mm.castShadow = true; G0.add(mm);
+      nagarAdd({ cx: cx + u, cz: cz + v, r: tr, y0: Y - 30, y1: Y + y0 + th }); y0 += th;
+    }
+    const crown = new T.CylinderGeometry(r * .3, r * .55, h * .05, 8); crown.translate(cx + u, Y + y0 + h * .025, cz + v); land.push(crown);
+    const sp = new T.CylinderGeometry(.6, 2.2, h * .1, 6); sp.translate(cx + u, Y + y0 + h * .05 + h * .05, cz + v); land.push(sp);
+    nagarAdd({ cx: cx + u, cz: cz + v, r: r * .55, y0: Y, y1: Y + y0 + h * .15 });
+    CITY.nightObjs.push(['red', cx + u, Y + y0 + h * .15, cz + v]);
+  }
+  // TV tower (a slalom pylon)
+  { const [x, z] = [CITY.tvP.x, CITY.tvP.z];
+    const shaft = new T.CylinderGeometry(5, 11, 330, 16); shaft.translate(x, Y + 165, z); land.push(shaft);
+    const pod = new T.SphereGeometry(24, 20, 12); pod.scale(1, .55, 1); pod.translate(x, Y + 252, z); land.push(pod);
+    const ring = new T.CylinderGeometry(30, 30, 5, 20); ring.translate(x, Y + 240, z); land.push(ring);
+    const ant = new T.CylinderGeometry(.5, 1.6, 70, 6); ant.translate(x, Y + 365, z); land.push(ant);
+    nagarAdd({ cx: x, cz: z, r: 11, y0: Y - 30, y1: Y + 400 }); nagarAdd({ cx: x, cz: z, r: 31, y0: Y + 236, y1: Y + 266 });
+    CITY.nightObjs.push(['red', x, Y + 400, z], ['red', x, Y + 268, z]); }
+  // stadium: bowl, roof ring, field and floodlight masts
+  { const [x, z] = [CITY.stadP.x, CITY.stadP.z];
+    const bowl = new T.LatheGeometry([[150, 0], [235, 0], [238, 46], [228, 48], [160, 10], [150, 6]].map(([r, y]) => new T.Vector2(r, y)), 48); bowl.scale(1, 1, .78); bowl.translate(x, Y, z); land.push(bowl);
+    const f = new T.CircleGeometry(150, 40); f.rotateX(-Math.PI / 2); f.scale(1, 1, .78); f.translate(x, Y + .3, z);
+    const fm = new T.Mesh(f, new T.MeshStandardMaterial({ color: col('#3f7d3a'), roughness: .9, emissive: col('#3f7d3a'), emissiveIntensity: 0 })); G0.add(fm); CITY.field = fm.material;
+    for (const [a, b] of [[1, 1], [-1, 1], [1, -1], [-1, -1]]) { const mx = x + a * 205, mz = z + b * 160, ms = new T.CylinderGeometry(1.4, 2.2, 75, 6); ms.translate(mx, Y + 37, mz); land.push(ms); const hd = new T.BoxGeometry(14, 6, 2); hd.translate(mx, Y + 76, mz); land.push(hd); CITY.nightObjs.push(['flood', mx, Y + 77, mz]); nagarAdd({ cx: mx, cz: mz, r: 8, y0: Y, y1: Y + 80 }); }
+    nagarAdd({ cx: x, cz: z, r: 238, y0: Y - 30, y1: Y + 48 }); }
+  // mosque: drum and white dome, four slender minarets, in its own garden (original, generic design)
+  { const [x, z] = mosqP, wm = new T.MeshStandardMaterial({ color: col('#f2efe8'), roughness: .5, metalness: .05 }), gm2 = new T.MeshStandardMaterial({ color: col('#d4af37'), roughness: .3, metalness: .85 });
+    const parts = [], gold = [];
+    const base = new T.BoxGeometry(80, 16, 80); base.translate(x, Y + 8, z); parts.push(base);
+    const drum = new T.CylinderGeometry(26, 26, 14, 32); drum.translate(x, Y + 23, z); parts.push(drum);
+    const dome = new T.SphereGeometry(27, 32, 16, 0, 6.283, 0, Math.PI / 2); dome.scale(1, 1.18, 1); dome.translate(x, Y + 30, z); parts.push(dome);
+    const fin = new T.CylinderGeometry(.4, 1.2, 9, 8); fin.translate(x, Y + 66, z); gold.push(fin);
+    for (const [a, b] of [[1, 1], [-1, 1], [1, -1], [-1, -1]]) { const mx = x + a * 44, mz = z + b * 44, sh = new T.CylinderGeometry(2.6, 3.4, 78, 12); sh.translate(mx, Y + 39, mz); parts.push(sh); const bal = new T.CylinderGeometry(4.6, 4.2, 2.4, 12); bal.translate(mx, Y + 64, mz); parts.push(bal); const cap = new T.ConeGeometry(3, 9, 12); cap.translate(mx, Y + 82.5, mz); gold.push(cap); nagarAdd({ cx: mx, cz: mz, r: 4.6, y0: Y, y1: Y + 87 }); CITY.nightObjs.push(['green', mx, Y + 66, mz]); }
+    G0.add(new T.Mesh(mergeIdx(parts), wm), new T.Mesh(mergeIdx(gold), gm2));
+    nagarAdd({ x0: x - 40, x1: x + 40, z0: z - 40, z1: z + 40, y0: Y - 30, y1: Y + 16 }); nagarAdd({ cx: x, cz: z, r: 27, y0: Y, y1: Y + 63 }); }
+  // bridges over the river: a cable-stayed highway bridge, two through-arch bridges, one plain deck
+  { const deckM = new T.MeshStandardMaterial({ color: col('#9a9c9e'), roughness: .7, metalness: .2 }), steel = new T.MeshStandardMaterial({ color: col('#e8eaec'), roughness: .35, metalness: .7 });
+    const dk = [], st = [];
+    for (const [v, kind, wd] of [[0, 'cable', HWY + 8], [1900, 'arch', 34], [-1710, 'arch', 34], [3040, 'deck', 30]]) {
+      const u = riverU(v), L = RIVW + 120, x0 = cx + u - L / 2, x1 = cx + u + L / 2, z = cz + v, dy = Y + 14;
+      const d = new T.BoxGeometry(L, 3, wd); d.translate(cx + u, dy, z); dk.push(d); nagarAdd({ x0, x1, z0: z - wd / 2, z1: z + wd / 2, y0: dy - 2, y1: dy + 2 });
+      for (const s of [-1, 1]) { const p = new T.BoxGeometry(8, 14, wd * .8); p.translate(cx + u + s * (RIVW / 2 + 8), Y + 7, z); dk.push(p); }
+      if (kind === 'cable') for (const s of [-1, 1]) {
+        const px = cx + u + s * 70; for (const e of [-1, 1]) { const t = new T.BoxGeometry(5, 115, 5); t.translate(px, dy + 57, z + e * (wd / 2 + 3)); st.push(t); nagarAdd({ x0: px - 4, x1: px + 4, z0: z + e * (wd / 2 + 3) - 4, z1: z + e * (wd / 2 + 3) + 4, y0: Y, y1: dy + 115 }); }
+        const cb = new T.BoxGeometry(6, 5, wd + 11); cb.translate(px, dy + 112, z); st.push(cb);
+        for (let k = 1; k <= 6; k++) for (const e of [-1, 1]) for (const dir of [-1, 1]) { const a = new V3(px, dy + 108 - k * 6, z + e * (wd / 2 + 3)), b = new V3(px + dir * k * 14, dy + 1.5, z + e * (wd / 2 + 1)), len = a.distanceTo(b), c = new T.CylinderGeometry(.35, .35, len, 4); c.translate(0, len / 2, 0); const q = new T.Quaternion().setFromUnitVectors(new V3(0, 1, 0), b.clone().sub(a).normalize()); c.applyQuaternion(q); c.translate(a.x, a.y, a.z); st.push(c); }
+        CITY.nightObjs.push(['red', px, dy + 116, z]);
+      } else if (kind === 'arch') for (const e of [-1, 1]) {
+        const ar = new T.TorusGeometry(RIVW / 2 + 30, 1.8, 6, 32, Math.PI); ar.scale(1, .55, 1); ar.translate(cx + u, dy, z + e * (wd / 2 + 1)); st.push(ar);
+        for (let k = -5; k <= 5; k++) { const xx = k / 6 * (RIVW / 2 + 30), hh = Math.sqrt(Math.max(0, 1 - (xx / (RIVW / 2 + 30)) ** 2)) * (RIVW / 2 + 30) * .55; if (hh < 3) continue; const hgr = new T.CylinderGeometry(.25, .25, hh, 4); hgr.translate(cx + u + xx, dy + hh / 2, z + e * (wd / 2 + 1)); st.push(hgr); }
+        for (const s of [-1, 1]) nagarAdd({ x0: cx + u + s * (RIVW / 2 + 30) - 12, x1: cx + u + s * (RIVW / 2 + 30) + 12, z0: z - wd / 2 - 3, z1: z + wd / 2 + 3, y0: Y, y1: dy + 25 });
+      }
+    }
+    G0.add(new T.Mesh(mergeIdx(dk), deckM), new T.Mesh(mergeIdx(st), steel));
+  }
+  { const g = mergeIdx(land), m = new T.Mesh(g, landM); m.castShadow = true; G0.add(m); }
+  // night lights: street lamps, moving car lights on the highways, red aviation lights and floodlights
+  const lamp = [], lampC = [];
+  for (const r of roads) { const L = Math.hypot(r.b[0] - r.a[0], r.b[1] - r.a[1]), n = Math.floor(L / (r.hw ? 45 : 70)); for (let i = 0; i <= n; i++) { const t = i / n, u = lerp(r.a[0], r.b[0], t), v = lerp(r.a[1], r.b[1], t); if (Math.abs(u - riverU(v)) < RIVW / 2 + 4) continue; for (const s of r.hw ? [-1, 1] : [1]) { const off = r.hw ? s * (r.w / 2 - 3) : r.w / 2 - 2, dx = r.b[0] === r.a[0] ? off : 0, dz = r.b[0] === r.a[0] ? 0 : off; lamp.push(cx + u + dx, Y + 9, cz + v + dz); const w = r.hw ? [1, .78, .45] : [1, .68, .36]; lampC.push(...w); } } }
+  const lg = new T.BufferGeometry(); lg.setAttribute('position', new T.Float32BufferAttribute(lamp, 3)); lg.setAttribute('color', new T.Float32BufferAttribute(lampC, 3));
+  const lampM = new T.PointsMaterial({ map: dotTex, size: 14, sizeAttenuation: true, vertexColors: true, transparent: true, depthWrite: false, blending: T.AdditiveBlending, fog: false, opacity: 0 });
+  const lp = new T.Points(lg, lampM); lp.frustumCulled = false; G0.add(lp); CITY.lampM = lampM;
+  { const n = 900, a = new Float32Array(n * 3), s = new Float32Array(n * 4), cc = new Float32Array(n * 3);
+    for (let i = 0; i < n; i++) { const ew = i % 2, dir = (i >> 1) % 2 ? 1 : -1, lane = dir * nrr(6, 24); a[i * 3] = ew ? -5200 : 300 + lane; a[i * 3 + 1] = Y + 1.5; a[i * 3 + 2] = ew ? lane : -CITY.R; s[i * 4] = ew; s[i * 4 + 1] = dir; s[i * 4 + 2] = nr(); s[i * 4 + 3] = nrr(.006, .011); const red = dir > 0; cc[i * 3] = 1; cc[i * 3 + 1] = red ? .15 : .92; cc[i * 3 + 2] = red ? .1 : .75; }
+    const g = new T.BufferGeometry(); g.setAttribute('position', new T.BufferAttribute(a, 3)); g.setAttribute('aS', new T.BufferAttribute(s, 4)); g.setAttribute('color', new T.BufferAttribute(cc, 3));
+    const m = new T.ShaderMaterial({ uniforms: Object.assign({ map: { value: dotTex }, uL: { value: new T.Vector2(10400, CITY.R * 2) }, uC: { value: new V3(cx, Y, cz) } }, CITY.lightU), transparent: true, depthWrite: false, blending: T.AdditiveBlending,
+      vertexShader: 'attribute vec4 aS;attribute vec3 color;uniform float uTime;uniform vec2 uL;uniform vec3 uC;varying vec3 vC;void main(){float t=fract(aS.z+uTime*aS.w*(aS.y>0.?1.:-1.));vec3 p=position;if(aS.x>.5){p.x=-5200.+t*uL.x;}else{p.z=-uL.y*.5+t*uL.y;}p.x+=uC.x;p.z+=uC.z;vC=color;vec4 mv=modelViewMatrix*vec4(p,1.);gl_PointSize=clamp(2600./-mv.z,1.,9.);gl_Position=projectionMatrix*mv;}',
+      fragmentShader: 'uniform sampler2D map;uniform float uI;varying vec3 vC;void main(){vec4 t=texture2D(map,gl_PointCoord);gl_FragColor=vec4(vC*t.a*uI*1.6,1.);}' });
+    const p = new T.Points(g, m); p.frustumCulled = false; G0.add(p); }
+  { const pos = [], cl = []; for (const [k, x, y, z] of CITY.nightObjs) { pos.push(x, y, z); cl.push(...(k === 'red' ? [1, .1, .06] : k === 'green' ? [.25, 1, .5] : [1, .97, .9])); }
+    for (const [u, v, w, d, h] of inst.glass.concat(inst.stone)) if (h > 150) { pos.push(cx + u, Y + h + 2, cz + v); cl.push(1, .1, .06); }
+    const g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); g.setAttribute('color', new T.Float32BufferAttribute(cl, 3));
+    const m = new T.ShaderMaterial({ uniforms: Object.assign({ map: { value: dotTex } }, CITY.lightU), transparent: true, depthWrite: false, blending: T.AdditiveBlending,
+      vertexShader: 'attribute vec3 color;uniform float uTime;varying vec3 vC;varying float vB;void main(){vC=color;float w=color.g>.9?1.:step(.5,fract(uTime*.75+position.x*.013));vB=w;vec4 mv=modelViewMatrix*vec4(position,1.);gl_PointSize=clamp(9000./-mv.z,2.,26.)*(color.b>.8?2.2:1.);gl_Position=projectionMatrix*mv;}',
+      fragmentShader: 'uniform sampler2D map;uniform float uI;varying vec3 vC;varying float vB;void main(){vec4 t=texture2D(map,gl_PointCoord);gl_FragColor=vec4(vC*t.a*(.25+uI)*vB*1.8,1.);}' });
+    const p = new T.Points(g, m); p.frustumCulled = false; G0.add(p); }
+  // slalom gates (shown only in the gates missions)
+  CITY.ringM = new T.MeshBasicMaterial({ color: new T.Color('#ffc83a').multiplyScalar(POST.enabled ? 2.2 : 1), fog: false });
+  const ringG = new T.TorusGeometry(32, 2.2, 8, 40), nextM = new T.MeshBasicMaterial({ color: new T.Color('#5dffb0').multiplyScalar(POST.enabled ? 2.4 : 1), fog: false });
+  CITY.nextM = nextM;
+  CITY.gates = route.map(([u, v, h], i) => {
+    const p = new V3(cx + u, Y + h, cz + v), nx = route[Math.min(i + 1, route.length - 1)], pv = route[Math.max(i - 1, 0)];
+    const n = new V3(nx[0] - pv[0], 0, nx[1] - pv[1]).normalize(); if (i === route.length - 1) n.set(route[i][0] - route[i - 1][0], 0, route[i][1] - route[i - 1][1]).normalize();
+    const m = new T.Mesh(ringG, CITY.ringM); m.position.copy(p); m.lookAt(p.clone().add(n)); m.visible = false; G0.add(m);
+    return { p, n, m };
+  });
+  CITY.route = route;
+}
+function nagarShow(m) {
+  nagarBuild(); CITY.on = true; CITY.grp.visible = true; CITY.gi = 0;
+  const night = tod === 'night' ? 1 : tod === 'dusk' ? .55 : 0;
+  for (const f of CITY.fac) f.emissiveIntensity = night * (POST.enabled ? 1.25 : 1);
+  CITY.lampM.opacity = night ? .55 + night * .45 : 0; CITY.lightU.uI.value = night; CITY.field.emissiveIntensity = night * .35;
+  for (const g of CITY.gates) { g.m.visible = m.type === 'gates'; g.m.material = CITY.ringM; g.m.scale.setScalar(1); }
+}
+function nagarHide() { CITY.on = false; if (CITY.grp) CITY.grp.visible = false; }
+function nagarTick(dt) { if (!CITY.on) return; CITY.lightU.uTime.value += dt; }
+// start point and heading for city missions
+function nagarStart(m) {
+  const C = CITY.c;
+  if (m.type === 'gates') { const g0 = CITY.gates[0]; const s = g0.p.clone().addScaledVector(g0.n, -1800); s.y = CITY.y + 230; return { start: s, hdg: Math.atan2(g0.n.x, -g0.n.z) }; }
+  if (m.type === 'sky') { const s = new V3(C.x + 6500, CITY.y + 600, C.z + 300); return { start: s, hdg: Math.atan2(-1, 0) }; }
+  return null;
+}
+// drones of the skyline missions weave between the towers around downtown
+function nagarWave(k) {
+  const m = FG.m, w = m.waves[k]; if (!w) return; FG.wave = k + 1; FG.waveT = 0;
+  for (let i = 0; i < w[0] + w[1]; i++) {
+    const big = i >= w[0], a = rnd(0, 6.28), r = rnd(500, 1500), h = big ? rnd(480, 560) : rnd(110, 280);
+    const p = new V3(CITY.DC.x + Math.cos(a) * r, CITY.y + h, CITY.DC.z + Math.sin(a) * r);
+    spawnEnemy(big ? 'b' : 'd', p, new V3(-Math.sin(a), 0, Math.cos(a)), 'sky', { sk: { a, r, h, w: rnd(.6, 1.4) * (Math.random() < .5 ? 1 : -1), ph: rnd(0, 6) } });
+  }
+  fMsg(k ? `Nayi lehar: ${w[0] + w[1]} drone towers ke beech` : `Skyline mein Kaali Fauj ke drone!`);
+}
+function nagarSky(e, want, dt, dP) {
+  const s = e.sk; s.a += dt * s.w * e.spd * .75 / s.r;
+  const rr = s.r + Math.sin(s.a * 3 + s.ph) * 220, hh = s.h + Math.sin(s.a * 2.2 + s.ph) * (e.bomber ? 20 : 70);
+  want.set(CITY.DC.x + Math.cos(s.a) * rr, CITY.y + hh, CITY.DC.z + Math.sin(s.a) * rr).sub(e.p).normalize();
+  if (!e.bomber && dP < 1900 && Math.random() < dt * .35) { e.mode2 = 'chase'; e.mT = rnd(4, 7); }
+  return .8;
+}
+// drones steer away from towers they are about to hit, and are never inside one
+function nagarAvoid(e, want) {
+  for (const t of [.8, 1.8, 3]) {
+    fv4.copy(e.p).addScaledVector(e.dir, e.spd * t);
+    const it = nagarItem(fv4, e.bomber ? 30 : 18); if (!it) continue;
+    const ix = it.r ? it.cx : (it.x0 + it.x1) / 2, iz = it.r ? it.cz : (it.z0 + it.z1) / 2;
+    const ax = e.p.x - ix, az = e.p.z - iz, al = Math.hypot(ax, az) || 1;
+    const side = fv3.crossVectors(e.dir, UPW).normalize(), sg = side.x * ax + side.z * az >= 0 ? 1 : -1;
+    want.addScaledVector(side, sg * 2.2 / t); want.x += ax / al * .6; want.z += az / al * .6;
+    if (it.y1 - e.p.y < 120) want.y = Math.max(want.y, .7);
+    return true;
+  }
+  return false;
+}
+function nagarPush(e) { const it = nagarItem(e.p, 3); if (it) e.p.y = it.y1 + 25; if (e.p.y < CITY.y + 45 && nagarIn(e.p.x, e.p.z)) e.p.y = CITY.y + 45; }
+// slalom: fly through the gates in order
+function nagarGates(dt, prev) {
+  const g = CITY.gates[CITY.gi]; if (!g) return;
+  for (let i = 0; i < CITY.gates.length; i++) { const q = CITY.gates[i]; q.m.visible = i >= CITY.gi; q.m.material = i === CITY.gi ? CITY.nextM : CITY.ringM; q.m.scale.setScalar(i === CITY.gi ? 1 + Math.sin(time * 6) * .04 : 1); }
+  const s0 = fv1.subVectors(prev, g.p).dot(g.n), s1 = fv2.subVectors(S.pos, g.p).dot(g.n);
+  if (s0 < 0 && s1 >= 0) {
+    const t = s0 / (s0 - s1), hit = fv3.copy(prev).lerp(S.pos, t), off = hit.distanceTo(g.p);
+    if (off < 40) { CITY.gi++; FG.coinsRun += 40; tone(880, 1320, .12, 'triangle', .14); tone(1320, 1760, .1, 'triangle', .1, .08); fMsg(CITY.gi >= CITY.gates.length ? 'Aakhri gate! Shabash!' : `Gate ${CITY.gi}/${CITY.gates.length} +40`); }
+    else if (off < 400) fMsg('Gate chhoot gaya! Ghoom kar wapas aao');
+  }
+}
+
+/* ---------- missions: 17 sorties over Pakistan and the big city (Mushtari Nagar), harder as they go ---------- */
 // type: intercept (shoot all waves), defend (keep the cargo plane safe), escort (fly the cargo to its goal), city (stop drones
 // before they reach a city area: no damage is ever shown there), strike (radar domes and empty drone hangars in empty land)
 const FMIS = [
   { n: 'Saahil ki Gasht', reg: 'Karachi saahil', type: 'intercept', at: [66.72, 24.62], tod: 'day', time: 210, pay: 800, d: 0, waves: [[2, 0], [3, 0]], from: 225, desc: 'Samundar ke upar Kaali Fauj ke drone. Sab ko giraao.' },
+  { n: 'Skyline ka Peecha', reg: 'Mushtari Nagar', type: 'sky', map: 'nagar', at: NAGAR_AT, tod: 'day', time: 240, pay: 1000, d: .15, waves: [[3, 0], [3, 0]], from: 90, desc: 'Shehar ke oonche towers ke beech drone chhupe hain. Neeche ud kar peecha karo, imaraton se bacho!' },
   { n: 'Cargo ki Hifazat', reg: 'Hub ke pahaad', type: 'defend', at: [66.78, 25.22], tod: 'day', time: 150, pay: 1200, d: .1, waves: [[2, 0], [2, 0], [3, 0]], from: 290, desc: 'Hamara cargo jahaz chakkar laga raha hai. 2:30 tak drone usse door rakho.' },
   { n: 'Thar ka Radar', reg: 'Thar registan', type: 'strike', at: [70.55, 25.35], tod: 'dusk', time: 270, pay: 1600, d: .2, base: [2, 2], guards: 2, from: 60, desc: 'Registan mein drone ka radar aur khaali hangar. Missile ya cannon se tabah karo.' },
+  { n: 'Neechi Parwaz', reg: 'Mushtari Nagar', type: 'gates', map: 'nagar', at: NAGAR_AT, tod: 'day', time: 170, pay: 1400, d: .2, from: 90, desc: 'Highway ke upar, darya ke saath, pul ke arch se aur TV tower ke gird: 14 gate, waqt par.' },
   { n: 'Karachi ka Pehra', reg: 'Karachi saahil', type: 'city', at: [67.03, 24.88], city: 15000, tod: 'day', time: 260, pay: 2000, d: .3, waves: [[3, 0], [3, 0], [2, 1]], from: 215, breach: 2, desc: 'Drone samundar se shehar ki taraf. Saahil se pehle rok lo.' },
   { n: 'Thar Escort', reg: 'Thar registan', type: 'escort', at: [70.2, 25.5], to: [70.47, 25.37], tod: 'day', time: 320, pay: 2400, d: .35, waves: [[2, 0], [3, 0], [3, 0]], from: 0, desc: 'Cargo jahaz ko registan ke paar manzil tak le jao.' },
+  { n: 'Shehar ka Aasman', reg: 'Mushtari Nagar', type: 'city', map: 'nagar', at: NAGAR_AT, city: 1300, spawnD: 9000, multi: true, tod: 'night', time: 300, pay: 2600, d: .4, waves: [[3, 0], [3, 1], [4, 0]], from: 90, breach: 1, desc: 'Raat ko drone har taraf se downtown tak pohanchna chahte hain. Roshan shehar ke aasman ki hifazat karo.' },
   { n: 'Cholistan Strike', reg: 'Cholistan registan', type: 'strike', at: [71.75, 28.35], tod: 'day', time: 300, pay: 2800, d: .45, base: [3, 3], guards: 4, from: 200, desc: 'Ret ke teelon mein Kaali Fauj ka adda: 3 radar, 3 hangar.' },
   { n: 'Quetta ki Taraf', reg: 'Balochistan pahaad', type: 'city', at: [67.02, 30.22], city: 13000, tod: 'dusk', time: 300, pay: 3200, d: .5, waves: [[2, 2], [3, 1]], from: 250, breach: 1, desc: 'Drone bomber pahaadon ke upar se aa rahe hain. Shehar se pehle giraao.' },
+  { n: 'Jhund ko Roko', reg: 'Mushtari Nagar', type: 'city', map: 'nagar', at: NAGAR_AT, city: 3600, spawnD: 15000, tod: 'dusk', time: 280, pay: 3400, d: .55, waves: [[6, 0], [7, 0], [6, 2]], from: 300, breach: 2, desc: 'Drone ka bada jhund shehar ki taraf. Shehar ki hadd se pehle giraao.' },
   { n: 'Kharan ke Pahaad', reg: 'Balochistan pahaad', type: 'strike', at: [65.3, 28.4], tod: 'day', time: 320, pay: 3600, d: .6, base: [2, 3], guards: 4, waves: [[3, 0]], from: 120, desc: 'Sookhe pahaadon ki wadi mein chhupa adda. Neeche ud kar maaro.' },
   { n: 'Makran Escort', reg: 'Makran saahil', type: 'escort', at: [64.62, 25.33], to: [64.36, 25.24], tod: 'dusk', time: 330, pay: 4000, d: .65, waves: [[3, 0], [3, 1], [3, 0]], from: 180, desc: 'Saahil ke saath saath cargo ki hifazat, shaam ke waqt.' },
+  { n: 'Raat ki Neechi Parwaz', reg: 'Mushtari Nagar', type: 'gates', map: 'nagar', at: NAGAR_AT, tod: 'night', time: 160, pay: 3000, d: .6, from: 90, desc: 'Wohi raasta, raat ki roshniyon mein. Tez aur saaf udo.' },
   { n: 'Deosai Strike', reg: 'Shimali pahaad', type: 'strike', at: [75.45, 35.0], tod: 'day', time: 330, pay: 4600, d: .75, base: [3, 2], guards: 5, from: 300, desc: 'Deosai ke oonche maidan par radar. Hawa patli hai, sambhal ke.' },
   { n: 'Skardu ki Hifazat', reg: 'Shimali pahaad', type: 'city', at: [75.63, 35.3], city: 9000, tod: 'day', time: 330, pay: 5200, d: .85, waves: [[3, 0], [3, 1], [4, 1]], from: 250, breach: 2, desc: 'Pahaadon ke beech se drone ki lehrein. Wadi ki hifazat karo.' },
   { n: 'Kaali Fauj ka Qila', reg: 'Karakoram', type: 'strike', at: [76.3, 35.75], tod: 'dusk', time: 420, pay: 7000, d: 1, base: [3, 3], guards: 6, waves: [[3, 1], [4, 0]], from: 330, desc: 'Aakhri mission: barf ke pahaadon mein Kaali Fauj ka bada adda.' },
 ];
-const FTYPE = { intercept: 'INTERCEPT', defend: 'HIFAZAT', escort: 'ESCORT', city: 'SHEHAR KI HIFAZAT', strike: 'STRIKE' };
-const FOBJ = { intercept: 'Drone giraao', defend: 'Cargo jahaz bachao', escort: 'Cargo ko manzil tak', city: 'Shehar se pehle roko', strike: 'Radar aur hangar tabah' };
+const FTYPE = { sky: 'SKYLINE', gates: 'SLALOM', intercept: 'INTERCEPT', defend: 'HIFAZAT', escort: 'ESCORT', city: 'SHEHAR KI HIFAZAT', strike: 'STRIKE' };
+const FOBJ = { sky: 'Towers ke beech drone giraao', gates: 'Har gate se guzro', intercept: 'Drone giraao', defend: 'Cargo jahaz bachao', escort: 'Cargo ko manzil tak', city: 'Shehar se pehle roko', strike: 'Radar aur hangar tabah' };
 const llv = (a, y) => { const [x, z] = LL(a[0], a[1]); return new V3(x, y || 0, z); };
 const KCEN = LL(67.03, 24.88);
-const nearCity = (x, z) => { if (Math.hypot(x - KCEN[0], z - KCEN[1]) < 26000) return true; for (const p of PKP) { const R0 = (1.2 + Math.sqrt(p.pop) / 260) * 1000 + 3500; const dx = p.x - x, dz = p.z - z; if (dx * dx + dz * dz < R0 * R0) return true; } return false; };
+const nearCity = (x, z) => { if (nagarIn(x, z)) return true; if (Math.hypot(x - KCEN[0], z - KCEN[1]) < 26000) return true; for (const p of PKP) { const R0 = (1.2 + Math.sqrt(p.pop) / 260) * 1000 + 3500; const dx = p.x - x, dz = p.z - z; if (dx * dx + dz * dz < R0 * R0) return true; } return false; };
 function gMax(x, z, r, n = 10) { let h = Math.max(0, meshH(x, z)); for (let i = 0; i < n; i++) { const a = i / n * 6.283; for (const f of [.5, 1]) h = Math.max(h, meshH(x + Math.cos(a) * r * f, z + Math.sin(a) * r * f)); } return h; }
 // true compass bearing (degrees) -> game direction (the game frame is turned by HDG0)
 const bearV = (deg) => { const a = deg * DEG - HDG0; return new V3(Math.sin(a), 0, -Math.cos(a)); };
@@ -4747,12 +5054,13 @@ function spawnEnemy(type, p, dir, mode, extra) {
 }
 function spawnWave(k) {
   const m = FG.m, w = m.waves[k]; if (!w) return; FG.wave = k + 1; FG.waveT = 0;
-  let anchor, dirFrom = bearV(m.from + rnd(-25, 25));
+  if (m.type === 'sky') return nagarWave(k);
+  let anchor, dirFrom = bearV((m.multi && k ? rnd(0, 360) : m.from) + rnd(-25, 25));
   if (m.type === 'defend' || m.type === 'escort') anchor = FG.cargo.p.clone(); else if (m.type === 'city') anchor = FG.city.clone(); else anchor = (FG.base || S.pos).clone();
   if (m.type === 'escort') dirFrom = new V3().crossVectors(FG.cargo.dir, UPW).multiplyScalar(Math.random() < .5 ? 1 : -1).addScaledVector(FG.cargo.dir, .6).normalize();
-  const dist = m.type === 'city' ? m.city + 14000 : rnd(7500, 9000);
+  const dist = m.spawnD || (m.type === 'city' ? m.city + 14000 : rnd(7500, 9000));
   const c = anchor.clone().addScaledVector(dirFrom, dist);
-  const gh = gMax(c.x, c.z, 3000, 8), alt = Math.max(gh + 700, (m.type === 'city' || m.type === 'strike' ? gh + 900 : anchor.y) + rnd(-200, 300));
+  const gh = gMax(c.x, c.z, 3000, 8), alt = m.map === 'nagar' ? CITY.y + rnd(240, 420) : Math.max(gh + 700, (m.type === 'city' || m.type === 'strike' ? gh + 900 : anchor.y) + rnd(-200, 300));
   const into = anchor.clone().sub(c).setY(0).normalize();
   const tgtMode = m.type === 'defend' || m.type === 'escort' ? 'cargo' : m.type === 'city' ? 'city' : 'chase';
   const side = new V3().crossVectors(into, UPW);
@@ -4791,7 +5099,7 @@ function fClearWorld() {
   for (const s of flSpr) s.visible = false; trMesh.count = misIM.count = emisIM.count = dbIM.count = 0;
   for (const t of [KF.d, KF.b]) t.body.count = t.glow.count = t.eng.count = 0;
   if (cargoObj) cargoObj.g.visible = false;
-  fxClear(); ribbonsClear(); ejectHide(); FG.base = null; FG.pendingWave = undefined;
+  fxClear(); ribbonsClear(); ejectHide(); nagarHide(); FG.base = null; FG.pendingWave = undefined;
 }
 function fgStart(mi) {
   if (FG.setClose) FG.setClose();
@@ -4804,7 +5112,8 @@ function fgStart(mi) {
   FMODEL.root.visible = true; FMODEL.root.scale.setScalar(1); FMODEL.gear.visible = false; FMODEL.misM.forEach(mm => mm.visible = true);
   fClearWorld();
   tod = m.tod; applyTod();
-  Object.assign(FG, { t: 0, hpMax: J.arm * 2, hp: J.arm * 2, mis: J.misN, misMax: J.misN, misRe: 0, flares: J.flares, flCd: 0, gunCd: 0, gunOn: false, kills: 0, total: 0, wave: 0, waveT: 0, breaches: 0, lock: null, lockP: 0, locked: false, res: null, ej: null, area: 0, hitT: 0, camInit: true, msg: [], cargo: null, city: null, g: 1, abT: 0, misT: 0, coinsRun: 0, sweep: 0, lead: null });
+  if (m.map === 'nagar') nagarShow(m);
+  Object.assign(FG, { t: 0, hpMax: J.arm * 2, hp: J.arm * 2, mis: J.misN, misMax: J.misN, misRe: 0, flares: J.flares, flCd: 0, gunCd: 0, gunOn: false, kills: 0, total: 0, wave: 0, waveT: 0, breaches: 0, lock: null, lockP: 0, locked: false, res: null, ej: null, area: 0, hitT: 0, camInit: true, msg: [], cargo: null, city: null, g: 1, abT: 0, misT: 0, coinsRun: 0, sweep: 0, lead: null, prevP: null });
   let start, hdg;
   const c = llv(m.at);
   if (m.type === 'defend' || m.type === 'escort') {
@@ -4826,6 +5135,7 @@ function fgStart(mi) {
   } else {
     const fromD = bearV(m.from); start = c.clone().addScaledVector(fromD, -6000); start.y = Math.max(gMax(start.x, start.z, 3000) + 900, 1200); hdg = Math.atan2(fromD.x, -fromD.z);
   }
+  if (m.map === 'nagar') { const r = nagarStart(m); if (r) { start = r.start; hdg = r.hdg; } else if (m.type === 'city') { start.y = CITY.y + 480; } }
   FG.center.copy(FG.base || FG.city || c);
   S.onGround = false; S.crashed = false; S.pos.copy(start); eul.set(0, -hdg, 0, 'YXZ'); S.quat.setFromEuler(eul); axes();
   S.vel.copy(fwd).multiplyScalar(215); S.p = S.q = S.r = 0; S.thr = .72; S.n1 = .72; S.gearDown = false; S.gearT = 0; S.flaps = 0; S.flapPos = 0; S.stall = false; S.brake = false; S.agl = 1000;
@@ -4874,6 +5184,7 @@ function fgPhys(h) {
   const g = groundAt(S.pos.x, S.pos.z); S.agl = S.pos.y - g.y;
   if (S.pos.y < g.y + 1.2) return fDown('ground');
   if (S.pos.y < 470 && cityHit(S.pos, 5, () => true)) return fDown('building');
+  if (CITY.on) { if (S.pos.y < CITY.y + 1.2 && nagarIn(S.pos.x, S.pos.z)) return fDown('ground'); if (nagarHit(S.pos, 3.5)) return fDown('building'); }
 }
 
 /* ---------- weapons ---------- */
@@ -4948,6 +5259,7 @@ function stepBullets(dt) {
     let hit = false;
     for (const e of FG.E) { if (!e.alive || Math.abs(e.p.x - b.p.x) > 90 || Math.abs(e.p.z - b.p.z) > 90) continue; if (segHitF(b.prev, b.p, e.p, e.bomber ? 13 : 5.5)) { hitEnemy(e, 9, b.p); hit = true; break; } }
     if (!hit) for (const gt of FG.GT) { if (!gt.alive || Math.abs(gt.p.x - b.p.x) > 90 || Math.abs(gt.p.z - b.p.z) > 90) continue; if (segHitF(b.prev, b.p, gt.p, gt.r)) { hitGT(gt, 9, b.p); hit = true; break; } }
+    if (!hit && CITY.on && nagarHit(b.p, 0)) { b.on = false; continue; }
     if (!hit && b.p.y < 9000) { const g = groundAt(b.p.x, b.p.z); if (b.p.y < g.y) { hit = true; if (g.type !== 'water' && !nearCity(b.p.x, b.p.z) && Math.random() < .35) dustFx(b.p.setY(g.y)); } }
     if (hit || b.t > 1.7) { b.on = false; continue; }
     fv1.copy(b.v).normalize(); fq1.setFromUnitVectors(fv2.set(0, 0, -1), fv1); fm4.compose(b.p, fq1, fv3.set(1, 1, Math.min(34, b.t * 1000 + 4))); trMesh.setMatrixAt(n++, fm4);
@@ -4989,6 +5301,7 @@ function stepMissiles(dt) {
     m.smk -= dt; if (m.smk <= 0) { m.smk = GFX === 'high' ? .016 : .03; puff(FXS, m.p.x, m.p.y, m.p.z, rnd(-1, 1), rnd(-1, 1), rnd(-1, 1), rnd(2.2, 3.2), .8, 5.5, .85, .85, .85, .55, 1.2, .5); }
     puff(FXF, m.p.x - dir.x * 1.6, m.p.y - dir.y * 1.6, m.p.z - dir.z * 1.6, 0, 0, 0, .05, 1.6, 1.2, 1, .8, .5, 1, 0, 0, 1.6);
     if (m.t > (m.enemy ? 11 : 7) || (m.lost && m.t > 3)) { m.on = false; boomFx(m.p, false); continue; }
+    if (CITY.on && nagarHit(m.p, 2)) { m.on = false; puff(FXS, m.p.x, m.p.y, m.p.z, 0, 1, 0, 2, 2, 9, .5, .5, .5, .55, 1, 1); continue; }
     if (m.p.y < 9000) { const g = groundAt(m.p.x, m.p.z); if (m.p.y < g.y + 1) { m.on = false; if (g.type !== 'water' && !nearCity(m.p.x, m.p.z)) boomFx(m.p.setY(g.y + 2), false, true); continue; } }
     fq1.setFromUnitVectors(fv2.set(0, 0, -1), dir); fm4.compose(m.p, fq1, fv3.set(1, 1, 1));
     if (m.enemy) emisIM.setMatrixAt(ne++, fm4); else misIM.setMatrixAt(np++, fm4);
@@ -5021,6 +5334,7 @@ function stepDebris(dt) {
     if (Math.random() < .5) puff(FXS, d.p.x, d.p.y, d.p.z, 0, 1, 0, 1.6, .8, 4, .08, .08, .08, .6, 1.5, 1);
     if (d.t < .8 && Math.random() < .6) puff(FXF, d.p.x, d.p.y, d.p.z, 0, 0, 0, .25, 1.4, 2.4, 1, .7, .4, 1, 0, 0, 1.2);
     if (d.t > d.life) { d.on = false; continue; }
+    if (CITY.on && nagarHit(d.p, 0)) { d.on = false; continue; }
     if (d.p.y < 9000) { const g = groundAt(d.p.x, d.p.z); if (d.p.y < g.y) { d.on = false; if (g.type !== 'water' && !nearCity(d.p.x, d.p.z)) dustFx(d.p.setY(g.y)); continue; } }
     fm4.compose(d.p, d.q, fv3.setScalar(d.s)); dbIM.setMatrixAt(n++, fm4);
   }
@@ -5063,6 +5377,7 @@ function stepEnemies(dt) {
         if (e.cd <= 0 && dP < range && dP > 450 && e.dir.dot(toP) > Math.cos(22 * DEG / Math.sqrt(J.stealth)) && nIn < A.maxM) { enemyMissile(e, 'player'); e.cd = rnd(A.cd * .8, A.cd * 1.3) * J.stealth; nIn++; }
       }
     } else if (mode === 'evade') { want.copy(e.ev); spdW *= 1.2; turn *= 1.3; }
+    else if (mode === 'sky') { spdW *= nagarSky(e, want, dt, dP); turn *= 1.2; }
     else if (mode === 'cargo') {
       const C = FG.cargo; if (!C || !C.alive) { e.mode = 'chase'; continue; }
       const toC = fv2.subVectors(C.p, e.p), dC = toC.length(); toC.divideScalar(Math.max(1, dC));
@@ -5076,14 +5391,16 @@ function stepEnemies(dt) {
     if (flying && FG.lock === e && FG.lockP > .4 && !e.bomber && mode !== 'evade' && Math.random() < dt * A.evade * 1.2) { e.mode2 = 'evade'; e.mT = rnd(1.4, 2.6); e.ev.crossVectors(toP, UPW).normalize().multiplyScalar(Math.random() < .5 ? 1 : -1); e.ev.y = rnd(-.6, .6); e.ev.normalize(); }
     // keep away from the ground
     const gh = Math.max(meshH(e.p.x + e.dir.x * e.spd * 3, e.p.z + e.dir.z * e.spd * 3), meshH(e.p.x, e.p.z), meshH(e.p.x + e.dir.x * e.spd * 6, e.p.z + e.dir.z * e.spd * 6), 0);
-    const minA = gh + (e.bomber ? 450 : 220);
+    const minA = gh + (CITY.on ? (e.bomber ? 300 : 70) : (e.bomber ? 450 : 220));
     if (e.p.y < minA) want.y = Math.max(want.y, clamp((minA - e.p.y) / 250, .15, .8));
     if (e.p.y > 11000) want.y = Math.min(want.y, -.2);
+    if (CITY.on && nagarAvoid(e, want)) turn *= 1.8;
     want.y = clamp(want.y, -.55, .75); if (want.lengthSq() < 1e-6) want.copy(e.dir); want.normalize();
     steer(e, want, turn, dt);
     e.spd += (spdW - e.spd) * Math.min(1, dt * .8);
     e.p.addScaledVector(e.dir, e.spd * dt);
     const gy = meshH(e.p.x, e.p.z); if (e.p.y < gy + 40) e.p.y = gy + 40;
+    if (CITY.on) nagarPush(e);
     if (flying && dP < (e.bomber ? 16 : 9)) { killEnemy(e); hurtPlayer(55, e.p); continue; }
     if (e.hp < e.hpMax * .5) { e.smk -= dt; if (e.smk <= 0) { e.smk = .05; puff(FXS, e.p.x, e.p.y, e.p.z, 0, 1, 0, 2.5, 1.5, 8, .1, .1, .1, .7, 1.4, 1); if (e.hp < e.hpMax * .3) puff(FXF, e.p.x, e.p.y, e.p.z, 0, 0, 0, .3, 2, 3, 1, .7, .4, 1, 0, 0, 1.2); } }
   }
@@ -5182,6 +5499,7 @@ function fgMission(dt) {
   const m = FG.m; FG.t += dt; FG.waveT += dt; FG.flCd -= dt; FG.misT -= dt;
   if (FG.mis < FG.misMax) { FG.misRe += dt; if (FG.misRe > 22) { FG.misRe = 0; FG.mis++; const hid = FMODEL.misM.find(x => !x.visible); if (hid) hid.visible = true; fMsg('Missile tayyar (+1)'); } }
   fFireGun(dt); stepLock(dt);
+  if (!FG.prevP) FG.prevP = S.pos.clone(); if (m.type === 'gates' && state === 'fly') nagarGates(dt, FG.prevP); FG.prevP.copy(S.pos);
   let airAlive = FG.E.filter(e => e.alive).length;
   if (m.waves && FG.wave < m.waves.length) {
     if (m.type === 'escort') { const th = [0, .3, .62][FG.wave]; if (FG.cargo.prog >= th && (airAlive <= 1 || FG.waveT > 35)) spawnWave(FG.wave); }
@@ -5192,7 +5510,8 @@ function fgMission(dt) {
   FG.area = Math.hypot(S.pos.x - FG.center.x, S.pos.z - FG.center.z) > 32000 ? FG.area + dt : 0;
   if (FG.res) return;
   const allWaves = !m.waves || FG.wave >= m.waves.length;
-  if (m.type === 'intercept' && allWaves && airAlive === 0) return fFinish(true);
+  if ((m.type === 'intercept' || m.type === 'sky') && allWaves && airAlive === 0) return fFinish(true);
+  if (m.type === 'gates' && CITY.gi >= CITY.gates.length) return fFinish(true);
   if (m.type === 'defend') { if (!FG.cargo.alive) return fFinish(false, 'Cargo jahaz ko nuqsaan pohncha aur wo wapas mud gaya.'); if (FG.t >= m.time || (allWaves && airAlive === 0)) return fFinish(true); }
   if (m.type === 'escort') { if (!FG.cargo.alive) return fFinish(false, 'Cargo jahaz ko nuqsaan pohncha aur wo wapas mud gaya.'); if (FG.cargo.prog >= 1) return fFinish(true); }
   if (m.type === 'city') { if (FG.breaches > (m.breach || 0)) return fFinish(false, 'Drone shehar ke ilaaqe tak pohnch gaye. Unhein pehle rokna tha.'); if (allWaves && airAlive === 0) return fFinish(true); }
@@ -5277,6 +5596,7 @@ function fgCamera(dt) {
   return true;
 }
 function fgFrame(dt) {
+  nagarTick(dt);
   if (state === 'fly') fgMission(dt);
   if (FG.m && (state === 'fly' || state === 'eject' || state === 'done' || state === 'pause')) {
     if (state !== 'pause') { stepEnemies(dt); stepCargo(dt); stepBullets(dt); stepMissiles(dt); stepFlares(dt); stepDebris(dt); }
@@ -5338,6 +5658,7 @@ function fProgress() {
   if (m.type === 'defend') return [`Cargo ${Math.max(0, Math.round(FG.cargo.hp / FG.cargo.hpMax * 100))}% · dushman ${alive}`, Math.min(1, FG.t / m.time)];
   if (m.type === 'escort') return [`Manzil ${Math.round(FG.cargo.prog * 100)}% · cargo ${Math.max(0, Math.round(FG.cargo.hp / FG.cargo.hpMax * 100))}%`, FG.cargo.prog];
   if (m.type === 'strike') { const n = FG.GT.length, d = FG.GT.filter(g => !g.alive).length; return [`Nishane ${d}/${n} · drone ${alive}`, n ? d / n : 0]; }
+  if (m.type === 'gates') return [`Gate ${CITY.gi}/${CITY.gates.length}`, CITY.gi / CITY.gates.length];
   const tot = m.waves.reduce((a, w) => a + w[0] + w[1], 0), down = FG.kills;
   if (m.type === 'city') return [`Giraaye ${down}/${tot} · shehar tak ${FG.breaches}/${(m.breach || 0) + 1}`, Math.min(1, down / tot)];
   return [`Giraaye ${down}/${tot}`, Math.min(1, down / tot)];
@@ -5429,6 +5750,7 @@ function fDraw(x, W, H) {
   if (FG.cargo && FG.cargo.alive) mark(FG.cargo.p, '#5fe36a', 'CARGO', true);
   if (FG.cargo && FG.cargo.path) mark(fv2.copy(FG.cargo.path[1]).setY(FG.cargo.p.y), '#5fe36a', 'MANZIL', false);
   if (FG.city) mark(fv2.copy(FG.city).setY(Math.max(300, FG.city.y + 300)), '#7fb8ff', 'SHEHAR', false);
+  if (CITY.on && FG.m.type === 'gates' && CITY.gi < CITY.gates.length) mark(CITY.gates[CITY.gi].p, '#5dffb0', 'GATE ' + (CITY.gi + 1), true);
   if (FG.base && FG.GT.some(g => g.alive) && !nearBase) mark(fv2.copy(FG.base).setY(meshH(FG.base.x, FG.base.z) + 50), '#ff7a3a', 'ADDA', false);
   // lock brackets: close in while locking, gold with a centre diamond when locked
   if (FG.lock) {
@@ -5508,7 +5830,7 @@ function fgHangar() {
   $('fhang').classList.remove('hide'); document.body.classList.add('fighter', 'hangar'); document.body.classList.remove('flying', 'cockpit');
   if (FMODEL) FMODEL.root.visible = false; for (const k in MODELS) MODELS[k].root.visible = false;
   camMode = 0; stickReset();
-  audioInit(); fMusic(false); musicStart();
+  if (!navigator.userActivation || navigator.userActivation.hasBeenActive) { audioInit(); fMusic(false); musicStart(); }
   hgCards(); hgShowJet(FSAVE.jet); hgResize();
 }
 function hgResize() { HGR.cam.aspect = innerWidth / innerHeight; HGR.cam.fov = innerWidth > innerHeight ? 36 : 52; HGR.cam.updateProjectionMatrix(); }
@@ -5595,6 +5917,8 @@ if (APP === 'fight') {
   $('hgSetX').addEventListener('click', () => { sClick(); setOpen(false); });
   $('hgBack').addEventListener('click', () => { sClick(); setOpen($('hgSet').classList.contains('hide')); });
   FG.setClose = () => setOpen(false);
+  const firstTap = () => { removeEventListener('pointerdown', firstTap, true); removeEventListener('keydown', firstTap, true); audioInit(); if (state === 'hangar' && musicOn) musicStart(); };
+  addEventListener('pointerdown', firstTap, true); addEventListener('keydown', firstTap, true);
 }
 if (QMODE === 'fighter' || APP === 'fight') setTimeout(() => { if (state === 'menu') { FG.tod0 = tod; fgHangar(); } }, 50);
 
