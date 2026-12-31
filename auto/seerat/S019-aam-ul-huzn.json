@@ -38,8 +38,8 @@
  },
  "scenes": [
   {
-   "text": "ایک ہی سال میں دو سب سے بڑے سہارے چلے گئے۔ اسے غم کا سال کہا گیا: عام الحزن۔",
-   "roman": "Ek hi saal mein do sab se bade SAHARE chale gaye. Isay gham ka saal kaha gaya: Aam-ul-Huzn.",
+   "text": "ایک ہی سال میں دو بڑے سہارے چلے گئے: عام الحزن، غم کا سال۔",
+   "roman": "Ek hi saal mein do bade SAHARE chale gaye: Aam-ul-Huzn, gham ka saal.",
    "hl": [
     "sahare"
    ],
@@ -47,12 +47,12 @@
    "move": "in",
    "fx": "stars",
    "sfx": "lonely night wind",
-   "say": "एक ही साल में दो सब से बड़े सहारे चले गए। इसे ग़म का साल कहा गया: आम-उल-हुज़्न।",
+   "say": "एक ही साल में दो बड़े सहारे चले गए: आम-उल-हुज़्न, ग़म का साल।",
    "reuse_img": "seerat-a-calm-night-sky-over-the-34518e.jpg"
   },
   {
-   "text": "بائیکاٹ ختم ہو چکا تھا۔ یہ نبوت کا دسواں سال تھا۔",
-   "roman": "Boycott khatam ho chuka tha. Yeh nabuwwat ka DASWAN saal tha.",
+   "text": "یہ نبوت کا دسواں سال تھا۔",
+   "roman": "Yeh nabuwwat ka DASWAN saal tha.",
    "hl": [
     "daswan"
    ],
@@ -60,12 +60,12 @@
    "move": "right",
    "fx": "dust",
    "sfx": "calm morning wind",
-   "say": "बॉयकॉट ख़त्म हो चुका था। ये नुबुव्वत का दसवाँ साल था।",
+   "say": "ये नुबुव्वत का दसवाँ साल था।",
    "reuse_img": "seerat-ancient-makkah-at-sunrise-seen-from-9562b1.jpg"
   },
   {
-   "text": "چچا ابو طالب برسوں سے رسول اللہ ﷺ کی حفاظت کرتے آئے تھے، آپ ﷺ کی خاطر غصے میں آ جاتے۔",
-   "roman": "Chacha Abu Talib barson se Rasool Allah (SAW) ki HIFAZAT karte aaye the, Aap (SAW) ki khatir ghusse mein aa jaate.",
+   "text": "چچا ابو طالب برسوں سے رسول اللہ ﷺ کی حفاظت کرتے آئے تھے۔",
+   "roman": "Chacha Abu Talib barson se Rasool Allah (SAW) ki HIFAZAT karte aaye the.",
    "hl": [
     "hifazat"
    ],
@@ -73,12 +73,12 @@
    "move": "in",
    "fx": "none",
    "sfx": "distant wind",
-   "say": "चचा अबू तालिब बरसों से रसूल अल्लाह सल्लल्लाहु अलैहि वसल्लम की हिफ़ाज़त करते आए थे, आप सल्लल्लाहु अलैहि वसल्लम की ख़ातिर ग़ुस्से में आ जाते।",
+   "say": "चचा अबू तालिब बरसों से रसूल अल्लाह सल्लल्लाहु अलैहि वसल्लम की हिफ़ाज़त करते आए थे।",
    "reuse_img": "seerat-the-wooden-door-of-a-simple-0ff71b.jpg"
   },
   {
-   "text": "پھر ابو طالب کا آخری وقت آیا۔ رسول اللہ ﷺ ان کے پاس گئے، وہاں ابو جہل بھی بیٹھا تھا۔",
-   "roman": "Phir Abu Talib ka AAKHRI WAQT aaya. Rasool Allah (SAW) un ke paas gaye, wahan Abu Jahl bhi baitha tha.",
+   "text": "پھر ابو طالب کا آخری وقت آیا۔",
+   "roman": "Phir Abu Talib ka AAKHRI WAQT aaya.",
    "hl": [
     "aakhri waqt"
    ],
@@ -86,7 +86,7 @@
    "move": "in",
    "fx": "none",
    "sfx": "soft flickering flame",
-   "say": "फिर अबू तालिब का आख़िरी वक़्त आया। रसूल अल्लाह सल्लल्लाहु अलैहि वसल्लम उन के पास गए, वहाँ अबू जहल भी बैठा था।",
+   "say": "फिर अबू तालिब का आख़िरी वक़्त आया।",
    "reuse_img": "seerat-a-single-ancient-clay-oil-lamp-8ab827.jpg"
   },
   {
@@ -155,8 +155,8 @@
    "reuse_img": "seerat-the-wooden-door-of-an-old-355a02.jpg"
   },
   {
-   "text": "دونوں وفاتوں کے بیچ کی مدت میں روایات مختلف ہیں: چند دن سے دو مہینے تک۔",
-   "roman": "Dono wafaton ke beech ki muddat mein RIWAYAAT mukhtalif hain: chand din se do maheene tak.",
+   "text": "دونوں وفاتوں کا فاصلہ روایات میں مختلف ہے: چند دن سے دو مہینے تک۔",
+   "roman": "Dono wafaton ka faasla RIWAYAAT mein mukhtalif hai: chand din se do maheene tak.",
    "hl": [
     "riwayaat"
    ],
@@ -164,7 +164,7 @@
    "move": "left",
    "fx": "dust",
    "sfx": "evening wind",
-   "say": "दोनों वफ़ातों के बीच की मुद्दत में रिवायात मुख़्तलिफ़ हैं: चंद दिन से दो महीने तक।",
+   "say": "दोनों वफ़ातों का फ़ासला रिवायात में मुख़्तलिफ़ है: चंद दिन से दो महीने तक।",
    "reuse_img": "seerat-a-simple-low-grave-of-piled-41e542.jpg"
   },
   {
@@ -181,8 +181,8 @@
    "reuse_img": "seerat-peaceful-courtyard-of-an-old-arabian-6c5415.jpg"
   },
   {
-   "text": "برسوں بعد بھی آپ ﷺ ان کا ذکر کرتے، اور ان کی سہیلیوں کو گوشت بھجواتے۔",
-   "roman": "Barson baad bhi Aap (SAW) un ka ZIKR karte, aur un ki saheliyon ko gosht bhijwate.",
+   "text": "آپ ﷺ ان کا اکثر ذکر کرتے، اور ان کی سہیلیوں کو گوشت بھجواتے۔",
+   "roman": "Aap (SAW) un ka aksar ZIKR karte, aur un ki saheliyon ko gosht bhijwate.",
    "hl": [
     "zikr"
    ],
@@ -190,7 +190,7 @@
    "move": "right",
    "fx": "none",
    "sfx": "quiet room tone",
-   "say": "बरसों बाद भी आप सल्लल्लाहु अलैहि वसल्लम उन का ज़िक्र करते, और उन की सहेलियों को गोश्त भिजवाते।",
+   "say": "आप सल्लल्लाहु अलैहि वसल्लम उन का अक्सर ज़िक्र करते, और उन की सहेलियों को गोश्त भिजवाते।",
    "reuse_img": "seerat-several-food-parcels-wrapped-in-clean-d1e281.jpg"
   },
   {
@@ -207,8 +207,8 @@
    "reuse_img": "seerat-the-rocky-slopes-of-mount-abu-aa91d1.jpg"
   },
   {
-   "text": "سبق: ہدایت صرف اللہ کے ہاتھ میں ہے۔ غم میں صبر، اور اللہ پر بھروسہ۔",
-   "roman": "Sabaq: hidayat sirf Allah ke haath mein hai. Gham mein SABR, aur Allah par bharosa.",
+   "text": "سبق: ہدایت صرف اللہ کے ہاتھ میں ہے، اور غم میں صبر۔",
+   "roman": "Sabaq: hidayat sirf Allah ke haath mein hai, aur gham mein SABR.",
    "hl": [
     "sabr"
    ],
@@ -216,7 +216,7 @@
    "move": "up",
    "fx": "glow",
    "sfx": "calm morning wind",
-   "say": "सबक़: हिदायत सिर्फ़ अल्लाह के हाथ में है। ग़म में सब्र, और अल्लाह पर भरोसा।",
+   "say": "सबक़: हिदायत सिर्फ़ अल्लाह के हाथ में है, और ग़म में सब्र।",
    "reuse_img": "seerat-sunrise-over-a-desert-where-small-14f785.jpg"
   }
  ]
