@@ -43,7 +43,14 @@
    "id": "HC03",
    "stone": "heera",
    "topic": "Ratti vs carat (research the Pakistani ratti values carefully, 2+ sources). Q: D aur J rang mein farq?",
-   "status": "todo"
+   "status": "rendered",
+   "file": "gems/class/HC03-heera-class-3.mp4",
+   "script": "auto/gem_class/HC03-heera-class-3.json",
+   "duration": 68.9,
+   "rendered_date": "2027-01-01",
+   "recheck": "GATE OK 99%",
+   "credits": "voice only (Laksh, ~624 per ledger), 0 picture credits (drawn 3D)",
+   "note": "Answers HC02: ratti != carat. Kachi/sunari ratti ~120 mg (~0.6 ct), pakki ratti ~182 mg (~0.91 ct), carat fixed 200 mg; ask the jeweller which ratti, go by carat on the lab report. User sees it first; then the 2-day schedule posts it."
   },
   {
    "id": "HC04",

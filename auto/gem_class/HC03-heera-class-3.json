@@ -1,0 +1,142 @@
+{
+ "id": "HC03",
+ "series": "heera",
+ "class": 3,
+ "tag": "HEERA CLASS  •  DIAMOND",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "calm",
+ "music_volume": 0.13,
+ "length": [
+  35,
+  80
+ ],
+ "note": "Class 3 (Ratti vs Carat). Answers HC02 ('ratti aur carat ek hain?'). Ratti differs by market and tradition: the class names the two common ones, says ask the jeweller which ratti, and go by carat on a lab report. No luck/health claims, no prices.",
+ "sources": [
+  "Wikipedia, Ratti (unit): 1 sunari (goldsmith) ratti = 121.5 mg; 1 pakki ratti (used for astrological gemstones) = 1.5 x sunari ratti = 182.25 mg; 1 tola = 12 masha = 96 ratti = 11.664 g; still used by jewellers in the Indian Subcontinent (en.wikipedia.org/wiki/Ratti_(unit))",
+  "Gem-trade ratti calculators / gold-weight guides (muhuratam.in gemstone ratti calculator, hextobinary.com ratti [kachi] to gram, jewelleryshopindia.com carat-to-ratti chart, ltfinance.com 'What is ratti'): pakki ratti about 0.182 g = 0.91 ct, the standard most gem sellers use; kachi / sunari ratti about 0.12 g (0.1215 g, about 0.61 ct); values vary by region and trade, confirm which one the seller uses (seen via web search results 2026-12-31; the sites themselves were not reachable from this session)",
+  "Wikipedia, Carat (mass): carat = 200 mg, divisible into 100 points of 2 mg; the metric carat was adopted in 1907 (4th General Conference on Weights and Measures) (en.wikipedia.org/wiki/Carat_(mass))",
+  "US Bureau of Standards Circular 43 (nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular43.pdf): from 1 July 1913 the international metric carat of 200 milligrams is the unit of weight for diamonds and precious stones",
+  "GIA 4Cs: carat weight, 1 metric carat = 200 mg (4cs.gia.edu/en-us/diamond-carat-weight); lab reports (GIA / IGI) state the weight in carats to the hundredth",
+  "Maths used in the class: 5 kachi ratti = 5 x 121.5 mg = 607.5 mg = about 3.0 ct; 5 pakki ratti = 5 x 182.25 mg = 911 mg = about 4.6 ct (said as 'saadhe chaar' i.e. about 4.5)"
+ ],
+ "scenes": [
+  {
+   "layout": "hero",
+   "num": "CLASS 03",
+   "title": "ہیرا کلاس: {رتی} اور {Carat}",
+   "cap": "کیا رتی اور Carat {ایک} ہیں؟",
+   "say": "پچھلی کلاس کا سوال تھا: کیا رتی اور Carat ایک ہی چیز ہیں؟ جواب ہے: نہیں!",
+   "bol": "पिछली क्लास का सवाल था: क्या रत्ती और कैरेट एक ही चीज़ हैं? जवाब है: नहीं!"
+  },
+  {
+   "layout": "scale",
+   "note": "1 ct = 0.2 g = 200 mg",
+   "title": "{Carat} ہر جگہ ایک",
+   "cap": "ایک Carat = {0.2 گرام}",
+   "say": "Carat پوری دنیا میں ایک ہی ہے: ایک Carat برابر دو سو ملی گرام، یعنی گرام کا پانچواں حصہ۔",
+   "bol": "कैरेट पूरी दुनिया में एक ही है: एक कैरेट बराबर दो सौ मिलीग्राम, यानी ग्राम का पाँचवाँ हिस्सा।"
+  },
+  {
+   "layout": "compare",
+   "sizes": [
+    300,
+    380
+   ],
+   "labels": [
+    "Kachi",
+    "Pakki"
+   ],
+   "mark": "VS",
+   "title": "مگر {رتی} ایک نہیں",
+   "cap": "{کچی رتی} اور {پکی رتی}",
+   "say": "مگر رتی ایک نہیں۔ بازار اور روایت کے حساب سے رتی بدل جاتی ہے۔ ہمارے ہاں دو زیادہ چلتی ہیں: کچی اور پکی۔",
+   "bol": "मगर रत्ती एक नहीं। बाज़ार और रिवायत के हिसाब से रत्ती बदल जाती है। हमारे हाँ दो ज़्यादा चलती हैं: कच्ची और पक्की।"
+  },
+  {
+   "layout": "scale",
+   "ct": 0.61,
+   "note": "1 Kachi Ratti = ~0.12 g",
+   "title": "{کچی رتی}",
+   "cap": "تقریباً {0.6 Carat}",
+   "say": "کچی رتی، جسے سناری رتی بھی کہتے ہیں، تقریباً ایک سو بیس ملی گرام کی ہوتی ہے۔",
+   "bol": "कच्ची रत्ती, जिसे सुनारी रत्ती भी कहते हैं, तक़रीबन एक सौ बीस मिलीग्राम की होती है।"
+  },
+  {
+   "layout": "scale",
+   "ct": 0.91,
+   "note": "1 Pakki Ratti = ~0.18 g",
+   "title": "{پکی رتی}",
+   "cap": "تقریباً {0.9 Carat}",
+   "say": "اور پکی رتی، جو پتھروں کے کاروبار میں زیادہ چلتی ہے، تقریباً ایک سو اسّی ملی گرام کی۔ یہ بھی پورا Carat نہیں۔",
+   "bol": "और पक्की रत्ती, जो पत्थरों के कारोबार में ज़्यादा चलती है, तक़रीबन एक सौ अस्सी मिलीग्राम की। ये भी पूरा कैरेट नहीं।"
+  },
+  {
+   "layout": "compare",
+   "sizes": [
+    300,
+    380
+   ],
+   "labels": [
+    "~3 ct",
+    "~4.5 ct"
+   ],
+   "title": "{پانچ رتی} کتنے Carat ہوں گے؟",
+   "cap": "ایک نام، {دو وزن}",
+   "say": "یعنی اگر کوئی کہے پانچ رتی، تو یہ تقریباً تین Carat بھی ہو سکتا ہے، اور ساڑھے چار Carat بھی۔",
+   "bol": "यानी अगर कोई कहे पाँच रत्ती, तो ये तक़रीबन तीन कैरेट भी हो सकता है, और साढ़े चार कैरेट भी।"
+  },
+  {
+   "layout": "report",
+   "rows": [
+    [
+     "Weight",
+     "0.91 ct"
+    ],
+    [
+     "Unit",
+     "Carat"
+    ],
+    [
+     "Lab",
+     "GIA / IGI"
+    ]
+   ],
+   "note": "Ratti nahi, Carat dekhein",
+   "title": "{پکی بات}",
+   "cap": "جوہری سے پوچھیں: {کون سی رتی}؟",
+   "say": "اس لیے جوہری سے ضرور پوچھیں: آپ کون سی رتی لگاتے ہیں؟ اور پکی بات کے لیے، lab report پر لکھا Carat دیکھیں۔",
+   "bol": "इस लिए जौहरी से ज़रूर पूछें: आप कौन सी रत्ती लगाते हैं? और पक्की बात के लिए, लैब रिपोर्ट पर लिखा कैरेट देखें।"
+  },
+  {
+   "layout": "compare",
+   "sizes": [
+    330,
+    330
+   ],
+   "tints": [
+    0,
+    0.6
+   ],
+   "labels": [
+    "D",
+    "J"
+   ],
+   "mark": "?",
+   "title": "{آج کا سوال}",
+   "cap": "ہیرے کا رنگ: {D} اور {J} میں کیا فرق؟",
+   "say": "اب آج کا سوال: ہیرے کے رنگ میں D اور J کا کیا فرق ہے؟ اپنا اندازہ comment میں لکھیں۔",
+   "bol": "अब आज का सवाल: हीरे के रंग में डी और जे का क्या फ़र्क़ है? अपना अंदाज़ा कमेंट में लिखें।"
+  },
+  {
+   "layout": "outro",
+   "lines": [
+    "WhatsApp 0325-1556666",
+    "mushtarigemjewller.com"
+   ],
+   "title": "جواب {اگلی کلاس} میں",
+   "cap": "follow کریں {@mushtarigems}",
+   "say": "جواب اگلی کلاس میں۔ ہیرے یا انگوٹھی کے لیے WhatsApp کریں، یا Mushtari Gem Jeweller dot com visit کریں۔",
+   "bol": "जवाब अगली क्लास में। हीरे या अँगूठी के लिए व्हाट्सऐप करें, या मुश्तरी जेम ज्वेलर डॉट कॉम विज़िट करें।"
+  }
+ ]
+}

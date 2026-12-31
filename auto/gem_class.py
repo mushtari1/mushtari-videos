@@ -346,12 +346,12 @@ def visual(img, sc, t, d):
         chip(img, lx + 130, ly + 250, "10x", 40, a=q)
     elif L == "profile":
         var = {1.0: "side"}.get(sc.get("depth", 1.0), "side_deep" if sc.get("depth", 1.0) > 1 else "side_shallow"); paste_c(img, side3d(700, ease((t - 0.5) / 1.6), var), W / 2, cy, 1, p)
-    elif L == "scale":
+    elif L == "scale":  # optional "ct": the value the scale reads (default 1.00)
         dd = ImageDraw.Draw(img, "RGBA"); a = int(255 * p)
         rrect(dd, [250, cy + 40, 830, cy + 300], 40, fill=(22, 30, 34, a), outline=GOLD + (a,), width=5)
         rrect(dd, [330, cy - 10, 750, cy + 40], 18, fill=(60, 70, 78, a))
         rrect(dd, [330, cy + 110, 750, cy + 250], 18, fill=(12, 40, 26, a), outline=GREEN + (a,), width=3)
-        val = min(1.0, ease((t - 0.4) / 1.2)); s = f"{val:.2f} ct"; f = LF(84, "black"); b = dd.textbbox((0, 0), s, font=f)
+        val = sc.get("ct", 1.0) * min(1.0, ease((t - 0.4) / 1.2)); s = f"{val:.2f} ct"; f = LF(84, "black"); b = dd.textbbox((0, 0), s, font=f)
         dd.text((W / 2 - (b[0] + b[2]) / 2, cy + 180 - (b[1] + b[3]) / 2), s, font=f, fill=GREEN + (a,))
         drop = ease((t - 0.1) / 0.5); paste_c(img, DIA.get(260, t, 0, 6), W / 2, cy - 280 + 160 * drop, 1, p)
         if t > 1.6: chip(img, W / 2, cy + 400, sc.get("note", "1 ct = 0.2 g = 200 mg"), 44, a=min(1, (t - 1.6) / 0.4))
