@@ -1,0 +1,80 @@
+{
+ "id": "racer-teaser",
+ "file": "games/promo/racer-teaser.mp4",
+ "made": "2026-12-31",
+ "length_s": 32.0,
+ "format": "1080x1920 H.264 30 fps + AAC",
+ "game": "Mushtari Racer 2.2 (current)",
+ "footage": "Real Racer 2.2 gameplay recorded from games/mushtari-racer (scratch copy) with Playwright + virtual time (auto/tools/rec_game.js), 540x960 upscaled. Shots: grid countdown + GO, overtakes 9th->3rd, nitro past the M-2 sign, low bumper view (camera script in the scratch copy only), garage/vehicle select, Street Run night rain on the bike, finish line + results. The finish shot uses a 1-lap test race (HUD shows LAP 1/1).",
+ "music": "auto/assets/music/mass.mp3 (our own)",
+ "captions": [
+  {
+   "t0": 0,
+   "dur": 3.0,
+   "clip": "b_start.mp4",
+   "text": "MERI MOTORWAY / WALI GAME"
+  },
+  {
+   "t0": 3.0,
+   "dur": 3.3,
+   "clip": "b_start.mp4",
+   "text": "RACE LAGAO, / DOST KO HARAAO!"
+  },
+  {
+   "t0": 6.3,
+   "dur": 3.6,
+   "clip": "g_over.mp4",
+   "text": "9th SE 3rd / OVERTAKE KARO!"
+  },
+  {
+   "t0": 9.9,
+   "dur": 3.0,
+   "clip": "c_chase.mp4",
+   "text": "NITRO DABAO! / M-2 Motorway · Salt Range ke pahaar"
+  },
+  {
+   "t0": 12.9,
+   "dur": 1.8,
+   "clip": "d_bump.mp4",
+   "text": "ASLI MOTORWAY / WALI FEEL"
+  },
+  {
+   "t0": 14.7,
+   "dur": 3.2,
+   "clip": "a_garage.mp4",
+   "text": "APNI GAARI CHUNO / Raftaar · Badshah · Bulbul / + bike, rickshaw, bus"
+  },
+  {
+   "t0": 17.9,
+   "dur": 2.6,
+   "clip": "f_night.mp4",
+   "text": "RAAT KI RACE / BIKE PAR BHI"
+  },
+  {
+   "t0": 20.5,
+   "dur": 2.2,
+   "clip": "e_finish.mp4",
+   "text": "JEETO, / RECORD BANAO"
+  },
+  {
+   "t0": 22.7,
+   "dur": 1.9,
+   "clip": "e_finish.mp4",
+   "text": "(results screen, no caption)"
+  },
+  {
+   "t0": 24.6,
+   "dur": 3.8,
+   "clip": "c_chase.mp4",
+   "text": "NAYA UPDATE AA RAHA HAI: Rs WALLET / APNI NUMBER PLATE / DAMAGE & REPAIR / (agla update · jald)"
+  },
+  {
+   "t0": 28.4,
+   "dur": 3.6,
+   "clip": "g_over.mp4",
+   "text": "NAYA UPDATE JALD / mushtaritrader.com/games / Follow @afrozmerchant"
+  }
+ ],
+ "claims_note": "Only features in 2.2 are shown as existing. Rs wallet, number plate and damage & repair are labelled 'NAYA UPDATE AA RAHA HAI' (coming in 3.0).",
+ "posted": false
+}
