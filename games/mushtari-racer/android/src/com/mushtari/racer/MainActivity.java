@@ -7,7 +7,6 @@ import android.view.View;
 import android.view.WindowManager;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
-import android.webkit.WebViewClient;
 
 /** Mushtari Racer: the whole game (with three.js) is in assets/ and runs offline, full screen, portrait. */
 public class MainActivity extends Activity {
@@ -23,8 +22,11 @@ public class MainActivity extends Activity {
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);              // best score, quality, theme and sound switches are kept in localStorage
         s.setMediaPlaybackRequiresUserGesture(false);
-        s.setUserAgentString(s.getUserAgentString() + " MushtariApp/1.0"); // the page hides its "Download APK" button inside the app
-        web.setWebViewClient(new WebViewClient());
+        int vc = 0;
+        try { vc = getPackageManager().getPackageInfo(getPackageName(), 0).versionCode; } catch (Exception e) { vc = 0; }
+        // the page hides its "Download APK" button inside the app; MGVC/<versionCode> lets it check the website for a newer version
+        s.setUserAgentString(s.getUserAgentString() + " MushtariApp/1.0 MGVC/" + vc);
+        web.setWebViewClient(new LinkClient(this));
         setContentView(web);
         hideBars();
         web.loadUrl("file:///android_asset/index.html");

@@ -70,6 +70,7 @@ button small{display:block;font-size:10px;font-weight:600;opacity:.7;margin-top:
 #th-tunnel:before{background:linear-gradient(90deg,#ff2aa0,#1a0630 40%,#1a0630 60%,#2ad4ff)}
 .go{width:100%;font-size:22px;padding:14px;border:0;border-radius:14px;background:linear-gradient(180deg,#ffd75a,#ff9f1a);color:#2a1400;font-weight:900;letter-spacing:3px;box-shadow:0 0 24px rgba(255,170,40,.55);margin:2px 0 10px}
 .info{display:flex;justify-content:space-between;font-size:12px;font-weight:700;opacity:.9;margin-bottom:8px}
+#upd{display:block;cursor:pointer;text-align:center;color:#2a1a00;font-weight:900;font-size:14px;letter-spacing:.5px;border-radius:12px;padding:9px 10px 8px;margin:0 0 8px;background:linear-gradient(180deg,#ffe07a,#f5b82e);box-shadow:0 0 18px rgba(255,190,60,.55);animation:updp 1.6s ease-in-out infinite}#upd.hide{display:none}#upd small{display:block;font-weight:700;font-size:10.5px;letter-spacing:0;margin-top:3px;color:#4a3300}@keyframes updp{50%{box-shadow:0 0 30px rgba(255,200,80,.85)}}
 .dl{display:block;text-align:center;text-decoration:none;color:#9ff0ff;font-weight:800;font-size:13px;border:1.5px solid rgba(80,200,255,.55);border-radius:12px;padding:10px;background:rgba(20,120,200,.15)}
 .help{font-size:11px;opacity:.7;text-align:center;margin-top:8px;line-height:1.5}
 .big{font-size:40px;font-weight:900;font-style:italic;color:#ffd04a;text-shadow:0 0 20px #ff8a00;text-align:center}
@@ -162,6 +163,7 @@ body.gp #menu .row:not(.mode) button{padding:6px 4px;font-size:12px}body.gp #men
 <div class="panel" id="menu">
   <div class="title"><div class="t1">MUSHTARI</div><div class="t2">RACER</div><div class="t3" id="t3">Karachi ki raat &middot; barish &middot; raftaar</div></div>
   <div class="card">
+    <div id="upd" class="hide"><div id="upd-t">NAYA UPDATE AAYA HAI</div><small>Download ke baad file par tap karein &rarr; Install (Update). Aap ka data mehfooz rahega.</small></div>
     <div class="sec">MODE</div>
     <div class="row mode">
       <button data-m="gp" id="m-gp">MOTORWAY GRAND PRIX<small>race vs 7 &middot; 3 laps</small></button>
@@ -238,6 +240,21 @@ const LSs = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
 const Q = new URLSearchParams(location.search);
 const IN_APP = /MushtariApp/i.test(navigator.userAgent) || /android_asset/.test(location.href);
 if (IN_APP) $('dl').classList.add('hide');
+// update check: only inside the standalone app (user agent has MGVC/<versionCode>), not inside the Mushtari Games hub
+(function updCheck() {
+  const m = /MGVC\/(\d+)/.exec(navigator.userAgent); if (!m || /\/big\//.test(location.href)) return;
+  const mine = +m[1], URL_V = 'https://mushtaritrader.com/games/racer/version.json', SIX_H = 6 * 3600 * 1000;
+  const show = v => { if (!v || !(+v.versionCode > mine) || !/^https:\/\//.test(v.apk || '')) return; const el = $('upd'); $('upd-t').textContent = 'NAYA UPDATE AAYA HAI: v' + String(v.versionName || v.versionCode).slice(0, 12) + ' \u00b7 Dabayein'; el.classList.remove('hide'); el.onclick = () => { location.href = v.apk; }; };
+  let cached = null; try { cached = JSON.parse(localStorage.getItem('mrUpdInfo') || 'null'); } catch (e) { }
+  const last = +(localStorage.getItem('mrUpdT') || 0);
+  if (cached) show(cached);
+  if (Date.now() - last < SIX_H || typeof fetch !== 'function') return;
+  const ac = typeof AbortController === 'function' ? new AbortController() : null; const to = setTimeout(() => ac && ac.abort(), 6000);
+  fetch(URL_V, { cache: 'no-store', signal: ac ? ac.signal : undefined }).then(r => r.ok ? r.json() : null).then(v => {
+    clearTimeout(to); if (!v) return; try { localStorage.setItem('mrUpdT', String(Date.now())); localStorage.setItem('mrUpdInfo', JSON.stringify(v)); } catch (e) { }
+    if (+v.versionCode > mine) show(v); else $('upd').classList.add('hide');
+  }).catch(() => clearTimeout(to));
+})();
 const ICON = Q.get('icon') === '1' || Q.get('icon') === '2', ICON2 = Q.get('icon') === '2';
 if (ICON) document.body.classList.add('icon'); if (ICON2) document.body.classList.add('icon2');
 const clamp = (x, a, b) => x < a ? a : (x > b ? b : x);
