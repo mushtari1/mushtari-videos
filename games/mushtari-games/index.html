@@ -315,8 +315,8 @@ const UI = {
 };
 class Particles {
   constructor() { this.a = []; }
-  add(p) { if (this.a.length < 700) this.a.push(Object.assign({ vx: 0, vy: 0, g: 0, life: 1, t: 0, r: 4, col: '#fff', drag: 0, spin: 0, rot: 0, shape: 0 }, p)); }
-  burst(x, y, n, col, sp = 200, o = {}) { for (let i = 0; i < n; i++) { const a = Math.random() * TAU, s = sp * (.3 + Math.random() * .7); this.add(Object.assign({ x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s, life: rnd(.4, .9), r: rnd(2, 5), col: Array.isArray(col) ? pick(col) : col }, o)); } }
+  add(p) { if (this.a.length < (this.lite ? 260 : 700)) this.a.push(Object.assign({ vx: 0, vy: 0, g: 0, life: 1, t: 0, r: 4, col: '#fff', drag: 0, spin: 0, rot: 0, shape: 0 }, p)); }
+  burst(x, y, n, col, sp = 200, o = {}) { if (this.lite) n = Math.ceil(n * .5); for (let i = 0; i < n; i++) { const a = Math.random() * TAU, s = sp * (.3 + Math.random() * .7); this.add(Object.assign({ x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s, life: rnd(.4, .9), r: rnd(2, 5), col: Array.isArray(col) ? pick(col) : col }, o)); } }
   update(dt) {
     const a = this.a; let j = 0;
     for (let i = 0; i < a.length; i++) { const p = a[i]; p.t += dt; if (p.t >= p.life) continue; p.vy += p.g * dt; if (p.drag) { p.vx *= 1 - p.drag * dt; p.vy *= 1 - p.drag * dt; } p.x += p.vx * dt; p.y += p.vy * dt; p.rot += p.spin * dt; a[j++] = p; }
@@ -416,7 +416,7 @@ $('hpause').onclick = () => { AU.init(); SFX.tap(); pause(); };
 $('hback').onclick = () => { SFX.tap(); if (cur && cur.back && cur.back()) return; goMenu(); };
 $('tsnd').onclick = () => { AU.init(); AU.setSound(!AU.sound); refreshTog(); SFX.tap(); };
 $('tmus').onclick = () => { AU.init(); AU.setMusic(!AU.music); refreshTog(); SFX.tap(); };
-$('tgfx').onclick = () => { AU.init(); const v = store.get('gfx', 1) ? 0 : 1; store.set('gfx', v); store.set('bhaag_gfx', v); resize(); refreshTog(); SFX.tap(); MG.vibrate(10); };
+$('tgfx').onclick = () => { AU.init(); const v = store.get('gfx', 1) ? 0 : 1; store.set('gfx', v); store.set('bhaag_gfx', v); parts.lite = !v; resize(); refreshTog(); SFX.tap(); MG.vibrate(10); };
 MG.gfx = () => store.get('gfx', 1);
 // haptic tick on every HTML button
 document.addEventListener('pointerdown', e => { if (e.target.closest && e.target.closest('button,a,.gc,[data-a]')) MG.vibrate(10); }, true);
@@ -481,7 +481,7 @@ function loadThree(cb) {
   s.onerror = () => { const t = document.createElement('script'); t.src = 'three.min.js'; t.onload = cb; t.onerror = () => { $('load').textContent = 'Is khel ke liye internet chahiye (3D)'; setTimeout(() => { $('load').classList.add('hide'); goMenu(); }, 1800); }; document.head.appendChild(t); };
   document.head.appendChild(s);
 }
-const parts = new Particles(); MG.parts = parts;
+const parts = new Particles(); MG.parts = parts; parts.lite = !MG.gfx();
 
 /* ---------------- menu ---------------- */
 const MENU_MUSIC = { bpm: 100, key: 'D', scale: MAJ, prog: [0, 5, 3, 4], arp: [0, 2, 4, 7, 4, 2, 0, null], mel: [4, null, 2, 0, null, 2, 4, 7, null, 5, 4, 2], wave: 'triangle', perc: true };

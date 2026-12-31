@@ -206,6 +206,8 @@ function carPaint(S, B, res) {
     else if (gi.k === 'slats') { x.fillStyle = '#3a3c40'; for (let yy = 0; yy < 240; yy += 8) x.fillRect(0, 256 + yy, 512, 3); }
     else { const nb = gi.k === 'bars' ? 3 : 4; for (let i = 0; i < nb; i++) { const b = lerp(gi.b0, gi.b1, (i + .7) / (nb + .4)), [, py] = cXY(F, 0, b); x.fillStyle = gi.k === 'bold' ? '#1a1b1e' : '#c9ced4'; x.fillRect(0, py - (gi.k === 'bars' ? 3 : 6), 512, gi.k === 'bars' ? 6 : 12); } }
     x.restore();
+    // chrome bars are real chrome in the roughness / metal layer too
+    if (gi.k === 'big' || gi.k === 'bars') { const y = X[1]; y.save(); y.beginPath(); grillePath(y); y.clip(); y.fillStyle = orm(M.chrome); const nb = gi.k === 'bars' ? 3 : 4; for (let i = 0; i < nb; i++) { const b = lerp(gi.b0, gi.b1, (i + .7) / (nb + .4)), [, py] = cXY(F, 0, b); y.fillRect(0, py - (gi.k === 'bars' ? 3 : 6), 512, gi.k === 'bars' ? 6 : 12); } y.restore(); }
     if (gi.k === 'bars' || gi.k === 'big' || gi.frame || gi.k === 'bold') line(grillePath, M.chrome, gi.k === 'big' ? 9 : gi.k === 'bold' ? 8 : 4);
   }
   if (gi.slot) fill(rC(F, -gi.slot, gi.slot, .64, .73, 8, true), M.grille);
@@ -413,7 +415,7 @@ function carDesign(id, paint, q) {
   if (S.spoiler === 'roof') parts.push(geoSw(new THREE.BoxGeometry(S.roofW * 2 - .08, .035, .22), S.roofCol ? 'roof' : 'paint', M4(0, roofY - .04, gz(S.zRoofR + .06), .12)));
   if (S.exhaust) for (const sd of [1, -1]) parts.push(geoSw(new THREE.CylinderGeometry(.045, .045, .12, 12).rotateX(Math.PI / 2), 'chrome', M4(sd * .45, S.rl + .05, gz(S.L) + .02)));
   if (S.steps) for (const sd of [1, -1]) parts.push(geoSw(new THREE.BoxGeometry(.17, .04, S.axR - S.axF - archR * 2 - .1), S.rails === 'chrome' ? 'rail' : 'black', M4(sd * (W2 - .07), S.cl + .1, gz((S.axF + S.axR) / 2))));
-  if (S.bumpers) for (const [z, f] of [[0, -1], [S.L, 1]]) { parts.push(geoSw(new THREE.BoxGeometry(S.W + .02, .13, .09), 'black', M4(0, (f < 0 ? S.fl : S.rl) + .07, gz(z) + f * .03))); parts.push(geoSw(new THREE.BoxGeometry(S.W, .025, .095), 'chrome', M4(0, (f < 0 ? S.fl : S.rl) + .1, gz(z) + f * .032))); }
+  if (S.bumpers) for (const [z, f] of [[0, -1], [S.L, 1]]) { parts.push(geoSw(new THREE.BoxGeometry(S.W - .06, .12, .07), 'black', M4(0, (f < 0 ? S.fl : S.rl) + .07, gz(z) + f * .008 + (f < 0 ? .03 : -.03)))); parts.push(geoSw(new THREE.BoxGeometry(S.W - .08, .025, .075), 'chrome', M4(0, (f < 0 ? S.fl : S.rl) + .1, gz(z) + f * .01 + (f < 0 ? .03 : -.03)))); }
   if (S.gutters) for (const sd of [1, -1]) parts.push(geoSw(new THREE.BoxGeometry(.025, .025, S.zRoofR - S.zRoofF + .1), 'chrome', M4(sd * (S.roofW + .005), S.roofH - .035, gz((S.zRoofF + S.zRoofR) / 2))));
   if (S.sportsBar) { const z = gz(S.zDeck + .28), y = S.deckH; const tube = (a, b) => { const [lg, , lm] = limb(a, b, .035, .035, null, 8); parts.push(geoSw(lg, 'rail', lm)); }; for (const sd of [1, -1]) tube([sd * .8, y, z], [sd * .72, y + .42, z + .1]); tube([-.72, y + .42, z + .1], [.72, y + .42, z + .1]); }
   if (S.spare) { const sg = new THREE.CylinderGeometry(S.wr * .92, S.wr * .92, .2, 22).rotateX(Math.PI / 2); parts.push(geoSw(sg, 'black', M4(0, S.tailH + .12, gz(S.L) + .1))); parts.push(geoSw(new THREE.CylinderGeometry(S.wr * .6, S.wr * .6, .21, 18).rotateX(Math.PI / 2), 'paint', M4(0, S.tailH + .12, gz(S.L) + .1))); }
@@ -508,7 +510,7 @@ function carBodyMats() {
     Trim: new THREE.MeshStandardMaterial({ color: c(.016, .016, .018), roughness: .55, metalness: .1, vertexColors: true }),
     Chrome: new THREE.MeshStandardMaterial({ color: c(.85, .86, .88), roughness: .08, metalness: 1, envMapIntensity: 1.6 })
   };
-  for (const m of Object.values(bodyMats)) if (m.transparent) m.userData.glass = true;
+  for (const m of Object.values(bodyMats)) if (m.transparent) { m.userData.glass = true; m.polygonOffset = true; m.polygonOffsetFactor = -1; m.polygonOffsetUnits = -2; }
   return bodyMats;
 }
 function carBodyDecode(b64) {

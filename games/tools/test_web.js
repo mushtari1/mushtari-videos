@@ -88,12 +88,17 @@ async function testGame(browser, game, port) {
     if (!u.startsWith('http://127.0.0.1:' + port) && !u.startsWith('data:') && !u.startsWith('blob:')) { external.push(u); return route.abort(); }
     return route.continue();
   });
-  page.on('response', r => { if (r.url().startsWith('http://127.0.0.1')) { reqs++; bytes += +(r.headers()['content-length'] || 0); } });
+  page.on('response', r => {
+    if (!r.url().startsWith('http://127.0.0.1')) return;
+    reqs++; bytes += +(r.headers()['content-length'] || 0);
+    if (r.status() >= 400) res.errors.push('http ' + r.status() + ': ' + r.url().replace(/^http:\/\/127\.0\.0\.1:\d+/, ''));
+  });
   page.on('pageerror', e => res.errors.push('pageerror: ' + String(e.message || e).slice(0, 300)));
   page.on('console', m => {
     if (m.type() !== 'error') return;
     const loc = (m.location() && m.location().url) || '';
     if (/crazygames/.test(loc + m.text())) return;
+    if (/Failed to load resource: the server responded with a status of 4/.test(m.text())) return;   // logged with its URL by the response handler
     res.errors.push('console: ' + m.text().slice(0, 300));
   });
   const t0 = Date.now();
@@ -102,6 +107,9 @@ async function testGame(browser, game, port) {
     res.load_s = +((Date.now() - t0) / 1000).toFixed(1);
     const steps = STEPS[game] || HUB_STEPS;
     // menu screen: wait for the first step's element (or a moment), check for leaks
+    // wait until the adapter says loading is done (the title screen can be under a loading overlay before that)
+    for (const tl = Date.now(); Date.now() - tl < 150000;) { if (await page.evaluate(() => !!(window.CG && window.CG.loaded)).catch(() => false)) break; await sleep(250); }
+    res.loaded_s = +((Date.now() - t0) / 1000).toFixed(1);
     if (steps[0]) await waitVisible(page, steps[0].sel, steps[0].wait || 60000); else await sleep(1500);
     res.leaks.push(...(await page.evaluate(LEAK_JS)).map(x => 'menu ' + x));
     if (SHOTS) await page.screenshot({ path: path.join(OUT, 'shots', game + '-menu.png') });

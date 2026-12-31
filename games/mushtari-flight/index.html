@@ -4026,12 +4026,13 @@ function funTick(dt) {
     // contrails from the engines when high and cold
     if (K.jet && S.pos.y > 7600 && S.n1 > .3) {
       const xs = planeKind === 'jumbo' ? [.2, .37] : [.17], a = clamp((S.pos.y - 7600) / 1200, 0, 1) * .55;
-      for (const xx of xs) for (const s of [1, -1]) { funW.set(s * K.span * xx, -K.belly * .4, K.tailZ * .25).applyQuaternion(S.quat).add(S.pos).addScaledVector(S.vel, -rnd(0, dt));
-        emit(funTrail, funW.x, funW.y, funW.z, 0, 0, 0, hq ? 7 : 4, K.span * .02, K.span * .05, .96, .97, 1, a); }
+      const nn = Math.min(hq ? 5 : 3, Math.ceil(V * dt / (K.span * .05)));
+      for (const xx of xs) for (const s of [1, -1]) for (let i = 0; i < nn; i++) { funW.set(s * K.span * xx, -K.belly * .4, K.tailZ * .25).applyQuaternion(S.quat).add(S.pos).addScaledVector(S.vel, -dt * (i + Math.random()) / nn);
+        emit(funTrail, funW.x, funW.y, funW.z, 0, 0, 0, hq ? 5 : 3, K.span * .04, K.span * .07, .96, .97, 1, a * .8); }
     }
     // smoke trail
-    if (FUN.smoke && free) for (let i = 0; i < (hq ? 3 : 2); i++) {
-      funW.set(0, -K.belly * .3, K.len * .45).applyQuaternion(S.quat).add(S.pos).addScaledVector(S.vel, -rnd(0, dt));
+    if (FUN.smoke && free) for (let i = 0, ns = Math.min(hq ? 6 : 3, Math.ceil(V * dt / (K.span * .08))); i < ns; i++) {
+      funW.set(0, -K.belly * .3, K.len * .45).applyQuaternion(S.quat).add(S.pos).addScaledVector(S.vel, -dt * (i + Math.random()) / ns);
       emit(funSmoke, funW.x, funW.y, funW.z, rnd(-1, 1), rnd(-.5, 1), rnd(-1, 1), hq ? 8 : 5, K.span * .06, K.span * .18, .98, .98, .97, .75);
     }
   }
