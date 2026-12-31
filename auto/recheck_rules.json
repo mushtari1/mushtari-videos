@@ -50,6 +50,20 @@
   "report": "رپورٹ",
   "comment": "کمنٹ",
   "series": "سیریز",
-  "milligram": "ملیگرام"
+  "milligram": "ملیگرام",
+  "Dollar": "ڈالر",
+  "Euro": "یورو",
+  "currencies": "کرنسیز",
+  "broker": "بروکر",
+  "license": "لائسنس",
+  "website": "ویبسائٹ",
+  "check": "چیک",
+  "demo": "ڈیمو",
+  "account": "اکاؤنٹ",
+  "practice": "پریکٹس",
+  "Trading": "ٹریڈنگ",
+  "video": "ویڈیو",
+  "financial": "فنانشل",
+  "advice": "ایڈوائس"
  }
 }

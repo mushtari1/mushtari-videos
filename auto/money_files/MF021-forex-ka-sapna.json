@@ -1,0 +1,213 @@
+{
+ "id": "MF021",
+ "slug": "forex-ka-sapna",
+ "kind": "trick",
+ "handle": "@mushtaritrader",
+ "voice": "laksh",
+ "music": "suspense",
+ "music_volume": 0.2,
+ "sfx_volume": 0.3,
+ "voice_speed": 1.0,
+ "series": "مشتری منی فائلز",
+ "title": "فاریکس کا سپنا",
+ "subtitle": "",
+ "part": "فائل نمبر 4",
+ "subs": true,
+ "engine": "cinema_engine",
+ "length": [
+  55,
+  95
+ ],
+ "yt_title": "Forex Ka Sapna: Ghar Baithe Dollar, Paisa Gaya | Mushtari Money Files #4",
+ "sources": [
+  "SECP press release 'SECP Warns Public against Fraudulent Trading Platforms Impersonating Licensed Brokers' (9 Dec 2025; also reported by Express Tribune and ProPakistani): unlicensed platforms misuse licensed brokers' names, show fabricated dashboards with fake balances and profits, allow small withdrawals first, push victims to invest more, then cut off access when they ask for their money; trade only through SECP-licensed brokers and verify on the PSX and PMEX websites",
+  "SECP press release 'SECP Cautions Public Against Illegal Offshore Trading and Investment Platforms' (9 Apr 2025; APP, ProPakistani): unauthorised online forex, securities, commodities and options platforms promising quick profits have no approval in Pakistan; do not open accounts, deposit money or share details",
+  "SECP alerts of Nov 2025 (ProPakistani, Profit/Pakistan Today, Business Recorder): fake apps promoted through social media and WhatsApp groups using licensed brokers' names",
+  "BIS Triennial Central Bank Survey 2025 (bis.org, 30 Sep 2025): global FX trading about USD 9.6 trillion a day in April 2025; currencies are traded in pairs"
+ ],
+ "fact_notes": "kind trick: an illustrative story ('misaal ki kahani', said on screen and in the caption) about an invented person (Bilal), built only on the pattern SECP describes. No real person, no platform or broker name, no logos. FX turnover said as 'nau hazaar arab dollar se zyada' (BIS 9.6 trillion). Rupee amounts in the story are invented examples. Educational only, not financial advice.",
+ "characters": {},
+ "outro": {
+  "text": "comment میں بتائیں: کیا آپ کو بھی کسی نے forex group میں add کیا؟ ہاں یا نہیں؟ مشتری ٹریڈر کو follow کریں۔",
+  "roman": "Comment mein batayein: kya aap ko bhi kisi ne forex group mein add kiya? Haan ya nahi? Mushtari Trader ko follow karein.",
+  "say": "कमेंट में बताएँ: क्या आप को भी किसी ने फ़ॉरेक्स ग्रुप में ऐड किया? हाँ या नहीं? मुश्तरी ट्रेडर को फ़ॉलो करें।",
+  "hl": [
+   "haan ya nahi"
+  ],
+  "big1": "مشتری منی فائلز",
+  "big2": "فاریکس کا سپنا",
+  "line": "اگلی فائل جلد",
+  "img_from_scene": 9
+ },
+ "scenes": [
+  {
+   "text": "گھر بیٹھے روز پانچ ہزار؟ بلال نے یہی ad دیکھا… اور پھر اس کا پیسہ کبھی واپس نہیں آیا۔",
+   "roman": "Ghar baithe roz PAANCH HAZAAR? Bilal ne yahi ad dekha… aur phir us ka paisa kabhi WAPAS nahi aaya.",
+   "say": "घर बैठे रोज़ पाँच हज़ार? बिलाल ने यही ऐड देखा… और फिर उस का पैसा कभी वापस नहीं आया।",
+   "hl": [
+    "paanch hazaar",
+    "wapas"
+   ],
+   "img": "A smartphone glowing on a dark desk at night, its plain screen showing an abstract bright green rising arrow, golden coins bursting out of the screen into the dark air, tense cinematic mood. No people, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "low ominous drone, phone notification ping"
+  },
+  {
+   "text": "یہ مثال کی کہانی ہے۔ پہلے سمجھیں: Forex کیا ہے؟ دنیا کی currencies کا بازار۔",
+   "roman": "Yeh MISAAL ki kahani hai. Pehle samjhein: FOREX kya hai? Duniya ki currencies ka BAZAAR.",
+   "say": "ये मिसाल की कहानी है। पहले समझें: फ़ॉरेक्स क्या है? दुनिया की करंसीज़ का बाज़ार।",
+   "hl": [
+    "misaal",
+    "forex"
+   ],
+   "img": "A glowing world globe on a dark wooden table surrounded by neat stacks of plain coins of gold, silver and copper colours, warm dramatic light. No people. No logos, no readable text or numbers anywhere.",
+   "move": "right",
+   "fx": "dust",
+   "sfx": "soft whoosh, room tone"
+  },
+  {
+   "text": "یہاں currencies جوڑی میں چلتی ہیں، جیسے Euro اور Dollar: ایک Euro میں کتنے Dollar؟",
+   "roman": "Yahan currencies JORI mein chalti hain, jaise Euro aur Dollar: ek Euro mein kitne DOLLAR?",
+   "say": "यहाँ करंसीज़ जोड़ी में चलती हैं, जैसे यूरो और डॉलर: एक यूरो में कितने डॉलर?",
+   "hl": [
+    "jori",
+    "dollar"
+   ],
+   "img": "An old brass balance scale on a dark table, a pile of plain gold coins on one pan and a pile of plain silver coins on the other, perfectly balanced, spotlight. No people. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "metal clink, soft tick"
+  },
+  {
+   "text": "یہ قیمت خبروں اور سود کی شرح سے ہلتی ہے۔ روز نو ہزار ارب ڈالر سے زیادہ کا لین دین!",
+   "roman": "Yeh qeemat khabron aur SOOD ki sharah se hilti hai. Roz NAU HAZAAR ARAB dollar se zyada ka len den!",
+   "say": "ये क़ीमत ख़बरों और सूद की शरह से हिलती है। रोज़ नौ हज़ार अरब डॉलर से ज़्यादा का लेन देन!",
+   "hl": [
+    "sood",
+    "nau hazaar arab"
+   ],
+   "img": "A vast empty dark trading hall with rows of glowing monitors showing abstract red and green wave lines, no words or numbers, cool blue light, cinematic wide shot. No people. No logos, no readable text or numbers anywhere.",
+   "move": "right",
+   "fx": "dust",
+   "sfx": "computer hum, distant market buzz"
+  },
+  {
+   "text": "اور leverage یعنی تھوڑے پیسے سے بڑی trade۔ ذرا سی الٹی چال، اور پورا deposit صاف۔",
+   "roman": "Aur LEVERAGE yaani thode paise se bari trade. Zara si ulti chaal, aur poora deposit SAAF.",
+   "say": "और लेवरेज यानी थोड़े पैसे से बड़ी ट्रेड। ज़रा सी उल्टी चाल, और पूरा डिपॉज़िट साफ़।",
+   "hl": [
+    "leverage",
+    "saaf"
+   ],
+   "img": "A tall tower of gold coins toppling and falling off the end of a long thin wooden lever balanced on a small stone, coins scattering into darkness, dramatic side light. No people. No logos, no readable text or numbers anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "coins crashing, deep hit"
+  },
+  {
+   "text": "اب بلال: ad پر click کیا، اور سیدھا ایک WhatsApp group میں۔",
+   "roman": "Ab Bilal: ad par CLICK kiya, aur seedha ek WhatsApp GROUP mein.",
+   "say": "अब बिलाल: ऐड पर क्लिक किया, और सीधा एक व्हाट्सऐप ग्रुप में।",
+   "hl": [
+    "click",
+    "group"
+   ],
+   "img": "A smartphone lying on a dark bed sheet at night, its plain screen filled with blurred abstract green and white chat bubbles without any words, soft glow on the pillow. No people, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "message pings"
+  },
+  {
+   "text": "group میں روز منافع کے screenshot۔ ایک sir بولے: ہماری app میں پیسہ ڈالو، منافع پکا۔",
+   "roman": "Group mein roz munafe ke SCREENSHOT. Ek sir bole: hamari app mein paisa daalo, munafa PAKKA.",
+   "say": "ग्रुप में रोज़ मुनाफ़े के स्क्रीनशॉट। एक सर बोले: हमारी ऐप में पैसा डालो, मुनाफ़ा पक्का।",
+   "hl": [
+    "screenshot",
+    "pakka"
+   ],
+   "img": "Many floating glowing phone screens in a dark space, each showing only an abstract bright green upward arrow shape, no words, golden light, dreamlike tempting mood. No people. No logos, no readable text or numbers anywhere.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "magical shimmer, message pings"
+  },
+  {
+   "text": "بلال نے پچاس ہزار ڈالے۔ app پر balance روز بڑھتا دکھا، اور پہلی چھوٹی withdrawal بھی مل گئی۔",
+   "roman": "Bilal ne pachaas hazaar daale. App par BALANCE roz barhta dikha, aur pehli chhoti WITHDRAWAL bhi mil gayi.",
+   "say": "बिलाल ने पचास हज़ार डाले। ऐप पर बैलेंस रोज़ बढ़ता दिखा, और पहली छोटी विदड्रॉल भी मिल गई।",
+   "hl": [
+    "balance",
+    "withdrawal"
+   ],
+   "img": "A row of gold coin stacks on a dark desk, each stack taller than the last like rising stairs, glowing green light from behind, hopeful mood. No people. No logos, no readable text or numbers anywhere.",
+   "move": "right",
+   "fx": "light",
+   "sfx": "coin clink, soft success chime"
+  },
+  {
+   "text": "بھروسہ ہو گیا، تو دو لاکھ اور ڈال دیے۔ اب پورا پیسہ نکالنا چاہا… تو account بند۔",
+   "roman": "Bharosa ho gaya, to do LAKH aur daal diye. Ab poora paisa nikaalna chaha… to account BAND.",
+   "say": "भरोसा हो गया, तो दो लाख और डाल दिए। अब पूरा पैसा निकालना चाहा… तो अकाउंट बंद।",
+   "hl": [
+    "lakh",
+    "band"
+   ],
+   "img": "A smartphone on a dark table, its plain screen glowing with a large red padlock shape, cold harsh light, silent empty mood. No people, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "none",
+   "sfx": "error buzz, silence"
+  },
+  {
+   "text": "کوئی trade ہوئی ہی نہیں تھی، منافع صرف جعلی dashboard تھا۔ SECP نے اسی سے خبردار کیا ہے۔",
+   "roman": "Koi trade hui hi nahi thi, munafa sirf JAALI dashboard tha. SECP ne isi se KHABARDAAR kiya hai.",
+   "say": "कोई ट्रेड हुई ही नहीं थी, मुनाफ़ा सिर्फ़ जाली डैशबोर्ड था। एस ई सी पी ने इसी से ख़बरदार किया है।",
+   "hl": [
+    "jaali",
+    "khabardaar"
+   ],
+   "img": "A flat painted cardboard cutout of a glowing green rising chart propped up with wooden sticks on a dark empty stage, its plain unpainted back side visible, spotlight, revealing a fake. No people. No logos, no readable text or numbers anywhere.",
+   "move": "out",
+   "fx": "dust",
+   "sfx": "suspense hit, low drone"
+  },
+  {
+   "text": "ایسے بچیں: ایک، broker کا license SECP، PSX یا PMEX کی website پر check کریں۔",
+   "roman": "Aise bachein: EK, broker ka LICENSE SECP, PSX ya PMEX ki website par check karein.",
+   "say": "ऐसे बचें: एक, ब्रोकर का लाइसेंस एस ई सी पी, पी एस एक्स या पी मैक्स की वेबसाइट पर चेक करें।",
+   "hl": [
+    "ek",
+    "license"
+   ],
+   "img": "A magnifying glass resting on a plain official looking document with a red wax seal on a dark wooden desk under a warm lamp, no writing visible. No people, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "paper rustle, soft chime"
+  },
+  {
+   "text": "دو، پکے منافع کے وعدے اور screenshot پر کبھی بھروسہ نہ کریں۔",
+   "roman": "DO, pakke munafe ke waade aur SCREENSHOT par kabhi bharosa na karein.",
+   "say": "दो, पक्के मुनाफ़े के वादे और स्क्रीनशॉट पर कभी भरोसा न करें।",
+   "hl": [
+    "do",
+    "screenshot"
+   ],
+   "img": "A smartphone on a dark desk with a large red warning triangle shape glowing on its plain screen, no words, dramatic light. No people, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "warning chime"
+  },
+  {
+   "text": "تین، پہلے demo account پر practice کریں، جیسے Mushtari Demo Trading۔ یہ تعلیمی video ہے، financial advice نہیں۔",
+   "roman": "TEEN, pehle DEMO account par practice karein, jaise Mushtari Demo Trading. Yeh taleemi video hai, financial advice nahi.",
+   "say": "तीन, पहले डेमो अकाउंट पर प्रैक्टिस करें, जैसे मुश्तरी डेमो ट्रेडिंग। ये तालीमी वीडियो है, फ़ाइनेंशियल एडवाइस नहीं।",
+   "hl": [
+    "teen",
+    "demo"
+   ],
+   "img": "A laptop on a calm tidy desk by a window at dawn, its screen showing soft abstract blue and green chart lines without any words or numbers, a cup of tea beside it, safe peaceful mood. No people. No logos, no readable text or numbers anywhere.",
+   "move": "right",
+   "fx": "light",
+   "sfx": "soft morning ambience, gentle chime"
+  }
+ ]
+}
