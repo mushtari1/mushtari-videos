@@ -1,5 +1,21 @@
 # Mushtari Jet Fighter (Mushtari Games)
 
+v2.2 (versionCode 6): realistic clouds (the same cloud system as Mushtari Flight 2.3).
+- **Realistic clouds**:
+  - Cumulus are clusters of soft "puff" impostors, all in one instanced draw. The puff atlas is generated at load with
+    FastNoiseLite (MIT, `vendor/FastNoiseLite.js`): billowy cells (inverted Worley fBm) carved by simplex fBm.
+  - Each puff is lit by the sun with light baked through the cloud. On the phone, the optical depth towards the sun and the
+    sky is summed over the other puffs, so the tops are bright, the far side and the flat base are darker grey, and the
+    dense centres are a touch darker (Beer-powder). There is a silver lining towards the sun (Henyey-Greenstein), sky
+    ambient on top and ground bounce below, then the same height fog as the terrain.
+  - It works for day, dusk (warm tops, grey-violet shadows) and night (dim moonlit grey) from the existing time of day.
+  - Puffs dissolve smoothly as the camera comes close (no hard billboard edges, no popping), and far clouds fade out before
+    they are recycled.
+  - Flying through a cloud gives a soft whiteout, coloured like the lit cloud. It is a layer under the HUD, with no extra
+    draw call.
+  - High cirrus filaments in patches, and a thin haze layer just above the horizon, on the sky dome.
+  - LOW graphics uses 14 clouds of 13 puffs at 0.78x size; HIGH uses 34 clouds of 26 puffs. Switching takes effect at once.
+
 v2.1 (versionCode 5): clearer turns with the on-screen joystick.
 - Stick right always banked and turned right (measured); the turn is now easier to see. The chase camera follows only about
   30% of the jet's bank (fully in steep or inverted flight and near the vertical, so loops and rolls still work), so the jet

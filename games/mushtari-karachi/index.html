@@ -218,7 +218,7 @@ body.fly .pad.fly{display:grid}.pad.fly{grid-template-columns:70px 70px;grid-tem
   <div class="fmz"><button id="fmIn" type="button" aria-label="Zoom in">+</button><button id="fmOut" type="button" aria-label="Zoom out">−</button><button id="fmMe" type="button" aria-label="Meri jagah">◎</button></div>
   <div class="fmbot"><span><span class="lg"><i style="background:#fff;border:2px solid #c8302a"></i>Aap</span><span class="lg"><i style="background:#ff6ab4"></i>Mission</span><span class="lg"><i style="background:#ffd24a"></i>Sikka</span><span class="lg"><i style="background:#5ae0ff"></i>Jahaz / Helicopter</span><span class="lg"><i style="background:#5aa8ff"></i>Kashti</span><span class="lg"><i style="background:#ff8a3a"></i>Khana</span><span class="lg"><i style="background:#f2c230"></i>Kaam</span><span class="lg"><i style="background:#ffb020"></i>Parcel</span><span class="lg"><i style="background:#4ab8ff"></i>Race</span></span><span class="osm">Naqsha: © OpenStreetMap contributors (ODbL) · Imaratein: Google Open Buildings (CC BY 4.0)</span></div>
 </div>
-<div id="mlist"><div class="box"><h2>Kahani: Faraz ka Karachi</h2><div id="mrows"></div><div class="row" style="display:flex;justify-content:flex-end;margin-top:8px"><button class="tog" id="mClose" type="button">Band karo</button></div></div></div>
+<div id="mlist"><div class="box"><h2 style="display:flex;align-items:center;gap:8px">Kahani: Faraz ka Karachi<button class="tog" id="mStuck" type="button" style="margin-left:auto;font-size:13px;padding:6px 12px;border-color:#ff8a4a">PHANS GAYE?</button></h2><div id="mrows"></div><div class="row" style="display:flex;justify-content:flex-end;margin-top:8px"><button class="tog" id="mClose" type="button">Band karo</button></div></div></div>
 <div id="fade"></div>
 <div id="stick"><div id="knob"></div></div>
 <div id="flyhud"></div>
@@ -9626,14 +9626,17 @@ function groundAt(x, z, y) {
 }
 const areaAt = (x, z) => areaName(x, z);
 // keeps a round body out of bridge sides (from below), deep water and the edge of the map
-function worldLimit(o, r, y, prev) {
+function worldLimit(o, r, y, prev, who) {
   const t = tileAt(o.x, o.z);
   const tb = t && t.brg && t.brg.length ? (XBRG.length ? t.brg.concat(XBRG) : t.brg) : XBRG;
   if (tb.length) for (const s of tb) {
     const q = closestOnSeg(o.x, o.z, s[0], s[1], s[2], s[3]); if (q.d > s[6] + r + .5) continue; const h = lerp(s[4], s[5], q.t);
     if (h > .9 && h < 5.2 && y < h - .9 && q.t > 0 && q.t < 1) { const L = Math.hypot(s[2] - s[0], s[3] - s[1]) || 1, nx = (s[3] - s[1]) / L, nz = -(s[2] - s[0]) / L, side = ((o.x - s[0]) * nx + (o.z - s[1]) * nz) >= 0 ? 1 : -1, push = (s[6] + .5 + r) - q.d; if (push > 0) { o.x += nx * side * push; o.z += nz * side * push; return true; } }
   }
-  if (groundBase(o.x, o.z) < SEA - (r > .6 ? .35 : .9) && !inPort(o.x, o.z) && !(bridgeAt(o.x, o.z, y))) { o.x = prev[0]; o.z = prev[1]; return true; }
+  if (who === 'veh') {   // cars stop at the water's edge (an invisible kerb along every quay and shore): no rolling deeper into the water
+    const gN = groundBase(o.x, o.z);
+    if (gN < SEA + .05 && !inPort(o.x, o.z) && !bridgeAt(o.x, o.z, y)) { const gP = inPort(prev[0], prev[1]) || bridgeAt(prev[0], prev[1], y) ? .09 : groundBase(prev[0], prev[1]); if (gN < gP - .005) { o.x = prev[0]; o.z = prev[1]; return true; } }
+  } else if (who !== 'pl' && groundBase(o.x, o.z) < SEA - (r > .6 ? .35 : .9) && !inPort(o.x, o.z) && !(bridgeAt(o.x, o.z, y))) { o.x = prev[0]; o.z = prev[1]; return true; }   // people stay out of deep water (the player can swim)
   if (o.x < MAPB.x0 + 30) { o.x = MAPB.x0 + 30; return true; } if (o.x > MAPB.x1 - 30) { o.x = MAPB.x1 - 30; return true; }
   if (o.z < MAPB.z0 + 30) { o.z = MAPB.z0 + 30; return true; } if (o.z > MAPB.z1 - 30) { o.z = MAPB.z1 - 30; return true; }
   return false;
@@ -11810,7 +11813,9 @@ function hurtPlayer(n, from) {
     for (const p of PEDS) if (p.mode === 'fight') { p.mode = 'flee'; p.t = 0; p.fleeT = 5; }
   }
 }
-function jump() { if (state === 'play' && PL.mode === 'foot' && PL.onG && PL.downT <= 0) { PL.vy = 6.2; PL.onG = false; tone(300, 520, .12, 'sine', .04); } }
+function jump() {
+  if (state === 'play' && PL.mode === 'foot' && PL.swim) { if (PL.strokeT < -.2) { PL.strokeT = .45; PL.swimE = Math.max(0, PL.swimE - 3); PL.vx += Math.sin(PL.h) * 2; PL.vz += Math.cos(PL.h) * 2; splashAt(PL.x + Math.sin(PL.h), PL.z + Math.cos(PL.h), 1); tone(240, 110, .16, 'sine', .04); } return; }
+  if (state === 'play' && PL.mode === 'foot' && PL.onG && PL.downT <= 0) { PL.vy = 6.2; PL.onG = false; tone(300, 520, .12, 'sine', .04); } }
 
 /* =================== vehicles: enter / exit / physics =================== */
 function vehDist(v, x, z) {   // distance from a point to the vehicle's box
@@ -11913,7 +11918,7 @@ function vehStep(v, inp, dt) {
         if (vn < 0) { v.vx -= 1.3 * vn * c.nx; v.vz -= 1.3 * vn * c.nz; v.vx *= .8; v.vz *= .8; if (-vn > impact) impact = -vn; if (off !== 0) v.h += clamp((fx * c.nz - fz * c.nx) * .4 * Math.sign(off), -.2, .2) * Math.min(1, -vn / 8); }
       }
       o.x = v.x + fx * off; o.z = v.z + fz * off;
-      if (worldLimit(o, r, v.y, [prev[0] + fx * off, prev[1] + fz * off])) {
+      if (worldLimit(o, r, v.y, [prev[0] + fx * off, prev[1] + fz * off], 'veh')) {
         const dx = o.x - (v.x + fx * off), dz = o.z - (v.z + fz * off), dl = Math.hypot(dx, dz);
         v.x += dx; v.z += dz;
         if (dl > 1e-4) { const nx = dx / dl, nz = dz / dl, vn = v.vx * nx + v.vz * nz; if (vn < 0) { v.vx -= 1.2 * vn * nx; v.vz -= 1.2 * vn * nz; if (-vn > impact) impact = -vn; } }
@@ -12250,7 +12255,8 @@ let money = 0;
 function addMoney(n, why) { money += n; flash('+Rs ' + n, why, 1600); coinSnd(); save(); }
 function save() { const d = { money, coins: COINS.map(c => c.got ? 1 : 0), story: STORY.done, energy: window.__LIFE ? Math.round(window.__LIFE.energy) : 80 }; try { localStorage.setItem('mushtariKarachi', JSON.stringify(d)); } catch (e) {} window.claude?.hot?.snapshot?.(() => d); }
 // shortest road route (binary heap; one-way streets respected)
-function dijkstra(a, b) {
+function dijkstra(a, b) { let p = dijkstra0(a, b); if (!p.length && a !== b) { RT_SOFT = true; p = dijkstra0(a, b); RT_SOFT = false; } return p; }
+function dijkstra0(a, b) {
   const N = NODES.length, dist = dijkstra.d || (dijkstra.d = new Float64Array(N)), prev = dijkstra.p || (dijkstra.p = new Int32Array(N));
   dist.fill(1e18); prev.fill(-1); dist[a] = 0;
   const H = [[0, a]], push = it => { H.push(it); let i = H.length - 1; while (i) { const j = (i - 1) >> 1; if (H[j][0] <= H[i][0]) break; [H[i], H[j]] = [H[j], H[i]]; i = j; } };
@@ -12258,15 +12264,112 @@ function dijkstra(a, b) {
   const B = NODES[b];
   while (H.length) {
     const [du, u] = pop(); if (du > dist[u]) continue; if (u === b) break;
-    for (const id of NODES[u].edges) { const e = EDGES[id]; if (e.ow && e.a !== u) continue; const w = other(e, u), nd = dist[u] + e.len; if (nd < dist[w]) { dist[w] = nd; prev[w] = id; const W = NODES[w]; push([nd + Math.hypot(W.x - B.x, W.z - B.z) * .0, w]); } }
+    for (const id of NODES[u].edges) { const e = EDGES[id]; if (e.ow && e.a !== u && !RT_SOFT) continue; const w = other(e, u), nd = dist[u] + e.len * (e.ow && e.a !== u ? 4 : 1); if (nd < dist[w]) { dist[w] = nd; prev[w] = id; const W = NODES[w]; push([nd + Math.hypot(W.x - B.x, W.z - B.z) * .0, w]); } }
   }
   const path = []; let cur = b, guard = 0; while (cur !== a && prev[cur] >= 0 && guard++ < 20000) { const e = EDGES[prev[cur]]; const from = other(e, cur); path.unshift([e, from]); cur = from; }
   return path;
 }
-function nearestNode(x, z) {
-  let best = null, bd = 1e9;
-  for (let r = 120; r < 5000 && !best; r *= 2) for (const id of edgesNear(x, z, r, _en)) { const e = EDGES[id]; for (const nid of [e.a, e.b]) { const n = NODES[nid]; if (n.fly) continue; const d = Math.hypot(n.x - x, n.z - z); if (d < bd) { bd = d; best = n; } } }
+function nearestNode(x, z) {   // (4.2.1: only nodes of the main road network, so routes never start on a cut-off bit)
+  let best = null, bd = 1e9; const RC = roadComp();
+  for (let r = 120; r < 5000 && !best; r *= 2) for (const id of edgesNear(x, z, r, _en)) { const e = EDGES[id]; for (const nid of [e.a, e.b]) { const n = NODES[nid]; if (n.fly || RC[nid] !== RC.main) continue; const d = Math.hypot(n.x - x, n.z - z); if (d < bd) { bd = d; best = n; } } }
   return best || NODES[0];
+}
+/* ---------- 4.2.1 water fix: roads-only routing helpers, cars that fall in the water, swimming and climbing out, PHANS GAYE ---------- */
+var RCOMPA = null;
+function roadComp() {   // connected parts of the road graph; routes and respawns only use the big main network
+  if (RCOMPA) return RCOMPA; const N = NODES.length, comp = new Int32Array(N).fill(-1), size = []; let nc = 0;
+  for (let i = 0; i < N; i++) { if (comp[i] >= 0) continue; const st = [i]; comp[i] = nc; let n = 0;
+    while (st.length) { const k = st.pop(); n++; for (const id of NODES[k].edges) { const e = EDGES[id]; for (const o of [e.a, e.b]) if (comp[o] < 0) { comp[o] = nc; st.push(o); } } } size.push(n); nc++; }
+  comp.main = size.indexOf(Math.max(...size)); RCOMPA = comp; return comp;
+}
+var RT_SOFT = false;   // second try of a route: one-way streets cost more instead of being closed
+const _rsE = [];
+function roadSpot(x, z, car) {   // nearest dry spot on a road (car) or its footpath (on foot), facing along the road
+  const RC = roadComp(); let best = null;
+  for (let r = 60; r <= 3840 && !best; r *= 2) for (const id of edgesNear(x, z, r, _rsE)) {
+    const e = EDGES[id]; if (e.fly || e.len < 8 || RC[e.a] !== RC.main) continue; const A = NODES[e.a], B = NODES[e.b], q = closestOnSeg(x, z, A.x, A.z, B.x, B.z);
+    if (best && q.d >= best.d) continue;
+    const t = clamp(q.t, 4 / e.len, 1 - 4 / e.len), cx = A.x + (B.x - A.x) * t, cz = A.z + (B.z - A.z) * t, s0 = ((x - A.x) * e.uz - (z - A.z) * e.ux) >= 0 ? 1 : -1;
+    for (const side of [s0, -s0]) { const off = car ? e.hw * .45 : e.hw + 1.5, sx = cx + e.uz * side * off, sz = cz - e.ux * side * off;
+      if ((groundBase(sx, sz) < SEA + .15 && !inPort(sx, sz)) || isSea(sx, sz) || solidAt(sx, sz, groundAt(sx, sz, 3) + .6)) continue;
+      best = { d: q.d, x: sx, z: sz, h: car ? Math.atan2(e.ux * -side, e.uz * -side) : Math.atan2(-e.uz * side, e.ux * side) }; break; }
+  }
+  return best;
+}
+function directOK(x0, z0, x1, z1, len) {   // a short or much shorter straight walk/drive over dry land beats a long detour
+  const sd = Math.hypot(x1 - x0, z1 - z0); if (!(sd < 260 || len > sd * 3 + 500) || sd > 1500) return false;
+  for (let i = 1; i < 24; i++) { const x = lerp(x0, x1, i / 24), z = lerp(z0, z1, i / 24); if (isSea(x, z) || (groundBase(x, z) < SEA && !inPort(x, z) && !bridgeAt(x, z, 9))) return false; } return true;
+}
+function splashAt(x, z, s) { if (typeof WAKE === 'undefined') return; const w = WAKE.list[WAKE.i++ % WAKE.list.length]; w.m.position.set(x, SEA + .1, z); w.a = 1; w.s = s || 1; w.m.visible = true; }
+// a car, bike or rickshaw in deep water: "doob gayi". The player gets out into the water (and swims); the car comes back on a road
+function vehWater(v, dt) {
+  if (v.hidden || v.police || !v.P) return;
+  const wet = v.y < SEA + .25 && groundBase(v.x, v.z) < SEA - .3 && !inPort(v.x, v.z) && !bridgeAt(v.x, v.z, v.y + 1);
+  if (!wet) { v.wetT = 0; return; }
+  v.wetT = (v.wetT || 0) + dt; if (v.wetT < 1.5) return; v.wetT = 0;
+  if (v.player) { v.vx = v.vz = v.spd = 0; exitVehicle(); if (PL.veh === v) return; splashAt(PL.x, PL.z, 1.6); tone(160, 70, .35, 'sine', .06);
+    flash('Gaari paani mein gir gayi!', 'Tair kar kinare jao · ya MISSION > PHANS GAYE?', 3200); }
+  vehRescue(v);
+}
+function vehRescue(v) {
+  const story = typeof SVEH !== 'undefined' && SVEH.includes(v);
+  if (story || v.parked0 || v.noEnter || !v.ai) {   // story cars (and parked ones) wait on the nearest dry road
+    const s = roadSpot(v.x, v.z, true); if (!s) return; const wasT = STORY.tgt && Math.hypot(STORY.tgt[0] - v.x, STORY.tgt[1] - v.z) < 8;
+    v.x = s.x; v.z = s.z; v.h = s.h; v.y = groundAt(s.x, s.z, 3); v.vx = v.vz = v.spd = 0; v.ai = false; v.sleep = true; v.dmg = 0; v.pitch = v.roll = 0;
+    if (wasT) setTarget(v.x, v.z); if (story) flash('Gaari sarak par wapas aa gayi', 'Naqshe par nishaan dekho', 2200); return; }
+  v.ai = false; v.sleep = true; v.hidden = true; v.retry = true; v.x = PL0[0]; v.z = PL0[1] + 3000;   // traffic: drives again somewhere else
+}
+// swimming: deeper than about 1 m the player swims at the surface; JUMP is a strong stroke; at a quay or shore edge he climbs out
+const SWIMHUD = (() => { const d = document.createElement('div'); d.id = 'swimw'; d.innerHTML = '<b>TAIRAAKI</b><div class="wm"><i id="swimb"></i></div>';
+  d.style.cssText = 'position:absolute;left:50%;top:calc(58px + env(safe-area-inset-top));transform:translateX(-50%);display:none;flex-direction:column;align-items:center;gap:3px;padding:5px 12px 6px;border-radius:12px;background:#0c1a26d8;border:2px solid #3fb8ff;color:#bfe8ff;font:700 12px Rajdhani,sans-serif;z-index:30;pointer-events:none';
+  const st = document.createElement('style'); st.textContent = '#swimw .wm{width:140px;height:7px;border-radius:4px;background:#ffffff22;overflow:hidden}#swimw .wm i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#ff5a3a,#3fd8ff)}';
+  document.head.appendChild(st); document.body.appendChild(d); return d; })();
+function landTop(x, z, ymax) {   // the top a swimmer can climb onto at (x, z): ground, a deck or a low wall; null if too high or still water
+  let top = groundAt(x, z, ymax);
+  const list = cgrid.get(Math.floor(x / CG) * 65536 + Math.floor(z / CG));
+  if (list) for (const b of list) { if (x < b.x0 || x > b.x1 || z < b.z0 || z > b.z1 || !inPoly(x, z, b.fp)) continue; if (b.h > ymax) return null; top = Math.max(top, b.h); }
+  return top >= SEA + .05 ? top : null;
+}
+function swimStep(dt, gy, mag) {
+  const dep = SEA - gy, was = PL.swim;
+  PL.swim = dep > 1.05; PL.wade = !PL.swim && dep > .25 && PL.y < SEA + .1;
+  if (PL.swimE === undefined) PL.swimE = 100; PL.strokeT = Math.max(-1, (PL.strokeT || 0) - dt);
+  if (PL.swim && !was) { splashAt(PL.x, PL.z, 1.3); tone(190, 80, .3, 'sine', .05);
+    if (!PL.swimMsg) { PL.swimMsg = 1; flash('Paani mein!', 'Joystick se tairo · JUMP = zor ka haath · kinare par khud chadh jaoge', 3000); } }
+  if (PL.swim) {
+    PL.swimE = Math.max(0, PL.swimE - dt * (mag > .1 ? 1.5 : .8));
+    PL.ripT = (PL.ripT || 0) - dt; if (PL.ripT <= 0 && PL.spd > .4) { PL.ripT = .45; splashAt(PL.x - Math.sin(PL.h) * .6, PL.z - Math.cos(PL.h) * .6, .8); }
+    if (PL.swimE <= 0) { swimRescue(); return; }
+  } else PL.swimE = Math.min(100, PL.swimE + dt * 14);
+  const show = PL.swim || PL.swimE < 99; if (show !== !!SWIMHUD.on) { SWIMHUD.on = show; SWIMHUD.style.display = show ? 'flex' : 'none'; }
+  if (show) $('swimb').style.width = PL.swimE.toFixed(0) + '%';
+  if ((PL.swim || PL.wade) && mag > .2 && !PL.climb) {   // climb out at an edge in front (quay, jetty, embankment, low wall)
+    const fx = Math.sin(PL.h), fz = Math.cos(PL.h);
+    let pickC = null;   // prefer to land on the ground just beyond a low quay wall rather than on top of it
+    for (const dd of [.9, 1.3, 1.7, 2.1, 2.5]) { const qx = PL.x + fx * dd, qz = PL.z + fz * dd, top = landTop(qx, qz, PL.y + 3.4);
+      if (top === null || top <= PL.y + .3 || top - PL.y >= 3.4) { if (!pickC && dd > 1.3) break; continue; }
+      const onBox = top > groundAt(qx, qz, PL.y + 3.4) + .05; if (!pickC) pickC = [qx, top, qz]; if (!onBox) { pickC = [qx, top, qz]; break; } }
+    if (pickC) { PL.climb = { t: 0, a: [PL.x, PL.y, PL.z], b: pickC }; PL.swim = PL.wade = false; PL.vx = PL.vz = PL.vy = 0; tone(260, 420, .18, 'sine', .04); return; }
+  }
+}
+function climbStep(dt) {   // a quick ledge climb: up first, then over the edge
+  const c = PL.climb; c.t = Math.min(1, c.t + dt / .7); const k = c.t, up = Math.min(1, k / .6), fw = Math.max(0, (k - .35) / .65);
+  PL.y = lerp(c.a[1], c.b[1] + .05, Math.sin(up * Math.PI / 2)); PL.x = lerp(c.a[0], c.b[0], fw); PL.z = lerp(c.a[2], c.b[2], fw); PL.vx = PL.vz = PL.vy = 0; PL.spd = 0;
+  if (c.t >= 1) { PL.x = c.b[0]; PL.z = c.b[2]; PL.y = groundAt(PL.x, PL.z, c.b[1] + .5); PL.climb = null; PL.onG = true; PL.swim = PL.wade = false; flash('Bahar nikal aaye!', '', 1200); }
+}
+function swimRescue() {
+  const s = roadSpot(PL.x, PL.z, false); $('fade').classList.add('on'); flash('Thak gaye!', 'Kinare par pahuncha diya', 2200);
+  if (s) { PL.x = s.x; PL.z = s.z; PL.y = groundAt(s.x, s.z, 3); PL.h = s.h; camYaw = s.h; }
+  PL.vx = PL.vz = PL.vy = 0; PL.swim = PL.wade = false; PL.climb = null; PL.swimE = 100; setTimeout(() => $('fade').classList.remove('on'), 500);
+}
+function unstuck() {   // PHANS GAYE?: to the nearest road (in a car: the car too)
+  if (state !== 'play') return;
+  if (PL.mode === 'air') { const c = AIR.c; if (c && c.kind === 'boat') airExit(true); else { flash('Pehle zameen par utro', '', 1400); return; } }
+  if (CUT.on) return;
+  const v = PL.veh, s = roadSpot(PL.x, PL.z, !!v); if (!s) { flash('Koi sarak nahi mili', '', 1400); return; }
+  if (v) { v.x = s.x; v.z = s.z; v.h = s.h; v.y = groundAt(s.x, s.z, 3); v.vx = v.vz = v.spd = 0; v.pitch = v.roll = 0; v.wetT = 0; PL.x = v.x; PL.z = v.z; PL.y = v.y; camYaw = v.h; }
+  else { PL.x = s.x; PL.z = s.z; PL.y = groundAt(s.x, s.z, 3); PL.vx = PL.vz = PL.vy = 0; PL.h = s.h; camYaw = s.h; PL.swim = PL.wade = false; PL.climb = null; }
+  flash('Sarak par pahuncha diya', areaName(s.x, s.z), 1800);
 }
 function startParcel() {
   const cands = []; for (const id of edgesNear(PL.x, PL.z, 1100, [])) { const e = EDGES[id]; for (const nid of [e.a, e.b]) { const c = NODES[nid]; if (!c.fly && c.g.length >= 3) cands.push(c); } } let n = null;
@@ -12524,6 +12627,7 @@ function playerStep(dt) {
     return;
   }
   if (LIFE.lock) { PL.vx = PL.vz = 0; PL.spd = 0; return; }
+  if (PL.climb) { climbStep(dt); return; }
   if (PL.comboT > 0) PL.comboT -= dt;
   if (PL.hurtT > 0) PL.hurtT -= dt;
   if (PL.hp < 100 && PL.downT <= 0 && LIFE.energy > 0) PL.hp = Math.min(100, PL.hp + dt * (GUN.fight ? .8 : 4));
@@ -12532,7 +12636,8 @@ function playerStep(dt) {
   if (mag > .08 && PL.hurtT <= 0) {
     const fx = Math.sin(camYaw), fz = Math.cos(camYaw), rx = -fz, rz = fx, l = Math.hypot(ix, iy) || 1;
     const mx = (fx * iy + rx * ix) / l, mz = (fz * iy + rz * ix) / l;
-    const run = keys.ShiftLeft || keys.ShiftRight || mag > .93, sp = (run ? (LIFE.energy > 0 ? 6.4 : 4.2) : 3.1 * mag) * (PL.atk ? .35 : 1) * (LIFE.carry ? .8 : 1);
+    const run = keys.ShiftLeft || keys.ShiftRight || mag > .93; let sp = (run ? (LIFE.energy > 0 ? 6.4 : 4.2) : 3.1 * mag) * (PL.atk ? .35 : 1) * (LIFE.carry ? .8 : 1);
+    if (PL.swim) sp = Math.min(sp, 1.7) + (PL.strokeT > 0 ? 2.4 : 0); else if (PL.wade) sp *= .62;
     PL.vx += (mx * sp - PL.vx) * Math.min(1, dt * 12); PL.vz += (mz * sp - PL.vz) * Math.min(1, dt * 12);
     if (!PL.atk) PL.h += wrapA(Math.atan2(mx, mz) - PL.h) * Math.min(1, dt * 12);
   } else { PL.vx *= Math.exp(-dt * 10); PL.vz *= Math.exp(-dt * 10); }
@@ -12546,15 +12651,17 @@ function playerStep(dt) {
     for (const [off, r] of vCircles(v)) { const cx = v.x + v.bx + vf0 * off, cz = v.z + v.bz + vf1 * off, ddx = PL.x - cx, ddz = PL.z - cz, d = Math.hypot(ddx, ddz), m = r + .35; if (d < m && d > 1e-4) { PL.x = cx + ddx / d * m; PL.z = cz + ddz / d * m; } }
   }
   for (const cm of CAMELS) { const dx = PL.x - cm.x, dz = PL.z - cm.z, d = Math.hypot(dx, dz); if (d < 1.2 && d > 1e-4) { PL.x = cm.x + dx / d * 1.2; PL.z = cm.z + dz / d * 1.2; } }
-  const o = { x: PL.x, z: PL.z }; if (worldLimit(o, .35, PL.y, prev)) { PL.x = o.x; PL.z = o.z; }
+  const o = { x: PL.x, z: PL.z }; if (worldLimit(o, .35, PL.y, prev, 'pl')) { PL.x = o.x; PL.z = o.z; }
   PL.spd = Math.hypot(PL.vx, PL.vz);
   const gy = groundAt(PL.x, PL.z, PL.y + .3);
+  swimStep(dt, gy, mag); if (PL.climb) return;
   PL.vy -= 18 * dt; PL.y += PL.vy * dt;
-  if (PL.y <= gy) { PL.y = gy; PL.vy = 0; PL.onG = true; } else if (PL.y - gy > .05) PL.onG = false;
+  if (PL.swim) { const fy = SEA - .62 + Math.sin(time * 2.3) * .04; if (PL.y <= fy) { if (PL.vy < -4) splashAt(PL.x, PL.z, 1.5); PL.y = fy; PL.vy = 0; } PL.onG = false; }
+  else if (PL.y <= gy) { PL.y = gy; PL.vy = 0; PL.onG = true; } else if (PL.y - gy > .05) PL.onG = false;
   if (PL.atk) { PL.atk.t += dt; if (!PL.atk.done && PL.atk.t >= PL.atk.hitAt) { PL.atk.done = true; doHit(); } if (PL.atk && PL.atk.t >= PL.atk.dur) { PL.atk = null; if (PL.queued) { const q = PL.queued; PL.queued = null; attack(q); } } }
   const nv = nearestVehicle(3.2);
   hintText = nv ? (nv.P.kind === 'bike' ? 'GAARI dabao: bike chalao' : nv.P.kind === 'rickshaw' ? 'GAARI dabao: rickshaw chalao' : nv.P.kind === 'bus' ? 'GAARI dabao: bus chalao' : 'GAARI dabao: gaari chalao') : '';
-  if (!nv) { const ac = airNear(); if (ac) hintText = ac.kind === 'plane' ? 'GAARI dabao: jahaz udao' : ac.kind === 'boat' ? 'GAARI dabao: kashti chalao' : 'GAARI dabao: helicopter udao'; }
+  if (!nv) { const ac = airNear(); if (ac) hintText = ac.kind === 'plane' ? 'GAARI dabao: jahaz udao' : ac.kind === 'boat' ? 'GAARI dabao: KASHTI baitho' : 'GAARI dabao: helicopter udao'; }
 }
 function writePlayer(dt) {
   PLG.visible = PL.mode === 'foot';
@@ -12595,7 +12702,10 @@ function writePlayer(dt) {
   if (PL.hurtT > 0) poseAct(_ppose, 'stagger', time);
   if (PL.downT > 0) poseAct(_ppose, 'down', time);
   if (LIFE.pose || LIFE.carry || CGM.on) lifePose(_ppose);
-  _ep.set(plBody.rotation.x, PL.h, 0); _qp.setFromEuler(_ep); _mb.compose(_pp.set(PL.x, PL.y + bob + (LIFE.pose === 'eat' ? -.45 + LIFE.sitY : 0), PL.z), _qp, _sp.set(1, 1, 1));
+  if (PL.swim) { const k = time * (PL.strokeT > 0 ? 7.5 : 4.4); _ppose.fill(0); _ppose[P.uaLX] = -1.7 + Math.sin(k) * 1.35; _ppose[P.uaRX] = -1.7 - Math.sin(k) * 1.35; _ppose[P.faL] = _ppose[P.faR] = -.3; _ppose[P.uaLZ] = .2; _ppose[P.uaRZ] = -.2;
+    _ppose[P.thL] = Math.sin(k * 2) * .3; _ppose[P.thR] = -Math.sin(k * 2) * .3; _ppose[P.shL] = _ppose[P.shR] = .25; _ppose[P.hdX] = -.55; }
+  if (PL.climb) { const k = PL.climb.t; _ppose[P.uaLX] = _ppose[P.uaRX] = -2.8 * (1 - k) - .2; _ppose[P.faL] = _ppose[P.faR] = -.3; _ppose[P.thL] = -1.3 * Math.sin(k * Math.PI); _ppose[P.shL] = 1.4 * Math.sin(k * Math.PI); }
+  _ep.set(PL.swim ? 1.0 : plBody.rotation.x, PL.h, 0); _qp.setFromEuler(_ep); _mb.compose(_pp.set(PL.x, PL.y + bob + (LIFE.pose === 'eat' ? -.45 + LIFE.sitY : 0), PL.z), _qp, _sp.set(1, 1, 1));
   pplPut(PLOOK, _mb, _ppose, 0);   // the player always gets the detailed mesh first
 }
 
@@ -12807,7 +12917,8 @@ function mapJump(x, z) {
 }
 /* ---------- GPS waypoint: tap the full map -> "GPS: raasta dikhao". A* over the OSM road graph (one-ways respected), the route is drawn
    on the minimap and the full map, glowing arrows lie on the road ahead, the distance shows on the minimap; long-press the map to remove it. */
-function astar(a, b) {
+function astar(a, b) { let p = astar0(a, b); if (!p.length && a !== b) { RT_SOFT = true; p = astar0(a, b); RT_SOFT = false; } return p; }
+function astar0(a, b) {
   const N = NODES.length, g = astar.g || (astar.g = new Float64Array(N)), prev = astar.p || (astar.p = new Int32Array(N)), cl = astar.c || (astar.c = new Uint8Array(N));
   g.fill(1e18); prev.fill(-1); cl.fill(0); g[a] = 0; const B = NODES[b], H = [];
   const push = (f, u) => { H.push([f, u]); let i = H.length - 1; while (i) { const j = (i - 1) >> 1; if (H[j][0] <= H[i][0]) break; const t = H[i]; H[i] = H[j]; H[j] = t; i = j; } };
@@ -12815,7 +12926,7 @@ function astar(a, b) {
   push(0, a); let it = 0;
   while (H.length && it++ < 400000) {
     const u = pop()[1]; if (cl[u]) continue; cl[u] = 1; if (u === b) break;
-    for (const id of NODES[u].edges) { const e = EDGES[id]; if (e.ow && e.a !== u) continue; const w = other(e, u); if (cl[w]) continue; const nd = g[u] + e.len;
+    for (const id of NODES[u].edges) { const e = EDGES[id]; if (e.ow && e.a !== u && !RT_SOFT) continue; const w = other(e, u); if (cl[w]) continue; const nd = g[u] + e.len * (e.ow && e.a !== u ? 4 : 1);
       if (nd < g[w]) { g[w] = nd; prev[w] = id; const W = NODES[w]; push(nd + Math.hypot(W.x - B.x, W.z - B.z), w); } }
   }
   const path = []; let cur = b, guard = 0; while (cur !== a && prev[cur] >= 0 && guard++ < 40000) { const e = EDGES[prev[cur]]; const from = other(e, cur); path.unshift([e, from]); cur = from; }
@@ -12825,6 +12936,8 @@ function gpsRoute(x0, z0, x1, z1, tail) {
   if (tail && tail.length) { x1 = tail[0][0]; z1 = tail[0][1]; }
   const a = nearestNode(x0, z0), b = nearestNode(x1, z1), pts = [[x0, z0, 0]];
   for (const [e, from] of astar(a.id, b.id)) { for (let d = 0; d < e.len; d += 6) { const p = lanePos(e, from, d, 0); pts.push([p[0], p[1], p[2]]); } const p = lanePos(e, from, e.len, 0); pts.push([p[0], p[1], p[2]]); }
+  if (pts.length < 3 && a.id !== b.id) { let sea = 0; for (let i = 1; i < 20; i++) if (isSea(lerp(x0, x1, i / 20), lerp(z0, z1, i / 20))) sea++; if (sea) gpsRoute.boat = true; }
+  { let L = 0; for (let i = 1; i < pts.length; i++) L += Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); L += Math.hypot(x1 - pts[pts.length - 1][0], z1 - pts[pts.length - 1][1]); if (directOK(x0, z0, x1, z1, L)) pts.length = 1; }
   pts.push([x1, z1, 0]); if (tail) for (const q of tail) pts.push([q[0], q[1], q[2] || 0]);
   const cum = [0]; for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
   return { pts, cum, len: cum[cum.length - 1] };
@@ -12839,10 +12952,11 @@ const gpsArrows = (() => {
 MK.gps = marker('#3fd8ff'); MK.gps.visible = false;
 function gpsSet(x, z, tail, name) {
   GPS.on = true; GPS.x = x; GPS.z = z; GPS.i = 0; GPS.t = 0; GPS.rt = 0; GPS.tail = tail || null; GPS.name = name || null;
-  try { GPS.route = gpsRoute(PL.x, PL.z, x, z, GPS.tail); } catch (e) { GPS.route = null; }
+  gpsRoute.boat = false; try { GPS.route = gpsRoute(PL.x, PL.z, x, z, GPS.tail); } catch (e) { GPS.route = null; }
   GPS.left = GPS.route ? GPS.route.len : Math.hypot(x - PL.x, z - PL.z);
   MK.gps.position.set(x, groundAt(x, z, 0), z); MK.gps.visible = true; $('gpsD').hidden = false; $('gpsD').textContent = 'GPS ' + gpsDistTxt();
   flash('GPS: ' + (GPS.name || areaName(x, z)), gpsDistTxt() + ' · neeli teer ke saath chalo', 2200);
+  if (gpsRoute.boat) setTimeout(() => flash('Manzil paani ke paar hai', 'Jetty se KASHTI lo (GAARI dabao)', 2600), 2300);
 }
 function gpsClear(msg) { GPS.on = false; GPS.route = null; gpsArrows.count = 0; MK.gps.visible = false; $('gpsD').hidden = true; if (msg) flash(msg, '', 1600); if (FM.open) FM.dirty = true; }
 function gpsStep(dt) {
@@ -13423,6 +13537,7 @@ function missionList() {
 }
 btn('tMis', () => missionList());
 $('mClose').addEventListener('click', () => $('mlist').classList.remove('on'));
+$('mStuck').addEventListener('click', () => { $('mlist').classList.remove('on'); unstuck(); });   // 4.2.1: anti-stuck
 $('story').addEventListener('click', () => { begin(); startMission(Math.min(6, STORY.done + 1)); });
 
 /* each mission: setup (+ opening cutscene) and a per-frame update */
@@ -13524,7 +13639,8 @@ function storyStep(dt) {
   if (STORY.signMat) STORY.signMat.emissiveIntensity = .15 + NIGHTF * 1.2;
   if (STORY.cur && !CUT.on) {
     STORY.t += dt;
-    if (STORY.tgt && (STORY.routeT -= dt) <= 0) { STORY.routeT = 1.5; const a = nearestNode(PL.x, PL.z), b = nearestNode(STORY.tgt[0], STORY.tgt[1]); const p = dijkstra(a.id, b.id); STORY.route = p.length ? [[a.x, a.z]].concat(p.map(([e, from]) => { const n = NODES[other(e, from)]; return [n.x, n.z]; })) : null; }
+    if (STORY.tgt && (STORY.routeT -= dt) <= 0) { STORY.routeT = 1.5; const a = nearestNode(PL.x, PL.z), b = nearestNode(STORY.tgt[0], STORY.tgt[1]); const p = dijkstra(a.id, b.id); STORY.route = p.length ? [[a.x, a.z]].concat(p.map(([e, from]) => { const n = NODES[other(e, from)]; return [n.x, n.z]; })) : null;
+      { const R = STORY.route, tg = STORY.tgt; let L = 0; if (R) for (let i = 1; i < R.length; i++) L += Math.hypot(R[i][0] - R[i - 1][0], R[i][1] - R[i - 1][1]); if (directOK(PL.x, PL.z, tg[0], tg[1], R ? L + Math.hypot(PL.x - a.x, PL.z - a.z) : 1e9)) STORY.route = [[PL.x, PL.z], [tg[0], tg[1]]]; } }
     MUPD[STORY.n - 1](dt);
   }
   if (!STORY.cur && !CUT.on && state === 'play' && STORY.done < MISSIONS.length) {
@@ -14910,21 +15026,25 @@ const AIR = { c: null, ahead: [0, 0], crashT: 0, msg: 0, landT: 0, rewardOK: tru
 const roofAt = (x, z) => { const list = cgrid.get(Math.floor(x / CG) * 65536 + Math.floor(z / CG)); let h = 0; if (list) for (const b of list) if (b.h > h && x >= b.x0 && x <= b.x1 && z >= b.z0 && z <= b.z1 && inPoly(x, z, b.fp || b.p || b.pts)) h = b.h; return h; };
 function airNear() { if (PL.mode !== 'foot') return null; let best = null, bd = 16; for (const c of CRAFTS) { const d = Math.hypot(c.x - PL.x, c.z - PL.z); if (d < (c.kind === 'boat' ? 16 : 7) && d < bd && c.ground) { bd = d; best = c; } } return best; }
 function airEnter(c) {
-  if (STORY.cur && !(STORY.cur.air && STORY.cur.air === c.kind)) { flash('Mission ke dauran nahi', 'Pehle mission khatam karo', 1400); return; }
-  policeClear(true); if (LIFE.job) endJob('Kaam chhor kar udaan');
+  if (STORY.cur && c.kind !== 'boat' && !(STORY.cur.air && STORY.cur.air === c.kind)) { flash('Mission ke dauran nahi', 'Pehle mission khatam karo', 1400); return; }
+  if (c.kind !== 'boat') policeClear(true); if (LIFE.job) endJob('Kaam chhor kar udaan'); PL.swim = PL.wade = false; PL.climb = null;
   AIR.c = c; PL.mode = 'air'; PL.air = c; c.thr = 0; c.ground = true; c.maxY = 0; c.airT = 0; AIR.rewardOK = true;
   document.body.classList.remove('foot', 'drive'); document.body.classList.add('fly'); doorSnd(); audioInit();
   $('bFU').textContent = c.kind !== 'heli' ? 'TEZ' : 'UPAR'; $('bFD').textContent = c.kind !== 'heli' ? 'AAHISTA' : 'NEECHE';
-  if (c.kind === 'boat') { flash('Kashti: TEZ dabao', 'Joystick se mudo · AAHISTA se peeche', 2400); camYaw = c.yaw; return; }
+  if (c.kind === 'boat') { flash((c.bt ? c.bt.name : 'Kashti') + ': TEZ dabao', 'Joystick se mudo · AAHISTA se peeche · UTRO: jetty ya kinare par', 2400); camYaw = c.yaw; return; }
   flash(c.kind === 'plane' ? 'Jahaz: TEZ dabao, phir joystick upar' : 'Helicopter: UPAR dabao', c.kind === 'plane' ? 'Raftaar 110 km/h par joystick upar kheencho' : 'Joystick se aage/peeche aur mudo', 2600);
   camYaw = c.yaw;
 }
 function airExit(force) {
   const c = AIR.c; if (!c) return;
   if (c.kind === 'boat') {
-    const d = boatDockNear(c); if (!force && !d) { flash('Yahan paani hai', 'Jetty ke paas aa kar UTRO', 1200); return; }
+    const d = boatDockNear(c), sh = d ? null : boatShore(c);
     if (!force && Math.hypot(c.vx, c.vz) > 2.5) { flash('Pehle ruko', 'AAHISTA dabao', 1000); return; }
-    const L = (d || DOCK_K).land; AIR.c = null; PL.air = null; PL.mode = 'foot'; document.body.classList.remove('fly'); document.body.classList.add('foot');
+    if (!force && !d && !sh) {   // open water: jump in and swim
+      const bt = c.bt || BTYPE.launch; AIR.c = null; PL.air = null; PL.mode = 'foot'; document.body.classList.remove('fly'); document.body.classList.add('foot'); c.thr = 0; c.vx = c.vz = 0;
+      PL.x = c.x + Math.cos(c.yaw) * (bt.hw + 1.3); PL.z = c.z - Math.sin(c.yaw) * (bt.hw + 1.3); PL.y = SEA + .4; PL.vx = PL.vz = PL.vy = 0; PL.h = c.yaw; camDistT = 5.5; splashAt(PL.x, PL.z, 1.4);
+      flash('Paani mein kood gaye!', 'Tair kar kinare jao · kashti ke paas GAARI = wapas', 2400); return; }
+    const L = d ? d.land : sh || DOCK_K.land; AIR.c = null; PL.air = null; PL.mode = 'foot'; document.body.classList.remove('fly'); document.body.classList.add('foot');
     c.thr = 0; c.vx = c.vz = 0; PL.x = L[0]; PL.z = L[1]; PL.y = groundAt(L[0], L[1], 5); PL.vx = PL.vz = PL.vy = 0; PL.h = c.yaw; camDistT = 5.5; doorSnd(); return;
   }
   if (!force && (!c.ground || Math.hypot(c.vx, c.vz) > 2 || c.V > 2)) { flash('Pehle utaro', c.kind === 'plane' ? 'Zameen par ruk kar UTRO' : 'Zameen ya chhat par utar kar UTRO', 1200); return; }
@@ -15154,6 +15274,7 @@ function dockAt(p, toward) {
   return { x: best[0], z: best[1], land: land || [p[0], p[1]], yaw };
 }
 const DOCK_K = dockAt(KMJ, MNJ), DOCK_M = dockAt(MNJ, KMJ);
+const BDOCKS = [DOCK_K, DOCK_M];   // every place a boat can be left (4.2.1: more boats and docks)
 // wooden piers from the shore out to the boat (walkable decks)
 const PIERM = new T.MeshLambertMaterial({ vertexColors: true });
 for (const d of [DOCK_K, DOCK_M]) {
@@ -15202,22 +15323,98 @@ const BOAT = (() => {
 })();
 CRAFTS.push(BOAT); craftHome(BOAT); BOAT.y = SEA;
 const BOATTAG = (() => { const s = new T.Sprite(new T.SpriteMaterial({ map: textTex(['KASHTI'], 256, 64, '#1f5aa8cc', '#ffffff', 'bold 40px sans-serif'), depthTest: false, transparent: true })); s.scale.set(3.6, .9, 1); scene.add(s); return s; })();
+/* ---------- 4.2.1 more boats: a colourful fishing launch, a speedboat and a rowing boat at the harbours and the beach,
+   all drivable (GAARI near a boat: KASHTI baitho), plus a POLICE patrol boat that follows when the police are after you ---------- */
+const BTYPE = { launch: { acc: 7.5, drag: .045, turn: 1, hl: 4.4, hw: 1.4, name: 'Launch', tag: 'LAUNCH', cam: 12 }, speed: { acc: 13, drag: .05, turn: 1.25, hl: 3.1, hw: 1.1, name: 'Speedboat', tag: 'SPEEDBOAT', cam: 10 },
+  row: { acc: 2.4, drag: .07, turn: 1.4, hl: 2.3, hw: .9, name: 'Kashti', tag: 'KASHTI', cam: 8 } };
+BOAT.bt = BTYPE.launch; BOAT.tag = BOATTAG;
+const speedGeo = gbOf(g => {   // a small fibreglass speedboat: pointed white hull, red band, windscreen, outboard motor
+  const wh = L3('#f2f2ee'), rd = L3('#c8302a'), dk = L3('#24282c'), gl = L3('#3a5a70'), st = L3('#d8d0c0');
+  for (let k = 0; k < 6; k++) { const t = k / 6, z = -2.8 + 5.6 * (t + 1 / 12), w = 2.1 * (k < 3 ? 1 : k === 3 ? .9 : k === 4 ? .66 : .32); g.add(BOX, M4(0, .4, z, w, .8, .95), wh, PW); g.add(BOX, M4(0, .66, z, w + .03, .12, .96), rd, PW); }
+  g.add(BOX, M4(0, .82, -.6, 1.8, .05, 3.6), st, PW); g.add(BOX, M4(0, 1.12, .55, 1.5, .5, .06, 0, -.5), gl, PW);
+  g.add(BOX, M4(-.35, 1.0, -.3, .5, .35, .5), dk, PW); g.add(BOX, M4(0, .95, -1.6, 1.6, .3, .5), dk, PW);
+  g.add(BOX, M4(0, .75, -3.05, .45, .9, .45), dk, PW); g.add(BOX, M4(0, .2, -3.15, .12, .7, .12), dk, PW);
+});
+const rowGeo = gbOf(g => {   // a wooden rowing boat with benches and oars
+  const wd = L3('#9a6a3a'), bd = L3('#2a7aa8'), dk = L3('#6a4a2a'), ye = L3('#e8c030');
+  for (let k = 0; k < 6; k++) { const t = k / 6, z = -2.1 + 4.2 * (t + 1 / 12), w = 1.6 * (k === 0 ? .7 : k < 4 ? 1 : k === 4 ? .75 : .4); g.add(BOX, M4(0, .3, z, w, .6, .72), wd, PW); g.add(BOX, M4(0, .55, z, w + .03, .1, .73), bd, PW); }
+  g.add(BOX, M4(0, .4, 0, 1.3, .04, 3.2), dk, PW); for (const z of [-1, .2, 1.2]) g.add(BOX, M4(0, .55, z, 1.4, .06, .3), dk, PW);
+  for (const s of [-1, 1]) g.add(BOX, M4(s * 1.15, .55, .1, .06, .05, 2.6, s * .5, 0, s * .25), ye, PW);
+});
+const fishLGeo = hullGeo(9.5, 2.8, 1.2, ['#e8c020', '#c8302a', '#8a6040', '#2a8a9a', '#c8302a']);
+const polGeo = hullGeo(8.5, 2.6, 1.1, ['#f4f6f8', '#1f4ab8', '#8a8e94', '#f4f6f8', '#1f4ab8']);
+function boatSpot(p, r = 700) {   // water next to a point on the coast (and a dry spot on the shore to step out)
+  const c = coastSeg(p[0], p[1], r); if (!c || c.d > r) return null;
+  for (const o of [16, 22, 30, 40]) { const x = c.x + c.nx * o, z = c.z + c.nz * o; let ok = isSea(x, z); for (let k = 0; k < 8 && ok; k++) { const b = k * .785; if (!isSea(x + Math.cos(b) * 6, z + Math.sin(b) * 6)) ok = false; }
+    if (ok) { let land = null; for (let t = 0; t < 30 && !land; t += .5) { const lx = c.x - c.nx * t, lz = c.z - c.nz * t; if (!isSea(lx, lz) && groundBase(lx, lz) > SEA + .1) land = [lx - c.nx * 1.5, lz - c.nz * 1.5]; }
+      return { x, z, land: land || [c.x - c.nx * 3, c.z - c.nz * 3], yaw: Math.atan2(c.ux, c.uz) }; } }
+  return null;
+}
+const BOATS = [BOAT];
+function addBoat(type, geo, dock, name) {
+  if (!dock) return null; const bt0 = BTYPE[type];
+  const free = (x, z, yaw) => { const fx = Math.sin(yaw), fz = Math.cos(yaw); for (const [ox, oz] of [[0, 0], [fx * (bt0.hl + 1), fz * (bt0.hl + 1)], [fz * (bt0.hw + 1), -fx * (bt0.hw + 1)], [-fz * (bt0.hw + 1), fx * (bt0.hw + 1)], [-fx * (bt0.hl + 1), -fz * (bt0.hl + 1)]]) if (!isSea(x + ox, z + oz)) return false;
+    for (const o of MOORED) if (Math.hypot(x - o.x, z - o.z) < o.r + 4) return false; for (const b of BOATS) if (Math.hypot(x - b.x, z - b.z) < 12) return false; return true; };
+  if (!free(dock.x, dock.z, dock.yaw)) { let ok = null; for (let r = 4; r < 60 && !ok; r += 4) for (let a = 0; a < 6.283 && !ok; a += .4) { const x = dock.x + Math.cos(a) * r, z = dock.z + Math.sin(a) * r; if (free(x, z, dock.yaw)) ok = [x, z]; }
+    if (!ok) return null; dock = { x: ok[0], z: ok[1], land: dock.land, yaw: dock.yaw, near: dock }; }
+  const grp = new T.Group(), body = new T.Mesh(geo, BOATPAINT); body.castShadow = true; grp.add(body); scene.add(grp);
+  const bt = BTYPE[type], tag = new T.Sprite(new T.SpriteMaterial({ map: textTex([bt.tag], 256, 64, '#1f5aa8cc', '#ffffff', 'bold 38px sans-serif'), depthTest: false, transparent: true })); tag.scale.set(3.6, .9, 1); scene.add(tag);
+  const c = { kind: 'boat', grp, rot: null, x: 0, y: SEA, z: 0, yaw: 0, pitch: 0, roll: 0, V: 0, vx: 0, vy: 0, vz: 0, thr: 0, spin: 0, ground: true, home: { x: dock.x, z: dock.z, yaw: dock.yaw }, maxY: 0, airT: 0, boat: true, bt, tag, name };
+  CRAFTS.push(c); craftHome(c); c.y = SEA; BOATS.push(c); if (!BDOCKS.includes(dock.near || dock)) BDOCKS.push(dock.near || dock); return c;
+}
+{ const off = (d, a, b) => d ? { x: d.x + Math.cos(d.yaw) * b + Math.sin(d.yaw) * a, z: d.z - Math.sin(d.yaw) * b + Math.cos(d.yaw) * a, land: d.land, yaw: d.yaw } : null;
+  const okW = d => d && isSea(d.x, d.z) ? d : null;
+  addBoat('speed', speedGeo, okW(off(DOCK_K, -12, 6)), 'Keamari');
+  addBoat('row', rowGeo, okW(off(DOCK_M, 10, 5)) || DOCK_M, 'Manora');
+  const FH = boatSpot(GEO(66.9812, 24.8462), 600); addBoat('launch', fishLGeo, FH, 'Machhli bandar'); addBoat('row', rowGeo, okW(off(FH, 9, 4)), 'Machhli bandar');
+  let NJ = null; try { if (NJB && NJB.x !== undefined) NJ = boatSpot([NJB.x, NJB.z], 300); } catch (e) {} if (!NJ) NJ = boatSpot(GEO(66.9905, 24.8405), 500); addBoat('launch', launchGeo, NJ, 'Native Jetty');
+  const SVB = boatSpot(SEAV(40, 470), 400); addBoat('speed', speedGeo, SVB, 'Sea View'); addBoat('row', rowGeo, okW(off(SVB, -10, 2)), 'Sea View');
+  addBoat('speed', speedGeo, boatSpot(GEO(67.0600, 24.7860), 600), 'Do Darya'); }
+function boatShore(c) {   // dry land within reach of the boat's side or bow: where you step out
+  const bt = c.bt || BTYPE.launch; let best = null, bd = 1e9;
+  for (let a = 0; a < 6.283; a += .262) for (let r = bt.hw + .8; r < bt.hw + 7; r += .8) { const x = c.x + Math.sin(c.yaw + a) * r, z = c.z + Math.cos(c.yaw + a) * r;
+    if (isSea(x, z)) continue; const g = landTop(x, z, SEA + 3.2); if (g === null || solidAt(x, z, g + .5)) continue; if (r < bd) { bd = r; best = [x, z]; } break; }
+  return best;
+}
+// police patrol boat: follows you on the water while the police are after you; it never shoots, it boards you when you stop
+const POLB = (() => { const grp = new T.Group(), body = new T.Mesh(polGeo, BOATPAINT); grp.add(body); grp.visible = false; scene.add(grp);
+  const tag = new T.Sprite(new T.SpriteMaterial({ map: textTex(['POLICE'], 256, 64, '#1f4ab8dd', '#ffffff', 'bold 40px sans-serif'), depthTest: false, transparent: true })); tag.scale.set(3.4, .85, 1); tag.visible = false; scene.add(tag);
+  const lamp = new T.Mesh(new T.BoxGeometry(.9, .25, .3), new T.MeshBasicMaterial({ color: '#ff2a2a' })); lamp.position.set(0, 2.45, -1); grp.add(lamp);
+  return { grp, tag, lamp, on: false, x: 0, z: 0, yaw: 0, v: 0, t: 0 }; })();
+function polBoatStep(dt) {
+  const P = POLB, c = AIR.c, want = WANT.on && c && c.kind === 'boat';
+  if (!want) { if (P.on) { P.t += dt; if (P.t > 6 || !WANT.on) { P.on = false; P.grp.visible = P.tag.visible = false; } } if (!P.on) return; }
+  if (want && !P.on) {   // appears on the water some way behind you
+    for (let k = 0; k < 24; k++) { const a = c.yaw + Math.PI + (k - 12) * .2, r = 110 + (k % 3) * 25, x = c.x + Math.sin(a) * r, z = c.z + Math.cos(a) * r; if (isSea(x, z) && isSea(x + 6, z) && isSea(x, z + 6)) { P.x = x; P.z = z; P.yaw = Math.atan2(c.x - x, c.z - z); P.v = 0; P.on = true; P.t = 0; P.grp.visible = P.tag.visible = true; break; } }
+    if (!P.on) return; flash('POLICE KI KASHTI!', 'Paani mein bhi peeche hai', 1800);
+  }
+  P.t = want ? 0 : P.t;
+  const tx = c ? c.x : P.x, tz = c ? c.z : P.z, d = Math.hypot(tx - P.x, tz - P.z), want2 = Math.atan2(tx - P.x, tz - P.z);
+  P.yaw += clamp(wrapA(want2 - P.yaw), -1.1 * dt, 1.1 * dt);
+  const vT = want ? (d > 14 ? 15.5 : Math.max(0, (d - 7) * 1.5)) : 0; P.v += clamp(vT - P.v, -6 * dt, 4 * dt);
+  const nx = P.x + Math.sin(P.yaw) * P.v * dt, nz = P.z + Math.cos(P.yaw) * P.v * dt;
+  if (isSea(nx + Math.sin(P.yaw) * 4.4, nz + Math.cos(P.yaw) * 4.4)) { P.x = nx; P.z = nz; } else { P.v *= .5; P.yaw += dt * 1.5; }
+  P.grp.position.set(P.x, SEA + .05 + Math.sin(time * 1.6 + 2) * .1, P.z); P.grp.rotation.set(-Math.min(.08, P.v * .005), P.yaw, Math.sin(time * 1.2) * .04, 'YXZ');
+  P.tag.position.set(P.x, SEA + 4.2, P.z); P.tag.visible = Math.hypot(P.x - cam.position.x, P.z - cam.position.z) > 10; P.lamp.material.color.set(Math.floor(time * 4) % 2 ? '#ff2a2a' : '#2a5aff');
+  if (want && d < 9 && Math.hypot(c.vx, c.vz) < 3) P.ct = (P.ct || 0) + dt; else P.ct = 0;
+  if (P.ct > 2) { { P.ct = 0; airExit(true); policeCatch(); P.on = false; P.grp.visible = P.tag.visible = false; } }
+}
 // wake: white foam patches left behind the stern
 const WAKE = (() => { const c = mkCanvas(64, 64), x = c.getContext('2d'), g = x.createRadialGradient(32, 32, 4, 32, 32, 31); g.addColorStop(0, 'rgba(255,255,255,.8)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(0, 0, 64, 64);
   const tx = new T.CanvasTexture(c), geo = new T.PlaneGeometry(1, 1); geo.rotateX(-Math.PI / 2); const list = [];
   for (let i = 0; i < 18; i++) { const m = new T.Mesh(geo, new T.MeshBasicMaterial({ map: tx, transparent: true, depthWrite: false, opacity: 0 })); m.visible = false; scene.add(m); list.push({ m, a: 0 }); }
   return { list, i: 0, t: 0 }; })();
 function boatStep(c, dt, ix, iy) {
-  const up = BTN.fu, dn = BTN.fd;
+  const up = BTN.fu, dn = BTN.fd, bt = c.bt || BTYPE.launch;
   if (up) c.thr = Math.min(1, c.thr + dt * 1.2); if (dn) c.thr = Math.max(-.35, c.thr - dt * .8);
   const fwd = c.vx * Math.sin(c.yaw) + c.vz * Math.cos(c.yaw);
-  c.yaw -= ix * dt * (.25 + Math.min(1, Math.abs(fwd) / 6) * .7) * Math.sign(fwd || 1) * -1;
-  let acc = c.thr * 7.5 - .045 * fwd * Math.abs(fwd); const nf = fwd + acc * dt;
+  c.yaw -= ix * dt * (.25 + Math.min(1, Math.abs(fwd) / 6) * .7) * Math.sign(fwd || 1) * -1 * bt.turn;
+  let acc = c.thr * bt.acc - bt.drag * fwd * Math.abs(fwd); const nf = fwd + acc * dt;
   const fx = Math.sin(c.yaw), fz = Math.cos(c.yaw), lat = (c.vx * fz - c.vz * fx) * Math.exp(-dt * 1.8);
   c.vx = fx * nf + fz * lat; c.vz = fz * nf - fx * lat;
   const nx = c.x + c.vx * dt, nz = c.z + c.vz * dt, hs = Math.hypot(c.vx, c.vz);
   // shore and other boats: bump and stop (no damage)
-  let hit = false; for (const [ox, oz] of [[fx * 4.4, fz * 4.4], [fz * 1.4, -fx * 1.4], [-fz * 1.4, fx * 1.4], [-fx * 4, -fz * 4]]) if (!isSea(nx + ox, nz + oz)) hit = 'shore';
+  let hit = false; for (const [ox, oz] of [[fx * bt.hl, fz * bt.hl], [fz * bt.hw, -fx * bt.hw], [-fz * bt.hw, fx * bt.hw], [-fx * bt.hl * .9, -fz * bt.hl * .9]]) if (!isSea(nx + ox, nz + oz)) hit = 'shore';
   for (const o of MOORED) if (Math.hypot(nx - o.x, nz - o.z) < o.r * (o.big ? 1 : 1) + 2.5 && (!o.big || Math.abs((nx - o.x) * Math.cos(o.m.rotation.y) - (nz - o.z) * Math.sin(o.m.rotation.y)) < 11)) hit = 'boat';
   c.hit = hit;
   if (hit) { if (hs > 4 && (AIR.msg || 0) <= 0) { AIR.msg = 1.5; shakeT = .25; crashSnd(5); flash('Dhak!', 'Kinare ya kashti se takra gaye', 900); } c.vx *= -.25; c.vz *= -.25; c.thr *= .3; }
@@ -15226,23 +15423,25 @@ function boatStep(c, dt, ix, iy) {
   // waves: bob, pitch and roll; the bow lifts with speed
   c.y = SEA + .05 + Math.sin(time * 1.7 + c.x * .05) * .12; c.pitch = Math.sin(time * 1.3) * .03 + Math.min(.09, hs * .006); c.roll = Math.sin(time * 1.1 + 1) * .05 + ix * Math.min(.12, hs * .01);
   // wake
-  WAKE.t -= dt; if (hs > 1.5 && WAKE.t <= 0) { WAKE.t = .12; const w = WAKE.list[WAKE.i++ % WAKE.list.length]; w.m.position.set(c.x - fx * 4.3, SEA + .1, c.z - fz * 4.3); w.a = 1; w.s = 1.6 + hs * .08; w.m.visible = true; }
+  WAKE.t -= dt; if (hs > 1.5 && WAKE.t <= 0) { WAKE.t = .12; const w = WAKE.list[WAKE.i++ % WAKE.list.length]; w.m.position.set(c.x - fx * bt.hl, SEA + .1, c.z - fz * bt.hl); w.a = 1; w.s = 1.6 + hs * .08; w.m.visible = true; }
   AIR.ahead[0] = c.vx * 4; AIR.ahead[1] = c.vz * 4;
   PL.x = c.x; PL.z = c.z; PL.y = c.y; PL.h = c.yaw; PL.vx = c.vx; PL.vz = c.vz; PL.spd = hs;
   if (AIR.msg > 0) AIR.msg -= dt;
   boatSound(c, dt, hs);
-  const t = 'Kashti · ' + Math.round(hs * 3.6) + ' km/h · ' + (c.thr < -.02 ? 'Peeche' : 'Taqat ' + Math.round(c.thr * 100) + '%') + (boatDockNear(c) ? ' · Jetty: UTRO' : '');
+  const t = bt.name + ' · ' + Math.round(hs * 3.6) + ' km/h · ' + (c.thr < -.02 ? 'Peeche' : 'Taqat ' + Math.round(c.thr * 100) + '%') + (boatDockNear(c) ? ' · Jetty: UTRO' : boatShoreC(c) ? ' · Kinara: UTRO' : '');
   if ($('flyhud').textContent !== t) $('flyhud').textContent = t;
   if (hs < .5 && Math.abs(c.thr) < .05) hintText = 'TEZ dabao, joystick se mudo · jetty par UTRO';
 }
 let boatSndT = 0;
 function boatSound(c, dt, hs) { boatSndT -= dt; if (boatSndT > 0 || !AC) return; boatSndT = .11; const v = .01 + Math.abs(c.thr) * .03; tone(48 + Math.abs(c.thr) * 40, 46 + Math.abs(c.thr) * 40, .13, 'sawtooth', v); if (hs > 3 && Math.random() < .3) tone(900 + Math.random() * 500, 300, .12, 'sine', .006); }
-function boatDockNear(c) { for (const d of [DOCK_K, DOCK_M]) if (Math.hypot(c.x - d.x, c.z - d.z) < 26) return d; return null; }
+function boatDockNear(c) { for (const d of BDOCKS) if (Math.hypot(c.x - d.x, c.z - d.z) < 26) return d; return null; }
+function boatShoreC(c) { if ((c.shT = (c.shT || 0) - 1) <= 0) { c.shT = 12; c.sh = boatShore(c); } return c.sh; }
 function boatRender(dt) {
   for (const w of WAKE.list) if (w.m.visible) { w.a -= dt * .45; w.s += dt * 1.6; w.m.scale.set(w.s, 1, w.s * 1.6); w.m.material.opacity = Math.max(0, w.a) * .55; if (w.a <= 0) w.m.visible = false; }
   for (const o of MOORED) if (Math.abs(o.x - cam.position.x) < 900) { o.m.position.y = SEA + Math.sin(time * (o.big ? .4 : 1.3) + o.ph) * (o.big ? .15 : .1); if (!o.big) o.m.rotation.z = Math.sin(time * 1.1 + o.ph) * .05; }
-  const c = BOAT; if (AIR.c !== c) { c.y = SEA + Math.sin(time * 1.5) * .08; c.roll = Math.sin(time * 1.1) * .04; c.pitch = 0; }
-  const show = AIR.c !== c && Math.hypot(c.x - PL.x, c.z - PL.z) < 120; BOATTAG.visible = show; if (show) BOATTAG.position.set(c.x, c.y + 4.2, c.z);
+  for (const c of BOATS) { const ph = c.home.x * .013; if (AIR.c !== c) { c.y = SEA + Math.sin(time * 1.5 + ph) * .08; c.roll = Math.sin(time * 1.1 + ph) * .04; c.pitch = 0; }
+    const show = AIR.c !== c && Math.hypot(c.x - PL.x, c.z - PL.z) < 120 && Math.hypot(c.x - cam.position.x, c.z - cam.position.z) > 10; c.tag.visible = show; if (show) c.tag.position.set(c.x, c.y + (c.bt === BTYPE.launch ? 4.2 : 2.8), c.z); }
+  polBoatStep(dt);
 }
 MISSIONS.push({ title: 'Samandar ki Sair', sub: 'Keamari jetty se kashti chala kar Manora jetty jao aur wapas aao', at: DOCK_K.land, reward: 1500, air: 'boat', free: true });
 MSTART.push(quick => {
@@ -16129,6 +16328,7 @@ function step(dt) {
     if (v.hidden && v.retry && (frameNo + v.id) % 15 === 0 && (QHIGH || !v.lowOff)) { if (spawnAI(v, { x: px, z: pz, view: true })) { v.hidden = false; v.retry = false; } }   // traffic that found no free road yet
     if (v.hidden) { writeVeh(v, false); continue; }
     const d = Math.hypot(v.x - px, v.z - pz);
+    if ((frameNo + v.id) % 6 === 0 && d < 400) { vehWater(v, dt * 6); if (v.hidden) { writeVeh(v, false); continue; } }   // fell in the water (4.2.1)
     if (v.aptCar && !v.player) { v.spin += v.spd * dt; writeVeh(v, d < 330); continue; }   // airport kerb loops (APTL)
     if (v.ai) { if (!window.__freezeAI) aiStep(v, dt); if (d > 320) spawnAI(v, { x: px, z: pz, view: true }); }
     else if (!v.player && v !== RIVAL && !v.follow && !v.chase) {
