@@ -2729,7 +2729,7 @@ function airStep(h) {
   tmp.set(S.q, -S.r, -S.p); const ang = tmp.length();
   if (ang > 1e-6) { dq.setFromAxisAngle(tmp.divideScalar(ang), ang * h); S.quat.multiply(dq).normalize(); }
   if (attOn() && !S.stall && Math.abs(bank) < 1.2) {   // v2.2 turn assist (steady mode): stick right = the nose and the flight path swing right at once
-    const bm = (BANKMAX[planeKind] || 33) * DEG, wa = (TURNASSIST[planeKind] || 3) * DEG * clamp(.6 * bank / bm + .4 * IN.roll, -1, 1) * clamp(V / 25, 0, 1);
+    const bm = (BANKMAX[planeKind] || 33) * DEG, wa = (TURNASSIST[planeKind] || 3) * DEG * clamp(.5 * bank / bm + .5 * IN.roll, -1, 1) * clamp(V / 25, 0, 1);
     tmp.set(0, 1, 0); dq.setFromAxisAngle(tmp, -wa * h); S.quat.premultiply(dq).normalize(); S.vel.applyAxisAngle(tmp, -wa * h);
   }
   axes();
