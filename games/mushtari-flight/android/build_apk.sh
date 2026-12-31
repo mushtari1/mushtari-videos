@@ -9,6 +9,7 @@ grep -q 'src="three.min.js"' build/assets/index.html; cp three.min.js build/asse
 mkdir -p build/assets/vendor && cp ../vendor/FastNoiseLite.js build/assets/vendor/   # FastNoiseLite (MIT) for terrain / cloud / water noise
 cp -r ../kdata build/assets/kdata   # Karachi map data (OpenStreetMap, ODbL) + terrain / map textures: plain .js files, offline
 test -f build/assets/kdata/dem.js && test -f build/assets/kdata/maptex.js && test -d build/assets/kdata/t
+mkdir -p build/assets/brand && cp ../brand/logo.svg build/assets/brand/   # menu logo
 $BT/aapt2 compile --dir res -o build/res.zip
 $BT/aapt2 link -o build/base.apk -I $JAR --manifest AndroidManifest.xml -A build/assets build/res.zip --java build/gen
 javac -source 8 -target 8 -bootclasspath $JAR -classpath $JAR -d build/classes $(find src build/gen -name "*.java")

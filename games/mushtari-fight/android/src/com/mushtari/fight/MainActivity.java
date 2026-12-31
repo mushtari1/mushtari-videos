@@ -7,9 +7,8 @@ import android.view.View;
 import android.view.WindowManager;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
-import android.webkit.WebViewClient;
 
-/** Mushtari Fight: the whole game (with three.js) is in assets/ and runs offline, full screen. */
+/** Mushtari Jet Fighter: the whole game (with three.js) is in assets/ and runs offline, full screen. */
 public class MainActivity extends Activity {
     private WebView web;
 
@@ -23,7 +22,12 @@ public class MainActivity extends Activity {
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);              // best score and the music switch are kept in localStorage
         s.setMediaPlaybackRequiresUserGesture(false);
-        web.setWebViewClient(new WebViewClient());
+        s.setAllowFileAccess(true);
+        int vc = 0;
+        try { vc = getPackageManager().getPackageInfo(getPackageName(), 0).versionCode; } catch (Exception e) { vc = 0; }
+        // MGVC/<versionCode> lets the page check the website for a newer version (update banner in the hangar)
+        s.setUserAgentString(s.getUserAgentString() + " MushtariApp/1.0 MGVC/" + vc);
+        web.setWebViewClient(new LinkClient(this));
         setContentView(web);
         hideBars();
         web.loadUrl("file:///android_asset/index.html");
