@@ -1,0 +1,177 @@
+{
+ "handle": "@mushtarigems",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "length": [
+  60,
+  88
+ ],
+ "series": "آج کا پتھر",
+ "subtitle": "",
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "G014",
+ "slug": "lahsunia",
+ "stone": "Lahsunia (Cat's Eye)",
+ "title": "لہسنیا",
+ "part": "پتھر نمبر ۱۴",
+ "yt_title": "Lahsunia Ka Sach | Har Kisi Ko Raas Nahi Aata? | Aaj Ka Pathar #shorts",
+ "outro": {
+  "text": "ایسے ہی پتھر یا انگوٹھی کے لیے WhatsApp کریں، یا Mushtari Gem Jeweller dot com visit کریں۔ follow کریں، روز ایک نیا پتھر۔",
+  "roman": "Aise hi pathar ya angoothi ke liye WhatsApp karein, ya Mushtari Gem Jeweller dot com visit karein. Follow karein, roz ek naya pathar.",
+  "hl": [
+   "whatsapp",
+   "website",
+   "follow"
+  ],
+  "big1": "آج کا پتھر",
+  "big2": "لہسنیا",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 9,
+  "say": "ऐसे ही पत्थर या अंगूठी के लिए व्हाट्सऐप करें, या मुश्तरी जेम ज्वेलर डॉट कॉम विज़िट करें। फ़ॉलो करें, रोज़ एक नया पत्थर।"
+ },
+ "note": "Aqeeq template, FREE pictures (saved + free), Laksh voice only, Devanagari say lines. Lahsunia/cat's eye: 0 hits in Sahih Bukhari and Sahih Muslim (Arabic 'ayn al-hirr / ayn al-qitt' and English 'cat's eye', 'chrysoberyl' searched 2026-12-31), no Quran mention. 'Raas nahi aata' and protection claims come from jyotish (Ketu stone), no sahih basis.",
+ "sources": [
+  "Wikipedia 'Chrysoberyl' (read 2026-12-31): BeAl2O4, Mohs 8.5; cat's eye (cymophane) chatoyancy from microscopic tube-like cavities or needle-like rutile inclusions parallel to the c-axis, best in cabochons; quartz, tourmaline etc. can show a similar eye but trade reserves plain 'cat's eye' for chrysoberyl; 'milk and honey' look; Brazil and Sri Lanka major sources",
+  "International Gem Society 'Chrysoberyl jewelry and gemstone information' (gemsociety.org, read 2026-12-31): 'cat's eye' alone = chrysoberyl (cymophane), hardness 8.5, eye from fine silk inclusions visible under magnification, Sri Lanka finest, also Brazil and India (sillimanite fibres), synthetics since the 1980s, a lab should confirm",
+  "GIA Gems & Gemology Lab Notes Winter 2021 'Color-zoned cat's-eye chrysoberyl': dense clouds of minute fibrous inclusions are the usual cause of chatoyancy in chrysoberyl",
+  "Sahih Muslim 2094 (fawazahmed0 eng-muslim/ara-muslim 5486-5487, read 2026-12-31): ring of silver, its stone (fass) Habashi; Sahih Bukhari 5870: ring of silver, stone of silver; Sahih Bukhari 5863: gold rings forbidden for men",
+  "Searched ara-bukhari/ara-muslim (diacritics stripped) for عين الهر / عين القط / عين الهرة and eng editions for cat's eye / chrysoberyl: 0 hits (2026-12-31)"
+ ],
+ "scenes": [
+  {
+   "text": "لہسنیا… لوگ کہتے ہیں یہ ہر کسی کو راس نہیں آتا، الٹا پڑ جائے تو نقصان کرتا ہے۔ مگر سچ کیا ہے؟",
+   "say": "लहसुनिया… लोग कहते हैं ये हर किसी को रास नहीं आता, उल्टा पड़ जाए तो नुक़सान करता है। मगर सच क्या है?",
+   "roman": "Lehsunia… log kehte hain yeh har kisi ko RAAS nahi aata, ulta pad jaye to NUQSAN karta hai. Magar sach kya hai?",
+   "hl": [
+    "raas",
+    "nuqsan"
+   ],
+   "move": "in",
+   "img": "Extreme macro of a single polished honey-yellow cat's eye chrysoberyl cabochon with one sharp bright white line of light across its dome, on black velvet No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer",
+   "fx": "light"
+  },
+  {
+   "text": "انگریزی میں اسے Cat's Eye کہتے ہیں، یعنی بلی کی آنکھ۔ اصل لہسنیا Chrysoberyl پتھر ہوتا ہے۔",
+   "say": "अंग्रेज़ी में इसे कैट्स आई कहते हैं, यानी बिल्ली की आंख। असल लहसुनिया क्राइसोबेरिल पत्थर होता है।",
+   "roman": "English mein ise CAT'S EYE kehte hain, yani billi ki aankh. Asal lehsunia CHRYSOBERYL pathar hota hai.",
+   "hl": [
+    "cat's eye",
+    "chrysoberyl"
+   ],
+   "move": "out",
+   "img": "Several loose polished oval cabochons in honey, golden and greenish-yellow shades, each with a thin glowing line of light, on dark grey silk No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft cinematic whoosh"
+  },
+  {
+   "text": "اس کے اندر بہت باریک ریشے ہوتے ہیں۔ روشنی پڑے تو ایک چمکتی لکیر بنتی ہے، بالکل بلی کی آنکھ جیسی۔",
+   "say": "इस के अंदर बहुत बारीक रेशे होते हैं। रौशनी पड़े तो एक चमकती लकीर बनती है, बिल्कुल बिल्ली की आंख जैसी।",
+   "roman": "Is ke andar bohat BAREEK reshe hote hain. Roshni pade to ek chamakti LAKEER banti hai, bilkul billi ki aankh jaisi.",
+   "hl": [
+    "bareek",
+    "lakeer"
+   ],
+   "move": "in",
+   "img": "A golden translucent cabochon gemstone lit by a single narrow beam of light from the side, a crisp silvery band of light glowing across it, deep black background No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft chime",
+   "fx": "light"
+  },
+  {
+   "text": "سب سے عمدہ لہسنیا سری لنکا سے آتا ہے۔ برازیل اور ہندوستان سے بھی نکلتا ہے۔",
+   "say": "सब से उम्दा लहसुनिया श्री लंका से आता है। ब्राज़ील और हिंदुस्तान से भी निकलता है।",
+   "roman": "Sab se umda lehsunia SRI LANKA se aata hai. Brazil aur Hindustan se bhi nikalta hai.",
+   "hl": [
+    "sri lanka"
+   ],
+   "move": "out",
+   "img": "Wide view of a lush green tropical mountain valley at misty sunrise, forested hills, small open gem-mining pits No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse_img": "gems-wide-view-of-a-lush-green-67d54e.jpg",
+   "sfx": "soft wind and birds"
+  },
+  {
+   "text": "سچ: قرآن مجید اور صحیح بخاری و مسلم میں لہسنیا کا کوئی ذکر نہیں ملتا۔",
+   "say": "सच: क़ुरआन मजीद और सहीह बुख़ारी व मुस्लिम में लहसुनिया का कोई ज़िक्र नहीं मिलता।",
+   "roman": "Sach: Quran Majeed aur Sahih Bukhari o Muslim mein lehsunia ka KOI ZIKR nahi milta.",
+   "hl": [
+    "koi zikr"
+   ],
+   "move": "in",
+   "img": "A closed old leather-bound book on a wooden reading stand beside a softly glowing oil lamp, warm light No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse_img": "gems-a-closed-old-leather-bound-book-on-959da1.jpg",
+   "sfx": "soft chime"
+  },
+  {
+   "text": "صحیح مسلم میں بس یہ ہے: رسول اللہ ﷺ کی انگوٹھی چاندی کی تھی، اور اس میں حبشی پتھر تھا۔",
+   "say": "सहीह मुस्लिम में बस ये है: रसूलुल्लाह सल्लल्लाहु अलैहि वसल्लम की अंगूठी चांदी की थी, और उस में हब्शी पत्थर था।",
+   "roman": "Sahih Muslim mein bas yeh hai: Rasool Allah ﷺ ki angoothi CHANDI ki thi, aur us mein HABSHI pathar tha.",
+   "hl": [
+    "chandi",
+    "habshi"
+   ],
+   "move": "out",
+   "img": "An old closed leather-bound book with plain worn covers lying on a simple wooden reading stand beside a softly glowing lamp No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse_img": "gems-an-old-closed-leather-bound-book-with-6d9c17.jpg",
+   "sfx": "soft cinematic whoosh"
+  },
+  {
+   "text": "لوگ کہتے ہیں یہ ہر کسی کو راس نہیں آتا۔ سچ: یہ نجوم کی باتیں ہیں، کوئی صحیح دلیل نہیں۔ نفع نقصان اللہ کے ہاتھ میں ہے۔",
+   "say": "लोग कहते हैं ये हर किसी को रास नहीं आता। सच: ये नुजूम की बातें हैं, कोई सहीह दलील नहीं। नफ़ा नुक़सान अल्लाह के हाथ में है।",
+   "roman": "Log kehte hain yeh har kisi ko raas nahi aata. Sach: yeh NUJOOM ki baatein hain, koi sahih daleel nahi. Nafa nuqsan ALLAH ke haath mein hai.",
+   "hl": [
+    "nujoom",
+    "allah"
+   ],
+   "move": "in",
+   "img": "A calm mosque courtyard at dawn with soft light on marble, empty and peaceful No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse_img": "gems-a-calm-mosque-courtyard-at-dawn-5510a5.jpg",
+   "sfx": "soft suspense hit"
+  },
+  {
+   "text": "لوگ کہتے ہیں یہ نظر اور جادو سے بچاتا ہے۔ سچ: اس کی بھی کوئی صحیح دلیل نہیں۔",
+   "say": "लोग कहते हैं ये नज़र और जादू से बचाता है। सच: इस की भी कोई सहीह दलील नहीं।",
+   "roman": "Log kehte hain yeh nazar aur jadoo se bachata hai. Sach: is ki bhi koi sahih DALEEL nahi.",
+   "hl": [
+    "daleel"
+   ],
+   "move": "out",
+   "img": "A single honey-coloured cat's eye cabochon on dark slate under a soft spotlight, calm and simple, deep shadows around No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft suspense hit"
+  },
+  {
+   "text": "لوگ کہتے ہیں جس پتھر میں لکیر ہو، وہی لہسنیا ہے۔ سچ: Quartz اور شیشے میں بھی لکیر بنتی ہے۔ پکی پہچان lab report سے۔",
+   "say": "लोग कहते हैं जिस पत्थर में लकीर हो, वही लहसुनिया है। सच: क्वार्ट्ज़ और शीशे में भी लकीर बनती है। पक्की पहचान लैब रिपोर्ट से।",
+   "roman": "Log kehte hain jis pathar mein lakeer ho, wohi lehsunia hai. Sach: QUARTZ aur sheeshe mein bhi lakeer banti hai. Pakki pehchaan LAB REPORT se.",
+   "hl": [
+    "quartz",
+    "lab report"
+   ],
+   "move": "in",
+   "img": "A jeweller's loupe resting beside a honey-yellow cat's eye cabochon on a dark wooden workbench with fine tools, warm lamp light, macro No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft chime",
+   "fx": "light"
+  },
+  {
+   "text": "اور یہ رہا آج کا ڈیزائن: چاندی کی مردانہ انگوٹھی، شہد رنگ لہسنیا کے ساتھ۔",
+   "say": "और ये रहा आज का डिज़ाइन: चांदी की मर्दाना अंगूठी, शहद रंग लहसुनिया के साथ।",
+   "roman": "Aur yeh raha aaj ka DESIGN: chandi ki mardana angoothi, shehad rang lehsunia ke saath.",
+   "hl": [
+    "design"
+   ],
+   "move": "in",
+   "img": "A handsome men's sterling silver ring with a large oval honey-yellow cat's eye chrysoberyl cabochon showing a sharp line of light, fine engraved shoulders, on black velvet, slow elegant light No hands, no people, no faces, no text, no logos anywhere.",
+   "reuse": false,
+   "sfx": "soft magical shimmer",
+   "fx": "light"
+  }
+ ]
+}
