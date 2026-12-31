@@ -185,7 +185,7 @@
    "id": "CS011",
    "slug": "ammi-ki-pasand",
    "idea": "Bachche Ammi ke liye apne haath se card aur khana banate hain; sabaq: maa baap ko khush karna ibadat",
-   "status": "rendered",
+   "status": "posted",
    "slug_old": "ammi-ka-janamdin",
    "title": "Ammi Ki Pasand",
    "file": "cartoons/sabaq/CS011-ammi-ki-pasand.mp4",
@@ -198,7 +198,17 @@
    "talaffuz": "TALAFFUZ: OK, all 21 lines",
    "ref": "Surah Luqman 31:14",
    "note_story": "Birthday angle dropped (kids sabaq channel); children cook Ammi's own favourite (Nani-style kheer) and make a flower card because Ammi remembers everyone's favourite but nobody knows hers",
-   "checks": "12-frame sheet ok (Ammi and Sara hair covered, no writing; framed photo painted out of F002/i5 -> clips/CS011/breakfast.png; F002/i1 clock and F001/i12 sewing-machine lettering avoided); voice not sped up (no .fit files)"
+   "checks": "12-frame sheet ok (Ammi and Sara hair covered, no writing; framed photo painted out of F002/i5 -> clips/CS011/breakfast.png; F002/i1 clock and F001/i12 sewing-machine lettering avoided); voice not sped up (no .fit files)",
+   "posted_date": "2026-12-31",
+   "slot": "evening",
+   "yt_video_id": "9m2nppPpeb8",
+   "ig_media_id": "17897413542511869",
+   "ig_first_comment_id": "18032007956939631",
+   "ig_story_id": "18097316135695848",
+   "fb_post_id": "1544190658774018_122105344557599013",
+   "fb_video_id": "1149130694770109",
+   "story_file": "stories/new/2026-12-31-cartoons-CS011-ammi-ki-pasand.mp4",
+   "posted_note": "Gate re-run before upload: OK 98%. IG post and FB video post (95 s) calls timed out; identical retries returned the first results (each posted once). IG user_tags afrozmerchant + mushtarieneki."
   },
   {
    "id": "CS012",
