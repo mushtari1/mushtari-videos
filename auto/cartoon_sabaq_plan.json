@@ -212,9 +212,22 @@
   },
   {
    "id": "CS012",
-   "slug": "bari-behen",
+   "slug": "choti-behen",
    "idea": "Sara Hamza ki homework mein madad karti hai magar Hamza shukriya nahi kehta; phir Sara bimar, Hamza uski khidmat; sabaq: bari behen ki izzat",
-   "status": "todo"
+   "status": "rendered",
+   "slug_old": "bari-behen",
+   "title": "Choti Behen",
+   "file": "cartoons/sabaq/CS012-choti-behen.mp4",
+   "script": "auto/cartoon_sabaq/CS012-choti-behen.json",
+   "duration": 100.2,
+   "credits": "~1,330 (voice only; no paid picture) + 2 free Vega pictures",
+   "rendered_date": "2027-01-01",
+   "rendered_utc": "2026-12-31T18:53Z",
+   "gate": "GATE: OK, alfaaz 98% sahi",
+   "talaffuz": "TALAFFUZ: all lines ok (22)",
+   "ref": "Sahih Bukhari 6011",
+   "note_story": "Sara is the 7-year-old YOUNGER sister in the fixed cast, so 'bari behen helps with homework' was turned around: little Sara quietly does many small things for Hamza (his bag, water after cricket), he never says thank you; when she has fever he finds every gap, learns cold cloth strips from Ammi and stays awake; Abbu: believers are like one body (fever and sleeplessness); first 'shukriya'",
+   "checks": "12-frame sheet ok (Ammi and Sara hair covered, no writing, no extra people; Vega bedroom and school-bag pictures clean, 2 bedroom tries rejected); voice not sped up (no .fit files)"
   },
   {
    "id": "CS013",

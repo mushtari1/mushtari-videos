@@ -1,0 +1,328 @@
+{
+ "look": "3d animated",
+ "art": "3d",
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "subtitle": "",
+ "series": "گھر کی کہانیاں",
+ "part": "مشتری کارٹونز",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  80,
+  125
+ ],
+ "id": "CS012",
+ "slug": "choti-behen",
+ "title": "چھوٹی بہن",
+ "yt_title": "Choti Behen | Ghar Ki Kahaniyan | Mushtari Cartoons",
+ "moral": "Behen bhai ki chhoti chhoti madad ki qadr karo, shukriya kaho, aur dukh mein ek doosre ka saath do",
+ "ref": "Sahih Bukhari 6011",
+ "outro": {
+  "text": "ایسی اور کہانیوں کے لیے، مشتری کارٹونز کو فالو کریں۔",
+  "say": "ऐसी और कहानियों के लिए, मुश्तरी कार्टून्स को फ़ॉलो करें।",
+  "roman": "Aisi aur kahaniyon ke liye, Mushtari Cartoons ko follow karein.",
+  "img_from_scene": 19
+ },
+ "note": "Ghar Ki Kahaniyan (MOTION_STORIES.md): no motion, no paid picture. Plan idea CS012 'bari-behen' (Sara helps with homework) turned around because Sara is the 7-year-old YOUNGER sister in the fixed cast: little Sara quietly does many small things for Hamza (water after cricket, his bag), he never says thank you; when she has fever he sees the empty gaps, learns to put cold cloth strips and stays awake; first 'shukriya'. Saved F011 family pictures + clips/CS011/breakfast + clips/CS008/E + 2 free Vega pictures with no people (auto/clips/CS012/A quiet pink bedroom at night (two earlier tries rejected: a stemmed glass and a sword-like stand), B empty messy school bag). Sahih Bukhari 6011 (believers like one body: sleeplessness and fever) read from fawazahmed0 hadith-api eng+urd (saved auto/hadith/bukhari/6011.json), meaning only, no Arabic voiced; honorific voiced in Devanagari.",
+ "scenes": [
+  {
+   "text": "سارہ سات سال کی تھی، مگر حمزہ بھیا کی سب سے بڑی مددگار۔",
+   "roman": "Sara saat saal ki thi, magar Hamza bhaiya ki sab se bari MADADGAAR.",
+   "say": "सारा सात साल की थी, मगर हमज़ा भैया की सब से बड़ी मददगार।",
+   "hl": [
+    "madadgaar"
+   ],
+   "src": "F011/i17",
+   "veo2d": "The little girl, hair covered by a pink dupatta, whispers happily to her older brother on the bed.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i17) The little girl, hair covered by a pink dupatta, whispers happily to her older brother on the bed.",
+   "move": "in"
+  },
+  {
+   "text": "صبح حمزہ کا بستہ سارہ جماتی، اور پانی کی بوتل بھی رکھ دیتی۔",
+   "roman": "Subah Hamza ka BASTA Sara jamati, aur paani ki bottle bhi rakh deti.",
+   "say": "सुबह हमज़ा का बस्ता सारा जमाती, और पानी की बोतल भी रख देती।",
+   "hl": [
+    "basta"
+   ],
+   "src": "F011/i2",
+   "veo2d": "The boy with his school bag at the school gate in the morning.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i2) The boy with his school bag at the school gate in the morning.",
+   "move": "right"
+  },
+  {
+   "text": "کرکٹ کے بعد حمزہ گھر آتا، تو سارہ ٹھنڈا پانی لے کر دوڑتی۔",
+   "roman": "Cricket ke baad Hamza ghar aata, to Sara THANDA paani le kar daudti.",
+   "say": "क्रिकेट के बाद हमज़ा घर आता, तो सारा ठंडा पानी ले कर दौड़ती।",
+   "hl": [
+    "thanda"
+   ],
+   "src": "F011/i0",
+   "veo2d": "Boys play street cricket in the lane at golden evening light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i0) Boys play street cricket in the lane at golden evening light.",
+   "move": "left"
+  },
+  {
+   "text": "مگر حمزہ کبھی شکریہ نہ کہتا۔ کہتا: یہ تو تمہارا کام ہے!",
+   "roman": "Magar Hamza kabhi SHUKRIYA na kehta. Kehta: yeh to tumhara kaam hai!",
+   "say": "मगर हमज़ा कभी शुक्रिया न कहता। कहता: ये तो तुम्हारा काम है!",
+   "hl": [
+    "shukriya"
+   ],
+   "src": "clips/CS011/breakfast.png",
+   "veo2d": "Breakfast on the floor mat, the boy talks with a careless hand wave.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS011/breakfast.png) Breakfast on the floor mat, the boy talks with a careless hand wave.",
+   "move": "in"
+  },
+  {
+   "text": "امی نے سمجھایا: حمزہ، شکریہ کہنے سے زبان نہیں گھستی۔",
+   "roman": "Ammi ne samjhaya: Hamza, shukriya kehne se ZABAAN nahi ghisti.",
+   "say": "अम्मी ने समझाया: हमज़ा, शुक्रिया कहने से ज़बान नहीं घिसती।",
+   "hl": [
+    "zabaan"
+   ],
+   "src": "F011/i19",
+   "veo2d": "Close-up of the mother, hair covered by a maroon dupatta, looking at her son kindly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i19) Close-up of the mother, hair covered by a maroon dupatta, looking at her son kindly.",
+   "move": "out"
+  },
+  {
+   "text": "مگر حمزہ ہنس کر بات ٹال گیا۔",
+   "roman": "Magar Hamza hans kar baat TAAL gaya.",
+   "say": "मगर हमज़ा हँस कर बात टाल गया।",
+   "hl": [
+    "taal"
+   ],
+   "src": "clips/CS011/breakfast.png",
+   "veo2d": "Slow pan across the breakfast mat.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS011/breakfast.png) Slow pan across the breakfast mat.",
+   "move": "right"
+  },
+  {
+   "text": "پھر ایک رات، سارہ کو تیز بخار ہو گیا۔",
+   "roman": "Phir ek raat, Sara ko tez BUKHAAR ho gaya.",
+   "say": "फिर एक रात, सारा को तेज़ बुख़ार हो गया।",
+   "hl": [
+    "bukhaar"
+   ],
+   "src": "clips/CS012/A.png",
+   "veo2d": "A quiet pink child's bedroom at night, a small glowing lamp, the bed blanket rumpled.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS012/A.png) A quiet pink child's bedroom at night, a small glowing lamp, the bed blanket rumpled.",
+   "move": "in"
+  },
+  {
+   "text": "اگلی صبح حمزہ کا بستہ ویسے ہی بکھرا پڑا تھا۔",
+   "roman": "Agli subah Hamza ka basta waise hi BIKHRA pada tha.",
+   "say": "अगली सुबह हमज़ा का बस्ता वैसे ही बिखरा पड़ा था।",
+   "hl": [
+    "bikhra"
+   ],
+   "src": "clips/CS012/B.png",
+   "veo2d": "An open school bag on the floor, books and pencils scattered.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS012/B.png) An open school bag on the floor, books and pencils scattered.",
+   "move": "in"
+  },
+  {
+   "text": "نہ پانی کی بوتل، نہ کاپی جگہ پر۔ ڈھونڈنے والی تو بیمار تھی۔",
+   "roman": "Na paani ki bottle, na copy jagah par. DHOONDHNE wali to bimaar thi.",
+   "say": "न पानी की बोतल, न कॉपी जगह पर। ढूँढने वाली तो बीमार थी।",
+   "hl": [
+    "dhoondhne"
+   ],
+   "src": "clips/CS012/B.png",
+   "veo2d": "Slow pan over the messy books on the floor.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS012/B.png) Slow pan over the messy books on the floor.",
+   "move": "left"
+  },
+  {
+   "text": "شام کو کرکٹ سے لوٹا، تو دروازے پر کوئی پانی لے کر نہیں کھڑا تھا۔",
+   "roman": "Shaam ko cricket se lauta, to DARWAZE par koi paani le kar nahi khada tha.",
+   "say": "शाम को क्रिकेट से लौटा, तो दरवाज़े पर कोई पानी ले कर नहीं खड़ा था।",
+   "hl": [
+    "darwaze"
+   ],
+   "src": "clips/CS008/E.png",
+   "veo2d": "A half open door with warm lamp light, nobody there.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS008/E.png) A half open door with warm lamp light, nobody there.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ کو پہلی بار پتا چلا، چھوٹی سی سارہ کتنے کام کرتی ہے۔",
+   "roman": "Hamza ko pehli baar pata chala, chhoti si Sara KITNE kaam karti hai.",
+   "say": "हमज़ा को पहली बार पता चला, छोटी सी सारा कितने काम करती है।",
+   "hl": [
+    "kitne"
+   ],
+   "src": "F011/i7",
+   "veo2d": "Emotional close-up of the boy, eyes wet, thinking.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i7) Emotional close-up of the boy, eyes wet, thinking.",
+   "move": "in"
+  },
+  {
+   "text": "وہ سارہ کے پاس گیا۔ اس کا ماتھا گرم تھا، اور آنکھیں بند۔",
+   "roman": "Woh Sara ke paas gaya. Us ka MAATHA garam tha, aur aankhein band.",
+   "say": "वो सारा के पास गया। उस का माथा गरम था, और आँखें बंद।",
+   "hl": [
+    "maatha"
+   ],
+   "src": "clips/CS012/A.png",
+   "veo2d": "Slow pull back in the quiet pink bedroom at night, soft lamp light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS012/A.png) Slow pull back in the quiet pink bedroom at night, soft lamp light.",
+   "move": "out"
+  },
+  {
+   "text": "حمزہ نے امی سے ٹھنڈے پانی کی پٹیاں رکھنا سیکھا، اور رات بھر جاگتا رہا۔",
+   "roman": "Hamza ne Ammi se thande paani ki PATTIYAN rakhna seekha, aur raat bhar jaagta raha.",
+   "say": "हमज़ा ने अम्मी से ठंडे पानी की पट्टियाँ रखना सीखा, और रात भर जागता रहा।",
+   "hl": [
+    "pattiyan"
+   ],
+   "src": "F011/i8",
+   "veo2d": "The boy lies awake at night in the dim room, worried.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i8) The boy lies awake at night in the dim room, worried.",
+   "move": "in"
+  },
+  {
+   "text": "صبح ابو نے پوچھا: بیٹا، تم رات بھر سوئے نہیں؟",
+   "roman": "Subah Abbu ne poochha: beta, tum raat bhar SOYE nahi?",
+   "say": "सुबह अब्बू ने पूछा: बेटा, तुम रात भर सोए नहीं?",
+   "hl": [
+    "soye"
+   ],
+   "src": "F011/i10",
+   "veo2d": "The father gently puts his hand on the boy's shoulder, soft lamp light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i10) The father gently puts his hand on the boy's shoulder, soft lamp light.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ بولا: ابو، سارہ کو بخار ہو، تو مجھے نیند کیسے آئے؟",
+   "roman": "Hamza bola: Abbu, Sara ko bukhaar ho, to mujhe NEEND kaise aaye?",
+   "say": "हमज़ा बोला: अब्बू, सारा को बुख़ार हो, तो मुझे नींद कैसे आए?",
+   "hl": [
+    "neend"
+   ],
+   "src": "F011/i10",
+   "veo2d": "Slow pull back on the father and son sitting together.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i10) Slow pull back on the father and son sitting together.",
+   "move": "out"
+  },
+  {
+   "text": "ابو مسکرائے: نبی کریم ﷺ نے فرمایا، ایمان والے آپس میں پیار اور رحم میں ایک جسم کی طرح ہیں۔",
+   "roman": "Abbu muskuraye: Nabi Kareem (SAW) ne farmaya, imaan wale aapas mein pyaar aur rehm mein EK JISM ki tarah hain.",
+   "say": "अब्बू मुस्कुराए: नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया, ईमान वाले आपस में प्यार और रहम में एक जिस्म की तरह हैं।",
+   "hl": [
+    "ek jism"
+   ],
+   "src": "F011/i20",
+   "veo2d": "The family sits together on the rooftop in the evening.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i20) The family sits together on the rooftop in the evening.",
+   "move": "in"
+  },
+  {
+   "text": "جسم کا ایک حصہ بیمار ہو، تو سارا جسم بخار اور جاگنے میں شریک ہوتا ہے۔ صحیح بخاری۔",
+   "roman": "Jism ka ek hissa bimaar ho, to saara jism bukhaar aur jaagne mein SHAREEK hota hai. (Sahih Bukhari 6011)",
+   "say": "जिस्म का एक हिस्सा बीमार हो, तो सारा जिस्म बुख़ार और जागने में शरीक होता है। सहीह बुख़ारी।",
+   "hl": [
+    "shareek"
+   ],
+   "src": "F011/i20",
+   "veo2d": "Slow pan across the peaceful rooftop family scene.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i20) Slow pan across the peaceful rooftop family scene.",
+   "move": "right"
+  },
+  {
+   "text": "تین دن بعد سارہ ٹھیک ہوئی، تو حمزہ نے کہا: شکریہ سارہ، ہر کام کا!",
+   "roman": "Teen din baad Sara theek hui, to Hamza ne kaha: SHUKRIYA Sara, har kaam ka!",
+   "say": "तीन दिन बाद सारा ठीक हुई, तो हमज़ा ने कहा: शुक्रिया सारा, हर काम का!",
+   "hl": [
+    "shukriya"
+   ],
+   "src": "F011/i18",
+   "veo2d": "The little girl, hair covered by a pink dupatta, smiles and whispers to her smiling brother.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i18) The little girl, hair covered by a pink dupatta, smiles and whispers to her smiling brother.",
+   "move": "in"
+  },
+  {
+   "text": "سارہ ہنس پڑی: بھیا، آج پہلی بار آپ نے شکریہ کہا!",
+   "roman": "Sara hans padi: bhaiya, aaj PEHLI BAAR aap ne shukriya kaha!",
+   "say": "सारा हँस पड़ी: भैया, आज पहली बार आप ने शुक्रिया कहा!",
+   "hl": [
+    "pehli baar"
+   ],
+   "src": "F011/i18",
+   "veo2d": "Slow pull back on the happy brother and sister.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i18) Slow pull back on the happy brother and sister.",
+   "move": "out"
+  },
+  {
+   "text": "سبق: بہن بھائی کی چھوٹی چھوٹی مدد کی قدر کرو، اور شکریہ کہنا مت بھولو۔",
+   "roman": "Sabaq: behen bhai ki chhoti chhoti madad ki QADR karo, aur shukriya kehna mat bhoolo.",
+   "say": "सबक़: बहन भाई की छोटी छोटी मदद की क़द्र करो, और शुक्रिया कहना मत भूलो।",
+   "hl": [
+    "qadr"
+   ],
+   "src": "clips/CS011/breakfast.png",
+   "veo2d": "The family at breakfast on the floor mat, warm light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS011/breakfast.png) The family at breakfast on the floor mat, warm light.",
+   "move": "in"
+  },
+  {
+   "text": "آج اپنی بہن یا بھائی کو شکریہ کہیے، کسی بھی چھوٹے سے کام کا۔",
+   "roman": "Aaj apni behen ya bhai ko SHUKRIYA kahiye, kisi bhi chhote se kaam ka.",
+   "say": "आज अपनी बहन या भाई को शुक्रिया कहिए, किसी भी छोटे से काम का।",
+   "hl": [
+    "shukriya"
+   ],
+   "src": "F011/i17",
+   "veo2d": "The brother and sister smile together on the bed.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i17) The brother and sister smile together on the bed.",
+   "move": "out"
+  }
+ ]
+}
