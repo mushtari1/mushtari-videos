@@ -1,0 +1,20 @@
+{
+ "video": "gems/collection/GC12-surkh-gulabi-oval.mp4",
+ "sha256": "f50b549401e554b37fb783b3673f86eb1c0279e6adda88b101f4e6eff3de161a",
+ "checked_at": "2026-12-31T18:14:49Z",
+ "script": null,
+ "problems": [],
+ "tech": {
+  "duration": 16.7,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 10.6,
+  "problems": [],
+  "mean_db": -25.4,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 1
+}
