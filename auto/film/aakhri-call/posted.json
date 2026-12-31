@@ -33,5 +33,20 @@
   "ig_afroz_comment": "18131027002982908",
   "ig_afroz_story": "18125930044948808",
   "yt_afroz": "f-n_5PEOxXE"
+ },
+ "countdown_trailer": {
+  "file": "film/aakhri-call/AC01-countdown-trailer.mp4",
+  "date": "2026-12-31",
+  "user": "Haan dono laga do",
+  "gate": "GATE OK 100%",
+  "ig_afroz": "17904423981392232",
+  "ig_afroz_comment": "17887632768535406",
+  "ig_afroz_story": "18098088557705213",
+  "yt_afroz": "5HUnH2VUS6o",
+  "note": "story call timed out once; identical retry returned already completed"
+ },
+ "countdown_story": {
+  "file": "film/aakhri-call/AC01-countdown-story.mp4",
+  "plan": "IG story on Afroz 2027-01-01 5:00 PM PKT (one-shot task trig_01BKNM2XFcudJUFrBYDKtwey)"
  }
 }
