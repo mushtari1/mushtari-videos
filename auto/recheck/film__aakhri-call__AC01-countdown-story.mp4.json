@@ -1,0 +1,20 @@
+{
+ "video": "film/aakhri-call/AC01-countdown-story.mp4",
+ "sha256": "9c744c3ab7b6eaa40daf1d7402f2bc834244ca7310025b11b621c3f7ac87222d",
+ "checked_at": "2026-12-31T14:40:09Z",
+ "script": null,
+ "problems": [],
+ "tech": {
+  "duration": 13.0,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 15.7,
+  "problems": [],
+  "mean_db": -18.1,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 0
+}
