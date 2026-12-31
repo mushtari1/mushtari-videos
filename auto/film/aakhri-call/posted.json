@@ -21,7 +21,9 @@
   "file": "film/aakhri-call/AC01-aakhri-call-ep1-hd.mp4",
   "date": "2026-12-30",
   "note": "User asked for better graphics: film grade (contrast, teal-orange balance, sharpen, vignette) and the dark Abbu scene (100.5-113.3 s) lifted so Abbu and subtitles are readable. Sent to the user; not posted. Release planned 1 Jan.",
-  "release": "user 2026-12-31: 'Raat 8 baje laga do' -> post 2027-01-01 ~8:00 PM PKT on Afroz IG reel + first comment + story + YT 172109 (one-shot scheduled task in this session). Gate OK 98% on the HD file (2026-12-31)."
+  "release": "user 2026-12-31: 'Raat 8 baje laga do' -> post 2027-01-01 ~8:00 PM PKT on Afroz IG reel + first comment + story + YT 172109 (one-shot scheduled task in this session). Gate OK 98% on the HD file (2026-12-31).",
+  "intro": "2026-12-31: opening titles added at the start (user: 'Mushtari Production, disclaimer, Writer/Director Afroz Merchant, is ki 10 qistein hain, phir pehli qist'): 17.6 s = Mushtari Production presents (light sweep) 2.8 s, disclaimer (Roman + Urdu) 3.7 s, Written by AFROZ MERCHANT 2 s, Directed by AFROZ MERCHANT 2 s, AAKHRI CALL + '10 qiston ki web series' + 'Har qist: naya raaz' over flashes of the episode 3.6 s, 'QIST 1 · EPISODE 1 · RAAT 2:13' 3.5 s; Laksh VO (50 credits): 'Mushtari Production pesh karta hai… Aakhri call… das episode ki kahani. Pehla episode: raat do baj kar terah minute.' Music suspense.mp3 + saved SFX. Episode video joined losslessly (stream copy, frames identical), audio re-encoded once, sync checked 0 samples. New duration 143.27 s (was 125.67 s), 85.5 MB, same path. Preview: film/aakhri-call/AC01-intro-preview.mp4. Gate script auto/scripts_recheck/AC01-aakhri-call-ep1-hd.json.",
+  "duration_s": 143.27
  },
  "ep1_promo": {
   "file": "film/aakhri-call/AC01-promo.mp4",

@@ -1,0 +1,94 @@
+{
+ "about": "Gate script for film/aakhri-call/AC01-aakhri-call-ep1-hd.mp4 (found by recheck.py by exact name): the 17.6 s opening titles (user 2026-12-31: Mushtari Production, disclaimer, Writer/Director Afroz Merchant, 10-part intro, then the first part) + the 22 scenes and the outro of auto/film/aakhri-call/ep1/AC01.json. Spoken intro lines first (Laksh, speed 0.97; the voice says 'episode', never 'qist': recheck_rules banned). Keep in sync with AC01.json if scenes change.",
+ "intro_visible": [
+  "MUSHTARI PRODUCTION · PESH KARTA HAI · PRESENTS",
+  "DISCLAIMER: Ye kahani aur is ke tamam kirdar farzi hain. Kisi zinda ya murda shakhs ya waqiye se mushabihat mehaz ittefaq hogi. (+ same in Urdu script)",
+  "WRITTEN BY AFROZ MERCHANT",
+  "DIRECTED BY AFROZ MERCHANT",
+  "AAKHRI CALL · 10 QISTON KI WEB SERIES · HAR QIST: NAYA RAAZ",
+  "QIST 1 · EPISODE 1 · RAAT 2:13"
+ ],
+ "lines": [
+  {
+   "text": "مشتری پروڈکشن پیش کرتا ہے۔",
+   "roman": "Mushtari Production pesh karta hai…",
+   "say": "मुश्तरी प्रोडक्शन पेश करता है...",
+   "at": 0.4
+  },
+  {
+   "text": "آخری کال، دس ایپیسوڈ کی کہانی۔ پہلا ایپیسوڈ: رات دو بج کر تیرہ منٹ۔",
+   "roman": "Aakhri CALL… das EPISODE ki kahani. Pehla EPISODE: raat do baj kar terah minute.",
+   "say": "आख़िरी कॉल... दस एपिसोड की कहानी। पहला एपिसोड: रात दो बज कर तेरह मिनट।",
+   "at": 10.6
+  },
+  {
+   "text": "کہتے ہیں، رات دو بجے کے بعد آنے والی کال... کبھی اچھی خبر نہیں لاتی۔"
+  },
+  {
+   "text": "یہ کہانی ہے جاوید صاحب کے گھر کی۔ پرانے بازار میں کپڑے کی دکان، اور ایک سیدھا سادہ گھرانہ۔"
+  },
+  {
+   "text": "اُس رات کھانے کی میز پر سب خاموش تھے۔ امی، ابو، اور دونوں بیٹے، فہد اور سعد۔"
+  },
+  {
+   "text": "فہد بار بار اپنا فون دیکھ رہا تھا۔ ہر بار اسکرین جلتی، اور اُس کا چہرہ اُتر جاتا۔"
+  },
+  {
+   "text": "امی نے پوچھا: بیٹا، سب ٹھیک ہے؟ فہد نے بس اتنا کہا: جی امی، دکان کا کام ہے۔"
+  },
+  {
+   "text": "ابو نے ایک بار بھی سر نہیں اُٹھایا۔ جیسے وہ کچھ جانتے ہوں... جو باقی کوئی نہیں جانتا۔"
+  },
+  {
+   "text": "کھانے کے بعد فہد نے سعد کا کندھا دبایا: چھوٹے، امی کا خیال رکھنا۔ سعد ہنس پڑا۔ اُسے کیا پتا تھا، یہ اُس رات کی آخری بات ہوگی۔"
+  },
+  {
+   "text": "رات گہری ہوئی۔ گھر سو گیا۔ باہر بارش شروع ہو چکی تھی۔"
+  },
+  {
+   "text": "اور پھر... رات کے ٹھیک دو بج کر تیرہ منٹ پر..."
+  },
+  {
+   "text": "سعد کا فون بجا۔ اسکرین پر نام تھا: فہد بھائی۔"
+  },
+  {
+   "text": "سعد نے نیند میں فون اُٹھایا۔ دوسری طرف فہد کی سرگوشی تھی۔ سانس پھولی ہوئی۔"
+  },
+  {
+   "text": "سعد... مجھے ڈھونڈنا مت... اور ابو کو کچھ مت بتانا۔"
+  },
+  {
+   "text": "بھائی! کہاں ہو آپ؟ مگر لائن کٹ چکی تھی۔ سعد نے دوبارہ ملایا: نمبر بند۔"
+  },
+  {
+   "text": "وہ ننگے پاؤں فہد کے کمرے کی طرف بھاگا۔"
+  },
+  {
+   "text": "دروازہ کھلا تھا۔ بستر خالی۔ کھڑکی کھلی، اور پردہ ہوا میں اُڑ رہا تھا۔"
+  },
+  {
+   "text": "نیچے پورچ میں فہد کی گاڑی بھی نہیں تھی۔ گیٹ آدھا کھلا، اور گیلی زمین پر ٹائروں کے نشان۔"
+  },
+  {
+   "text": "سعد کے ذہن میں ایک ہی سوال تھا: بھائی، ابو سے کیا چھپا رہے ہیں؟"
+  },
+  {
+   "text": "وہ واپس مُڑا... تو اندھیرے ڈرائنگ روم میں کوئی بیٹھا تھا۔"
+  },
+  {
+   "text": "سعد کے قدم وہیں جم گئے۔ دل کی دھڑکن کانوں میں بج رہی تھی۔"
+  },
+  {
+   "text": "ابو۔ پورے کپڑوں میں۔ ہاتھ میں فون۔ جیسے وہ سوئے ہی نہ ہوں۔"
+  },
+  {
+   "text": "ابو نے آہستہ سے پوچھا: سعد... فہد کا فون آیا تھا نا؟"
+  },
+  {
+   "text": "ابو کو کیسے پتا تھا؟ اور فہد... اِس رات کہاں گیا؟"
+  },
+  {
+   "text": "آخری کال، ایپیسوڈ دو، جلد۔ مشتری کے ساتھ جُڑے رہیے۔"
+  }
+ ]
+}

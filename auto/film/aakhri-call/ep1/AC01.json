@@ -19,7 +19,7 @@
   120,
   150
  ],
- "note": "Aakhri Call episode 1 (user 2026-12-27: 'thaali wali jaisi motion wali ... pehla episode bana ke dikhao'). Original story; free sd-turbo pictures (faceless silhouettes); Laksh narrates; Urdu text with the user's talaffuz fixes (فاہد). Motion clips only after the user okays the cost. | FULL MOTION approved by the user 2026-12-27 ('har scene motion lagao, thaali wali jaisa'): 22/22 clips, 126 s, ~76,356 credits. Final: film/aakhri-call/AC01-aakhri-call-ep1.mp4 (127.9 s). | 2026-12-28 user: name is FAHAD (فہد, not Faahid) and 'screen' must sound like screen: 'say' (Devanagari) added on the 10 lines; motion clips reused, only those voices redone. | 2026-12-31 user: 'Call ka talaffuz sahi karo ... Faahid nahi, Fahad bhai' (chose sample 1 = फ़हद and 4 = कॉल): new takes for scenes 0,2,3,4,6,9,10,13,15,20,21 and the outro (say added on 0 and the outro), best of 3-5 takes per line by speech check; spliced into the graded HD file (video untouched, each take at the start of its scene like the engine, music bed rebuilt from 'suspense' and ducked, matched to the original loudness). Before/after of scene 9: film/aakhri-call/talaffuz-fix-before-after.mp3. The plain file AC01-aakhri-call-ep1.mp4 still has the old voice.",
+ "note": "Aakhri Call episode 1 (user 2026-12-27: 'thaali wali jaisi motion wali ... pehla episode bana ke dikhao'). Original story; free sd-turbo pictures (faceless silhouettes); Laksh narrates; Urdu text with the user's talaffuz fixes (فاہد). Motion clips only after the user okays the cost. | FULL MOTION approved by the user 2026-12-27 ('har scene motion lagao, thaali wali jaisa'): 22/22 clips, 126 s, ~76,356 credits. Final: film/aakhri-call/AC01-aakhri-call-ep1.mp4 (127.9 s). | 2026-12-28 user: name is FAHAD (فہد, not Faahid) and 'screen' must sound like screen: 'say' (Devanagari) added on the 10 lines; motion clips reused, only those voices redone. | 2026-12-31 user: 'Call ka talaffuz sahi karo ... Faahid nahi, Fahad bhai' (chose sample 1 = फ़हद and 4 = कॉल): new takes for scenes 0,2,3,4,6,9,10,13,15,20,21 and the outro (say added on 0 and the outro), best of 3-5 takes per line by speech check; spliced into the graded HD file (video untouched, each take at the start of its scene like the engine, music bed rebuilt from 'suspense' and ducked, matched to the original loudness). Before/after of scene 9: film/aakhri-call/talaffuz-fix-before-after.mp3. The plain file AC01-aakhri-call-ep1.mp4 still has the old voice. | 2026-12-31 user: opening titles ('Mushtari Production, disclaimer, Writer + Director Afroz Merchant, 10 qistein, phir pehli qist'): a 17.6 s intro was put in front of the graded HD file film/aakhri-call/AC01-aakhri-call-ep1-hd.mp4 (video stream-copied, now 143.27 s, 85.5 MB); its spoken lines + all scenes are in auto/scripts_recheck/AC01-aakhri-call-ep1-hd.json (the gate finds it by name). The plain AC01-aakhri-call-ep1.mp4 has no intro.",
  "outro": {
   "text": "آخری کال، ایپیسوڈ دو، جلد۔ مشتری کے ساتھ جُڑے رہیے۔",
   "roman": "Aakhri Call, EPISODE 2, jald. Mushtari ke saath jude rahiye.",
@@ -316,5 +316,29 @@
    "say": "अब्बू को कैसे पता था? और फ़हद... इस रात कहाँ गया?"
   }
  ],
- "status": "rendered"
+ "status": "rendered",
+ "intro": {
+  "file": "film/aakhri-call/AC01-aakhri-call-ep1-hd.mp4",
+  "length": 17.6,
+  "preview": "film/aakhri-call/AC01-intro-preview.mp4",
+  "cards": [
+   "MUSHTARI PRODUCTION pesh karta hai / presents",
+   "Disclaimer: Ye kahani aur is ke tamam kirdar farzi hain. Kisi zinda ya murda shakhs ya waqiye se mushabihat mehaz ittefaq hogi. (+ Urdu)",
+   "Written by: AFROZ MERCHANT",
+   "Directed by: AFROZ MERCHANT",
+   "AAKHRI CALL · 10 qiston ki web series · Har qist: naya raaz",
+   "QIST 1 · EPISODE 1 · RAAT 2:13"
+  ],
+  "voice": [
+   {
+    "at": 0.4,
+    "say": "मुश्तरी प्रोडक्शन पेश करता है..."
+   },
+   {
+    "at": 10.6,
+    "say": "आख़िरी कॉल... दस एपिसोड की कहानी। पहला एपिसोड: रात दो बज कर तेरह मिनट।",
+    "note": "split at its pauses over cards E/F, speed 0.97, not sped up"
+   }
+  ]
+ }
 }
