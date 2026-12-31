@@ -51,3 +51,14 @@ Do Bhai | Dukaan Ka Galla. Sabaq: shak se pehle tehqeeq 🤍
 
 #afrozmerchant #urdu #pakistan #karachi #fyp #foryou #dobhai #sabaq
 ```
+
+
+## Afroz Merchant (TikTok inbox, 9:38 AM run)
+
+1. Sabaq Kahani AS011 Pehli Tankhwah
+
+```
+Pehli tankhwah haath mein thi, naye phone ka khwab aankhon mein… phir meri nazar Abbu ki ghisi hui chappal par padi 💔
+
+#afrozmerchant #urdu #pakistan #karachi #fyp #foryou #sabaq #walidain
+```
