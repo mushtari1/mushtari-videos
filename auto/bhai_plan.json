@@ -14,7 +14,7 @@
    "slug": "zameen-ka-hissa",
    "idea": "Abbu ke baad zameen ka batwara; Bilal zyada hissa chahta hai; Kashif chupke se apne hisse ke kaghaz Bilal ke naam kar deta hai kyunki Bilal ki beti ki shaadi hai; sabaq: rishta zameen se bara",
    "status": "todo",
-   "note_order": "skipped again 2026-12-30: inheritance overlaps TI001/TI003; rewrite with a new angle before rendering"
+   "note_order": "skipped again 2026-12-30 and 2027-01-01: inheritance overlaps TI001/TI003; rewrite with a new angle before rendering"
   },
   {
    "id": "DB002",
@@ -100,7 +100,18 @@
    "id": "DB006",
    "slug": "bhabhi-ki-izzat",
    "idea": "Bilal ki biwi aur Kashif ki biwi mein takrar; dono bhai beech mein nahi aate balke dono ghar walon ko jodte hain; sabaq: ghar ko jodna mard ki zimmedari",
-   "status": "todo"
+   "status": "rendered",
+   "file": "personal/DB006-bhabhi-ki-izzat.mp4",
+   "script": "auto/bhai/DB006-bhabhi-ki-izzat.json",
+   "duration": 129.7,
+   "credits": "~13,600 (3 new pictures 1,836 + 4 clips 18 s ~10,900 + voice ~840)",
+   "rendered_date": "2027-01-01",
+   "rendered_utc": "2026-12-31T20:05Z",
+   "gate": "GATE: OK, alfaaz 98% sahi (auto/recheck/personal__DB006-bhabhi-ki-izzat.mp4.json)",
+   "talaffuz": "TALAFFUZ: all 27 lines ok (dry run before paid clips)",
+   "checks": "12-frame sheet ok (same faces, no writing, no woman shown); voice not sped up (voice_speed 1.0, no .fit files)",
+   "ref": "Surah Al-Hujurat 49:10 (read eng-ummmuhammad + eng-muhammadasad + urd-fatehmuhammadja)",
+   "note_story": "Wives' quarrel over the courtyard clothesline; wives only mentioned, never shown; Abbu: 'mard aag nahi, paani bante hain'; each brother apologises to the other's wife; one dastarkhwan"
   },
   {
    "id": "DB007",

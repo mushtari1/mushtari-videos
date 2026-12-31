@@ -200,8 +200,9 @@
  "2027-01-01": {
   "calls": {
    "/v1/flows/image": 1836,
+   "/v1/flows/video": 10908,
    "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 1261
   },
-  "spent": 3097
+  "spent": 14005
  }
 }

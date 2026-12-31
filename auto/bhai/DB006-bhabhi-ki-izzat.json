@@ -1,0 +1,428 @@
+{
+ "id": "DB006",
+ "slug": "bhabhi-ki-izzat",
+ "look": "2d animated",
+ "art": "2d",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "title": "بھابھی کی عزت",
+ "subtitle": "",
+ "series": "دو بھائی",
+ "part": "افروز مرچنٹ",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  95,
+  150
+ ],
+ "yt_title": "Bhabhi Ki Izzat | Do Bhai Sabaq Kahani | Afroz Merchant",
+ "moral": "Ghar ki takrar mein taraf mat lo, sulah karwao: bhai ki biwi ki izzat karo, ghar ko jodna mard ki zimmedari hai",
+ "ref": "Surah Al-Hujurat 49:10",
+ "note": "Do Bhai series (MOTION_STORIES.md, Plan B). Original story; cast Bilal (narrator) + Kashif + Abbu; the two wives are only mentioned, never shown (no woman on screen). DB001 skipped again 2027-01-01 (inheritance, close to TI001/TI003). Quran 49:10 read from fawazahmed0/quran-api via raw.githubusercontent (eng-ummmuhammad, eng-muhammadasad, urd-fatehmuhammadja), meaning only, no Arabic voiced. 4 motion scenes (N1 stairs, AS012 steps_close, N2 rooftop, N3 courtyard), 3 new pictures kept in auto/clips/DB006 for reuse.",
+ "characters": {
+  "bilal": "lib:bilal",
+  "kashif": "lib:kashif",
+  "abbu": "lib:abbu"
+ },
+ "new_pictures": {
+  "N1": {
+   "prompt": "Night inside an old Pakistani brick house, a narrow plain cement staircase lit by one bare bulb: Kashif (the man with a short black beard in the grey shalwar kameez from the reference) stands a few steps higher, coming down, with an angry face, and Bilal (the slim young man with messy black hair in the olive-green shalwar kameez from the reference) stands lower on the stairs looking up at him with an angry face; they face each other. Plain walls, no posters, no writing. Exactly two people.",
+   "refs": [
+    "assets/chars/kahani/kashif.jpg",
+    "assets/chars/kahani/bilal.jpg"
+   ]
+  },
+  "N2": {
+   "prompt": "Night on the flat rooftop of an old Pakistani house under a big soft moon and a few stars: Kashif (the man with a short black beard in the grey shalwar kameez from the reference) and Bilal (the slim young man with messy black hair in the olive-green shalwar kameez from the reference) sit side by side on a wooden charpai, calm and quiet, looking at the night sky; low brick parapet, distant rooftops. Exactly two people.",
+   "refs": [
+    "assets/chars/kahani/kashif.jpg",
+    "assets/chars/kahani/bilal.jpg",
+    "clips/DB002/N3.png"
+   ]
+  },
+  "N3": {
+   "prompt": "Bright sunny noon in the courtyard of an old Pakistani house: Kashif (the man with a short black beard in the grey shalwar kameez from the reference) and Bilal (the slim young man with messy black hair in the olive-green shalwar kameez from the reference) sit cross-legged on a floor mat at a long cloth dastarkhwan with plates of roti, a pot of daal and cups of chai, smiling at each other; Abbu (the old father with a white beard, white kurta shalwar and a brown shawl from the reference) sits on a wooden charpai beside them smiling warmly; a clothesline with a few plain coloured clothes in the background, potted plants. Exactly three people, no women, no children.",
+   "refs": [
+    "assets/chars/kahani/kashif.jpg",
+    "assets/chars/kahani/bilal.jpg",
+    "clips/AS012/abbu_calm.jpg"
+   ]
+  }
+ },
+ "outro": {
+  "text": "ایسے اور سبق کے لیے، افروز مرچنٹ کو فالو کریں۔",
+  "say": "ऐसे और सबक़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "roman": "Aise aur sabaq ke liye, Afroz Merchant ko follow karein.",
+  "img_from_scene": 25
+ },
+ "scenes": [
+  {
+   "text": "ابو کے پرانے گھر میں، ہم دونوں بھائی اپنے گھر والوں کے ساتھ ایک ہی چھت کے نیچے رہتے ہیں۔",
+   "roman": "Abbu ke purane ghar mein, hum dono bhai apne ghar walon ke saath ek hi CHHAT ke neeche rehte hain.",
+   "say": "अब्बू के पुराने घर में, हम दोनों भाई अपने घर वालों के साथ एक ही छत के नीचे रहते हैं।",
+   "hl": [
+    "chhat"
+   ],
+   "src": "clips/DB002/N3.png",
+   "veo2d": "The two brothers stand together on the flat rooftop at sunset.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/DB002/N3.png) The two brothers stand together on the flat rooftop at sunset.",
+   "move": "in"
+  },
+  {
+   "text": "کاشف بھائی کا گھر اوپر والی منزل پر ہے، اور میرا نیچے۔",
+   "roman": "Kashif bhai ka ghar UPAR wali manzil par hai, aur mera neeche.",
+   "say": "काशिफ़ भाई का घर ऊपर वाली मंज़िल पर है, और मेरा नीचे।",
+   "hl": [
+    "upar"
+   ],
+   "src": "assets/chars/kahani/kashif.jpg",
+   "veo2d": "The elder brother stands calm in the courtyard.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture assets/chars/kahani/kashif.jpg) The elder brother stands calm in the courtyard.",
+   "move": "out"
+  },
+  {
+   "text": "ایک دن صحن میں، میری بیوی اور بھابھی میں ایک چھوٹی سی بات پر تکرار ہو گئی۔",
+   "roman": "Ek din sehan mein, meri biwi aur bhabhi mein ek chhoti si baat par TAKRAR ho gayi.",
+   "say": "एक दिन सहन में, मेरी बीवी और भाभी में एक छोटी सी बात पर तकरार हो गई।",
+   "hl": [
+    "takrar"
+   ],
+   "src": "clips/AS012/abbu_inside.jpg",
+   "veo2d": "The old house door at the courtyard in evening light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/abbu_inside.jpg) The old house door at the courtyard in evening light.",
+   "move": "left"
+  },
+  {
+   "text": "بات بس اتنی تھی: صحن کی رسی پر پہلے کپڑے کون سکھائے گا۔",
+   "roman": "Baat bas itni thi: sehan ki RASSI par pehle kapde kaun sukhayega.",
+   "say": "बात बस इतनी थी: सहन की रस्सी पर पहले कपड़े कौन सुखाएगा।",
+   "hl": [
+    "rassi"
+   ],
+   "src": "clips/AS012/abbu_inside.jpg",
+   "veo2d": "The old house door at the courtyard in evening light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/abbu_inside.jpg) The old house door at the courtyard in evening light.",
+   "move": "right"
+  },
+  {
+   "text": "شام کو میری بیوی نے آنکھوں میں آنسو لے کر کہا: بھابھی نے مجھے سب کے سامنے باتیں سنائیں۔",
+   "roman": "Shaam ko meri biwi ne aankhon mein aansoo le kar kaha: bhabhi ne mujhe sab ke saamne BAATEIN sunayi.",
+   "say": "शाम को मेरी बीवी ने आँखों में आँसू ले कर कहा: भाभी ने मुझे सब के सामने बातें सुनाईं।",
+   "hl": [
+    "baatein"
+   ],
+   "src": "clips/DB003/bilal-face.png",
+   "veo2d": "The young man listens, his face turning serious.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/DB003/bilal-face.png) The young man listens, his face turning serious.",
+   "move": "in"
+  },
+  {
+   "text": "میرا خون کھول گیا۔ میں غصے میں سیڑھیاں چڑھنے لگا۔",
+   "roman": "Mera KHOON khaul gaya. Main ghusse mein seedhiyan chadhne laga.",
+   "say": "मेरा ख़ून खौल गया। मैं ग़ुस्से में सीढ़ियाँ चढ़ने लगा।",
+   "hl": [
+    "khoon"
+   ],
+   "src": "clips/AS012/wall_sad.jpg",
+   "veo2d": "The young man stands by the brick wall at night with a tense face.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/wall_sad.jpg) The young man stands by the brick wall at night with a tense face.",
+   "move": "out"
+  },
+  {
+   "text": "اوپر سے کاشف بھائی اتر رہے تھے، چہرے پر وہی غصہ۔",
+   "roman": "Upar se Kashif bhai utar rahe the, chehre par wahi GHUSSA.",
+   "say": "ऊपर से काशिफ़ भाई उतर रहे थे, चेहरे पर वही ग़ुस्सा।",
+   "hl": [
+    "ghussa"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "On the narrow staircase at night the bearded elder brother comes down two steps and stops, the younger brother below looks up at him, both breathing hard with angry faces. Only these two people.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(new picture NEW/N1) On the narrow staircase at night the bearded elder brother comes down two steps and stops, the younger brother below looks up at him, both breathing hard with angry faces. Only these two people.",
+   "motion": true
+  },
+  {
+   "text": "بھابھی نے انہیں بھی اپنی کہانی سنا دی تھی۔",
+   "roman": "Bhabhi ne unhein bhi APNI kahani suna di thi.",
+   "say": "भाभी ने उन्हें भी अपनी कहानी सुना दी थी।",
+   "hl": [
+    "apni"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "The two brothers face each other on the staircase at night.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(new picture NEW/N1) The two brothers face each other on the staircase at night.",
+   "move": "right"
+  },
+  {
+   "text": "ہم دونوں سیڑھی پر آمنے سامنے کھڑے تھے۔ ایک لفظ اور، اور رشتہ ٹوٹ جاتا۔",
+   "roman": "Hum dono seedhi par aamne saamne khade the. Ek lafz aur, aur rishta TOOT jaata.",
+   "say": "हम दोनों सीढ़ी पर आमने सामने खड़े थे। एक लफ़्ज़ और, और रिश्ता टूट जाता।",
+   "hl": [
+    "toot"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "The two brothers face each other on the staircase at night.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(new picture NEW/N1) The two brothers face each other on the staircase at night.",
+   "move": "in"
+  },
+  {
+   "text": "تبھی نیچے صحن سے ابو کی آواز آئی: دونوں ادھر آؤ۔",
+   "roman": "Tabhi neeche sehan se ABBU ki awaaz aayi: dono idhar aao.",
+   "say": "तभी नीचे सहन से अब्बू की आवाज़ आई: दोनों इधर आओ।",
+   "hl": [
+    "abbu"
+   ],
+   "src": "clips/AS012/abbu_calm.jpg",
+   "veo2d": "The old father sits on the charpai and calls out calmly.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/abbu_calm.jpg) The old father sits on the charpai and calls out calmly.",
+   "move": "out"
+  },
+  {
+   "text": "دونوں نے اپنی اپنی بیوی کی طرف سے شکایت شروع کر دی۔",
+   "roman": "Dono ne apni apni biwi ki taraf se SHIKAYAT shuru kar di.",
+   "say": "दोनों ने अपनी अपनी बीवी की तरफ़ से शिकायत शुरू कर दी।",
+   "hl": [
+    "shikayat"
+   ],
+   "src": "clips/AS012/argue.jpg",
+   "veo2d": "The young man complains with his hand raised while the old father listens.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/argue.jpg) The young man complains with his hand raised while the old father listens.",
+   "move": "left"
+  },
+  {
+   "text": "ابو نے آہستہ سے کہا: گھر کی تکرار میں، مرد آگ نہیں، پانی بنتے ہیں۔",
+   "roman": "Abbu ne aahista se kaha: ghar ki takrar mein, mard AAG nahi, paani bante hain.",
+   "say": "अब्बू ने आहिस्ता से कहा: घर की तकरार में, मर्द आग नहीं, पानी बनते हैं।",
+   "hl": [
+    "aag"
+   ],
+   "src": "clips/AS012/steps_close.jpg",
+   "veo2d": "The old father in the brown shawl bends down and gently speaks to the young man sitting on the steps, who slowly lowers his eyes and calms down. Only these two people.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/steps_close.jpg) The old father in the brown shawl bends down and gently speaks to the young man sitting on the steps, who slowly lowers his eyes and calms down. Only these two people.",
+   "motion": true
+  },
+  {
+   "text": "تم اپنی اپنی طرف لو گے، تو بیچ میں دیوار کھنچ جائے گی۔ صلح کرواؤ گے، تو گھر بچ جائے گا۔",
+   "roman": "Tum apni apni taraf loge, to beech mein deewar khinch jaayegi. Sulah karwaoge, to GHAR bach jaayega.",
+   "say": "तुम अपनी अपनी तरफ़ लोगे, तो बीच में दीवार खिंच जाएगी। सुलह करवाओगे, तो घर बच जाएगा।",
+   "hl": [
+    "ghar"
+   ],
+   "src": "clips/AS012/steps_close.jpg",
+   "veo2d": "The old father speaks gently to the young man.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/steps_close.jpg) The old father speaks gently to the young man.",
+   "move": "in"
+  },
+  {
+   "text": "اس رات چھت پر، ہم دونوں بھائی دیر تک خاموش بیٹھے رہے۔",
+   "roman": "Us raat CHHAT par, hum dono bhai der tak khamosh baithe rahe.",
+   "say": "उस रात छत पर, हम दोनों भाई देर तक ख़ामोश बैठे रहे।",
+   "hl": [
+    "chhat"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "Night on the rooftop under the moon, the two brothers sit quietly side by side on the charpai, then the bearded elder brother slowly puts his hand on the younger brother's shoulder. Only these two people.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(new picture NEW/N2) Night on the rooftop under the moon, the two brothers sit quietly side by side on the charpai, then the bearded elder brother slowly puts his hand on the younger brother's shoulder. Only these two people.",
+   "motion": true
+  },
+  {
+   "text": "پھر کاشف بھائی بولے: بلال، تیری بیوی اس گھر کی عزت ہے۔ میں کل خود ان سے معافی مانگوں گا۔",
+   "roman": "Phir Kashif bhai bole: Bilal, teri biwi is ghar ki IZZAT hai. Main kal khud un se maafi maangunga.",
+   "say": "फिर काशिफ़ भाई बोले: बिलाल, तेरी बीवी इस घर की इज़्ज़त है। मैं कल ख़ुद उन से माफ़ी माँगूँगा।",
+   "hl": [
+    "izzat"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "The two brothers talk softly on the rooftop at night.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(new picture NEW/N2) The two brothers talk softly on the rooftop at night.",
+   "move": "left"
+  },
+  {
+   "text": "میں نے کہا: بھائی، بھابھی نے مجھے ماں کی طرح کھلایا ہے۔ پہلے میں جاؤں گا۔",
+   "roman": "Main ne kaha: bhai, bhabhi ne mujhe MAA ki tarah khilaya hai. Pehle main jaaunga.",
+   "say": "मैं ने कहा: भाई, भाभी ने मुझे माँ की तरह खिलाया है। पहले मैं जाऊँगा।",
+   "hl": [
+    "maa"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "The two brothers talk softly on the rooftop at night.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(new picture NEW/N2) The two brothers talk softly on the rooftop at night.",
+   "move": "right"
+  },
+  {
+   "text": "اگلی صبح کاشف بھائی نے میری بیوی سے کہا: کل جو ہوا، اس پر مجھے افسوس ہے۔",
+   "roman": "Agli subah Kashif bhai ne meri biwi se kaha: kal jo hua, us par mujhe AFSOS hai.",
+   "say": "अगली सुबह काशिफ़ भाई ने मेरी बीवी से कहा: कल जो हुआ, उस पर मुझे अफ़सोस है।",
+   "hl": [
+    "afsos"
+   ],
+   "src": "assets/chars/kahani/kashif.jpg",
+   "veo2d": "The elder brother stands humbly in the courtyard.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture assets/chars/kahani/kashif.jpg) The elder brother stands humbly in the courtyard.",
+   "move": "in"
+  },
+  {
+   "text": "اور میں نے بھابھی سے کہا: بھابھی، آپ کا دل دکھا، مجھے معاف کر دیں۔",
+   "roman": "Aur main ne bhabhi se kaha: bhabhi, aap ka DIL dukha, mujhe maaf kar dein.",
+   "say": "और मैं ने भाभी से कहा: भाभी, आप का दिल दुखा, मुझे माफ़ कर दें।",
+   "hl": [
+    "dil"
+   ],
+   "src": "clips/DB003/bilal-face.png",
+   "veo2d": "The young man speaks humbly with lowered eyes.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/DB003/bilal-face.png) The young man speaks humbly with lowered eyes.",
+   "move": "out"
+  },
+  {
+   "text": "دونوں حیران رہ گئیں۔ جب شوہر خود جھک جائیں، تو تکرار کس بات کی؟",
+   "roman": "Dono hairaan reh gayin. Jab shohar khud jhuk jaayen, to takrar kis BAAT ki?",
+   "say": "दोनों हैरान रह गईं। जब शौहर ख़ुद झुक जाएँ, तो तकरार किस बात की?",
+   "hl": [
+    "baat"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "The family courtyard in warm light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(new picture NEW/N3) The family courtyard in warm light.",
+   "move": "left"
+  },
+  {
+   "text": "دوپہر تک دونوں نے مل کر صحن میں ایک ہی دسترخوان بچھا دیا۔",
+   "roman": "Dopahar tak dono ne mil kar sehan mein ek hi DASTARKHWAN bichha diya.",
+   "say": "दोपहर तक दोनों ने मिल कर सहन में एक ही दस्तरख़्वान बिछा दिया।",
+   "hl": [
+    "dastarkhwan"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "The family courtyard at noon with food on the cloth on the floor.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(new picture NEW/N3) The family courtyard at noon with food on the cloth on the floor.",
+   "move": "right"
+  },
+  {
+   "text": "رسی وہی تھی، صحن وہی تھا۔ بس دل بدل گئے تھے۔",
+   "roman": "Rassi wahi thi, sehan wahi tha. Bas DIL badal gaye the.",
+   "say": "रस्सी वही थी, सहन वही था। बस दिल बदल गए थे।",
+   "hl": [
+    "dil"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "In the sunny courtyard the two brothers sitting at the food cloth laugh together and the younger one passes a plate of bread to the elder, the old father on the charpai smiles, clothes sway softly on the line behind. Only these three people.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(new picture NEW/N3) In the sunny courtyard the two brothers sitting at the food cloth laugh together and the younger one passes a plate of bread to the elder, the old father on the charpai smiles, clothes sway softly on the line behind. Only these three people.",
+   "motion": true
+  },
+  {
+   "text": "ابو مسکرا کر بولے: آج میرا گھر پھر سے گھر بنا۔",
+   "roman": "Abbu muskura kar bole: aaj mera ghar phir se GHAR bana.",
+   "say": "अब्बू मुस्कुरा कर बोले: आज मेरा घर फिर से घर बना।",
+   "hl": [
+    "ghar"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "The old father smiles at his two sons in the courtyard.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(new picture NEW/N3) The old father smiles at his two sons in the courtyard.",
+   "move": "out"
+  },
+  {
+   "text": "اللہ قرآن میں فرماتا ہے: مومن تو آپس میں بھائی بھائی ہیں، تو اپنے بھائیوں میں صلح کروا دیا کرو۔",
+   "roman": "Allah Quran mein farmata hai: momin to aapas mein bhai bhai hain, to apne bhaiyon mein SULAH karwa diya karo.",
+   "say": "अल्लाह क़ुरआन में फ़रमाता है: मोमिन तो आपस में भाई भाई हैं, तो अपने भाइयों में सुलह करवा दिया करो।",
+   "hl": [
+    "sulah"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "The quiet rooftop under the moon.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(new picture NEW/N2) The quiet rooftop under the moon.",
+   "move": "left"
+  },
+  {
+   "text": "اور اللہ سے ڈرتے رہو، تاکہ تم پر رحمت ہو۔ سورۃ الحجرات، آیت دس۔",
+   "roman": "Aur Allah se darte raho, taake tum par REHMAT ho. (Surah Al-Hujurat 49:10)",
+   "say": "और अल्लाह से डरते रहो, ताकि तुम पर रहमत हो। सूरह अल-हुजुरात, आयत दस।",
+   "hl": [
+    "rehmat"
+   ],
+   "src": "clips/DB002/N3.png",
+   "veo2d": "The two brothers embrace on the rooftop at sunset.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/DB002/N3.png) The two brothers embrace on the rooftop at sunset.",
+   "move": "right"
+  },
+  {
+   "text": "گھر کی تکرار میں طرف مت لیجیے۔ گھر کو جوڑنا مرد کی ذمہ داری ہے۔",
+   "roman": "Ghar ki takrar mein taraf mat lijiye. Ghar ko JODNA mard ki zimmedari hai.",
+   "say": "घर की तकरार में तरफ़ मत लीजिए। घर को जोड़ना मर्द की ज़िम्मेदारी है।",
+   "hl": [
+    "jodna"
+   ],
+   "src": "clips/DB002/N3.png",
+   "veo2d": "The two brothers embrace on the rooftop at sunset.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/DB002/N3.png) The two brothers embrace on the rooftop at sunset.",
+   "move": "in"
+  },
+  {
+   "text": "بھائی کی بیوی کی عزت کیجیے، آپ کی بیوی کی عزت خود ہو جائے گی۔",
+   "roman": "Bhai ki biwi ki izzat kijiye, aap ki biwi ki izzat KHUD ho jaayegi.",
+   "say": "भाई की बीवी की इज़्ज़त कीजिए, आप की बीवी की इज़्ज़त ख़ुद हो जाएगी।",
+   "hl": [
+    "khud"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "The family courtyard in warm light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(new picture NEW/N3) The family courtyard in warm light.",
+   "move": "out"
+  }
+ ]
+}
