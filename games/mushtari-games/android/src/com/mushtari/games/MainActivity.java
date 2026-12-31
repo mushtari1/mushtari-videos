@@ -27,7 +27,7 @@ public class MainActivity extends Activity {
         int vc = 0;
         try { vc = getPackageManager().getPackageInfo(getPackageName(), 0).versionCode; } catch (Exception e) { vc = 0; }
         // the page hides its "Download APK" button inside the app, and compares MGVC with version.json for the update banner
-        s.setUserAgentString(s.getUserAgentString() + " MushtariApp/1.1 MGVC/" + vc);
+        s.setUserAgentString(s.getUserAgentString() + " MushtariApp/1.2 MGVC/" + vc);
         web.setWebViewClient(new HubClient(this)); // http(s) and .apk links open in the browser
         setContentView(web);
         hideBars();
