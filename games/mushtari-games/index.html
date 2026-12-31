@@ -46,6 +46,11 @@ button{font:inherit;color:#fff;border:0;cursor:pointer;background:none}
 .dl{display:block;text-align:center;text-decoration:none;color:#2a1400;font-weight:900;font-size:15px;border-radius:16px;padding:14px;margin:18px 0 0;background:linear-gradient(180deg,#ffe066,#ff9f1a);box-shadow:0 6px 0 #a14d00,0 10px 24px rgba(255,150,30,.35);letter-spacing:.5px}
 .site{text-align:center;font-size:12px;font-weight:800;letter-spacing:1.5px;opacity:.7;margin-top:16px}
 .foot{text-align:center;font-size:10px;opacity:.5;margin-top:4px}
+.upd{display:block;text-decoration:none;text-align:center;margin:0 0 12px;padding:12px 14px;border-radius:16px;color:#2a1400;background:linear-gradient(180deg,#fff2a8,#ffc21a 55%,#ff9f1a);box-shadow:0 0 0 2px #fff6c8 inset,0 6px 0 #a14d00,0 0 26px rgba(255,210,60,.75);animation:updg 1.4s ease-in-out infinite;cursor:pointer}
+.upd b{display:block;font-size:15px;font-weight:900;letter-spacing:.4px}.upd small{display:block;font-size:11px;font-weight:700;opacity:.8;margin-top:3px}
+@keyframes updg{0%,100%{box-shadow:0 0 0 2px #fff6c8 inset,0 6px 0 #a14d00,0 0 14px rgba(255,210,60,.5)}50%{box-shadow:0 0 0 2px #fff6c8 inset,0 6px 0 #a14d00,0 0 34px rgba(255,220,80,1)}}
+.ucheck{display:block;margin:12px auto 0;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:12px;padding:9px 16px;font:800 12px Inter,Roboto,sans-serif}
+.umsg{text-align:center;font-size:12px;font-weight:800;margin-top:6px;min-height:14px;color:#7dff8a}
 /* ---------- in-game hud ---------- */
 #hud{position:fixed;left:0;right:0;top:0;z-index:3;pointer-events:none;padding:calc(env(safe-area-inset-top) + 8px) 10px 0;display:flex;align-items:center;gap:8px}
 .hb{pointer-events:auto;width:40px;height:40px;border-radius:13px;background:rgba(10,6,30,.55);border:1.5px solid rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;flex:none}
@@ -84,6 +89,7 @@ button{font:inherit;color:#fff;border:0;cursor:pointer;background:none}
 <div id="menu">
   <canvas id="mbg"></canvas>
   <div id="mwrap">
+    <a class="upd hide" id="upd"></a>
     <div class="logo"><div class="l1">MUSHTARI</div><div class="l2">GAMES</div><div class="l3">10 khel, ek app</div></div>
     <div class="tog"><button id="tsnd"></button><button id="tmus"></button></div>
     <div class="vol" id="mvol"></div>
@@ -91,6 +97,7 @@ button{font:inherit;color:#fff;border:0;cursor:pointer;background:none}
     <a class="dl" id="dl" href="https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/games/mushtari-games/Mushtari-Games.apk">Download APK (Android App)</a>
     <div class="site">mushtaritrader.com</div>
     <div class="foot">Koi ads nahi. Koi purchase nahi. Bas khel!</div>
+    <button class="ucheck hide" id="ucheck">Update check karein</button><div class="umsg" id="umsg"></div>
   </div>
 </div>
 <div id="hud" class="hide">
@@ -366,6 +373,8 @@ $('pn').addEventListener('click', e => {
   else if (a === 'again' || a === 'restart') { hidePanel(); startGame(cur); }
   else if (a === 'home') { hidePanel(); goMenu(); }
   else if (a === 'how') showPanel(howHtml(cur, false));
+  else if (a === 'uclose') hidePanel();
+  else if (a === 'udl') UPD.download();
   else if (a === 'snd') { AU.setSound(!AU.sound); b.outerHTML = sndBtn(); refreshTog(); }
   else if (a === 'mus') { AU.setMusic(!AU.music); b.outerHTML = musBtn(); refreshTog(); }
   else if (cur && cur.onPanel) cur.onPanel(a);
@@ -380,12 +389,48 @@ $('tsnd').onclick = () => { AU.init(); AU.setSound(!AU.sound); refreshTog(); SFX
 $('tmus').onclick = () => { AU.init(); AU.setMusic(!AU.music); refreshTog(); SFX.tap(); };
 document.addEventListener('visibilitychange', () => { if (document.hidden) { pause(); if (AU.ctx) AU.ctx.suspend(); } else if (AU.ctx) AU.ctx.resume(); });
 
+/* ---------- in-app update check: compares the app's own versionCode (MGVC in the user agent) with version.json
+   on the website. Release step: every new APK -> bump versionCode/versionName in games/all/version.json. ---------- */
+const UPD = {
+  URL: 'https://mushtaritrader.com/games/all/version.json', EVERY: 6 * 3600e3,
+  mine() { const m = navigator.userAgent.match(/MGVC\/(\d+)/); return m ? +m[1] : (IN_APP ? 0 : -1); },
+  esc: s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])),
+  show(r) {
+    const el = $('upd'), mine = this.mine();
+    if (!r || !(+r.versionCode > mine) || mine < 0) { el.classList.add('hide'); return false; }
+    this.remote = r; el.innerHTML = `<b>NAYA UPDATE AAYA HAI: v${this.esc(r.versionName)} · Dabayein</b>${r.notes ? `<small>${this.esc(r.notes)}</small>` : ''}`;
+    el.classList.remove('hide'); return true;
+  },
+  async check(force) {
+    const mine = this.mine(); if (mine < 0) return; // on the website there is nothing to update
+    if (!force) { this.show(store.get('upd_remote', null)); if (Date.now() - store.get('upd_last', 0) < this.EVERY) return; }
+    const ac = window.AbortController ? new AbortController() : null, to = setTimeout(() => ac && ac.abort(), 6000);
+    try {
+      const res = await fetch(this.URL + '?t=' + Date.now(), { cache: 'no-store', signal: ac ? ac.signal : undefined });
+      if (!res.ok) throw new Error('http ' + res.status);
+      const r = await res.json(); store.set('upd_last', Date.now()); store.set('upd_remote', { versionCode: r.versionCode, versionName: r.versionName, apk: r.apk, notes: r.notes });
+      const has = this.show(r); if (force) { $('umsg').textContent = has ? 'Naya version mil gaya! Upar wala button dabayein' : 'Aap ke paas naya version hai ✅'; if (has) SFX.coin(); }
+    } catch (e) { if (force) $('umsg').textContent = 'Internet nahi mila, baad mein koshish karein'; } // offline: quiet
+    finally { clearTimeout(to); }
+  },
+  open() {
+    if (!this.remote) return; AU.init(); SFX.good();
+    showPanel(`<div class="pt">Naya Update</div><div class="ps">v${this.esc(this.remote.versionName)}</div>
+      <div style="font-size:14px;line-height:1.5;margin:12px 0">Download ke baad file par tap karein &rarr; <b>Install (Update)</b>.<br>Aap ka score aur data mehfooz rahega.</div>
+      <button class="bt go" data-a="udl">Download shuru karo</button><button class="bt" data-a="uclose">Baad mein</button>`);
+    this.download();
+  },
+  download() { if (this.remote && /^https:\/\//.test(this.remote.apk || '')) location.href = this.remote.apk; } // HubClient sends it to the browser
+};
+$('upd').onclick = e => { e.preventDefault(); UPD.open(); };
+if (UPD.mine() >= 0) { $('ucheck').classList.remove('hide'); $('ucheck').onclick = () => { AU.init(); SFX.tap(); $('umsg').textContent = 'Check ho raha hai...'; UPD.check(true); }; }
+
 function goMenu() {
   if (cur && cur.stop) cur.stop();
   cur = null; state = 'menu'; paused = false; MUS.start(MENU_MUSIC); hidePanel();
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height);
   $('hud').classList.add('hide'); $('menu').classList.remove('hide'); $('pops').innerHTML = '';
-  buildMenu();
+  buildMenu(); UPD.check(false);
 }
 function startGame(g) {
   if (cur && cur.stop) cur.stop();
@@ -500,10 +545,10 @@ if (QS.get('icon')) {
   const fg = QS.get('icon') === '2', S = fg ? 432 : 512; $('menu').classList.add('hide');
   cv.style.width = S + 'px'; cv.style.height = S + 'px'; cv.width = S; cv.height = S; drawIcon(ctx, S, fg);
 } else {
-  buildMenu(); requestAnimationFrame(frame);
+  buildMenu(); requestAnimationFrame(frame); UPD.check(false);
   const g = QS.get('g'); if (g) { const gg = GAMES.find(x => x.id === g); if (gg) startGame(gg); }
 }
-window.__mg = { GAMES, MG, UI, AU, SFX, get cur() { return cur; }, get state() { return state; }, startGame, goMenu };
+window.__mg = { GAMES, MG, UI, AU, SFX, UPD, get cur() { return cur; }, get state() { return state; }, startGame, goMenu };
 </script>
 </body>
 </html>

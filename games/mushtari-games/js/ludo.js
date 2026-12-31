@@ -115,7 +115,7 @@
   const rx = a => [[1, 0, 0], [0, Math.cos(a), -Math.sin(a)], [0, Math.sin(a), Math.cos(a)]], ry = a => [[Math.cos(a), 0, Math.sin(a)], [0, 1, 0], [-Math.sin(a), 0, Math.cos(a)]], rz = a => [[Math.cos(a), -Math.sin(a), 0], [Math.sin(a), Math.cos(a), 0], [0, 0, 1]];
   function axisAng(ax, a) { const [x, y, z] = ax, c = Math.cos(a), s = Math.sin(a), C = 1 - c; return [[c + x * x * C, x * y * C - z * s, x * z * C + y * s], [y * x * C + z * s, c + y * y * C, y * z * C - x * s], [z * x * C - y * s, z * y * C + x * s, c + z * z * C]]; }
   const ALIGN = { 1: [[1, 0, 0], [0, 1, 0], [0, 0, 1]], 6: ry(Math.PI), 3: ry(-Math.PI / 2), 4: ry(Math.PI / 2), 2: rx(Math.PI / 2), 5: rx(-Math.PI / 2) }; // brings face v to the front
-  const TILT = mm(rx(-.55), ry(.62));
+  const TILT = mm(rx(.42), ry(-.5));
   function newDice(v) { return { v, rolling: false, t: 0, dur: .95, ax: [0, 1, 0], ang: 0, spinZ: 0, lastH: 0 }; }
   function diceMatrix(d) { const k = d.rolling ? Math.min(1, d.t / d.dur) : 1, e = Math.pow(1 - k, 2.2); return mm(TILT, mm(axisAng(d.ax, d.ang * e), mm(rz(d.spinZ * e), ALIGN[d.v]))); }
   function drawDice(c, x, y, s, d) {

@@ -576,7 +576,7 @@
       if (sel) { c.strokeStyle = '#fff'; c.lineWidth = 3; c.stroke(); }
       const s = Math.min(r.h * .96, r.w * .45); c.drawImage(dishSprite(dk, s), r.x + 2, r.y + (r.h - s) / 2, s, s);
       const tx = r.x + s + 2, tw = r.w - s - 6; txt(c, D[dk].n, tx + tw / 2, r.y + r.h * .36, Math.min(13, tw / D[dk].n.length * 1.9), '#3a1800', 'center', 900, false);
-      txt(c, D[dk].steps.map(x => x.s === 'garnish' ? 'Sajao' : STN[x.s].n).join(' › '), tx + tw / 2, r.y + r.h * .7, Math.min(11, tw / 10.5), 'rgba(58,24,0,.75)', 'center', 800, false);
+      { const st = D[dk].steps.map(x => x.s === 'garnish' ? 'Sajao' : STN[x.s].n).join(' › '); txt(c, st, tx + tw / 2, r.y + r.h * .7, Math.min(11, tw / st.length * 1.85), 'rgba(58,24,0,.75)', 'center', 800, false); }
       if (tut === 0 && i === 0) { c.globalAlpha = .6 + .4 * Math.sin(t * 7); c.strokeStyle = '#ff3fd0'; c.lineWidth = 4; rr(c, r.x - 3, r.y - 3, r.w + 6, r.h + 6, 16); c.stroke(); c.globalAlpha = 1; }
     });
     for (const f of flyC) { const x = lerp(f.x, W / 2, f.t), y = lerp(f.y, MG.top - 30, f.t) - Math.sin(f.t * Math.PI) * 40; coin(c, x, y, 10); }

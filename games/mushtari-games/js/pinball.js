@@ -325,7 +325,7 @@
   function side(x) { return x < W / 2 ? 'L' : 'R'; }
   if (/test=1/.test(location.search)) window.__pin = { put(x, y, vx, vy) { ball = { x, y, vx, vy, inLane: false }; trail = []; }, get jx2() { return jx2; } };
   MG.register({
-    id: 'pinball', name: 'Mushtari Pinball', sub: 'Neon flipper table', grad: ['#ff3fd0', '#4b1fd1'],
+    id: 'pinball', name: 'Mushtari Pinball', sub: 'Jupiter planets, neon flippers', grad: ['#ff3fd0', '#4b1fd1'],
     music: { bpm: 122, key: 'A', scale: MIN, prog: [0, 5, 3, 6], arp: [0, 4, 7, 4, 2, 4, 7, 9], mel: [7, null, 9, 7, 4, null, 2, 4], wave: 'square', perc: true, off: true },
     howto: ['Ball plunger par hai: screen ko <b style="all:unset;color:#ffd75a">daba ke rakho</b> aur chhoro. Zyada der = tez launch.', 'Screen ka <b style="all:unset;color:#38e1ff">baya hissa</b> = left flipper, <b style="all:unset;color:#38e1ff">daya hissa</b> = right flipper.', 'Upar ki 3 lanes jalao: multiplier x2, x3, x4, x5.', 'Teeno MUSHTARI planets ko maaro: 250 har hit, teeno = MUSHTARI x2 (20 second). Chaand = 500.', 'ORBIT lane = 1500, teeno narangi targets = JACKPOT. 3 balls hain.'],
     start, update, draw, resize: layout,
@@ -344,7 +344,7 @@
     preview(c, w, h, t) {
       const g = c.createLinearGradient(0, 0, 0, h); g.addColorStop(0, 'rgba(10,5,40,.55)'); g.addColorStop(1, 'rgba(10,5,40,.1)'); c.fillStyle = g; c.fillRect(0, 0, w, h);
       c.lineWidth = 2.5; c.strokeStyle = '#38e1ff'; c.beginPath(); c.moveTo(14, h); c.lineTo(14, 40); c.ellipse(w / 2, 40, w / 2 - 14, 28, 0, Math.PI, 0); c.lineTo(w - 14, h); c.stroke();
-      [[w * .33, 52, '#ff3fd0'], [w * .67, 52, '#9dff4d'], [w * .5, 80, '#38e1ff']].forEach(([x, y, col], i) => { const k = .5 + .5 * Math.sin(t * 6 + i * 2); c.globalAlpha = .4 + k * .6; c.drawImage(glowFor(col), x - 24, y - 24, 48, 48); c.globalAlpha = 1; c.fillStyle = '#120a30'; c.beginPath(); c.arc(x, y, 11, 0, TAU); c.fill(); c.strokeStyle = col; c.lineWidth = 3; c.stroke(); });
+      [[w * .31, 54, 13, 0], [w * .69, 54, 13, 1], [w * .5, 88, 17, 2]].forEach(([x, y, r, i]) => { const hit = (t * .9 + i * .33) % 1; drawJupiter(c, { x, y, r, jup: i, wob: hit < .3 ? 1 - hit / .3 : 0, lit: hit < .2 ? 1 - hit / .2 : 0, nx: 0, ny: -1 }, t); });
       const fa = Math.sin(t * 3) > .6 ? -.4 : .45;
       [[w * .3, h - 16, fa, 1], [w * .7, h - 16, Math.PI - fa, -1]].forEach(([x, y, a]) => { c.save(); c.translate(x, y); c.rotate(a); c.fillStyle = '#ffd23a'; c.beginPath(); c.arc(0, 0, 5, Math.PI / 2, Math.PI * 1.5); c.lineTo(w * .17, -3); c.arc(w * .17, 0, 3, -Math.PI / 2, Math.PI / 2); c.closePath(); c.fill(); c.restore(); });
       const bx = w / 2 + Math.sin(t * 1.7) * w * .3, by = 60 + Math.abs(Math.sin(t * 2.3)) * (h - 90);

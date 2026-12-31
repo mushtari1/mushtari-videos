@@ -8,7 +8,6 @@ import android.view.View;
 import android.view.WindowManager;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
-import android.webkit.WebViewClient;
 
 /** Mushtari Games: all the games (and three.js for Gola Daud) are in assets/ and run offline, full screen, portrait. */
 public class MainActivity extends Activity {
@@ -25,8 +24,11 @@ public class MainActivity extends Activity {
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);              // best score, quality, theme and sound switches are kept in localStorage
         s.setMediaPlaybackRequiresUserGesture(false); // lets WebAudio start without waiting for a "real" gesture
-        s.setUserAgentString(s.getUserAgentString() + " MushtariApp/1.1"); // the page hides its "Download APK" button inside the app
-        web.setWebViewClient(new WebViewClient());
+        int vc = 0;
+        try { vc = getPackageManager().getPackageInfo(getPackageName(), 0).versionCode; } catch (Exception e) { vc = 0; }
+        // the page hides its "Download APK" button inside the app, and compares MGVC with version.json for the update banner
+        s.setUserAgentString(s.getUserAgentString() + " MushtariApp/1.1 MGVC/" + vc);
+        web.setWebViewClient(new HubClient(this)); // http(s) and .apk links open in the browser
         setContentView(web);
         hideBars();
         web.loadUrl("file:///android_asset/index.html");

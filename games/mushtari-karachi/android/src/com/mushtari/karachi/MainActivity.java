@@ -7,7 +7,6 @@ import android.view.View;
 import android.view.WindowManager;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
-import android.webkit.WebViewClient;
 
 /** Mushtari Karachi: the whole game (with three.js) is in assets/ and runs offline, full screen. */
 public class MainActivity extends Activity {
@@ -23,7 +22,10 @@ public class MainActivity extends Activity {
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);              // best score and the music switch are kept in localStorage
         s.setMediaPlaybackRequiresUserGesture(false);
-        web.setWebViewClient(new WebViewClient());
+        int vc = 0;
+        try { vc = getPackageManager().getPackageInfo(getPackageName(), 0).versionCode; } catch (Exception e) { vc = 0; }
+        s.setUserAgentString(s.getUserAgentString() + " MGVC/" + vc);   // lets the page know it runs in the app (update check)
+        web.setWebViewClient(new LinkClient());
         setContentView(web);
         hideBars();
         web.loadUrl("file:///android_asset/index.html");
