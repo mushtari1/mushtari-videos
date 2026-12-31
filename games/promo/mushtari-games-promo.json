@@ -1,0 +1,217 @@
+{
+ "file": "games/promo/mushtari-games-promo.mp4",
+ "made": "2026-12-31",
+ "length_s": 51.2,
+ "format": "1080x1920 H.264 30 fps + AAC",
+ "apps": {
+  "Mushtari Karachi": "4.3",
+  "Mushtari Flight Simulator": "2.3",
+  "Mushtari Jet Fighter": "2.2",
+  "Mushtari Racer": "2.2",
+  "Mushtari Games (all-in-one)": "1.7"
+ },
+ "not_included": "Mushtari Fight (wrestling, com.mushtari.dangal): unpublished, waits for the owner's OK",
+ "footage": "Real gameplay recorded from the web builds in games/ with Playwright + virtual time (smooth 30 fps), no AI pictures",
+ "segments": [
+  {
+   "t0": 0,
+   "dur": 3.0,
+   "type": "hook",
+   "text": [
+    "MUSHTARI GAMES",
+    "Sab games ek jagah!",
+    "Asli gameplay · naya update"
+   ],
+   "shots": [
+    "k_air.mp4",
+    "r_racer.mp4",
+    "f_flight.mp4",
+    "k_police.mp4",
+    "g_pinball.mp4"
+   ]
+  },
+  {
+   "t0": 3.0,
+   "dur": 2.6,
+   "type": "clip",
+   "clip": "k_drive",
+   "shows": "Mushtari Karachi: car on Napier Road (Serai Quarter), road name sign on screen",
+   "title": "Mushtari Karachi 4.3 · Naya update!",
+   "caption": "Asli Karachi, asli sadkein"
+  },
+  {
+   "t0": 5.6,
+   "dur": 2.8,
+   "type": "clip",
+   "clip": "k_swim",
+   "shows": "Mushtari Karachi: swimming in the sea at Keamari with the TAIRAAKI bar, wading out at the shore",
+   "title": "Mushtari Karachi 4.3 · Naya update!",
+   "caption": "Samandar mein tairo"
+  },
+  {
+   "t0": 8.4,
+   "dur": 2.3,
+   "type": "clip",
+   "clip": "k_boat",
+   "shows": "Mushtari Karachi: 'Samandar ki Sair' mission, launch leaves Keamari jetty (Keamari Bandargah)",
+   "title": "Mushtari Karachi 4.3 · Naya update!",
+   "caption": "Kashti chalao: Keamari se Manora"
+  },
+  {
+   "t0": 10.7,
+   "dur": 2.2,
+   "type": "clip",
+   "clip": "k_manora",
+   "shows": "Mushtari Karachi: launch approaching Manora (Manora area label)",
+   "title": "Mushtari Karachi 4.3 · Naya update!",
+   "caption": "Keamari se Manora tak"
+  },
+  {
+   "t0": 12.9,
+   "dur": 2.6,
+   "type": "clip",
+   "clip": "k_police",
+   "shows": "Mushtari Karachi: POLICE patrol boat follows the launch ('POLICE PEECHE HAI'), no shooting",
+   "title": "Mushtari Karachi 4.3 · Naya update!",
+   "caption": "Police ki kashti bhi peeche!"
+  },
+  {
+   "t0": 15.5,
+   "dur": 3.4,
+   "type": "clip",
+   "clip": "k_air",
+   "shows": "Mushtari Karachi: MUSHTARI AIR airliner taking off from runway 07 at the airport (side camera)",
+   "title": "Mushtari Karachi 4.3 · Naya update!",
+   "caption": "Airport par jahaz udte dekho"
+  },
+  {
+   "t0": 18.9,
+   "dur": 2.5,
+   "type": "clip",
+   "clip": "k_shop",
+   "shows": "Mushtari Karachi: Barkat General Store KHAREEDO menu (Dr. Daud Pota Road, Empress Market)",
+   "title": "Mushtari Karachi 4.3 · Naya update!",
+   "caption": "Dukaan se khareedo"
+  },
+  {
+   "t0": 21.4,
+   "dur": 2.4,
+   "type": "clip",
+   "clip": "k_traffic2",
+   "shows": "Mushtari Karachi: new Racer-module cars passing on Shaheed e Millat Road (Bahadurabad), roadside camera",
+   "title": "Mushtari Karachi 4.3 · Naya update!",
+   "caption": "Naye rang, nayi gaariyan"
+  },
+  {
+   "t0": 23.8,
+   "dur": 4.2,
+   "type": "clip",
+   "clip": "f_flight",
+   "shows": "Mushtari Flight Simulator 2.3: Baaz jet banking at dusk over Karachi, Karachi Rings mission",
+   "title": "Mushtari Flight Simulator 2.3",
+   "caption": "Badalon mein uraan bharo"
+  },
+  {
+   "t0": 28.0,
+   "dur": 4.2,
+   "type": "clip",
+   "clip": "f_fight2",
+   "shows": "Mushtari Jet Fighter 2.2: mission 1 over the sea, cannon and missile down two unmanned Kaali Fauj drones",
+   "title": "Mushtari Jet Fighter 2.2",
+   "caption": "Kaali Fauj ke drone girao"
+  },
+  {
+   "t0": 32.2,
+   "dur": 4.2,
+   "type": "clip",
+   "clip": "r_racer",
+   "shows": "Mushtari Racer 2.2: Motorway Grand Prix, 9 cars, lap 1",
+   "title": "Mushtari Racer 2.2",
+   "caption": "Motorway par race lagao"
+  },
+  {
+   "t0": 36.4,
+   "dur": 1.8,
+   "type": "clip",
+   "clip": "g_menu",
+   "shows": "Mushtari Games 1.7: menu with the 13 games",
+   "title": "Mushtari Games 1.7 · 13 khel, ek app",
+   "caption": "Ludo, Puzzle, Solitaire, Rung..."
+  },
+  {
+   "t0": 38.2,
+   "dur": 1.6,
+   "type": "clip",
+   "clip": "g_pinball",
+   "shows": "Mushtari Pinball",
+   "title": "Mushtari Games 1.7 · 13 khel, ek app",
+   "caption": "Mushtari Pinball"
+  },
+  {
+   "t0": 39.8,
+   "dur": 1.6,
+   "type": "clip",
+   "clip": "g_bhaag",
+   "shows": "Mushtari Bhaag (runner Zara, hair covered)",
+   "title": "Mushtari Games 1.7 · 13 khel, ek app",
+   "caption": "Mushtari Bhaag"
+  },
+  {
+   "t0": 41.4,
+   "dur": 1.6,
+   "type": "clip",
+   "clip": "g_roller",
+   "shows": "Gola Daud",
+   "title": "Mushtari Games 1.7 · 13 khel, ek app",
+   "caption": "Gola Daud"
+  },
+  {
+   "t0": 43.0,
+   "dur": 1.6,
+   "type": "clip",
+   "clip": "g_ludo",
+   "shows": "Mushtari Ludo vs computer",
+   "title": "Mushtari Games 1.7 · 13 khel, ek app",
+   "caption": "Mushtari Ludo"
+  },
+  {
+   "t0": 44.6,
+   "dur": 1.6,
+   "type": "clip",
+   "clip": "g_moti",
+   "shows": "Mushtari Moti",
+   "title": "Mushtari Games 1.7 · 13 khel, ek app",
+   "caption": "Mushtari Moti"
+  },
+  {
+   "t0": 46.2,
+   "dur": 5.0,
+   "type": "end",
+   "text": [
+    "MUSHTARI GAMES",
+    "Abhi download karein",
+    "mushtaritrader.com/games",
+    "Bilkul FREE · Android",
+    "Review zaroor dein + 5 stars",
+    "Naqsha: © OpenStreetMap contributors (ODbL)",
+    "3D jahaz models: amvlab (CC BY 4.0), modified"
+   ],
+   "icons": [
+    "mushtari-karachi",
+    "mushtari-flight",
+    "mushtari-fight",
+    "mushtari-racer",
+    "mushtari-games"
+   ]
+  }
+ ],
+ "music": "auto/assets/music/rise.mp3 (our own track), from 44 s, fade in 0.4 s / out 2.2 s",
+ "voice": "none (music + Roman Urdu text only)",
+ "credits_on_screen": [
+  "Naqsha: © OpenStreetMap contributors (ODbL)",
+  "3D jahaz models: amvlab (CC BY 4.0), modified"
+ ],
+ "url": "mushtaritrader.com/games",
+ "posted": false,
+ "checks": "No GTA/other-game comparison, no real car/aircraft brand names or logos, no pistol/knockout/fight, no blood, no mosque close-up, the only woman on screen (Bhaag runner Zara) has her hair covered."
+}
