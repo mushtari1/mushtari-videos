@@ -158,7 +158,7 @@
    "id": "CS010",
    "slug": "khilone-baantna",
    "idea": "Cousin aata hai, Hamza khilone chhupa leta hai; Sara apne khilone deti hai; sabaq: mehmaan aur rishtedar ke saath baantna",
-   "status": "rendered",
+   "status": "posted",
    "title": "Khilone Baanto",
    "file": "cartoons/sabaq/CS010-khilone-baantna.mp4",
    "script": "auto/cartoon_sabaq/CS010-khilone-baantna.json",
@@ -169,7 +169,17 @@
    "gate": "GATE: OK, alfaaz 98% sahi",
    "talaffuz": "TALAFFUZ: OK, all 21 lines",
    "ref": "Sahih Bukhari 13",
-   "checks": "12-frame sheet ok (Sara and Ammi hair covered, cousin Ali only in N1, no writing; toy-car badge blurred); voice not sped up (no .fit files)"
+   "checks": "12-frame sheet ok (Sara and Ammi hair covered, cousin Ali only in N1, no writing; toy-car badge blurred); voice not sped up (no .fit files)",
+   "posted_date": "2026-12-31",
+   "slot": "morning",
+   "ig_media_id": "18121331911852768",
+   "ig_first_comment_id": "18124232846094490",
+   "ig_story_id": "18135772606695749",
+   "fb_post_id": "1544190658774018_122104911435599013",
+   "fb_video_id": "2351101575665918",
+   "story_file": "stories/new/2026-12-31-cartoons-CS010-khilone-baantna.mp4",
+   "yt_video_id": "PENDING: Windsor daily YouTube capacity used up (resets 08:00 UTC); upload after reset",
+   "posted_note": "IG post call timed out; identical retry returned the first result (posted once). FB video post (89 s)."
   },
   {
    "id": "CS011",
