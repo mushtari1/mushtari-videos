@@ -2,7 +2,7 @@
 
 An original racing game for mushtaritrader.com and the Mushtari Android app, with four modes (menu: MODE):
 
-- **MOTORWAY GRAND PRIX** (default, new in 2.0): a 3-lap race against 7 AI rivals on an M-2 style motorway through the dry Salt Range hills at golden hour.
+- **MOTORWAY GRAND PRIX** (default, new in 2.0): a 3-lap race against 8 AI rivals on an M-2 style motorway through the dry Salt Range hills at golden hour.
 - **MISSIONS** (new in 2.2): 17 jobs with 1-3 stars and coins (see below).
 - **FREE DRIVE** (new in 2.2): an open map with a full-screen map, GPS route and day / dusk / night (see below).
 - **STREET RUN**: the original endless night ride through a Karachi avenue on the Mushtari sport bike or the yellow coupe, weaving through traffic for near-miss bonuses.
@@ -15,11 +15,11 @@ The game code is in `index.html`. It loads, with relative paths: three.js r128 (
 - **Race**: a 3-2-1 countdown with start lights, then 3 laps. The cars are ranked live by distance. "AAKHRI LAP" marks the last lap. After the finish, the results screen shows every car's gap, your time, best lap and HP left. The best race time and best lap are saved on the device (localStorage), per car and overall.
 - **AI**: each rival follows a racing line (inside of curves) and brakes ahead of tight corners. Rivals pick a free lane to overtake, use nitro on straights and have their own skill level. Light rubber-banding keeps the pack together. **LEVEL** EASY / NORMAL / HARD sets the rivals' skill.
 - **Damage**: hard hits on cars or rails cost HP ("TAKKAR! -N HP"). Heavy cars push light ones around. Below about 30% HP the car smokes. At 0 HP it limps on at low speed ("GAARI ZAKHMI"). There is no fire, no explosion and no blood.
-- **HUD**: position list 1st-8th (top left, you highlighted), race name + LAP n/3 + race timer (top centre), round heading-up minimap with coloured car dots (bottom left), speedometer with km/h, gear, nitro ring and HP bar (bottom right). Name tags with HP float over the 3 nearest rivals.
+- **HUD**: position list 1st-9th (top left, you highlighted), race name + LAP n/3 + race timer (top centre), round heading-up minimap with coloured car dots (bottom left), speedometer with km/h, gear, nitro ring and HP bar (bottom right). Name tags with HP float over the 3 nearest rivals.
 
 ### Cars (menu: GAARI / CAR)
 
-All 8 are our own names and our own procedural designs, with no real brands, models or badges. Each has its own body shape, wheels, lights and stats. The race top speed is balanced so slow cars can still race. The spec below is shown in the menu.
+All 9 are our own names and our own procedural designs, with no real brands, models or badges. Each has its own body shape, wheels, lights and stats. The race top speed is balanced so slow cars can still race. The spec below is shown in the menu.
 
 | Car | Type | Drive | Race top speed | Accel | Grip | HP | Mass |
 |---|---|---|---|---|---|---|---|
@@ -31,6 +31,7 @@ All 8 are our own names and our own procedural designs, with no real brands, mod
 | Bulbul Hatch | 1200cc hatch | FWD | 183 km/h | 5.4 | 0.85 | 100 | 920 kg |
 | Chhotu | 800cc old hatch | FWD | 169 km/h | 4.4 | 0.72 | 85 | 650 kg |
 | Dala | Cargo pickup | RWD | 165 km/h | 4.1 | 0.68 | 155 | 1350 kg |
+| Jeeta | Crossover SUV | FWD | 190 km/h | 6.1 | 0.83 | 135 | 1600 kg |
 
 Slower classes start further up the grid. Rivals' top speed sits between their own and yours, so every car gives a close race.
 

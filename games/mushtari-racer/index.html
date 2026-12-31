@@ -3488,7 +3488,7 @@ function gpState() { const pl = gpPlayer(); return { phase: GP.phase, raceT: +GP
   const TOD = [
     { n: 'DIN', sun: [1, .9, .76], si: 2.0, hs: [.75, .84, 1], hg: [.42, .36, .26], hi: .62, top: [.25, .48, .85], hor: [.78, .85, .92], fog: [.78, .83, .88], fd: .0009, sd: [.6, .55, -.35], win: 0, lamp: .6, expo: 1, stars: 0 },
     { n: 'SHAAM', sun: [1, .58, .3], si: 1.7, hs: [.6, .55, .7], hg: [.32, .24, .2], hi: .5, top: [.18, .2, .45], hor: [1, .58, .35], fog: [.85, .6, .45], fd: .0011, sd: [.9, .14, -.4], win: .5, lamp: 4, expo: 1.05, stars: 0 },
-    { n: 'RAAT', sun: [.45, .55, .9], si: .35, hs: [.25, .32, .5], hg: [.07, .07, .09], hi: .32, top: [.01, .015, .05], hor: [.05, .07, .14], fog: [.04, .05, .09], fd: .0014, sd: [-.3, .6, .4], win: 1.6, lamp: 3, expo: 1.18, stars: 1 }
+    { n: 'RAAT', sun: [.45, .55, .9], si: .35, hs: [.25, .32, .5], hg: [.07, .07, .09], hi: .32, top: [.004, .006, .022], hor: [.025, .035, .075], fog: [.025, .03, .055], fd: .0014, sd: [-.3, .6, .4], win: 1.6, lamp: 3, expo: 1.18, stars: 1 }
   ];
   function setTod(k) {
     FD.tod = k; LSs('mrFdTod', String(k)); const t = TOD[k]; if (!built) return;
