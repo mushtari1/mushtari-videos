@@ -1,0 +1,27 @@
+{
+ "handle": "@mushtariewafa",
+ "topic": "زندگی",
+ "caption_title": "Aaj ki shayari: Zindagi Ka Naya Safha",
+ "short": true,
+ "music": "nasheed",
+ "ashaar": [
+  {
+   "m1": "ایک اور سال ورق کی طرح پلٹ گیا",
+   "m2": "زندگی پھر بھی نیا صفحہ لکھتی ہے",
+   "img": "A single dry brown autumn leaf falling past a thin branch that has one fresh green sprout, soft golden sunrise light behind, misty calm background, hopeful new-beginning mood. No people, no faces, no text, no numbers, no logos.",
+   "fx": "dust",
+   "bg": "light",
+   "m1_say": "ایک اور سال ورق کی طرح پلٹ گیا",
+   "m2_say": "زندگی پھر بھی نیا صفحہ لکھتی ہے"
+  },
+  {
+   "m1": "ہوائیں تیز تھیں، راتیں لمبی تھیں",
+   "m2": "مگر ایک دیا اب بھی جلتا ہے",
+   "img": "A small traditional round clay diya oil lamp with one steady warm flame on an old stone step outdoors at night, strong wind blowing dry leaves around it, dark blue sky, the flame still burning, calm hopeful mood. No people, no faces, no text, no logos.",
+   "fx": "embers",
+   "bg": "night",
+   "m1_say": "ہوائیں تیز تھیں، راتیں لمبی تھیں",
+   "m2_say": "مگر ایک دیا اب بھی جلتا ہے"
+  }
+ ]
+}

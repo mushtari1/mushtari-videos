@@ -395,6 +395,17 @@
    ],
    "youtube": "https://www.youtube.com/watch?v=hAWyYQBV2LI",
    "fb_post": "UNCONFIRMED: create_reel returned a network error (may or may not have posted); not retried to avoid a double post; FB story skipped"
+  },
+  {
+   "id": "022",
+   "topic": "زندگی",
+   "status": "rendered",
+   "file": "wafa/022-naya-safha.mp4",
+   "script": "auto/wafa/022-naya-safha.json",
+   "duration": 14.0,
+   "rendered_date": "2026-12-31",
+   "slug": "naya-safha",
+   "note": "Original 2 ashaar (zindagi / naye saal ka naya safha, with the trend pick's 'magar ek diya ab bhi jalta hai' hook); Laksh voice, nasheed music; pictures free sd-turbo, Gemini $0; upload gate OK 100%"
   }
  ]
 }

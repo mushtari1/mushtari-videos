@@ -1,0 +1,49 @@
+{
+ "video": "wafa/022-naya-safha.mp4",
+ "sha256": "bd2ea88fe614e2fd1b7c9a04e27b372eba3bbd7c4225da60d70372d5645242d0",
+ "checked_at": "2026-12-31T11:54:55Z",
+ "script": "auto/wafa/022-naya-safha.json",
+ "problems": [],
+ "tech": {
+  "duration": 14.0,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 2.7,
+  "problems": [],
+  "mean_db": -17.4,
+  "silent_gaps": []
+ },
+ "heard": {
+  "small": "ایک اور سال ورک کی طرح پلٹ گیا زندگی پھر بھی نیا سفہ لکتی ہے ہواہیں تیز تھی راتیں لمبھی تھی مگر ایک دیا اب بھی جلتا ہے"
+ },
+ "word_score": 1.0,
+ "lines": [
+  {
+   "line": 0,
+   "score": 1.0,
+   "text": "ایک اور سال ورق کی طرح پلٹ گیا",
+   "words": []
+  },
+  {
+   "line": 1,
+   "score": 1.0,
+   "text": "زندگی پھر بھی نیا صفحہ لکھتی ہے",
+   "words": []
+  },
+  {
+   "line": 2,
+   "score": 1.0,
+   "text": "ہوائیں تیز تھیں، راتیں لمبی تھیں",
+   "words": []
+  },
+  {
+   "line": 3,
+   "score": 1.0,
+   "text": "مگر ایک دیا اب بھی جلتا ہے",
+   "words": []
+  }
+ ],
+ "pass": true,
+ "seconds": 6
+}
