@@ -7,9 +7,8 @@ import android.view.View;
 import android.view.WindowManager;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
-import android.webkit.WebViewClient;
 
-/** Mushtari Dangal: the whole game (with three.js) is in assets/ and runs offline, full screen. */
+/** Mushtari Fight: the whole game (with three.js) is in assets/ and runs offline, full screen. */
 public class MainActivity extends Activity {
     private WebView web;
 
@@ -18,12 +17,16 @@ public class MainActivity extends Activity {
         super.onCreate(state);
         getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         web = new WebView(this);
-        web.setBackgroundColor(Color.parseColor("#151A20"));
+        web.setBackgroundColor(Color.parseColor("#05080E"));
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);              // best score and the music switch are kept in localStorage
         s.setMediaPlaybackRequiresUserGesture(false);
-        web.setWebViewClient(new WebViewClient());
+        // the page shows an update notice only inside the app: it reads our versionCode from the user agent
+        int code = 0;
+        try { code = getPackageManager().getPackageInfo(getPackageName(), 0).versionCode; } catch (Exception e) { code = 0; }
+        s.setUserAgentString(s.getUserAgentString() + " MGVC/" + code);
+        web.setWebViewClient(new LinkClient());   // web links and the update .apk open in the browser
         setContentView(web);
         hideBars();
         web.loadUrl("file:///android_asset/index.html");
