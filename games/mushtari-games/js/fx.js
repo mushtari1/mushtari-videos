@@ -31,7 +31,7 @@ const FX = (() => {
     for (let y = 0; y < H2; y++) for (let x = 0; x < W2; x++) {
       const dist = Math.min(1, Math.hypot(x - cx, (y - cy) * .9) / rad), l = 1 - dist * dist;
       const weave = ((x + (y >> 1)) % 3 === 0 ? .03 : 0) - ((y + (x >> 1)) % 3 === 0 ? .025 : 0);
-      const fib = (R() - .5) * .1 + (vn(x * .7 / s, y * .08 / s + seed) - .5) * .07 + (vn(x * .05 / s, y * .05 / s) - .5) * .08;
+      const fib = (R() - .5) * .1 + (vn(x * .45 / s, y * .3 / s + seed) - .5) * .07 + (vn(x * .05 / s, y * .05 / s) - .5) * .08;
       const k = 1 + fib + weave - (1 - l) * vig, i = (y * W2 + x) * 4;
       d[i] = (c2[0] + (c1[0] - c2[0]) * l) * k; d[i + 1] = (c2[1] + (c1[1] - c2[1]) * l) * k; d[i + 2] = (c2[2] + (c1[2] - c2[2]) * l) * k; d[i + 3] = 255;
     }

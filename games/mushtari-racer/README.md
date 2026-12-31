@@ -1,11 +1,13 @@
-# Mushtari Racer 2.0
+# Mushtari Racer 2.2
 
-An original racing game for mushtaritrader.com and the Mushtari Android app, with two modes (menu: MODE):
+An original racing game for mushtaritrader.com and the Mushtari Android app, with four modes (menu: MODE):
 
 - **MOTORWAY GRAND PRIX** (default, new in 2.0): a 3-lap race against 7 AI rivals on an M-2 style motorway through the dry Salt Range hills at golden hour.
+- **MISSIONS** (new in 2.2): 17 jobs with 1-3 stars and coins (see below).
+- **FREE DRIVE** (new in 2.2): an open map with a full-screen map, GPS route and day / dusk / night (see below).
 - **STREET RUN**: the original endless night ride through a Karachi avenue on the Mushtari sport bike or the yellow coupe, weaving through traffic for near-miss bonuses.
 
-Everything is in one file, `index.html`, plus three.js r128 (from cdnjs on the web; the app bundles `three.min.js` next to `index.html`). Open it in any modern browser. It also runs from `file://` with relative paths only, so the Mushtari Games hub can copy it to `assets/big/racer/`.
+The game code is in `index.html`. It loads, with relative paths: three.js r128 (from cdnjs on the web; the app bundles `three.min.js` next to `index.html`), `vendor/GLTFLoader.js`, `vehicles.js`, `carbodies.js` and `cars.js`. Keep these files next to `index.html` (the hub copy too). Open it in any modern browser. It also runs from `file://` with relative paths only, so the Mushtari Games hub can copy it to `assets/big/racer/`.
 
 ## Motorway Grand Prix
 
@@ -32,6 +34,25 @@ All 8 are our own names and our own procedural designs, with no real brands, mod
 
 Slower classes start further up the grid. Rivals' top speed sits between their own and yours, so every car gives a close race.
 
+### Vehicle classes (2.2)
+
+The garage has tabs: **GAARI** (the 9 cars), **BIKE**, **RICKSHAW**, **BUS / WAGON**, **DALA** and **SAB KI RACE** (a mixed field). Every class races 3 laps against its own field.
+
+| Vehicle | Class | Notes |
+|---|---|---|
+| Toofan | Bike | 2-stroke style commuter bike, rider with helmet. It leans in turns |
+| Cheetah | Bike | Sport bike with fairing. It leans in turns and lifts the front wheel on nitro |
+| Rangeela | Rickshaw | 3-wheeler with a rounded canopy, centre headlamp and mudguards. It rolls more in turns |
+| Musafir | Minibus | 7.5 m city minibus |
+| Sawari | Bus | 10.6 m long bus, a stretched version of the same model |
+| Jeeta | Car | Crossover SUV (the 9th car) |
+
+The cars come from `carbodies.js` (meshes built with Blender's Python API by our own script and packed as base64) and `cars.js` (paint, lights, glass, wheels and the instanced wheel and shadow system). The bike, rickshaw and bus models are original Blender models (our own procedural pack, edited by our script: riders, rickshaw canopy and lamps, bike fairing), stored as binary glTF in `vehicles.js` (base64) and read with `THREE.GLTFLoader().parse`, so they work from `file://`. Stats (top speed, acceleration, grip, HP, mass, suspension) come from per-vehicle data tables in `index.html`.
+
+### Race map
+
+The **NAQSHA** button (left side of the race HUD) opens a full-screen map of the track with every car as a coloured dot, its position and name; your car is the yellow arrow. The race pauses while the map is open.
+
 ### Race controls
 
 | Action | Phone | Computer |
@@ -43,6 +64,30 @@ Slower classes start further up the grid. Rivals' top speed sits between their o
 | Pause / sound | Buttons at the top right | P or Esc |
 
 Steering has a light assist that follows the road, and the guard rails keep you on the motorway.
+
+## Missions
+
+17 missions, opened one by one (the first 3 are open; each next one needs at least 1 star on the one before). Every mission gives 1-3 stars and coins (25 + 40 per new star, saved on the device). Kinds:
+
+- **Race** (several classes, the last one is a 3-lap Badshah race) and **start from last place**.
+- **Distance against the clock** and **time trial** (stars by time).
+- **Passenger stops**: stop inside the glowing zone at each STOP sign. **Cargo**: deliver without heavy hits.
+- **Elimination**: the last car drops out every 30 s.
+- **Escort**: follow the police car (it only drives ahead, nothing else) and stay close.
+- **Checkpoints**: reach each gate before the timer runs out; every gate adds time.
+- **Draft**: drive close behind other cars for a set time.
+
+The top line of the HUD shows the mission goal and progress. The results screen shows the stars, coins and a NEXT MISSION button.
+
+## Free Drive
+
+An open map with no race and no timer, using the vehicle chosen in the garage:
+
+- **Places**: a city grid with a bazaar street (shops with awnings and invented shop signs), a motorway with two interchanges, a **toll plaza** (barriers lift as you come near), a **service area** (petrol canopy, restaurant, parking), **GT Road** with tree avenues across a **river bridge**, and a winding **hill road** up to **Pahari Choti**. Traffic drives on the left and picks a new road at each junction.
+- **NAQSHA (map)**: tap NAQSHA or the minimap. Drag to move, pinch (or mouse wheel) to zoom. Tap any point to set it as the destination, or use the quick buttons (Toll Plaza, Service Area, Bazaar, Darya ka Pul, Pahari Choti, Motorway Pul). The A* GPS route shows as a green line on the map and the minimap.
+- **GPS box** (top): arrow, next turn ("BAAYEIN MUREIN" / "DAAYEIN MUREIN" / "SEEDHA") with distance, km left and ETA. Leave the route and it makes a new one ("NAYA RASTA"). At the destination: "MANZIL PAR POHNCH GAYE!" plus coins.
+- **Buttons**: CAMERA (behind, far, driver view), DIN / SHAAM / RAAT (day, dusk, night with lit windows, street lights and headlights), HORN.
+- Off the road the vehicle is slower; water slows it a lot. Buildings, poles, trees and traffic block you and hits cost HP (it slowly comes back when you drive clean). Brake to a stop and keep holding BRAKE to reverse.
 
 ## Street Run controls
 
@@ -95,15 +140,15 @@ Planar wet-road reflections with roughness streaks, HDR bloom, ACES tone mapping
 
 - The `#dl` "Download APK" button links to `Mushtari-Racer.apk` in this folder. It is hidden inside the app, which adds `MushtariApp` to its user agent.
 - **Update check (app only)**: the app adds `MGVC/<versionCode>` to its user agent. On the menu, the page reads `https://mushtaritrader.com/games/racer/version.json` (no-store, 6 s timeout, at most once every 6 hours; the last answer is cached in localStorage). If that file's `versionCode` is higher, a gold banner shows "NAYA UPDATE AAYA HAI: v<versionName> · Dabayein". Tapping it opens the `apk` URL in the phone's browser. The banner also says "Download ke baad file par tap karein → Install (Update). Aap ka data mehfooz rahega." When offline, nothing is shown. The check is skipped on the website and inside the Mushtari Games hub (path contains `/big/`). After publishing a new APK, raise `versionCode` in `version.json` on the website.
-- `android/src/.../LinkClient.java` keeps `file://` pages in the WebView and opens http(s) links and `.apk` files in the browser. It is a top-level class because d8 34 fails on inner and anonymous classes. The manifest has the INTERNET permission for the update check. Version 2.0 is versionCode 3.
+- `android/src/.../LinkClient.java` keeps `file://` pages in the WebView and opens http(s) links and `.apk` files in the browser. It is a top-level class because d8 34 fails on inner and anonymous classes. The manifest has the INTERNET permission for the update check. Version 2.0 is versionCode 3; 2.2 is versionCode 7.
 - `android/` is a small WebView wrapper (package `com.mushtari.racer`). To build it, run `android/build_apk.sh` with `KEYSTORE=` and `KSP=` set (the key is not in git). It writes `Mushtari-Racer.apk` next to `index.html`. Raise `versionCode` in `AndroidManifest.xml` for every update. The app bundles its own `three.min.js`, so it works offline.
 - Icons: `icon-512.png` and `icon-192.png`, rendered from the game with `index.html?icon=1` (512x512). The adaptive-icon foreground is rendered with `?icon=2` (432x432).
 
 ## URL options (for testing)
 
-`?mode=gp|street`, `?v=bike|car`, `?theme=rain|dusk|tunnel` (these two open Street Run), `?q=low|high`, `?test=1` (fixed resolution plus `window.__test`, `window.__gp` and `window.__state()` hooks for automated screenshots and simulation, e.g. `__gp.car('dala'); __gp.start(); __gp.sim(30, true)`). The chosen mode, car, auto-gas and level are remembered on the device.
+`?mode=gp|street|mis|free`, `?v=bike|car`, `?theme=rain|dusk|tunnel` (these two open Street Run), `?q=low|high`, `?test=1` (fixed resolution plus `window.__test`, `window.__gp` and `window.__state()` hooks for automated screenshots and simulation, e.g. `__gp.car('dala'); __gp.start(); __gp.sim(30, true)`). The chosen mode, car, auto-gas and level are remembered on the device.
 
 ## Credits
 
-- three.js r128, MIT licence (https://threejs.org).
-- Everything else is original and procedural: the bike, rider and all car designs, the city and the motorway, the signs (the Urdu text uses the phone's own Nastaliq/Arabic font, with no font files), the flags, textures, shaders, music and sound effects (made live with WebAudio). There are no third-party or CC0 assets, brands, logos or real vehicle designs. No pedestrians, no weapons, no police and no betting.
+- three.js r128 and its `GLTFLoader.js` (examples/js, in `vendor/`), © 2010-2021 three.js authors, MIT licence (https://threejs.org). The licence text is in `vendor/licenses/LICENSE-three.txt`.
+- Everything else is original: the bike, rider and all car designs, the car bodies (built by our own Blender Python script), the bike, rickshaw and bus models (our own procedural Blender models; their textures are generated by script), the city, the motorway and the Free Drive map, the signs (the Urdu text uses the phone's own Nastaliq/Arabic font, with no font files), the flags, textures, shaders, music and sound effects (made live with WebAudio). There are no downloaded models, textures or CC0 assets, and no brands, logos or real vehicle designs. No pedestrians, no weapons and no betting. The police car only drives ahead in the escort mission.

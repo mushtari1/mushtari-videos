@@ -12,7 +12,9 @@ game stays under the 1500-file limit). Then each folder is zipped.
 
 Output: <out>/<game>/ (unzipped, for testing) and <out>/<game>.zip (upload this). <out>/build_report.json has the
 numbers per game (files, bytes, removed items, non-English text estimate, warnings).
-Test with: node games/tools/test_web.js <out> [game ...]
+Test with: node games/tools/test_web.js <out> [game ...] [--shots] [--nosdk]
+Covers:    node games/tools/test_web.js <out> --shots (big games) and node games/tools/covers.js <out> (mini-games),
+           then python3 games/tools/build_web.py --covers  -> <out>/covers/<game>-cover-1920x1080.png
 """
 import argparse
 import json
@@ -548,7 +550,11 @@ def build_hub_game(gid, meta, out: Path):
     removed, warnings = [], []
     title, desc = HUB_TITLES.get(gid, (meta['name'], meta['name']))
     (dst / 'js').mkdir()
-    files = (['cards.js'] if meta['cards'] or gid in ('solitaire', 'rung') else []) + meta['deps'] + [meta['file']]
+    html = (src / 'index.html').read_text(encoding='utf-8')
+    # shared helper files (no MG.register, e.g. fx.js, cards.js) are always kept; of the game files only this one
+    tagged = re.findall(r'<script src="js/([\w]+\.js)"></script>', html)
+    shared = [f for f in tagged if (src / 'js' / f).exists() and 'MG.register' not in (src / 'js' / f).read_text(encoding='utf-8', errors='ignore')]
+    files = shared + meta['deps'] + [meta['file']]
     if meta['deps']:
         removed.append('kept %s because %s uses its shared drawing helpers (its game stays unreachable)' % (', '.join(meta['deps']), meta['file']))
     if meta['models']:
@@ -562,7 +568,6 @@ def build_hub_game(gid, meta, out: Path):
     for ic in ('icon-192.png',):
         if (src / ic).exists():
             shutil.copy2(src / ic, dst / ic)
-    html = (src / 'index.html').read_text(encoding='utf-8')
     fonts_ok = copy_fonts(dst, html)
     (dst / 'cg.js').write_text(CG_JS, encoding='utf-8')
     # keep only this game's script tags
@@ -570,7 +575,7 @@ def build_hub_game(gid, meta, out: Path):
     def scr(m):
         return m.group(0) if m.group(1) in keep else ''
     html, n = re.subn(r'<script src="(js/[\w]+\.js)"></script>\n?', scr, html)
-    removed.append('hub menu with the other 12 games (only %s is included)' % meta['file'])
+    removed.append('hub menu with the other 12 games (only %s%s is included)' % (meta['file'], (' + shared ' + ', '.join(shared)) if shared else ''))
     html = sub_once(html, '<div id="menu">', '<div id="menu" class="hide">', 'hub menu hidden', [], warnings)
     html = sub_once(html, "const g = QS.get('g');", "const g = QS.get('g') || %s;" % json.dumps(gid), 'auto-start', [], warnings)
     html = sub_once(html, 'function goMenu() {',
@@ -588,7 +593,7 @@ def build_hub_game(gid, meta, out: Path):
         if re.search(r'mushtaritrader\.com', s, re.I):
             p.write_text(re.sub(r'mushtaritrader\.com', title.upper(), s, flags=re.I), encoding='utf-8')
             removed.append('website name drawn in the game (%s) -> %s' % (p.name, title.upper()))
-    js = [dst / 'js' / meta['file']] + ([dst / 'js' / 'cards.js'] if (dst / 'js' / 'cards.js').exists() else [])
+    js = [dst / 'js' / meta['file']]
     return finish(name, title, dst, out, removed, warnings, lang_report([dst / 'index.html'], js))
 
 
@@ -609,11 +614,58 @@ def finish(name, title, dst, out, removed, warnings, lang):
     return rep
 
 
+def make_covers(out: Path, names, reports):
+    """1920x1080 cover candidates: a real in-game screenshot with the title on top."""
+    from PIL import Image, ImageDraw, ImageFont, ImageFilter
+    cdir = out / 'covers'
+    cdir.mkdir(exist_ok=True)
+    font_path = FONTS / 'RussoOne-Regular.ttf'
+    made = []
+    for n in names:
+        shots = out / 'shots'
+        src = next((p for p in (shots / (n + '-play.png'), shots / (n + '.png')) if p.exists()), None)
+        if not src:
+            log('no screenshot for', n); continue
+        title = reports.get(n, {}).get('title') or n
+        im = Image.open(src).convert('RGB').resize((1920, 1080), Image.LANCZOS)
+        ov = Image.new('RGBA', im.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(ov)
+        for y in range(620, 1080):   # dark band at the bottom so the title reads on any picture
+            d.line([(0, y), (1920, y)], fill=(6, 8, 24, int(215 * min(1, (y - 620) / 300))))
+        im = Image.alpha_composite(im.convert('RGBA'), ov)
+        words = title.upper().split(' ', 1)
+        size = 150 if len(title) <= 16 else 120 if len(title) <= 22 else 100
+        f1 = ImageFont.truetype(str(font_path), size) if font_path.exists() else ImageFont.load_default()
+        f0 = ImageFont.truetype(str(font_path), int(size * .5)) if font_path.exists() else f1
+        d = ImageDraw.Draw(im)
+        x, y = 90, 1080 - 90
+        line2 = words[1] if len(words) > 1 else words[0]
+        line1 = words[0] if len(words) > 1 else ''
+        bb = d.textbbox((0, 0), line2, font=f1)
+        y2 = y - (bb[3] - bb[1])
+        sh = Image.new('RGBA', im.size, (0, 0, 0, 0)); sd = ImageDraw.Draw(sh)
+        if line1:
+            sd.text((x + 6, y2 - int(size * .72) + 6), line1, font=f0, fill=(0, 0, 0, 200))
+        sd.text((x + 8, y2 - bb[1] + 8), line2, font=f1, fill=(0, 0, 0, 220))
+        im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(6)))
+        d = ImageDraw.Draw(im)
+        if line1:
+            d.text((x, y2 - int(size * .72)), line1, font=f0, fill=(255, 210, 74, 255))
+        d.text((x, y2 - bb[1]), line2, font=f1, fill=(255, 255, 255, 255), stroke_width=4, stroke_fill=(120, 40, 0, 255))
+        dst = cdir / (n + '-cover-1920x1080.png')
+        im.convert('RGB').save(dst, optimize=True)
+        for i, sp in enumerate([p for p in (shots / (n + '-play.png'), shots / (n + '.png'), shots / (n + '-menu.png')) if p.exists()], 1):
+            Image.open(sp).convert('RGB').resize((1920, 1080), Image.LANCZOS).save(cdir / ('%s-screenshot-%d.png' % (n, i)), optimize=True)
+        made.append(str(dst))
+    log('covers:', len(made), 'in', cdir)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('games', nargs='*', help='game folder names (mushtari-racer) or hub game ids (pinball); default all')
     ap.add_argument('--out', default=str(DEFAULT_OUT))
     ap.add_argument('--list', action='store_true')
+    ap.add_argument('--covers', action='store_true', help='only make cover PNGs from <out>/shots (no build)')
     a = ap.parse_args()
     hub = hub_games()
     names = list(BIG) + ['mushtari-' + g for g in hub]
@@ -625,6 +677,8 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     repf = out / 'build_report.json'
     reports = json.loads(repf.read_text()) if repf.exists() else {}
+    if a.covers:
+        make_covers(out, want, reports); return
     for w in want:
         if w in BIG:
             reports[w] = build_big(w, BIG[w], out)
