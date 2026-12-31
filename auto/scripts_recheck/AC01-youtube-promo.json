@@ -1,0 +1,64 @@
+{
+ "about": "Gate script for film/aakhri-call/AC01-youtube-promo.mp4 (30.2 s): promo sending viewers to the full Aakhri Call episode 1 on YouTube and Instagram (user 2026-12-31). Hook = 2:13 clock + phone with Laksh VO 1; six story moments from the approved HD episode with its own narration (nothing after 109 s of the episode: no Abbu reveal, no ending); title card; end card with Laksh VO 2. Voice says 'episode', never 'qist'.",
+ "visible": [
+  "AAKHRI CALL · EPISODE 1 · QIST 1 · RAAT 2:13 (title card)",
+  "MUSHTARI PRODUCTION · AAKHRI CALL · QIST 1 · EPISODE 1",
+  "POORI EPISODE YOUTUBE AUR INSTAGRAM PAR",
+  "(red play icon drawn by us)",
+  "YouTube: Afroz Merchant · Instagram: @afrozmerchant",
+  "Link bio mein ↑",
+  "10 qiston ki web series"
+ ],
+ "lines": [
+  {
+   "text": "رات دو بج کر تیرہ منٹ... ایک کال آئی۔",
+   "roman": "Raat DO BAJ KAR TERAH minute... ek CALL aayi.",
+   "say": "रात दो बज कर तेरह मिनट... एक कॉल आई।",
+   "voice": "Laksh X0Kc6dUd5Kws5uwEyOnL, speed 1.0",
+   "at": 0.25
+  },
+  {
+   "text": "فہد بار بار اپنا فون دیکھ رہا تھا۔",
+   "roman": "Fahad baar baar apna PHONE dekh raha tha.",
+   "from_episode_at": 35.7,
+   "at": 3.2
+  },
+  {
+   "text": "اُسے کیا پتا تھا، یہ اُس رات کی آخری بات ہوگی۔",
+   "roman": "Use kya pata tha, yeh us raat ki AAKHRI BAAT hogi.",
+   "from_episode_at": 61.45,
+   "at": 5.77
+  },
+  {
+   "text": "سعد... مجھے ڈھونڈنا مت... اور ابو کو کچھ مت بتانا۔",
+   "roman": "Saad… mujhe DHOONDNA MAT… aur Abbu ko kuch mat batana.",
+   "from_episode_at": 86.35,
+   "at": 9.87
+  },
+  {
+   "text": "بھائی! کہاں ہو آپ؟ مگر لائن کٹ چکی تھی۔",
+   "roman": "Bhai! Kahan ho aap? Magar line kat chuki thi.",
+   "from_episode_at": 90.35,
+   "at": 13.57
+  },
+  {
+   "text": "دروازہ کھلا تھا۔ بستر خالی۔",
+   "roman": "Darwaza khula tha. Bistar KHAALI.",
+   "from_episode_at": 100.05,
+   "at": 16.83
+  },
+  {
+   "text": "نیچے پورچ میں فہد کی گاڑی بھی نہیں تھی۔",
+   "roman": "Neeche porch mein Fahad ki GAARI bhi nahi thi.",
+   "from_episode_at": 106.55,
+   "at": 19.73
+  },
+  {
+   "text": "آخری کال... پوری ایپیسوڈ یوٹیوب اور انسٹاگرام پر دیکھیں۔",
+   "roman": "Aakhri Call... poori episode YouTube aur Instagram par dekhein.",
+   "say": "आख़िरी कॉल... पूरी एपिसोड यूट्यूब और इंस्टाग्राम पर देखें।",
+   "voice": "Laksh X0Kc6dUd5Kws5uwEyOnL, speed 1.0",
+   "at": 25.13
+  }
+ ]
+}

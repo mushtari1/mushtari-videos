@@ -1,0 +1,28 @@
+{
+ "about": "Gate script for film/aakhri-call/AC01-youtube-story.mp4 (10 s Instagram story cut of the YouTube/Instagram promo): hook (2:13 clock + phone, Laksh VO 1) + end card (Laksh VO 2).",
+ "visible": [
+  "AAKHRI CALL · EPISODE 1 · QIST 1 · RAAT 2:13 (title card)",
+  "MUSHTARI PRODUCTION · AAKHRI CALL · QIST 1 · EPISODE 1",
+  "POORI EPISODE YOUTUBE AUR INSTAGRAM PAR",
+  "(red play icon drawn by us)",
+  "YouTube: Afroz Merchant · Instagram: @afrozmerchant",
+  "Link bio mein ↑",
+  "10 qiston ki web series"
+ ],
+ "lines": [
+  {
+   "text": "رات دو بج کر تیرہ منٹ... ایک کال آئی۔",
+   "roman": "Raat DO BAJ KAR TERAH minute... ek CALL aayi.",
+   "say": "रात दो बज कर तेरह मिनट... एक कॉल आई।",
+   "voice": "Laksh X0Kc6dUd5Kws5uwEyOnL, speed 1.0",
+   "at": 0.25
+  },
+  {
+   "text": "آخری کال... پوری ایپیسوڈ یوٹیوب اور انسٹاگرام پر دیکھیں۔",
+   "roman": "Aakhri Call... poori episode YouTube aur Instagram par dekhein.",
+   "say": "आख़िरी कॉल... पूरी एपिसोड यूट्यूब और इंस्टाग्राम पर देखें।",
+   "voice": "Laksh X0Kc6dUd5Kws5uwEyOnL, speed 1.0",
+   "at": 25.13
+  }
+ ]
+}

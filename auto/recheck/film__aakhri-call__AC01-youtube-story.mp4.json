@@ -1,0 +1,37 @@
+{
+ "video": "film/aakhri-call/AC01-youtube-story.mp4",
+ "sha256": "a606ee702bbd50c650f28f2ff0ad4070616479530d0e16832dccd0256b94aa94",
+ "checked_at": "2026-12-31T18:44:16Z",
+ "script": "auto/scripts_recheck/AC01-youtube-story.json",
+ "problems": [],
+ "tech": {
+  "duration": 10.0,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 2.7,
+  "problems": [],
+  "mean_db": -16.9,
+  "silent_gaps": []
+ },
+ "heard": {
+  "small": "رات دو بچکر تیرہ منٹ ایک کول آئی آخری کول پوری اپسوڈ یوٹیوب اور انسٹرگرام پر دیکھیں"
+ },
+ "word_score": 1.0,
+ "lines": [
+  {
+   "line": 0,
+   "score": 1.0,
+   "text": "رات دو بج کر تیرہ منٹ... ایک کال آئی۔",
+   "words": []
+  },
+  {
+   "line": 1,
+   "score": 1.0,
+   "text": "آخری کال... پوری ایپیسوڈ یوٹیوب اور انسٹاگرام پر دیکھیں۔",
+   "words": []
+  }
+ ],
+ "pass": true,
+ "seconds": 11
+}

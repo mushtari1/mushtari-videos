@@ -1,0 +1,24 @@
+{
+ "about": "Aakhri Call EP1 promo that sends viewers to the full episode (user 2026-12-31: 'Aakhri Call wali video hum sirf YouTube pe release karenge, ek promo laga do'; then changed: name BOTH platforms, YouTube aur Instagram). Made, NOT posted: waiting for the user's OK. Release itself is on hold (v2 remake planned).",
+ "promo": {
+  "file": "film/aakhri-call/AC01-youtube-promo.mp4",
+  "duration_s": 30.23,
+  "structure": "0-3.2 s hook (2:13 clock + ringing phone, episode audio muted, Laksh VO 1, Roman caption box over the episode's own subtitle band) | 3.2-22.1 s six story moments from the approved HD episode with its own narration (episode 35.7, 61.45, 86.35, 90.35, 100.05, 106.55 s; nothing after 109 s: no Abbu reveal, no ending) | 22.1-24.7 s title card AAKHRI CALL · EPISODE 1 · QIST 1 · RAAT 2:13 | 24.7-30.2 s end card: POORI EPISODE YOUTUBE AUR INSTAGRAM PAR, our own red play icon, YouTube: Afroz Merchant, Instagram: @afrozmerchant, Link bio mein, 10 qiston ki web series, Laksh VO 2 + Roman caption",
+  "gate": "GATE OK 96%",
+  "gate_script": "auto/scripts_recheck/AC01-youtube-promo.json"
+ },
+ "story": {
+  "file": "film/aakhri-call/AC01-youtube-story.mp4",
+  "duration_s": 10.0,
+  "structure": "hook 3.2 s (VO 1) + end card 6.8 s (VO 2)",
+  "gate": "GATE OK 100%",
+  "gate_script": "auto/scripts_recheck/AC01-youtube-story.json"
+ },
+ "vo": [
+  {"line": "Raat do baj kar terah minute... ek call aayi.", "say": "रात दो बज कर तेरह मिनट... एक कॉल आई।", "at_s": 0.25, "dur_s": 2.59, "talaffuz": 0.92},
+  {"line": "Aakhri Call... poori episode YouTube aur Instagram par dekhein.", "say": "आख़िरी कॉल... पूरी एपिसोड यूट्यूब और इंस्टाग्राम पर देखें।", "at_s_promo": 25.13, "at_s_story": 3.6, "dur_s": 3.66, "talaffuz": 0.96}
+ ],
+ "voice": "Laksh X0Kc6dUd5Kws5uwEyOnL via cinema_engine.voice(), speed 1.0; 162 characters (36 + 58, plus 68 for the first 'sirf YouTube' line 2 that was replaced after the user's change)",
+ "audio": "music suspense.mp3 (the episode's track) ducked under VO and episode narration; saved Earshot SFX (clock hit, phone vibration, whooshes, boom, suspense hit); -15 LUFS, true peak about -1.2 dBTP",
+ "status": "made 2026-12-31, not posted"
+}
