@@ -1,0 +1,94 @@
+{
+ "video": "trader/videos/forex-FX002-leverage-1-percent.mp4",
+ "sha256": "4567a9b9f0d42cdbe533bc82e54e3ca394fd5c414888683a560f3b221ef5bb4d",
+ "checked_at": "2026-12-31T15:40:09Z",
+ "script": "auto/scripts_recheck/forex-FX002.json",
+ "problems": [],
+ "tech": {
+  "duration": 55.3,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 3.3,
+  "problems": [],
+  "mean_db": -24.7,
+  "silent_gaps": []
+ },
+ "heard": {
+  "small": "one is two hundred leverage پر صرف ایک پرسنٹ الٹی چال اور پورا ایکانٹ صاف one is two hundred پر ایک ہزار دولر سے ایک لاکھ دولر کا صدا کھل جاتا ہے market صرف ایک پرسنٹ خلاف گئی ایک لاکھ کا ایک پرسنٹ ایک ہزار دولر یعنی پورا ایکانٹ اور اصل میں بروکر اس سے پہلے ہی ٹریڈ بند کر دیتا ہے اسے stop out کہتے ہیں gold میں تو ایک پرسنٹ کی چال کئی دفعہ ایک ہی دن میں ہو جاتی ہے اسی لیے یوروپ میں دو ہزار اٹھارہ سے عام ٹریڈرز کی حد میجر پیرز پر one is two thirty ہے اور gold پر one is two twenty سبکھ leverage فیدہ اور نقصان دونوں بڑھاتا ہے اصل سوال صدا کتنا بڑھا کھولا بتاو one is two fifty پر ایک ہزار دولر سے کتنے کا صدا کھولے گا comment کرو follow کریں مجھتری ٹریڈر یہ صرف تالیم ہے financial advice نہیں"
+ },
+ "word_score": 0.947,
+ "lines": [
+  {
+   "line": 0,
+   "score": 1.0,
+   "text": "one is to hundred leverage پر صرف ایک پرسنٹ الٹی چال، اور پورا اکاؤنٹ صاف۔",
+   "words": []
+  },
+  {
+   "line": 1,
+   "score": 1.0,
+   "text": "one is to hundred پر ایک ہزار ڈالر سے ایک لاکھ ڈالر کا سودا کھل جاتا ہے۔",
+   "words": []
+  },
+  {
+   "line": 2,
+   "score": 0.94,
+   "text": "مارکیٹ صرف ایک پرسنٹ خلاف گئی: ایک لاکھ کا ایک پرسنٹ، ایک ہزار ڈالر۔ یعنی پورا اکاؤنٹ۔",
+   "words": [
+    "مارکیت -> market"
+   ]
+  },
+  {
+   "line": 3,
+   "score": 0.89,
+   "text": "اور اصل میں بروکر اس سے پہلے ہی ٹریڈ بند کر دیتا ہے۔ اسے سٹاپ آؤٹ کہتے ہیں۔",
+   "words": [
+    "ستاپ -> stop",
+    "اوت -> out"
+   ]
+  },
+  {
+   "line": 4,
+   "score": 0.94,
+   "text": "گولڈ میں تو ایک پرسنٹ کی چال کئی دفعہ ایک ہی دن میں ہو جاتی ہے۔",
+   "words": [
+    "گولد -> gold"
+   ]
+  },
+  {
+   "line": 5,
+   "score": 0.96,
+   "text": "اسی لیے یورپ میں دو ہزار اٹھارہ سے عام ٹریڈرز کی حد میجر پیئرز پر one is to thirty ہے، اور گولڈ پر one is to twenty۔",
+   "words": [
+    "گولد -> gold"
+   ]
+  },
+  {
+   "line": 6,
+   "score": 0.93,
+   "text": "سبق: لیوریج فائدہ اور نقصان دونوں بڑھاتا ہے۔ اصل سوال: سودا کتنا بڑا کھولا؟",
+   "words": [
+    "لیوریج -> leverage"
+   ]
+  },
+  {
+   "line": 7,
+   "score": 0.94,
+   "text": "بتاؤ: one is to fifty پر ایک ہزار ڈالر سے کتنے کا سودا کھلے گا؟ کمنٹ کرو۔",
+   "words": [
+    "کمنت -> comment"
+   ]
+  },
+  {
+   "line": 8,
+   "score": 0.91,
+   "text": "فالو کریں مشتری ٹریڈر۔ یہ صرف تعلیم ہے، financial advice نہیں۔",
+   "words": [
+    "فالو -> follow"
+   ]
+  }
+ ],
+ "pass": true,
+ "seconds": 133
+}

@@ -87,7 +87,7 @@
    "hook": "1:100 leverage par sirf 1% ulti chaal, aur poora account saaf.",
    "angle": "Leverage = exposure, stop out, ESMA 1:30 / 1:20 limits.",
    "why": "Shock number in line 1; gap: leverage math not shown by the research account.",
-   "status": "scripted",
+   "status": "rendered",
    "answer": "50,000 dollar",
    "slug": "leverage-1-percent",
    "lines": [
@@ -138,7 +138,14 @@
    "sources": [
     "ESMA final product intervention measures (1 Jun 2018; CFD limits from 1 Aug 2018): 30:1 major pairs, 20:1 non-major pairs, gold, major indices: https://www.esma.europa.eu/sites/default/files/library/esma35-43-1135_notice_of_pi_decisions_on_cfds_and_binary_options.pdf",
     "Math: 1,000 x 100 = 100,000 exposure; 1% of 100,000 = 1,000"
-   ]
+   ],
+   "file": "trader/videos/forex-FX002-leverage-1-percent.mp4",
+   "duration_s": 55.3,
+   "gate": "GATE: OK, alfaaz 95% sahi",
+   "credits": 737,
+   "gate_script": "auto/scripts_recheck/forex-FX002.json",
+   "contact_sheet": "trader/posts/2027-01-forex/sheets/FX002.jpg",
+   "rendered": "2026-12-31 (not posted; waiting for the user to watch)"
   },
   {
    "id": "FX003",
@@ -146,7 +153,7 @@
    "hook": "Ek hi chaal: kisi ka 10 cent gaya, kisi ka 10 dollar.",
    "angle": "Pip and lot sizes with one 30-pip example.",
    "why": "Beginner basics are searched a lot; ours has money numbers instead of a plain definition (their plain basics got the fewest likes).",
-   "status": "scripted",
+   "status": "rendered",
    "answer": "10",
    "slug": "pip-lot",
    "lines": [
@@ -196,7 +203,14 @@
    "yt_title": "Pip aur lot: 10 cent ya 10 dollar (Urdu) | Forex ki Asli Math | Mushtari Trader #shorts",
    "sources": [
     "Standard definitions: 1 standard lot = 100,000 base units; for USD-quoted pairs (EURUSD, GBPUSD) 1 pip = 0.0001 = 10 USD per standard lot, 1 USD per mini (0.1), 0.10 USD per micro (0.01)"
-   ]
+   ],
+   "file": "trader/videos/forex-FX003-pip-lot.mp4",
+   "duration_s": 61.5,
+   "gate": "GATE: OK, alfaaz 97% sahi",
+   "credits": 721,
+   "gate_script": "auto/scripts_recheck/forex-FX003.json",
+   "contact_sheet": "trader/posts/2027-01-forex/sheets/FX003.jpg",
+   "rendered": "2026-12-31 (not posted; waiting for the user to watch)"
   },
   {
    "id": "FX004",
@@ -204,7 +218,7 @@
    "hook": "1,000 dollar ka account? Ek trade par sirf 10 dollar ka risk.",
    "angle": "Position-size formula, worked example, rounding down, 10-loss survival.",
    "why": "Save-able formula card (their checklist posts got saves); a homework question with one answer.",
-   "status": "scripted",
+   "status": "rendered",
    "answer": "0.08",
    "slug": "one-percent-rule",
    "lines": [
@@ -254,7 +268,14 @@
    "yt_title": "1% ka usool: lot size kaise nikalein (Urdu) | Forex ki Asli Math | Mushtari Trader #shorts",
    "sources": [
     "Math: 1% of 1,000 = 10; 10/20 = 0.50 USD per pip = 0.05 lot on EURUSD (0.01 lot = 0.10 USD/pip); 10 losses of 10 USD = 900 left (90%); compounding 0.99^10 = 90.4%"
-   ]
+   ],
+   "file": "trader/videos/forex-FX004-one-percent-rule.mp4",
+   "duration_s": 61.5,
+   "gate": "GATE: OK, alfaaz 97% sahi",
+   "credits": 853,
+   "gate_script": "auto/scripts_recheck/forex-FX004.json",
+   "contact_sheet": "trader/posts/2027-01-forex/sheets/FX004.jpg",
+   "rendered": "2026-12-31 (not posted; waiting for the user to watch)"
   },
   {
    "id": "FX005",
@@ -262,7 +283,7 @@
    "hook": "Aksar mahine ka pehla Friday, Pakistan mein shaam 6:30.",
    "angle": "NFP/CPI in PKT, slippage, spread; ties to our Jan 2027 calendar.",
    "why": "Tied to something happening now (GROWTH.md 12b); Pakistan clock is our edge; posts right before 8 Jan NFP.",
-   "status": "scripted",
+   "status": "rendered",
    "slug": "nfp-news-day",
    "lines": [
     {
@@ -313,7 +334,14 @@
     "BLS release schedule as checked in trader/calendar/2027-01.json (Employment Situation Jan 8, CPI Jan 13, 8:30 AM ET = 6:30 PM PKT)",
     "8:30 AM EST (UTC-5) = 6:30 PM PKT (UTC+5); during US daylight time (EDT, UTC-4, mid-March to early November) = 5:30 PM PKT"
    ],
-   "post_by": "2027-01-07 (dates are for January 2027; update the NFP/CPI dates from trader/calendar before any later use)"
+   "post_by": "2027-01-07 (dates are for January 2027; update the NFP/CPI dates from trader/calendar before any later use)",
+   "file": "trader/videos/forex-FX005-nfp-news-day.mp4",
+   "duration_s": 52.3,
+   "gate": "GATE: OK, alfaaz 96% sahi",
+   "credits": 679,
+   "gate_script": "auto/scripts_recheck/forex-FX005.json",
+   "contact_sheet": "trader/posts/2027-01-forex/sheets/FX005.jpg",
+   "rendered": "2026-12-31 (not posted; waiting for the user to watch)"
   },
   {
    "id": "FX006",
