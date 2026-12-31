@@ -277,7 +277,7 @@ body.fly .pad.fly{display:grid}.pad.fly{grid-template-columns:70px 70px;grid-tem
 <div class="panel" id="start">
   <div class="card">
     <div id="updBox" hidden style="margin:0 0 10px"><a id="updBtn" href="#" style="display:block;background:linear-gradient(#f2cf5b,#d4a72c);color:#2a1f00;font-weight:800;padding:10px 12px;border-radius:10px;text-decoration:none;text-align:center;letter-spacing:.3px"></a><div style="font-size:12px;opacity:.85;margin-top:5px;text-align:center">Download ke baad file par tap karein → Install (Update). Aap ka data mehfooz rahega.</div></div>
-    <div class="kicker">Mushtari Games · v5.0</div>
+    <div class="kicker">Mushtari Games · v5.1</div>
     <h1>MUSHTARI KARACHI</h1>
     <p>Karachi jaisa shehar ghoomo: Sea View ka samandar, Saddar ki market, Teen Talwar Chowk aur flyover. Kisi bhi gaari, rickshaw, bike ya bus ke paas ja kar <b>GAARI</b> dabao aur chala lo. Ladai sirf mukkon se, koi zakhmi nahi hota, log chakkar kha kar bhaag jaate hain!</p>
     <div class="keys"><div>Joystick: chalo / steering</div><div>PUNCH, KICK, JUMP</div><div>GAARI: baitho / utro</div><div>GAS, BRAKE, HAND brake, HORN</div><div>Daayein taraf ungli ghuma kar camera</div><div class="pc">Computer: WASD/Arrows, Space, J, K, F, Shift, H</div></div>
@@ -9779,58 +9779,67 @@ function plaqueTex(t) { return textTex([t], 512, 128, '#123d2a', '#e8d38a', 'bol
 function islandR(cx, cz, lo, hi) { const q = nearestEdge(cx, cz, ['main']); return Math.max(lo, Math.min(hi, q.d - q.e.hw - .6)); }
 function stripedKerb(g, cx, cz, R, n) { for (let k = 0; k < n; k++) { const a = (k + .5) / n * Math.PI * 2, x = cx + Math.sin(a) * R, z = cz + Math.cos(a) * R; g.add(BOX, M4(x, .14, z, 2 * Math.PI * R / n + .03, .28, .34, a), L3(k % 2 ? '#1c1c1e' : '#e8c020'), UVW); } }
 const MONU = {};   // v5.0: the two Clifton monuments (meshes, centres, island radii) for night lighting and greenery
-/* --- Teen Talwar (Clifton): three tall white painted columns in a straight row, close together, each tapering to a rounded
-       point; a third of the way up each one flares out like a sword's hilt and guard; below that the thicker shafts are joined
-       by a shared white base wall; a small kerbed island in the junction --- */
+// v5.1: fluted pillar (star cross-section with nr ridges, flat-shaded facets) from a [y, r] profile; r = ridge radius
+function flutedGeo(prof, nr, depth) {
+  const n = nr * 2, pos = [], idx = [];
+  for (const [y, r] of prof) for (let k = 0; k < n; k++) { const a = k / n * Math.PI * 2, rr = r * (k % 2 ? 1 - depth : 1); pos.push(Math.cos(a) * rr, y, Math.sin(a) * rr); }
+  for (let i = 0; i < prof.length - 1; i++) for (let k = 0; k < n; k++) { const a = i * n + k, b = i * n + (k + 1) % n; idx.push(a, a + n, b, b, a + n, b + n); }
+  let g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); g.setIndex(idx); g = g.toNonIndexed(); g.computeVertexNormals(); return g;
+}
+/* --- Teen Talwar (Clifton), v5.1 from the photos: three tall slim white pillars in a row, the middle one a little taller; each
+       is fluted (ridged), has a wide sword-guard collar a third of the way up and tapers to a point; below the guards the
+       shafts are joined by a white wall whose top dips between them; a small kerbed island in the junction. No plaques or letters. --- */
 {
   const [cx, cz] = GEO(67.03368, 24.83382), g = new GB(), wh = L3('#f6f5f1'), ang = lmRoadAng(cx, cz), ux = Math.cos(ang), uz = -Math.sin(ang), S = 4.4;
-  const COLG = new T.LatheGeometry([[0, 0], [1.3, 0], [1.3, 4.6], [1.42, 5.3], [1.95, 5.95], [2.15, 6.35], [1.6, 6.75], [1.05, 7.2], [.98, 7.6], [.92, 11], [.8, 14.5], [.6, 17.2], [.38, 18.6], [.16, 19.4], [0, 19.6]].map(q => new T.Vector2(q[0], q[1])), 22);
+  // fluted shaft: straight foot, a wide sword-guard collar a third of the way up, then a long taper to a pointed tip
+  const prof = H => [[0, 1.3], [4.3, 1.25], [5.0, 1.45], [5.8, 2.05], [6.25, 2.15], [6.6, 1.6], [7.1, 1.05], [7.6, .98], [H * .55, .9], [H * .78, .74], [H * .9, .55], [H * .96, .32], [H, 0]];
+  const COLS = flutedGeo(prof(18.6), 12, .14), COLM = flutedGeo(prof(20.4), 12, .14);
   const R = islandR(cx, cz, 7, 12);
   g.add(CYL24, M4(cx, .1, cz, R, .2, R), L3('#9a9488'), UVW); stripedKerb(g, cx, cz, R, 36);
-  g.add(BOX, M4(cx, .35, cz, 2 * S + 4.4, .5, 4.2, ang + Math.PI / 2), L3('#e8e6e0'), UVW);           // low marble step
-  g.add(BOX, M4(cx, 1.05, cz, 2 * S + 3.2, 1.0, 3.2, ang + Math.PI / 2), wh, UVW);                    // shared plinth
-  for (let k = -1; k <= 1; k++) { const x = cx + ux * k * S, z = cz + uz * k * S; g.add(COLG, M4(x, 1.55, z, 1, 1, 1), wh, UVW); }
-  for (const k of [-.5, .5]) {   // the base wall between the shafts, with rounded shoulders rising into the guards
-    const x = cx + ux * k * S, z = cz + uz * k * S;
-    g.add(BOX, M4(x, 1.55 + 1.9, z, S - 1.6, 3.8, 1.5, ang + Math.PI / 2), wh, UVW);
-    g.add(CYL16, M4(x, 1.55 + 3.8, z, (S - 1.6) / 2, 1.5, 1.05, ang + Math.PI / 2, Math.PI / 2), wh, UVW);
-  }
+  g.add(BOX, M4(cx, .35, cz, 2 * S + 5, .5, 4.6, ang + Math.PI / 2), L3('#e8e6e0'), UVW);            // low marble step
+  g.add(BOX, M4(cx, .85, cz, 2 * S + 4.2, .5, 3.6, ang + Math.PI / 2), wh, UVW);                      // shared base
+  for (let k = -1; k <= 1; k++) { const x = cx + ux * k * S, z = cz + uz * k * S; g.add(k ? COLS : COLM, M4(x, 1.1, z, 1, 1, 1, k * .13), wh, UVW); }
+  // the wall joining the lower shafts: its top dips in a U between the pillars and rises into the guards
+  const wallW = (() => { const W = S - 1.6, sh = new T.Shape(); sh.moveTo(-W / 2 - .3, 0); sh.lineTo(W / 2 + .3, 0); sh.lineTo(W / 2 + .3, 5.6); sh.quadraticCurveTo(W / 2 - .2, 3.0, 0, 2.9); sh.quadraticCurveTo(-W / 2 + .2, 3.0, -W / 2 - .3, 5.6); sh.lineTo(-W / 2 - .3, 0);
+    const e = new T.ExtrudeGeometry(sh, { depth: 1.5, bevelEnabled: false, curveSegments: 8 }); e.translate(0, 0, -.75); return e; })();
+  for (const k of [-.5, .5]) { const x = cx + ux * k * S, z = cz + uz * k * S; g.add(wallW, M4(x, 1.1, z, 1, 1, 1, ang), wh, UVW); }
   MONU.tt = { m: staticMesh(g, PAINTW, true), cx, cz, R, ang };
-  addColl([[cx - ux * (S + 2) - uz * 2, cz - uz * (S + 2) + ux * 2], [cx + ux * (S + 2) - uz * 2, cz + uz * (S + 2) + ux * 2], [cx + ux * (S + 2) + uz * 2, cz + uz * (S + 2) - ux * 2], [cx - ux * (S + 2) + uz * 2, cz - uz * (S + 2) - ux * 2]], 19, 'monument');
-  const words = ['UNITY', 'FAITH', 'DISCIPLINE'];
-  for (let k = -1; k <= 1; k++) for (const sd of [-1, 1]) {
-    const pq = new T.Mesh(new T.PlaneGeometry(2.2, .55), new T.MeshStandardMaterial({ map: plaqueTex(words[k + 1]), roughness: .4 }));
-    const nx = uz * sd, nz = -ux * sd; pq.position.set(cx + ux * k * S + nx * 1.62, 1.1, cz + uz * k * S + nz * 1.62); pq.rotation.y = Math.atan2(nx, nz); scene.add(pq); LANDM.push(pq);
-  }
+  addColl([[cx - ux * (S + 2.2) - uz * 2.2, cz - uz * (S + 2.2) + ux * 2.2], [cx + ux * (S + 2.2) - uz * 2.2, cz + uz * (S + 2.2) + ux * 2.2], [cx + ux * (S + 2.2) + uz * 2.2, cz + uz * (S + 2.2) - ux * 2.2], [cx - ux * (S + 2.2) + uz * 2.2, cz - uz * (S + 2.2) - ux * 2.2]], 22, 'monument');
 }
-/* --- Do Talwar (Clifton): two tall, thick, flat slab "blades" of grey-white veined marble standing side by side, very close;
-       the left one sweeps out at the foot like a curved sword, tops cut at a slant; a raised square plinth with low maroon stone
-       walls, a shallow blue pool round the blades and a white marble platform; a big round island of bare earth and dry grass
-       with a striped kerb, small dark planter boxes and blank low signs --- */
+/* --- Do Talwar (Clifton), v5.1 from the photos: two tall white marble slab towers side by side (about 19-20 m), each a narrow
+       slab with one gently curved, sword-like outer edge sweeping out into a wide flared foot and a slanted top; they stand in
+       a turquoise fountain pool inside a low pink-stone octagonal basin on a white marble platform, in the middle of a big
+       round island with the black-and-yellow kerb --- */
 {
-  const [cx, cz] = [413, 4316], g = new GB(), mb = L3('#e9e7e1'), mr = L3('#8a4a50'), wh = L3('#f2f0ea'), ang = lmRoadAng(cx, cz);
+  const [cx, cz] = [413, 4316], g = new GB(), mb = L3('#ecebe6'), pk = L3('#c98c88'), pk2 = L3('#b8797a'), wh = L3('#f2f0ea'), ang = lmRoadAng(cx, cz);
   addExcl(rectFP(cx - 60, cz - 60, cx + 60, cz + 60));
-  const R = islandR(cx, cz, 18, 42), ry = ang + Math.PI / 2;
+  const R = islandR(cx, cz, 18, 42), F = lmFrame(cx, cz, ang);
   g.add(CYL24, M4(cx, .06, cz, R, .12, R), L3('#8c7a5c'), UVW); stripedKerb(g, cx, cz, R, 72);
   for (let k = 0; k < 9; k++) { const a = k / 9 * Math.PI * 2 + .2, r = R * (.45 + .4 * ((k * 37) % 10) / 10); g.add(CYL16, M4(cx + Math.sin(a) * r, .13, cz + Math.cos(a) * r, 3 + k % 3, .03, 2 + k % 2), L3('#857d52'), UVW); }   // dry grass patches
-  const F = lmFrame(cx, cz, ang);
-  F.box(g, 0, 0, .2, 30, .4, 30, wh);                                            // white marble platform
-  for (const s of [-1, 1]) { F.box(g, 0, s * 10.6, .85, 21.8, .9, .7, mr); F.box(g, s * 10.6, 0, .85, .7, .9, 21.8, mr); }   // low maroon stone walls
-  F.box(g, 0, 0, .3, 21, .2, 21, L3('#7aa6c0'));                                   // pool floor
-  F.box(g, -.6, .3, 1.25, 10.2, 1.6, 5.2, wh);                                     // the blades' plinth in the pool
-  F.box(g, -.6, .3, 2.1, 10.8, .2, 5.8, L3('#e0ddd4'));
-  // blade profiles (a along the row, y up), extruded to the blades' thickness
-  const blade = (pts, th, a, b) => { const sh = new T.Shape(pts.map(q => new T.Vector2(q[0], q[1]))); const ge = new T.ExtrudeGeometry(sh, { depth: th, bevelEnabled: true, bevelThickness: .06, bevelSize: .06, bevelSegments: 1, curveSegments: 10 }); ge.translate(0, 0, -th / 2); const p = F.P(a, b); g.add(ge, M4(p[0], 2.2, p[1], 1.15, 1.2, 1, F.RY), mb, UVW); };
-  const left = [[0, 0], [0, 17.2]]; left.push([-3.0, 16.4]); for (let k = 0; k <= 10; k++) { const t = k / 10, y = 6.5 * (1 - t); left.push([-3.0 - 3.4 * t * t, y]); }
-  blade(left, 1.35, -.2, -.5);
-  blade([[0, 0], [3.2, 0], [3.4, 1.2], [3.0, 3.5], [3.0, 15.6], [0, 16.3]], 1.35, .25, .55);
+  F.box(g, 0, 0, .2, 31, .4, 31, wh);                                                                 // white marble platform
+  const oct = (r, y) => { const p = []; for (let k = 0; k < 8; k++) { const a = (k + .5) / 8 * Math.PI * 2 + F.RY; p.push([cx + Math.sin(a) * r, cz + Math.cos(a) * r]); } return p; };
+  const RB = 11.5;
+  for (let k = 0; k < 8; k++) {                                                                       // low pink-stone octagonal basin wall
+    const a = k / 8 * Math.PI * 2 + F.RY, rr = RB * Math.cos(Math.PI / 8), x = cx + Math.sin(a) * rr, z = cz + Math.cos(a) * rr, side = 2 * RB * Math.sin(Math.PI / 8);
+    g.add(BOX, M4(x, .85, z, side + .7, .9, .8, a), pk, UVW); g.add(BOX, M4(x, 1.34, z, side + .9, .1, 1.0, a), pk2, UVW);
+  }
+  g.fan(cx, cz, .41, oct(RB, .41), () => [0, 0], L3('#2aa8b0'));                                       // pool floor
+  g.fan(cx, cz, 1.2, oct(5.2, 1.2), () => [0, 0], pk);                                                 // pink stepped plinth for the slabs
+  for (let k = 0; k < 8; k++) { const a = k / 8 * Math.PI * 2 + F.RY, rr = 5.2 * Math.cos(Math.PI / 8); g.add(BOX, M4(cx + Math.sin(a) * rr, .8, cz + Math.cos(a) * rr, 2 * 5.2 * Math.sin(Math.PI / 8) + .2, .8, .3, a), pk2, UVW); }
+  g.fan(cx, cz, 1.9, oct(3.9, 1.9), () => [0, 0], wh);
+  for (let k = 0; k < 8; k++) { const a = k / 8 * Math.PI * 2 + F.RY, rr = 3.9 * Math.cos(Math.PI / 8); g.add(BOX, M4(cx + Math.sin(a) * rr, 1.55, cz + Math.cos(a) * rr, 2 * 3.9 * Math.sin(Math.PI / 8) + .2, .7, .3, a), wh, UVW); }
+  // the two slabs: inner edges straight and close together, the outer edge curves out into the wide foot, tops cut at a slant
+  const slab = (sd, Ht, Hout) => { const pts = [[.3, 0], [.3, Ht]]; pts.push([2.9, Hout]); for (let k = 0; k <= 12; k++) { const t = k / 12, y = 8.5 * (1 - t); pts.push([2.9 + 2.5 * Math.pow(t, 2.2), y]); }
+    const sh = new T.Shape(pts.map(q => new T.Vector2(sd * q[0], q[1]))); const ge = new T.ExtrudeGeometry(sh, { depth: 1.3, bevelEnabled: true, bevelThickness: .06, bevelSize: .06, bevelSegments: 1, curveSegments: 10 }); ge.translate(0, 0, -.65);
+    const p = F.P(0, 0); g.add(ge, M4(p[0], 1.9, p[1], 1, 1, 1, F.RY), mb, UVW); };
+  slab(-1, 18.4, 17.2); slab(1, 17.4, 16.4);
+  for (let k = 0; k < 10; k++) { const a = k / 10 * Math.PI * 2 + F.RY, r = 7.6, h = 1.4 + (k % 2) * .6; g.add(CONE8, M4(cx + Math.sin(a) * r, .45 + h / 2, cz + Math.cos(a) * r, .14, h, .14), L3('#f4fbff'), UVW); }   // fountain jets
   MONU.dt = { m: staticMesh(g, MARBLE, true), cx, cz, R, ang };
-  addColl(F.rect(-7.6, -2.5, 4.6, 2.5), 22, 'monument');
-  { const wg = new T.PlaneGeometry(20.6, 20.6); wg.rotateX(-Math.PI / 2); wg.setAttribute('sd', new T.Float32BufferAttribute([40, 40, 40, 40], 1));
-    const wm = new T.Mesh(wg, waterMat); const p = F.P(0, 0); wm.position.set(p[0], .62, p[1]); wm.rotation.y = F.RY; scene.add(wm); LANDM.push(wm); }
-  { const pl = new GB(); for (let k = 0; k < 8; k++) { const a = k / 8 * Math.PI * 2 + .4, r = R - 4.5, x = cx + Math.sin(a) * r, z = cz + Math.cos(a) * r;   // dark planter boxes and blank low signs
-      pl.add(BOX, M4(x, .5, z, 2.4, 1.0, 1.2, a), L3('#2a2c2e'), PW); pl.add(BOX, M4(x, 1.05, z, 2.2, .1, 1.0, a), L3('#4a6a32'), PW);
-      if (k % 3 === 0) { const x2 = cx + Math.sin(a + .3) * (r - 3), z2 = cz + Math.cos(a + .3) * (r - 3); pl.add(BOX, M4(x2, .9, z2, 3.2, 1.2, .12, a + .3), L3('#f0f0ec'), PW); pl.add(BOX, M4(x2, .2, z2, 3.3, .4, .3, a + .3), L3('#cfcac0'), PW); } }
+  addColl(oct(RB + .4, 0), 22, 'monument');
+  { const wg = new T.CircleGeometry(RB - .35, 8); wg.rotateX(-Math.PI / 2); wg.rotateY(F.RY + Math.PI / 8);
+    const wm = new T.Mesh(wg, new T.MeshStandardMaterial({ color: '#36c2c4', roughness: .08, metalness: .1, envMapIntensity: 1.4, transparent: true, opacity: .88 })); wm.position.set(cx, .95, cz); scene.add(wm); LANDM.push(wm); }
+  { const pl = new GB(); for (let k = 0; k < 8; k++) { const a = k / 8 * Math.PI * 2 + .4, r = R - 4.5, x = cx + Math.sin(a) * r, z = cz + Math.cos(a) * r;   // dark planter boxes
+      pl.add(BOX, M4(x, .5, z, 2.4, 1.0, 1.2, a), L3('#2a2c2e'), PW); pl.add(BOX, M4(x, 1.05, z, 2.2, .1, 1.0, a), L3('#4a6a32'), PW); }
     staticMesh(pl, matP, true); }
 }
 /* --- the cricket ground by the Clifton interchange (OSM position): oval green field, pitch, low stands, floodlights --- */
@@ -10441,7 +10450,7 @@ const floodMat = (col) => { const m = new T.MeshStandardMaterial({ vertexColors:
     const lamps = key === 'tt' ? [-1, 0, 1].flatMap(i => [[i, 1], [i, -1]]) : [[-1.2, 1], [1.2, 1], [-1.2, -1], [1.2, -1]];
     const ux = Math.cos(M.ang), uz = -Math.sin(M.ang), vx = -uz, vz = ux;
     for (const [i, sd] of lamps) {   // ground flood lamps aimed up at the monument, each with a faint beam and a pool of light
-      const a0 = key === 'tt' ? i * 4.4 : i * 3.2, b0 = key === 'tt' ? sd * 3.4 : sd * 5.4, x = cx + ux * a0 + vx * b0, z = cz + uz * a0 + vz * b0, yb = key === 'tt' ? 1.1 : 2.25;
+      const a0 = key === 'tt' ? i * 4.4 : i * 2.2, b0 = key === 'tt' ? sd * 3.4 : sd * 2.4, x = cx + ux * a0 + vx * b0, z = cz + uz * a0 + vz * b0, yb = key === 'tt' ? 1.1 : 1.9;
       lf.add(BOX, M4(x, yb + .12, z, .45, .24, .45), L3('#f6f2e6'), PW);
       const bm = new T.Mesh(beamGeo, beamMat); bm.position.set(x, yb + .2, z); bm.scale.set(1, key === 'tt' ? 15 : 13, 1); bm.rotation.set(-sd * .12, M.ang, 0); bm.renderOrder = 3; scene.add(bm); LANDM.push(bm);
       const pm = new T.Mesh(new T.PlaneGeometry(1, 1), poolM); pm.rotation.x = -Math.PI / 2; pm.position.set(x, yb + .03, z); pm.scale.setScalar(5.5); pm.renderOrder = 2; scene.add(pm); LANDM.push(pm);
@@ -10463,7 +10472,7 @@ const BAHAD = (() => { try {
     if (!best || d < best.d) best = { d, x: cx, z: cz, R, hw: r.w / 2 }; }
   const c = best || { x: g0[0], z: g0[1], R: 32, hw: 6 }, RI = Math.max(12, c.R - c.hw - 1.2);
   const F = lmFrame(c.x, c.z, roadAng(c.x, c.z)), g = new GB(), gs = new GB();
-  const sst = L3('#dba65c'), sst2 = L3('#c48f48'), dk = L3('#3a2a1c'), grass = L3('#4f8a34'), rail = L3('#d8d8d0'), blu = L3('#7cc8e8'), wh = L3('#f2f2ee');
+  const sst = L3('#e6b445'), sst2 = L3('#c99633'), dk = L3('#3a2a1c'), grass = L3('#4f8a34'), rail = L3('#d8d8d0'), blu = L3('#7cc8e8'), wh = L3('#f2f2ee');
   addExcl([[c.x - RI, c.z - RI], [c.x + RI, c.z - RI], [c.x + RI, c.z + RI], [c.x - RI, c.z + RI]]);
   // island: kerb, lawn, low railing fence, palms and bushes, two fountain pools
   g.add(CYL24, M4(c.x, .12, c.z, RI, .24, RI), L3('#bdb8ac'), UVW); g.add(CYL24, M4(c.x, .25, c.z, RI - .5, .04, RI - .5), grass, UVW);
@@ -10485,13 +10494,13 @@ const BAHAD = (() => { try {
       gs.add(BOX, M4(px, base + H + 1.25, pz, .7, 1.1, .2, a + F.RY), sst2, UVW); }
     const fx = c.x + Math.sin(a + F.RY) * (W / 2 + .05), fz = c.z + Math.cos(a + F.RY) * (W / 2 + .05); gs.add(BOX, M4(fx, base + H + .2, fz, W, .4, .3, a + F.RY), sst2, UVW); gs.add(BOX, M4(fx, base + .5 + AH + AW * .9 + .5, fz, AW + 1.6, .3, .3, a + F.RY), sst2, UVW); }
   gs.add(BOX, M4(c.x, base + H + .5 + .9, c.z, W - .4, 1.8, W - .4, F.RY), sst, UVW); gs.add(BOX, M4(c.x, base + H + .5 + 1.95, c.z, W + .3, .3, W + .3, F.RY), sst2, UVW);
-  gs.add(BOX, M4(c.x, base + H + .5 + 2.9, c.z, W * .55, 1.6, W * .55, F.RY), sst, UVW); gs.add(SPH, M4(c.x, base + H + .5 + 3.7, c.z, 2.2, 1.9, 2.2), sst2, UVW);
-  for (const [sa, sb] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) { const p = F.P(sa * (W / 2 - .2), sb * (W / 2 - .2)), y0 = base + .5, MH = 19;
+  for (let k = 0; k < 4; k++) { const a = k * Math.PI / 2 + F.RY; for (let q = -2; q <= 2; q++) { const t = q * 2.3, px = c.x + Math.sin(a) * (W / 2 - .1) + Math.cos(a) * t, pz = c.z + Math.cos(a) * (W / 2 - .1) - Math.sin(a) * t; gs.add(BOX, M4(px, base + H + 2.45, pz, .9, .7, .3, a), sst, UVW); } }   // v5.1: merlons on the flat roof edge (no centre dome)
+  for (const [sa, sb] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) { const p = F.P(sa * (W / 2 - .2), sb * (W / 2 - .2)), y0 = base + .5, MH = 16.5;
     gs.add(CYL8, M4(p[0], y0 + MH / 2, p[1], 1.05, MH, 1.05), sst, UVW);
-    for (const y of [H + .6, 14.2, 17.3]) { gs.add(CYL16, M4(p[0], y0 + y, p[1], 1.6, .32, 1.6), sst2, UVW); for (let k = 0; k < 10; k++) { const a = k / 10 * Math.PI * 2; gs.add(BOX, M4(p[0] + Math.cos(a) * 1.5, y0 + y + .45, p[1] + Math.sin(a) * 1.5, .1, .6, .1), sst2, UVW); } }
+    for (const y of [H + .6, 13.4]) { gs.add(CYL16, M4(p[0], y0 + y, p[1], 1.6, .32, 1.6), sst2, UVW); for (let k = 0; k < 10; k++) { const a = k / 10 * Math.PI * 2; gs.add(BOX, M4(p[0] + Math.cos(a) * 1.5, y0 + y + .45, p[1] + Math.sin(a) * 1.5, .1, .6, .1), sst2, UVW); } }
     gs.add(CYL8, M4(p[0], y0 + MH + .8, p[1], .85, 1.6, .85), sst, UVW); gs.add(SPH, M4(p[0], y0 + MH + 2.1, p[1], 1, 1.3, 1), sst2, UVW); gs.add(CYL8, M4(p[0], y0 + MH + 3.6, p[1], .06, 1.4, .06), sst2, UVW); }
   staticMesh(g, matB, true);
-  const fm = floodMat('#ffa040'); const mon = new T.Mesh(gs.build(), fm); mon.castShadow = true; mon.receiveShadow = QHIGH; scene.add(mon); LANDM.push(mon); NIGHTLIT.push({ m: fm, b: 0, k: .42 });
+  const fm = floodMat('#ffa040'); const mon = new T.Mesh(gs.build(), fm); mon.castShadow = true; mon.receiveShadow = QHIGH; scene.add(mon); LANDM.push(mon); NIGHTLIT.push({ m: fm, b: 0, k: .16 });   // v5.1: warm gold, not blown out
   addColl(F.rect(-W / 2 - 1.5, -W / 2 - 1.5, W / 2 + 1.5, W / 2 + 1.5), 20, 'charminar');
   { const n = 24, pts = []; for (let i = 0; i < n; i++) { const a = i / n * Math.PI * 2; pts.push([c.x + Math.cos(a) * RI, c.z + Math.sin(a) * RI]); } addColl(pts, 1.1, 'island'); }
   return { x: c.x, z: c.z, R: c.R, RI, found: !!best };
@@ -11411,16 +11420,16 @@ const RZDIM = {   // [width, length, seat]
 // and bus use the Racer's vehicles.js models near the camera (with this game's own far versions)
 const MCS = window.MushtariCars ? window.MushtariCars.specs : null;
 function mcDim(id) { const S = MCS[id], Lt = S.Ltot || S.L, lift = S.lift || 0, ey = S.beltF + .32 + lift; return [S.W, Lt, [-.37, Math.max(.42, ey - .76), Lt / 2 - S.zCowl - .8]]; }
-if (MCS) { for (const id in MCS) RZDIM['mc_' + id] = mcDim(id); RZDIM.mc_police = mcDim('pahalwan'); }
+if (MCS) { for (const id in MCS) RZDIM['mc_' + id] = mcDim(id); RZDIM.mc_police = mcDim('police'); }
 RZDIM.minibus_long = [2.12, 9.97, [-.6, 1.08, 3.72]];
-const RZMAP = MCS ? { sedan: ['mc_sitara'], taxi: ['mc_chhotu'], lsedan: ['mc_raftaar'], hatch: ['mc_bulbul'], hatch2: ['mc_chhotu'], suv: ['mc_shaheen', 'mc_jeeta', 'mc_badshah'],
-  pickup: ['mc_pahalwan'], dala: ['mc_dala'], sports: ['mc_raftaar'], van: ['mc_jeeta'], rick: ['rickshaw'], mini: ['minibus'], busA: ['minibus_long'], busB: ['minibus_long'], bike: ['motorbike'], pbike: ['motorbike'], police: ['mc_police'] }
+const RZMAP = MCS ? { sedan: ['mc_shaheen'], taxi: ['mc_chhotu'], lsedan: ['mc_raftaar'], hatch: ['mc_bulbul'], hatch2: ['mc_chhotu'], suv: ['mc_badshah', 'mc_badshah', 'mc_pahalwan'],
+  pickup: ['mc_dala'], dala: ['mc_jeeta'], sports: ['mc_raftaar'], van: ['mc_chhotu'], rick: ['rickshaw'], mini: ['minibus'], busA: ['minibus_long'], busB: ['minibus_long'], bike: ['motorbike'], pbike: ['motorbike'], police: ['mc_police'] }
   : { sedan: ['sedan_compact'], taxi: ['hatch_800'], lsedan: ['sedan_fast'], hatch: ['hatch_tall'], hatch2: ['hatch_800'], suv: ['suv_cross', 'suv_cross', 'suv_large'],
   pickup: ['pickup_dc'], dala: ['dala'], sports: ['sedan_fast'], van: ['hatch_tall'], rick: ['rickshaw'], mini: ['minibus'], bike: ['motorbike'], pbike: ['motorbike'], police: ['police_pickup'] };
 for (const t in RZMAP) { const d = RZDIM[RZMAP[t][RZMAP[t].length - 1]]; VT[t] = Object.assign({}, VT[t], { wid: d[0], len: d[1], seat: d[2].slice() }); }
 // names shown when you get in (generic, no brands)
-const VNAME = { police: 'POLICE', pbike: 'POLICE', sedan: 'Sitara', taxi: 'Chhotu', lsedan: 'Raftaar', hatch: 'Bulbul', hatch2: 'Chhotu', suv: 'Shaheen', pickup: 'Pahalwan', sports: 'Raftaar', van: 'Jeeta', rick: 'Rickshaw', busA: 'Minibus', busB: 'Minibus', bike: 'Bike', mini: 'Minibus', dala: 'Dala', dcart: 'Gadha Gaari' };
-const MCNAME = { mc_sitara: 'Sitara', mc_raftaar: 'Raftaar', mc_badshah: 'Badshah', mc_shaheen: 'Shaheen', mc_pahalwan: 'Pahalwan', mc_chhotu: 'Chhotu', mc_bulbul: 'Bulbul', mc_dala: 'Dala', mc_jeeta: 'Jeeta', suv_large: 'Badshah' };
+const VNAME = { police: 'POLICE', pbike: 'POLICE', sedan: 'Shaheen', taxi: 'Chhotu', lsedan: 'Raftaar', hatch: 'Bulbul', hatch2: 'Chhotu', suv: 'Badshah', pickup: 'Dala', sports: 'Raftaar', van: 'Chhotu', rick: 'Rickshaw', busA: 'Minibus', busB: 'Minibus', bike: 'Bike', mini: 'Minibus', dala: 'Dala', dcart: 'Gadha Gaari' };
+const MCNAME = { mc_raftaar: 'Raftaar', mc_badshah: 'Badshah', mc_shaheen: 'Shaheen', mc_pahalwan: 'Pahalwan', mc_chhotu: 'Chhotu', mc_bulbul: 'Bulbul', mc_dala: 'Dala', mc_jeeta: 'Jeeta', suv_large: 'Pahalwan' };
 const vName = v => (v.police ? 'POLICE' : MCNAME[v.gm] || VNAME[v.type]) || 'Gaari';
 const CARCOL = ['#f4f4f2', '#ecebe6', '#c9ccd0', '#a4a8ae', '#6e7378', '#1c1d20', '#0f1012', '#8e1c1c', '#f4f4f2', '#1d3f78', '#c9ccd0', '#cfc3a4', '#f4f4f2', '#5a1f2e', '#f4f4f2', '#d9dadc', '#a4a8ae', '#1c1d20', '#ecebe6', '#6e7378'];   // mostly white, silver, grey and black
 const SPORTCOL = ['#c8141a', '#e8b010', '#1c1d20', '#f4f4f2', '#1d4fb8', '#e05a10'];
@@ -15149,11 +15158,10 @@ float hn3(vec3 x) { vec3 i = floor(x), f = fract(x); f = f * f * (3. - 2. * f);
     staticMesh(t, matB, true);
     addColl(F.rect(-186, -30, 186, 30), 30, 'terminal'); addColl(F.rect(211, B(-10) - 4, 219, B(-10) + 4), 55, 'tower');
     // big signs: on the roof edge facing the apron and on the landside front, plus a gate sign at the approach road
-    const signM = new T.MeshLambertMaterial({ map: textTex(['Jinnah International      جناح انٹرنیشنل'], 2048, 128, '#d4bd98', '#7a3326', 'bold 78px serif'), emissive: new T.Color('#ffffff'), emissiveIntensity: .12 });
+    const signM = new T.MeshLambertMaterial({ color: '#cdb48e', emissive: new T.Color('#ffffff'), emissiveIntensity: .06 });   // v5.1: plain stone bands, no letters
     { const c = document.createElement('canvas'); c.width = 2048; c.height = 150; const x = c.getContext('2d');
       x.fillStyle = '#5e8c7a'; x.fillRect(0, 0, 2048, 150); x.fillStyle = '#8fb3a3'; x.fillRect(12, 12, 2024, 126);
-      x.fillStyle = '#1d5233'; x.font = 'bold 80px sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('Welcome to Jinnah International', 860, 78);
-      x.fillStyle = '#e8efe9'; x.fillRect(1660, 30, 300, 90); x.fillStyle = '#1d5233'; x.fillRect(1668, 38, 284, 74); x.fillStyle = '#e8efe9'; x.font = 'bold 50px sans-serif'; x.fillText('Departures  \u2192', 1810, 78);
+      x.fillStyle = '#6f9c88'; x.fillRect(12, 64, 2024, 4); x.fillRect(12, 84, 2024, 4);   // v5.1: blank green canopy band (no letters)
       const tx = new T.CanvasTexture(c); tx.anisotropy = 4;
       const wm = new T.Mesh(new T.PlaneGeometry(72, 6.2), new T.MeshBasicMaterial({ map: tx, color: '#c8c8c8' }));
       const p = F.P(0, B(30 + 16.12)); wm.position.set(p[0], 9.4, p[1]); wm.rotation.y = F.RY + (B(1) > 0 ? 0 : Math.PI); scene.add(wm); LANDM.push(wm); }
@@ -16156,7 +16164,7 @@ async function rzEnvLoad() {
 
 /* ---------- glTF traffic: one set of instanced meshes per model, LOD0 near the camera, LOD1 (one draw call) further away ---------- */
 const RZV = { on: false, M: {}, U: { pDay: { value: 1 }, rzHead: { value: 0 }, rzTail: { value: 0 }, rzSirR: { value: 0 }, rzSirB: { value: 0 } }, lod0: 38, far: 330, far2: 95, d2: 0, park: [], cf: new T.Vector3() };
-const RZPARK = MCS ? { hatch2: ['mc_chhotu', 'mc_bulbul'], hatch: ['mc_bulbul', 'mc_sitara'], sedan: ['mc_sitara', 'mc_raftaar'], suv: ['mc_shaheen', 'mc_jeeta', 'mc_badshah', 'mc_pahalwan'] }
+const RZPARK = MCS ? { hatch2: ['mc_chhotu', 'mc_bulbul'], hatch: ['mc_bulbul', 'mc_shaheen'], sedan: ['mc_shaheen', 'mc_raftaar'], suv: ['mc_badshah', 'mc_pahalwan', 'mc_dala'] }
   : { hatch2: ['hatch_800'], hatch: ['hatch_tall'], sedan: ['sedan_compact'], suv: ['suv_cross', 'suv_large'] };
 const RZEK = { HeadLight: 1, TailLight: 2, SirenRed: 3, SirenBlue: 4 };
 // one shader for every textured / plain vehicle part: per-vertex flags say paint (instance colour), textured (atlas), roughness, metalness, lamp kind
@@ -16423,7 +16431,7 @@ function mcGlassMat() {
 }
 // one Racer design -> the same model record the glTF traffic uses (paint / lit / glass near, lod1 far), plus the wheel data
 function mcBuild(name, cap) {
-  const MC = window.MushtariCars, pol = name === 'mc_police', id = pol ? 'pahalwan' : name.slice(3);
+  const MC = window.MushtariCars, pol = name === 'mc_police', id = name.slice(3);
   const dH = MC.design(id, MCK, 'high'), dL = MC.design(id, MCK, 'low'), lift = dH.lift || 0;
   const M = { name, cap, n0: 0, n1: 0, nw: 0, wheels: [], mc: true, d: dH };
   M.cm = { wheels: dH.wheels, wr: dH.wr, ww: dH.ww, tk: dH.tk, rim: pol ? 'steel' : dH.rim, calCol: dH.calCol };
@@ -16444,7 +16452,7 @@ function mcBuild(name, cap) {
   const mk = MC.make(id, { paint: MCK, quality: 'high' }), inner = mk.body.children[0], plateM = inner.children[1] && inner.children[1].material;
   if (dH.plateGeo) lit.push({ g: dH.plateGeo, m: up, c: [1, 1, 1], k: [0, 1, .45, 0], e: 0 });
   if (dH.tailGeo) lit.push({ g: dH.tailGeo, m: up, c: [.7, .02, .015], k: [0, 0, .3, 0], e: 2 });
-  if (pol) {   // light bar on the cab roof (red / blue flash) for the police Pahalwan
+  if (pol) {   // light bar on the roof (red / blue flash) for the police Shaheen
     const ry = dH.S.roofH + lift + .02, z = -(dH.S.zRoofF + dH.S.zRoofR) / 2 + dH.L / 2;
     const bx = (w, h, d, x, y, zz) => new T.BoxGeometry(w, h, d).translate(x, y, zz);
     lit.push({ g: bx(1.2, .1, .3, 0, ry + .05, -z), m: new T.Matrix4(), c: [.02, .02, .025], k: [0, 0, .4, .3], e: 0 });
@@ -16520,7 +16528,7 @@ async function rzVehicles() {
   const names = [...new Set(VEH.map(v => v.gm).filter(Boolean).concat(...Object.values(RZPARK)))];
   if (!T.GLTFLoader) await jsLoad('vendor/GLTFLoader.js');   // normally inlined above
   const mcs = names.filter(n => /^mc_/.test(n));
-  if (mcs.length) { await jsLoad('carbodies.js'); window.MushtariCars.config({ quality: 'high', maxAniso: MAXANI }); }
+  if (mcs.length) { await jsLoad('carbodies.js'); await jsLoad('carbodies-lod.js'); window.MushtariCars.config({ quality: 'high', maxAniso: MAXANI }); }   // v5.1: full body near, light LOD body far
   if (names.some(n => RZRACER[n])) await jsLoad('vehicles.js');
   const loader = new T.GLTFLoader(), gl = {}, bufs = {};
   for (const n of names) {
@@ -16545,12 +16553,12 @@ async function rzVehicles() {
   if (mcs.length && window.MushtariCars) {   // shared instanced wheels (tyres, rims, discs, calipers) for every near car
     MCV.W = window.MushtariCars.wheels(scene, 420); const seen = new Set();
     for (const k in MCV.W.im) { const im = MCV.W.im[k]; im.castShadow = QHIGH; im.visible = false; if (!seen.has(im.material)) { seen.add(im.material); hazeMat(im.material); } }
-    if (window.MushtariCarBodies) delete window.MushtariCarBodies;   // decoded; free the base64 text
+    if (window.MushtariCarBodies) delete window.MushtariCarBodies; if (window.MushtariCarBodiesLod) delete window.MushtariCarBodiesLod;   // decoded; free the base64 text
   }
   // vehicles whose model did not load keep the procedural body
   for (const v of VEH) if (v.gm && !RZV.M[v.gm]) v.gm = null;
   for (const u of POL.units) if (u.v.gm === 'police_pickup') u.g.children.forEach(c => { if (c.isSprite) c.position.y = 2.42; else c.visible = false; });
-  for (const u of POL.units) if (u.v.gm === 'mc_police') {   // the Racer police Pahalwan has its own lit bar: keep the POLICE boards and glows, moved onto its body
+  for (const u of POL.units) if (u.v.gm === 'mc_police') {   // the police Shaheen has its own lit bar: keep the POLICE boards and glows, moved onto its body
     const d = RZV.M.mc_police.d, S = d.S, lift = d.lift || 0, ry = S.roofH + lift, zb = -(-(S.zRoofF + S.zRoofR) / 2 + d.L / 2);
     u.g.children.forEach((c, i) => {
       if (c.isSprite) c.position.set(c.position.x, ry + .26, zb);

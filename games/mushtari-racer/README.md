@@ -1,4 +1,17 @@
-# Mushtari Racer 3.0
+# Mushtari Racer 3.1
+
+## New in 3.1 (free update)
+
+- New car bodies (v3): Shaheen (family sedan), Raftaar (low fastback sedan), Badshah (crossover SUV), Pahalwan (big
+  4x4 SUV), Dala (double-cabin pickup), Bulbul (sporty hatch), Chhotu (660cc city hatch), Jeeta (mini loader) and the
+  police Shaheen. Our own designs: no makes, badges or logos. Each car's physics now follow its body class.
+- Every wheel now has a real black rubber tyre (sidewall, shoulder, tread) around a smaller rim; wing mirrors; dark
+  tinted side glass.
+- Far cars switch to a light LOD body (about 5,000 triangles) to keep the frame rate up.
+- Traffic colours follow real Pakistani roads: white, silver, black, grey, maroon and blue.
+- The old Sitara name is gone: the free family sedan is now the Shaheen.
+- Garage: Shaheen, Chhotu, Bulbul and Jeeta are free; Badshah (Rs 210,000), Dala (260,000), Raftaar (320,000) and
+  Pahalwan (450,000) are bought with the wallet. A car bought in 3.0 stays owned as the same kind of car (with its upgrades).
 
 ## New in 3.0 (free update, no ads, no in-app purchases)
 
@@ -22,7 +35,7 @@ An original racing game for mushtaritrader.com and the Mushtari Android app, wit
 - **FREE DRIVE** (new in 2.2): an open map with a full-screen map, GPS route and day / dusk / night (see below).
 - **STREET RUN**: the original endless night ride through a Karachi avenue on the Mushtari sport bike or the yellow coupe, weaving through traffic for near-miss bonuses.
 
-The game code is in `index.html`. It loads, with relative paths: three.js r128 (from cdnjs on the web; the app bundles `three.min.js` next to `index.html`), `vendor/GLTFLoader.js`, `vendor/FXAAShader.js`, `textures.js` (CC0 textures as data URIs), `vehicles.js`, `carbodies.js` and `cars.js`. Keep these files next to `index.html` (the hub copy too). Open it in any modern browser. It also runs from `file://` with relative paths only, so the Mushtari Games hub can copy it to `assets/big/racer/`.
+The game code is in `index.html`. It loads, with relative paths: three.js r128 (from cdnjs on the web; the app bundles `three.min.js` next to `index.html`), `vendor/GLTFLoader.js`, `vendor/FXAAShader.js`, `textures.js` (CC0 textures as data URIs), `vehicles.js`, `carbodies.js`, `carbodies-lod.js` and `cars.js`. Keep these files next to `index.html` (the hub copy too). Open it in any modern browser. It also runs from `file://` with relative paths only, so the Mushtari Games hub can copy it to `assets/big/racer/`.
 
 ## Motorway Grand Prix
 
@@ -34,19 +47,18 @@ The game code is in `index.html`. It loads, with relative paths: three.js r128 (
 
 ### Cars (menu: GAARI / CAR)
 
-All 9 are our own names and our own procedural designs, with no real brands, models or badges. Each has its own body shape, wheels, lights and stats. The race top speed is balanced so slow cars can still race. The spec below is shown in the menu.
+All are our own names and our own designs (v3 bodies modelled in Blender), with no real brands, models or badges. Each has its own body shape, wheels, lights and stats. The race top speed is balanced so slow cars can still race. The spec below is shown in the menu.
 
 | Car | Type | Drive | Race top speed | Accel | Grip | HP | Mass |
 |---|---|---|---|---|---|---|---|
-| Sitara | Family sedan | FWD | 189 km/h | 5.9 | 0.86 | 125 | 1280 kg |
-| Raftaar | Sporty coupe (2-door, wing) | RWD | 196 km/h | 7.1 | 0.91 | 115 | 1320 kg |
-| Shaheen | Compact SUV | AWD | 189 km/h | 5.7 | 0.84 | 130 | 1550 kg |
-| Badshah | Full-size 4x4 | 4WD | 193 km/h | 6.0 | 0.80 | 220 | 2580 kg |
-| Pahalwan | 4x4 double cabin | 4WD | 184 km/h | 5.3 | 0.78 | 175 | 2050 kg |
-| Bulbul Hatch | 1200cc hatch | FWD | 183 km/h | 5.4 | 0.85 | 100 | 920 kg |
-| Chhotu | 800cc old hatch | FWD | 169 km/h | 4.4 | 0.72 | 85 | 650 kg |
-| Dala | Cargo pickup | RWD | 165 km/h | 4.1 | 0.68 | 155 | 1350 kg |
-| Jeeta | Crossover SUV | FWD | 190 km/h | 6.1 | 0.83 | 135 | 1600 kg |
+| Shaheen | Family sedan | FWD | 189 km/h | 5.9 | 0.86 | 125 | 1280 kg |
+| Raftaar | Sporty fastback sedan | FWD | 196 km/h | 7.1 | 0.91 | 115 | 1320 kg |
+| Badshah | Crossover SUV | AWD | 190 km/h | 6.1 | 0.83 | 135 | 1600 kg |
+| Pahalwan | Big 4x4 SUV | 4WD | 193 km/h | 6.0 | 0.80 | 220 | 2580 kg |
+| Dala | 4x4 double cabin | 4WD | 184 km/h | 5.3 | 0.78 | 175 | 2050 kg |
+| Bulbul | Sporty hatch | FWD | 183 km/h | 5.4 | 0.85 | 100 | 920 kg |
+| Chhotu | 660cc city hatch | FWD | 169 km/h | 4.4 | 0.72 | 85 | 650 kg |
+| Jeeta | Mini loader | RWD | 165 km/h | 4.1 | 0.68 | 155 | 1350 kg |
 
 Slower classes start further up the grid. Rivals' top speed sits between their own and yours, so every car gives a close race.
 
@@ -63,7 +75,7 @@ The garage has tabs: **GAARI** (the 9 cars), **BIKE**, **RICKSHAW**, **BUS / WAG
 | Sawari | Bus | 10.6 m long bus, a stretched version of the same model |
 | Jeeta | Car | Crossover SUV (the 9th car) |
 
-The cars come from `carbodies.js` (meshes built with Blender's Python API by our own script and packed as base64) and `cars.js` (paint, lights, glass, wheels and the instanced wheel and shadow system). The bike, rickshaw and bus models are original Blender models (our own procedural pack, edited by our script: riders, rickshaw canopy and lamps, bike fairing), stored as binary glTF in `vehicles.js` (base64) and read with `THREE.GLTFLoader().parse`, so they work from `file://`. Stats (top speed, acceleration, grip, HP, mass, suspension) come from per-vehicle data tables in `index.html`.
+The cars come from `carbodies.js` (full v3 bodies; far cars use the light LOD bodies in `carbodies-lod.js`; meshes built with Blender's Python API by our own script and packed as base64) and `cars.js` (paint, lights, glass, wheels and the instanced wheel and shadow system). The bike, rickshaw and bus models are original Blender models (our own procedural pack, edited by our script: riders, rickshaw canopy and lamps, bike fairing), stored as binary glTF in `vehicles.js` (base64) and read with `THREE.GLTFLoader().parse`, so they work from `file://`. Stats (top speed, acceleration, grip, HP, mass, suspension) come from per-vehicle data tables in `index.html`.
 
 ### Race map
 

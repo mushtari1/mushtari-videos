@@ -5,7 +5,7 @@
 set -e; SDK=${SDK:-/opt/android-sdk}; BT=$SDK/build-tools/34.0.0; JAR=$SDK/platforms/android-34/android.jar
 cd "$(dirname "$0")"; rm -rf build; mkdir -p build/classes build/assets
 sed 's#https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js#three.min.js#' ../index.html > build/assets/index.html
-grep -q 'src="three.min.js"' build/assets/index.html; cp three.min.js build/assets/; cp ../cars.js ../carbodies.js ../vehicles.js ../textures.js build/assets/; mkdir -p build/assets/vendor; cp ../vendor/GLTFLoader.js ../vendor/FXAAShader.js build/assets/vendor/
+grep -q 'src="three.min.js"' build/assets/index.html; cp three.min.js build/assets/; cp ../cars.js ../carbodies.js ../carbodies-lod.js ../vehicles.js ../textures.js build/assets/; mkdir -p build/assets/vendor; cp ../vendor/GLTFLoader.js ../vendor/FXAAShader.js build/assets/vendor/
 $BT/aapt2 compile --dir res -o build/res.zip
 $BT/aapt2 link -o build/base.apk -I $JAR --manifest AndroidManifest.xml -A build/assets build/res.zip --java build/gen
 javac -source 8 -target 8 -bootclasspath $JAR -classpath $JAR -d build/classes $(find src build/gen -name "*.java")

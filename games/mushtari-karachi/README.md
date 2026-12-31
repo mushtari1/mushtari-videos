@@ -1,4 +1,4 @@
-# Mushtari Karachi (Mushtari Games), version 5.0 (Android versionCode 10)
+# Mushtari Karachi (Mushtari Games), version 5.1 (Android versionCode 11)
 
 An original 3D open-world city game set on Karachi's real map. The streets, buildings, coast, parks, railway, flyovers
 and place names come from OpenStreetMap. The map is streamed in 1 km tiles around the player.
@@ -59,6 +59,23 @@ near a masjid.
 - Three spots were named by the owner: Siddiqui Boss Biryani (Shah Faisal, position approximate), Jiddah Halwa Puri
   (Boat Basin) and Charming Snack (Khaliquzzaman Road).
 - No Google Earth or Google Maps data is used. No brand logos, real car model names or real people.
+
+## Version 5.1 (new cars and landmarks, free)
+
+- New car bodies (v3) for every car: Shaheen (family sedan), Raftaar (low fastback sedan), Badshah (crossover SUV),
+  Dala (double-cabin pickup), Pahalwan (big 4x4 SUV), Chhotu (660cc city hatch), Bulbul (sporty hatch), Jeeta (mini
+  loader) and the police Shaheen. Our own designs: no makes, badges or logos; plates read MUSHTARI.
+- Every wheel now has a real black rubber tyre (sidewall, rounded shoulder, tread) around a smaller rim; proper wing
+  mirrors; dark tinted side glass; clean wheel arches.
+- Near cars use the full body; far traffic uses a light LOD body (about 5,000 triangles, one draw call).
+- Traffic colours follow real Karachi streets: mostly white, silver, black and grey, some maroon and blue.
+- Do Talwar rebuilt from the real monument: two tall white marble slabs, each with one curved sword-like outer edge,
+  in a turquoise fountain pool inside a low pink-stone octagonal basin on a white platform.
+- Teen Talwar rebuilt: three fluted white pillars (the middle one taller) with pointed tops and flared feet joined by
+  pointed arches on one base; the old word plaques are gone.
+- Bahadurabad Chowrangi: golden-yellow gateway with a flat roof edge and four slim corner minarets; warm gold at night.
+- Airport terminal: the green canopy band and the roof bands are now blank (no letters).
+- The minibus, rickshaw and bike are unchanged.
 
 ## Version 5.0 (graphics update, free)
 - Sky and light: a new Karachi palette for the day cycle: a dusty, slightly milky day sky, a gold golden hour (no more pink
@@ -135,7 +152,7 @@ near a masjid.
 - `index.html` = the game: three.js r128 plus everything drawn in code.
 - `CREDITS.md` = all third-party data, code and assets with their licences.
 - `kdata/g.js` = road network and coast.
-- `cars.js`, `carbodies.js`, `vehicles.js` = Mushtari Racer car module, car bodies and extra vehicle models (v4.3).
+- `cars.js`, `carbodies.js` (full v3 bodies), `carbodies-lod.js` (light LOD bodies), `vehicles.js` = Mushtari Racer car module, car bodies and extra vehicle models (v5.1). Sources: `promo/cars-v3/src`.
 - `models/baaz.js` = the Baaz airliner shell (amvlab, CC BY 4.0, modified); `vendor/` = glTF loader and licence texts.
 - `kdata/people.js` = body meshes.
 - `kdata/t/*.js` = 1945 tiles of 1 km.
@@ -143,7 +160,7 @@ near a masjid.
 - `kdata/rz/*.js` = realism pack data, loaded after the game starts: `v_*.js` vehicle models (glTF), `t_low_*.js` and
   `t_hi_*.js` photo textures, `h_*_512.js` sky light (HDRI). They are plain scripts with data URLs, so they also work
   from file:// in the Android app.
-- The Android build must copy `kdata/` (with `t/`, `b/` and `rz/`), `cars.js`, `carbodies.js`, `vehicles.js`, `models/`
+- The Android build must copy `kdata/` (with `t/`, `b/` and `rz/`), `cars.js`, `carbodies.js`, `carbodies-lod.js`, `vehicles.js`, `models/`
   and `vendor/` next to `index.html` in the assets (`android/build_apk.sh` does this; without KEYSTORE it builds unsigned).
 - Sound and music are made in the page with Web Audio.
 - Third-party code and assets: three.js r128 with its GLTFLoader and RGBELoader (MIT licence, © 2010-2021 three.js
