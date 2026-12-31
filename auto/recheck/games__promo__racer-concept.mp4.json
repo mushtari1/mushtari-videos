@@ -1,7 +1,7 @@
 {
  "video": "games/promo/racer-concept.mp4",
- "sha256": "39c2436a648d6e8fc060d34271ddb6a3d61891f978650df7fbbf908e5bb2e8b4",
- "checked_at": "2026-12-31T19:00:32Z",
+ "sha256": "6e8f9b915f0d51dd2d33d7730f78ed17594f647b380106b0ac4164aaf191292b",
+ "checked_at": "2026-12-31T22:05:56Z",
  "script": "auto/scripts_recheck/racer-concept.json",
  "problems": [],
  "tech": {
@@ -9,7 +9,7 @@
   "video": true,
   "audio": true,
   "size": "1080x1920",
-  "mb": 36.0,
+  "mb": 37.7,
   "problems": [],
   "mean_db": -17.3,
   "silent_gaps": []
@@ -53,5 +53,5 @@
   }
  ],
  "pass": true,
- "seconds": 12
+ "seconds": 11
 }
