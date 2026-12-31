@@ -1,0 +1,223 @@
+{
+ "id": "S019",
+ "series": "سیرت النبی ﷺ",
+ "title": "عام الحزن: غم کا سال",
+ "subtitle": "",
+ "part": "پارٹ 19",
+ "source": "ماخذ: صحیح بخاری 3884، 3896، 3815، 3818، سورۃ القصص، سیرت ابن ہشام، الرحیق المختوم",
+ "handle": "@mushtarieneki",
+ "yt_title": "Seerat-un-Nabi (SAW) Part 19 | Aam-ul-Huzn: Gham Ka Saal",
+ "sources": [
+  "Sahih Bukhari 3884 (Al-Musayyab; read EN + UR 2026-12-31, saved auto/hadith/bukhari/3884.json; same event Bukhari 4772 read): at Abu Talib's deathbed the Prophet (SAW) asked him to say La ilaha illallah, a word he would plead for him with before Allah; Abu Jahl and Abdullah bin Abi Umayya said: will you leave the religion of Abdul Muttalib?; his last words: I am on the religion of Abdul Muttalib; Quran 28:56 revealed (and 9:113).",
+  "Sahih Bukhari 3883 (Al-Abbas; read, saved): Abu Talib used to protect the Prophet (SAW) and become angry for his sake.",
+  "Sahih Bukhari 3896 (Urwa; read, saved): Khadija (RA) died three years before the Hijrah.",
+  "Sahih Bukhari 3815 (best of the women of her time is Khadija) and 3818 (Aisha: he mentioned her often and sent meat to her friends) - saved files read again.",
+  "Seerat Ibn Hisham / Ar-Raheeq al-Makhtum: both deaths in the 10th year of prophethood, the name Aam-ul-Huzn, the gap between the two deaths differs (a few days to about two months: said in the video), after Abu Talib Quraysh harmed him more - told as 'seerat ki riwayat'.",
+  "No people in any picture (all saved Seerat scenery); nobody voiced except the narrator's report."
+ ],
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.08,
+ "music": "sad",
+ "subs": true,
+ "characters": {},
+ "length": [
+  70,
+  88
+ ],
+ "outro": {
+  "text": "اب طائف کا سفر۔ کل فجر میں، پارٹ 20۔ مشتری نیکی کو فالو کریں۔",
+  "say": "अब ताइफ़ का सफ़र। कल फ़ज्र में, पार्ट बीस। मुश्तरी नेकी को फ़ॉलो करें।",
+  "roman": "Ab Taif ka safar. Kal Fajr mein, Part 20. Mushtari Neki ko follow karein.",
+  "hl": [
+   "fajr"
+  ],
+  "big1": "سیرت النبی ﷺ",
+  "big2": "مشتری نیکی",
+  "line": "کل فجر میں پارٹ 20",
+  "img_from_scene": 0
+ },
+ "scenes": [
+  {
+   "text": "ایک ہی سال میں دو سب سے بڑے سہارے چلے گئے۔ اسے غم کا سال کہا گیا: عام الحزن۔",
+   "roman": "Ek hi saal mein do sab se bade SAHARE chale gaye. Isay gham ka saal kaha gaya: Aam-ul-Huzn.",
+   "hl": [
+    "sahare"
+   ],
+   "img": "(saved picture) A calm night sky over the desert mountains of Makkah with a thin crescent moon Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "stars",
+   "sfx": "lonely night wind",
+   "say": "एक ही साल में दो सब से बड़े सहारे चले गए। इसे ग़म का साल कहा गया: आम-उल-हुज़्न।",
+   "reuse_img": "seerat-a-calm-night-sky-over-the-34518e.jpg"
+  },
+  {
+   "text": "بائیکاٹ ختم ہو چکا تھا۔ یہ نبوت کا دسواں سال تھا۔",
+   "roman": "Boycott khatam ho chuka tha. Yeh nabuwwat ka DASWAN saal tha.",
+   "hl": [
+    "daswan"
+   ],
+   "img": "(saved picture) Ancient Makkah at sunrise seen from a mountainside Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "right",
+   "fx": "dust",
+   "sfx": "calm morning wind",
+   "say": "बॉयकॉट ख़त्म हो चुका था। ये नुबुव्वत का दसवाँ साल था।",
+   "reuse_img": "seerat-ancient-makkah-at-sunrise-seen-from-9562b1.jpg"
+  },
+  {
+   "text": "چچا ابو طالب برسوں سے رسول اللہ ﷺ کی حفاظت کرتے آئے تھے، آپ ﷺ کی خاطر غصے میں آ جاتے۔",
+   "roman": "Chacha Abu Talib barson se Rasool Allah (SAW) ki HIFAZAT karte aaye the, Aap (SAW) ki khatir ghusse mein aa jaate.",
+   "hl": [
+    "hifazat"
+   ],
+   "img": "(saved picture) The wooden door of a simple old Makkan stone house at dawn Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "none",
+   "sfx": "distant wind",
+   "say": "चचा अबू तालिब बरसों से रसूल अल्लाह सल्लल्लाहु अलैहि वसल्लम की हिफ़ाज़त करते आए थे, आप सल्लल्लाहु अलैहि वसल्लम की ख़ातिर ग़ुस्से में आ जाते।",
+   "reuse_img": "seerat-the-wooden-door-of-a-simple-0ff71b.jpg"
+  },
+  {
+   "text": "پھر ابو طالب کا آخری وقت آیا۔ رسول اللہ ﷺ ان کے پاس گئے، وہاں ابو جہل بھی بیٹھا تھا۔",
+   "roman": "Phir Abu Talib ka AAKHRI WAQT aaya. Rasool Allah (SAW) un ke paas gaye, wahan Abu Jahl bhi baitha tha.",
+   "hl": [
+    "aakhri waqt"
+   ],
+   "img": "(saved picture) A single ancient clay oil lamp burning in a dark stone niche Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "none",
+   "sfx": "soft flickering flame",
+   "say": "फिर अबू तालिब का आख़िरी वक़्त आया। रसूल अल्लाह सल्लल्लाहु अलैहि वसल्लम उन के पास गए, वहाँ अबू जहल भी बैठा था।",
+   "reuse_img": "seerat-a-single-ancient-clay-oil-lamp-8ab827.jpg"
+  },
+  {
+   "text": "آپ ﷺ نے فرمایا: چچا! لا الہ الا اللہ کہہ دیں، میں اللہ کے ہاں آپ کے حق میں بات کروں گا۔",
+   "roman": "Aap (SAW) ne farmaya: Chacha! LA ILAHA ILLALLAH keh dein, main Allah ke haan aap ke haq mein baat karunga.",
+   "hl": [
+    "la ilaha illallah"
+   ],
+   "img": "(saved picture) A plain folded woolen blanket on a woven mat beside a small clay oil lamp in a quiet room Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "left",
+   "fx": "none",
+   "sfx": "quiet room tone",
+   "say": "आप सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: चचा! ला इलाहा इल्लल्लाह कह दें, मैं अल्लाह के हाँ आप के हक़ में बात करूँगा।",
+   "reuse_img": "seerat-a-plain-folded-soft-woolen-blanket-bb086b.jpg"
+  },
+  {
+   "text": "مگر ابو جہل اور عبداللہ بن ابی امیہ کہتے رہے: کیا عبدالمطلب کا دین چھوڑ دو گے؟",
+   "roman": "Magar Abu Jahl aur Abdullah bin Abi Umayya KEHTE RAHE: Kya Abdul Muttalib ka deen chhod doge?",
+   "hl": [
+    "kehte rahe"
+   ],
+   "img": "(saved picture) A dark quiet night in an old Makkan street, a clay oil lamp just gone out Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "right",
+   "fx": "none",
+   "sfx": "low tense drone",
+   "say": "मगर अबू जहल और अब्दुल्लाह बिन अबी उमय्या कहते रहे: क्या अब्दुल मुत्तलिब का दीन छोड़ दोगे?",
+   "reuse_img": "seerat-a-dark-quiet-night-in-an-84039e.jpg"
+  },
+  {
+   "text": "ابو طالب کی آخری بات یہی تھی: میں عبدالمطلب کے دین پر ہوں۔ صحیح بخاری۔",
+   "roman": "Abu Talib ki AAKHRI BAAT yahi thi: Main Abdul Muttalib ke deen par hoon. Sahih Bukhari.",
+   "hl": [
+    "aakhri baat"
+   ],
+   "img": "(saved picture) A thin crescent moon low over the dark silhouette of a tall rocky mountain at night Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "up",
+   "fx": "none",
+   "sfx": "lonely wind",
+   "say": "अबू तालिब की आख़िरी बात यही थी: मैं अब्दुल मुत्तलिब के दीन पर हूँ। सहीह बुख़ारी।",
+   "reuse_img": "seerat-a-thin-crescent-moon-low-over-b0dbd4.jpg"
+  },
+  {
+   "text": "تب قرآن کی آیت اتری: آپ جسے چاہیں ہدایت نہیں دے سکتے، اللہ جسے چاہے ہدایت دیتا ہے۔ سورۃ القصص۔",
+   "roman": "Tab Quran ki ayat utri: Aap jise chahein HIDAYAT nahi de sakte, Allah jise chahe hidayat deta hai. Surah Al-Qasas.",
+   "hl": [
+    "hidayat"
+   ],
+   "img": "(saved picture) A breathtaking deep night sky full of countless stars and the Milky Way over dark desert Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "up",
+   "fx": "stars",
+   "sfx": "soft night wind",
+   "say": "तब क़ुरआन की आयत उतरी: आप जिसे चाहें हिदायत नहीं दे सकते, अल्लाह जिसे चाहे हिदायत देता है। सूरह अल-क़सस।",
+   "reuse_img": "seerat-a-breathtaking-deep-night-sky-full-8b32bb.jpg"
+  },
+  {
+   "text": "پھر حضرت خدیجہ رضی اللہ عنہا بھی رخصت ہو گئیں، ہجرت سے تین سال پہلے۔ صحیح بخاری۔",
+   "roman": "Phir Hazrat Khadija (RA) bhi RUKHSAT ho gayin, hijrat se teen saal pehle. Sahih Bukhari.",
+   "hl": [
+    "rukhsat"
+   ],
+   "img": "(saved picture) The wooden door of an old Makkan house slightly open at dawn, soft light inside Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "none",
+   "sfx": "soft sad wind",
+   "say": "फिर हज़रत ख़दीजा रज़ियल्लाहु अन्हा भी रुख़्सत हो गईं, हिजरत से तीन साल पहले। सहीह बुख़ारी।",
+   "reuse_img": "seerat-the-wooden-door-of-an-old-355a02.jpg"
+  },
+  {
+   "text": "دونوں وفاتوں کے بیچ کی مدت میں روایات مختلف ہیں: چند دن سے دو مہینے تک۔",
+   "roman": "Dono wafaton ke beech ki muddat mein RIWAYAAT mukhtalif hain: chand din se do maheene tak.",
+   "hl": [
+    "riwayaat"
+   ],
+   "img": "(saved picture) A simple low grave of piled desert stones on a quiet hillside at pale evening light Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "left",
+   "fx": "dust",
+   "sfx": "evening wind",
+   "say": "दोनों वफ़ातों के बीच की मुद्दत में रिवायात मुख़्तलिफ़ हैं: चंद दिन से दो महीने तक।",
+   "reuse_img": "seerat-a-simple-low-grave-of-piled-41e542.jpg"
+  },
+  {
+   "text": "رسول اللہ ﷺ نے فرمایا: اپنے زمانے کی سب سے بہترین عورت خدیجہ ہیں۔ صحیح بخاری۔",
+   "roman": "Rasool Allah (SAW) ne farmaya: apne zamane ki sab se BEHTAREEN aurat Khadija hain. Sahih Bukhari.",
+   "hl": [
+    "behtareen"
+   ],
+   "img": "(saved picture) Peaceful courtyard of an old Arabian stone house at night, warm oil lamps in wall niches Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "none",
+   "sfx": "soft night crickets",
+   "say": "रसूल अल्लाह सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: अपने ज़माने की सब से बेहतरीन औरत ख़दीजा हैं। सहीह बुख़ारी।",
+   "reuse_img": "seerat-peaceful-courtyard-of-an-old-arabian-6c5415.jpg"
+  },
+  {
+   "text": "برسوں بعد بھی آپ ﷺ ان کا ذکر کرتے، اور ان کی سہیلیوں کو گوشت بھجواتے۔",
+   "roman": "Barson baad bhi Aap (SAW) un ka ZIKR karte, aur un ki saheliyon ko gosht bhijwate.",
+   "hl": [
+    "zikr"
+   ],
+   "img": "(saved picture) Several food parcels wrapped in clean cloth on a round wooden tray Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "right",
+   "fx": "none",
+   "sfx": "quiet room tone",
+   "say": "बरसों बाद भी आप सल्लल्लाहु अलैहि वसल्लम उन का ज़िक्र करते, और उन की सहेलियों को गोश्त भिजवाते।",
+   "reuse_img": "seerat-several-food-parcels-wrapped-in-clean-d1e281.jpg"
+  },
+  {
+   "text": "سیرت کی روایت ہے: ابو طالب کے بعد قریش کی تکلیفیں اور بڑھ گئیں۔",
+   "roman": "Seerat ki riwayat hai: Abu Talib ke baad Quraysh ki TAKLEEFEIN aur badh gayin.",
+   "hl": [
+    "takleefein"
+   ],
+   "img": "(saved picture) The rocky slopes of Mount Abu Qubays above ancient Makkah at dramatic dusk Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "suspense low drone",
+   "say": "सीरत की रिवायत है: अबू तालिब के बाद क़ुरैश की तकलीफ़ें और बढ़ गईं।",
+   "reuse_img": "seerat-the-rocky-slopes-of-mount-abu-aa91d1.jpg"
+  },
+  {
+   "text": "سبق: ہدایت صرف اللہ کے ہاتھ میں ہے۔ غم میں صبر، اور اللہ پر بھروسہ۔",
+   "roman": "Sabaq: hidayat sirf Allah ke haath mein hai. Gham mein SABR, aur Allah par bharosa.",
+   "hl": [
+    "sabr"
+   ],
+   "img": "(saved picture) Sunrise over a desert where small green plants and flowers grow among the sand Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "up",
+   "fx": "glow",
+   "sfx": "calm morning wind",
+   "say": "सबक़: हिदायत सिर्फ़ अल्लाह के हाथ में है। ग़म में सब्र, और अल्लाह पर भरोसा।",
+   "reuse_img": "seerat-sunrise-over-a-desert-where-small-14f785.jpg"
+  }
+ ]
+}

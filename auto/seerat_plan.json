@@ -460,11 +460,20 @@
    "title": "Aam-ul-Huzn: gham ka saal",
    "place": "MAKKAH · 619 CE",
    "sources": [
+    "Sahih Bukhari 3884 (+4772 same event), 3883, 3896, 3815, 3818 (read EN+UR 2026-12-31)",
+    "Quran 28:56 (meaning only)",
     "Seerat Ibn Hisham",
-    "Sahih Bukhari 3884 (Abu Talib)"
+    "Ar-Raheeq al-Makhtum"
    ],
-   "notes": "",
-   "status": "todo"
+   "notes": "Rendered 2026-12-31 (Seerat render task, not posted). Laksh voice (fitted x1.14), sad music, no Veo; all 14 pictures reused from the saved Seerat library (scenery only, no people, sheet checked). Gap between the two deaths stated as ikhtilaf (a few days to two months). Abu Jahl/Abdullah bin Abi Umayya and Abu Talib words only reported by the narrator.",
+   "status": "rendered",
+   "file": "seerat/S019-aam-ul-huzn.mp4",
+   "script": "auto/seerat/S019-aam-ul-huzn.json",
+   "story_image": "seerat/S019-story.jpg",
+   "duration": 86.0,
+   "rendered_date": "2026-12-31",
+   "yt_title": "Seerat-un-Nabi (SAW) Part 19 | Aam-ul-Huzn: Gham Ka Saal",
+   "gate": "GATE: OK, alfaaz 96% sahi (auto/recheck/seerat__S019-aam-ul-huzn.mp4.json)"
   },
   {
    "id": "S020",
