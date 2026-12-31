@@ -2405,8 +2405,10 @@ function gpField() {
   for (const m of gpModels.values()) m.g.visible = false;
   GP.cars.length = 0; const used = {};
   ids.forEach((id, i) => {
-    const b = GP_BYID[id], n = used[id] = (used[id] || 0) + 1;
-    const paint = n === 1 ? b.paint : XPAINT[(n * 3 + id.length) % XPAINT.length];
+    const b = GP_BYID[id], n = used[id] = (used[id] || 0) + 1, taken = used['#' + id] = used['#' + id] || new Set([b.paint.toLowerCase()]);
+    let paint = b.paint;
+    // each copy of a model gets its own colour (and so its own mesh instance)
+    if (n > 1) { let q = (n * 3 + id.length) % XPAINT.length; while (taken.has(XPAINT[q])) q = (q + 1) % XPAINT.length; paint = XPAINT[q]; taken.add(paint); }
     const d = n === 1 ? b : Object.assign({}, b, { paint, dot: paint });
     const m = gpVehModel(d, paint); m.g.visible = true;
     GP.cars.push({ i, def: d, m, p: 0, u: 0, ang: 0, v: 0, steer: 0, hp: d.hp, nitro: .4, boost: false, draft: 0, vk: 1, acc: d.acc, brk: d.brk * .72, aLat: d.grip * 9.8 * 1.6, turnK: d.turn / 65 * 1.25, vt: d.vt / 3.6,
@@ -3026,7 +3028,7 @@ window.__gp = { rinfo: () => { renderer.info.autoReset = false; renderer.info.re
   car: (id, cat) => { if (cat) GP.cat = cat; GP.sel = id; gpCarCards(); gpGrid(true); }, ready: () => xtReady,
   set: o => { const pl = gpPlayer(); Object.assign(pl, o); },
   cars: () => GP.cars.map(c => ({ n: c.def.name, p: +c.p.toFixed(1), u: +c.u.toFixed(2), v: +(c.v * 3.6).toFixed(0), hp: Math.round(c.hp), rank: c.rank, fin: c.fin, lap: c.lapDone })),
-  results: () => gpShowResults(), cam: o => { window.__gpCamO = o; }, studio: i => gpStudioSet(i), TK, GP, scene: gpScene, chunks: gpChunks
+  results: () => gpShowResults(), cam: o => { window.__gpCamO = o; }, camObj: () => gpCam, studio: i => gpStudioSet(i), TK, GP, scene: gpScene, chunks: gpChunks
 };
 function gpState() { const pl = gpPlayer(); return { phase: GP.phase, raceT: +GP.raceT.toFixed(2), p: +pl.p.toFixed(1), u: +pl.u.toFixed(2), kmh: Math.round(pl.v * 3.6), hp: Math.round(pl.hp), rank: pl.rank, lap: pl.lapDone, fin: pl.fin, nitro: +pl.nitro.toFixed(2), L: Math.round(TK.L) }; }
 // ------------------------------------------------------------------ boot

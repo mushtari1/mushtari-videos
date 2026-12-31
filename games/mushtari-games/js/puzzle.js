@@ -26,18 +26,27 @@
   }
   function ripples(c, S, y0, R, n, col) { for (let i = 0; i < n; i++) { const y = y0 + Math.pow(R(), 1.6) * (S - y0), w = 10 + R() * 60 * (1 + (y - y0) / (S - y0)); c.fillStyle = col(R, y); c.fillRect(R() * S - w / 2, y, w, 1 + (y - y0) / (S - y0) * 2); } }
   // a mountain range with per-pixel rock shading and snow, faded into the haze colour
+  // ridged 2D noise surface lit from one side: creases read as ridges and gullies
+  const ridged = (x, y) => { let n = 0, a = .5, f = 1; for (let k = 0; k < 4; k++) { const v = 1 - Math.abs(vn(x * f + k * 5.3, y * f - k * 2.1) * 2 - 1); n += a * v * v; a *= .5; f *= 2.05; } return n; };
   function range(c, S, o) {
     const ys = new Float32Array(S); let top = S;
-    for (let x = 0; x < S; x++) { const X = x / S * o.freq + o.seed; let n = 0, a = 1, f = 1, t = 0; for (let k = 0; k < 5; k++) { const v = vn(X * f, o.seed * 3 + k * 7); n += a * (1 - Math.abs(v * 2 - 1)); t += a; a *= .5; f *= 2.1; } ys[x] = o.base - o.amp * Math.pow(n / t, 1.6) * (o.env ? o.env(x / S) : 1); top = Math.min(top, ys[x]); }
+    for (let x = 0; x < S; x++) { const X = x / S * o.freq + o.seed; let n = 0, a = 1, f = 1, t = 0; for (let k = 0; k < 5; k++) { const v = vn(X * f, o.seed * 3 + k * 7); n += a * (1 - Math.abs(v * 2 - 1)); t += a; a *= .48; f *= 2.1; } ys[x] = o.base - o.amp * Math.pow(n / t, 1.6) * (o.env ? o.env(x / S) : 1); top = Math.min(top, ys[x]); }
     top = Math.max(0, Math.floor(top)); const y1 = Math.ceil(o.bottom), im = c.getImageData(0, top, S, y1 - top), d = im.data;
-    for (let y = top; y < y1; y++) for (let x = 0; x < S; x++) {
-      const h = ys[x]; if (y < h) continue; const dep = y - h, sl = (ys[Math.min(S - 1, x + 2)] - ys[Math.max(0, x - 2)]) * .25;
-      const rock = fbm(x * .03, y * .03, 3), lit = clamp(.62 + sl * o.light + (rock - .5) * .7 - dep / (o.bottom - h + 1) * .25, .15, 1.15);
-      let col = mix(o.dark, o.rock, lit);
-      const peak = (o.base - h) / o.amp, snowD = o.snow ? o.snow * peak * peak * (0.7 + rock * .7) : 0;
-      if (dep < snowD) { const sk = clamp(.55 + sl * o.light * 1.4 + (rock - .5) * .4, .2, 1.1); col = mix([120, 140, 175], [250, 252, 255], sk); }
-      col = mix(col, o.haze, clamp(o.hz + dep / (o.bottom - h + 1) * (o.hzDown || 0), 0, 1));
-      const i = ((y - top) * S + x) * 4, a = clamp(y - h, 0, 1); d[i] = d[i] * (1 - a) + col[0] * a; d[i + 1] = d[i + 1] * (1 - a) + col[1] * a; d[i + 2] = d[i + 2] * (1 - a) + col[2] * a;
+    let prev = new Float32Array(S), row = new Float32Array(S); const fx = o.fx || .0065, fy = o.fy || .011;
+    for (let x = 0; x < S; x++) prev[x] = ridged(x * fx + o.seed, (top - 1) * fy);
+    for (let y = top; y < y1; y++) {
+      for (let x = 0; x < S; x++) row[x] = ridged(x * fx + o.seed, y * fy);
+      for (let x = 0; x < S; x++) {
+        const h = ys[x]; if (y < h) continue; const dep = y - h, span = o.bottom - h + 1;
+        const gx = (row[Math.min(S - 1, x + 1)] - row[Math.max(0, x - 1)]) * 75, gy = (row[x] - prev[x]) * 60;
+        const lit = clamp(.58 + gx * o.light * .5 - gy * .35 + (row[x] - .35) * .6 - dep / span * .35, .04, 1.2);
+        let col = mix(o.dark, o.rock, lit);
+        const peak = clamp((o.base - h) / o.amp, 0, 1), snowD = o.snow ? o.snow * peak * peak * (.3 + row[x] * 1.6) : 0;
+        if (dep < snowD && gy < .25) { const sk = clamp(.7 + gx * o.light * .45 - gy * .3, .2, 1.08), e = clamp((snowD - dep) / 5, 0, 1); col = mix(col, mix([118, 138, 178], [252, 253, 255], sk), e); }
+        col = mix(col, o.haze, clamp(o.hz + dep / span * (o.hzDown || 0), 0, 1));
+        const i = ((y - top) * S + x) * 4, a = clamp(y - h, 0, 1); d[i] = d[i] * (1 - a) + col[0] * a; d[i + 1] = d[i + 1] * (1 - a) + col[1] * a; d[i + 2] = d[i + 2] * (1 - a) + col[2] * a;
+      }
+      const tmp = prev; prev = row; row = tmp;
     }
     c.putImageData(im, 0, top); return ys;
   }
@@ -96,9 +105,9 @@
     skyGrad(c, S, lake, [[0, '#2f6fb8'], [.5, '#7db2e0'], [.85, '#cfe3ef'], [1, '#eef3f0']]);
     bloom(c, S * .22, S * .14, S * .4, 'rgba(255,250,225,A)', .55); c.fillStyle = '#fffbe8'; c.beginPath(); c.arc(S * .22, S * .14, S * .035, 0, TAU); c.fill();
     softClouds(c, S, R, 12, S * .08, S * .3, () => `rgba(255,255,255,${.25 + R() * .3})`, 7, .2, .5);
-    range(c, S, { seed: 4.2, freq: 2.2, base: S * .55, amp: S * .42, bottom: S * .62, rock: [150, 160, 182], dark: [70, 84, 112], haze: [190, 212, 232], hz: .35, snow: S * .2, light: -1.8, env: x => .55 + .45 * Math.sin(x * 2.8 + .4) });
-    range(c, S, { seed: 9.7, freq: 3, base: S * .62, amp: S * .2, bottom: S * .66, rock: [96, 112, 92], dark: [34, 48, 44], haze: [150, 180, 190], hz: .25, snow: S * .03, light: -1.6 });
-    softClouds(c, S, R, 10, S * .5, S * .6, () => 'rgba(240,246,250,.35)', 9, .3, .7); // mist
+    range(c, S, { seed: 4.2, freq: 2.2, base: S * .55, amp: S * .42, bottom: S * .62, rock: [176, 176, 188], dark: [46, 54, 80], haze: [176, 204, 230], hz: .14, hzDown: .3, snow: S * .2, light: -1.8, env: x => .5 + .5 * Math.sin(x * 2.6 + .5) });
+    range(c, S, { seed: 9.7, freq: 3, base: S * .62, amp: S * .2, bottom: S * .66, rock: [92, 110, 88], dark: [30, 44, 40], haze: [150, 180, 190], hz: .22, snow: 0, light: -1.6 });
+    softClouds(c, S, R, 8, S * .54, S * .62, () => 'rgba(240,246,250,.22)', 8, .3, .7); // mist
     // forest rows along the shore
     for (let row = 0; row < 3; row++) { const y = lake - 2 + row * 3, col = ['#2d4a3a', '#22392c', '#162a20'][row]; for (let x = -10; x < S + 10; x += 6 + R() * 8) pine(c, x, y, 22 + R() * 26 + row * 8, col); }
     const g = c.createLinearGradient(0, lake, 0, S); g.addColorStop(0, '#9ec5dc'); g.addColorStop(1, '#2a4e66'); c.fillStyle = g; c.fillRect(0, lake, S, S - lake);
