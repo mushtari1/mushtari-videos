@@ -249,7 +249,19 @@
    "id": "G014",
    "slug": "lahsunia",
    "stone": "Lahsunia (Cat's Eye)",
-   "status": "todo"
+   "status": "posted",
+   "file": "gems/G014-lahsunia.mp4",
+   "script": "auto/gems/G014-lahsunia.json",
+   "duration": 82.7,
+   "credits": "voice only (~524 ElevenLabs credits)",
+   "posted_date": "2026-12-31",
+   "date": "2026-12-31",
+   "ig_media_id": "18126249154962600",
+   "ig_first_comment_id": "17895968103620151",
+   "ig_story_id": "18124171469039665",
+   "yt_video_id": "Jm48AgRRFqg",
+   "story_file": "stories/new/2026-12-31-gems-G014-lahsunia.mp4",
+   "post_note": "RECHECK GATE OK 97%; scenes 8-9 pictures made with free sd-turbo (Vega OOM-killed twice, shared memory), ring stone tinted/streaked by hand to show the cat's eye"
   },
   {
    "id": "G015",
