@@ -1,0 +1,328 @@
+{
+ "look": "3d animated",
+ "art": "3d",
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "subtitle": "",
+ "series": "گھر کی کہانیاں",
+ "part": "مشتری کارٹونز",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  80,
+  125
+ ],
+ "id": "CS013",
+ "slug": "chhota-jhooth",
+ "title": "چھوٹا سا جھوٹ",
+ "yt_title": "Chhota Sa Jhooth | Ghar Ki Kahaniyan | Mushtari Cartoons",
+ "moral": "Ek jhoot ko chhupane ke liye sau jhoot bolne padte hain; ghalti ho jaye to seedha sach bol do",
+ "ref": "Surah Al-Ahzab 33:70",
+ "outro": {
+  "text": "ایسی اور کہانیوں کے لیے، مشتری کارٹونز کو فالو کریں۔",
+  "say": "ऐसी और कहानियों के लिए, मुश्तरी कार्टून्स को फ़ॉलो करें।",
+  "roman": "Aisi aur kahaniyon ke liye, Mushtari Cartoons ko follow karein.",
+  "img_from_scene": 19
+ },
+ "note": "Ghar Ki Kahaniyan (MOTION_STORIES.md): no motion, no paid picture. Plan idea CS013 kept: Hamza says 'no homework today' to go and play cricket; to hide it he tells a second and a third lie (copy left at school, 'that is an old copy'); cannot sleep; confesses to Abbu, who does not get angry and explains with a block tower (one lie needs a hundred); they finish the homework together. Not CS006 (Sara tells the truth to save her brother). Saved F011 family pictures + clips/CS011/breakfast + 2 free Vega pictures with no people (auto/clips/CS013/A tall wobbly block tower, B the fallen blocks). Quran 33:70 read from fawazahmed0/quran-api (eng-muhammadasad, eng-ummmuhammad, urd-fatehmuhammadja), meaning only, no Arabic voiced.",
+ "scenes": [
+  {
+   "text": "اسکول سے لوٹتے ہی حمزہ کو گلی سے کرکٹ کی آواز آئی۔",
+   "roman": "School se lautte hi Hamza ko gali se CRICKET ki awaaz aayi.",
+   "say": "स्कूल से लौटते ही हमज़ा को गली से क्रिकेट की आवाज़ आई।",
+   "hl": [
+    "cricket"
+   ],
+   "src": "F011/i0",
+   "veo2d": "Boys play street cricket in the lane at golden evening light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i0) Boys play street cricket in the lane at golden evening light.",
+   "move": "in"
+  },
+  {
+   "text": "امی نے پوچھا: حمزہ، آج ہوم ورک ملا ہے؟",
+   "roman": "Ammi ne poochha: Hamza, aaj HOMEWORK mila hai?",
+   "say": "अम्मी ने पूछा: हमज़ा, आज होमवर्क मिला है?",
+   "hl": [
+    "homework"
+   ],
+   "src": "clips/CS011/breakfast.png",
+   "veo2d": "The mother, hair covered by a maroon dupatta, asks her son at the floor mat.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS011/breakfast.png) The mother, hair covered by a maroon dupatta, asks her son at the floor mat.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ نے جلدی سے کہا: نہیں امی، آج کوئی ہوم ورک نہیں!",
+   "roman": "Hamza ne jaldi se kaha: NAHI Ammi, aaj koi homework nahi!",
+   "say": "हमज़ा ने जल्दी से कहा: नहीं अम्मी, आज कोई होमवर्क नहीं!",
+   "hl": [
+    "nahi"
+   ],
+   "src": "clips/CS011/breakfast.png",
+   "veo2d": "Slow pan to the boy talking quickly with a hand wave.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS011/breakfast.png) Slow pan to the boy talking quickly with a hand wave.",
+   "move": "right"
+  },
+  {
+   "text": "اور وہ بیٹ اٹھا کر گلی میں بھاگ گیا۔ یہ پہلا جھوٹ تھا، چھوٹا سا۔",
+   "roman": "Aur woh bat utha kar gali mein bhaag gaya. Yeh PEHLA jhooth tha, chhota sa.",
+   "say": "और वो बैट उठा कर गली में भाग गया। ये पहला झूठ था, छोटा सा।",
+   "hl": [
+    "pehla"
+   ],
+   "src": "F011/i0",
+   "veo2d": "Slow pan across the cricket game in the lane.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i0) Slow pan across the cricket game in the lane.",
+   "move": "left"
+  },
+  {
+   "text": "شام کو ابو نے کہا: حمزہ، ذرا اپنی کاپی تو دکھاؤ۔",
+   "roman": "Shaam ko Abbu ne kaha: Hamza, zara apni COPY to dikhao.",
+   "say": "शाम को अब्बू ने कहा: हमज़ा, ज़रा अपनी कॉपी तो दिखाओ।",
+   "hl": [
+    "copy"
+   ],
+   "src": "F011/i9",
+   "veo2d": "The boy stands in front of his seated father in the lamp-lit room.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i9) The boy stands in front of his seated father in the lamp-lit room.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ گھبرا گیا: ابو، کاپی تو اسکول میں رہ گئی۔",
+   "roman": "Hamza ghabra gaya: Abbu, copy to SCHOOL mein reh gayi.",
+   "say": "हमज़ा घबरा गया: अब्बू, कॉपी तो स्कूल में रह गई।",
+   "hl": [
+    "school"
+   ],
+   "src": "F011/i9",
+   "veo2d": "Slow pull back on the nervous boy and his father.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i9) Slow pull back on the nervous boy and his father.",
+   "move": "out"
+  },
+  {
+   "text": "یہ دوسرا جھوٹ تھا، پہلے جھوٹ کو چھپانے کے لیے۔",
+   "roman": "Yeh DOOSRA jhooth tha, pehle jhooth ko chhupane ke liye.",
+   "say": "ये दूसरा झूठ था, पहले झूठ को छुपाने के लिए।",
+   "hl": [
+    "doosra"
+   ],
+   "src": "clips/CS013/A.png",
+   "veo2d": "A tall wobbly tower of colourful toy blocks on a carpet.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS013/A.png) A tall wobbly tower of colourful toy blocks on a carpet.",
+   "move": "in"
+  },
+  {
+   "text": "تبھی سارہ بولی: بھیا کی کاپی تو بستے میں ہے، میں نے دیکھی تھی!",
+   "roman": "Tabhi Sara boli: bhaiya ki copy to BASTE mein hai, main ne dekhi thi!",
+   "say": "तभी सारा बोली: भैया की कॉपी तो बस्ते में है, मैं ने देखी थी!",
+   "hl": [
+    "baste"
+   ],
+   "src": "F011/i17",
+   "veo2d": "The little girl, hair covered by a pink dupatta, whispers to her brother.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i17) The little girl, hair covered by a pink dupatta, whispers to her brother.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ نے پھر بات بنائی: وہ تو پرانی کاپی ہے!",
+   "roman": "Hamza ne phir baat banayi: woh to PURANI copy hai!",
+   "say": "हमज़ा ने फिर बात बनाई: वो तो पुरानी कॉपी है!",
+   "hl": [
+    "purani"
+   ],
+   "src": "F011/i17",
+   "veo2d": "Slow pull back on the brother and sister on the bed.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i17) Slow pull back on the brother and sister on the bed.",
+   "move": "out"
+  },
+  {
+   "text": "تیسرا جھوٹ۔ اب حمزہ کو یاد رکھنا تھا کہ کس سے کیا کہا۔",
+   "roman": "TEESRA jhooth. Ab Hamza ko yaad rakhna tha ke kis se kya kaha.",
+   "say": "तीसरा झूठ। अब हमज़ा को याद रखना था कि किस से क्या कहा।",
+   "hl": [
+    "teesra"
+   ],
+   "src": "clips/CS013/A.png",
+   "veo2d": "Slow pan up the leaning tower of blocks.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS013/A.png) Slow pan up the leaning tower of blocks.",
+   "move": "out"
+  },
+  {
+   "text": "رات کو اسے نیند نہیں آئی۔ دل پر جیسے بوجھ رکھا تھا۔",
+   "roman": "Raat ko use neend nahi aayi. Dil par jaise BOJH rakha tha.",
+   "say": "रात को उसे नींद नहीं आई। दिल पर जैसे बोझ रखा था।",
+   "hl": [
+    "bojh"
+   ],
+   "src": "F011/i8",
+   "veo2d": "The boy lies awake in bed at night, worried.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i8) The boy lies awake in bed at night, worried.",
+   "move": "in"
+  },
+  {
+   "text": "کل استاد کاپی دیکھیں گے، تو کیا کہوں گا؟ ایک اور جھوٹ؟",
+   "roman": "Kal ustaad copy dekhenge, to kya kahunga? Ek AUR jhooth?",
+   "say": "कल उस्ताद कॉपी देखेंगे, तो क्या कहूँगा? एक और झूठ?",
+   "hl": [
+    "aur"
+   ],
+   "src": "F011/i7",
+   "veo2d": "Emotional close-up of the boy biting his lip.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i7) Emotional close-up of the boy biting his lip.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ اٹھا، اور ابو کے پاس جا کر بولا: ابو، میں نے جھوٹ بولا تھا۔",
+   "roman": "Hamza utha, aur Abbu ke paas ja kar bola: Abbu, main ne JHOOTH bola tha.",
+   "say": "हमज़ा उठा, और अब्बू के पास जा कर बोला: अब्बू, मैं ने झूठ बोला था।",
+   "hl": [
+    "jhooth"
+   ],
+   "src": "F011/i9",
+   "veo2d": "The boy stands with his head bowed in front of his father, confessing.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i9) The boy stands with his head bowed in front of his father, confessing.",
+   "move": "in"
+  },
+  {
+   "text": "ابو نے غصہ نہیں کیا۔ پیار سے اسے پاس بٹھا لیا۔",
+   "roman": "Abbu ne ghussa nahi kiya. PYAAR se use paas bitha liya.",
+   "say": "अब्बू ने ग़ुस्सा नहीं किया। प्यार से उसे पास बिठा लिया।",
+   "hl": [
+    "pyaar"
+   ],
+   "src": "F011/i10",
+   "veo2d": "The father gently puts his hand on the boy's shoulder on the floor mat.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i10) The father gently puts his hand on the boy's shoulder on the floor mat.",
+   "move": "in"
+  },
+  {
+   "text": "بیٹا، ایک جھوٹ چھپانے کے لیے سو جھوٹ بولنے پڑتے ہیں، اور آخر سب گر جاتا ہے۔",
+   "roman": "Beta, ek jhooth chhupane ke liye SAU jhooth bolne padte hain, aur aakhir sab gir jaata hai.",
+   "say": "बेटा, एक झूठ छुपाने के लिए सौ झूठ बोलने पड़ते हैं, और आख़िर सब गिर जाता है।",
+   "hl": [
+    "sau"
+   ],
+   "src": "clips/CS013/B.png",
+   "veo2d": "Colourful toy blocks fallen and scattered on the carpet.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS013/B.png) Colourful toy blocks fallen and scattered on the carpet.",
+   "move": "in"
+  },
+  {
+   "text": "اور سچ؟ سچ ایک بار بولو، بات ختم۔",
+   "roman": "Aur sach? SACH ek baar bolo, baat khatam.",
+   "say": "और सच? सच एक बार बोलो, बात ख़त्म।",
+   "hl": [
+    "sach"
+   ],
+   "src": "F011/i10",
+   "veo2d": "Slow pull back on the father and son, peaceful lamp light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i10) Slow pull back on the father and son, peaceful lamp light.",
+   "move": "out"
+  },
+  {
+   "text": "اللہ قرآن میں فرماتا ہے: اے ایمان والو، اللہ سے ڈرو، اور سیدھی سچی بات کہو۔ سورہ احزاب۔",
+   "roman": "Allah Quran mein farmata hai: ae imaan walo, Allah se daro, aur SEEDHI sachchi baat kaho. (Surah Al-Ahzab 33:70)",
+   "say": "अल्लाह क़ुरआन में फ़रमाता है: ऐ ईमान वालो, अल्लाह से डरो, और सीधी सच्ची बात कहो। सूरह अहज़ाब।",
+   "hl": [
+    "seedhi"
+   ],
+   "src": "F011/i20",
+   "veo2d": "The family sits together on the rooftop in the evening.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i20) The family sits together on the rooftop in the evening.",
+   "move": "in"
+  },
+  {
+   "text": "اس رات ابو اور حمزہ نے مل کر سارا ہوم ورک ختم کیا۔",
+   "roman": "Us raat Abbu aur Hamza ne MIL KAR saara homework khatam kiya.",
+   "say": "उस रात अब्बू और हमज़ा ने मिल कर सारा होमवर्क ख़त्म किया।",
+   "hl": [
+    "mil kar"
+   ],
+   "src": "F011/i10",
+   "veo2d": "The father and son sit close together, calm and happy.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i10) The father and son sit close together, calm and happy.",
+   "move": "right"
+  },
+  {
+   "text": "اگلے دن حمزہ ہلکے دل سے اسکول گیا۔",
+   "roman": "Agle din Hamza HALKE dil se school gaya.",
+   "say": "अगले दिन हमज़ा हल्के दिल से स्कूल गया।",
+   "hl": [
+    "halke"
+   ],
+   "src": "F011/i11",
+   "veo2d": "The father and the boy walk side by side through a sunny lane, smiling.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i11) The father and the boy walk side by side through a sunny lane, smiling.",
+   "move": "in"
+  },
+  {
+   "text": "سبق: ایک جھوٹ سو جھوٹ بلاتا ہے۔ غلطی ہو جائے، تو سچ بول دو۔",
+   "roman": "Sabaq: ek jhooth sau jhooth bulata hai. Ghalti ho jaye, to SACH bol do.",
+   "say": "सबक़: एक झूठ सौ झूठ बुलाता है। ग़लती हो जाए, तो सच बोल दो।",
+   "hl": [
+    "sach"
+   ],
+   "src": "F011/i20",
+   "veo2d": "The happy family on the rooftop in the evening.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i20) The happy family on the rooftop in the evening.",
+   "move": "out"
+  },
+  {
+   "text": "آج سے وعدہ کریں: چھوٹا سا جھوٹ بھی نہیں!",
+   "roman": "Aaj se waada karein: CHHOTA SA jhooth bhi nahi!",
+   "say": "आज से वादा करें: छोटा सा झूठ भी नहीं!",
+   "hl": [
+    "chhota sa"
+   ],
+   "src": "F011/i11",
+   "veo2d": "Slow pull back on the father and son walking in the sunny lane.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i11) Slow pull back on the father and son walking in the sunny lane.",
+   "move": "out"
+  }
+ ]
+}

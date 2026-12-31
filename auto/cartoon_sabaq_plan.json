@@ -220,7 +220,19 @@
    "id": "CS013",
    "slug": "chhota-jhooth",
    "idea": "Hamza school se aa kar jhoot bolta hai; jhoot barhta jaata hai; Abbu pyaar se samjhate hain; sabaq: ek jhoot sau jhoot",
-   "status": "todo"
+   "status": "rendered",
+   "title": "Chhota Sa Jhooth",
+   "file": "cartoons/sabaq/CS013-chhota-jhooth.mp4",
+   "script": "auto/cartoon_sabaq/CS013-chhota-jhooth.json",
+   "duration": 90.2,
+   "credits": "~1,170 (voice only; no paid picture) + 2 free Vega pictures",
+   "rendered_date": "2026-12-31",
+   "rendered_utc": "2026-12-31T18:40Z",
+   "gate": "GATE: OK, alfaaz 98% sahi",
+   "talaffuz": "TALAFFUZ: all lines ok (22)",
+   "ref": "Surah Al-Ahzab 33:70",
+   "note_story": "Hamza says 'no homework today' to play cricket; second lie (copy left at school), third lie ('old copy') after Sara saw it in his bag; cannot sleep; confesses; Abbu not angry, block tower falls: one lie needs a hundred; homework done together",
+   "checks": "12-frame sheet ok (Ammi and Sara hair covered, no writing, no extra people; Vega block pictures clean); voice not sped up (no .fit files)"
   },
   {
    "id": "CS014",
