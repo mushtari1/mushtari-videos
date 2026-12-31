@@ -1,0 +1,81 @@
+{
+ "id": "racer-3-promo",
+ "file": "games/promo/racer-3-promo.mp4",
+ "made": "2026-12-31",
+ "length_s": 36.9,
+ "format": "1080x1920 H.264 30 fps + AAC",
+ "game": "Mushtari Racer 3.0 (versionCode 8, commit 0c628f7; APK in games/mushtari-racer/, NOT yet on the website)",
+ "footage": "Real Racer 3.0 gameplay recorded from games/mushtari-racer/index.html with Playwright + virtual time (auto/tools/rec_game.js), 540x960 upscaled; menu shots are zoomed (cropped). Shots: race lead in the new Raftaar coupe; 1-lap test race finish + results with the Rs reward and wallet; garage buy (Badshah) + ENGINE/TURBO/TYRES upgrades; typing the plate MUSHTARI + rear plate close-up in the race; damaged car orbit in the menu (smoke, dull paint; damage set through the save data), TOW & REPAIR button and the workshop repair bill; night race to the Kallar Kahar toll plaza; end card. Wallet amounts were set in the save data for the shoot (it is game money only).",
+ "music": "auto/assets/music/epic.mp3 (our own)",
+ "captions": [
+  {
+   "t0": 0,
+   "dur": 4.2,
+   "clip": "p1b_intro.mp4",
+   "text": "BARA UPDATE / AA GAYA!"
+  },
+  {
+   "t0": 4.2,
+   "dur": 1.3,
+   "clip": "p2_wallet.mp4",
+   "text": "UPDATE #1: GAME WALLET (Rs)"
+  },
+  {
+   "t0": 5.5,
+   "dur": 2.6,
+   "clip": "p2_wallet.mp4",
+   "text": "UPDATE #1: GAME WALLET (Rs) | Race jeeto, game ke Rs kamao"
+  },
+  {
+   "t0": 8.1,
+   "dur": 5.6,
+   "clip": "p3_garage.mp4",
+   "text": "UPDATE #2: GARAGE | Nayi gaari khareedo, ENGINE \u00b7 TURBO \u00b7 TYRES upgrade"
+  },
+  {
+   "t0": 13.7,
+   "dur": 3.8,
+   "clip": "p4_plate.mp4",
+   "text": "UPDATE #3: APNI NUMBER PLATE"
+  },
+  {
+   "t0": 17.5,
+   "dur": 3.0,
+   "clip": "p4b_platecam.mp4",
+   "text": "UPDATE #3: APNI NUMBER PLATE | Gandi baat wali plate allowed nahi"
+  },
+  {
+   "t0": 20.5,
+   "dur": 3.1,
+   "clip": "p5c_damage.mp4",
+   "text": "UPDATE #4: DAMAGE & REPAIR BILL | Engine \u00b7 bumper \u00b7 lights \u00b7 sheesha \u00b7 paint"
+  },
+  {
+   "t0": 23.6,
+   "dur": 1.3,
+   "clip": "p5_damage.mp4",
+   "text": "UPDATE #4: DAMAGE & REPAIR BILL"
+  },
+  {
+   "t0": 24.9,
+   "dur": 2.8,
+   "clip": "p5_damage.mp4",
+   "text": "UPDATE #4: DAMAGE & REPAIR BILL | Tow truck, phir Service Area ki workshop"
+  },
+  {
+   "t0": 27.7,
+   "dur": 5.2,
+   "clip": "p6_night.mp4",
+   "text": "UPDATE #5: MOTORWAY RAAT KO | Din \u00b7 Shaam \u00b7 Raat \u00b7 Toll Plaza \u00b7 Service Area"
+  },
+  {
+   "t0": 32.9,
+   "dur": 4.0,
+   "clip": "p6_night.mp4",
+   "text": "Comment karo: / tumhari plate / kya hogi? | mushtaritrader.com/games / Follow @afrozmerchant"
+  }
+ ],
+ "claims_note": "Every feature shown is in 3.0 as committed. 3.0 is not live on mushtaritrader.com/games yet (the site still has 2.2): publish the new APK/page first, or post this as 'aa raha hai'. Rs is in-game money only (no real money, no ads, no purchases). No online mode. Car names are our own; no real brands.",
+ "gate": "python3 auto/tools/upload_gate.py: GATE OK (tech check only; no script file)",
+ "posted": false
+}
