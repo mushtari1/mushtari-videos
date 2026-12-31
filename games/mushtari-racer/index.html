@@ -86,9 +86,10 @@ body.icon #ilab{display:block}
 body.icon2 #ilab{top:29%}body.icon2 #ilab .t1{font-size:34px}body.icon2 #ilab .t2{font-size:21px;letter-spacing:8px;margin-left:8px}
 /* ---- Motorway Grand Prix ---- */
 body.gp .tl,body.gp .tr,body.gp #speedo,body.gp #site{display:none}
-body.gp #pbtn{left:auto;right:56px;top:calc(env(safe-area-inset-top) + 8px)}body.gp #sbtn{top:calc(env(safe-area-inset-top) + 8px)}
+body.gp #pbtn{left:auto;right:56px;top:calc(env(safe-area-inset-top) + 84px)}body.gp #sbtn{top:calc(env(safe-area-inset-top) + 84px)}
+@media (orientation:landscape) and (min-width:760px){body.gp #pbtn,body.gp #sbtn{top:calc(env(safe-area-inset-top) + 10px)}}
 #ghud{position:fixed;inset:0;pointer-events:none;z-index:2;font-family:Inter,Roboto,"Segoe UI",system-ui,sans-serif}
-#gpos{position:absolute;left:0;top:calc(env(safe-area-inset-top) + 78px);font-size:11px;font-weight:800;letter-spacing:.3px}
+#gpos{position:absolute;left:0;top:calc(env(safe-area-inset-top) + 80px);font-size:10.5px;font-weight:800;letter-spacing:.3px}
 .pr{background:linear-gradient(90deg,rgba(8,10,16,.8),rgba(8,10,16,.55) 70%,rgba(8,10,16,0));padding:2px 26px 2px 9px;margin-bottom:2px;white-space:nowrap;text-shadow:0 1px 2px #000}
 .pr.me{color:#ffc94a;background:linear-gradient(90deg,rgba(60,42,6,.85),rgba(40,30,6,.6) 70%,rgba(8,10,16,0))}.pr i{font-style:normal}
 #gtop{position:absolute;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top) + 6px);text-align:center;white-space:nowrap}
@@ -96,7 +97,7 @@ body.gp #pbtn{left:auto;right:56px;top:calc(env(safe-area-inset-top) + 8px)}body
 #gtime{display:inline-block;font-size:28px;font-weight:900;letter-spacing:.5px;margin-top:3px;padding:0 22px;background:linear-gradient(90deg,rgba(8,10,16,0),rgba(8,10,16,.7) 20%,rgba(8,10,16,.7) 80%,rgba(8,10,16,0));text-shadow:0 2px 3px #000;font-variant-numeric:tabular-nums}
 #glap{font-size:10px;font-weight:800;color:#9ff0ff;letter-spacing:1px;margin-top:2px;text-shadow:0 1px 2px #000}
 #gmap{position:absolute;left:8px;bottom:calc(env(safe-area-inset-bottom) + 132px);width:138px;height:138px}
-#gspd{position:absolute;right:2px;bottom:calc(env(safe-area-inset-bottom) + 124px);width:196px;height:170px}
+#gspd{position:absolute;right:2px;bottom:calc(env(safe-area-inset-bottom) + 136px);width:196px;height:170px}
 body.manual #gspd{bottom:calc(env(safe-area-inset-bottom) + 206px)}
 #gmsg{position:absolute;left:0;right:0;top:30%;text-align:center;font-size:84px;font-weight:900;font-style:italic;color:#ffd04a;text-shadow:0 0 24px rgba(255,160,40,.9),0 4px 0 #000;transition:opacity .25s}
 .gtag{position:absolute;left:0;top:0;display:none;font-size:11px;font-weight:800;color:#fff;background:rgba(10,12,18,.74);border:1px solid rgba(255,255,255,.4);border-radius:4px;padding:2px 7px;white-space:nowrap;transform-origin:50% 100%}
@@ -119,6 +120,7 @@ body.gp #menu .row:not(.mode) button{padding:6px 4px;font-size:12px}body.gp #men
 .rtab{margin:10px 0 4px;font-size:13px;font-weight:700}.rtab div{display:flex;gap:8px;padding:4px 4px;border-bottom:1px solid rgba(255,255,255,.07)}.rtab b{width:34px}.rtab span{flex:1}.rtab em{font-style:normal;font-variant-numeric:tabular-nums;opacity:.9}.rtab i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}.rtab .me{color:#ffc94a;background:rgba(255,190,50,.12)}
 @media (orientation:landscape) and (min-width:760px){#gpos{top:calc(env(safe-area-inset-top) + 10px);font-size:13px}#gname{font-size:15px}#gtime{font-size:34px}#gmap{width:170px;height:170px;bottom:calc(env(safe-area-inset-bottom) + 130px);left:14px}#gspd{width:230px;height:200px}.gtag{font-size:12px}}
 @media (min-height:800px) and (orientation:portrait){#gmap{width:150px;height:150px}}
+@media (orientation:landscape) and (min-width:1280px){#gpos{font-size:17px}.pr{padding:3px 40px 3px 12px;margin-bottom:3px}#gname{font-size:21px;padding:6px 50px}#gtime{font-size:48px}#glap{font-size:13px}#gmap{width:240px;height:240px;left:24px;bottom:calc(env(safe-area-inset-bottom) + 140px)}#gspd{width:330px;height:285px;right:10px;bottom:calc(env(safe-area-inset-bottom) + 130px)}.gtag{font-size:15px}}
 </style>
 </head>
 <body>
@@ -2003,7 +2005,7 @@ const CHECK_TEX = linTex(256, 32, (x, w, h) => { const q = 16; for (let i = 0; i
 // ------------------------------------------------------------------ materials
 const gpRoadMat = new THREE.MeshLambertMaterial({ map: gpRoadTex });
 const gpGroundMat = new THREE.MeshLambertMaterial({ vertexColors: true, map: gpDetTex });
-const gpMetalMat = new THREE.MeshStandardMaterial({ vertexColors: true, metalness: .75, roughness: .38, side: THREE.DoubleSide, envMapIntensity: .9 });
+const gpMetalMat = new THREE.MeshStandardMaterial({ vertexColors: true, metalness: .55, roughness: .5, side: THREE.DoubleSide, envMapIntensity: .9 });
 const gpConcMat = new THREE.MeshLambertMaterial({ vertexColors: true, map: gpDetTex });
 const gpTreeMat = new THREE.MeshLambertMaterial({ vertexColors: true });
 
@@ -2024,7 +2026,7 @@ function strip(r, s0, s1, step, prof, uvMode, yFn) {
   for (let j = 0; j < n; j++) for (let k = 0; k < m - 1; k++) { const a = base + j * m + k, b = a + 1, c = a + m, d = c + 1; r.i.push(a, b, c, b, d, c); }
 }
 const WHITE = [1, 1, 1];
-const C_GRAV = linA('#a8977c'), C_GRAV2 = linA('#9a8865'), C_CONC = linA('#bdb8ab'), C_CONC2 = linA('#a9a395'), C_MED = linA('#8f8670'), C_RAIL = linA('#c3c7cb');
+const C_GRAV = linA('#a8977c'), C_GRAV2 = linA('#9a8865'), C_CONC = linA('#a29d91'), C_CONC2 = linA('#8f8a7f'), C_MED = linA('#857c67'), C_RAIL = linA('#9da2a7');
 function groundCol(x, z, slope, h, dRoad) { // linear rgb
   const n1 = fbm(x / 95, z / 95, 3), n2 = fbm(x / 33 + 5, z / 33, 2), n3 = fbm(x / 400 - 3, z / 400, 2);
   const dry = [.30, .24, .11], olive = [.17, .17, .07], dirt = [.36, .25, .14], rock = [.43, .31, .22], pale = [.42, .36, .22];
@@ -2227,8 +2229,8 @@ const gpLampMat = new THREE.MeshBasicMaterial({ vertexColors: true });
 const gpWheelGeo = (function () {
   const tyre = new THREE.CylinderGeometry(1, 1, 1, 22); tyre.rotateZ(Math.PI / 2);
   const side = new THREE.CylinderGeometry(.7, .7, 1.04, 18); side.rotateZ(Math.PI / 2);
-  const P = [[tyre, [.03, .03, .03]], [side, [.5, .52, .55]], [new THREE.CylinderGeometry(.2, .2, 1.08, 10).rotateZ(Math.PI / 2), [.25, .25, .27]]];
-  for (let k = 0; k < 5; k++) P.push([new THREE.BoxGeometry(1.07, .17, .62), [.07, .07, .08], M4(0, 0, 0, k / 5 * Math.PI * 2)]);
+  const P = [[tyre, [.025, .025, .025]], [side, [.3, .31, .33]], [new THREE.CylinderGeometry(.2, .2, 1.08, 10).rotateZ(Math.PI / 2), [.14, .14, .15]]];
+  for (let k = 0; k < 5; k++) P.push([new THREE.BoxGeometry(1.07, .15, .64), [.05, .05, .055], M4(0, 0, 0, k / 5 * Math.PI * 2)]);
   return mergeG(P);
 })();
 const gpWheels = new THREE.InstancedMesh(gpWheelGeo, new THREE.MeshStandardMaterial({ vertexColors: true, metalness: .6, roughness: .4 }), 64); gpWheels.frustumCulled = false; gpScene.add(gpWheels);
@@ -2308,7 +2310,7 @@ function gpBuildCar(def) {
   }
   if (def.shape === 'pickup') { trim.push([new THREE.BoxGeometry(1.0, .06, .12), CH, M4(0, kF[1] + .04, zF - .08)]); for (let i = 0; i < 3; i++) trim.push([new THREE.BoxGeometry(kF[0] * 1.0, .03, .05), K, M4(0, kF[1] + .3 + i * .12, zF - .1)]); [-1, 1].forEach(sd => trim.push([new THREE.BoxGeometry(.12, .16, wr * 2.5), K, M4(sd * (W2 + .02), wr * 1.5, axF)])); }
   const g = new THREE.Group(); g.rotation.order = 'YXZ';
-  const paintMat = new THREE.MeshStandardMaterial({ color: lin(def.paint), vertexColors: true, metalness: def.shape === 'old' || def.shape === 'dala' ? .15 : .5, roughness: def.shape === 'old' || def.shape === 'dala' ? .42 : .26, envMapIntensity: 1.25 });
+  const paintMat = new THREE.MeshStandardMaterial({ color: lin(def.paint), vertexColors: true, metalness: def.shape === 'old' || def.shape === 'dala' ? .15 : .45, roughness: def.shape === 'old' || def.shape === 'dala' ? .45 : .32, envMapIntensity: 1.25 });
   const tailMat2 = new THREE.MeshBasicMaterial({ color: new THREE.Color(1.6, .06, .04) });
   const body3 = new THREE.Group(); g.add(body3);
   body3.add(new THREE.Mesh(mergeG(paint), paintMat)); body3.add(new THREE.Mesh(mergeG(trim), gpTrimMat));
@@ -2357,7 +2359,7 @@ function gpInput() {
   const gasK = !!(keys.ArrowUp || keys.KeyW || touch.gas || touch.joyGas);
   return { steer: clamp(st, -1, 1), gas: brake ? 0 : (GP.autoGas || gasK ? 1 : 0), brake: brake ? 1 : 0, nitro: !!(touch.nitro || keys.Space || keys.ShiftLeft || keys.ShiftRight) };
 }
-const ASSIST = .62;
+const ASSIST = .7;
 const GA = { x: 0, y: 0, z: 0, tx: 0, tz: 1, k: 0, g: 0 };
 function gpYawMax(c) { return Math.min(c.turnK * Math.min(1, .25 + c.v / 6), c.aLat / Math.max(c.v, .5)); }
 // ------------------------------------------------------------------ AI driver
@@ -2438,7 +2440,7 @@ function gpPhys(c, dt) {
     const side = c.u > uMax ? 1 : -1; c.u = side > 0 ? uMax : uMin;
     const latV = c.v * Math.sin(c.ang) * side;
     if (latV > 0) { c.ang = -c.ang * .25; c.v *= 1 - Math.min(.3, latV * .04); if (latV > 2.4 && c.hitCd <= 0) gpDamage(c, (latV - 2.4) * 2.4, null); }
-    c.v *= 1 - .5 * dt; c.scrape = .2;
+    c.v *= 1 - .25 * dt; c.scrape = .2; c.ang += -side * .4 * dt;
   }
   c.hitCd -= dt;
 }
@@ -2615,7 +2617,7 @@ function gpVisuals(dt, t) {
         c.dustAcc += dt * (c.v > 12 ? (shoulder ? 28 : 3.5) * Math.min(1, c.v / 40) : 0) + dt * (c.slide > .05 ? 16 : 0);
         while (c.dustAcc >= 1) { c.dustAcc -= 1; gv1.set((Math.random() - .5) * c.def.W, .25, c.def.L / 2 + .3); gv1.applyMatrix4(g.matrixWorld); gpPart.emit(gv1.x, gv1.y, gv1.z, dx * c.v * .25 + (Math.random() - .5) * 2, .5 + Math.random(), dz * c.v * .25 + (Math.random() - .5) * 2, 1.4 + Math.random(), .8, 3.6 + Math.random() * 2, shoulder ? .32 : .16, 0); }
         const hk = c.hp / c.def.hp;
-        if (hk < .32) { c.smokeAcc += dt * (hk <= 0 ? 22 : 11); while (c.smokeAcc >= 1) { c.smokeAcc -= 1; const h = c.m.hood; gv1.set(h[0] + (Math.random() - .5) * .4, h[1], h[2]); gv1.applyMatrix4(g.matrixWorld); gpPart.emit(gv1.x, gv1.y, gv1.z, dx * c.v * .55 + (Math.random() - .5), 1.2 + Math.random(), dz * c.v * .55 + (Math.random() - .5), 1.3 + Math.random() * .8, .5, 2.6, hk <= 0 ? .55 : .38, hk <= 0 ? 1 : .75); } }
+        if (hk < .32) { c.smokeAcc += dt * (hk <= 0 ? 34 : 22); while (c.smokeAcc >= 1) { c.smokeAcc -= 1; const h = c.m.hood; gv1.set(h[0] + (Math.random() - .5) * .5, h[1], h[2] + Math.random() * .6); gv1.applyMatrix4(g.matrixWorld); gpPart.emit(gv1.x, gv1.y, gv1.z, dx * c.v * .8 + (Math.random() - .5), 1.4 + Math.random(), dz * c.v * .8 + (Math.random() - .5), 1.1 + Math.random() * .7, .7, 3.4, hk <= 0 ? .7 : .5, hk <= 0 ? 1 : .8); } }
       }
     }
   }
