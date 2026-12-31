@@ -1,0 +1,20 @@
+{
+ "video": "games/promo/mushtari-games-promo.mp4",
+ "sha256": "465c3d36557c26ce3eb2bcf7b53a74565c458e3d493522844ffea638cde20dc0",
+ "checked_at": "2026-12-31T14:12:28Z",
+ "script": null,
+ "problems": [],
+ "tech": {
+  "duration": 51.2,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 36.1,
+  "problems": [],
+  "mean_db": -13.9,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 0
+}
