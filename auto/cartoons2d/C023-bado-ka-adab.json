@@ -1,0 +1,85 @@
+{
+ "scene": "plain",
+ "title": "BADON KA ADAB",
+ "sub": "Ali ke saath seekhein • Mushtari Cartoons",
+ "ref": "Sahih Bukhari 6231, 6013",
+ "voice_speed": 1.0,
+ "dada_x": 880,
+ "little_x": 600,
+ "note": "Original story. Sahih Bukhari 6231 (the young should greet the old) and Sahih Bukhari 6013 (he who is not merciful to others will not be treated mercifully; same words in 5997), English + Urdu text read from hadith-api and saved in auto/hadith/bukhari. The 'laisa minna man lam yarham sagheerana' wording is Tirmidhi/Abu Dawud, not Bukhari/Muslim, so it is NOT used. Meaning only, no Arabic voiced. Durood added by the engine. New acts ali_pillow (cushion behind Dada's back), little_in / little_help (little cousin Faizan, his ball rolls away, Ali brings it back and pats him).",
+ "lines": [
+  {
+   "act": "walk_in",
+   "text": "السلام علیکم بچو! آج علی سیکھے گا: بڑوں کا ادب، اور چھوٹوں سے پیار۔",
+   "cap": "Aaj: Badon ka adab, chhoton se pyaar"
+  },
+  {
+   "act": "ali_salaam",
+   "at": 0.45,
+   "bubble": "ASSALAMU ALAIKUM!",
+   "text": "علی نے سب سے پہلے دادا ابو کو سلام کیا: Assalamu Alaikum، دادا ابو!",
+   "cap": "Pehle salaam badon ko"
+  },
+  {
+   "act": "ali_pillow",
+   "walk_to": 0.45,
+   "bubble": "AARAM SE BAITHIYE!",
+   "text": "پھر علی نرم تکیہ لایا، اور ادب سے بولا: دادا ابو، آپ آرام سے بیٹھیے۔",
+   "cap": "Badon ka adab"
+  },
+  {
+   "act": "dada_reply",
+   "at": 0.25,
+   "bubble": "JEETE RAHO!",
+   "text": "دادا ابو بہت خوش ہوئے: جیتے رہو بیٹا! تم نے بڑوں کا ادب کیا۔",
+   "cap": "Dada Abbu khush ho gaye"
+  },
+  {
+   "act": "little_in",
+   "at": 0.6,
+   "bubble": "WAAA!",
+   "text": "اتنے میں ننھا فیضان آیا۔ اس کی گیند دور چلی گئی، اور وہ رونے لگا۔",
+   "cap": "Nanha Faizan ro raha hai"
+  },
+  {
+   "act": "little_help",
+   "bubble": "HA HA!",
+   "text": "علی دوڑ کر گیند لایا، فیضان کو پیار کیا، اور وہ ہنسنے لگا۔",
+   "cap": "Chhoton se pyaar"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Sahih Bukhari 6231",
+   "cards": [
+    [
+     0.72,
+     "Bade ko salaam karo"
+    ]
+   ],
+   "text": "دادا ابو نے کہا: شاباش علی! نبی کریم نے فرمایا: چھوٹا بڑے کو سلام کرے۔",
+   "cap": "Nabi Kareem (S.A.W) ne farmaya"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Sahih Bukhari 6013",
+   "cards": [
+    [
+     0.3,
+     "Jo reham nahi karta"
+    ],
+    [
+     0.62,
+     "us par reham nahi hota"
+    ]
+   ],
+   "text": "اور فرمایا: جو رحم نہیں کرتا، اس پر رحم نہیں کیا جاتا۔",
+   "say": "اور فرمایا: جو رَحْم نہیں کرتا، اس پر رَحْم نہیں کیا جاتا۔",
+   "cap": "Reham karna zaroori hai"
+  },
+  {
+   "act": "wave_bye",
+   "text": "بچو، آپ بھی بڑوں کا ادب کرنا، اور چھوٹوں سے پیار! اگلی ویڈیو میں: غلطی پر معافی مانگنا۔ subscribe کریں، اور share کریں!",
+   "cap": "Agli video: Maafi maangna"
+  }
+ ]
+}

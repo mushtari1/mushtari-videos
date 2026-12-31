@@ -452,9 +452,17 @@
   },
   {
    "id": "C023",
-   "status": "todo",
+   "status": "rendered",
    "slug": "bado-ka-adab",
-   "title": "Bado ka adab aur chhoton se pyaar"
+   "title": "Bado ka adab aur chhoton se pyaar",
+   "file": "cartoons/C023-bado-ka-adab.mp4",
+   "script": "auto/cartoons2d/C023-bado-ka-adab.json",
+   "story": "cartoons/C023-story.jpg",
+   "duration": 59.2,
+   "rendered_date": "2026-12-31",
+   "ref": "Sahih Bukhari 6231, 6013",
+   "note": "2D cut-out, Laksh voice; new acts ali_pillow (cushion behind Dada) + little_in/little_help (little cousin Faizan, ball rolls away, Ali brings it back and pats him); durood STT OK (try 1); free STT all 9 lines OK; GATE OK 98%",
+   "recheck": "GATE: OK, 98% (2026-12-31)"
   },
   {
    "id": "C024",
@@ -467,6 +475,18 @@
    "status": "todo",
    "slug": "bimaar-ka-haal",
    "title": "Bimaar ka haal poochna"
+  },
+  {
+   "id": "C026",
+   "status": "todo",
+   "slug": "wada-poora",
+   "title": "Wada poora karna"
+  },
+  {
+   "id": "C027",
+   "status": "todo",
+   "slug": "ilm-seekhna",
+   "title": "Ilm seekhna aur kitaab ka khayal"
   }
  ],
  "compilations": [

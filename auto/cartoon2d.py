@@ -510,6 +510,52 @@ GX, GY = 585, 1495
 def hamid(x, y, st):
     return ali(x, y, st).replace("#a9d3f2", "#8fd19a").replace("#cfe6f7", "#e2f3e4").replace("#7fb3dc", "#5fae6c")
 
+# C023 (bado ka adab): Faizan, Ali's little cousin (invented toddler: Ali's body at 0.64 scale, yellow clothes), his ball,
+# and a soft cushion that Ali puts behind Dada's back.
+FS = 0.64
+
+def faizan(x, y, st, s=FS):
+    body = ali(x, y, st).replace("#a9d3f2", "#ffd36b").replace("#cfe6f7", "#fff0bf").replace("#7fb3dc", "#e0a93a")
+    tears = ""
+    if st.get("cry", 0) > 0:  # tear drops fall from both eyes (local coords of ali())
+        hc = (0 if st.get("sit", 1) else -190) - 372
+        for sx in (-1, 1):
+            for j in range(3):
+                ph = (st.get("cry_t", 0) * 1.4 + j / 3) % 1
+                tears += (f'<path d="M{e(sx*(44 + 34*ph))},{e(hc + 14 + 150*ph)} q-17,32 0,44 q17,-12 0,-44 z" '
+                          f'fill="#7fc8f0" stroke="{OUT}" stroke-width="2" opacity="{e(st["cry"]*(1 - ph*0.7))}"/>')
+    return (f'<g transform="translate({e(x)},{e(y)}) scale({s}) translate({e(-x)},{e(-y)})">' + body
+            + (f'<g transform="translate({e(x)},{e(y + st.get("bob", 0))})">' + tears + "</g>" if tears else "") + "</g>")
+
+def ball(x, y, rot=0.0, r=42):
+    return (f'<g transform="translate({e(x)},{e(y)}) rotate({e(rot)})"><circle r="{r}" fill="#e63946" stroke="{OUT}" stroke-width="5"/>'
+            f'<path d="M{-r},0 Q0,{e(-r*0.55)} {r},0 Q0,{e(r*0.55)} {-r},0 Z" fill="#ffd23f"/>'
+            f'<path d="M0,{-r} Q{e(r*0.5)},0 0,{r}" fill="none" stroke="#1d5fa8" stroke-width="8"/>'
+            f'<circle r="{r}" fill="none" stroke="{OUT}" stroke-width="5"/><circle cx="{e(-r*0.35)}" cy="{e(-r*0.4)}" r="{e(r*0.18)}" fill="#fff" opacity="0.7"/></g>')
+
+def cushion(x, y, sc=1.0):
+    return (f'<g transform="translate({e(x)},{e(y)}) scale({e(sc)})"><rect x="-170" y="-150" width="340" height="300" rx="70" fill="#c0392b" stroke="{OUT}" stroke-width="7"/>'
+            f'<rect x="-138" y="-118" width="276" height="236" rx="50" fill="none" stroke="#f2d58a" stroke-width="7" stroke-dasharray="20 10"/>'
+            + "".join(f'<circle cx="{cx}" cy="{cy}" r="16" fill="#f2d58a" stroke="{OUT}" stroke-width="4"/>' for cx, cy in ((-160, -140), (160, -140), (-160, 140), (160, 140)))
+            + "</g>")
+
+def hearts(cx, cy, t, n=6, spread=220, rise=420):
+    out = ""
+    for j in range(n):
+        ph = (t * 0.7 + j / n) % 1
+        out += f'<text x="{e(cx + spread * math.sin(j * 2.1 + ph * 2))}" y="{e(cy - ph * rise)}" font-size="{e(50 + 30 * ph)}" opacity="{e(1 - ph)}" text-anchor="middle" fill="#e63950" stroke="#2b1d14" stroke-width="2" font-family="DejaVu Sans">♥</text>'
+    return out
+
+def say_bubble(bx, by, bt, p, col="#2a9d4b", fs=60, rot=0.0):
+    bw = max(360, int(len(bt) * fs * 0.62) + 90); bx = min(max(bx, bw / 2 + 20), W - bw / 2 - 20)
+    return (f'<g transform="translate({e(bx)},{e(by)}) scale({e(p)}) rotate({e(rot)})"><rect x="{-bw/2}" y="-80" width="{bw}" height="150" rx="75" fill="#ffffff" stroke="#2b1d14" stroke-width="8"/>'
+            + text(0, 20, bt, fs, col, 800, sw=0) + "</g>")
+
+def ali_hand(ax, ay, bob, la):
+    """World point of standing Ali's LEFT hand (screen-right arm) at angle la."""
+    shx, shy = ax + 88, ay + bob - 432; Lh = 175 + 25 * 0.55
+    return shx + Lh * math.sin(math.radians(la)), shy + Lh * math.cos(math.radians(la))
+
 def guest_plate(x, y):
     return (f'<g transform="translate({e(x)},{e(y)})"><ellipse cx="0" cy="0" rx="78" ry="22" fill="#ffffff" stroke="{OUT}" stroke-width="5"/>'
             f'<circle cx="-30" cy="-10" r="17" fill="#d39b52" stroke="{OUT}" stroke-width="3"/><circle cx="4" cy="-14" r="17" fill="#c98a3e" stroke="{OUT}" stroke-width="3"/>'
@@ -628,7 +674,7 @@ def build(ep_path, out):
     total = t + 1.6
     N = int(total * FPS)
     AX, DX, SEATY = 330, 760, 1520
-    DX = ep.get("dada_x", DX); GXe = ep.get("guest_x", GX)  # C015: Dada moves right when a guest sits between
+    DX = ep.get("dada_x", DX); GXe = ep.get("guest_x", GX); LX = ep.get("little_x", 600)  # C023: little Faizan sits here  # C015: Dada moves right when a guest sits between
     prayer = ep.get("scene") == "prayer"; night = ep.get("scene") == "night"; plain = ep.get("scene") in ("plain", "street")  # plain (C013): bare floor, no food; street (C022): outdoor lane
     bg = (street() if ep.get("scene") == "street" else room()) + (NIGHT_WIN if night else ""); dk = "" if plain else prayer_mat() if prayer else bistar() if night else dastarkhwan()
     fd = "" if (prayer or night or plain) else food(AX, DX)
@@ -1123,6 +1169,55 @@ def build(ep_path, out):
                         if u >= 1:
                             ph = ((lt - t0 - 1.6) * 0.8) % 1
                             over += f'<text x="{e(GXe + 40 * math.sin(j * 2 + ph * 3))}" y="{e(1180 - ph * 300)}" font-size="{e(50 + 30 * ph)}" opacity="{e(1 - ph)}" text-anchor="middle" fill="#e63950" stroke="#2b1d14" stroke-width="2" font-family="DejaVu Sans">♥</text>'
+        elif act == "ali_pillow":  # C023: Ali walks in carrying a soft cushion, puts it behind Dada's back; Dada blesses him, hearts
+            t1 = L["d"] * L.get("walk_to", 0.4); t2 = t1 + 0.6
+            u = min(1, lt / max(0.1, t1)); ax, ay = -180 + (520 + 180) * u, 1495
+            if lt < t1: A.update(sit=0, walk=lt * 9, bob=-abs(math.sin(lt * 9)) * 10, look=0.4, la=-12, ra=12)
+            else:
+                w_ = min(1, (lt - t1) / 0.6)
+                A.update(sit=0, walk=0, look=0.7, la=-12 + 40 * w_, ra=12 - 40 * w_, bob=-8 * abs(math.sin((lt - t2) * 5)) if lt > t2 else 0)
+            A["mouth"] = amp * 0.6 if lt > t1 else 0
+            v = 0 if lt < t1 else min(1, (lt - t1) / 0.6); v = v * v * (3 - 2 * v)
+            x0, y0 = ax, ay + A["bob"] - 330; x1, y1 = DX, 1230
+            if v < 1: L["_cush"] = cushion(x0 + (x1 - x0) * v, y0 + (y1 - y0) * v - 240 * math.sin(math.pi * v), 0.5 + 0.65 * v)
+            else: L["_cush"] = ""
+            D["look"] = -1; D["mouth"] = 0; D["la"] = 12 + 6 * math.sin(lt * 2)
+            if lt > t2: D["ra"] = -120 - 10 * math.sin(lt * 6)
+            cam = (1.04, 600, 1300)
+            p = pop(starts[k] + t1, tt)
+            if p and L.get("bubble"): over += say_bubble(ax + 40, 700, L["bubble"], p)
+            if lt > t2:
+                over += hearts(DX - 80, 1150, lt - t2)
+                for j in range(6):
+                    a = j * 1.05 + tt * 2; r = 260 + 15 * math.sin(tt * 6 + j)
+                    over += f'<text x="{e(DX+r*math.cos(a))}" y="{e(1150+r*0.45*math.sin(a))}" font-size="48" text-anchor="middle" fill="#ffd23f" font-family="DejaVu Sans">✦</text>'
+        elif act == "little_in":  # C023: little Faizan toddles in from the right hugging his ball; the ball rolls away; he cries
+            t1 = L["d"] * 0.35; t2 = L["d"] * L.get("at", 0.55)
+            A["mouth"] = 0; A["look"] = 0.9 if lt < t1 + 0.2 or lt > t2 else -0.9; D["mouth"] = 0
+            D["look"] = -0.9; cam = (1.04 + 0.04 * min(1, lt / max(1, L["d"])), 560, 1420)
+            if lt > t2:
+                A["bob"] = -6 * abs(math.sin(lt * 4))
+                p = pop(starts[k] + t2, tt)
+                if p: over += say_bubble(LX + 25, 860, L.get("bubble", "WAAA!"), p, "#e67e22", 72, 6 * math.sin(tt * 14))
+                for j, dx in enumerate((-70, 0, 70)):
+                    p2 = pop(starts[k] + t2 + 0.15 * j, tt)
+                    if p2 and lt < t2 + 1.6: over += f'<g transform="translate({e(150 + dx)},1500) scale({e(p2)})">' + text(0, 0, "!", 80, "#e62117", 800, sw=6) + "</g>"
+        elif act == "little_help":  # C023: Ali runs to the ball, brings it back, gives it to Faizan and pats his head; Faizan laughs; hearts
+            d_ = L["d"]; T = [d_ * f for f in L.get("phases", (0.22, 0.3, 0.52, 0.62))]
+            A["look"] = 0.6; A["mouth"] = amp * 0.5; D["look"] = -0.9; D["mouth"] = 0; cam = (1.04, 520, 1400)
+            if lt < T[0]:
+                u = lt / T[0]; ax, ay = AX + (190 - AX) * u, 1495; A.update(sit=0, walk=lt * 10, bob=-abs(math.sin(lt * 10)) * 10, look=-0.9, la=14 * math.sin(lt * 10), ra=-14 * math.sin(lt * 10))
+            elif lt < T[1]:
+                ax, ay = 190, 1495; A.update(sit=0, la=40, ra=-8, look=-0.5, bob=-14 * math.sin(math.pi * (lt - T[0]) / (T[1] - T[0])))
+            elif lt < T[2]:
+                u = (lt - T[1]) / (T[2] - T[1]); ax, ay = 190 + (390 - 190) * u, 1495; A.update(sit=0, walk=lt * 10, bob=-abs(math.sin(lt * 10)) * 10, look=0.7, la=40, ra=-14 * math.sin(lt * 10))
+            else:
+                ax, ay = 390, 1495; pat = lt > T[3]
+                A.update(sit=0, look=0.8, ra=-10, la=68 + 6 * math.sin(lt * 9) if pat else 40, bob=-4 * abs(math.sin(lt * 4)) if pat else 0)
+            if lt > T[3]:
+                over += hearts(LX + 40, 1150, lt - T[3])
+                p = pop(starts[k] + T[3] + 0.3, tt)
+                if p: over += f'<g transform="translate({e(LX + 35)},{e(930 + 8 * math.sin(tt * 6))}) scale({e(p)}) rotate({e(5 * math.sin(tt * 8))})">' + text(0, 0, L.get("bubble", "HA HA!"), 70, "#2a9d4b", 800, sw=7) + "</g>"
         elif act == "dada_cards":
             D["mouth"] = amp; D["la"] = 20 + 14 * math.sin(lt * 3); A["look"] = 0.9; A["bob"] = 6 * abs(math.sin(lt * 2.5))
             cam = (1.0 + 0.04 * min(1, lt / max(1, L["d"])), 540, 1400)
@@ -1155,6 +1250,49 @@ def build(ep_path, out):
             talk(gs, L.get("who"), "guest", amp, act)
             G = hamid(gx, gy, gs)
             L["_guest"] = G
+        # C023: cushion behind Dada (after ali_pillow) and little Faizan with his ball (from little_in on); empty for older episodes
+        BACK, FZ, BALL, CUSH = "", "", "", ""
+        pi_ = next((i for i, x in enumerate(lines) if x.get("act") == "ali_pillow"), None)
+        if pi_ is not None and k >= pi_:
+            if k > pi_ or not L.get("_cush"): BACK = cushion(DX, 1230, 1.15)
+            else: CUSH = L["_cush"]
+        fi_ = next((i for i, x in enumerate(lines) if x.get("act") == "little_in"), None)
+        if fi_ is not None and k >= fi_:
+            FY = 1560; LXS = LX + 25
+            fs_ = dict(sit=1, blink=blink(0.9), look=0.8, la=-20, ra=20, bob=1.5 * math.sin(tt * 2.6 + 1)); fx, fy = LX, SEATY
+            chest = lambda x, b: (x, FY - 175 + b * FS)
+            if k == fi_:
+                t1 = L["d"] * 0.35; t2 = L["d"] * L.get("at", 0.55); fy = FY
+                u = min(1, lt / max(0.1, t1)); fx = 1250 + (LXS - 1250) * u; fs_["sit"] = 0
+                if u < 1: fs_.update(walk=lt * 11, bob=-abs(math.sin(lt * 11)) * 12, look=-0.5)
+                else: fs_.update(look=-0.9, la=10, ra=-10, bob=0)
+                if lt > t2: fs_.update(cry=1, cry_t=tt, blink=1.0, mouth=0.75 + 0.2 * math.sin(lt * 9), bob=3 * math.sin(lt * 30), la=35 + 10 * math.sin(lt * 7), ra=-35 - 10 * math.sin(lt * 7))
+                rd = lt - t1 - 0.2
+                if rd < 0: bx_, by_, br_ = chest(fx, fs_["bob"])[0], chest(fx, fs_["bob"])[1], 0
+                elif rd < 0.35:
+                    q = rd / 0.35; bx_, by_, br_ = LXS - 40 * q, 1385 + (1650 - 1385) * q * q, -40 * q
+                else:
+                    q = min(1, (rd - 0.35) / 1.1); q = 1 - (1 - q) ** 2; bx_ = LXS - 40 - (LXS - 40 - 150) * q
+                    by_ = 1650 - 40 * abs(math.sin(q * math.pi * 2)) * (1 - q); br_ = -40 - math.degrees((LXS - 40 - bx_) / 42)
+                BALL = ball(bx_, by_, br_)
+            elif act == "little_help":
+                T = [L["d"] * f for f in L.get("phases", (0.22, 0.3, 0.52, 0.62))]; fx, fy = LXS, FY; fs_["sit"] = 0
+                if lt < T[3]: fs_.update(cry=1, cry_t=tt, blink=1.0, mouth=0.6 + 0.2 * math.sin(lt * 9), bob=2 * math.sin(lt * 30), la=35, ra=-35, look=-0.9)
+                else: fs_.update(mouth=0.5 + 0.3 * abs(math.sin(lt * 6)), bob=-14 * abs(math.sin(lt * 6)), look=-0.6)
+                hx, hy = ali_hand(ax, ay, A["bob"], A["la"]); hy -= 34
+                if lt < T[0]: bx_, by_ = 150, 1650
+                elif lt < T[1]:
+                    q = (lt - T[0]) / (T[1] - T[0]); bx_, by_ = 150 + (hx - 150) * q, 1650 + (hy - 1650) * q - 120 * math.sin(math.pi * q)
+                elif lt < T[2]: bx_, by_ = hx, hy
+                elif lt < T[3]:
+                    q = (lt - T[2]) / (T[3] - T[2]); cx_, cy_ = chest(fx, 0); bx_, by_ = hx + (cx_ - hx) * q, hy + (cy_ - hy) * q - 140 * math.sin(math.pi * q)
+                else: bx_, by_ = chest(fx, fs_["bob"])
+                BALL = ball(bx_, by_, 25 * math.sin(lt * 3))
+            else:
+                if act == "wave_bye": fs_.update(ra=-150 - 14 * math.sin(lt * 7 + 1), mouth=0.35)
+                elif act == "dada_cards": fs_.update(bob=4 * abs(math.sin(lt * 2.5 + 1)))
+                BALL = ball(LX, SEATY - 52 + fs_["bob"] * FS, 0, 36)
+            FZ = faizan(fx, fy, fs_)
         if tt >= starts[-1] + lines[-1]["d"] + 0.3:  # end hold
             A.update(mouth=0); D.update(mouth=0)
         z, cx, cy = cam
@@ -1162,7 +1300,7 @@ def build(ep_path, out):
             scene = (f'<g transform="translate({e(cx)},{e(cy)}) scale({e(z)}) translate({e(-cx)},{e(-cy)})">' + sky_scene(L, lt) + ali(ax, ay, A) + "</g>")
         else:
             scene = (f'<g transform="translate({e(cx)},{e(cy)}) scale({e(z)}) translate({e(-cx)},{e(-cy)})">' + bg + dk
-                     + (side_scene(L, tt, starts[k]) if act == "namaz" else ali(ax, ay, A) if act == "salaam" else dada(DX, SEATY, D) + ali(ax, ay, A)) + fdx
+                     + (side_scene(L, tt, starts[k]) if act == "namaz" else ali(ax, ay, A) if act == "salaam" else BACK + dada(DX, SEATY, D) + FZ + ali(ax, ay, A)) + fdx + CUSH + BALL
                      + (L.get("_glass", "") if act == "ali_serves" else "")
                      + G + (L.get("_plate", "") if act == "guest_serve" else "")
                      + share_layer(lines, k, lt, tt, starts, AX, GXe)
@@ -1192,6 +1330,9 @@ def build(ep_path, out):
         if L.get("act") in ("ali_salaam", "dada_reply"): pops.append(starts[i] + L["d"] * L.get("at", 0.35))
         if L.get("act") == "ali_serves": pops.append(starts[i] + L["d"] * L.get("walk_to", 0.45))
         if L.get("act") == "kitten_in": pops.append(starts[i] + L["d"] * 0.5)
+        if L.get("act") == "ali_pillow": pops += [starts[i] + L["d"] * L.get("walk_to", 0.4), starts[i] + L["d"] * L.get("walk_to", 0.4) + 0.6]
+        if L.get("act") == "little_in": pops.append(starts[i] + L["d"] * L.get("at", 0.55))
+        if L.get("act") == "little_help": pops += [starts[i] + L["d"] * f for f in L.get("phases", (0.22, 0.3, 0.52, 0.62))[1::2]]
         if L.get("act") == "guest_in": pops.append(starts[i] + 0.05)
         if L.get("act") == "guest_serve": pops.append(starts[i] + L["d"] * L.get("at", 0.35) + 0.7)
         if L.get("act") == "share_think": pops.append(starts[i] + L["d"] * L.get("at", 0.5))
