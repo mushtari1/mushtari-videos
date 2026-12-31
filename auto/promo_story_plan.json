@@ -660,6 +660,38 @@
    "ig_media_id": "17984289057148981",
    "story_file": "stories/promo/2026-12-30-gems-GC11.mp4",
    "story_id": "17971843389232204"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "neki",
+   "reel": "islamic/story/IS002-padosi-ka-haq.mp4",
+   "ig_media_id": "18142457800636394",
+   "story_file": "stories/promo/2026-12-31-neki-IS002.mp4",
+   "story_id": "18668425090042503"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "neki",
+   "reel": "seerat/S018-shib-e-abi-talib.mp4",
+   "ig_media_id": "18124330105983881",
+   "story_file": "stories/promo/2026-12-31-neki-S018.mp4",
+   "story_id": "17919959202579461"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "cartoons",
+   "reel": "cartoons/C022-raasta-saaf.mp4",
+   "ig_media_id": "18123584657274995",
+   "story_file": "stories/promo/2026-12-31-cartoons-C022.mp4",
+   "story_id": "17980845633192973"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "cartoons",
+   "reel": "cartoons/sabaq/CS010-khilone-baantna.mp4",
+   "ig_media_id": "18121331911852768",
+   "story_file": "stories/promo/2026-12-31-cartoons-CS010.mp4",
+   "story_id": "18116533844618614"
   }
  ]
 }
