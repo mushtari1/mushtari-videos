@@ -7,7 +7,13 @@ What you can do:
 - Walk, run and jump. Take any car, rickshaw, bike or bus (the driver gets out and runs away). Fist fights use PUNCH
   and KICK; people fall, get up dizzy and run, and nobody is killed.
 - Fly the plane from Jinnah Airport (the "Airport jao" button on the full map). Fly the helicopters.
-- Drive the wooden launch from Keamari Jetty to Manora and back.
+- Drive the wooden launch from Keamari Jetty to Manora and back, or one of the other boats (launch, speedboat, rowing
+  "Kashti") at Keamari, Manora, the fishing harbour, Native Jetty, Sea View and Do Darya: GAARI near a boat = KASHTI baitho.
+- Swim: on foot in deep water you swim (JUMP = a strong stroke); at a quay, jetty or shore edge you climb out by
+  yourself. No drowning: when the TAIRAAKI bar runs out you are put on the nearest shore.
+- Pick up money lying where people walk (notes on footpaths, and sometimes from a knocked-out pocket) and spend it.
+- Shop at road-side shops (KHAREEDO): General Store (snacks and drinks for energy), Medical Store (first aid),
+  Kapra House (outfits, saved), Rang wala (drive in and repaint your car) and the Hathiyar Dukaan (pistol and rounds).
 - Eat at every food place from OpenStreetMap (KHANA button, each dish has its own price and eating line). This includes
   Burns Road, the Boat Basin food street, the Bolton Market kachori stalls, chai dhabas and juice stalls.
 - Do odd jobs (KAAM), collect coins, deliver parcels and race rickshaws.
@@ -21,7 +27,12 @@ Story and missions (all original): the 6-mission story "Kahani mode" (Faraz, Cha
 - "Bank ka Daka": a generic invented bank with a plain "BANK" sign. It is placed away from all real banks in the OSM
   data. You knock out the guards with fists or the mission pistol, take the bag, escape the police and reach the garage.
   If you are caught you pay a fine and the mission fails.
-The pistol exists only inside these missions and is taken back afterwards. Free roam is fists only.
+In these missions the mission pistol is handed out and taken back afterwards.
+Free roam (v4.3): a toy-style pistol can be bought at a Hathiyar Dukaan. It only knocks people out ("BEHOSH", stars
+over the head, they get up after a while and run off): no blood, nobody dies. Shots bring the police, who never shoot.
+It cannot be used near any masjid (every mosque in the OpenStreetMap data has a respect zone: "Masjid — ehtiraam
+karein") or on the airport apron, and it is put away during story missions and jobs. Hathiyar Dukaans are never placed
+near a masjid.
 
 ## Map and names
 - Map data: © OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright). The credit is shown on the
@@ -48,6 +59,29 @@ The pistol exists only inside these missions and is taken back afterwards. Free 
 - Three spots were named by the owner: Siddiqui Boss Biryani (Shah Faisal, position approximate), Jiddah Halwa Puri
   (Boat Basin) and Charming Snack (Khaliquzzaman Road).
 - No Google Earth or Google Maps data is used. No brand logos, real car model names or real people.
+
+## Version 4.3
+- Cars: the Mushtari Racer car module (`cars.js`, Blender bodies in `carbodies.js`, extra models in `vehicles.js`) for
+  traffic, parked cars and police, with our own invented names and plates.
+- Airport: passengers with rolling cases and luggage trolleys at departures (on the deck) and arrivals (under it);
+  taxis and cars stop at both kerbs on one-way loops, drop people off and pick them up.
+- Airliners: the gates and a regular take-off from runway 07 use the "Baaz" airliner shell from Mushtari Flight
+  (3D aircraft model by amvlab, CC BY 4.0, modified; `models/baaz.js`). LOW keeps the simple drawn airliner.
+- Buildings: each building gets one of several facade looks (concrete sunshades over every floor, pilasters and floor
+  bands, alternate painted floors, damp stains) and its own shade of paint, on top of the photo textures. LOW turns
+  this off.
+- Money and shops: notes on the street, a saved wallet and inventory (`localStorage`), road-side shops with KHAREEDO
+  menus, the Rang wala paint shed, and the free-roam pistol (rules above).
+
+## Version 4.2.1 (water fix)
+- Cars, rickshaws and bikes stop at the water's edge (an invisible kerb along every quay and shore). If one still ends
+  up in deep water: "Gaari paani mein gir gayi". You get out and swim, and the car comes back on the nearest road;
+  the mission goes on.
+- Mission and GPS routes use the main road network only (no straight lines over the harbour). Short trips on dry land
+  go straight. If a target is across water, the GPS says to take a boat.
+- MISSION panel: "PHANS GAYE?" puts you (and your car) on the nearest road.
+- A POLICE patrol boat follows you on the water while the police are after you. It never shoots; if you stop next to
+  it you are fined, as on land.
 
 ## People and vehicles
 - People are made from the MakeHuman base mesh (CC0), with our own clothes and GPU skinning. Women and girls always wear
@@ -77,13 +111,16 @@ The pistol exists only inside these missions and is taken back afterwards. Free 
 ## Files
 - `index.html` = the game: three.js r128 plus everything drawn in code.
 - `kdata/g.js` = road network and coast.
+- `cars.js`, `carbodies.js`, `vehicles.js` = Mushtari Racer car module, car bodies and extra vehicle models (v4.3).
+- `models/baaz.js` = the Baaz airliner shell (amvlab, CC BY 4.0, modified); `vendor/` = glTF loader and licence texts.
 - `kdata/people.js` = body meshes.
 - `kdata/t/*.js` = 1945 tiles of 1 km.
 - `kdata/b/*.js` = 1617 tiles of building footprints from Google Open Buildings v3 (confidence 0.70 and up), only where OpenStreetMap has no building: exact outlines at 0.25 m, rectangles as oriented boxes (about 20 MB). Heights are estimated from footprint size and area type (the dataset has no heights). Near the player every footprint is extruded from its real outline; far away they are drawn as instanced boxes.
 - `kdata/rz/*.js` = realism pack data, loaded after the game starts: `v_*.js` vehicle models (glTF), `t_low_*.js` and
   `t_hi_*.js` photo textures, `h_*_512.js` sky light (HDRI). They are plain scripts with data URLs, so they also work
   from file:// in the Android app.
-- The Android build must copy `kdata/` (with `t/`, `b/` and `rz/`) next to `index.html` in the assets.
+- The Android build must copy `kdata/` (with `t/`, `b/` and `rz/`), `cars.js`, `carbodies.js`, `vehicles.js`, `models/`
+  and `vendor/` next to `index.html` in the assets (`android/build_apk.sh` does this; without KEYSTORE it builds unsigned).
 - Sound and music are made in the page with Web Audio.
 - Third-party code and assets: three.js r128 with its GLTFLoader and RGBELoader (MIT licence, © 2010-2021 three.js
   authors, included in `index.html`). Textures and sky light (HDRI) are from Poly Haven (https://polyhaven.com), CC0 1.0
@@ -92,6 +129,8 @@ The pistol exists only inside these missions and is taken back afterwards. Free 
   `index.html` (minified build, licence header kept); used for SMAA anti-aliasing on HIGH.
 - ez-tree v1.1.0 by Daniel Greenheck (https://github.com/dgreenheck/ez-tree), MIT licence, generator code (enums, rng,
   branch, options, tree) inlined in `index.html`; its bark and leaf image files are not used (our own canvas leaf texture).
+- Airliner shell: 3D aircraft model by amvlab (https://github.com/amvlab/aircraft-models), CC BY 4.0, modified
+  (renamed "Baaz", repainted, re-oriented and scaled); licence text in `vendor/licenses/`.
 - Everything else is original (sky, clouds, water, ambient occlusion, colour grade and dynamic resolution are our own code).
 - Test hooks: `window.__frames`, `window.__test` (begin, eval, teleport, quality, startMission, skipCutscene,
   quitMission, enterNearest, exit, qlevel, rain).
