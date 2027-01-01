@@ -477,9 +477,17 @@
   },
   {
    "id": "C024",
-   "status": "todo",
+   "status": "rendered",
    "slug": "maaf-karna",
-   "title": "Ghalti par maafi maangna aur maaf karna"
+   "title": "Ghalti par maafi maangna aur maaf karna",
+   "file": "cartoons/C024-maaf-karna.mp4",
+   "script": "auto/cartoons2d/C024-maaf-karna.json",
+   "story": "cartoons/C024-story.jpg",
+   "duration": 60.4,
+   "rendered_date": "2027-01-01",
+   "ref": "Surah An-Nur 24:22, Sahih Muslim 2588",
+   "note": "2D cut-out, Laksh voice; new acts ball_oops (Ali's ball knocks Faizan's block tower over), ali_sorry (Ali walks over, sad face, says sorry), little_forgive (Faizan wipes tears, forgives), tower_rebuild (they stack the blocks again); Faizan seated from the start; old acts render pixel-identical (C023 frames compared); durood STT OK (try 1); free STT all 9 lines OK; GATE OK 97%",
+   "recheck": "GATE: OK, 97% (2027-01-01)"
   },
   {
    "id": "C025",

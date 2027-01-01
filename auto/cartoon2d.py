@@ -91,7 +91,11 @@ def ali(x, y, st):
         g += f'<ellipse cx="0" cy="{hc+6}" rx="100" ry="106" fill="#e8553f" opacity="{e(0.38*ang)}"/>'
         g += (f'<path d="M-70,{hc-60} L-18,{e(hc-38+6*ang)}" stroke="{OUT}" stroke-width="9" stroke-linecap="round"/>'
               f'<path d="M18,{e(hc-38+6*ang)} L70,{hc-60}" stroke="{OUT}" stroke-width="9" stroke-linecap="round"/>')
-    g += mouth(tx, hc + 52, 46, st.get("mouth", 0), 1.0 - 2.0 * ang if st.get("mouth", 0) < 0.12 else 1.0)
+    sad = st.get("sad", 0)  # C024: 0..1 worried brows (inner ends up) + frown
+    if sad > 0:
+        g += (f'<path d="M-68,{hc-42} L-18,{e(hc-56-10*sad)}" stroke="{OUT}" stroke-width="8" stroke-linecap="round"/>'
+              f'<path d="M18,{e(hc-56-10*sad)} L68,{hc-42}" stroke="{OUT}" stroke-width="8" stroke-linecap="round"/>')
+    g += mouth(tx, hc + 52, 46, st.get("mouth", 0), 1.0 - 2.0 * ang - 1.8 * sad if st.get("mouth", 0) < 0.12 else 1.0)
     if st.get("steam", 0) > 0:
         for j, sx in enumerate((-70, 0, 70)):
             ph = (st.get("steam_t", 0) * 1.6 + j * 0.33) % 1.0; r = 22 + 26 * ph
@@ -532,6 +536,24 @@ def ball(x, y, rot=0.0, r=42):
             f'<path d="M{-r},0 Q0,{e(-r*0.55)} {r},0 Q0,{e(r*0.55)} {-r},0 Z" fill="#ffd23f"/>'
             f'<path d="M0,{-r} Q{e(r*0.5)},0 0,{r}" fill="none" stroke="#1d5fa8" stroke-width="8"/>'
             f'<circle r="{r}" fill="none" stroke="{OUT}" stroke-width="5"/><circle cx="{e(-r*0.35)}" cy="{e(-r*0.4)}" r="{e(r*0.18)}" fill="#fff" opacity="0.7"/></g>')
+
+# C024 (maaf karna): Faizan's block tower. fall 0..1 knocks it over to the right; up = per-block 0..1 for the rebuild.
+TOWER_COLS = ("#e63946", "#f4a261", "#2a9d8f", "#457b9d", "#ffd23f")
+
+def tower(x, fall=0.0, up=None, base=1700):
+    s = ""
+    for j, col in enumerate(TOWER_COLS):
+        lx_, ly_, lr_ = x + 60 + j * 58 - 30 * (j % 2), base + 6 - 20 * (j % 2), 28 * (j - 2) + 18  # where it lies on the floor
+        sx_, sy_ = x, base - j * 72
+        if up is not None:
+            u = up[j]; u = u * u * (3 - 2 * u)
+            px, py, r = lx_ + (sx_ - lx_) * u, ly_ + (sy_ - ly_) * u - 170 * math.sin(math.pi * u), lr_ * (1 - u)
+        else:
+            q = fall * fall
+            px, py, r = sx_ + (lx_ - sx_) * q, sy_ + (ly_ - sy_) * q - 40 * j * math.sin(math.pi * fall), lr_ * fall
+        s += (f'<g transform="translate({e(px)},{e(py)}) rotate({e(r)})"><rect x="-34" y="-68" width="68" height="68" rx="10" fill="{col}" stroke="{OUT}" stroke-width="5"/>'
+              f'<circle cx="0" cy="-34" r="10" fill="#ffffff" opacity="0.6"/></g>')
+    return s
 
 def cushion(x, y, sc=1.0):
     return (f'<g transform="translate({e(x)},{e(y)}) scale({e(sc)})"><rect x="-170" y="-150" width="340" height="300" rx="70" fill="#c0392b" stroke="{OUT}" stroke-width="7"/>'
@@ -1218,6 +1240,71 @@ def build(ep_path, out):
                 over += hearts(LX + 40, 1150, lt - T[3])
                 p = pop(starts[k] + T[3] + 0.3, tt)
                 if p: over += f'<g transform="translate({e(LX + 35)},{e(930 + 8 * math.sin(tt * 6))}) scale({e(p)}) rotate({e(5 * math.sin(tt * 8))})">' + text(0, 0, L.get("bubble", "HA HA!"), 70, "#2a9d4b", 800, sw=7) + "</g>"
+        elif act == "ball_oops":  # C024: Ali bounces his ball, throws it too hard; it knocks Faizan's block tower over; Faizan cries
+            tx_ = ep.get("tower", {}).get("x", 520); t0 = L["d"] * L.get("at", 0.45); D["look"] = -0.9; D["mouth"] = 0
+            if lt < t0:
+                h = abs(math.sin(lt * 4.5)); bx_, by_ = AX + 40, 1650 - 230 * h; fall = 0.0
+                A.update(look=0.2, ra=-8 - 35 * (1 - h), la=8 + 35 * (1 - h), bob=-4 * h, mouth=0.3)
+                cam = (1.04, 470, 1400)
+            else:
+                q = (lt - t0) / 0.45
+                if q < 1: bx_, by_ = AX + 40 + (tx_ - AX - 40) * q, 1420 + (1520 - 1420) * q - 220 * math.sin(math.pi * q)
+                else:
+                    r_ = lt - t0 - 0.45; bx_ = tx_ + 900 * r_; by_ = 1690 - 140 * abs(math.sin(r_ * 7)) * max(0, 1 - r_)
+                fall = min(1, max(0, (lt - t0 - 0.4) / 0.7))
+                A.update(mouth=0.8, look=0.9, ra=-150, la=150, bob=4 * math.sin(lt * 30) * max(0, 1 - (lt - t0) / 0.8))
+                cam = (1.04 + 0.04 * min(1, (lt - t0) / 1.5), (AX + LX) / 2, 1420)
+                for j, dx in enumerate((-70, 0, 70)):
+                    p2 = pop(starts[k] + t0 + 0.45 + 0.12 * j, tt)
+                    if p2 and lt < t0 + 2.2: over += f'<g transform="translate({e(tx_ + dx)},{e(1240 - 30 * (j == 1))}) scale({e(p2)})">' + text(0, 0, "!", 90, "#e62117", 800, sw=6) + "</g>"
+            L["_tower"] = tower(tx_, fall); L["_ball"] = ball(bx_, by_, lt * 400) if bx_ < 1200 else ""
+            c = 1 if lt > t0 + 0.8 else 0
+            L["_fz"] = (dict(cry=1, cry_t=tt, blink=1.0, mouth=0.75 + 0.2 * math.sin(lt * 9), bob=3 * math.sin(lt * 30), la=35 + 10 * math.sin(lt * 7), ra=-35 - 10 * math.sin(lt * 7))
+                        if c else dict(look=-0.6, la=-30 - 10 * abs(math.sin(lt * 3)), ra=20))
+            if c:
+                p = pop(starts[k] + t0 + 0.8, tt)
+                if p: over += say_bubble(LX + 25, 860, L.get("bubble", "WAAA!"), p, "#e67e22", 72, 6 * math.sin(tt * 14))
+        elif act == "ali_sorry":  # C024: Ali gets up, walks to crying Faizan, opens his hands with a sad face and says sorry
+            tx_ = ep.get("tower", {}).get("x", 520); t1 = L["d"] * L.get("walk_to", 0.3); sx = L.get("to_x", LX - 190)
+            u = min(1, lt / max(0.1, t1)); ax, ay = AX + (sx - AX) * u, 1495; D["look"] = -0.9; D["mouth"] = 0
+            if lt < t1: A.update(sit=0, walk=lt * 9, bob=-abs(math.sin(lt * 9)) * 10, look=0.8, la=14 * math.sin(lt * 9), ra=-14 * math.sin(lt * 9), sad=min(1, lt / 0.5), mouth=0)
+            else:
+                A.update(sit=0, walk=0, look=0.8, la=32 + 5 * math.sin(lt * 3), ra=-32 - 5 * math.sin(lt * 3), sad=1, bob=3 * math.sin(lt * 2), mouth=amp * 0.6)
+                ph = ((lt - t1) * 0.9) % 1  # sweat drop
+                over += f'<path d="M{e(ax + 120)},{e(ay - 600 + 90 * ph)} q-16,30 0,42 q16,-12 0,-42 z" fill="#7fc8f0" stroke="{OUT}" stroke-width="3" opacity="{e(1 - ph)}"/>'
+            p = pop(starts[k] + t1, tt)
+            if p: over += say_bubble(ax + 60, 700, L.get("bubble", "MUJHE MAAF KAR DO!"), p, "#1d5fa8")
+            cr = max(0.0, 1 - max(0, lt - L["d"] * 0.8) / 0.6)
+            L["_fz"] = dict(cry=cr, cry_t=tt, blink=1.0 if cr > 0.5 else blink(0.9), mouth=0.5 * cr + 0.2 * math.sin(lt * 9) * cr, bob=2 * math.sin(lt * 30) * cr,
+                            la=30 * cr, ra=-30 * cr, look=-0.9)
+            L["_tower"] = tower(tx_, 1.0); cam = (1.05, (sx + LX) / 2, 1400)
+        elif act == "little_forgive":  # C024: Faizan wipes his tears, smiles, holds his arms up: forgiven; Ali smiles again; hearts
+            tx_ = ep.get("tower", {}).get("x", 520); sx = L.get("to_x", LX - 190); ax, ay = sx, 1495; t1 = L["d"] * L.get("at", 0.4)
+            c = max(0.0, 1 - lt / max(0.1, t1)); D["look"] = -0.9; D["mouth"] = 0
+            if c > 0: L["_fz"] = dict(cry=c * 0.6, cry_t=tt, blink=1.0, la=-160 + 10 * math.sin(lt * 10), ra=160 - 10 * math.sin(lt * 10), mouth=0, look=-0.8)
+            else: L["_fz"] = dict(la=150 + 12 * math.sin(lt * 7), ra=-150 - 12 * math.sin(lt * 7), mouth=0.5 + 0.3 * abs(math.sin(lt * 6)), bob=-12 * abs(math.sin(lt * 5)), look=-0.8)
+            A.update(sit=0, look=0.8, sad=c, la=-20, ra=-8 if c > 0 else -140 - 10 * math.sin(lt * 7), bob=0 if c > 0 else -6 * abs(math.sin(lt * 5)), mouth=amp * 0.5)
+            if lt > t1:
+                p = pop(starts[k] + t1, tt)
+                if p: over += say_bubble(LX + 25, 860, L.get("bubble", "THEEK HAI!"), p, "#2a9d4b", 66)
+                over += hearts((sx + LX) / 2, 1150, lt - t1)
+            L["_tower"] = tower(tx_, 1.0); cam = (1.06, (sx + LX) / 2, 1400)
+        elif act == "tower_rebuild":  # C024: Ali and Faizan stack the blocks again one by one; YAY + stars when it stands
+            tx_ = ep.get("tower", {}).get("x", 520); sx = L.get("to_x", LX - 190); ax, ay = sx, 1495; d_ = L["d"]; s0, s1 = 0.1, 0.62
+            up = [min(1, max(0, (lt - d_ * (s0 + (s1 - s0) * j / 4)) / max(0.2, d_ * 0.1))) for j in range(5)]
+            done_t = d_ * (s1 + 0.1) + 0.2; done = lt > done_t; D["look"] = -0.9; D["mouth"] = 0
+            if not done:
+                A.update(sit=0, look=0.6, la=40 + 30 * abs(math.sin(lt * 5)), ra=-8, bob=-5 * abs(math.sin(lt * 5)), mouth=amp * 0.5)
+                L["_fz"] = dict(ra=-40 - 30 * abs(math.sin(lt * 5 + 1)), la=20, mouth=0.4, bob=-6 * abs(math.sin(lt * 5 + 1)), look=-0.8)
+            else:
+                A.update(sit=0, look=0.6, la=150 + 10 * math.sin(lt * 8), ra=-150 - 10 * math.sin(lt * 8), bob=-10 * abs(math.sin(lt * 6)), mouth=max(amp * 0.5, 0.4))
+                L["_fz"] = dict(la=150 + 12 * math.sin(lt * 8 + 1), ra=-150 - 12 * math.sin(lt * 8 + 1), mouth=0.6, bob=-12 * abs(math.sin(lt * 6 + 1)), look=-0.8)
+                p = pop(starts[k] + done_t, tt)
+                if p: over += say_bubble(tx_ + 40, 860, L.get("bubble", "YAY!"), p, "#2a9d4b", 72, 5 * math.sin(tt * 10))
+                for j in range(8):
+                    a = j * 0.79 + tt * 2; r = 230 + 20 * math.sin(tt * 6 + j)
+                    over += f'<text x="{e(tx_ + r * math.cos(a))}" y="{e(1450 + r * 0.5 * math.sin(a))}" font-size="48" text-anchor="middle" fill="#ffd23f" font-family="DejaVu Sans">✦</text>'
+            L["_tower"] = tower(tx_, up=up); cam = (1.05, tx_ + 20, 1420)
         elif act == "dada_cards":
             D["mouth"] = amp; D["la"] = 20 + 14 * math.sin(lt * 3); A["look"] = 0.9; A["bob"] = 6 * abs(math.sin(lt * 2.5))
             cam = (1.0 + 0.04 * min(1, lt / max(1, L["d"])), 540, 1400)
@@ -1257,6 +1344,7 @@ def build(ep_path, out):
             if k > pi_ or not L.get("_cush"): BACK = cushion(DX, 1230, 1.15)
             else: CUSH = L["_cush"]
         fi_ = next((i for i, x in enumerate(lines) if x.get("act") == "little_in"), None)
+        if fi_ is None and ep.get("faizan_seated"): fi_ = -1  # C024: Faizan sits there from the first line
         if fi_ is not None and k >= fi_:
             FY = 1560; LXS = LX + 25
             fs_ = dict(sit=1, blink=blink(0.9), look=0.8, la=-20, ra=20, bob=1.5 * math.sin(tt * 2.6 + 1)); fx, fy = LX, SEATY
@@ -1288,11 +1376,23 @@ def build(ep_path, out):
                     q = (lt - T[2]) / (T[3] - T[2]); cx_, cy_ = chest(fx, 0); bx_, by_ = hx + (cx_ - hx) * q, hy + (cy_ - hy) * q - 140 * math.sin(math.pi * q)
                 else: bx_, by_ = chest(fx, fs_["bob"])
                 BALL = ball(bx_, by_, 25 * math.sin(lt * 3))
+            elif ep.get("faizan_seated"):  # C024: no ball in his lap; the acts above set his pose
+                if act in ("ball_oops", "ali_sorry", "little_forgive", "tower_rebuild"): fs_.update(L.get("_fz", {}))
+                elif act == "wave_bye": fs_.update(ra=-150 - 14 * math.sin(lt * 7 + 1), mouth=0.35)
+                elif act == "dada_cards": fs_.update(bob=4 * abs(math.sin(lt * 2.5 + 1)))
+                elif act == "dada_reply": fs_.update(look=0.8, mouth=0.3, bob=-4 * abs(math.sin(lt * 4)))
             else:
                 if act == "wave_bye": fs_.update(ra=-150 - 14 * math.sin(lt * 7 + 1), mouth=0.35)
                 elif act == "dada_cards": fs_.update(bob=4 * abs(math.sin(lt * 2.5 + 1)))
                 BALL = ball(LX, SEATY - 52 + fs_["bob"] * FS, 0, 36)
             FZ = faizan(fx, fy, fs_)
+        TW = ""  # C024: the block tower (standing, knocked over, rebuilt) and Ali's thrown ball
+        if ep.get("tower"):
+            bi_ = next((i for i, x in enumerate(lines) if x.get("act") == "ball_oops"), None)
+            ri_ = next((i for i, x in enumerate(lines) if x.get("act") == "tower_rebuild"), None)
+            if act in ("ball_oops", "ali_sorry", "little_forgive", "tower_rebuild"): TW = L.get("_tower", "")
+            else: TW = tower(ep["tower"].get("x", 520), 1.0 if (bi_ is not None and k > bi_ and (ri_ is None or k < ri_)) else 0.0)
+            if act == "ball_oops": TW += L.get("_ball", "")
         if tt >= starts[-1] + lines[-1]["d"] + 0.3:  # end hold
             A.update(mouth=0); D.update(mouth=0)
         z, cx, cy = cam
@@ -1300,7 +1400,7 @@ def build(ep_path, out):
             scene = (f'<g transform="translate({e(cx)},{e(cy)}) scale({e(z)}) translate({e(-cx)},{e(-cy)})">' + sky_scene(L, lt) + ali(ax, ay, A) + "</g>")
         else:
             scene = (f'<g transform="translate({e(cx)},{e(cy)}) scale({e(z)}) translate({e(-cx)},{e(-cy)})">' + bg + dk
-                     + (side_scene(L, tt, starts[k]) if act == "namaz" else ali(ax, ay, A) if act == "salaam" else BACK + dada(DX, SEATY, D) + FZ + ali(ax, ay, A)) + fdx + CUSH + BALL
+                     + (side_scene(L, tt, starts[k]) if act == "namaz" else ali(ax, ay, A) if act == "salaam" else BACK + dada(DX, SEATY, D) + FZ + ali(ax, ay, A)) + fdx + CUSH + BALL + TW
                      + (L.get("_glass", "") if act == "ali_serves" else "")
                      + G + (L.get("_plate", "") if act == "guest_serve" else "")
                      + share_layer(lines, k, lt, tt, starts, AX, GXe)
@@ -1333,6 +1433,11 @@ def build(ep_path, out):
         if L.get("act") == "ali_pillow": pops += [starts[i] + L["d"] * L.get("walk_to", 0.4), starts[i] + L["d"] * L.get("walk_to", 0.4) + 0.6]
         if L.get("act") == "little_in": pops.append(starts[i] + L["d"] * L.get("at", 0.55))
         if L.get("act") == "little_help": pops += [starts[i] + L["d"] * f for f in L.get("phases", (0.22, 0.3, 0.52, 0.62))[1::2]]
+        if L.get("act") == "ball_oops": pops.append(starts[i] + L["d"] * L.get("at", 0.45) + 0.45)
+        if L.get("act") == "ali_sorry": pops.append(starts[i] + L["d"] * L.get("walk_to", 0.3))
+        if L.get("act") == "little_forgive": pops.append(starts[i] + L["d"] * L.get("at", 0.4))
+        if L.get("act") == "tower_rebuild":
+            pops += [starts[i] + L["d"] * (0.1 + 0.52 * j / 4) + max(0.2, L["d"] * 0.1) for j in range(5)] + [starts[i] + L["d"] * 0.72 + 0.2]
         if L.get("act") == "guest_in": pops.append(starts[i] + 0.05)
         if L.get("act") == "guest_serve": pops.append(starts[i] + L["d"] * L.get("at", 0.35) + 0.7)
         if L.get("act") == "share_think": pops.append(starts[i] + L["d"] * L.get("at", 0.5))

@@ -1,0 +1,88 @@
+{
+ "scene": "plain",
+ "title": "MAAFI AUR MAAF KARNA",
+ "sub": "Ali ke saath seekhein • Mushtari Cartoons",
+ "ref": "Surah An-Nur 24:22 • Sahih Muslim 2588",
+ "voice_speed": 1.0,
+ "dada_x": 880,
+ "little_x": 640,
+ "faizan_seated": true,
+ "tower": {
+  "x": 500
+ },
+ "note": "Original story. Ali bounces his ball indoors, throws it too hard and knocks over little cousin Faizan's block tower; Faizan cries; Ali goes to him, folds his hands and says sorry; Faizan forgives him and they rebuild the tower together. Lessons: Quran An-Nur 24:22 (read from fawazahmed0 quran-api: ara 'وَلۡيَعۡفُواْ وَلۡيَصۡفَحُوٓاْۗ أَلَا تُحِبُّونَ أَن يَغۡفِرَ ٱللَّهُ لَكُمۡ', urd-fatehmuhammadja 'ان کو چاہیئے کہ معاف کردیں اور درگزر کریں۔ کیا تم پسند نہیں کرتے کہ خدا تم کو بخش دے؟', eng 'let them pardon and overlook. Would you not like that Allah should forgive you?') and Sahih Muslim 2588 (hadith-api eng-muslim/urd-muslim 6592, saved in auto/hadith/muslim/2588.json: 'no one forgives another except that Allah increases his honor'), meaning only, no Arabic voiced. Durood added by the engine. New acts ball_oops, ali_sorry, little_forgive, tower_rebuild (block tower helper tower(), Ali 'sad' face); Faizan sits from the start (faizan_seated).",
+ "lines": [
+  {
+   "act": "walk_in",
+   "text": "السلام علیکم بچو! آج علی سیکھے گا: غلطی پر معافی مانگنا، اور معاف کرنا۔",
+   "cap": "Aaj: Maafi maangna aur maaf karna"
+  },
+  {
+   "act": "ball_oops",
+   "at": 0.45,
+   "bubble": "WAAA!",
+   "text": "علی کمرے میں گیند اچھال رہا تھا۔ اچانک گیند فیضان کے بلاکس پر جا لگی، اور سب گر گئے!",
+   "cap": "Oh ho! Blocks gir gaye"
+  },
+  {
+   "act": "ali_sorry",
+   "walk_to": 0.3,
+   "bubble": "MUJHE MAAF KAR DO!",
+   "text": "علی فوراً فیضان کے پاس گیا، اور بولا: فیضان، مجھے معاف کر دو، مجھ سے غلطی ہو گئی۔",
+   "cap": "Ghalti par maafi maango"
+  },
+  {
+   "act": "little_forgive",
+   "at": 0.4,
+   "bubble": "THEEK HAI!",
+   "text": "ننھے فیضان نے آنسو پونچھے، مسکرایا، اور علی کو معاف کر دیا۔",
+   "cap": "Faizan ne maaf kar diya"
+  },
+  {
+   "act": "tower_rebuild",
+   "bubble": "YAY!",
+   "text": "پھر دونوں نے مل کر بلاکس کا مینار دوبارہ بنایا!",
+   "cap": "Mil kar dobara banaya"
+  },
+  {
+   "act": "dada_reply",
+   "at": 0.25,
+   "bubble": "SHABASH!",
+   "text": "دادا ابو بہت خوش ہوئے: شاباش! علی نے معافی مانگی، اور فیضان نے معاف کیا۔",
+   "cap": "Dada Abbu khush ho gaye"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Surah An-Nur 24:22",
+   "cards": [
+    [
+     0.45,
+     "Maaf karo, darguzar karo"
+    ],
+    [
+     0.75,
+     "Allah tumhein bakhsh de"
+    ]
+   ],
+   "text": "اللہ قرآن میں فرماتا ہے: معاف کر دیں، اور درگزر کریں۔ کیا تم پسند نہیں کرتے کہ اللہ تمہیں بخش دے؟",
+   "cap": "Quran: Maaf kar diya karo"
+  },
+  {
+   "act": "dada_cards",
+   "ref": "Sahih Muslim 2588",
+   "cards": [
+    [
+     0.6,
+     "Maaf karne se izzat"
+    ]
+   ],
+   "text": "اور نبی کریم نے فرمایا: معاف کرنے سے اللہ بندے کی عزت بڑھا دیتا ہے۔",
+   "cap": "Nabi Kareem (S.A.W) ne farmaya"
+  },
+  {
+   "act": "wave_bye",
+   "text": "بچو، آپ بھی غلطی ہو تو معافی مانگنا، اور دوسروں کو معاف کرنا! اگلی ویڈیو میں: بیمار کا حال پوچھنا۔ subscribe کریں، اور share کریں!",
+   "cap": "Agli video: Bimaar ka haal poochna"
+  }
+ ]
+}
