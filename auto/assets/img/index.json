@@ -3230,6 +3230,13 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-a-small-red-velvet-ring-box-b4e8f5.jpg": {
+  "chars": [],
+  "desc": "An old small red wooden chest with one drawer on a low wooden stand, folded red velvet cloth on top, brass lamps, warm evening light in an old room. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+  "from": "TI008/i0",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-a-small-steel-padlock-resting-on-170628.jpg": {
   "chars": [],
   "desc": "A small steel padlock resting on a closed leather notebook on a dark desk under a warm lamp, calm and safe mood. No people. No logos, no readable text or numbers anywhere.",
@@ -3472,6 +3479,13 @@
   "chars": [],
   "desc": "A winding mountain highway climbing above a sea of white clouds between snow-capped peaks at sunrise, golden light, aerial cinematic view. No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
   "from": "X001/i1",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-a-worn-old-cloth-shopping-bag-a37de4.jpg": {
+  "chars": [],
+  "desc": "A worn old grey cloth bag lying on a plain stone tiled floor, close-up, dim sad light. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+  "from": "TI008/i1",
   "group": "neki",
   "shadow": false
  },
@@ -4194,6 +4208,13 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-inside-a-tiny-poor-one-room-home-48ce67.jpg": {
+  "chars": [],
+  "desc": "Inside a bare old brick room of a poor home, wet floor after rain, grey light from a window, empty and cold. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+  "from": "TI008/i7",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-inside-the-rear-cabin-of-an-ee059a.jpg": {
   "chars": [
    "afroz"
@@ -4341,6 +4362,13 @@
   "chars": [],
   "desc": "One closed old brown leather wallet lying on a dark wooden table, a single dramatic beam of light, no money visible. No people, no faces, no hands, no text, no logos anywhere.",
   "from": "TI002/i7",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-one-small-plain-gold-ring-lying-2e2c00.jpg": {
+  "chars": [],
+  "desc": "One small plain gold ring lying on a folded dark grey wool coat, the coat pocket turned inside out, soft morning window light, close-up. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+  "from": "TI008/i5",
   "group": "neki",
   "shadow": false
  },

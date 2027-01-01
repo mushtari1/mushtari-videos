@@ -319,6 +319,33 @@
     "yt_video_id": "uG6GpMG_Q20",
     "yt_posted": "2027-01-01 ~08:2x UTC retry after Windsor capacity reset: https://www.youtube.com/watch?v=uG6GpMG_Q20 (gate re-run OK; history checked first, no earlier upload)"
    }
+  },
+  {
+   "date": "2027-01-02",
+   "instagram": {
+    "id": "TI008",
+    "file": "trend/TI008-angoothi-ka-ilzaam.mp4",
+    "script": "auto/trend/TI008-angoothi-ka-ilzaam.json",
+    "captions": "auto/trend/TI008-captions.txt",
+    "duration": 65.0,
+    "topic": "Angoothi ka ilzaam (first-person: narrator accuses Rasheeda Khala, the maid of 10 years, of stealing Ammi's gold ring, empties her bag in front of everyone (two dry rotis and a broken pencil) and sends her out in heavy rain; 3 days later the ring is in his own coat pocket; at her leaking basti room she only asks whether Ammi took her medicine; Sahih Bukhari 6066)",
+    "research": {
+     "afrozmerchant_last_30d": "First-person 'Main ne...' stories where the narrator wrongs someone still lead: yateem ka hissa 1,652 views/92 likes; dost ka qarz 1,645/70/34 shares/11 saves; mulazim ki tankhwah 1,596/120 likes/176 shares; saanvla rang 1,504/51; galla 1,494/84; bhai ne galti apne sar li 1,441/95; pataakhe (TI007) 1,188/72 in 1 day; seedhi par do bhai 1,256/72. Karachi game posts 173-370, Aakhri Call teasers 225-672 with 0-1 likes, facts/biographies under 200.",
+     "likes_vs_views": "Most likes: Abbu cycle 115, Abbu se keh diya 114, mulazim 120; most shares when a poor person's right is hurt (mulazim 176, bus bag 35, qarz 34).",
+     "caption_line1": "First-person confession ('Main ne...') + concrete object + time-jump twist + 💔",
+     "google_trends_pk": "weather tomorrow 200000+ (rain/thunder), Al Nassr v Al Hilal 20000+, NEOM v Al-Ahli 2000+, Salman Khan/Iulia Vantur 2000+, ARY drama cast 1000+, ECP 100+ (sports/celebrity/politics not used; rain used as the story's weather)",
+     "choice": "Narrator wrongs a poor person (false suspicion of a maid) + kindness twist, with tonight's rain; new topic (not wirasat, qarz, yateem, tankhwah, galla, mol bhaav, pataakhe, razai, saanvla); not Aakhri Call; today's YouTube TY slot not yet run (10:43 AM PKT) so it cannot clash; Cartoons today: CS015 dada ki dawai (kids), different."
+    },
+    "status": "rendered",
+    "talaffuz": "all 12 lines ok (talaffuz_check on voice cache: no CHECK lines)",
+    "gate": "GATE: OK, alfaaz 97% sahi (auto/recheck/trend__TI008-angoothi-ka-ilzaam.mp4.json)",
+    "sheet": "checked 12 frames: no people, faces, hands or logos; scenes 1 and 2 share the bag picture (machine overloaded, free picture runs were OOM-killed 4 times)",
+    "pictures": "free: 4 new Segmind-Vega pictures on the CPU (i0 chest, i1 bag, i5 gold ring on coat, i7 wet brick room; added to the library), 6 saved pictures reused (door, blue-lit wet lane, jewellery box, empty room with charpai, book+lamp, rooftops); voice Laksh only; music sad.mp3 reused; sfx Earshot",
+    "budget_note": "ElevenLabs day at 2,062 before this render; Laksh voice only (about 700 credits); day total later 22,891 from other videos (user: 'Haan sab bana ke laga do'); Gemini $0",
+    "posting_note": "Aakhri Call Ep 1 posts on Afroz IG at 21:13 UTC; TI008 held and posted after 21:45 UTC (no post between 20:50 and 21:45)",
+    "caption_line1": "Main ne das saal purani kaam wali Khala par Ammi ki angoothi churane ka ilzaam lagaya, aur unhein tez baarish mein ghar se nikaal diya… teen din baad angoothi meri hi jeb se nikli 💔",
+    "first_comment": "Sach batana: kya kabhi aap ne bina dekhe kisi par shak kiya, aur baad mein pata chala woh begunah tha? 👇"
+   }
   }
  ],
  "best_time_engine": {

@@ -1,0 +1,174 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "sad",
+ "music_volume": 0.16,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Cinematic realistic photography of an old Pakistani family home and small town, warm emotional light, vertical 9:16, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "length": [
+  50,
+  75
+ ],
+ "series": "سبق",
+ "subtitle": "",
+ "id": "TI008",
+ "slug": "angoothi-ka-ilzaam",
+ "title": "انگوٹھی کا الزام",
+ "part": "بدگمانی",
+ "yt_title": "",
+ "note": "Instagram trend agent 2027-01-02 PKT: first-person 'Main ne...' stories where the narrator wrongs someone lead afrozmerchant (yateem ka hissa 1,652 views/92 likes; dost ka qarz 1,645/34 shares; mulazim ki tankhwah 1,596/120 likes/176 shares; saanvla rang 1,504; galla 1,494; pataakhe 1,188/72 in 1 day). Google Trends PK today: weather tomorrow 200000+ (rain), rest sports/celebrity. Topic: narrator falsely accuses the poor maid of stealing Ammi's ring and sends her out in the rain; the ring was in his own coat; she answers with kindness. New topic (not wirasat, qarz, yateem, tankhwah, galla, mol bhaav, pataakhe, razai). Original story, fictional characters.",
+ "sources": [
+  "Sahih Bukhari 6066 (read 2027-01-02 from github.com/fawazahmed0/hadith-api eng-bukhari + urd-bukhari, saved auto/hadith/bukhari/6066.json): Beware of suspicion, for suspicion is the worst of false tales",
+  "Instagram afrozmerchant last 30 days (Windsor, 2027-01-02)",
+  "Google Trends PK RSS 2027-01-02: weather tomorrow 200000+ (rain)"
+ ],
+ "outro": {
+  "text": "ایسی اور سبق والی کہانیوں کے لیے Afroz Merchant کو follow کریں۔",
+  "roman": "Aisi aur sabaq wali kahaniyon ke liye Afroz Merchant ko follow karein.",
+  "hl": [
+   "follow"
+  ],
+  "big1": "سبق",
+  "big2": "انگوٹھی کا الزام",
+  "line": "افروز مرچنٹ",
+  "img_from_scene": 10,
+  "say": "ऐसी और सबक़ वाली कहानियों के लिए अफ़रोज़ मर्चेंट को फ़ॉलो करें।"
+ },
+ "scenes": [
+  {
+   "text": "امی کی سونے کی انگوٹھی گم ہوئی، اور میں نے سیدھا رشیدہ خالہ پر انگلی اٹھا دی۔",
+   "roman": "Ammi ki sone ki ANGOOTHI gum hui, aur main ne seedha Rasheeda Khala par ungli utha di.",
+   "hl": [
+    "angoothi"
+   ],
+   "move": "in",
+   "img": "A small red velvet ring box lying open and empty on an old wooden dressing table in a Pakistani home, soft evening lamp light, tense mood. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "soft clock ticking",
+   "say": "अम्मी की सोने की अँगूठी गुम हुई, और मैं ने सीधा रशीदा ख़ाला पर उँगली उठा दी।",
+   "reuse": false
+  },
+  {
+   "text": "دس سال سے وہ ہمارے گھر برتن دھوتی تھیں۔ میں نے سب کے سامنے ان کا تھیلا الٹ دیا۔",
+   "roman": "Das saal se woh hamare ghar bartan dhoti theen. Main ne sab ke saamne un ka THAILA ulat diya.",
+   "hl": [
+    "thaila"
+   ],
+   "move": "out",
+   "img": "A worn old cloth shopping bag tipped over on a plain tiled kitchen floor, its few simple things spilled out, stacked steel dishes by the sink behind, harsh light. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "cloth bag dropped on floor",
+   "say": "दस साल से वो हमारे घर बर्तन धोती थीं। मैं ने सब के सामने उन का थैला उलट दिया।",
+   "reuse": false
+  },
+  {
+   "text": "تھیلے میں بس دو سوکھی روٹیاں تھیں، اور بچوں کے لیے ایک ٹوٹی پنسل۔",
+   "roman": "Thaile mein bas do SOOKHI ROTIYAN theen, aur bachon ke liye ek tooti pencil.",
+   "hl": [
+    "sookhi rotiyan"
+   ],
+   "move": "in",
+   "img": "A worn old cloth bag lying on a plain tiled floor, close-up, dim sad light. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "soft sad drone",
+   "say": "थैले में बस दो सूखी रोटियाँ थीं, और बच्चों के लिए एक टूटी पेंसिल।",
+   "reuse": false
+  },
+  {
+   "text": "پھر بھی میں نے کہا: کل سے مت آنا۔ باہر تیز بارش ہو رہی تھی۔",
+   "roman": "Phir bhi main ne kaha: kal se MAT AANA. Bahar tez baarish ho rahi thi.",
+   "hl": [
+    "mat aana"
+   ],
+   "move": "in",
+   "img": "An old small Pakistani house door at night with a single warm bulb, quiet narrow street. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "heavy rain and thunder",
+   "say": "फिर भी मैं ने कहा: कल से मत आना। बाहर तेज़ बारिश हो रही थी।",
+   "reuse_img": "neki-an-old-small-pakistani-house-door-fd73ca.jpg"
+  },
+  {
+   "text": "وہ کچھ نہیں بولیں۔ بس دوپٹہ سر پر ٹھیک کیا، اور بارش میں چلی گئیں۔",
+   "roman": "Woh kuch nahi boleen. Bas DUPATTA sar par theek kiya, aur baarish mein chali gayeen.",
+   "hl": [
+    "dupatta"
+   ],
+   "move": "left",
+   "img": "A narrow old Pakistani brick street at night, wet shining ground, cold blue light, closed wooden doors, lonely mood. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "rain on a street at night",
+   "say": "वो कुछ नहीं बोलीं। बस दुपट्टा सर पर ठीक किया, और बारिश में चली गईं।",
+   "reuse_img": "neki-a-narrow-old-pakistani-brick-street-d1aae0.jpg"
+  },
+  {
+   "text": "تین دن بعد امی نے میرا کوٹ دھونے کو نکالا۔ انگوٹھی میری ہی جیب میں تھی۔",
+   "roman": "Teen din baad Ammi ne mera coat dhone ko nikala. Angoothi MERI HI JEB mein thi.",
+   "hl": [
+    "meri hi jeb"
+   ],
+   "move": "in",
+   "img": "One small plain gold ring lying on a folded dark grey wool coat, the coat pocket turned inside out, soft morning window light, close-up. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "cloth rustle",
+   "say": "तीन दिन बाद अम्मी ने मेरा कोट धोने को निकाला। अँगूठी मेरी ही जेब में थी।",
+   "reuse": false
+  },
+  {
+   "text": "امی نے خود مجھے دی تھی، سنار کو دکھانے کے لیے۔ میں بھول گیا تھا۔",
+   "roman": "Ammi ne khud mujhe di thi, sunaar ko dikhane ke liye. Main BHOOL gaya tha.",
+   "hl": [
+    "bhool"
+   ],
+   "move": "out",
+   "img": "An open dark velvet jewellery box with separate compartments holding a few rings, soft dim light. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "soft drone",
+   "say": "अम्मी ने ख़ुद मुझे दी थी, सुनार को दिखाने के लिए। मैं भूल गया था।",
+   "reuse_img": "neki-an-open-dark-velvet-jewellery-box-c144b8.jpg"
+  },
+  {
+   "text": "میں معافی مانگنے ان کی بستی گیا۔ چھت ٹپک رہی تھی، نیچے بالٹی رکھی تھی۔",
+   "roman": "Main maafi maangne un ki basti gaya. Chhat TAPAK rahi thi, neeche baalti rakhi thi.",
+   "hl": [
+    "tapak"
+   ],
+   "move": "in",
+   "img": "Inside a tiny poor one-room home with bare brick walls, rain water dripping from the old tin roof into a plastic bucket on the floor, a rolled thin mattress, one dim bulb. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "water dripping into a bucket",
+   "say": "मैं माफ़ी माँगने उन की बस्ती गया। छत टपक रही थी, नीचे बाल्टी रखी थी।",
+   "reuse": false
+  },
+  {
+   "text": "میں کچھ کہتا، اس سے پہلے بولیں: بیٹا، امی کی دوائی کا وقت ہو گیا، انہیں یاد دلا دینا۔",
+   "roman": "Main kuch kehta, us se pehle boleen: beta, Ammi ki DAWAI ka waqt ho gaya, unhein yaad dila dena.",
+   "hl": [
+    "dawai"
+   ],
+   "move": "out",
+   "img": "A simple bare old room of a poor home at dawn, an empty wooden charpai bed with a crumpled blanket, soft light from a small window. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "clock ticking",
+   "say": "मैं कुछ कहता, उस से पहले बोलीं: बेटा, अम्मी की दवाई का वक़्त हो गया, उन्हें याद दिला देना।",
+   "reuse_img": "neki-a-single-empty-wooden-charpai-bed-0773c9.jpg"
+  },
+  {
+   "text": "نبی کریم ﷺ نے فرمایا: بدگمانی سے بچو، بدگمانی سب سے جھوٹی بات ہے۔ صحیح بخاری۔",
+   "roman": "Nabi Kareem (SAW) ne farmaya: BADGUMAANI se bacho, badgumaani sab se jhooti baat hai. (Sahih Bukhari 6066)",
+   "hl": [
+    "badgumaani"
+   ],
+   "move": "in",
+   "img": "A closed old leather-bound book on a wooden reading stand beside a softly glowing oil lamp, warm light. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "soft drone",
+   "say": "नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: बदगुमानी से बचो, बदगुमानी सब से झूठी बात है। सहीह बुख़ारी।",
+   "reuse_img": "gems-a-closed-old-leather-bound-book-on-959da1.jpg"
+  },
+  {
+   "text": "سبق: میرا الزام ایک پل کا تھا، مگر کسی غریب کی عزت ساری عمر کی ہوتی ہے۔",
+   "roman": "Sabaq: mera ilzaam ek pal ka tha, magar kisi ghareeb ki IZZAT saari umar ki hoti hai.",
+   "hl": [
+    "izzat"
+   ],
+   "move": "in",
+   "img": "A calm sunrise over the rooftops of an old Pakistani town, birds in the sky. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "sfx": "calm morning birds",
+   "say": "सबक़: मेरा इल्ज़ाम एक पल का था, मगर किसी ग़रीब की इज़्ज़त सारी उमर की होती है।",
+   "reuse_img": "neki-a-calm-sunrise-over-the-rooftops-e7ba4e.jpg"
+  }
+ ]
+}
