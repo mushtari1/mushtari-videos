@@ -56,7 +56,8 @@
  ],
  "used": [
   "Bukhari 883",
-  "Bukhari 935"
+  "Bukhari 935",
+  "Bukhari 881"
  ],
  "posts": [
   {
@@ -127,6 +128,51 @@
    "skipped": [
     "YouTube all channels (no video)",
     "IG perfume + fancylights (image fallback goes to the old brand pages only)",
+    "personal accounts (rule 2026-12-24)"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "hadith": "Bukhari 881",
+   "theme": "Jumma ko jaldi masjid jana (oont, gaaye, mendha, murghi, anda)",
+   "file": null,
+   "status": "FALLBACK: cinema render not attempted, ElevenLabs voice key refused in this run (401 invalid_api_key on a 1-word test). Jumma image posts (auto/posts/2027-01-01, dua \"یا اللہ! ہمیں جمعے کی برکتیں نصیب فرما\") with hadith 881 meaning in captions, now incl. perfume + fancylights.",
+   "ig": {
+    "neki": "18363220993265029",
+    "wafa": "18661063954015709",
+    "trader": "17963809440276424",
+    "gems": "18159136066527361",
+    "perfume": "18124591373072470",
+    "lights": "18121031954272984"
+   },
+   "ig_comments": {
+    "neki": "18157112179662403",
+    "wafa": "18137461015685658",
+    "trader": "18385877308246604",
+    "gems": "18125399060051321",
+    "perfume": "18096820502701831",
+    "lights": "18071749076803565"
+   },
+   "ig_story_id": {
+    "neki": "18132135250933093",
+    "wafa": "18116551091248947",
+    "trader": "18048555059839572",
+    "gems": "18084848984413929",
+    "perfume": "18024711947978547",
+    "lights": "18208232833389875"
+   },
+   "fb": {
+    "chalo_neki": "1531020293434977_122112197841578572",
+    "trading_academy": "1442612532274194_122112324735578932",
+    "wafa": "107850922254910_1158846940491996"
+   },
+   "fb_story_id": {
+    "chalo_neki": "1931628841355730",
+    "trading_academy": "1483970320518348",
+    "wafa": "2825305771198800"
+   },
+   "skipped": [
+    "YouTube all channels (no video: voice key refused)",
     "personal accounts (rule 2026-12-24)"
    ]
   }
