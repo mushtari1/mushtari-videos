@@ -1,0 +1,20 @@
+{
+ "video": "trader/market/2027-01-01-market-update.mp4",
+ "sha256": "b53bc59b6957b0593fbb2b5efa4b4de4f8094baf8a8debe2730a3b6a7260ff3a",
+ "checked_at": "2027-01-01T13:54:24Z",
+ "script": null,
+ "problems": [],
+ "tech": {
+  "duration": 12.0,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 0.6,
+  "problems": [],
+  "mean_db": -30.6,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 0
+}
