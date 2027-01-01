@@ -253,7 +253,7 @@
   {
    "key": "ffc",
    "file": "trader/videos/psx-ffc.mp4",
-   "status": "rendered",
+   "status": "posted",
    "hook": "Fauji Fertilizer (FFC) ka cycle 🌾",
    "caption": "Fauji Fertilizer (FFC) ka cycle 🌾\n\nRs 23 (2008) se Rs 149 (2015), phir Rs 71, phir 8 saal ki teizi: Rs 591.\nAaj Rs 577.\nCycle samjho, jazbaat se trade mat karo.\n\nFFC lambi muddat ke liye kaisa laga? 👇\n\n📊 Trading seekhiye: mushtaritrader.com\n👉 Follow @mushtaritrader · @afrozmerchant\n⚠️ Sirf taleem ke liye, financial advice nahi.\n\n#psx #ffc #pakistanstockexchange #stocks #marketcycle #mushtaritrader #tradingurdu",
    "yt_title": "Fauji Fertilizer FFC Ka Cycle | Rs 23 Se Rs 591 | PSX Urdu #shorts",
@@ -273,7 +273,16 @@
    "checked": "STT clean + frames checked 2026-12-22",
    "gate_note": "2026-12-30 08:5x UTC: NOT posted. Word gate BLOCKED. Whisper small and medium both hear '69%' where the script says '59%' (56 -> 23 rupay is -59%). All other numbers are heard right; the low 10% score is mostly the gate failing to line up Roman-digit lines. Waiting for the user: re-render the line or post as is.",
    "recheck": "GATE OK 93% (2026-12-31, after line-1 fix)",
-   "fix_note": "2026-12-31: user 'FFC line theek karo'. Line 1 re-voiced (Laksh, speed 1.05, said as 'fifty nine percent') and spliced into the same video at 8.25-19.76 s with the same music bed; STT hears 59%. Rest of video unchanged."
+   "fix_note": "2026-12-31: user 'FFC line theek karo'. Line 1 re-voiced (Laksh, speed 1.05, said as 'fifty nine percent') and spliced into the same video at 8.25-19.76 s with the same music bed; STT hears 59%. Rest of video unchanged.",
+   "posted_date": "2027-01-01",
+   "ig_media_id": "18084422570435213",
+   "ig_first_comment_id": "17917043202671649",
+   "ig_story_id": "18031771430960377",
+   "yt_video_id": "rfwJ9JeA3HM",
+   "fb_post_id": "1442612532274194_122112361245578932",
+   "fb_video_id": "2222706894990264",
+   "fb_story_id": "1813393259744497",
+   "fb_story_video_id": "1936120890721220"
   },
   {
    "day": 9,
