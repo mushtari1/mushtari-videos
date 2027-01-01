@@ -169,6 +169,22 @@
    "liq_total": null,
    "style": "still picture reel + soft music",
    "recheck": "GATE OK (tech only)"
+  },
+  {
+   "date": "2027-01-01",
+   "file": "trader/market/2027-01-01-market-update.mp4",
+   "ig_media": "18088744658433604",
+   "ig_comment": "17935555563431054",
+   "ig_story": "18131472865906216",
+   "btc": 49557,
+   "gold": 3577.63,
+   "dxy": 107.45,
+   "kse100": null,
+   "kse_pct": null,
+   "kse_note": "New Year holiday, PSX close not confirmed: KSE left out",
+   "liq_total": null,
+   "style": "still picture reel + soft music",
+   "recheck": "GATE OK (tech only)"
   }
  ]
 }
