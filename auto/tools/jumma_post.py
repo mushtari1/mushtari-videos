@@ -125,6 +125,7 @@ def make(brand, path):
 os.makedirs(OUT, exist_ok=True)
 for slug, brand in [("gems", "Mushtari Gems"), ("trader", "Mushtari Trader"),
                     ("neki", "Mushtari Neki"), ("wafa", "Mushtari Wafa"),
+                    ("perfume", "Mushtari Perfume"), ("lights", "Mushtari Fancy Lights"),
                     ("chalo_neki", "Chalo Neki Ki Taraf"), ("trading_academy", "Mushtari Trading Academy"),
                     ("afrozmerchant", "Afroz Merchant")]:
     make(brand, os.path.join(OUT, f"jumma_{slug}.jpg"))
