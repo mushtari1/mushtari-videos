@@ -1,0 +1,748 @@
+{
+ "slug": "aakhri-call-ep1-dialogue",
+ "art": "real",
+ "look": "photoreal cinematic live-action drama, Karachi, moody low-key light, teal-amber grade",
+ "handle": "@afrozmerchant",
+ "brand": "Mushtari Production",
+ "title": "آخری کال",
+ "series": "مشتری پروڈکشن",
+ "music": "suspense",
+ "music_volume": 0.22,
+ "sfx_volume": 0.3,
+ "subs": true,
+ "private": true,
+ "intro": {
+  "file": "the 17.6 s opening titles of film/aakhri-call/AC01-aakhri-call-ep1-hd.mp4 (0-17.6 s): Mushtari Production presents, disclaimer, Written by / Directed by AFROZ MERCHANT, AAKHRI CALL 10 qiston ki web series, QIST 1 · EPISODE 1 · RAAT 2:13 - reused as is",
+  "seconds": 17.6,
+  "path": "../film/aakhri-call/AC01-aakhri-call-ep1-hd.mp4"
+ },
+ "letterbox_px": 100,
+ "room_tone": 0.02,
+ "id": "AC01v2d",
+ "part": "ایپیسوڈ 1 · رات 2:13",
+ "note": "2027-01-01 DIALOGUE version of AC01v2 (user: 'Ye kahani mein abhi voice over hai, ye aapas mein kyun nahi baat kar rahe?' -> 'Haan dialogue banao'). Same story, beats and ending, same 34 clips (clips/AC01v2, recut, nothing new generated), same 17.6 s intro. Characters talk to each other; narrator (Laksh) only: the opening hook, the 2:13 time jump, the last question, the outro. No lip sync: every line sits on the listener, a wide / back / profile / POV shot, a J/L cut, a phone shot in half shadow, or a clip whose own mouth moves (S12, S22, S24, S29, S32, S33). Render: python3 tools/dialogue_real_film.py film/aakhri-call/ep1v2/AC01v2d.json ../film/aakhri-call/AC01v2d-aakhri-call-ep1.mp4",
+ "clips_from": "AC01v2",
+ "voice_note": "NARRATOR = Laksh (VOICE LOCK, speed 0.97); cast voices from cinema_engine CAST; no voice sped up",
+ "cast": {
+  "NARRATOR": "Laksh X0Kc6dUd5Kws5uwEyOnL",
+  "ABBU": "cast_abbu Qaiser Nadeem loam69dWMuO02Rk0RG3L",
+  "AMMI": "cast_ammi Reva o85TqPN3F4P7dWae2paA",
+  "FAHAD": "cast_fahad Ahmad 3T5Zbv3ekfwIvj6wyRNC",
+  "SAAD": "cast_saad Laksh X0Kc6dUd5Kws5uwEyOnL",
+  "BILAL": "cast_bilal_ac Hassan 2pg8v7TIQjDTP7apefCe"
+ },
+ "music_rise": [
+  "S20",
+  "S23",
+  "S33",
+  "S34"
+ ],
+ "sfx_hits": [
+  [
+   "S01",
+   "synth:hit:4",
+   0.0,
+   0.35
+  ],
+  [
+   "S21",
+   "synth:riser:2.2",
+   0.0,
+   0.35
+  ],
+  [
+   "S21",
+   "synth:hit:4",
+   0.0,
+   0.5
+  ],
+  [
+   "S21",
+   "phone-ringing-56580e.mp3",
+   0.1,
+   0.4
+  ],
+  [
+   "S23",
+   "low-rumble-heavy-heartbeat-5d7db9.mp3",
+   0.0,
+   0.35
+  ],
+  [
+   "S26",
+   "synth:hit:3",
+   0.0,
+   0.3
+  ],
+  [
+   "S34",
+   "synth:riser:3",
+   0.0,
+   0.45
+  ],
+  [
+   "S34",
+   "synth:hit:5",
+   0.0,
+   0.6
+  ],
+  [
+   "S34",
+   "synth:riser:1.2",
+   3.75,
+   0.35
+  ],
+  [
+   "OUTRO",
+   "synth:hit:6",
+   0.0,
+   0.8
+  ],
+  [
+   "S24",
+   "synth:hit:3",
+   2.9,
+   0.18
+  ]
+ ],
+ "outro": {
+  "text": "آخری کال، ایپیسوڈ دو، جلد۔",
+  "roman": "Aakhri Call, EPISODE 2, jald.",
+  "hl": [
+   "episode",
+   "2"
+  ],
+  "say": "आख़िरी कॉल, एपिसोड दो, जल्द।",
+  "img_from_scene": 32,
+  "reuse": "clips/AC01v2/voice/v34.mp3",
+  "who": "NARRATOR",
+  "img_from_shot": "S33"
+ },
+ "shots": [
+  {
+   "shot": "S01",
+   "clip": "S01",
+   "d": 6.0,
+   "sfx": "phone vibrating on a wooden table, soft rain"
+  },
+  {
+   "shot": "S02",
+   "clip": "S02",
+   "d": 5.0,
+   "sfx": "busy old bazaar ambience, distant traffic"
+  },
+  {
+   "shot": "S03",
+   "clip": "S03",
+   "d": 5.0,
+   "sfx": "cloth being folded, ceiling fan hum, bazaar murmur",
+   "tag": "ABBU · JAVED SAHAB"
+  },
+  {
+   "shot": "S06",
+   "clip": "S06",
+   "d": 5.0,
+   "sfx": "phone notification buzz, bazaar murmur",
+   "tag": "FAHAD · BADA BETA"
+  },
+  {
+   "shot": "S04",
+   "clip": "S04",
+   "d": 4.4,
+   "sfx": "metal shutter rolling down, evening azaan far away",
+   "cut": "black"
+  },
+  {
+   "shot": "S05",
+   "clip": "S05",
+   "d": 4.6,
+   "sfx": "roti on tawa sizzle, kitchen ambience",
+   "tag": "AMMI · NASREEN"
+  },
+  {
+   "shot": "S07",
+   "clip": "S07",
+   "d": 4.6,
+   "sfx": "rooftop wind, distant kids and pigeons",
+   "tag": "SAAD · CHHOTA BETA"
+  },
+  {
+   "shot": "S08",
+   "clip": "S08",
+   "d": 4.8,
+   "sfx": "dhaba chatter, cups clinking",
+   "tag": "BILAL · SAAD KA DOST"
+  },
+  {
+   "shot": "S09",
+   "clip": "S09",
+   "d": 5.0,
+   "sfx": "light laughter, evening birds"
+  },
+  {
+   "shot": "S10",
+   "clip": "S10",
+   "d": 4.6,
+   "sfx": "plates and spoons, quiet dinner"
+  },
+  {
+   "shot": "S11",
+   "clip": "S11",
+   "d": 5.0,
+   "sfx": "phone buzz on wood",
+   "cut": "cut"
+  },
+  {
+   "shot": "S12",
+   "clip": "S12",
+   "d": 5.4,
+   "sfx": "quiet room tone, clock ticking",
+   "cut": "cut"
+  },
+  {
+   "shot": "S13",
+   "clip": "S13",
+   "d": 4.4,
+   "sfx": "room tone, soft music sting",
+   "cut": "cut"
+  },
+  {
+   "shot": "S14",
+   "clip": "S14",
+   "d": 5.6,
+   "sfx": "light laugh, then silence",
+   "cut": "cut"
+  },
+  {
+   "shot": "S15",
+   "clip": "S15",
+   "d": 4.4,
+   "sfx": "clock ticking, low drone",
+   "cut": "cut"
+  },
+  {
+   "shot": "S16",
+   "clip": "S16",
+   "d": 4.2,
+   "sfx": "heartbeat, clock ticking",
+   "cut": "black"
+  },
+  {
+   "shot": "S17",
+   "clip": "S17",
+   "d": 5.4,
+   "sfx": "night crickets, fan hum"
+  },
+  {
+   "shot": "S18",
+   "clip": "S18",
+   "d": 5.2,
+   "sfx": "door creak, footsteps fading",
+   "cut": "black"
+  },
+  {
+   "shot": "S19",
+   "clip": "S19",
+   "d": 4.6,
+   "sfx": "rain starting, distant thunder"
+  },
+  {
+   "shot": "S20",
+   "clip": "S20",
+   "d": 4.8,
+   "sfx": "loud clock ticking",
+   "cut": "cut"
+  },
+  {
+   "shot": "S21",
+   "clip": "S21",
+   "d": 4.0,
+   "sfx": "phone ringing and vibrating, rain",
+   "cut": "cut"
+  },
+  {
+   "shot": "S22",
+   "clip": "S22",
+   "d": 4.0,
+   "sfx": "heavy breathing on a phone line",
+   "cut": "cut"
+  },
+  {
+   "shot": "S23",
+   "clip": "S23",
+   "d": 5.0,
+   "sfx": "rain on a car roof, wipers, whisper",
+   "cut": "cut"
+  },
+  {
+   "shot": "S24",
+   "clip": "S24",
+   "d": 4.6,
+   "sfx": "call disconnect beep, rain",
+   "cut": "cut",
+   "ss": 1.4,
+   "sfx_vol": 0.15
+  },
+  {
+   "shot": "S25",
+   "clip": "S25",
+   "d": 3.8,
+   "sfx": "bare feet running on tiles, heartbeat",
+   "cut": "cut"
+  },
+  {
+   "shot": "S26",
+   "clip": "S26",
+   "d": 4.4,
+   "sfx": "wind, rain through a window, curtain flapping",
+   "cut": "cut"
+  },
+  {
+   "shot": "S27",
+   "clip": "S27",
+   "d": 4.0,
+   "sfx": "rain, gate creaking",
+   "cut": "cut"
+  },
+  {
+   "shot": "S28",
+   "clip": "S28",
+   "d": 5.0,
+   "sfx": "heavy rain, low suspense drone",
+   "cut": "black"
+  },
+  {
+   "shot": "S29",
+   "clip": "S29",
+   "d": 5.0,
+   "sfx": "soft crying, phone ringing unanswered"
+  },
+  {
+   "shot": "S30",
+   "clip": "S30",
+   "d": 5.0,
+   "sfx": "motorbike engine stopping, morning street"
+  },
+  {
+   "shot": "S31",
+   "clip": "S31",
+   "d": 5.0,
+   "sfx": "sparrows, distant crying inside",
+   "cut": "cut"
+  },
+  {
+   "shot": "S32",
+   "clip": "S32",
+   "d": 4.4,
+   "sfx": "silence after a shout",
+   "cut": "cut"
+  },
+  {
+   "shot": "S33",
+   "clip": "S33",
+   "d": 6.6,
+   "sfx": "cup set on a saucer, low drone",
+   "cut": "cut"
+  },
+  {
+   "shot": "S34",
+   "clip": "S34",
+   "d": 5.2,
+   "sfx": "heartbeat, music hit",
+   "cut": "black"
+  }
+ ],
+ "lines": [
+  {
+   "shot": "S01",
+   "who": "NARRATOR",
+   "voice": "narrator",
+   "text": "کہتے ہیں، رات دو بجے کے بعد آنے والی کال... کبھی اچھی خبر نہیں لاتی۔",
+   "roman": "Kehte hain, raat do baje ke baad aane wali CALL… kabhi achhi khabar nahi laati.",
+   "hl": [
+    "call"
+   ],
+   "say": "कहते हैं, रात दो बजे के बाद आने वाली कॉल... कभी अच्छी ख़बर नहीं लाती।",
+   "at": 0.4,
+   "reuse": "clips/AC01v2/voice/v0.mp3"
+  },
+  {
+   "shot": "S02",
+   "who": "ABBU",
+   "voice": "cast_abbu",
+   "text": "یہ لیجیے، پورے ڈھائی گز۔ تیس سال سے یہی کپڑا بیچ رہا ہوں، رنگ نہیں جاتا۔",
+   "roman": "Ye lijiye, poore dhaai GAZ. Tees saal se yahi kapda bech raha hoon, rang nahi jaata.",
+   "hl": [
+    "gaz"
+   ],
+   "say": "ये लीजिए, पूरे ढाई गज़। तीस साल से यही कपड़ा बेच रहा हूँ, रंग नहीं जाता।",
+   "at": 1.6,
+   "note": "J-cut: starts over the bazaar wide, runs on while Abbu looks down at the cloth (medium shot)"
+  },
+  {
+   "shot": "S06",
+   "who": "ABBU",
+   "voice": "cast_abbu",
+   "text": "فہد! چلو بیٹا، دکان بند کرو۔",
+   "roman": "FAHAD! Chalo beta, dukaan band karo.",
+   "hl": [
+    "fahad"
+   ],
+   "say": "फ़हद! चलो बेटा, दुकान बंद करो।",
+   "at": 2.4,
+   "off": true,
+   "note": "Abbu off screen; Fahad (listener) looks up from his phone"
+  },
+  {
+   "shot": "S04",
+   "who": "FAHAD",
+   "voice": "cast_fahad",
+   "text": "جی، ابو! آ رہا ہوں!",
+   "roman": "Ji, Abbu! Aa raha hoon!",
+   "hl": [],
+   "say": "जी, अब्बू! आ रहा हूँ!",
+   "at": 0.6,
+   "speed": 0.92,
+   "stab": 0.55,
+   "style": 0.3,
+   "talaffuz": "take 2 (take 1 'जी अब्बू... आ रहा हूँ।' was swallowed)",
+   "note": "Fahad off screen; Abbu (listener) looks back over his shoulder"
+  },
+  {
+   "shot": "S05",
+   "who": "AMMI",
+   "voice": "cast_ammi",
+   "text": "سعد! چھت سے نیچے آؤ، کھانا لگ گیا ہے!",
+   "roman": "SAAD! Chhat se neeche aao, khaana lag gaya hai!",
+   "hl": [
+    "saad"
+   ],
+   "say": "साद! छत से नीचे आओ, खाना लग गया है!",
+   "at": 0.2,
+   "note": "Ammi in profile looking up toward the door"
+  },
+  {
+   "shot": "S07",
+   "who": "SAAD",
+   "voice": "cast_saad",
+   "text": "آیا امی! بس دو منٹ!",
+   "roman": "Aaya Ammi! Bas do MINUTE!",
+   "hl": [
+    "minute"
+   ],
+   "say": "आया अम्मी! बस दो मिनट!",
+   "at": 0.6,
+   "note": "Saad seen from the side / back of his head"
+  },
+  {
+   "shot": "S08",
+   "who": "BILAL",
+   "voice": "cast_bilal_ac",
+   "text": "یار سعد، یہ تیسرا کپ ہے! امی کو دو منٹ بولا تھا!",
+   "roman": "Yaar Saad, ye teesra CUP hai! Ammi ko do minute bola tha!",
+   "hl": [
+    "cup"
+   ],
+   "say": "यार साद, ये तीसरा कप है! अम्मी को दो मिनट बोला था!",
+   "at": 0.25,
+   "note": "Bilal laughing in 3/4 profile; Saad answers by sipping his chai"
+  },
+  {
+   "shot": "S09",
+   "who": "SAAD",
+   "voice": "cast_saad",
+   "text": "بھائی! بال تو مت بگاڑو!",
+   "roman": "Bhai! BAAL to mat bigaado!",
+   "hl": [
+    "baal"
+   ],
+   "say": "भाई! बाल तो मत बिगाड़ो!",
+   "at": 0.2,
+   "note": "Saad's head is down under Fahad's hand"
+  },
+  {
+   "shot": "S09",
+   "who": "FAHAD",
+   "voice": "cast_fahad",
+   "text": "کہاں غائب تھا، ہیرو؟ چل اندر، امی انتظار کر رہی ہیں۔",
+   "roman": "Kahan ghayab tha, HERO? Chal andar, Ammi intezaar kar rahi hain.",
+   "hl": [
+    "hero"
+   ],
+   "say": "कहाँ ग़ायब था, हीरो? चल अंदर, अम्मी इंतज़ार कर रही हैं।",
+   "note": "two-shot, Fahad laughing in 3/4 profile"
+  },
+  {
+   "shot": "S10",
+   "who": "AMMI",
+   "voice": "cast_ammi",
+   "text": "لو فہد، تمہاری پسند کا قورمہ۔",
+   "roman": "Lo Fahad, tumhari pasand ka QORMA.",
+   "hl": [
+    "qorma"
+   ],
+   "say": "लो फ़हद, तुम्हारी पसंद का क़ोरमा।",
+   "at": 0.35,
+   "note": "wide shot, Ammi serving"
+  },
+  {
+   "shot": "S12",
+   "who": "AMMI",
+   "voice": "cast_ammi",
+   "text": "بیٹا، سب ٹھیک ہے؟ کھانا ٹھنڈا ہو رہا ہے۔",
+   "roman": "Beta, sab THEEK hai? Khaana thanda ho raha hai.",
+   "hl": [
+    "theek"
+   ],
+   "say": "बेटा, सब ठीक है? खाना ठंडा हो रहा है।",
+   "at": 0.2,
+   "note": "the clip itself has Ammi speaking softly (mouth moves)"
+  },
+  {
+   "shot": "S12",
+   "who": "FAHAD",
+   "voice": "cast_fahad",
+   "text": "جی امی... دکان کا حساب ہے۔",
+   "roman": "Ji Ammi… dukaan ka HISAAB hai.",
+   "hl": [
+    "hisaab"
+   ],
+   "say": "जी अम्मी... दुकान का हिसाब है।",
+   "gap": 0.35,
+   "note": "L-cut: Fahad answers over Ammi's face (she looks down), his forced smile follows silent"
+  },
+  {
+   "shot": "S14",
+   "who": "SAAD",
+   "voice": "cast_saad",
+   "text": "بھائی، کس کے میسج ہیں؟ ہمیں بھی تو بتاؤ!",
+   "roman": "Bhai, kis ke MESSAGE hain? Hamein bhi to batao!",
+   "hl": [
+    "message"
+   ],
+   "say": "भाई, किस के मैसेज हैं? हमें भी तो बताओ!",
+   "at": 0.3,
+   "note": "medium shot, Saad grinning and teasing"
+  },
+  {
+   "shot": "S14",
+   "who": "AMMI",
+   "voice": "cast_ammi",
+   "text": "چپ کر، کھانا کھا۔",
+   "roman": "Chup kar, khaana kha.",
+   "hl": [],
+   "say": "चुप कर, खाना खा।",
+   "gap": 0.2,
+   "note": "Ammi smiling in the background"
+  },
+  {
+   "shot": "S17",
+   "who": "FAHAD",
+   "voice": "cast_fahad",
+   "text": "چھوٹے... امی کا خیال رکھنا۔",
+   "roman": "Chhote… Ammi ka KHAYAL rakhna.",
+   "hl": [
+    "khayal"
+   ],
+   "say": "छोटे... अम्मी का ख़याल रखना।",
+   "at": 0.7,
+   "note": "two-shot, Fahad standing, face turned down to Saad"
+  },
+  {
+   "shot": "S18",
+   "who": "SAAD",
+   "voice": "cast_saad",
+   "text": "کہیں جا رہے ہو کیا، بھائی؟",
+   "roman": "Kahin JA RAHE ho kya, bhai?",
+   "hl": [
+    "ja",
+    "rahe"
+   ],
+   "say": "कहीं जा रहे हो क्या, भाई?",
+   "at": 0.3,
+   "note": "Saad in profile toward the door, laughing; Fahad's silhouette leaves without an answer"
+  },
+  {
+   "shot": "S20",
+   "who": "NARRATOR",
+   "voice": "narrator",
+   "text": "اور پھر... رات کے ٹھیک دو بج کر تیرہ منٹ پر...",
+   "roman": "Aur phir… raat ke theek DO BAJ KAR TERAH minute par…",
+   "hl": [
+    "do",
+    "baj",
+    "kar",
+    "terah"
+   ],
+   "say": "और फिर... रात के ठीक दो बज कर तेरह मिनट पर...",
+   "at": 0.3,
+   "reuse": "clips/AC01v2/voice/v19.mp3"
+  },
+  {
+   "shot": "S22",
+   "who": "SAAD",
+   "voice": "cast_saad",
+   "text": "ہیلو... بھائی؟ اتنی رات کو؟",
+   "roman": "Hello… bhai? Itni RAAT ko?",
+   "hl": [
+    "raat"
+   ],
+   "say": "हैलो... भाई? इतनी रात को?",
+   "at": 0.4,
+   "stab": 0.35,
+   "note": "sleepy, phone at his ear, face half in the screen light; the clip's mouth moves"
+  },
+  {
+   "shot": "S23",
+   "who": "FAHAD",
+   "voice": "cast_fahad",
+   "text": "سعد... ابو کو کچھ مت بتانا... میں ٹھیک ہوں۔",
+   "roman": "Saad… ABBU KO KUCH MAT BATANA… main theek hoon.",
+   "hl": [
+    "abbu",
+    "ko",
+    "kuch",
+    "mat",
+    "batana"
+   ],
+   "say": "साद... अब्बू को कुछ मत बताना... मैं ठीक हूँ।",
+   "at": 0.3,
+   "phone": true,
+   "stab": 0.4,
+   "style": 0.4,
+   "note": "phone voice; Fahad through the rainy car window, half his face in shadow"
+  },
+  {
+   "shot": "S24",
+   "who": "SAAD",
+   "voice": "cast_saad",
+   "text": "بھائی؟ کہاں ہو آپ؟ بھائی!",
+   "roman": "Bhai? KAHAN ho aap? Bhai!",
+   "hl": [
+    "kahan"
+   ],
+   "say": "भाई? कहाँ हो आप? भाई!",
+   "at": 0.8,
+   "stab": 0.35,
+   "note": "phone at his ear, face half dark"
+  },
+  {
+   "shot": "S26",
+   "who": "SAAD",
+   "voice": "cast_saad",
+   "text": "بھائی...؟",
+   "roman": "Bhai…?",
+   "hl": [],
+   "say": "भाई...?",
+   "at": 1.0,
+   "off": true,
+   "stab": 0.35,
+   "note": "POV of the empty room, Saad off screen"
+  },
+  {
+   "shot": "S27",
+   "who": "SAAD",
+   "voice": "cast_saad",
+   "text": "گاڑی بھی نہیں ہے...",
+   "roman": "GAADI bhi nahi hai…",
+   "hl": [
+    "gaadi"
+   ],
+   "say": "गाड़ी भी नहीं है...",
+   "at": 0.7,
+   "off": true,
+   "stab": 0.35,
+   "note": "POV from the window, Saad off screen"
+  },
+  {
+   "shot": "S28",
+   "who": "SAAD",
+   "voice": "cast_saad",
+   "text": "ابو کو مت بتانا... مگر کیوں، بھائی؟",
+   "roman": "Abbu ko mat batana… magar KYUN, bhai?",
+   "hl": [
+    "kyun"
+   ],
+   "say": "अब्बू को मत बताना... मगर क्यों, भाई?",
+   "at": 1.2,
+   "stab": 0.35,
+   "note": "Saad's back to the camera at the gate"
+  },
+  {
+   "shot": "S29",
+   "who": "AMMI",
+   "voice": "cast_ammi",
+   "text": "ہاں... رات سے گھر نہیں آیا... فون بھی بند ہے...",
+   "roman": "Haan… raat se ghar nahi aaya… PHONE bhi band hai…",
+   "hl": [
+    "phone"
+   ],
+   "say": "हाँ... रात से घर नहीं आया... फ़ोन भी बंद है...",
+   "at": 0.3,
+   "stab": 0.35,
+   "style": 0.5,
+   "note": "Ammi crying on the phone (the clip's mouth moves with the crying)"
+  },
+  {
+   "shot": "S30",
+   "who": "BILAL",
+   "voice": "cast_bilal_ac",
+   "text": "فکر مت کر یار، مل جائے گا۔",
+   "roman": "FIKAR mat kar yaar, mil jayega.",
+   "hl": [
+    "fikar"
+   ],
+   "say": "फ़िकर मत कर यार, मिल जाएगा।",
+   "at": 0.4,
+   "note": "Bilal in profile holding Saad's shoulders"
+  },
+  {
+   "shot": "S31",
+   "who": "SAAD",
+   "voice": "cast_saad",
+   "text": "ابو! بھائی غائب ہیں! آپ کو کوئی فکر نہیں؟",
+   "roman": "Abbu! Bhai GHAYAB hain! Aap ko koi fikar nahi?",
+   "hl": [
+    "ghayab"
+   ],
+   "say": "अब्बू! भाई ग़ायब हैं! आप को कोई फ़िकर नहीं?",
+   "at": 4.1,
+   "style": 0.5,
+   "stab": 0.35,
+   "note": "J-cut: the shout starts over the wide of calm Abbu, then Saad shouting (the clip's mouth moves)"
+  },
+  {
+   "shot": "S33",
+   "who": "ABBU",
+   "voice": "cast_abbu",
+   "text": "مجھے پتا تھا... ایک دن یہ کال آئے گی۔",
+   "roman": "Mujhe pata tha… ek din ye CALL aayegi.",
+   "hl": [
+    "call"
+   ],
+   "say": "मुझे पता था... एक दिन ये कॉल आएगी।",
+   "at": 2.5,
+   "speed": 0.92,
+   "note": "the clip has Abbu speaking (mouth moves) after he sets the cup down"
+  },
+  {
+   "shot": "S34",
+   "who": "NARRATOR",
+   "voice": "narrator",
+   "text": "ابو کو کیسے پتا تھا؟",
+   "roman": "ABBU KO KAISE PATA THA?",
+   "hl": [
+    "abbu",
+    "ko",
+    "kaise",
+    "pata",
+    "tha"
+   ],
+   "say": "अब्बू को कैसे पता था?",
+   "at": 1.3,
+   "speed": 0.97,
+   "thought": true,
+   "note": "narrator (Laksh) over Saad's frozen face: no one on screen speaks"
+  }
+ ]
+}
