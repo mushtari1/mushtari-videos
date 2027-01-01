@@ -1,0 +1,43 @@
+{
+ "note": "One-off extra videos the user asked for (Afroz / Neki), outside the daily series plans.",
+ "extras": [
+  {
+   "id": "MT-tawakkul",
+   "slug": "tawakkul-allah-par-bharosa",
+   "title": "Allah Par Bharosa (Tawakkul)",
+   "status": "posted",
+   "request": "User 2027-01-01 sent another creator's reel (@rumiich.1) as a topic reference: 'iski mere andaaz mein video bana ke... Afroz Merchant, TikTok, YouTube, Neki pe laga do'. Original story and pictures only; nothing downloaded or copied.",
+   "file": "personal/MT-tawakkul-allah-par-bharosa.mp4",
+   "script": "auto/motivation/MT-tawakkul-allah-par-bharosa.json",
+   "duration": 53.3,
+   "rendered_date": "2027-01-01",
+   "refs": "Surah At-Talaq 65:3; Surah Ash-Sharh 94:6",
+   "talaffuz": "all 12 lines ok",
+   "gate": "GATE OK 99%",
+   "credits": "ElevenLabs ~458 (Laksh voice only, ledger note 'user asked 2027-01-01 tawakkul reel'); 0 new pictures, no Veo, saved nasheed track",
+   "posted_date": "2027-01-01",
+   "afroz": {
+    "ig_media_id": "17980489083192684",
+    "ig_first_comment_id": "18106841798660459",
+    "yt_video_id": "Svn096Hykxg",
+    "note": "IG create timed out; identical retry returned the existing id (no double post)."
+   },
+   "neki": {
+    "ig_media_id": "18096566909302818",
+    "ig_first_comment_id": "18137783680925886",
+    "ig_story_id": "18200905309392907",
+    "fb_video_id": "30037252949233915",
+    "fb_post_id": "1531020293434977_122112378663578572",
+    "fb_story_id": "3561230084080641",
+    "yt_video_id": "AspZBpI2uRU",
+    "story_clip": "stories/new/2027-01-01-neki-MT-tawakkul-allah-par-bharosa.mp4"
+   },
+   "tiktok": {
+    "account": "afroz",
+    "publish_id": "v_inbox_file~v2.7725864926635608084",
+    "status": "SEND_TO_USER_INBOX",
+    "captions_file": "tiktok-captions-2027-01-01-d.md"
+   }
+  }
+ ]
+}
