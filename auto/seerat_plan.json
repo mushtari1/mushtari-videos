@@ -465,7 +465,7 @@
     "Seerat Ibn Hisham",
     "Ar-Raheeq al-Makhtum"
    ],
-   "notes": "Rendered 2026-12-31 (Seerat render task, not posted). Laksh voice (fitted x1.14), sad music, no Veo; all 14 pictures reused from the saved Seerat library (scenery only, no people, sheet checked). Gap between the two deaths stated as ikhtilaf (a few days to two months). Abu Jahl/Abdullah bin Abi Umayya and Abu Talib words only reported by the narrator. 2027-01-01 Fajr run: gate GATE: OK 97%, frames re-checked (no people). Posted IG reel+comment+story, FB reel+story. YouTube waiting for capacity reset.",
+   "notes": "Rendered 2026-12-31 (Seerat render task, not posted). Laksh voice (fitted x1.14), sad music, no Veo; all 14 pictures reused from the saved Seerat library (scenery only, no people, sheet checked). Gap between the two deaths stated as ikhtilaf (a few days to two months). Abu Jahl/Abdullah bin Abi Umayya and Abu Talib words only reported by the narrator. 2027-01-01 Fajr run: gate GATE: OK 97%, frames re-checked (no people). Posted IG reel+comment+story, FB reel+story. YouTube waiting for capacity reset. YouTube Neki uploaded 2027-01-01 08:1x UTC after the capacity reset.",
    "status": "posted",
    "file": "seerat/S019-aam-ul-huzn.mp4",
    "script": "auto/seerat/S019-aam-ul-huzn.json",
@@ -482,7 +482,8 @@
    "fb_post_id": "1531020293434977_122112122991578572",
    "fb_story_id": "1031571262878143",
    "story_mp4": "stories/new/2027-01-01-neki-S019-aam-ul-huzn.mp4",
-   "youtube": "pending: Windsor daily YouTube capacity used up at 00:4x UTC; retry after 08:00 UTC"
+   "youtube_url": "https://www.youtube.com/watch?v=TeKWRmdbRnA",
+   "yt_video_id": "TeKWRmdbRnA"
   },
   {
    "id": "S020",
