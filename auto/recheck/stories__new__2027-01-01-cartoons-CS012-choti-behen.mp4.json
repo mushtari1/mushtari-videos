@@ -1,0 +1,20 @@
+{
+ "video": "stories/new/2027-01-01-cartoons-CS012-choti-behen.mp4",
+ "sha256": "2ebf36c8ca879787fbb63ac8191478fbea536b0a44b3beedaadc9483622919a0",
+ "checked_at": "2027-01-01T06:24:20Z",
+ "script": null,
+ "problems": [],
+ "tech": {
+  "duration": 10.0,
+  "video": true,
+  "audio": true,
+  "size": "720x1280",
+  "mb": 0.9,
+  "problems": [],
+  "mean_db": -18.0,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 0
+}
