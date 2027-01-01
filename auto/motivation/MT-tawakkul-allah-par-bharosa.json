@@ -1,0 +1,185 @@
+{
+ "id": "MT-tawakkul",
+ "slug": "tawakkul-allah-par-bharosa",
+ "format": "kahani-sabaq",
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "sfx_volume": 0.25,
+ "length": [
+  35,
+  56
+ ],
+ "series": "ایک کہانی",
+ "title": "اللہ پر بھروسہ",
+ "subtitle": "",
+ "part": "آخر تک دیکھیں",
+ "subs": true,
+ "engine": "cinema_engine",
+ "fiction": true,
+ "yt_title": "Allah Par Bharosa | Mushkil Ke Saath Aasani | #shorts",
+ "refs": "Surah At-Talaq 65:3; Surah Ash-Sharh (Alam Nashrah) 94:6",
+ "note": "User 2027-01-01 sent another creator's reel (@rumiich.1, 'Allah par bharosa rakho') as a TOPIC reference only and asked for a video in his own style for Afroz Merchant, TikTok, YouTube and Neki. Nothing of that reel was downloaded or copied (no video, audio, words or look): original story (Faisal, a young Karachi man, job refusals, walks home in the rain, Ammi, Fajr dua, a new door opens), our own saved pictures (V004 Karachi set + saved Neki/Qasas/Legends places, 0 new pictures), our own nasheed track, Laksh voice at normal speed. Quran meanings read 2027-01-01 from fawazahmed0 quran-api (urd-abulaalamaududi, urd-fatehmuhammadja, eng-ummmuhammad): 65:3 'jo Allah par bharosa kare, us ke liye woh kaafi hai'; 94:6 'beshak mushkil ke saath aasani hai'. Arabic never voiced; only the Urdu meaning + surah/ayah number. Fiction: never called a true story. Mother's hair covered by a dupatta.",
+ "scenes": [
+  {
+   "text": "انٹرویو کے بعد پھر وہی جواب: ہم آپ کو کال کریں گے۔ فیصل جانتا تھا، کال نہیں آئے گی۔",
+   "say": "इंटरव्यू के बाद फिर वही जवाब: हम आप को कॉल करेंगे। फ़ैसल जानता था, कॉल नहीं आएगी।",
+   "roman": "Interview ke baad phir wohi jawab: hum aap ko call karenge. Faisal jaanta tha, call nahi aayegi.",
+   "hl": [
+    "interview",
+    "call"
+   ],
+   "img": "The young man leaving the plain gate of a small workshop area at dusk with other blurred workers, a cloth bag on his shoulder, tired face, orange evening sky, dusty road. No logos, no brand names, no readable text anywhere.",
+   "reuse_img": "viral-the-young-man-leaving-the-plain-b10fac.jpg",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "busy city street at dusk, distant traffic and horns"
+  },
+  {
+   "text": "جیب میں بس واپسی کا کرایہ تھا۔ وہ بھی بچا کر، بارش میں پیدل چل پڑا۔",
+   "say": "जेब में बस वापसी का किराया था। वो भी बचा कर, बारिश में पैदल चल पड़ा।",
+   "roman": "Jeb mein bas wapsi ka kiraya tha. Woh bhi bacha kar, baarish mein paidal chal para.",
+   "hl": [
+    "kiraya",
+    "paidal"
+   ],
+   "img": "The young man walking alone on a long dusty roadside at night under sodium street lamps, cloth bag on his shoulder, a crowded bus passing him by in a blur, cinematic wide shot. No logos, no brand names, no readable text anywhere.",
+   "reuse_img": "viral-the-young-man-walking-alone-on-119b54.jpg",
+   "move": "in",
+   "fx": "rain",
+   "sfx": "deep thunder, rain beginning"
+  },
+  {
+   "text": "دروازے پر امی انتظار کر رہی تھیں۔",
+   "say": "दरवाज़े पर अम्मी इंतज़ार कर रही थीं।",
+   "roman": "Darwaze par Ammi intezaar kar rahi thin.",
+   "hl": [
+    "ammi",
+    "intezaar"
+   ],
+   "img": "The mother sitting alone on a woven charpai near the open wooden door of a small old Karachi house at night, waiting and looking toward the dark street, one yellow bulb above the door, a covered steel dinner pot beside her, cinematic and emotional. No logos, no brand names, no readable text anywhere.",
+   "reuse_img": "viral-the-mother-sitting-alone-on-a-c1feee.jpg",
+   "move": "in",
+   "fx": "dust"
+  },
+  {
+   "text": "امی نے کہا: بیٹا، کوشش تمہارا کام ہے، نتیجہ اللہ کے ہاتھ میں۔",
+   "say": "अम्मी ने कहा: बेटा, कोशिश तुम्हारा काम है, नतीजा अल्लाह के हाथ में।",
+   "roman": "Ammi ne kaha: beta, koshish tumhara kaam hai, nateeja Allah ke haath mein.",
+   "hl": [
+    "koshish",
+    "nateeja"
+   ],
+   "img": "Inside a small simple room at night, the mother pointing a finger in mild anger while the young man stands at the door with a tired gentle smile, a dim bulb, a plain wall clock without readable numbers. No logos, no readable text anywhere.",
+   "reuse_img": "viral-inside-a-small-simple-room-at-f3003c.jpg",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "soft emotional silence, a clock ticking"
+  },
+  {
+   "text": "فجر میں فیصل نے ہاتھ اٹھائے، اور سب اللہ کے سپرد کر دیا۔",
+   "say": "फ़ज्र में फ़ैसल ने हाथ उठाए, और सब अल्लाह के सुपुर्द कर दिया।",
+   "roman": "Fajr mein Faisal ne haath uthaaye, aur sab Allah ke supurd kar diya.",
+   "hl": [
+    "fajr",
+    "supurd"
+   ],
+   "img": "An ordinary modern man seen only from behind, sitting on a prayer mat on a rooftop at dawn with both hands raised in dua, face not visible.",
+   "reuse_img": "qasas-an-ordinary-modern-man-seen-only-d111d2.jpg",
+   "move": "out",
+   "fx": "light"
+  },
+  {
+   "text": "قرآن میں ہے: جو اللہ پر بھروسہ کرے، اللہ اس کے لیے کافی ہے۔ سورۃ طلاق، آیت تین۔",
+   "say": "क़ुरआन में है: जो अल्लाह पर भरोसा करे, अल्लाह उस के लिए काफ़ी है। सूरह तलाक़, आयत तीन।",
+   "roman": "Quran mein hai: jo Allah par bharosa kare, Allah us ke liye kaafi hai. Surah At-Talaq, aayat 3.",
+   "hl": [
+    "bharosa",
+    "kaafi"
+   ],
+   "img": "A closed Quran with a plain dark green cover resting on a carved wooden rehal stand on a prayer mat, soft morning light.",
+   "reuse_img": "neki-a-closed-quran-with-a-plain-657428.jpg",
+   "move": "in",
+   "fx": "light"
+  },
+  {
+   "text": "صبح وہ پھر نکلا، اور ایک نئے دروازے پر دستک دی۔",
+   "say": "सुबह वो फिर निकला, और एक नए दरवाज़े पर दस्तक दी।",
+   "roman": "Subah woh phir nikla, aur ek naye darwaze par dastak di.",
+   "hl": [
+    "subah",
+    "dastak"
+   ],
+   "img": "A long quiet corridor of closed old wooden doors at sunrise, the last door at the far end standing half open with golden light pouring out.",
+   "reuse_img": "legends-a-long-quiet-corridor-of-closed-6b5654.jpg",
+   "move": "in",
+   "fx": "light",
+   "sfx": "a wooden door creaking softly, morning birds"
+  },
+  {
+   "text": "اس بار جواب تھا: آپ کل سے آ جائیں۔",
+   "say": "इस बार जवाब था: आप कल से आ जाएँ।",
+   "roman": "Is baar jawab tha: aap kal se aa jaayein.",
+   "hl": [
+    "kal"
+   ],
+   "img": "The same 1980s office corridor now at sunrise, an invented man in a dark sweater seen only from behind walking back in through glass doors, golden morning light flooding in, triumphant cinematic shot. No logos, no brand names, no apple-shaped logo, no readable text anywhere. Invented people only, not resembling any real person; no close faces.",
+   "reuse_img": "legends-the-same-1980s-office-corridor-now-16cef7.jpg",
+   "move": "in",
+   "fx": "light"
+  },
+  {
+   "text": "رات کو وہ سیدھا امی کے گلے لگ گیا۔",
+   "say": "रात को वो सीधा अम्मी के गले लग गया।",
+   "roman": "Raat ko woh seedha Ammi ke gale lag gaya.",
+   "hl": [
+    "gale"
+   ],
+   "img": "At the open wooden door at night under one yellow bulb, the mother hugging her surprised young son tightly with tears in her eyes, his cloth bag slipping off his shoulder, warm emotional light. No logos, no readable text anywhere.",
+   "reuse_img": "viral-at-the-open-wooden-door-at-5cd0d1.jpg",
+   "move": "in",
+   "fx": "light"
+  },
+  {
+   "text": "بے شک مشکل کے ساتھ آسانی ہے۔ سورۃ الم نشرح، آیت چھ۔",
+   "say": "बेशक मुश्किल के साथ आसानी है। सूरह अलम नशरह, आयत छह।",
+   "roman": "Beshak mushkil ke saath aasani hai. Surah Alam Nashrah, aayat 6.",
+   "hl": [
+    "mushkil",
+    "aasani"
+   ],
+   "img": "Close-up of dry cracked earth receiving the first drops of rain, one small fresh green sprout emerging from the soil, soft dawn light.",
+   "reuse_img": "qasas-close-up-of-dry-cracked-earth-receiving-217132.jpg",
+   "move": "in",
+   "fx": "light"
+  },
+  {
+   "text": "کوشش پوری کریں، پھر اللہ پر بھروسہ رکھیں۔ یہی توکل ہے۔",
+   "say": "कोशिश पूरी करें, फिर अल्लाह पर भरोसा रखें। यही तवक्कुल है।",
+   "roman": "Koshish poori karein, phir Allah par bharosa rakhein. Yahi tawakkul hai.",
+   "hl": [
+    "koshish",
+    "tawakkul"
+   ],
+   "img": "The mother and the young son sitting together on the charpai at night sharing dinner from one steel plate, she puts a morsel in his hand, warm golden light, a quiet happy moment. No logos, no readable text anywhere.",
+   "reuse_img": "viral-the-mother-and-the-young-son-23bb9e.jpg",
+   "move": "out",
+   "fx": "light"
+  }
+ ],
+ "outro": {
+  "text": "کمنٹ میں بتائیں: کب اللہ نے آپ کی مشکل آسان کی؟",
+  "say": "कमेंट में बताएँ: कब अल्लाह ने आप की मुश्किल आसान की?",
+  "roman": "Comment mein batayein: kab Allah ne aap ki mushkil aasaan ki?",
+  "hl": [
+   "comment",
+   "mushkil"
+  ],
+  "big1": "اللہ پر بھروسہ",
+  "big2": "کمنٹ میں بتائیں",
+  "line": "کوشش کریں، بھروسہ رکھیں",
+  "img_from_scene": 9
+ }
+}
