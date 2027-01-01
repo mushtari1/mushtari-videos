@@ -208,10 +208,16 @@
    "name": "Firozi Hara Oval Pathar",
    "hook": "Har zaaviye se naya rang",
    "clip": "gems/raw/1000470581.mp4",
-   "status": "rendered",
+   "status": "posted",
    "file": "gems/collection/GC13-firozi-hara-oval.mp4",
    "story_image": "gems/collection/GC13-story.jpg",
-   "duration": 15.6
+   "duration": 15.6,
+   "posted_date": "2027-01-01",
+   "ig_media_id": "18121992758322374",
+   "ig_first_comment_id": "18109135745551416",
+   "ig_story_id": "18107462264420943",
+   "ig_story_file": "stories/new/2027-01-01-gems-GC13-firozi-hara-oval.mp4",
+   "yt_video_id": "r1mkdx9Ea1M"
   },
   {
    "id": "GC14",
