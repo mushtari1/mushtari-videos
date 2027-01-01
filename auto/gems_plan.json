@@ -267,7 +267,19 @@
    "id": "G015",
    "slug": "gomed",
    "stone": "Gomed (Hessonite Garnet)",
-   "status": "todo"
+   "status": "posted",
+   "file": "gems/G015-gomed.mp4",
+   "script": "auto/gems/G015-gomed.json",
+   "duration": 84.3,
+   "credits": "voice only (~1,096 ElevenLabs credits, user approved 2027-01-01 'Haan sab bana ke laga do')",
+   "posted_date": "2027-01-01",
+   "date": "2027-01-01",
+   "ig_media_id": "18120424907600266",
+   "ig_first_comment_id": "18072672731517002",
+   "ig_story_id": "17985978711155722",
+   "yt_video_id": "Zyqu6iSWm6A",
+   "story_file": "stories/new/2027-01-01-gems-G015-gomed.mp4",
+   "post_note": "RECHECK GATE OK 98%; 6 stone pictures = saved gems pictures re-coloured to hessonite orange by hand (free; Vega image runs OOM-killed on the shared machine), 4 saved pictures reused; posted ~9:05 PM PKT (held back earlier for the daily credit guide)"
   },
   {
    "id": "G016",
