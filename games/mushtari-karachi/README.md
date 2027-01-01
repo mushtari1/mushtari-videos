@@ -1,4 +1,4 @@
-# Mushtari Karachi (Mushtari Games), version 5.1 (Android versionCode 11)
+# Mushtari Karachi (Mushtari Games), version 5.2 (Android versionCode 12)
 
 An original 3D open-world city game set on Karachi's real map. The streets, buildings, coast, parks, railway, flyovers
 and place names come from OpenStreetMap. The map is streamed in 1 km tiles around the player.
@@ -59,6 +59,30 @@ near a masjid.
 - Three spots were named by the owner: Siddiqui Boss Biryani (Shah Faisal, position approximate), Jiddah Halwa Puri
   (Boat Basin) and Charming Snack (Khaliquzzaman Road).
 - No Google Earth or Google Maps data is used. No brand logos, real car model names or real people.
+
+## Version 5.2 (fixes: bridges, air and boat controls, missions, parked cars, free)
+
+- Flyovers and bridges: every vehicle (car, bike, rickshaw, bus, AI traffic) drives under every overpass. Low decks over a
+  road are lifted to at least 6.6 m above it with smooth ramps, pillars are never placed on a road below, side walls only
+  block at deck height, and bridges use plain concrete (no stretched shop and facade textures). Driving on top still works.
+  Mission 1 (Chacha ko Saddar office pahunchao) is drivable end to end again, so missions 2 to 7 unlock one by one.
+- Plane: starts with 60% auto-throttle, joystick up/down also sets throttle on the runway, lift-off at about 110 km/h with
+  the joystick up. TEZ / AAHISTA / UPAR / NEECHE / UTRO work with touch (held buttons, multi-touch). Helicopter: hold UPAR
+  (or push the joystick forward) to lift off. Boat: starts at 45% power, slides along the shore instead of sticking.
+- New low-poly models: a Karachi launch (pointed bow, curved painted hull, plank deck, cabin with canopy, benches, tyre
+  fenders, flag), a trainer plane (rounded body, canopy, dihedral wings, prop disc, green/white MUSHTARI livery) and a
+  helicopter (rounded body, tail boom and rotor, skids, rotor blur).
+- Pistol missions: the pistol is held in the right hand, FIRE locks on to the nearest target within about 26 m in a 35
+  degree cone (red crosshair on the target); a hit target lies BEHOSH with dizzy stars (no blood). Police never shoot,
+  no pistol near a masjid. Bank ka Daka: clearer hints, bigger pickup radius, gentler guards. The FIRE button fits on a
+  412 px wide phone screen, and the ring timer no longer covers the MUSIC / AWAAZ buttons.
+- Mission list: locked missions show a lock and "Pehle mission N poora karo", finished ones a tick and "Dobara khelo".
+  Saves from 5.1 keep their progress (finished free missions are now saved too).
+- Cars: the car you drive is about 45% faster (top speed about 110 to 185 km/h by class) with quicker pick-up, a little more
+  grip, calmer steering at speed and the camera pulling back at speed. AI traffic keeps its old speeds.
+- Any parked car anywhere on the map (Boat Basin food street, street kerbs, car parks) can be taken with GAARI; the GAARI
+  button lights up when a car is in reach.
+- Player face: the back of the head no longer shows a dark mask-like patch.
 
 ## Version 5.1 (new cars and landmarks, free)
 
