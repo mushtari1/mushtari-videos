@@ -1,0 +1,20 @@
+{
+ "video": "stories/new/2027-01-01-gems-GN006-ek-saath-na-rakhein.mp4",
+ "sha256": "b0034c148d006605956b6c862743d49bb291644c2e747d1426acf320c813c8d4",
+ "checked_at": "2027-01-01T17:42:24Z",
+ "script": null,
+ "problems": [],
+ "tech": {
+  "duration": 10.0,
+  "video": true,
+  "audio": true,
+  "size": "720x1280",
+  "mb": 0.8,
+  "problems": [],
+  "mean_db": -18.4,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 0
+}
