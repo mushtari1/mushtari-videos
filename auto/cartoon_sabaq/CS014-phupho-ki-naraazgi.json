@@ -1,0 +1,328 @@
+{
+ "look": "3d animated",
+ "art": "3d",
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "subtitle": "",
+ "series": "گھر کی کہانیاں",
+ "part": "مشتری کارٹونز",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  80,
+  125
+ ],
+ "id": "CS014",
+ "slug": "phupho-ki-naraazgi",
+ "title": "پھپھو کی ناراضگی",
+ "yt_title": "Phupho Ki Naraazgi | Ghar Ki Kahaniyan | Mushtari Cartoons",
+ "moral": "Naraz rishtedar ko khud ja kar manao; rishta jodne wala hi bara hai, chahe ghalti kisi ki bhi ho",
+ "ref": "Sahih Bukhari 5991",
+ "outro": {
+  "text": "ایسی اور کہانیوں کے لیے، مشتری کارٹونز کو فالو کریں۔",
+  "say": "ऐसी और कहानियों के लिए, मुश्तरी कार्टून्स को फ़ॉलो करें।",
+  "roman": "Aisi aur kahaniyon ke liye, Mushtari Cartoons ko follow karein.",
+  "img_from_scene": 20
+ },
+ "note": "Ghar Ki Kahaniyan (MOTION_STORIES.md): no motion, no paid picture, no new picture (the day's extras line was already passed). Plan idea CS014 kept: Phupho stays away after she was forgotten at a family dinner; Abbu waits for her to call; Ammi takes the first step, makes her favourite kheer, the family goes, Ammi greets first and says sorry; Phupho forgives. Phupho is only heard about, never shown (no saved picture of her). Saved F011 family pictures + clips/CS008/B,C,E + clips/CS009/hamza-paon + clips/CS011/A,breakfast. Sahih Bukhari 5991 read from the local fawazahmed0 eng-bukhari copy (Abdullah bin Amr: 'Al-Wasil is not the one who recompenses the good done to him by his relatives, but Al-Wasil is the one who keeps good relations with those relatives who had severed the bond of kinship with him'), meaning only, no Arabic voiced; honorific voiced in Devanagari.",
+ "scenes": [
+  {
+   "text": "پہلے ہر جمعے کو پھپھو آتی تھیں، اور گھر میں رونق لگ جاتی تھی۔",
+   "roman": "Pehle har Jumme ko Phupho aati thin, aur ghar mein RAUNAQ lag jaati thi.",
+   "say": "पहले हर जुमे को फुप्पो आती थीं, और घर में रौनक़ लग जाती थी।",
+   "hl": [
+    "raunaq"
+   ],
+   "src": "F011/i20",
+   "veo2d": "The family sits together on the rooftop in the evening.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i20) The family sits together on the rooftop in the evening.",
+   "move": "in"
+  },
+  {
+   "text": "مگر اس بار تین ہفتے گزر گئے، پھپھو نہیں آئیں۔",
+   "roman": "Magar is baar TEEN HAFTE guzar gaye, Phupho nahi aayin.",
+   "say": "मगर इस बार तीन हफ़्ते गुज़र गए, फुप्पो नहीं आईं।",
+   "hl": [
+    "teen hafte"
+   ],
+   "src": "F011/i7",
+   "veo2d": "Emotional close-up of the boy, sad and thinking.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i7) Emotional close-up of the boy, sad and thinking.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ نے ابو سے پوچھا: ابو، پھپھو اب کیوں نہیں آتیں؟",
+   "roman": "Hamza ne Abbu se poochha: Abbu, Phupho ab KYUN nahi aatin?",
+   "say": "हमज़ा ने अब्बू से पूछा: अब्बू, फुप्पो अब क्यों नहीं आतीं?",
+   "hl": [
+    "kyun"
+   ],
+   "src": "F011/i9",
+   "veo2d": "The boy stands in front of his seated father in the lamp-lit room.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i9) The boy stands in front of his seated father in the lamp-lit room.",
+   "move": "in"
+  },
+  {
+   "text": "ابو نے آہ بھری: پچھلے مہینے گھر کی دعوت میں، غلطی سے پھپھو کو بلانا رہ گیا۔",
+   "roman": "Abbu ne aah bhari: pichhle mahine ghar ki dawat mein, GHALTI se Phupho ko bulana reh gaya.",
+   "say": "अब्बू ने आह भरी: पिछले महीने घर की दावत में, ग़लती से फुप्पो को बुलाना रह गया।",
+   "hl": [
+    "ghalti"
+   ],
+   "src": "F011/i9",
+   "veo2d": "Slow pull back on the father and the boy.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i9) Slow pull back on the father and the boy.",
+   "move": "out"
+  },
+  {
+   "text": "پھپھو کو بہت برا لگا، اور تب سے ان کی کرسی خالی ہے۔",
+   "roman": "Phupho ko bahut bura laga, aur tab se un ki KURSI khaali hai.",
+   "say": "फुप्पो को बहुत बुरा लगा, और तब से उन की कुर्सी ख़ाली है।",
+   "hl": [
+    "kursi"
+   ],
+   "src": "clips/CS008/C.png",
+   "veo2d": "An empty wooden armchair with a white shawl by a window.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS008/C.png) An empty wooden armchair with a white shawl by a window.",
+   "move": "in"
+  },
+  {
+   "text": "ابو بولے: میں نے ایک بار فون کیا تھا، انہوں نے نہیں اٹھایا۔ اب وہ خود کریں۔",
+   "roman": "Abbu bole: main ne ek baar phone kiya tha, unhon ne nahi uthaya. Ab woh KHUD karein.",
+   "say": "अब्बू बोले: मैं ने एक बार फ़ोन किया था, उन्होंने नहीं उठाया। अब वो ख़ुद करें।",
+   "hl": [
+    "khud"
+   ],
+   "src": "clips/CS009/hamza-paon.png",
+   "veo2d": "The father sits quietly, the boy beside him.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS009/hamza-paon.png) The father sits quietly, the boy beside him.",
+   "move": "in"
+  },
+  {
+   "text": "امی سب سن رہی تھیں۔ ناشتے پر بولیں: آج ہم خود پھپھو کے گھر چلیں گے۔",
+   "roman": "Ammi sab sun rahi thin. Naashte par bolin: aaj hum KHUD Phupho ke ghar chalenge.",
+   "say": "अम्मी सब सुन रही थीं। नाश्ते पर बोलीं: आज हम ख़ुद फुप्पो के घर चलेंगे।",
+   "hl": [
+    "khud"
+   ],
+   "src": "clips/CS011/breakfast.png",
+   "veo2d": "The mother, hair covered by a maroon dupatta, talks to the children at the floor mat.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS011/breakfast.png) The mother, hair covered by a maroon dupatta, talks to the children at the floor mat.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ حیران ہوا: مگر امی، ناراض تو وہ ہیں، پہلے وہ نہ آئیں؟",
+   "roman": "Hamza hairan hua: magar Ammi, naraz to WOH hain, pehle woh na aayein?",
+   "say": "हमज़ा हैरान हुआ: मगर अम्मी, नाराज़ तो वो हैं, पहले वो न आएँ?",
+   "hl": [
+    "woh"
+   ],
+   "src": "clips/CS011/breakfast.png",
+   "veo2d": "Slow pan to the surprised boy at the floor mat.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS011/breakfast.png) Slow pan to the surprised boy at the floor mat.",
+   "move": "right"
+  },
+  {
+   "text": "امی مسکرائیں: بیٹا، رشتہ جوڑنے والا ہمیشہ بڑا ہوتا ہے۔",
+   "roman": "Ammi muskurayin: beta, rishta jodne wala hamesha BARA hota hai.",
+   "say": "अम्मी मुस्कुराईं: बेटा, रिश्ता जोड़ने वाला हमेशा बड़ा होता है।",
+   "hl": [
+    "bara"
+   ],
+   "src": "F011/i19",
+   "veo2d": "Close-up of the loving mother smiling, hair covered by a maroon dupatta.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i19) Close-up of the loving mother smiling, hair covered by a maroon dupatta.",
+   "move": "in"
+  },
+  {
+   "text": "پھر امی نے پھپھو کی پسند کی کھیر بنائی، بادام والی۔",
+   "roman": "Phir Ammi ne Phupho ki pasand ki KHEER banayi, badaam wali.",
+   "say": "फिर अम्मी ने फुप्पो की पसंद की खीर बनाई, बादाम वाली।",
+   "hl": [
+    "kheer"
+   ],
+   "src": "clips/CS011/A.png",
+   "veo2d": "A glass bowl of homemade rice kheer with almonds.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS011/A.png) A glass bowl of homemade rice kheer with almonds.",
+   "move": "in"
+  },
+  {
+   "text": "ابو پہلے چپ رہے، پھر آہستہ سے بولے: ٹھیک ہے، میں بھی چلتا ہوں۔",
+   "roman": "Abbu pehle chup rahe, phir aahista se bole: theek hai, MAIN BHI chalta hoon.",
+   "say": "अब्बू पहले चुप रहे, फिर आहिस्ता से बोले: ठीक है, मैं भी चलता हूँ।",
+   "hl": [
+    "main bhi"
+   ],
+   "src": "F011/i10",
+   "veo2d": "The father gently puts his hand on the boy's shoulder, soft lamp light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i10) The father gently puts his hand on the boy's shoulder, soft lamp light.",
+   "move": "in"
+  },
+  {
+   "text": "دوپہر کو ابو اور حمزہ آگے آگے، اور امی اور سارہ کھیر لے کر پیچھے پیچھے۔",
+   "roman": "Dopahar ko Abbu aur Hamza AAGE AAGE, aur Ammi aur Sara kheer le kar peechhe peechhe.",
+   "say": "दोपहर को अब्बू और हमज़ा आगे आगे, और अम्मी और सारा खीर ले कर पीछे पीछे।",
+   "hl": [
+    "aage aage"
+   ],
+   "src": "F011/i11",
+   "veo2d": "The father and the boy walk side by side through a sunny lane.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i11) The father and the boy walk side by side through a sunny lane.",
+   "move": "in"
+  },
+  {
+   "text": "پھپھو کے دروازے پر پہنچ کر حمزہ کا دل دھک دھک کرنے لگا۔",
+   "roman": "Phupho ke darwaze par pahunch kar Hamza ka dil DHAK DHAK karne laga.",
+   "say": "फुप्पो के दरवाज़े पर पहुँच कर हमज़ा का दिल धक धक करने लगा।",
+   "hl": [
+    "dhak dhak"
+   ],
+   "src": "F011/i13",
+   "veo2d": "The father and the boy at an old wooden door in a narrow lane, the boy knocking.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i13) The father and the boy at an old wooden door in a narrow lane, the boy knocking.",
+   "move": "in"
+  },
+  {
+   "text": "دروازہ کھلا۔ پھپھو سامنے کھڑی تھیں، چہرہ سنجیدہ۔",
+   "roman": "Darwaza khula. Phupho saamne khadi thin, chehra SANJEEDA.",
+   "say": "दरवाज़ा खुला। फुप्पो सामने खड़ी थीं, चेहरा संजीदा।",
+   "hl": [
+    "sanjeeda"
+   ],
+   "src": "clips/CS008/E.png",
+   "veo2d": "A door opens onto warm lamp light inside.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS008/E.png) A door opens onto warm lamp light inside.",
+   "move": "in"
+  },
+  {
+   "text": "امی نے آگے بڑھ کر پہلے سلام کیا: آپا، غلطی ہماری تھی، ہمیں معاف کر دیں۔",
+   "roman": "Ammi ne aage barh kar PEHLE salaam kiya: Aapa, ghalti hamari thi, hamein maaf kar dein.",
+   "say": "अम्मी ने आगे बढ़ कर पहले सलाम किया: आपा, ग़लती हमारी थी, हमें माफ़ कर दें।",
+   "hl": [
+    "pehle"
+   ],
+   "src": "F011/i19",
+   "veo2d": "Slow pull back on the mother's kind, teary smile.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i19) Slow pull back on the mother's kind, teary smile.",
+   "move": "out"
+  },
+  {
+   "text": "پھپھو کی آنکھیں بھر آئیں، اور انہوں نے امی کو گلے لگا لیا۔",
+   "roman": "Phupho ki aankhein bhar aayin, aur unhon ne Ammi ko GALE laga liya.",
+   "say": "फुप्पो की आँखें भर आईं, और उन्होंने अम्मी को गले लगा लिया।",
+   "hl": [
+    "gale"
+   ],
+   "src": "clips/CS008/E.png",
+   "veo2d": "Slow pull back on the open door and the warm light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS008/E.png) Slow pull back on the open door and the warm light.",
+   "move": "out"
+  },
+  {
+   "text": "پھر پھپھو نے جھٹ سے چائے اور مٹھائی رکھ دی، جیسے کبھی کچھ ہوا ہی نہ ہو۔",
+   "roman": "Phir Phupho ne jhat se CHAI aur mithai rakh di, jaise kabhi kuch hua hi na ho.",
+   "say": "फिर फुप्पो ने झट से चाय और मिठाई रख दी, जैसे कभी कुछ हुआ ही न हो।",
+   "hl": [
+    "chai"
+   ],
+   "src": "clips/CS008/B.png",
+   "veo2d": "Cups of hot tea and plates of sweets on a wooden table.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS008/B.png) Cups of hot tea and plates of sweets on a wooden table.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ نے سارہ کے کان میں کہا: دیکھا؟ ایک سلام سے ساری ناراضگی ختم!",
+   "roman": "Hamza ne Sara ke kaan mein kaha: dekha? EK SALAAM se saari naraazgi khatam!",
+   "say": "हमज़ा ने सारा के कान में कहा: देखा? एक सलाम से सारी नाराज़गी ख़त्म!",
+   "hl": [
+    "ek salaam"
+   ],
+   "src": "F011/i17",
+   "veo2d": "The little girl, hair covered by a pink dupatta, and her brother talk happily.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i17) The little girl, hair covered by a pink dupatta, and her brother talk happily.",
+   "move": "in"
+  },
+  {
+   "text": "رات کو ابو نے حمزہ کو بتایا: نبی کریم ﷺ نے فرمایا، رشتہ جوڑنے والا وہ نہیں جو صرف بدلے میں اچھا کرے۔",
+   "roman": "Raat ko Abbu ne Hamza ko bataya: Nabi Kareem (SAW) ne farmaya, rishta jodne wala woh nahi jo sirf BADLE mein achha kare.",
+   "say": "रात को अब्बू ने हमज़ा को बताया: नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया, रिश्ता जोड़ने वाला वो नहीं जो सिर्फ़ बदले में अच्छा करे।",
+   "hl": [
+    "badle"
+   ],
+   "src": "F011/i10",
+   "veo2d": "The father and son sit close together in the lamp-lit room.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i10) The father and son sit close together in the lamp-lit room.",
+   "move": "out"
+  },
+  {
+   "text": "بلکہ وہ ہے جو ٹوٹے ہوئے رشتے کو جوڑ دے۔ صحیح بخاری۔",
+   "roman": "Balke woh hai jo TOOTE hue rishte ko jod de. (Sahih Bukhari 5991)",
+   "say": "बल्कि वो है जो टूटे हुए रिश्ते को जोड़ दे। सहीह बुख़ारी।",
+   "hl": [
+    "toote"
+   ],
+   "src": "F011/i20",
+   "veo2d": "Slow pan across the peaceful rooftop family scene.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i20) Slow pan across the peaceful rooftop family scene.",
+   "move": "right"
+  },
+  {
+   "text": "سبق: کوئی رشتہ دار ناراض ہو، تو خود جا کر منا لو۔ پہلا سلام آپ کا ہو!",
+   "roman": "Sabaq: koi rishtedar naraz ho, to khud ja kar mana lo. PEHLA SALAAM aap ka ho!",
+   "say": "सबक़: कोई रिश्तेदार नाराज़ हो, तो ख़ुद जा कर मना लो। पहला सलाम आप का हो!",
+   "hl": [
+    "pehla salaam"
+   ],
+   "src": "F011/i20",
+   "veo2d": "The happy family on the rooftop in the evening.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i20) The happy family on the rooftop in the evening.",
+   "move": "out"
+  }
+ ]
+}

@@ -304,7 +304,20 @@
    "id": "CS014",
    "slug": "phupho-ki-naraazgi",
    "idea": "Phupho naraz ho kar nahi aati; Ammi khud jaa kar manaati hain; sabaq: rishte jodne wala bara",
-   "status": "todo"
+   "status": "rendered",
+   "title": "Phupho Ki Naraazgi",
+   "file": "cartoons/sabaq/CS014-phupho-ki-naraazgi.mp4",
+   "script": "auto/cartoon_sabaq/CS014-phupho-ki-naraazgi.json",
+   "duration": 109.6,
+   "credits": "~700 (voice only, ElevenLabs character-cost 699; no paid or new picture)",
+   "rendered_date": "2027-01-02",
+   "rendered_utc": "2027-01-01T20:27Z",
+   "gate": "GATE: OK, alfaaz 96% sahi",
+   "talaffuz": "TALAFFUZ: all lines ok (22)",
+   "ref": "Sahih Bukhari 5991",
+   "note_story": "Phupho stays away 3 weeks after she was forgotten at a family dinner; Abbu waits for her to call; Ammi takes the first step, makes her favourite badaam kheer, the family goes, Ammi greets first and says sorry; Phupho hugs her, tea and sweets; Abbu tells Hamza the hadith at night. Phupho is never shown (no saved picture of her).",
+   "checks": "12-frame sheet ok (Ammi and Sara hair covered, no writing, no extra people); length 109.6 s in [80,125]",
+   "slot": "morning (2027-01-02 8:17 AM)"
   },
   {
    "id": "CS015",
