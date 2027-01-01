@@ -452,7 +452,7 @@
   },
   {
    "id": "C023",
-   "status": "rendered",
+   "status": "posted",
    "slug": "bado-ka-adab",
    "title": "Bado ka adab aur chhoton se pyaar",
    "file": "cartoons/C023-bado-ka-adab.mp4",
@@ -462,7 +462,18 @@
    "rendered_date": "2026-12-31",
    "ref": "Sahih Bukhari 6231, 6013",
    "note": "2D cut-out, Laksh voice; new acts ali_pillow (cushion behind Dada) + little_in/little_help (little cousin Faizan, ball rolls away, Ali brings it back and pats him); durood STT OK (try 1); free STT all 9 lines OK; GATE OK 98%",
-   "recheck": "GATE: OK, 98% (2026-12-31)"
+   "recheck": "GATE: OK, 98% (2026-12-31)",
+   "date": "2027-01-01",
+   "slot": "morning",
+   "yt_video_id": null,
+   "yt_note": "PENDING: refused 05:0x UTC 2027-01-01 (Windsor daily capacity). Full params in get_action_history (youtube 214801). Session retry 08:21 UTC; check history before any retry.",
+   "fb_video_id": "984816811228927",
+   "fb_post_id": "1544190658774018_122105868267599013",
+   "ig_media_id": "17976037595962430",
+   "ig_comment_id": "17984839239139414",
+   "ig_story_id": "18363818050174531",
+   "fb_story_id": "1117810151270821",
+   "story_video": "stories/new/2027-01-01-cartoons-C023-bado-ka-adab.mp4"
   },
   {
    "id": "C024",
