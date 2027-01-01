@@ -492,10 +492,17 @@
    "title": "Taif ka safar",
    "place": "TAIF · 619 CE",
    "sources": [
-    "Sahih Bukhari 3231"
+    "Sahih Bukhari 3231",
+    "Sahih Muslim 1795",
+    "Seerat Ibn Hisham",
+    "Ar-Raheeq al-Makhtum"
    ],
    "notes": "The angel of the mountains is NEVER shown; narrate his words only over mountain scenery.",
-   "status": "todo"
+   "status": "rendered",
+   "rendered": "2027-01-01",
+   "video": "seerat/S020-taif.mp4",
+   "length_s": 85.4,
+   "gate": "GATE: OK 97%"
   },
   {
    "id": "S021",

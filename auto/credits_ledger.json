@@ -199,8 +199,9 @@
  },
  "2027-01-01": {
   "calls": {
-   "/v1/flows/image": 5508,
-   "/v1/flows/video": 115140,
+   "/v1/flows/image": 7956,
+   "/v1/flows/video": 174855,
+   "/v1/music": 3000,
    "/v1/text-to-speech/2pg8v7TIQjDTP7apefCe": 95,
    "/v1/text-to-speech/3T5Zbv3ekfwIvj6wyRNC": 294,
    "/v1/text-to-speech/Cw7HNAfqw8kjzIAMrc7A": 53,
@@ -209,7 +210,7 @@
    "/v1/text-to-speech/Rn9nI8V19M6iLI1Cb1KX": 53,
    "/v1/text-to-speech/UT6USLtoAlXHj5k4sOLY": 18,
    "/v1/text-to-speech/WgrpvVuahbAodURRkpQF": 53,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 8785,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 9394,
    "/v1/text-to-speech/hA0RyxVmITMttngSpcOF": 18,
    "/v1/text-to-speech/loam69dWMuO02Rk0RG3L": 140,
    "/v1/text-to-speech/o85TqPN3F4P7dWae2paA": 99,
@@ -223,11 +224,26 @@
    "user approved 2027-01-01 'Haan motion banao' (AC01v2 motion)": 100359,
    "user approved 2027-01-01 'Haan sab bana ke laga do'": 2702,
    "user approved 2027-01-01 'Haan sab bana ke laga do' (G015 Gomed voice, Laksh)": 1096,
+   "user approved 2027-01-01 'Haan sab bana ke laga do' (IS003 Ghussa voice, Laksh)": 609,
    "user approved 2027-01-01 'Haan sab bana ke laga do' (Q022 Ibrahim 4 voice, Laksh)": 1170,
    "user approved 2027-01-01 'Haan sab bana ke laga do' (Wafa 023 voice, Laksh)": 124,
+   "user approved 2027-01-01 lip-sync professional version": 62163,
+   "user asked 2027-01-01 Aakhri Call title theme": 3000,
    "user asked 2027-01-01 tawakkul reel": 458,
    "user feedback 2027-01-01 live dialogue + voices": 1215
   },
-  "spent": 130667
+  "spent": 196439
+ },
+ "2027-01-02": {
+  "calls": {
+   "/v1/flows/image": 612,
+   "/v1/flows/video": 8484,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 1880
+  },
+  "notes": {
+   "user approved 2027-01-01 'Haan sab bana ke laga do' (AS013 Sabaq Plan B)": 9979,
+   "user approved 2027-01-01 'Haan sab bana ke laga do' (S020 Taif voice, Laksh)": 567
+  },
+  "spent": 10976
  }
 }

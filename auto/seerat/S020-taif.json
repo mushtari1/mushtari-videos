@@ -1,0 +1,228 @@
+{
+ "id": "S020",
+ "series": "سیرت النبی ﷺ",
+ "title": "طائف کا سفر",
+ "subtitle": "",
+ "part": "پارٹ 20",
+ "source": "ماخذ: صحیح بخاری 3231، صحیح مسلم 1795، سیرت ابن ہشام، الرحیق المختوم",
+ "handle": "@mushtarieneki",
+ "yt_title": "Seerat-un-Nabi (SAW) Part 20 | Taif Ka Safar aur Pahaadon Ka Farishta",
+ "sources": [
+  "Sahih Bukhari 3231 (Aisha; read EN + UR 2027-01-01, saved auto/hadith/bukhari/3231.json): Aisha asked if a day was harder than Uhud; he said the hardest was the day of Aqaba when Ibn Abd Yalil bin Abd Kulal did not respond to his call; he left grieved and recovered only at Qarn al-Tha'alib; a cloud shaded him, Jibreel was in it and said Allah sent the angel of the mountains; the angel greeted him and offered to bring the two mountains (Akhshabain) together on them; he said: rather I hope Allah brings from their descendants people who worship Allah alone without partners. Narrated only as reported speech.",
+  "Sahih Muslim 1795 (Abdul Baqi; hadith-api urd/eng-muslim 4653; read, saved auto/hadith/muslim/1795.json): the same hadith.",
+  "Seerat Ibn Hisham (Ibn Ishaq) / Ar-Raheeq al-Makhtum / Seerat Halabiyya: after the deaths of Abu Talib and Khadija, in Shawwal of the 10th year of prophethood (~619 CE) he went to Taif to invite Thaqif; the chiefs refused harshly; louts and slaves were set on him and stones thrown; he took rest in a garden (of Utba and Shayba) - all told as 'seerat ki riwayat'. Ikhtilaf: Ibn Ishaq says he went alone (wahdahu); other reports (Ibn Sa'd, Ar-Raheeq) name Zaid bin Haritha (RA) with him - both said in the video.",
+  "Left out: the Addas story and the Taif dua (not Sahih chains); Zaid shielding him (not needed).",
+  "No people in any picture (places, road, stones, garden, mountains, cloud only); nobody voiced except the narrator's report; the angels are never shown."
+ ],
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.08,
+ "music": "suspense",
+ "subs": true,
+ "characters": {},
+ "length": [
+  70,
+  88
+ ],
+ "outro": {
+  "text": "اب اسراء و معراج۔ کل فجر میں، پارٹ 21۔ مشتری نیکی کو فالو کریں۔",
+  "say": "अब इसरा व मेराज। कल फ़ज्र में, पार्ट इक्कीस। मुश्तरी नेकी को फ़ॉलो करें।",
+  "roman": "Ab Isra o Miraj. Kal Fajr mein, Part 21. Mushtari Neki ko follow karein.",
+  "hl": [
+   "fajr"
+  ],
+  "big1": "سیرت النبی ﷺ",
+  "big2": "مشتری نیکی",
+  "line": "کل فجر میں پارٹ 21",
+  "img_from_scene": 0
+ },
+ "scenes": [
+  {
+   "text": "پہاڑوں کا فرشتہ حکم کا منتظر تھا، مگر آپ ﷺ نے بدلہ نہیں، امید چنی۔",
+   "roman": "Pahaadon ka farishta hukm ka muntazir tha, magar Aap (SAW) ne BADLA nahi, umeed chuni.",
+   "hl": [
+    "badla"
+   ],
+   "img": "Towering dark rocky mountains of the Hijaz highlands at dramatic dusk, a deep narrow valley between two huge mountains, red and orange sky, cinematic, photoreal. Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "deep mountain wind",
+   "say": "पहाड़ों का फ़रिश्ता हुक्म का मुंतज़िर था, मगर आप सल्लल्लाहु अलैहि वसल्लम ने बदला नहीं, उम्मीद चुनी।"
+  },
+  {
+   "text": "نبوت کا دسواں سال تھا، مکہ میں تکلیفیں بڑھ چکی تھیں۔",
+   "roman": "Nabuwwat ka daswan saal tha, Makkah mein TAKLEEFEIN badh chuki thin.",
+   "hl": [
+    "takleefein"
+   ],
+   "img": "(saved picture) A calm starry night sky over the dark mountains and quiet flat-roofed houses of ancient Makkah, a crescent moon Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "right",
+   "fx": "stars",
+   "sfx": "lonely night wind",
+   "say": "नुबुव्वत का दसवाँ साल था, मक्का में तकलीफ़ें बढ़ चुकी थीं।",
+   "reuse_img": "seerat-a-calm-starry-night-sky-over-12d56e.jpg"
+  },
+  {
+   "text": "سیرت کی روایت ہے: شوال میں آپ ﷺ اللہ کا پیغام لے کر طائف گئے۔",
+   "roman": "Seerat ki riwayat hai: Shawwal mein Aap (SAW) Allah ka paighaam le kar TAIF gaye.",
+   "hl": [
+    "taif"
+   ],
+   "img": "(saved picture) A steep empty rocky mountain path climbing up a bare desert mountainside at sunset Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "up",
+   "fx": "dust",
+   "sfx": "wind on a mountain path",
+   "say": "सीरत की रिवायत है: शव्वाल में आप सल्लल्लाहु अलैहि वसल्लम अल्लाह का पैग़ाम ले कर ताइफ़ गए।",
+   "reuse_img": "seerat-a-steep-empty-rocky-mountain-path-241ec7.jpg"
+  },
+  {
+   "text": "ابن اسحاق کے مطابق اکیلے؛ بعض روایات میں ساتھ حضرت زید بن حارثہ رضی اللہ عنہ تھے۔",
+   "roman": "Ibn Ishaq ke mutabiq akele; baaz riwayaat mein saath Hazrat ZAID bin Haritha (RA) the.",
+   "hl": [
+    "zaid"
+   ],
+   "img": "(saved picture) A lonely desert road between dark rocky hills at dusk, a single small mound of stones beside the road Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "left",
+   "fx": "dust",
+   "sfx": "evening wind",
+   "say": "इब्न इस्हाक़ के मुताबिक़ अकेले; बाज़ रिवायात में साथ हज़रत ज़ैद बिन हारिसा रज़ियल्लाहु अन्हु थे।",
+   "reuse_img": "seerat-a-lonely-desert-road-between-dark-38d25e.jpg"
+  },
+  {
+   "text": "طائف سرسبز پہاڑی شہر تھا، باغوں اور انگوروں والا۔",
+   "roman": "Taif sarsabz pahaadi shehar tha, baaghon aur ANGOORON wala.",
+   "hl": [
+    "angooron"
+   ],
+   "img": "An ancient small highland town of low stone houses on green mountain slopes with terraced orchards and grapevines, morning light, 7th century Arabia, cinematic, photoreal. Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "none",
+   "sfx": "birds in a green valley",
+   "say": "ताइफ़ सरसब्ज़ पहाड़ी शहर था, बाग़ों और अंगूरों वाला।"
+  },
+  {
+   "text": "ثقیف کے سرداروں نے دعوت کا سختی سے انکار کیا۔",
+   "roman": "Saqeef ke sardaron ne dawat ka sakhti se INKAAR kiya.",
+   "hl": [
+    "inkaar"
+   ],
+   "img": "A heavy closed wooden gate in a tall old stone wall of an ancient Arabian highland town at dusk, cold shadows, cinematic, photoreal. Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "none",
+   "sfx": "heavy door closing",
+   "say": "सक़ीफ़ के सरदारों ने दावत का सख़्ती से इनकार किया।"
+  },
+  {
+   "text": "سیرت کی روایت ہے: اوباش لڑکے پیچھے لگا دیے گئے، جنہوں نے پتھر برسائے۔",
+   "roman": "Seerat ki riwayat hai: aubaash ladke peeche laga diye gaye, jinhon ne PATTHAR barsaye.",
+   "hl": [
+    "patthar"
+   ],
+   "img": "Many rough sharp stones scattered on an empty dusty mountain road at harsh afternoon light, dust in the air, cinematic, photoreal. Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "right",
+   "fx": "dust",
+   "sfx": "stones falling on rocks",
+   "say": "सीरत की रिवायत है: औबाश लड़के पीछे लगा दिए गए, जिन्होंने पत्थर बरसाए।"
+  },
+  {
+   "text": "آپ ﷺ تھک کر ایک باغ کے سائے میں ٹھہرے۔",
+   "roman": "Aap (SAW) thak kar ek BAAGH ke saaye mein thehre.",
+   "hl": [
+    "baagh"
+   ],
+   "img": "A quiet walled garden with old grapevines and hanging bunches of grapes, cool deep shade on the ground, soft afternoon light, cinematic, photoreal. Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "left",
+   "fx": "none",
+   "sfx": "birds and leaves rustling",
+   "say": "आप सल्लल्लाहु अलैहि वसल्लम थक कर एक बाग़ के साए में ठहरे।"
+  },
+  {
+   "text": "صحیح بخاری میں ہے: حضرت عائشہ رضی اللہ عنہا نے پوچھا، کیا احد سے سخت دن آیا؟",
+   "roman": "Sahih Bukhari mein hai: Hazrat Aisha (RA) ne poocha, kya UHUD se sakht din aaya?",
+   "hl": [
+    "uhud"
+   ],
+   "img": "(saved picture) A closed old leather-bound book resting on a carved wooden stand beside a single glowing oil lamp in a dim stone room Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "none",
+   "sfx": "quiet room tone",
+   "say": "सहीह बुख़ारी में है: हज़रत आइशा रज़ियल्लाहु अन्हा ने पूछा, क्या उहुद से सख़्त दिन आया?",
+   "reuse_img": "seerat-a-closed-old-leather-bound-book-resting-d69347.jpg"
+  },
+  {
+   "text": "آپ ﷺ نے فرمایا: جب ابن عبد یالیل نے میری دعوت رد کی، میں بہت غمگین لوٹا۔",
+   "roman": "Aap (SAW) ne farmaya: jab Ibn Abd Yalil ne meri dawat radd ki, main bahut GHAMGEEN lauta.",
+   "hl": [
+    "ghamgeen"
+   ],
+   "img": "(saved picture) Close-up of a few dry thorny desert acacia branches over cracked dry earth Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "right",
+   "fx": "dust",
+   "sfx": "sad low wind",
+   "say": "आप सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: जब इब्न अब्द यालील ने मेरी दावत रद्द की, मैं बहुत ग़मगीन लौटा।",
+   "reuse_img": "seerat-close-up-of-a-few-dry-thorny-c574d6.jpg"
+  },
+  {
+   "text": "قرن الثعالب پہنچ کر سر اٹھایا تو ایک بادل سایہ کیے تھا۔",
+   "roman": "Qarn-us-Sa'alib pahunch kar sar uthaya to ek BAADAL saaya kiye tha.",
+   "hl": [
+    "baadal"
+   ],
+   "img": "A wide bare rocky mountain valley under a blue sky with one soft ordinary white cloud casting a cool shadow on the ground, calm, cinematic, photoreal. Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "up",
+   "fx": "none",
+   "sfx": "soft breeze",
+   "say": "क़र्न-उस-सआलिब पहुँच कर सर उठाया तो एक बादल साया किए था।"
+  },
+  {
+   "text": "اس میں جبرائیل علیہ السلام تھے۔",
+   "roman": "Us mein JIBRAEEL (AS) the.",
+   "hl": [
+    "jibraeel"
+   ],
+   "img": "(saved picture) First golden sunrise light touching the top of a tall bare rocky desert mountain, soft mist in the valley below Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "up",
+   "fx": "none",
+   "sfx": "low reverent drone",
+   "say": "उस में जिब्राईल अलैहिस्सलाम थे।",
+   "reuse_img": "seerat-first-golden-sunrise-light-touching-the-32bef1.jpg"
+  },
+  {
+   "text": "پھر پہاڑوں کے فرشتے نے کہا: آپ چاہیں تو دونوں پہاڑ ان پر ملا دوں۔",
+   "roman": "Phir pahaadon ke farishte ne kaha: aap chahein to DONO PAHAAD in par mila doon.",
+   "hl": [
+    "dono pahaad"
+   ],
+   "img": "Two enormous dark rocky mountains facing each other across a narrow desert valley under a stormy grey sky, epic scale, cinematic, photoreal. Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "deep rumble of mountains",
+   "say": "फिर पहाड़ों के फ़रिश्ते ने कहा: आप चाहें तो दोनों पहाड़ इन पर मिला दूँ।"
+  },
+  {
+   "text": "آپ ﷺ نے فرمایا: بلکہ مجھے امید ہے، اللہ ان کی نسل سے ایسے لوگ پیدا کرے گا جو صرف اللہ کی عبادت کریں گے۔",
+   "roman": "Aap (SAW) ne farmaya: balki mujhe UMEED hai, Allah in ki nasl se aise log paida karega jo sirf Allah ki ibadat karenge.",
+   "hl": [
+    "umeed"
+   ],
+   "img": "(saved picture) Sunrise over a desert valley where small green plants grow around an old stone well, hopeful golden light Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "up",
+   "fx": "glow",
+   "sfx": "calm morning wind",
+   "say": "आप सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: बल्कि मुझे उम्मीद है, अल्लाह इन की नस्ल से ऐसे लोग पैदा करेगा जो सिर्फ़ अल्लाह की इबादत करेंगे।",
+   "reuse_img": "seerat-sunrise-over-a-desert-valley-where-72007f.jpg"
+  },
+  {
+   "text": "سبق: تکلیف دینے والوں کے لیے بھی خیر کی امید۔",
+   "roman": "Sabaq: takleef dene walon ke liye bhi KHAIR ki umeed.",
+   "hl": [
+    "khair"
+   ],
+   "img": "(saved picture) Wide view of a quiet desert at dawn, soft golden light over gentle dunes and distant mountains, a single palm Absolutely no people, no faces, no statues, no figures of any kind, no hands, no glow or light-being, no figure of the Prophet, his family, companions or angels. No text, no letters.",
+   "move": "in",
+   "fx": "glow",
+   "sfx": "soft dawn wind",
+   "say": "सबक़: तकलीफ़ देने वालों के लिए भी ख़ैर की उम्मीद।",
+   "reuse_img": "seerat-wide-view-of-a-quiet-desert-6bc14b.jpg"
+  }
+ ]
+}
