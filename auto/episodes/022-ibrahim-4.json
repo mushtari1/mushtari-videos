@@ -1,0 +1,288 @@
+{
+ "id": "022",
+ "series": "قصص الانبیاء",
+ "title": "حضرت ابراہیم",
+ "subtitle": "علیہ السلام",
+ "part": "پارٹ 4",
+ "source": "ماخذ: قرآن مجید، سورۃ الانبیاء، سورۃ الصافات",
+ "handle": "@mushtarieneki",
+ "yt_title": "Hazrat Ibrahim Ka Waqia Part 4 | Aag Thandi Ho Gayi | Qasas ul Anbiya Urdu",
+ "refs": "Al-Anbiya 21:68-70; As-Saffat 37:97-98 (recap 21:59, 21:65-67)",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "suspense",
+ "subs": true,
+ "length": [
+  80,
+  90
+ ],
+ "look": "Photoreal cinematic, ancient Mesopotamian river plain with mud-brick towns and dim stone temples, dramatic light, vertical 9:16, one single upright full-frame image, never a collage.",
+ "note": "FREE MODE + PAID VOICE: Laksh voice only (VOICE LOCK: the people's lines are spoken in first person but voiced by Laksh, as in 019-021); every picture reused from the saved Qasas library (Ibrahim fire pictures from the ibrahim-aag sample, 021 idol block, generic faceless shadows); no Veo (free mode). Ayah text read from fawazahmed0 quran-api (urd-fatehmuhammadja, eng-ummmuhammad) 21:65-71 and 37:95-99. People's lines only 21:59, 21:65 (recap of part 3), 21:68 and 37:97; Allah's command 21:69 narrated; 21:70 + 37:98 narrated; the prophet's words 21:66-67 only narrated; prophet only as a black shadow; father/family never shown; no angels; no Arabic voiced.",
+ "outro": {
+  "text": "اگلا قصہ، پارٹ 5۔ مشتری نیکی کو follow کریں۔",
+  "roman": "Agla qissa, Part 5. Mushtari Neki ko follow karein.",
+  "say": "अगला क़िस्सा, पार्ट फ़ाइव। मुश्तरी नेकी को फ़ॉलो करें।",
+  "hl": [
+   "part",
+   "follow"
+  ],
+  "big1": "اگلا قصہ",
+  "big2": "حضرت ابراہیم",
+  "line": "پارٹ 5 جلد آ رہا ہے",
+  "img_from_scene": 13
+ },
+ "scenes": [
+  {
+   "text": "پوری قوم نے آگ دہکائی… مگر ایک حکم آیا: ٹھنڈی ہو جا! حضرت ابراہیم علیہ السلام، پارٹ 4۔",
+   "roman": "Poori qaum ne AAG dehkayi… magar ek hukm aaya: THANDI ho ja! Hazrat Ibrahim alaihissalam, PART 4.",
+   "say": "पूरी क़ौम ने आग दहकाई… मगर एक हुक्म आया: ठंडी हो जा! हज़रत इब्राहीम अलैहिस्सलाम, पार्ट फ़ोर।",
+   "hl": [
+    "aag",
+    "thandi",
+    "part"
+   ],
+   "move": "in",
+   "fx": "embers",
+   "sfx": "roaring fire crackling",
+   "img": "qasas-a-towering-wall-of-fire-filling-f96cd7.jpg",
+   "reuse_img": "qasas-a-towering-wall-of-fire-filling-f96cd7.jpg",
+   "sticker": "follow"
+  },
+  {
+   "text": "بت ٹوٹ چکے تھے، اور بڑا بت خاموش کھڑا تھا۔",
+   "roman": "But TOOT chuke the, aur bada but KHAMOSH khada tha.",
+   "say": "बुत टूट चुके थे, और बड़ा बुत ख़ामोश खड़ा था।",
+   "hl": [
+    "toot",
+    "khamosh"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "low drone",
+   "img": "qasas-low-angle-view-of-one-giant-35cd2f.jpg",
+   "reuse_img": "qasas-low-angle-view-of-one-giant-35cd2f.jpg"
+  },
+  {
+   "text": "ہمارے معبودوں کے ساتھ یہ کس نے کیا؟ وہ ضرور ظالم ہے!",
+   "roman": "Hamare maaboodon ke saath yeh KIS ne kiya? Woh zaroor ZAALIM hai!",
+   "say": "हमारे माबूदों के साथ ये किस ने किया? वो ज़रूर ज़ालिम है!",
+   "hl": [
+    "kis",
+    "zaalim"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "angry crowd murmuring in a stone square",
+   "img": "qasas-a-crowd-of-ancient-townspeople-in-789595.jpg",
+   "reuse_img": "qasas-a-crowd-of-ancient-townspeople-in-789595.jpg"
+  },
+  {
+   "text": "تم تو جانتے ہو، یہ بولتے نہیں!",
+   "roman": "Tum to JAANTE ho, yeh BOLTE nahi!",
+   "say": "तुम तो जानते हो, ये बोलते नहीं!",
+   "hl": [
+    "jaante",
+    "bolte"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "uneasy crowd murmur",
+   "img": "qasas-worshippers-in-the-torchlit-temple-lower-f0f7c7.jpg",
+   "reuse_img": "qasas-worshippers-in-the-torchlit-temple-lower-f0f7c7.jpg"
+  },
+  {
+   "text": "آپ نے فرمایا: کیا تم اللہ کو چھوڑ کر انہیں پوجتے ہو، جو نہ تمہیں نفع دیں، نہ نقصان؟",
+   "roman": "Aap ne farmaya: kya tum Allah ko chhod kar inhein poojte ho, jo na tumhein NAFA dein, na NUQSAN?",
+   "say": "आप ने फ़रमाया: क्या तुम अल्लाह को छोड़ कर इन्हें पूजते हो, जो न तुम्हें नफ़ा दें, न नुक़सान?",
+   "hl": [
+    "nafa",
+    "nuqsan"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "low murmuring crowd in a stone temple hall",
+   "img": "qasas-a-temple-hall-with-broken-idols-3efbaa.jpg",
+   "reuse_img": "qasas-a-temple-hall-with-broken-idols-3efbaa.jpg",
+   "shadow": true
+  },
+  {
+   "text": "اور فرمایا: افسوس ہے تم پر، اور ان پر جنہیں تم پوجتے ہو! کیا تم عقل نہیں رکھتے؟",
+   "roman": "Aur farmaya: afsos hai tum par, aur un par jinhein tum poojte ho! Kya tum AQAL nahi rakhte?",
+   "say": "और फ़रमाया: अफ़सोस है तुम पर, और उन पर जिन्हें तुम पूजते हो! क्या तुम अक़्ल नहीं रखते?",
+   "hl": [
+    "afsos",
+    "aqal"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind",
+   "img": "qasas-a-lone-man-standing-at-the-f274a3.jpg",
+   "reuse_img": "qasas-a-lone-man-standing-at-the-f274a3.jpg",
+   "shadow": true
+  },
+  {
+   "text": "دلیل ہار کر، انہوں نے طاقت کا راستہ چنا۔ سردار پکارے:",
+   "roman": "DALEEL haar kar, unhon ne TAAQAT ka raasta chuna. Sardar pukaare:",
+   "say": "दलील हार कर, उन्हों ने ताक़त का रास्ता चुना। सरदार पुकारे:",
+   "hl": [
+    "daleel",
+    "taaqat"
+   ],
+   "move": "out",
+   "fx": "dust",
+   "sfx": "low drone",
+   "img": "qasas-a-quiet-narrow-lane-in-an-b21728.jpg",
+   "reuse_img": "qasas-a-quiet-narrow-lane-in-an-b21728.jpg"
+  },
+  {
+   "text": "اسے جلا دو!",
+   "roman": "Ise JALA do!",
+   "say": "इसे जला दो!",
+   "hl": [
+    "jala"
+   ],
+   "move": "in",
+   "fx": "embers",
+   "sfx": "deep tension hit",
+   "img": "qasas-close-crop-the-temple-chief-shouting-7b15c4.jpg",
+   "reuse_img": "qasas-close-crop-the-temple-chief-shouting-7b15c4.jpg"
+  },
+  {
+   "text": "اور اپنے معبودوں کی مدد کرو، اگر تمہیں کچھ کرنا ہے!",
+   "roman": "Aur apne MAABOODON ki madad karo, agar tumhein kuch KARNA hai!",
+   "say": "और अपने माबूदों की मदद करो, अगर तुम्हें कुछ करना है!",
+   "hl": [
+    "maaboodon",
+    "karna"
+   ],
+   "move": "out",
+   "fx": "embers",
+   "sfx": "angry crowd shouting with torches",
+   "img": "qasas-the-temple-chief-raising-a-burning-9a34e5.jpg",
+   "reuse_img": "qasas-the-temple-chief-raising-a-burning-9a34e5.jpg"
+  },
+  {
+   "text": "اس کے لیے ایک عمارت بناؤ!",
+   "roman": "Is ke liye ek IMAARAT banao!",
+   "say": "इस के लिए एक इमारत बनाओ!",
+   "hl": [
+    "imaarat"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "crowd murmuring",
+   "img": "qasas-a-large-crowd-of-ancient-mesopotamian-703f03.jpg",
+   "reuse_img": "qasas-a-large-crowd-of-ancient-mesopotamian-703f03.jpg"
+  },
+  {
+   "text": "پھر اسے بھڑکتی آگ میں ڈال دو!",
+   "roman": "Phir ise BHADAKTI aag mein daal do!",
+   "say": "फिर इसे भड़कती आग में डाल दो!",
+   "hl": [
+    "bhadakti"
+   ],
+   "move": "out",
+   "fx": "embers",
+   "sfx": "roaring bonfire",
+   "img": "qasas-a-gigantic-roaring-bonfire-at-night-092d86.jpg",
+   "reuse_img": "qasas-a-gigantic-roaring-bonfire-at-night-092d86.jpg"
+  },
+  {
+   "text": "پھر آپ کو اس دہکتی آگ میں ڈال دیا گیا۔ آپ اکیلے تھے، مگر اللہ ساتھ تھا۔",
+   "roman": "Phir aap ko us DEHAKTI aag mein daal diya gaya. Aap akele the, magar ALLAH saath tha.",
+   "say": "फिर आप को उस दहकती आग में डाल दिया गया। आप अकेले थे, मगर अल्लाह साथ था।",
+   "hl": [
+    "dehakti",
+    "allah"
+   ],
+   "move": "in",
+   "fx": "embers",
+   "sfx": "low drone",
+   "img": "qasas-the-moon-disappearing-behind-dark-heavy-516f2b.jpg",
+   "reuse_img": "qasas-the-moon-disappearing-behind-dark-heavy-516f2b.jpg"
+  },
+  {
+   "text": "تب اللہ نے فرمایا: اے آگ! ٹھنڈی ہو جا، اور ابراہیم پر سلامتی بن جا۔",
+   "roman": "Tab Allah ne farmaya: aye aag! THANDI ho ja, aur Ibrahim par SALAMATI ban ja.",
+   "say": "तब अल्लाह ने फ़रमाया: ऐ आग! ठंडी हो जा, और इब्राहीम पर सलामती बन जा।",
+   "hl": [
+    "thandi",
+    "salamati"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft magical shimmer",
+   "img": "qasas-inside-a-vast-ring-of-fire-a67d62.jpg",
+   "reuse_img": "qasas-inside-a-vast-ring-of-fire-a67d62.jpg"
+  },
+  {
+   "text": "وہ آگ، آپ کے لیے ٹھنڈک اور سلامتی بن گئی۔",
+   "roman": "Woh aag, aap ke liye THANDAK aur salamati ban gayi.",
+   "say": "वो आग, आप के लिए ठंडक और सलामती बन गई।",
+   "hl": [
+    "thandak"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft wind",
+   "img": "qasas-a-blazing-golden-sun-rising-over-ca47fc.jpg",
+   "reuse_img": "qasas-a-blazing-golden-sun-rising-over-ca47fc.jpg"
+  },
+  {
+   "text": "جس آگ کو پوری قوم نے دہکایا تھا، وہ اللہ کے ایک حکم کے آگے کچھ نہ کر سکی۔",
+   "roman": "Jis aag ko poori qaum ne dehkaya tha, woh Allah ke EK HUKM ke aage kuch na kar saki.",
+   "say": "जिस आग को पूरी क़ौम ने दहकाया था, वो अल्लाह के एक हुक्म के आगे कुछ न कर सकी।",
+   "hl": [
+    "ek",
+    "hukm"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind",
+   "img": "qasas-the-morning-sun-a-pale-crescent-98c804.jpg",
+   "reuse_img": "qasas-the-morning-sun-a-pale-crescent-98c804.jpg"
+  },
+  {
+   "text": "انہوں نے آپ کے ساتھ چال چلنی چاہی، مگر اللہ نے انہی کو گھاٹے میں ڈالا، اور نیچا کر دیا۔",
+   "roman": "Unhon ne aap ke saath CHAAL chalni chahi, magar Allah ne unhi ko GHAATE mein daala, aur neecha kar diya.",
+   "say": "उन्हों ने आप के साथ चाल चलनी चाही, मगर अल्लाह ने उन्हीं को घाटे में डाला, और नीचा कर दिया।",
+   "hl": [
+    "chaal",
+    "ghaate"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "deep tension hit",
+   "img": "qasas-the-ancient-crowd-at-dawn-standing-80b33e.jpg",
+   "reuse_img": "qasas-the-ancient-crowd-at-dawn-standing-80b33e.jpg"
+  },
+  {
+   "text": "سبق: حق پر ڈٹے رہو۔ جسے اللہ بچانا چاہے، اسے کوئی نقصان نہیں پہنچا سکتا۔",
+   "roman": "Sabaq: HAQ par date raho. Jise Allah bachana chahe, use koi nuqsan nahi pahuncha SAKTA.",
+   "say": "सबक़: हक़ पर डटे रहो। जिसे अल्लाह बचाना चाहे, उसे कोई नुक़सान नहीं पहुँचा सकता।",
+   "hl": [
+    "haq",
+    "sakta"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "soft wind",
+   "img": "qasas-an-ordinary-modern-man-seen-only-d1153b.jpg",
+   "reuse_img": "qasas-an-ordinary-modern-man-seen-only-d1153b.jpg"
+  },
+  {
+   "text": "مشکل کتنی بھی بڑی ہو، اللہ کا ایک حکم کافی ہے۔",
+   "roman": "Mushkil kitni bhi BADI ho, Allah ka ek HUKM kaafi hai.",
+   "say": "मुश्किल कितनी भी बड़ी हो, अल्लाह का एक हुक्म काफ़ी है।",
+   "hl": [
+    "badi",
+    "hukm"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "soft wind",
+   "img": "qasas-an-ordinary-modern-man-seen-only-d111d2.jpg",
+   "reuse_img": "qasas-an-ordinary-modern-man-seen-only-d111d2.jpg"
+  }
+ ]
+}
