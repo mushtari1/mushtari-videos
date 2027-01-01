@@ -424,13 +424,26 @@
   {
    "id": "023",
    "topic": "وقت",
-   "status": "rendered",
+   "status": "posted",
    "file": "wafa/023-waqt-aur-yaad.mp4",
    "script": "auto/wafa/023-waqt-aur-yaad.json",
    "duration": 16.0,
    "rendered_date": "2027-01-01",
    "slug": "waqt-aur-yaad",
-   "note": "Original 2 ashaar (waqt aur yaad, trend pick 'Log kehte hain waqt sab bhula deta hai… magar sach kya hai?'); Laksh voice (~124 ElevenLabs credits, user approved 2027-01-01 'Haan sab bana ke laga do'), nasheed music; 2 pictures drawn free (Vega bf16 on CPU), Gemini $0; upload gate OK 97%"
+   "note": "Original 2 ashaar (waqt aur yaad, trend pick 'Log kehte hain waqt sab bhula deta hai… magar sach kya hai?'); Laksh voice (~124 ElevenLabs credits, user approved 2027-01-01 'Haan sab bana ke laga do'), nasheed music; 2 pictures drawn free (Vega bf16 on CPU), Gemini $0; upload gate OK 97%; upload gate OK 97% before upload; posted ~9:25 PM PKT (the 5:42 PM posting task had nothing to post): IG+FB+YT, IG+FB teaser stories",
+   "date": "2027-01-01",
+   "ig_media": "17880485178638544",
+   "ig_first_comment": "18028960211952532",
+   "ig_story": "18130998554473918",
+   "ig_user_tags": [
+    "afrozmerchant",
+    "mushtarieneki"
+   ],
+   "youtube": "https://www.youtube.com/watch?v=4vPDjP11C9U",
+   "fb_post": "107850922254910_1159413163768707",
+   "fb_video": "2976129159424287",
+   "fb_story": "2446487236165832",
+   "story_file": "stories/new/2027-01-01-wafa-023-waqt-aur-yaad.mp4"
   }
  ]
 }
