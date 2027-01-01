@@ -1,0 +1,414 @@
+{
+ "id": "DB001",
+ "slug": "zameen-ka-hissa",
+ "look": "2d animated",
+ "art": "2d",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "subtitle": "",
+ "series": "دو بھائی",
+ "part": "افروز مرچنٹ",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  95,
+  150
+ ],
+ "characters": {
+  "bilal": "lib:bilal",
+  "kashif": "lib:kashif",
+  "abbu": "lib:abbu"
+ },
+ "title": "زمین کا حصہ",
+ "yt_title": "Zameen Ka Hissa | Do Bhai Sabaq Kahani | Afroz Merchant",
+ "moral": "Zameen yahin reh jaati hai, rishta saath jaata hai: bhai ki ek baalisht zameen bhi nahaq mat lo",
+ "ref": "Sahih Bukhari 2453",
+ "max_motion_s": 16,
+ "note": "Do Bhai series (MOTION_STORIES.md, Plan B), user approved 2027-01-02 'Haan Do Bhai bana do'. Plan idea DB001 rewritten with a new angle (not TI001 sister's share, not TI003 orphan's shop): the village land is split equally after Abbu; the old well falls on Kashif's side; one night Bilal moves the white boundary stones four steps so the well is his; Kashif sees it and says nothing; in the dry summer Kashif carries water from the far canal at night rather than ask; Bilal sees him, asks on the rooftop; Kashif knew from the first morning (Abbu: never let Bilal lack anything); Bilal puts the stones back and digs one channel from the well to both fields. No woman or child on screen. Sahih Bukhari 2453 read from the local fawazahmed0 eng-bukhari copy (Aisha to Abu Salama: 'Whoever usurps even one span of the land of somebody, his neck will be encircled with it down the seven earths'), meaning only, no Arabic voiced; honorific voiced in Devanagari. 4 short motion scenes (N1, N2, DB006/N2, N3), max 16 s; 3 new pictures kept in auto/clips/DB001 for reuse.",
+ "new_pictures": {
+  "N1": {
+   "prompt": "Night in moonlit flat green village wheat fields in Pakistan: Bilal (the slim young man with messy black hair in the olive-green shalwar kameez from the reference) alone, crouching and pushing a small whitewashed boundary stone through the soil with both hands, looking over his shoulder nervously; an old round brick water well with a wooden pulley a few steps away; soft blue moonlight, distant mud houses. Exactly one person. No writing.",
+   "refs": [
+    "assets/chars/kahani/bilal.jpg",
+    "clips/DB005/lane.png"
+   ]
+  },
+  "N2": {
+   "prompt": "Night in a dry summer village field in Pakistan with cracked earth and drooping thirsty crops under a big moon: Kashif (the man with a short black beard and short black hair in the plain grey shalwar kameez from the reference) alone, walking tired with two heavy steel water buckets, one in each hand, water splashing a little, sweat on his face, a distant canal line and a few trees behind. Exactly one person. No writing.",
+   "refs": [
+    "assets/chars/kahani/kashif.jpg",
+    "clips/DB002/N1.png"
+   ]
+  },
+  "N3": {
+   "prompt": "Early golden morning beside an old round brick water well with a wooden pulley between two green village fields in Pakistan: Bilal (the slim young man with messy black hair in the olive-green shalwar kameez from the reference) kneels putting a small whitewashed boundary stone back into the soil, and Kashif (the man with a short black beard and short black hair in the plain grey shalwar kameez from the reference) stands beside him smiling kindly with one hand on his shoulder; a small fresh water channel runs from the well toward both fields. Exactly two people. No writing.",
+   "refs": [
+    "assets/chars/kahani/kashif.jpg",
+    "assets/chars/kahani/bilal.jpg",
+    "clips/DB002/N3.png"
+   ]
+  }
+ },
+ "outro": {
+  "text": "ایسے اور سبق کے لیے، افروز مرچنٹ کو فالو کریں۔",
+  "say": "ऐसे और सबक़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "roman": "Aise aur sabaq ke liye, Afroz Merchant ko follow karein.",
+  "img_from_scene": 24
+ },
+ "scenes": [
+  {
+   "text": "اس رات، میں نے زمین کے پتھر ہلا دیے۔",
+   "roman": "Us raat, main ne zameen ke PATTHAR hila diye.",
+   "say": "उस रात, मैं ने ज़मीन के पत्थर हिला दिए।",
+   "hl": [
+    "patthar"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "In moonlight the young man pushes the white boundary stone through the soil and glances nervously over his shoulder.",
+   "cx": 0.5,
+   "fx": "none",
+   "motion": true,
+   "img": "(saved picture NEW/N1) In moonlight the young man pushes the white boundary stone through the soil and glances nervously over his shoulder."
+  },
+  {
+   "text": "صرف چار قدم۔ تاکہ کنواں میری طرف آ جائے۔",
+   "roman": "Sirf chaar qadam. Taake KUNWAN meri taraf aa jaaye.",
+   "say": "सिर्फ़ चार क़दम। ताकि कुआँ मेरी तरफ़ आ जाए।",
+   "hl": [
+    "kunwan"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "Slow pull back over the moonlit field and the old brick well.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "out",
+   "img": "(saved picture NEW/N1) Slow pull back over the moonlit field and the old brick well."
+  },
+  {
+   "text": "ابو کے جانے کے بعد، ان کی زمین ہم دونوں بھائیوں میں برابر بٹی تھی۔",
+   "roman": "Abbu ke jaane ke baad, un ki zameen hum dono bhaiyon mein BARABAR bati thi.",
+   "say": "अब्बू के जाने के बाद, उन की ज़मीन हम दोनों भाइयों में बराबर बटी थी।",
+   "hl": [
+    "barabar"
+   ],
+   "src": "clips/DB004/N1.png",
+   "veo2d": "The old father resting in a hospital bed at night.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture clips/DB004/N1.png) The old father resting in a hospital bed at night."
+  },
+  {
+   "text": "پرانا کنواں، کاشف بھائی کے حصے میں آیا تھا۔",
+   "roman": "Purana kunwan, Kashif bhai ke HISSE mein aaya tha.",
+   "say": "पुराना कुआँ, काशिफ़ भाई के हिस्से में आया था।",
+   "hl": [
+    "hisse"
+   ],
+   "src": "assets/chars/kahani/kashif.jpg",
+   "veo2d": "The elder brother stands calm in the courtyard.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture assets/chars/kahani/kashif.jpg) The elder brother stands calm in the courtyard."
+  },
+  {
+   "text": "ابو ہمیشہ کہتے تھے: کاشف، بلال چھوٹا ہے، اسے کبھی کمی نہ ہونے دینا۔",
+   "roman": "Abbu hamesha kehte the: Kashif, Bilal chhota hai, use kabhi KAMI na hone dena.",
+   "say": "अब्बू हमेशा कहते थे: काशिफ़, बिलाल छोटा है, उसे कभी कमी न होने देना।",
+   "hl": [
+    "kami"
+   ],
+   "src": "clips/AS012/abbu_calm.jpg",
+   "veo2d": "The old father sits on the charpai and speaks calmly.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "out",
+   "img": "(saved picture clips/AS012/abbu_calm.jpg) The old father sits on the charpai and speaks calmly."
+  },
+  {
+   "text": "مگر مجھے لگتا تھا، پانی والا حصہ بڑے بھائی کو کیوں؟",
+   "roman": "Magar mujhe lagta tha, PAANI wala hissa bare bhai ko kyun?",
+   "say": "मगर मुझे लगता था, पानी वाला हिस्सा बड़े भाई को क्यों?",
+   "hl": [
+    "paani"
+   ],
+   "src": "clips/DB003/bilal-face.png",
+   "veo2d": "The young man's face turns serious.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture clips/DB003/bilal-face.png) The young man's face turns serious."
+  },
+  {
+   "text": "بس ایک رات، لالچ جیت گیا۔",
+   "roman": "Bas ek raat, LALACH jeet gaya.",
+   "say": "बस एक रात, लालच जीत गया।",
+   "hl": [
+    "lalach"
+   ],
+   "src": "clips/AS012/wall_sad.jpg",
+   "veo2d": "The young man stands by the brick wall at night with a tense face.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture clips/AS012/wall_sad.jpg) The young man stands by the brick wall at night with a tense face."
+  },
+  {
+   "text": "صبح کاشف بھائی کھیت پر آئے، پتھر دیکھے، اور چپ رہے۔",
+   "roman": "Subah Kashif bhai khet par aaye, patthar dekhe, aur CHUP rahe.",
+   "say": "सुबह काशिफ़ भाई खेत पर आए, पत्थर देखे, और चुप रहे।",
+   "hl": [
+    "chup"
+   ],
+   "src": "assets/chars/kahani/kashif.jpg",
+   "veo2d": "Slow pull back on the quiet elder brother.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "out",
+   "img": "(saved picture assets/chars/kahani/kashif.jpg) Slow pull back on the quiet elder brother."
+  },
+  {
+   "text": "میں دیوار کے پیچھے سے دیکھ رہا تھا۔ انہوں نے ایک لفظ نہیں کہا۔",
+   "roman": "Main deewar ke peechhe se dekh raha tha. Unhon ne ek LAFZ nahi kaha.",
+   "say": "मैं दीवार के पीछे से देख रहा था। उन्होंने एक लफ़्ज़ नहीं कहा।",
+   "hl": [
+    "lafz"
+   ],
+   "src": "clips/AS012/peek.jpg",
+   "veo2d": "The young man peeks from behind a brick wall in the lane.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture clips/AS012/peek.jpg) The young man peeks from behind a brick wall in the lane."
+  },
+  {
+   "text": "پھر گرمی آئی۔ نہر سوکھ گئی، اور بارش نہیں ہوئی۔",
+   "roman": "Phir garmi aayi. Nehar sookh gayi, aur BAARISH nahi hui.",
+   "say": "फिर गर्मी आई। नहर सूख गई, और बारिश नहीं हुई।",
+   "hl": [
+    "baarish"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "The dry cracked field under the moon.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "out",
+   "img": "(saved picture NEW/N2) The dry cracked field under the moon."
+  },
+  {
+   "text": "میرے کھیت کنویں سے ہرے رہے۔ کاشف بھائی کے کھیت پیاسے۔",
+   "roman": "Mere khet kunwein se hare rahe. Kashif bhai ke khet PYAASE.",
+   "say": "मेरे खेत कुएँ से हरे रहे। काशिफ़ भाई के खेत प्यासे।",
+   "hl": [
+    "pyaase"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "Slow pan across the thirsty drooping crops.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "left",
+   "img": "(saved picture NEW/N2) Slow pan across the thirsty drooping crops."
+  },
+  {
+   "text": "میں سوچتا تھا، اب تو بھائی خود پانی مانگنے آئیں گے۔",
+   "roman": "Main sochta tha, ab to bhai khud paani MAANGNE aayenge.",
+   "say": "मैं सोचता था, अब तो भाई ख़ुद पानी माँगने आएँगे।",
+   "hl": [
+    "maangne"
+   ],
+   "src": "clips/AS012/notes_think.jpg",
+   "veo2d": "The young man sits thinking at a table under a bulb.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture clips/AS012/notes_think.jpg) The young man sits thinking at a table under a bulb."
+  },
+  {
+   "text": "مگر وہ نہیں آئے۔ ایک دن، دو دن، پورا ہفتہ۔",
+   "roman": "Magar woh nahi aaye. Ek din, do din, poora HAFTA.",
+   "say": "मगर वो नहीं आए। एक दिन, दो दिन, पूरा हफ़्ता।",
+   "hl": [
+    "hafta"
+   ],
+   "src": "clips/AS012/notes_think.jpg",
+   "veo2d": "Slow pull back on the thinking young man.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "out",
+   "img": "(saved picture clips/AS012/notes_think.jpg) Slow pull back on the thinking young man."
+  },
+  {
+   "text": "ایک رات نیند نہیں آئی، تو میں کھیت کی طرف نکلا۔",
+   "roman": "Ek raat NEEND nahi aayi, to main khet ki taraf nikla.",
+   "say": "एक रात नींद नहीं आई, तो मैं खेत की तरफ़ निकला।",
+   "hl": [
+    "neend"
+   ],
+   "src": "clips/AS012/peek2.jpg",
+   "veo2d": "The young man in the dark lane at night.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture clips/AS012/peek2.jpg) The young man in the dark lane at night."
+  },
+  {
+   "text": "کاشف بھائی، دور سے بالٹیاں اٹھا لا رہے تھے۔",
+   "roman": "Kashif bhai, door se BALTIYAN utha la rahe the.",
+   "say": "काशिफ़ भाई, दूर से बाल्टियाँ उठा ला रहे थे।",
+   "hl": [
+    "baltiyan"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "The bearded elder brother walks tired through the dry field carrying two heavy water buckets, water splashing, moonlight.",
+   "cx": 0.5,
+   "fx": "none",
+   "motion": true,
+   "img": "(saved picture NEW/N2) The bearded elder brother walks tired through the dry field carrying two heavy water buckets, water splashing, moonlight."
+  },
+  {
+   "text": "ہر رات، چپکے سے۔ تاکہ مجھ سے مانگنا نہ پڑے۔",
+   "roman": "Har raat, chupke se. Taake mujh se MAANGNA na pade.",
+   "say": "हर रात, चुपके से। ताकि मुझ से माँगना न पड़े।",
+   "hl": [
+    "maangna"
+   ],
+   "src": "NEW/N2",
+   "veo2d": "Slow push in on the tired elder brother with the buckets.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture NEW/N2) Slow push in on the tired elder brother with the buckets."
+  },
+  {
+   "text": "میرا دل جیسے کسی نے مٹھی میں لے لیا۔",
+   "roman": "Mera dil jaise kisi ne MUTTHI mein le liya.",
+   "say": "मेरा दिल जैसे किसी ने मुट्ठी में ले लिया।",
+   "hl": [
+    "mutthi"
+   ],
+   "src": "clips/AS012/wall_sad.jpg",
+   "veo2d": "Slow pull back on the young man by the wall, eyes wet.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "out",
+   "img": "(saved picture clips/AS012/wall_sad.jpg) Slow pull back on the young man by the wall, eyes wet."
+  },
+  {
+   "text": "اس رات چھت پر میں نے پوچھا: بھائی، آپ کو پتا تھا، پتھر کس نے ہلائے؟",
+   "roman": "Us raat chhat par main ne poochha: bhai, aap ko pata tha, patthar KIS ne hilaye?",
+   "say": "उस रात छत पर मैं ने पूछा: भाई, आप को पता था, पत्थर किस ने हिलाए?",
+   "hl": [
+    "kis"
+   ],
+   "src": "clips/DB006/N2.png",
+   "veo2d": "The two brothers sit on the charpai on the rooftop under the moon.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture clips/DB006/N2.png) The two brothers sit on the charpai on the rooftop under the moon."
+  },
+  {
+   "text": "وہ مسکرائے: ہاں، پہلی صبح ہی۔",
+   "roman": "Woh muskuraye: haan, PEHLI subah hi.",
+   "say": "वो मुस्कुराए: हाँ, पहली सुबह ही।",
+   "hl": [
+    "pehli"
+   ],
+   "src": "clips/DB006/N2.png",
+   "veo2d": "On the moonlit rooftop the bearded elder brother turns to the younger one, smiles gently and puts a hand on his shoulder.",
+   "cx": 0.5,
+   "fx": "none",
+   "motion": true,
+   "img": "(saved picture clips/DB006/N2.png) On the moonlit rooftop the bearded elder brother turns to the younger one, smiles gently and puts a hand on his shoulder."
+  },
+  {
+   "text": "ابو نے کہا تھا، بلال کو کمی نہ ہونے دینا۔ زمین کا کیا ہے، بھائی تو ایک ہی ہے۔",
+   "roman": "Abbu ne kaha tha, Bilal ko kami na hone dena. Zameen ka kya hai, BHAI to ek hi hai.",
+   "say": "अब्बू ने कहा था, बिलाल को कमी न होने देना। ज़मीन का क्या है, भाई तो एक ही है।",
+   "hl": [
+    "bhai"
+   ],
+   "src": "clips/DB006/N2.png",
+   "veo2d": "The two brothers talk softly on the rooftop at night.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "right",
+   "img": "(saved picture clips/DB006/N2.png) The two brothers talk softly on the rooftop at night."
+  },
+  {
+   "text": "صبح میں نے خود پتھر واپس لگائے۔",
+   "roman": "Subah main ne khud patthar WAAPAS lagaye.",
+   "say": "सुबह मैं ने ख़ुद पत्थर वापस लगाए।",
+   "hl": [
+    "waapas"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "At the well in golden morning light the young man presses the white stone back into the soil, the bearded elder brother smiles and pats his shoulder.",
+   "cx": 0.5,
+   "fx": "none",
+   "motion": true,
+   "img": "(saved picture NEW/N3) At the well in golden morning light the young man presses the white stone back into the soil, the bearded elder brother smiles and pats his shoulder."
+  },
+  {
+   "text": "اور کنویں سے دونوں کھیتوں تک، ایک ہی نالی کھود دی۔",
+   "roman": "Aur kunwein se dono kheton tak, EK HI naali khod di.",
+   "say": "और कुएँ से दोनों खेतों तक, एक ही नाली खोद दी।",
+   "hl": [
+    "ek hi"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "Slow pull back on the brothers, the well and the fresh water channel.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "out",
+   "img": "(saved picture NEW/N3) Slow pull back on the brothers, the well and the fresh water channel."
+  },
+  {
+   "text": "نبی کریم ﷺ نے فرمایا: جس نے کسی کی ایک بالشت زمین بھی ناحق لی،",
+   "roman": "Nabi Kareem (SAW) ne farmaya: jis ne kisi ki ek BAALISHT zameen bhi nahaq li,",
+   "say": "नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: जिस ने किसी की एक बालिश्त ज़मीन भी नाहक़ ली,",
+   "hl": [
+    "baalisht"
+   ],
+   "src": "clips/DB002/N3.png",
+   "veo2d": "The two brothers embrace on the rooftop at sunset.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture clips/DB002/N3.png) The two brothers embrace on the rooftop at sunset."
+  },
+  {
+   "text": "قیامت کے دن، سات زمینوں تک وہ اس کے گلے کا طوق بنے گی۔ صحیح بخاری۔",
+   "roman": "Qayamat ke din, saat zameenon tak woh us ke gale ka TAUQ banegi. (Sahih Bukhari 2453)",
+   "say": "क़यामत के दिन, सात ज़मीनों तक वो उस के गले का तौक़ बनेगी। सहीह बुख़ारी।",
+   "hl": [
+    "tauq"
+   ],
+   "src": "clips/DB002/N3.png",
+   "veo2d": "Slow pan across the brothers embracing at sunset.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "right",
+   "img": "(saved picture clips/DB002/N3.png) Slow pan across the brothers embracing at sunset."
+  },
+  {
+   "text": "سبق: زمین یہیں رہ جاتی ہے، رشتہ ساتھ جاتا ہے۔ بھائی سے ایک بالشت کے لیے مت لڑیے۔",
+   "roman": "Sabaq: zameen yahin reh jaati hai, RISHTA saath jaata hai. Bhai se ek baalisht ke liye mat ladiye.",
+   "say": "सबक़: ज़मीन यहीं रह जाती है, रिश्ता साथ जाता है। भाई से एक बालिश्त के लिए मत लड़िए।",
+   "hl": [
+    "rishta"
+   ],
+   "src": "NEW/N3",
+   "veo2d": "The brothers at the well in the morning light.",
+   "cx": 0.5,
+   "fx": "none",
+   "move": "in",
+   "img": "(saved picture NEW/N3) The brothers at the well in the morning light."
+  }
+ ]
+}

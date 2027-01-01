@@ -13,8 +13,21 @@
    "id": "DB001",
    "slug": "zameen-ka-hissa",
    "idea": "Abbu ke baad zameen ka batwara; Bilal zyada hissa chahta hai; Kashif chupke se apne hisse ke kaghaz Bilal ke naam kar deta hai kyunki Bilal ki beti ki shaadi hai; sabaq: rishta zameen se bara",
-   "status": "todo",
-   "note_order": "skipped again 2026-12-30 and 2027-01-01: inheritance overlaps TI001/TI003; rewrite with a new angle before rendering"
+   "status": "rendered",
+   "title": "Zameen Ka Hissa",
+   "file": "personal/DB001-zameen-ka-hissa.mp4",
+   "script": "auto/bhai/DB001-zameen-ka-hissa.json",
+   "duration": 106.5,
+   "credits": "12,188 in the ledger note (3 new pictures ~1,836 + 4 clips 16 s ~9,696 + voice ~650)",
+   "approval": "user 2027-01-02 'Haan Do Bhai bana do' (ledger note)",
+   "rendered_date": "2027-01-02",
+   "rendered_utc": "2027-01-01T22:03Z",
+   "gate": "GATE: OK, alfaaz 98% sahi",
+   "talaffuz": "TALAFFUZ: all lines ok (26)",
+   "ref": "Sahih Bukhari 2453",
+   "note_story": "Rewritten angle (not TI001/TI003): land split equally after Abbu, the old well on Kashif's side; Bilal moves the white boundary stones one night; Kashif sees and stays silent; dry summer, Kashif carries water from the far canal at night rather than ask; Bilal sees him, asks on the rooftop; Kashif knew from the first morning (Abbu: never let Bilal lack anything); Bilal puts the stones back and digs one channel to both fields. No woman or child on screen.",
+   "checks": "12-frame sheet ok (same faces, no writing, no extra people); 4 clips checked (no morphing); length 106.5 s in [95,150]",
+   "slot": "Afroz 7:57 AM PKT 2027-01-02"
   },
   {
    "id": "DB002",
