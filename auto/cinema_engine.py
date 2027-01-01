@@ -340,9 +340,10 @@ CAST = {
     "cast_guest": "3T5Zbv3ekfwIvj6wyRNC",    # 2D cartoon guest child (Hamid / Usman) - Ahmad, pitched up
     # AAKHRI CALL dialogue film (user 2027-01-01 "Ye kahani mein abhi voice over hai, ye aapas mein kyun nahi baat kar rahe?" ->
     # "Haan dialogue banao"): stock ElevenLabs library voices, never pitched; narrator lines stay on Laksh.
-    "cast_fahad": "3T5Zbv3ekfwIvj6wyRNC",    # Aakhri Call Fahad (28) - Ahmad, warm young Urdu male (NOT pitched)
+    "cast_fahad": "EZGefJ82s36V84gGBOAm",    # Aakhri Call Fahad (28) - Zain, warm relatable Urdu male (user 2027-01-01: Ahmad "sahi nahi"; NOT pitched)
     "cast_saad": "X0Kc6dUd5Kws5uwEyOnL",     # Aakhri Call Saad (22) = Laksh
     "cast_bilal_ac": "2pg8v7TIQjDTP7apefCe", # Aakhri Call Bilal (Saad ka dost) - Hassan, friendly young Urdu male (NOT pitched)
+    "cast_ammi_ac": "zrZlxsY1nfEVjan39rYm",  # Aakhri Call Ammi - Elaaf, warm expressive middle-aged Urdu female (user 2027-01-01: Reva "mazedaar nahi")
 }
 # child voices: the adult ElevenLabs voice sped up in pitch, tempo kept (ffmpeg, free). Applied once per file (marker .pitched).
 CAST_PITCH = {"cast_hamza": 1.13, "cast_sara": 1.22, "cast_dost": 1.1, "cast_ali": 1.22, "cast_guest": 1.18}

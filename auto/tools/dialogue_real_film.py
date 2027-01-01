@@ -38,33 +38,41 @@ def voice_stage(ep, wd):
         vn = "cast_bilal" if name == "narrator" else name  # cast_bilal = Laksh (VOICE LOCK)
         C.voice(say, v, vn, speed=speed, stability=float(l.get("stab", 0.45)), style=float(l.get("style", 0.35)))
         t = os.path.join(wd, f"t{k}.wav")
-        fx = ("highpass=f=380,lowpass=f=3300,acompressor=threshold=-20dB:ratio=4:attack=5:release=80,volume=1.15," if l.get("phone") else
-              "lowpass=f=6500,volume=0.88," if l.get("off") else
-              "aecho=0.8:0.6:45|90:0.22|0.12," if l.get("thought") else "")
-        src = open(v + ".key", encoding="utf-8").read() + "|" + fx
+        # no muffling (user 2027-01-01: "awaaz dabi dabi"): only the phone line is band-passed, kept clear
+        fx = "highpass=f=260,lowpass=f=4200,equalizer=f=2000:t=q:w=1:g=3," if l.get("phone") else ""
+        keep = 0.5 if l.get("keep_pause") else 0.26  # pauses inside a line cut down (user: "ek word bolta hai phir chup")
+        src = open(v + ".key", encoding="utf-8").read() + "|" + fx + f"|{keep}|ln16"
         if not os.path.exists(t) or not os.path.exists(t + ".src") or open(t + ".src", encoding="utf-8").read() != src:
             run(["ffmpeg", "-y", "-v", "error", "-i", v, "-af",
                  "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.04,areverse,"
-                 f"silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.06,areverse,{fx}aformat=channel_layouts=stereo",
+                 f"silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.06,areverse,"
+                 f"silenceremove=stop_periods=-1:stop_duration={keep}:stop_threshold=-42dB:stop_silence={keep},"
+                 f"{fx}loudnorm=I=-16:TP=-2:LRA=9,aformat=channel_layouts=stereo",
                  "-ar", "44100", "-ac", "2", t])
+            r = subprocess.run(["ffmpeg", "-hide_banner", "-i", t, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+            li = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r)[-1])  # short lines: loudnorm alone leaves them quiet, so set the gain exactly
+            g = max(-6.0, min(12.0, -16.0 - li))
+            if abs(g) > 0.3:
+                run(["ffmpeg", "-y", "-v", "error", "-i", t, "-af", f"volume={g:.2f}dB,alimiter=limit=0.9:level=false", t + ".g.wav"]); os.replace(t + ".g.wav", t)
             open(t + ".src", "w", encoding="utf-8").write(src)
         sp.append(C.dur(t))
     return sp
 
 def timeline(ep, speech):
-    shots = ep["shots"]; idx = {s["shot"]: i for i, s in enumerate(shots)}
-    starts = [0.0]
-    for s in shots: starts.append(q(starts[-1] + float(s["d"])))
-    lt, prev_end = [], 0.0
-    for k, l in enumerate(ep["lines"]):
-        i = idx[l["shot"]]
-        t0 = starts[i] + float(l["at"]) if "at" in l else prev_end + float(l.get("gap", 0.3))
-        t0 = q(max(t0, prev_end + 0.12)); lt.append(t0); prev_end = t0 + speech[k]
-        end_shot = starts[i + 1]
-        log(f"  {k:2d} {l['shot']} {l['who']:8s} {t0:6.2f}-{prev_end:6.2f} ({speech[k]:.2f}s)" + ("  runs past the shot" if prev_end > end_shot + 0.05 else ""))
-    total_story = starts[-1]; od = q(0.5 + speech[-1] + 2.2)  # outro: line at +0.5 s, then holds
-    lt.append(q(total_story + 0.5)); starts_all = starts[:-1] + [total_story]
-    return starts_all, [float(s["d"]) for s in shots] + [od], lt
+    """Shot starts: a shot without "d" lasts until its last line ends + tail (at least dmin). A line starts at
+    shot start + "at", but never before the line before has ended + "gap" (quick replies, no dead air)."""
+    shots = ep["shots"]; lines = ep["lines"]; starts, D, lt = [], [], [None] * len(lines); prev_end = 0.0; t = 0.0
+    for i, s in enumerate(shots):
+        starts.append(t); last = None
+        for k, l in enumerate(lines):
+            if l["shot"] != s["shot"]: continue
+            t0 = max(t + float(l.get("at", 0.2)), prev_end + float(l.get("gap", 0.25)))
+            lt[k] = q(t0); prev_end = lt[k] + speech[k]; last = prev_end
+            log(f"  {k:2d} {l['shot']} {l['who']:8s} {lt[k]:6.2f}-{prev_end:6.2f} ({speech[k]:.2f}s)")
+        d = float(s["d"]) if "d" in s else max(float(s.get("dmin", 2.4)), (last - t + float(s.get("tail", 0.35))) if last else 0)
+        D.append(q(d)); t = q(t + d)
+    od = q(0.5 + speech[-1] + 2.2); lt.append(q(t + 0.5)); starts.append(t); D.append(od)
+    return starts, D, lt
 
 def seg(src, is_clip, d, out, ss=0.0, crop=None, move="out"):
     if os.path.exists(out): return out
