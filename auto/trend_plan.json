@@ -336,15 +336,18 @@
      "google_trends_pk": "weather tomorrow 200000+ (rain/thunder), Al Nassr v Al Hilal 20000+, NEOM v Al-Ahli 2000+, Salman Khan/Iulia Vantur 2000+, ARY drama cast 1000+, ECP 100+ (sports/celebrity/politics not used; rain used as the story's weather)",
      "choice": "Narrator wrongs a poor person (false suspicion of a maid) + kindness twist, with tonight's rain; new topic (not wirasat, qarz, yateem, tankhwah, galla, mol bhaav, pataakhe, razai, saanvla); not Aakhri Call; today's YouTube TY slot not yet run (10:43 AM PKT) so it cannot clash; Cartoons today: CS015 dada ki dawai (kids), different."
     },
-    "status": "rendered",
+    "status": "posted",
     "talaffuz": "all 12 lines ok (talaffuz_check on voice cache: no CHECK lines)",
-    "gate": "GATE: OK, alfaaz 97% sahi (auto/recheck/trend__TI008-angoothi-ka-ilzaam.mp4.json)",
+    "gate": "GATE: OK, alfaaz 97% sahi (run again right before posting, OK)",
     "sheet": "checked 12 frames: no people, faces, hands or logos; scenes 1 and 2 share the bag picture (machine overloaded, free picture runs were OOM-killed 4 times)",
     "pictures": "free: 4 new Segmind-Vega pictures on the CPU (i0 chest, i1 bag, i5 gold ring on coat, i7 wet brick room; added to the library), 6 saved pictures reused (door, blue-lit wet lane, jewellery box, empty room with charpai, book+lamp, rooftops); voice Laksh only; music sad.mp3 reused; sfx Earshot",
     "budget_note": "ElevenLabs day at 2,062 before this render; Laksh voice only (about 700 credits); day total later 22,891 from other videos (user: 'Haan sab bana ke laga do'); Gemini $0",
-    "posting_note": "Aakhri Call Ep 1 posts on Afroz IG at 21:13 UTC; TI008 held and posted after 21:45 UTC (no post between 20:50 and 21:45)",
+    "posting_note": "Aakhri Call Ep 1 reel posted on Afroz IG at 21:26 UTC (+ story 21:28); TI008 held and posted at 21:47 UTC (nothing between 20:50 and 21:45)",
     "caption_line1": "Main ne das saal purani kaam wali Khala par Ammi ki angoothi churane ka ilzaam lagaya, aur unhein tez baarish mein ghar se nikaal diya… teen din baad angoothi meri hi jeb se nikli 💔",
-    "first_comment": "Sach batana: kya kabhi aap ne bina dekhe kisi par shak kiya, aur baad mein pata chala woh begunah tha? 👇"
+    "first_comment": "Sach batana: kya kabhi aap ne bina dekhe kisi par shak kiya, aur baad mein pata chala woh begunah tha? 👇",
+    "ig_media": "18104481044398916",
+    "ig_first_comment": "17952036084380156",
+    "posted_utc": "2027-01-01 21:47 (first call timed out; identical retry at 21:48 confirmed one reel, not reposted)"
    }
   }
  ],
