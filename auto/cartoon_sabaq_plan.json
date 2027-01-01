@@ -267,7 +267,7 @@
    "id": "CS013",
    "slug": "chhota-jhooth",
    "idea": "Hamza school se aa kar jhoot bolta hai; jhoot barhta jaata hai; Abbu pyaar se samjhate hain; sabaq: ek jhoot sau jhoot",
-   "status": "rendered",
+   "status": "posted",
    "title": "Chhota Sa Jhooth",
    "file": "cartoons/sabaq/CS013-chhota-jhooth.mp4",
    "script": "auto/cartoon_sabaq/CS013-chhota-jhooth.json",
@@ -279,7 +279,26 @@
    "talaffuz": "TALAFFUZ: all lines ok (22)",
    "ref": "Surah Al-Ahzab 33:70",
    "note_story": "Hamza says 'no homework today' to play cricket; second lie (copy left at school), third lie ('old copy') after Sara saw it in his bag; cannot sleep; confesses; Abbu not angry, block tower falls: one lie needs a hundred; homework done together",
-   "checks": "12-frame sheet ok (Ammi and Sara hair covered, no writing, no extra people; Vega block pictures clean); voice not sped up (no .fit files)"
+   "checks": "12-frame sheet ok (Ammi and Sara hair covered, no writing, no extra people; Vega block pictures clean); voice not sped up (no .fit files)",
+   "posted_date": "2027-01-01",
+   "slot": "evening",
+   "yt_video_id": "LcgsHFcsMoU",
+   "yt_pending": false,
+   "yt_upload": {
+    "account": "214801",
+    "video_url": "https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/cartoons/sabaq/CS013-chhota-jhooth.mp4",
+    "title": "Chhota Sa Jhooth | Ghar Ki Kahaniyan | Mushtari Cartoons",
+    "privacy_status": "public",
+    "made_for_kids": true,
+    "category_id": "27"
+   },
+   "ig_media_id": "17897128725457554",
+   "ig_first_comment_id": "18356065762252464",
+   "ig_story_id": "17982276294191571",
+   "fb_post_id": "1544190658774018_122106481101599013",
+   "fb_video_id": "1168917462730476",
+   "story_file": "stories/new/2027-01-01-cartoons-CS013-chhota-jhooth.mp4",
+   "posted_note": "Gate re-run before upload: OK 98%. YouTube https://www.youtube.com/watch?v=LcgsHFcsMoU (90.2 s, no #shorts). IG post, FB video post (over 90 s) and IG story each timed out once; identical retry after ~70 s returned 'already completed' (posted once each). IG user_tags afrozmerchant + mushtarieneki."
   },
   {
    "id": "CS014",
