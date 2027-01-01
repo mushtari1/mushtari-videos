@@ -13,7 +13,7 @@
    "id": "DB001",
    "slug": "zameen-ka-hissa",
    "idea": "Abbu ke baad zameen ka batwara; Bilal zyada hissa chahta hai; Kashif chupke se apne hisse ke kaghaz Bilal ke naam kar deta hai kyunki Bilal ki beti ki shaadi hai; sabaq: rishta zameen se bara",
-   "status": "rendered",
+   "status": "posted",
    "title": "Zameen Ka Hissa",
    "file": "personal/DB001-zameen-ka-hissa.mp4",
    "script": "auto/bhai/DB001-zameen-ka-hissa.json",
@@ -27,7 +27,13 @@
    "ref": "Sahih Bukhari 2453",
    "note_story": "Rewritten angle (not TI001/TI003): land split equally after Abbu, the old well on Kashif's side; Bilal moves the white boundary stones one night; Kashif sees and stays silent; dry summer, Kashif carries water from the far canal at night rather than ask; Bilal sees him, asks on the rooftop; Kashif knew from the first morning (Abbu: never let Bilal lack anything); Bilal puts the stones back and digs one channel to both fields. No woman or child on screen.",
    "checks": "12-frame sheet ok (same faces, no writing, no extra people); 4 clips checked (no morphing); length 106.5 s in [95,150]",
-   "slot": "Afroz 7:57 AM PKT 2027-01-02"
+   "slot": "Afroz 7:57 AM PKT 2027-01-02",
+   "posted_date": "2027-01-02",
+   "ig_media_id": "17989894749129255",
+   "ig_first_comment_id": "18040271480715270",
+   "ig_story_id": "17922972540265089",
+   "yt_video_id": "-SX4B0j-1_Q",
+   "fb": "skipped: no Afroz Merchant facebook_organic page"
   },
   {
    "id": "DB002",
