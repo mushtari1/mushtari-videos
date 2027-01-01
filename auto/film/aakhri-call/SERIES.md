@@ -102,3 +102,7 @@ portraits) in auto/assets/chars/aakhricall/ (cast.json) — use these faces and 
   generated wall clock read 3:10 and image edits could not set the hands exactly (user 2027-01-01: "ghadi ... 2:13 dikhni chahiye").
 - Bilal's voice = cast_bilal_ac2 (Uzair Rn9nI8V19M6iLI1Cb1KX) from 2027-01-01 (user: "Bilal ki awaaz sahi nahi hai"); Hassan retired.
 - Women's hair always covered: Ammi's talking shots use stills with the dupatta forward (auto/clips/AC01v2/lip/still*.jpg).
+
+
+## Cover
+- **Cover (SCHEDULE.md COVER):** after `GATE: OK` run `python3 auto/tools/reel_cover.py <mp4> --series aakhri-call --title "<hook, 2-3 lines, *key line*>" --badge "Episode <n>" --out covers/afroz/<id>.jpg --yt`, look at it, push, raw URL 200, then `cover_url` on instagram_create_video_post and youtube_update_video_thumbnail with the `-yt.jpg` after the YT upload. If the cover fails, post without it and say so.

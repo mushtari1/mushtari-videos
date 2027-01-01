@@ -46,3 +46,4 @@ Afroz Merchant ke page pe, Insta pe aur Facebook pe."
 - POSTING: check Windsor get_action_history first (never post twice; on a timeout verify, never repost). IG Reel with
   caption (Roman Urdu hook + moral + 5-8 hashtags), share to feed. Then the usual NEW-POST teaser story. Update
   auto/sabaq_plan.json (status posted + ids), commit and push.
+- **Cover (SCHEDULE.md COVER):** after `GATE: OK` run `python3 auto/tools/reel_cover.py <mp4> --series sabaq --title "<hook, 2-3 lines, *key line*>" --badge "Sabaq Kahani · <n>" --out covers/afroz/<id>.jpg --yt`, look at it, push, raw URL 200, then `cover_url` on instagram_create_video_post and youtube_update_video_thumbnail with the `-yt.jpg` after the YT upload. If the cover fails, post without it and say so.

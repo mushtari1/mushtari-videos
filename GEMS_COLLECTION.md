@@ -29,6 +29,7 @@ Reply/notify in **Roman Urdu**.
 ## Daily (2:43 PM PKT)
 1. `git pull --rebase origin main`. Pick the first `rendered` episode (render it if it is `todo`).
 2. `get_action_history` for both accounts: never post twice.
+- **Cover (SCHEDULE.md COVER):** after `GATE: OK` run `python3 auto/tools/reel_cover.py <mp4> --series gems --title "<hook, 2-3 lines, *key line*>" --badge "Collection · <n>" --out covers/gems/<id>.jpg --yt`, look at it, push, raw URL 200, then `cover_url` on instagram_create_video_post and youtube_update_video_thumbnail with the `-yt.jpg` after the YT upload. If the cover fails, post without it and say so.
 3. Instagram `instagram_create_video_post` (share_to_feed true). Caption (< 500 chars):
    hook line · "Mushtari Gems: <name>" · "Price: DM / WhatsApp 0325-1556666" · "Apna pathar janiye: mushtarigemjewller.com" ·
    a comment question · "Save + share karein. Follow karein, roz naya pathar." · 3-5 hashtags (#MushtariGems + rotation of

@@ -2,7 +2,7 @@
 Every task runs this BEFORE any upload/post of a video (Instagram, YouTube, Facebook, stories of a new video):
   python3 auto/tools/upload_gate.py <video.mp4> [<script.json>]
 It looks for auto/recheck/<video>.json. If it is missing, or the mp4 changed since (sha256), it runs the RECHECK ENGINE
-(auto/tools/recheck.py) now. Last line printed: "GATE: OK" (exit 0) -> post; "GATE: BLOCKED ..." (exit 1) -> do NOT post,
+(auto/tools/recheck.py) now. Prints "GATE: OK" (exit 0, followed by one COVER reminder line) -> post; "GATE: BLOCKED ..." (exit 1) -> do NOT post,
 fix and re-render, or tell the user what failed. Never post a video whose gate is BLOCKED."""
 import glob, json, os, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
@@ -31,7 +31,8 @@ def main():
         rec = json.load(open(rp, encoding="utf-8")) if os.path.exists(rp) else None
         if not rec or rec.get("sha256") != sha(mp4): print("GATE: BLOCKED (recheck pura nahi hua)"); sys.exit(1)
     if rec.get("pass"):
-        print("GATE: OK" + (f" ({rec['note']})" if rec.get("note") else "") + (f", alfaaz {rec['word_score']:.0%} sahi" if "word_score" in rec else "")); sys.exit(0)
+        print("GATE: OK" + (f" ({rec['note']})" if rec.get("note") else "") + (f", alfaaz {rec['word_score']:.0%} sahi" if "word_score" in rec else ""))
+        print("COVER: run auto/tools/reel_cover.py ... and pass cover_url (see SCHEDULE.md COVER)"); sys.exit(0)
     print("GATE: BLOCKED: " + " | ".join(rec.get("problems", []))); sys.exit(1)
 
 if __name__ == "__main__": main()

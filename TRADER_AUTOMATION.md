@@ -49,6 +49,7 @@ Create `auto/trader/<id>-<slug>.json` in the same format as `auto/trader/001-mar
 `cd auto && python3 trader_engine.py trader/<file>.json ../trading/<id>-<slug>.mp4` → check length is 80-88 s; look at a few frames (`--stills`).
 
 ## 4. Publish + post
+- **Cover (SCHEDULE.md COVER):** after `GATE: OK` run `python3 auto/tools/reel_cover.py <mp4> --series trader --title "<hook, 2-3 lines, *key line*>" --badge "ICT Course · <n>" --out covers/trader/<id>.jpg --yt`, look at it, push, raw URL 200, then `cover_url` on instagram_create_video_post and youtube_update_video_thumbnail with the `-yt.jpg` after the YT upload. If the cover fails, post without it and say so.
 Commit + push (`git -c push.negotiate=true push origin HEAD:main`).
 URL `https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/trading/<file>.mp4`
 Windsor.ai Instagram: connector `instagram`, action `create_video_post`, account `17841437644369584`, share_to_feed true.

@@ -52,6 +52,7 @@ since then each new episode is a standing post (no new OK needed), as long as ev
 If any check cannot pass, do not post: tell the user what failed.
 
 ## Post (Afroz Merchant only)
+- **Cover (SCHEDULE.md COVER):** after `GATE: OK` run `python3 auto/tools/reel_cover.py <mp4> --series asal-kahani --title "<hook, 2-3 lines, *key line*>" --badge "Asal Kahani · <n>" --out covers/afroz/<id>.jpg --yt`, look at it, push, raw URL 200, then `cover_url` on instagram_create_video_post and youtube_update_video_thumbnail with the `-yt.jpg` after the YT upload. If the cover fails, post without it and say so.
 - Windsor get_action_history first on Instagram 17841402361889169 and YouTube 172109: never post the same video twice.
   On a timeout, verify with get_data (date_from/date_to today) or history; never repost.
 - Instagram: instagram_create_video_post, share_to_feed true, is_ai_generated true, user_tags [mushtarieneki].

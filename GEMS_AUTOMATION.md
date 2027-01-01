@@ -90,6 +90,7 @@ shows `OK` (do not end the turn while it runs). `LENGTH OK` must show. If "voice
 Story JPEG: `ffmpeg -ss 2 -i gems/<id>-<slug>.mp4 -frames:v 1 -q:v 3 gems/<id>-story.jpg`. Commit + push.
 
 ## 4. Post (Windsor)
+- **Cover (SCHEDULE.md COVER):** after `GATE: OK` run `python3 auto/tools/reel_cover.py <mp4> --series gems --title "<hook, 2-3 lines, *key line*>" --badge "Aaj Ka Pathar · <n>" --out covers/gems/<id>.jpg --yt`, look at it, push, raw URL 200, then `cover_url` on instagram_create_video_post and youtube_update_video_thumbnail with the `-yt.jpg` after the YT upload. If the cover fails, post without it and say so.
 Check `get_action_history` (instagram, account 17841415252777362) so nothing is posted twice.
 URL `https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/gems/<id>-<slug>.mp4`.
 `instagram_create_video_post` (REELS, share_to_feed true). Caption (Roman Urdu + a little Urdu): hook line, 3-4 short

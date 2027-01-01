@@ -47,3 +47,7 @@ with a yes/no question (#ScamAlert). So the plan alternates two kinds:
   45-75 s, fast cuts, suspense music, one big hook word on screen in the first second.
 - kind "case": a real documented case (rules above), 70-110 s.
 Never copy their wording, pictures, voice or audio.
+
+
+## Cover
+- **Cover (SCHEDULE.md COVER):** after `GATE: OK` run `python3 auto/tools/reel_cover.py <mp4> --series money-files --title "<hook, 2-3 lines, *key line*>" --badge "Money Files · <n>" --out covers/trader/<id>.jpg --yt`, look at it, push, raw URL 200, then `cover_url` on instagram_create_video_post and youtube_update_video_thumbnail with the `-yt.jpg` after the YT upload. If the cover fails, post without it and say so.

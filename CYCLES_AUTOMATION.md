@@ -26,6 +26,7 @@ User: "6 video ban jaye to phir daily ek post karna Mushtari Trader pe, YouTube 
   4. Afroz Merchant Instagram 17841402361889169 (allowed: the user asked for this series on Afroz Merchant), same caption.
   5. Afroz Merchant YouTube 172109, same title/description/tags.
   6. NAYI POST teaser stories: `python3 auto/tools/post_story.py <file> trader` and `... afroz`, commit + push, raw URL 200, then Trader IG story, Trader FB story, afrozmerchant IG story.
+- **Cover (SCHEDULE.md COVER):** after `GATE: OK` run `python3 auto/tools/reel_cover.py <mp4> --series cycles --title "<hook, 2-3 lines, *key line*>" --badge "Market Cycle · <n>" --out covers/trader/<id>.jpg --yt`, look at it, push, raw URL 200, then `cover_url` on instagram_create_video_post and youtube_update_video_thumbnail with the `-yt.jpg` after the YT upload. If the cover fails, post without it and say so.
 - Before EVERY post: Windsor `get_action_history` for that account (never post twice; on a timeout, check history, never repost).
 - If one platform fails, still do the others; record per-platform ids in the episode, set `posted` + `posted_date`, commit + push.
 - No comment replies on personal accounts. Data is as of 21 Dec 2026; do not change numbers.

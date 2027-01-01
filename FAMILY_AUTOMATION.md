@@ -63,6 +63,7 @@ One family mini movie a day, about 7 PM PKT, on all three Mushtari Cartoons acco
 6. Mark the episode `rendered`, then commit and push. Never post in this task.
 
 ## Post (~6:56 PM PKT)
+- **Cover (SCHEDULE.md COVER):** after `GATE: OK` run `python3 auto/tools/reel_cover.py <mp4> --series ghar-ki-kahaniyan --title "<hook, 2-3 lines, *key line*>" --badge "Family Movie · <n>" --out covers/cartoons/<id>.jpg --yt`, look at it, push, raw URL 200, then `cover_url` on instagram_create_video_post and youtube_update_video_thumbnail with the `-yt.jpg` after the YT upload. If the cover fails, post without it and say so.
 Check Windsor `get_action_history` first, so nothing is posted twice.
 Public URL: `https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/cartoons/family/<id>-<slug>.mp4`
 

@@ -72,6 +72,7 @@ Look at ALL pictures (make a contact sheet of auto/cache/seerat/<id>/i*.png and 
 Commit + push the mp4 + json + any new hadith files (`git -c push.negotiate=true push origin HEAD:main`; `git pull --rebase` first if rejected). URL: `https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/seerat/<file>.mp4`
 
 ## 5. Post (Windsor.ai)
+- **Cover (SCHEDULE.md COVER):** after `GATE: OK` run `python3 auto/tools/reel_cover.py <mp4> --series seerat --title "<hook, 2-3 lines, *key line*>" --badge "Seerat · <n>" --out covers/neki/<id>.jpg --yt`, look at it, push, raw URL 200, then `cover_url` on instagram_create_video_post and youtube_update_video_thumbnail with the `-yt.jpg` after the YT upload. If the cover fails, post without it and say so.
 Before posting, check Windsor get_action_history: if today's part was already posted to an account, do not post it again.
 - Instagram `create_video_post` (17841442568883333), share_to_feed true. Caption: hook line + 2-3 short Roman Urdu lines of what happens (no spoilers of the ending) + "📖 Maakhaz: <sources>" + "Seerat-un-Nabi ﷺ — roz Fajr ke waqt naya part. Follow @mushtarieneki 🤍" + a comment question (e.g. "Comment mein 'SubhanAllah' likhein") + hashtags (#SeeratUnNabi #Seerah #ProphetMuhammad #SeeratunNabi #IslamicHistory #MushtariNeki #Reels + GROWTH.md Neki set, 15-20 total).
 - First comment (create_comment on the new media id, if the id is returned) with "Part N+1 kal Fajr mein InshaAllah 🌙" + 5 extra hashtags.

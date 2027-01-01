@@ -10,6 +10,7 @@ User: "aisi diamond ki class start karo, 10 kiston tak le jao, farq kis tarike s
 - Posting (only after the user approves the sample, auto/gem_class_plan.json "approved": true): every 2nd day on Gems Instagram 17841415252777362 + Gems YouTube 222732 (made_for_kids false, category 26). It does not count for the daily "Aaj ka Pathar" guard.
 
 ## POSTING (APPROVED by the user 2026-12-29 PKT: "Ha theek hai, har 2 din baad lagao")
+- **Cover (SCHEDULE.md COVER):** after `GATE: OK` run `python3 auto/tools/reel_cover.py <mp4> --series gems-class --title "<hook, 2-3 lines, *key line*>" --badge "Heera Class · <n>" --out covers/gems/<id>.jpg --yt`, look at it, push, raw URL 200, then `cover_url` on instagram_create_video_post and youtube_update_video_thumbnail with the `-yt.jpg` after the YT upload. If the cover fails, post without it and say so.
 Scheduled task "Pathar Class" every day 10:47 PM PKT (it decides itself which day is a posting day):
 - POSTING DAY = no class posted yesterday or today (PKT). Take the first `rendered` class: upload_gate GATE: OK, raw URL 200,
   get_action_history (IG 17841415252777362 + YT 222732, never twice), Instagram reel (share_to_feed true, user_tags afrozmerchant +

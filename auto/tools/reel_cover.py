@@ -10,7 +10,8 @@ Usage:
   python3 auto/tools/reel_cover.py <mp4 or still image> --title "line1|line2|*key line*" --badge "Do Bhai · 1" \
       [--series aakhri-call|do-bhai|sabaq|trend|asal-kahani|ghar-ki-kahaniyan|cartoons|neki|islamic-story|qasas|
                 seerat|gems|gems-class|trader|money-files|cycles|wafa] \
-      [--t <seconds>] [--brand afroz|neki|cartoons|gems|wafa|trader] --out <jpg>
+      [--t <seconds>] [--brand afroz|neki|cartoons|gems|wafa|trader] --out <jpg> [--yt [<jpg>]]
+--yt also writes a 1280x720 YouTube thumbnail in the same style (default <out>-yt.jpg), for youtube_update_video_thumbnail.
 Without --series the series is guessed from the file id (AC.. aakhri-call, DB.. do-bhai, AS.. sabaq, IS.. islamic-story,
 G.. gems, C.. cartoons, TI.. trend ...); else the brand's default style is used.
 
@@ -1311,6 +1312,64 @@ def compose(src, face, S, lines, badge, fonts):
     return scene, dict(title=(title_top, title_bottom), shift=dy)
 
 
+def yt_compose(src, face, S, lines, badge, fonts):
+    """1280x720 YouTube variant in the same series style: the subject on the right, the title beside it."""
+    global W, H
+    W0, H0 = W, H
+    W, H = 1280, 720
+    try:
+        S = dict(S); S["panel"] = None
+        fcx = (face[0] + face[2] / 2) / src.width if face else 0.5
+        fcy = (face[1] + face[3] / 2) / src.height if face else 0.38
+        # background: the same picture, wide, blurred and darkened
+        k = 1280 / src.width
+        bg = src.resize((1280, round(src.height * k)), Image.LANCZOS)
+        t = int(np.clip(fcy * bg.height - 360, 0, bg.height - 720))
+        bg = bg.crop((0, t, 1280, t + 720)).filter(ImageFilter.GaussianBlur(28))
+        bg = Image.fromarray((np.asarray(bg).astype(np.float32) * 0.55).astype(np.uint8))
+        # subject panel on the right, cropped around the face
+        pw, ph = 700, 720
+        cw = src.width
+        ch = int(cw * ph / pw)
+        if face:
+            cw = int(min(src.width, max(face[2] * 2.6, src.width * 0.7)))
+            ch = int(cw * ph / pw)
+        cx = int(np.clip(fcx * src.width - cw / 2, 0, src.width - cw))
+        cy = int(np.clip(fcy * src.height - ch * 0.42, 0, src.height - ch))
+        panel = src.crop((cx, cy, cx + cw, cy + ch)).resize((pw, ph), Image.LANCZOS)
+        ramp = np.clip(np.arange(pw)[None, :] / 180.0, 0, 1) * 255
+        scene = bg.copy()
+        scene.paste(panel, (W - pw, 0), Image.fromarray(np.repeat(ramp, ph, 0).astype(np.uint8)))
+        scene = vignette(scene, S["vignette"] * 0.7)
+        a = np.asarray(scene).astype(np.float32)
+        x = np.arange(W, dtype=np.float32)[None, :]
+        tt = (np.clip(1 - x / 780, 0, 1) ** 1.1 * max(0.6, S["top_dark"]))[..., None]
+        a = a * (1 - tt) + np.array(S["shade"], np.float32) * tt
+        scene = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+        scene = extras_before_text(scene, S)
+        margin = 64
+        specs, total, step = layout_title(lines, S, fonts, 600, 430)
+        bh = 70 if badge else 0
+        top = int((H - total - bh) / 2 + bh)
+        if S["frame"] in ("wood", "film"):
+            draw_frame(scene, S, (top, top + total))
+        if S["glow_amt"]:
+            glow = Image.new("L", (W, H), 0)
+            ImageDraw.Draw(glow).ellipse([0, top - 60, 700, top + total + 60], fill=255)
+            scene.paste(S["glow"], (0, 0), glow.filter(ImageFilter.GaussianBlur(90)).point(
+                lambda v: int(v * S["glow_amt"])))
+        draw_badge(scene, badge, S, top - 44, fonts, "left", margin)
+        render_title(scene, specs, step, S, top, "left", margin)
+        if S["footer"]:
+            f = ImageFont.truetype(font_path(["NotoSans-CondensedBold.ttf"] + FALLBACK_FONTS), 22)
+            spaced_text(ImageDraw.Draw(scene), (margin, H - 62), S["footer"], f, (232, 238, 244), 6)
+        if S["frame"] not in ("wood", "film", "none"):
+            draw_frame(scene, S, (top, top + total))
+        return scene
+    finally:
+        W, H = W0, H0
+
+
 def save_jpeg(img, out):
     icc = ImageCms.ImageCmsProfile(ImageCms.createProfile("sRGB")).tobytes()
     for q in (90, 86, 82, 78, 72, 66):
@@ -1338,6 +1397,8 @@ def main():
                     help="keep burned-in captions (default: use the matching clean source picture, else paint them out)")
     ap.add_argument("--arabic-verified", action="store_true")
     ap.add_argument("--face-y", type=float, default=None, help="override head top as a 0-1 fraction of height")
+    ap.add_argument("--yt", nargs="?", const="auto", default=None,
+                    help="also write a 1280x720 YouTube thumbnail (default path: <out>-yt.jpg)")
     args = ap.parse_args()
     try:
         os.nice(10)
@@ -1397,6 +1458,10 @@ def main():
         info.update(lay)
         size, q = save_jpeg(cover, args.out)
         info.update(out=args.out, kb=size // 1024, quality=q)
+        if args.yt:
+            yt_out = os.path.splitext(args.out)[0] + "-yt.jpg" if args.yt == "auto" else args.yt
+            ysize, _ = save_jpeg(yt_compose(img, face, S, lines, args.badge, fonts), yt_out)
+            info.update(yt=yt_out, yt_kb=ysize // 1024)
         print(info)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)

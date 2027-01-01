@@ -40,6 +40,7 @@ Checks before marking `rendered`: 12-frame sheet (same faces, hair covered, no w
 TALAFFUZ CHECK `/tmp/claude-0/s/466858583335/scratchpad/ov-venv/bin/python -I tools/talaffuz_check.py <json> cache/<id>`.
 
 ## Posting
+- **Cover (SCHEDULE.md COVER):** after `GATE: OK` run `python3 auto/tools/reel_cover.py <mp4> --series do-bhai --badge "Do Bhai · <n>" --out covers/afroz/<id>.jpg --yt` (Ghar Ki Kahaniyan: `--series ghar-ki-kahaniyan --badge "Ghar Ki Kahaniyan · <n>" --out covers/cartoons/<id>.jpg --yt`) with `--title "<hook, 2-3 lines, *key line*>"`, look at it, push, raw URL 200, then `cover_url` on instagram_create_video_post and youtube_update_video_thumbnail with the `-yt.jpg` after the YT upload. If the cover fails, post without it and say so.
 User 2026-12-26 ("nai kardena"): no need to show the first Do Bhai / Ghar Ki Kahaniyan video first; post them directly once every check passes.
 - Do Bhai: ONLY Instagram afrozmerchant 17841402361889169 + YouTube 172109 (public, made_for_kids false, category 22, no #shorts if
   over 60 s) + FB only if an "Afroz Merchant" facebook_organic page is connected. Caption like the Sabaq post task, first comment

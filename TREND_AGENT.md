@@ -41,3 +41,7 @@ Every night the growth agent writes auto/trend_picks.json for the NEXT day: {"da
 - Wafa: rank shayari posts the same way. Start evidence: "Ye sher sirf wahi samjhega jo akela raha ho" 262, Urdu ghazal 347, "Tootay khwab…" 232. Hook form "Ye sher sirf wahi samjhega jo …".
 - Cartoons (Islamic kids): `python3 -I auto/tools/yt_search.py "islamic cartoon urdu" "islamic stories for kids urdu" "bachon ki islamic kahani"` gives this week's top videos with views. Take the TOPIC that leads (e.g. 2026-12-27: lying/jhoot ki saza, Allah par bharosa, namaz ya mobile, Bismillah, bimari ka bahana) and write our OWN story with our own characters; never their title, characters, pictures or plot.
 - Facebook Cartoons page reach is ~0 (19 in 30 days): note it in the report, do not change posting.
+
+
+## Cover
+- **Cover (SCHEDULE.md COVER):** after `GATE: OK` run `python3 auto/tools/reel_cover.py <mp4> --series trend --title "<hook, 2-3 lines, *key line*>" --badge "Trend · <n>" --out covers/afroz/<id>.jpg --yt`, look at it, push, raw URL 200, then `cover_url` on instagram_create_video_post and youtube_update_video_thumbnail with the `-yt.jpg` after the YT upload. If the cover fails, post without it and say so.

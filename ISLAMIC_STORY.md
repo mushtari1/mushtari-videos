@@ -30,6 +30,7 @@ Never Afroz, Trader, Wafa, Cartoons. Plan: auto/islamic_story_plan.json. Format:
 Then mark `rendered` (file, duration, credits, checks).
 
 ## Posting
+- **Cover (SCHEDULE.md COVER):** after `GATE: OK` run `python3 auto/tools/reel_cover.py <mp4> --series islamic-story --title "<hook, 2-3 lines, *key line*>" --badge "Islamic Kahani · <n>" --out covers/neki/<id>.jpg --yt`, look at it, push, raw URL 200, then `cover_url` on instagram_create_video_post and youtube_update_video_thumbnail with the `-yt.jpg` after the YT upload. If the cover fails, post without it and say so.
 - get_action_history first (never twice; on a timeout verify with get_data media_shortcode / history; identical retry within 10 min is safe).
 - IG create_video_post share_to_feed true, user_tags afrozmerchant + mushtariewafa, is_ai_generated true. Caption: hook line (strongest moment + emoji),
   story in 2-3 lines, the hadith meaning with "📖 Sahih Bukhari <n>", "(Ye kahani ek sahih hadith se mutasir ho kar likhi gayi hai.)",

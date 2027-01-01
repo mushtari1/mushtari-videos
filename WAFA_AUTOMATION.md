@@ -51,6 +51,7 @@ Soft background music plays under the sher (user's request 2026-12-11). Pick `mu
 `cd auto && python3 wafa_engine.py wafa/<file>.json ../wafa/<id>-<slug>.mp4` → length must be 10-20 s (target ~15 s). Check a few frames with `--stills`.
 
 ## 3. Publish + post
+- **Cover (SCHEDULE.md COVER):** after `GATE: OK` run `python3 auto/tools/reel_cover.py <mp4> --series wafa --title "<hook, 2-3 lines, *key line*>" --badge "Wafa · <n>" --out covers/wafa/<id>.jpg --yt`, look at it, push, raw URL 200, then `cover_url` on instagram_create_video_post and youtube_update_video_thumbnail with the `-yt.jpg` after the YT upload. If the cover fails, post without it and say so.
 Commit + push (`git -c push.negotiate=true push origin HEAD:main`). URL `https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/wafa/<file>.mp4`
 - Instagram: `create_video_post`, account 17841473670198525, share_to_feed true. Caption: the sher in Urdu + Roman Urdu transliteration + "Follow karein @mushtariewafa — roz shaam 6 baje nayi shayari 🤍" + hashtags (#UrduShayari #Shayari #UrduPoetry #SadShayari #MushtariWafa #Poetry #Reels).
 - Facebook Page Wafa-e-Mushtari: facebook_organic `create_reel`, account 107850922254910, video_url + the same caption as Instagram (with "Page follow karein" instead of the @ handle), plus #WafaEMushtari. If the video is ≤ 60 s also run `create_video_story` with the same mp4.
