@@ -1,0 +1,271 @@
+{
+ "date": "2027-01-01",
+ "checked_at": "2027-01-01T21:39:24Z",
+ "repos": {
+  "mushtari-videos": [
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v0.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v1.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v10.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v11.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v12.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v13.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v14.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v15.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v16.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v17.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v18.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v19.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v2.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v20.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v21.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v22.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v23.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v24.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v25.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v26.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v27.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v28.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v29.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v3.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v30.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v31.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v32.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v33.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v34.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v4.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v5.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v6.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v7.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v8.mp3.key",
+    "match": ""
+   },
+   {
+    "severity": "HIGH",
+    "rule": "signing key / certificate file in a public repo",
+    "where": "mushtari-videos/auto/clips/AC01v2/voice/v9.mp3.key",
+    "match": ""
+   }
+  ],
+  "mushtaritrader": [],
+  "Mushtari-gemstone": [],
+  "mushtarifancylight": []
+ },
+ "sites": {
+  "https://mushtaritrader.com": [
+   {
+    "severity": "INFO",
+    "rule": "missing security headers (GitHub Pages cannot set most of them)",
+    "where": "mushtaritrader.com",
+    "match": "strict-transport-security, x-content-type-options, content-security-policy, x-frame-options, referrer-policy"
+   },
+   {
+    "severity": "INFO",
+    "rule": "outside script hosts",
+    "where": "mushtaritrader.com",
+    "match": "s3.tradingview.com, www.googletagmanager.com"
+   }
+  ],
+  "https://mushtarigemjewller.com": [
+   {
+    "severity": "INFO",
+    "rule": "missing security headers (GitHub Pages cannot set most of them)",
+    "where": "mushtarigemjewller.com",
+    "match": "strict-transport-security, x-content-type-options, content-security-policy, x-frame-options, referrer-policy"
+   },
+   {
+    "severity": "INFO",
+    "rule": "outside script hosts",
+    "where": "mushtarigemjewller.com",
+    "match": "www.googletagmanager.com"
+   }
+  ],
+  "https://mushtarifancylight.com": [
+   {
+    "severity": "INFO",
+    "rule": "missing security headers (GitHub Pages cannot set most of them)",
+    "where": "mushtarifancylight.com",
+    "match": "strict-transport-security, x-content-type-options, content-security-policy, x-frame-options, referrer-policy"
+   },
+   {
+    "severity": "INFO",
+    "rule": "outside script hosts",
+    "where": "mushtarifancylight.com",
+    "match": "www.googletagmanager.com"
+   }
+  ]
+ },
+ "count": {
+  "HIGH": 35,
+  "MEDIUM": 0,
+  "LOW": 0,
+  "INFO": 6
+ }
+}
