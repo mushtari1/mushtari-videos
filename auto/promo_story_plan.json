@@ -1,907 +1,907 @@
 {
-  "rule": "One promo story a day on Instagram afrozmerchant (user approved 2026-12-19: 'Haan story lagao'). See PROMO_STORY.md.",
-  "days": [
-    {
-      "date": "2026-12-19",
-      "brand": "gems",
-      "reel": "gems/G002-yaqoot.mp4",
-      "story_file": "stories/promo/2026-12-19-gems-G002-yaqoot.mp4",
-      "story_id": "17983063887401336",
-      "note": "first promo story, posted by hand right after the user's approval"
-    },
-    {
-      "date": "2026-12-20",
-      "brand": "cartoons",
-      "reel": "cartoons/C005-namaz-3.mp4",
-      "story_file": "stories/promo/2026-12-20-cartoons-C005-namaz-3.mp4",
-      "story_id": "18083511581771589",
-      "note": "Gems had the top reel (Moti 1428 views) but had yesterday's promo; Cartoons C005 next best (281 views)"
-    },
-    {
-      "date": "2026-12-21",
-      "brand": "neki",
-      "reel": "seerat/S008-nikah-khadija.mp4",
-      "story_file": "stories/promo/2026-12-21-neki-S008-nikah-khadija.mp4",
-      "story_id": "18143969371652508",
-      "note": "Cartoons Kalma and Neki Seerat Part 8 tied at 286 views; Cartoons had yesterday's promo, so Neki. create_story timed out; action history showed one success, not retried."
-    },
-    {
-      "date": "2026-12-22",
-      "brand": "cartoons",
-      "reel": "cartoons/family/F002-ammi-ki-neend.mp4",
-      "story_file": "stories/promo/2026-12-22-cartoons-F002-ammi-ki-neend.mp4",
-      "story_id": "17918570859567370",
-      "note": "Top brand reel of the last 48 h: Cartoons family movie F002 (2,683 views); Neki had yesterday's promo"
-    },
-    {
-      "date": "2026-12-23",
-      "brand": "gems",
-      "reel": "gems/G007-neelam.mp4",
-      "story_file": "stories/promo/2026-12-23-gems-G007-neelam.mp4",
-      "story_id": "18186616192428412",
-      "note": "Top brand reel of the last 48 h: Gems G007 Neelam (3,232 views); Cartoons had yesterday's promo"
-    },
-    {
-      "date": "2026-12-24",
-      "brand": "cartoons",
-      "reel": "cartoons/family/F004-bure-dost.mp4",
-      "story_file": "stories/promo/2026-12-24-cartoons-F004-bure-dost.mp4",
-      "story_id": "18024663278956756",
-      "note": "Gems Feroza top (2,058 views) but Gems had yesterday's promo; Cartoons family movie F004 next best (1,524 views)"
-    },
-    {
-      "date": "2026-12-24",
-      "brand": "neki",
-      "reel": "islamic/014-hud-4.mp4",
-      "story_file": "stories/promo/2026-12-24-neki-014-hud-4.mp4",
-      "story_id": null,
-      "note": "Extra Neki promo, user asked 2026-12-24: 'Mushtari Neki ki bhi highlight lagao story pe'. Story call timed out; history shows it at 17:36:05Z, not retried."
-    },
-    {
-      "date": "2026-12-25",
-      "brand": "neki",
-      "reel": "specials/QD2026-quaid-day-teen-lafz.mp4",
-      "ig_media_id": "17967241770000877",
-      "story_file": null,
-      "story_id": null,
-      "note": "same video already posted on Afroz Merchant: no promo story"
-    },
-    {
-      "date": "2026-12-25",
-      "brand": "cartoons",
-      "reel": "specials/QD2026-quaid-day-teen-lafz.mp4",
-      "ig_media_id": "17915085462598114",
-      "story_file": null,
-      "story_id": null,
-      "note": "same video already posted on Afroz Merchant: no promo story"
-    },
-    {
-      "date": "2026-12-25",
-      "brand": "trader",
-      "reel": "trader/market/2026-12-24-market-update.mp4",
-      "ig_media_id": "17943259926122460",
-      "story_file": "stories/promo/2026-12-25-trader-market-2026-12-24.mp4",
-      "story_id": "18105753950555094"
-    },
-    {
-      "date": "2026-12-25",
-      "brand": "cartoons",
-      "reel": "cartoons/family/F005-dada-ki-ainak.mp4",
-      "ig_media_id": "18114004850212123",
-      "story_file": "stories/promo/2026-12-25-cartoons-F005-dada-ki-ainak.mp4",
-      "story_id": "17999044308074476"
-    },
-    {
-      "date": "2026-12-25",
-      "brand": "gems",
-      "reel": "gems/G004-marjan.mp4",
-      "ig_media_id": "18122903522043773",
-      "story_file": "stories/promo/2026-12-25-gems-G004-marjan.mp4",
-      "story_id": "18141108097793118"
-    },
-    {
-      "date": "2026-12-25",
-      "brand": "perfume",
-      "reel": "perfume/P007-cpi.mp4",
-      "ig_media_id": "18129839279515593",
-      "story_file": "stories/promo/2026-12-25-perfume-P007-cpi.mp4",
-      "story_id": "18082489817446443"
-    },
-    {
-      "date": "2026-12-25",
-      "brand": "trader",
-      "reel": "trading/014-top-down-analysis-yt.mp4",
-      "ig_media_id": "18438279562147262",
-      "story_file": "stories/promo/2026-12-25-trader-014-top-down-analysis.mp4",
-      "story_id": "18084863468559971"
-    },
-    {
-      "date": "2026-12-25",
-      "brand": "gems",
-      "reel": "gems/collection/GC06-gehra-oval-lab-report.mp4",
-      "ig_media_id": "18256928092309408",
-      "story_file": "stories/promo/2026-12-25-gems-GC06-gehra-oval-lab-report.mp4",
-      "story_id": "18161720284473756"
-    },
-    {
-      "date": "2026-12-25",
-      "brand": "neki",
-      "reel": "seerat/S012-waraqa.mp4",
-      "ig_media_id": "18140657818680340",
-      "story_file": "stories/promo/2026-12-25-neki-S012-waraqa.mp4",
-      "story_id": "18145746472619130"
-    },
-    {
-      "date": "2026-12-25",
-      "brand": "cartoons",
-      "reel": "cartoons/C016-baantna.mp4",
-      "ig_media_id": "17995331937087653",
-      "story_file": "stories/promo/2026-12-25-cartoons-C016-baantna.mp4",
-      "story_id": "18621361564066896"
-    },
-    {
-      "date": "2026-12-25",
-      "brand": "neki",
-      "reel": "islamic/014-hud-4.mp4",
-      "ig_media_id": "18133548265935782",
-      "story_file": null,
-      "story_id": null,
-      "note": "id added for matching; promo story already posted 2026-12-24"
-    },
-    {
-      "date": "2026-12-25",
-      "brand": "trader",
-      "reel": "trader/market/2026-12-25-market-update.mp4",
-      "ig_media_id": "17931010293203644",
-      "story_id": "18124786777971779",
-      "story_file": "stories/promo/2026-12-25-trader-market-update.mp4"
-    },
-    {
-      "date": "2026-12-25",
-      "brand": "gems",
-      "reel": "gems/G006-zamurrad.mp4",
-      "ig_media_id": "17984810307151967",
-      "story_id": null,
-      "story_file": "stories/promo/2026-12-25-gems-G006.mp4",
-      "note": "story call timed out; history shows success 18:25:14Z (no id returned), not retried"
-    },
-    {
-      "date": "2026-12-25",
-      "brand": "neki",
-      "reel": "islamic/015-salih-1.mp4",
-      "ig_media_id": "18671868610056074",
-      "story_id": null,
-      "story_file": "stories/promo/2026-12-25-neki-Q015.mp4",
-      "note": "story call timed out; history shows success 18:27:11Z (no id returned), not retried"
-    },
-    {
-      "date": "2026-12-25",
-      "brand": "cartoons",
-      "reel": "cartoons/family/F006-abbu-ka-tiffin.mp4",
-      "ig_media_id": "18116516903290271",
-      "story_id": "17969858967231483",
-      "story_file": "stories/promo/2026-12-25-cartoons-F006.mp4"
-    },
-    {
-      "date": "2026-12-25",
-      "brand": "perfume",
-      "reel": "perfume/P008-ethereum.mp4",
-      "ig_media_id": "18040368131887612",
-      "story_id": "18122945078281577",
-      "story_file": "stories/promo/2026-12-25-perfume-P008.mp4"
-    },
-    {
-      "date": "2026-12-25",
-      "brand": "trader",
-      "reel": "trading/015-silver-bullet.mp4",
-      "ig_media_id": "18583510999078474",
-      "story_id": "17997725007098560",
-      "story_file": "stories/promo/2026-12-25-trader-ICT015.mp4"
-    },
-    {
-      "date": "2026-12-26",
-      "brand": "neki",
-      "reel": "seerat/S013-khufiya-dawat.mp4",
-      "ig_media_id": "17900117808432247",
-      "story_file": "stories/promo/2026-12-26-neki-S013.mp4",
-      "story_id": "17914463949327113"
-    },
-    {
-      "date": "2026-12-26",
-      "brand": "gems",
-      "reel": "gems/collection/GC07-surkh-oval.mp4",
-      "ig_media_id": "17967315971996202",
-      "story_file": "stories/promo/2026-12-26-gems-GC07.mp4",
-      "story_id": "18102892556408462"
-    },
-    {
-      "date": "2026-12-26",
-      "brand": "gems",
-      "reel": "gems/ads/asli-pathar-ki-pehchan.mp4",
-      "ig_media_id": "18121470251019320",
-      "story_file": "stories/promo/2026-12-26-gems-pehchan.mp4",
-      "story_id": "18082460162450932"
-    },
-    {
-      "date": "2026-12-26",
-      "brand": "cartoons",
-      "reel": "cartoons/C017-padosi.mp4",
-      "ig_media_id": "17925453978545912",
-      "story_file": "stories/promo/2026-12-26-cartoons-C017.mp4",
-      "story_id": "18141176050735572"
-    },
-    {
-      "date": "2026-12-26",
-      "brand": "trader",
-      "reel": "trader/market/2026-12-26-market-update.mp4",
-      "ig_media_id": "18111914591338579",
-      "story_file": "stories/promo/2026-12-26-trader-market-update.mp4",
-      "story_id": "18119466541973642"
-    },
-    {
-      "date": "2026-12-26",
-      "brand": "cartoons",
-      "reel": "cartoons/family/F007-mobile-ka-nasha.mp4",
-      "ig_media_id": "17986403709139120",
-      "story_file": "stories/promo/2026-12-26-cartoons-F007.mp4",
-      "story_id": "18390880423239951",
-      "note": "timed out; identical retry returned the existing id"
-    },
-    {
-      "date": "2026-12-26",
-      "brand": "neki",
-      "reel": "islamic/016-salih-2.mp4",
-      "ig_media_id": "18201053044392683",
-      "story_file": "stories/promo/2026-12-26-neki-Q016.mp4",
-      "story_id": "18151248772601908",
-      "note": "timed out; identical retry returned the existing id"
-    },
-    {
-      "date": "2026-12-26",
-      "brand": "gems",
-      "reel": "gems/G009-heera.mp4",
-      "ig_media_id": "18138916315742225",
-      "story_file": "stories/promo/2026-12-26-gems-G009.mp4",
-      "story_id": "18148324474715319"
-    },
-    {
-      "date": "2026-12-26",
-      "brand": "perfume",
-      "reel": "perfume/P009-ppi.mp4",
-      "ig_media_id": "17974566552077289",
-      "story_file": "stories/promo/2026-12-26-perfume-P009.mp4",
-      "story_id": "17871656751680737"
-    },
-    {
-      "date": "2026-12-27",
-      "brand": "neki",
-      "reel": "seerat/S014-koh-e-safa.mp4",
-      "ig_media_id": "18137886355827501",
-      "story_file": "stories/promo/2026-12-27-neki-S014.mp4",
-      "story_id": "18182278348452216"
-    },
-    {
-      "date": "2026-12-27",
-      "brand": "cartoons",
-      "reel": "cartoons/C018-paani-bachana.mp4",
-      "ig_media_id": "18184949668439170",
-      "story_file": "stories/promo/2026-12-27-cartoons-C018.mp4",
-      "story_id": "18078981755487556"
-    },
-    {
-      "date": "2026-12-27",
-      "brand": "gems",
-      "reel": "gems/nazakat/GN001-perfume-se-kharab.mp4",
-      "ig_media_id": "18140818372669468",
-      "story_file": "stories/promo/2026-12-27-gems-GN001.mp4",
-      "story_id": "18106012388432704"
-    },
-    {
-      "date": "2026-12-27",
-      "brand": "gems",
-      "reel": "gems/collection/GC08-firozi-neela-oval.mp4",
-      "ig_media_id": "18040144763853349",
-      "story_file": "stories/promo/2026-12-27-gems-GC08.mp4",
-      "story_id": "18100529858692376"
-    },
-    {
-      "date": "2026-12-27",
-      "brand": "cartoons",
-      "reel": "production/P001-kaise-banti-hai.mp4",
-      "ig_media_id": "18360176449269546",
-      "story_id": null,
-      "note": "skipped: the same Mushtari Production reel was posted on the afrozmerchant feed itself (user 2026-12-27), a promo story would repeat it"
-    },
-    {
-      "date": "2026-12-27",
-      "brand": "trader",
-      "reel": "trader/market/2026-12-27-market-update.mp4",
-      "ig_media_id": "18453747388177966",
-      "story_file": "stories/promo/2026-12-27-trader-MKT.mp4",
-      "story_id": "18114933008262844"
-    },
-    {
-      "date": "2026-12-27",
-      "brand": "cartoons",
-      "reel": "cartoons/family/F008-imandar-dukandar.mp4",
-      "ig_media_id": "18112645424566465",
-      "story_file": "stories/promo/2026-12-27-cartoons-F008.mp4",
-      "story_id": "18138295705774241"
-    },
-    {
-      "date": "2026-12-27",
-      "brand": "gems",
-      "reel": "gems/G010-durr-e-najaf.mp4",
-      "ig_media_id": "18093679760686917",
-      "story_file": "stories/promo/2026-12-27-gems-G010.mp4",
-      "story_id": "18151160887599336"
-    },
-    {
-      "date": "2026-12-27",
-      "brand": "cartoons",
-      "reel": "cartoons/AS007C-padosi-ka-thaal.mp4",
-      "ig_media_id": "18226530397356232",
-      "story_file": "stories/promo/2026-12-27-cartoons-AS007C.mp4",
-      "story_id": null,
-      "note": "call timed out; history shows it published at 18:26:44Z (id not returned), not reposted"
-    },
-    {
-      "date": "2026-12-27",
-      "brand": "neki",
-      "reel": "islamic/017-salih-3.mp4",
-      "ig_media_id": "18110795144212467",
-      "story_file": "stories/promo/2026-12-27-neki-017.mp4",
-      "story_id": "18114237623631891"
-    },
-    {
-      "date": "2026-12-28",
-      "brand": "neki",
-      "reel": "seerat/S015-zulm-o-sitam.mp4",
-      "ig_media_id": "17893437099623998",
-      "story_file": "stories/promo/2026-12-28-neki-S015.mp4",
-      "story_id": "18618927535066773"
-    },
-    {
-      "date": "2026-12-28",
-      "brand": "cartoons",
-      "reel": "cartoons/C019-shukriya.mp4",
-      "ig_media_id": "18159300313531055",
-      "story_file": "stories/promo/2026-12-28-cartoons-C019.mp4",
-      "story_id": null,
-      "note": "call timed out; history shows it published at 07:24:47Z (id not returned), not reposted"
-    },
-    {
-      "date": "2026-12-28",
-      "brand": "cartoons",
-      "reel": "cartoons/sabaq/CS003-bhai-behen-ka-jhagda.mp4",
-      "ig_media_id": "18098122136291593",
-      "story_file": "stories/promo/2026-12-28-cartoons-CS003.mp4",
-      "story_id": "18113466146644067"
-    },
-    {
-      "date": "2026-12-28",
-      "brand": "trader",
-      "reel": "trader/market/2026-12-28-market-update.mp4",
-      "ig_media_id": "18122233610021934",
-      "story_file": "stories/promo/2026-12-28-trader-MKT.mp4",
-      "story_id": "18352630201187493"
-    },
-    {
-      "date": "2026-12-28",
-      "brand": "cartoons",
-      "reel": "cartoons/family/F009-ammi-bimar.mp4",
-      "ig_media_id": "18123127051817786",
-      "story_file": "stories/promo/2026-12-28-cartoons-F009.mp4",
-      "story_id": null,
-      "note": "call timed out; history shows it published at 18:45:23Z (id not returned), not reposted"
-    },
-    {
-      "date": "2026-12-28",
-      "brand": "gems",
-      "reel": "gems/G011-katela.mp4",
-      "ig_media_id": "17896777335454446",
-      "story_file": "stories/promo/2026-12-28-gems-G011.mp4",
-      "story_id": "18131641381913972"
-    },
-    {
-      "date": "2026-12-28",
-      "brand": "neki",
-      "reel": "islamic/018-salih-4.mp4",
-      "ig_media_id": "18069703490550210",
-      "story_file": "stories/promo/2026-12-28-neki-018.mp4",
-      "story_id": "18087294032364534"
-    },
-    {
-      "date": "2026-12-28",
-      "brand": "cartoons",
-      "reel": "cartoons/sabaq/CS005-chacha-ki-madad.mp4",
-      "ig_media_id": "17886454371632211",
-      "story_file": "stories/promo/2026-12-28-cartoons-CS005.mp4",
-      "story_id": "18050648975830519"
-    },
-    {
-      "date": "2026-12-28",
-      "brand": "gems",
-      "reel": "gems/nazakat/GN002-roz-pehnne-wale.mp4",
-      "ig_media_id": "18116274068343220",
-      "story_file": "stories/promo/2026-12-28-gems-GN002.mp4",
-      "story_id": "18152937922601722"
-    },
-    {
-      "date": "2026-12-28",
-      "brand": "gems",
-      "reel": "gems/collection/GC09-gulabi-peela-do-rang.mp4",
-      "ig_media_id": "17981940773935638",
-      "story_file": "stories/promo/2026-12-28-gems-GC09.mp4",
-      "story_id": "18227047426343450"
-    },
-    {
-      "date": "2026-12-28",
-      "brand": "trader",
-      "reel": "HBL market cycle",
-      "ig_media_id": "18390003190301274",
-      "story_id": null,
-      "note": "skipped: Market Cycle / PSX explainer series never goes on Afroz"
-    },
-    {
-      "date": "2026-12-29",
-      "brand": "neki",
-      "reel": "islamic/story/IS001-ek-khajoor-ka-sadqa.mp4",
-      "ig_media_id": "17988883526901469",
-      "story_file": "stories/promo/2026-12-29-neki-IS001.mp4",
-      "story_id": "17971458225246777"
-    },
-    {
-      "date": "2026-12-29",
-      "brand": "neki",
-      "reel": "seerat/S016-habsha.mp4",
-      "ig_media_id": "18077567057497158",
-      "story_file": "stories/promo/2026-12-29-neki-S016.mp4",
-      "story_id": "18086419724721282"
-    },
-    {
-      "date": "2026-12-29",
-      "brand": "cartoons",
-      "reel": "cartoons/C020-ghussa.mp4",
-      "ig_media_id": "18099217283181212",
-      "story_file": "stories/promo/2026-12-29-cartoons-C020.mp4",
-      "story_id": "18113886947260061"
-    },
-    {
-      "date": "2026-12-29",
-      "brand": "cartoons",
-      "reel": "cartoons/sabaq/CS006-sara-ka-sach.mp4",
-      "ig_media_id": "18159595606530335",
-      "story_file": "stories/promo/2026-12-29-cartoons-CS006.mp4",
-      "story_id": "18043517480853282"
-    },
-    {
-      "date": "2026-12-29",
-      "brand": "trader",
-      "reel": "DXY market cycle",
-      "ig_media_id": "18123971648003737",
-      "story_id": null,
-      "note": "skipped: Market Cycle / PSX explainer series never goes on Afroz"
-    },
-    {
-      "date": "2026-12-29",
-      "brand": "trader",
-      "reel": "trader/market/2026-12-29-market-update.mp4",
-      "ig_media_id": "18141923947641493",
-      "story_file": "stories/promo/2026-12-29-trader-MKT.mp4",
-      "story_id": "18129969607915264"
-    },
-    {
-      "date": "2026-12-29",
-      "brand": "cartoons",
-      "reel": "cartoons/family/F010-bhai-behan-ka-jhagra.mp4",
-      "ig_media_id": "18201525097393518",
-      "story_file": "stories/promo/2026-12-29-cartoons-F010.mp4",
-      "story_id": "18153264436567965"
-    },
-    {
-      "date": "2026-12-29",
-      "brand": "gems",
-      "reel": "gems/G012-blue-topaz.mp4",
-      "ig_media_id": "18008422272103505",
-      "story_file": "stories/promo/2026-12-29-gems-G012.mp4",
-      "story_id": "18033625652696643"
-    },
-    {
-      "date": "2026-12-29",
-      "brand": "neki",
-      "reel": "islamic/019-ibrahim-1.mp4",
-      "ig_media_id": "18423338068088851",
-      "story_file": "stories/promo/2026-12-29-neki-019.mp4",
-      "story_id": "18089088398397136"
-    },
-    {
-      "date": "2026-12-29",
-      "brand": "cartoons",
-      "reel": "cartoons/sabaq/CS007-naya-bhai.mp4",
-      "ig_media_id": "18439307590151149",
-      "story_file": "stories/promo/2026-12-29-cartoons-CS007.mp4",
-      "story_id": "18349693378273685"
-    },
-    {
-      "date": "2026-12-29",
-      "brand": "gems",
-      "reel": "gems/nazakat/GN003-dhoop-se-rang.mp4",
-      "ig_media_id": "18216145075366096",
-      "story_file": "stories/promo/2026-12-29-gems-GN003.mp4",
-      "story_id": "18126537742959823"
-    },
-    {
-      "date": "2026-12-29",
-      "brand": "gems",
-      "reel": "gems/class/HC01-heera-class-1.mp4",
-      "ig_media_id": "18139924946305170",
-      "story_file": "stories/promo/2026-12-29-gems-HC01.mp4",
-      "story_id": "18022779500744760"
-    },
-    {
-      "date": "2026-12-29",
-      "brand": "gems",
-      "reel": "gems/collection/GC10-halka-hara-oval.mp4",
-      "ig_media_id": "18124333954999320",
-      "story_file": "stories/promo/2026-12-29-gems-GC10.mp4",
-      "story_id": "17923015506265509"
-    },
-    {
-      "date": "2026-12-29",
-      "brand": "trader",
-      "reel": "trader/money_files/MF001-double-shah.mp4",
-      "ig_media_id": "17920773693587580",
-      "story_id": null,
-      "note": "skipped: promo story already posted on Afroz at 16:14 UTC by the Money Files task"
-    },
-    {
-      "date": "2026-12-30",
-      "brand": "neki",
-      "reel": "seerat/S017-hamza-umar-ka-islam.mp4",
-      "ig_media_id": "18000632789843105",
-      "story_file": "stories/promo/2026-12-30-neki-S017.mp4",
-      "story_id": "18672034060005831"
-    },
-    {
-      "date": "2026-12-30",
-      "brand": "cartoons",
-      "reel": "cartoons/C021-muskurana.mp4",
-      "ig_media_id": "17982035358177735",
-      "story_file": "stories/promo/2026-12-30-cartoons-C021.mp4",
-      "story_id": "18157809100553428",
-      "note": "create timed out; identical retry returned already completed (posted once)"
-    },
-    {
-      "date": "2026-12-30",
-      "brand": "cartoons",
-      "reel": "cartoons/sabaq/CS008-nani-ka-ghar.mp4",
-      "ig_media_id": "17960129013035827",
-      "story_file": "stories/promo/2026-12-30-cartoons-CS008.mp4",
-      "story_id": "18220770040364276"
-    },
-    {
-      "date": "2026-12-30",
-      "brand": "trader",
-      "reel": "promo/APP8-mushtari-apps.mp4",
-      "ig_media_id": "18104080196426881",
-      "story_id": null,
-      "note": "skipped: the same APP8 video is already a reel + story on afrozmerchant (2026-12-29 19:41)"
-    },
-    {
-      "date": "2026-12-30",
-      "brand": "neki",
-      "reel": "trend/TI004-signal-wala-bachcha.mp4",
-      "ig_media_id": "18154746406604572",
-      "story_id": null,
-      "note": "skipped: the same TI004 video is already a reel on afrozmerchant (2026-12-29 23:29)"
-    },
-    {
-      "date": "2026-12-30",
-      "brand": "trader",
-      "reel": "trader/money_files/MF002-crypto-wallet-trap.mp4",
-      "ig_media_id": "18177864625480298",
-      "story_file": "stories/promo/2026-12-30-trader-MF002.mp4",
-      "story_id": "18107709920555655",
-      "note": "posted by the Money Files task 16:32Z"
-    },
-    {
-      "date": "2026-12-30",
-      "brand": "trader",
-      "reel": "trader/market/2026-12-30-market-update.mp4",
-      "ig_media_id": "18134431603853452",
-      "story_file": "stories/promo/2026-12-30-trader-MKT.mp4",
-      "story_id": "18442217515147998"
-    },
-    {
-      "date": "2026-12-30",
-      "brand": "gems",
-      "reel": "gems/G013-zabarjad.mp4",
-      "ig_media_id": "18594624853072861",
-      "story_file": "stories/promo/2026-12-30-gems-G013.mp4",
-      "story_id": "18093327023687224"
-    },
-    {
-      "date": "2026-12-30",
-      "brand": "cartoons",
-      "reel": "cartoons/family/F011-ghareeb-dost.mp4",
-      "ig_media_id": "17917045455597960",
-      "story_file": "stories/promo/2026-12-30-cartoons-F011.mp4",
-      "story_id": "18023221862986720"
-    },
-    {
-      "date": "2026-12-30",
-      "brand": "cartoons",
-      "reel": "cartoons/sabaq/CS009-abbu-ka-ghussa.mp4",
-      "ig_media_id": "17934334245183636",
-      "story_file": "stories/promo/2026-12-30-cartoons-CS009.mp4",
-      "story_id": "18389272600245077"
-    },
-    {
-      "date": "2026-12-30",
-      "brand": "neki",
-      "reel": "islamic/020-ibrahim-2.mp4",
-      "ig_media_id": "17998050939079819",
-      "story_file": "stories/promo/2026-12-30-neki-Q020.mp4",
-      "story_id": "17922078876508352"
-    },
-    {
-      "date": "2026-12-30",
-      "brand": "gems",
-      "reel": "gems/nazakat/GN004-bartan-aur-sabun.mp4",
-      "ig_media_id": "18050235881837762",
-      "story_file": "stories/promo/2026-12-30-gems-GN004.mp4",
-      "story_id": "17882524605586630"
-    },
-    {
-      "date": "2026-12-30",
-      "brand": "gems",
-      "reel": "gems/collection/GC11-neela-emerald-cut.mp4",
-      "ig_media_id": "17984289057148981",
-      "story_file": "stories/promo/2026-12-30-gems-GC11.mp4",
-      "story_id": "17971843389232204"
-    },
-    {
-      "date": "2026-12-31",
-      "brand": "neki",
-      "reel": "islamic/story/IS002-padosi-ka-haq.mp4",
-      "ig_media_id": "18142457800636394",
-      "story_file": "stories/promo/2026-12-31-neki-IS002.mp4",
-      "story_id": "18668425090042503"
-    },
-    {
-      "date": "2026-12-31",
-      "brand": "neki",
-      "reel": "seerat/S018-shib-e-abi-talib.mp4",
-      "ig_media_id": "18124330105983881",
-      "story_file": "stories/promo/2026-12-31-neki-S018.mp4",
-      "story_id": "17919959202579461"
-    },
-    {
-      "date": "2026-12-31",
-      "brand": "cartoons",
-      "reel": "cartoons/C022-raasta-saaf.mp4",
-      "ig_media_id": "18123584657274995",
-      "story_file": "stories/promo/2026-12-31-cartoons-C022.mp4",
-      "story_id": "17980845633192973"
-    },
-    {
-      "date": "2026-12-31",
-      "brand": "cartoons",
-      "reel": "cartoons/sabaq/CS010-khilone-baantna.mp4",
-      "ig_media_id": "18121331911852768",
-      "story_file": "stories/promo/2026-12-31-cartoons-CS010.mp4",
-      "story_id": "18116533844618614"
-    },
-    {
-      "date": "2026-12-31",
-      "brand": "trader",
-      "reel": "trader/market/2026-12-31-market-update.mp4",
-      "ig_media_id": "17927804238522770",
-      "story_file": "stories/promo/2026-12-31-trader-MKT.mp4",
-      "story_id": "17877838194643973"
-    },
-    {
-      "date": "2026-12-31",
-      "brand": "cartoons",
-      "reel": "cartoons/family/F012-buzurg-padosi.mp4",
-      "ig_media_id": "18113582477338248",
-      "story_file": "stories/promo/2026-12-31-cartoons-F012.mp4",
-      "story_id": "18152242105598809"
-    },
-    {
-      "date": "2026-12-31",
-      "brand": "neki",
-      "reel": "islamic/021-ibrahim-3.mp4",
-      "ig_media_id": "18079403208006186",
-      "story_file": "stories/promo/2026-12-31-neki-Q021.mp4",
-      "story_id": "18112718159629858"
-    },
-    {
-      "date": "2026-12-31",
-      "brand": "gems",
-      "reel": "gems/G014-lahsunia.mp4",
-      "ig_media_id": "18126249154962600",
-      "story_file": "stories/promo/2026-12-31-gems-G014.mp4",
-      "story_id": "18170115370494569",
-      "note": "create timed out; history showed one success, identical retry returned already completed (posted once)"
-    },
-    {
-      "date": "2026-12-31",
-      "brand": "cartoons",
-      "reel": "cartoons/sabaq/CS011-ammi-ki-pasand.mp4",
-      "ig_media_id": "17897413542511869",
-      "story_file": "stories/promo/2026-12-31-cartoons-CS011.mp4",
-      "story_id": "18103856276674294"
-    },
-    {
-      "date": "2026-12-31",
-      "brand": "gems",
-      "reel": "gems/collection/GC12-surkh-gulabi-oval.mp4",
-      "ig_media_id": "18122488247077925",
-      "story_file": "stories/promo/2026-12-31-gems-GC12.mp4",
-      "story_id": "17922657087260751",
-      "note": "create timed out; history showed one success, identical retry returned already completed (posted once)"
-    },
-    {
-      "date": "2026-12-31",
-      "brand": "gems",
-      "reel": "gems/nazakat/GN005-heera-ki-safai.mp4",
-      "ig_media_id": "18132957238851615",
-      "story_file": "stories/promo/2026-12-31-gems-GN005.mp4",
-      "story_id": "18423589921093297"
-    },
-    {
-      "date": "2026-12-31",
-      "brand": "trader",
-      "reel": "trader/money_files/MF020-address-poisoning.mp4",
-      "ig_media_id": "18659539012009956",
-      "story_file": null,
-      "story_id": null,
-      "note": "skipped: promo story already posted on Afroz at 15:22 UTC by the Money Files task (story 18129925663709677)"
-    },
-    {
-      "date": "2026-12-31",
-      "brand": "trader",
-      "reel": "games/promo/mushtari-games-promo.mp4",
-      "ig_media_id": "17937320577165610",
-      "story_file": null,
-      "story_id": null,
-      "note": "skipped: the same Mushtari Games promo is already a reel + story on afrozmerchant (2026-12-31)"
-    },
-    {
-      "date": "2026-12-31",
-      "brand": "cartoons",
-      "reel": "personal/NY2027-family-sabaq-v3.mp4",
-      "ig_media_id": "18085293962774932",
-      "story_file": null,
-      "story_id": null,
-      "note": "skipped: the same NY2027 family video is already a reel + story on afrozmerchant (2026-12-31)"
-    },
-    {
-      "date": "2026-12-31",
-      "brand": "neki",
-      "reel": "specials/NY2027-naye-saal-ki-dua.mp4",
-      "ig_media_id": "18122694713157470",
-      "story_file": null,
-      "story_id": null,
-      "note": "skipped: the same New Year dua video is already a reel + story on afrozmerchant (2026-12-31)"
-    },
-    {
-      "date": "2027-01-01",
-      "brand": "gems",
-      "reel": "gems/class/HC02-heera-class-2.mp4",
-      "ig_media_id": "18660619780062874",
-      "story_file": "stories/promo/2027-01-01-gems-HC02.mp4",
-      "story_id": "18197095450410380"
-    },
-    {
-      "date": "2027-01-01",
-      "brand": "neki",
-      "reel": "seerat/S019-aam-ul-huzn.mp4",
-      "ig_media_id": "18004099032024529",
-      "story_file": "stories/promo/2027-01-01-neki-S019.mp4",
-      "story_id": "18003405114118003"
-    },
-    {
-      "date": "2027-01-01",
-      "brand": "cartoons",
-      "reel": "cartoons/C023-bado-ka-adab.mp4",
-      "ig_media_id": "17976037595962430",
-      "story_file": "stories/promo/2027-01-01-cartoons-C023.mp4",
-      "story_id": "18102115484406502"
-    },
-    {
-      "date": "2027-01-01",
-      "brand": "cartoons",
-      "reel": "cartoons/sabaq/CS012-choti-behen.mp4",
-      "ig_media_id": "18149979160615428",
-      "story_file": "stories/promo/2027-01-01-cartoons-CS012.mp4",
-      "story_id": "18244063930321961"
-    },
-    {
-      "date": "2027-01-01",
-      "brand": "trader",
-      "reel": "FFC market cycle",
-      "ig_media_id": "18084422570435213",
-      "story_id": null,
-      "note": "skipped: Market Cycle / PSX explainer series never goes on Afroz"
-    },
-    {
-      "date": "2027-01-01",
-      "brand": "cartoons",
-      "reel": "cartoons/family/F013-imtihan-ki-nakal.mp4",
-      "ig_media_id": "18462783976130146",
-      "story_file": "stories/promo/2027-01-01-cartoons-F013.mp4",
-      "story_id": "17994954693086169"
-    },
-    {
-      "date": "2027-01-01",
-      "brand": "gems",
-      "reel": "gems/G015-gomed.mp4",
-      "ig_media_id": "18120424907600266",
-      "story_file": "stories/promo/2027-01-01-gems-G015.mp4",
-      "story_id": "18153856603568846"
-    },
-    {
-      "date": "2027-01-01",
-      "brand": "cartoons",
-      "reel": "cartoons/sabaq/CS013-chhota-jhooth.mp4",
-      "ig_media_id": "17897128725457554",
-      "story_file": "stories/promo/2027-01-01-cartoons-CS013.mp4",
-      "story_id": null,
-      "note": "call timed out; history shows it published at 18:29:32Z (id not returned), not reposted"
-    },
-    {
-      "date": "2027-01-01",
-      "brand": "neki",
-      "reel": "islamic/022-ibrahim-4.mp4",
-      "ig_media_id": "18111012353562644",
-      "story_file": "stories/promo/2027-01-01-neki-Q022.mp4",
-      "story_id": "18109366064552938"
-    },
-    {
-      "date": "2027-01-01",
-      "brand": "gems",
-      "reel": "gems/nazakat/GN006-ek-saath-na-rakhein.mp4",
-      "ig_media_id": "18589038502077504",
-      "story_file": "stories/promo/2027-01-01-gems-GN006.mp4",
-      "story_id": "18045415667897080"
-    },
-    {
-      "date": "2027-01-01",
-      "brand": "gems",
-      "reel": "gems/collection/GC13-firozi-hara-oval.mp4",
-      "ig_media_id": "18121992758322374",
-      "story_file": "stories/promo/2027-01-01-gems-GC13.mp4",
-      "story_id": "18624477844069173"
-    },
-    {
-      "date": "2027-01-01",
-      "brand": "neki",
-      "reel": "personal/MT-tawakkul-allah-par-bharosa.mp4",
-      "ig_media_id": "18096566909302818",
-      "story_file": null,
-      "story_id": null,
-      "note": "skipped: the same tawakkul reel is already a reel on afrozmerchant (2027-01-01 15:40)"
-    },
-    {
-      "date": "2027-01-01",
-      "brand": "trader",
-      "reel": "trader/money_files/MF021-forex-ka-sapna.mp4",
-      "ig_media_id": "18666059137005516",
-      "story_file": "stories/promo/2027-01-01-trader-MF021.mp4",
-      "story_id": "17874479397659521",
-      "note": "posted by the Money Files task 15:23Z"
-    },
-    {
-      "date": "2027-01-01",
-      "brand": "trader",
-      "reel": "trader/market/2027-01-01-market-update.mp4",
-      "ig_media_id": "18088744658433604",
-      "story_file": null,
-      "story_id": null,
-      "note": "skipped on the main session's instruction this run (remove this entry to let the next run post it)"
-    }
-  ]
+ "rule": "One promo story a day on Instagram afrozmerchant (user approved 2026-12-19: 'Haan story lagao'). See PROMO_STORY.md.",
+ "days": [
+  {
+   "date": "2026-12-19",
+   "brand": "gems",
+   "reel": "gems/G002-yaqoot.mp4",
+   "story_file": "stories/promo/2026-12-19-gems-G002-yaqoot.mp4",
+   "story_id": "17983063887401336",
+   "note": "first promo story, posted by hand right after the user's approval"
+  },
+  {
+   "date": "2026-12-20",
+   "brand": "cartoons",
+   "reel": "cartoons/C005-namaz-3.mp4",
+   "story_file": "stories/promo/2026-12-20-cartoons-C005-namaz-3.mp4",
+   "story_id": "18083511581771589",
+   "note": "Gems had the top reel (Moti 1428 views) but had yesterday's promo; Cartoons C005 next best (281 views)"
+  },
+  {
+   "date": "2026-12-21",
+   "brand": "neki",
+   "reel": "seerat/S008-nikah-khadija.mp4",
+   "story_file": "stories/promo/2026-12-21-neki-S008-nikah-khadija.mp4",
+   "story_id": "18143969371652508",
+   "note": "Cartoons Kalma and Neki Seerat Part 8 tied at 286 views; Cartoons had yesterday's promo, so Neki. create_story timed out; action history showed one success, not retried."
+  },
+  {
+   "date": "2026-12-22",
+   "brand": "cartoons",
+   "reel": "cartoons/family/F002-ammi-ki-neend.mp4",
+   "story_file": "stories/promo/2026-12-22-cartoons-F002-ammi-ki-neend.mp4",
+   "story_id": "17918570859567370",
+   "note": "Top brand reel of the last 48 h: Cartoons family movie F002 (2,683 views); Neki had yesterday's promo"
+  },
+  {
+   "date": "2026-12-23",
+   "brand": "gems",
+   "reel": "gems/G007-neelam.mp4",
+   "story_file": "stories/promo/2026-12-23-gems-G007-neelam.mp4",
+   "story_id": "18186616192428412",
+   "note": "Top brand reel of the last 48 h: Gems G007 Neelam (3,232 views); Cartoons had yesterday's promo"
+  },
+  {
+   "date": "2026-12-24",
+   "brand": "cartoons",
+   "reel": "cartoons/family/F004-bure-dost.mp4",
+   "story_file": "stories/promo/2026-12-24-cartoons-F004-bure-dost.mp4",
+   "story_id": "18024663278956756",
+   "note": "Gems Feroza top (2,058 views) but Gems had yesterday's promo; Cartoons family movie F004 next best (1,524 views)"
+  },
+  {
+   "date": "2026-12-24",
+   "brand": "neki",
+   "reel": "islamic/014-hud-4.mp4",
+   "story_file": "stories/promo/2026-12-24-neki-014-hud-4.mp4",
+   "story_id": null,
+   "note": "Extra Neki promo, user asked 2026-12-24: 'Mushtari Neki ki bhi highlight lagao story pe'. Story call timed out; history shows it at 17:36:05Z, not retried."
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "neki",
+   "reel": "specials/QD2026-quaid-day-teen-lafz.mp4",
+   "ig_media_id": "17967241770000877",
+   "story_file": null,
+   "story_id": null,
+   "note": "same video already posted on Afroz Merchant: no promo story"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "cartoons",
+   "reel": "specials/QD2026-quaid-day-teen-lafz.mp4",
+   "ig_media_id": "17915085462598114",
+   "story_file": null,
+   "story_id": null,
+   "note": "same video already posted on Afroz Merchant: no promo story"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "trader",
+   "reel": "trader/market/2026-12-24-market-update.mp4",
+   "ig_media_id": "17943259926122460",
+   "story_file": "stories/promo/2026-12-25-trader-market-2026-12-24.mp4",
+   "story_id": "18105753950555094"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "cartoons",
+   "reel": "cartoons/family/F005-dada-ki-ainak.mp4",
+   "ig_media_id": "18114004850212123",
+   "story_file": "stories/promo/2026-12-25-cartoons-F005-dada-ki-ainak.mp4",
+   "story_id": "17999044308074476"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "gems",
+   "reel": "gems/G004-marjan.mp4",
+   "ig_media_id": "18122903522043773",
+   "story_file": "stories/promo/2026-12-25-gems-G004-marjan.mp4",
+   "story_id": "18141108097793118"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "perfume",
+   "reel": "perfume/P007-cpi.mp4",
+   "ig_media_id": "18129839279515593",
+   "story_file": "stories/promo/2026-12-25-perfume-P007-cpi.mp4",
+   "story_id": "18082489817446443"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "trader",
+   "reel": "trading/014-top-down-analysis-yt.mp4",
+   "ig_media_id": "18438279562147262",
+   "story_file": "stories/promo/2026-12-25-trader-014-top-down-analysis.mp4",
+   "story_id": "18084863468559971"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "gems",
+   "reel": "gems/collection/GC06-gehra-oval-lab-report.mp4",
+   "ig_media_id": "18256928092309408",
+   "story_file": "stories/promo/2026-12-25-gems-GC06-gehra-oval-lab-report.mp4",
+   "story_id": "18161720284473756"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "neki",
+   "reel": "seerat/S012-waraqa.mp4",
+   "ig_media_id": "18140657818680340",
+   "story_file": "stories/promo/2026-12-25-neki-S012-waraqa.mp4",
+   "story_id": "18145746472619130"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "cartoons",
+   "reel": "cartoons/C016-baantna.mp4",
+   "ig_media_id": "17995331937087653",
+   "story_file": "stories/promo/2026-12-25-cartoons-C016-baantna.mp4",
+   "story_id": "18621361564066896"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "neki",
+   "reel": "islamic/014-hud-4.mp4",
+   "ig_media_id": "18133548265935782",
+   "story_file": null,
+   "story_id": null,
+   "note": "id added for matching; promo story already posted 2026-12-24"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "trader",
+   "reel": "trader/market/2026-12-25-market-update.mp4",
+   "ig_media_id": "17931010293203644",
+   "story_id": "18124786777971779",
+   "story_file": "stories/promo/2026-12-25-trader-market-update.mp4"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "gems",
+   "reel": "gems/G006-zamurrad.mp4",
+   "ig_media_id": "17984810307151967",
+   "story_id": null,
+   "story_file": "stories/promo/2026-12-25-gems-G006.mp4",
+   "note": "story call timed out; history shows success 18:25:14Z (no id returned), not retried"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "neki",
+   "reel": "islamic/015-salih-1.mp4",
+   "ig_media_id": "18671868610056074",
+   "story_id": null,
+   "story_file": "stories/promo/2026-12-25-neki-Q015.mp4",
+   "note": "story call timed out; history shows success 18:27:11Z (no id returned), not retried"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "cartoons",
+   "reel": "cartoons/family/F006-abbu-ka-tiffin.mp4",
+   "ig_media_id": "18116516903290271",
+   "story_id": "17969858967231483",
+   "story_file": "stories/promo/2026-12-25-cartoons-F006.mp4"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "perfume",
+   "reel": "perfume/P008-ethereum.mp4",
+   "ig_media_id": "18040368131887612",
+   "story_id": "18122945078281577",
+   "story_file": "stories/promo/2026-12-25-perfume-P008.mp4"
+  },
+  {
+   "date": "2026-12-25",
+   "brand": "trader",
+   "reel": "trading/015-silver-bullet.mp4",
+   "ig_media_id": "18583510999078474",
+   "story_id": "17997725007098560",
+   "story_file": "stories/promo/2026-12-25-trader-ICT015.mp4"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "neki",
+   "reel": "seerat/S013-khufiya-dawat.mp4",
+   "ig_media_id": "17900117808432247",
+   "story_file": "stories/promo/2026-12-26-neki-S013.mp4",
+   "story_id": "17914463949327113"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "gems",
+   "reel": "gems/collection/GC07-surkh-oval.mp4",
+   "ig_media_id": "17967315971996202",
+   "story_file": "stories/promo/2026-12-26-gems-GC07.mp4",
+   "story_id": "18102892556408462"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "gems",
+   "reel": "gems/ads/asli-pathar-ki-pehchan.mp4",
+   "ig_media_id": "18121470251019320",
+   "story_file": "stories/promo/2026-12-26-gems-pehchan.mp4",
+   "story_id": "18082460162450932"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "cartoons",
+   "reel": "cartoons/C017-padosi.mp4",
+   "ig_media_id": "17925453978545912",
+   "story_file": "stories/promo/2026-12-26-cartoons-C017.mp4",
+   "story_id": "18141176050735572"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "trader",
+   "reel": "trader/market/2026-12-26-market-update.mp4",
+   "ig_media_id": "18111914591338579",
+   "story_file": "stories/promo/2026-12-26-trader-market-update.mp4",
+   "story_id": "18119466541973642"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "cartoons",
+   "reel": "cartoons/family/F007-mobile-ka-nasha.mp4",
+   "ig_media_id": "17986403709139120",
+   "story_file": "stories/promo/2026-12-26-cartoons-F007.mp4",
+   "story_id": "18390880423239951",
+   "note": "timed out; identical retry returned the existing id"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "neki",
+   "reel": "islamic/016-salih-2.mp4",
+   "ig_media_id": "18201053044392683",
+   "story_file": "stories/promo/2026-12-26-neki-Q016.mp4",
+   "story_id": "18151248772601908",
+   "note": "timed out; identical retry returned the existing id"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "gems",
+   "reel": "gems/G009-heera.mp4",
+   "ig_media_id": "18138916315742225",
+   "story_file": "stories/promo/2026-12-26-gems-G009.mp4",
+   "story_id": "18148324474715319"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "perfume",
+   "reel": "perfume/P009-ppi.mp4",
+   "ig_media_id": "17974566552077289",
+   "story_file": "stories/promo/2026-12-26-perfume-P009.mp4",
+   "story_id": "17871656751680737"
+  },
+  {
+   "date": "2026-12-27",
+   "brand": "neki",
+   "reel": "seerat/S014-koh-e-safa.mp4",
+   "ig_media_id": "18137886355827501",
+   "story_file": "stories/promo/2026-12-27-neki-S014.mp4",
+   "story_id": "18182278348452216"
+  },
+  {
+   "date": "2026-12-27",
+   "brand": "cartoons",
+   "reel": "cartoons/C018-paani-bachana.mp4",
+   "ig_media_id": "18184949668439170",
+   "story_file": "stories/promo/2026-12-27-cartoons-C018.mp4",
+   "story_id": "18078981755487556"
+  },
+  {
+   "date": "2026-12-27",
+   "brand": "gems",
+   "reel": "gems/nazakat/GN001-perfume-se-kharab.mp4",
+   "ig_media_id": "18140818372669468",
+   "story_file": "stories/promo/2026-12-27-gems-GN001.mp4",
+   "story_id": "18106012388432704"
+  },
+  {
+   "date": "2026-12-27",
+   "brand": "gems",
+   "reel": "gems/collection/GC08-firozi-neela-oval.mp4",
+   "ig_media_id": "18040144763853349",
+   "story_file": "stories/promo/2026-12-27-gems-GC08.mp4",
+   "story_id": "18100529858692376"
+  },
+  {
+   "date": "2026-12-27",
+   "brand": "cartoons",
+   "reel": "production/P001-kaise-banti-hai.mp4",
+   "ig_media_id": "18360176449269546",
+   "story_id": null,
+   "note": "skipped: the same Mushtari Production reel was posted on the afrozmerchant feed itself (user 2026-12-27), a promo story would repeat it"
+  },
+  {
+   "date": "2026-12-27",
+   "brand": "trader",
+   "reel": "trader/market/2026-12-27-market-update.mp4",
+   "ig_media_id": "18453747388177966",
+   "story_file": "stories/promo/2026-12-27-trader-MKT.mp4",
+   "story_id": "18114933008262844"
+  },
+  {
+   "date": "2026-12-27",
+   "brand": "cartoons",
+   "reel": "cartoons/family/F008-imandar-dukandar.mp4",
+   "ig_media_id": "18112645424566465",
+   "story_file": "stories/promo/2026-12-27-cartoons-F008.mp4",
+   "story_id": "18138295705774241"
+  },
+  {
+   "date": "2026-12-27",
+   "brand": "gems",
+   "reel": "gems/G010-durr-e-najaf.mp4",
+   "ig_media_id": "18093679760686917",
+   "story_file": "stories/promo/2026-12-27-gems-G010.mp4",
+   "story_id": "18151160887599336"
+  },
+  {
+   "date": "2026-12-27",
+   "brand": "cartoons",
+   "reel": "cartoons/AS007C-padosi-ka-thaal.mp4",
+   "ig_media_id": "18226530397356232",
+   "story_file": "stories/promo/2026-12-27-cartoons-AS007C.mp4",
+   "story_id": null,
+   "note": "call timed out; history shows it published at 18:26:44Z (id not returned), not reposted"
+  },
+  {
+   "date": "2026-12-27",
+   "brand": "neki",
+   "reel": "islamic/017-salih-3.mp4",
+   "ig_media_id": "18110795144212467",
+   "story_file": "stories/promo/2026-12-27-neki-017.mp4",
+   "story_id": "18114237623631891"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "neki",
+   "reel": "seerat/S015-zulm-o-sitam.mp4",
+   "ig_media_id": "17893437099623998",
+   "story_file": "stories/promo/2026-12-28-neki-S015.mp4",
+   "story_id": "18618927535066773"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "cartoons",
+   "reel": "cartoons/C019-shukriya.mp4",
+   "ig_media_id": "18159300313531055",
+   "story_file": "stories/promo/2026-12-28-cartoons-C019.mp4",
+   "story_id": null,
+   "note": "call timed out; history shows it published at 07:24:47Z (id not returned), not reposted"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "cartoons",
+   "reel": "cartoons/sabaq/CS003-bhai-behen-ka-jhagda.mp4",
+   "ig_media_id": "18098122136291593",
+   "story_file": "stories/promo/2026-12-28-cartoons-CS003.mp4",
+   "story_id": "18113466146644067"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "trader",
+   "reel": "trader/market/2026-12-28-market-update.mp4",
+   "ig_media_id": "18122233610021934",
+   "story_file": "stories/promo/2026-12-28-trader-MKT.mp4",
+   "story_id": "18352630201187493"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "cartoons",
+   "reel": "cartoons/family/F009-ammi-bimar.mp4",
+   "ig_media_id": "18123127051817786",
+   "story_file": "stories/promo/2026-12-28-cartoons-F009.mp4",
+   "story_id": null,
+   "note": "call timed out; history shows it published at 18:45:23Z (id not returned), not reposted"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "gems",
+   "reel": "gems/G011-katela.mp4",
+   "ig_media_id": "17896777335454446",
+   "story_file": "stories/promo/2026-12-28-gems-G011.mp4",
+   "story_id": "18131641381913972"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "neki",
+   "reel": "islamic/018-salih-4.mp4",
+   "ig_media_id": "18069703490550210",
+   "story_file": "stories/promo/2026-12-28-neki-018.mp4",
+   "story_id": "18087294032364534"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "cartoons",
+   "reel": "cartoons/sabaq/CS005-chacha-ki-madad.mp4",
+   "ig_media_id": "17886454371632211",
+   "story_file": "stories/promo/2026-12-28-cartoons-CS005.mp4",
+   "story_id": "18050648975830519"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "gems",
+   "reel": "gems/nazakat/GN002-roz-pehnne-wale.mp4",
+   "ig_media_id": "18116274068343220",
+   "story_file": "stories/promo/2026-12-28-gems-GN002.mp4",
+   "story_id": "18152937922601722"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "gems",
+   "reel": "gems/collection/GC09-gulabi-peela-do-rang.mp4",
+   "ig_media_id": "17981940773935638",
+   "story_file": "stories/promo/2026-12-28-gems-GC09.mp4",
+   "story_id": "18227047426343450"
+  },
+  {
+   "date": "2026-12-28",
+   "brand": "trader",
+   "reel": "HBL market cycle",
+   "ig_media_id": "18390003190301274",
+   "story_id": null,
+   "note": "skipped: Market Cycle / PSX explainer series never goes on Afroz"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "neki",
+   "reel": "islamic/story/IS001-ek-khajoor-ka-sadqa.mp4",
+   "ig_media_id": "17988883526901469",
+   "story_file": "stories/promo/2026-12-29-neki-IS001.mp4",
+   "story_id": "17971458225246777"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "neki",
+   "reel": "seerat/S016-habsha.mp4",
+   "ig_media_id": "18077567057497158",
+   "story_file": "stories/promo/2026-12-29-neki-S016.mp4",
+   "story_id": "18086419724721282"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "cartoons",
+   "reel": "cartoons/C020-ghussa.mp4",
+   "ig_media_id": "18099217283181212",
+   "story_file": "stories/promo/2026-12-29-cartoons-C020.mp4",
+   "story_id": "18113886947260061"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "cartoons",
+   "reel": "cartoons/sabaq/CS006-sara-ka-sach.mp4",
+   "ig_media_id": "18159595606530335",
+   "story_file": "stories/promo/2026-12-29-cartoons-CS006.mp4",
+   "story_id": "18043517480853282"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "trader",
+   "reel": "DXY market cycle",
+   "ig_media_id": "18123971648003737",
+   "story_id": null,
+   "note": "skipped: Market Cycle / PSX explainer series never goes on Afroz"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "trader",
+   "reel": "trader/market/2026-12-29-market-update.mp4",
+   "ig_media_id": "18141923947641493",
+   "story_file": "stories/promo/2026-12-29-trader-MKT.mp4",
+   "story_id": "18129969607915264"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "cartoons",
+   "reel": "cartoons/family/F010-bhai-behan-ka-jhagra.mp4",
+   "ig_media_id": "18201525097393518",
+   "story_file": "stories/promo/2026-12-29-cartoons-F010.mp4",
+   "story_id": "18153264436567965"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "gems",
+   "reel": "gems/G012-blue-topaz.mp4",
+   "ig_media_id": "18008422272103505",
+   "story_file": "stories/promo/2026-12-29-gems-G012.mp4",
+   "story_id": "18033625652696643"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "neki",
+   "reel": "islamic/019-ibrahim-1.mp4",
+   "ig_media_id": "18423338068088851",
+   "story_file": "stories/promo/2026-12-29-neki-019.mp4",
+   "story_id": "18089088398397136"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "cartoons",
+   "reel": "cartoons/sabaq/CS007-naya-bhai.mp4",
+   "ig_media_id": "18439307590151149",
+   "story_file": "stories/promo/2026-12-29-cartoons-CS007.mp4",
+   "story_id": "18349693378273685"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "gems",
+   "reel": "gems/nazakat/GN003-dhoop-se-rang.mp4",
+   "ig_media_id": "18216145075366096",
+   "story_file": "stories/promo/2026-12-29-gems-GN003.mp4",
+   "story_id": "18126537742959823"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "gems",
+   "reel": "gems/class/HC01-heera-class-1.mp4",
+   "ig_media_id": "18139924946305170",
+   "story_file": "stories/promo/2026-12-29-gems-HC01.mp4",
+   "story_id": "18022779500744760"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "gems",
+   "reel": "gems/collection/GC10-halka-hara-oval.mp4",
+   "ig_media_id": "18124333954999320",
+   "story_file": "stories/promo/2026-12-29-gems-GC10.mp4",
+   "story_id": "17923015506265509"
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "trader",
+   "reel": "trader/money_files/MF001-double-shah.mp4",
+   "ig_media_id": "17920773693587580",
+   "story_id": null,
+   "note": "skipped: promo story already posted on Afroz at 16:14 UTC by the Money Files task"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "neki",
+   "reel": "seerat/S017-hamza-umar-ka-islam.mp4",
+   "ig_media_id": "18000632789843105",
+   "story_file": "stories/promo/2026-12-30-neki-S017.mp4",
+   "story_id": "18672034060005831"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "cartoons",
+   "reel": "cartoons/C021-muskurana.mp4",
+   "ig_media_id": "17982035358177735",
+   "story_file": "stories/promo/2026-12-30-cartoons-C021.mp4",
+   "story_id": "18157809100553428",
+   "note": "create timed out; identical retry returned already completed (posted once)"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "cartoons",
+   "reel": "cartoons/sabaq/CS008-nani-ka-ghar.mp4",
+   "ig_media_id": "17960129013035827",
+   "story_file": "stories/promo/2026-12-30-cartoons-CS008.mp4",
+   "story_id": "18220770040364276"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "trader",
+   "reel": "promo/APP8-mushtari-apps.mp4",
+   "ig_media_id": "18104080196426881",
+   "story_id": null,
+   "note": "skipped: the same APP8 video is already a reel + story on afrozmerchant (2026-12-29 19:41)"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "neki",
+   "reel": "trend/TI004-signal-wala-bachcha.mp4",
+   "ig_media_id": "18154746406604572",
+   "story_id": null,
+   "note": "skipped: the same TI004 video is already a reel on afrozmerchant (2026-12-29 23:29)"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "trader",
+   "reel": "trader/money_files/MF002-crypto-wallet-trap.mp4",
+   "ig_media_id": "18177864625480298",
+   "story_file": "stories/promo/2026-12-30-trader-MF002.mp4",
+   "story_id": "18107709920555655",
+   "note": "posted by the Money Files task 16:32Z"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "trader",
+   "reel": "trader/market/2026-12-30-market-update.mp4",
+   "ig_media_id": "18134431603853452",
+   "story_file": "stories/promo/2026-12-30-trader-MKT.mp4",
+   "story_id": "18442217515147998"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "gems",
+   "reel": "gems/G013-zabarjad.mp4",
+   "ig_media_id": "18594624853072861",
+   "story_file": "stories/promo/2026-12-30-gems-G013.mp4",
+   "story_id": "18093327023687224"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "cartoons",
+   "reel": "cartoons/family/F011-ghareeb-dost.mp4",
+   "ig_media_id": "17917045455597960",
+   "story_file": "stories/promo/2026-12-30-cartoons-F011.mp4",
+   "story_id": "18023221862986720"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "cartoons",
+   "reel": "cartoons/sabaq/CS009-abbu-ka-ghussa.mp4",
+   "ig_media_id": "17934334245183636",
+   "story_file": "stories/promo/2026-12-30-cartoons-CS009.mp4",
+   "story_id": "18389272600245077"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "neki",
+   "reel": "islamic/020-ibrahim-2.mp4",
+   "ig_media_id": "17998050939079819",
+   "story_file": "stories/promo/2026-12-30-neki-Q020.mp4",
+   "story_id": "17922078876508352"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "gems",
+   "reel": "gems/nazakat/GN004-bartan-aur-sabun.mp4",
+   "ig_media_id": "18050235881837762",
+   "story_file": "stories/promo/2026-12-30-gems-GN004.mp4",
+   "story_id": "17882524605586630"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "gems",
+   "reel": "gems/collection/GC11-neela-emerald-cut.mp4",
+   "ig_media_id": "17984289057148981",
+   "story_file": "stories/promo/2026-12-30-gems-GC11.mp4",
+   "story_id": "17971843389232204"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "neki",
+   "reel": "islamic/story/IS002-padosi-ka-haq.mp4",
+   "ig_media_id": "18142457800636394",
+   "story_file": "stories/promo/2026-12-31-neki-IS002.mp4",
+   "story_id": "18668425090042503"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "neki",
+   "reel": "seerat/S018-shib-e-abi-talib.mp4",
+   "ig_media_id": "18124330105983881",
+   "story_file": "stories/promo/2026-12-31-neki-S018.mp4",
+   "story_id": "17919959202579461"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "cartoons",
+   "reel": "cartoons/C022-raasta-saaf.mp4",
+   "ig_media_id": "18123584657274995",
+   "story_file": "stories/promo/2026-12-31-cartoons-C022.mp4",
+   "story_id": "17980845633192973"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "cartoons",
+   "reel": "cartoons/sabaq/CS010-khilone-baantna.mp4",
+   "ig_media_id": "18121331911852768",
+   "story_file": "stories/promo/2026-12-31-cartoons-CS010.mp4",
+   "story_id": "18116533844618614"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "trader",
+   "reel": "trader/market/2026-12-31-market-update.mp4",
+   "ig_media_id": "17927804238522770",
+   "story_file": "stories/promo/2026-12-31-trader-MKT.mp4",
+   "story_id": "17877838194643973"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "cartoons",
+   "reel": "cartoons/family/F012-buzurg-padosi.mp4",
+   "ig_media_id": "18113582477338248",
+   "story_file": "stories/promo/2026-12-31-cartoons-F012.mp4",
+   "story_id": "18152242105598809"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "neki",
+   "reel": "islamic/021-ibrahim-3.mp4",
+   "ig_media_id": "18079403208006186",
+   "story_file": "stories/promo/2026-12-31-neki-Q021.mp4",
+   "story_id": "18112718159629858"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "gems",
+   "reel": "gems/G014-lahsunia.mp4",
+   "ig_media_id": "18126249154962600",
+   "story_file": "stories/promo/2026-12-31-gems-G014.mp4",
+   "story_id": "18170115370494569",
+   "note": "create timed out; history showed one success, identical retry returned already completed (posted once)"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "cartoons",
+   "reel": "cartoons/sabaq/CS011-ammi-ki-pasand.mp4",
+   "ig_media_id": "17897413542511869",
+   "story_file": "stories/promo/2026-12-31-cartoons-CS011.mp4",
+   "story_id": "18103856276674294"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "gems",
+   "reel": "gems/collection/GC12-surkh-gulabi-oval.mp4",
+   "ig_media_id": "18122488247077925",
+   "story_file": "stories/promo/2026-12-31-gems-GC12.mp4",
+   "story_id": "17922657087260751",
+   "note": "create timed out; history showed one success, identical retry returned already completed (posted once)"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "gems",
+   "reel": "gems/nazakat/GN005-heera-ki-safai.mp4",
+   "ig_media_id": "18132957238851615",
+   "story_file": "stories/promo/2026-12-31-gems-GN005.mp4",
+   "story_id": "18423589921093297"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "trader",
+   "reel": "trader/money_files/MF020-address-poisoning.mp4",
+   "ig_media_id": "18659539012009956",
+   "story_file": null,
+   "story_id": null,
+   "note": "skipped: promo story already posted on Afroz at 15:22 UTC by the Money Files task (story 18129925663709677)"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "trader",
+   "reel": "games/promo/mushtari-games-promo.mp4",
+   "ig_media_id": "17937320577165610",
+   "story_file": null,
+   "story_id": null,
+   "note": "skipped: the same Mushtari Games promo is already a reel + story on afrozmerchant (2026-12-31)"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "cartoons",
+   "reel": "personal/NY2027-family-sabaq-v3.mp4",
+   "ig_media_id": "18085293962774932",
+   "story_file": null,
+   "story_id": null,
+   "note": "skipped: the same NY2027 family video is already a reel + story on afrozmerchant (2026-12-31)"
+  },
+  {
+   "date": "2026-12-31",
+   "brand": "neki",
+   "reel": "specials/NY2027-naye-saal-ki-dua.mp4",
+   "ig_media_id": "18122694713157470",
+   "story_file": null,
+   "story_id": null,
+   "note": "skipped: the same New Year dua video is already a reel + story on afrozmerchant (2026-12-31)"
+  },
+  {
+   "date": "2027-01-01",
+   "brand": "gems",
+   "reel": "gems/class/HC02-heera-class-2.mp4",
+   "ig_media_id": "18660619780062874",
+   "story_file": "stories/promo/2027-01-01-gems-HC02.mp4",
+   "story_id": "18197095450410380"
+  },
+  {
+   "date": "2027-01-01",
+   "brand": "neki",
+   "reel": "seerat/S019-aam-ul-huzn.mp4",
+   "ig_media_id": "18004099032024529",
+   "story_file": "stories/promo/2027-01-01-neki-S019.mp4",
+   "story_id": "18003405114118003"
+  },
+  {
+   "date": "2027-01-01",
+   "brand": "cartoons",
+   "reel": "cartoons/C023-bado-ka-adab.mp4",
+   "ig_media_id": "17976037595962430",
+   "story_file": "stories/promo/2027-01-01-cartoons-C023.mp4",
+   "story_id": "18102115484406502"
+  },
+  {
+   "date": "2027-01-01",
+   "brand": "cartoons",
+   "reel": "cartoons/sabaq/CS012-choti-behen.mp4",
+   "ig_media_id": "18149979160615428",
+   "story_file": "stories/promo/2027-01-01-cartoons-CS012.mp4",
+   "story_id": "18244063930321961"
+  },
+  {
+   "date": "2027-01-01",
+   "brand": "trader",
+   "reel": "FFC market cycle",
+   "ig_media_id": "18084422570435213",
+   "story_id": null,
+   "note": "skipped: Market Cycle / PSX explainer series never goes on Afroz"
+  },
+  {
+   "date": "2027-01-01",
+   "brand": "cartoons",
+   "reel": "cartoons/family/F013-imtihan-ki-nakal.mp4",
+   "ig_media_id": "18462783976130146",
+   "story_file": "stories/promo/2027-01-01-cartoons-F013.mp4",
+   "story_id": "17994954693086169"
+  },
+  {
+   "date": "2027-01-01",
+   "brand": "gems",
+   "reel": "gems/G015-gomed.mp4",
+   "ig_media_id": "18120424907600266",
+   "story_file": "stories/promo/2027-01-01-gems-G015.mp4",
+   "story_id": "18153856603568846"
+  },
+  {
+   "date": "2027-01-01",
+   "brand": "cartoons",
+   "reel": "cartoons/sabaq/CS013-chhota-jhooth.mp4",
+   "ig_media_id": "17897128725457554",
+   "story_file": "stories/promo/2027-01-01-cartoons-CS013.mp4",
+   "story_id": null,
+   "note": "call timed out; history shows it published at 18:29:32Z (id not returned), not reposted"
+  },
+  {
+   "date": "2027-01-01",
+   "brand": "neki",
+   "reel": "islamic/022-ibrahim-4.mp4",
+   "ig_media_id": "18111012353562644",
+   "story_file": "stories/promo/2027-01-01-neki-Q022.mp4",
+   "story_id": "18109366064552938"
+  },
+  {
+   "date": "2027-01-01",
+   "brand": "gems",
+   "reel": "gems/nazakat/GN006-ek-saath-na-rakhein.mp4",
+   "ig_media_id": "18589038502077504",
+   "story_file": "stories/promo/2027-01-01-gems-GN006.mp4",
+   "story_id": "18045415667897080"
+  },
+  {
+   "date": "2027-01-01",
+   "brand": "gems",
+   "reel": "gems/collection/GC13-firozi-hara-oval.mp4",
+   "ig_media_id": "18121992758322374",
+   "story_file": "stories/promo/2027-01-01-gems-GC13.mp4",
+   "story_id": "18624477844069173"
+  },
+  {
+   "date": "2027-01-01",
+   "brand": "neki",
+   "reel": "personal/MT-tawakkul-allah-par-bharosa.mp4",
+   "ig_media_id": "18096566909302818",
+   "story_file": null,
+   "story_id": null,
+   "note": "skipped: the same tawakkul reel is already a reel on afrozmerchant (2027-01-01 15:40)"
+  },
+  {
+   "date": "2027-01-01",
+   "brand": "trader",
+   "reel": "trader/money_files/MF021-forex-ka-sapna.mp4",
+   "ig_media_id": "18666059137005516",
+   "story_file": "stories/promo/2027-01-01-trader-MF021.mp4",
+   "story_id": "17874479397659521",
+   "note": "posted by the Money Files task 15:23Z"
+  },
+  {
+   "date": "2027-01-01",
+   "brand": "trader",
+   "reel": "trader/market/2027-01-01-market-update.mp4",
+   "ig_media_id": "18088744658433604",
+   "story_file": null,
+   "story_id": null,
+   "note": "skipped on the main session's instruction this run (remove this entry to let the next run post it)"
+  }
+ ]
 }
