@@ -41,5 +41,31 @@
    "wafa": "1238618355343562"
   },
   "skipped": "cartoons (kids channel, ask user)"
+ },
+ "2027-01-02_episode1_final": {
+  "video": "film/aakhri-call/AC01v2d-aakhri-call-ep1.mp4",
+  "duration_s": 183.2,
+  "gate": "GATE: OK (96.5% words)",
+  "release": "2027-01-02 ~2:25 AM PKT (user asked to see it first, then said 'Haan laga do')",
+  "instagram": {
+   "account": "17841402361889169",
+   "reel_media_id": "18109287269379984",
+   "share_to_feed": true,
+   "ai_label": true,
+   "story": {
+    "file": "stories/new/2027-01-02-afroz-AC01v2d-aakhri-call-ep1.mp4",
+    "media_id": "18002485596119141"
+   }
+  },
+  "youtube": {
+   "account": "172109",
+   "video_id": "vzjP2FRyDyo",
+   "url": "https://www.youtube.com/watch?v=vzjP2FRyDyo",
+   "privacy": "public",
+   "made_for_kids": false,
+   "category": "24",
+   "title": "Aakhri Call | Episode 1 | Raat 2:13 Ki Call | Urdu Suspense Drama | Mushtari Production"
+  },
+  "fix_credits_approx": 3200
  }
 }
