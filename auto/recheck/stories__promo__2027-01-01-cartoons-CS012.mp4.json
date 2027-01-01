@@ -1,0 +1,20 @@
+{
+ "video": "stories/promo/2027-01-01-cartoons-CS012.mp4",
+ "sha256": "bf2542e543833c44de307e9dadd29fa2ca4acb26747a25331f480318f3c4ffbc",
+ "checked_at": "2027-01-01T07:23:39Z",
+ "script": null,
+ "problems": [],
+ "tech": {
+  "duration": 15.0,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 4.1,
+  "problems": [],
+  "mean_db": -18.1,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 0
+}
