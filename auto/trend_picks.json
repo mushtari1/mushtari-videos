@@ -1,21 +1,23 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "neki": {
-  "hook": "one small concrete number or object + '… magar …' twist from the part's strongest moment (FB 7d best 'Saat din tak sirf TEEN Musalman the… magar ye chiragh kabhi nahi bujha' 256; IG 'Pahaad taraash kar ghar banaye… magar Allah ko bhool gaye' 167, 'Ek kunwan… ek din oontni ka' 161, 'Ek sitara, ek chaand, ek sooraj… magar teeno doob gaye' 155)"
+  "hook": "a QUOTED line or ONE concrete object from the part's strongest moment + '… magar …' twist (IG 7d best: 'Ek kunwan… ek din oontni ka, ek din poori qaum ka' 161, '\"Bhaago Hamza, kisi ne nahi dekha!\"… magar Allah ne to dekha tha' 160, 'Seene par bhaari pathar… magar zubaan par sirf \"Ahad, Ahad\"' 159; FB 7d best Saleh 'Pahaad taraash kar ghar banaye… magar Allah ko bhool gaye' 1,974 reach, Khadija (RA) 1,164). Plain hadith-quote line 1 was weak today ('Jo Allah par bharosa kare…' 5 views in 3 h).",
+  "note": "Shab-e-Meraj (27 Rajab) is about a week away; Seerat S021 'Isra o Miraj' (Quran 17:1, Bukhari 3887) should land close to it in the normal order: no schedule change."
  },
  "wafa": {
-  "theme": "waqt aur yaad: naya saal aaya, kya waqt sach mein sab bhula deta hai?",
-  "hook": "'Log kehte hain waqt sab bhula deta hai… magar sach kya hai? 🥹' form (FB 'Log kehte hain qismat achhi hai… magar sach kya hai?' 293 reach, best Wafa FB this week; IG 129). Not a diya hook again: diya was line 1 on 28 and 31 Dec."
+  "theme": "Maa ki dua aur jaagi raatein (YT 28d: 'Maa Shayari: Maa Ki Jaagi Raatein' 442, 'Maa Ne Har Baar Gale Lagaya' 396; Yaad 565 and Judai 544 are the other leaders)",
+  "hook": "'Ye sher sirf wahi samjhega jis ki Maa raat ko jaag kar dua karti thi 🥹' form (FB 'Ye sher sirf wahi samjhega jo chup reh kar saha ho' 237 reach). NOT 'Log kehte hain…' (used tonight, 1 Jan) and NOT the diya form (faded: 136 on 28 Dec -> 15 on 31 Dec)."
  },
  "cartoons": {
-  "topic": "sardi ki raat baantna aur reham: ek bachcha apna garam kambal ya roti kisi thand mein kaanpte padosi bachche / janwar ke saath baant-ta hai, aur Allah ka shukr (kids Islamic Urdu leaders: 'The Only Roti' heart-touching moral 76k in 9 days, 'Sardi ke mausam mein bachon ki shararatein aur Ammi ka raaz' 65k + 20k, zoo/animal adventures still top the last day: 'Lahore Zoo mein bear ka peecha' 111k in 1 day)",
-  "hook": "child's question, e.g. 'Ammi ki garam shawl raat ko kahan gayi? 🥹'",
-  "note": "our own story and characters only, never their title, characters or plot; our own YT best this month is the sach/jhoot episode 'Hamesha Sach Bolna' 602"
+  "topic": "Shab-e-Meraj ka tohfa: paanch namazein. Kids Islamic Urdu leader right now is a Shab-e-Meraj episode (304,870 views in 13 h); our own story: Ali asks Dada Abbu what the most precious gift from Allah is, learns the five daily prayers were given on the night of Meraj (Quran 17:1, Sahih Bukhari 349). Plan idea C028 in auto/cartoons_plan.json.",
+  "hook": "child's question, e.g. 'Dada Abbu, Allah ne hamein sab se pyaara tohfa kaun sa diya? 🌙'",
+  "note": "our own story and characters only, never their title, characters or plot. Journey shown as scenery only (night sky, masjid silhouette): no Buraq, angels or prophets. Our own YT best: 'Hamesha Sach Bolna' 602 (28d), 'Sara Ka Sach' 251, 'Sone Aur Jaagne Ki Dua' 237: dua/namaz topics keep working."
  },
  "evidence": [
-  "IG 7d (25-31 Dec): Afroz 19,816, Gems 13,746, Neki 1,751, Wafa 561, Trader 382",
-  "FB 7d reach: Neki 8,315, Trader 1,646, Wafa 1,093, Cartoons 64",
-  "yt_search 2026-12-31: 'Lahore Zoo mein bear' 111k/1d, 'Zoo Adventure: Allah ki khoobsurat makhlooq' 24k/2d, 'The Only Roti' 76k/9d, 'Park mein chor! Mithu ne chor ko kaise roka?' 51k/3d, sardi/Ammi raaz 65k",
-  "Google Trends PK 2026-12-31: New Year fireworks Lahore, football, petrol prices, Shehbaz Sharif scholarships: nothing that fits the Islamic brands"
+  "IG 7d (26 Dec-1 Jan): Afroz 23,936, Gems 14,998, Neki 1,797, Wafa 594, Trader 367",
+  "FB 7d reach (25-31 Dec, cache ~24 h): Neki 6,400, Trader 1,601, Wafa 1,019, Cartoons 83",
+  "YT 90d views: Gems 6,628, Afroz 6,406, Neki 6,258, Wafa 4,345 (+441 in a day), Cartoons 2,480 (+528), Trader 153",
+  "yt_search 2027-01-01: 'Van Mein Phass Gaye! | Shab e Meraj Ep' 304,870 in 13 h; 'Lahore Zoo Mein Bear' 122k/2d; 'Park Mein Chor! Mithu…' 52k/4d; 'Purane Ghar Se Ajeeb Awaz' 35k/1d; 'Allah Say Dosti' 201k/4w",
+  "Google Trends PK 2027-01-01: Honor X90 Pro Max, Al Nassr, Election Commission of Pakistan, ARY: nothing that fits the Islamic brands"
  ]
 }

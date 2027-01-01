@@ -771,6 +771,83 @@
     "Cartoons YT up +556 views in a day, led by the sach/jhoot episode; FB Cartoons still ~0 (80 in 30 days)",
     "YT monetization: subs Afroz 970 (30 to 1,000), Neki 46; best 90d Shorts views 6.6k (Gems) vs 10M needed"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "time": "18:40Z",
+   "run": "nightly growth agent",
+   "window": "IG last 7 days incl. today (26 Dec-1 Jan); YT 28d per video + 90d channel; FB 30 days (cache ~24 h, to 31 Dec)",
+   "instagram_views_7d": {
+    "afrozmerchant": 23936,
+    "mushtarigems": 14998,
+    "mushtarieneki": 1797,
+    "mushtariewafa": 594,
+    "mushtaritrader": 367
+   },
+   "instagram_views_posts_last_24h": {
+    "afrozmerchant": 3894,
+    "mushtarigems": 825,
+    "mushtarieneki": 156,
+    "mushtariewafa": 37,
+    "mushtaritrader": 8
+   },
+   "instagram_daily_avg_7d_all": 5956,
+   "youtube_views_90d": {
+    "gems_222732": 6628,
+    "afroz_172109": 6406,
+    "neki_178188": 6258,
+    "wafa_178209": 4345,
+    "cartoons_214801": 2480,
+    "trader_178215": 153
+   },
+   "youtube_subscribers": {
+    "afroz_172109": 971,
+    "neki_178188": 47,
+    "gems_222732": 19,
+    "cartoons_214801": 16,
+    "wafa_178209": 12,
+    "trader_178215": 3
+   },
+   "youtube_subs_gained_90d": {
+    "neki_178188": 45,
+    "afroz_172109": 22,
+    "cartoons_214801": 14,
+    "wafa_178209": 12,
+    "gems_222732": 5,
+    "trader_178215": 1
+   },
+   "facebook_reach_30d": {
+    "neki": 19023,
+    "trader": 9971,
+    "wafa": 3542,
+    "cartoons": 103
+   },
+   "facebook_reach_7d": {
+    "neki": 6400,
+    "trader": 1601,
+    "wafa": 1019,
+    "cartoons": 83
+   },
+   "best": {
+    "afroz": "'Bhai ke janaze ke teesre din… dukaan ki chaabi' 1,652; new: 'Seedhi par hum dono bhai aamne saamne…' 1,255 and 'Naye saal ki raat main ne chhat par pataakhe…' 1,183 (31 Dec night); Aakhri Call hook 'Raat 2:13 par bhai ka phone aaya…' 672",
+    "gems": "Durr-e-Najaf 1,497; Zabarjad 1,328 (25 shares); new Heera Class 2 'Ek jaisa wazan, phir bhi size alag kyun?' 498 in ~19 h; Gomed myth 195 in ~3 h",
+    "neki": "IG 'Ek kunwan… ek din oontni ka' 161, 'Bhaago Hamza…' 160, 'Seene par bhaari pathar…' 159; FB Saleh 'Pahaad taraash…' 1,974; YT Rajab chand 1,887 (28d)",
+    "wafa": "IG 'Toofan ne sab chiragh bujha diye… magar ek diya' 136; FB 'Log kehte hain qismat achhi hai… magar sach kya hai?' 295; YT Yaad 565, Judai 544, Maa 442 (28d)",
+    "trader": "IG Market Update 26 Dec 122; FB Money File '15 din mein paisa double!' 225",
+    "cartoons": "YT 'Hamesha Sach Bolna' 602 (28d), 'Sara Ka Sach' 251; FB page 83 reach in 7 days"
+   },
+   "worst": "Afroz 'AAKHRI CALL · Episode 1 — aaj raat 10 baje' 23 (title/announcement line 1); Wafa 'Saal badal gaya… magar ek diya' 15 (3rd diya hook in 6 days); Trader FFC cycle and Jumma 1 each; Jumma cards on all brand pages 1-6",
+   "insights": [
+    "IG 7-day average all pages 5,956/day (yesterday 5,179) vs goal 10,000; Afroz + Gems = 93% of IG views",
+    "Afroz: announcement/title line 1 again lost badly (Aakhri Call Episode 1 post 23) while first-person hooks from the same story got 672-1,255: rule 20a confirmed",
+    "Wafa: the '… ek diya …' hook faded with repetition (26 Dec 134, 28 Dec 136, 31 Dec 15): rest it for a week (GROWTH rule 22)",
+    "Neki: quoted speech or one concrete object + 'magar' stays the best IG form (159-161); a bare hadith quote line 1 got 5",
+    "Cartoons YT 90d views +528 in a day (1,952 -> 2,480) and Wafa YT +441: the YT Shorts side is growing faster than IG for these two",
+    "YT monetization: Afroz 971 subs (29 to 1,000); best 90d Shorts views 6.6k (Gems) vs 10M needed for the Shorts route; Neki 47 subs"
+   ],
+   "trend_picks_for": "2027-01-02",
+   "comments": "IG brand (Neki, Wafa, Trader, Gems, comments since 30 Dec 18:00Z): only one genuine comment (unknown_122488 on Gems 'Kya ap bna na sikha sakte haw'), already answered on 31 Dec. Hid 1 spam on Gems (the_global_fame 'This looks great, send us this post', comment 18015042488778637). YT Neki/Wafa/Trader: 1 comment ('Amen', Neki) already replied. 0 replies sent.",
+   "change": "GROWTH rule 22 (Wafa: rest the diya hook for 7 days; Afroz Aakhri Call line 1 confirmation); Cartoons plan idea C028 Shab-e-Meraj ka tohfa"
   }
  ],
  "experiments": [

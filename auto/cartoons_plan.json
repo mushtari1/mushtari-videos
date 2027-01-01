@@ -506,6 +506,17 @@
    "status": "todo",
    "slug": "ilm-seekhna",
    "title": "Ilm seekhna aur kitaab ka khayal"
+  },
+  {
+   "id": "C028",
+   "status": "todo",
+   "slug": "meraj-ka-tohfa",
+   "title": "Shab-e-Meraj ka tohfa: paanch namazein",
+   "sources": [
+    "Quran 17:1",
+    "Sahih Bukhari 349"
+   ],
+   "notes": "Idea from growth agent 2027-01-01 (kids Islamic search: a Shab-e-Meraj cartoon episode 304k views in 13 h; 27 Rajab is about a week away). Our own story: Ali asks Dada Abbu 'Allah ne hamein sab se pyaara tohfa kaun sa diya?'. Only what the sources say: the night journey (17:1) and the gift of the five daily prayers (Bukhari 349). Scenery only for the journey (night sky, masjid silhouette): no Buraq, no angels, no prophets shown. Never another channel's title, characters or plot."
   }
  ],
  "compilations": [
