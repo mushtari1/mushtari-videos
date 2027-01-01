@@ -86,3 +86,14 @@ portraits) in auto/assets/chars/aakhricall/ (cast.json) — use these faces and 
 - Cost plan per episode, about 50-65k credits: reuse the episode 1 location clips (house, dinner table, rooms, gate,
   street), only 10-15 new Veo clips for new actions, lip-sync on the key 12-15 lines; voices about 2-3k.
   Episode 1 cost about 164k (all locations made for the first time). Ask the user before going past 70k on one episode.
+
+## Opening and title theme (user 2027-01-01: "Aakhri Call ki music pehle bane, phir drama start ho")
+- Every episode opens with the same 18 s drama opening over the series' own original title theme
+  **auto/assets/music/aakhri_call_theme.mp3** (ElevenLabs music, instrumental: sarangi/bansuri over low strings and piano, a
+  ticking pulse, a musical two-note "ring" motif, big hit at 9.0 s for the title, soft resolve). Reuse this file; do not re-make it.
+- Cards: MUSHTARI PRODUCTION presents · disclaimer ("Ye kahani farzi hai. Is ka kisi asal shakhs ya waqia se koi talluq nahi."
+  + Urdu + small "Visuals aur awaazein AI ki madad se") · Story, Screenplay & Dialogues: AFROZ MERCHANT / Created & Directed by:
+  AFROZ MERCHANT · Music: MUSHTARI PRODUCTION (Original Score) / Produced by: MUSHTARI PRODUCTION · AAKHRI CALL (on the hit) ·
+  10 EPISODES / Har Mangal aur Juma / RAAT 10 BAJE · EPISODE N / episode title. Text only, no voice.
+- Episode 1 opening: film/aakhri-call/AC01-opening-ep1.mp4 (renderer: change the EPISODE card and keep the rest).
+- Women's hair always covered: Ammi's talking shots use stills with the dupatta forward (auto/clips/AC01v2/lip/still*.jpg).

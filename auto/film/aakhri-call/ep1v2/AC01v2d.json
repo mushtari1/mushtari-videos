@@ -10,9 +10,9 @@
  "subs": true,
  "private": true,
  "intro": {
-  "file": "the 17.6 s opening titles of film/aakhri-call/AC01-aakhri-call-ep1-hd.mp4 (0-17.6 s): Mushtari Production presents, disclaimer, Written by / Directed by AFROZ MERCHANT, AAKHRI CALL 10 qiston ki web series, QIST 1 · EPISODE 1 · RAAT 2:13 - reused as is",
-  "seconds": 17.6,
-  "path": "../film/aakhri-call/AC01-aakhri-call-ep1-hd.mp4"
+  "file": "drama opening 18 s (user 2027-01-01): Mushtari Production presents, disclaimer, credits, AAKHRI CALL, 10 episodes / Har Mangal aur Juma raat 10 baje, EPISODE 1 / RAAT 2:13, over the original title theme assets/music/aakhri_call_theme.mp3",
+  "seconds": 18.0,
+  "path": "../film/aakhri-call/AC01-opening-ep1.mp4"
  },
  "letterbox_px": 100,
  "room_tone": 0.02,
@@ -20,7 +20,7 @@
  "slug": "aakhri-call-ep1-dialogue",
  "part": "ایپیسوڈ 1 · رات 2:13",
  "music_volume": 0.15,
- "note": "2027-01-01 DIALOGUE version of AC01v2 (user: 'Ye kahani mein abhi voice over hai, ye aapas mein kyun nahi baat kar rahe?' -> 'Haan dialogue banao'; then 'pause kyun aa raha hai', 'live baat kare', 'Ammi / Saad ki awaaz dabi dabi', 'story ko theek se explain karwao, ek ek word nahi chalega'). Same story, beats and ending, same 34 clips (clips/AC01v2, recut), same 17.6 s intro. Full-sentence live dialogue, quick replies (0.2-0.3 s), no muffling filter (only Fahad's phone line is band-passed), every line normalised, internal pauses cut to <= 0.28 s. Narrator (Laksh): hook, 'Magar Abbu khamosh the...', the 2:13 time jump, the last question, the outro. One inner THOUGHT (Saad at the gate). No lip sync: lines sit on listeners, wide / back / profile / POV shots, J/L cuts, a phone shot in half shadow, or clips whose own mouth moves (S12, S22, S24, S29, S32, S33). Render: python3 tools/dialogue_real_film.py film/aakhri-call/ep1v2/AC01v2d.json ../film/aakhri-call/AC01v2d-aakhri-call-ep1.mp4",
+ "note": "2027-01-01 LIP-SYNC DRAMA version of AC01v2 (user: 'Kahin se bhi film lag hi nahi rahi hai, voice over hi lag raha hai ... mujhe bilkul professional tareeke se bana ke do'). Same story, same full-sentence script and the same cast voice takes. Every character line is ON CAMERA: ElevenLabs creatify-aurora-2 lip-sync on a clean still of the speaker cut from that scene's own keyframe / clip frame (clips/AC01v2/lip/L{k}.mp4, made by tools/lipsync_shots.py), edited shot / reverse-shot with establishing wides and inserts from the 34 AC01v2 clips. Voice over only for the narrator, Fahad's 2:13 phone voice (over the car), Saad's POV discoveries (empty room, missing car) and his one inner thought. Render: python3 tools/dialogue_real_film.py film/aakhri-call/ep1v2/AC01v2d.json ../film/aakhri-call/AC01v2d-aakhri-call-ep1.mp4",
  "clips_from": "AC01v2",
  "voice_note": "NARRATOR = Laksh (VOICE LOCK, speed 0.97); cast voices from cinema_engine CAST; no voice sped up",
  "cast": {
@@ -97,10 +97,10 @@
    0.8
   ],
   [
-   "S24",
+   "L22",
    "synth:hit:3",
-   3.3,
-   0.18
+   0.0,
+   0.2
   ]
  ],
  "outro": {
@@ -127,86 +127,203 @@
    "shot": "S02",
    "clip": "S02",
    "sfx": "busy old bazaar ambience, distant traffic",
-   "d": 3.0
+   "d": 2.6
   },
   {
    "shot": "S03",
    "clip": "S03",
    "sfx": "cloth being folded, ceiling fan hum, bazaar murmur",
-   "d": 3.0,
+   "d": 1.8,
+   "cut": "cut"
+  },
+  {
+   "shot": "L1",
+   "clip": "lip/L1",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
+   "sfx": "cloth being folded, ceiling fan hum, bazaar murmur",
+   "sfx_vol": 0.14,
+   "note": "lip-sync: ABBU on camera, still from S03",
    "tag": "ABBU · JAVED SAHAB"
   },
   {
    "shot": "S06",
    "clip": "S06",
    "sfx": "phone notification buzz, bazaar murmur",
+   "d": 1.8,
+   "cut": "cut",
+   "ss": 0.0
+  },
+  {
+   "shot": "L2",
+   "clip": "lip/L2",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
+   "sfx": "metal shutter rolling down, evening azaan far away",
+   "sfx_vol": 0.14,
+   "note": "lip-sync: ABBU on camera, still from S04"
+  },
+  {
+   "shot": "L3",
+   "clip": "lip/L3",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
+   "sfx": "phone notification buzz, bazaar murmur",
+   "sfx_vol": 0.14,
+   "note": "lip-sync: FAHAD on camera, still from S06",
    "tag": "FAHAD · BADA BETA"
   },
   {
    "shot": "S04",
    "clip": "S04",
    "sfx": "metal shutter rolling down, evening azaan far away",
-   "cut": "black"
+   "d": 2.0,
+   "cut": "black",
+   "ss": 1.0
   },
   {
-   "shot": "S05",
-   "clip": "S05",
+   "shot": "L4",
+   "clip": "lip/L4",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
    "sfx": "roti on tawa sizzle, kitchen ambience",
-   "d": 3.0,
-   "tag": "AMMI · NASREEN"
+   "sfx_vol": 0.14,
+   "note": "lip-sync: AMMI on camera, still from S05",
+   "tag": "AMMI · NASREEN",
+   "lead": 0.6
   },
   {
-   "shot": "S07",
-   "clip": "S07",
+   "shot": "L5",
+   "clip": "lip/L5",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
    "sfx": "rooftop wind, distant kids and pigeons",
-   "tag": "SAAD · CHHOTA BETA",
-   "dmin": 3.0
+   "sfx_vol": 0.14,
+   "note": "lip-sync: SAAD on camera, still from S07",
+   "tag": "SAAD · CHHOTA BETA"
   },
   {
    "shot": "S08",
    "clip": "S08",
    "sfx": "dhaba chatter, cups clinking",
+   "d": 1.6,
+   "cut": "cut"
+  },
+  {
+   "shot": "L6",
+   "clip": "lip/L6",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
+   "sfx": "dhaba chatter, cups clinking",
+   "sfx_vol": 0.14,
+   "note": "lip-sync: BILAL on camera, still from S08",
    "tag": "BILAL · SAAD KA DOST"
   },
   {
    "shot": "S09",
    "clip": "S09",
    "sfx": "light laughter, evening birds",
-   "d": 5.0
+   "d": 1.6,
+   "ss": 0.0,
+   "cut": "cut"
+  },
+  {
+   "shot": "L7",
+   "clip": "lip/L7",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
+   "sfx": "light laughter, evening birds",
+   "sfx_vol": 0.14,
+   "note": "lip-sync: SAAD on camera, still from S09"
+  },
+  {
+   "shot": "L8",
+   "clip": "lip/L8",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
+   "sfx": "light laughter, evening birds",
+   "sfx_vol": 0.14,
+   "note": "lip-sync: FAHAD on camera, still from S09"
   },
   {
    "shot": "S10",
    "clip": "S10",
-   "sfx": "plates and spoons, quiet dinner"
+   "sfx": "plates and spoons, quiet dinner",
+   "d": 2.2,
+   "cut": "cut"
+  },
+  {
+   "shot": "L9",
+   "clip": "lip/L9",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
+   "sfx": "plates and spoons, quiet dinner",
+   "sfx_vol": 0.14,
+   "note": "lip-sync: AMMI on camera, still from S10"
   },
   {
    "shot": "S11",
    "clip": "S11",
    "sfx": "phone buzz on wood",
-   "d": 2.2,
+   "d": 1.8,
    "cut": "cut",
    "ss": 1.8
   },
   {
-   "shot": "S12",
-   "clip": "S12",
-   "sfx": "quiet room tone, clock ticking",
+   "shot": "L10",
+   "clip": "lip/L10",
+   "talk": true,
    "cut": "cut",
-   "dmin": 5.0,
-   "tail": 0.3
+   "tail": 0.25,
+   "sfx": "quiet room tone, clock ticking",
+   "sfx_vol": 0.14,
+   "note": "lip-sync: AMMI on camera, still from S12"
+  },
+  {
+   "shot": "L11",
+   "clip": "lip/L11",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
+   "sfx": "quiet room tone, clock ticking",
+   "sfx_vol": 0.14,
+   "note": "lip-sync: FAHAD on camera, still from S12"
+  },
+  {
+   "shot": "L12",
+   "clip": "lip/L12",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
+   "sfx": "light laugh, then silence",
+   "sfx_vol": 0.14,
+   "note": "lip-sync: SAAD on camera, still from S14"
   },
   {
    "shot": "S13",
    "clip": "S13",
    "sfx": "room tone, soft music sting",
-   "d": 2.0,
+   "d": 1.0,
    "cut": "cut"
   },
   {
-   "shot": "S14",
-   "clip": "S14",
-   "sfx": "light laugh, then silence",
-   "cut": "cut"
+   "shot": "L13",
+   "clip": "lip/L13",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
+   "sfx": "quiet room tone, clock ticking",
+   "sfx_vol": 0.14,
+   "note": "lip-sync: AMMI on camera, still from S12"
   },
   {
    "shot": "S15",
@@ -219,20 +336,53 @@
    "shot": "S16",
    "clip": "S16",
    "sfx": "heartbeat, clock ticking",
-   "d": 2.4,
+   "d": 2.2,
    "cut": "black"
   },
   {
    "shot": "S17",
    "clip": "S17",
-   "sfx": "night crickets, fan hum"
+   "sfx": "night crickets, fan hum",
+   "d": 1.6,
+   "cut": "cut"
+  },
+  {
+   "shot": "L15",
+   "clip": "lip/L15",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
+   "sfx": "night crickets, fan hum",
+   "sfx_vol": 0.14,
+   "note": "lip-sync: FAHAD on camera, still from S17"
+  },
+  {
+   "shot": "L16",
+   "clip": "lip/L16",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
+   "sfx": "door creak, footsteps fading",
+   "sfx_vol": 0.14,
+   "note": "lip-sync: SAAD on camera, still from S18"
+  },
+  {
+   "shot": "L17",
+   "clip": "lip/L17",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
+   "sfx": "night crickets, fan hum",
+   "sfx_vol": 0.14,
+   "note": "lip-sync: FAHAD on camera, still from S17"
   },
   {
    "shot": "S18",
    "clip": "S18",
    "sfx": "door creak, footsteps fading",
+   "d": 2.0,
    "cut": "black",
-   "tail": 0.6
+   "ss": 1.5
   },
   {
    "shot": "S19",
@@ -255,10 +405,14 @@
    "cut": "cut"
   },
   {
-   "shot": "S22",
-   "clip": "S22",
+   "shot": "L19",
+   "clip": "lip/L19",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
    "sfx": "heavy breathing on a phone line",
-   "cut": "cut"
+   "sfx_vol": 0.14,
+   "note": "lip-sync: SAAD on camera, still from S22"
   },
   {
    "shot": "S23",
@@ -267,18 +421,30 @@
    "cut": "cut"
   },
   {
-   "shot": "S24",
-   "clip": "S24",
-   "sfx": "call disconnect beep, rain",
+   "shot": "L21",
+   "clip": "lip/L21",
+   "talk": true,
    "cut": "cut",
-   "ss": 1.4,
-   "sfx_vol": 0.15,
-   "tail": 0.7
+   "tail": 0.25,
+   "sfx": "call disconnect beep, rain",
+   "sfx_vol": 0.14,
+   "note": "lip-sync: SAAD on camera, still from S24"
+  },
+  {
+   "shot": "L22",
+   "clip": "lip/L22",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
+   "sfx": "call disconnect beep, rain",
+   "sfx_vol": 0.14,
+   "note": "lip-sync: SAAD on camera, still from S24"
   },
   {
    "shot": "S25",
    "clip": "S25",
    "sfx": "bare feet running on tiles, heartbeat",
+   "d": 1.8,
    "cut": "cut"
   },
   {
@@ -301,37 +467,88 @@
    "tail": 0.6
   },
   {
-   "shot": "S29",
-   "clip": "S29",
+   "shot": "L26",
+   "clip": "lip/L26",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
    "sfx": "soft crying, phone ringing unanswered",
-   "d": 5.0
+   "sfx_vol": 0.14,
+   "note": "lip-sync: AMMI on camera, still from S29",
+   "lead": 0.6
   },
   {
    "shot": "S30",
    "clip": "S30",
-   "sfx": "motorbike engine stopping, morning street"
+   "sfx": "motorbike engine stopping, morning street",
+   "d": 1.5,
+   "ss": 0.0,
+   "cut": "cut"
+  },
+  {
+   "shot": "L27",
+   "clip": "lip/L27",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
+   "sfx": "motorbike engine stopping, morning street",
+   "sfx_vol": 0.14,
+   "note": "lip-sync: SAAD on camera, still from S30"
+  },
+  {
+   "shot": "L28",
+   "clip": "lip/L28",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
+   "sfx": "motorbike engine stopping, morning street",
+   "sfx_vol": 0.14,
+   "note": "lip-sync: BILAL on camera, still from S30"
   },
   {
    "shot": "S31",
    "clip": "S31",
    "sfx": "sparrows, distant crying inside",
-   "d": 4.8,
+   "d": 2.0,
    "cut": "cut"
   },
   {
-   "shot": "S32",
-   "clip": "S32",
+   "shot": "L29",
+   "clip": "lip/L29",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
+   "sfx": "sparrows, distant crying inside",
+   "sfx_vol": 0.14,
+   "note": "lip-sync: AMMI on camera, still from S31"
+  },
+  {
+   "shot": "L30",
+   "clip": "lip/L30",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
    "sfx": "silence after a shout",
-   "d": 3.0,
-   "cut": "cut"
+   "sfx_vol": 0.14,
+   "note": "lip-sync: SAAD on camera, still from S32"
   },
   {
    "shot": "S33",
    "clip": "S33",
    "sfx": "cup set on a saucer, low drone",
-   "d": 6.0,
+   "d": 1.0,
    "cut": "cut",
-   "ss": 1.0
+   "ss": 0.0
+  },
+  {
+   "shot": "L31",
+   "clip": "lip/L31",
+   "talk": true,
+   "cut": "cut",
+   "tail": 0.25,
+   "sfx": "cup set on a saucer, low drone",
+   "sfx_vol": 0.14,
+   "note": "lip-sync: ABBU on camera, still from S33"
   },
   {
    "shot": "S34",
@@ -356,7 +573,7 @@
    "reuse": "clips/AC01v2/voice/v0.mp3"
   },
   {
-   "shot": "S02",
+   "shot": "L1",
    "who": "ABBU",
    "voice": "cast_abbu",
    "text": "یہ لیجیے، پورے ڈھائی گز۔ تیس سال سے یہی کپڑا بیچ رہا ہوں۔",
@@ -365,11 +582,12 @@
     "gaz"
    ],
    "say": "ये लीजिए, पूरे ढाई गज़। तीस साल से यही कपड़ा बेच रहा हूँ।",
-   "at": 1.0,
-   "note": "J-cut over the bazaar wide, then Abbu looking down at the cloth"
+   "at": 0.0,
+   "note": "ON CAMERA, lip-synced (Aurora) from the S03 still",
+   "gap": 0.25
   },
   {
-   "shot": "S06",
+   "shot": "L2",
    "who": "ABBU",
    "voice": "cast_abbu",
    "text": "فہد بیٹا، آج کل تم بہت پریشان لگتے ہو۔ چلو، دکان بند کرو۔",
@@ -378,11 +596,12 @@
     "pareshan"
    ],
    "say": "फ़हद बेटा, आज कल तुम बहुत परेशान लगते हो। चलो, दुकान बंद करो।",
-   "at": 0.3,
-   "note": "Abbu off screen; Fahad (listener) hides his phone and looks up"
+   "at": 0.0,
+   "note": "ON CAMERA, lip-synced (Aurora) from the S04 still",
+   "gap": 0.25
   },
   {
-   "shot": "S04",
+   "shot": "L3",
    "who": "FAHAD",
    "voice": "cast_fahad",
    "text": "کچھ نہیں ابو، بس تھکن ہے۔ آپ چلیے، میں آتا ہوں۔",
@@ -391,13 +610,14 @@
     "thakan"
    ],
    "say": "कुछ नहीं अब्बू, बस थकन है। आप चलिए, मैं आता हूँ।",
-   "at": 0.3,
+   "at": 0.0,
    "stab": 0.4,
    "style": 0.45,
-   "note": "Fahad off screen; Abbu (listener) looks back over his shoulder"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S06 still",
+   "gap": 0.25
   },
   {
-   "shot": "S05",
+   "shot": "L4",
    "who": "AMMI",
    "voice": "cast_ammi_ac",
    "text": "سعد! چھت سے نیچے آؤ، ابو اور بھائی آتے ہی ہوں گے!",
@@ -406,13 +626,14 @@
     "saad"
    ],
    "say": "साद! छत से नीचे आओ, अब्बू और भाई आते ही होंगे!",
-   "at": 0.2,
+   "at": 0.0,
    "stab": 0.4,
    "style": 0.45,
-   "note": "Ammi in profile calling up toward the door; J-cut: her call runs on over Saad on the roof (listener)"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S05 still",
+   "gap": 0.25
   },
   {
-   "shot": "S07",
+   "shot": "L5",
    "who": "SAAD",
    "voice": "cast_saad",
    "text": "آیا امی! بس بلال سے مل کے آتا ہوں!",
@@ -421,13 +642,14 @@
     "bilal"
    ],
    "say": "आया अम्मी! बस बिलाल से मिल के आता हूँ!",
-   "at": 0.5,
+   "at": 0.0,
    "stab": 0.35,
    "style": 0.45,
-   "note": "Saad from the side / back of his head"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S07 still",
+   "gap": 0.25
   },
   {
-   "shot": "S08",
+   "shot": "L6",
    "who": "BILAL",
    "voice": "cast_bilal_ac",
    "text": "سعد، یہ تیسرا کپ ہے! امی کو دو منٹ بولا تھا، اب گھر جا یار!",
@@ -436,13 +658,14 @@
     "cup"
    ],
    "say": "साद, ये तीसरा कप है! अम्मी को दो मिनट बोला था, अब घर जा यार!",
-   "at": 0.2,
+   "at": 0.0,
    "stab": 0.4,
    "style": 0.45,
-   "note": "Bilal laughing in 3/4 profile; Saad answers by sipping his chai"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S08 still",
+   "gap": 0.25
   },
   {
-   "shot": "S09",
+   "shot": "L7",
    "who": "SAAD",
    "voice": "cast_saad",
    "text": "بھائی، بال تو مت بگاڑو! میں اب بچہ نہیں ہوں۔",
@@ -451,13 +674,14 @@
     "baal"
    ],
    "say": "भाई, बाल तो मत बिगाड़ो! मैं अब बच्चा नहीं हूँ।",
-   "at": 0.2,
+   "at": 0.0,
    "stab": 0.35,
    "style": 0.45,
-   "note": "Saad's head is down under Fahad's hand"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S09 still",
+   "gap": 0.25
   },
   {
-   "shot": "S09",
+   "shot": "L8",
    "who": "FAHAD",
    "voice": "cast_fahad",
    "text": "میرے لیے تو تُو ہمیشہ چھوٹا ہی رہے گا۔ چل اندر!",
@@ -469,10 +693,11 @@
    "stab": 0.4,
    "style": 0.45,
    "gap": 0.25,
-   "note": "two-shot, Fahad laughing in 3/4 profile; L-cut into the dinner wide"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S09 still",
+   "at": 0.0
   },
   {
-   "shot": "S10",
+   "shot": "L9",
    "who": "AMMI",
    "voice": "cast_ammi_ac",
    "text": "لو فہد، آج تمہاری پسند کا قورمہ بنایا ہے۔",
@@ -481,13 +706,14 @@
     "qorma"
    ],
    "say": "लो फ़हद, आज तुम्हारी पसंद का क़ोरमा बनाया है।",
-   "at": 0.3,
+   "at": 0.0,
    "stab": 0.4,
    "style": 0.45,
-   "note": "wide shot, Ammi serving"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S10 still",
+   "gap": 0.25
   },
   {
-   "shot": "S12",
+   "shot": "L10",
    "who": "AMMI",
    "voice": "cast_ammi_ac",
    "text": "بیٹا، بار بار فون کیوں دیکھ رہے ہو؟ سب ٹھیک ہے؟",
@@ -496,13 +722,14 @@
     "phone"
    ],
    "say": "बेटा, बार बार फ़ोन क्यों देख रहे हो? सब ठीक है?",
-   "at": 0.2,
+   "at": 0.0,
    "stab": 0.4,
    "style": 0.45,
-   "note": "the clip has Ammi speaking softly (mouth moves)"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S12 still",
+   "gap": 0.25
   },
   {
-   "shot": "S12",
+   "shot": "L11",
    "who": "FAHAD",
    "voice": "cast_fahad",
    "text": "جی امی، دکان کا حساب ہے، آپ فکر نہ کریں۔",
@@ -514,10 +741,11 @@
    "stab": 0.4,
    "style": 0.45,
    "gap": 0.3,
-   "note": "L-cut: Fahad answers over Ammi's face, his forced smile follows silent"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S12 still",
+   "at": 0.0
   },
   {
-   "shot": "S13",
+   "shot": "L12",
    "who": "SAAD",
    "voice": "cast_saad",
    "text": "حساب یا کوئی اور؟ بھائی، کس کے میسج آ رہے ہیں، ہمیں بھی بتاؤ!",
@@ -526,24 +754,25 @@
     "message"
    ],
    "say": "हिसाब या कोई और? भाई, किस के मैसेज आ रहे हैं, हमें भी बताओ!",
-   "at": 0.35,
+   "at": 0.0,
    "stab": 0.35,
    "style": 0.45,
-   "note": "J-cut: starts over Fahad's forced smile (listener), runs on over Saad grinning (medium shot)"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S14 still",
+   "gap": 0.25
   },
   {
-   "shot": "S14",
+   "shot": "L13",
    "who": "AMMI",
    "voice": "cast_ammi_ac",
    "text": "چپ کر سعد، کھانا کھا۔",
    "roman": "Chup kar Saad, khaana kha.",
    "hl": [],
    "say": "चुप कर साद, खाना खा।",
-   "at": 0.2,
+   "at": 0.0,
    "stab": 0.4,
    "style": 0.45,
    "gap": 0.2,
-   "note": "Ammi laughing in the background"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S12 still"
   },
   {
    "shot": "S15",
@@ -560,7 +789,7 @@
    "note": "narrator over Abbu's silent stare and Fahad looking away"
   },
   {
-   "shot": "S17",
+   "shot": "L15",
    "who": "FAHAD",
    "voice": "cast_fahad",
    "text": "چھوٹے، ایک بات سن۔ اگر میں کبھی گھر پہ نہ ہوں، تو امی کا خیال رکھنا۔",
@@ -569,13 +798,14 @@
     "khayal"
    ],
    "say": "छोटे, एक बात सुन। अगर मैं कभी घर पे न हूँ, तो अम्मी का ख़याल रखना।",
-   "at": 0.3,
+   "at": 0.0,
    "stab": 0.4,
    "style": 0.45,
-   "note": "two-shot, Fahad standing, face turned down to Saad"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S17 still",
+   "gap": 0.25
   },
   {
-   "shot": "S18",
+   "shot": "L16",
    "who": "SAAD",
    "voice": "cast_saad",
    "text": "کیا بول رہے ہو بھائی؟ کہیں جا رہے ہو کیا؟",
@@ -585,13 +815,14 @@
     "rahe"
    ],
    "say": "क्या बोल रहे हो भाई? कहीं जा रहे हो क्या?",
-   "at": 0.2,
+   "at": 0.0,
    "stab": 0.35,
    "style": 0.45,
-   "note": "Saad in profile toward the door, laughing"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S18 still",
+   "gap": 0.25
   },
   {
-   "shot": "S18",
+   "shot": "L17",
    "who": "FAHAD",
    "voice": "cast_fahad",
    "text": "بس ایسے ہی۔ سو جا اب۔",
@@ -601,7 +832,8 @@
    "stab": 0.4,
    "style": 0.45,
    "gap": 0.3,
-   "note": "Fahad off screen, from the dark corridor"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S17 still",
+   "at": 0.0
   },
   {
    "shot": "S20",
@@ -620,7 +852,7 @@
    "reuse": "clips/AC01v2/voice/v19.mp3"
   },
   {
-   "shot": "S22",
+   "shot": "L19",
    "who": "SAAD",
    "voice": "cast_saad",
    "text": "ہیلو؟ بھائی؟ اتنی رات کو فون کیوں کیا؟",
@@ -629,10 +861,11 @@
     "raat"
    ],
    "say": "हैलो? भाई? इतनी रात को फ़ोन क्यों किया?",
-   "at": 0.3,
+   "at": 0.0,
    "stab": 0.35,
    "style": 0.45,
-   "note": "sleepy, phone at his ear, the clip's mouth moves"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S22 still",
+   "gap": 0.25
   },
   {
    "shot": "S23",
@@ -655,7 +888,7 @@
    "note": "phone voice; Fahad through the rainy car window, half his face in shadow"
   },
   {
-   "shot": "S24",
+   "shot": "L21",
    "who": "SAAD",
    "voice": "cast_saad",
    "text": "بھائی، کہاں ہو آپ؟ آواز کیوں کانپ رہی ہے؟",
@@ -664,13 +897,14 @@
     "kahan"
    ],
    "say": "भाई, कहाँ हो आप? आवाज़ क्यों काँप रही है?",
-   "at": 0.2,
+   "at": 0.0,
    "stab": 0.35,
    "style": 0.45,
-   "note": "phone at his ear, face half dark"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S24 still",
+   "gap": 0.25
   },
   {
-   "shot": "S25",
+   "shot": "L22",
    "who": "SAAD",
    "voice": "cast_saad",
    "text": "فون کٹ گیا، اور اب نمبر بھی بند آ رہا ہے!",
@@ -680,10 +914,11 @@
     "band"
    ],
    "say": "फ़ोन कट गया, और अब नंबर भी बंद आ रहा है!",
-   "at": 0.2,
+   "at": 0.0,
    "stab": 0.35,
    "style": 0.45,
-   "note": "Saad running down the dark corridor, backlit silhouette"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S24 still",
+   "gap": 0.25
   },
   {
    "shot": "S26",
@@ -695,7 +930,7 @@
     "khaali"
    ],
    "say": "भाई का कमरा ख़ाली है, और खिड़की भी खुली है!",
-   "at": 0.4,
+   "at": 0.3,
    "stab": 0.35,
    "style": 0.45,
    "note": "POV of the empty room, Saad off screen"
@@ -732,7 +967,7 @@
    "note": "THOUGHT (voice over, dry and close): Saad's back to the camera at the gate"
   },
   {
-   "shot": "S29",
+   "shot": "L26",
    "who": "AMMI",
    "voice": "cast_ammi_ac",
    "text": "ہاں، فہد رات سے گھر نہیں آیا۔ فون بھی بند ہے۔ کچھ پتا چلے تو فوراً بتانا!",
@@ -741,13 +976,14 @@
     "phone"
    ],
    "say": "हाँ, फ़हद रात से घर नहीं आया। फ़ोन भी बंद है। कुछ पता चले तो फ़ौरन बताना!",
-   "at": 0.3,
+   "at": 0.0,
    "stab": 0.35,
    "style": 0.55,
-   "note": "Ammi crying on the phone (the clip's mouth moves with the crying)"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S29 still",
+   "gap": 0.25
   },
   {
-   "shot": "S30",
+   "shot": "L27",
    "who": "SAAD",
    "voice": "cast_saad",
    "text": "بلال، بھائی رات کو دو بجے چلے گئے۔ فون بھی بند ہے۔",
@@ -757,13 +993,14 @@
     "baje"
    ],
    "say": "बिलाल, भाई रात को दो बजे चले गए। फ़ोन भी बंद है।",
-   "at": 0.2,
+   "at": 0.0,
    "stab": 0.35,
    "style": 0.45,
-   "note": "two-shot, both in profile"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S30 still",
+   "gap": 0.25
   },
   {
-   "shot": "S30",
+   "shot": "L28",
    "who": "BILAL",
    "voice": "cast_bilal_ac",
    "text": "فکر مت کر یار، میں سب دوستوں کو فون کرتا ہوں۔ مل جائے گا۔",
@@ -775,10 +1012,11 @@
    "stab": 0.4,
    "style": 0.45,
    "gap": 0.25,
-   "note": "Bilal in profile holding Saad's shoulders"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S30 still",
+   "at": 0.0
   },
   {
-   "shot": "S31",
+   "shot": "L29",
    "who": "AMMI",
    "voice": "cast_ammi_ac",
    "text": "آپ اتنے آرام سے کیسے بیٹھے ہیں؟ میرا بیٹا رات سے گھر نہیں آیا!",
@@ -787,13 +1025,14 @@
     "aaraam"
    ],
    "say": "आप इतने आराम से कैसे बैठे हैं? मेरा बेटा रात से घर नहीं आया!",
-   "at": 0.3,
+   "at": 0.0,
    "stab": 0.35,
    "style": 0.55,
-   "note": "Ammi off screen; the wide of calm Abbu with his chai (listener)"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S31 still",
+   "gap": 0.25
   },
   {
-   "shot": "S31",
+   "shot": "L30",
    "who": "SAAD",
    "voice": "cast_saad",
    "text": "ابو! بھائی غائب ہیں! آپ کو کوئی فکر نہیں؟",
@@ -805,10 +1044,11 @@
    "stab": 0.35,
    "style": 0.5,
    "gap": 0.2,
-   "note": "J-cut: the shout starts over calm Abbu, then Saad shouting (the clip's mouth moves)"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S32 still",
+   "at": 0.0
   },
   {
-   "shot": "S33",
+   "shot": "L31",
    "who": "ABBU",
    "voice": "cast_abbu",
    "text": "مجھے پتا تھا... ایک دن یہ کال آئے گی۔",
@@ -817,10 +1057,11 @@
     "call"
    ],
    "say": "मुझे पता था... एक दिन ये कॉल आएगी।",
-   "at": 1.6,
+   "at": 0.0,
    "speed": 0.92,
    "keep_pause": true,
-   "note": "the clip has Abbu speaking (mouth moves) after he sets the cup down"
+   "note": "ON CAMERA, lip-synced (Aurora) from the S33 still",
+   "gap": 0.25
   },
   {
    "shot": "S34",

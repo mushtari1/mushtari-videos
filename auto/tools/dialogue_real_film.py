@@ -67,6 +67,9 @@ def timeline(ep, speech):
         for k, l in enumerate(lines):
             if l["shot"] != s["shot"]: continue
             t0 = max(t + float(l.get("at", 0.2)), prev_end + float(l.get("gap", 0.25)))
+            lead = float(s.get("lead", 0)) if s.get("talk") else 0.0  # lead: still first frame held while a black fade clears
+            if s.get("talk") and abs(t0 - (t + lead)) > 0.001 and i > 0:  # lip-sync shot: the picture must start with its line
+                t0 = max(t0, t + lead); D[-1] = q(D[-1] + t0 - lead - t); t = q(t0 - lead); starts[-1] = t
             lt[k] = q(t0); prev_end = lt[k] + speech[k]; last = prev_end
             log(f"  {k:2d} {l['shot']} {l['who']:8s} {lt[k]:6.2f}-{prev_end:6.2f} ({speech[k]:.2f}s)")
         d = float(s["d"]) if "d" in s else max(float(s.get("dmin", 2.4)), (last - t + float(s.get("tail", 0.35))) if last else 0)
@@ -74,15 +77,16 @@ def timeline(ep, speech):
     od = q(0.5 + speech[-1] + 2.2); lt.append(q(t + 0.5)); starts.append(t); D.append(od)
     return starts, D, lt
 
-def seg(src, is_clip, d, out, ss=0.0, crop=None, move="out"):
+def seg(src, is_clip, d, out, ss=0.0, crop=None, move="out", talk=False, lead=0.0):
     if os.path.exists(out): return out
     if is_clip:
-        cd = C.dur(src) - ss; f = min(1.25, max(1.0, d / max(0.1, cd - 0.05)))
+        cd = C.dur(src) - ss; f = 1.0 if talk else min(1.25, max(1.0, d / max(0.1, cd - 0.05)))  # never slow a lip-sync clip
         cr = ""
         if crop:
             z, cx, cy = crop
             cr = f"crop=iw/{z}:ih/{z}:(iw-iw/{z})*{cx}:(ih-ih/{z})*{cy},"
-        vf = (f"trim=start={ss:.3f},setpts=PTS-STARTPTS,{cr}setpts={f:.4f}*PTS,tpad=stop_mode=clone:stop_duration={max(0.0, d - cd * f) + 1:.3f},"
+        ld = f"tpad=start_mode=clone:start_duration={lead:.3f}," if lead else ""
+        vf = (f"trim=start={ss:.3f},setpts=PTS-STARTPTS,{cr}setpts={f:.4f}*PTS,{ld}tpad=stop_mode=clone:stop_duration={max(0.0, d - cd * f) + 1:.3f},"
               f"framerate=fps={FPS},scale={W}:{H}:flags=lanczos,{R.GRADE},trim=duration={d:.4f},setpts=PTS-STARTPTS,format=yuv420p")
         cmd = ["ffmpeg", "-y", "-v", "error", "-threads", TH, "-i", src, "-vf", vf]
         run(cmd + ["-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "15", "-threads", TH, "-an", out])
@@ -196,8 +200,8 @@ def render(ep, wd, starts, D, lt, speech, out):
         ov = trans[k][1] if k < n else 0
         if k < n:
             s = shots[k]; src = os.path.join(keep, s["clip"] + ".mp4"); ss = float(s.get("ss", 0)); crop = s.get("crop")
-            tag = f"{s['shot']}_{ss}_{crop}_{q(D[k] + ov):.3f}_{int(os.path.getmtime(src))}".replace(" ", "").replace(",", "-").replace("[", "").replace("]", "")
-            segs.append(seg(src, True, q(D[k] + ov), os.path.join(sd, tag + ".mp4"), ss, crop))
+            tag = f"{s['shot'].replace('/', '_')}_{s.get('lead', 0)}_{ss}_{crop}_{q(D[k] + ov):.3f}_{int(os.path.getmtime(src))}".replace(" ", "").replace(",", "-").replace("[", "").replace("]", "")
+            segs.append(seg(src, True, q(D[k] + ov), os.path.join(sd, tag + ".mp4"), ss, crop, talk=bool(s.get("talk")), lead=float(s.get("lead", 0))))
         else:
             src = os.path.join(keep, ep["outro"].get("img_from_shot", shots[-2]["shot"]) + ".jpg")
             segs.append(seg(src, False, q(D[k]), os.path.join(sd, f"OUTRO_{q(D[k]):.3f}.mp4"), move="out"))
