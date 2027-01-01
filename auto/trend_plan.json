@@ -272,6 +272,50 @@
     "posted_utc": "2026-12-31 20:0x",
     "caption_line1": "Naye saal ki raat main ne chhat par pataakhe chalaye… aur raat teen baje gali mein ambulance ki neeli batti ghoom rahi thi 💔",
     "first_comment": "Aap ke mohalle mein naye saal ki raat kaisi guzri? Kya kabhi kisi padosi ki takleef ka khayal aaya? 👇"
+   },
+   "youtube": {
+    "id": "TY006",
+    "file": "trend/TY006-chowkidar-ki-razai.mp4",
+    "script": "auto/trend/TY006-chowkidar-ki-razai.json",
+    "duration": 65.5,
+    "topic": "Chowkidar ki razai: first-person beta purani razai store mein phenk deta aur kehta 'chowkidar hain, inhein thand ki aadat hoti hai'; raat 3 baje beti ko bukhaar, gaari ki battery baith gayi, patli chadar mein kaanpte Raheem Chacha aadha kilometer dhakka dete hain ('lagti hai beta, magar aap ki bachi ko zyada lag rahi thi'); subah beta apni NAYI razai deta hai (Sahih Bukhari 6013: jo reham nahi karta us par reham nahi kiya jata)",
+    "research": {
+     "google_trends_pk": "fuel 5000+ / gas prices 1000+ / petrol diesel revision 500+, new york time now 1000+ (New Year), vehicle (US tariffs), tuition teacher viral video 500+, Grok 5, Dar-e-Nijaat drama, hukumat (news/politics/celebrity/viral-clip topics not used)",
+     "youtube_this_week": "'Thand mein ghareeb' cold-night stories lead by far: thand mein ghareeb ghar aaye mehmaan 5,115,403 views (13 days); barfeeli thand mein gufa ka dhaba 1,653,814 (9 days); ped par dhaba 747,884 (5 days); ghareeb dhabe wale ki kismat 143,969 (2 days); guests at a poor home in the cold 119,995 (3 days); poor man's life in the cold 122,624 (9 days). Also: maa baap zalim aulad dramas 260k-301k; naya saal 2027 gaddar dost 116,223 (2 days); naye saal ki dua 266,534 (1 day, dua videos not made); 'dost ne dhoka' stories under 125 views; sabaq amoz Urdu 10k-83k; petrol stories none",
+     "own_youtube": "Windsor YouTube data quota used up again today (get_data refused). Last log (growth_log 2026-12-31): Afroz 172109 6,387 views / 970 subs / 23 gained in 90 days; TY005 naye saal ki list posted 2026-12-31. IG afrozmerchant: first-person 'Main ne…' stories where the narrator wrongs someone lead (yateem ka hissa 1,650, dost ka qarz 1,643, mulazim ki tankhwah 1,598/176 shares)",
+     "choice": "Cold-night kindness to the poor is the #1 hot theme on YouTube this week (millions of views) and fits our best format (first-person narrator wrongs someone + kindness twist); new topic (not heater, garam paani, jahez, chacha, list, qarz, yateem, mol bhaav, pataakhe); original story and characters, no copy of any title/plot; today's Cartoons pick is a kids blanket-sharing story, ours is an adult chowkidar story; not a dua video; no people shown"
+    },
+    "talaffuz": "all 11 lines ok (talaffuz_check on voice cache: no CHECK lines)",
+    "gate": "GATE: OK, alfaaz 97% sahi (auto/recheck/trend__TY006-chowkidar-ki-razai.mp4.json)",
+    "sheet": "checked 12 mid-scene frames: no people, faces, hands or logos; 2 free pictures remade (gate looked like a cage in a forest, shawl lying in the fire); dips to black only at scene cuts; book (gems) and winter-sunrise (neki) pictures reused",
+    "pictures": "free (local Segmind-Vega), no paid pictures; voice Laksh only",
+    "budget_note": "ElevenLabs day already at 18,901 of 16,000 before this render (other videos); TY006 voice 413 credits (19,314 after); Gemini $0",
+    "youtube_text": "auto/trend/TY006-youtube.txt",
+    "status": "yt_pending",
+    "yt_pending": true,
+    "yt_refused": "2027-01-01 ~06:30 UTC: Windsor 'daily YouTube upload capacity is used up' (resets 08:00 UTC = 1 PM PKT); not posted, nothing scheduled by this task",
+    "yt_upload": {
+     "account": "172109",
+     "video_url": "https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/trend/TY006-chowkidar-ki-razai.mp4",
+     "title": "Main Ne Kaha Chowkidar Ko Thand Ki Aadat Hoti Hai… | Sabaq #shorts",
+     "description": "Sardi ki sab se thandi raat main ne apni purani razai store mein phenk di, nayi jo aa gayi thi. Ammi ne kaha gate wale Raheem Chacha ko de do. Main hansa: \"chowkidar hain, inhein thand ki aadat hoti hai.\" 💔\n\nRaat teen baje meri beti ko tez bukhaar, aur thand se gaari ki battery baith gayi. Gate par Raheem Chacha sirf ek patli chadar mein aag ke paas kaanp rahe the. Kuch kahe baghair unhon ne aadha kilometer gaari ko dhakka diya. Hospital mein dekha, un ke haath neele pad gaye the aur paon mein sirf chappal. Main ne poocha: \"Chacha, aap ko thand nahi lagti?\" Bole: \"Lagti hai beta. Magar aap ki bachi ko zyada lag rahi thi.\"\n\nNabi Kareem ﷺ ne farmaya: jo reham nahi karta, us par reham nahi kiya jata. (Sahih Bukhari 6013)\n\nSabaq: thand sab ko lagti hai. Kisi ki thand ko \"aadat\" mat samjhiye. Apni purani nahi, achhi cheez dijiye 🤍\n\nAise aur sabaq ke liye subscribe karein.\n(Kahani fiction hai, sabaq ke liye.)\n\n#sabaq #sardi #reham #urdukahani #emotionalstory",
+     "tags": [
+      "sardi ki kahani",
+      "thand mein ghareeb",
+      "chowkidar ki kahani",
+      "reham",
+      "sabaq amoz kahani",
+      "urdu kahani",
+      "emotional story urdu",
+      "afroz merchant"
+     ],
+     "made_for_kids": false,
+     "privacy_status": "public",
+     "category_id": "22",
+     "default_language": "ur",
+     "default_audio_language": "ur"
+    },
+    "instagram": "never (YouTube-only trend slot)"
    }
   }
  ],
