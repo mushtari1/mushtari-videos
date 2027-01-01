@@ -84,7 +84,11 @@
    "id": "GN006",
    "slug": "ek-saath-na-rakhein",
    "topic": "Sakht aur naram pathar ek dibbe mein kyun na rakhein (Heera/Neelam narm pathar ko khurach dete hain)",
-   "status": "todo"
+   "status": "rendered",
+   "file": "gems/nazakat/GN006-ek-saath-na-rakhein.mp4",
+   "duration": 69.2,
+   "credits": "Laksh voice (user approved 2027-01-01 'Haan sab bana ke laga do'); free/saved pictures (2 free pictures OOM-killed -> saved pictures, 2 swapped by eye)",
+   "gate": "OK 99%"
   },
   {
    "id": "GN007",
@@ -108,6 +112,18 @@
    "id": "GN010",
    "slug": "moti-ki-dekhbhal",
    "topic": "Moti ki dekhbhal: perfume aur makeup ke baad pehnein, kapde se ponchhein, alag rakhein (GIA pearl care)",
+   "status": "todo"
+  },
+  {
+   "id": "GN011",
+   "slug": "opal-ki-hifazat",
+   "topic": "Opal ki hifazat: achanak garmi-thandak aur sookhi hawa se darar (crazing), bhaap/ultrasonic se safai nahi (GIA opal care)",
+   "status": "todo"
+  },
+  {
+   "id": "GN012",
+   "slug": "dheela-pathar",
+   "topic": "Angoothi ka pathar dheela to nahi? Prongs/setting ki jaanch, jeweller se saal mein check karwayein (GIA jewellery care)",
    "status": "todo"
   }
  ]

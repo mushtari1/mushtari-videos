@@ -165,8 +165,8 @@
   "desc": "A handsome men's sterling silver ring with a large oval faceted cinnamon-orange hessonite garnet and fine engraved shoulders, on black velvet, slow elegant light No hands, no people, no faces, no text, no logos anywhere.",
   "from": "G015/i9",
   "group": "gems",
-  "shadow": false,
-  "note": "tinted from a saved gems picture (free, no new image model run)"
+  "note": "tinted from a saved gems picture (free, no new image model run)",
+  "shadow": false
  },
  "gems-a-huge-open-pit-diamond-mine-b2a795.jpg": {
   "chars": [],
@@ -201,8 +201,8 @@
   "desc": "A plain black jeweller's loupe held above a faceted cinnamon-orange hessonite garnet on a white cloth, dark wooden desk No hands, no people, no faces, no text, no logos anywhere.",
   "from": "G015/i8",
   "group": "gems",
-  "shadow": false,
-  "note": "tinted from a saved gems picture (free, no new image model run)"
+  "note": "tinted from a saved gems picture (free, no new image model run)",
+  "shadow": false
  },
  "gems-a-large-dark-volcanic-rock-split-d7dcb4.jpg": {
   "chars": [],
@@ -363,8 +363,8 @@
   "desc": "A dark cinnamon-brown hessonite garnet crystal embedded in a white marble rock on dark slate, dramatic side light No hands, no people, no faces, no text, no logos anywhere.",
   "from": "G015/i2",
   "group": "gems",
-  "shadow": false,
-  "note": "tinted from a saved gems picture (free, no new image model run)"
+  "note": "tinted from a saved gems picture (free, no new image model run)",
+  "shadow": false
  },
  "gems-a-single-amethyst-lying-on-dark-ea5cee.jpg": {
   "chars": [],
@@ -378,8 +378,8 @@
   "desc": "A polished cinnamon-orange hessonite cabochon lit by a narrow beam of light, warm glow and deep shadow, black background No hands, no people, no faces, no text, no logos anywhere.",
   "from": "G015/i7",
   "group": "gems",
-  "shadow": false,
-  "note": "tinted from a saved gems picture (free, no new image model run)"
+  "note": "tinted from a saved gems picture (free, no new image model run)",
+  "shadow": false
  },
  "gems-a-single-diamond-resting-on-an-29f4d1.jpg": {
   "chars": [],
@@ -582,8 +582,8 @@
   "desc": "Extreme macro of a single faceted cinnamon-orange hessonite garnet gemstone glowing like warm honey, on black velvet, dramatic rim light No hands, no people, no faces, no text, no logos anywhere.",
   "from": "G015/i0",
   "group": "gems",
-  "shadow": false,
-  "note": "tinted from a saved gems picture (free, no new image model run)"
+  "note": "tinted from a saved gems picture (free, no new image model run)",
+  "shadow": false
  },
  "gems-extreme-macro-of-a-single-polished-5e8065.jpg": {
   "chars": [],
@@ -688,8 +688,8 @@
   "desc": "Several loose faceted hessonite garnets in honey, cinnamon and reddish-orange shades scattered on dark grey silk, soft studio light No hands, no people, no faces, no text, no logos anywhere.",
   "from": "G015/i1",
   "group": "gems",
-  "shadow": false,
-  "note": "tinted from a saved gems picture (free, no new image model run)"
+  "note": "tinted from a saved gems picture (free, no new image model run)",
+  "shadow": false
  },
  "gems-several-loose-faceted-peridot-stones-in-e1dea0.jpg": {
   "chars": [],
@@ -2019,6 +2019,13 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-a-brilliant-round-diamond-a-deep-7df63f.jpg": {
+  "chars": [],
+  "desc": "A brilliant round diamond, a deep blue sapphire and a red ruby in a neat row on dark slate, crisp studio light with sparkles, macro photograph. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+  "from": "GN006/i2",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-a-brilliant-white-diamond-a-deep-1bb5fe.jpg": {
   "chars": [],
   "desc": "A brilliant white diamond, a deep red ruby and a royal blue sapphire on black velvet, sharp sparkle. No hands, no people, no faces, no text, no logos anywhere.",
@@ -3083,6 +3090,13 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-a-single-large-brilliant-diamond-on-56c4ad.jpg": {
+  "chars": [],
+  "desc": "A single large brilliant diamond on a dark stone surface under a hard spotlight, proud and strong mood, macro photograph. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+  "from": "GN006/i6",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-a-single-old-empty-coin-purse-b04d0f.jpg": {
   "chars": [],
   "desc": "A single old empty coin purse lying on a plain wooden table in soft window light. No people, no faces, no hands, no text, no logos anywhere.",
@@ -3332,6 +3346,13 @@
   "chars": [],
   "desc": "A towering earth dam slope seen from the river bed far below, the top lost in morning mist, sense of huge scale No people's faces. No logos, no brand names, no flags, no readable text anywhere.",
   "from": "X002/i16",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-a-turquoise-ring-lying-on-a-535132.jpg": {
+  "chars": [],
+  "desc": "A turquoise ring lying on a dusty old grey cloth with visible fine dust particles in a beam of light, macro photograph. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+  "from": "GN006/i10",
   "group": "neki",
   "shadow": false
  },
@@ -3776,6 +3797,13 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-an-old-wooden-jewellery-box-overflowing-8e03e6.jpg": {
+  "chars": [],
+  "desc": "An old wooden jewellery box overflowing with many loose gemstone rings, a pearl strand and a turquoise ring jumbled together in one heap, moody warm side light, macro photograph. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+  "from": "GN006/i0",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-an-open-dark-velvet-jewellery-box-c144b8.jpg": {
   "chars": [],
   "desc": "An open dark velvet jewellery box with separate compartments, each holding one gemstone ring, soft dim light. No hands, no people, no faces, no text, no logos anywhere.",
@@ -4001,6 +4029,13 @@
   "chars": [],
   "desc": "Extreme macro of a brilliant round diamond on black velvet, sharp rainbow fire. No hands, no people, no faces, no text, no logos anywhere.",
   "from": "GN001/i9",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-extreme-macro-of-a-diamond-with-30e268.jpg": {
+  "chars": [],
+  "desc": "Extreme macro of a diamond with a small chipped edge on its girdle, a jeweller's loupe beside it on a dark workbench, cool light. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+  "from": "GN006/i7",
   "group": "neki",
   "shadow": false
  },
@@ -4358,10 +4393,24 @@
   "group": "neki",
   "shadow": false
  },
+ "neki-several-gemstone-rings-each-in-its-ff3f1a.jpg": {
+  "chars": [],
+  "desc": "Several gemstone rings, each in its own small soft velvet pouch, neatly arranged in a row on a dark wooden table, elegant warm light. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+  "from": "GN006/i11",
+  "group": "neki",
+  "shadow": false
+ },
  "neki-several-loose-gemstones-laid-out-on-cf61be.jpg": {
   "chars": [],
   "desc": "Several loose gemstones laid out on a white cloth in an outdoor courtyard under strong midday sun. No hands, no people, no faces, no text, no logos anywhere.",
   "from": "GN003/i1",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-several-loose-polished-gemstones-a-blue-689d88.jpg": {
+  "chars": [],
+  "desc": "Several loose polished gemstones, a blue sapphire, a red ruby and a white pearl, lying close together on black velvet under a dim spotlight, mysterious dark mood, macro photograph. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+  "from": "GN006/i1",
   "group": "neki",
   "shadow": false
  },
@@ -4579,6 +4628,13 @@
   "chars": [],
   "desc": "Torn pieces of a handwritten list falling onto a courtyard floor in morning light, slow motion feel, cinematic. No people, no faces, no hands, no text, no logos anywhere.",
   "from": "TY002/i7",
+  "group": "neki",
+  "shadow": false
+ },
+ "neki-two-diamond-solitaire-rings-lying-touchi-1a97b5.jpg": {
+  "chars": [],
+  "desc": "Two diamond solitaire rings lying touching each other on black velvet, sparkling, dramatic side light, macro photograph. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+  "from": "GN006/i5",
   "group": "neki",
   "shadow": false
  },

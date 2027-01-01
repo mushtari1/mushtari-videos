@@ -1,0 +1,195 @@
+{
+ "handle": "@mushtarigems",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.18,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Photorealistic luxury gemstone photography, vertical 9:16, macro lens, rich deep colours, soft studio and natural light, dark elegant background, glossy reflections, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "id": "GN006",
+ "slug": "ek-saath-na-rakhein",
+ "length": [
+  55,
+  82
+ ],
+ "series": "پتھر کی نزاکت",
+ "subtitle": "",
+ "title": "ایک ساتھ نہ رکھیں",
+ "part": "نزاکت نمبر ۶",
+ "yt_title": "Saare Pathar Ek Dibbe Mein? Ye Ghalti Na Karein | Heera, Neelam, Moti, Feroza | Pathar Ki Nazakat #shorts",
+ "note": "Care facts only. No protection, fate, health or money claims. No prices. Voice reads the Devanagari 'say' (talaffuz engine).",
+ "sources": [
+  "Gems differ in hardness (Mohs scale): diamond 10, ruby and sapphire 9; pearl (2.5-4.5), turquoise (5-6) and opal (5.5-6.5) are much softer (GIA gem hardness / Mohs scale)",
+  "Harder gems can scratch softer gems when stored together; store each piece separately (GIA jewelry care: store pieces separately in a fabric-lined box with compartments or soft pouches)",
+  "Diamonds can scratch other gems and even other diamonds, so keep diamond jewellery apart (GIA diamond care)",
+  "Hardness is not toughness: a diamond can chip or break from a hard blow, e.g. at the girdle or along cleavage (GIA diamond toughness / care)",
+  "Store pearls separately from other jewellery, in a soft cloth or pouch; avoid sealed plastic bags (GIA pearl care)",
+  "Household dust contains quartz (hardness 7), which can scratch softer gems; do not wipe them with a dusty cloth (GIA gem care / durability)"
+ ],
+ "outro": {
+  "text": "پتھر یا انگوٹھی کے لیے WhatsApp کریں، یا Mushtari Gem Jeweller dot com۔ follow کریں، روز ایک نئی بات۔",
+  "say": "पत्थर या अँगूठी के लिए व्हाट्सऐप करें, या मुश्तरी जेम ज्वेलर डॉट कॉम। फ़ॉलो करें, रोज़ एक नई बात।",
+  "roman": "Pathar ya angoothi ke liye WhatsApp karein, ya Mushtari Gem Jeweller dot com. Follow karein, roz ek nayi baat.",
+  "hl": [
+   "whatsapp",
+   "website",
+   "follow"
+  ],
+  "big1": "پتھر کی نزاکت",
+  "big2": "ایک ساتھ نہ رکھیں",
+  "line": "واٹس ایپ ۰۳۲۵۱۵۵۶۶۶۶",
+  "img_from_scene": 11
+ },
+ "scenes": [
+  {
+   "text": "سارے پتھر ایک ہی ڈبے میں رکھتے ہیں؟ یہ چھوٹی سی غلطی، نرم پتھروں کو خراب کر سکتی ہے۔",
+   "say": "सारे पत्थर एक ही डब्बे में रखते हैं? ये छोटी सी ग़लती, नर्म पत्थरों को ख़राब कर सकती है।",
+   "roman": "SAARE pathar ek hi DABBE mein rakhte hain? Yeh chhoti si ghalti, narm pattharon ko kharab kar sakti hai.",
+   "hl": [
+    "saare",
+    "dabbe"
+   ],
+   "move": "in",
+   "img": "An old wooden jewellery box overflowing with many loose gemstone rings, a pearl strand and a turquoise ring jumbled together in one heap, moody warm side light, macro photograph. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "soft suspense hit"
+  },
+  {
+   "text": "لوگ کہتے ہیں، پتھر تو پتھر ہے، آپس میں ٹکرا کر کیا بگڑے گا۔ مگر سچ کیا ہے؟",
+   "say": "लोग कहते हैं, पत्थर तो पत्थर है, आपस में टकरा कर क्या बिगड़ेगा। मगर सच क्या है?",
+   "roman": "Log kehte hain, pathar to pathar hai, aapas mein TAKRA kar kya bigdega. Magar SACH kya hai?",
+   "hl": [
+    "takra",
+    "sach"
+   ],
+   "move": "out",
+   "img": "Several loose polished gemstones, a blue sapphire, a red ruby and a white pearl, lying close together on black velvet under a dim spotlight, mysterious dark mood, macro photograph. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "question sting"
+  },
+  {
+   "text": "سچ: ہر پتھر کی سختی الگ ہوتی ہے۔ ہیرا سب سے سخت ہے، پھر نیلم اور یاقوت۔",
+   "say": "सच: हर पत्थर की सख़्ती अलग होती है। हीरा सब से सख़्त है, फिर नीलम और याक़ूत।",
+   "roman": "Sach: har pathar ki SAKHTI alag hoti hai. HEERA sab se sakht hai, phir Neelam aur Yaqoot.",
+   "hl": [
+    "sakhti",
+    "heera"
+   ],
+   "move": "in",
+   "img": "A brilliant round diamond, a deep blue sapphire and a red ruby in a neat row on dark slate, crisp studio light with sparkles, macro photograph. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "low hit",
+   "reuse_img": "neki-a-diamond-a-ruby-a-sapphire-d72a44.jpg"
+  },
+  {
+   "text": "موتی، فیروزہ اور اوپل، ان کے مقابلے میں بہت نرم ہیں۔",
+   "say": "मोती, फ़ीरोज़ा और ओपल, इन के मुक़ाबले में बहुत नर्म हैं।",
+   "roman": "MOTI, FEROZA aur Opal, in ke muqable mein bahut narm hain.",
+   "hl": [
+    "moti",
+    "feroza"
+   ],
+   "move": "out",
+   "img": "A white pearl, a sky-blue turquoise cabochon and a milky opal with rainbow play of colour, resting side by side on soft cream silk, gentle light, macro photograph. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "soft whoosh"
+  },
+  {
+   "text": "سخت پتھر نرم پتھر سے رگڑ کھائے، تو اس پر خراشیں ڈال دیتا ہے، اور چمک چلی جاتی ہے۔",
+   "say": "सख़्त पत्थर नर्म पत्थर से रगड़ खाए, तो उस पर ख़राशें डाल देता है, और चमक चली जाती है।",
+   "roman": "Sakht pathar narm pathar se RAGAD khaaye, to us par KHARASHEIN daal deta hai, aur chamak chali jaati hai.",
+   "hl": [
+    "ragad",
+    "kharashein"
+   ],
+   "move": "in",
+   "img": "Extreme macro of a dull scratched white pearl surface with fine scratch lines, a sharp faceted diamond touching it, dark background, studio light. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "low hit",
+   "reuse_img": "gems-a-plain-unmarked-black-jeweller-s-loupe-d0b285.jpg"
+  },
+  {
+   "text": "اور ہیرا تو دوسرے ہیرے پر بھی خراش ڈال سکتا ہے۔",
+   "say": "और हीरा तो दूसरे हीरे पर भी ख़राश डाल सकता है।",
+   "roman": "Aur heera to DOOSRE HEERE par bhi kharash daal sakta hai.",
+   "hl": [
+    "doosre",
+    "heere"
+   ],
+   "move": "out",
+   "img": "Two diamond solitaire rings lying touching each other on black velvet, sparkling, dramatic side light, macro photograph. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "soft sparkle"
+  },
+  {
+   "text": "لوگ کہتے ہیں، ہیرا سخت ہے، اسے کچھ نہیں ہوتا۔",
+   "say": "लोग कहते हैं, हीरा सख़्त है, उसे कुछ नहीं होता।",
+   "roman": "Log kehte hain, heera SAKHT hai, use KUCH nahi hota.",
+   "hl": [
+    "sakht",
+    "kuch"
+   ],
+   "move": "in",
+   "img": "A single large brilliant diamond on a dark stone surface under a hard spotlight, proud and strong mood, macro photograph. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "question sting"
+  },
+  {
+   "text": "سچ: سخت ہونا اور مضبوط ہونا الگ بات ہے۔ زور کی چوٹ لگے، تو ہیرے کا کنارا بھی ٹوٹ سکتا ہے۔",
+   "say": "सच: सख़्त होना और मज़बूत होना अलग बात है। ज़ोर की चोट लगे, तो हीरे का किनारा भी टूट सकता है।",
+   "roman": "Sach: sakht hona aur MAZBOOT hona alag baat hai. Zor ki CHOT lage, to heere ka kinara bhi toot sakta hai.",
+   "hl": [
+    "mazboot",
+    "chot"
+   ],
+   "move": "out",
+   "img": "Extreme macro of a diamond with a small chipped edge on its girdle, a jeweller's loupe beside it on a dark workbench, cool light. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "low hit"
+  },
+  {
+   "text": "حل آسان ہے: ہر زیور کو الگ نرم تھیلی میں، یا کپڑے والے ڈبے کے الگ خانے میں رکھیں۔",
+   "say": "हल आसान है: हर ज़ेवर को अलग नर्म थैली में, या कपड़े वाले डब्बे के अलग ख़ाने में रखें।",
+   "roman": "Hal aasaan hai: har zewar ko ALAG narm thaili mein, ya kapde wale dabbe ke alag KHAANE mein rakhein.",
+   "hl": [
+    "alag",
+    "khaane"
+   ],
+   "move": "in",
+   "img": "An open dark velvet jewellery box with separate compartments, each holding one gemstone ring, soft dim light. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "soft whoosh",
+   "reuse_img": "neki-an-open-dark-velvet-jewellery-box-c144b8.jpg"
+  },
+  {
+   "text": "موتی کو سب سے الگ رکھیں، اور بند plastic کی تھیلی میں نہیں۔",
+   "say": "मोती को सब से अलग रखें, और बंद प्लास्टिक की थैली में नहीं।",
+   "roman": "Moti ko SAB SE ALAG rakhein, aur band PLASTIC ki thaili mein nahi.",
+   "hl": [
+    "alag",
+    "plastic"
+   ],
+   "move": "out",
+   "img": "A few loose round white and cream pearls of different sizes scattered on dark blue silk, soft side light. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "soft cloth rustle",
+   "reuse_img": "gems-a-few-loose-round-white-and-968fc0.jpg"
+  },
+  {
+   "text": "اور گرد والے کپڑے سے نہ پونچھیں۔ مٹی کے ذرے بھی نرم پتھر پر خراش ڈال دیتے ہیں۔",
+   "say": "और गर्द वाले कपड़े से न पोंछें। मिट्टी के ज़र्रे भी नर्म पत्थर पर ख़राश डाल देते हैं।",
+   "roman": "Aur GARD wale kapde se na ponchhein. MITTI ke zarre bhi narm pathar par kharash daal dete hain.",
+   "hl": [
+    "gard",
+    "mitti"
+   ],
+   "move": "in",
+   "img": "A turquoise ring lying on a dusty old grey cloth with visible fine dust particles in a beam of light, macro photograph. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "soft whoosh"
+  },
+  {
+   "text": "آپ اپنے زیور کس چیز میں رکھتے ہیں؟ comment میں بتائیں۔",
+   "say": "आप अपने ज़ेवर किस चीज़ में रखते हैं? कमेंट में बताएँ।",
+   "roman": "Aap apne ZEWAR kis cheez mein rakhte hain? COMMENT mein batayein.",
+   "hl": [
+    "zewar",
+    "comment"
+   ],
+   "move": "out",
+   "img": "Several gemstone rings, each in its own small soft velvet pouch, neatly arranged in a row on a dark wooden table, elegant warm light. No hands, no people, no faces, no text, no labels, no logos anywhere.",
+   "sfx": "soft sparkle"
+  }
+ ]
+}
