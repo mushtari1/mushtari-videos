@@ -1,0 +1,130 @@
+{
+ "id": "AC01v2-reveal",
+ "title": "آخری کال",
+ "kind": "character reveal promo (Episode 1, realistic remake)",
+ "brand": "Mushtari Production",
+ "credit": "Written & Directed by Afroz Merchant",
+ "video": "film/aakhri-call/AC01v2-reveal-promo.mp4",
+ "story": "film/aakhri-call/AC01v2-reveal-story.mp4",
+ "frames": "film/aakhri-call/AC01v2-reveal-frames.jpg",
+ "voice": "laksh",
+ "voice_id": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 0.97,
+ "music": "suspense",
+ "music_note": "saved suspense track (auto/assets/music/suspense.mp3) from 29.09 s so its pulse comes in on the Abbu reveal and the montage cuts land on its beats (0.395 s); ducked under the voice (SFX tails too), dropped out for the hook, a beat of silence before the end card",
+ "note": "User 2027-01-01: 'pehle mujhe ek promo banane do, character ban gaye na to reveal to karoon, aur phir raat ko video laga doon.' Only existing pictures and clips (cast portraits auto/assets/chars/aakhricall/*.jpg, motion clips auto/clips/AC01v2/S01,S04-S09.mp4); no new paid pictures or video. Shows only what Episode 1 shows; no clock time on the end card.",
+ "lines": [
+  {
+   "who": "saad",
+   "text": "یہ ہے سعد... ہماری کہانی کی آنکھیں۔",
+   "roman": "Ye hai SAAD… hamari kahani ki aankhein.",
+   "hl": [
+    "saad"
+   ],
+   "say": "ये है साद... हमारी कहानी की आँखें।"
+  },
+  {
+   "who": "fahad",
+   "text": "بڑا بھائی فہد... جو کچھ چھپا رہا ہے۔",
+   "roman": "Bada bhai FAHAD… jo kuch chhupa raha hai.",
+   "hl": [
+    "fahad"
+   ],
+   "say": "बड़ा भाई फ़हद... जो कुछ छुपा रहा है।"
+  },
+  {
+   "who": "abbu",
+   "text": "اور ابو... جو بہت کم بولتے ہیں۔",
+   "roman": "Aur ABBU… jo bahut kam bolte hain.",
+   "hl": [
+    "abbu"
+   ],
+   "say": "और अब्बू... जो बहुत कम बोलते हैं।"
+  },
+  {
+   "who": "hook",
+   "text": "ابو کو کیسے پتا تھا؟",
+   "roman": "ABBU KO KAISE PATA THA?",
+   "hl": [
+    "kaise",
+    "pata",
+    "tha"
+   ],
+   "say": "अब्बू को कैसे पता था?"
+  },
+  {
+   "who": "endcard",
+   "text": "آخری کال۔ ایپیسوڈ ایک۔ آج رات۔",
+   "roman": "Aakhri Call. Episode 1. Aaj raat.",
+   "hl": [
+    "call"
+   ],
+   "say": "आख़िरी कॉल... एपिसोड एक... आज रात।"
+  }
+ ],
+ "captions": [
+  {
+   "who": "ammi",
+   "roman": "Har baat ki khabar rakhti hain.",
+   "note": "on screen only, no voice"
+  }
+ ],
+ "tags": {
+  "saad": [
+   "SAAD",
+   "CHHOTA BETA"
+  ],
+  "fahad": [
+   "FAHAD",
+   "BADA BETA"
+  ],
+  "ammi": [
+   "AMMI",
+   "NASREEN"
+  ],
+  "abbu": [
+   "ABBU",
+   "JAVED SAHAB"
+  ]
+ },
+ "edit": [
+  {
+   "t": "0.00-3.00",
+   "what": "cold open: S01 phone on the bedside table, rain + clock; phone ring, low drone; 'Mushtari Production pesh karta hai'"
+  },
+  {
+   "t": "3.00-8.17",
+   "what": "SAAD: S07 rooftop (3.2-5.4 s of the clip), whoosh, riser, boom at 5.21 -> portrait push-in with parallax + name tag SAAD / CHHOTA BETA, line 0"
+  },
+  {
+   "t": "8.17-12.96",
+   "what": "FAHAD: S06 phone (0.5-2.7 s), riser, boom at 10.38 -> portrait + tag FAHAD / BADA BETA, line 1"
+  },
+  {
+   "t": "12.96-17.96",
+   "what": "AMMI: S05 kitchen (1.5-3.7 s), riser, boom at 15.17 -> portrait + tag AMMI / NASREEN, caption only"
+  },
+  {
+   "t": "17.96-23.25",
+   "what": "ABBU: S04 shutter (1.8-4.0 s), boom at 20.17 -> portrait + tag ABBU / JAVED SAHAB, the music pulse comes in, line 2"
+  },
+  {
+   "t": "23.25-26.42",
+   "what": "montage on the beats (0.79 s each): S09, S08, S06, S01 + ring burst; whoosh, hit and flash on each cut"
+  },
+  {
+   "t": "26.42-29.33",
+   "what": "music drops out; boom, heartbeat; Abbu's eyes in the dark; 'ABBU KO KAISE PATA THA?' line 3; 0.4 s silence"
+  },
+  {
+   "t": "29.33-34.92",
+   "what": "end card: AAKHRI CALL · Episode 1 · Aaj raat, Mushtari Production pesh karta hai, Written & Directed by Afroz Merchant; boom; line 4"
+  }
+ ],
+ "grade": "one teal/amber grade, light grain, vignette, letterbox bars 132 px, 24 fps, -14 LUFS",
+ "story_edit": "AC01v2-reveal-story.mp4 (11.1 s): SAAD, FAHAD, AMMI, ABBU portraits with parallax + name tags, 1.58 s each on the beat (boom + whoosh), then the end card with line 4",
+ "cost": {
+  "voice_credits": 75,
+  "note": "5 Laksh lines, 1 take each (ElevenLabs character-cost 16+17+16+10+16); no new pictures or clips"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "video": "film/aakhri-call/AC01v2-reveal-promo.mp4",
+ "sha256": "10ca2098996ff2f4fa2b949da6937572ff60c1dbd1c7aefb02342f297578dc82",
+ "checked_at": "2027-01-01T13:11:38Z",
+ "script": "film/aakhri-call/AC01v2-reveal-promo.json",
+ "problems": [],
+ "tech": {
+  "duration": 34.9,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 19.0,
+  "problems": [],
+  "mean_db": -15.1,
+  "silent_gaps": []
+ },
+ "heard": {
+  "small": "یہ ہے ساتھ ہماری کہانی کی آنکے بڑا بھائی فہد جو کچھ چھپا رہا ہے اور اببو جو بہت کم بولتے ہیں اببو کو کیسے پتا تھا آخری کال اپیسوڈ ایک آجرات"
+ },
+ "word_score": 1.0,
+ "lines": [
+  {
+   "line": 0,
+   "score": 1.0,
+   "text": "یہ ہے سعد... ہماری کہانی کی آنکھیں۔",
+   "words": []
+  },
+  {
+   "line": 1,
+   "score": 1.0,
+   "text": "بڑا بھائی فہد... جو کچھ چھپا رہا ہے۔",
+   "words": []
+  },
+  {
+   "line": 2,
+   "score": 1.0,
+   "text": "اور ابو... جو بہت کم بولتے ہیں۔",
+   "words": []
+  },
+  {
+   "line": 3,
+   "score": 1.0,
+   "text": "ابو کو کیسے پتا تھا؟",
+   "words": []
+  },
+  {
+   "line": 4,
+   "score": 1.0,
+   "text": "آخری کال۔ ایپیسوڈ ایک۔ آج رات۔",
+   "words": []
+  }
+ ],
+ "pass": true,
+ "seconds": 26
+}

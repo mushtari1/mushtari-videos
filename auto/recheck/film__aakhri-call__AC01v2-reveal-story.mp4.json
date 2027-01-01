@@ -1,0 +1,31 @@
+{
+ "video": "film/aakhri-call/AC01v2-reveal-story.mp4",
+ "sha256": "e195d02d8e2bbe5058c2cc1412e8b9ef04db26e469936814c1a5f189010fef9a",
+ "checked_at": "2027-01-01T13:14:38Z",
+ "script": "film/aakhri-call/AC01v2-reveal-promo.json (only its line 4, the end card line the story cut says)",
+ "problems": [],
+ "tech": {
+  "duration": 11.1,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 4.7,
+  "problems": [],
+  "mean_db": -14.2,
+  "silent_gaps": []
+ },
+ "heard": {
+  "small": "آخری کال اپیسوڈ ایک آج راتھ۔"
+ },
+ "word_score": 1.0,
+ "lines": [
+  {
+   "line": 0,
+   "score": 1.0,
+   "text": "آخری کال۔ ایپیسوڈ ایک۔ آج رات۔",
+   "words": []
+  }
+ ],
+ "pass": true,
+ "seconds": 6
+}
