@@ -1,0 +1,260 @@
+{
+ "look": "3d animated",
+ "art": "3d",
+ "handle": "@mushtarieneki",
+ "brand": "Mushtari Neki",
+ "subtitle": "",
+ "series": "سبق آموز کہانی",
+ "part": "مشتری نیکی",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  65,
+  95
+ ],
+ "id": "IS003",
+ "slug": "ghussa-pi-jana",
+ "title": "غصہ پی جانا",
+ "yt_title": "Ghussa Pi Jana | Asal Pehlwan Kaun? | Islamic Kahani",
+ "moral": "Ghusse ke waqt khud ko rok lena hi asal taaqat hai",
+ "ref": "Sahih Bukhari 6114",
+ "note": "Original modern story (street cricket, a wrong OUT call, the boy controls his anger). FREE pictures only: saved 3D pictures cache/kahani/F011 (F003/F004 family set: Hamza, Bilal, Abbu, Ammi, Sara; girls and mother hair covered), sd-turbo objects in clips/IS003 (no people). Only paid part = Laksh voice. Bukhari 6114 read (auto/hadith/bukhari/6114.json, EN; UR edition not reachable, fawazahmed0 CDN blocked): meaning only, Arabic not voiced.",
+ "characters": {},
+ "new_pictures": {},
+ "outro": {
+  "text": "ایسی اور کہانیوں کے لیے، مشتری نیکی کو فالو کریں۔",
+  "say": "ऐसी और कहानियों के लिए, मुश्तरी नेकी को फ़ॉलो करें।",
+  "roman": "Aisi aur kahaniyon ke liye, Mushtari Neki ko follow karein.",
+  "img_from_scene": 14
+ },
+ "scenes": [
+  {
+   "text": "بیٹ ہاتھ میں تھا، اور آنکھوں میں غصہ… بس ایک پل، اور بچپن کی دوستی ٹوٹ جاتی۔",
+   "roman": "Bat haath mein tha, aur aankhon mein GHUSSA… bas ek pal, aur bachpan ki dosti toot jaati.",
+   "say": "बैट हाथ में था, और आँखों में ग़ुस्सा… बस एक पल, और बचपन की दोस्ती टूट जाती।",
+   "hl": [
+    "ghussa"
+   ],
+   "src": "F011/i0",
+   "veo2d": "Two 13-year-old Pakistani boys playing street cricket in a narrow residential lane at golden evening light",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i0) Two 13-year-old Pakistani boys playing street cricket in a narrow residential lane at golden evening light",
+   "move": "in"
+  },
+  {
+   "text": "مشتری نیکی کی کہانی: غصہ پی جانا۔",
+   "roman": "Mushtari Neki ki kahani: GHUSSA pi jana.",
+   "say": "मुश्तरी नेकी की कहानी: ग़ुस्सा पी जाना।",
+   "hl": [
+    "ghussa"
+   ],
+   "src": "clips/IS003/A.png",
+   "veo2d": "Wooden cricket bat and a green tennis ball lying on the dusty ground of a narrow brick lane in an old Pakistani neighbourhood at golden sunset",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS003/A.png) Wooden cricket bat and a green tennis ball lying on the dusty ground of a narrow brick lane in an old Pakistani neighbourhood at golden sunset",
+   "move": "out"
+  },
+  {
+   "text": "حمزہ اور بلال بچپن کے دوست تھے۔ اسکول بھی ساتھ، اور کھیل بھی ساتھ۔",
+   "roman": "Hamza aur Bilal bachpan ke DOST the. School bhi saath, aur khel bhi saath.",
+   "say": "हमज़ा और बिलाल बचपन के दोस्त थे। स्कूल भी साथ, और खेल भी साथ।",
+   "hl": [
+    "dost"
+   ],
+   "src": "F011/i3",
+   "veo2d": "Inside a simple Pakistani classroom, the schoolboy friend whispering to the 13-year-old boy, both laughing",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i3) Inside a simple Pakistani classroom, the schoolboy friend whispering to the 13-year-old boy, both laughing",
+   "move": "left"
+  },
+  {
+   "text": "ایک شام گلی میں کرکٹ کا میچ تھا۔ حمزہ بیٹنگ پر تھا، اور جیتنے کے لیے صرف ایک رن چاہیے تھا۔",
+   "roman": "Ek shaam gali mein CRICKET ka match tha. Hamza batting par tha, aur jeetne ke liye sirf ek run chahiye tha.",
+   "say": "एक शाम गली में क्रिकेट का मैच था। हमज़ा बैटिंग पर था, और जीतने के लिए सिर्फ़ एक रन चाहिए था।",
+   "hl": [
+    "cricket"
+   ],
+   "src": "F011/i0",
+   "veo2d": "Two boys playing street cricket in a narrow lane at golden evening light",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i0) Two boys playing street cricket in a narrow lane at golden evening light",
+   "move": "right"
+  },
+  {
+   "text": "بلال نے گیند پھینکی، اور زور سے چلایا: آؤٹ! حمزہ بولا: گیند تو وکٹ کو چھوئی بھی نہیں!",
+   "roman": "Bilal ne gend phenki, aur zor se chillaya: OUT! Hamza bola: gend to wicket ko chhui bhi nahi!",
+   "say": "बिलाल ने गेंद फेंकी, और ज़ोर से चिल्लाया: आउट! हमज़ा बोला: गेंद तो विकेट को छुई भी नहीं!",
+   "hl": [
+    "out"
+   ],
+   "src": "clips/IS003/B.png",
+   "veo2d": "Cricket stumps made of stacked bricks knocked over in a narrow dusty brick lane at sunset, a green tennis ball rolling beside them",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS003/B.png) Cricket stumps made of stacked bricks knocked over in a narrow dusty brick lane at sunset, a green tennis ball rolling beside them",
+   "move": "in"
+  },
+  {
+   "text": "بلال ہنسا: ہار مان لو، پہلوان! سارے بچے ہنسنے لگے، اور حمزہ کا چہرہ لال ہو گیا۔",
+   "roman": "Bilal hansa: haar maan lo, PEHLWAN! Saare bachche hansne lage, aur Hamza ka chehra laal ho gaya.",
+   "say": "बिलाल हँसा: हार मान लो, पहलवान! सारे बच्चे हँसने लगे, और हमज़ा का चेहरा लाल हो गया।",
+   "hl": [
+    "pehlwan"
+   ],
+   "src": "F011/i7",
+   "veo2d": "Emotional close-up of the 13-year-old boy, eyes wet, biting his lip, struggling inside",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i7) Emotional close-up of the 13-year-old boy, eyes wet, biting his lip, struggling inside",
+   "move": "out"
+  },
+  {
+   "text": "اس نے بیٹ زور سے پکڑا۔ دل چاہا کہ ابھی بلال کو مزہ چکھا دے۔",
+   "roman": "Us ne bat zor se pakda. Dil chaha ke abhi Bilal ko MAZA chakha de.",
+   "say": "उस ने बैट ज़ोर से पकड़ा। दिल चाहा कि अभी बिलाल को मज़ा चखा दे।",
+   "hl": [
+    "maza"
+   ],
+   "src": "clips/IS003/E.png",
+   "veo2d": "Dramatic low angle close view of a wooden cricket bat standing upright on dusty ground, red stormy sunset sky behind, tense mood",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS003/E.png) Dramatic low angle close view of a wooden cricket bat standing upright on dusty ground, red stormy sunset sky behind, tense mood",
+   "move": "left"
+  },
+  {
+   "text": "تبھی اسے ابو کی بات یاد آئی: بیٹا، غصے میں اٹھا ہوا ہاتھ، اکثر عمر بھر کا پچھتاوا بن جاتا ہے۔",
+   "roman": "Tabhi use Abbu ki baat YAAD aayi: beta, ghusse mein utha hua haath, aksar umar bhar ka pachhtawa ban jata hai.",
+   "say": "तभी उसे अब्बू की बात याद आई: बेटा, ग़ुस्से में उठा हुआ हाथ, अक्सर उम्र भर का पछतावा बन जाता है।",
+   "hl": [
+    "yaad"
+   ],
+   "src": "F011/i10",
+   "veo2d": "Night in a modest Pakistani home, the father gently placing his hand on the shoulder of the boy, soft lamp",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i10) Night in a modest Pakistani home, the father gently placing his hand on the shoulder of the boy, soft lamp",
+   "move": "right"
+  },
+  {
+   "text": "حمزہ نے بیٹ دیوار سے لگا دیا، لمبی سانس لی، اور چپ چاپ گھر چلا گیا۔",
+   "roman": "Hamza ne bat DEEWAR se laga diya, lambi saans li, aur chupchaap ghar chala gaya.",
+   "say": "हमज़ा ने बैट दीवार से लगा दिया, लंबी साँस ली, और चुपचाप घर चला गया।",
+   "hl": [
+    "deewar"
+   ],
+   "src": "clips/IS003/C.png",
+   "veo2d": "Wooden cricket bat leaning against an old brick wall in an empty narrow lane at dusk, a small wall lamp glowing, calm mood",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS003/C.png) Wooden cricket bat leaning against an old brick wall in an empty narrow lane at dusk, a small wall lamp glowing, calm mood",
+   "move": "in"
+  },
+  {
+   "text": "رات کو چھوٹی بہن سارہ نے پوچھا: بھیا، آپ تو اتنے طاقتور ہیں، پھر چپ کیوں رہے؟",
+   "roman": "Raat ko chhoti behen Sara ne poocha: Bhaiya, aap to itne TAAQATWAR hain, phir chup kyun rahe?",
+   "say": "रात को छोटी बहन सारा ने पूछा: भैया, आप तो इतने ताक़तवर हैं, फिर चुप क्यों रहे?",
+   "hl": [
+    "taaqatwar"
+   ],
+   "src": "F011/i17",
+   "veo2d": "The little girl (hair fully covered by a pink dupatta) whispering to her older brother on the bed at night",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i17) The little girl (hair fully covered by a pink dupatta) whispering to her older brother on the bed at night",
+   "move": "out"
+  },
+  {
+   "text": "حمزہ مسکرایا: لڑنا آسان تھا، سارہ۔ خود کو روکنا مشکل تھا۔",
+   "roman": "Hamza muskuraya: ladna aasaan tha, Sara. Khud ko ROKNA mushkil tha.",
+   "say": "हमज़ा मुस्कुराया: लड़ना आसान था, सारा। ख़ुद को रोकना मुश्किल था।",
+   "hl": [
+    "rokna"
+   ],
+   "src": "F011/i18",
+   "veo2d": "The little girl (hair covered by a pink dupatta) with her smiling brother on the bed, lamp light",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i18) The little girl (hair covered by a pink dupatta) with her smiling brother on the bed, lamp light",
+   "move": "left"
+  },
+  {
+   "text": "اگلی صبح اسکول کے گیٹ پر بلال خود آیا: یار، گیند وکٹ کو نہیں لگی تھی۔ معاف کر دو۔",
+   "roman": "Agli subah school ke gate par Bilal khud aaya: yaar, gend wicket ko nahi lagi thi. MAAF kar do.",
+   "say": "अगली सुबह स्कूल के गेट पर बिलाल ख़ुद आया: यार, गेंद विकेट को नहीं लगी थी। माफ़ कर दो।",
+   "hl": [
+    "maaf"
+   ],
+   "src": "F011/i2",
+   "veo2d": "Two schoolboys at a simple Pakistani school gate, arm on shoulder, smiling",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i2) Two schoolboys at a simple Pakistani school gate, arm on shoulder, smiling",
+   "move": "right"
+  },
+  {
+   "text": "امی نے سنا تو آنکھیں بھر آئیں: میرا بیٹا آج سچ میں پہلوان بنا۔",
+   "roman": "Ammi ne suna to aankhen bhar aayin: mera beta aaj sach mein PEHLWAN bana.",
+   "say": "अम्मी ने सुना तो आँखें भर आईं: मेरा बेटा आज सच में पहलवान बना।",
+   "hl": [
+    "pehlwan"
+   ],
+   "src": "F011/i19",
+   "veo2d": "Close-up of the loving mother smiling with teary eyes, her hair fully covered by a maroon dupatta",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i19) Close-up of the loving mother smiling with teary eyes, her hair fully covered by a maroon dupatta",
+   "move": "in"
+  },
+  {
+   "text": "نبی کریم ﷺ نے فرمایا: پہلوان وہ نہیں جو لوگوں کو پچھاڑ دے، بلکہ اصل طاقتور وہ ہے جو غصے کے وقت اپنے آپ پر قابو رکھے۔ (صحیح بخاری 6114)",
+   "roman": "Nabi Kareem (SAW) ne farmaya: pehlwan woh nahi jo logon ko pachhaad de, balki asal TAAQATWAR woh hai jo ghusse ke waqt apne aap par qaboo rakhe. (Sahih Bukhari 6114)",
+   "say": "नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: पहलवान वो नहीं जो लोगों को पछाड़ दे, बल्कि असल ताक़तवर वो है जो ग़ुस्से के वक़्त अपने आप पर क़ाबू रखे।",
+   "hl": [
+    "taaqatwar"
+   ],
+   "src": "clips/IS003/D.png",
+   "veo2d": "Carved wooden book stand (rehal) holding a closed book wrapped in green cloth, prayer beads beside it, soft dawn light through a window of a simple room",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS003/D.png) Carved wooden book stand (rehal) holding a closed book wrapped in green cloth, prayer beads beside it, soft dawn light through a window of a simple room",
+   "move": "out"
+  },
+  {
+   "text": "سبق: غصہ آئے تو خود کو روک لینا ہی اصل بہادری ہے۔",
+   "roman": "Sabaq: ghussa aaye to khud ko rok lena hi asal BAHADURI hai.",
+   "say": "सबक़: ग़ुस्सा आए तो ख़ुद को रोक लेना ही असल बहादुरी है।",
+   "hl": [
+    "bahaduri"
+   ],
+   "src": "F011/i20",
+   "veo2d": "Evening family scene on a simple rooftop, the mother (hair fully covered by a maroon dupatta) and the father sitting, the little girl (hair covered) serving tea",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i20) Evening family scene on a simple rooftop, the mother (hair fully covered by a maroon dupatta) and the father sitting, the little girl (hair covered) serving tea",
+   "move": "left"
+  },
+  {
+   "text": "یہ کہانی ایک صحیح حدیث سے متاثر ہو کر لکھی گئی ہے۔",
+   "roman": "Ye kahani ek sahih hadith se MUTASIR ho kar likhi gayi hai.",
+   "say": "ये कहानी एक सहीह हदीस से मुतास्सिर हो कर लिखी गई है।",
+   "hl": [
+    "mutasir"
+   ],
+   "src": "clips/IS003/A.png",
+   "veo2d": "Wooden cricket bat and a green tennis ball lying on the dusty ground of a narrow brick lane in an old Pakistani neighbourhood at golden sunset",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/IS003/A.png) Wooden cricket bat and a green tennis ball lying on the dusty ground of a narrow brick lane in an old Pakistani neighbourhood at golden sunset",
+   "move": "right"
+  }
+ ]
+}
