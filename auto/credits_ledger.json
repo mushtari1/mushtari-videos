@@ -204,18 +204,19 @@
    "/v1/text-to-speech/2pg8v7TIQjDTP7apefCe": 37,
    "/v1/text-to-speech/3T5Zbv3ekfwIvj6wyRNC": 108,
    "/v1/text-to-speech/GnmcdQ5D9NktfEwK2h3j": 21,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 6850,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 6936,
    "/v1/text-to-speech/loam69dWMuO02Rk0RG3L": 66,
    "/v1/text-to-speech/o85TqPN3F4P7dWae2paA": 81,
    "/v1/text-to-speech/vamP8SB8evZBLrSqB3oW": 21
   },
   "notes": {
-   "user approved 2027-01-01 'Haan dialogue banao'": 496,
+   "user approved 2027-01-01 'Haan dialogue banao'": 506,
    "user approved 2027-01-01 'Haan motion banao' (AC01v2 motion redo)": 4848,
    "user approved 2027-01-01 'Haan motion banao' (AC01v2 motion)": 100359,
-   "user approved 2027-01-01 'Haan sab bana ke laga do'": 1751,
-   "user asked 2027-01-01 tawakkul reel": 458
+   "user approved 2027-01-01 'Haan sab bana ke laga do'": 1827,
+   "user asked 2027-01-01 tawakkul reel": 458,
+   "user approved 2027-01-01 'Haan sab bana ke laga do' (G015 Gomed voice, Laksh)": 1096
   },
-  "spent": 127832
+  "spent": 127918
  }
 }
