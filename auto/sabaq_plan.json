@@ -239,8 +239,8 @@
    "ig_media_id": "18121645892520722",
    "ig_first_comment_id": "17989428323905110",
    "ig_story_id": "17965292772012225",
-   "yt_video_id": null,
-   "yt_pending": true,
+   "yt_video_id": "TXcdo9JCu6o",
+   "yt_pending": false,
    "yt_error": "2027-01-01 00:49 UTC: Windsor's daily YouTube upload capacity is used up (resets midnight Pacific / 08:00 UTC)",
    "yt_upload": {
     "account": "172109",
@@ -262,7 +262,8 @@
    },
    "fb": "skipped (no Afroz FB page in Windsor facebook_organic)",
    "story_clip": "stories/new/2027-01-01-afroz-AS012-abbu-ki-dukaan.mp4",
-   "note_post": "IG create timed out; identical retry after 70 s returned the existing id (no double post). Teaser gate: tech-only (10 s clip; full-script word check falsely flagged lines outside the clip)."
+   "note_post": "IG create timed out; identical retry after 70 s returned the existing id (no double post). Teaser gate: tech-only (10 s clip; full-script word check falsely flagged lines outside the clip).",
+   "yt_posted": "2027-01-01 ~08:2x UTC retry after Windsor capacity reset: https://www.youtube.com/watch?v=TXcdo9JCu6o (gate re-run OK; history checked first, no earlier upload)"
   },
   {
    "id": "AS013",

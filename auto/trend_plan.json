@@ -291,8 +291,8 @@
     "pictures": "free (local Segmind-Vega), no paid pictures; voice Laksh only",
     "budget_note": "ElevenLabs day already at 18,901 of 16,000 before this render (other videos); TY006 voice 413 credits (19,314 after); Gemini $0",
     "youtube_text": "auto/trend/TY006-youtube.txt",
-    "status": "yt_pending",
-    "yt_pending": true,
+    "status": "posted",
+    "yt_pending": false,
     "yt_refused": "2027-01-01 ~06:30 UTC: Windsor 'daily YouTube upload capacity is used up' (resets 08:00 UTC = 1 PM PKT); not posted, nothing scheduled by this task",
     "yt_upload": {
      "account": "172109",
@@ -315,7 +315,9 @@
      "default_language": "ur",
      "default_audio_language": "ur"
     },
-    "instagram": "never (YouTube-only trend slot)"
+    "instagram": "never (YouTube-only trend slot)",
+    "yt_video_id": "uG6GpMG_Q20",
+    "yt_posted": "2027-01-01 ~08:2x UTC retry after Windsor capacity reset: https://www.youtube.com/watch?v=uG6GpMG_Q20 (gate re-run OK; history checked first, no earlier upload)"
    }
   }
  ],

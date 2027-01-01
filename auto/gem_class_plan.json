@@ -35,9 +35,10 @@
    "ig_media_id": "18660619780062874",
    "ig_first_comment_id": "18101283557669340",
    "ig_story_id": "17976178205960267",
-   "yt_video_id": null,
-   "yt_pending": true,
-   "yt_note": "2026-12-31 ~18:35 UTC: Windsor daily YouTube upload capacity used up (resets midnight PT). Upload HC02 to YT 222732 after reset with title 'Heera Class 2: Carat Wazan Hai, Size Nahi | Diamond Urdu #shorts', description = IG caption, public, made_for_kids false, category 26; check get_action_history first."
+   "yt_video_id": "zR0ExZjw0ig",
+   "yt_pending": false,
+   "yt_note": "2026-12-31 ~18:35 UTC: Windsor daily YouTube upload capacity used up (resets midnight PT). Upload HC02 to YT 222732 after reset with title 'Heera Class 2: Carat Wazan Hai, Size Nahi | Diamond Urdu #shorts', description = IG caption, public, made_for_kids false, category 26; check get_action_history first.",
+   "yt_posted": "2027-01-01 ~08:2x UTC retry after Windsor capacity reset: https://www.youtube.com/watch?v=zR0ExZjw0ig (gate re-run OK; history checked first, no earlier upload)"
   },
   {
    "id": "HC03",
