@@ -1,0 +1,20 @@
+{
+ "video": "gems/collection/GC13-firozi-hara-oval.mp4",
+ "sha256": "645515ea6cb5193340f6790432fef10cbaf9af3ecdf5335e87ff62778c6e4a4e",
+ "checked_at": "2027-01-01T18:14:14Z",
+ "script": null,
+ "problems": [],
+ "tech": {
+  "duration": 15.6,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 9.5,
+  "problems": [],
+  "mean_db": -23.3,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 1
+}
