@@ -75,3 +75,14 @@ Realistic look (not cartoon), every shot an ElevenLabs image-to-video clip, susp
 Episode 1 now only introduces the family (name tags) and ends on "Abbu ko kaise pata tha?"; the main story opens in episode 2.
 Script auto/film/aakhri-call/ep1v2/AC01v2.json (34 shots) + film/aakhri-call/AC01v2-script.md; realistic cast (descriptions +
 portraits) in auto/assets/chars/aakhricall/ (cast.json) — use these faces and clothes in every later episode.
+
+## Release schedule and cost (user 2027-01-01: "Haan hafte mein 2 qist")
+- 2 episodes a week, 10 PM PKT, on Afroz Merchant IG reel + YT + IG story (the user's explicit ask for this series).
+  Days: Tuesday and Friday. Episode 1 goes out once the lip-sync version is ready and the user says OK; episode 2 on
+  the next Tuesday or Friday after that.
+- Style from episode 1 onward (user 2027-01-01): a real drama. Characters speak on camera with lip-sync (creatify-aurora-2)
+  in their own scene, live back-and-forth in full sentences, voice-over only for the narrator and inner thoughts.
+  Cast: Saad = Laksh, Fahad = Zain EZGefJ82s36V84gGBOAm, Bilal = Hassan, Abbu = cast_abbu, Ammi = Elaaf cast_ammi_ac.
+- Cost plan per episode, about 50-65k credits: reuse the episode 1 location clips (house, dinner table, rooms, gate,
+  street), only 10-15 new Veo clips for new actions, lip-sync on the key 12-15 lines; voices about 2-3k.
+  Episode 1 cost about 164k (all locations made for the first time). Ask the user before going past 70k on one episode.
