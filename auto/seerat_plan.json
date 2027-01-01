@@ -465,8 +465,8 @@
     "Seerat Ibn Hisham",
     "Ar-Raheeq al-Makhtum"
    ],
-   "notes": "Rendered 2026-12-31 (Seerat render task, not posted). Laksh voice (fitted x1.14), sad music, no Veo; all 14 pictures reused from the saved Seerat library (scenery only, no people, sheet checked). Gap between the two deaths stated as ikhtilaf (a few days to two months). Abu Jahl/Abdullah bin Abi Umayya and Abu Talib words only reported by the narrator.",
-   "status": "rendered",
+   "notes": "Rendered 2026-12-31 (Seerat render task, not posted). Laksh voice (fitted x1.14), sad music, no Veo; all 14 pictures reused from the saved Seerat library (scenery only, no people, sheet checked). Gap between the two deaths stated as ikhtilaf (a few days to two months). Abu Jahl/Abdullah bin Abi Umayya and Abu Talib words only reported by the narrator. 2027-01-01 Fajr run: gate GATE: OK 97%, frames re-checked (no people). Posted IG reel+comment+story, FB reel+story. YouTube waiting for capacity reset.",
+   "status": "posted",
    "file": "seerat/S019-aam-ul-huzn.mp4",
    "script": "auto/seerat/S019-aam-ul-huzn.json",
    "story_image": "seerat/S019-story.jpg",
@@ -474,7 +474,15 @@
    "rendered_date": "2026-12-31",
    "yt_title": "Seerat-un-Nabi (SAW) Part 19 | Aam-ul-Huzn: Gham Ka Saal",
    "gate": "GATE: OK, alfaaz 97% sahi (auto/recheck/seerat__S019-aam-ul-huzn.mp4.json)",
-   "note": "re-rendered without voice speed-up (2026-12-31): narration shortened, no atempo, 84.6 s"
+   "note": "re-rendered without voice speed-up (2026-12-31): narration shortened, no atempo, 84.6 s",
+   "posted_date": "2027-01-01",
+   "ig_media_id": "18004099032024529",
+   "ig_comment_id": "18626190913067694",
+   "ig_story_id": "18122177909103770",
+   "fb_post_id": "1531020293434977_122112122991578572",
+   "fb_story_id": "1031571262878143",
+   "story_mp4": "stories/new/2027-01-01-neki-S019-aam-ul-huzn.mp4",
+   "youtube": "pending: Windsor daily YouTube capacity used up at 00:4x UTC; retry after 08:00 UTC"
   },
   {
    "id": "S020",
