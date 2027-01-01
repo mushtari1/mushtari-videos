@@ -1,0 +1,20 @@
+{
+ "video": "stories/new/2027-01-01-afroz-AS012-abbu-ki-dukaan.mp4",
+ "sha256": "829392f54e562156030ca42327bd67a339bc70c66c5d30d266ccf08f4e98206c",
+ "checked_at": "2027-01-01T00:50:08Z",
+ "script": null,
+ "problems": [],
+ "tech": {
+  "duration": 10.0,
+  "video": true,
+  "audio": true,
+  "size": "720x1280",
+  "mb": 1.1,
+  "problems": [],
+  "mean_db": -18.5,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 0
+}
