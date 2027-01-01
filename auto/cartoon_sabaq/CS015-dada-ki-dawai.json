@@ -1,0 +1,328 @@
+{
+ "look": "3d animated",
+ "art": "3d",
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "subtitle": "",
+ "series": "گھر کی کہانیاں",
+ "part": "مشتری کارٹونز",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  80,
+  125
+ ],
+ "id": "CS015",
+ "slug": "dada-ki-dawai",
+ "title": "دادا کی دوائی",
+ "yt_title": "Dada Ki Dawai | Ghar Ki Kahaniyan | Mushtari Cartoons",
+ "moral": "Bado ki khidmat khel nahi, zimmedari hai; un ka khayal rakho jaise unhon ne humara rakha",
+ "ref": "Surah Al-Isra 17:23",
+ "outro": {
+  "text": "ایسی اور کہانیوں کے لیے، مشتری کارٹونز کو فالو کریں۔",
+  "say": "ऐसी और कहानियों के लिए, मुश्तरी कार्टून्स को फ़ॉलो करें।",
+  "roman": "Aisi aur kahaniyon ke liye, Mushtari Cartoons ko follow karein.",
+  "img_from_scene": 19
+ },
+ "note": "Ghar Ki Kahaniyan (MOTION_STORIES.md): no motion, no paid picture, no new picture (the day's extras line was already passed). Plan idea CS015 kept: Hamza's daily job is Dada's medicine after Maghrib; a big street-cricket match, he forgets; at night Dada feels dizzy and lies down early, Abbu gives the medicine; Hamza cannot sleep, confesses; Abbu: it is a responsibility, Dada is my father; Sara's alarm idea and a flower chart (clips/CS011/B card); every day the medicine first, cricket after. Kept gentle for kids (Dada is fine). Saved pictures: clips/CS003/N1 (Dada with Hamza and Sara), F011 family pictures, clips/CS008/C,E, clips/CS011/B. Quran 17:23 read from fawazahmed0/quran-api on raw.githubusercontent.com (eng-ummmuhammad, eng-muhammadasad, urd-fatehmuhammadja), meaning only, no Arabic voiced.",
+ "scenes": [
+  {
+   "text": "دادا جان روز شام کو حمزہ اور سارہ کو کہانیاں سناتے تھے۔",
+   "roman": "Dada Jaan roz shaam ko Hamza aur Sara ko KAHANIYAN sunate the.",
+   "say": "दादा जान रोज़ शाम को हमज़ा और सारा को कहानियाँ सुनाते थे।",
+   "hl": [
+    "kahaniyan"
+   ],
+   "src": "clips/CS003/N1.png",
+   "veo2d": "The kind grandfather sits with the boy and the little girl (hair covered) in a warm living room.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS003/N1.png) The kind grandfather sits with the boy and the little girl (hair covered) in a warm living room.",
+   "move": "in"
+  },
+  {
+   "text": "اور حمزہ کی ایک پکی ذمہ داری تھی: مغرب کے بعد دادا کو دوائی دینا۔",
+   "roman": "Aur Hamza ki ek pakki ZIMMEDARI thi: Maghrib ke baad Dada ko dawai dena.",
+   "say": "और हमज़ा की एक पक्की ज़िम्मेदारी थी: मग़रिब के बाद दादा को दवाई देना।",
+   "hl": [
+    "zimmedari"
+   ],
+   "src": "clips/CS003/N1.png",
+   "veo2d": "Slow pull back on the grandfather and the children.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS003/N1.png) Slow pull back on the grandfather and the children.",
+   "move": "out"
+  },
+  {
+   "text": "اس دن گلی میں کرکٹ کا بڑا میچ تھا۔",
+   "roman": "Us din gali mein cricket ka bara MATCH tha.",
+   "say": "उस दिन गली में क्रिकेट का बड़ा मैच था।",
+   "hl": [
+    "match"
+   ],
+   "src": "F011/i0",
+   "veo2d": "Boys play street cricket in the lane at golden evening light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i0) Boys play street cricket in the lane at golden evening light.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ کھیل میں ایسا ڈوبا، کہ مغرب گزر گئی، اور دوائی بھول گیا۔",
+   "roman": "Hamza khel mein aisa dooba, ke Maghrib guzar gayi, aur dawai BHOOL gaya.",
+   "say": "हमज़ा खेल में ऐसा डूबा, कि मग़रिब गुज़र गई, और दवाई भूल गया।",
+   "hl": [
+    "bhool"
+   ],
+   "src": "F011/i0",
+   "veo2d": "Slow pan across the cricket game in the lane.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i0) Slow pan across the cricket game in the lane.",
+   "move": "left"
+  },
+  {
+   "text": "رات کو دادا کی کرسی خالی تھی۔ انہیں چکر آ رہے تھے، وہ جلدی لیٹ گئے۔",
+   "roman": "Raat ko Dada ki kursi khaali thi. Unhein CHAKKAR aa rahe the, woh jaldi let gaye.",
+   "say": "रात को दादा की कुर्सी ख़ाली थी। उन्हें चक्कर आ रहे थे, वो जल्दी लेट गए।",
+   "hl": [
+    "chakkar"
+   ],
+   "src": "clips/CS008/C.png",
+   "veo2d": "An empty wooden armchair with a white shawl by a window.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS008/C.png) An empty wooden armchair with a white shawl by a window.",
+   "move": "in"
+  },
+  {
+   "text": "امی نے فکر سے پوچھا: ابا جان کو آج دوائی کس نے دی تھی؟",
+   "roman": "Ammi ne fikr se poochha: Abba Jaan ko aaj DAWAI kis ne di thi?",
+   "say": "अम्मी ने फ़िक्र से पूछा: अब्बा जान को आज दवाई किस ने दी थी?",
+   "hl": [
+    "dawai"
+   ],
+   "src": "F011/i19",
+   "veo2d": "Close-up of the mother, hair covered by a maroon dupatta, worried and caring.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i19) Close-up of the mother, hair covered by a maroon dupatta, worried and caring.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ کا دل دھک سے رہ گیا۔ دوائی تو اس نے دی ہی نہیں تھی۔",
+   "roman": "Hamza ka dil dhak se reh gaya. Dawai to us ne DI HI NAHI thi.",
+   "say": "हमज़ा का दिल धक से रह गया। दवाई तो उस ने दी ही नहीं थी।",
+   "hl": [
+    "di hi nahi"
+   ],
+   "src": "F011/i7",
+   "veo2d": "Emotional close-up of the boy biting his lip.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i7) Emotional close-up of the boy biting his lip.",
+   "move": "in"
+  },
+  {
+   "text": "ابو فوراً دادا کے کمرے میں گئے، دوائی کھلائی، اور دیر تک ان کے پاس بیٹھے رہے۔",
+   "roman": "Abbu FORAN Dada ke kamre mein gaye, dawai khilayi, aur der tak un ke paas baithe rahe.",
+   "say": "अब्बू फ़ौरन दादा के कमरे में गए, दवाई खिलाई, और देर तक उन के पास बैठे रहे।",
+   "hl": [
+    "foran"
+   ],
+   "src": "clips/CS008/E.png",
+   "veo2d": "A half open door with warm lamp light inside at night.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS008/E.png) A half open door with warm lamp light inside at night.",
+   "move": "in"
+  },
+  {
+   "text": "حمزہ کو نیند نہیں آئی۔ دادا میری وجہ سے بیمار ہوئے۔",
+   "roman": "Hamza ko NEEND nahi aayi. Dada meri wajah se bimaar hue.",
+   "say": "हमज़ा को नींद नहीं आई। दादा मेरी वजह से बीमार हुए।",
+   "hl": [
+    "neend"
+   ],
+   "src": "F011/i8",
+   "veo2d": "The boy lies awake in bed at night, worried.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i8) The boy lies awake in bed at night, worried.",
+   "move": "in"
+  },
+  {
+   "text": "صبح وہ سر جھکا کر ابو کے پاس گیا: ابو، دوائی میں بھول گیا تھا۔",
+   "roman": "Subah woh sar jhuka kar Abbu ke paas gaya: Abbu, dawai main BHOOL gaya tha.",
+   "say": "सुबह वो सर झुका कर अब्बू के पास गया: अब्बू, दवाई मैं भूल गया था।",
+   "hl": [
+    "bhool"
+   ],
+   "src": "F011/i9",
+   "veo2d": "The boy stands with his head bowed in front of his seated father.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i9) The boy stands with his head bowed in front of his seated father.",
+   "move": "in"
+  },
+  {
+   "text": "ابو نے پیار سے کہا: شکر ہے دادا اب ٹھیک ہیں۔ مگر بیٹا، یہ کھیل نہیں، ذمہ داری ہے۔",
+   "roman": "Abbu ne pyaar se kaha: shukar hai Dada ab theek hain. Magar beta, yeh khel nahi, ZIMMEDARI hai.",
+   "say": "अब्बू ने प्यार से कहा: शुक्र है दादा अब ठीक हैं। मगर बेटा, ये खेल नहीं, ज़िम्मेदारी है।",
+   "hl": [
+    "zimmedari"
+   ],
+   "src": "F011/i10",
+   "veo2d": "The father gently puts his hand on the boy's shoulder, soft lamp light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i10) The father gently puts his hand on the boy's shoulder, soft lamp light.",
+   "move": "in"
+  },
+  {
+   "text": "جب تم چھوٹے تھے، دادا رات رات جاگ کر تمہیں گود میں جھلاتے تھے۔",
+   "roman": "Jab tum chhote the, Dada RAAT RAAT jaag kar tumhein god mein jhulate the.",
+   "say": "जब तुम छोटे थे, दादा रात रात जाग कर तुम्हें गोद में झुलाते थे।",
+   "hl": [
+    "raat raat"
+   ],
+   "src": "F011/i10",
+   "veo2d": "Slow pull back on the father and son, peaceful lamp light.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i10) Slow pull back on the father and son, peaceful lamp light.",
+   "move": "out"
+  },
+  {
+   "text": "دادا میرے ابو ہیں، اور ان کی خدمت ہم سب کا فرض ہے۔",
+   "roman": "Dada mere Abbu hain, aur un ki KHIDMAT hum sab ka farz hai.",
+   "say": "दादा मेरे अब्बू हैं, और उन की ख़िदमत हम सब का फ़र्ज़ है।",
+   "hl": [
+    "khidmat"
+   ],
+   "src": "F011/i9",
+   "veo2d": "Slow pull back on the father talking kindly to the boy.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i9) Slow pull back on the father talking kindly to the boy.",
+   "move": "out"
+  },
+  {
+   "text": "اللہ قرآن میں فرماتا ہے: ماں باپ میں سے کوئی بڑھاپے کو پہنچے، تو انہیں اُف تک نہ کہو، اور ان سے عزت سے بات کرو۔ سورہ بنی اسرائیل۔",
+   "roman": "Allah Quran mein farmata hai: maa baap mein se koi budhape ko pahunche, to unhein UFF tak na kaho, aur un se izzat se baat karo. (Surah Al-Isra 17:23)",
+   "say": "अल्लाह क़ुरआन में फ़रमाता है: माँ बाप में से कोई बुढ़ापे को पहुँचे, तो उन्हें उफ़ तक न कहो, और उन से इज़्ज़त से बात करो। सूरह बनी इसराईल।",
+   "hl": [
+    "uff"
+   ],
+   "src": "F011/i20",
+   "veo2d": "The family sits together on the rooftop in the evening.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i20) The family sits together on the rooftop in the evening.",
+   "move": "in"
+  },
+  {
+   "text": "سارہ نے ترکیب بتائی: بھیا، مغرب کی اذان کے ساتھ گھڑی کا الارم لگا لو!",
+   "roman": "Sara ne tarkeeb batayi: bhaiya, Maghrib ki azaan ke saath ghadi ka ALARM laga lo!",
+   "say": "सारा ने तरकीब बताई: भैया, मग़रिब की अज़ान के साथ घड़ी का अलार्म लगा लो!",
+   "hl": [
+    "alarm"
+   ],
+   "src": "F011/i17",
+   "veo2d": "The little girl, hair covered by a pink dupatta, whispers a plan to her brother.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i17) The little girl, hair covered by a pink dupatta, whispers a plan to her brother.",
+   "move": "in"
+  },
+  {
+   "text": "اور حمزہ نے ایک چارٹ بنایا، ہر دن دوائی کے بعد اس پر ایک پھول۔",
+   "roman": "Aur Hamza ne ek chart banaya, har din dawai ke baad us par ek PHOOL.",
+   "say": "और हमज़ा ने एक चार्ट बनाया, हर दिन दवाई के बाद उस पर एक फूल।",
+   "hl": [
+    "phool"
+   ],
+   "src": "clips/CS011/B.png",
+   "veo2d": "A handmade paper card with colourful paper flowers and a red heart.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS011/B.png) A handmade paper card with colourful paper flowers and a red heart.",
+   "move": "in"
+  },
+  {
+   "text": "اب روز مغرب کے بعد، حمزہ خود دوائی اور پانی لے کر دادا کے پاس پہنچتا۔",
+   "roman": "Ab roz Maghrib ke baad, Hamza KHUD dawai aur paani le kar Dada ke paas pahunchta.",
+   "say": "अब रोज़ मग़रिब के बाद, हमज़ा ख़ुद दवाई और पानी ले कर दादा के पास पहुँचता।",
+   "hl": [
+    "khud"
+   ],
+   "src": "clips/CS003/N1.png",
+   "veo2d": "The grandfather with the boy and the little girl in the warm living room.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/CS003/N1.png) The grandfather with the boy and the little girl in the warm living room.",
+   "move": "right"
+  },
+  {
+   "text": "دادا مسکرا کر اس کے سر پر ہاتھ رکھتے، اور دعا دیتے۔",
+   "roman": "Dada muskura kar us ke sar par haath rakhte, aur DUA dete.",
+   "say": "दादा मुस्कुरा कर उस के सर पर हाथ रखते, और दुआ देते।",
+   "hl": [
+    "dua"
+   ],
+   "src": "F011/i15",
+   "veo2d": "The elderly grandfather smiles and places his hand on the boy's head, the father smiling behind.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i15) The elderly grandfather smiles and places his hand on the boy's head, the father smiling behind.",
+   "move": "in"
+  },
+  {
+   "text": "اور کرکٹ؟ وہ بھی ہوتی، مگر دوائی کے بعد!",
+   "roman": "Aur cricket? Woh bhi hoti, magar DAWAI KE BAAD!",
+   "say": "और क्रिकेट? वो भी होती, मगर दवाई के बाद!",
+   "hl": [
+    "dawai ke baad"
+   ],
+   "src": "F011/i0",
+   "veo2d": "Slow pull back on the happy street cricket game.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i0) Slow pull back on the happy street cricket game.",
+   "move": "out"
+  },
+  {
+   "text": "سبق: بڑوں کی خدمت کھیل نہیں، ذمہ داری ہے۔ ان کا خیال رکھو، جیسے انہوں نے ہمارا رکھا۔",
+   "roman": "Sabaq: badon ki khidmat khel nahi, ZIMMEDARI hai. Un ka khayal rakho, jaise unhon ne humara rakha.",
+   "say": "सबक़: बड़ों की ख़िदमत खेल नहीं, ज़िम्मेदारी है। उन का ख़याल रखो, जैसे उन्होंने हमारा रखा।",
+   "hl": [
+    "zimmedari"
+   ],
+   "src": "F011/i20",
+   "veo2d": "The happy family on the rooftop in the evening.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i20) The happy family on the rooftop in the evening.",
+   "move": "out"
+  },
+  {
+   "text": "آج اپنے دادا دادی یا نانا نانی سے پوچھیے: آپ کو کسی چیز کی ضرورت تو نہیں؟",
+   "roman": "Aaj apne Dada Dadi ya Nana Nani se poochhiye: aap ko kisi cheez ki ZAROORAT to nahi?",
+   "say": "आज अपने दादा दादी या नाना नानी से पूछिए: आप को किसी चीज़ की ज़रूरत तो नहीं?",
+   "hl": [
+    "zaroorat"
+   ],
+   "src": "F011/i15",
+   "veo2d": "Slow pull back on the grandfather blessing the boy.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture F011/i15) Slow pull back on the grandfather blessing the boy.",
+   "move": "out"
+  }
+ ]
+}

@@ -323,7 +323,20 @@
    "id": "CS015",
    "slug": "dada-ki-dawai",
    "idea": "Hamza khel mein Dada ki dawai bhool jaata hai; Dada ki tabiyat bigarti hai; Hamza roz yaad rakhne ka chart banata hai; sabaq: bado ki khidmat zimmedari",
-   "status": "todo"
+   "status": "rendered",
+   "title": "Dada Ki Dawai",
+   "file": "cartoons/sabaq/CS015-dada-ki-dawai.mp4",
+   "script": "auto/cartoon_sabaq/CS015-dada-ki-dawai.json",
+   "duration": 106.8,
+   "credits": "~700 (voice only, ElevenLabs character-cost 702; no paid or new picture)",
+   "rendered_date": "2027-01-02",
+   "rendered_utc": "2027-01-01T21:10Z",
+   "gate": "GATE: OK, alfaaz 94% sahi",
+   "talaffuz": "TALAFFUZ: all lines ok (22)",
+   "ref": "Surah Al-Isra 17:23",
+   "note_story": "Hamza's daily job is Dada's medicine after Maghrib; a big street-cricket match, he forgets; at night Dada feels dizzy and lies down early, Abbu gives the medicine; Hamza cannot sleep and confesses in the morning; Abbu: Dada is fine, but this is a responsibility, Dada is my father (Quran 17:23 meaning); Sara's alarm idea and a flower chart; medicine first, cricket after. Gentle for kids.",
+   "checks": "12-frame sheet ok (Ammi and Sara hair covered, no writing, no extra people); length 106.8 s in [80,125]",
+   "slot": "evening (2027-01-02 8:17 PM)"
   },
   {
    "id": "CS016",
