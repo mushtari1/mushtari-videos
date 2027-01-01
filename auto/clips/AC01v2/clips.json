@@ -1,0 +1,506 @@
+{
+ "S01": {
+  "sec": 6,
+  "takes": [
+   {
+    "id": "828Ul68NU13bbVryhOqu",
+    "status": "done",
+    "cost": 3636,
+    "sec": 6,
+    "prompt": "The phone screen lights up and the phone vibrates gently on the wood, rain-drop shadows slide down the wall, slow push in. Camera: macro close-up, slow push in. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:30:38",
+    "file": "cache/AC01v2/S01_t1.mp4"
+   }
+  ]
+ },
+ "S02": {
+  "sec": 4,
+  "takes": [
+   {
+    "id": "waicDbRtWyR1iwVVFmTW",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "People walk slowly through the lane, steam rises from the chai kettle, hanging cloth sways, slow forward dolly down the lane. Camera: wide establishing, slow dolly forward. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:30:41",
+    "file": "cache/AC01v2/S02_t1.mp4"
+   }
+  ]
+ },
+ "S03": {
+  "sec": 4,
+  "takes": [
+   {
+    "id": "oWi1qEoKat8htQX7S4ru",
+    "status": "failed",
+    "cost": 0,
+    "sec": 4,
+    "prompt": "He measures the cloth along the wooden stick and slowly folds it, glances up briefly, a ceiling fan turns above, slow push in. Camera: medium shot, slow push in. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:30:45",
+    "note": "moderated, not charged"
+   },
+   {
+    "id": "T8v4AnolPUkWkgArHE01",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "The elderly shopkeeper calmly measures the cream fabric along a wooden yard stick and folds it neatly on the counter, then briefly looks up; the ceiling fan turns gently above, warm shop light. Camera: medium shot, slow push in. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:40:45",
+    "file": "clips/AC01v2/S03.mp4"
+   }
+  ]
+ },
+ "S04": {
+  "sec": 4,
+  "takes": [
+   {
+    "id": "fnytNfg9JQjzIukbebij",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "He pulls the shutter halfway down, stops, slowly turns his head to look over his shoulder, the street lamp flickers on. Camera: medium, slight low angle, static then slow push. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:30:49",
+    "file": "cache/AC01v2/S04_t1.mp4"
+   }
+  ]
+ },
+ "S05": {
+  "sec": 4,
+  "takes": [
+   {
+    "id": "cnQFQ2hD8Zi2aumD9xXq",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "She rolls the roti, then pauses and looks up toward the door, steam rises from the tawa, her dupatta stays in place, gentle handheld. Camera: medium close, gentle handheld. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:31:53",
+    "file": "cache/AC01v2/S05_t1.mp4"
+   }
+  ]
+ },
+ "S06": {
+  "sec": 6,
+  "takes": [
+   {
+    "id": "8tzV9zN1lAc9csjrtZvC",
+    "status": "done",
+    "cost": 3636,
+    "sec": 6,
+    "prompt": "He reads something on the phone, his jaw tightens, he locks the screen and looks around nervously, slow push in. Camera: medium close, slow push in. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:31:56",
+    "file": "cache/AC01v2/S06_t1.mp4"
+   }
+  ]
+ },
+ "S07": {
+  "sec": 6,
+  "takes": [
+   {
+    "id": "ECfupKJVb1XuCPavEvw9",
+    "status": "done",
+    "cost": 3636,
+    "sec": 6,
+    "prompt": "Wind moves his hair and hoodie, he turns from the skyline toward the camera with a light smile, kites drift in the sky, slow arc around him. Camera: medium, slow arc. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:32:00",
+    "file": "cache/AC01v2/S07_t1.mp4"
+   }
+  ]
+ },
+ "S08": {
+  "sec": 4,
+  "takes": [
+   {
+    "id": "osl0mlcCInLKuMR94RRz",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "Bilal laughs and pats Saad's shoulder, Saad smiles and sips his chai, steam curls from the cups, string lights twinkle. Camera: medium two-shot, static with slight drift. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:32:15",
+    "file": "cache/AC01v2/S08_t1.mp4"
+   }
+  ]
+ },
+ "S09": {
+  "sec": 4,
+  "takes": [
+   {
+    "id": "ouFPDLPsi9nr2NwAMCAP",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "Fahad ruffles Saad's hair, Saad laughs and pushes his hand away, they both laugh, bougainvillea leaves move in the breeze. Camera: medium two-shot, handheld. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:32:55"
+   }
+  ]
+ },
+ "S10": {
+  "sec": 4,
+  "takes": [
+   {
+    "id": "gHu4TGTrs6udWgpCEtqO",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "Ammi serves qorma onto Fahad's plate, steam rises, the hanging bulb sways slightly, everyone starts eating, slow push in. Camera: wide, slow push in. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:40:48",
+    "file": "cache/AC01v2/S10_t1.mp4"
+   }
+  ]
+ },
+ "S11": {
+  "sec": 6,
+  "takes": [
+   {
+    "id": "uZBxtQ4oB5IWagI9DcwZ",
+    "status": "done",
+    "cost": 3636,
+    "sec": 6,
+    "prompt": "The phone screen lights up, Fahad quickly flips it face down and stares at his plate, the bulb light flickers softly. Camera: close-up, rack focus phone to face. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:40:51",
+    "file": "cache/AC01v2/S11_t1.mp4"
+   }
+  ]
+ },
+ "S12": {
+  "sec": 4,
+  "takes": [
+   {
+    "id": "86gXW7ysJV6sayGuJDdy",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "Ammi tilts her head and speaks softly with concern, her eyes searching, the bulb light sways slightly. Camera: close-up, static. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:40:55",
+    "file": "cache/AC01v2/S12_t1.mp4"
+   }
+  ]
+ },
+ "S13": {
+  "sec": 6,
+  "takes": [
+   {
+    "id": "jLJr3uqI7yKFH3LhCD26",
+    "status": "done",
+    "cost": 3636,
+    "sec": 6,
+    "prompt": "Fahad forces a small smile and nods, then the smile slowly fades as he looks down. Camera: close-up, very slow push in. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:41:22",
+    "file": "cache/AC01v2/S13_t1.mp4"
+   }
+  ]
+ },
+ "S14": {
+  "sec": 6,
+  "takes": [
+   {
+    "id": "hQCa8U17Js5WgB5vox5z",
+    "status": "done",
+    "cost": 3636,
+    "sec": 6,
+    "prompt": "Saad grins and points at his brother with the roti, Ammi laughs softly behind him, then Saad's grin fades as he notices the silence. Camera: medium close, static. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:41:38",
+    "file": "cache/AC01v2/S14_t1.mp4"
+   }
+  ]
+ },
+ "S15": {
+  "sec": 4,
+  "takes": [
+   {
+    "id": "p2Hd4pS9Kb2Ke8TblCTy",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "Abbu slowly lowers his spoon and keeps staring, unblinking, the hanging bulb sways and shadows cross his face. Camera: close-up, slow push in. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:41:41",
+    "file": "cache/AC01v2/S15_t1.mp4"
+   }
+  ]
+ },
+ "S16": {
+  "sec": 4,
+  "takes": [
+   {
+    "id": "iDLuExjNvabQOJtgxWuZ",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "Fahad meets Abbu's eyes for a moment, then quickly lowers his gaze to his plate, shallow focus holds on Fahad. Camera: over-the-shoulder, static. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:41:56",
+    "file": "cache/AC01v2/S16_t1.mp4"
+   }
+  ]
+ },
+ "S17": {
+  "sec": 6,
+  "takes": [
+   {
+    "id": "eJcQvubEVDA0wfcndb7D",
+    "status": "done",
+    "cost": 3636,
+    "sec": 6,
+    "prompt": "Fahad squeezes Saad's shoulder and speaks quietly, Saad looks up at him, the lamp light flickers slightly. Camera: medium two-shot, slow push in. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:42:12",
+    "file": "cache/AC01v2/S17_t1.mp4"
+   }
+  ]
+ },
+ "S18": {
+  "sec": 6,
+  "takes": [
+   {
+    "id": "M1Tkx9Gjt57R7Kaj3hV2",
+    "status": "done",
+    "cost": 3636,
+    "sec": 6,
+    "prompt": "Saad laughs, Fahad's silhouette pauses at the door, then walks away into the dark corridor, the door slowly swings half closed. Camera: medium, static. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:42:28",
+    "file": "cache/AC01v2/S18_t1.mp4"
+   }
+  ]
+ },
+ "S19": {
+  "sec": 6,
+  "takes": [
+   {
+    "id": "Njv7FKnd2pBvB2tFEqc9",
+    "status": "done",
+    "cost": 3636,
+    "sec": 6,
+    "prompt": "Rain begins to fall harder, the last lit window switches off, wires sway, puddles ripple under the street lamp. Camera: wide, static, slow push. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:42:44",
+    "file": "cache/AC01v2/S19_t1.mp4"
+   }
+  ]
+ },
+ "S20": {
+  "sec": 4,
+  "takes": [
+   {
+    "id": "7nBtIOQfDNKpSqjfotnV",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "The second hand ticks forward, rain shadows run across the clock face, very slow push in. Camera: extreme close-up, slow push in. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:42:47",
+    "file": "cache/AC01v2/S20_t1.mp4"
+   }
+  ]
+ },
+ "S21": {
+  "sec": 4,
+  "takes": [
+   {
+    "id": "Nhit87JNGjwJsznS9I6k",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "The phone vibrates and glows, light flickers on Saad's face, his eyes slowly open, rain streaks on the window. Camera: close, slow push in. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:43:15",
+    "file": "cache/AC01v2/S21_t1.mp4",
+    "note": "replaced: light-burst glitch on the phone"
+   },
+   {
+    "id": "ib1vjLuDPY2p5NMwAIWd",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "The phone vibrates and glows, light flickers on Saad's face, his eyes slowly open, rain streaks on the window. Camera: close, slow push in. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text. The phone screen keeps one plain, steady soft white glow: no sparks, no flashes, no light bursts, nothing coming out of the screen. Saad's face and hair stay exactly the same.",
+    "at": "12:48:55",
+    "file": "clips/AC01v2/S21.mp4"
+   }
+  ]
+ },
+ "S22": {
+  "sec": 4,
+  "takes": [
+   {
+    "id": "b5TYBmbxxjBNmJ96xAQK",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "Saad presses the phone to his ear, his sleepy eyes open wider, he frowns and listens, his breath visible in the cold light. Camera: close-up, handheld. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:43:18",
+    "file": "cache/AC01v2/S22_t1.mp4"
+   }
+  ]
+ },
+ "S23": {
+  "sec": 4,
+  "takes": [
+   {
+    "id": "8czqTtzP8yc3LxI6vVlQ",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "Fahad whispers into the phone and glances at the rear-view mirror, rain streams down the glass, wipers sweep once. Camera: close-up through the side, static. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:43:34",
+    "file": "cache/AC01v2/S23_t1.mp4",
+    "note": "replaced: face changed at the end"
+   },
+   {
+    "id": "WedzUBv56NXW6Oonslmp",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "Fahad holds the phone to his ear and whispers, then glances once at the rear-view mirror; rain streams down the glass and the wipers sweep once. Camera: static close-up through the side window, no camera move. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text. Fahad stays the very same man with the same face and beard the whole time; he does not turn away from the camera.",
+    "at": "12:48:58",
+    "file": "clips/AC01v2/S23.mp4"
+   }
+  ]
+ },
+ "S24": {
+  "sec": 6,
+  "takes": [
+   {
+    "id": "sSO5CAeAcEWNNkq1gliZ",
+    "status": "done",
+    "cost": 3636,
+    "sec": 6,
+    "prompt": "Saad sits up sharply, looks at the phone, presses it again and holds it to his ear, panic growing on his face. Camera: medium close, handheld. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:43:37",
+    "file": "cache/AC01v2/S24_t1.mp4"
+   }
+  ]
+ },
+ "S25": {
+  "sec": 4,
+  "takes": [
+   {
+    "id": "DCE3XfyxvPF3cceqUbFU",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "Saad runs barefoot down the corridor toward the door, the phone torch beam shakes on the walls, low tracking shot. Camera: low tracking shot. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:44:05",
+    "file": "cache/AC01v2/S25_t1.mp4"
+   }
+  ]
+ },
+ "S26": {
+  "sec": 6,
+  "takes": [
+   {
+    "id": "BFqhR0xTzpy0aCnZbm8B",
+    "status": "done",
+    "cost": 3636,
+    "sec": 6,
+    "prompt": "The curtain billows into the room, rain sprays through the window, the wardrobe door creaks slowly, slow push toward the empty bed. Camera: wide POV, slow push in. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:44:08",
+    "file": "cache/AC01v2/S26_t1.mp4"
+   }
+  ]
+ },
+ "S27": {
+  "sec": 4,
+  "takes": [
+   {
+    "id": "XTEDHU8DZMCiTbJOxkOU",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "Rain falls on the empty porch, the half-open gate swings slightly in the wind, water flows in the tyre tracks. Camera: high angle POV, static. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:44:24",
+    "file": "cache/AC01v2/S27_t1.mp4"
+   }
+  ]
+ },
+ "S28": {
+  "sec": 4,
+  "takes": [
+   {
+    "id": "QpVGdEWBYWAYjKDzsqfT",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "Rain pours on Saad, he slowly turns his head to look back at the dark house, the street lamp flickers. Camera: medium, slow push in. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:44:39",
+    "file": "cache/AC01v2/S28_t1.mp4"
+   }
+  ]
+ },
+ "S29": {
+  "sec": 4,
+  "takes": [
+   {
+    "id": "wLKq1iWEkrIPn8mhejOO",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "Ammi presses the phone to her ear, lowers it, looks at it and cries, then dials again with shaking hands. Camera: medium close, handheld. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:44:55",
+    "file": "cache/AC01v2/S29_t1.mp4"
+   }
+  ]
+ },
+ "S30": {
+  "sec": 6,
+  "takes": [
+   {
+    "id": "9TYqoT8Qorx01SrAVJNh",
+    "status": "done",
+    "cost": 3636,
+    "sec": 6,
+    "prompt": "Bilal steps in and grips Saad's shoulders, speaking reassuringly, Saad nods, still anxious, a motorbike behind them. Camera: medium two-shot, handheld. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:45:11",
+    "file": "cache/AC01v2/S30_t1.mp4"
+   }
+  ]
+ },
+ "S31": {
+  "sec": 6,
+  "takes": [
+   {
+    "id": "OtZTeKRh14TkZ6JZajnM",
+    "status": "done",
+    "cost": 3636,
+    "sec": 6,
+    "prompt": "Steam rises from the chai, Abbu takes a slow sip, completely calm, a sparrow hops on the railing, slow push in. Camera: wide to medium, slow push in. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:45:17",
+    "file": "cache/AC01v2/S31_t1.mp4"
+   }
+  ]
+ },
+ "S32": {
+  "sec": 4,
+  "takes": [
+   {
+    "id": "35Floy7GQW8RXuRPhH5c",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "Saad steps forward and shouts, his hand gesturing, his eyes wet, handheld camera shakes slightly. Camera: medium close, handheld. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:45:33",
+    "file": "cache/AC01v2/S32_t1.mp4"
+   }
+  ]
+ },
+ "S33": {
+  "sec": 6,
+  "takes": [
+   {
+    "id": "W2otOzTqZDvD8V2tZsuA",
+    "status": "done",
+    "cost": 3636,
+    "sec": 6,
+    "prompt": "Abbu sets the cup down slowly, raises his eyes and speaks quietly, steam drifts past his face, very slow push in. Camera: close-up, very slow push in. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:45:49",
+    "file": "cache/AC01v2/S33_t1.mp4"
+   }
+  ]
+ },
+ "S34": {
+  "sec": 4,
+  "takes": [
+   {
+    "id": "Ljq1gjfcLESx5rMts3Hw",
+    "status": "done",
+    "cost": 2424,
+    "sec": 4,
+    "prompt": "Saad freezes, his eyes widen in disbelief, a slow dolly-zoom pulls the background away behind him. Camera: extreme close-up, dolly zoom. Keep the exact photoreal live-action film look of the start image, the same people, faces, hair coverings and clothes. Natural realistic human movement, slow suspense camera, cinematic. No new people, no text.",
+    "at": "12:46:05",
+    "file": "cache/AC01v2/S34_t1.mp4"
+   }
+  ]
+ }
+}

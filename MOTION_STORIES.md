@@ -47,3 +47,6 @@ User 2026-12-26 ("nai kardena"): no need to show the first Do Bhai / Ghar Ki Kah
 - Ghar Ki Kahaniyan: Mushtari Cartoons YouTube 214801 (made_for_kids TRUE, category 27, no comment/bell CTA, never reply there),
   Instagram 17841467610315623 (+ first comment, story), Facebook 1544190658774018 (video post if over 90 s).
 - Always Windsor get_action_history first; on a timeout verify, never repost.
+
+## Art "real" (full-motion live-action film, user-approved one-offs only)
+Ep `"art": "real"` + `pic_style` / `motion_style` / `motion_negative` in the JSON: `tools/motion_story.py` hands over to `tools/real_film.py` (every scene a clip, up to 200 s; `REAL_STAGE=voice|clips|render`, `REAL_REDO=S21,S23`, `REAL_JOB_CAP`; a raised `EL_DAILY_BUDGET` + `EL_NOTE` for the approved spend). See the header of real_film.py. First use: Aakhri Call episode 1 (AC01v2).

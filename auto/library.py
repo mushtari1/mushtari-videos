@@ -155,6 +155,9 @@ def spent_today(): return int(_load(LEDGER).get(today(), {}).get("spent", 0))
 def record(path, cost):
     d = _load(LEDGER); t = today(); e = d.setdefault(t, {"spent": 0, "calls": {}})
     e["spent"] = int(e["spent"]) + int(cost); e["calls"][path] = int(e["calls"].get(path, 0)) + int(cost)
+    note = os.environ.get("EL_NOTE")  # an approved one-off spend names the user's approval in the ledger
+    if note:
+        n = e.setdefault("notes", {}); n[note] = int(n.get(note, 0)) + int(cost)
     for old in sorted(d)[:-40]: d.pop(old)
     _save(LEDGER, d)
 

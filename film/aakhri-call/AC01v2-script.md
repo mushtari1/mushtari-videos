@@ -217,3 +217,10 @@ Har line ka Devanagari 'say' check ho chuka (35 lines): Fahad = फ़हद, ca
 **Waqt:** motion clips ~60-90 min (4 ek saath), awaaz + talaffuz ~20 min, render + grade + intro jodna + gate check ~30 min → **taqreeban 2.5-3 ghante**.
 
 Phase 2 ke liye engine mein: `tools/motion_story.py` mein naya art "real" (JSON ke `pic_style` / `motion_style` / `motion_negative` se), `MAX_MOTION_S=200`; name tags + intro jodna render ke baad.
+
+## Phase 2 (ho chuka, 2027-01-01, user: "Haan motion banao")
+- Video: `film/aakhri-call/AC01v2-aakhri-call-ep1.mp4` (3:04, 1080x1920, 88 MB, -14 LUFS), frames `film/aakhri-call/AC01v2-frames.jpg`, GATE: OK (98%).
+- 34 motion clips (veo-3.1-fast 720p) in `auto/clips/AC01v2/Sxx.mp4`; voice lines (Laksh) in `auto/clips/AC01v2/voice/`; clip prompts/takes in `auto/clips/AC01v2/clips.json`.
+- Dobara: S03 (Google moderation, not charged, prompt reworded), S21 (phone screen light-burst glitch), S23 (Fahad's face changed at the end).
+- Kharcha: clips 99,384 + dobara 4,848 + awaaz 975 = **105,207 credits**.
+- Engine: `auto/tools/real_film.py` (art "real" in motion_story.py): grade + grain + letterbox, dissolves / hard cuts / dips to black per shot ("cut"), name tags, subtitles, suspense bed ducked under the voice with swells, free SFX + synth risers/hits ("sfx_hits"), room tone, wahi intro (17.6 s) aage, loudness -14 LUFS.

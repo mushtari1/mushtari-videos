@@ -18,7 +18,7 @@ os.environ.setdefault("EL_DAILY_BUDGET", "80000")  # Plan B: about 35k a day in 
 from PIL import Image
 import cinema_engine as C
 
-MAX_MOTION_S = int(os.environ.get("MAX_MOTION_S", "20"))  # a full-motion video the user approves may raise it; PLAN B (user 2026-12-26): 3-4 moving shots, about 12,000 credits a video; ep "max_motion_s" can lower it
+MAX_MOTION_S = int(os.environ.get("MAX_MOTION_S", "20"))  # art "real" (full-motion film the user approved): 200, see main()  # a full-motion video the user approves may raise it; PLAN B (user 2026-12-26): 3-4 moving shots, about 12,000 credits a video; ep "max_motion_s" can lower it
 NEG = "photorealistic, live action, text, letters, watermark, logo, extra people, distorted face, extra limbs, morphing, flicker"
 STY = {"2d": " Keep the exact hand-painted 2D illustrated cartoon art style of the start image, the same characters, faces and clothes."
              " Natural gentle character movement, smooth slow camera, cinematic. No new people, no text.",
@@ -30,16 +30,36 @@ PIC_STY = {"2d": "Hand-painted 2D illustrated cartoon film still, warm soft ligh
            "3d": "3D animated family film still (Pixar-like), warm cinematic light, the same art style as the reference pictures.",
            "film": "Dark cinematic film still at night, moody light, people only as silhouettes with faces in shadow."}
 
+# art "real" (user 2026-12-31, Aakhri Call remake: "asli jaisi tasveerein ... har scene mein asli harkat"): photoreal live-action
+# film; its style words come from the episode JSON (pic_style / motion_style / motion_negative), rendered by tools/real_film.py
+REAL_DEFAULT = {"pic_style": "Photoreal cinematic film still from a live-action drama, natural skin texture, subtle film grain.",
+                "motion_style": " Keep the exact photoreal live-action film look of the start image, the same people, faces and clothes."
+                                " Natural realistic human movement, slow cinematic camera. No new people, no text.",
+                "motion_negative": "cartoon, animation, illustration, text, letters, watermark, logo, extra people, distorted face,"
+                                   " extra fingers, extra limbs, morphing, flicker"}
+
+def styles(ep, art):
+    """(motion style, picture style, negative prompt) for this episode's art."""
+    if art == "real":
+        g = lambda k: ep.get(k) or REAL_DEFAULT[k]
+        return " " + g("motion_style").strip(), g("pic_style"), g("motion_negative")
+    return STY[art], PIC_STY[art], NEG
+
 def log(*a): print(*a, flush=True)
 
 def main(js, out):
     ep = json.load(open(js, encoding="utf-8")); eid = ep["id"]; art = ep.get("art", "2d")
+    sty, pic_sty, neg = styles(ep, art)
+    if art == "real":  # full-motion film: every scene a clip, up to 200 s (ep "max_motion_s" / env MAX_MOTION_S may lower it)
+        os.environ.setdefault("MAX_MOTION_S", str(min(200, int(ep.get("max_motion_s", 200)))))
+        from tools import real_film
+        return real_film.main(js, out, sty, neg)
     wd = os.path.join("cache", eid); keep = os.path.join("clips", eid); os.makedirs(wd, exist_ok=True); os.makedirs(keep, exist_ok=True)
     # 1. new pictures of this episode (kept in auto/clips/<id>/ so a later episode can reuse them)
     for n, p in ep.get("new_pictures", {}).items():
         dst = os.path.join(keep, n + ".png")
         if not os.path.exists(dst):
-            ok = C.xi_image(f"{p['prompt']} {PIC_STY[art]} Full-frame vertical 9:16. No text, no letters, no logos, no watermark.",
+            ok = C.xi_image(f"{p['prompt']} {pic_sty} Full-frame vertical 9:16. No text, no letters, no logos, no watermark.",
                             dst, p.get("refs", []), aspect="9:16")
             log("new picture", n, ok)
             if not ok: raise SystemExit(f"new picture {n} failed (credits?) - stop")
@@ -81,8 +101,8 @@ def main(js, out):
     for k, sec in secs.items():
         if os.path.exists(os.path.join(wd, f"c{k}.mp4")): continue
         jpg = os.path.join(wd, f"c{k}_start.jpg"); Image.open(os.path.join(wd, f"i{k}.png")).convert("RGB").resize((720, 1280), Image.LANCZOS).save(jpg, quality=92)
-        st, b = C.xi("POST", "/v1/flows/video", {"model_id": "veo-3.1-fast-generate-001", "prompt": ep["scenes"][k]["veo2d"] + STY[art],
-            "negative_prompt": NEG, "duration_secs": sec, "aspect_ratio": "9:16", "resolution": "720p", "generate_audio": False,
+        st, b = C.xi("POST", "/v1/flows/video", {"model_id": "veo-3.1-fast-generate-001", "prompt": ep["scenes"][k]["veo2d"] + sty,
+            "negative_prompt": neg, "duration_secs": sec, "aspect_ratio": "9:16", "resolution": "720p", "generate_audio": False,
             "start_frame": {"type": "inline_base64", "content_base64": base64.b64encode(open(jpg, "rb").read()).decode(), "mime_type": "image/jpeg"}})
         if st != 200: log("clip submit failed", k, st, b[:200]); continue
         pend[k] = json.loads(b)["id"]; log("clip submitted", k, sec, "s"); time.sleep(2)

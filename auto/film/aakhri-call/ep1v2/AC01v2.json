@@ -28,7 +28,8 @@
  "max_motion_s": 200,
  "intro": {
   "file": "the 17.6 s opening titles of film/aakhri-call/AC01-aakhri-call-ep1-hd.mp4 (0-17.6 s): Mushtari Production presents, disclaimer, Written by / Directed by AFROZ MERCHANT, AAKHRI CALL 10 qiston ki web series, QIST 1 · EPISODE 1 · RAAT 2:13 - reused as is",
-  "seconds": 17.6
+  "seconds": 17.6,
+  "path": "../film/aakhri-call/AC01-aakhri-call-ep1-hd.mp4"
  },
  "name_tags": "shots with 'tag' show a lower-third name tag (white bold name + yellow line) for the first 2.5 s, only the first time a person appears",
  "note": "2026-12-31 REMAKE of episode 1 (user: realistic, not cartoon; 'poori film jaisi harkat' = every shot an ElevenLabs image-to-video clip; suspense music throughout; 3 minutes; same opening titles; episode 1 only sets up the family and ends on 'Abbu ko kaise pata tha?', main story opens in episode 2). Voice Laksh only (VOICE LOCK), 'episode' never 'qist' in voice, कॉल, फ़हद, numbers as words. Phase 1 = script + cast + scene pictures; motion + voice only after the user OKs the pictures. Phase 2 needs art 'real' in tools/motion_story.py (STY/PIC_STY from motion_style/pic_style above, NEG from motion_negative) and MAX_MOTION_S=200.",
@@ -40,7 +41,7 @@
    "2"
   ],
   "say": "आख़िरी कॉल, एपिसोड दो, जल्द।",
-  "img_from_scene": 33
+  "img_from_scene": 32
  },
  "new_pictures": {
   "S01": {
@@ -292,13 +293,14 @@
     "abbu"
    ],
    "motion": true,
-   "veo2d": "He measures the cloth along the wooden stick and slowly folds it, glances up briefly, a ceiling fan turns above, slow push in.",
+   "veo2d": "The elderly shopkeeper calmly measures the cream fabric along a wooden yard stick and folds it neatly on the counter, then briefly looks up; the ceiling fan turns gently above, warm shop light.",
    "camera": "medium shot, slow push in",
    "sfx": "cloth being folded, ceiling fan hum, bazaar murmur",
    "dur": 5.0,
    "clip_s": 6,
    "tag": "ABBU · JAVED SAHAB",
-   "seen": "Javed Sahab (Abbu) apni kapde ki dukaan par gaz se kapda naap rahe hain. Name tag: ABBU · JAVED SAHAB."
+   "seen": "Javed Sahab (Abbu) apni kapde ki dukaan par gaz se kapda naap rahe hain. Name tag: ABBU · JAVED SAHAB.",
+   "veo2d_first": "He measures the cloth along the wooden stick and slowly folds it, glances up briefly, a ceiling fan turns above, slow push in."
   },
   {
    "shot": "S04",
@@ -512,7 +514,7 @@
   {
    "shot": "S14",
    "text": "سعد نے چھیڑا: بھائی، کس کے میسج ہیں؟ امی ہنس دیں۔ دو لوگ نہیں ہنسے۔",
-   "roman": "Saad ne chheda: bhai, kis ke message hain? Ammi hans din. Do log nahi HANSE.",
+   "roman": "Saad ne chheda: bhai, kis ke message hain? Ammi hans deen. Do log nahi HANSE.",
    "hl": [
     "hanse"
    ],
@@ -527,7 +529,8 @@
    "sfx": "light laugh, then silence",
    "dur": 6.0,
    "clip_s": 6,
-   "seen": "Saad roti haath mein le kar bhai ko chhedta hai, Ammi hansti hain."
+   "seen": "Saad roti haath mein le kar bhai ko chhedta hai, Ammi hansti hain.",
+   "cut": "cut"
   },
   {
    "shot": "S15",
@@ -547,7 +550,8 @@
    "sfx": "clock ticking, low drone",
    "dur": 4.3,
    "clip_s": 4,
-   "seen": "Abbu chammach rok kar khamoshi se Fahad ko ghoorte hain."
+   "seen": "Abbu chammach rok kar khamoshi se Fahad ko ghoorte hain.",
+   "cut": "cut"
   },
   {
    "shot": "S16",
@@ -567,7 +571,8 @@
    "sfx": "heartbeat, clock ticking",
    "dur": 4.2,
    "clip_s": 4,
-   "seen": "Abbu ke kandhe ke peeche se: Fahad nazrein jhuka leta hai."
+   "seen": "Abbu ke kandhe ke peeche se: Fahad nazrein jhuka leta hai.",
+   "cut": "black"
   },
   {
    "shot": "S17",
@@ -609,7 +614,8 @@
    "sfx": "door creak, footsteps fading",
    "dur": 5.2,
    "clip_s": 6,
-   "seen": "Saad hansta hai, Fahad andhere mein darwaze se chala jata hai."
+   "seen": "Saad hansta hai, Fahad andhere mein darwaze se chala jata hai.",
+   "cut": "black"
   },
   {
    "shot": "S19",
@@ -648,7 +654,9 @@
    "sfx": "loud clock ticking",
    "dur": 4.2,
    "clip_s": 4,
-   "seen": "Deewar ghadi: raat ke do baj kar terah minute."
+   "seen": "Deewar ghadi: raat ke do baj kar terah minute.",
+   "cut": "cut",
+   "hold": 0.5
   },
   {
    "shot": "S21",
@@ -669,7 +677,9 @@
    "sfx": "phone ringing and vibrating, rain",
    "dur": 4.3,
    "clip_s": 4,
-   "seen": "Saad so raha hai, takiye par phone jalta aur bajta hai."
+   "seen": "Saad so raha hai, takiye par phone jalta aur bajta hai.",
+   "cut": "cut",
+   "veo_extra": "The phone screen keeps one plain, steady soft white glow: no sparks, no flashes, no light bursts, nothing coming out of the screen. Saad's face and hair stay exactly the same."
   },
   {
    "shot": "S22",
@@ -689,7 +699,8 @@
    "sfx": "heavy breathing on a phone line",
    "dur": 4.2,
    "clip_s": 4,
-   "seen": "Saad neend mein phone kaan se lagata hai."
+   "seen": "Saad neend mein phone kaan se lagata hai.",
+   "cut": "cut"
   },
   {
    "shot": "S23",
@@ -708,12 +719,15 @@
     "fahad"
    ],
    "motion": true,
-   "veo2d": "Fahad whispers into the phone and glances at the rear-view mirror, rain streams down the glass, wipers sweep once.",
-   "camera": "close-up through the side, static",
+   "veo2d": "Fahad holds the phone to his ear and whispers, then glances once at the rear-view mirror; rain streams down the glass and the wipers sweep once.",
+   "camera": "static close-up through the side window, no camera move",
    "sfx": "rain on a car roof, wipers, whisper",
    "dur": 4.0,
    "clip_s": 4,
-   "seen": "Baarish mein gaadi ke andar Fahad phone par sargoshi karta hai."
+   "seen": "Baarish mein gaadi ke andar Fahad phone par sargoshi karta hai.",
+   "cut": "cut",
+   "hold": 0.3,
+   "veo_extra": "Fahad stays the very same man with the same face and beard the whole time; he does not turn away from the camera."
   },
   {
    "shot": "S24",
@@ -733,7 +747,8 @@
    "sfx": "call disconnect beep, rain",
    "dur": 5.4,
    "clip_s": 6,
-   "seen": "Saad uth baithta hai, phone dekhta hai: line kat chuki, number band."
+   "seen": "Saad uth baithta hai, phone dekhta hai: line kat chuki, number band.",
+   "cut": "cut"
   },
   {
    "shot": "S25",
@@ -753,7 +768,8 @@
    "sfx": "bare feet running on tiles, heartbeat",
    "dur": 4.0,
    "clip_s": 4,
-   "seen": "Saad andhere corridor mein nange paon bhaagta hai."
+   "seen": "Saad andhere corridor mein nange paon bhaagta hai.",
+   "cut": "cut"
   },
   {
    "shot": "S26",
@@ -771,7 +787,8 @@
    "sfx": "wind, rain through a window, curtain flapping",
    "dur": 5.2,
    "clip_s": 6,
-   "seen": "Fahad ka kamra: khaali bistar, khuli khidki, udta parda."
+   "seen": "Fahad ka kamra: khaali bistar, khuli khidki, udta parda.",
+   "cut": "cut"
   },
   {
    "shot": "S27",
@@ -789,7 +806,8 @@
    "sfx": "rain, gate creaking",
    "dur": 4.5,
    "clip_s": 4,
-   "seen": "Upar se porch: gaadi nahi, gate khula, geeli zameen par tyre ke nishaan."
+   "seen": "Upar se porch: gaadi nahi, gate khula, geeli zameen par tyre ke nishaan.",
+   "cut": "cut"
   },
   {
    "shot": "S28",
@@ -809,7 +827,9 @@
    "sfx": "heavy rain, low suspense drone",
    "dur": 4.0,
    "clip_s": 4,
-   "seen": "Saad baarish mein gate par akela khada, sooni gali."
+   "seen": "Saad baarish mein gate par akela khada, sooni gali.",
+   "cut": "black",
+   "hold": 0.4
   },
   {
    "shot": "S29",
@@ -869,7 +889,8 @@
    "sfx": "sparrows, distant crying inside",
    "dur": 5.2,
    "clip_s": 6,
-   "seen": "Barande mein Abbu bilkul sukoon se chaay pi rahe hain."
+   "seen": "Barande mein Abbu bilkul sukoon se chaay pi rahe hain.",
+   "cut": "cut"
   },
   {
    "shot": "S32",
@@ -889,7 +910,8 @@
    "sfx": "silence after a shout",
    "dur": 4.7,
    "clip_s": 4,
-   "seen": "Saad roti aankhon se Abbu par cheekhta hai, peeche Ammi."
+   "seen": "Saad roti aankhon se Abbu par cheekhta hai, peeche Ammi.",
+   "cut": "cut"
   },
   {
    "shot": "S33",
@@ -909,7 +931,9 @@
    "sfx": "cup set on a saucer, low drone",
    "dur": 6.4,
    "clip_s": 6,
-   "seen": "Abbu cup rakh kar aahista se bolte hain: mujhe pata tha..."
+   "seen": "Abbu cup rakh kar aahista se bolte hain: mujhe pata tha...",
+   "cut": "cut",
+   "hold": 0.5
   },
   {
    "shot": "S34",
@@ -933,7 +957,9 @@
    "sfx": "heartbeat, music hit",
    "dur": 4.5,
    "clip_s": 4,
-   "seen": "Saad ka sakte mein chehra (dolly zoom). Phir: Aakhri Call, episode 2, jald."
+   "seen": "Saad ka sakte mein chehra (dolly zoom). Phir: Aakhri Call, episode 2, jald.",
+   "cut": "black",
+   "hold": 0.8
   }
  ],
  "estimate": {
@@ -951,5 +977,75 @@
   "retakes": 6,
   "credits": 26928,
   "talaffuz_text_check": "OK, 35 say-lines (फ़हद, कॉल, साद, अब्बू, अम्मी, numbers as words, no qist)"
- }
+ },
+ "music_rise": [
+  "S20",
+  "S23",
+  "S33",
+  "S34"
+ ],
+ "letterbox_px": 100,
+ "room_tone": 0.02,
+ "sfx_hits": [
+  [
+   "S01",
+   "synth:hit:4",
+   0.0,
+   0.35
+  ],
+  [
+   "S21",
+   "synth:riser:2.2",
+   0.0,
+   0.35
+  ],
+  [
+   "S21",
+   "synth:hit:4",
+   0.0,
+   0.5
+  ],
+  [
+   "S21",
+   "phone-ringing-56580e.mp3",
+   0.1,
+   0.4
+  ],
+  [
+   "S23",
+   "low-rumble-heavy-heartbeat-5d7db9.mp3",
+   0.0,
+   0.35
+  ],
+  [
+   "S26",
+   "synth:hit:3",
+   0.0,
+   0.3
+  ],
+  [
+   "S34",
+   "synth:riser:3",
+   0.0,
+   0.45
+  ],
+  [
+   "S34",
+   "synth:hit:5",
+   0.0,
+   0.6
+  ],
+  [
+   "S34",
+   "synth:riser:1.2",
+   3.75,
+   0.35
+  ],
+  [
+   "OUTRO",
+   "synth:hit:6",
+   0.0,
+   0.8
+  ]
+ ]
 }
