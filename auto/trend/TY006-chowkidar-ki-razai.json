@@ -1,0 +1,170 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.16,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Cinematic realistic photography in Pakistan, warm soft light, vertical 9:16, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "length": [
+  45,
+  75
+ ],
+ "series": "سبق",
+ "subtitle": "",
+ "id": "TY006",
+ "slug": "chowkidar-ki-razai",
+ "title": "چوکیدار کی رضائی",
+ "part": "عادت",
+ "yt_title": "Main Ne Kaha Chowkidar Ko Thand Ki Aadat Hoti Hai… | Sabaq #shorts",
+ "note": "Trend 2027-01-01: 'thand mein ghareeb' cold-night poor-family stories are the hottest Hindi/Urdu story videos this week (5,115,403 views in 13 days; 1,653,814 in 9 days; 747,884 in 5 days; 143,969 in 2 days; 119,995 in 3 days). Original first-person story (narrator calls the chowkidar 'used to the cold', then the chowkidar pushes his car at 3 am for his sick daughter), own characters, no copy of any channel's title, characters or plot. Hadith Sahih Bukhari 6013 read from auto/hadith/bukhari/6013.json. All pictures without people. Not a dua video.",
+ "sources": [
+  "Sahih Bukhari 6013 (read 2027-01-01 from auto/hadith/bukhari/6013.json = github.com/fawazahmed0/hadith-api eng-bukhari/urd-bukhari): 'He who is not merciful to others, will not be treated mercifully' (جو رحم نہیں کرتا اس پر رحم نہیں کیا جاتا)",
+  "YouTube search 2027-01-01 (titles and view counts only)",
+  "Google Trends PK 2027-01-01 RSS"
+ ],
+ "scenes": [
+  {
+   "text": "سردی کی سب سے ٹھنڈی رات، میں نے اپنی پرانی رضائی اسٹور میں پھینک دی۔ نئی جو آ گئی تھی۔",
+   "roman": "Sardi ki sab se thandi raat, main ne apni PURANI RAZAI store mein phenk di. Nayi jo aa gayi thi.",
+   "say": "सर्दी की सब से ठंडी रात, मैं ने अपनी पुरानी रज़ाई स्टोर में फेंक दी। नई जो आ गई थी।",
+   "hl": [
+    "purani razai"
+   ],
+   "move": "in",
+   "sfx": "soft cinematic whoosh",
+   "img": "An old faded thick cotton quilt carelessly dumped on a pile of cardboard boxes in a dim dusty storeroom of a Pakistani house at night, one bare bulb, cold winter mood, cinematic. No people, no faces, no hands, no text, no writing, no logos anywhere.",
+   "reuse": false,
+   "sticker": "follow"
+  },
+  {
+   "text": "امی بولیں: گیٹ والے رحیم چاچا کو دے دو۔ میں ہنسا: امی، چوکیدار ہیں، انہیں ٹھنڈ کی عادت ہوتی ہے۔",
+   "roman": "Ammi bolin: gate wale Raheem Chacha ko de do. Main hansa: Ammi, CHOWKIDAR hain, inhein thand ki AADAT hoti hai.",
+   "say": "अम्मी बोलीं: गेट वाले रहीम चाचा को दे दो। मैं हंसा: अम्मी, चौकीदार हैं, इन्हें ठंड की आदत होती है।",
+   "hl": [
+    "chowkidar",
+    "aadat"
+   ],
+   "move": "out",
+   "sfx": "soft piano note",
+   "img": "The front of a simple brick Pakistani house at night, a plain black metal sliding gate in a brick boundary wall, one empty plastic chair beside the gate under a dim yellow bulb, thick winter fog in the narrow street, lonely cold mood, cinematic. No people, no faces, no hands, no text, no writing, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "رات تین بجے، میری بیٹی کو تیز بخار۔ گاڑی اسٹارٹ کی، ٹھنڈ سے بیٹری بیٹھ گئی تھی۔",
+   "roman": "Raat teen baje, meri beti ko tez BUKHAAR. Gaari start ki, thand se BATTERY baith gayi thi.",
+   "say": "रात तीन बजे, मेरी बेटी को तेज़ बुख़ार। गाड़ी स्टार्ट की, ठंड से बैटरी बैठ गई थी।",
+   "hl": [
+    "bukhaar",
+    "battery"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "A plain white car parked in a narrow foggy Pakistani street at 3 am, frost on its windshield, all its lights off, cold blue night, tense cinematic mood. No people, no faces, no hands, no text, no writing, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "گیٹ پر رحیم چاچا آگ کے پاس کانپ رہے تھے، صرف ایک پتلی چادر میں۔",
+   "roman": "Gate par Raheem Chacha aag ke paas KAANP rahe the, sirf ek PATLI CHADAR mein.",
+   "say": "गेट पर रहीम चाचा आग के पास कांप रहे थे, सिर्फ़ एक पतली चादर में।",
+   "hl": [
+    "kaanp",
+    "patli chadar"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "A thin worn grey shawl folded on an empty plastic chair beside a plain brick wall at night, a small metal bowl with a tiny glowing fire of twigs on the ground a little away from the chair, thick winter fog, cold sad emotional cinematic mood. No people, no faces, no hands, no text, no writing, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "کچھ کہے بغیر، انہوں نے آدھا کلومیٹر گاڑی کو دھکا دیا، جب تک انجن چل نہ پڑا۔",
+   "roman": "Kuch kahe baghair, unhon ne AADHA KILOMETER gaari ko DHAKKA diya, jab tak engine chal na pada.",
+   "say": "कुछ कहे बग़ैर, उन्हों ने आधा किलोमीटर गाड़ी को धक्का दिया, जब तक इंजन चल न पड़ा।",
+   "hl": [
+    "aadha kilometer",
+    "dhakka"
+   ],
+   "move": "out",
+   "sfx": "soft piano note",
+   "img": "A long empty foggy street at night seen from behind a white car, its red tail lights glowing and exhaust smoke rising in the cold air, frost on the road, cinematic wide shot. No people, no faces, no hands, no text, no writing, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "ہسپتال میں دیکھا، ان کے ہاتھ نیلے پڑ گئے تھے، اور پاؤں میں صرف چپل۔",
+   "roman": "Hospital mein dekha, un ke haath NEELE pad gaye the, aur paon mein sirf CHAPPAL.",
+   "say": "हस्पताल में देखा, उन के हाथ नीले पड़ गए थे, और पाँव में सिर्फ़ चप्पल।",
+   "hl": [
+    "neele",
+    "chappal"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "A pair of old worn rubber slippers on the cold tiled floor of an empty hospital corridor at night, pale blue light, close-up, sad emotional cinematic mood. No people, no faces, no hands, no text, no writing, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "میں نے پوچھا: چاچا، آپ کو ٹھنڈ نہیں لگتی؟ بولے: لگتی ہے بیٹا۔ مگر آپ کی بچی کو زیادہ لگ رہی تھی۔",
+   "roman": "Main ne poocha: Chacha, aap ko thand nahi lagti? Bole: LAGTI hai beta. Magar aap ki BACHI ko zyada lag rahi thi.",
+   "say": "मैं ने पूछा: चाचा, आप को ठंड नहीं लगती? बोले: लगती है बेटा। मगर आप की बच्ची को ज़्यादा लग रही थी।",
+   "hl": [
+    "lagti",
+    "bachi"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "An empty metal waiting bench in a quiet hospital corridor at night, one steaming paper cup of tea on the bench, cold blue light, emotional cinematic mood. No people, no faces, no hands, no text, no writing, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "نبی کریم ﷺ نے فرمایا: جو رحم نہیں کرتا، اس پر رحم نہیں کیا جاتا۔ صحیح بخاری۔",
+   "roman": "Nabi Kareem (SAW) ne farmaya: jo REHAM nahi karta, us par reham nahi kiya jata. (Sahih Bukhari 6013)",
+   "say": "नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: जो रहम नहीं करता, उस पर रहम नहीं किया जाता। सहीह बुख़ारी।",
+   "hl": [
+    "reham"
+   ],
+   "move": "out",
+   "sfx": "soft drone",
+   "img": "An old closed book with a plain dark cover resting on a carved wooden stand beside a small glowing oil lamp, calm night, soft golden light, respectful peaceful mood. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse_img": "gems-an-old-closed-leather-bound-book-with-6d9c17.jpg"
+  },
+  {
+   "text": "صبح میں اسٹور والی پرانی نہیں، اپنی نئی رضائی لے کر گیٹ پر گیا۔",
+   "roman": "Subah main store wali purani nahi, apni NAYI RAZAI le kar gate par gaya.",
+   "say": "सुबह मैं स्टोर वाली पुरानी नहीं, अपनी नई रज़ाई ले कर गेट पर गया।",
+   "hl": [
+    "nayi razai"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "A new thick warm colourful quilt neatly folded on an old wooden stool beside a black iron gate of a Pakistani house, a steaming cup of chai next to it, soft golden winter morning sunlight through mist, warm hopeful cinematic mood. No people, no faces, no hands, no text, no writing, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "ٹھنڈ سب کو لگتی ہے۔ کسی کی ٹھنڈ کو عادت مت سمجھیے۔",
+   "roman": "Thand SAB KO lagti hai. Kisi ki thand ko AADAT mat samjhiye.",
+   "say": "ठंड सब को लगती है। किसी की ठंड को आदत मत समझिए।",
+   "hl": [
+    "sab ko",
+    "aadat"
+   ],
+   "move": "out",
+   "sfx": "soft piano note",
+   "img": "Golden sunrise over the flat rooftops of a small Pakistani town on a misty winter morning, the first light of a new day, two empty chairs and a small table on the nearest rooftop, calm hopeful cinematic wide shot. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse_img": "neki-winter-sunrise-over-a-quiet-pakistani-4e1102.jpg"
+  }
+ ],
+ "outro": {
+  "text": "ایسی اور سبق والی کہانیوں کے لیے Afroz Merchant کو subscribe کریں۔",
+  "roman": "Aisi aur sabaq wali kahaniyon ke liye Afroz Merchant ko subscribe karein.",
+  "say": "ऐसी और सबक़ वाली कहानियों के लिए अफ़रोज़ मर्चेंट को सब्सक्राइब करें।",
+  "hl": [
+   "subscribe"
+  ],
+  "big1": "سبق",
+  "big2": "چوکیدار کی رضائی",
+  "line": "افروز مرچنٹ",
+  "img_from_scene": 9
+ }
+}
