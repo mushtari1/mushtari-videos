@@ -221,7 +221,7 @@
   },
   {
    "id": "AS012",
-   "status": "rendered",
+   "status": "posted",
    "idea": "Bilal dost ke saamne Abbu ki purani dukaan ka zikr nahi karta; Abbu kehte hain imaandari ka kaam sharm nahi; sabaq: halal rozi par fakhr",
    "slug": "abbu-ki-dukaan",
    "script": "auto/sabaq/AS012-abbu-ki-dukaan.json",
@@ -234,7 +234,35 @@
    "gate": "GATE OK 100%",
    "credits": "~12,120 clips + ~612 picture (N1 hug) + ~1,800 voice",
    "yt_title": "Abbu Ki Dukaan | Halal Rozi Par Fakhr | Sabaq Amoz Kahani | Afroz Merchant",
-   "note_render": "saved AS001-AS006 cache pictures were gone from disk; stills are clean frames from the AS007 clips, saved in auto/clips/AS012/*.jpg for reuse"
+   "note_render": "saved AS001-AS006 cache pictures were gone from disk; stills are clean frames from the AS007 clips, saved in auto/clips/AS012/*.jpg for reuse",
+   "posted_date": "2027-01-01",
+   "ig_media_id": "18121645892520722",
+   "ig_first_comment_id": "17989428323905110",
+   "ig_story_id": "17965292772012225",
+   "yt_video_id": null,
+   "yt_pending": true,
+   "yt_error": "2027-01-01 00:49 UTC: Windsor's daily YouTube upload capacity is used up (resets midnight Pacific / 08:00 UTC)",
+   "yt_upload": {
+    "account": "172109",
+    "video_url": "https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/personal/AS012-abbu-ki-dukaan.mp4",
+    "title": "Abbu Ki Dukaan | Halal Rozi Par Fakhr | Sabaq Amoz Kahani | Afroz Merchant",
+    "description": "Dost ne poocha \"tumhare Abbu kya karte hain?\"… aur main ne nazar chura kar jhoot bol diya 💔\n\nAbbu Ki Dukaan | Sabaq Amoz Kahani\n\nMohalle ki purani gali mein Abbu ki tees saal purani kiryane ki dukaan hai. Usi dukaan ki kamai se meri fees bhari gayi. Phir college mein bade gharon wale dost bane, aur ek shaam jab Abbu ne gali mein pukaara \"Bilal beta!\", main deewar ke peeche chhup gaya. Abbu ne sirf itna kaha: \"beta, kal dukaan tum khol lena.\" Us ek din ne mujhe sab kuch sikha diya.\n\nPyare Nabi (SAW) ne farmaya: kisi ne us khane se behtar khana kabhi nahi khaya jo us ne apne haathon ki mehnat se kamaya ho. (Sahih Bukhari 2072)\nSabaq: halal rozi par sharm nahi, fakhr karo. Imaandari se kamaane wale haath sab se izzat wale haath hain 🤍\n\nAise aur sabaq ke liye subscribe karein\n\n#sabaq #urdukahani #emotional #islamicreminder #afrozmerchant #halalrozi #abbu #baapbeta",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "category_id": "22",
+    "tags": [
+     "sabaq amoz kahani",
+     "urdu kahani",
+     "emotional story",
+     "halal rozi",
+     "abbu",
+     "afroz merchant"
+    ],
+    "note": "127.2 s, so no #shorts"
+   },
+   "fb": "skipped (no Afroz FB page in Windsor facebook_organic)",
+   "story_clip": "stories/new/2027-01-01-afroz-AS012-abbu-ki-dukaan.mp4",
+   "note_post": "IG create timed out; identical retry after 70 s returned the existing id (no double post). Teaser gate: tech-only (10 s clip; full-script word check falsely flagged lines outside the clip)."
   },
   {
    "id": "AS013",
