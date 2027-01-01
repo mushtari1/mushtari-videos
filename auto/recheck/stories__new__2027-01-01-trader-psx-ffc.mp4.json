@@ -1,0 +1,20 @@
+{
+ "video": "stories/new/2027-01-01-trader-psx-ffc.mp4",
+ "sha256": "cfe99af03ed8165465534cb0912e12dd8ef3a8a8d97554a8d1bb217d796eebb7",
+ "checked_at": "2027-01-01T08:48:12Z",
+ "script": null,
+ "problems": [],
+ "tech": {
+  "duration": 10.0,
+  "video": true,
+  "audio": true,
+  "size": "720x1280",
+  "mb": 0.2,
+  "problems": [],
+  "mean_db": -24.7,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 0
+}
