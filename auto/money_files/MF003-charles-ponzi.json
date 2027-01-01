@@ -1,0 +1,231 @@
+{
+ "id": "MF003",
+ "slug": "charles-ponzi",
+ "kind": "case",
+ "handle": "@mushtaritrader",
+ "voice": "laksh",
+ "music": "suspense",
+ "music_volume": 0.2,
+ "sfx_volume": 0.3,
+ "voice_speed": 1.0,
+ "series": "مشتری منی فائلز",
+ "title": "چارلس پونزی",
+ "subtitle": "",
+ "part": "فائل نمبر 5",
+ "subs": true,
+ "engine": "cinema_engine",
+ "length": [
+  70,
+  110
+ ],
+ "yt_title": "Charles Ponzi: 45 Din Mein 50% Munafa? | Mushtari Money Files #5",
+ "sources": [
+  "Wikipedia, 'Charles Ponzi' (and the contemporary Boston Post / court sources it cites): Securities Exchange Company started Jan 1920; promise 50% in 45 days (100% in 90); international reply coupons bought abroad and redeemed in the US; about $250,000 a day by late July 1920; Boston Post articles from 26 July 1920; Clarence W. Barron: about 160 million coupons would be needed, only about 27,000 in circulation; Hanover Trust seized 11 Aug 1920 and five other banks brought down; investors got less than 30 cents on the dollar, loss about $20 million (1920 dollars); pleaded guilty to one count of mail fraud 1 Nov 1920, five years federal prison, later state larceny conviction; deported to Italy 7 Oct 1934; died 18 Jan 1949 in a Rio de Janeiro charity ward, estate $75",
+  "Time, 'The First Ponzi Scheme' (time.com/5877434) and Time archive 'Business & Finance: Ponzi Payment': reply-coupon idea, arrest August 1920",
+  "EBSCO Research Starters, 'Ponzi Cheats Thousands in an Investment Scheme' and 'Ponzi Schemes Are Revealed as Investment Frauds': bank commissioner stopped Hanover Trust from honouring Ponzi's checks (9 Aug 1920), several linked banks failed, Boston Post won the 1921 Pulitzer public service prize",
+  "American Heritage and Smithsonian Magazine 'In Ponzi We Trust' (via search summaries): 50 percent in 45 days / 100 percent in 90 days; the real coupon profit was only a few cents; biography.com and New England Historical Society: guilty plea to federal mail fraud, deported 1934, died Rio de Janeiro 1949"
+ ],
+ "fact_notes": "kind case: historical person (died 1949), documented by his own guilty plea and court convictions. No face or likeness; only objects, buildings, money, empty rooms. Amounts as taqreeban: $250,000/day, 160 million vs 27,000 coupons, loss about $20 million in 1920 dollars. Investor count left out (sources differ). Only Hanover Trust + 'paanch aur bank' as in Wikipedia. Sentence: five years federal; later state sentence said only as 'aur saza'. 'Lut gaye' = lost money (investors got under 30 cents on the dollar). Fraud = the federal mail fraud count he pleaded guilty to.",
+ "characters": {},
+ "outro": {
+  "text": "comment میں بتائیں: کیا آپ کے آس پاس بھی کوئی پیسہ ڈبل والی scheme چل رہی ہے؟ ہاں یا نہیں؟ مشتری ٹریڈر کو follow کریں۔",
+  "roman": "Comment mein batayein: kya aap ke aas paas bhi koi paisa double wali scheme chal rahi hai? Haan ya nahi? Mushtari Trader ko follow karein.",
+  "say": "कमेंट में बताएँ: क्या आप के आस पास भी कोई पैसा डबल वाली स्कीम चल रही है? हाँ या नहीं? मुश्तरी ट्रेडर को फ़ॉलो करें।",
+  "hl": [
+   "haan ya nahi"
+  ],
+  "big1": "مشتری منی فائلز",
+  "big2": "چارلس پونزی",
+  "line": "اگلی فائل جلد",
+  "img_from_scene": 7
+ },
+ "scenes": [
+  {
+   "text": "پینتالیس دن میں پچاس فیصد منافع! انیس سو بیس میں ہزاروں لوگ اسی وعدے پر لٹ گئے۔",
+   "roman": "PAINTALEES din mein PACHAAS fisad munafa! 1920 mein hazaaron log isi waade par LUT gaye.",
+   "say": "पैंतालीस दिन में पचास फ़ीसद मुनाफ़ा! उन्नीस सौ बीस में हज़ारों लोग इसी वादे पर लुट गए।",
+   "hl": [
+    "pachaas fisad",
+    "lut gaye"
+   ],
+   "img": "A dark vintage office desk in 1920s style lit by a single desk lamp, piles of old paper money and an antique pocket watch, tense cinematic mood. No people, no faces, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "low ominous drone, clock ticking",
+   "reuse_img": "neki-a-dark-wooden-table-at-night-8f4d89.jpg"
+  },
+  {
+   "text": "یہ کہانی ہے Charles Ponzi کی۔ آج ہر ایسی scheme کو اسی کے نام پر Ponzi scheme کہتے ہیں۔",
+   "roman": "Yeh kahani hai Charles PONZI ki. Aaj har aisi scheme ko isi ke naam par PONZI SCHEME kehte hain.",
+   "say": "ये कहानी है चार्ल्स पोंज़ी की। आज हर ऐसी स्कीम को इसी के नाम पर पोंज़ी स्कीम कहते हैं।",
+   "hl": [
+    "ponzi scheme"
+   ],
+   "img": "An old steamship arriving at a foggy harbour at dawn in the early 1900s, grey sea and soft golden light, cinematic. No people, no faces, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "right",
+   "fx": "dust",
+   "sfx": "ship horn, sea waves"
+  },
+  {
+   "text": "اس کا خیال تھا ڈاک کا reply coupon۔ کمزور currency والے ملک میں سستا خریدو، اور America میں مہنگا بدلو۔",
+   "roman": "Us ka khayal tha daak ka REPLY COUPON. Kamzor currency wale mulk mein SASTA khareedo, aur America mein MEHNGA badlo.",
+   "say": "उस का ख़याल था डाक का रिप्लाई कूपन। कमज़ोर करंसी वाले मुल्क में सस्ता ख़रीदो, और अमेरिका में महँगा बदलो।",
+   "hl": [
+    "reply coupon",
+    "sasta",
+    "mehnga"
+   ],
+   "img": "Close view of old blank paper postal coupons with decorative borders and no writing, scattered on a wooden post office counter, warm vintage light. No people, no faces, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "paper rustling, old post office ambience"
+  },
+  {
+   "text": "کاغذ پر یہ فائدہ سچا تھا، مگر ایک coupon پر بس چند cent کا۔",
+   "roman": "Kaaghaz par yeh faaida sacha tha, magar ek coupon par bas CHAND CENT ka.",
+   "say": "काग़ज़ पर ये फ़ायदा सच्चा था, मगर एक कूपन पर बस चंद सेंट का।",
+   "hl": [
+    "chand cent"
+   ],
+   "img": "A few small old copper coins on a worn wooden table next to a tall impossible mountain of blank paper coupons fading into darkness, cinematic. No people, no faces, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "left",
+   "fx": "dust",
+   "sfx": "coins dropping on wood"
+  },
+  {
+   "text": "پھر اس نے ایک company بنائی اور کہا: پیسہ دو، پینتالیس دن میں پچاس فیصد منافع۔",
+   "roman": "Phir us ne ek COMPANY banayi aur kaha: paisa do, 45 din mein 50 FISAD munafa.",
+   "say": "फिर उस ने एक कंपनी बनाई और कहा: पैसा दो, पैंतालीस दिन में पचास फ़ीसद मुनाफ़ा।",
+   "hl": [
+    "company",
+    "50 fisad"
+   ],
+   "img": "A grand 1920s city office building at night with warm lit windows on a wet brick street and old cars parked, no signs. No people, no faces, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "old city street at night, distant car horn"
+  },
+  {
+   "text": "شروع میں لوگوں کو سچ میں منافع ملا۔ بات پھیلی، اور روز تقریباً ڈھائی لاکھ ڈالر آنے لگے۔",
+   "roman": "Shuru mein logon ko SACH MEIN munafa mila. Baat phaili, aur roz taqreeban DHAI LAKH dollar aane lage.",
+   "say": "शुरू में लोगों को सच में मुनाफ़ा मिला। बात फैली, और रोज़ तक़रीबन ढाई लाख डॉलर आने लगे।",
+   "hl": [
+    "sach mein",
+    "dhai lakh"
+   ],
+   "img": "Overflowing old wooden drawers and baskets stuffed with bundles of vintage paper money in a dim 1920s office, golden light. No people, no faces, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "right",
+   "fx": "dust",
+   "sfx": "paper money rustling, busy crowd murmur"
+  },
+  {
+   "text": "مگر راز کیا تھا؟ پرانے لوگوں کو نئے لوگوں کے پیسے سے منافع دیا جا رہا تھا۔",
+   "roman": "Magar RAAZ kya tha? PURANE logon ko NAYE logon ke paise se munafa diya ja raha tha.",
+   "say": "मगर राज़ क्या था? पुराने लोगों को नए लोगों के पैसे से मुनाफ़ा दिया जा रहा था।",
+   "hl": [
+    "raaz",
+    "purane",
+    "naye"
+   ],
+   "img": "A dark pyramid built from stacks of old paper money on a black table, the bottom layers cracking, dramatic red rim light. No people, no faces, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "low heartbeat drone"
+  },
+  {
+   "text": "پھر Boston کے ایک اخبار میں ایک مالی صحافی نے حساب لگایا: اتنے پیسے کے لیے تقریباً سولہ کروڑ coupon چاہیے تھے۔",
+   "roman": "Phir Boston ke ek AKHBAAR mein ek maali sahafi ne HISAAB lagaya: itne paise ke liye taqreeban SOLAH CRORE coupon chahiye the.",
+   "say": "फिर बोस्टन के एक अख़बार में एक माली सहाफ़ी ने हिसाब लगाया: इतने पैसे के लिए तक़रीबन सोलह करोड़ कूपन चाहिए थे।",
+   "hl": [
+    "akhbaar",
+    "hisaab",
+    "solah crore"
+   ],
+   "img": "A vintage printing press in a dark newsroom with rolls of blank newsprint, an old typewriter and an ink bottle, moody lamp light. No people, no faces, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "printing press clatter, typewriter keys"
+  },
+  {
+   "text": "اور دنیا میں صرف تقریباً ستائیس ہزار coupon تھے! حساب نے پورا دھوکا کھول دیا۔",
+   "roman": "Aur duniya mein sirf taqreeban SATTAIS HAZAAR coupon the! Hisaab ne poora DHOKA khol diya.",
+   "say": "और दुनिया में सिर्फ़ तक़रीबन सत्ताईस हज़ार कूपन थे! हिसाब ने पूरा धोखा खोल दिया।",
+   "hl": [
+    "sattais hazaar",
+    "dhoka"
+   ],
+   "img": "A tiny lonely pile of blank paper coupons under a harsh spotlight in a vast empty dark hall, dramatic contrast. No people, no faces, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "left",
+   "fx": "light",
+   "sfx": "dramatic hit, low drone"
+  },
+  {
+   "text": "August انیس سو بیس میں لوگ پیسہ لینے دوڑے۔ اس کا bank بند ہوا، اور پانچ اور bank بھی گر گئے۔",
+   "roman": "August 1920 mein log paisa lene DAUDE. Us ka BANK band hua, aur PAANCH aur bank bhi gir gaye.",
+   "say": "अगस्त उन्नीस सौ बीस में लोग पैसा लेने दौड़े। उस का बैंक बंद हुआ, और पाँच और बैंक भी गिर गए।",
+   "hl": [
+    "bank",
+    "paanch"
+   ],
+   "img": "The heavy closed bronze doors of an old stone bank building locked with a thick iron chain and padlock, rainy night, no signs. No people, no faces, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "sparks",
+   "sfx": "metal chain rattling, thunder",
+   "reuse_img": "neki-a-heavy-iron-chain-snapping-in-97df31.jpg"
+  },
+  {
+   "text": "لوگوں کو ہر ڈالر پر تیس cent سے بھی کم واپس ملا۔ تقریباً دو کروڑ ڈالر کا نقصان۔",
+   "roman": "Logon ko har dollar par TEES CENT se bhi kam wapas mila. Taqreeban DO CRORE dollar ka nuqsaan.",
+   "say": "लोगों को हर डॉलर पर तीस सेंट से भी कम वापस मिला। तक़रीबन दो करोड़ डॉलर का नुक़सान।",
+   "hl": [
+    "tees cent",
+    "do crore"
+   ],
+   "img": "An empty open wooden cash box with a few scattered old coins on a dark table, a single candle burning low, sad cinematic mood. No people, no faces, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "wind, a single coin spinning to rest",
+   "reuse_img": "neki-an-old-tin-money-box-opened-ceeb4c.jpg"
+  },
+  {
+   "text": "ایک November انیس سو بیس کو Ponzi نے fraud کا جرم مان لیا، اور اسے پانچ سال قید ہوئی۔",
+   "roman": "1 November 1920 ko Ponzi ne FRAUD ka jurm maan liya, aur use PAANCH SAAL qaid hui.",
+   "say": "एक नवंबर उन्नीस सौ बीस को पोंज़ी ने फ़्रॉड का जुर्म मान लिया, और उसे पाँच साल क़ैद हुई।",
+   "hl": [
+    "fraud",
+    "paanch saal"
+   ],
+   "img": "An old wooden courtroom with an empty judge's bench and a gavel resting on it, dust in shafts of window light. No people, no faces, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "dust",
+   "sfx": "gavel strike echoing"
+  },
+  {
+   "text": "انیس سو چونتیس میں اسے Italy بھیج دیا گیا۔ اور انیس سو انچاس میں، صرف پچھتر ڈالر چھوڑ کر، وہ ایک خیراتی hospital میں دنیا سے چلا گیا۔",
+   "roman": "1934 mein use Italy BHEJ diya gaya. Aur 1949 mein, sirf PACHHATTAR DOLLAR chhod kar, woh ek khairati hospital mein duniya se chala gaya.",
+   "say": "उन्नीस सौ चौंतीस में उसे इटली भेज दिया गया। और उन्नीस सौ उनचास में, सिर्फ़ पचहत्तर डॉलर छोड़ कर, वो एक ख़ैराती हॉस्पिटल में दुनिया से चला गया।",
+   "hl": [
+    "italy",
+    "75 dollar"
+   ],
+   "img": "An empty old hospital ward with a single neatly made iron bed by a tall window, soft grey light, quiet and sad. No people, no faces, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "left",
+   "fx": "dust",
+   "sfx": "distant footsteps, quiet room tone"
+  },
+  {
+   "text": "سبق: جو جلدی اور پکا بڑا منافع دے، پوچھیں پیسہ کہاں سے آ رہا ہے، اور خود حساب لگائیں۔ یہ تعلیمی video ہے، financial advice نہیں۔",
+   "roman": "SABAQ: jo jaldi aur PAKKA bara munafa de, poochhein paisa KAHAN SE aa raha hai, aur khud HISAAB lagayein. Yeh taleemi video hai, financial advice nahi.",
+   "say": "सबक़: जो जल्दी और पक्का बड़ा मुनाफ़ा दे, पूछें पैसा कहाँ से आ रहा है, और ख़ुद हिसाब लगाएँ। ये तालीमी वीडियो है, फ़ाइनेंशियल एडवाइस नहीं।",
+   "hl": [
+    "sabaq",
+    "kahan se",
+    "hisaab"
+   ],
+   "img": "A modern smartphone lying on a dark desk showing an abstract glowing green chart with no numbers, beside an old brass magnifying glass, cinematic. No people, no faces, no hands. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "phone notification ping, low drone"
+  }
+ ]
+}
