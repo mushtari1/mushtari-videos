@@ -236,14 +236,22 @@
  },
  "2027-01-02": {
   "calls": {
-   "/v1/flows/image": 612,
-   "/v1/flows/video": 8484,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 1880
+   "/v1/flows/image": 4896,
+   "/v1/flows/video": 25741,
+   "/v1/text-to-speech/Rn9nI8V19M6iLI1Cb1KX": 116,
+   "/v1/text-to-speech/WGVmST0lQj1cv6iQJkJh": 58,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 4388,
+   "/v1/text-to-speech/h7h32sfRqi5GlQHqBhER": 58
   },
   "notes": {
-   "user approved 2027-01-01 'Haan sab bana ke laga do' (AS013 Sabaq Plan B)": 9979,
-   "user approved 2027-01-01 'Haan sab bana ke laga do' (S020 Taif voice, Laksh)": 567
+   "user approved 2027-01-01 'Haan sab bana ke laga do' (AS013 Sabaq Plan B)": 13677,
+   "user approved 2027-01-01 'Haan sab bana ke laga do' (IS003 Ghussa voice, Laksh)": 179,
+   "user approved 2027-01-01 'Haan sab bana ke laga do' (S020 Taif voice, Laksh)": 567,
+   "user approved 2027-01-01 'Haan sab bana ke laga do' (TI008 trend IG voice, Laksh)": 883,
+   "user approved 2027-01-02 'Haan Do Bhai bana do' (DB001)": 12188,
+   "user asked 2027-01-01 Aakhri Call opening welcome line": 210,
+   "user feedback 2027-01-01 Bilal voice + clock 2:13": 6605
   },
-  "spent": 10976
+  "spent": 35257
  }
 }
