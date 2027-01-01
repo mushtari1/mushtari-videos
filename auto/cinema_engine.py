@@ -343,6 +343,7 @@ CAST = {
     "cast_fahad": "EZGefJ82s36V84gGBOAm",    # Aakhri Call Fahad (28) - Zain, warm relatable Urdu male (user 2027-01-01: Ahmad "sahi nahi"; NOT pitched)
     "cast_saad": "X0Kc6dUd5Kws5uwEyOnL",     # Aakhri Call Saad (22) = Laksh
     "cast_bilal_ac": "2pg8v7TIQjDTP7apefCe", # Aakhri Call Bilal (Saad ka dost) - Hassan, friendly young Urdu male (NOT pitched)
+    "cast_bilal_ac2": "Rn9nI8V19M6iLI1Cb1KX", # Aakhri Call Bilal - Uzair, friendly young Urdu male (user 2027-01-01: Hassan "sahi nahi"; NOT pitched)
     "cast_ammi_ac": "zrZlxsY1nfEVjan39rYm",  # Aakhri Call Ammi - Elaaf, warm expressive middle-aged Urdu female (user 2027-01-01: Reva "mazedaar nahi")
 }
 # child voices: the adult ElevenLabs voice sped up in pitch, tempo kept (ffmpeg, free). Applied once per file (marker .pitched).

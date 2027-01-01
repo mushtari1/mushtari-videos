@@ -82,7 +82,7 @@ portraits) in auto/assets/chars/aakhricall/ (cast.json) — use these faces and 
   the next Tuesday or Friday after that.
 - Style from episode 1 onward (user 2027-01-01): a real drama. Characters speak on camera with lip-sync (creatify-aurora-2)
   in their own scene, live back-and-forth in full sentences, voice-over only for the narrator and inner thoughts.
-  Cast: Saad = Laksh, Fahad = Zain EZGefJ82s36V84gGBOAm, Bilal = Hassan, Abbu = cast_abbu, Ammi = Elaaf cast_ammi_ac.
+  Cast: Saad = Laksh, Fahad = Zain EZGefJ82s36V84gGBOAm, Bilal = Uzair cast_bilal_ac2, Abbu = cast_abbu, Ammi = Elaaf cast_ammi_ac.
 - Cost plan per episode, about 50-65k credits: reuse the episode 1 location clips (house, dinner table, rooms, gate,
   street), only 10-15 new Veo clips for new actions, lip-sync on the key 12-15 lines; voices about 2-3k.
   Episode 1 cost about 164k (all locations made for the first time). Ask the user before going past 70k on one episode.
@@ -95,5 +95,10 @@ portraits) in auto/assets/chars/aakhricall/ (cast.json) — use these faces and 
   + Urdu + small "Visuals aur awaazein AI ki madad se") · Story, Screenplay & Dialogues: AFROZ MERCHANT / Created & Directed by:
   AFROZ MERCHANT · Music: MUSHTARI PRODUCTION (Original Score) / Produced by: MUSHTARI PRODUCTION · AAKHRI CALL (on the hit) ·
   10 EPISODES / Har Mangal aur Juma / RAAT 10 BAJE · EPISODE N / episode title. Text only, no voice.
-- Episode 1 opening: film/aakhri-call/AC01-opening-ep1.mp4 (renderer: change the EPISODE card and keep the rest).
+- Before the EPISODE card, a no-spoiler welcome card voiced by Laksh (user 2027-01-01): "Is kahani ka maqsad sirf entertainment hai.
+  Bahut saara suspense hai... aap ko mazaa aayega. Aisi suspense bhari kahaniyon ke liye AFROZ MERCHANT ke saath jude rahiye. FOLLOW karein, YouTube par SUBSCRIBE karein. Chaliye, pehla episode shuru karte hain." Never mention plot, roles or twists.
+- Episode 1 opening (32 s): film/aakhri-call/AC01-opening-ep1.mp4 (renderer auto/tools/aakhri_call_opening.py, env AC_EP / AC_EPTITLE).
+- The 2:13 moment is a drawn phone lock screen (auto/clips/AC01v2/S20lock.mp4: "2:13 AM", "Fahad Bhai, Incoming call..."), because the
+  generated wall clock read 3:10 and image edits could not set the hands exactly (user 2027-01-01: "ghadi ... 2:13 dikhni chahiye").
+- Bilal's voice = cast_bilal_ac2 (Uzair Rn9nI8V19M6iLI1Cb1KX) from 2027-01-01 (user: "Bilal ki awaaz sahi nahi hai"); Hassan retired.
 - Women's hair always covered: Ammi's talking shots use stills with the dupatta forward (auto/clips/AC01v2/lip/still*.jpg).

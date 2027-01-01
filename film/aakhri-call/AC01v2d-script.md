@@ -4,16 +4,16 @@ Mushtari Production · Story, Screenplay & Dialogues / Created & Directed by Afr
 
 **User 2027-01-01:** "Kahin se bhi film lag hi nahi rahi hai, voice over hi lag raha hai ... mujhe bilkul professional tareeke se bana ke do." Pehle: "pause kyun aa raha hai", "live baat kare", "awaaz dabi dabi", "Fahad ki awaaz bhi sahi karo", "story ko theek se explain karwao". Phir: drama jaisa opening (Mushtari Production, disclaimer, credits, AAKHRI CALL, 10 episodes, Har Mangal aur Juma raat 10 baje, EPISODE 1) aur apni title music.
 
-**Opening (18 s):** `film/aakhri-call/AC01-opening-ep1.mp4` (renderer `auto/tools/aakhri_call_opening.py`), original theme `auto/assets/music/aakhri_call_theme.mp3`, koi awaaz nahi.
+**Opening (32 s):** `film/aakhri-call/AC01-opening-ep1.mp4` (renderer `auto/tools/aakhri_call_opening.py`), original theme `auto/assets/music/aakhri_call_theme.mp3`, EPISODE card se pehle Laksh ki awaaz mein bina spoiler welcome: "Is kahani ka maqsad sirf entertainment hai. Bahut saara suspense hai... aap ko mazaa aayega. Aisi suspense bhari kahaniyon ke liye AFROZ MERCHANT ke saath jude rahiye. FOLLOW karein, YouTube par SUBSCRIBE karein. Chaliye, pehla episode shuru karte hain."
 
 Har kirdaar camera par apne honthon se bolta hai (ElevenLabs creatify-aurora-2 lip-sync, usi scene ki apni tasveer se; `auto/clips/AC01v2/lip/L{k}.mp4`, tool `auto/tools/lipsync_shots.py`). Ammi ke talking shots ki tasveer mein dupatta aage (baal nazar nahi aate; `still*.jpg`). Edit drama jaisa: establishing wide, phir bolne wala (shot / reverse-shot), beech mein inserts. Voice over sirf: narrator (Laksh), Fahad ki 2:13 wali phone awaaz (car ke andar), Saad ke POV (khaali kamra, gaadi nahi) aur Saad ki ek soch.
 
-**Awaazein:** NARRATOR = Laksh X0Kc6dUd5Kws5uwEyOnL · ABBU = cast_abbu Qaiser Nadeem loam69dWMuO02Rk0RG3L · AMMI = cast_ammi_ac Elaaf zrZlxsY1nfEVjan39rYm · FAHAD = cast_fahad Zain EZGefJ82s36V84gGBOAm · SAAD = cast_saad Laksh X0Kc6dUd5Kws5uwEyOnL (livelier: stability 0.35, style 0.45) · BILAL = cast_bilal_ac Hassan 2pg8v7TIQjDTP7apefCe
+**Awaazein:** NARRATOR = Laksh X0Kc6dUd5Kws5uwEyOnL · ABBU = cast_abbu Qaiser Nadeem loam69dWMuO02Rk0RG3L · AMMI = cast_ammi_ac Elaaf zrZlxsY1nfEVjan39rYm · FAHAD = cast_fahad Zain EZGefJ82s36V84gGBOAm · SAAD = cast_saad Laksh X0Kc6dUd5Kws5uwEyOnL (livelier: stability 0.35, style 0.45) · BILAL = cast_bilal_ac2 Uzair Rn9nI8V19M6iLI1Cb1KX
 
 Engine: `auto/tools/dialogue_real_film.py` · script: `auto/film/aakhri-call/ep1v2/AC01v2d.json` · video: `film/aakhri-call/AC01v2d-aakhri-call-ep1.mp4`
 
 ## Shots
-**1. S01** — Andhere kamre mein bedside table par phone ki screen jalti hai, khidki par baarish.
+**1. S01** — Baarish wali raat, ghar ka bahar (S19 clip) — hook
 - **NARRATOR:** Kehte hain, raat do baje ke baad aane wali CALL… kabhi achhi khabar nahi laati.
 **2. S02** — Shaam ka purana bazaar: kapde ki dukaanein, thaan, chaay wala, bheed.
 **3. S03** — Javed Sahab (Abbu) apni kapde ki dukaan par gaz se kapda naap rahe hain. Name tag: ABBU · JAVED SAHAB.
@@ -61,41 +61,40 @@ Engine: `auto/tools/dialogue_real_film.py` · script: `auto/film/aakhri-call/ep1
 **29. L17** — ON CAMERA (lip-sync) — FAHAD on camera, still from S17
 - **FAHAD:** Bas aise hi. So ja ab.
 **30. S18** — Saad hansta hai, Fahad andhere mein darwaze se chala jata hai.
-**31. S19** — Raat ki baarish mein ghar, aakhri batti bujh jaati hai.
-**32. S20** — Deewar ghadi: raat ke do baj kar terah minute.
+**31. S20** — Phone ki lock screen: "2:13 AM", phir "Fahad Bhai, Incoming call..." (hum ne banayi, koi brand nahi)
 - **NARRATOR:** Aur phir… raat ke theek DO BAJ KAR TERAH minute par…
-**33. S21** — Saad so raha hai, takiye par phone jalta aur bajta hai.
-**34. L19** — ON CAMERA (lip-sync) — SAAD on camera, still from S22
+**32. S21** — Saad so raha hai, takiye par phone jalta aur bajta hai.
+**33. L19** — ON CAMERA (lip-sync) — SAAD on camera, still from S22
 - **SAAD:** Hello? Bhai? Itni RAAT ko phone kyun kiya?
-**35. S23** — Baarish mein gaadi ke andar Fahad phone par sargoshi karta hai.
+**34. S23** — Baarish mein gaadi ke andar Fahad phone par sargoshi karta hai.
 - **FAHAD (phone):** Saad, meri baat dhyaan se suno. ABBU KO KUCH MAT BATANA. Main theek hoon.
-**36. L21** — ON CAMERA (lip-sync) — SAAD on camera, still from S24
+**35. L21** — ON CAMERA (lip-sync) — SAAD on camera, still from S24
 - **SAAD:** Bhai, KAHAN ho aap? Awaaz kyun kaanp rahi hai?
-**37. L22** — ON CAMERA (lip-sync) — SAAD on camera, still from S24
+**36. L22** — ON CAMERA (lip-sync) — SAAD on camera, still from S24
 - **SAAD:** Phone kat gaya, aur ab NUMBER bhi BAND aa raha hai!
-**38. S25** — Saad andhere corridor mein nange paon bhaagta hai.
-**39. S26** — Fahad ka kamra: khaali bistar, khuli khidki, udta parda.
+**37. S25** — Saad andhere corridor mein nange paon bhaagta hai.
+**38. S26** — Fahad ka kamra: khaali bistar, khuli khidki, udta parda.
 - **SAAD (POV, off screen):** Bhai ka kamra KHAALI hai, aur khidki bhi khuli hai!
-**40. S27** — Upar se porch: gaadi nahi, gate khula, geeli zameen par tyre ke nishaan.
+**39. S27** — Upar se porch: gaadi nahi, gate khula, geeli zameen par tyre ke nishaan.
 - **SAAD (POV, off screen):** GAADI bhi nahi hai! Bhai raat mein hi ghar se chale gaye!
-**41. S28** — Saad baarish mein gate par akela khada, sooni gali.
+**40. S28** — Saad baarish mein gate par akela khada, sooni gali.
 - **SAAD (soch, voice over):** Bhai ne kaha tha, Abbu ko kuch mat batana. Magar KYUN?
-**42. L26** — ON CAMERA (lip-sync) — AMMI on camera, still from S29
+**41. L26** — ON CAMERA (lip-sync) — AMMI on camera, still from S29
 - **AMMI:** Haan, Fahad raat se ghar nahi aaya. PHONE bhi band hai. Kuch pata chale to foran batana!
-**43. S30** — Bilal aata hai, Saad ke kandhe pakad kar tasalli deta hai.
-**44. L27** — ON CAMERA (lip-sync) — SAAD on camera, still from S30
+**42. S30** — Bilal aata hai, Saad ke kandhe pakad kar tasalli deta hai.
+**43. L27** — ON CAMERA (lip-sync) — SAAD on camera, still from S30
 - **SAAD:** Bilal, bhai raat ko DO BAJE chale gaye. Phone bhi band hai.
-**45. L28** — ON CAMERA (lip-sync) — BILAL on camera, still from S30
+**44. L28** — ON CAMERA (lip-sync) — BILAL on camera, still from S30
 - **BILAL:** FIKAR mat kar yaar, main sab doston ko phone karta hoon. Mil jayega.
-**46. S31** — Barande mein Abbu bilkul sukoon se chaay pi rahe hain.
-**47. L29** — ON CAMERA (lip-sync) — AMMI on camera, still from S31
+**45. S31** — Barande mein Abbu bilkul sukoon se chaay pi rahe hain.
+**46. L29** — ON CAMERA (lip-sync) — AMMI on camera, still from S31
 - **AMMI:** Aap itne AARAAM se kaise baithe hain? Mera beta raat se ghar nahi aaya!
-**48. L30** — ON CAMERA (lip-sync) — SAAD on camera, still from S32
+**47. L30** — ON CAMERA (lip-sync) — SAAD on camera, still from S32
 - **SAAD:** Abbu! Bhai GHAYAB hain! Aap ko koi fikar nahi?
-**49. S33** — Abbu cup rakh kar aahista se bolte hain: mujhe pata tha...
-**50. L31** — ON CAMERA (lip-sync) — ABBU on camera, still from S33
+**48. S33** — Abbu cup rakh kar aahista se bolte hain: mujhe pata tha...
+**49. L31** — ON CAMERA (lip-sync) — ABBU on camera, still from S33
 - **ABBU:** Mujhe pata tha… ek din ye CALL aayegi.
-**51. S34** — Saad ka sakte mein chehra (dolly zoom). Phir: Aakhri Call, episode 2, jald.
+**50. S34** — Saad ka sakte mein chehra (dolly zoom). Phir: Aakhri Call, episode 2, jald.
 - **NARRATOR:** ABBU KO KAISE PATA THA?
 
 **Outro:** Aakhri Call, EPISODE 2, jald. (Laksh)

@@ -11,7 +11,7 @@
  "private": true,
  "intro": {
   "file": "drama opening 18 s (user 2027-01-01): Mushtari Production presents, disclaimer, credits, AAKHRI CALL, 10 episodes / Har Mangal aur Juma raat 10 baje, EPISODE 1 / RAAT 2:13, over the original title theme assets/music/aakhri_call_theme.mp3",
-  "seconds": 18.0,
+  "seconds": 32.0,
   "path": "../film/aakhri-call/AC01-opening-ep1.mp4"
  },
  "letterbox_px": 100,
@@ -29,11 +29,14 @@
   "AMMI": "cast_ammi_ac Elaaf zrZlxsY1nfEVjan39rYm",
   "FAHAD": "cast_fahad Zain EZGefJ82s36V84gGBOAm",
   "SAAD": "cast_saad Laksh X0Kc6dUd5Kws5uwEyOnL (livelier: stability 0.35, style 0.45)",
-  "BILAL": "cast_bilal_ac Hassan 2pg8v7TIQjDTP7apefCe"
+  "BILAL": "cast_bilal_ac2 Uzair Rn9nI8V19M6iLI1Cb1KX"
  },
  "music_rise": [
   "S20",
-  "S34"
+  "S34",
+  "L26",
+  "L29",
+  "S31"
  ],
  "sfx_hits": [
   [
@@ -101,6 +104,24 @@
    "synth:hit:3",
    0.0,
    0.2
+  ],
+  [
+   "S27",
+   "synth:hit:5",
+   0.3,
+   0.5
+  ],
+  [
+   "L26",
+   "synth:riser:1.6",
+   0.0,
+   0.3
+  ],
+  [
+   "S33",
+   "synth:riser:1.4",
+   0.0,
+   0.3
   ]
  ],
  "outro": {
@@ -119,7 +140,7 @@
  "shots": [
   {
    "shot": "S01",
-   "clip": "S01",
+   "clip": "S19",
    "sfx": "phone vibrating on a wooden table, soft rain",
    "dmin": 5.0
   },
@@ -210,9 +231,9 @@
   {
    "shot": "S08",
    "clip": "S08",
-   "sfx": "dhaba chatter, cups clinking",
    "d": 1.6,
-   "cut": "cut"
+   "cut": "cut",
+   "sfx_file": "earshot/a-crowd-murmuring-in-a-busy-market-263618.mp3"
   },
   {
    "shot": "L6",
@@ -223,7 +244,8 @@
    "sfx": "dhaba chatter, cups clinking",
    "sfx_vol": 0.14,
    "note": "lip-sync: BILAL on camera, still from S08",
-   "tag": "BILAL · SAAD KA DOST"
+   "tag": "BILAL · SAAD KA DOST",
+   "sfx_file": "earshot/a-crowd-murmuring-in-a-busy-market-263618.mp3"
   },
   {
    "shot": "S09",
@@ -385,17 +407,11 @@
    "ss": 1.5
   },
   {
-   "shot": "S19",
-   "clip": "S19",
-   "sfx": "rain starting, distant thunder",
-   "d": 2.4
-  },
-  {
    "shot": "S20",
-   "clip": "S20",
-   "sfx": "loud clock ticking",
+   "clip": "S20lock",
    "cut": "cut",
-   "tail": 0.9
+   "tail": 0.9,
+   "sfx_file": "ticking-clock-small-metal-clicks-03d2c3.mp3"
   },
   {
    "shot": "S21",
@@ -473,9 +489,10 @@
    "cut": "cut",
    "tail": 0.25,
    "sfx": "soft crying, phone ringing unanswered",
-   "sfx_vol": 0.14,
+   "sfx_vol": 0.22,
    "note": "lip-sync: AMMI on camera, still from S29",
-   "lead": 0.6
+   "lead": 0.6,
+   "sfx_file": "low-rumble-heavy-heartbeat-5d7db9.mp3"
   },
   {
    "shot": "S30",
@@ -519,8 +536,9 @@
    "cut": "cut",
    "tail": 0.25,
    "sfx": "sparrows, distant crying inside",
-   "sfx_vol": 0.14,
-   "note": "lip-sync: AMMI on camera, still from S31"
+   "sfx_vol": 0.22,
+   "note": "lip-sync: AMMI on camera, still from S31",
+   "sfx_file": "low-rumble-heavy-heartbeat-5d7db9.mp3"
   },
   {
    "shot": "L30",
@@ -651,7 +669,7 @@
   {
    "shot": "L6",
    "who": "BILAL",
-   "voice": "cast_bilal_ac",
+   "voice": "cast_bilal_ac2",
    "text": "سعد، یہ تیسرا کپ ہے! امی کو دو منٹ بولا تھا، اب گھر جا یار!",
    "roman": "Saad, ye teesra CUP hai! Ammi ko do minute bola tha, ab ghar ja yaar!",
    "hl": [
@@ -1002,7 +1020,7 @@
   {
    "shot": "L28",
    "who": "BILAL",
-   "voice": "cast_bilal_ac",
+   "voice": "cast_bilal_ac2",
    "text": "فکر مت کر یار، میں سب دوستوں کو فون کرتا ہوں۔ مل جائے گا۔",
    "roman": "FIKAR mat kar yaar, main sab doston ko phone karta hoon. Mil jayega.",
    "hl": [

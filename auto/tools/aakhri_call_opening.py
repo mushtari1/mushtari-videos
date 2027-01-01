@@ -6,7 +6,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H, FPS = 1080, 1920, 30
-D = 18.0
+D = 32.0
 N = int(round(D * FPS))
 FD = "/usr/share/fonts/truetype/noto/"
 IMG = "/home/user/mushtari-videos/auto/film/aakhri-call/"
@@ -74,14 +74,14 @@ def line_img(w, h, col, alpha=255):
 
 S = []  # sprites
 # --- A: Mushtari Production presents (0 - 2.2)
-A0, A1 = 0.0, 2.2
+A0, A1 = 0.0, 2.0
 S.append(Sprite(text_img("MUSHTARI", F(BLACK, 168), WHITE, track=10), W / 2, 700, 0.15, A1, fin=0.5, glow=((255, 190, 110), 18, 0.35), sweep=(0.6, 1.6)))
 S.append(Sprite(text_img("PRODUCTION", F(XB, 104), WHITE, track=14), W / 2, 890, 0.3, A1, fin=0.5, glow=((255, 190, 110), 14, 0.3), sweep=(0.8, 1.8)))
 S.append(Sprite(line_img(420, 3, GOLD), W / 2, 1060, 0.6, A1, fin=0.5, rise=0))
 S.append(Sprite(text_img("P R E S E N T S", F(SB, 38), GOLD, track=6), W / 2, 1100, 0.8, A1, fin=0.5))
 
 # --- B: disclaimer (2.2 - 5.2)
-B0, B1 = 2.2, 5.2
+B0, B1 = 2.0, 5.0
 S.append(Sprite(text_img("DISCLAIMER", F(SB, 40), GOLD, track=14), W / 2, 600, B0 + 0.05, B1))
 S.append(Sprite(line_img(300, 3, GOLD), W / 2, 690, B0 + 0.1, B1, rise=0))
 rom = "Ye kahani farzi hai. Is ka kisi asal shakhs ya waqia se koi talluq nahi."
@@ -108,28 +108,41 @@ def credit_pair(rows, t0, t1, y0=560):
             S.append(Sprite(text_img(small, F(SB, 36), (200, 200, 196), track=4), W / 2, y - 10, t0 + 0.2 + 0.2 * i, t1)); y += 60
         if i == 0:
             S.append(Sprite(line_img(240, 2, GOLD, 180), W / 2, y + 10, t0 + 0.2, t1, rise=0)); y += 80
-credit_pair([("STORY, SCREENPLAY & DIALOGUES", "AFROZ MERCHANT", None), ("CREATED & DIRECTED BY", "AFROZ MERCHANT", None)], 5.2, 7.1, 620)
-credit_pair([("MUSIC", "MUSHTARI PRODUCTION", "(Original Score)"), ("PRODUCED BY", "MUSHTARI PRODUCTION", None)], 7.1, 9.0, 590)
+credit_pair([("STORY, SCREENPLAY & DIALOGUES", "AFROZ MERCHANT", None), ("CREATED & DIRECTED BY", "AFROZ MERCHANT", None)], 5.0, 7.0, 620)
+credit_pair([("MUSIC", "MUSHTARI PRODUCTION", "(Original Score)"), ("PRODUCED BY", "MUSHTARI PRODUCTION", None)], 7.0, 9.0, 590)
 
 # --- E: title (9.0 - 12.6), lands on the theme's big hit at 9.0 s
-E0, E1 = 9.0, 12.6
+E0, E1 = 9.0, 11.8
 S.append(Sprite(text_img("AAKHRI", F(BLACK, 200), WHITE, track=8), W / 2, 600, E0, E1, fin=0.2, rise=30, glow=((255, 255, 255), 14, 0.12)))
 S.append(Sprite(text_img("CALL", F(BLACK, 230), RED, track=12), W / 2, 810, E0 + 0.08, E1, fin=0.2, rise=30, glow=((255, 40, 40), 26, 0.9)))
 S.append(Sprite(text_img("آخری کال", F(NAS, 92), WHITE, rtl=True), W / 2, 1060, E0 + 0.3, E1))
 
 # --- F: info (12.6 - 15.2)
-F_0, F_1 = 12.6, 15.2
+F_0, F_1 = 11.8, 14.0
 S.append(Sprite(text_img("10", F(BLACK, 230), RED, track=6), W / 2, 560, F_0 + 0.05, F_1, fin=0.25, rise=24, glow=((255, 40, 40), 24, 0.8)))
 S.append(Sprite(text_img("EPISODES", F(XB, 96), WHITE, track=18), W / 2, 800, F_0 + 0.15, F_1))
 S.append(Sprite(line_img(360, 3, GOLD), W / 2, 960, F_0 + 0.3, F_1, rise=0))
 S.append(Sprite(text_img("Har Mangal aur Juma", F(BODY, 64), WHITE), W / 2, 1000, F_0 + 0.4, F_1))
 S.append(Sprite(text_img("RAAT 10 BAJE", F(XB, 72), GOLD, track=10), W / 2, 1100, F_0 + 0.55, F_1))
 
+# --- W: welcome, no spoilers (user 2027-01-01), voiced by the narrator from 14.2 s (cache/AC01v2d/open/welcome2.wav)
+W0, W1 = 14.0, 29.5
+fw = F(BODY, 60)
+def card(rows, t_end):
+    y = 700 - 40 * len(rows)
+    for ln, t0, col, big in rows:
+        f = F(XB, 86) if big else fw
+        S.append(Sprite(text_img(ln, f, col), W / 2, y, t0, t_end)); y += (120 if big else 84) + (36 if ln.endswith((".", "...")) else 0)
+card([("Is kahani ka maqsad sirf", 14.2, WHITE, 0), ("entertainment hai.", 14.35, WHITE, 0),
+      ("Bahut saara suspense hai...", 16.5, WHITE, 0), ("aap ko mazaa aayega.", 18.0, WHITE, 0)], 19.45)
+card([("Aisi suspense bhari kahaniyon ke liye", 19.6, WHITE, 0), ("AFROZ MERCHANT", 21.3, GOLD, 1), ("ke saath jude rahiye.", 21.9, WHITE, 0),
+      ("FOLLOW karein", 23.7, RED, 0), ("YouTube par SUBSCRIBE karein.", 24.9, RED, 0), ("Chaliye, pehla episode", 26.8, GOLD, 0), ("shuru karte hain.", 26.95, GOLD, 0)], W1)
+
 # --- G: Episode 1 (15.2 - 18.0)
-F0, F1 = 15.2, 18.0
-S.append(Sprite(text_img("EPISODE " + os.environ.get("AC_EP", "1"), F(BLACK, 170), WHITE, track=10), W / 2, 700, F0 + 0.05, F1, fin=0.25, rise=24, glow=((255, 255, 255), 14, 0.12)))
-S.append(Sprite(line_img(300, 3, GOLD), W / 2, 930, F0 + 0.3, F1, rise=0))
-S.append(Sprite(text_img(os.environ.get("AC_EPTITLE", "RAAT 2:13"), F(XB, 70), RED, track=14), W / 2, 975, F0 + 0.45, F1, fin=0.25, glow=((255, 40, 40), 18, 0.6)))
+F0, F1 = 29.6, 32.0
+S.append(Sprite(text_img("EPISODE " + os.environ.get("AC_EP", "1"), F(BLACK, 170), WHITE, track=10), W / 2, 900, F0 + 0.05, F1, fin=0.25, rise=24, glow=((255, 255, 255), 14, 0.12)))
+S.append(Sprite(line_img(300, 3, GOLD), W / 2, 1130, F0 + 0.3, F1, rise=0))
+S.append(Sprite(text_img(os.environ.get("AC_EPTITLE", "RAAT 2:13"), F(XB, 70), RED, track=14), W / 2, 1175, F0 + 0.45, F1, fin=0.25, glow=((255, 40, 40), 18, 0.6)))
 
 # ------------------------------------------------------------- backgrounds
 rng = np.random.default_rng(7)
@@ -166,7 +179,7 @@ KEY = "/home/user/mushtari-videos/auto/clips/AC01v2/"
 def load(p):
     return Image.open(KEY + p).convert("RGB").resize((W, H), Image.LANCZOS)
 MONT = [load(p) for p in ("S34.jpg", "S26.jpg", "S23.jpg", "S33.jpg")]
-CLOCK = load("S20.jpg")
+CLOCK = Image.open(KEY + "S20lock.jpg").convert("RGB").resize((W, H), Image.LANCZOS)  # the drawn 2:13 lock screen (the old clock read 3:10)
 def zoomed(im, z, dx=0, dy=0):
     w, h = W / z, H / z; x0 = (W - w) / 2 + dx; y0 = (H - h) / 2 + dy
     return np.asarray(im.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + w, y0 + h)), np.float32) / 255.0
