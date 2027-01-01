@@ -77,7 +77,7 @@
   },
   {
    "id": "MF021",
-   "status": "rendered",
+   "status": "posted",
    "kind": "trick",
    "title": "Forex ka sapna: 'Ghar baithe dollar kamao' wali app, aur paisa wapas nahi aaya",
    "idea": "Clearly labelled illustrative story (not a real person): a young man sees an ad 'Forex se roz 5,000 kamao', joins a WhatsApp group, deposits in an app that shows fake profit, then cannot withdraw. Inside the story explain simply what the Forex market is: currencies are traded in pairs (EUR/USD, USD/PKR), the price is how much of one currency buys the other, the rate moves with news, interest rates and trade, and with leverage a small move can wipe out the whole deposit. Sabaq: check the broker's licence with the regulator (SECP list / warnings in Pakistan), never trust screenshots of profit or 'guaranteed' income, practise first on a demo account (Mushtari Demo Trading). Question: 'Kya aap ko bhi kisi ne forex group mein add kiya?'",
@@ -90,7 +90,19 @@
    "file_no": 4,
    "gate": "OK 91%",
    "sources_checked": "SECP press releases 9 Dec 2025 (fake dashboards, small first withdrawal, then cut off; verify on PSX/PMEX) and 9 Apr 2025 (unauthorised online forex platforms), SECP Nov 2025 alerts (WhatsApp groups), BIS Triennial Survey 2025 (FX ~USD 9.6 trillion/day)",
-   "render_note": "Free picture model could not run (machine shared with other render jobs, load ~25): all 13 pictures are saved library pictures picked by eye (12-frame sheet checked). Voice Laksh at 1.0, no speed-up. Gate first blocked only on Urdu spelling of English words (heard text was right); added the spellings to recheck_rules latin_urdu, re-run: GATE OK 91%."
+   "render_note": "Free picture model could not run (machine shared with other render jobs, load ~25): all 13 pictures are saved library pictures picked by eye (12-frame sheet checked). Voice Laksh at 1.0, no speed-up. Gate first blocked only on Urdu spelling of English words (heard text was right); added the spellings to recheck_rules latin_urdu, re-run: GATE OK 91%.",
+   "posted_date": "2027-01-01",
+   "ig_media_id": "18666059137005516",
+   "ig_first_comment_id": "18107058455188805",
+   "ig_story_id": "17921530524586349",
+   "yt_video_id": "6oJv50mWoaY",
+   "fb_post_id": "1442612532274194_122112445113578932",
+   "fb_video_id": "1926495645184088",
+   "fb_story_id": "1169323569073191",
+   "afroz_story_id": "17874479397659521",
+   "afroz_story_file": "stories/promo/2027-01-01-trader-MF021.mp4",
+   "story_file": "stories/new/2027-01-01-trader-MF021-forex-ka-sapna.mp4",
+   "post_note": "GATE OK 91% re-checked before posting. IG reel and Afroz story calls timed out; identical retries returned the first result, not reposted. 88.7 s: YT without #shorts, FB create_reel."
   },
   {
    "id": "MF003",
