@@ -1,0 +1,374 @@
+{
+ "id": "AS013",
+ "slug": "zabaan-ki-narmi",
+ "look": "2d animated",
+ "handle": "@afrozmerchant",
+ "brand": "Afroz Merchant",
+ "title": "زبان کی نرمی",
+ "subtitle": "",
+ "series": "سبق آموز کہانی",
+ "part": "افروز مرچنٹ",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.2,
+ "subs": true,
+ "private": true,
+ "length": [
+  95,
+  150
+ ],
+ "yt_title": "Zabaan Ki Narmi | Abbu Ki Dawai | Sabaq Amoz Kahani | Afroz Merchant",
+ "moral": "Ghussa aaye to zabaan naram rakho; walidain ko sakht lafz nahi, naram lafz chahiyein",
+ "ref": "Sahih Bukhari 6114",
+ "note": "Plan idea AS013. PLAN B: 4 motion scenes (the angry shout, Abbu returning at night with the medicine, the fever/forehead tears scene, the morning hug), 1 new picture (N1: Abbu touching feverish Bilal's forehead, glass of water, lantern room). Other stills reused from auto/clips/AS012, AS007/N1, AS007/N4, AS011/N1. Hadith Sahih Bukhari 6114 (text read from auto/hadith/bukhari/6114.json), no Arabic voiced. Original story, cast Bilal + Abbu only.",
+ "characters": {
+  "bilal": "lib:bilal",
+  "abbu": "lib:abbu"
+ },
+ "outro": {
+  "text": "ایسے اور سبق کے لیے، افروز مرچنٹ کو فالو کریں۔",
+  "say": "ऐसे और सबक़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "roman": "Aise aur sabaq ke liye, Afroz Merchant ko follow karein.",
+  "img_from_scene": 24
+ },
+ "new_pictures": {
+  "N1": {
+   "prompt": "Night inside a simple old Pakistani home room lit by a small hanging kerosene lantern, plain plaster walls. ONLY TWO people: the young man (same face, black hair and olive green shalwar kameez as the young man in the first reference picture) lies sick on a wooden charpai under a thin grey blanket, tired feverish eyes; his old father (same face, short white beard, white shalwar kameez and brown shawl as the old man in the second reference picture) sits on the edge of the charpai, one hand gently on his son's forehead, the other hand holding out a glass of water; a small plain white paper medicine packet lies beside the pillow. No other people. No writing, no labels, no logos.",
+   "refs": [
+    "clips/AS012/notes_think.jpg",
+    "clips/AS012/abbu_calm.jpg"
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "اس رات میں نے ابو پر آواز اونچی کی۔ اور اسی رات، وہ میری دوائی لینے نکلے۔",
+   "roman": "Us raat main ne Abbu par aawaz OONCHI ki. Aur usi raat, woh meri dawai lene nikle.",
+   "hl": [
+    "oonchi"
+   ],
+   "src": "clips/AS012/notes_think.jpg",
+   "veo2d": "The young man sits under the bare bulb, head in his hand, full of regret.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/notes_think.jpg) The young man sits under the bare bulb, head in his hand, full of regret.",
+   "move": "in"
+  },
+  {
+   "text": "اس دن کام پر سب کچھ الٹا ہوا۔ ڈانٹ، تھکن، اور ہلکا سا بخار۔",
+   "roman": "Us din kaam par sab kuch ULTA hua. Daant, thakan, aur halka sa bukhaar.",
+   "hl": [
+    "ulta"
+   ],
+   "src": "clips/AS012/shopdoor2.jpg",
+   "veo2d": "The tired young man stands in the narrow lane and looks ahead.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/shopdoor2.jpg) The tired young man stands in the narrow lane and looks ahead.",
+   "move": "out"
+  },
+  {
+   "text": "شام کو گھر پہنچا تو ابو صحن میں چارپائی پر بیٹھے، میرا انتظار کر رہے تھے۔",
+   "roman": "Shaam ko ghar pahuncha to Abbu sehan mein charpai par baithe, mera INTEZAAR kar rahe the.",
+   "hl": [
+    "intezaar"
+   ],
+   "src": "clips/AS012/abbu_charpai.jpg",
+   "veo2d": "The old father sits on the charpai under the lantern in the evening courtyard.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/abbu_charpai.jpg) The old father sits on the charpai under the lantern in the evening courtyard.",
+   "move": "left"
+  },
+  {
+   "text": "مجھے دیکھتے ہی بولے: بیٹا، آ گئے؟ چہرہ اترا ہوا کیوں ہے؟",
+   "roman": "Mujhe dekhte hi bole: beta, aa gaye? Chehra UTRA hua kyun hai?",
+   "hl": [
+    "utra"
+   ],
+   "src": "clips/AS012/abbu_calm.jpg",
+   "veo2d": "The old father looks up at his son with a worried, loving face.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/abbu_calm.jpg) The old father looks up at his son with a worried, loving face.",
+   "move": "in"
+  },
+  {
+   "text": "میں نے بس اتنا کہا: کچھ نہیں۔ اور سیڑھی پر جوتے اتارنے بیٹھ گیا۔",
+   "roman": "Main ne bas itna kaha: kuch NAHI. Aur seerhi par joote utaarne baith gaya.",
+   "hl": [
+    "nahi"
+   ],
+   "src": "clips/AS012/steps_close.jpg",
+   "veo2d": "The son sits on the step with his head down, the father stands beside him.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/steps_close.jpg) The son sits on the step with his head down, the father stands beside him.",
+   "move": "right"
+  },
+  {
+   "text": "ابو نے پھر پوچھا: بیٹا، کھانا گرم کر دوں؟ ٹھنڈ ہے، چادر لے لو۔",
+   "roman": "Abbu ne phir poocha: beta, khana GARAM kar doon? Thand hai, chaadar le lo.",
+   "hl": [
+    "garam"
+   ],
+   "src": "clips/AS012/steps_read.jpg",
+   "veo2d": "The father keeps a gentle hand on his son's shoulder.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/steps_read.jpg) The father keeps a gentle hand on his son's shoulder.",
+   "move": "out"
+  },
+  {
+   "text": "تیسری بار پوچھا: دوائی لی؟ اور میرے اندر کا سارا غصہ ایک دم پھٹ پڑا۔",
+   "roman": "Teesri baar poocha: dawai li? Aur mere andar ka saara GHUSSA ek dam phat pada.",
+   "hl": [
+    "ghussa"
+   ],
+   "src": "clips/AS012/abbu_calm.jpg",
+   "veo2d": "The old father waits quietly for an answer.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/abbu_calm.jpg) The old father waits quietly for an answer.",
+   "move": "left"
+  },
+  {
+   "text": "میں چیخ پڑا: بس کریں ابو! بار بار مت پوچھیں! میں بچہ نہیں ہوں!",
+   "roman": "Main cheekh pada: bas karein Abbu! Baar baar mat poochhein! Main BACHCHA nahi hoon!",
+   "hl": [
+    "bachcha"
+   ],
+   "src": "clips/AS012/argue.jpg",
+   "veo2d": "The young man shouts and waves his hand angrily at his father; the old father on the charpai slowly lowers his head in silence and looks at the ground.",
+   "cx": 0.5,
+   "fx": "none",
+   "motion": true,
+   "img": "(saved picture clips/AS012/argue.jpg) The young man shouts and waves his hand angrily at his father; the old father on the charpai slowly lowers his head in silence and looks at the ground."
+  },
+  {
+   "text": "ابو نے کچھ نہیں کہا۔ بس نظریں جھکا لیں، اور چپ چاپ اندر چلے گئے۔",
+   "roman": "Abbu ne kuch nahi kaha. Bas nazrein jhuka leen, aur CHUPCHAAP andar chale gaye.",
+   "hl": [
+    "chupchaap"
+   ],
+   "src": "clips/AS012/abbu_inside.jpg",
+   "veo2d": "The old father slowly walks in through the door with his back to us.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/abbu_inside.jpg) The old father slowly walks in through the door with his back to us.",
+   "move": "out"
+  },
+  {
+   "text": "میں اپنے کمرے میں آ گیا۔ دل میں ایک چبھن تھی، مگر انا اس سے بڑی تھی۔",
+   "roman": "Main apne kamre mein aa gaya. Dil mein ek chubhan thi, magar ANA us se badi thi.",
+   "hl": [
+    "ana"
+   ],
+   "src": "clips/AS012/notes_think.jpg",
+   "veo2d": "The young man sits alone under the bulb, rubbing his head.",
+   "cx": 0.5,
+   "fx": "none",
+   "say": "मैं अपने कमरे में आ गया। दिल में एक चुभन थी, मगर अना उस से बड़ी थी।",
+   "img": "(saved picture clips/AS012/notes_think.jpg) The young man sits alone under the bulb, rubbing his head.",
+   "move": "right"
+  },
+  {
+   "text": "رات بڑھتی گئی، اور بخار بھی۔ گھر میں دوائی ختم تھی، اور جیب میں بس چند نوٹ۔",
+   "roman": "Raat barhti gayi, aur BUKHAAR bhi. Ghar mein dawai khatam thi, aur jeb mein bas chand note.",
+   "hl": [
+    "bukhaar"
+   ],
+   "src": "clips/AS012/notes.jpg",
+   "veo2d": "The young man looks at a few banknotes on the table under the bulb.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/notes.jpg) The young man looks at a few banknotes on the table under the bulb.",
+   "move": "in"
+  },
+  {
+   "text": "پتہ نہیں کب آنکھ لگی۔ رات ایک بجے آنکھ کھلی، تو گھر کا دروازہ کھلا تھا۔",
+   "roman": "Pata nahi kab aankh lagi. Raat ek baje aankh khuli, to ghar ka DARWAZA khula tha.",
+   "hl": [
+    "darwaza"
+   ],
+   "src": "clips/AS012/peek.jpg",
+   "veo2d": "The young man looks around the corner of the wall into the dark lane.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/peek.jpg) The young man looks around the corner of the wall into the dark lane.",
+   "move": "left"
+  },
+  {
+   "text": "ابو کا بستر خالی تھا۔ میں گھبرا کر گلی میں نکلا۔ دور دور تک کوئی نہیں۔",
+   "roman": "Abbu ka bistar KHAALI tha. Main ghabra kar gali mein nikla. Door door tak koi nahi.",
+   "hl": [
+    "khaali"
+   ],
+   "src": "clips/AS012/wall_sad.jpg",
+   "veo2d": "The worried young man stands beside the wall in the empty lamp-lit lane.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/wall_sad.jpg) The worried young man stands beside the wall in the empty lamp-lit lane.",
+   "move": "out"
+  },
+  {
+   "text": "پھر موڑ سے ابو آتے دکھے۔ شال میں کچھ چھپائے ہوئے۔",
+   "roman": "Phir mod se Abbu aate dikhe. SHAWL mein kuch chhupaye hue.",
+   "hl": [
+    "shawl"
+   ],
+   "src": "clips/AS007/N1.png",
+   "veo2d": "In the cold night lane the old father walks slowly up to the wooden door, holding a small packet close to his chest under his brown shawl, his breath showing in the cold air.",
+   "cx": 0.5,
+   "fx": "none",
+   "motion": true,
+   "img": "(saved picture clips/AS007/N1.png) In the cold night lane the old father walks slowly up to the wooden door, holding a small packet close to his chest under his brown shawl, his breath showing in the cold air."
+  },
+  {
+   "text": "محلے کی دکان بند تھی۔ تو وہ پرانی سائیکل پر، شہر کے بڑے چوک تک گئے تھے۔",
+   "roman": "Mohalle ki dukaan band thi. To woh purani CYCLE par, shehar ke bade chowk tak gaye the.",
+   "hl": [
+    "cycle"
+   ],
+   "src": "clips/AS011/N1.png",
+   "veo2d": "Slow push in on the old father's worn slippers pressing the bicycle pedal.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS011/N1.png) Slow push in on the old father's worn slippers pressing the bicycle pedal.",
+   "move": "in"
+  },
+  {
+   "text": "اس کڑکتی ٹھنڈ میں، آدھی رات کو۔ اس بیٹے کے لیے، جو ان پر چیخا تھا۔",
+   "roman": "Is kadakti thand mein, aadhi raat ko. Us bete ke liye, jo un par CHEEKHA tha.",
+   "hl": [
+    "cheekha"
+   ],
+   "src": "clips/AS012/peek2.jpg",
+   "veo2d": "The young man stands behind the brick wall in the night lane, watching his father in silence.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/peek2.jpg) The young man stands behind the brick wall in the night lane, watching his father in silence.",
+   "move": "right"
+  },
+  {
+   "text": "اندر آ کر میرا ماتھا چھوا، اور پانی آگے کیا: بیٹا، دوائی کھا لو۔",
+   "roman": "Andar aa kar mera MAATHA chhua, aur paani aage kiya: beta, dawai kha lo.",
+   "hl": [
+    "maatha"
+   ],
+   "src": "NEW/N1",
+   "veo2d": "The old father gently touches his sick son's forehead and holds out the glass of water; the son slowly looks up at him and his eyes fill with tears.",
+   "cx": 0.5,
+   "fx": "none",
+   "motion": true,
+   "img": "(saved picture NEW/N1) The old father gently touches his sick son's forehead and holds out the glass of water; the son slowly looks up at him and his eyes fill with tears."
+  },
+  {
+   "text": "نہ کوئی شکوہ، نہ کوئی طعنہ۔ جیسے شام کو کچھ ہوا ہی نہ ہو۔",
+   "roman": "Na koi SHIKWA, na koi taana. Jaise shaam ko kuch hua hi na ho.",
+   "hl": [
+    "shikwa"
+   ],
+   "src": "clips/AS012/steps_close.jpg",
+   "veo2d": "The old father smiles softly at his son.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/steps_close.jpg) The old father smiles softly at his son.",
+   "move": "in"
+  },
+  {
+   "text": "میں نے پوچھا: ابو، آپ ناراض نہیں ہوئے؟ میں نے اتنی بری طرح بات کی۔",
+   "roman": "Main ne poocha: Abbu, aap NARAAZ nahi hue? Main ne itni buri tarah baat ki.",
+   "hl": [
+    "naraaz"
+   ],
+   "src": "clips/AS012/steps_read.jpg",
+   "veo2d": "The son looks down, the father keeps his hand on his son's shoulder.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/steps_read.jpg) The son looks down, the father keeps his hand on his son's shoulder.",
+   "move": "left"
+  },
+  {
+   "text": "ابو مسکرائے: بیٹا، تمہاری بات سے دل دکھا تھا۔ مگر تمہارا بخار اس سے زیادہ دکھ رہا تھا۔",
+   "roman": "Abbu muskuraye: beta, tumhari baat se dil dukha tha. Magar tumhara BUKHAAR us se zyada dukh raha tha.",
+   "hl": [
+    "bukhaar"
+   ],
+   "src": "clips/AS012/abbu_calm.jpg",
+   "veo2d": "The old father looks at his son with a calm, tender smile.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/abbu_calm.jpg) The old father looks at his son with a calm, tender smile.",
+   "move": "out"
+  },
+  {
+   "text": "اس رات مجھے سمجھ آیا: زبان کا ایک لفظ تیر کی طرح ہوتا ہے۔ نکل جائے، تو واپس نہیں آتا۔",
+   "roman": "Us raat mujhe samajh aaya: zabaan ka ek lafz TEER ki tarah hota hai. Nikal jaaye, to wapas nahi aata.",
+   "hl": [
+    "teer"
+   ],
+   "src": "clips/AS012/notes_think.jpg",
+   "veo2d": "The young man sits still under the bulb, thinking.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/notes_think.jpg) The young man sits still under the bulb, thinking.",
+   "move": "right"
+  },
+  {
+   "text": "پیارے نبی ﷺ نے فرمایا: طاقتور وہ نہیں جو لوگوں کو پچھاڑ دے۔ طاقتور وہ ہے، جو غصے کے وقت اپنے آپ پر قابو رکھے۔ صحیح بخاری۔",
+   "roman": "Pyare Nabi (SAW) ne farmaya: taqatwar woh nahi jo logon ko pachhaad de. Taqatwar woh hai, jo ghusse ke waqt apne aap par QAABU rakhe. Sahih Bukhari.",
+   "hl": [
+    "qaabu"
+   ],
+   "src": "clips/AS012/cycle.jpg",
+   "veo2d": "In the misty dawn the old father oils the chain of his old bicycle.",
+   "cx": 0.5,
+   "fx": "none",
+   "say": "प्यारे नबी ने फ़रमाया: ताक़तवर वो नहीं जो लोगों को पछाड़ दे। ताक़तवर वो है, जो ग़ुस्से के वक़्त अपने आप पर क़ाबू रखे। सहीह बुख़ारी।",
+   "img": "(saved picture clips/AS012/cycle.jpg) In the misty dawn the old father oils the chain of his old bicycle.",
+   "move": "in"
+  },
+  {
+   "text": "اگلی صبح، میں ابو کے گلے لگ گیا۔",
+   "roman": "Agli subah, main Abbu ke GALE lag gaya.",
+   "hl": [
+    "gale"
+   ],
+   "src": "clips/AS012/N1.png",
+   "veo2d": "The young man hugs his old father tightly beside the shop counter, the father smiles with wet eyes and slowly pats his son's back.",
+   "cx": 0.5,
+   "fx": "none",
+   "motion": true,
+   "img": "(saved picture clips/AS012/N1.png) The young man hugs his old father tightly beside the shop counter, the father smiles with wet eyes and slowly pats his son's back."
+  },
+  {
+   "text": "رو رو کر معافی مانگی۔ ابو نے بس میرے سر پر ہاتھ رکھ دیا۔",
+   "roman": "Ro ro kar MAAFI maangi. Abbu ne bas mere sar par haath rakh diya.",
+   "hl": [
+    "maafi"
+   ],
+   "src": "clips/AS012/N1.png",
+   "veo2d": "The son holds his father tightly, the father smiles with wet eyes.",
+   "cx": 0.5,
+   "fx": "none",
+   "img": "(saved picture clips/AS012/N1.png) The son holds his father tightly, the father smiles with wet eyes.",
+   "move": "in"
+  },
+  {
+   "text": "سبق: غصہ آئے تو زبان نرم رکھو۔ ماں باپ کو سخت لفظ نہیں، نرم لفظ چاہیئں۔ وہ ہمارے لیے ہر ٹھنڈی رات جھیل جاتے ہیں۔",
+   "roman": "Sabaq: ghussa aaye to zabaan NARAM rakho. Maa baap ko sakht lafz nahi, naram lafz chahiyein. Woh hamare liye har thandi raat jhel jaate hain.",
+   "hl": [
+    "naram"
+   ],
+   "src": "clips/AS007/N4.png",
+   "veo2d": "The father and son walk together slowly down the lamp-lit lane.",
+   "cx": 0.5,
+   "fx": "none",
+   "say": "सबक़: ग़ुस्सा आए तो ज़बान नर्म रखो। माँ बाप को सख़्त लफ़्ज़ नहीं, नर्म लफ़्ज़ चाहिएँ। वो हमारे लिए हर ठंडी रात झेल जाते हैं।",
+   "img": "(saved picture clips/AS007/N4.png) The father and son walk together slowly down the lamp-lit lane.",
+   "move": "out"
+  }
+ ]
+}

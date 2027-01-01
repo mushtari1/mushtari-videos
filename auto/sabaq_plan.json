@@ -267,8 +267,20 @@
   },
   {
    "id": "AS013",
-   "status": "todo",
-   "idea": "Bilal ghusse mein Abbu ko jawab deta hai; raat ko Abbu uske liye dawai le aate hain; sabaq: zabaan ki narmi"
+   "status": "rendered",
+   "idea": "Bilal ghusse mein Abbu ko jawab deta hai; raat ko Abbu uske liye dawai le aate hain; sabaq: zabaan ki narmi",
+   "slug": "zabaan-ki-narmi",
+   "script": "auto/sabaq/AS013-zabaan-ki-narmi.json",
+   "file": "personal/AS013-zabaan-ki-narmi.mp4",
+   "duration": 143.2,
+   "motion_seconds": 20,
+   "rendered_date": "2027-01-02",
+   "ref": "Sahih Bukhari 6114",
+   "talaffuz": "all 26 lines ok",
+   "gate": "GATE OK 98%",
+   "credits": "~13,680 (clips 12,120 + 1 picture N1 612 + Laksh voice ~945); ledger note user approved 2027-01-01 'Haan sab bana ke laga do'",
+   "yt_title": "Zabaan Ki Narmi | Abbu Ki Dawai | Sabaq Amoz Kahani | Afroz Merchant",
+   "note_render": "4 clips: shout (7), Abbu returns with medicine (13), forehead/water tears (16, new picture N1), morning hug (22). Line 7 and 15 shortened (20 s cap; gate listeners skipped words in the old line 15)."
   },
   {
    "id": "AS014",
