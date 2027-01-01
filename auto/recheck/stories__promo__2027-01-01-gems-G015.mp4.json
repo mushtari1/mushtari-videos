@@ -1,0 +1,20 @@
+{
+ "video": "stories/promo/2027-01-01-gems-G015.mp4",
+ "sha256": "b5a61c5beeb73969ec5e7889daecd3981d7d0ef616d3118032e3686c4070c02f",
+ "checked_at": "2027-01-01T18:25:35Z",
+ "script": null,
+ "problems": [],
+ "tech": {
+  "duration": 15.0,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 4.2,
+  "problems": [],
+  "mean_db": -18.8,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 0
+}
