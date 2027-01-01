@@ -786,6 +786,38 @@
    "story_file": null,
    "story_id": null,
    "note": "skipped: the same New Year dua video is already a reel + story on afrozmerchant (2026-12-31)"
+  },
+  {
+   "date": "2027-01-01",
+   "brand": "gems",
+   "reel": "gems/class/HC02-heera-class-2.mp4",
+   "ig_media_id": "18660619780062874",
+   "story_file": "stories/promo/2027-01-01-gems-HC02.mp4",
+   "story_id": "18197095450410380"
+  },
+  {
+   "date": "2027-01-01",
+   "brand": "neki",
+   "reel": "seerat/S019-aam-ul-huzn.mp4",
+   "ig_media_id": "18004099032024529",
+   "story_file": "stories/promo/2027-01-01-neki-S019.mp4",
+   "story_id": "18003405114118003"
+  },
+  {
+   "date": "2027-01-01",
+   "brand": "cartoons",
+   "reel": "cartoons/C023-bado-ka-adab.mp4",
+   "ig_media_id": "17976037595962430",
+   "story_file": "stories/promo/2027-01-01-cartoons-C023.mp4",
+   "story_id": "18102115484406502"
+  },
+  {
+   "date": "2027-01-01",
+   "brand": "cartoons",
+   "reel": "cartoons/sabaq/CS012-choti-behen.mp4",
+   "ig_media_id": "18149979160615428",
+   "story_file": "stories/promo/2027-01-01-cartoons-CS012.mp4",
+   "story_id": "18244063930321961"
   }
  ]
 }
