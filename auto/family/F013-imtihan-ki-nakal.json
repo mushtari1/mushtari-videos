@@ -1,0 +1,310 @@
+{
+ "handle": "@mushtaricartoon",
+ "brand": "Mushtari Cartoons",
+ "follow": "Family movies • follow karein",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "music": "nasheed",
+ "music_volume": 0.32,
+ "sfx_volume": 0.35,
+ "audience": "family (general audience, not made for kids)",
+ "max_len": 118,
+ "min_len": 90,
+ "characters": {
+  "f_abbu": "lib:f_abbu",
+  "f_ammi": "lib:f_ammi",
+  "f_hamza": "lib:f_hamza",
+  "f_sara": "lib:f_sara",
+  "f_dost": "lib:f_dost"
+ },
+ "id": "F013",
+ "ref": "Surah Al-Alaq 96:14",
+ "title": [
+  "Imtihan ki PARCHI",
+  "aur Hamza ka faisla"
+ ],
+ "yt_title": "Nakal Ka Parcha | Family Mini Movie #shorts",
+ "note": "FREE MODE + PAID VOICE (Laksh): every picture is an existing saved family picture (F011 cache i*.png, clips/CS008, CS011, CS012), 0 picture credits. Original story: before the maths exam Bilal writes all answers on a small chit and tells Hamza to copy too; Hamza, half prepared and scared, tells Abbu the truth; Abbu: copying gives marks, not knowledge, and Allah always sees; the family studies with him all night; in the exam Hamza refuses the chit and writes only what he knows; he passes with his own effort, Bilal learns nothing from the chit and Hamza offers to prepare together. Lesson Quran 96:14 (read: fawazahmed0 quran-api ara-quranuthmanihaf 'أَلَمۡ يَعۡلَم بِأَنَّ ٱللَّهَ يَرَىٰ', urd-fatehmuhammadja 'کیا اس کو معلوم نہیں کہ خدا دیکھ رہا ہے', eng 'Does he not know that Allah sees'), meaning only, no Arabic voiced. Ammi and Sara only in pictures with covered hair.",
+ "outro": {
+  "text": "کیا آپ کے بچوں نے کبھی ایمانداری کا ایسا قدم اٹھایا؟ ایسی فیملی موویز کے لیے مشتری کارٹونز کو فالو کریں۔",
+  "roman": "Kya aap ke bachchon ne kabhi imandari ka aisa qadam uthaya? Aisi family movies ke liye Mushtari Cartoons ko follow karein."
+ },
+ "scenes": [
+  {
+   "text": "حمزہ اور اس کا دوست بلال اسکول کے دروازے پر کھڑے تھے۔ کل حساب کا امتحان تھا۔",
+   "roman": "Hamza aur us ka dost Bilal school ke darwaze par khade the. Kal HISAAB ka imtihan tha.",
+   "hl": [
+    "hisaab"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(saved picture F011/i2) Two schoolboys at a simple Pakistani school gate, arm on shoulder",
+   "from": "F011/i2"
+  },
+  {
+   "text": "کلاس میں بلال نے کان میں کہا: یار، میں نے سارے جواب ایک چھوٹی پرچی پر لکھ لیے ہیں۔",
+   "roman": "Class mein Bilal ne kaan mein kaha: yaar, main ne saare jawab ek chhoti PARCHI par likh liye hain.",
+   "hl": [
+    "parchi"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(saved picture F011/i3) Inside a simple Pakistani classroom, the schoolboy friend whispering to the 13-year-old boy, both at a wooden desk",
+   "from": "F011/i3"
+  },
+  {
+   "text": "کل چپکے سے دیکھ لیں گے۔ تو بھی دیکھ لینا، کسی کو پتا نہیں چلے گا۔",
+   "roman": "Kal chupke se dekh lenge. Tu bhi dekh lena, kisi ko PATA nahi chalega.",
+   "hl": [
+    "pata"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(same picture as scene 1)",
+   "same": 1
+  },
+  {
+   "text": "حمزہ چپ ہو گیا۔ اس کی تیاری ادھوری تھی، اور دل میں ڈر بھی تھا۔",
+   "roman": "Hamza chup ho gaya. Us ki tayyari ADHOORI thi, aur dil mein dar bhi tha.",
+   "hl": [
+    "adhoori"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(saved picture F011/i7) Emotional close-up of the 13-year-old boy, eyes wet, biting his lip, thinking",
+   "from": "F011/i7"
+  },
+  {
+   "text": "رات کو بستر پر لیٹا وہ سوچتا رہا: پرچی دیکھ لوں، یا نہیں؟",
+   "roman": "Raat ko bistar par leta woh sochta raha: parchi dekh loon, ya NAHI?",
+   "hl": [
+    "nahi"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(saved picture F011/i8) The 13-year-old boy lying awake in bed at night, worried, moonlight from the window",
+   "from": "F011/i8"
+  },
+  {
+   "text": "بستے میں کتابیں پڑی تھیں، مگر اس کا دل پرچی میں اٹکا ہوا تھا۔",
+   "roman": "Baste mein kitaabein padi thin, magar us ka dil PARCHI mein atka hua tha.",
+   "hl": [
+    "parchi"
+   ],
+   "chars": [],
+   "img": "(saved picture CS012/B) An open school bag on the floor, books and pencils scattered",
+   "from": "CS012/B"
+  },
+  {
+   "text": "آخر وہ ابو کے پاس گیا، اور سب کچھ سچ سچ بتا دیا۔",
+   "roman": "Aakhir woh Abbu ke paas gaya, aur sab kuch SACH sach bata diya.",
+   "hl": [
+    "sach"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "(saved picture F011/i9) The 13-year-old boy standing with his head bowed in front of his seated father in a lamp-lit living room at night, telling him everything",
+   "from": "F011/i9"
+  },
+  {
+   "text": "ابو نے پیار سے کندھا تھپتھپایا: بیٹا، نقل سے نمبر تو مل جاتے ہیں، علم نہیں ملتا۔",
+   "roman": "Abbu ne pyaar se kandha thapthapaya: beta, nakal se number to mil jaate hain, ILM nahi milta.",
+   "hl": [
+    "ilm"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "(saved picture F011/i10) Night in a modest Pakistani home, the father gently placing his hand on the shoulder of the boy, soft lamp",
+   "from": "F011/i10"
+  },
+  {
+   "text": "اور لوگ نہ بھی دیکھیں، اللہ تو ہر وقت دیکھ رہا ہوتا ہے۔",
+   "roman": "Aur log na bhi dekhein, ALLAH to har waqt dekh raha hota hai.",
+   "hl": [
+    "allah"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_hamza"
+   ],
+   "img": "(same picture as scene 7)",
+   "same": 7
+  },
+  {
+   "text": "امی مسکرائیں: چلو، آج رات ہم سب تمہارے ساتھ پڑھیں گے۔",
+   "roman": "Ammi muskurayin: chalo, aaj raat hum sab tumhare SAATH padhenge.",
+   "hl": [
+    "saath"
+   ],
+   "chars": [
+    "f_ammi"
+   ],
+   "img": "(saved picture F011/i19) Close-up of the loving mother smiling, her hair fully covered by a maroon dupatta, warm lamp light",
+   "from": "F011/i19"
+  },
+  {
+   "text": "امی گرم چائے لے آئیں، اور کتابیں کھل گئیں۔",
+   "roman": "Ammi garam CHAI le aayin, aur kitaabein khul gayin.",
+   "hl": [
+    "chai"
+   ],
+   "chars": [],
+   "img": "(saved picture CS008/B) Cups of hot tea and a plate of sweets on a wooden table at night",
+   "from": "CS008/B"
+  },
+  {
+   "text": "سارہ نے کہا: بھائی، میں سوال پوچھوں گی، آپ جواب دینا!",
+   "roman": "Sara ne kaha: bhai, main sawaal poochhungi, aap JAWAB dena!",
+   "hl": [
+    "jawab"
+   ],
+   "chars": [
+    "f_sara",
+    "f_hamza"
+   ],
+   "img": "(saved picture F011/i17) The little girl (hair fully covered by a pink dupatta) talking to her older brother on the bed at night, lamp light",
+   "from": "F011/i17"
+  },
+  {
+   "text": "صبح ناشتے پر امی نے دعا دی: اللہ تمہیں کامیاب کرے، بیٹا۔",
+   "roman": "Subah naashte par Ammi ne DUA di: Allah tumhein kaamyaab kare, beta.",
+   "hl": [
+    "dua"
+   ],
+   "chars": [
+    "f_ammi",
+    "f_hamza",
+    "f_sara"
+   ],
+   "img": "(saved picture CS011/breakfast) Breakfast on a floor mat, the mother (hair fully covered by a maroon dupatta) with the boy and the little girl (hair covered by a pink dupatta)",
+   "from": "CS011/breakfast"
+  },
+  {
+   "text": "اسکول میں حمزہ اور بلال امتحان کے کمرے کی طرف چلے۔",
+   "roman": "School mein Hamza aur Bilal IMTIHAN ke kamre ki taraf chale.",
+   "hl": [
+    "imtihan"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(saved picture F011/i16) The 13-year-old boy and his schoolboy friend walking down a simple school corridor toward a classroom door",
+   "from": "F011/i16"
+  },
+  {
+   "text": "پرچے کے بیچ بلال نے آہستہ سے پرچی آگے بڑھائی: لے، جلدی دیکھ لے!",
+   "roman": "Parche ke beech Bilal ne aahista se parchi aage badhayi: le, JALDI dekh le!",
+   "hl": [
+    "jaldi"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(same picture as scene 1)",
+   "same": 1
+  },
+  {
+   "text": "حمزہ نے سر ہلایا: نہیں یار، میں اپنی محنت سے لکھوں گا۔",
+   "roman": "Hamza ne sar hilaya: nahi yaar, main apni MEHNAT se likhunga.",
+   "hl": [
+    "mehnat"
+   ],
+   "chars": [
+    "f_hamza"
+   ],
+   "img": "(same picture as scene 3)",
+   "same": 3
+  },
+  {
+   "text": "جو یاد تھا، اس نے پورے دل سے لکھا۔ کچھ سوال رہ گئے، مگر ایمانداری نہیں چھوڑی۔",
+   "roman": "Jo yaad tha, us ne poore dil se likha. Kuch sawaal reh gaye, magar IMANDARI nahi chhodi.",
+   "hl": [
+    "imandari"
+   ],
+   "chars": [],
+   "img": "(same picture as scene 5)",
+   "same": 5
+  },
+  {
+   "text": "نتیجہ آیا تو حمزہ پاس تھا۔ سارہ خوشی سے بولی: بھائی، یہ آپ کی اپنی محنت ہے!",
+   "roman": "Natija aaya to Hamza PAAS tha. Sara khushi se boli: bhai, yeh aap ki apni mehnat hai!",
+   "hl": [
+    "paas"
+   ],
+   "chars": [
+    "f_sara",
+    "f_hamza"
+   ],
+   "img": "(saved picture F011/i18) The little girl (hair fully covered by a pink dupatta) smiling with her happy brother on the bed",
+   "from": "F011/i18"
+  },
+  {
+   "text": "بلال شرمندہ تھا: یار، پرچی کے چکر میں مجھے کچھ یاد ہی نہیں ہوا۔",
+   "roman": "Bilal SHARMINDA tha: yaar, parchi ke chakkar mein mujhe kuch yaad hi nahi hua.",
+   "hl": [
+    "sharminda"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(same picture as scene 0)",
+   "same": 0
+  },
+  {
+   "text": "حمزہ نے اس کا ہاتھ پکڑا: چل، اگلے امتحان کی تیاری ہم ساتھ کریں گے۔",
+   "roman": "Hamza ne us ka haath pakda: chal, agle imtihan ki TAYYARI hum saath karenge.",
+   "hl": [
+    "tayyari"
+   ],
+   "chars": [
+    "f_hamza",
+    "f_dost"
+   ],
+   "img": "(same picture as scene 13)",
+   "same": 13
+  },
+  {
+   "text": "قرآن میں اللہ تعالیٰ فرماتا ہے: کیا وہ نہیں جانتا کہ اللہ دیکھ رہا ہے؟",
+   "roman": "Quran mein Allah Ta'ala farmata hai: kya woh nahi jaanta ke Allah DEKH raha hai?",
+   "hl": [
+    "dekh"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_ammi",
+    "f_sara"
+   ],
+   "img": "(saved picture F011/i20) Evening family scene on a simple rooftop, the mother (hair fully covered by a maroon dupatta) and the father sitting, the little girl (hair covered by a pink dupatta) serving tea",
+   "from": "F011/i20"
+  },
+  {
+   "text": "سورۃ العلق، آیت چودہ۔ سچی کامیابی ایمانداری میں ہے۔",
+   "roman": "(Surah Al-Alaq 96:14) Sachchi kaamyaabi IMANDARI mein hai.",
+   "hl": [
+    "imandari"
+   ],
+   "chars": [
+    "f_abbu",
+    "f_ammi",
+    "f_sara"
+   ],
+   "img": "(same picture as scene 20)",
+   "same": 20,
+   "say": "सूरह अल-अलक़, आयत चौदह। सच्ची कामयाबी ईमानदारी में है।"
+  }
+ ]
+}

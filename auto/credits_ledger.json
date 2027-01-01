@@ -201,12 +201,21 @@
   "calls": {
    "/v1/flows/image": 5508,
    "/v1/flows/video": 115140,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 3948
+   "/v1/text-to-speech/2pg8v7TIQjDTP7apefCe": 37,
+   "/v1/text-to-speech/3T5Zbv3ekfwIvj6wyRNC": 108,
+   "/v1/text-to-speech/GnmcdQ5D9NktfEwK2h3j": 21,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 6506,
+   "/v1/text-to-speech/loam69dWMuO02Rk0RG3L": 66,
+   "/v1/text-to-speech/o85TqPN3F4P7dWae2paA": 81,
+   "/v1/text-to-speech/vamP8SB8evZBLrSqB3oW": 21
   },
   "notes": {
+   "user approved 2027-01-01 'Haan dialogue banao'": 496,
    "user approved 2027-01-01 'Haan motion banao' (AC01v2 motion redo)": 4848,
-   "user approved 2027-01-01 'Haan motion banao' (AC01v2 motion)": 100359
+   "user approved 2027-01-01 'Haan motion banao' (AC01v2 motion)": 100359,
+   "user approved 2027-01-01 'Haan sab bana ke laga do'": 1407,
+   "user asked 2027-01-01 tawakkul reel": 458
   },
-  "spent": 124596
+  "spent": 127488
  }
 }
