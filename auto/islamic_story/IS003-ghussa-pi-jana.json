@@ -22,7 +22,7 @@
  "yt_title": "Ghussa Pi Jana | Asal Pehlwan Kaun? | Islamic Kahani",
  "moral": "Ghusse ke waqt khud ko rok lena hi asal taaqat hai",
  "ref": "Sahih Bukhari 6114",
- "note": "Original modern story (street cricket, a wrong OUT call, the boy controls his anger). FREE pictures only: saved 3D pictures cache/kahani/F011 (F003/F004 family set: Hamza, Bilal, Abbu, Ammi, Sara; girls and mother hair covered), sd-turbo objects in clips/IS003 (no people). Only paid part = Laksh voice. Bukhari 6114 read (auto/hadith/bukhari/6114.json, EN; UR edition not reachable, fawazahmed0 CDN blocked): meaning only, Arabic not voiced.",
+ "note": "Original modern story (street cricket, a wrong OUT call, the boy controls his anger). FREE pictures only: saved 3D pictures cache/kahani/F011 (F003/F004 family set: Hamza, Bilal, Abbu, Ammi, Sara; girls and mother hair covered), free Segmind-Vega objects in clips/IS003 B+D (no people; sd-turbo weights no longer cached and do not fit on the disk) and clips/IS002 A+C lanes. Only paid part = Laksh voice. Bukhari 6114 read (auto/hadith/bukhari/6114.json, EN; UR edition not reachable, fawazahmed0 CDN blocked): meaning only, Arabic not voiced.",
  "characters": {},
  "new_pictures": {},
  "outro": {
@@ -53,11 +53,11 @@
    "hl": [
     "ghussa"
    ],
-   "src": "clips/IS003/A.png",
-   "veo2d": "Wooden cricket bat and a green tennis ball lying on the dusty ground of a narrow brick lane in an old Pakistani neighbourhood at golden sunset",
+   "src": "clips/IS002/A.png",
+   "veo2d": "Narrow residential lane of an old Pakistani city neighbourhood at golden evening, brick houses, electric wires overhead",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved picture clips/IS003/A.png) Wooden cricket bat and a green tennis ball lying on the dusty ground of a narrow brick lane in an old Pakistani neighbourhood at golden sunset",
+   "img": "(saved picture clips/IS002/A.png) Narrow residential lane of an old Pakistani city neighbourhood at golden evening, brick houses, electric wires overhead",
    "move": "out"
   },
   {
@@ -75,9 +75,9 @@
    "move": "left"
   },
   {
-   "text": "ایک شام گلی میں کرکٹ کا میچ تھا۔ حمزہ بیٹنگ پر تھا، اور جیتنے کے لیے صرف ایک رن چاہیے تھا۔",
-   "roman": "Ek shaam gali mein CRICKET ka match tha. Hamza batting par tha, aur jeetne ke liye sirf ek run chahiye tha.",
-   "say": "एक शाम गली में क्रिकेट का मैच था। हमज़ा बैटिंग पर था, और जीतने के लिए सिर्फ़ एक रन चाहिए था।",
+   "text": "ایک شام گلی میں کرکٹ کا میچ تھا۔ جیتنے کے لیے صرف ایک رن چاہیے تھا۔",
+   "roman": "Ek shaam gali mein CRICKET ka match tha. Jeetne ke liye sirf ek run chahiye tha.",
+   "say": "एक शाम गली में क्रिकेट का मैच था। जीतने के लिए सिर्फ़ एक रन चाहिए था।",
    "hl": [
     "cricket"
    ],
@@ -86,7 +86,7 @@
    "cx": 0.5,
    "fx": "none",
    "img": "(saved picture F011/i0) Two boys playing street cricket in a narrow lane at golden evening light",
-   "move": "right"
+   "move": "left"
   },
   {
    "text": "بلال نے گیند پھینکی، اور زور سے چلایا: آؤٹ! حمزہ بولا: گیند تو وکٹ کو چھوئی بھی نہیں!",
@@ -103,9 +103,9 @@
    "move": "in"
   },
   {
-   "text": "بلال ہنسا: ہار مان لو، پہلوان! سارے بچے ہنسنے لگے، اور حمزہ کا چہرہ لال ہو گیا۔",
-   "roman": "Bilal hansa: haar maan lo, PEHLWAN! Saare bachche hansne lage, aur Hamza ka chehra laal ho gaya.",
-   "say": "बिलाल हँसा: हार मान लो, पहलवान! सारे बच्चे हँसने लगे, और हमज़ा का चेहरा लाल हो गया।",
+   "text": "بلال ہنسا: ہار مان لو، پہلوان! سب ہنسنے لگے، اور حمزہ کا چہرہ لال ہو گیا۔",
+   "roman": "Bilal hansa: haar maan lo, PEHLWAN! Sab hansne lage, aur Hamza ka chehra laal ho gaya.",
+   "say": "बिलाल हँसा: हार मान लो, पहलवान! सब हँसने लगे, और हमज़ा का चेहरा लाल हो गया।",
    "hl": [
     "pehlwan"
    ],
@@ -123,17 +123,17 @@
    "hl": [
     "maza"
    ],
-   "src": "clips/IS003/E.png",
-   "veo2d": "Dramatic low angle close view of a wooden cricket bat standing upright on dusty ground, red stormy sunset sky behind, tense mood",
+   "src": "F011/i0",
+   "veo2d": "The 13-year-old boy gripping the cricket bat in a narrow lane at golden evening light",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved picture clips/IS003/E.png) Dramatic low angle close view of a wooden cricket bat standing upright on dusty ground, red stormy sunset sky behind, tense mood",
-   "move": "left"
+   "img": "(saved picture F011/i0) The 13-year-old boy gripping the cricket bat in a narrow lane at golden evening light",
+   "move": "in"
   },
   {
-   "text": "تبھی اسے ابو کی بات یاد آئی: بیٹا، غصے میں اٹھا ہوا ہاتھ، اکثر عمر بھر کا پچھتاوا بن جاتا ہے۔",
-   "roman": "Tabhi use Abbu ki baat YAAD aayi: beta, ghusse mein utha hua haath, aksar umar bhar ka pachhtawa ban jata hai.",
-   "say": "तभी उसे अब्बू की बात याद आई: बेटा, ग़ुस्से में उठा हुआ हाथ, अक्सर उम्र भर का पछतावा बन जाता है।",
+   "text": "تبھی ابو کی بات یاد آئی: غصے میں اٹھا ہوا ہاتھ، اکثر عمر بھر کا پچھتاوا بن جاتا ہے۔",
+   "roman": "Tabhi Abbu ki baat YAAD aayi: ghusse mein utha hua haath, aksar umar bhar ka pachhtawa ban jata hai.",
+   "say": "तभी अब्बू की बात याद आई: ग़ुस्से में उठा हुआ हाथ, अक्सर उम्र भर का पछतावा बन जाता है।",
    "hl": [
     "yaad"
    ],
@@ -145,23 +145,23 @@
    "move": "right"
   },
   {
-   "text": "حمزہ نے بیٹ دیوار سے لگا دیا، لمبی سانس لی، اور چپ چاپ گھر چلا گیا۔",
-   "roman": "Hamza ne bat DEEWAR se laga diya, lambi saans li, aur chupchaap ghar chala gaya.",
-   "say": "हमज़ा ने बैट दीवार से लगा दिया, लंबी साँस ली, और चुपचाप घर चला गया।",
+   "text": "حمزہ نے بیٹ زمین پر رکھ دیا، لمبی سانس لی، اور چپ چاپ گھر چلا گیا۔",
+   "roman": "Hamza ne bat zameen par rakh diya, lambi saans li, aur CHUPCHAAP ghar chala gaya.",
+   "say": "हमज़ा ने बैट ज़मीन पर रख दिया, लंबी साँस ली, और चुपचाप घर चला गया।",
    "hl": [
-    "deewar"
+    "chupchaap"
    ],
-   "src": "clips/IS003/C.png",
-   "veo2d": "Wooden cricket bat leaning against an old brick wall in an empty narrow lane at dusk, a small wall lamp glowing, calm mood",
+   "src": "clips/IS002/C.png",
+   "veo2d": "Quiet narrow lane of an old Pakistani neighbourhood at night, a single warm lamp glowing above a small wooden door",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved picture clips/IS003/C.png) Wooden cricket bat leaning against an old brick wall in an empty narrow lane at dusk, a small wall lamp glowing, calm mood",
+   "img": "(saved picture clips/IS002/C.png) Quiet narrow lane of an old Pakistani neighbourhood at night, a single warm lamp glowing above a small wooden door",
    "move": "in"
   },
   {
-   "text": "رات کو چھوٹی بہن سارہ نے پوچھا: بھیا، آپ تو اتنے طاقتور ہیں، پھر چپ کیوں رہے؟",
-   "roman": "Raat ko chhoti behen Sara ne poocha: Bhaiya, aap to itne TAAQATWAR hain, phir chup kyun rahe?",
-   "say": "रात को छोटी बहन सारा ने पूछा: भैया, आप तो इतने ताक़तवर हैं, फिर चुप क्यों रहे?",
+   "text": "رات کو سارہ نے پوچھا: بھیا، آپ تو اتنے طاقتور ہیں، پھر چپ کیوں رہے؟",
+   "roman": "Raat ko Sara ne poocha: Bhaiya, aap to itne TAAQATWAR hain, phir chup kyun rahe?",
+   "say": "रात को सारा ने पूछा: भैया, आप तो इतने ताक़तवर हैं, फिर चुप क्यों रहे?",
    "hl": [
     "taaqatwar"
    ],
@@ -173,9 +173,9 @@
    "move": "out"
   },
   {
-   "text": "حمزہ مسکرایا: لڑنا آسان تھا، سارہ۔ خود کو روکنا مشکل تھا۔",
-   "roman": "Hamza muskuraya: ladna aasaan tha, Sara. Khud ko ROKNA mushkil tha.",
-   "say": "हमज़ा मुस्कुराया: लड़ना आसान था, सारा। ख़ुद को रोकना मुश्किल था।",
+   "text": "حمزہ نے مسکرا کر کہا: سارہ، لڑنا تو آسان تھا۔ خود کو روکنا مشکل تھا۔",
+   "roman": "Hamza ne muskura kar kaha: Sara, ladna to aasaan tha. Khud ko ROKNA mushkil tha.",
+   "say": "हमज़ा ने मुस्कुरा कर कहा: सारा, लड़ना तो आसान था। ख़ुद को रोकना मुश्किल था।",
    "hl": [
     "rokna"
    ],
@@ -249,11 +249,11 @@
    "hl": [
     "mutasir"
    ],
-   "src": "clips/IS003/A.png",
-   "veo2d": "Wooden cricket bat and a green tennis ball lying on the dusty ground of a narrow brick lane in an old Pakistani neighbourhood at golden sunset",
+   "src": "clips/IS002/A.png",
+   "veo2d": "Narrow residential lane of an old Pakistani city neighbourhood at golden evening, brick houses, electric wires overhead",
    "cx": 0.5,
    "fx": "none",
-   "img": "(saved picture clips/IS003/A.png) Wooden cricket bat and a green tennis ball lying on the dusty ground of a narrow brick lane in an old Pakistani neighbourhood at golden sunset",
+   "img": "(saved picture clips/IS002/A.png) Narrow residential lane of an old Pakistani city neighbourhood at golden evening, brick houses, electric wires overhead",
    "move": "right"
   }
  ]
