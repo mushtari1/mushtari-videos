@@ -1,0 +1,28 @@
+{
+ "2027-01-01_release_promo": {
+  "video": "film/aakhri-call/AC01v2-release-promo.mp4",
+  "story": "film/aakhri-call/AC01v2-release-story.mp4",
+  "release": "2027-01-01 22:00 PKT (17:00 UTC)",
+  "instagram": {
+   "account": "17841402361889169",
+   "reel_media_id": "17921975598560912",
+   "reel_at": "2027-01-01T14:27:52Z",
+   "story": {
+    "posted": true,
+    "at": "2027-01-01T14:29:33Z",
+    "media_id": null,
+    "note": "the call timed out after 60 s; Windsor action history shows create_story succeeded (no media id returned). Not re-sent."
+   }
+  },
+  "youtube": {
+   "account": "172109",
+   "video_id": "U4TXyBQBcZY",
+   "url": "https://www.youtube.com/watch?v=U4TXyBQBcZY",
+   "privacy": "public",
+   "title": "Aakhri Call · Episode 1 | Aaj Raat 10 Baje | Mushtari Production #shorts"
+  },
+  "caption": "AAKHRI CALL · Episode 1 — aaj raat 10 baje 🔴\n\nRaat 2:13 par aane wali ek call… aur ek sawaal: Abbu ko kaise pata tha?\n\nSaad · Fahad · Ammi · Abbu — ek ghar, ek raaz.\n\nMushtari Production · Written & Directed by Afroz Merchant\n\nAaj raat 10 baje sirf yahin. Follow karein taake miss na ho.\n\n#AakhriCall #UrduDrama #PakistaniDrama #Suspense #MushtariProduction #AfrozMerchant #Karachi #WebSeries",
+  "gate": "GATE: OK (promo 94% words, story 100%)",
+  "voice_credits": 20
+ }
+}
