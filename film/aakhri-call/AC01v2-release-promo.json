@@ -1,0 +1,123 @@
+{
+ "id": "AC01v2-release",
+ "title": "آخری کال",
+ "kind": "release promo (Episode 1): countdown + titles + character reveals",
+ "brand": "Mushtari Production",
+ "credit": "Written & Directed by Afroz Merchant",
+ "video": "film/aakhri-call/AC01v2-release-promo.mp4",
+ "story": "film/aakhri-call/AC01v2-release-story.mp4",
+ "frames": "film/aakhri-call/AC01v2-release-frames.jpg",
+ "release": "2027-01-01 22:00 PKT (17:00 UTC)",
+ "voice": "laksh",
+ "voice_id": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 0.97,
+ "music": "suspense",
+ "note": "User 2027-01-01: 'tab tak promo laga do aur shuruaat mein countdown rakho, 10 baje release karenge ... Mushtari Production, disclaimer, written by, aur phir inke kirdaar aayenge'. Re-edit of AC01v2-reveal-promo (903535e): its cold open and end card replaced; reveals, montage and hook kept as they are (3.00-29.25 s of the reveal promo, picture and sound). No QIST cards.",
+ "lines": [
+  {
+   "who": "saad",
+   "text": "یہ ہے سعد... ہماری کہانی کی آنکھیں۔",
+   "roman": "Ye hai SAAD… hamari kahani ki aankhein.",
+   "hl": [
+    "saad"
+   ],
+   "say": "ये है साद... हमारी कहानी की आँखें।"
+  },
+  {
+   "who": "fahad",
+   "text": "بڑا بھائی فہد... جو کچھ چھپا رہا ہے۔",
+   "roman": "Bada bhai FAHAD… jo kuch chhupa raha hai.",
+   "hl": [
+    "fahad"
+   ],
+   "say": "बड़ा भाई फ़हद... जो कुछ छुपा रहा है।"
+  },
+  {
+   "who": "abbu",
+   "text": "اور ابو... جو بہت کم بولتے ہیں۔",
+   "roman": "Aur ABBU… jo bahut kam bolte hain.",
+   "hl": [
+    "abbu"
+   ],
+   "say": "और अब्बू... जो बहुत कम बोलते हैं।"
+  },
+  {
+   "who": "hook",
+   "text": "ابو کو کیسے پتا تھا؟",
+   "roman": "ABBU KO KAISE PATA THA?",
+   "hl": [
+    "kaise",
+    "pata",
+    "tha"
+   ],
+   "say": "अब्बू को कैसे पता था?"
+  },
+  {
+   "who": "endcard",
+   "text": "آخری کال۔ ایپیسوڈ ایک۔ آج رات دس بجے۔",
+   "roman": "Aakhri Call. Episode 1. Aaj raat das baje.",
+   "hl": [
+    "call"
+   ],
+   "say": "आख़िरी कॉल... एपिसोड एक... आज रात दस बजे।",
+   "talaffuz": 0.87
+  }
+ ],
+ "captions": [
+  {
+   "who": "ammi",
+   "roman": "Har baat ki khabar rakhti hain.",
+   "note": "on screen only, no voice"
+  }
+ ],
+ "tags": {
+  "saad": [
+   "SAAD",
+   "CHHOTA BETA"
+  ],
+  "fahad": [
+   "FAHAD",
+   "BADA BETA"
+  ],
+  "ammi": [
+   "AMMI",
+   "NASREEN"
+  ],
+  "abbu": [
+   "ABBU",
+   "JAVED SAHAB"
+  ]
+ },
+ "edit": [
+  {
+   "t": "0.00-5.50",
+   "what": "COUNTDOWN 5-4-3-2-1: ring with red sweep, glowing digits, 'AAKHRI CALL · EPISODE 1', 'RELEASE · AAJ RAAT 10 BAJE' + Urdu; ticking clock, a low hit on every digit, heartbeat, boom + white flash at 5.3"
+  },
+  {
+   "t": "5.50-8.00",
+   "what": "MUSHTARI PRODUCTION · pesh karta hai (light sweep), drone"
+  },
+  {
+   "t": "8.00-11.25",
+   "what": "DISCLAIMER, Roman + Urdu (same text as the episode intro), whoosh, rain on the window"
+  },
+  {
+   "t": "11.25-13.75",
+   "what": "WRITTEN & DIRECTED BY AFROZ MERCHANT + Urdu, low hit, whoosh into the reveals"
+  },
+  {
+   "t": "13.75-40.00",
+   "what": "reveal promo 3.00-29.25 s unchanged: SAAD, FAHAD, AMMI, ABBU, beat montage, 'ABBU KO KAISE PATA THA?' hook"
+  },
+  {
+   "t": "40.00-46.50",
+   "what": "END CARD: AAKHRI CALL + آخری کال, EPISODE 1, AAJ RAAT 10 BAJE (big), sirf Afroz Merchant par; boom, new Laksh line, then silence"
+  }
+ ],
+ "grade": "cards: smoke + embers, letterbox bars 132 px to match the reveals; 24 fps, -14 LUFS",
+ "story_edit": "AC01v2-release-story.mp4 (14.5 s): countdown 3-2-1 (from the promo), the 4 portraits from AC01v2-reveal-story (0-6.29 s), then the AAJ RAAT 10 BAJE end card with the new line",
+ "cost": {
+  "voice_credits": 20,
+  "note": "1 new Laksh line, 1 take (ElevenLabs character-cost 20); the other lines are from the reveal promo; no new pictures or clips"
+ }
+}

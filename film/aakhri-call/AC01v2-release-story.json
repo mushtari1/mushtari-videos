@@ -1,0 +1,21 @@
+{
+ "id": "AC01v2-release-story",
+ "title": "آخری کال",
+ "kind": "release story cut (Episode 1)",
+ "video": "film/aakhri-call/AC01v2-release-story.mp4",
+ "parent": "film/aakhri-call/AC01v2-release-promo.json",
+ "note": "AC01v2-release-story.mp4 (14.5 s): countdown 3-2-1 (from the promo), the 4 portraits from AC01v2-reveal-story (0-6.29 s), then the AAJ RAAT 10 BAJE end card with the new line",
+ "voice": "laksh",
+ "lines": [
+  {
+   "who": "endcard",
+   "text": "آخری کال۔ ایپیسوڈ ایک۔ آج رات دس بجے۔",
+   "roman": "Aakhri Call. Episode 1. Aaj raat das baje.",
+   "hl": [
+    "call"
+   ],
+   "say": "आख़िरी कॉल... एपिसोड एक... आज रात दस बजे।",
+   "talaffuz": 0.87
+  }
+ ]
+}

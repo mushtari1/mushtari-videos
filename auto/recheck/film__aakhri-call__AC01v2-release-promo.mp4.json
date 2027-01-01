@@ -1,0 +1,59 @@
+{
+ "video": "film/aakhri-call/AC01v2-release-promo.mp4",
+ "sha256": "320dc44fc537cb83f952a2c668cb2d1e72f9fcac80282e4dea8771e5b33fd19f",
+ "checked_at": "2027-01-01T14:26:02Z",
+ "script": "film/aakhri-call/AC01v2-release-promo.json",
+ "problems": [],
+ "tech": {
+  "duration": 46.5,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 18.7,
+  "problems": [],
+  "mean_db": -14.4,
+  "silent_gaps": []
+ },
+ "heard": {
+  "small": "یہ ہے ساد ہماری کہانی کی آنکے بڑا بھائی فہد جو کھو چھپا رہا ہے اور اببو جو بہت کم بولتے ہیں اببو کو کیسے پتا تھا آخری کال اپیسوڈے کا آج رات دس بجے"
+ },
+ "word_score": 0.945,
+ "lines": [
+  {
+   "line": 0,
+   "score": 1.0,
+   "text": "یہ ہے سعد... ہماری کہانی کی آنکھیں۔",
+   "words": []
+  },
+  {
+   "line": 1,
+   "score": 0.88,
+   "text": "بڑا بھائی فہد... جو کچھ چھپا رہا ہے۔",
+   "words": [
+    "کچ -> کو"
+   ]
+  },
+  {
+   "line": 2,
+   "score": 1.0,
+   "text": "اور ابو... جو بہت کم بولتے ہیں۔",
+   "words": []
+  },
+  {
+   "line": 3,
+   "score": 1.0,
+   "text": "ابو کو کیسے پتا تھا؟",
+   "words": []
+  },
+  {
+   "line": 4,
+   "score": 0.88,
+   "text": "آخری کال۔ ایپیسوڈ ایک۔ آج رات دس بجے۔",
+   "words": [
+    "ایک -> کا"
+   ]
+  }
+ ],
+ "pass": true,
+ "seconds": 17
+}
