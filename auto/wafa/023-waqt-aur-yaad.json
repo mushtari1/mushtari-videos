@@ -1,0 +1,28 @@
+{
+ "handle": "@mushtariewafa",
+ "topic": "وقت",
+ "caption_title": "Aaj ki shayari: Waqt Aur Yaad",
+ "short": true,
+ "music": "nasheed",
+ "ashaar": [
+  {
+   "m1": "کہتے ہیں وقت ہر زخم بھر دیتا ہے",
+   "m2": "پر کچھ یادیں وقت کو بھی روک لیتی ہیں",
+   "img": "An old tall glass sand timer on a dusty wooden windowsill at dusk, golden sand falling inside, rain drops on the window glass behind, soft warm light, quiet nostalgic mood. No people, no faces, no text, no numbers, no logos.",
+   "fx": "rain",
+   "bg": "rain",
+   "m1_say": "کہتے ہیں وقت ہر زخم بھر دیتا ہے",
+   "m2_say": "پر کچھ یادیں وقت کو بھی روک لیتی ہیں"
+  },
+  {
+   "m1": "گھڑی کی سوئیاں آگے چل دیں",
+   "m2": "دل وہیں ٹھہرا، جہاں ہم بچھڑے تھے",
+   "img": "An empty stone-paved path through a foggy autumn park at dusk, bare trees on both sides, orange fallen leaves covering the ground, lonely parting mood. No people, no faces, no text, no numbers, no logos.",
+   "fx": "dust",
+   "bg": "night",
+   "m1_say": "گھڑی کی سوئیاں آگے چل دیں",
+   "m2_say": "دل وہیں ٹھہرا، جہاں ہم بچھڑے تھے"
+  }
+ ],
+ "note": "Original 2 ashaar (waqt aur yaad; trend pick: 'Log kehte hain waqt sab bhula deta hai… magar sach kya hai?' hook form). Pictures drawn free (Segmind Vega on CPU, bf16), Laksh voice, nasheed music."
+}

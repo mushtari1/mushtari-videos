@@ -420,6 +420,17 @@
    "fb_post": "107850922254910_1158275077215849",
    "fb_video": "1478808377793920",
    "fb_story": "1810447623351746"
+  },
+  {
+   "id": "023",
+   "topic": "وقت",
+   "status": "rendered",
+   "file": "wafa/023-waqt-aur-yaad.mp4",
+   "script": "auto/wafa/023-waqt-aur-yaad.json",
+   "duration": 16.0,
+   "rendered_date": "2027-01-01",
+   "slug": "waqt-aur-yaad",
+   "note": "Original 2 ashaar (waqt aur yaad, trend pick 'Log kehte hain waqt sab bhula deta hai… magar sach kya hai?'); Laksh voice (~124 ElevenLabs credits, user approved 2027-01-01 'Haan sab bana ke laga do'), nasheed music; 2 pictures drawn free (Vega bf16 on CPU), Gemini $0; upload gate OK 97%"
   }
  ]
 }

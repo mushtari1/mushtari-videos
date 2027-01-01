@@ -1,0 +1,51 @@
+{
+ "video": "wafa/023-waqt-aur-yaad.mp4",
+ "sha256": "454d99ebaf3a51e46b4fbc1f709e65a4fb0cf43b33da2204c372ef5d56a5f9e2",
+ "checked_at": "2027-01-01T16:12:47Z",
+ "script": "auto/wafa/023-waqt-aur-yaad.json",
+ "problems": [],
+ "tech": {
+  "duration": 16.0,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 4.9,
+  "problems": [],
+  "mean_db": -17.8,
+  "silent_gaps": []
+ },
+ "heard": {
+  "small": "کہتے ہیں, وقت ہر زکم بھر دیتا ہے پر کچھ یادیں وقت کو بھی روک لیتی ہیں گری کی سنیا آگے چلدیں دل وہی ٹھرہ جہاں ہم بچھ رہے تھے"
+ },
+ "word_score": 0.967,
+ "lines": [
+  {
+   "line": 0,
+   "score": 1.0,
+   "text": "کہتے ہیں وقت ہر زخم بھر دیتا ہے",
+   "words": []
+  },
+  {
+   "line": 1,
+   "score": 1.0,
+   "text": "پر کچھ یادیں وقت کو بھی روک لیتی ہیں",
+   "words": []
+  },
+  {
+   "line": 2,
+   "score": 1.0,
+   "text": "گھڑی کی سوئیاں آگے چل دیں",
+   "words": []
+  },
+  {
+   "line": 3,
+   "score": 0.86,
+   "text": "دل وہیں ٹھہرا، جہاں ہم بچھڑے تھے",
+   "words": [
+    "تہرا -> ترہ"
+   ]
+  }
+ ],
+ "pass": true,
+ "seconds": 20
+}
