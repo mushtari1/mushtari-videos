@@ -1,0 +1,20 @@
+{
+ "video": "stories/new/2027-01-02-cartoons-CS014-phupho-ki-naraazgi.mp4",
+ "sha256": "4c1cc6f055262053a0e4c584615ac7208307844b6c74a311d133cc45fb89630a",
+ "checked_at": "2027-01-02T06:22:26Z",
+ "script": "auto/security/2027-01-01.json",
+ "problems": [],
+ "tech": {
+  "duration": 10.0,
+  "video": true,
+  "audio": true,
+  "size": "720x1280",
+  "mb": 0.9,
+  "problems": [],
+  "mean_db": -18.4,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 0
+}
