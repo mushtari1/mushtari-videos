@@ -1,5 +1,5 @@
 {
- "note": "TALAFFUZ ENGINE word list (user 2026-12-28). 'bol' = how Laksh must read it (Devanagari, Urdu sounds with nukta). 'key' words are checked strictly (80%) after every take. | 'free' = फ्री WITHOUT nukta in EVERY video (user 2026-12-29: 'Free ka talaffuz sahi karo', 'sab mein ye talaffuz sahi rakhna'); with the nukta Laksh says 'phari'. cinema_engine.voice() fixes it automatically. | 'Gems' is written in ENGLISH letters (Gems) inside the Devanagari line, never जेम्स (user 2026-12-30 chose sample 5 of 5: with जेम्स Laksh drags the word).",
+ "note": "TALAFFUZ ENGINE word list (user 2026-12-28). 'bol' = how Laksh must read it (Devanagari, Urdu sounds with nukta). 'key' words are checked strictly (80%) after every take. | 'free' = फ्री WITHOUT nukta in EVERY video (user 2026-12-29: 'Free ka talaffuz sahi karo', 'sab mein ye talaffuz sahi rakhna'); with the nukta Laksh says 'phari'. cinema_engine.voice() fixes it automatically. | 'Gems' is written in ENGLISH letters (Gems) inside the Devanagari line, never जेम्स (user 2026-12-30 chose sample 5 of 5: with जेम्स Laksh drags the word). | 'sabaq' = सबक WITHOUT the nukta in EVERY video (user 2027-01-02: 'kaafi videos mein sabaq ko sabka bolta hai ... talaffuz baar baar check kiya karo'): tested 2027-01-02, with the nukta (सबक़: ग़ुस्सा / सबक़ के लिए) Laksh says 'sabka', 'sab-baks', 'sabkalz'; सबक (and Urdu script سبق) came out 'sa-bak' in every take. cinema_engine.voice() applies 'voice_fix' to every line (Laksh and cast voices). Lesson line = 'Is kahani se hamein ye sabaq milta hai: ...'. tools/talaffuz.py and tools/talaffuz_check.py listen to every sabaq line in Urdu and fail it (SABAQ WRONG) unless they hear سبق/سبک.",
  "bol": {
   "ہیرا": "हीरा",
   "ہیرے": "हीरे",
@@ -50,7 +50,11 @@
   "ratti": "रत्ती",
   "رتی": "रत्ती",
   "فری": "फ्री",
-  "free": "फ्री"
+  "free": "फ्री",
+  "سبق": "सबक",
+  "سبق:": "सबक",
+  "سبقوں": "सबकों",
+  "سبق آموز": "सबक आमोज़"
  },
  "key": [
   "हीरा",
@@ -68,7 +72,8 @@
   "तराश",
   "ज़रूरी",
   "रत्ती",
-  "सौ"
+  "सौ",
+  "सबक"
  ],
  "heard_latin": {
   "shah": "शाह",
@@ -81,5 +86,26 @@
  },
  "latin_ok": [
   "Gems"
- ]
+ ],
+ "voice_fix": {
+  "सबक़": "सबक"
+ },
+ "sabaq": {
+  "script": [
+   "سبق",
+   "सबक"
+  ],
+  "heard_ok": [
+   "سبق",
+   "سبک"
+  ],
+  "heard_wrong": [
+   "سبکا",
+   "سب کا",
+   "سبکہ",
+   "سبھاکہ",
+   "सबका",
+   "सब का"
+  ]
+ }
 }

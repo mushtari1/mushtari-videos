@@ -7,6 +7,8 @@ Hindi) and matches every word against the bol. A wrong word = the line is made a
 
 Run with the whisper venv:  <ov-venv>/bin/python -I auto/tools/talaffuz.py <jobs.json> <result.json>
 jobs.json = [{"mp3": path, "bol": "देवनागरी लाइन", "key": ["हीरा", ...]}]
+The dict's global 'key' list is merged into every job's key list. Every line with सबक is also heard in Urdu (SABAQ WRONG unless
+the listener hears سبق / سبک; user 2027-01-02).
 """
 import sys, json, re, subprocess, difflib, os
 
@@ -37,7 +39,23 @@ try:
     _d = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "talaffuz_dict.json"), encoding="utf-8"))
     EN.update({k.lower(): v for k, v in _d.get("heard_latin", {}).items()})
 except Exception:
-    pass
+    _d = {}
+GLOBAL_KEY = _d.get("key", [])  # merged into EVERY job's key list: these words are always checked strictly (80%)
+SABAQ_OK = _d.get("sabaq", {}).get("heard_ok", ["سبق", "سبک"])
+
+def sabaq_count(bol):
+    """how many times the line says sabaq (सबक / सबक़, not सबका)"""
+    return sum(1 for w in words_of(bol) if w == "सबक")
+
+def sabaq_heard(models, mp3):
+    """SABAQ CHECK (user 2027-01-02: "sabaq ko sabka bolta hai"): the Hindi listener writes सबक even for a "sabka" take, so the
+    line is heard again in URDU: a right take is heard سبق / سبک, a wrong one سبکا, سب کا, سبکہ, سب بگز, سپکان ..."""
+    import numpy as np
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", mp3, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout
+    a = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+    segs, _ = models.transcribe(a, language="ur", beam_size=5, vad_filter=False)
+    h = " ".join(s.text.strip() for s in segs)
+    return h, sum(1 for w in re.split(r"[\s,،۔?!:;\"'()\-–—…]+", h) if w in SABAQ_OK)
 
 # any whole number Whisper writes as digits (years like 2005, 1,200): Hindustani words (user 2026-12-29, Money Files)
 _N99 = ("एक दो तीन चार पाँच छे सात आठ नौ दस ग्यारह बारह तेरह चौदह पंद्रह सोलह सत्रह अठारह उन्नीस बीस इक्कीस बाईस तेईस चौबीस पच्चीस "
@@ -111,6 +129,7 @@ def main(jobsf, outf):
     small = WhisperModel("small", device="cpu", compute_type="int8"); med = None
     out = []
     for j in jobs:
+        j["key"] = list(dict.fromkeys(list(j.get("key", [])) + GLOBAL_KEY))
         heard = listen(small, j["mp3"]); sc, bad = score(j["bol"], heard, j.get("key", []))
         r = {"mp3": j["mp3"], "heard": heard, "score": sc, "bad": bad, "listener": "small"}
         if bad or sc < 0.8:  # second, stronger listener before calling it a real fault
@@ -118,6 +137,16 @@ def main(jobsf, outf):
             h2 = listen(med, j["mp3"]); s2, b2 = score(j["bol"], h2, j.get("key", []))
             badw = {b["word"] for b in bad} & {b["word"] for b in b2}  # wrong only if BOTH listeners heard it wrong
             r.update(heard2=h2, score=max(sc, s2), bad=[b for b in b2 if b["word"] in badw], listener="small+medium")
+        need = sabaq_count(j["bol"])
+        if need:  # SABAQ WRONG = not heard as sa-bak by the small AND the medium Urdu listener -> the take is remade
+            hu, got = sabaq_heard(small, j["mp3"])
+            if got < need:
+                med = med or WhisperModel("medium", device="cpu", compute_type="int8"); hu2, got2 = sabaq_heard(med, j["mp3"])
+                hu, got = (hu2, got2) if got2 >= got else (hu, got)
+            r["heard_ur"] = hu
+            if got < need:
+                r["bad"] = [b for b in r["bad"] if b["word"] != "सबक"] + [{"word": "सबक", "sim": 0.0, "bad": True, "why": "SABAQ WRONG"}]
+                print(f"SABAQ WRONG {os.path.basename(j['mp3'])}: heard '{hu[:60]}'", flush=True)
         r["ok"] = not r["bad"] and r["score"] >= 0.8
         out.append(r); print(("OK  " if r["ok"] else "BAD ") + f"{r['score']:.2f} {os.path.basename(j['mp3'])} " +
                              " ".join(f"{b['word']}={b['sim']}" for b in r["bad"]), flush=True)

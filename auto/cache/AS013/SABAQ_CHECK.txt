@@ -1,0 +1,1 @@
+FIXED sabaq line (scene 24) was heard 'sabka'; re-voiced as 'Is kahani se hamein ye sabaq milta hai: ...' + outro with सबक (no nukta), remixed, GATE: OK 98%, talaffuz_check SABAQ ok (2027-01-02 01:15 UTC)

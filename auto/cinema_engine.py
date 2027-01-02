@@ -317,6 +317,11 @@ def spoken(s):
         t = re.sub(rf"(?<!{_UL}){re.escape(a)}(?!{_UL})", b, t)
     return t
 
+try:  # Devanagari spellings the voice gets wrong -> the spelling that tested right (talaffuz_dict.json "voice_fix", e.g. सबक़ -> सबक)
+    VOICE_FIX = json.load(open(os.path.join(AUTO, "talaffuz_dict.json"), encoding="utf-8")).get("voice_fix", {})
+except Exception:
+    VOICE_FIX = {"सबक़": "सबक"}
+
 LOCKED_VOICE = "X0Kc6dUd5Kws5uwEyOnL"  # Laksh: the ONLY voice on all channels (user 2026-12-17)
 # DRAMA CAST (user 2026-12-24, for the Afroz Merchant 8 PM drama series "Mitti Ka Wada" ONLY: "har kirdaar ki alag awaaz").
 # A scene "voice": "cast_<name>" uses that character's voice; everything else stays on LOCKED_VOICE (Laksh).
@@ -406,6 +411,9 @@ def voice(text, out, vname, speed=1.0, stability=0.45, style=0.35):
     # TALAFFUZ FIXES for EVERY video (user 2026-12-29: "Free ka talaffuz sahi karo ... sab mein ye talaffuz sahi rakhna"):
     # with the nukta (फ़्री / फ़्रि) Laksh says "phari"; without it (फ्री) he says a clean "free".
     text = text.replace("फ़्री", "फ्री").replace("फ़्रि", "फ्रि").replace("फ़्री", "फ्री")
+    # SABAQ (user 2027-01-02: "sabaq ko sabka bolta hai"): with the nukta (सबक़: / सबक़ के लिए) Laksh says "sabka" / "sab-baks";
+    # सबक without the nukta comes out "sa-bak" in every test take. The words are in talaffuz_dict.json "voice_fix" (all voices).
+    for a, b in VOICE_FIX.items(): text = text.replace(a, b)
     vid = CAST.get(vname, LOCKED_VOICE)
     if library.FREE_MODE and not library.PAID_VOICE: return free_voice(text, out, vname)
     key = f"{vid}|{speed}|{text}"; kf = out + ".key"  # a cached line is reused only for the same voice, speed and text

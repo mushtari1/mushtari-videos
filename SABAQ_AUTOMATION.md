@@ -26,7 +26,10 @@ Afroz Merchant ke page pe, Insta pe aur Facebook pe."
   (nohup, poll the log). Copy the keys of auto/sabaq/AS001-kam-tolne-wala.json: "look": "2d", handle @afrozmerchant,
   brand "Afroz Merchant", music "nasheed" 0.24 (our own voice-only nasheed, user 2026-12-22: "peeche halki naat"; never someone else's naat), min_len 110, max_len 160, 22-26 scenes, first-person narrator, a hook line
   first, a twist, a short sabaq at the end, outro "Aise aur sabaq ke liye, Afroz Merchant ko follow karein."
+  LESSON LINE (user 2027-01-02: "Sabaq hamein ye mila is se, ye alfaaz use kiya karo"): text "اس کہانی سے ہمیں یہ سبق ملتا ہے: <sabaq>",
+  say "इस कहानी से हमें ये सबक मिलता है: <...>", roman "Is kahani se hamein ye sabaq milta hai: <...>" (never a bare "سبق: ..." at the start).
   Every scene has "text" (Urdu), "say" (Devanagari WITH nuqta, what the voice reads), "roman" (captions).
+  EXCEPTION: sabaq = सबक WITHOUT the nukta (with सबक़ Laksh says "sabka"; talaffuz_dict.json "voice_fix", checked by talaffuz.py / talaffuz_check.py).
 - STORY RULES: ORIGINAL stories only (never retell another creator's story; the reference reel was only for the look).
   Ordinary Pakistani people, mohalla life. No prophet, sahabi, angel or holy figure. No invented hadith; a Quran line only
   as a well-known meaning in Urdu (no Arabic recitation) with the surah:ayah in the plan; no fatwas, no medical/money claims.

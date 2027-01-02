@@ -28,7 +28,7 @@
  },
  "outro": {
   "text": "ایسے اور سبق کے لیے، افروز مرچنٹ کو فالو کریں۔",
-  "say": "ऐसे और सबक़ के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
+  "say": "ऐसे और सबक के लिए, अफ़रोज़ मर्चेंट को फ़ॉलो करें।",
   "roman": "Aise aur sabaq ke liye, Afroz Merchant ko follow karein.",
   "img_from_scene": 24
  },
@@ -357,8 +357,8 @@
    "move": "in"
   },
   {
-   "text": "سبق: غصہ آئے تو زبان نرم رکھو۔ ماں باپ کو سخت لفظ نہیں، نرم لفظ چاہیئں۔ وہ ہمارے لیے ہر ٹھنڈی رات جھیل جاتے ہیں۔",
-   "roman": "Sabaq: ghussa aaye to zabaan NARAM rakho. Maa baap ko sakht lafz nahi, naram lafz chahiyein. Woh hamare liye har thandi raat jhel jaate hain.",
+   "text": "اس کہانی سے ہمیں یہ سبق ملتا ہے: غصہ آئے تو زبان نرم رکھو۔ ماں باپ کو سخت لفظ نہیں، نرم لفظ چاہیئں۔ وہ ہمارے لیے ہر ٹھنڈی رات جھیل جاتے ہیں۔",
+   "roman": "Is kahani se hamein ye sabaq milta hai: ghussa aaye to zabaan NARAM rakho. Maa baap ko sakht lafz nahi, naram lafz chahiyein. Woh hamare liye har thandi raat jhel jaate hain.",
    "hl": [
     "naram"
    ],
@@ -366,7 +366,7 @@
    "veo2d": "The father and son walk together slowly down the lamp-lit lane.",
    "cx": 0.5,
    "fx": "none",
-   "say": "सबक़: ग़ुस्सा आए तो ज़बान नर्म रखो। माँ बाप को सख़्त लफ़्ज़ नहीं, नर्म लफ़्ज़ चाहिएँ। वो हमारे लिए हर ठंडी रात झेल जाते हैं।",
+   "say": "इस कहानी से हमें ये सबक मिलता है: ग़ुस्सा आए तो ज़बान नर्म रखो। माँ बाप को सख़्त लफ़्ज़ नहीं, नर्म लफ़्ज़ चाहिएँ। वो हमारे लिए हर ठंडी रात झेल जाते हैं।",
    "img": "(saved picture clips/AS007/N4.png) The father and son walk together slowly down the lamp-lit lane.",
    "move": "out"
   }

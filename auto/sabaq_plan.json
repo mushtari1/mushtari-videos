@@ -272,15 +272,16 @@
    "slug": "zabaan-ki-narmi",
    "script": "auto/sabaq/AS013-zabaan-ki-narmi.json",
    "file": "personal/AS013-zabaan-ki-narmi.mp4",
-   "duration": 143.2,
+   "duration": 147.6,
    "motion_seconds": 20,
    "rendered_date": "2027-01-02",
    "ref": "Sahih Bukhari 6114",
-   "talaffuz": "all 26 lines ok",
-   "gate": "GATE OK 98%",
+   "talaffuz": "all 26 lines ok; sabaq line re-voiced 2027-01-02 (was heard 'sabka'), SABAQ check ok",
+   "gate": "GATE OK 98% (2027-01-02 re-check after sabaq fix)",
    "credits": "~13,680 (clips 12,120 + 1 picture N1 612 + Laksh voice ~945); ledger note user approved 2027-01-01 'Haan sab bana ke laga do'",
    "yt_title": "Zabaan Ki Narmi | Abbu Ki Dawai | Sabaq Amoz Kahani | Afroz Merchant",
-   "note_render": "4 clips: shout (7), Abbu returns with medicine (13), forehead/water tears (16, new picture N1), morning hug (22). Line 7 and 15 shortened (20 s cap; gate listeners skipped words in the old line 15)."
+   "note_render": "4 clips: shout (7), Abbu returns with medicine (13), forehead/water tears (16, new picture N1), morning hug (22). Line 7 and 15 shortened (20 s cap; gate listeners skipped words in the old line 15).",
+   "sabaq_fix": "2027-01-02: line 25 now 'Is kahani se hamein ye sabaq milta hai: ...' and outro with सबक (no nukta); ~172 credits"
   },
   {
    "id": "AS014",
