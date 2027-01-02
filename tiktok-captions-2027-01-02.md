@@ -2,7 +2,7 @@
 
 ## Afroz Merchant TikTok (@afrozmerchantt)
 
-Nothing was sent this run (last try 2 Jan, 05:41 PKT). TikTok still refuses uploads with `spam_risk_too_many_pending_share`: too many unposted videos are already waiting in the Afroz TikTok inbox. Post or delete the old inbox videos in the TikTok app, then these 3 will be sent on the next run.
+Nothing was sent this run (last try 2 Jan, 08:39 PKT). TikTok still refuses uploads with `spam_risk_too_many_pending_share`: too many unposted videos are already waiting in the Afroz TikTok inbox. Post or delete the old inbox videos in the TikTok app, then these 4 will be sent on the next run.
 
 1. WAITING (not sent yet, inbox full): film/aakhri-call/AC01v2d-aakhri-call-ep1.mp4 (Aakhri Call, Episode 1)
 
@@ -23,6 +23,13 @@ Main ne das saal purani kaam wali Khala par Ammi ki angoothi churane ka ilzaam l
 ```
 Bhai har raat door nehar se paani dho kar laata raha... par ek baar bhi nahi bola ke kunwaan us ka tha 💔
 #afrozmerchant #urdu #pakistan #karachi #fyp #foryou #dobhai #sabaq
+```
+
+4. WAITING (not sent yet, inbox full): personal/AS013-zabaan-ki-narmi.mp4 (Sabaq | Zabaan Ki Narmi)
+
+```
+Us raat main ne Abbu par aawaz oonchi ki… aur usi raat woh meri dawai lene nikle 💔
+#afrozmerchant #urdu #pakistan #karachi #fyp #foryou #sabaq #urdukahani
 ```
 
 ## Mushtari Gemstone TikTok
