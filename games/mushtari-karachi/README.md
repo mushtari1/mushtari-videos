@@ -1,4 +1,4 @@
-# Mushtari Karachi (Mushtari Games), version 5.3 (Android versionCode 13)
+# Mushtari Karachi (Mushtari Games), version 5.4 (Android versionCode 14)
 
 An original 3D open-world city game set on Karachi's real map. The streets, buildings, coast, parks, railway, flyovers
 and place names come from OpenStreetMap. The map is streamed in 1 km tiles around the player.
@@ -59,6 +59,37 @@ near a masjid.
 - Three spots were named by the owner: Siddiqui Boss Biryani (Shah Faisal, position approximate), Jiddah Halwa Puri
   (Boat Basin) and Charming Snack (Khaliquzzaman Road).
 - No Google Earth or Google Maps data is used. No brand logos, real car model names or real people.
+
+## Version 5.4 (joystick fix, every parked car enterable, real OSM shops, Karachi facades, free)
+
+- Joystick: stick RIGHT now always turns RIGHT on screen for the plane (in the air and taxiing), the helicopter and the
+  boat. In 5.3 these three turned the wrong way (the car was already right). Headless test: hold right for 2 s and check
+  that the new heading points to the old screen-right, for all five vehicles.
+- Parked cars: every parked car can be entered. 5.3 had only 2 or 3 real cars of each type to swap into a parking spot,
+  so in a dense row like Boat Basin the 4th car of a type said "Koi gaari paas nahi". The pool is bigger now, and when it
+  runs out the car taken longest ago is reused. Headless test at Boat Basin: 14 of 14 cars in a row entered (5.3: 11 of 14).
+- Real shops and places from OpenStreetMap (`kdata/poi.js`, about 400 KB, 32,500 entries): every shop, bank, ATM,
+  restaurant, cafe, fast food, petrol pump, pharmacy, school, college, hospital, clinic, masjid, post office, police and
+  (in Clifton) office and park at its real position, Karachi-wide. In 3D (MEDIUM and up) each one becomes a glass shop
+  front with a board on the wall of its building that faces the nearest street. Boards carry generic category words only
+  (Bank, ATM, Medical Store, Restaurant, Cafe, Petrol Pump, School, Hospital, Masjid, Super Store, Mobile Shop ...), in
+  Urdu and English, never a brand, chain or company name, even where OSM has one. On the full map and the minimap a small
+  category icon marks each one (banks, ATMs, petrol, schools, hospitals and masjids from far out, all others when
+  zoomed in, with their category word when zoomed right in). Names are kept only for public places (parks, Clifton masjids).
+- Facades: a procedural Karachi facade on every apartment, old Saddar front and bungalow: plaster in Karachi colours (off
+  white, cream, pale yellow, pista green, sky blue, faded pink, grey cement), windows with depth (reveal by parallax,
+  frames, dark glass with a sky reflection, curtains), green, brown and blue shutters (some open, some closed), grilles,
+  sills and concrete chajjas, painted split AC boxes with drip stains, rain streaks from the sills and the roof edge,
+  grime at the foot, a few lit windows by day and many at night. Closed shop shutters in their own paint. LOW keeps it
+  flat and cheap.
+- Shop signs: the shop boards and awnings use their own sign atlas (5.3 sampled the wrong atlas, so boards showed stripes).
+- Rooftops (HIGH and ULTRA): mumty stair rooms, water tanks (black, blue, white, concrete, some on steel stands), dish
+  antennas, solar panels, washing lines, TV masts, tin shades, charpais and junk, AC units; calmer roof colours.
+- Streets (HIGH and ULTRA): concrete poles with overhead wires, junction boxes and service drops to the buildings.
+- Atmosphere: a stronger sun and a warmer, dustier haze by day.
+- Honest status: Clifton streets, footprints and the real shop positions come from OSM; building heights are OSM levels
+  where tagged, else estimated by area (Open Buildings v3 has outlines, no heights). Facade looks, rooftops and shop fronts
+  are procedural, not photo-exact copies of the real buildings.
 
 ## Version 5.3 (real motion for people, smaller vehicle models, sharper shadows, Karachi rooftops, free)
 

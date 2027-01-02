@@ -7,6 +7,9 @@ shop fronts, signs, effects, sound and music made in the page) is our own work.
 - © OpenStreetMap contributors, Open Database Licence (ODbL), https://www.openstreetmap.org/copyright. Roads, road names,
   building footprints and levels, coast, parks, rail, bridges, place names, food place names and positions. The credit is
   shown on the start menu and on the full map.
+- v5.4: `kdata/poi.js` = positions and categories of shops, banks, ATMs, restaurants, schools, hospitals, masjids and other
+  places from OpenStreetMap (ODbL), fetched through the Overpass API on 2027-01-02. Only generic category words are shown,
+  never brand names. The facade shader, rooftop clutter, wires and shop fronts of v5.4 are procedural (our own work).
 - Google Open Buildings v3 (https://sites.research.google/open-buildings/), CC BY 4.0 (and ODbL): extra building footprints,
   credited as "Google Open Buildings (CC BY 4.0)" on the start menu and on the full map.
 
