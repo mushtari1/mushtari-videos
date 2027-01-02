@@ -113,12 +113,13 @@
    "title": "Charles Ponzi: 45 din mein 50 fisad munafa ka waada, Boston 1920 (jis ke naam par scheme ka naam pada)",
    "file": "trader/money_files/MF003-charles-ponzi.mp4",
    "script": "auto/money_files/MF003-charles-ponzi.json",
-   "duration": 102.9,
+   "duration": "100.7",
    "file_no": 5,
-   "gate": "OK 95%",
+   "gate": "OK 94% (2027-01-02 after sabaq fix)",
    "sources_checked": "Wikipedia 'Charles Ponzi' (facts and numbers); Time 'The First Ponzi Scheme' + Time archive; EBSCO Research Starters (Hanover Trust 9-11 Aug 1920, Boston Post 1921 Pulitzer); American Heritage / Smithsonian 'In Ponzi We Trust' via search summaries (50% in 45 days); biography.com (guilty plea, deported 1934, died Rio 1949). Smithsonian, EBSCO, archives.gov, postalmuseum.si.edu and historyhit pages could not be opened from this machine (network), so only search summaries of them were used; every number in the script is in the Wikipedia article.",
    "yt_title": "Charles Ponzi: 45 Din Mein 50% Munafa? | Mushtari Money Files #5",
-   "render_note": "Made 2027-01-01 under the user's 'Haan sab bana ke laga do' (ledger note). Free picture model started but took ~6 min and ~7.7 GB per picture while 4 other renders shared the machine, so it was stopped: all 14 pictures are saved library pictures, 3 pinned by eye (reuse_img) after the 12-frame sheet. Voice Laksh at 1.0, no speed-up, LENGTH OK 102.9 s. Two lines reworded after talaffuz (year digits, jhoot -> dhoka). Gate first blocked only on Urdu spelling of English names (Charles, Ponzi, scheme, November, fraud): added to recheck_rules latin_urdu, re-run: GATE OK 95%."
+   "render_note": "Made 2027-01-01 under the user's 'Haan sab bana ke laga do' (ledger note). Free picture model started but took ~6 min and ~7.7 GB per picture while 4 other renders shared the machine, so it was stopped: all 14 pictures are saved library pictures, 3 pinned by eye (reuse_img) after the 12-frame sheet. Voice Laksh at 1.0, no speed-up, LENGTH OK 102.9 s. Two lines reworded after talaffuz (year digits, jhoot -> dhoka). Gate first blocked only on Urdu spelling of English names (Charles, Ponzi, scheme, November, fraud): added to recheck_rules latin_urdu, re-run: GATE OK 95%.",
+   "sabaq_fix": "2027-01-02: 'Sabaq:' line was heard 'sabaak'; re-voiced with सबक (no nukta), remixed, GATE: OK 94%, talaffuz_check ok"
   },
   {
    "slug": "whatsapp-otp",

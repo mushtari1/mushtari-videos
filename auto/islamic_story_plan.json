@@ -53,10 +53,11 @@
    "status": "rendered",
    "file": "islamic/story/IS003-ghussa-pi-jana.mp4",
    "script": "auto/islamic_story/IS003-ghussa-pi-jana.json",
-   "duration": 94.1,
+   "duration": "95.4",
    "credits": "~790 (voice only, incl. 3 re-voiced lines to fit 95 s and fix a gate miss)",
    "checks": "Bukhari 6114 read (EN); talaffuz OK; 12-frame sheet viewed (F011 family set, girls and mother hair covered, no text); GATE OK 97% (2027-01-02)",
-   "pictures": "saved F011 3D family pictures + clips/IS002 A,C lanes + free Segmind-Vega objects clips/IS003 B,D (sd-turbo no longer cached, does not fit on disk)"
+   "pictures": "saved F011 3D family pictures + clips/IS002 A,C lanes + free Segmind-Vega objects clips/IS003 B,D (sd-turbo no longer cached, does not fit on disk)",
+   "sabaq_fix": "2027-01-02: sabaq line was heard 'sabka'; now 'Is kahani se hamein ye sabaq milta hai: ...' (सबक, no nukta), re-voiced + remixed, GATE: OK 97%, talaffuz_check ok"
   },
   {
    "id": "IS011",

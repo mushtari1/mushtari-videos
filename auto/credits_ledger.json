@@ -236,11 +236,11 @@
  },
  "2027-01-02": {
   "calls": {
-   "/v1/flows/image": 8568,
+   "/v1/flows/image": 18360,
    "/v1/flows/video": 25741,
    "/v1/text-to-speech/Rn9nI8V19M6iLI1Cb1KX": 116,
    "/v1/text-to-speech/WGVmST0lQj1cv6iQJkJh": 58,
-   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 4925,
+   "/v1/text-to-speech/X0Kc6dUd5Kws5uwEyOnL": 6314,
    "/v1/text-to-speech/h7h32sfRqi5GlQHqBhER": 58
   },
   "notes": {
@@ -250,11 +250,12 @@
    "user approved 2027-01-01 'Haan sab bana ke laga do' (TI008 trend IG voice, Laksh)": 883,
    "user approved 2027-01-02 'Haan Do Bhai bana do' (DB001)": 12188,
    "user asked 2027-01-01 Aakhri Call opening welcome line": 210,
-   "user asked 2027-01-02 'Neki video banao, poori namaz ka tareeqa' (NZ001 Namaz part 1)": 3672,
+   "user asked 2027-01-02 'Chai ka dhaba banao' (MF030 Chai ka Dhaba, approved 10-12k)": 10348,
+   "user asked 2027-01-02 'Neki video banao, poori namaz ka tareeqa' (NZ001 Namaz part 1)": 4505,
    "user asked 2027-01-02 sabaq talaffuz fix (re-voice sabaq lines, Laksh)": 277,
    "user asked 2027-01-02 sabaq talaffuz fix (spelling tests, Laksh)": 260,
    "user feedback 2027-01-01 Bilal voice + clock 2:13": 6605
   },
-  "spent": 39466
+  "spent": 50647
  }
 }
