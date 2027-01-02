@@ -44,7 +44,7 @@ W, H = 1080, 1920
 FONT_DIRS = ["/usr/share/fonts/truetype/noto", "/usr/share/fonts/truetype/poppins",
              "/usr/share/fonts/truetype/dejavu"]
 FALLBACK_FONTS = ["NotoSerifDisplay-Black.ttf", "Poppins-ExtraBold.ttf", "DejaVuSans-Bold.ttf"]
-ARABIC_FONTS = ["NotoNaskhArabic-SemiBold.ttf", "NotoNaskhArabic-Medium.ttf"]
+ARABIC_FONTS = ["NotoNaskhArabic-SemiBold.ttf", "NotoNaskhArabic-Medium.ttf", "NotoNaskhArabic-Bold.ttf", "NotoNaskhArabic-Regular.ttf"]
 
 # ---------------------------------------------------------------- series -> (style, brand for the word rules)
 SERIES = {
