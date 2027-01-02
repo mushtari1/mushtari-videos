@@ -186,13 +186,13 @@
    "date": "2027-01-02",
    "video": "seerat/S020-taif.mp4",
    "parts": 2,
-   "sent": "pending main session send"
+   "sent": "2027-01-02T03:20Z"
   },
   {
    "date": "2027-01-02",
    "video": "islamic/story/IS011-amanat-ka-martaban.mp4",
    "parts": 2,
-   "sent": "pending main session send",
+   "sent": "2027-01-02T03:20Z",
    "note": "posted IG 2027-01-01 18:44 UTC (late Neki slot), not in last run"
   }
  ]
