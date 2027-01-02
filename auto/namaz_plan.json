@@ -1,0 +1,126 @@
+{
+ "series": "Namaz ka Sahih Tareeqa (Mushtari Neki)",
+ "rules": "User 2027-01-02: 'Neki video banao, lekin poori namaz padhne ka tareeqa batao'. ORIGINAL scripts; only the TITLE idea of another reel ('Namaz Mein Ye Badi Galti Mat Karein | Sami Allahu Liman Hamidah') inspired it, that video was never watched or copied. Sources ONLY Sahih Bukhari, Sahih Muslim, Quran, each read in full (auto/hadith/bukhari, auto/hadith/muslim; fawazahmed0 hadith-api eng/ara/urd, sunnah.com numbering). Where the madhabs differ (hand position, raf' al-yadayn, qirat behind the imam, sitting style, words of tashahhud/durood) no side is taken: 'is mein ulama ki mukhtalif raaye hain, apne maslak ke aalim se poochein'. Arabic only ON SCREEN (cards by auto/namaz/nz_cards.py: Naskh Arabic + Roman + Urdu meaning + reference), never voiced. One ordinary modern man (3D, clips/NZ001 N1-N5), every posture checked by eye; no Prophet/Sahaba/angels shown. Voice Laksh X0Kc6dUd5Kws5uwEyOnL at 1.0 (never sped up) through the talaffuz engine with strict keys. Music: saved 'nasheed' (humming only, our own ElevenLabs track) at 0.12. 75-100 s each.",
+ "engine": "cd auto && python3 namaz/nz_voice.py <json> (talaffuz_run.run + strict keys, Laksh 1.0) -> pad short card lines with silence (ffmpeg apad; NZ001: v7 +0.8 s, v9 +1.5, v10 +0.9, v12 +0.9) -> python3 namaz/nz_cards.py <json> -> python3 tools/motion_story.py <json> <mp4> (no paid clips) -> upload_gate.py -> talaffuz_check.py -> reel_cover.py on a clean still from auto/clips/<id>",
+ "parts": [
+  {
+   "id": "NZ001",
+   "part": 1,
+   "slug": "namaz-ka-sahih-tareeqa-1",
+   "status": "rendered",
+   "covers": "takbeer-e-tahreema, qiyam, ruku, qauma (imam: Sami' Allahu liman hamidah / muqtadi: Allahumma Rabbana lakal hamd), sajda",
+   "file": "islamic/namaz/NZ001-namaz-ka-sahih-tareeqa-1.mp4",
+   "script": "auto/namaz/NZ001-namaz-ka-sahih-tareeqa-1.json",
+   "refs": {
+    "Sahih Bukhari 757 / Sahih Muslim 397": "The man who prayed badly was told three times 'go back and pray, you have not prayed'; then taught: takbeer, recite what is easy of the Quran, ruku till at ease, rise till standing straight, sajda till at ease, sit till at ease (Muslim 397.02 adds: perfect wudu, face the qibla, takbeer).",
+    "Sahih Bukhari 756": "No prayer for the one who does not recite Surah al-Fatiha.",
+    "Sahih Bukhari 828": "Abu Humaid: in ruku he put his hands on his knees and bent his back straight; rising, he stood straight till every vertebra returned to its place; in sajda his hands were on the ground, forearms away from the ground and the body, toes facing the qibla.",
+    "Sahih Muslim 772": "Hudhaifa: in ruku he said 'Subhana Rabbiyal Azeem', rising 'Sami' Allahu liman hamidah', in sajda 'Subhana Rabbiyal A'la'.",
+    "Sahih Bukhari 796 / Sahih Muslim 409": "When the imam says 'Sami' Allahu liman hamidah', say 'Allahumma Rabbana lakal hamd'; whoever's saying matches the angels' saying, his past sins are forgiven.",
+    "Sahih Bukhari 812 / Sahih Muslim 490": "Sajda on seven bones: forehead (with the nose), both hands, both knees, the toes of both feet; do not gather up the clothes or hair.",
+    "Sahih Bukhari 631": "'Pray as you have seen me praying.'"
+   },
+   "arabic_on_screen": {
+    "Allahu Akbar": "اللَّهُ أَكْبَرُ",
+    "Subhana Rabbiyal Azeem": "سُبْحَانَ رَبِّيَ الْعَظِيمِ (Muslim 772)",
+    "Sami' Allahu liman hamidah": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ (Bukhari 796)",
+    "Allahumma Rabbana lakal hamd": "اللَّهُمَّ رَبَّنَا لَكَ الْحَمْدُ (Bukhari 796)",
+    "Subhana Rabbiyal A'la": "سُبْحَانَ رَبِّيَ الأَعْلَى (Muslim 772)"
+   },
+   "cover_title": "Ruku se uthte hi... | *Aap kya kehte hain?*",
+   "ig_caption": "Namaz ka sahih tareeqa (How to pray Salah) 🕌 Kya aap ruku se uth kar seedhe khade hote hain?\n\nAksar log ruku se uthte hi jaldi se sajde mein chale jaate hain. Sahih Bukhari mein ek shakhs ka waqia hai jise teen baar kaha gaya: 'wapas jao, namaz padho, tum ne namaz nahi padhi.' Phir use har rukn mein itminan se theherna sikhaya gaya.\n\nIs hisse mein: takbeer, qiyam, ruku, qauma aur sajda. Imam kahe: Sami' Allahu liman hamidah, to muqtadi kahe: Allahumma Rabbana lakal hamd. Isi hadith mein hai: jis ka ye kehna farishton ke kehne se mil gaya, us ke pichhle gunah maaf kar diye jaate hain.\n\n📖 Sahih Bukhari 757, 756, 828, 796, 812, 631 · Sahih Muslim 397, 409, 490, 772\n(Jahan ulama ki raaye mukhtalif hai, apne maslak ke aalim se poochein.)\n\nMushtari Neki: Namaz ka Sahih Tareeqa, Part 1. Agla hissa jald.\nIs video ko share karein 🤲 Follow @mushtarieneki\n\n#namaz #salah #namazkatareeqa #islamicreels #urdu #pakistan #mushtarineki",
+   "ig_first_comment": "Ruku ke baad aap kya padhte hain? Ek lafz mein likhein 👇\nAur sabaq: @afrozmerchant",
+   "yt_title": "Namaz Ka Sahih Tareeqa Part 1 | Ruku Qauma Sajda | Mushtari Neki",
+   "yt_description": "Namaz ka sahih tareeqa (How to pray Salah) Part 1: takbeer, qiyam, ruku, qauma aur sajda, Sahih Hadith ki roshni mein.\nhttps://mushtaritrader.com/links.html#mushtari-neki\n\nAksar log ruku se uthte hi seedhe khade hue baghair sajde mein chale jaate hain. Sahih Bukhari 757 mein ek shakhs ko teen baar kaha gaya: 'wapas jao, namaz padho, tum ne namaz nahi padhi', phir use har rukn mein itminan sikhaya gaya.\n\nIs video mein:\n- Takbeer-e-tahreema (Allahu Akbar)\n- Qiyam: Surah Fatiha aur Quran mein se jo aasaan ho\n- Ruku: kamar seedhi, haath ghutnon par, tasbeeh: Subhana Rabbiyal Azeem\n- Qauma: bilkul seedhe khade hon; imam: Sami' Allahu liman hamidah, muqtadi: Allahumma Rabbana lakal hamd\n- Sajda saat aaza par, tasbeeh: Subhana Rabbiyal A'la\n\nReferences: Sahih Bukhari 757, 756, 828, 796, 812, 631; Sahih Muslim 397, 409, 490, 772.\nJahan ulama ki raaye mukhtalif hai (jaise haath baandhna), apne maslak ke aalim se poochein.\n\nSeries: Namaz ka Sahih Tareeqa. Part 2 (jalsa, doosra sajda, tashahhud) jald.\n\nMushtari Neki Instagram: https://www.instagram.com/mushtarieneki/\nSab pages: https://mushtaritrader.com/links.html",
+   "yt_tags": [
+    "namaz ka tareeqa",
+    "namaz ka sahih tareeqa",
+    "how to pray salah",
+    "salah in urdu",
+    "ruku qauma sajda",
+    "sami allahu liman hamidah",
+    "rabbana lakal hamd",
+    "namaz ki ghalti",
+    "sahih bukhari",
+    "mushtari neki"
+   ],
+   "yt": {
+    "category_id": 27,
+    "made_for_kids": false,
+    "default_language": "ur",
+    "default_audio_language": "ur"
+   },
+   "fb_note": "over 90 s, so a FB video post (not a reel)",
+   "duration": 98.0,
+   "size_mb": 21.5,
+   "gate": "GATE: OK, alfaaz 98% sahi (2027-01-02)",
+   "talaffuz": "talaffuz engine OK (strict keys: namaz, ruku, sajda, qauma, tasbeeh, imam, muqtadi, takbeer, qiyam, itminan, fatiha); talaffuz_check: all lines ok",
+   "credits": "4,505 ElevenLabs credits (6 images incl. 1 rejected ruku = 3,672; Laksh voice incl. 3 re-voiced lines = 833); ledger note 2027-01-02 'NZ001 Namaz part 1'",
+   "cover": "covers/neki/NZ001.jpg",
+   "cover_yt": "covers/neki/NZ001-yt.jpg",
+   "cover_note": "made from the clean still auto/clips/NZ001/N5_qauma.png (the mp4 frame carried the Arabic card); no Arabic on the cover",
+   "checks": "postures checked by eye: takbeer hands raised palms forward; qiyam from behind, hands hidden (no madhab side); ruku back level, hands on knees (first take rejected: back sloped); qauma upright, arms at sides; sajda forehead+nose, both palms, both knees, toes on the mat, elbows raised. 15-frame sheet viewed.",
+   "dropped": "reward line of Bukhari 796 ('past sins forgiven') cut from the voice for length; it stays in the IG caption (verified text)"
+  },
+  {
+   "id": "NZ002",
+   "part": 2,
+   "slug": "namaz-ka-sahih-tareeqa-2",
+   "status": "planned",
+   "length": [
+    75,
+    100
+   ],
+   "covers": "jalsa (sitting between the two sajdas, with itminan) -> second sajda -> standing for the second rakat -> tashahhud (qaida)",
+   "hook": "Do sajdon ke beech... aksar log baith'te hi nahi.",
+   "beats": [
+    "Recap 5 s: part 1 ended at the first sajda",
+    "Jalsa: rise from sajda and sit still till at ease (Bukhari 757 / Muslim 397)",
+    "Second sajda, seven parts, tasbeeh on screen (Bukhari 812, Muslim 772), itminan",
+    "Stand up for the second rakat, same steps again (Bukhari 757: 'do that in all your prayer')",
+    "Qaida after two rakats: sitting style differs between madhabs -> 'apne maslak ke aalim se poochein' (no side taken)",
+    "Tashahhud on screen in Arabic + Roman + Urdu: At-tahiyyatu lillahi... (Ibn Mas'ud text, Bukhari 831 / Muslim 402; to verify word by word before use)"
+   ],
+   "refs_to_verify": [
+    "Sahih Bukhari 757",
+    "Sahih Muslim 397",
+    "Sahih Bukhari 812",
+    "Sahih Muslim 772",
+    "Sahih Bukhari 831",
+    "Sahih Muslim 402"
+   ],
+   "pictures": "new: jalsa (sitting upright on the mat, hands on thighs, side view) and qaida (sitting, index finger not shown, side view); reuse N1-N5"
+  },
+  {
+   "id": "NZ003",
+   "part": 3,
+   "slug": "namaz-ka-sahih-tareeqa-3",
+   "status": "planned",
+   "length": [
+    75,
+    100
+   ],
+   "covers": "durood (Durood-e-Ibrahimi) -> dua before salam -> salam to both sides -> the common mistakes",
+   "hook": "Salam pherne se pehle... ye dua aap bhool to nahi rahe?",
+   "beats": [
+    "Durood-e-Ibrahimi on screen (Bukhari 3370 / Muslim 406; to verify word by word)",
+    "Dua before salam: 'Allahumma inni a'udhu bika min adhabi jahannam...' (Muslim 588; to verify) OR 'Allahumma inni zalamtu nafsi...' taught to Abu Bakr (Bukhari 834 / Muslim 2705; to verify)",
+    "Salam to the right and left (Muslim 582; to verify); wording of the ending differs between madhabs only in details -> no side taken",
+    "Common mistakes, each from a verified hadith only: rushing ruku/sajda without itminan (Bukhari 757); not standing straight after ruku (Bukhari 828); forearms spread on the floor in sajda (Bukhari 822 / Muslim 493; to verify); looking up during prayer (Bukhari 750; to verify); racing ahead of the imam (Bukhari 691 / Muslim 427; to verify)",
+    "End: 'Namaz waise padho jaise mujhe padhte dekha' (Bukhari 631); follow Mushtari Neki"
+   ],
+   "refs_to_verify": [
+    "Sahih Bukhari 3370",
+    "Sahih Muslim 406",
+    "Sahih Muslim 588",
+    "Sahih Bukhari 834",
+    "Sahih Muslim 582",
+    "Sahih Bukhari 822",
+    "Sahih Bukhari 750",
+    "Sahih Bukhari 691",
+    "Sahih Bukhari 631"
+   ],
+   "pictures": "new: salam (head turned right, sitting, side-front view), sajda mistake (forearms flat, shown only as 'ghalti', marked with a red cross); reuse the rest"
+  }
+ ]
+}

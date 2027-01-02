@@ -1,0 +1,303 @@
+{
+ "look": "3d animated",
+ "art": "3d",
+ "handle": "@mushtarieneki",
+ "brand": "Mushtari Neki",
+ "title": "نماز کا صحیح طریقہ",
+ "subtitle": "",
+ "series": "مشتری نیکی",
+ "part": "حصہ 1",
+ "voice": "laksh",
+ "voice_speed": 1.0,
+ "music": "nasheed",
+ "music_volume": 0.12,
+ "subs": true,
+ "private": true,
+ "length": [
+  75,
+  100
+ ],
+ "id": "NZ001",
+ "slug": "namaz-ka-sahih-tareeqa-1",
+ "series_name": "Namaz ka Sahih Tareeqa",
+ "part_no": 1,
+ "yt_title": "Namaz Ka Sahih Tareeqa Part 1 | Ruku, Qauma, Sajda | Sahih Hadith",
+ "refs": [
+  "Sahih Bukhari 757",
+  "Sahih Muslim 397",
+  "Sahih Bukhari 756",
+  "Sahih Bukhari 828",
+  "Sahih Muslim 772",
+  "Sahih Bukhari 796",
+  "Sahih Muslim 409",
+  "Sahih Bukhari 812",
+  "Sahih Muslim 490",
+  "Sahih Bukhari 631"
+ ],
+ "note": "ORIGINAL script (only the title idea of another reel; that video was never seen). Sources read from fawazahmed0 hadith-api (eng/ara/urd), saved in auto/hadith. Arabic only on screen (cards), never voiced. 5 new 3D posture pictures (clips/NZ001 N1-N5, checked by eye), masjid pictures from the saved library. Cards rendered by auto/namaz/nz_cards.py into cache/NZ001/c<k>.mp4 (free).",
+ "new_pictures": {},
+ "outro": {
+  "text": "اس سیریز کا اگلا حصہ جلد… مشتری نیکی کو فالو کریں۔",
+  "roman": "Is series ka agla hissa jald… Mushtari Neki ko follow karein.",
+  "say": "इस सीरीज़ का अगला हिस्सा जल्द… मुश्तरी नेकी को फ़ॉलो करें।",
+  "img_from_scene": 13
+ },
+ "scenes": [
+  {
+   "text": "کیا آپ کی نماز صحیح ہے؟ اکثر لوگ رکوع سے اٹھتے ہوئے یہ غلطی کرتے ہیں…",
+   "roman": "Kya aap ki NAMAZ sahi hai? Aksar log ruku se uthte hue ye GHALTI karte hain…",
+   "say": "क्या आप की नमाज़ सही है? अक्सर लोग रुकू से उठते हुए ये ग़लती करते हैं…",
+   "hl": [
+    "namaz",
+    "ghalti"
+   ],
+   "src": "assets/img/neki-the-inside-of-a-large-quiet-3e4f36.jpg",
+   "veo2d": "A large quiet mosque prayer hall with straight rows of prayer carpets.",
+   "move": "in",
+   "fx": "none",
+   "img": "(saved picture assets/img/neki-the-inside-of-a-large-quiet-3e4f36.jpg) A large quiet mosque prayer hall with straight rows of prayer carpets."
+  },
+  {
+   "text": "وہ سیدھے کھڑے ہوئے بغیر، جلدی سے سجدے میں چلے جاتے ہیں۔ آج صحیح حدیث سے صحیح طریقہ سیکھیں۔",
+   "roman": "Woh SEEDHE khade hue baghair, jaldi se sajde mein chale jaate hain. Aaj Sahih Hadith se sahih TAREEQA seekhein.",
+   "say": "वो सीधे खड़े हुए बग़ैर, जल्दी से सजदे में चले जाते हैं। आज सहीह हदीस से सही तरीक़ा सीखें।",
+   "hl": [
+    "seedhe",
+    "tareeqa"
+   ],
+   "src": "clips/NZ001/N3_ruku.png",
+   "veo2d": "An ordinary man bowing in ruku on a green prayer mat (3D).",
+   "move": "out",
+   "fx": "none",
+   "img": "(saved picture clips/NZ001/N3_ruku.png) An ordinary man bowing in ruku on a green prayer mat (3D)."
+  },
+  {
+   "text": "صحیح بخاری میں ہے: ایک شخص نے مسجد میں نماز پڑھی۔ نبی کریم ﷺ نے فرمایا: واپس جاؤ، نماز پڑھو، تم نے نماز نہیں پڑھی۔",
+   "roman": "Sahih Bukhari mein hai: ek shakhs ne masjid mein namaz padhi. Nabi Kareem ﷺ ne farmaya: wapas jao, namaz padho, tum ne NAMAZ nahi padhi.",
+   "say": "सहीह बुख़ारी में है: एक शख़्स ने मस्जिद में नमाज़ पढ़ी। नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: वापस जाओ, नमाज़ पढ़ो, तुम ने नमाज़ नहीं पढ़ी।",
+   "hl": [
+    "namaz"
+   ],
+   "src": "assets/img/gems-a-calm-empty-mosque-courtyard-at-921268.jpg",
+   "veo2d": "A calm empty mosque courtyard at dawn, no people.",
+   "move": "in",
+   "card": {
+    "ref": "Sahih Bukhari 757 · Sahih Muslim 397"
+   },
+   "fx": "none",
+   "img": "(saved picture assets/img/gems-a-calm-empty-mosque-courtyard-at-921268.jpg) A calm empty mosque courtyard at dawn, no people."
+  },
+  {
+   "text": "تین بار ایسا ہوا۔ پھر آپ ﷺ نے اسے نماز کا طریقہ سکھایا۔",
+   "roman": "Teen baar aisa hua. Phir aap ﷺ ne use namaz ka TAREEQA sikhaya.",
+   "say": "तीन बार ऐसा हुआ। फिर आप सल्लल्लाहु अलैहि वसल्लम ने उसे नमाज़ का तरीक़ा सिखाया।",
+   "hl": [
+    "tareeqa"
+   ],
+   "src": "assets/img/neki-the-inside-of-a-large-quiet-3e4f36.jpg",
+   "veo2d": "A large quiet mosque prayer hall, no people.",
+   "move": "out",
+   "card": {
+    "ref": "Sahih Bukhari 757 · Sahih Muslim 397"
+   },
+   "fx": "none",
+   "img": "(saved picture assets/img/neki-the-inside-of-a-large-quiet-3e4f36.jpg) A large quiet mosque prayer hall, no people."
+  },
+  {
+   "text": "پہلا قدم: وضو کر کے، قبلے کی طرف کھڑے ہو کر تکبیر کہیں۔ اسکرین پر دیکھیے۔",
+   "roman": "Pehla qadam: wuzu kar ke, qible ki taraf khade ho kar TAKBEER kahein. Screen par dekhiye.",
+   "say": "पहला क़दम: वुज़ू कर के, क़िबले की तरफ़ खड़े हो कर तकबीर कहें। स्क्रीन पर देखिए।",
+   "hl": [
+    "takbeer"
+   ],
+   "src": "clips/NZ001/N2_takbeer.png",
+   "veo2d": "The man raises both hands for the opening takbeer (3D).",
+   "move": "in",
+   "card": {
+    "label": "تکبیرِ تحریمہ",
+    "ar": "اللَّهُ أَكْبَرُ",
+    "tr": "Allahu Akbar",
+    "ur": "اللہ سب سے بڑا ہے",
+    "ref": "Sahih Muslim 397"
+   },
+   "fx": "none",
+   "img": "(saved picture clips/NZ001/N2_takbeer.png) The man raises both hands for the opening takbeer (3D)."
+  },
+  {
+   "text": "پھر قیام میں سورۂ فاتحہ اور قرآن میں سے جو آسان ہو، پڑھیں۔ ہاتھ باندھنے کی تفصیل میں علما کی مختلف رائے ہیں، اپنے مسلک کے عالم سے پوچھیں۔",
+   "roman": "Phir QIYAM mein Surah Fatiha aur Quran mein se jo aasaan ho, padhein. Haath baandhne ki tafseel mein ulama ki mukhtalif raaye hain, apne maslak ke aalim se poochein.",
+   "say": "फिर क़ियाम में सूरह फ़ातिहा और क़ुरआन में से जो आसान हो, पढ़ें। हाथ बाँधने की तफ़सील में उलमा की मुख़्तलिफ़ राय हैं, अपने मसलक के आलिम से पूछें।",
+   "hl": [
+    "qiyam",
+    "fatiha"
+   ],
+   "src": "clips/NZ001/N1_qiyam.png",
+   "veo2d": "The man stands in qiyam, seen from behind (3D).",
+   "move": "in",
+   "card": {
+    "label": "قیام",
+    "ref": "Sahih Bukhari 756 · 757"
+   },
+   "fx": "none",
+   "img": "(saved picture clips/NZ001/N1_qiyam.png) The man stands in qiyam, seen from behind (3D)."
+  },
+  {
+   "text": "پھر رکوع کریں: کمر سیدھی، ہاتھ گھٹنوں پر، اور اطمینان سے ٹھہریں۔",
+   "roman": "Phir RUKU karein: kamar seedhi, haath ghutnon par, aur ITMINAN se theherein.",
+   "say": "फिर रुकू करें: कमर सीधी, हाथ घुटनों पर, और इत्मीनान से ठहरें।",
+   "hl": [
+    "ruku",
+    "itminan"
+   ],
+   "src": "clips/NZ001/N3_ruku.png",
+   "veo2d": "The man in ruku, back straight, hands on knees (3D).",
+   "move": "in",
+   "card": {
+    "label": "رکوع",
+    "ur": "کمر سیدھی · ہاتھ گھٹنوں پر · اطمینان",
+    "ref": "Sahih Bukhari 828 · 757"
+   },
+   "fx": "none",
+   "img": "(saved picture clips/NZ001/N3_ruku.png) The man in ruku, back straight, hands on knees (3D)."
+  },
+  {
+   "text": "رکوع میں یہ تسبیح اطمینان سے پڑھیں، اسکرین پر دیکھیے۔",
+   "roman": "Ruku mein ye TASBEEH itminan se padhein, screen par dekhiye.",
+   "say": "रुकू में ये तस्बीह इत्मीनान से पढ़ें, स्क्रीन पर देखिए।",
+   "hl": [
+    "tasbeeh"
+   ],
+   "src": "clips/NZ001/N3_ruku.png",
+   "veo2d": "The man in ruku (3D).",
+   "move": "out",
+   "card": {
+    "label": "رکوع کی تسبیح",
+    "ar": "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
+    "tr": "Subhana Rabbiyal Azeem",
+    "ur": "پاک ہے میرا رب، جو عظمت والا ہے",
+    "ref": "Sahih Muslim 772"
+   },
+   "fx": "none",
+   "img": "(saved picture clips/NZ001/N3_ruku.png) The man in ruku (3D)."
+  },
+  {
+   "text": "اب اصل غلطی: رکوع سے اٹھ کر بالکل سیدھے کھڑے ہوں، یہاں تک کہ ہر ہڈی اپنی جگہ آ جائے۔ اسے قومہ کہتے ہیں۔",
+   "roman": "Ab asal GHALTI: ruku se uth kar bilkul SEEDHE khade hon, yahan tak ke har haddi apni jagah aa jaye. Ise QAUMA kehte hain.",
+   "say": "अब असल ग़लती: रुकू से उठ कर बिल्कुल सीधे खड़े हों, यहाँ तक के हर हड्डी अपनी जगह आ जाए। इसे क़ौमा कहते हैं।",
+   "hl": [
+    "ghalti",
+    "seedhe",
+    "qauma"
+   ],
+   "src": "clips/NZ001/N5_qauma.png",
+   "veo2d": "The man stands fully upright after ruku (3D).",
+   "move": "in",
+   "card": {
+    "label": "قومہ",
+    "ur": "بالکل سیدھے کھڑے ہوں · اطمینان",
+    "ref": "Sahih Bukhari 828 · 757"
+   },
+   "fx": "none",
+   "img": "(saved picture clips/NZ001/N5_qauma.png) The man stands fully upright after ruku (3D)."
+  },
+  {
+   "text": "اٹھتے ہوئے امام کہتا ہے، اسکرین پر دیکھیے۔",
+   "roman": "Uthte hue IMAM kehta hai, screen par dekhiye.",
+   "say": "उठते हुए इमाम कहता है, स्क्रीन पर देखिए।",
+   "hl": [
+    "imam"
+   ],
+   "src": "clips/NZ001/N5_qauma.png",
+   "veo2d": "The man stands upright (3D).",
+   "move": "out",
+   "card": {
+    "label": "امام کہتا ہے",
+    "ar": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
+    "tr": "Sami' Allahu liman hamidah",
+    "ur": "اللہ نے اس کی سن لی جس نے اس کی تعریف کی",
+    "ref": "Sahih Bukhari 796"
+   },
+   "fx": "none",
+   "img": "(saved picture clips/NZ001/N5_qauma.png) The man stands upright (3D)."
+  },
+  {
+   "text": "اور امام کے پیچھے مقتدی کہے، اسکرین پر دیکھیے۔",
+   "roman": "Aur imam ke peeche MUQTADI kahe, screen par dekhiye.",
+   "say": "और इमाम के पीछे मुक़्तदी कहे, स्क्रीन पर देखिए।",
+   "hl": [
+    "muqtadi"
+   ],
+   "src": "clips/NZ001/N1_qiyam.png",
+   "veo2d": "The man stands, seen from behind (3D).",
+   "move": "out",
+   "card": {
+    "label": "مقتدی کہے",
+    "ar": "اللَّهُمَّ رَبَّنَا لَكَ الْحَمْدُ",
+    "tr": "Allahumma Rabbana lakal hamd",
+    "ur": "اے اللہ، اے ہمارے رب! سب تعریف تیرے ہی لیے ہے",
+    "ref": "Sahih Bukhari 796 · Sahih Muslim 409"
+   },
+   "fx": "none",
+   "img": "(saved picture clips/NZ001/N1_qiyam.png) The man stands, seen from behind (3D)."
+  },
+  {
+   "text": "پھر سجدے میں جائیں، سات اعضا پر: پیشانی اور ناک، دونوں ہاتھ، دونوں گھٹنے، اور دونوں پاؤں کی انگلیاں۔",
+   "roman": "Phir SAJDE mein jaayein, SAAT aaza par: peshani aur naak, dono haath, dono ghutne, aur dono paon ki ungliyan.",
+   "say": "फिर सजदे में जाएँ, सात आज़ा पर: पेशानी और नाक, दोनों हाथ, दोनों घुटने, और दोनों पाँव की उँगलियाँ।",
+   "hl": [
+    "sajde",
+    "saat"
+   ],
+   "src": "clips/NZ001/N4_sajda.png",
+   "veo2d": "The man in sajda on seven parts (3D).",
+   "move": "in",
+   "card": {
+    "label": "سجدہ: سات اعضا",
+    "ur": "پیشانی و ناک · دونوں ہاتھ · دونوں گھٹنے · پاؤں کی انگلیاں",
+    "ref": "Sahih Bukhari 812 · Sahih Muslim 490"
+   },
+   "fx": "none",
+   "img": "(saved picture clips/NZ001/N4_sajda.png) The man in sajda on seven parts (3D)."
+  },
+  {
+   "text": "سجدے میں بھی اطمینان سے یہ تسبیح پڑھیں، اسکرین پر دیکھیے۔",
+   "roman": "Sajde mein bhi ITMINAN se ye TASBEEH padhein, screen par dekhiye.",
+   "say": "सजदे में भी इत्मीनान से ये तस्बीह पढ़ें, स्क्रीन पर देखिए।",
+   "hl": [
+    "tasbeeh",
+    "itminan"
+   ],
+   "src": "clips/NZ001/N4_sajda.png",
+   "veo2d": "The man in sajda (3D).",
+   "move": "out",
+   "card": {
+    "label": "سجدے کی تسبیح",
+    "ar": "سُبْحَانَ رَبِّيَ الأَعْلَى",
+    "tr": "Subhana Rabbiyal A'la",
+    "ur": "پاک ہے میرا رب، جو سب سے بلند ہے",
+    "ref": "Sahih Muslim 772 · Sahih Bukhari 757"
+   },
+   "fx": "none",
+   "img": "(saved picture clips/NZ001/N4_sajda.png) The man in sajda (3D)."
+  },
+  {
+   "text": "یاد رکھیے، نبی کریم ﷺ نے فرمایا: نماز اسی طرح پڑھو جیسے تم نے مجھے پڑھتے دیکھا ہے۔",
+   "roman": "Yaad rakhiye, Nabi Kareem ﷺ ne farmaya: namaz usi tarah padho jaise tum ne mujhe PADHTE dekha hai.",
+   "say": "याद रखिए, नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: नमाज़ उसी तरह पढ़ो जैसे तुम ने मुझे पढ़ते देखा है।",
+   "hl": [
+    "padhte"
+   ],
+   "src": "assets/img/neki-a-beautiful-white-mosque-with-two-dd61ac.jpg",
+   "veo2d": "A white mosque with two minarets at sunrise, no people.",
+   "move": "in",
+   "card": {
+    "ref": "Sahih Bukhari 631"
+   },
+   "fx": "none",
+   "img": "(saved picture assets/img/neki-a-beautiful-white-mosque-with-two-dd61ac.jpg) A white mosque with two minarets at sunrise, no people."
+  }
+ ],
+ "dropped_for_length": {
+  "reward_line_bukhari_796": "Isi hadith mein hai: jis ka ye kehna farishton ke kehne se mil gaya, us ke pichhle GUNAH maaf kar diye jaate hain."
+ }
+}

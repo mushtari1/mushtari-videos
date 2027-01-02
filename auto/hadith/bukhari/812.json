@@ -1,0 +1,30 @@
+{
+ "metadata": {
+  "name": "Sahih al Bukhari",
+  "section": {
+   "10": "Call to Prayers (Adhaan)"
+  },
+  "section_detail": {
+   "10": {
+    "hadithnumber_first": 603,
+    "hadithnumber_last": 875,
+    "arabicnumber_first": 603,
+    "arabicnumber_last": 875
+   }
+  }
+ },
+ "hadiths": [
+  {
+   "hadithnumber": 812,
+   "arabicnumber": 812,
+   "text": "Narrated Ibn `Abbas:The Prophet (ﷺ) said, \"I have been ordered to prostrate on seven bones i.e. on the forehead along with the tip of the nose and the Prophet (ﷺ) pointed towards his nose, both hands, both knees and the toes of both feet and not to gather the clothes or the hair",
+   "grades": [],
+   "reference": {
+    "book": 10,
+    "hadith": 207
+   },
+   "arabic": "حَدَّثَنَا مُعَلَّى بْنُ أَسَدٍ، قَالَ حَدَّثَنَا وُهَيْبٌ، عَنْ عَبْدِ اللَّهِ بْنِ طَاوُسٍ، عَنْ أَبِيهِ، عَنِ ابْنِ عَبَّاسٍ، رضى الله عنهما قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ أُمِرْتُ أَنْ أَسْجُدَ عَلَى سَبْعَةِ أَعْظُمٍ عَلَى الْجَبْهَةِ ـ وَأَشَارَ بِيَدِهِ عَلَى أَنْفِهِ ـ وَالْيَدَيْنِ، وَالرُّكْبَتَيْنِ وَأَطْرَافِ الْقَدَمَيْنِ، وَلاَ نَكْفِتَ الثِّيَابَ وَالشَّعَرَ ‏\"‏‏.‏",
+   "urdu": "ہم سے معلی بن اسد نے بیان کیا، انہوں نے کہا ہم سے وہیب بن خالد نے بیان کیا، انہوں نے عبداللہ بن طاؤس سے، انہوں نے اپنے باپ سے، انہوں نے ابن عباس رضی اللہ عنہما سے کہ نبی کریم صلی اللہ علیہ وسلم نے فرمایا مجھے سات اعضاء پر سجدہ کرنے کا حکم ہوا ہے۔ پیشانی پر اور اپنے ہاتھ سے ناک کی طرف اشارہ کیا اور دونوں ہاتھ اور دونوں گھٹنے اور دونوں پاؤں کی انگلیوں پر۔ اس طرح کہ ہم نہ کپڑے سمیٹیں نہ بال۔"
+  }
+ ]
+}
