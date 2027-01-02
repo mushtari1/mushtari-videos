@@ -1,0 +1,20 @@
+{
+ "video": "stories/promo/2027-01-02-neki-S020.mp4",
+ "sha256": "db8650d3cb2b68e1a399109546f71590e6156aa221c11897ca029d472c4661e0",
+ "checked_at": "2027-01-02T07:24:18Z",
+ "script": "auto/security/2027-01-01.json",
+ "problems": [],
+ "tech": {
+  "duration": 15.0,
+  "video": true,
+  "audio": true,
+  "size": "1080x1920",
+  "mb": 5.1,
+  "problems": [],
+  "mean_db": -17.7,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 0
+}
