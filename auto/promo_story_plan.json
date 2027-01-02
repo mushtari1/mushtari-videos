@@ -902,6 +902,38 @@
    "story_file": null,
    "story_id": null,
    "note": "skipped on the main session's instruction this run (remove this entry to let the next run post it)"
+  },
+  {
+   "date": "2027-01-02",
+   "brand": "neki",
+   "reel": "islamic/story/IS011-amanat-ka-martaban.mp4",
+   "ig_media_id": "18121512071119884",
+   "story_file": "stories/promo/2027-01-02-neki-IS011.mp4",
+   "story_id": "17974888359206793"
+  },
+  {
+   "date": "2027-01-02",
+   "brand": "neki",
+   "reel": "seerat/S020-taif.mp4",
+   "ig_media_id": "18508251565107801",
+   "story_file": "stories/promo/2027-01-02-neki-S020.mp4",
+   "story_id": "18131139842473222"
+  },
+  {
+   "date": "2027-01-02",
+   "brand": "cartoons",
+   "reel": "cartoons/C024-maaf-karna.mp4",
+   "ig_media_id": "18109888127377713",
+   "story_file": "stories/promo/2027-01-02-cartoons-C024.mp4",
+   "story_id": "18122674559170990"
+  },
+  {
+   "date": "2027-01-02",
+   "brand": "cartoons",
+   "reel": "cartoons/sabaq/CS014-phupho-ki-naraazgi.mp4",
+   "ig_media_id": "18095460398309921",
+   "story_file": "stories/promo/2027-01-02-cartoons-CS014.mp4",
+   "story_id": "18125528128964392"
   }
  ]
 }
