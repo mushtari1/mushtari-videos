@@ -1,5 +1,22 @@
 # Mushtari Jet Fighter (Mushtari Games)
 
+v2.3 (versionCode 7): the real Karachi below and a clearer picture (the same graphics work as Mushtari Flight 2.4).
+- **Real Karachi buildings** in the Karachi missions (Saahil ki Gasht, Karachi ka Pehra): about 1.76 million extra real
+  footprints from **Google Open Buildings v3** (CC BY 4.0) on top of the OSM buildings, as instanced boxes with real floor
+  heights and the same facade and night windows. LOD: LOW near ring only, MEDIUM a wider near ring, HIGH the middle ring too.
+  They are scenery only, as before: missiles and cannon hit only the drones; clipping a building is still a crash for you.
+- **Aerial-style ground** for Karachi (`kdata/ground.js`, 4096 px): OSM roads and rail at real widths and every footprint as
+  a roof with a soft contact shadow. EOX Sentinel-2 imagery could not be downloaded here, so no satellite photo is used.
+- **Clearer air** (thinner haze, crisper grade, more contrast between lit and shaded walls, darker window glass).
+- **LOW / MEDIUM / HIGH** graphics; HIGH renders at up to 2.5x device pixels with MSAA and 16x anisotropic filtering; MEDIUM and
+  HIGH add **SMAA** (pmndrs postprocessing v6.25.0, zlib, `vendor/postprocessing-smaa.js`). Auto fallback HIGH > MEDIUM > LOW.
+- New landmarks from the Flight engine: **Do Talwar** and the **container port** (generic, no names or logos).
+- Content is unchanged: air combat against the unmanned Kaali Fauj drones only, no people, no blood, nothing new that is violent.
+- Joystick check (tested headless): stick right banks and turns the jet right in every camera. Re-run with `node tests/stick-right.js`
+  (Playwright + Chromium; exit code 1 if any direction is reversed).
+- The web download button now points to the Jet Fighter APK: `https://mushtaritrader.com/games/fight/Mushtari-Fight.apk?v=7`
+  (it wrongly pointed at the Flight APK before).
+
 v2.2 (versionCode 6): realistic clouds (the same cloud system as Mushtari Flight 2.3).
 - **Realistic clouds**:
   - Cumulus are clusters of soft "puff" impostors, all in one instanced draw. The puff atlas is generated at load with
@@ -69,4 +86,6 @@ imaginary **Kaali Fauj**: unmanned drones and drone bombers. There are no people
 - three.js r128, MIT licence (android/three.min.js).
 - FastNoiseLite 1.1.1, MIT licence, (c) Jordan Peck and contributors (vendor/FastNoiseLite.js, licence header kept).
 - Terrain and map data (c) OpenStreetMap contributors, ODbL.
+- Extra building footprints: Google Open Buildings v3, CC BY 4.0 (and ODbL). See CREDITS.md.
+- SMAA: postprocessing v6.25.0 by Raoul van Rüschen (pmndrs), zlib licence (vendor/postprocessing-smaa.js).
 - Everything else (jets, drones, city, shaders, music, sounds) is original and made in code.

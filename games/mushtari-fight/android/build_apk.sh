@@ -6,10 +6,11 @@ set -e; SDK=${SDK:-/opt/android-sdk}; BT=$SDK/build-tools/34.0.0; JAR=$SDK/platf
 cd "$(dirname "$0")"; rm -rf build; mkdir -p build/classes build/assets
 sed 's#https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js#three.min.js#' ../index.html > build/assets/index.html
 grep -q 'src="three.min.js"' build/assets/index.html; cp three.min.js build/assets/
-mkdir -p build/assets/vendor && cp ../vendor/FastNoiseLite.js build/assets/vendor/   # FastNoiseLite (MIT) for terrain / cloud / water noise
+mkdir -p build/assets/vendor && cp ../vendor/FastNoiseLite.js build/assets/vendor/ && cp ../vendor/postprocessing-smaa.js build/assets/vendor/   # FastNoiseLite (MIT) for terrain / cloud / water noise
 cp -r ../kdata build/assets/kdata   # Pakistan terrain + map data (OpenStreetMap, ODbL): plain .js files, offline
-test -f build/assets/kdata/dem.js && test -f build/assets/kdata/maptex.js && test -d build/assets/kdata/t
+test -f build/assets/kdata/dem.js && test -f build/assets/kdata/maptex.js && test -d build/assets/kdata/t && test -f build/assets/kdata/ground.js && test -f build/assets/kdata/obidx.js && test -d build/assets/kdata/b   # v2.4: baked ground + Google Open Buildings (CC BY 4.0)
 mkdir -p build/assets/music && cp ../music/fighter.mp3 build/assets/music/   # mission music (our own track, auto/assets/music/epic.mp3)
+cp -r ../vendor/licenses build/assets/vendor/licenses   # licences of the third-party code and data
 $BT/aapt2 compile --dir res -o build/res.zip
 $BT/aapt2 link -o build/base.apk -I $JAR --manifest AndroidManifest.xml -A build/assets build/res.zip --java build/gen
 javac -source 8 -target 8 -bootclasspath $JAR -classpath $JAR -d build/classes $(find src build/gen -name "*.java")

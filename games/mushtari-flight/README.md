@@ -1,5 +1,34 @@
 # Mushtari Flight Simulator (Mushtari Games)
 
+## v2.4: the real Karachi below, clearer picture
+
+- **Real Karachi buildings**: on top of the 112,000 OpenStreetMap buildings, about 1.76 million more real footprints from
+  **Google Open Buildings v3** (CC BY 4.0), the same `kdata/b/` tiles as Mushtari Karachi. Each is an oriented box at its real
+  place and size, with its floor count for the height, drawn with GPU instancing (one draw call per 1 km tile) and the same
+  facade windows and lit night windows as the OSM buildings. Near roofs (HIGH) get black, white and blue water tanks.
+  - LOD: LOW draws them only in the near ring (900 m, no very small ones), MEDIUM in a 1.2 km ring, HIGH also in the middle
+    ring up to 2.5 km. Further out, every roof is in the baked ground (below), and the old far blocks stay for the skyline.
+- **Aerial-style ground for Karachi** (`kdata/ground.js`, a 4096 px JPEG, about 4.7 MB): baked offline from the OSM map texture,
+  the OSM roads and railway at their real widths (from Mushtari Karachi's `kdata/g.js`), and every OSM and Open Buildings
+  footprint as a roof with a soft contact shadow, on dusty ground with low-frequency noise. It replaces the 2048 px map
+  texture on the terrain (LOW uses it at 2048 px). EOX Sentinel-2 imagery could not be downloaded from this build machine
+  (the host is blocked), so no satellite photo is used.
+- **Clearer air**: the day haze is about 60% thinner (night and dusk too), with a crisper colour grade and more contrast
+  between sunlit and shaded walls. Window glass is darker, so buildings read as buildings from the air.
+- **Sharper picture**: three graphics levels, **LOW / MEDIUM / HIGH** (button cycles; MEDIUM is the default on phones that report
+  4 GB RAM or less). HIGH renders at up to 2.5x device pixels with MSAA and 16x anisotropic filtering; MEDIUM and HIGH add
+  **SMAA** anti-aliasing from pmndrs postprocessing v6.25.0 (zlib), the same build Mushtari Karachi vendors
+  (`vendor/postprocessing-smaa.js`). If the frame rate drops, HIGH falls back to MEDIUM and MEDIUM to LOW.
+- **Landmarks**: new **Do Talwar** (Clifton) and the **container port** (blue gantry cranes and stacked containers, no names
+  or logos), next to Mazar-e-Quaid, Frere Hall, Teen Talwar, Port Grand, Do Darya, Sea View, Clifton and Manora. Take-off is
+  still from Jinnah International Airport.
+- Karachi building colours are more like the real city (weathered plaster, grey concrete) and roofs are greyer.
+- Joystick check (tested headless): stick right turns the plane right (heading clockwise seen from above) in the chase,
+  cockpit and tower views, in the air and while taxiing on the runway; keyboard D too. Re-run with `node tests/stick-right.js`
+  (Playwright + Chromium; exit code 1 if any direction is reversed).
+- The web download button now points to `https://mushtaritrader.com/games/flight/Mushtari-Flight.apk?v=13`.
+- Android `versionName` 2.4 (`versionCode` 13).
+
 ## v2.3: realistic clouds
 
 - **Realistic clouds**:
@@ -224,6 +253,8 @@ lights. Around it: a city skyline (windows light up at night), the sea, hills, r
 ## Credits
 
 - Map data © OpenStreetMap contributors, ODbL 1.0 (roads, buildings, land use, names, coastline in the city).
+- Extra building footprints: Google Open Buildings v3, CC BY 4.0 (and ODbL). See CREDITS.md.
+- SMAA: postprocessing v6.25.0 by Raoul van Rüschen (pmndrs), zlib licence (vendor/postprocessing-smaa.js).
 - Terrain heights: SRTM-derived Terrarium tiles (Mapzen / Tilezen, via AWS Open Data); coastline outside the city: Natural Earth (public domain).
 
 - three.js r128, MIT licence.
