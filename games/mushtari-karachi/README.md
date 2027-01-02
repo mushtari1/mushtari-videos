@@ -1,4 +1,4 @@
-# Mushtari Karachi (Mushtari Games), version 5.2 (Android versionCode 12)
+# Mushtari Karachi (Mushtari Games), version 5.3 (Android versionCode 13)
 
 An original 3D open-world city game set on Karachi's real map. The streets, buildings, coast, parks, railway, flyovers
 and place names come from OpenStreetMap. The map is streamed in 1 km tiles around the player.
@@ -59,6 +59,27 @@ near a masjid.
 - Three spots were named by the owner: Siddiqui Boss Biryani (Shah Faisal, position approximate), Jiddah Halwa Puri
   (Boat Basin) and Charming Snack (Khaliquzzaman Road).
 - No Google Earth or Google Maps data is used. No brand logos, real car model names or real people.
+
+## Version 5.3 (real motion for people, smaller vehicle models, sharper shadows, Karachi rooftops, free)
+
+- People move with real motion clips: the Quaternius Universal Animation Library 1 and 2 (CC0), retargeted offline onto our
+  MakeHuman rig (`kdata/anim.js`, 19 clips, 20 fps, about 50 KB). Walk, jog and sprint blend on the same step phase by the
+  real ground speed, so the feet keep pace; standing people idle, fold their arms, talk or take a phone call; seated people
+  sit, chat and drink; drivers hold the wheel; fighters raise a guard and throw a jab or cross; a BEHOSH knockout is a real
+  fall on the back and a real get-up; the player swims a front crawl and carries boxes in both hands. The rig gained 8 angles
+  (pelvis tilt and roll, thigh spread, upper-arm twist, ankles) packed into one extra instance attribute.
+- Far crowds (over 26 m, 40 m on HIGH/ULTRA, 14 m on LOW) keep the cheap code poses, which now also have hip sway, pelvis
+  roll and heel-toe ankles. `?clips=0` in the URL turns the clips off for testing.
+- Vehicle models are compressed with meshoptimizer's gltfpack (MIT, `EXT_meshopt_compression`, float data kept): the 12
+  models went from 11.7 MB to 5.6 MB (the `kdata/rz` folder from 22 MB to 14 MB). The decoder (`vendor/meshopt_decoder.js`)
+  is a plain script, so it loads from `file://` in the app.
+- Cascaded sun shadows: HIGH adds one sharp 2048 cascade (18 m) near the camera over a wider 2048 sun map (110 m, was one
+  4096 map over 80 m, so shadow memory halves); ULTRA has a near and a middle cascade over a 4096 sun map (160 m). LOW and
+  MEDIUM keep the single map. One global lights-chunk patch picks the sharpest map per pixel, so every onBeforeCompile hook
+  works as before.
+- Karachi rooftops: stair rooms (mumty) with a door and sometimes a tank on top, dish antennas, solar panels on houses,
+  washing lines with clothes, AC outdoor units; merged into each tile's props mesh, so no new draw calls.
+- Kept: women and girls always in a dupatta or scarf, BEHOSH only and no blood, police never shoot, no guns at any masjid.
 
 ## Version 5.2 (fixes: bridges, air and boat controls, missions, parked cars, free)
 
