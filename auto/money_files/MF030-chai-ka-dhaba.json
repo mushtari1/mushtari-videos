@@ -1,0 +1,251 @@
+{
+ "id": "MF030",
+ "slug": "chai-ka-dhaba",
+ "kind": "explainer",
+ "handle": "@mushtaritrader",
+ "voice": "laksh",
+ "music": "trader_beat",
+ "music_volume": 0.13,
+ "sfx_volume": 0.28,
+ "voice_speed": 1.0,
+ "series": "مشتری منی فائلز",
+ "title": "چائے کا ڈھابہ",
+ "subtitle": "",
+ "part": "پیسے کا نظام",
+ "subs": true,
+ "engine": "cinema_engine",
+ "length": [
+  70,
+  95
+ ],
+ "look": "Photorealistic cinematic film still, vertical 9:16, warm natural evening light, rich but natural colours, everyday Karachi street life, highly detailed, shallow depth of field, shot on a cinema camera. One single full-frame upright image: level camera, sky or ceiling at the top, ground at the bottom, never rotated, no collage, no split screen, no panels, no borders. Ordinary invented people only, never a real or famous person. Any woman shown wears a headscarf (dupatta) that fully covers her hair.",
+ "yt_title": "Capitalism vs Socialism vs Communism | Chai ka Dhaba Misaal",
+ "sources": [
+  "General economics definitions (Encyclopaedia Britannica entries 'capitalism', 'socialism', 'communism', 'imperialism'): private ownership and market competition; social/collective ownership and shared profit; state ownership and central planning; a powerful foreign power or company controlling another economy's trade and terms",
+  "UNCTAD 'A World of Debt' report (2024): about 3.3 billion people live in countries that spend more on interest payments than on health or education; developing countries' public debt and net interest payments have risen sharply",
+  "IMF Fiscal Monitor / World Bank International Debt Report (2024): interest costs take a growing share of government revenue in many developing economies"
+ ],
+ "fact_notes": "ORIGINAL script (user 2027-01-02 'Chai ka dhaba banao'). Loosely inspired only by the old folk-joke FORMAT ('you have two cows'); no creator's video, words or audio used. The dhaba, its owner and every number (100 cups) are an invented example (misaal). No real politician, party, country, brand or company named. The debt line is general ('bahut se mulkon ka haal') and matches UNCTAD 2024. No trading signal, no guarantee, no investment advice, no religious content. Voice: 'qarz ki adaigi' (the word qist is banned).",
+ "characters": {
+  "dhabawala": "an ordinary invented cheerful Pakistani tea-stall owner, about 45 years old, short neat black beard with a little grey, warm friendly smile, short black hair, slim build, wearing a plain cream cotton shalwar kameez with a red and white checked cotton cloth over one shoulder"
+ },
+ "outro": {
+  "text": "آپ کے حساب سے سب سے بہتر نظام کون سا ہے؟ comment میں لکھیں۔ مشتری ٹریڈر کو follow کریں۔",
+  "roman": "Aap ke hisaab se sab se BEHTAR nizaam kaun sa hai? Comment mein likhein. Mushtari Trader ko follow karein.",
+  "say": "आप के हिसाब से सब से बेहतर निज़ाम कौन सा है? कमेंट में लिखें। मुश्तरी ट्रेडर को फ़ॉलो करें।",
+  "hl": [
+   "behtar",
+   "comment"
+  ],
+  "big1": "مشتری منی فائلز",
+  "big2": "چائے کا ڈھابہ",
+  "line": "اگلی فائل جلد",
+  "img_from_scene": 1,
+  "sfx": "city street ambience, a pot lid clinking"
+ },
+ "scenes": [
+  {
+   "text": "ایک چائے کا ڈھابہ… اور دنیا کے پانچ نظام۔ آخری والا آپ کو ہلا دے گا۔",
+   "roman": "Ek chai ka DHABA... aur duniya ke PAANCH nizaam. Aakhri wala aap ko HILA dega.",
+   "say": "एक चाय का ढाबा… और दुनिया के पाँच निज़ाम। आख़िरी वाला आप को हिला देगा।",
+   "hl": [
+    "dhaba",
+    "paanch",
+    "hila"
+   ],
+   "img": "Close-up of a steaming small glass cup of milky tea on a worn wooden counter of a roadside tea stall at dusk, a big dented aluminium kettle boiling behind it, warm orange street lights blurred in the background. No people. No logos, no readable text or numbers anywhere.",
+   "move": "in",
+   "fx": "light",
+   "sfx": "cinematic whoosh"
+  },
+  {
+   "text": "مان لیجیے، کراچی میں میرا چائے کا ڈھابہ ہے۔ روز سو کپ بکتے ہیں۔",
+   "roman": "Maan lijiye, Karachi mein mera chai ka dhaba hai. Roz SAU CUP bikte hain.",
+   "say": "मान लीजिए, कराची में मेरा चाय का ढाबा है। रोज़ सौ कप बिकते हैं।",
+   "hl": [
+    "sau",
+    "cup"
+   ],
+   "img": "The smiling tea-stall owner pouring tea from a height between two metal kettles at his small roadside tea stall on a busy Karachi street in the evening, plastic chairs, a few ordinary men sitting and chatting with cups, steam rising. No logos, no readable signs or text anywhere.",
+   "chars": [
+    "dhabawala"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "city street ambience, a pot lid clinking"
+  },
+  {
+   "text": "پہلا نظام: کیپٹلزم۔ ڈھابہ بھی میرا، منافع بھی میرا۔ زیادہ محنت، زیادہ کمائی۔",
+   "roman": "Pehla nizaam: CAPITALISM. Dhaba bhi mera, munafa bhi mera. Zyada mehnat, zyada KAMAI.",
+   "say": "पहला निज़ाम: कैपिटलिज़्म। ढाबा भी मेरा, मुनाफ़ा भी मेरा। ज़्यादा मेहनत, ज़्यादा कमाई।",
+   "hl": [
+    "capitalism",
+    "kamai"
+   ],
+   "img": "The happy tea-stall owner behind the counter of his busy roadside tea stall, many customers on plastic chairs, he proudly drops folded paper money into a small wooden cash box, warm light, steam. No logos, no readable text or numbers on the money or anywhere.",
+   "chars": [
+    "dhabawala"
+   ],
+   "move": "right",
+   "fx": "light",
+   "sfx": "soft coin clink"
+  },
+  {
+   "text": "ساتھ والا ڈھابہ سستی چائے بیچے، تو مجھے بھی دام ٹھیک رکھنا پڑتا ہے۔ یہ ہے مقابلہ۔",
+   "roman": "Saath wala dhaba sasti chai beche, to mujhe bhi daam theek rakhna padta hai. Yeh hai MUQABLA.",
+   "say": "साथ वाला ढाबा सस्ती चाय बेचे, तो मुझे भी दाम ठीक रखना पड़ता है। ये है मुक़ाबला।",
+   "hl": [
+    "muqabla"
+   ],
+   "img": "Two small roadside tea stalls side by side on a Karachi street in the evening, both with boiling kettles and only men as customers on plastic chairs; the tea-stall owner stands at the left stall with arms crossed, glancing with a playful competitive smile at the rival stall next door. Only men in the picture, no women. No logos, no readable signs or text anywhere.",
+   "chars": [
+    "dhabawala"
+   ],
+   "move": "left",
+   "fx": "dust",
+   "sfx": "busy city street at dusk, distant traffic and horns"
+  },
+  {
+   "text": "دوسرا نظام: سوشلزم۔ اب محلہ کمیٹی چائے کا دام طے کرتی ہے، اور منافع سب میں بٹتا ہے۔",
+   "roman": "Doosra nizaam: SOCIALISM. Ab mohalla COMMITTEE chai ka daam tay karti hai, aur munafa sab mein batt-ta hai.",
+   "say": "दूसरा निज़ाम: सोशलिज़्म। अब मोहल्ला कमेटी चाय का दाम तय करती है, और मुनाफ़ा सब में बँटता है।",
+   "hl": [
+    "socialism",
+    "committee"
+   ],
+   "img": "A group of five ordinary older neighbourhood men in shalwar kameez sitting around a plastic table under a tube light in front of the small tea stall at night, having a serious meeting, one raising a finger; the tea-stall owner stands beside them holding a kettle, looking unsure. No logos, no readable text or papers anywhere.",
+   "chars": [
+    "dhabawala"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "chairs scraping, angry murmurs in a hall"
+  },
+  {
+   "text": "سب کو حصہ ملتا ہے… لیکن میں سوچتا ہوں: زیادہ محنت کیوں کروں؟ جوش تھوڑا کم ہو جاتا ہے۔",
+   "roman": "Sab ko hissa milta hai... lekin main sochta hoon: zyada mehnat KYUN karoon? JOSH thoda kam ho jata hai.",
+   "say": "सब को हिस्सा मिलता है… लेकिन मैं सोचता हूँ: ज़्यादा मेहनत क्यों करूँ? जोश थोड़ा कम हो जाता है।",
+   "hl": [
+    "kyun",
+    "josh"
+   ],
+   "img": "The tea-stall owner leaning on his counter with his chin resting in his hand, bored and sleepy with half-closed eyes, a kettle steaming slowly, empty plastic chairs, quiet hot afternoon light, a little funny. No logos, no readable text anywhere.",
+   "chars": [
+    "dhabawala"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "clock ticking in an empty room"
+  },
+  {
+   "text": "تیسرا نظام: کمیونزم۔ ڈھابہ اب حکومت کا ہے۔ میں صرف تنخواہ پر ملازم ہوں۔",
+   "roman": "Teesra nizaam: COMMUNISM. Dhaba ab HUKOOMAT ka hai. Main sirf TANKHWAH par mulazim hoon.",
+   "say": "तीसरा निज़ाम: कम्युनिज़्म। ढाबा अब हुकूमत का है। मैं सिर्फ़ तनख़्वाह पर मुलाज़िम हूँ।",
+   "hl": [
+    "communism",
+    "hukoomat",
+    "tankhwah"
+   ],
+   "img": "The same small tea stall now painted plain dull grey like a government office counter, bare and orderly, a big plain round wall clock; the tea-stall owner wears a plain grey uniform shirt and cap and stands stiffly behind the counter with a blank face. No flags, no symbols, no logos, no readable text or numbers anywhere.",
+   "chars": [
+    "dhabawala"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "quiet office hall, a token bell, murmurs"
+  },
+  {
+   "text": "سب کو ایک جیسی چائے، ایک ہی ذائقہ… اور ایک کپ کے لیے لمبی لائن۔",
+   "roman": "Sab ko ek jaisi chai, ek hi zaiqa... aur ek cup ke liye LAMBI LINE.",
+   "say": "सब को एक जैसी चाय, एक ही ज़ायक़ा… और एक कप के लिए लंबी लाइन।",
+   "hl": [
+    "lambi",
+    "line"
+   ],
+   "img": "A very long queue of ordinary tired men standing in a line on a dusty street in front of a small plain grey counter window, each holding an identical plain white cup, dull flat light, a little comic. Only men in the picture, no women. No flags, no symbols, no logos, no readable text anywhere.",
+   "move": "right",
+   "fx": "dust",
+   "sfx": "busy ancient town street, distant voices and footsteps"
+  },
+  {
+   "text": "چوتھا نظام: امپیریلزم۔ بغل میں ایک بڑی غیر ملکی کمپنی کا چمکتا کیفے کھل گیا۔",
+   "roman": "Chautha nizaam: IMPERIALISM. Bagal mein ek bari GHAIR MULKI company ka chamakta cafe khul gaya.",
+   "say": "चौथा निज़ाम: इम्पीरियलिज़्म। बग़ल में एक बड़ी ग़ैर-मुल्की कंपनी का चमकता कैफ़े खुल गया।",
+   "hl": [
+    "imperialism",
+    "cafe"
+   ],
+   "img": "A huge shiny modern glass-fronted cafe glowing with warm lights and sleek furniture, towering right next to a small humble roadside tea stall on a Karachi street in the evening; the tea-stall owner stands in front of his small stall looking up at it with his mouth open in surprise. Generic design: no logos, no brand, no signs, no readable text anywhere.",
+   "chars": [
+    "dhabawala"
+   ],
+   "move": "out",
+   "fx": "light",
+   "sfx": "deep digital whoosh, soft electronic hum"
+  },
+  {
+   "text": "اس نے میرا دودھ والا ہی خرید لیا۔ اب شرطیں وہ لکھتی ہے… اور میرا ڈھابہ بند۔",
+   "roman": "Us ne mera DOODH WALA hi khareed liya. Ab shartein woh likhti hai... aur mera dhaba BAND.",
+   "say": "उस ने मेरा दूध वाला ही ख़रीद लिया। अब शर्तें वो लिखती है… और मेरा ढाबा बंद।",
+   "hl": [
+    "doodh",
+    "band"
+   ],
+   "img": "At night the sad tea-stall owner pulls down the metal rolling shutter of his small closed tea stall, a cold empty kettle on the ground, while the shiny modern glass cafe next door glows brightly. No logos, no brand, no readable signs or text anywhere.",
+   "chars": [
+    "dhabawala"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "evening wind in an empty street, a distant dog"
+  },
+  {
+   "text": "اور پانچواں نظام، اصل ٹوئسٹ: دوسرا چولہا لینے کے لیے میں نے سود پر قرض لیا۔",
+   "roman": "Aur PAANCHWAN nizaam, asal twist: doosra choolha lene ke liye main ne SOOD par QARZ liya.",
+   "say": "और पाँचवाँ निज़ाम, असल ट्विस्ट: दूसरा चूल्हा लेने के लिए मैं ने सूद पर क़र्ज़ लिया।",
+   "hl": [
+    "paanchwan",
+    "sood",
+    "qarz"
+   ],
+   "img": "The tea-stall owner sitting at a small desk in a modest office under a lamp, hopefully signing a thick stack of blank loan papers with a pen, a new shiny two-burner gas stove in an open cardboard box beside him. The papers are blank with no readable text. No logos, no readable text or numbers anywhere.",
+   "chars": [
+    "dhabawala"
+   ],
+   "move": "in",
+   "fx": "light",
+   "sfx": "pen signing paper, a firm handshake"
+  },
+  {
+   "text": "اب پورے دن کی کمائی سود اور قرض کی ادائیگی میں چلی جاتی ہے۔ چائے میں بناتا ہوں، منافع کوئی اور لے جاتا ہے۔",
+   "roman": "Ab poore din ki kamai SOOD aur QARZ ki adaigi mein chali jati hai. Chai main banata hoon, munafa KOI AUR le jata hai.",
+   "say": "अब पूरे दिन की कमाई सूद और क़र्ज़ की अदायगी में चली जाती है। चाय मैं बनाता हूँ, मुनाफ़ा कोई और ले जाता है।",
+   "hl": [
+    "sood",
+    "qarz",
+    "koi",
+    "aur"
+   ],
+   "img": "Late at night the tired tea-stall owner at his stall counter puts almost all of the day's folded paper money into a plain brown envelope, keeping only a few coins in his palm, two busy kettles behind him, worried face, single warm bulb. No logos, no readable text or numbers on the money or anywhere.",
+   "chars": [
+    "dhabawala"
+   ],
+   "move": "in",
+   "fx": "dust",
+   "sfx": "papers rustling, slow clock"
+  },
+  {
+   "text": "آج بہت سے ملکوں کا حال بھی یہی ہے: کمائی کا بڑا حصہ قرض کی ادائیگی میں۔",
+   "roman": "Aaj bahut se MULKON ka haal bhi yahi hai: kamai ka bara hissa QARZ ki adaigi mein.",
+   "say": "आज बहुत से मुल्कों का हाल भी यही है: कमाई का बड़ा हिस्सा क़र्ज़ की अदायगी में।",
+   "hl": [
+    "mulkon",
+    "qarz"
+   ],
+   "img": "A plain world globe on a dark wooden desk beside tall leaning stacks of blank paper files and an old calculator with a blank screen, dim dramatic side light, serious mood. No people. No flags, no logos, no readable text or numbers anywhere.",
+   "move": "out",
+   "fx": "light",
+   "sfx": "clock ticking at night"
+  }
+ ]
+}
