@@ -25,6 +25,13 @@ A line in !bangs! uses the style's accent colour.
 Faces: OpenCV YuNet (MIT, 227 KB, fetched once into ~/.cache/reel_cover/, sha256-checked); a skin-tone
          fallback is used offline. --face-y 0.3 forces the head top (fraction of height).
          Styles with no_face (seerat, qasas) refuse a picture with a face.
+--badge auto  badge = series name · running number in POSTING order (user 2027-01-02: "Do Bhai 1, phir 2 ...").
+         The number comes from the series' plan file (posted_date order, not the file id: DB001 was the 6th Do Bhai
+         posted), via auto/cover_series.json; a video not posted yet gets posted count + 1. A badge with no digit
+         ("Money Files") is used as the label and numbered the same way. A badge with a digit is kept as given.
+--fallback   never fails: the saved clean still of the video (auto/clips/<ID>, auto/cache/<ID>), else a title card in
+         the series colours; no frame picking, no face check. COVER rule: retry once, then --fallback (no reel goes
+         out without a cover).
 --arabic-verified  allow Arabic/Urdu script in title/badge (the caller has checked the exact text).
 Fonts: only free fonts already on the machine (Noto OFL, Poppins OFL, DejaVu); nothing is downloaded.
 """
@@ -456,7 +463,7 @@ def caption_mask(rgb):
         if len(cols) < 20:
             continue
         x0, x1 = max(0, cols.min() - 14), min(rgb.shape[1], cols.max() + 14)
-        ya, yb = max(y0, y0 + a - 12), min(h, y0 + bb + 13)
+        ya, yb = max(y0, y0 + a - 12), min(h, y0 + bb + 13, y0 + glyph.shape[0])  # stay inside the band
         sub = np.zeros((yb - ya, rgb.shape[1]), np.uint8)
         gl = glyph[ya - y0:yb - y0].astype(np.uint8)
         # the glyphs plus only the dark stroke that hugs them (not every dark pixel in the row)
@@ -1384,11 +1391,112 @@ def save_jpeg(img, out):
     return buf.tell(), q
 
 
+# ---------------------------------------------------------------- badge auto-numbering (auto/cover_series.json)
+
+
+def _plan_items(o):
+    if isinstance(o, dict):
+        if ("id" in o or "key" in o) and ("file" in o or "status" in o):
+            yield o
+            return
+        for v in o.values():
+            yield from _plan_items(v)
+    elif isinstance(o, list):
+        for v in o:
+            yield from _plan_items(v)
+
+
+def _is_posted(e):
+    st = str(e.get("status") or "")
+    return st.startswith("posted") or bool(e.get("posted_date")) or isinstance(e.get("posted"), dict)
+
+
+def _posted_order(cfg):
+    """Posted items of one series in posting order: (date, file index). Missing dates inherit the previous one."""
+    items = list(_plan_items(read_json(os.path.join(ROOT, cfg["plan"]))))
+    idf, pre, last, out = cfg.get("id_field", "id"), cfg.get("prefix"), "", []
+    for i, e in enumerate(items):
+        iid = str(e.get(idf) or e.get("id") or "")
+        if pre and not re.match(re.escape(pre) + r"\d", iid):
+            continue
+        d = ""
+        for k in ("posted_date", "posted_utc", "posted_at", "date"):
+            if isinstance(e.get(k), str) and re.match(r"\d{4}-\d\d-\d\d", e[k]):
+                d = e[k][:10]
+                break
+        d = d or last
+        last = d
+        if _is_posted(e):
+            out.append((d, i, iid, os.path.normpath(e.get("file") or "")))
+    out.sort(key=lambda r: (r[0], r[1]))
+    return out
+
+
+def read_json(path):
+    import json
+    with open(path, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def auto_badge(src, series, label=None):
+    """'<label> · <n>': n = this video's place in its series' posting order, or posted count + 1 if not posted yet."""
+    import glob as _glob
+    cfg_all = read_json(os.path.join(ROOT, "auto", "cover_series.json"))
+    table = cfg_all["series"]
+    rel = os.path.normpath(os.path.relpath(os.path.abspath(src), ROOT))
+    for key, cfg in table.items():                       # 1) the video is in a plan file / glob
+        if "glob" in cfg:
+            files = sorted(os.path.normpath(os.path.relpath(f, ROOT)) for f in _glob.glob(os.path.join(ROOT, cfg["glob"])))
+            if rel in files:
+                return "%s · %d" % (label or cfg["label"], files.index(rel) + 1), key
+            continue
+        rows = _posted_order(cfg)
+        for n, r in enumerate(rows, 1):
+            if r[3] == rel:
+                return "%s · %d" % (label or cfg["label"], n), key
+    key = series if series in table else cfg_all.get("style_default", {}).get(series)   # 2) new post: count + 1
+    if key not in table:
+        die("--badge auto: %s is in no plan file and series %r is not in auto/cover_series.json; "
+            "add it there or pass the badge with its number" % (rel, series))
+    cfg = table[key]
+    if "glob" in cfg:
+        n = len([f for f in _glob.glob(os.path.join(ROOT, cfg["glob"])) if os.path.normpath(os.path.relpath(f, ROOT)) != rel]) + 1
+    else:
+        n = len(_posted_order(cfg)) + 1
+    return "%s · %d" % (label or cfg["label"], n), key
+
+
+def fallback_picture(src, S, faces_ok):
+    """--fallback: never fails. A clean still our pipeline saved for this video (auto/clips/<ID>, auto/cache/<ID>),
+    else a title card in the series colours (no picture). Styles with no_face always get the title card."""
+    if faces_ok:
+        try:
+            vid = os.path.basename(src).split("-")[0]
+            for p in clean_candidates(src):
+                if os.sep + vid + os.sep not in p:      # only this video's own stills, never a look-alike id
+                    continue
+                try:
+                    img = Image.open(p).convert("RGB")
+                    s = max(W / img.width, H / img.height)
+                    img = img.resize((max(W, round(img.width * s)), max(H, round(img.height * s))), Image.LANCZOS)
+                    l, tp = (img.width - W) // 2, (img.height - H) // 2
+                    return img.crop((l, tp, l + W, tp + H)), p
+                except Exception:
+                    continue
+        except Exception:
+            pass
+    dark = tuple(max(0, int(c * 0.35)) for c in mid(S["badge_fill"]))
+    deep = tuple(max(0, int(c * 0.12)) for c in mid(S["badge_fill"]))
+    card = gradient_fill((W, H), [deep, dark, deep])
+    return vignette(card, 0.6) if S.get("vignette") is not None else card, "title card"
+
+
 def main():
     ap = argparse.ArgumentParser(description="Make a 1080x1920 reel cover JPEG.")
     ap.add_argument("src", help="mp4 or still image")
     ap.add_argument("--title", required=True, help='"line1|line2|*key line*"')
-    ap.add_argument("--badge", default="", help='series + number, e.g. "Do Bhai · 1"')
+    ap.add_argument("--badge", default="", help='series + number, e.g. "Do Bhai · 6"; "auto" (or a label with no '
+                    'number) = series label · running number in posting order from auto/cover_series.json')
     ap.add_argument("--series", default=None, choices=sorted(SERIES), help="fixed look per series (see SERIES)")
     ap.add_argument("--t", type=float, default=None, help="frame time in seconds (mp4)")
     ap.add_argument("--brand", default=None, choices=sorted(BRAND_STYLE), help="page word rules (default: series)")
@@ -1396,6 +1504,9 @@ def main():
     ap.add_argument("--no-clean", action="store_true",
                     help="keep burned-in captions (default: use the matching clean source picture, else paint them out)")
     ap.add_argument("--arabic-verified", action="store_true")
+    ap.add_argument("--fallback", action="store_true",
+                    help="always succeeds: saved clean still of this video, else a title card in the series colours "
+                         "(no frame picking, no face check); use after the normal run failed twice")
     ap.add_argument("--face-y", type=float, default=None, help="override head top as a 0-1 fraction of height")
     ap.add_argument("--yt", nargs="?", const="auto", default=None,
                     help="also write a 1280x720 YouTube thumbnail (default path: <out>-yt.jpg)")
@@ -1412,6 +1523,10 @@ def main():
         brand = args.brand or "afroz"
         sname = BRAND_STYLE[brand]
     S = style(sname)
+    if args.badge.strip().lower() == "auto" or (args.badge.strip() and not re.search(r"\d", args.badge)):
+        lab = None if args.badge.strip().lower() == "auto" else args.badge.strip()
+        args.badge, ckey = auto_badge(args.src, series, lab)
+        print("badge (auto, %s): %s" % (ckey, args.badge))
     check_text(args.title, args.badge, brand, args.arabic_verified)
     lines = parse_title(args.title)
     fonts = (font_path([S["font"]] + FALLBACK_FONTS), font_path([S["key_font"] or S["font"]] + FALLBACK_FONTS),
@@ -1422,6 +1537,19 @@ def main():
     try:
         info = dict(series=series, style=sname, brand=brand)
         is_video = args.src.lower().endswith((".mp4", ".mov", ".mkv", ".webm", ".m4v"))
+        if args.fallback:
+            img, info["fallback"] = fallback_picture(args.src, S, not S["no_face"])
+            face = (0, int(0.45 * H), W, 1)     # keep the picture under the title, no detection
+            img = grade(img, S)
+            cover, lay = compose(img, face, S, lines, args.badge, fonts)
+            size, q = save_jpeg(cover, args.out)
+            info.update(out=args.out, kb=size // 1024, quality=q)
+            if args.yt:
+                yt_out = os.path.splitext(args.out)[0] + "-yt.jpg" if args.yt == "auto" else args.yt
+                ysize, _ = save_jpeg(yt_compose(img, face, S, lines, args.badge, fonts), yt_out)
+                info.update(yt=yt_out, yt_kb=ysize // 1024)
+            print(info)
+            return
         if is_video:
             if args.t is None:
                 t, rows = pick_time(args.src, tmp)

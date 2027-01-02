@@ -1,0 +1,24 @@
+{
+ "_note": "Badge numbering for reel_cover.py --badge auto (user 2027-01-02: 'Do Bhai 1, phir Do Bhai 2 ... Pathar 16, 18, 19'). Badge = label · running number in POSTING order (posted_date / posted_utc / date, then file order), counted from the plan file, NOT the file id. A video found in a plan gets its own position; a video not posted yet gets posted count + 1. prefix = only ids starting with it count (e.g. TI = Afroz IG trend, not the TY YouTube-only ones). glob = series without a plan file (numbered by sorted file name). Add a series here when it starts.",
+ "series": {
+  "do-bhai":         {"label": "Do Bhai",           "plan": "auto/bhai_plan.json",             "prefix": "DB"},
+  "sabaq":           {"label": "Sabaq Kahani",      "plan": "auto/sabaq_plan.json",            "prefix": "AS"},
+  "trend":           {"label": "Trend",             "plan": "auto/trend_plan.json",            "prefix": "TI"},
+  "extras":          {"label": "Ek Kahani",         "plan": "auto/extras_plan.json",           "prefix": "MT"},
+  "islamic-story":   {"label": "Islamic Kahani",    "plan": "auto/islamic_story_plan.json",    "prefix": "IS"},
+  "qasas":           {"label": "Qasas ul Anbiya",   "plan": "auto/plan.json"},
+  "seerat":          {"label": "Seerat",            "plan": "auto/seerat_plan.json"},
+  "gems":            {"label": "Aaj Ka Pathar",     "plan": "auto/gems_plan.json"},
+  "gems-collection": {"label": "Collection",        "plan": "auto/gems_collection_plan.json",  "prefix": "GC"},
+  "gems-nazakat":    {"label": "Pathar Ki Nazakat", "plan": "auto/gems_nazakat_plan.json",     "prefix": "GN"},
+  "gems-class":      {"label": "Heera Class",       "plan": "auto/gem_class_plan.json"},
+  "cartoon-sabaq":   {"label": "Ghar Ki Kahaniyan", "plan": "auto/cartoon_sabaq_plan.json",    "prefix": "CS"},
+  "family":          {"label": "Family Movie",      "plan": "auto/family_plan.json",           "prefix": "F"},
+  "cartoons":        {"label": "Ali aur Dada",      "plan": "auto/cartoons_plan.json",         "prefix": "C"},
+  "wafa":            {"label": "Wafa",              "plan": "auto/wafa_plan.json"},
+  "money-files":     {"label": "Money Files",       "plan": "auto/money_files_plan.json",      "prefix": "MF"},
+  "cycles":          {"label": "Market Cycle",      "plan": "trader/videos/cycles_plan.json",  "id_field": "key"},
+  "market-update":   {"label": "Market Update",     "glob": "trader/market/*-market-update.mp4"}
+ },
+ "style_default": {"ghar-ki-kahaniyan": "family", "trader": "market-update", "neki": "extras", "afroz": "extras"}
+}

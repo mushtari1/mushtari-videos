@@ -32,7 +32,7 @@ def main():
         if not rec or rec.get("sha256") != sha(mp4): print("GATE: BLOCKED (recheck pura nahi hua)"); sys.exit(1)
     if rec.get("pass"):
         print("GATE: OK" + (f" ({rec['note']})" if rec.get("note") else "") + (f", alfaaz {rec['word_score']:.0%} sahi" if "word_score" in rec else ""))
-        print("COVER: run auto/tools/reel_cover.py ... and pass cover_url (see SCHEDULE.md COVER)"); sys.exit(0)
+        print("COVER (mandatory): run auto/tools/reel_cover.py ... --badge auto --yt (retry once, then --fallback), pass cover_url, then youtube_update_video_thumbnail (see SCHEDULE.md COVER)"); sys.exit(0)
     print("GATE: BLOCKED: " + " | ".join(rec.get("problems", []))); sys.exit(1)
 
 if __name__ == "__main__": main()

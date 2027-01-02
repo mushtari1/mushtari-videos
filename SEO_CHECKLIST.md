@@ -104,3 +104,5 @@ Page ka naam bilkul brand naam ho (jaise "Mushtari Gems", "Mushtari Trader"). In
 5. Google verification (video, postcard ya phone) aap ko khud karni hogi.
 6. Verify ke baad: 10+ asli photos (pathar, angoothi), opening hours, short description bina price aur bina qismat/sehat ke dawe ke. Customers se review maangein (nakli review kabhi nahi).
 7. Mushtari Fancy Lights ki bhi dukaan/showroom ho to usi tarah alag profile banayein.
+
+YouTube custom thumbnails need a phone-verified channel: YouTube Studio → Settings → Channel → Feature eligibility → Intermediate features.
