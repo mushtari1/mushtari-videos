@@ -1,0 +1,172 @@
+{
+ "handle": "@afrozmerchant",
+ "voice": "X0Kc6dUd5Kws5uwEyOnL",
+ "voice_speed": 1.0,
+ "music": "calm",
+ "music_volume": 0.16,
+ "sfx_volume": 0.25,
+ "subs": true,
+ "engine": "cinema_engine",
+ "look": "Cinematic realistic photography in Pakistan, warm soft light, vertical 9:16, highly detailed, shot on a cinema camera. One single full-frame upright image, never rotated, never a collage.",
+ "length": [
+  45,
+  75
+ ],
+ "series": "سبق",
+ "subtitle": "",
+ "id": "TY007",
+ "slug": "raat-wala-dhaba",
+ "title": "رات والا ڈھابا",
+ "part": "دو سو روپے",
+ "yt_title": "Thand Mein Raat Wala Dhaba | Urdu Kahani | Afroz Merchant #shorts",
+ "note": "Trend 2027-01-02: 'thand mein raat wala dhaba' night-dhaba-in-the-cold stories are the hottest Hindi/Urdu story videos this week (barfeeli thand mein garib ka heater wala dhaba 202,254 views in 2 days; ped par dhaba 832,028 in 6 days; gufa ka dhaba 1,772,648 in 10 days; thand mein raat ko khulne wala dhaba 2,077,661 in 2 weeks; egg fry dhaba 1,968,088 in 2 weeks); Google Trends PK: weather today 10000+, severe cold. Original first-person story (narrator mocks the highway dhaba Baba for staying up all night 'for 200 rupees' and pays half; two weeks later his tyre bursts in fog at 2 am, the dhaba is the only light; Baba gives blankets and tea, changes the tyre, refuses money: his own son was stuck on this road in the cold 20 years ago and no dhaba was open). Own characters, no copy of any channel's title, characters or plot. Hadith Sahih Bukhari 2442 read from auto/hadith/bukhari/2442.json. All pictures without people. Not a dua video.",
+ "sources": [
+  "Sahih Bukhari 2442 (read 2027-01-02 from auto/hadith/bukhari/2442.json = github.com/fawazahmed0/hadith-api eng-bukhari): 'whoever brought his (Muslim) brother out of a discomfort, Allah will bring him out of the discomforts of the Day of Resurrection'",
+  "YouTube search 2027-01-02 (titles and view counts only)",
+  "Google Trends PK 2027-01-02 RSS"
+ ],
+ "scenes": [
+  {
+   "text": "میں نے ڈھابے والے بابا سے کہا: اتنی ٹھنڈ میں دو سو روپے کے لیے ساری رات جاگتے ہو؟",
+   "roman": "Main ne dhabe wale Baba se kaha: itni thand mein DO SAU RUPAY ke liye saari raat JAAGTE ho?",
+   "say": "मैं ने ढाबे वाले बाबा से कहा: इतनी ठंड में दो सौ रुपये के लिए सारी रात जागते हो?",
+   "hl": [
+    "do sau rupay",
+    "jaagte"
+   ],
+   "move": "in",
+   "sfx": "soft cinematic whoosh",
+   "img": "A small roadside tea stall at night in thick winter fog beside an empty highway in rural Pakistan, a simple tin roof on wooden poles, a glowing kerosene lantern hanging under the roof, a big blackened tea kettle steaming on a mud stove, an empty woven charpai in front, dark night sky, cold lonely cinematic mood. No people, no faces, no hands, no text, no writing, no signboards, no logos anywhere.",
+   "reuse": false,
+   "sticker": "follow"
+  },
+  {
+   "text": "چائے ٹھنڈی تھی۔ میں نے آدھے پیسے دیے، اور گاڑی بھگا دی۔",
+   "roman": "Chai THANDI thi. Main ne AADHE PAISE diye, aur gaari bhaga di.",
+   "say": "चाय ठंडी थी। मैं ने आधे पैसे दिए, और गाड़ी भगा दी।",
+   "hl": [
+    "thandi",
+    "aadhe paise"
+   ],
+   "move": "out",
+   "sfx": "soft piano note",
+   "img": "A half-finished small glass of milky tea left alone on a rough wooden bench of a roadside dhaba at night, red tail lights of a car disappearing into thick fog on the highway in the background, lonely sad cinematic mood. No people, no faces, no hands, no text, no writing, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "دو ہفتے بعد، رات دو بجے، اسی سڑک پر دھند میں میری گاڑی کا ٹائر پھٹ گیا۔",
+   "roman": "Do hafte baad, raat DO BAJE, usi sarak par dhund mein meri gaari ka TYRE phat gaya.",
+   "say": "दो हफ़्ते बाद, रात दो बजे, उसी सड़क पर धुंध में मेरी गाड़ी का टायर फट गया।",
+   "hl": [
+    "do baje",
+    "tyre"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "Close-up of a burst flat front tyre of a plain white car stopped on the edge of an empty foggy highway at night, orange hazard lights blinking, frost on the road, tense cold cinematic mood. No people, no faces, no hands, no text, no writing, no number plates, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "فون بند، ساتھ امی اور چھوٹی بہن۔ دور دور تک صرف ایک روشنی تھی۔ وہی ڈھابا۔",
+   "roman": "Phone BAND, saath Ammi aur chhoti behen. Door door tak sirf EK ROSHNI thi. Wahi DHABA.",
+   "say": "फ़ोन बंद, साथ अम्मी और छोटी बहन। दूर दूर तक सिर्फ़ एक रोशनी थी। वही ढाबा।",
+   "hl": [
+    "ek roshni",
+    "dhaba"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "Wide shot of a long empty highway swallowed by thick winter fog at night, and far away one single small warm yellow lantern light of a roadside dhaba glowing through the fog, everything else dark, hopeful yet cold cinematic mood. No people, no faces, no hands, no text, no writing, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "بابا نے کچھ نہیں پوچھا۔ ہمیں کمبل اور گرم چائے دی، اور خود دھند میں جا کر ٹائر بدل آئے۔",
+   "roman": "Baba ne kuch nahi poocha. Hamein KAMBAL aur garam chai di, aur khud dhund mein ja kar TYRE BADAL aaye.",
+   "say": "बाबा ने कुछ नहीं पूछा। हमें कम्बल और गरम चाय दी, और ख़ुद धुंध में जा कर टायर बदल आए।",
+   "hl": [
+    "kambal",
+    "tyre badal"
+   ],
+   "move": "out",
+   "sfx": "soft piano note",
+   "img": "Three thick folded wool blankets stacked on a woven charpai inside a simple roadside tea stall at night, beside it a small wooden stool with three small glasses of steaming milky tea, warm kerosene lantern light, fog outside the open side, warm comforting cinematic mood. No people, no faces, no hands, no fire, no text, no writing, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "میں نے ہزار کا نوٹ دیا۔ بولے: اس وقت کی چائے کے پیسے نہیں لیتا، بیٹا۔",
+   "roman": "Main ne HAZAAR ka note diya. Bole: is waqt ki chai ke PAISE NAHI leta, beta.",
+   "say": "मैं ने हज़ार का नोट दिया। बोले: इस वक़्त की चाय के पैसे नहीं लेता, बेटा।",
+   "hl": [
+    "hazaar",
+    "paise nahi"
+   ],
+   "move": "in",
+   "sfx": "soft piano note",
+   "img": "An old dented tin box closed on the wooden counter of a roadside dhaba at night beside a glowing kerosene lantern and a steaming kettle, fog drifting in, quiet emotional cinematic mood. No people, no faces, no hands, no money, no text, no writing, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "بیس سال پہلے میرا بیٹا اسی سڑک پر ٹھنڈ میں پھنسا تھا، اور کوئی ڈھابا کھلا نہیں تھا۔",
+   "roman": "BEES SAAL pehle mera beta isi sarak par thand mein phansa tha, aur koi dhaba KHULA NAHI tha.",
+   "say": "बीस साल पहले मेरा बेटा इसी सड़क पर ठंड में फंसा था, और कोई ढाबा खुला नहीं था।",
+   "hl": [
+    "bees saal",
+    "khula nahi"
+   ],
+   "move": "in",
+   "sfx": "soft drone",
+   "img": "An old faded young man's woollen scarf neatly folded on top of a small old tin trunk in a corner of a simple roadside dhaba at night, lit by a dim lantern, frost on the wooden wall, deeply sad emotional cinematic mood. No people, no faces, no hands, no photos, no text, no writing, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "تب سے میں دو سو کے لیے نہیں، کسی اور کے بیٹے کے لیے جاگتا ہوں۔",
+   "roman": "Tab se main DO SAU ke liye nahi, kisi aur ke BETE ke liye jaagta hoon.",
+   "say": "तब से मैं दो सौ के लिए नहीं, किसी और के बेटे के लिए जागता हूँ।",
+   "hl": [
+    "do sau",
+    "bete"
+   ],
+   "move": "out",
+   "sfx": "soft piano note",
+   "img": "A single glowing kerosene lantern hanging at a roadside dhaba at night, a steaming kettle on the clay stove below it and one empty wooden chair facing the foggy empty highway as if waiting for someone, emotional hopeful cinematic mood. No people, no faces, no hands, no text, no writing, no logos anywhere.",
+   "reuse": false
+  },
+  {
+   "text": "نبی کریم ﷺ نے فرمایا: جو کسی مسلمان کی تکلیف دور کرے، اللہ قیامت کے دن اس کی تکلیف دور کرے گا۔ صحیح بخاری۔",
+   "roman": "Nabi Kareem (SAW) ne farmaya: jo kisi musalman ki TAKLEEF door kare, Allah qayamat ke din us ki takleef door karega. (Sahih Bukhari 2442)",
+   "say": "नबी करीम सल्लल्लाहु अलैहि वसल्लम ने फ़रमाया: जो किसी मुसलमान की तकलीफ़ दूर करे, अल्लाह क़यामत के दिन उस की तकलीफ़ दूर करेगा। सहीह बुख़ारी।",
+   "hl": [
+    "takleef"
+   ],
+   "move": "out",
+   "sfx": "soft drone",
+   "img": "An old closed book with a plain dark cover resting on a carved wooden stand beside a small glowing oil lamp, calm night, soft golden light, respectful peaceful mood. No people, no faces, no hands, no text, no letters, no logos anywhere.",
+   "reuse_img": "gems-an-old-closed-leather-bound-book-with-6d9c17.jpg"
+  },
+  {
+   "text": "اس کہانی سے ہمیں یہ سبق ملتا ہے: کسی کی محنت کو پیسوں سے مت تولیے۔",
+   "roman": "Is kahani se hamein ye SABAQ milta hai: kisi ki MEHNAT ko paison se mat toliye.",
+   "say": "इस कहानी से हमें ये सबक मिलता है: किसी की मेहनत को पैसों से मत तोलिए।",
+   "hl": [
+    "sabaq",
+    "mehnat"
+   ],
+   "move": "out",
+   "sfx": "soft piano note",
+   "img": "Golden sunrise over the flat rooftops of a small Pakistani town on a misty winter morning, the first light of a new day, two empty chairs and a small table on the nearest rooftop, calm hopeful cinematic wide shot. No people, no faces, no hands, no text, no logos anywhere.",
+   "reuse_img": "neki-winter-sunrise-over-a-quiet-pakistani-4e1102.jpg"
+  }
+ ],
+ "outro": {
+  "text": "ایسی اور سبق والی کہانیوں کے لیے Afroz Merchant کو subscribe کریں۔",
+  "roman": "Aisi aur sabaq wali kahaniyon ke liye Afroz Merchant ko subscribe karein.",
+  "say": "ऐसी और सबक वाली कहानियों के लिए अफ़रोज़ मर्चेंट को सब्सक्राइब करें।",
+  "hl": [
+   "subscribe"
+  ],
+  "big1": "سبق",
+  "big2": "رات والا ڈھابا",
+  "line": "افروز مرچنٹ",
+  "img_from_scene": 7
+ }
+}

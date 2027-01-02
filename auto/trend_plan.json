@@ -348,6 +348,61 @@
     "ig_media": "18104481044398916",
     "ig_first_comment": "17952036084380156",
     "posted_utc": "2027-01-01 21:47 (first call timed out; identical retry at 21:48 confirmed one reel, not reposted)"
+   },
+   "youtube": {
+    "id": "TY007",
+    "file": "trend/TY007-raat-wala-dhaba.mp4",
+    "script": "auto/trend/TY007-raat-wala-dhaba.json",
+    "duration": 62.1,
+    "topic": "Raat wala dhaba: first-person beta highway ke dhabe wale Baba ko kehta 'itni thand mein do sau rupay ke liye saari raat jaagte ho?' aur aadhe paise deta; do hafte baad raat 2 baje dhund mein tyre phatta, sirf wahi dhaba khula; Baba kambal, chai dete aur tyre badalte, paise nahi lete: 'bees saal pehle mera beta isi sarak par thand mein phansa tha, koi dhaba khula nahi tha; tab se kisi aur ke bete ke liye jaagta hoon' (Sahih Bukhari 2442)",
+    "research": {
+     "google_trends_pk": "weather today 10000+, weather forecast/update 200+ (severe cold, rain), kabina Pakistan 1000+ (GCC free trade), Al Jazeera, Matheesha Pathirana, immigration (politics/sports/news not used)",
+     "youtube_this_week": "Night dhaba in the cold leads the story searches: barfeeli thand mein garib ka heater wala dhaba 202,254 views in 2 days; ped par dhaba 832,028 (6 days); gufa ka dhaba 1,772,648 (10 days); thand mein raat ko khulne wala dhaba 2,077,661 (2 weeks); egg fry dhaba 1,968,088 (2 weeks); ghareeb dhabe wale ki kismat 168,390 (3 days). Also: homeless family in freezing cold 143,660 (2 days); ameer gharane ka gharoor 128,426 (20 h); raat ko baarish mein anath bachcha 78,032 (1 day); saas bahu dramas 57k-90k (1 day). 'Ghareeb chai wala' stories under 100 views; sabaq amoz kahani 2k-44k",
+     "own_youtube": "Windsor YouTube data quota used up again today (get_data refused for 172109). Last log (growth_log 2027-01-02): Afroz 172109 6,406 views / 971 subs / 22 gained in 90 days. IG afrozmerchant: first-person 'Main ne...' stories where the narrator wrongs a poor worker lead (yateem ka hissa 1,652, dost ka qarz 1,645, mulazim ki tankhwah 1,596/176 shares); TY006 chowkidar ki razai posted 2027-01-01",
+     "choice": "'Thand mein raat wala dhaba' is the #1 hot story theme on YouTube this week and today's Google Trends PK is weather/cold; fits our best format (narrator looks down on a poor worker + kindness twist). New topic (not razai, heater, garam paani, jahez, list, qarz, yateem, mol bhaav, pataakhe, angoothi); original story and characters, no copy of any title/plot; different from today's MF030 Chai ka Dhaba (trader economics explainer); not a dua video; no people shown"
+    },
+    "talaffuz": "talaffuz_check on voice cache: all 11 lines ok, no CHECK lines, no SABAQ WRONG (sabaq heard 'سبک', outro 'سبق')",
+    "gate": "GATE: OK, alfaaz 98% sahi (auto/recheck/trend__TY007-raat-wala-dhaba.mp4.json)",
+    "sheet": "checked 12 frames: no people, faces, hands or logos; 2 free pictures remade (i0 had no dhaba, i4 had fire inside a cooking pot); book (gems) and winter-sunrise (neki) pictures reused",
+    "pictures": "free (local sd-turbo), no paid pictures; voice Laksh only (X0Kc6dUd5Kws5uwEyOnL), never sped up",
+    "budget_note": "ElevenLabs day already at 50,647 of 16,000 before this render (other videos); TY007 voice 409 credits (51,056 after); Gemini $0",
+    "cover": "covers/afroz/TY007.jpg",
+    "cover_yt": "covers/afroz/TY007-yt.jpg",
+    "cover_title": "Raat 2 Baje | Dhund Mein Sirf | *Ek Roshni Thi...*",
+    "cover_badge": "Trend · 9 (auto)",
+    "youtube_text": "auto/trend/TY007-youtube.txt",
+    "status": "yt_pending (rendered, gate OK; Windsor YouTube upload capacity used up, resets 08:00 UTC)",
+    "yt_pending": true,
+    "yt_error": "2027-01-02 ~06:20 UTC: not tried; Windsor's daily YouTube upload capacity was used up earlier today and resets 08:00 UTC (user rule: do not try before 08:00 UTC); the 08:10 UTC reminder does the pending upload",
+    "yt_upload": {
+     "account": "172109",
+     "video_url": "https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/trend/TY007-raat-wala-dhaba.mp4",
+     "title": "Thand Mein Raat Wala Dhaba | Urdu Kahani | Afroz Merchant #shorts",
+     "description": "Thand mein raat wala dhaba: ek emotional Urdu kahani (sabaq amoz kahani).\nAfroz Merchant: https://mushtaritrader.com/links.html#afroz-merchant\n\nMain ne highway ke dhabe wale Baba se kaha: \"itni thand mein do sau rupay ke liye saari raat jaagte ho?\" Chai thandi thi, main ne aadhe paise diye aur gaari bhaga di. 💔\n\nDo hafte baad raat do baje, usi sarak par dhund mein meri gaari ka tyre phat gaya. Phone band, saath Ammi aur chhoti behen. Door door tak sirf ek roshni thi: wahi dhaba. Baba ne kuch nahi poocha. Hamein kambal aur garam chai di, aur khud dhund mein ja kar tyre badal aaye. Main ne hazaar ka note diya. Bole: \"Is waqt ki chai ke paise nahi leta, beta. Bees saal pehle mera beta isi sarak par thand mein phansa tha, aur koi dhaba khula nahi tha. Tab se main do sau ke liye nahi, kisi aur ke bete ke liye jaagta hoon.\"\n\nNabi Kareem ﷺ ne farmaya: jo kisi musalman ki takleef door kare, Allah qayamat ke din us ki takleef door karega. (Sahih Bukhari 2442)\n\nIs kahani se hamein ye sabaq milta hai: kisi ki mehnat ko paison se mat toliye 🤍\n\nAise aur sabaq ke liye subscribe karein.\n(Kahani fiction hai, sabaq ke liye.)\n\n#sabaq #urdukahani #sardi #emotionalstory #afrozmerchant\n\nInstagram: https://www.instagram.com/afrozmerchant/\nSab pages: https://mushtaritrader.com/links.html#afroz-merchant",
+     "tags": [
+      "thand mein dhaba",
+      "raat wala dhaba",
+      "dhaba kahani",
+      "sardi ki kahani",
+      "thand ki kahani",
+      "emotional urdu kahani",
+      "sabaq amoz kahani",
+      "urdu kahani",
+      "emotional story urdu",
+      "moral story urdu",
+      "afroz merchant"
+     ],
+     "made_for_kids": false,
+     "privacy_status": "public",
+     "category_id": "22",
+     "default_language": "ur",
+     "default_audio_language": "ur",
+     "thumbnail_after_upload": "youtube_update_video_thumbnail image_url=https://raw.githubusercontent.com/mushtari1/mushtari-videos/main/covers/afroz/TY007-yt.jpg",
+     "before_upload": "check Windsor get_action_history for 172109 (no earlier TY007 upload), re-run upload_gate.py"
+    },
+    "yt_thumb": "pending (YT upload not done yet)",
+    "instagram": "never (YouTube-only trend slot)",
+    "yt_video_id": null
    }
   }
  ],
