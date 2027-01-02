@@ -497,7 +497,7 @@
     "Seerat Ibn Hisham",
     "Ar-Raheeq al-Makhtum"
    ],
-   "notes": "The angel of the mountains is NEVER shown; narrate his words only over mountain scenery. 2027-01-02 Fajr run: gate GATE: OK 97% re-run before upload, all frames checked (no people). Cover from a clean still (frame 62 s, subtitles cropped). Posted IG reel (cover, user_tags)+comment+story, FB reel+story. YouTube waiting for the capacity reset.",
+   "notes": "The angel of the mountains is NEVER shown; narrate his words only over mountain scenery. 2027-01-02 Fajr run: gate GATE: OK 97% re-run before upload, all frames checked (no people). Cover from a clean still (frame 62 s, subtitles cropped). Posted IG reel (cover, user_tags)+comment+story, FB reel+story. YouTube waiting for the capacity reset. YouTube Neki uploaded 2027-01-02 08:1x UTC after the capacity reset; custom thumbnail refused (channel not verified).",
    "status": "posted",
    "rendered": "2027-01-01",
    "video": "seerat/S020-taif.mp4",
@@ -513,7 +513,9 @@
    "story_mp4": "stories/new/2027-01-02-neki-S020-taif.mp4",
    "cover": "covers/neki/S020.jpg",
    "cover_yt": "covers/neki/S020-yt.jpg",
-   "youtube_url": "PENDING: Windsor daily YouTube upload capacity used up at 00:4x UTC; retry after midnight PT (08:00 UTC)"
+   "youtube_url": "https://www.youtube.com/watch?v=5YrKZ9DBa28",
+   "yt_video_id": "5YrKZ9DBa28",
+   "yt_thumb": "refused (channel not verified for custom thumbnails)"
   },
   {
    "id": "S021",
