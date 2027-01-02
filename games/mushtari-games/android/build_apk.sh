@@ -1,5 +1,5 @@
 #!/bin/bash
-# Builds Mushtari-Games.apk from ../index.html + ../js/ (no Gradle). The web page loads three.js from cdnjs (only
+# Builds Mushtari-Games.apk from ../index.html + ../js/ + ../super/ (Super Mushtari) (no Gradle). The web page loads three.js from cdnjs (only
 # Gola Daud needs it); the app gets its own copy (three.min.js r128, MIT licence) so everything works offline.
 # Needs Android SDK build-tools 34 + platform 34 in $SDK, and the signing key (NOT in git):
 # KEYSTORE=<path to mushtari-apps.jks> KSP=<its password>. Raise versionCode for every update.
@@ -7,7 +7,7 @@ set -e; SDK=${SDK:-/opt/android-sdk}; BT=$SDK/build-tools/34.0.0; JAR=$SDK/platf
 cd "$(dirname "$0")"; rm -rf build; mkdir -p build/classes build/assets
 sed "s#https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js#three.min.js#" ../index.html > build/assets/index.html
 grep -q "THREE_SRC = 'three.min.js'" build/assets/index.html; cp three.min.js build/assets/
-cp -r ../js build/assets/js; cp ../icon-192.png build/assets/
+cp -r ../js build/assets/js; cp -r ../super build/assets/super; cp ../icon-192.png build/assets/
 $BT/aapt2 compile --dir res -o build/res.zip
 $BT/aapt2 link -o build/base.apk -I $JAR --manifest AndroidManifest.xml -A build/assets build/res.zip --java build/gen
 javac -source 8 -target 8 -bootclasspath $JAR -classpath $JAR -d build/classes $(find src build/gen -name "*.java")
