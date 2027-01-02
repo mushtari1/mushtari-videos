@@ -1,0 +1,20 @@
+{
+ "video": "stories/new/2027-01-02-trader-cycle-btc.mp4",
+ "sha256": "1abdbde799984afdafa2a79c9de9129109b35e14c5e672b2d17fcea6d9b6a61b",
+ "checked_at": "2027-01-02T08:50:56Z",
+ "script": "auto/security/2027-01-01.json",
+ "problems": [],
+ "tech": {
+  "duration": 10.0,
+  "video": true,
+  "audio": true,
+  "size": "720x1280",
+  "mb": 0.2,
+  "problems": [],
+  "mean_db": -24.4,
+  "silent_gaps": []
+ },
+ "note": "script nahi mili: sirf tech check hua, alfaaz check nahi hue",
+ "pass": true,
+ "seconds": 0
+}
