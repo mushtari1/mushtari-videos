@@ -497,12 +497,23 @@
     "Seerat Ibn Hisham",
     "Ar-Raheeq al-Makhtum"
    ],
-   "notes": "The angel of the mountains is NEVER shown; narrate his words only over mountain scenery.",
-   "status": "rendered",
+   "notes": "The angel of the mountains is NEVER shown; narrate his words only over mountain scenery. 2027-01-02 Fajr run: gate GATE: OK 97% re-run before upload, all frames checked (no people). Cover from a clean still (frame 62 s, subtitles cropped). Posted IG reel (cover, user_tags)+comment+story, FB reel+story. YouTube waiting for the capacity reset.",
+   "status": "posted",
    "rendered": "2027-01-01",
    "video": "seerat/S020-taif.mp4",
    "length_s": 85.4,
-   "gate": "GATE: OK 97%"
+   "gate": "GATE: OK 97%",
+   "posted_date": "2027-01-02",
+   "yt_title": "Seerat-un-Nabi (SAW) Part 20 | Taif Ka Safar aur Pahaadon Ka Farishta",
+   "ig_media_id": "18508251565107801",
+   "ig_comment_id": "18114074630360135",
+   "ig_story_id": "18150646846596894",
+   "fb_post_id": "1531020293434977_122112483459578572",
+   "fb_story_id": "1882216453019295",
+   "story_mp4": "stories/new/2027-01-02-neki-S020-taif.mp4",
+   "cover": "covers/neki/S020.jpg",
+   "cover_yt": "covers/neki/S020-yt.jpg",
+   "youtube_url": "PENDING: Windsor daily YouTube upload capacity used up at 00:4x UTC; retry after midnight PT (08:00 UTC)"
   },
   {
    "id": "S021",
